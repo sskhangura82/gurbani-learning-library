@@ -31,9 +31,9 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "17e6b6d2dd4c8dd5f9ddee909507065002c1e934"
-BRANCH = "preview/qa6-integrated-20261128"
-PACKAGE_MARKER = "glp001-qa6-static-runtime-v1"
+PREDECESSOR = "c9aac7334836f96d698588ba3e85c940ae03d110"
+BRANCH = "preview/qa6-quiet-home-20261128"
+PACKAGE_MARKER = "glp001-qa6-static-runtime-v2"
 COMPONENT_HEADS = {
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
     "PR76_source_learning_and_psychology": "cfded3e2186c1f6e325d135f1fa62da1f03d34bb",
@@ -64,7 +64,8 @@ PRIVATE_RUNTIME_FILES = {
     "private-library/index.html", "private-library/private-library.css",
     "private-library/app.mjs", "private-library/collection.enc.json",
 }
-QA_ASSETS = {"./preview.html", "./qa-banner.css", "./qa-build.json"}
+QA_ASSETS = {"./preview.html", "./welcome.html", "./qa-banner.css", "./qa-build.json",
+             "./qa-home.css", "./qa-home.js"}
 EXPECTED_RE = re.compile(r"const EXPECTED=(\{[^\n]+\});")
 VERSION_RE = re.compile(r'const VERSION="[^"]+";')
 
@@ -200,10 +201,7 @@ def overlay_html(text: str, relative: str, date_label: str) -> str:
     body = re.search(r"<body\b[^>]*>", text, re.I)
     require(body is not None, f"Missing HTML body: {relative}")
     banner = ('\n<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview">'
-              '<strong>TEST COPY — DEVELOPMENT PREVIEW</strong>'
-              '<small>Preview 6 · ' + escape(date_label) + ' · Phone and iPad</small>'
-              '<small>Use made-up notes while testing · Teaching status is shown in each reader</small>'
-              '<small><a href="' + up + 'preview.html">Preview guide and update help</a></small>'
+              '<a href="' + up + 'welcome.html#preview-details">Test preview · Details &amp; updates</a>'
               '</aside>\n')
     return text[:body.end()] + banner + text[body.end():]
 
@@ -259,11 +257,15 @@ def main() -> None:
         require(re.search(r"export\s+const\s+YOUTUBE_DATA_API_KEY\s*=\s*(['\"])\1\s*;",
                           (stage / "collections/source-reader/read-along-config.mjs").read_text()),
                 "YouTube configuration changed; revise the guide and availability metadata before packaging.")
-        banner_css = git(output, "show", PREDECESSOR + ":qa-banner.css").stdout.decode()
-        banner_css += ("\n/* Keep the breathing focus view limited to its existing guide controls. */\n"
-                       "html[data-focus-guide=on] .glp-qa-banner{display:none}\n")
-        (stage / "qa-banner.css").write_text(banner_css)
-        (stage / "preview.html").write_bytes(guide.read_bytes())
+        preview_sources = source / "tools/preview"
+        for origin, destination in [("banner.css", "qa-banner.css"), ("home.css", "qa-home.css"),
+                                    ("home.js", "qa-home.js")]:
+            asset = preview_sources / origin
+            require(asset.is_file() and not asset.is_symlink(), "Missing preview source: " + origin)
+            (stage / destination).write_bytes(asset.read_bytes())
+        # A fresh path can load through an older cache-first worker without deleting saved data.
+        for entrance in ["preview.html", "welcome.html"]:
+            (stage / entrance).write_bytes(guide.read_bytes())
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
         (stage / ".nojekyll").touch()
         manifest_path = stage / "manifest.webmanifest"
@@ -277,13 +279,13 @@ def main() -> None:
             name = page.relative_to(stage).as_posix()
             original = page.read_bytes()
             text = original.decode()
-            if name == "preview.html":
-                pwa = base64.b64encode(hashlib.sha256((stage / "js/pwa.js").read_bytes()).digest()).decode()
-                pattern = r'<script\b[^>]*\bsrc=["\'](?:\./)?js/pwa\.js["\'][^>]*>\s*</script>'
-                replacement = '<script src="js/pwa.js" integrity="sha256-' + pwa + '" crossorigin="anonymous"></script>'
-                text, count = re.subn(pattern, replacement, text, count=1, flags=re.I)
-                if not count:
-                    text = text.replace("</body>", replacement + "</body>")
+            if name in {"preview.html", "welcome.html"}:
+                for script in ["qa-home.js", "js/pwa.js"]:
+                    digest = base64.b64encode(hashlib.sha256((stage / script).read_bytes()).digest()).decode()
+                    pattern = r'<script\b[^>]*\bsrc=["\'](?:\./)?' + re.escape(script) + r'["\'][^>]*>\s*</script>'
+                    replacement = '<script src="' + script + '" integrity="sha256-' + digest + '" crossorigin="anonymous"></script>'
+                    text, count = re.subn(pattern, replacement, text, count=1, flags=re.I)
+                    require(count == 1, "Preview script missing: " + script)
                 for control in ["offline-status", "check-update", "apply-update"]:
                     require(re.search(r'\bid=["\']' + control + r'["\']', text), "Guide update control missing: " + control)
             text = overlay_html(text, name, now.strftime("%d %b %Y"))
@@ -307,7 +309,8 @@ def main() -> None:
             "componentHeads": COMPONENT_HEADS, "componentHeadsAreAncestors": ancestor_checks,
             "previousQaCommit": PREDECESSOR, "cacheVersion": cache_version,
             "sourceRuntimeDigest": sha(json.dumps(source_hashes, sort_keys=True, separators=(",", ":")).encode()),
-            "publicPreviewUrl": QA_URL, "phoneGuide": "preview.html",
+            "publicPreviewUrl": QA_URL, "phoneGuide": "welcome.html", "previousGuideAlias": "preview.html",
+            "previewEntrance": "quiet-home", "newVisitorAppearance": "amrit",
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
             "meditationAndBreathingIncluded": True, "gurmatBreathStudyIncluded": True,
@@ -315,7 +318,7 @@ def main() -> None:
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": ["2026-11-27"],
             "automaticDailyPublisherEnabled": False, "physicalIphoneAcceptance": "NOT_RECORDED",
             "physicalIpadAcceptance": "NOT_RECORDED", "familySiteRelease": False,
-            "previewAuthorization": "Founder requested one integrated phone and iPad preview, 28 November 2026.",
+            "previewAuthorization": "Founder requested the integrated phone/iPad preview and a return to the quiet navy-and-gold entrance, 28 November 2026.",
         }
         write_json(stage / "qa-build.json", build)
         expected = {}
@@ -339,13 +342,14 @@ def main() -> None:
         (stage / "README.md").write_text(
             "# GLP-001 — Integrated phone and iPad preview 6\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
-            "Open " + QA_URL + "preview.html for the feature guide and update controls.\n\n"
+            "Open " + QA_URL + "welcome.html for the quiet entrance and optional update controls. "
+            "The previous preview.html link remains an alias.\n\n"
             "Exact source provenance and current limitations are in `qa-build.json`. "
             "Runtime file digests, script pins, subpath references and overlay adaptations "
             "are recorded in `qa-verification.json`.\n\n"
             "Previous QA commit: `" + PREDECESSOR + "`. PWA identity, storage keys "
             "and source worker behavior are preserved. Only QA labels, noindex metadata, "
-            "Test PWA names, the guide and regenerated cache fingerprints are adapted.\n\n"
+            "Test PWA names, the preview entrance/appearance and regenerated cache fingerprints are adapted.\n\n"
             "Rollback restores the complete predecessor runtime in a new commit with a "
             "fresh cache version and regenerated hashes. Never force-push or clear device storage.\n\n"
             "No source PR is merged into the family production branch by this preview. "
