@@ -1,0 +1,455 @@
+{
+  "reviewerType": "INDEPENDENT_AI_REVIEW_NOT_HUMAN_APPROVAL",
+  "qualifiedHumanReviewed": false,
+  "punjabiHumanReviewed": false,
+  "date": "2026-11-28",
+  "inputCommit": "b4f921085cf5b53785671734d126f11f2c3239ed",
+  "inputFile": "research/salok-farid/teaching-001-016.json",
+  "inputSha256": "640ecbe1fdfb480e4186b1c269f80a8955cb0931e27ccd555965abf76b380e1c",
+  "sourceFile": "salok-farid/data/salok-farid.json",
+  "sourceSha256": "4141000d0d1b408d277163408d92fa88d530050ad5f89cc1ea1ad0330e01d643",
+  "reviewedOrdinals": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "reviewedLineCount": 41,
+  "reviewScope": "All original lines and bilingual direct meanings, care notes, summaries, study prose, vocabulary, reflections and teach-back fields reviewed by ChatGPT against the frozen original and four named digital commentary witnesses, independently of Claude’s checker. Exact amendments preserve the frozen inputs.",
+  "verdict": "REQUIRES_EXPLICIT_AMENDMENTS",
+  "qualifiedReviewNotPublicationGate": true,
+  "reportPath": "docs/reviews/FARID_001-016_20261128.md",
+  "reportSha256": "f50c08cdffd0d78eb68567cfd15f8cd8d0e5bbdd7c15807c308140a9b81c03d3",
+  "commentaryWitness": {
+    "package": "@shabados/database@5.0.0-next.0",
+    "sha256": "517890c7e7c2f3dcef7f21b51d074a581b8eded4ebe14c504b84ea075ff16aeb",
+    "assets": [
+      "PSST",
+      "NKFT",
+      "SBMS",
+      "DSSK"
+    ],
+    "printedCollationPerformed": false
+  },
+  "findings": [
+    {
+      "ordinal": 1,
+      "field": "lines.2.interpretiveCaution",
+      "before": "Prof. Sahib Singh takes the breaking of bones as the body worn down by illness and age. The line is stark in order to wake the listener; it does not describe every death.",
+      "after": "Prof. Sahib Singh explains the image through a body weakened by illness. Treat the stark language as a call to awareness, not as a description of every death.",
+      "reason": "F01: Narrow the attributed claim to PSST’s actual illness/frailty explanation; identify the handling of stark imagery as teaching guidance. Pinned DB FA4Z, PSST.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "field": "lines.2.interpretiveCautionPa",
+      "before": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਹੱਡ ਭੰਨਣ ਨੂੰ ਰੋਗ ਅਤੇ ਉਮਰ ਨਾਲ ਨਿਤਾਣੇ ਹੋਏ ਸਰੀਰ ਦਾ ਚਿੱਤਰ ਮੰਨਦੇ ਹਨ। ਇਹ ਕਰੜਾ ਬੋਲ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਜਗਾਉਣ ਲਈ ਹੈ; ਇਹ ਹਰ ਮੌਤ ਦਾ ਵੇਰਵਾ ਨਹੀਂ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਚਿੱਤਰ ਨੂੰ ਰੋਗ ਨਾਲ ਨਿਤਾਣੇ ਹੋਏ ਸਰੀਰ ਰਾਹੀਂ ਸਮਝਾਉਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਕਰੜੇ ਬੋਲਾਂ ਨੂੰ ਸੁਚੇਤ ਹੋਣ ਦੇ ਸੱਦੇ ਵਜੋਂ ਪੜ੍ਹੋ, ਹਰ ਮੌਤ ਦੇ ਵੇਰਵੇ ਵਜੋਂ ਨਹੀਂ।",
+      "reason": "F01: Align Punjabi with the narrowed PSST attribution and distinguish teaching guidance from a universal description of dying. Pinned DB FA4Z, PSST.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "field": "lines.7.interpretiveCaution",
+      "before": "Prof. Sahib Singh and the Faridkot Teeka hear the calls as warnings already reaching the ear. Sant Singh Khalsa and Bhai Manmohan Singh hear the summons of death itself, now near.",
+      "after": "Prof. Sahib Singh and the Faridkot Teeka hear the calls as warnings conveyed through scripture. Sant Singh Khalsa renders the summons as already come; Bhai Manmohan Singh renders it as about to come.",
+      "reason": "F01: Preserve the difference between an arrived summons and an approaching one rather than grouping both renderings as now near. Pinned DB LU3C, PSST/NKFT/DSSK/SBMS.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "field": "lines.7.interpretiveCautionPa",
+      "before": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਨ੍ਹਾਂ ਵਾਜਾਂ ਨੂੰ ਉਹ ਚੇਤਾਵਨੀਆਂ ਮੰਨਦੇ ਹਨ ਜੋ ਕੰਨਾਂ ਤੱਕ ਪਹੁੰਚ ਰਹੀਆਂ ਹਨ। ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਇਨ੍ਹਾਂ ਨੂੰ ਨੇੜੇ ਆਇਆ ਮੌਤ ਦਾ ਸੱਦਾ ਮੰਨਦੇ ਹਨ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਨ੍ਹਾਂ ਵਾਜਾਂ ਨੂੰ ਧਰਮ-ਗ੍ਰੰਥਾਂ ਰਾਹੀਂ ਆਉਂਦੀਆਂ ਚੇਤਾਵਨੀਆਂ ਮੰਨਦੇ ਹਨ। ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦੱਸਦੇ ਹਨ ਕਿ ਸੱਦਾ ਆ ਚੁੱਕਿਆ ਹੈ; ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਦੱਸਦੇ ਹਨ ਕਿ ਸੱਦਾ ਆਉਣ ਵਾਲਾ ਹੈ।",
+      "reason": "F01: Preserve the distinct tenses of the two renderings and the scriptural-warning readings in Punjabi. Pinned DB LU3C.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "field": "study.closeReading",
+      "before": "Farid opens the collection with a wedding every listener would recognise: a date fixed in advance, a groom who arrives, a bride who must leave her parents’ home. Then he reveals who the groom is. Death has been known only by report; now it shows its face. The middle lines are deliberately hard — bones cracking, life drawn out — and the fourth line turns the whole picture into counsel: explain this to your own soul. Lines six and seven ask two questions that cannot be answered comfortably. The last line gives the point of the Salok: the calls are already sounding, so do not stand still while life is taken from you. The image is meant to wake the listener, not to frighten them.",
+      "after": "The collection opens with a wedding scene: a date fixed in advance, a groom who arrives, a bride who must leave her parents’ home. Then he reveals who the groom is. Death has been known only by report; now it shows its face. The middle lines are deliberately hard — bones cracking, life drawn out — and the fourth line turns the whole picture into counsel: explain this to your own soul. Lines six and seven ask two questions that cannot be answered comfortably. The last line gives the point of the Salok: the calls are already sounding, so do not stand still while life is taken from you. The closing call directs the listener toward vigilance.",
+      "reason": "F01: Describe the collection’s literary opening without implying Farid determined its compilation or that every historical listener shared one experience; avoid an unsupported exclusion of fright from authorial purpose.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 1,
+      "field": "study.closeReadingPa",
+      "before": "ਫਰੀਦ ਜੀ ਸੰਗ੍ਰਹਿ ਦੀ ਸ਼ੁਰੂਆਤ ਉਸ ਵਿਆਹ ਨਾਲ ਕਰਦੇ ਹਨ ਜਿਸ ਨੂੰ ਹਰ ਸਰੋਤਾ ਪਛਾਣਦਾ ਸੀ: ਪਹਿਲਾਂ ਤੋਂ ਮਿੱਥਿਆ ਸਾਹਾ, ਆਉਣ ਵਾਲਾ ਲਾੜਾ, ਅਤੇ ਪੇਕਾ ਘਰ ਛੱਡਣ ਵਾਲੀ ਵਹੁਟੀ। ਫਿਰ ਉਹ ਦੱਸਦੇ ਹਨ ਕਿ ਲਾੜਾ ਕੌਣ ਹੈ। ਮੌਤ ਬਾਰੇ ਹੁਣ ਤੱਕ ਕੇਵਲ ਸੁਣਿਆ ਸੀ; ਹੁਣ ਉਹ ਆਪਣਾ ਮੂੰਹ ਵਿਖਾਉਂਦੀ ਹੈ। ਵਿਚਕਾਰਲੀਆਂ ਤੁਕਾਂ ਜਾਣ-ਬੁੱਝ ਕੇ ਕਰੜੀਆਂ ਹਨ — ਹੱਡ ਕੜਕਦੇ ਹਨ, ਜਿੰਦ ਕੱਢੀ ਜਾਂਦੀ ਹੈ — ਅਤੇ ਚੌਥੀ ਤੁਕ ਸਾਰੇ ਚਿੱਤਰ ਨੂੰ ਸਿੱਖਿਆ ਬਣਾ ਦਿੰਦੀ ਹੈ: ਆਪਣੀ ਜਿੰਦ ਨੂੰ ਇਹ ਸਮਝਾ। ਛੇਵੀਂ ਅਤੇ ਸੱਤਵੀਂ ਤੁਕ ਦੋ ਅਜਿਹੇ ਸਵਾਲ ਪੁੱਛਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਸੌਖਾ ਜਵਾਬ ਨਹੀਂ। ਆਖ਼ਰੀ ਤੁਕ ਸਲੋਕ ਦਾ ਨਿਚੋੜ ਹੈ: ਵਾਜਾਂ ਪਹਿਲਾਂ ਹੀ ਪੈ ਰਹੀਆਂ ਹਨ, ਇਸ ਲਈ ਖੜ੍ਹਾ ਨਾ ਰਹਿ ਜਦੋਂ ਜੀਵਨ ਲੁੱਟਿਆ ਜਾ ਰਿਹਾ ਹੋਵੇ। ਇਹ ਚਿੱਤਰ ਡਰਾਉਣ ਲਈ ਨਹੀਂ, ਜਗਾਉਣ ਲਈ ਹੈ।",
+      "after": "ਸੰਗ੍ਰਹਿ ਦੀ ਸ਼ੁਰੂਆਤ ਵਿਆਹ ਦੇ ਚਿੱਤਰ ਨਾਲ ਹੁੰਦੀ ਹੈ: ਪਹਿਲਾਂ ਤੋਂ ਮਿੱਥਿਆ ਸਾਹਾ, ਆਉਣ ਵਾਲਾ ਲਾੜਾ, ਅਤੇ ਪੇਕਾ ਘਰ ਛੱਡਣ ਵਾਲੀ ਵਹੁਟੀ। ਫਿਰ ਉਹ ਦੱਸਦੇ ਹਨ ਕਿ ਲਾੜਾ ਕੌਣ ਹੈ। ਮੌਤ ਬਾਰੇ ਹੁਣ ਤੱਕ ਕੇਵਲ ਸੁਣਿਆ ਸੀ; ਹੁਣ ਉਹ ਆਪਣਾ ਮੂੰਹ ਵਿਖਾਉਂਦੀ ਹੈ। ਵਿਚਕਾਰਲੀਆਂ ਤੁਕਾਂ ਜਾਣ-ਬੁੱਝ ਕੇ ਕਰੜੀਆਂ ਹਨ — ਹੱਡ ਕੜਕਦੇ ਹਨ, ਜਿੰਦ ਕੱਢੀ ਜਾਂਦੀ ਹੈ — ਅਤੇ ਚੌਥੀ ਤੁਕ ਸਾਰੇ ਚਿੱਤਰ ਨੂੰ ਸਿੱਖਿਆ ਬਣਾ ਦਿੰਦੀ ਹੈ: ਆਪਣੀ ਜਿੰਦ ਨੂੰ ਇਹ ਸਮਝਾ। ਛੇਵੀਂ ਅਤੇ ਸੱਤਵੀਂ ਤੁਕ ਦੋ ਅਜਿਹੇ ਸਵਾਲ ਪੁੱਛਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਸੌਖਾ ਜਵਾਬ ਨਹੀਂ। ਆਖ਼ਰੀ ਤੁਕ ਸਲੋਕ ਦਾ ਨਿਚੋੜ ਹੈ: ਵਾਜਾਂ ਪਹਿਲਾਂ ਹੀ ਪੈ ਰਹੀਆਂ ਹਨ, ਇਸ ਲਈ ਖੜ੍ਹਾ ਨਾ ਰਹਿ ਜਦੋਂ ਜੀਵਨ ਲੁੱਟਿਆ ਜਾ ਰਿਹਾ ਹੋਵੇ। ਅੰਤਲਾ ਸੱਦਾ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਸੁਚੇਤ ਹੋਣ ਵੱਲ ਮੋੜਦਾ ਹੈ।",
+      "reason": "F01: Keep Punjabi aligned with the literary observation and avoid unsupported compilation-history and intention claims.",
+      "sourceUrls": [
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1377&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "field": "lines.1.interpretiveCaution",
+      "before": "Prof. Sahib Singh, Sant Singh Khalsa and Bhai Manmohan Singh read the Lord as young and innocent in nature, one who loves simplicity. The Faridkot Teeka adds other readings: that youth is fleeting, or that the Lord is met through lowliness.",
+      "after": "Prof. Sahib Singh explains the childlike Husband-Lord as loving an innocent nature. Sant Singh Khalsa and Bhai Manmohan Singh retain the young or childlike husband image. The Faridkot Teeka offers different readings: the limited value of youth, or meeting the Lord through humility.",
+      "reason": "F04: Attribute the explanatory innocence/simplicity gloss specifically to PSST. Preserve NKFT’s alternatives without substituting a claim about fleeting duration for its small-value reading. Pinned DB 6B1W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "field": "lines.1.interpretiveCautionPa",
+      "before": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ, ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਪ੍ਰਭੂ ਨੂੰ ਜਵਾਨ ਅਤੇ ਭੋਲੇ ਸੁਭਾਅ ਵਾਲਾ ਮੰਨਦੇ ਹਨ, ਜੋ ਸਾਦਗੀ ਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹੈ। ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਹੋਰ ਅਰਥ ਵੀ ਜੋੜਦਾ ਹੈ: ਕਿ ਜਵਾਨੀ ਥੋੜ੍ਹਚਿਰੀ ਹੈ, ਜਾਂ ਕਿ ਪ੍ਰਭੂ ਨੀਵੇਂ ਹੋਇਆਂ ਮਿਲਦਾ ਹੈ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਬਾਲ-ਸੁਭਾਅ ਵਾਲੇ ਪਤੀ-ਪ੍ਰਭੂ ਦਾ ਭਾਵ ਭੋਲੇ ਸੁਭਾਅ ਨੂੰ ਪਿਆਰ ਕਰਨ ਵਾਲਾ ਮੰਨਦੇ ਹਨ। ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਜਵਾਨ ਜਾਂ ਨਿਆਣੇ ਪਤੀ ਦਾ ਚਿੱਤਰ ਰੱਖਦੇ ਹਨ। ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ: ਜਵਾਨੀ ਦੀ ਤੁੱਛਤਾ, ਜਾਂ ਨਿਮਰ ਹੋ ਕੇ ਪ੍ਰਭੂ ਨੂੰ ਮਿਲਣਾ।",
+      "reason": "F04: Keep the distinct named explanations separate in Punjabi. Pinned DB 6B1W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "field": "lines.1.interpretiveCaution",
+      "before": "Looking into one’s own collar is an idiom for honest self-examination; the bowed head adds humility.",
+      "after": "In Prof. Sahib Singh’s reading, looking into one’s own collar means examining one’s own conduct. The Faridkot Teeka also reads the lowered head as setting aside pride and turning inward to behold God.",
+      "reason": "F06: Complete the connected NKFT alternative introduced in line 1; its inward divine reading differs from PSST’s examination of conduct. Pinned DB TK0T.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "field": "lines.1.interpretiveCautionPa",
+      "before": "ਆਪਣੇ ਗਿਰੇਬਾਨ ਵਿੱਚ ਝਾਤੀ ਮਾਰਨਾ ਆਪਣੀ ਸੱਚੀ ਪੜਤਾਲ ਦਾ ਮੁਹਾਵਰਾ ਹੈ; ਨੀਵਾਂ ਸਿਰ ਇਸ ਵਿੱਚ ਨਿਮਰਤਾ ਜੋੜਦਾ ਹੈ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਆਪਣੇ ਗਿਰੇਬਾਨ ਵਿੱਚ ਝਾਤੀ ਮਾਰਨ ਦਾ ਭਾਵ ਆਪਣੇ ਕਰਮਾਂ ਦੀ ਪੜਤਾਲ ਕਰਨਾ ਹੈ। ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਨੀਵੇਂ ਸਿਰ ਨੂੰ ਹੰਕਾਰ ਛੱਡ ਕੇ ਅੰਦਰ ਵੱਲ ਮੁੜਨ ਅਤੇ ਰੱਬ ਨੂੰ ਵੇਖਣ ਦੇ ਅਰਥ ਵਿੱਚ ਵੀ ਲੈਂਦਾ ਹੈ।",
+      "reason": "F06: Preserve the different object of the inward gaze in the named NKFT reading. Pinned DB TK0T.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "field": "lines.1.interpretiveCaution",
+      "before": "Prof. Sahib Singh reads “your own home” as a settled, peaceful inner state; Sant Singh Khalsa and Bhai Manmohan Singh keep the plain sense of going home. The Faridkot Teeka adds an inner reading in which the blows are long-held desires of the mind.",
+      "after": "Prof. Sahib Singh reads “your own home” as a settled, peaceful inner state; Sant Singh Khalsa and Bhai Manmohan Singh keep the plain sense of going home. The Faridkot Teeka also offers an inner reading: overcome persistent desires, honour the saints who have overcome them, and return to one’s true inward home.",
+      "reason": "F07: Restore the changed referents and actions in NKFT’s alternative; the honoured feet belong to saints who overcame desires. Do not blend this with the literal attackers reading. Pinned DB VC2K.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "field": "lines.1.interpretiveCautionPa",
+      "before": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ “ਆਪਣੇ ਘਰ” ਨੂੰ ਮਨ ਦੀ ਟਿਕੀ ਹੋਈ ਸ਼ਾਂਤ ਅਵਸਥਾ ਮੰਨਦੇ ਹਨ; ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਘਰ ਜਾਣ ਦਾ ਸਿੱਧਾ ਅਰਥ ਰੱਖਦੇ ਹਨ। ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਕ ਅੰਦਰਲਾ ਅਰਥ ਵੀ ਜੋੜਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਮੁੱਕੀਆਂ ਮਨ ਦੀਆਂ ਪੁਰਾਣੀਆਂ ਵਾਸ਼ਨਾਂ ਹਨ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ “ਆਪਣੇ ਘਰ” ਨੂੰ ਮਨ ਦੀ ਟਿਕੀ ਹੋਈ ਸ਼ਾਂਤ ਅਵਸਥਾ ਮੰਨਦੇ ਹਨ; ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਅਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਘਰ ਜਾਣ ਦਾ ਸਿੱਧਾ ਅਰਥ ਰੱਖਦੇ ਹਨ। ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇੱਕ ਅੰਦਰਲਾ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ: ਪੁਰਾਣੀਆਂ ਵਾਸ਼ਨਾਵਾਂ ਨੂੰ ਜਿੱਤੋ, ਉਨ੍ਹਾਂ ਨੂੰ ਜਿੱਤ ਚੁੱਕੇ ਸੰਤਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ, ਅਤੇ ਆਪਣੇ ਅਸਲ ਅੰਦਰਲੇ ਸਰੂਪ ਵਿੱਚ ਪਰਤੋ।",
+      "reason": "F07: Complete the alternative in Punjabi, including whose feet are honoured and the different inward action. Pinned DB VC2K.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "field": "study.teachBack",
+      "before": "Explain what “going to your own home” means in Prof. Sahib Singh’s reading, and why revenge would make it impossible.",
+      "after": "Explain what “going to your own home” means in Prof. Sahib Singh’s reading, and how refusing revenge relates to that peaceful state.",
+      "reason": "F07: Ask learners to explain the interpretation without requiring an unsupported absolute claim that revenge makes a settled state impossible.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "field": "study.teachBackPa",
+      "before": "ਸਮਝਾਓ ਕਿ ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ “ਆਪਣੇ ਘਰ ਜਾਣ” ਦਾ ਕੀ ਭਾਵ ਹੈ, ਅਤੇ ਬਦਲਾ ਇਸ ਨੂੰ ਨਾਮੁਮਕਿਨ ਕਿਉਂ ਬਣਾ ਦੇਵੇਗਾ।",
+      "after": "ਸਮਝਾਓ ਕਿ ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ “ਆਪਣੇ ਘਰ ਜਾਣ” ਦਾ ਕੀ ਭਾਵ ਹੈ, ਅਤੇ ਬਦਲਾ ਨਾ ਲੈਣਾ ਉਸ ਸ਼ਾਂਤ ਅਵਸਥਾ ਨਾਲ ਕਿਵੇਂ ਜੁੜਦਾ ਹੈ।",
+      "reason": "F07: Align Punjabi with the narrowed, source-grounded teach-back.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "field": "lines.0.simplePa",
+      "before": "ਵੇਖ ਫਰੀਦ, ਕੀ ਹੋ ਗਿਆ ਹੈ: ਦਾੜ੍ਹੀ ਭੂਰੀ ਹੋ ਗਈ ਹੈ।",
+      "after": "ਵੇਖ ਫਰੀਦ, ਕੀ ਹੋ ਗਿਆ ਹੈ: ਦਾੜ੍ਹੀ ਚਿੱਟੀ ਹੋ ਗਈ ਹੈ।",
+      "reason": "F09: Use an unambiguous modern Punjabi explanation of ageing hair. Original ਭੂਰ remains unchanged; PSST and SBMS explicitly support white hair. Pinned DB S8XP.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "field": "lines.0.interpretiveCautionPa",
+      "before": "ਭੂਰੀ ਦਾੜ੍ਹੀ ਉਮਰ ਦੀ ਸਾਫ਼ ਨਿਸ਼ਾਨੀ ਹੈ, ਜੋ ਹਰ ਕੋਈ ਸ਼ੀਸ਼ੇ ਵਿੱਚ ਵੇਖ ਸਕਦਾ ਹੈ।",
+      "after": "ਚਿੱਟੀ ਦਾੜ੍ਹੀ ਉਮਰ ਦੀ ਸਾਫ਼ ਨਿਸ਼ਾਨੀ ਹੈ, ਜੋ ਹਰ ਕੋਈ ਸ਼ੀਸ਼ੇ ਵਿੱਚ ਵੇਖ ਸਕਦਾ ਹੈ।",
+      "reason": "F09: Use an unambiguous modern Punjabi explanation of ageing hair. Original ਭੂਰ remains unchanged; PSST and SBMS explicitly support white hair. Pinned DB S8XP.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "field": "study.closeReadingPa",
+      "before": "ਨੌਵਾਂ, ਦਸਵਾਂ ਅਤੇ ਗਿਆਰ੍ਹਵਾਂ ਸਲੋਕ ਬੁਢਾਪੇ ਬਾਰੇ ਇੱਕ ਛੋਟੀ ਲੜੀ ਬਣਾਉਂਦੇ ਹਨ। ਇਹ ਪਹਿਲਾ ਸਲੋਕ ਇੱਕ ਹੁਕਮ — ਵੇਖ — ਅਤੇ ਇੱਕ ਅਜਿਹੀ ਸੱਚਾਈ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਜਿਸ ਨਾਲ ਬਹਿਸ ਨਹੀਂ ਹੋ ਸਕਦੀ: ਦਾੜ੍ਹੀ ਭੂਰੀ ਹੋ ਗਈ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਸ ਸੱਚਾਈ ਨੂੰ ਸਾਰੇ ਜੀਵਨ ਦੇ ਨਕਸ਼ੇ ਵਿੱਚ ਬਦਲ ਦਿੰਦੀ ਹੈ। ਦੂਰ ਵਾਲਾ ਸਿਰਾ ਨੇੜੇ ਆ ਗਿਆ ਹੈ; ਸ਼ੁਰੂ ਵਾਲਾ ਸਿਰਾ ਬਹੁਤ ਪਿੱਛੇ ਰਹਿ ਗਿਆ ਹੈ। ਫਰੀਦ ਜੀ ਆਪਣਾ ਨਾਂ ਲੈ ਕੇ ਆਪਣੇ ਆਪ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ, ਅਤੇ ਇਹ ਸੰਬੋਧਨ ਹਰ ਉਸ ਸਰੋਤੇ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੇ ਇਹੀ ਬਦਲਾਅ ਵੇਖਿਆ ਹੈ।",
+      "after": "ਨੌਵਾਂ, ਦਸਵਾਂ ਅਤੇ ਗਿਆਰ੍ਹਵਾਂ ਸਲੋਕ ਬੁਢਾਪੇ ਬਾਰੇ ਇੱਕ ਛੋਟੀ ਲੜੀ ਬਣਾਉਂਦੇ ਹਨ। ਇਹ ਪਹਿਲਾ ਸਲੋਕ ਇੱਕ ਹੁਕਮ — ਵੇਖ — ਅਤੇ ਇੱਕ ਅਜਿਹੀ ਸੱਚਾਈ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਜਿਸ ਨਾਲ ਬਹਿਸ ਨਹੀਂ ਹੋ ਸਕਦੀ: ਦਾੜ੍ਹੀ ਚਿੱਟੀ ਹੋ ਗਈ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਸ ਸੱਚਾਈ ਨੂੰ ਸਾਰੇ ਜੀਵਨ ਦੇ ਨਕਸ਼ੇ ਵਿੱਚ ਬਦਲ ਦਿੰਦੀ ਹੈ। ਦੂਰ ਵਾਲਾ ਸਿਰਾ ਨੇੜੇ ਆ ਗਿਆ ਹੈ; ਸ਼ੁਰੂ ਵਾਲਾ ਸਿਰਾ ਬਹੁਤ ਪਿੱਛੇ ਰਹਿ ਗਿਆ ਹੈ। ਫਰੀਦ ਜੀ ਆਪਣਾ ਨਾਂ ਲੈ ਕੇ ਆਪਣੇ ਆਪ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ, ਅਤੇ ਇਹ ਸੰਬੋਧਨ ਹਰ ਉਸ ਸਰੋਤੇ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੇ ਇਹੀ ਬਦਲਾਅ ਵੇਖਿਆ ਹੈ।",
+      "reason": "F09: Use an unambiguous modern Punjabi explanation of ageing hair. Original ਭੂਰ remains unchanged; PSST and SBMS explicitly support white hair. Pinned DB S8XP.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "field": "study.teachBackPa",
+      "before": "ਸਮਝਾਓ ਕਿ ਇਸ ਸਲੋਕ ਵਿੱਚ ਭੂਰੀ ਦਾੜ੍ਹੀ ਸਾਰੇ ਜੀਵਨ ਦਾ ਨਕਸ਼ਾ ਕਿਵੇਂ ਬਣ ਜਾਂਦੀ ਹੈ।",
+      "after": "ਸਮਝਾਓ ਕਿ ਇਸ ਸਲੋਕ ਵਿੱਚ ਚਿੱਟੀ ਦਾੜ੍ਹੀ ਸਾਰੇ ਜੀਵਨ ਦਾ ਨਕਸ਼ਾ ਕਿਵੇਂ ਬਣ ਜਾਂਦੀ ਹੈ।",
+      "reason": "F09: Use an unambiguous modern Punjabi explanation of ageing hair. Original ਭੂਰ remains unchanged; PSST and SBMS explicitly support white hair. Pinned DB S8XP.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "field": "study.words.0.workingGlossPa",
+      "before": "ਭੂਰੀ, ਚਿੱਟੀ ਹੋਈ",
+      "after": "ਧੌਲੀ, ਚਿੱਟੀ ਹੋਈ",
+      "reason": "F09: Clarify the working modern Punjabi gloss without altering original ਭੂਰ. Pinned DB S8XP.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "lines.0.interpretiveCaution",
+      "before": "Prof. Sahib Singh and the Faridkot Teeka explain that pleasures which were sweet in youth now bring pain, because the senses have weakened.",
+      "after": "Prof. Sahib Singh and the Faridkot Teeka read the image as pleasures once enjoyed becoming painful with age. Prof. Sahib Singh explains this through the weakening of the senses.",
+      "reason": "F10: Both witnesses support the pleasure/pain contrast; the explicit weakened-senses explanation belongs to PSST. Pinned DB CTJ4.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "lines.0.interpretiveCautionPa",
+      "before": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਜੋ ਸੁਆਦ ਜਵਾਨੀ ਵਿੱਚ ਮਿੱਠੇ ਸਨ, ਉਹ ਹੁਣ ਦੁੱਖ ਦਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ ਇੰਦ੍ਰੇ ਕਮਜ਼ੋਰ ਹੋ ਗਏ ਹਨ।",
+      "after": "ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਇਸ ਚਿੱਤਰ ਨੂੰ ਪਹਿਲਾਂ ਮਿੱਠੇ ਲੱਗਦੇ ਸੁਆਦਾਂ ਦੇ ਬੁਢਾਪੇ ਵਿੱਚ ਦੁਖਦਾਈ ਹੋ ਜਾਣ ਵਜੋਂ ਪੜ੍ਹਦੇ ਹਨ। ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਇੰਦ੍ਰਿਆਂ ਦੇ ਕਮਜ਼ੋਰ ਹੋਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ।",
+      "reason": "F10: Keep the shared interpretation and PSST-specific explanation separate in Punjabi. Pinned DB CTJ4.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "simple.en",
+      "before": "What once tasted sweet now hurts, and only one’s own Master can truly be told of this pain.",
+      "after": "What once tasted sweet now hurts, and Farid brings this pain before his own Master.",
+      "reason": "F10: Preserve divine refuge without adding that the pain can only truly be told to the Master; the direct line retains its devotional question.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "simple.pa",
+      "before": "ਜੋ ਕਦੇ ਮਿੱਠਾ ਲੱਗਦਾ ਸੀ, ਹੁਣ ਦੁੱਖ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਇਹ ਦੁੱਖ ਸੱਚਮੁੱਚ ਆਪਣੇ ਸਾਂਈਂ ਨੂੰ ਹੀ ਦੱਸਿਆ ਜਾ ਸਕਦਾ ਹੈ।",
+      "after": "ਜੋ ਕਦੇ ਮਿੱਠਾ ਲੱਗਦਾ ਸੀ, ਹੁਣ ਦੁੱਖ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਫਰੀਦ ਜੀ ਇਹ ਦੁੱਖ ਆਪਣੇ ਸਾਂਈਂ ਅੱਗੇ ਰੱਖਦੇ ਹਨ।",
+      "reason": "F10: Keep Punjabi aligned with refuge rather than an added restriction on sharing pain.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "study.closeReading",
+      "before": "The second Salok of the sequence repeats the opening command — look, Farid — and gives a sharper sign. It is not only that age shows on the face; the things that once delighted now bring suffering. Sugar has become poison. The second line asks a lonely question. The sorrow of ageing is not easily shared, and others cannot reverse it. Farid’s answer lies inside the question: the one to tell is one’s own Master.",
+      "after": "The second Salok of the sequence repeats the opening command — look, Farid — and gives a sharper sign. It is not only that age shows on the face; the things that once delighted now bring suffering. Sugar has become poison. The second line turns this pain into an appeal to one’s own Master. Its question points toward divine refuge as life changes.",
+      "reason": "F10: Remove unsupported psychosocial claims about the difficulty of sharing ageing sorrow and the futility of other people; retain the devotional appeal and the existing care note.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 10,
+      "field": "study.closeReadingPa",
+      "before": "ਲੜੀ ਦਾ ਦੂਜਾ ਸਲੋਕ ਉਹੀ ਸ਼ੁਰੂਆਤੀ ਹੁਕਮ — ਵੇਖ ਫਰੀਦ — ਦੁਹਰਾਉਂਦਾ ਹੈ ਅਤੇ ਇੱਕ ਹੋਰ ਤਿੱਖੀ ਨਿਸ਼ਾਨੀ ਦਿੰਦਾ ਹੈ। ਗੱਲ ਕੇਵਲ ਚਿਹਰੇ ਉੱਤੇ ਦਿੱਸਦੀ ਉਮਰ ਦੀ ਨਹੀਂ; ਜੋ ਚੀਜ਼ਾਂ ਪਹਿਲਾਂ ਖ਼ੁਸ਼ੀ ਦਿੰਦੀਆਂ ਸਨ, ਹੁਣ ਦੁੱਖ ਦਿੰਦੀਆਂ ਹਨ। ਸ਼ੱਕਰ ਜ਼ਹਿਰ ਬਣ ਗਈ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਕੱਲਤਾ ਭਰਿਆ ਸਵਾਲ ਪੁੱਛਦੀ ਹੈ। ਬੁਢਾਪੇ ਦਾ ਦੁੱਖ ਸੌਖਿਆਂ ਵੰਡਿਆ ਨਹੀਂ ਜਾਂਦਾ, ਅਤੇ ਹੋਰ ਕੋਈ ਇਸ ਨੂੰ ਮੋੜ ਨਹੀਂ ਸਕਦਾ। ਫਰੀਦ ਜੀ ਦਾ ਜਵਾਬ ਸਵਾਲ ਦੇ ਅੰਦਰ ਹੀ ਹੈ: ਦੱਸਣਾ ਆਪਣੇ ਸਾਂਈਂ ਨੂੰ ਹੀ ਹੈ।",
+      "after": "ਲੜੀ ਦਾ ਦੂਜਾ ਸਲੋਕ ਉਹੀ ਸ਼ੁਰੂਆਤੀ ਹੁਕਮ — ਵੇਖ ਫਰੀਦ — ਦੁਹਰਾਉਂਦਾ ਹੈ ਅਤੇ ਇੱਕ ਹੋਰ ਤਿੱਖੀ ਨਿਸ਼ਾਨੀ ਦਿੰਦਾ ਹੈ। ਗੱਲ ਕੇਵਲ ਚਿਹਰੇ ਉੱਤੇ ਦਿੱਸਦੀ ਉਮਰ ਦੀ ਨਹੀਂ; ਜੋ ਚੀਜ਼ਾਂ ਪਹਿਲਾਂ ਖ਼ੁਸ਼ੀ ਦਿੰਦੀਆਂ ਸਨ, ਹੁਣ ਦੁੱਖ ਦਿੰਦੀਆਂ ਹਨ। ਸ਼ੱਕਰ ਜ਼ਹਿਰ ਬਣ ਗਈ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਸ ਦੁੱਖ ਨੂੰ ਆਪਣੇ ਸਾਂਈਂ ਅੱਗੇ ਅਰਦਾਸ ਵਿੱਚ ਬਦਲ ਦਿੰਦੀ ਹੈ। ਇਸ ਦਾ ਸਵਾਲ ਜੀਵਨ ਦੇ ਬਦਲਾਅ ਦੌਰਾਨ ਪ੍ਰਭੂ ਦੇ ਆਸਰੇ ਵੱਲ ਮੋੜਦਾ ਹੈ।",
+      "reason": "F10: Align Punjabi with the devotional appeal without teaching that human support is unavailable or pointless.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "lines.1.interpretiveCaution",
+      "before": "A ripened crop is ready for harvest. The commentators read the image as the body nearing its end.",
+      "after": "Sant Singh Khalsa, Bhai Manmohan Singh and the Faridkot Teeka use a crop image. Prof. Sahib Singh glosses ਸਾਖ as a branch and applies it to the body. Both readings describe bodily ageing.",
+      "reason": "F11: Record the real crop/branch lexical difference rather than implying one image across all commentators. Pinned DB 831W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "lines.1.interpretiveCautionPa",
+      "before": "ਪੱਕੀ ਖੇਤੀ ਵਾਢੀ ਲਈ ਤਿਆਰ ਹੁੰਦੀ ਹੈ। ਟੀਕਾਕਾਰ ਇਸ ਚਿੱਤਰ ਨੂੰ ਸਰੀਰ ਦੇ ਅੰਤ ਦੇ ਨੇੜੇ ਪਹੁੰਚਣ ਦਾ ਸੰਕੇਤ ਮੰਨਦੇ ਹਨ।",
+      "after": "ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ, ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਅਤੇ ਫਰੀਦਕੋਟ ਵਾਲਾ ਟੀਕਾ ਖੇਤੀ ਦਾ ਚਿੱਤਰ ਵਰਤਦੇ ਹਨ। ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਸਾਖ ਦਾ ਅਰਥ ਟਹਿਣੀ ਕਰਦੇ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਸਰੀਰ ਉੱਤੇ ਲਾਗੂ ਕਰਦੇ ਹਨ। ਦੋਵੇਂ ਅਰਥ ਸਰੀਰ ਦੇ ਬਿਰਧ ਹੋਣ ਦੀ ਗੱਲ ਕਰਦੇ ਹਨ।",
+      "reason": "F11: Preserve the different named lexical readings in Punjabi. Pinned DB 831W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "study.words.2.workingGloss",
+      "before": "crop",
+      "after": "crop; Prof. Sahib Singh reads a branch, here the body",
+      "reason": "F11: Mark the working gloss as a selected reading with an attributed alternative; no scripture change. Pinned DB 831W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "study.words.2.workingGlossPa",
+      "before": "ਖੇਤੀ, ਫ਼ਸਲ",
+      "after": "ਖੇਤੀ; ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਟਹਿਣੀ, ਇੱਥੇ ਸਰੀਰ",
+      "reason": "F11: Preserve the branch/body alternative in the Punjabi working gloss. Pinned DB 831W.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "study.closeReading",
+      "before": "The third Salok of the sequence moves from the face and the tongue to the eyes and the ears. They have not been injured; they have been used. Seeing and hearing, again and again, has worn them out. The second line gathers all these signs into one farmer’s image: the crop has ripened and changed colour. Every listener in a farming land knew what follows ripening. The image is gentle and unmistakable at once.",
+      "after": "The third Salok of the sequence moves from the face and the tongue to the eyes and the ears. The repeated seeing and hearing place these changes within the passing of life. The second line gathers all these signs into one farmer’s image: the crop has ripened and changed colour. The ripening image brings a season’s end into view. The image is gentle and unmistakable at once.",
+      "reason": "F11: Remove the invented exclusion of injury, a clinical-sounding causal account of ordinary sensory use, and a universal claim about historical listeners. Keep the poem’s ageing and ripening imagery.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 11,
+      "field": "study.closeReadingPa",
+      "before": "ਲੜੀ ਦਾ ਤੀਜਾ ਸਲੋਕ ਚਿਹਰੇ ਅਤੇ ਜੀਭ ਤੋਂ ਅੱਖਾਂ ਅਤੇ ਕੰਨਾਂ ਵੱਲ ਆਉਂਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਨੂੰ ਕੋਈ ਸੱਟ ਨਹੀਂ ਲੱਗੀ; ਉਹ ਵਰਤੋਂ ਨਾਲ ਥੱਕ ਗਏ ਹਨ। ਵਾਰ-ਵਾਰ ਵੇਖਣ ਅਤੇ ਸੁਣਨ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਘਸਾ ਦਿੱਤਾ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਨੂੰ ਕਿਸਾਨ ਦੇ ਇੱਕ ਚਿੱਤਰ ਵਿੱਚ ਇਕੱਠਾ ਕਰਦੀ ਹੈ: ਖੇਤੀ ਪੱਕ ਗਈ ਹੈ ਅਤੇ ਉਸ ਦਾ ਰੰਗ ਬਦਲ ਗਿਆ ਹੈ। ਖੇਤੀ ਵਾਲੀ ਧਰਤੀ ਦਾ ਹਰ ਸਰੋਤਾ ਜਾਣਦਾ ਸੀ ਕਿ ਪੱਕਣ ਤੋਂ ਬਾਅਦ ਕੀ ਆਉਂਦਾ ਹੈ। ਇਹ ਚਿੱਤਰ ਇੱਕੋ ਵੇਲੇ ਕੋਮਲ ਵੀ ਹੈ ਅਤੇ ਸਾਫ਼ ਵੀ।",
+      "after": "ਲੜੀ ਦਾ ਤੀਜਾ ਸਲੋਕ ਚਿਹਰੇ ਅਤੇ ਜੀਭ ਤੋਂ ਅੱਖਾਂ ਅਤੇ ਕੰਨਾਂ ਵੱਲ ਆਉਂਦਾ ਹੈ। ਵਾਰ-ਵਾਰ ਵੇਖਣ ਅਤੇ ਸੁਣਨ ਦਾ ਜ਼ਿਕਰ ਇਨ੍ਹਾਂ ਬਦਲਾਵਾਂ ਨੂੰ ਬੀਤਦੇ ਜੀਵਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਦੂਜੀ ਤੁਕ ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਨੂੰ ਕਿਸਾਨ ਦੇ ਇੱਕ ਚਿੱਤਰ ਵਿੱਚ ਇਕੱਠਾ ਕਰਦੀ ਹੈ: ਖੇਤੀ ਪੱਕ ਗਈ ਹੈ ਅਤੇ ਉਸ ਦਾ ਰੰਗ ਬਦਲ ਗਿਆ ਹੈ। ਪੱਕਣ ਦਾ ਚਿੱਤਰ ਰੁੱਤ ਦੇ ਅੰਤ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ। ਇਹ ਚਿੱਤਰ ਇੱਕੋ ਵੇਲੇ ਕੋਮਲ ਵੀ ਹੈ ਅਤੇ ਸਾਫ਼ ਵੀ।",
+      "reason": "F11: Keep Punjabi as literary explanation without invented injury or physiological claims, or a claim about every historical listener.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "field": "study.closeReading",
+      "before": "This Salok is spoken from the side of the one who advises. Three verbs pile up — crying out, calling, counselling — and the word “every day” shows how long it has gone on. Yet the second line admits the limit of advice. A person whose mind has been carried away cannot be turned by words alone. In Prof. Sahib Singh’s reading the misleading power is the person’s own mind, not an outside figure. Read after Salok 13, the Salok can be heard as pointing back to grace as what finally turns a heart.",
+      "after": "This Salok is spoken from the side of the one who advises. Three verbs pile up — crying out, calling, counselling — and the word “every day” shows how long it has gone on. Yet the second line admits the limit of advice. A person whose mind has been carried away cannot be turned by words alone. Prof. Sahib Singh gives Shaitan an inward application by glossing it as the mind. Read after Salok 13, the Salok can be heard as pointing back to grace as what finally turns a heart.",
+      "reason": "F15: Report the inward gloss without claiming that it establishes the commentator’s denial of an external figure. Pinned DB C8J3/SKER, PSST.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 15,
+      "field": "study.closeReadingPa",
+      "before": "ਇਹ ਸਲੋਕ ਮੱਤ ਦੇਣ ਵਾਲੇ ਦੇ ਪਾਸਿਓਂ ਬੋਲਿਆ ਗਿਆ ਹੈ। ਤਿੰਨ ਕਿਰਿਆਵਾਂ ਇੱਕ ਦੂਜੀ ਉੱਤੇ ਆਉਂਦੀਆਂ ਹਨ — ਕੂਕਣਾ, ਹਾਕਾਂ ਮਾਰਨਾ, ਮੱਤਾਂ ਦੇਣਾ — ਅਤੇ “ਨਿਤ” ਸ਼ਬਦ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਕਿੰਨੀ ਦੇਰ ਤੋਂ ਚੱਲ ਰਿਹਾ ਹੈ। ਫਿਰ ਵੀ ਦੂਜੀ ਤੁਕ ਮੱਤ ਦੀ ਹੱਦ ਮੰਨਦੀ ਹੈ। ਜਿਸ ਦਾ ਮਨ ਕੁਰਾਹੇ ਪੈ ਗਿਆ ਹੋਵੇ, ਉਸ ਨੂੰ ਕੇਵਲ ਸ਼ਬਦ ਨਹੀਂ ਮੋੜ ਸਕਦੇ। ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਕੁਰਾਹੇ ਪਾਉਣ ਵਾਲੀ ਤਾਕਤ ਮਨੁੱਖ ਦਾ ਆਪਣਾ ਮਨ ਹੈ, ਕੋਈ ਬਾਹਰਲੀ ਹਸਤੀ ਨਹੀਂ। ਤੇਰ੍ਹਵੇਂ ਸਲੋਕ ਤੋਂ ਬਾਅਦ ਪੜ੍ਹਿਆਂ, ਇਹ ਸਲੋਕ ਮਿਹਰ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਸੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਜੋ ਆਖ਼ਰਕਾਰ ਦਿਲ ਨੂੰ ਮੋੜਦੀ ਹੈ।",
+      "after": "ਇਹ ਸਲੋਕ ਮੱਤ ਦੇਣ ਵਾਲੇ ਦੇ ਪਾਸਿਓਂ ਬੋਲਿਆ ਗਿਆ ਹੈ। ਤਿੰਨ ਕਿਰਿਆਵਾਂ ਇੱਕ ਦੂਜੀ ਉੱਤੇ ਆਉਂਦੀਆਂ ਹਨ — ਕੂਕਣਾ, ਹਾਕਾਂ ਮਾਰਨਾ, ਮੱਤਾਂ ਦੇਣਾ — ਅਤੇ “ਨਿਤ” ਸ਼ਬਦ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਕਿੰਨੀ ਦੇਰ ਤੋਂ ਚੱਲ ਰਿਹਾ ਹੈ। ਫਿਰ ਵੀ ਦੂਜੀ ਤੁਕ ਮੱਤ ਦੀ ਹੱਦ ਮੰਨਦੀ ਹੈ। ਜਿਸ ਦਾ ਮਨ ਕੁਰਾਹੇ ਪੈ ਗਿਆ ਹੋਵੇ, ਉਸ ਨੂੰ ਕੇਵਲ ਸ਼ਬਦ ਨਹੀਂ ਮੋੜ ਸਕਦੇ। ਪ੍ਰੋ. ਸਾਹਿਬ ਸਿੰਘ ਸ਼ੈਤਾਨ ਨੂੰ ਮਨ ਦੇ ਭਾਵ ਵਿੱਚ ਲੈ ਕੇ ਇਸ ਚਿੱਤਰ ਦੀ ਅੰਦਰਲੀ ਵਿਆਖਿਆ ਕਰਦੇ ਹਨ। ਤੇਰ੍ਹਵੇਂ ਸਲੋਕ ਤੋਂ ਬਾਅਦ ਪੜ੍ਹਿਆਂ, ਇਹ ਸਲੋਕ ਮਿਹਰ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਸੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਜੋ ਆਖ਼ਰਕਾਰ ਦਿਲ ਨੂੰ ਮੋੜਦੀ ਹੈ।",
+      "reason": "F15: Keep Punjabi aligned with the actual scope of PSST’s inward interpretation. Pinned DB C8J3/SKER.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1",
+        "https://www.shabados.com/docs/database/sources/"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "field": "study.closeReading",
+      "before": "This short Salok, four brief lines instead of two long ones, gives the clearest picture yet of the humility Farid has been teaching. Dabh grass grows where people walk. It is plucked, broken and stepped on. The second line states the condition: this is for the one who truly seeks the Master. The third line describes the cost without softening it. The fourth gives the result: such a one is let in at the Master’s door. Pride, which earlier Saloks warned against, has no place in grass.",
+      "after": "This short Salok, four brief lines instead of two long ones, gives the clearest picture yet of the humility Farid has been teaching. Dabh grass grows where people walk. It is plucked, broken and stepped on. The second line states the condition: this is for the one who truly seeks the Master. The third line sharpens the grass image through breaking and trampling. The fourth gives the result: such a one is let in at the Master’s door. Pride, which earlier Saloks warned against, has no place in grass.",
+      "reason": "F16: Retain the forceful image without presenting harm as a payment required for divine acceptance; align with the draft’s existing protection guidance.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    },
+    {
+      "ordinal": 16,
+      "field": "study.closeReadingPa",
+      "before": "ਇਹ ਛੋਟਾ ਸਲੋਕ, ਦੋ ਲੰਮੀਆਂ ਤੁਕਾਂ ਦੀ ਥਾਂ ਚਾਰ ਛੋਟੀਆਂ ਤੁਕਾਂ ਵਾਲਾ, ਉਸ ਨਿਮਰਤਾ ਦੀ ਹੁਣ ਤੱਕ ਦੀ ਸਭ ਤੋਂ ਸਾਫ਼ ਤਸਵੀਰ ਦਿੰਦਾ ਹੈ ਜੋ ਫਰੀਦ ਜੀ ਸਿਖਾਉਂਦੇ ਆ ਰਹੇ ਹਨ। ਦੱਭ ਉੱਥੇ ਉੱਗਦੀ ਹੈ ਜਿੱਥੇ ਲੋਕ ਤੁਰਦੇ ਹਨ। ਉਸ ਨੂੰ ਪੁੱਟਿਆ, ਤੋੜਿਆ ਅਤੇ ਲਤਾੜਿਆ ਜਾਂਦਾ ਹੈ। ਦੂਜੀ ਤੁਕ ਸ਼ਰਤ ਦੱਸਦੀ ਹੈ: ਇਹ ਉਸ ਲਈ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਸਾਂਈਂ ਨੂੰ ਲੋੜਦਾ ਹੈ। ਤੀਜੀ ਤੁਕ ਕੀਮਤ ਨੂੰ ਨਰਮ ਕੀਤੇ ਬਿਨਾਂ ਦੱਸਦੀ ਹੈ। ਚੌਥੀ ਤੁਕ ਫਲ ਦੱਸਦੀ ਹੈ: ਅਜਿਹਾ ਮਨੁੱਖ ਸਾਂਈਂ ਦੇ ਦਰ ਉੱਤੇ ਅੰਦਰ ਵਾੜਿਆ ਜਾਂਦਾ ਹੈ। ਜਿਸ ਹੰਕਾਰ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕਾਂ ਨੇ ਸਾਵਧਾਨ ਕੀਤਾ ਸੀ, ਘਾਹ ਵਿੱਚ ਉਸ ਦੀ ਕੋਈ ਥਾਂ ਨਹੀਂ।",
+      "after": "ਇਹ ਛੋਟਾ ਸਲੋਕ, ਦੋ ਲੰਮੀਆਂ ਤੁਕਾਂ ਦੀ ਥਾਂ ਚਾਰ ਛੋਟੀਆਂ ਤੁਕਾਂ ਵਾਲਾ, ਉਸ ਨਿਮਰਤਾ ਦੀ ਹੁਣ ਤੱਕ ਦੀ ਸਭ ਤੋਂ ਸਾਫ਼ ਤਸਵੀਰ ਦਿੰਦਾ ਹੈ ਜੋ ਫਰੀਦ ਜੀ ਸਿਖਾਉਂਦੇ ਆ ਰਹੇ ਹਨ। ਦੱਭ ਉੱਥੇ ਉੱਗਦੀ ਹੈ ਜਿੱਥੇ ਲੋਕ ਤੁਰਦੇ ਹਨ। ਉਸ ਨੂੰ ਪੁੱਟਿਆ, ਤੋੜਿਆ ਅਤੇ ਲਤਾੜਿਆ ਜਾਂਦਾ ਹੈ। ਦੂਜੀ ਤੁਕ ਸ਼ਰਤ ਦੱਸਦੀ ਹੈ: ਇਹ ਉਸ ਲਈ ਹੈ ਜੋ ਸੱਚਮੁੱਚ ਸਾਂਈਂ ਨੂੰ ਲੋੜਦਾ ਹੈ। ਤੀਜੀ ਤੁਕ ਟੁੱਟਣ ਅਤੇ ਲਤਾੜੇ ਜਾਣ ਰਾਹੀਂ ਘਾਹ ਦਾ ਚਿੱਤਰ ਹੋਰ ਤਿੱਖਾ ਕਰਦੀ ਹੈ। ਚੌਥੀ ਤੁਕ ਫਲ ਦੱਸਦੀ ਹੈ: ਅਜਿਹਾ ਮਨੁੱਖ ਸਾਂਈਂ ਦੇ ਦਰ ਉੱਤੇ ਅੰਦਰ ਵਾੜਿਆ ਜਾਂਦਾ ਹੈ। ਜਿਸ ਹੰਕਾਰ ਤੋਂ ਪਹਿਲੇ ਸਲੋਕਾਂ ਨੇ ਸਾਵਧਾਨ ਕੀਤਾ ਸੀ, ਘਾਹ ਵਿੱਚ ਉਸ ਦੀ ਕੋਈ ਥਾਂ ਨਹੀਂ।",
+      "reason": "F16: Preserve the forceful imagery in Punjabi without making mistreatment the spiritual cost of admission.",
+      "sourceUrls": [
+        "https://www.gurugranthdarpan.net/1378.html",
+        "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=1378&g=1&h=0&k=1&p=1&r=0&t=1"
+      ]
+    }
+  ],
+  "limitations": [
+    "Independent AI editorial review, not qualified human or Sikh scholarly approval.",
+    "Exact digital witnesses checked; no blanket authentication of printed editions or historical narratives.",
+    "A bounded shared-word screen is not a copyright determination."
+  ]
+}

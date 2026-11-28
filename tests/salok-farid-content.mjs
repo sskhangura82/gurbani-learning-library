@@ -6,20 +6,22 @@ import vm from 'node:vm';
 import {createHash,webcrypto} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {makePack} from '../tools/build-salok-farid-source.mjs';
+import {readBeforeFaridTeaching} from './helpers/farid-teaching-scope.mjs';
 const root=new URL('../',import.meta.url),read=p=>fs.readFileSync(new URL(p,root)),json=p=>JSON.parse(read(p));
 const sha=x=>createHash('sha256').update(x).digest('hex'),encode=x=>JSON.stringify(x,null,2)+'\n';
 const BASE='4eee4f26bf7bad7ce52d4c958c06a94da1262ecb',BANI='salok-farid';
 const intake=json('content-intake/farid/manifest.json'),secondary=json('research/salok-farid/secondary-display.json');
 const pack=json('salok-farid/data/salok-farid.json'),manifest=json('salok-farid/data/library.json'),ledger=json('research/salok-farid/selection-ledger.json');
+const courseFixture=json('salok-farid/learning/course.draft.json');
 const originals=x=>[...x.preface,...x.units.flatMap(u=>[...u.metricalHeadings,...u.lines])];
 const records=originals(pack),SEQUENCE='1f76efa45d938db1623bc1f88ab3b3367305be19d59051ee2dab45e57ac8e60e';
 const displaced=intake.quarantinedDiscrepancies[0].sourceOccurrence;
 
-test('The frozen intake, quarantine, prior sources and teaching bytes are unchanged',()=>{
+test('The frozen intake, quarantine, prior sources and teaching bytes are unchanged',async()=>{
  const tracked=execFileSync('git',['ls-tree','-r','--name-only',BASE],{cwd:root,encoding:'utf8'}).trim().split('\n');
  const protectedPaths=tracked.filter(p=>/^content-intake\//.test(p)||/^research\/salok-kabir\//.test(p)||/^(nitnem|salok-kabir|salok-mahalla9)\/(data|learning)\//.test(p));
  assert.ok(protectedPaths.length>30);
- for(const p of protectedPaths)assert.deepEqual(read(p),execFileSync('git',['show',BASE+':'+p],{cwd:root,maxBuffer:32*1024*1024}),p);
+ for(const p of protectedPaths)assert.deepEqual(await readBeforeFaridTeaching(p,read),execFileSync('git',['show',BASE+':'+p],{cwd:root,maxBuffer:32*1024*1024}),p);
  assert.equal(ledger.frozenIntake.modified,false);assert.equal(ledger.verseTextChanges,0);assert.equal(ledger.headingTextChanges,0);
 });
 test('Every original is retained exactly once, with one explicitly located closing line inserted',()=>{
@@ -68,13 +70,15 @@ test('Fresh full secondary display exposes six unresolved differences and makes 
  assert.equal(ledger.secondary.independentTextualLineageEstablished,false);assert.equal(pack.sourceAudit.independentTextualLineageEstablished,false);
  assert.equal(pack.sourceAudit.completePrintedCollation,false);assert.equal(ledger.qualifiedHumanReviewCount,0);assert.equal(ledger.publicationApproved,false);
 });
-test('Source-only output and separate seals reproduce exactly without any teaching or translation file',()=>{
+test('The original source and selection seals reproduce exactly with teaching kept in a separate asset',()=>{
  const result=makePack(intake,secondary,{manifestSha256:sha(read('content-intake/farid/manifest.json')),secondarySha256:sha(read('research/salok-farid/secondary-display.json')),intakeContractSha256:sha(read('content-intake/farid/contract.json'))});
  for(const [name,value]of [['salok-farid/data/salok-farid.json',result.pack],['salok-farid/data/library.json',result.library],['research/salok-farid/selection-ledger.json',result.ledger],['research/salok-farid/selection-summary.json',result.summary]])assert.equal(read(name).toString(),encode(value),name);
  assert.equal(sha(read('salok-farid/data/library.json')),'f239e62d2e55fb54c060d827f3596b94ca85ccf3833fa4525315684788ac538c');
  assert.equal(manifest.entries[BANI].sha256,sha(read('salok-farid/data/salok-farid.json')));
  assert.equal(pack.sourceAudit.selectionLedgerSha256,sha(read('research/salok-farid/selection-ledger.json')));
- assert.equal(fs.existsSync(new URL('salok-farid/learning/',root)),false);
+ assert.ok(fs.existsSync(new URL('salok-farid/learning/course.draft.json',root)));
+ assert.equal(courseFixture.meta.boundManifestSHA256,sha(read('salok-farid/data/library.json')));
+ assert.equal(Object.hasOwn(pack,'unitLessons'),false);assert.equal(Object.hasOwn(pack,'closeTextNotes'),false);
  assert.equal(pack.translationApproved,false);assert.equal(pack.humanCollationApproved,false);assert.equal(pack.releaseChannel,'DEVELOPMENT_REVIEW');
 });
 
@@ -89,16 +93,21 @@ function fixture(change){
  for(const r of originals(selected))r.sha256=sha(r.text);
  for(const u of selected.units)u.sourceDigest=sha([...u.metricalHeadings,...u.lines].map(r=>r.id+'\t'+r.sha256).join('\n'));
  const source=Buffer.from(encode(selected));lib.entries[BANI].sha256=sha(source);
- const library=Buffer.from(encode(lib)),requests=[];
- const urls=new Map([['data/library.json',library],['data/salok-farid.json',source]]);
- const api=vm.runInNewContext(loaderCode,{TextEncoder,TextDecoder,codec:new TextDecoder('utf8',{fatal:true}),crypto:webcrypto,Uint8Array,state:{library:null},coursePromise:null,salokCollection:false,kabirCollection:false,collectionNames:[BANI],collectionManifest:sha(library),collectionTeaching:null,collectionCommit:pack.sourceRepositoryCommit,collectionRelease:pack.releaseId,
+ const library=Buffer.from(encode(lib)),requests=[],course=structuredClone(courseFixture);
+ course.meta.boundManifestSHA256=sha(library);const teaching=Buffer.from(encode(course));
+ const urls=new Map([['data/library.json',library],['data/salok-farid.json',source],['learning/course.draft.json',teaching]]);
+ const faridConstants=[...reader.slice(0,first).matchAll(/^const (FARID_[A-Z0-9_]+)=(.+);$/gm)].filter(([,name])=>name!=='FARID_TEACHING').map(m=>m[0]).join('\n');
+ const api=vm.runInNewContext(faridConstants+'\n'+loaderCode,{TextEncoder,TextDecoder,codec:new TextDecoder('utf8',{fatal:true}),crypto:webcrypto,Uint8Array,state:{library:null},coursePromise:null,salokCollection:false,kabirCollection:false,faridCollection:true,collectionNames:[BANI],collectionManifest:sha(library),collectionTeaching:sha(teaching),collectionCommit:pack.sourceRepositoryCommit,collectionRelease:pack.releaseId,
   fetch:async url=>{requests.push(url);const bytes=urls.get(url);assert.ok(bytes,'Unexpected request '+url);return{ok:true,status:200,arrayBuffer:async()=>Uint8Array.from(bytes).buffer};}}, {timeout:5000});
  const load=async()=>{const l=await api.library(),entry=l.entries[BANI];return api.verifyPack(await api.jsonBytes(entry.path,entry.sha256),entry,BANI);};
  return {requests,load,teach:async()=>api.teachingCourse(await load())};
 }
-test('Actual reader loads the complete source and never fetches an explanation asset',async()=>{
- const f=fixture();assert.equal((await f.load()).units.length,130);assert.equal(await f.teach(),null);
- assert.ok(f.requests.every(u=>u==='data/library.json'||u==='data/salok-farid.json'));
+test('Actual reader loads all originals before the separately verified partial teaching asset',async()=>{
+ const f=fixture();assert.equal((await f.load()).units.length,130);
+ assert.deepEqual(f.requests,['data/library.json','data/salok-farid.json']);
+ const teaching=await f.teach();assert.equal(Object.keys(teaching.unitLessons).length,64);assert.equal(Object.keys(teaching.closeTextNotes).length,141);
+ assert.ok(f.requests.includes('learning/course.draft.json'));
+ assert.equal(f.requests.includes('learning/course.complete.json'),false);
 });
 test('Missing, duplicated and reordered originals fail despite renewed outer and line seals',async()=>{
  for(const mutate of [p=>p.units[1].lines.pop(),p=>p.units[1].lines[1]=structuredClone(p.units[1].lines[0]),p=>p.units[1].lines.reverse(),p=>p.preface.reverse(),p=>p.units.reverse(),p=>{p.units[51].lines.pop();p.originalLineCount--;}])await assert.rejects(fixture(mutate).load());

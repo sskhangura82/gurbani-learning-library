@@ -1,14 +1,22 @@
-name: Farid selected source-only reader checks
+name: Farid reviewed partial teaching checks
 on:
   pull_request:
     paths:
       - 'salok-farid/**'
       - 'research/salok-farid/**'
       - 'nitnem/reader.js'
+      - 'nitnem/reader.css'
+      - 'nitnem/learning/learning-ui.js'
       - 'tools/build-salok-farid-source.mjs'
+      - 'tools/assemble-salok-farid-teaching.mjs'
+      - 'tools/check-farid-review-inputs.py'
+      - 'tools/fetch-farid-commentary.py'
+      - 'tools/refresh-farid-teaching-scope.mjs'
       - 'tools/fetch-salok-farid-secondary.py'
       - 'tools/refresh-reader-sri.mjs'
       - 'tests/salok-farid-*.mjs'
+      - 'tests/helpers/farid-teaching-scope.mjs'
+      - 'evidence/salok-farid/inputs/teaching-reader-scope.json'
       - 'tests/reader-sri.mjs'
       - 'tests/library-script-integrity*.mjs'
       - '.github/workflows/salok-farid-reader-qa.yml'
@@ -33,9 +41,15 @@ jobs:
           git diff --exit-code -- salok-farid/data/ research/salok-farid/ content-intake/
       - name: Install the locked integrity toolchain
         run: npm ci --prefix tools/script-integrity --ignore-scripts --no-audit --no-fund
-      - name: Check complete originals, custody failures, old source preservation and script protection
+      - name: Verify frozen inputs, reviewed amendments and commentary overlap
         run: |
-          node --test tests/salok-farid-content.mjs tests/salok-kabir-bindings.mjs tests/reader-sri.mjs tests/library-script-integrity.mjs tests/library-script-integrity-inputs.mjs
+          python tools/fetch-farid-commentary.py --output "$RUNNER_TEMP/glp-farid-commentary/master.sqlite"
+          python tools/check-farid-review-inputs.py --database "$RUNNER_TEMP/glp-farid-commentary/master.sqlite" --amended
+          node tools/assemble-salok-farid-teaching.mjs --check
+          node tools/refresh-farid-teaching-scope.mjs --check
+      - name: Check complete originals, partial teaching, failed custody mutations and old collection preservation
+        run: |
+          node --test tests/salok-farid-content.mjs tests/salok-farid-teaching.mjs tests/salok-kabir-bindings.mjs tests/reader-sri.mjs tests/library-script-integrity.mjs tests/library-script-integrity-inputs.mjs
           node tests/salok-kabir-content.mjs
           node tests/salok-mahalla9-content.mjs
           node tools/refresh-app-sri.mjs
@@ -46,7 +60,7 @@ jobs:
           npm install --no-save --package-lock=false playwright@1.62.1
           npx playwright install --with-deps chromium
           sudo apt-get install -y fonts-noto-core
-      - name: Exercise source-only Farid and the existing Kabir reader in fresh contexts
+      - name: Exercise partial teaching, pending navigation, offline use and saved-note preservation
         run: |
           node tests/salok-farid-browser.mjs
           node tests/salok-kabir-browser.mjs
@@ -54,8 +68,9 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: farid-source-only-reader-evidence
+          name: farid-partial-teaching-reader-evidence
           path: |
             evidence/salok-farid/
+            evidence/salok-farid-teaching/
             evidence/salok-kabir/browser.json
           if-no-files-found: warn

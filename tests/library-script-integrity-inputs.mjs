@@ -9,6 +9,7 @@ import {fileURLToPath} from 'node:url';
 import {publicKnowledgeScope,readBeforePublicKnowledge} from './helpers/public-knowledge-scope.mjs';
 import {continuationNavigationScope,readBeforeContinuationNavigation} from './helpers/continuation-navigation-scope.mjs';
 import {sourceReaderNavigationScope} from './helpers/source-reader-navigation-scope.mjs';
+import {FARID_TEACHING_PATHS,faridTeachingScope,readBeforeFaridTeaching} from './helpers/farid-teaching-scope.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const INPUT_BASE='bf744d1ac5b845d63c3324ed1f231c3fec31e40e';
@@ -17,7 +18,8 @@ const KNOWLEDGE_BASE='a3476ac4b9be90dde350fb35dd13ce0b672c120d';
 const KNOWLEDGE_TIP='b68e080043bb0b4e5cb3d17977e65c8cd62c15b3';
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:64*1024*1024});
 const read=name=>fs.readFile(path.join(root,name));
-const readBeforeContinuation=name=>readBeforeContinuationNavigation(name,readBeforePublicKnowledge);
+const readBeforeEarlierNavigation=name=>readBeforeContinuationNavigation(name,readBeforePublicKnowledge);
+const readBeforeContinuation=name=>readBeforeFaridTeaching(name,readBeforeEarlierNavigation);
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const NAVIGATION_BASE='44401e35690322fb3dbc29c443bff86d73279fcb';
 const EXPLORE_BASE='d1fe71f4eabf8e2fb8695e1b624880fa1a8c639a';
@@ -88,8 +90,9 @@ async function faridReaderScope(){
  assert.deepEqual(record.files.map(f=>f.path),['nitnem/reader.js','tools/refresh-reader-sri.mjs','nitnem/index.html','salok-mahalla9/index.html','salok-kabir/index.html']);
  for(const item of record.files){
   assert.equal(hash(git('show',record.base+':'+item.path)),item.beforeSha256,item.path+' Farid baseline');
-  assert.equal(hash(await read(item.path)),item.afterSha256,item.path+' exact Farid extension');
-  if(item.path.endsWith('.html'))assert.equal(loaderComparable((await read(item.path)).toString()),loaderComparable(git('show',record.base+':'+item.path).toString()),item.path+' existing markup unchanged');
+  const preTeaching=await readBeforeFaridTeaching(item.path);
+  assert.equal(hash(preTeaching),item.afterSha256,item.path+' exact original Farid extension before the separately verified teaching scope');
+  if(item.path.endsWith('.html'))assert.equal(loaderComparable(preTeaching.toString()),loaderComparable(git('show',record.base+':'+item.path).toString()),item.path+' existing markup unchanged');
  }
  return new Set(record.files.map(f=>f.path));
 }
@@ -130,7 +133,11 @@ test('Named-edition reader navigation has exact bytes and preserves earlier revi
  assert.deepEqual([...await sourceReaderNavigationScope()],['index.html','library/catalog.mjs','collections/dasam/index.html']);
 });
 
-test('Existing application bytes stay frozen through the exact public Knowledge amendment and prior Daily, Farid, Haumai and Explore scopes',async()=>{
+test('Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition',async()=>{
+ assert.deepEqual([...await faridTeachingScope()],FARID_TEACHING_PATHS);
+});
+
+test('Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes',async()=>{
  const navigation=await navigationScope(),farid=await faridReaderScope(),journey=await journeyScope(),explore=await exploreScope();
  const application=names.filter(name=>!nonApplication.test(name));
  assert.ok(application.length>90,'protection must cover the application, not a small selected sample');
