@@ -1,0 +1,39 @@
+name: Psychology Room
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  content-and-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify complete content, deterministic pages and preserved sources
+        run: |
+          python3 tools/build-psychology-room.py --check
+          node --test tests/psychology-room.mjs tests/integration-preservation.mjs
+      - name: Install the browser test tool
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Verify reading, mobile layouts and local reflection controls
+        run: node tests/psychology-room-browser.mjs
+      - name: Keep synthetic browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: psychology-room-browser
+          path: evidence/psychology-room/browser/
+          if-no-files-found: error

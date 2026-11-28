@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA6 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA7 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
@@ -31,10 +31,11 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "c9aac7334836f96d698588ba3e85c940ae03d110"
-BRANCH = "preview/qa6-quiet-home-20261128"
-PACKAGE_MARKER = "glp001-qa6-static-runtime-v2"
+PREDECESSOR = "511ef920cc8a31ab5c28baf171431dc11739bbb7"
+BRANCH = "preview/qa7-psychology-room-20261128"
+PACKAGE_MARKER = "glp001-qa7-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
     "PR76_source_learning_and_psychology": "cfded3e2186c1f6e325d135f1fa62da1f03d34bb",
     "PR78_listen_along_B1_L6_repairs": "dee066bf1e89bc3f0e0f88a52ceaae3c11b5dcfb",
@@ -122,7 +123,7 @@ def guard_output(output: Path, replace_generated: bool) -> None:
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA6 packager.")
+            "Refusing to replace files not created by this QA7 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -195,7 +196,7 @@ def overlay_html(text: str, relative: str, date_label: str) -> str:
         additions += '<meta name="robots" content="noindex,nofollow">\n'
     text = text[:head.start()] + additions + text[head.start():]
     text, count = re.subn(r"(<title\b[^>]*>)(.*?)(</title>)",
-                         lambda m: m[1] + ("" if "Preview 6" in m[2] else "Preview 6 · ") + m[2] + m[3],
+                         lambda m: m[1] + ("" if "Preview 7" in m[2] else "Preview 7 · ") + m[2] + m[3],
                          text, count=1, flags=re.I | re.S)
     require(count == 1, f"Missing HTML title: {relative}")
     body = re.search(r"<body\b[^>]*>", text, re.I)
@@ -238,9 +239,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa6-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa7-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa6-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa7-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -295,13 +296,16 @@ def main() -> None:
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(len(expected_source) == 139, "Expected the reviewed 139-asset integrated offline inventory.")
+        require(len(expected_source) == 284, "Expected the 139 inherited and 145 new Psychology Room offline assets.")
+        psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
+        require(psychology_catalog["lessonCount"] == 61 and len(psychology_catalog["pages"]) == 144,
+                "The complete bilingual Psychology Room is required.")
         offline_names = sorted(set(expected_source) | QA_ASSETS)
         for name in offline_names:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa6-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa7-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -314,11 +318,14 @@ def main() -> None:
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
             "meditationAndBreathingIncluded": True, "gurmatBreathStudyIncluded": True,
+            "psychologyRoomIncluded": True, "psychologyNewLessons": 61,
+            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 144,
+            "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": ["2026-11-27"],
             "automaticDailyPublisherEnabled": False, "physicalIphoneAcceptance": "NOT_RECORDED",
             "physicalIpadAcceptance": "NOT_RECORDED", "familySiteRelease": False,
-            "previewAuthorization": "Founder requested the integrated phone/iPad preview and a return to the quiet navy-and-gold entrance, 28 November 2026.",
+            "previewAuthorization": "Founder requested the complete Psychology Room build within the existing separate phone/iPad preview, 28 November 2026.",
         }
         write_json(stage / "qa-build.json", build)
         expected = {}
@@ -340,7 +347,7 @@ def main() -> None:
         require(all(sha((source / name).read_bytes()) == digest for name, digest in source_hashes.items()),
                 "Source changed while it was being packaged; rerun against a stable snapshot.")
         (stage / "README.md").write_text(
-            "# GLP-001 — Integrated phone and iPad preview 6\n\n"
+            "# GLP-001 — Integrated phone and iPad preview 7\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
             "Open " + QA_URL + "welcome.html for the quiet entrance and optional update controls. "
             "The previous preview.html link remains an alias.\n\n"

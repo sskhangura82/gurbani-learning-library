@@ -10,6 +10,7 @@ import {integrationScope, integratedParentView, integrationArchivedEvidence,
   INTEGRATION_MERGED_APPLICATION} from './helpers/integration-scope.mjs';
 import {meditationReviewR3Scope} from './helpers/meditation-review-r3-scope.mjs';
 import {readAlongScope} from './helpers/youtube-read-along-scope.mjs';
+import {PSYCHOLOGY_VERSION} from './helpers/psychology-room-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -84,7 +85,7 @@ test('Worker behavior, version, assets and current-byte bindings cannot be repin
   const manifest = values => original.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(values) + ';');
   for (const [worker, reason] of [
     [original + '\n// changed worker behavior\n', /worker behavior and private exclusions/],
-    [original.replace(INTEGRATION_VERSION, 'old-version'), /exact fresh combined worker version/],
+    [original.replace(PSYCHOLOGY_VERSION, 'old-version'), /exact fresh combined worker version/],
     [manifest(missing), /exact 139-asset union/], [manifest(extra), /exact 139-asset union/],
     [manifest(wrongHash), /exact current offline bytes/]
   ]) await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);
