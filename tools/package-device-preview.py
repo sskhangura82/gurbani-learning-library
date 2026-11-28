@@ -31,7 +31,7 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "2e157645aa0ccf473d81bf252a7f7970ab9744e0"
+PREDECESSOR = "c9aac7334836f96d698588ba3e85c940ae03d110"
 BRANCH = "preview/qa6-quiet-home-20261128"
 PACKAGE_MARKER = "glp001-qa6-static-runtime-v2"
 COMPONENT_HEADS = {
