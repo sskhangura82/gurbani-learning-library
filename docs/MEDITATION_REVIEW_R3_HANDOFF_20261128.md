@@ -42,6 +42,10 @@ The optional timing definitions remain in the same small cyclic-sigh data file. 
 
 The original editorial explanation now explicitly names how the first Rahao line presents the unstained Naam as the speaker’s “six religious duties”, connecting the refrain with the opening discussion of technique. This is original explanatory prose informed by the complete passage and Prof. Sahib Singh’s named commentary, not a copied modern translation or a claim of interpretive consensus.
 
+Added English sentence: “In the first Rahao line, the unstained Naam itself becomes the speaker’s ‘six religious duties’, redirecting the opening discussion of technique toward remembrance.”
+
+Added Punjabi sentence: “ਰਹਾਉ ਦੀ ਪਹਿਲੀ ਪੰਕਤੀ ਵਿੱਚ ਬੋਲਣ ਵਾਲੇ ਲਈ ਨਿਰੰਜਨ ਨਾਮ ਹੀ ‘ਖਟੁ ਕਰਮ’, ਅਰਥਾਤ ਛੇ ਧਾਰਮਿਕ ਕਰਮ, ਹੈ; ਇਸ ਨਾਲ ਪਹਿਲੇ ਬੰਦ ਦੀ ਕਿਰਿਆਵਾਂ ਬਾਰੇ ਗੱਲ ਨਾਮ ਦੀ ਯਾਦ ਵੱਲ ਮੁੜਦੀ ਹੈ।”
+
 Named commentary: https://www.gurugranthdarpan.net/1343.html
 
 Both Rahao rows remain together. All 161 displayed Gurbani rows (136 unique) are unchanged from PR #81, including source spelling and pause marks. The five readings still include 115 full-context rows, 23 exact phrase-index matches and 14 Sukhmani witness rows. The generated verification record now lives in this increment’s evidence folder; the old report is preserved.

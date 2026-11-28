@@ -45,7 +45,7 @@ test('R3 fixes eleven existing paths, no additions, the reviewed PR81 base and o
     'practice-data/breathing/cyclic-sigh.json', 'practice-data/breathing/interface.json',
     'gurmat-breath.html', 'practice-data/gurmat-breath.json', 'practice-sources.html'
   ]);
-  assert.equal(MEDITATION_REVIEW_R3_VERSION, '0.34-meditation-paced-sigh-20261128-2');
+  assert.equal(MEDITATION_REVIEW_R3_VERSION, '0.34-meditation-paced-sigh-20261128-3');
   assert.deepEqual([...await meditationReviewR3Scope()], MEDITATION_REVIEW_R3_PATHS);
   assert.deepEqual(JSON.parse(await read(MEDITATION_REVIEW_R3_RECORD)), await buildMeditationReviewR3Record(),
     'the committed record is reproduced from exact current and frozen bytes');

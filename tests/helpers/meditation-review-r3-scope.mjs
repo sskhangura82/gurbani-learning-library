@@ -18,7 +18,7 @@ export const MEDITATION_REVIEW_R3_PATHS = Object.freeze([
   'gurmat-breath.html', 'practice-data/gurmat-breath.json', 'practice-sources.html'
 ]);
 export const MEDITATION_REVIEW_R3_RECORD = 'evidence/meditation-review-r3/change-scope.json';
-export const MEDITATION_REVIEW_R3_VERSION = '0.34-meditation-paced-sigh-20261128-2';
+export const MEDITATION_REVIEW_R3_VERSION = '0.34-meditation-paced-sigh-20261128-3';
 export const MEDITATION_REVIEW_R3_BASELINE_RECORDS = Object.freeze([
   'evidence/meditation-breathing-room/change-scope.json',
   'evidence/meditation-review-r2/change-scope.json',
