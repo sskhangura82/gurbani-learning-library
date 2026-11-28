@@ -11,9 +11,10 @@
 | `research/salok-farid/teaching-001-016.json` | Saloks 1–16 (41 verse lines) in the Salok Kabir authoring format: one meaning and one care note per verse line, then a passage lesson. |
 | `research/salok-farid/teaching-017-032.json` | Saloks 17–32 (32 verse lines), same format. |
 | `research/salok-farid/teaching-033-048.json` | Saloks 33–48 (32 verse lines), same format. |
+| `research/salok-farid/teaching-049-064.json` | Saloks 49–64 (36 verse lines), same format. Includes Salok 52 under its Mahalla 3 heading. |
 | `research/salok-farid/heading-context-drafts.json` | Context for all 13 original headings: the collection title, the invocation, and the 11 Mahalla headings (Saloks 13, 52, 75, 82, 83, 104, 105, 108–111). |
 | `research/salok-farid/teaching-evidence-LLL-HHH.json` | One per batch. Binds every line to the frozen edition and records the Shabad OS line used for comparison. |
-| `research/salok-farid/teaching-overlap-LLL-HHH.json` | One per batch. Measured result: no authored field shares 8 or more consecutive words with the commentary text for its Salok. The longest shared run in every batch is 5 words. |
+| `research/salok-farid/teaching-overlap-LLL-HHH.json` | One per batch. Measured result: no authored field shares 8 or more consecutive words with the commentary text for its Salok. The longest shared run is 5 words or fewer in every batch (4 in Saloks 49–64). |
 | `tools/check-salok-farid-teaching-drafts.mjs` | Validator. It has no network access and writes nothing. |
 | `tools/check-salok-farid-teaching-overlap.py` | Overlap check. It needs the Shabad OS `master.sqlite`, which is not in this repository. |
 
@@ -22,7 +23,7 @@ Run `node tools/check-salok-farid-teaching-drafts.mjs`.
 ## How the drafts were written
 
 - **Sources compared.** Four commentaries were read line by line from the pinned Shabad OS database (5.0.0-next.0): Prof. Sahib Singh's Darpan, the Faridkot Teeka, Bhai Manmohan Singh and Sant Singh Khalsa. They were used to check readings, not as text to copy.
-- **Differences are taught, not hidden.** Where these commentaries read a line differently, the line's care note names them and paraphrases each reading. Across Saloks 1–48, 88 of the 105 line notes name at least one commentator. Examples:
+- **Differences are taught, not hidden.** Where these commentaries read a line differently, the line's care note names them and paraphrases each reading. Across Saloks 1–64, 124 of the 141 line notes name at least one commentator. Examples:
   - Salok 1, line 1: the wedding day versus the day the soul entered the body.
   - Salok 2: the bundle as attachment to the world versus the bundle of devotion.
   - Salok 4: ਤਿਲ as breaths versus as sesame seeds.
@@ -35,7 +36,12 @@ Run `node tools/check-salok-farid-teaching-drafts.mjs`.
   - Salok 39: where the gong hangs. Each of the four commentators places it differently.
   - Salok 43: ਕੈ ਸਰੁ joined as ਕੈਸਰੁ, an emperor (Prof. Sahib Singh), versus the blacksmith standing over the trees, ready to cut (the other three). The Faridkot Teeka's story about the blacksmith is labelled as tradition, not history.
   - Salok 47: ਮਸਾਇਕ as many sheikhs, as the sheikhs' disciples, or as people of every rank.
-- **Authorship.** A Mahalla heading identifies the Guru for its own numbered Salok only. A name such as Farid inside a verse is treated as an address, not a signature. The source package already records this with `collectionTitleAssignsAuthorship=false` and `signatureAloneAssignsAuthorship=false`.
+  - Salok 50: ਕਾਤੀ as scissors (Prof. Sahib Singh), a knife or dagger (Bhai Manmohan Singh, Sant Singh Khalsa), or envy (Faridkot Teeka).
+  - Salok 51: Farid speaking of his own body (Bhai Manmohan Singh, Sant Singh Khalsa) versus any body dyed in the Lord's love (Prof. Sahib Singh) or renunciants (Faridkot Teeka).
+  - Salok 57: earth heaped over a body in the grave (three commentators) versus the buildings themselves crumbling to dust (Sant Singh Khalsa).
+  - Salok 63: a plain picture of eagerness before a wedding and cares after it (Prof. Sahib Singh) versus the Faridkot Teeka's readings of death as a marriage to Yama, or a seeker's first devotion tangled in worldly duties.
+  - Salok 64: swans that long to fly (Prof. Sahib Singh) versus swans that fly off still thirsty (Bhai Manmohan Singh, Sant Singh Khalsa).
+- **Authorship.** A Mahalla heading identifies the Guru for its own numbered Salok only. A name such as Farid inside a verse is treated as an address, not a signature. The source package already records this with `collectionTitleAssignsAuthorship=false` and `signatureAloneAssignsAuthorship=false`. Salok 52, under Mahalla 3, is taught as Guru Amar Das Ji's answer to Salok 51; there the name Nanak, together with the heading, is the Guru's own signature.
 - **Wellbeing.** Care notes cover the places where a literal reading could harm:
   - Salok 7 and Salok 16: not taking revenge, or humility like grass on a path, is not a reason to stay in an abusive situation.
   - Salok 6: not judging others does not mean staying silent about real harm.
@@ -49,6 +55,13 @@ Run `node tools/check-salok-farid-teaching-drafts.mjs`.
   - Salok 42: the prayer to be taken rather than live dependent is explained as a vow of self-respect in the strongest words of its time. The note says it is not a wish to copy, and that anyone who feels life is not worth living should talk to someone they trust.
   - Salok 39: the beaten gong is innocent, so the lesson says suffering does not always mean the sufferer is at fault.
   - Salok 37: the poison shoots follow Prof. Sahib Singh's general reading of worldly pleasures; the Faridkot Teeka's narrower reading tied to desire is mentioned without repeating it.
+  - Salok 49: things crushed and burned picture what wrongdoing does to the wrongdoer. The note says suffering is not proof of punishment and must never be used to blame people for illness, poverty or loss.
+  - Saloks 51–52: the body with no blood and the lean body are images of greed leaving a person who lives in awe of God. The notes say they are not a call to cut, fast, lose weight, harm the body or prove devotion through the body.
+  - Salok 56: the sleep is heedlessness toward the Lord, not ordinary rest. Salok 58: keeping death in mind is for seeing clearly, not for dread.
+  - Salok 60: a tree's patience does not mean staying silent under abuse; seeking safety and help is not a failure of patience.
+  - Saloks 54, 62 and 63: the bride images stand for every soul. They are not about real wives, women whose marriages have ended, or marriage itself.
+  - Salok 61: Farid's confession is humility, not a report of crimes and not a call to harsh self-condemnation.
+  - Salok 64: the swans' longing to fly is for their true home. The note says plainly that it is not a wish to die or to escape life.
 - **Gender.** The bride and Husband-Lord voice is explained as a devotional convention used for every devotee. The Punjabi reflection questions avoid gendered first-person verbs.
 
 ## Needs from ChatGPT (build seat)
@@ -68,4 +81,4 @@ Run `node tools/check-salok-farid-teaching-drafts.mjs`.
 
 ## Remaining work
 
-There are 82 Saloks left: 49–130. They will follow in batches on this branch. Salok 52 is the next one with a Mahalla heading.
+There are 66 Saloks left: 65–130. They will follow in batches on this branch. Salok 75 is the next one with a Mahalla heading.
