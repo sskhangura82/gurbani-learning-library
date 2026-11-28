@@ -1,0 +1,8 @@
+/* A visible but quiet label for this separate testing site. */
+.glp-qa-banner{box-sizing:border-box;width:100%;margin:0;padding:5px 16px;border-bottom:1px solid #364255;background:#111a2a;color:#c1b6a3;text-align:center;font:400 .75rem/1.6 system-ui,-apple-system,sans-serif}
+.glp-qa-banner a{color:inherit;display:inline-block;min-height:28px;padding:4px 3px;text-decoration:none;text-underline-offset:4px}
+.glp-qa-banner a:hover{text-decoration:underline}
+.glp-qa-banner a:focus-visible{outline:2px solid #f0cf87;outline-offset:3px}
+:root[data-theme=day] .glp-qa-banner,body[data-theme=day] .glp-qa-banner{background:#f7f2e7;color:#655c4e;border-bottom-color:#ded4c0}
+html[data-focus-guide=on] .glp-qa-banner{display:none}
+@media print{.glp-qa-banner{display:none}}
