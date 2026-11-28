@@ -702,7 +702,7 @@ try{
   }
  }
 
- for(const viewport of [{width:320,height:568},{width:390,height:844}]){
+ for(const viewport of [{width:320,height:568},{width:390,height:844},{width:667,height:375},{width:844,height:390}]){
   for(const language of ['en','pa']){
    for(const mode of ['normal','focus']){
     await scenario(`${language} paced sigh ${mode} at ${viewport.width}×${viewport.height}: complete cues, Stop and self-paced exit fit`,async page=>{

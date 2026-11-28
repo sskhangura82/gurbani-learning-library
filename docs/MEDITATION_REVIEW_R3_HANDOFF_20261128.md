@@ -20,7 +20,7 @@ The second sip is a small continuation of the expanding visual, not a hold. The 
 
 The controls stop immediately on a change of mode, pace or language. Restart begins at the first inhalation. Visibility loss, leaving the page, a missed-frame gap longer than the shortest phase, Escape and Stop cancel guidance. A one-tap return ends the timer and restores all three untimed instructions without an automatic restart. Reduced-motion mode retains words and counts while keeping the visual still.
 
-On small screens, the active cue, Stop and self-paced return are adjacent before the explanatory material. The short paced descriptions fit within the visual; the full self-paced instructions remain available. The one-second sip does not trigger a separate live-region announcement: the inhale announcement includes the optional sip, followed by the exhale announcement. Actual VoiceOver speech timing remains a human acceptance task.
+On small screens, the active cue, Stop and self-paced return are adjacent before the explanatory material. This ordering covers the full mobile layout through 850 pixels wide. Short landscape viewports use a smaller visual to keep both exits in view. The short paced descriptions fit within the visual; the full self-paced instructions remain available. The one-second sip does not trigger a separate live-region announcement: the inhale announcement includes the optional sip, followed by the exhale announcement. Actual VoiceOver speech timing remains a human acceptance task.
 
 ### What the timing source establishes
 
@@ -56,7 +56,7 @@ The cyclic-sigh introduction now uses **ਸੌਖਾ**. A second text review cla
 
 Local verification includes 73 passing focused checks: 30 breathing/data contracts, 11 Gurmat contracts, 17 earlier preservation/input contracts, 11 new preservation checks and four archive checks. The worker simulation passes all nine scenarios. Script-integrity checks and bundle reproduction have their own saved results. Exact running-source hashes are recorded in the new evidence.
 
-The browser suite retains the previous scenarios and adds explicit pacing opt-in, both timing variants, stop/reset and interruption behaviour, source labels, combined announcements, Punjabi numerals, reduced motion and narrow-screen exits. The offline suite exercises both timings and self-paced return with the network unavailable. GitHub runs these suites against the committed candidate; its PR checks page is the authority for CI status. Desktop Chromium and responsive emulation do not establish physical iPhone/Safari or human VoiceOver acceptance.
+The browser suite retains the previous scenarios and adds explicit pacing opt-in, both timing variants, stop/reset and interruption behaviour, source labels, combined announcements, Punjabi numerals, reduced motion and narrow-screen exits. The paced-sigh layout is checked at 320×568, 390×844, 667×375 and 844×390 in both languages and both normal/focus views, before test interactions can scroll an exit into view. The offline suite exercises both timings and self-paced return with the network unavailable. GitHub runs these suites against the committed candidate; its PR checks page is the authority for CI status. Desktop Chromium and responsive emulation do not establish physical iPhone/Safari or human VoiceOver acceptance.
 
 Manual desktop preview observations: self-paced entry; separate opt-in and Begin; real running cues; Stop; return to self-paced; Punjabi labels/counts; shorter timing; no automatic restart. No physical-device or comfort outcome is claimed.
 

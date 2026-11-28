@@ -34,8 +34,8 @@ html[data-focus-guide=on] .tool-header,html[data-focus-guide=on] .page-intro,htm
 .pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-copy #phase-detail{font-size:.875rem;line-height:1.4}
 @media(max-width:540px){.guidance-options label{flex-basis:100%}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence li{min-width:0;font-size:.875rem;padding:6px 3px;overflow-wrap:anywhere}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence li span{display:block}.sigh-timing-note,.sigh-paced-notice{font-size:.9375rem}}
 @media print{.sigh-guidance,#return-self-paced,.sr-only{display:none!important}}
-/* Keep the cue and both exits together on a small screen, as in the manual guide. */
-@media(max-width:540px){
+/* Keep the cue and both exits together wherever the mobile guide is used. */
+@media(max-width:850px){
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])){display:flex;flex-direction:column}
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>*{order:10}
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>:is(.guide-toolbar,.mobile-pattern,h2,.pattern-description,.sigh-guidance){order:0}
@@ -47,4 +47,10 @@ html[data-focus-guide=on] .tool-header,html[data-focus-guide=on] .page-intro,htm
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.pace-label{order:6}
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.sigh-timing-note{order:7}
  .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.status{order:8}
+}
+/* A landscape phone needs room for the cue and both exits in its short viewport. */
+@media(max-width:850px) and (max-height:500px){
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.pacer-stage{height:clamp(180px,55svh,220px)}
+ .pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-rings{width:188px;height:188px}
+ .pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-orb{width:184px;height:184px}
 }
