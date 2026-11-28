@@ -6,8 +6,14 @@ consulted to compare readings: Prof. Sahib Singh (PSST), the Faridkot Teeka (NKF
 Bhai Manmohan Singh (SBMS) and Sant Singh Khalsa (DSSK). This tool maps each
 selected Farid line to its Shabad OS line, then measures the longest run of
 consecutive shared words between every authored field of a Salok and the
-commentary text for that Salok's lines. Punjabi fields are compared with the
-Punjabi commentaries and English fields with the English one.
+commentary text for that Salok's lines.
+
+Every authored field, English or Punjabi, is compared separately with the full
+text of each of the four commentaries, in every language the database holds for
+it. (Version 1 compared English fields only with Sant Singh Khalsa and so missed
+Bhai Manmohan Singh's English translation; ChatGPT's independent screen found
+two such runs, at Saloks 32 and 61. Those frozen originals are corrected in the
+builder's amendment records, not rewritten here.)
 
 A run of MAX_RUN words or more fails the check. The database is not part of this
 repository; pass its path explicitly.
@@ -26,8 +32,7 @@ import sys
 import unicodedata
 
 MAX_RUN = 8
-PA_ASSETS = ('PSST', 'NKFT', 'SBMS')
-EN_ASSETS = ('DSSK',)
+ASSETS = ('PSST', 'NKFT', 'SBMS', 'DSSK')
 
 
 def norm_line(text):
@@ -97,7 +102,8 @@ def main():
         rows = db.execute('select data from asset_lines where line_id=? and asset_id=?', (lid, asset)).fetchall()
         return ' '.join(r[0] or '' for r in rows)
 
-    report = {'schema': 'glp.farid.teaching-overlap-check.v1', 'maxAllowedRun': MAX_RUN - 1,
+    report = {'schema': 'glp.farid.teaching-overlap-check.v2', 'maxAllowedRun': MAX_RUN - 1,
+              'comparison': 'Each authored field against each of PSST, NKFT, SBMS and DSSK separately, all languages.',
               'database': {'sha256': hashlib.sha256(db_bytes).hexdigest()},
               'pack': {'path': args.pack, 'sha256': hashlib.sha256(open(args.pack, 'rb').read()).hexdigest()},
               'files': [], 'status': 'PASS'}
@@ -108,18 +114,22 @@ def main():
         for entry in entries:
             unit = units[entry['ordinal']]
             mapped = [map_line(l['text']) for l in unit['lines']]
-            pa_words = words(' '.join(commentary(lid, a) for lid, _ in mapped for a in PA_ASSETS))
-            en_words = words(' '.join(commentary(lid, a) for lid, _ in mapped for a in EN_ASSETS))
-            worst = {'en': (0, '', ''), 'pa': (0, '', '')}
+            asset_words = {a: words(' '.join(commentary(lid, a) for lid, _ in mapped)) for a in ASSETS}
+            missing = [a for a, w in asset_words.items() if not w]
+            if missing:
+                raise SystemExit(f'Salok {entry["ordinal"]}: no commentary text for {missing}')
+            worst = {'en': (0, '', '', ''), 'pa': (0, '', '', '')}
             for field, lang, text in authored_fields(entry):
-                size, run = longest_run(words(text), pa_words if lang == 'pa' else en_words)
-                if size > worst[lang][0]:
-                    worst[lang] = (size, run, field)
+                field_words = words(text)
+                for asset, cwords in asset_words.items():
+                    size, run = longest_run(field_words, cwords)
+                    if size > worst[lang][0]:
+                        worst[lang] = (size, run, field, asset)
             salok_report = {
                 'ordinal': entry['ordinal'],
                 'mappedLines': [{'lineId': l['id'], 'shabadosLineId': lid, 'match': score}
                                 for l, (lid, score) in zip(unit['lines'], mapped)],
-                'longestSharedRun': {lang: {'words': w[0], 'field': w[2], 'text': w[1]} for lang, w in worst.items()},
+                'longestSharedRun': {lang: {'words': w[0], 'field': w[2], 'asset': w[3], 'text': w[1]} for lang, w in worst.items()},
             }
             if max(worst['en'][0], worst['pa'][0]) >= MAX_RUN:
                 salok_report['status'] = 'FAIL'

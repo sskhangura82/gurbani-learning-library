@@ -16,9 +16,15 @@
 | `research/salok-farid/teaching-evidence-LLL-HHH.json` | One per batch. Binds every line to the frozen edition and records the Shabad OS line used for comparison. |
 | `research/salok-farid/teaching-overlap-LLL-HHH.json` | One per batch. Measured result: no authored field shares 8 or more consecutive words with the commentary text for its Salok. The longest shared run is 5 words or fewer in every batch (4 in Saloks 49–64). |
 | `tools/check-salok-farid-teaching-drafts.mjs` | Validator. It has no network access and writes nothing. |
-| `tools/check-salok-farid-teaching-overlap.py` | Overlap check. It needs the Shabad OS `master.sqlite`, which is not in this repository. |
+| `tools/check-salok-farid-teaching-overlap.py` | Overlap check, version 2. It compares every authored field with each of the four commentaries separately, in every language the database holds. It needs the Shabad OS `master.sqlite`, which is not in this repository. |
 
 Run `node tools/check-salok-farid-teaching-drafts.mjs`.
+
+## Correction to the overlap check (28 November)
+
+Version 1 of the overlap check compared English fields only with Sant Singh Khalsa. It missed Bhai Manmohan Singh's English translation. ChatGPT's independent screen (PR #83) found two runs there: 11 words at Salok 32, line 2, and 9 words at Salok 61, line 1. Both are rephrased in PR #83's amendment records.
+
+Version 2 reproduces both findings exactly. On the frozen originals it reports a worst English run of 6, 11, 6 and 9 words for batches 1–4, and a worst Punjabi run of 5, 5, 4 and 4. The four batch files and their version 1 reports stay unchanged, because PR #83 pins them as review inputs. From batch 5 on, every batch is checked with version 2.
 
 ## How the drafts were written
 
