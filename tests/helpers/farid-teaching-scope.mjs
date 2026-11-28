@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {integratedParentView,INTEGRATION_PARENTS} from './integration-scope.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 export const FARID_TEACHING_BASE='ae896d59bffe8100ffbe0313f166fa101d62d310';
@@ -85,10 +86,10 @@ function declaration(source,name){
  return oneMatch(source,new RegExp('^const '+name+'=[^\\n;]+;','gm'),name+' frozen declaration')[0];
 }
 
-async function assertBoundaries(readCurrent=read){
+async function assertBoundaries(readCurrent=read,{historicalParent=null}={}){
  const nonApplication=/^(?:\.github|docs|evidence|tests|tools|research|content-intake)\//;
- const changed=git('diff','--name-only','-z',FARID_TEACHING_BASE,'--').toString().split('\0').filter(Boolean);
- const untracked=git('ls-files','--others','--exclude-standard','-z').toString().split('\0').filter(Boolean);
+ const changed=git('diff','--name-only','-z',FARID_TEACHING_BASE,...(historicalParent?[historicalParent]:[]),'--').toString().split('\0').filter(Boolean);
+ const untracked=historicalParent?[]:git('ls-files','--others','--exclude-standard','-z').toString().split('\0').filter(Boolean);
  assert.deepEqual(changed.filter(name=>!nonApplication.test(name)&&!FARID_TEACHING_PATHS.includes(name)&&name!==FARID_TEACHING_ASSET),[],'no unrelated tracked application change');
  assert.deepEqual(untracked.filter(name=>!nonApplication.test(name)&&name!==FARID_TEACHING_ASSET),[],'only the declared teaching application asset is added');
  for(const name of frozenInputs)assert.deepEqual(await readCurrent(name),before(name),name+' immutable pre-teaching input');
@@ -140,8 +141,9 @@ export async function makePendingFaridTeachingScopeRecord(){
 // The refresh tool can record after hashes only when all boundaries pass.
 // It cannot reseal changed source bytes, sibling markup or worker logic.
 export async function makeFaridTeachingScopeRecord({readCurrent=read}={}){
- await assertBoundaries(readCurrent);
- return scopeRecord(readCurrent);
+ const checked=await integratedParentView('farid',{readFile:readCurrent});
+ await assertBoundaries(checked.readFile,{historicalParent:INTEGRATION_PARENTS.farid});
+ return scopeRecord(checked.readFile);
 }
 
 export async function faridTeachingScope(){

@@ -4,6 +4,13 @@ import {READER_SCRIPT_POLICY} from '../refresh-reader-sri.mjs';
 export const BASELINE_COMMIT='44401e35690322fb3dbc29c443bff86d73279fcb';
 export const TOOL_VERSIONS=Object.freeze({esbuild:'0.28.2',acorn:'8.19.0'});
 export const GRAPH_MANIFEST='tools/script-integrity/app-graphs.json';
+// One explicitly user-loaded provider SDK in the new companion only. These
+// provider bytes are external; they are not claimed to be pinned by our SRI.
+export const YOUTUBE_SCRIPT_CAPABILITY=Object.freeze({
+  source:'collections/source-reader/read-along-player.mjs',
+  output:'collections/source-reader/read-along.bundle.mjs',
+  variable:'youtubeAPIScript',url:'https://www.youtube.com/iframe_api'
+});
 export const BUILD_OPTIONS=Object.freeze({
   bundle:true,format:'esm',platform:'browser',target:'es2022',
   splitting:false,minify:false,treeShaking:false,sourcemap:false,
@@ -222,9 +229,12 @@ const graphs={
     "entry": "collections/source-reader/reader.mjs",
     "output": "collections/source-reader/reader.bundle.mjs",
     "inputs": {
-      "collections/source-reader/reader.mjs": "fddc5f2cd6a564a74689bd4377d1aee2be8a76e5fc1f44d35ea40a112e919a4d",
-      "collections/source-reader/core.mjs": "97a2ec588071d317033c5da5842b8ab2402b7149f4b19f9cbcb85d112dbdc33c",
-      "collections/source-reader/source-lock.mjs": "5313e5b2103e5cc9ec12fbada297b2544447482a829b030757e4db5853a7f807"
+      "collections/source-reader/reader.mjs": "6343d0c25b6eea278cd26f1ad4daf3d229dac422fd46972d160e77b1c9434709",
+      "collections/source-reader/core.mjs": "80475823a93c5b397edbf284f60be13db0f9f50d164a8ea8a4d82cdac9cd253e",
+      "collections/source-reader/source-lock.mjs": "5313e5b2103e5cc9ec12fbada297b2544447482a829b030757e4db5853a7f807",
+      "collections/source-reader/learning.mjs": "e82b55afd51cfda6d28dac6d89e140cb5d891c801d1a34ad7247e1e55752e269",
+      "collections/source-reader/lesson-core.mjs": "29ee291e31155e6f1a695c712f93c67452ce5c6cf5877ed6c0caf93717455ef7",
+      "collections/source-reader/lesson-data.mjs": "593c9dc6b6a1d799b7155befdaa8888041567109132e726515b75e0a95e5002d"
     },
     "imports": {
       "collections/source-reader/reader.mjs": [
@@ -234,12 +244,96 @@ const graphs={
         ],
         [
           "import-statement",
+          "collections/source-reader/learning.mjs"
+        ],
+        [
+          "import-statement",
           "collections/source-reader/core.mjs"
         ]
       ],
       "collections/source-reader/core.mjs": [],
-      "collections/source-reader/source-lock.mjs": []
+      "collections/source-reader/source-lock.mjs": [],
+      "collections/source-reader/learning.mjs": [
+        [
+          "import-statement",
+          "collections/source-reader/lesson-core.mjs"
+        ]
+      ],
+      "collections/source-reader/lesson-core.mjs": [
+        [
+          "import-statement",
+          "collections/source-reader/core.mjs"
+        ],
+        [
+          "import-statement",
+          "collections/source-reader/lesson-data.mjs"
+        ]
+      ],
+      "collections/source-reader/lesson-data.mjs": []
     }
+  }
+};
+// New companion; prior application graphs retain their exact inputs.
+graphs['read-along']={
+  "entry": "collections/source-reader/read-along.mjs",
+  "output": "collections/source-reader/read-along.bundle.mjs",
+  "inputs": {
+    "collections/source-reader/read-along.mjs": "17c97daedd305f7ea2363998c78e5fdc6fa91b01e6a7edd588b3f3a975ffee42",
+    "collections/source-reader/read-along-core.mjs": "c2416a61de85d9c7ff4b386d4fc02b8448e5df6eaceab8b3a2729ca16aa814f6",
+    "collections/source-reader/read-along-source.mjs": "cd0060d031c79219dec4e9ae07813d8eef36a23795f551c17992f42d41bb89ef",
+    "collections/source-reader/read-along-player.mjs": "1c3aa3a0184ef0471565f60230f1900dea771ae1f237c4ea1199084bb59da797",
+    "collections/source-reader/read-along-config.mjs": "cbc2be9b686cd3cbb858f34b6245ad325e6743867f155be8928f1ecc83b7c27e",
+    "collections/source-reader/core.mjs": "80475823a93c5b397edbf284f60be13db0f9f50d164a8ea8a4d82cdac9cd253e",
+    "collections/source-reader/source-lock.mjs": "5313e5b2103e5cc9ec12fbada297b2544447482a829b030757e4db5853a7f807",
+    "collections/source-reader/read-along-bani.mjs": "e4cb3e39842d4266b96049ad8d6e8922f78f50017f5b71763c134e70539f6d6b",
+    "collections/source-reader/read-along-bani-lock.mjs": "5a355a4bf7c85ee49ae89f51787dd040618188748afae455aa9201830f7bdd9c"
+  },
+  "imports": {
+    "collections/source-reader/read-along.mjs": [
+      [
+        "import-statement",
+        "collections/source-reader/read-along-source.mjs"
+      ],
+      [
+        "import-statement",
+        "collections/source-reader/read-along-bani.mjs"
+      ],
+      [
+        "import-statement",
+        "collections/source-reader/read-along-core.mjs"
+      ],
+      [
+        "import-statement",
+        "collections/source-reader/read-along-player.mjs"
+      ]
+    ],
+    "collections/source-reader/read-along-core.mjs": [],
+    "collections/source-reader/read-along-source.mjs": [
+      [
+        "import-statement",
+        "collections/source-reader/source-lock.mjs"
+      ],
+      [
+        "import-statement",
+        "collections/source-reader/core.mjs"
+      ]
+    ],
+    "collections/source-reader/read-along-player.mjs": [
+      [
+        "import-statement",
+        "collections/source-reader/read-along-config.mjs"
+      ]
+    ],
+    "collections/source-reader/read-along-config.mjs": [],
+    "collections/source-reader/core.mjs": [],
+    "collections/source-reader/source-lock.mjs": [],
+    "collections/source-reader/read-along-bani.mjs": [
+      [
+        "import-statement",
+        "collections/source-reader/read-along-bani-lock.mjs"
+      ]
+    ],
+    "collections/source-reader/read-along-bani-lock.mjs": []
   }
 };
 function freeze(value){if(value&&typeof value==='object'){for(const child of Object.values(value))freeze(child);Object.freeze(value);}return value;}
@@ -255,9 +349,16 @@ const nonreaders=[
   {page:'collections/dasam/read.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},
   {page:'collections/sggs/index.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},
   {page:'psychology/index.html',scripts:[]},
+  {page:'psychology/intellectual-humility.html',scripts:[]},
+  {page:'psychology/attention.html',scripts:[]},
+  {page:'psychology/emotion-regulation.html',scripts:[]},
+  {page:'listen/index.html',scripts:[module('../collections/source-reader/read-along.bundle.mjs','read-along')]},
   {page:'private-library/index.html',scripts:[module('./app.mjs','private-library')]},
   {page:'hukamnama/index.html',scripts:[module('./reader.bundle.mjs','hukamnama')]},
-  {page:'breathing.html',scripts:[classic('js/breathing-core.js',true),classic('js/breathing.js',true)]},
+  {page:'breathing.html',scripts:[classic('js/breathing-practices.js',true),classic('js/breathing-core.js',true),classic('js/breathing.js',true)]},
+  {page:'meditation.html',scripts:[classic('js/meditation.js',true)]},
+  {page:'practice-sources.html',scripts:[]},
+  {page:'gurmat-breath.html',scripts:[]},
   {page:'simran.html',scripts:[classic('js/simran.js')]},
   {page:'gurdwara.html',scripts:[classic('js/arrivals.js')]},
   {page:'gurdwaras.html',scripts:[]},

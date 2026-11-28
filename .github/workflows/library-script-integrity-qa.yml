@@ -18,6 +18,8 @@ jobs:
           node-version: '22'
       - name: Check quality workflows cover stacked candidate bases
         run: node --test tests/qa-workflow-coverage.mjs
+      - name: Verify the exact combined application and preserved historical evidence
+        run: node --test tests/integration-preservation.mjs
       - name: Install the locked build-only toolchain
         run: |
           node --test tests/library-script-toolchain-lock.mjs
@@ -77,4 +79,5 @@ jobs:
             evidence/library-script-integrity/
             evidence/articles/
             evidence/learning-practice/
+            evidence/meditation-review-r3/
           if-no-files-found: error

@@ -1,0 +1,93 @@
+{
+  "startedAt": "2026-11-28T15:25:45.274Z",
+  "browser": "158.0.8127.0",
+  "checks": [
+    {
+      "name": "The room loads one integrity-pinned controller with a restrictive no-media, no-connect CSP",
+      "status": "passed"
+    },
+    {
+      "name": "The hub keeps Simran, physiological breathing and modern attention as distinct entrances",
+      "status": "passed"
+    },
+    {
+      "name": "Keyboard Start reveals the first prompt and puts focus on its heading",
+      "status": "passed"
+    },
+    {
+      "name": "Time never advances a prompt; Next and Back preserve the selected guide",
+      "status": "passed"
+    },
+    {
+      "name": "Every prompt can be reached and Finish returns focus to Start without a completion score",
+      "status": "passed"
+    },
+    {
+      "name": "The surroundings path offers contact, sight or sound without paced-breath instructions",
+      "status": "passed"
+    },
+    {
+      "name": "Escape and the persistent End control both finish immediately and restore Start focus",
+      "status": "passed"
+    },
+    {
+      "name": "Page hiding ends the guide, and becoming visible never silently resumes it",
+      "status": "passed"
+    },
+    {
+      "name": "Page exit and a persisted history return keep the guide ended",
+      "status": "passed"
+    },
+    {
+      "name": "Sources keep the guide an introduction and the Stoic reflection a philosophical prompt",
+      "status": "passed"
+    },
+    {
+      "name": "The layout fits 320, 390, 820 and 1440 pixels with readable type and useful touch targets",
+      "status": "passed"
+    },
+    {
+      "name": "Reduced motion preserves the manual guide and visible End control at a narrow width",
+      "status": "passed"
+    },
+    {
+      "name": "A mismatched document layer cannot enable the attention controller",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi changes the visible interface, document language and all manual attention steps",
+      "status": "passed"
+    },
+    {
+      "name": "Changing language ends active guidance; a new start uses the chosen language without retaining progress",
+      "status": "passed"
+    },
+    {
+      "name": "The guide performs no persistence or data fetch, creates no cookies and requests no external resources",
+      "status": "passed"
+    }
+  ],
+  "runtimeErrors": [],
+  "externalRequests": [],
+  "screenshots": [
+    "evidence/meditation-review-r2/meditation/room-1440.png",
+    "evidence/meditation-review-r2/meditation/room-320.png",
+    "evidence/meditation-review-r2/meditation/attention-active-390.png",
+    "evidence/meditation-review-r2/meditation/attention-punjabi-390.png",
+    "evidence/meditation-review-r2/meditation/room-punjabi-1440.png"
+  ],
+  "limitations": [
+    "Desktop Chromium with responsive viewport checks. No physical iPhone, Safari or VoiceOver acceptance.",
+    "Visibility and page-history events are synthetic. Actual device backgrounding remains unverified.",
+    "These checks establish interface behavior, not therapeutic outcomes or religious approval."
+  ],
+  "inputSha256": {
+    "meditation.html": "f4c62a9626989b9fedb54cc495824cdee8de8cd054cbb2cec8e0b628b74828f6",
+    "css/meditation.css": "d2b7d5e1d0861735d3a92202cb4a2c8b61d13b40b6b4b89aebaf8cb36905e544",
+    "js/meditation.js": "43f1a14f262f2f16610b010efb2cac24e43f75360fc2d00110e66e90e72eb00a",
+    "tests/meditation-room.mjs": "ea635a5d5770391d22b146d5fb7232b2d77182d2207ba0296efd4203cf12f572"
+  },
+  "finishedAt": "2026-11-28T15:25:58.678Z",
+  "passed": 16,
+  "failed": 0
+}

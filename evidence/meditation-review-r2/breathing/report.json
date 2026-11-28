@@ -1,0 +1,725 @@
+{
+  "startedAt": "2026-11-28T15:25:47.281Z",
+  "browser": "158.0.8127.0",
+  "checks": [
+    {
+      "name": "The frozen default remains a two-phase 5:5 physiological guide without holds",
+      "status": "passed"
+    },
+    {
+      "name": "The guide loads idle, defaults to no holds, and states its comfort and medical limits",
+      "status": "passed"
+    },
+    {
+      "name": "The validated catalogue builds all choices even when HTML fallback choices are absent",
+      "status": "passed"
+    },
+    {
+      "name": "Chromium exposes the box hold warning to assistive technology only when box breathing is selected",
+      "status": "passed"
+    },
+    {
+      "name": "The manual sigh uses the whole source-backed sequence without a prescribed clock or holds",
+      "status": "passed"
+    },
+    {
+      "name": "Manual pause, restart and delayed-frame recovery do not advance instructions or create a hold",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi changes visible instructions and controls, stops a hold, and never persists the choice",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi manual instructions all remain visible and language changes reset their emphasis",
+      "status": "passed"
+    },
+    {
+      "name": "Actual Punjabi accessible descriptions contain the chosen-language warning only for the relevant practice",
+      "status": "passed"
+    },
+    {
+      "name": "An invalid language cannot start a session and a supported language restores the guide",
+      "status": "passed"
+    },
+    {
+      "name": "Allowlisted language links open Punjabi without storage and preserve the return-language choice",
+      "status": "passed"
+    },
+    {
+      "name": "Standard even: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard longer-exhale: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard box: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Shorter even: adapted timings are labelled and used in the pacer",
+      "status": "passed"
+    },
+    {
+      "name": "Shorter box: adapted timings are labelled and used in the pacer",
+      "status": "passed"
+    },
+    {
+      "name": "The box marker follows its sides while the circle stays fixed during a hold",
+      "status": "passed"
+    },
+    {
+      "name": "Pausing during a hold gives a neutral cue; restart begins a fresh inhale",
+      "status": "passed"
+    },
+    {
+      "name": "Switching away from holds selects 4:4, stops, and requires a fresh Start",
+      "status": "passed"
+    },
+    {
+      "name": "Changing a pattern or pace stops a running guide instead of inheriting its clock",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid pattern and pace selections fail closed and can recover through a valid choice",
+      "status": "passed"
+    },
+    {
+      "name": "Escape stops a hold, exits focus view, and restores Start focus",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a running guide stops it; becoming visible does not resume it",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a paused guide stops it; becoming visible does not resume it",
+      "status": "passed"
+    },
+    {
+      "name": "Page exit and a persisted page return leave an active guide stopped",
+      "status": "passed"
+    },
+    {
+      "name": "A delayed animation frame stops instead of jumping into a missed hold",
+      "status": "passed"
+    },
+    {
+      "name": "Actual scrolling away from the visual guide stops it and returning does not restart it",
+      "status": "passed"
+    },
+    {
+      "name": "A manual still guide keeps text cues moving without moving the orb or box marker",
+      "status": "passed"
+    },
+    {
+      "name": "Reduced motion starts still, cannot accidentally be overridden, and retains phase guidance",
+      "status": "passed"
+    },
+    {
+      "name": "A live reduced-motion preference change stops visual motion without stopping text guidance",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 320×568, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 320×568, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 320×568, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 320×568, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 390×844, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 390×844, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 390×844, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 390×844, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "en manual normal view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "en manual focus view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "pa manual normal view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "pa manual focus view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi box normal view at 320×568: Stop and switching away from holds remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi box focus view at 320×568: Stop and switching away from holds remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts",
+      "status": "passed"
+    },
+    {
+      "name": "The narrow active guide is captured with readable cues and an enabled Stop",
+      "status": "passed"
+    },
+    {
+      "name": "Research copy names its limits and local source links resolve to actual sections",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (wrong-layer) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (wrong-practice) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (missing-catalogue) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "No runtime errors, failed requests, external requests, storage access or cookies occurred",
+      "status": "passed"
+    }
+  ],
+  "runtimeErrors": [],
+  "requestFailures": [],
+  "externalRequests": [],
+  "privacyChecks": [
+    {
+      "name": "The guide loads idle, defaults to no holds, and states its comfort and medical limits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The validated catalogue builds all choices even when HTML fallback choices are absent",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Chromium exposes the box hold warning to assistive technology only when box breathing is selected",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The manual sigh uses the whole source-backed sequence without a prescribed clock or holds",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Manual pause, restart and delayed-frame recovery do not advance instructions or create a hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi changes visible instructions and controls, stops a hold, and never persists the choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi manual instructions all remain visible and language changes reset their emphasis",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Actual Punjabi accessible descriptions contain the chosen-language warning only for the relevant practice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An invalid language cannot start a session and a supported language restores the guide",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Allowlisted language links open Punjabi without storage and preserve the return-language choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard even: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard longer-exhale: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard box: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Shorter even: adapted timings are labelled and used in the pacer",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Shorter box: adapted timings are labelled and used in the pacer",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The box marker follows its sides while the circle stays fixed during a hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Pausing during a hold gives a neutral cue; restart begins a fresh inhale",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Switching away from holds selects 4:4, stops, and requires a fresh Start",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Changing a pattern or pace stops a running guide instead of inheriting its clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Invalid pattern and pace selections fail closed and can recover through a valid choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Escape stops a hold, exits focus view, and restores Start focus",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a running guide stops it; becoming visible does not resume it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a paused guide stops it; becoming visible does not resume it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Page exit and a persisted page return leave an active guide stopped",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A delayed animation frame stops instead of jumping into a missed hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Actual scrolling away from the visual guide stops it and returning does not restart it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A manual still guide keeps text cues moving without moving the orb or box marker",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Reduced motion starts still, cannot accidentally be overridden, and retains phase guidance",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A live reduced-motion preference change stops visual motion without stopping text guidance",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 320×568, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 320×568, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 320×568, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 320×568, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 390×844, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 390×844, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 390×844, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 390×844, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en manual normal view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en manual focus view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa manual normal view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa manual focus view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi box normal view at 320×568: Stop and switching away from holds remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi box focus view at 320×568: Stop and switching away from holds remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The narrow active guide is captured with readable cues and an enabled Stop",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Research copy names its limits and local source links resolve to actual sections",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (wrong-layer) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (wrong-practice) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (missing-catalogue) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    }
+  ],
+  "accessibleDescriptions": [
+    {
+      "selection": "default even",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care."
+    },
+    {
+      "selection": "longer exhale",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care."
+    },
+    {
+      "selection": "box",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. Box breathing includes two holds. Do not strain or wait for the cue if you need to breathe. You can switch to no holds below. Skip the holds if pregnant, with a heart or lung condition, or prone to panic or fainting."
+    },
+    {
+      "selection": "even after switching away from holds",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care."
+    },
+    {
+      "selection": "Punjabi even",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ।"
+    },
+    {
+      "selection": "Punjabi box",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਇਸ ਅਭਿਆਸ ਵਿੱਚ ਸਾਹ ਰੋਕਣ ਦੇ ਦੋ ਪੜਾਅ ਹਨ। ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਜੇ ਸਾਹ ਦੀ ਲੋੜ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਸੇਧ ਦੀ ਉਡੀਕ ਨਾ ਕਰੋ। ਹੇਠਾਂ ਬਿਨਾਂ ਰੋਕੇ ਵਾਲਾ ਅਭਿਆਸ ਚੁਣ ਸਕਦੇ ਹੋ। ਜੇ ਤੁਸੀਂ ਗਰਭਵਤੀ ਹੋ, ਤੁਹਾਨੂੰ ਦਿਲ ਜਾਂ ਫੇਫੜਿਆਂ ਦੀ ਬਿਮਾਰੀ ਹੈ, ਜਾਂ ਘਬਰਾਹਟ ਦੇ ਦੌਰੇ ਪੈਂਦੇ ਹਨ ਜਾਂ ਬੇਹੋਸ਼ੀ ਆਉਂਦੀ ਹੈ, ਤਾਂ ਸਾਹ ਰੋਕਣ ਵਾਲੇ ਪੜਾਅ ਛੱਡ ਦਿਓ।"
+    },
+    {
+      "selection": "Punjabi cyclic-sigh",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਪੜ੍ਹਦੇ ਸਮੇਂ ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਅਗਲੀ ਹਦਾਇਤ ਤੇ ਟੈਪ ਕਰਨ ਦੀ ਉਡੀਕ ਵਿੱਚ ਸਾਹ ਨਾ ਰੋਕੋ। ਇਹ ਪੜ੍ਹਨ ਲਈ ਹਦਾਇਤਾਂ ਹਨ, ਸਮਾਂ ਦੱਸਣ ਵਾਲਾ ਸਾਧਨ ਨਹੀਂ।"
+    }
+  ],
+  "screenshots": [
+    "evidence/meditation-review-r2/breathing/ready-390.png",
+    "evidence/meditation-review-r2/breathing/reduced-motion-390.png",
+    "evidence/meditation-review-r2/breathing/box-active-320.png",
+    "evidence/meditation-review-r2/breathing/focus-320.png",
+    "evidence/meditation-review-r2/breathing/box-focus-390.png",
+    "evidence/meditation-review-r2/breathing/manual-en-normal-320.png",
+    "evidence/meditation-review-r2/breathing/manual-en-focus-320.png",
+    "evidence/meditation-review-r2/breathing/manual-pa-normal-320.png",
+    "evidence/meditation-review-r2/breathing/manual-pa-focus-320.png",
+    "evidence/meditation-review-r2/breathing/box-pa-focus-320.png",
+    "evidence/meditation-review-r2/breathing/ready-1440.png",
+    "evidence/meditation-review-r2/breathing/active-390.png"
+  ],
+  "limitations": [
+    "Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.",
+    "Lifecycle checks include synthetic visibility/page transition events and an emulated delayed animation frame. Real device suspension still needs acceptance.",
+    "Research and traditional-context copy require independent review. Browser tests do not establish clinical efficacy, individual safety or religious authority.",
+    "Links are checked for local destinations and named external source addresses. This suite does not establish continuing remote source availability."
+  ],
+  "inputSha256": {
+    "breathing.html": "423e9733197373644279544395670d92f5a5e7c0d6cbeb831ca5a82fd8a794fd",
+    "css/breathing.css": "5425e2415d6a5e5a30a2fdf4712252d98cca815857cf49ff1cf9075b2a056315",
+    "js/breathing-practices.js": "20273238151e49b9ceabe03cbb5a7e6f62b9645e0b0f55bd557f656e0106d9f4",
+    "js/breathing-core.js": "0c5dac6db359570e7ef4ed58550c413693695fc922686bb5e58ceb50fa0a85d8",
+    "js/breathing.js": "02a5f0452bc5234c0616e938dab183dc7f10e06ea544802f4b170b2a0f189a6d",
+    "meditation.html": "f4c62a9626989b9fedb54cc495824cdee8de8cd054cbb2cec8e0b628b74828f6",
+    "practice-sources.html": "a042b616a0235340aa1fd5acc0051797ee595de652dde8f050f20965fd2f17eb",
+    "tests/breathing-browser.mjs": "06c208769cad313b636679ee49774906177d7f23b441a76d02e4bdeef80270a0",
+    "tools/build-breathing-practices.mjs": "a49cd6864c1f1e6b18e8d6204089651b971ccb9550353bdae74557b188cf9aac",
+    "practice-data/breathing/even.json": "342be4f330a205654f7a7467f42c85c61e94abd72dacb3628b4167971be86e46",
+    "practice-data/breathing/longer-exhale.json": "0c6d49d69e79088415e739d32b35d1b6d8937e16179230240225b7bd395b9395",
+    "practice-data/breathing/box.json": "7ee8b5f5dd8267f9bd00e5568434b11bbccf750525706439b2742c8ebf7f50b2",
+    "practice-data/breathing/cyclic-sigh.json": "589954db20f471e3ce025cd2ac1e2a9c6641bb6aa4a5315f87005693c50b02d3",
+    "practice-data/breathing/interface.json": "bcbad5fad3ffed02715b021424e76a01a5d4bc4357e652a14699d847ad0a27fc"
+  },
+  "finishedAt": "2026-11-28T15:26:29.509Z",
+  "passed": 51,
+  "failed": 0
+}
