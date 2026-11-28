@@ -9,6 +9,12 @@ const previous=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]);
 const additions=['./nitnem/','./nitnem/index.html','./nitnem/reader.js','./nitnem/reader.css','./nitnem/continuous-core.js','./nitnem/appearance.js','./nitnem/appearance.css','./nitnem/local-learning.js','./nitnem/offline.js','./nitnem/learning/learning-ui.js','./nitnem/learning/course.complete.json','./nitnem/data/library.json',...['jaap','savaiye','chaupai','anand','rehras','sohila'].map(name=>'./nitnem/data/'+name+'.json')];
 additions.push('./js/source-integrity.js');
 additions.push('./breathing.html','./css/breathing.css','./js/breathing-core.js','./js/breathing.js');
+additions.push('./meditation.html','./practice-sources.html','./css/meditation.css','./js/meditation.js');
+// Reviewed bilingual practice catalog and script-free Gurmat source study.
+additions.push('./js/breathing-practices.js',
+ './practice-data/breathing/even.json','./practice-data/breathing/longer-exhale.json',
+ './practice-data/breathing/box.json','./practice-data/breathing/cyclic-sigh.json','./practice-data/breathing/interface.json',
+ './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json');
 additions.push('./salok-mahalla9/','./salok-mahalla9/index.html','./salok-mahalla9/data/library.json','./salok-mahalla9/data/salok-mahalla9.json','./salok-mahalla9/learning/course.complete.json');
 additions.push('./salok-kabir/','./salok-kabir/index.html','./salok-kabir/data/library.json','./salok-kabir/data/salok-kabir.json','./salok-kabir/learning/course.complete.json');
 additions.push('./salok-farid/','./salok-farid/index.html','./salok-farid/data/library.json','./salok-farid/data/salok-farid.json','./salok-farid/learning/course.draft.json');
@@ -27,6 +33,11 @@ additions.push('./collections/dasam/','./collections/dasam/index.html','./collec
 // Reader shells are small public assets. The 155 source chunks stay on demand;
 // a shell being available offline never implies a complete source can be read.
 additions.push('./collections/sggs/','./collections/sggs/index.html','./collections/dasam/read.html','./collections/source-reader/reader.css','./collections/source-reader/reader.bundle.mjs');
+// The three public psychology modules are self-contained, script-free study pages.
+additions.push('./psychology/intellectual-humility.html','./psychology/attention.html','./psychology/emotion-regulation.html','./psychology/study.css');
+// The optional YouTube companion shell contains no video, provider scripts or
+// provider metadata. Playback and the full-source corpus require a connection.
+additions.push('./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs');
 // The encrypted reading room is fetched on demand with no-store. It is not a
 // public offline/search asset, and decrypted content never enters this manifest.
 const expected={};
@@ -40,5 +51,5 @@ for(const name of inventory){
  const filename=path.join(root,name.endsWith('/')?name+'index.html':name);
  expected[name]=crypto.createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
 }
-const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="0.29-farid-teaching-001-064-20261128-1";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
+const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="0.35-device-preview-20261128-1";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

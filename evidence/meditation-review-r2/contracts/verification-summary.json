@@ -1,0 +1,39 @@
+{
+  "schema": "glp.meditation-review-r2.integration-verification.v1",
+  "checkedAtUtc": "2026-11-28T15:27:15.563Z",
+  "base": "c21278102b1fa090d7013693211099e7eedde1ea",
+  "node": "v24.22.3",
+  "status": "PASS",
+  "currentApplication": {
+    "baselineFiles": 370,
+    "modified": 8,
+    "added": 9
+  },
+  "finalWorker": {
+    "version": "0.33-meditation-gurmat-20261128-1",
+    "sha256": "c403c75c65542d299ea5931530a55e8c276d10c7721a66c4b98308ab98c8b396",
+    "cachedAssets": 134
+  },
+  "finalChecks": {
+    "preservationTests": 17,
+    "workerSimulationChecks": 9,
+    "scriptPinPages": 27,
+    "scriptPins": 63,
+    "originalEvidenceFilesChanged": []
+  },
+  "additionalVerifiedContracts": {
+    "scriptIntegrityAndHistoricalInputs": 14,
+    "note": "Passed before two final Punjabi wording corrections; current HTML script pins and full raw-byte preservation were rechecked afterward."
+  },
+  "logs": {
+    "preservation": "preservation.log",
+    "worker": "service-worker.log",
+    "sri": "app-sri-check.log",
+    "mutationContracts": "script-integrity.log",
+    "breathingBuilder": "breathing-builder.log",
+    "gurmatBuilder": "gurmat-builder.log"
+  },
+  "limitations": [
+    "Node worker simulation is separate from real browser offline tests. Browser tests are coordinated by the root agent."
+  ]
+}
