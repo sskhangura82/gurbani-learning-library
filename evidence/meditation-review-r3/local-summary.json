@@ -1,0 +1,50 @@
+{
+  "schema": "glp.meditation-review-r3.local-verification.v1",
+  "date": "2026-11-28",
+  "base": "e334fd33ccd83dfd3e2ef1eb1be5b5f1f0c0360f",
+  "branch": "feature/meditation-paced-sigh-20261128",
+  "checks": {
+    "breathingContracts": 30,
+    "gurmatContracts": 11,
+    "earlierPreservationAndInputs": 17,
+    "r3Preservation": 11,
+    "archiveContracts": 4,
+    "scriptIntegrityAndInputs": 14,
+    "workerSimulation": 9,
+    "reproducedBundles": 5,
+    "unchangedBundleInputs": 32,
+    "htmlPagesPinned": 27,
+    "scriptPins": 63
+  },
+  "scriptureRowsPreserved": 161,
+  "priorEvidenceFilesPreserved": 1145,
+  "applicationFiles": 379,
+  "declaredApplicationChanges": 11,
+  "applicationAdditions": 0,
+  "offlineAssets": 134,
+  "workerVersion": "0.34-meditation-paced-sigh-20261128-3",
+  "inputSha256": {
+    "breathing.html": "9aef4479e1ee78ad0d484a40bd358bd1e9cd3bcf94c5c7fd575516592ac64b61",
+    "css/breathing.css": "b96e9deeb3c039825cdf5cddf876a4ba6d32f26b416d7d149376cf1e487633be",
+    "js/breathing-core.js": "de3f074eff4a7ab7113aba0f00132e3336902efb051f56f672c8aca3eaf9ee11",
+    "js/breathing.js": "d5a63da3f30c589a0c359b856fa0c9b8e4718d74280fe4a2f59db22ceb8d4d42",
+    "js/breathing-practices.js": "e0d3ef9cb89215a2c51934692e76ef29e9d5a60ae6161f0512883dc435b24ccf",
+    "gurmat-breath.html": "36c36850b85fc953a00321a2be694d622b6a3696739a533554fd11963a8df60e",
+    "practice-sources.html": "4ac0ae7cb4c641590f8c896d19d3515d71dbd19540d9439e15bf58dcce452720",
+    "sw.js": "2baf411bbfac8f03d133f237927489b0c448860d0e546863c2ef11cf266e1add",
+    "practice-data/gurmat-breath.json": "95cf478b406e03ae0cdfe288d5554be9e6354fca238d6e0774d9f758a1c8f377",
+    "practice-data/breathing/box.json": "3d98eee9dc98bca8c49b28d272b96e568d23e07fe4528840abc0e7dcd4b39617",
+    "practice-data/breathing/cyclic-sigh.json": "31c59703f0c0078f72dac87ef3cb9afadc485650b740ca247a96f94166be832c",
+    "practice-data/breathing/even.json": "342be4f330a205654f7a7467f42c85c61e94abd72dacb3628b4167971be86e46",
+    "practice-data/breathing/interface.json": "18cd3c37ddb67307a18a64af36e470d743829cabeb67fe1cc4ba26955974949c",
+    "practice-data/breathing/longer-exhale.json": "0c6d49d69e79088415e739d32b35d1b6d8937e16179230240225b7bd395b9395"
+  },
+  "browserValidation": "Desktop interactive preview checked using CUA. Automated browser and offline results are produced by GitHub CI for the committed candidate; see PR checks and artifacts.",
+  "limitations": [
+    "Physical iPhone/Safari and installed web-app use unverified.",
+    "Human VoiceOver speech timing and breathing comfort unverified.",
+    "The app adaptations have not been clinically tested.",
+    "Text review is not independent human Punjabi-reader acceptance."
+  ],
+  "release": "Draft only; Steve retains merge and release authority."
+}

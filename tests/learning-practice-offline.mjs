@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url)),prefix='/glp-review/';
-const out=path.join(root,'evidence/meditation-review-r2/offline');
+const out=path.join(root,'evidence/meditation-review-r3/offline');
 const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8',
  '.mjs':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webmanifest':'application/manifest+json'};
 const report={checkedAt:new Date().toISOString(),engine:'Desktop Chromium',checks:[],runtimeErrors:[],
@@ -118,6 +118,28 @@ try{
  await page.locator('#breathing-stop').click();
  await page.locator('#breathing-language').selectOption('en');
  report.checks.push({name:'The generated catalogue and self-paced cyclic-sigh guide work in Punjabi offline without a countdown',status:'PASS'});
+ await page.locator('#breathing-language').selectOption('pa');
+ await page.locator('#sigh-follow-pace').check();
+ assert.equal(await page.locator('#pacer-stage').getAttribute('data-state'),'ready');
+ assert.equal(await page.locator('#pacer-stage').getAttribute('data-mode'),'paced');
+ assert.equal(await page.locator('#practice-source-link').getAttribute('href'),'practice-sources.html#study-wang');
+ for(const pace of ['standard','shorter']){
+  await page.locator('#guide-settings').evaluate(node=>{node.open=true;});
+  await page.locator('#breathing-pace').selectOption(pace);
+  await page.locator('#breathing-start').click();
+  assert.equal(await page.locator('#pacer-stage').getAttribute('data-state'),'running');
+  assert.equal(await page.locator('#pacer-stage').getAttribute('data-phase'),'in');
+  assert.match(await page.locator('#phase-count').textContent(),/^[੦-੯]+$/);
+  assert.equal(await page.locator('#breathing-next').isVisible(),false);
+  assert.equal(await page.locator('#hold-notice').isVisible(),false);
+  await page.locator('#breathing-stop').click();
+ }
+ await page.locator('#return-self-paced').click();
+ assert.equal(await page.locator('#pacer-stage').getAttribute('data-mode'),'manual');
+ assert.equal(await page.locator('#pacer-stage').getAttribute('data-state'),'ready');
+ assert.equal(await page.locator('#phase-count').textContent(),'');
+ await page.locator('#breathing-language').selectOption('en');
+ report.checks.push({name:'Both optional sigh timings work in Punjabi offline and returning to own pace stops the timer',status:'PASS'});
  const [roomResponse]=await Promise.all([page.waitForResponse(r=>new URL(r.url()).pathname===prefix+'meditation.html'),page.locator('.tool-header a[href="meditation.html"]').click()]);
  assert.equal(roomResponse.fromServiceWorker(),true);
  await page.locator('#attention-start').click();

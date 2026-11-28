@@ -1,23 +1,30 @@
-// Actual R2 bytes plus negative controls; historical views are never the subject here.
+// Frozen PR81/R2 contracts and their original negative controls, after actual R3 verification.
+// The new R3 preservation suite separately tests the actual current candidate.
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {
-  meditationReviewR2Scope, beforeMeditationReviewR2,
+  meditationReviewR2Scope as currentThenR2Scope, beforeMeditationReviewR2 as currentThenBeforeR2,
   MEDITATION_REVIEW_R2_BASE, MEDITATION_REVIEW_R2_PATHS, MEDITATION_REVIEW_R2_ADDITIONS,
   MEDITATION_REVIEW_R2_RECORD, MEDITATION_REVIEW_R2_VERSION
 } from './helpers/meditation-review-r2-scope.mjs';
+import {beforeMeditationReviewR3} from './helpers/meditation-review-r3-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const read = name => fs.readFile(path.join(root, name));
+// Capture the historical fixture once; each public R2 call still rechecks actual R3.
+let fixture;
+const historical = () => fixture ??= beforeMeditationReviewR3();
+const read = async name => (await historical()).readFile(name);
 const git = (...args) => execFileSync('git', args, {cwd: root, maxBuffer: 64 * 1024 * 1024});
 const application = name => !/^(?:\.github|docs|evidence|tests|tools)\//.test(name);
-const files = () => git('ls-files', '--cached', '--others', '--exclude-standard', '-z')
-  .toString().split('\0').filter(Boolean).filter(application);
+const files = async () => (await historical()).files;
+const fixtureOptions = ({readFile = read, listFiles = files} = {}) => ({
+  historicalFixture: {readFile, listFiles}
+});
+const meditationReviewR2Scope = options => currentThenR2Scope(fixtureOptions(options));
+const beforeMeditationReviewR2 = options => currentThenBeforeR2(fixtureOptions(options));
 const prior = name => git('show', MEDITATION_REVIEW_R2_BASE + ':' + name);
 const hash = value => createHash('sha256').update(value).digest('hex');
 const oldRecord = 'evidence/meditation-breathing-room/change-scope.json';
@@ -52,15 +59,15 @@ test('R2 fixes its eight existing paths, nine additions, frozen PR80 base and ex
   assert.deepEqual([...await meditationReviewR2Scope()], MEDITATION_REVIEW_R2_PATHS);
 });
 
-test('Every actual application file outside R2, including scripture, Simran, private content and catalog, stays byte-identical', async () => {
+test('Every verified historical PR81 file outside R2 retains its original PR80 preservation contract', async () => {
   await meditationReviewR2Scope();
   const previous = git('ls-tree', '-r', '--name-only', MEDITATION_REVIEW_R2_BASE)
     .toString().trim().split('\n').filter(application);
   assert.ok(previous.length > 300, 'the whole application inventory is checked');
-  assert.deepEqual([...new Set(files())].sort(), [...previous, ...MEDITATION_REVIEW_R2_ADDITIONS].sort());
+  assert.deepEqual([...new Set(await files())].sort(), [...previous, ...MEDITATION_REVIEW_R2_ADDITIONS].sort());
   const amended = new Set([...MEDITATION_REVIEW_R2_PATHS, 'sw.js']);
   for (const name of previous) {
-    if (!amended.has(name)) assert.deepEqual(await read(name), prior(name), name + ' actual current bytes preserved');
+    if (!amended.has(name)) assert.deepEqual(await read(name), prior(name), name + ' verified PR81 bytes preserved');
   }
 });
 
@@ -75,7 +82,7 @@ test('The PR80 record and original scope constants and worker verification algor
   assert.equal(worker(current), worker(previous), 'original worker verification remains exact');
 });
 
-test('A historical PR80 view is exposed only after current R2 verification and substitutes only the declared old paths and worker', async () => {
+test('A historical PR80 view follows actual R3 verification and the full original R2 checks', async () => {
   const view = await beforeMeditationReviewR2();
   const previous = git('ls-tree', '-r', '--name-only', MEDITATION_REVIEW_R2_BASE)
     .toString().trim().split('\n').filter(application);
@@ -117,8 +124,8 @@ test('R2 rejects broadened or narrowed declarations, unknown fields, changed bas
   for (const change of cases) await assert.rejects(() => readWithRecord(change).then(readFile => meditationReviewR2Scope({readFile})));
 });
 
-test('Actual inventory cannot hide a deleted path or add an undeclared application file', async () => {
-  const current = files();
+test('The R2 historical inventory cannot hide a deleted path or add an undeclared application file', async () => {
+  const current = await files();
   await assert.rejects(() => meditationReviewR2Scope({listFiles: () => current.filter(name => name !== 'simran.html')}), /no deleted prior paths/);
   await assert.rejects(() => meditationReviewR2Scope({listFiles: () => [...current, 'unexpected-app.js']}), /undeclared application additions/);
 });

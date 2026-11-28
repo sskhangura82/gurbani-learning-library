@@ -15,7 +15,8 @@ const close=(actual,expected,tolerance=1e-9)=>assert.ok(Math.abs(actual-expected
 const timings={
  even:{standard:[['in',5000],['out',5000]],shorter:[['in',4000],['out',4000]]},
  'longer-exhale':{standard:[['in',4000],['out',6000]],shorter:[['in',3000],['out',4000]]},
- box:{standard:[['in',4000],['hold-in',4000],['out',4000],['hold-out',4000]],shorter:[['in',3000],['hold-in',3000],['out',3000],['hold-out',3000]]}
+ box:{standard:[['in',4000],['hold-in',4000],['out',4000],['hold-out',4000]],shorter:[['in',3000],['hold-in',3000],['out',3000],['hold-out',3000]]},
+ 'cyclic-sigh':{standard:[['in',4000],['top-up',1000],['out',8000]],shorter:[['in',3000],['top-up',1000],['out',6000]]}
 };
 
 test('The existing no-hold default and content boundary remain available',()=>{
@@ -42,7 +43,7 @@ for(const [id,variants] of Object.entries(timings)){
    const pattern=core.getPattern(id,pace);
    assert.equal(pattern.id,id);
    assert.equal(pattern.pace,pace);
-   assert.equal(pattern.adapted,pace==='shorter');
+   assert.equal(pattern.adapted,pace==='shorter'||id==='cyclic-sigh');
    assert.equal(pattern.hasHolds,id==='box');
    assert.deepEqual(pattern.phases.map(({kind,durationMs})=>[kind,durationMs]),expected);
    assert.equal(pattern.cycleMs,expected.reduce((total,[,duration])=>total+duration,0));
@@ -65,7 +66,8 @@ for(const [id,variants] of Object.entries(timings)){
     }
     const midpoint=core.frame(offset+duration/2,pattern);
     assert.equal(midpoint.phaseProgress,.5);
-    close(midpoint.scale,kind==='hold-in'?1:kind==='hold-out'?.66:.83);
+    const expectedMidpoint=kind==='hold-in'?1:kind==='hold-out'?.66:kind==='top-up'?.95:kind==='in'&&expected[index+1]?.[0]==='top-up'?.78:.83;
+    close(midpoint.scale,expectedMidpoint);
     close(midpoint.cycleProgress,(offset+duration/2)/pattern.cycleMs);
     offset+=duration;
    }
@@ -75,10 +77,15 @@ for(const [id,variants] of Object.entries(timings)){
   test(`${id} / ${pace}: circle remains continuous and holds are stationary`,()=>{
    const pattern=core.getPattern(id,pace);
    let offset=0;
-   for(const {kind,durationMs} of pattern.phases){
+   for(const [index,{kind,durationMs}] of pattern.phases.entries()){
     const from=core.frame(offset,pattern).scale;
     const to=core.frame(offset+durationMs-0.01,pattern).scale;
-    if(kind==='in'){assert.equal(from,.66);close(to,1,1e-8);}
+    if(kind==='in'){assert.equal(from,.66);close(to,pattern.phases[index+1]?.kind==='top-up'?.90:1,1e-8);}
+    else if(kind==='top-up'){
+     close(from,.90);close(to,1,1e-8);
+     assert.ok(core.frame(offset+durationMs/4,pattern).scale>from,'The second sip expands, without a hold.');
+     assert.ok(core.frame(offset+durationMs/2,pattern).scale>core.frame(offset+durationMs/4,pattern).scale);
+    }
     else if(kind==='out'){assert.equal(from,1);close(to,.66,1e-8);}
     else{assert.equal(from,to);assert.equal(from,kind==='hold-in'?1:.66);}
     close(to,core.frame(offset+durationMs,pattern).scale,1e-8);
@@ -233,14 +240,18 @@ test('The source reader rejects duplicate order values, mismatched filenames and
  }finally{await fs.rm(directory,{recursive:true,force:true});}
 });
 
-test('Manual sigh instructions have no invented timing, hold phase or moving-circle prescription',()=>{
+test('Sigh practice defaults to untimed instructions while its explicit paced variants retain their provenance',()=>{
  const practice=core.getPractice('cyclic-sigh');
  assert.deepEqual(core.practiceIds,['even','longer-exhale','box','cyclic-sigh']);
- assert.equal(practice.mode,'manual');assert.deepEqual(practice.paces,[]);
+ assert.equal(practice.mode,'manual');
  assert.deepEqual(practice.phases.map(part=>part.kind),['in','top-up','out']);
- assert.deepEqual(practice.sourceIds,['study-balban']);
+ assert.deepEqual(practice.sourceIds,['study-balban','study-wang']);
  assert.match(practice.adaptation.en,/did not prescribe seconds.*adaptation.*not been clinically tested/s);
- assert.throws(()=>core.getPattern('cyclic-sigh'),RangeError);
+ const standard=core.getPattern('cyclic-sigh'),shorter=core.getPattern('cyclic-sigh','shorter');
+ assert.equal(standard.mode,'paced');assert.equal(standard.adapted,true);
+ assert.equal(standard.evidenceRelationship,'study-timing-adaptation');assert.equal(standard.sourceId,'study-wang');
+ assert.equal(shorter.evidenceRelationship,'comfort-adaptation');assert.equal(shorter.sourceId,null);
+ assert.equal(standard.hasHolds,false);assert.equal(shorter.hasHolds,false);
  const initial=core.manualFrame(0,practice);
  for(let step=0;step<3;step++){
   const value=core.manualFrame(step,practice);
@@ -255,6 +266,53 @@ test('Manual sigh instructions have no invented timing, hold phase or moving-cir
   item=>{item.paces=[{id:'standard',durationsMs:[4000,2000,6000],evidenceRelationship:'studied-pattern',sourceId:'study-balban'}];},
   item=>{item.phases[1].kind='hold-in';},item=>{item.phases[0].durationMs=4000;}
  ]){const value=structuredClone(practice);mutate(value);assert.throws(()=>validatePractice(value));}
+});
+
+test('Sigh pace data rejects false replica labels, holds and out-of-range or non-shorter timings',()=>{
+ const original=structuredClone(core.getPractice('cyclic-sigh'));
+ const mutations=[
+  item=>{item.mode='paced';},
+  item=>{item.phases[1].kind='hold-in';},
+  item=>{item.paces[0].evidenceRelationship='studied-pattern';},
+  item=>{item.paces[0].sourceId=null;},
+  item=>{item.paces[0].sourceId='study-unlisted';},
+  item=>{item.paces[0].durationsMs=[8000,1000,8000];},
+  item=>{item.paces[0].durationsMs=[4000,1000,9000];},
+  item=>{item.paces[0].durationsMs=[4000,2000,8000];},
+  item=>{item.paces[0].durationsMs=[4000,0,8000];},
+  item=>{item.paces[0].durationsMs=[4000,1000,Infinity];},
+  item=>{item.paces[0].durationsMs=[4000,1000,8000.5];},
+  item=>{item.paces[1].durationsMs=[4000,1000,6000];},
+  item=>{item.paces[1].durationsMs=[3000,1000,8000];},
+  item=>{item.paces[1].durationsMs=[3000,2000,6000];},
+  item=>{item.paces[1].evidenceRelationship='study-timing-adaptation';},
+  item=>{item.paces[1].sourceId='study-wang';},
+  item=>{item.paces=original.paces.slice(0,1);}
+ ];
+ for(const mutate of mutations){const value=structuredClone(original);mutate(value);assert.throws(()=>validatePractice(value));}
+ const manualOnly=structuredClone(original);manualOnly.paces=[];
+ assert.equal(validatePractice(manualOnly),manualOnly,'Untimed instructions remain a supported independent mode.');
+ const ordinary=structuredClone(core.getPractice('longer-exhale'));
+ ordinary.paces[0].durationsMs[1]=8000;
+ assert.throws(()=>validatePractice(ordinary),/timed phase/,'Eight-second exhalation is limited to the supported sigh sequence.');
+});
+
+test('The same-mode data extension supports untimed and optional paced sighs without practice-id branching',async()=>{
+ const data=JSON.parse(JSON.stringify(compiled));
+ const extra=structuredClone(data.practices.find(item=>item.id==='cyclic-sigh'));
+ extra.id='test-sigh';extra.order=50;
+ validatePractice(extra,{filename:'test-sigh.json',sourceAnchors:new Set(extra.sourceIds)});
+ data.practices.push(extra);
+ const context=vm.createContext({});
+ vm.runInContext(renderCatalogue(data),context);
+ vm.runInContext(await fs.readFile(new URL('../js/breathing-core.js',import.meta.url),'utf8'),context);
+ const extended=context.GLP_BREATHING;
+ assert.equal(extended.getPractice('test-sigh').mode,'manual');
+ assert.equal(extended.manualFrame(1,extended.getPractice('test-sigh')).remainingSeconds,null);
+ assert.equal(extended.getPattern('test-sigh').cycleMs,13000);
+ assert.equal(extended.frame(4000,extended.getPattern('test-sigh')).phase,'top-up');
+ assert.equal(extended.frame(5000,extended.getPattern('test-sigh')).phase,'out');
+ close(extended.frame(4500,extended.getPattern('test-sigh')).scale,.95);
 });
 
 test('Practice data and translations are deeply frozen and missing browser data fails closed',async()=>{

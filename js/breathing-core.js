@@ -4,7 +4,8 @@
  if(!data||data.schema!=='glp.breathing-catalogue.v1')return null;
  const records=new Map(data.practices.map(record=>[record.id,record]));
  const practiceIds=Object.freeze([...records.keys()]);
- const ids=Object.freeze(data.practices.filter(record=>record.mode==='paced').map(record=>record.id));
+ // A manual-first practice can offer explicitly selected timed variants too.
+ const ids=Object.freeze(data.practices.filter(record=>record.paces.length>0).map(record=>record.id));
  const paces=Object.freeze(['standard','shorter']);
  const catalogue=new Map();
  for(const id of ids){
@@ -16,8 +17,8 @@
    })));
    catalogue.set(id+':'+pace.id,Object.freeze({
     kind:'physiology-tool',practice:'paced-breathing',id,name:record.name.en,names:record.name,pace:pace.id,mode:'paced',
-    adapted:pace.evidenceRelationship==='comfort-adaptation',hasHolds:phases.some(phase=>phase.kind.startsWith('hold')),
-    sourceIds:record.sourceIds,evidenceRelationship:pace.evidenceRelationship,
+    adapted:pace.evidenceRelationship!=='studied-pattern',hasHolds:phases.some(phase=>phase.kind.startsWith('hold')),
+    sourceIds:record.sourceIds,sourceId:pace.sourceId,evidenceRelationship:pace.evidenceRelationship,
     cycleMs:phases.reduce((total,phase)=>total+phase.durationMs,0),phases
    }));
   }
@@ -51,7 +52,11 @@
   const phaseElapsed=cycle-phaseStart;
   const phaseProgress=phaseElapsed/phase.durationMs;
   const eased=(1-Math.cos(Math.PI*phaseProgress))/2;
-  const scale=phase.kind==='in'?.66+.34*eased:
+  // A two-part inhalation expands twice, without a pause or an abrupt size reset.
+  // These sizes are visual emphasis, not measurements or targets for lung volume.
+  const firstInhaleEnd=pattern.phases[phaseIndex+1]?.kind==='top-up'?.90:1;
+  const scale=phase.kind==='in'?.66+(firstInhaleEnd-.66)*eased:
+   phase.kind==='top-up'?.90+.10*eased:
    phase.kind==='out'?.66+.34*(1-eased):phase.kind==='hold-in'?1:.66;
   const remainingMs=phase.durationMs-phaseElapsed;
   const value={phase:phase.kind,label:phase.label,labels:phase.labels,details:phase.details,scale,phaseIndex,phaseProgress,

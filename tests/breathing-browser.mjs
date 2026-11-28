@@ -13,10 +13,11 @@ import {chromium} from 'playwright';
 const require=createRequire(import.meta.url);
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const core=require('../js/breathing-core.js');
-const outRelative='evidence/meditation-review-r2/breathing';
+const outRelative='evidence/meditation-review-r3/breathing';
 const out=path.join(root,outRelative);
 const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeErrors:[],requestFailures:[],externalRequests:[],privacyChecks:[],accessibleDescriptions:[],screenshots:[],limitations:[
  'Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.',
+ 'Spoken-cue checks inspect accessibility properties and live-region text changes, not actual speech delivery or queue behavior in a screen reader.',
  'Lifecycle checks include synthetic visibility/page transition events and an emulated delayed animation frame. Real device suspension still needs acceptance.',
  'Research and traditional-context copy require independent review. Browser tests do not establish clinical efficacy, individual safety or religious authority.',
  'Links are checked for local destinations and named external source addresses. This suite does not establish continuing remote source availability.'
@@ -81,6 +82,16 @@ async function selectPattern(page,id){
  if(await page.locator('#breathing-pattern').isVisible())await page.locator('#breathing-pattern').selectOption(id);
  else await page.locator(`.practice-choice[data-pattern="${id}"]`).click();
 }
+async function selectTimedPattern(page,id){
+ await selectPattern(page,id);
+ const record=core.getPractice(id);
+ if(record.mode==='manual'&&record.paces.length){
+  assert.equal(await stage(page).getAttribute('data-mode'),'manual','Selecting a manual-first practice must not opt in to timing.');
+  await page.locator('#sigh-follow-pace').check();
+  assert.equal(await stage(page).getAttribute('data-mode'),'paced');
+  await stopped(page);
+ }
+}
 async function selectPace(page,pace){
  if(!await page.locator('#guide-settings').evaluate(element=>element.open))await page.locator('#guide-settings > summary').click();
  await page.locator('#breathing-pace').selectOption(pace);
@@ -111,6 +122,16 @@ async function reachableControl(page,selector,label){
   return hit===element||element.contains(hit);
  });
  assert.equal(hit,true,label+' must not be covered by another element.');
+}
+async function cueFitsStage(page){
+ const bounds=await page.locator('#pacer-stage').evaluate(element=>{
+  const stage=element.getBoundingClientRect(),copy=element.querySelector('.pacer-copy').getBoundingClientRect();
+  return {stage:{top:stage.top,bottom:stage.bottom,left:stage.left,right:stage.right},copy:{top:copy.top,bottom:copy.bottom,left:copy.left,right:copy.right}};
+ });
+ assert.ok(bounds.copy.top>=bounds.stage.top-1&&bounds.copy.bottom<=bounds.stage.bottom+1,
+  'The complete cue must fit the stage without overlapping the phase sequence: '+JSON.stringify(bounds));
+ assert.ok(bounds.copy.left>=bounds.stage.left-1&&bounds.copy.right<=bounds.stage.right+1,
+  'The complete cue must fit the stage width: '+JSON.stringify(bounds));
 }
 
 try{
@@ -241,6 +262,135 @@ try{
   await page.clock.runFor(15000);await stopped(page);
  });
 
+ await scenario('Optional sigh pacing requires an explicit choice and a separate Start, with the correct accessible context',async page=>{
+  await useClock(page);await selectPattern(page,'cyclic-sigh');await stopped(page);
+  assert.equal(await page.locator('#sigh-self-paced').isChecked(),true);
+  assert.equal(await page.locator('#sigh-follow-pace').isChecked(),false);
+  assert.equal(await page.locator('#sigh-timing-note').isVisible(),false);
+  assert.equal(await page.locator('#return-self-paced').isVisible(),false);
+  await page.clock.runFor(26000);await stopped(page);
+  await page.locator('#sigh-follow-pace').check();await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'paced');
+  assert.equal(await page.locator('#breathing-pace').isDisabled(),false);
+  assert.equal(await page.locator('#sigh-timing-note').textContent(),core.ui.sighTimingNote.en);
+  assert.equal(await page.locator('#pace-adaptation').textContent(),core.ui.sighTimingNote.en);
+  assert.equal(await page.locator('#manual-notice').isVisible(),false);
+  assert.equal(await page.locator('#hold-notice').isVisible(),false);
+  assert.equal(await page.locator('#sigh-paced-notice').textContent(),core.ui.sighPacedNotice.en);
+  assert.equal(await page.locator('#practice-source-link').getAttribute('href'),'practice-sources.html#study-wang');
+  assert.deepEqual(await page.locator('#phase-sequence li span').allTextContents(),['4s','1s','8s']);
+  assert.equal(await page.locator('#phase').getAttribute('aria-live'),'off');
+  assert.equal(await page.locator('#breathing-announcement').getAttribute('aria-live'),'polite');
+  const accessibility=await page.context().newCDPSession(page);
+  try{
+   const {nodes}=await accessibility.send('Accessibility.getFullAXTree');
+   const startNode=nodes.find(node=>!node.ignored&&node.role?.value==='button'&&node.name?.value===core.ui.begin.en);
+   assert.ok(startNode,'The paced-sigh Start button must be exposed.');
+   const description=startNode.description?.value;assert.equal(typeof description,'string');
+   assert.ok(description.includes(core.ui.sighPacedNotice.en));assert.ok(description.includes(core.ui.sighTimingNote.en));
+   assert.doesNotMatch(description,/Box breathing includes two holds|Do not hold your breath while waiting to tap/);
+   report.accessibleDescriptions.push({selection:'English optional paced sigh',description});
+  }finally{await accessibility.detach();}
+  await page.clock.runFor(26000);await stopped(page);
+  await begin(page);assert.equal(await stage(page).getAttribute('data-phase'),'in');
+  assert.equal(await page.locator('#phase-count').textContent(),'4');
+  assert.equal(await page.locator('#breathing-next').isVisible(),false);await stop(page);
+ });
+
+ await scenario('Paced sigh announces the optional second sip with inhalation rather than queuing a one-second spoken instruction',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');
+  await page.evaluate(()=>{
+   window.__sighAnnouncements=[];
+   const element=document.getElementById('breathing-announcement');
+   new MutationObserver(()=>{if(element.textContent)window.__sighAnnouncements.push(element.textContent);}).observe(element,{childList:true,subtree:true,characterData:true});
+  });
+  await begin(page);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),core.ui.sighInCue.en);
+  assert.equal(await page.locator('#phase-detail').textContent(),core.ui.sighInDetail.en);
+  await page.clock.runFor(4100);assert.equal(await stage(page).getAttribute('data-phase'),'top-up');
+  assert.equal(await page.locator('#breathing-announcement').textContent(),core.ui.sighInCue.en);
+  assert.equal(await page.locator('#phase-detail').textContent(),core.ui.sighSipDetail.en);
+  await page.clock.runFor(1000);assert.equal(await stage(page).getAttribute('data-phase'),'out');
+  assert.equal(await page.locator('#breathing-announcement').textContent(),core.ui.sighOutCue.en);
+  assert.equal(await page.locator('#phase-detail').textContent(),core.ui.sighOutDetail.en);
+  await page.clock.runFor(8000);assert.equal(await stage(page).getAttribute('data-phase'),'in');
+  assert.deepEqual(await page.evaluate(()=>window.__sighAnnouncements),[core.ui.sighInCue.en,core.ui.sighOutCue.en,core.ui.sighInCue.en]);
+  assert.equal(await page.locator('#phase-count').getAttribute('aria-hidden'),'true');
+  await stop(page);assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+ });
+
+ await scenario('Shorter sigh timing uses 3–1–6 throughout a full cycle and is explicitly an untested app adaptation',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await selectPace(page,'shorter');await stopped(page);
+  assert.equal(await page.locator('#sigh-timing-note').textContent(),core.ui.sighShorterNote.en);
+  assert.equal(await page.locator('#pace-adaptation').textContent(),core.ui.sighShorterNote.en);
+  assert.deepEqual(await page.locator('#phase-sequence li span').allTextContents(),['3s','1s','6s']);
+  await begin(page);
+  assert.equal(await stage(page).getAttribute('data-phase'),'in');assert.equal(await page.locator('#phase-count').textContent(),'3');
+  await page.clock.runFor(2968);assert.equal(await stage(page).getAttribute('data-phase'),'in');
+  await page.clock.runFor(64);assert.equal(await stage(page).getAttribute('data-phase'),'top-up');assert.equal(await page.locator('#phase-count').textContent(),'1');
+  await page.clock.runFor(936);assert.equal(await stage(page).getAttribute('data-phase'),'top-up');
+  await page.clock.runFor(64);assert.equal(await stage(page).getAttribute('data-phase'),'out');assert.equal(await page.locator('#phase-count').textContent(),'6');
+  await page.clock.runFor(5936);assert.equal(await stage(page).getAttribute('data-phase'),'out');
+  await page.clock.runFor(64);assert.equal(await stage(page).getAttribute('data-phase'),'in');assert.equal(await page.locator('#phase-count').textContent(),'3');
+  await stop(page);
+ });
+
+ await scenario('Returning to self-paced instructions stops the timer, and reselecting cyclic sigh restores its untimed default',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await begin(page);await page.clock.runFor(5100);
+  await page.locator('#return-self-paced').click();await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'manual');assert.equal(await page.locator('#sigh-self-paced').isChecked(),true);
+  assert.equal(await page.locator('#breathing-pace').isDisabled(),true);assert.equal(await page.locator('#return-self-paced').isVisible(),false);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+  assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+  await page.clock.runFor(26000);await stopped(page);
+  await begin(page);assert.equal(await stage(page).getAttribute('data-phase'),'instruction');
+  await page.locator('#breathing-next').click();assert.equal(await page.locator('#phase-sequence li').nth(1).getAttribute('aria-current'),'step');
+  await page.locator('#sigh-follow-pace').check();await stopped(page);await selectPace(page,'shorter');await begin(page);
+  await selectPattern(page,'cyclic-sigh');await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'manual');assert.equal(await page.locator('#sigh-self-paced').isChecked(),true);
+  assert.equal(await page.locator('#breathing-pace').inputValue(),'standard');
+  assert.equal(await page.locator('#phase').getAttribute('aria-live'),'polite');
+  await selectTimedPattern(page,'cyclic-sigh');await selectPattern(page,'even');await selectPattern(page,'cyclic-sigh');await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'manual');assert.equal(await page.locator('#sigh-follow-pace').isChecked(),false);
+ });
+
+ await scenario('Changing sigh pace or language stops its timer and requires a fresh inhale with localized counts',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await begin(page);await page.clock.runFor(4100);
+  await selectPace(page,'shorter');await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'paced');
+  await page.clock.runFor(13000);await stopped(page);
+  await begin(page);assert.equal(await page.locator('#phase-count').textContent(),'3');await page.clock.runFor(3100);
+  await page.locator('#breathing-language').selectOption('pa');await stopped(page);
+  assert.equal(await stage(page).getAttribute('data-mode'),'paced');assert.equal(await page.locator('#sigh-follow-pace').isChecked(),true);
+  assert.equal(await page.locator('#sigh-timing-note').textContent(),core.ui.sighShorterNote.pa);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+  await page.clock.runFor(13000);await stopped(page);
+  await begin(page);assert.equal(await stage(page).getAttribute('data-phase'),'in');assert.equal(await page.locator('#phase-count').textContent(),'੩');
+  await selectPace(page,'standard');await stopped(page);await begin(page);assert.equal(await page.locator('#phase-count').textContent(),'੪');
+  await stop(page);
+ });
+
+ await scenario('Punjabi paced-sigh phase labels, counts, timing explanation and accessible context agree',async page=>{
+  await useClock(page);await page.locator('#breathing-language').selectOption('pa');await selectTimedPattern(page,'cyclic-sigh');
+  assert.deepEqual(await page.locator('#phase-sequence li span').allTextContents(),['੪ ਸਕਿੰਟ','੧ ਸਕਿੰਟ','੮ ਸਕਿੰਟ']);
+  assert.doesNotMatch(await page.locator('#pace-label').textContent(),/[0-9]/);
+  const accessibility=await page.context().newCDPSession(page);
+  try{
+   const {nodes}=await accessibility.send('Accessibility.getFullAXTree');
+   const startNode=nodes.find(node=>!node.ignored&&node.role?.value==='button'&&node.name?.value===core.ui.begin.pa);
+   const description=startNode?.description?.value;assert.equal(typeof description,'string');
+   assert.ok(description.includes(core.ui.sighPacedNotice.pa));assert.ok(description.includes(core.ui.sighTimingNote.pa));
+   assert.doesNotMatch(description,/The second sip|The approximate|ਗਰਭਵਤੀ|ਟੈਪ ਕਰਨ/);
+   report.accessibleDescriptions.push({selection:'Punjabi optional paced sigh',description});
+  }finally{await accessibility.detach();}
+  await begin(page);assert.equal(await page.locator('#phase-count').textContent(),'੪');
+  assert.equal(await page.locator('#breathing-announcement').textContent(),core.ui.sighInCue.pa);
+  await page.clock.runFor(4100);assert.equal(await page.locator('#phase-count').textContent(),'੧');
+  assert.equal(await phase(page).textContent(),core.getPractice('cyclic-sigh').phases[1].label.pa);
+  await page.clock.runFor(1000);assert.equal(await page.locator('#phase-count').textContent(),'੮');
+  assert.equal(await page.locator('#breathing-announcement').textContent(),core.ui.sighOutCue.pa);await stop(page);
+ });
+
  await scenario('Punjabi changes visible instructions and controls, stops a hold, and never persists the choice',async page=>{
   await useClock(page);await selectPattern(page,'box');await begin(page);await page.clock.runFor(4100);
   await page.locator('#breathing-language').selectOption('pa');await stopped(page);
@@ -309,7 +459,7 @@ try{
 
  for(const id of core.ids){
   await scenario(`Standard ${id}: all phase boundaries, labels and current-step indicators follow the actual browser clock`,async page=>{
-   await useClock(page);await selectPattern(page,id);const pattern=core.getPattern(id);
+   await useClock(page);await selectTimedPattern(page,id);const pattern=core.getPattern(id);
    if(id==='box'){
     assert.equal(await page.locator('#hold-notice').isVisible(),true);
     assert.match(await page.locator('#hold-notice').textContent(),/Do not strain|need to breathe/);
@@ -429,6 +579,38 @@ try{
   await page.clock.runFor(20000);await stopped(page);
  });
 
+ for(const initialState of ['running','paused']){
+  await scenario(`Hiding a ${initialState} paced sigh cancels its clock and spoken cue without resuming`,async page=>{
+   await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await begin(page);await page.clock.runFor(4100);
+   if(initialState==='paused')await page.locator('#breathing-pause').click();
+   await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:true});document.dispatchEvent(new Event('visibilitychange'));});await stopped(page);
+   assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+   await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:false});document.dispatchEvent(new Event('visibilitychange'));});
+   await page.clock.runFor(26000);await stopped(page);
+   assert.equal(await stage(page).getAttribute('data-mode'),'paced','Visibility changes do not silently replace the chosen mode.');
+   await begin(page);assert.equal(await stage(page).getAttribute('data-phase'),'in');assert.equal(await page.locator('#phase-count').textContent(),'4');await stop(page);
+  });
+ }
+
+ await scenario('Escape and page transitions cancel paced-sigh cues and do not resume a partial breath',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await page.locator('#focus-guide').click();await begin(page);await page.clock.runFor(4100);
+  await page.keyboard.press('Escape');await stopped(page);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),'');assert.equal(await page.locator('html').getAttribute('data-focus-guide'),'off');
+  assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+  await begin(page);await page.clock.runFor(5100);
+  await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));await stopped(page);
+  await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true})));await page.clock.runFor(26000);await stopped(page);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+ });
+
+ await scenario('A frame delayed longer than the one-second sigh cue stops instead of skipping into the next phase',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');await begin(page);await page.clock.runFor(3000);
+  await page.clock.fastForward(1250);await stopped(page);
+  assert.match(await page.locator('#breathing-state').textContent(),/interruption/);
+  assert.equal(await page.locator('#breathing-announcement').textContent(),'');
+  await page.clock.runFor(26000);await stopped(page);
+ });
+
  await scenario('Actual scrolling away from the visual guide stops it and returning does not restart it',async page=>{
   await begin(page);
   await page.evaluate(()=>window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'}));
@@ -455,6 +637,19 @@ try{
   await page.clock.runFor(5100);assert.equal(await phase(page).textContent(),'Breathe out');
   assert.equal(await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform),before);
   await screenshot(page,'reduced-motion-390.png',false);await stop(page);
+ },{reducedMotion:'reduce'});
+
+ await scenario('Reduced-motion paced sigh keeps its three visual cues and exit controls without moving the orb',async page=>{
+  await useClock(page);await selectTimedPattern(page,'cyclic-sigh');
+  assert.equal(await page.locator('#show-motion').isChecked(),false);assert.equal(await page.locator('#show-motion').isDisabled(),true);
+  assert.equal(await stage(page).getAttribute('data-motion'),'off');
+  await begin(page);const before=await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform);
+  await page.clock.runFor(4100);assert.equal(await stage(page).getAttribute('data-phase'),'top-up');
+  assert.equal(await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform),before);
+  await page.clock.runFor(1000);assert.equal(await stage(page).getAttribute('data-phase'),'out');
+  assert.equal(await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform),before);
+  await reachableControl(page,'#breathing-stop','Stop');await reachableControl(page,'#return-self-paced','Return to self-paced instructions');await cueFitsStage(page);
+  await screenshot(page,'paced-sigh-reduced-motion-390.png',false);await stop(page);
  },{reducedMotion:'reduce'});
 
  await scenario('A live reduced-motion preference change stops visual motion without stopping text guidance',async page=>{
@@ -507,6 +702,31 @@ try{
   }
  }
 
+ for(const viewport of [{width:320,height:568},{width:390,height:844},{width:667,height:375},{width:844,height:390}]){
+  for(const language of ['en','pa']){
+   for(const mode of ['normal','focus']){
+    await scenario(`${language} paced sigh ${mode} at ${viewport.width}×${viewport.height}: complete cues, Stop and self-paced exit fit`,async page=>{
+     await useClock(page);await page.locator('#breathing-language').selectOption(language);await selectTimedPattern(page,'cyclic-sigh');
+     if(mode==='focus')await page.locator('#focus-guide').click();
+     await page.locator('#breathing-start').focus();await page.keyboard.press('Enter');
+     assert.equal(await stage(page).getAttribute('data-state'),'running');
+     assert.equal(await page.locator('#breathing-stop').evaluate(element=>element===document.activeElement),true);
+     // These measurements occur before any locator action can scroll a control into view.
+     for(const elapsed of [0,4100,1000]){
+      if(elapsed)await page.clock.runFor(elapsed);
+      await reachableControl(page,'#breathing-stop','Stop');
+      await reachableControl(page,'#return-self-paced','Return to self-paced instructions');
+      await cueFitsStage(page);await fits(page);
+     }
+     await screenshot(page,`paced-sigh-${language}-${mode}-${viewport.width}.png`,false);
+     await page.locator('#return-self-paced').click();await stopped(page);
+     assert.equal(await stage(page).getAttribute('data-mode'),'manual');
+     await fits(page);
+    },{viewport});
+   }
+  }
+ }
+
  for(const mode of ['normal','focus']){
   await scenario(`Punjabi box ${mode} view at 320×568: Stop and switching away from holds remain reachable`,async page=>{
    await useClock(page);await page.locator('#breathing-language').selectOption('pa');await selectPattern(page,'box');
@@ -536,7 +756,7 @@ try{
   assert.match(await page.locator('#pattern-evidence').textContent(),/do not guarantee/);
   await selectPattern(page,'longer-exhale');assert.match(await page.locator('#pattern-evidence').textContent(),/not a requirement|promise/);
   await selectPattern(page,'box');assert.match(await page.locator('#pattern-evidence').textContent(),/small 2026 laboratory trial.*does not establish lasting benefits.*ideal pattern/s);
-  assert.match(await page.locator('.practice-evidence').innerText(),/three timed rhythms.*2025.*Cyclic sighing.*2023.*adaptation/s);
+  assert.match(await page.locator('.practice-evidence').innerText(),/Even, longer-exhale and box rhythms.*2025.*Cyclic sighing.*2023 and 2026.*adaptations/s);
   assert.doesNotMatch(await page.locator('main').textContent(),/scientifically proven|cures? anxiety|reset your nervous system/i);
   const links=await page.locator('a[href]').evaluateAll(elements=>elements.map(element=>element.getAttribute('href')));
   for(const href of links){
@@ -552,7 +772,7 @@ try{
   const sourceHTML=await fs.readFile(path.join(root,'practice-sources.html'),'utf8');
   assert.match(sourceHTML,/has not been clinically validated/);
   assert.match(sourceHTML,/no meaningful mood or blood-pressure improvement/);
-  for(const source of ['s10484-025-09688-z','s41598-023-49279-8','PMC9873947','PMC13321280','breathing-exercises-for-stress'])assert.ok(sourceHTML.includes(source),source);
+  for(const source of ['s10484-025-09688-z','s41598-023-49279-8','PMC9873947','PMC13321280','PMC13759461','breathing-exercises-for-stress'])assert.ok(sourceHTML.includes(source),source);
  });
 
  for(const parameter of ['wrong-layer','wrong-practice','missing-catalogue']){

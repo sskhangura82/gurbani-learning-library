@@ -1,4 +1,4 @@
-// Verify the actual R2 candidate before exposing a frozen PR80 view to older gates.
+// Verify R3 first, then the complete frozen PR81 view before exposing PR80 bytes.
 // The reviewed PR80 record, scope constants and worker behavior remain unchanged.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {beforeMeditationReviewR3} from './meditation-review-r3-scope.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const MEDITATION_REVIEW_R2_BASE = 'c21278102b1fa090d7013693211099e7eedde1ea';
@@ -82,7 +83,20 @@ async function verifyWorker(current, readFile) {
     assert.equal(hash(await readFile(name)), value, asset + ' exact current cached bytes');
   }
 }
-async function verify({readFile = read, listFiles = currentFiles} = {}) {
+async function verify({readFile = read, listFiles = currentFiles, historicalFixture} = {}) {
+  const verified = await beforeMeditationReviewR3({readFile, listFiles});
+  readFile = verified.readFile;
+  listFiles = () => verified.files;
+  // Negative controls may mutate a historical test fixture only after the actual
+  // R3 bytes and inventories have passed. This never skips current verification.
+  // Normal callers' readFile/listFiles still describe the actual candidate.
+  if (historicalFixture !== undefined) {
+    keys(historicalFixture, ['readFile', 'listFiles'], 'R2 historical test fixture');
+    assert.equal(typeof historicalFixture.readFile, 'function');
+    assert.equal(typeof historicalFixture.listFiles, 'function');
+    readFile = name => historicalFixture.readFile(name, verified.readFile);
+    listFiles = () => historicalFixture.listFiles(verified.files);
+  }
   // Cache only this verification's reads, never the result of a current-file check.
   // Immutable Git objects may be cached; every call rechecks the actual candidate.
   const reads = new Map();
