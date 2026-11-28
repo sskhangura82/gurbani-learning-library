@@ -9,17 +9,25 @@
   const phase = $('phase'), detail = $('phase-detail'), count = $('phase-count'), state = $('breathing-state');
   const start = $('breathing-start'), pause = $('breathing-pause'), stop = $('breathing-stop'), next = $('breathing-next');
   const patternSelect = $('breathing-pattern'), paceSelect = $('breathing-pace'), motion = $('show-motion'), languageSelect = $('breathing-language');
-  if (!next || !languageSelect || !$('manual-notice')) return;
+  const guidance = $('sigh-guidance'), ownPace = $('sigh-self-paced'), followPace = $('sigh-follow-pace');
+  const returnSelfPaced = $('return-self-paced'), pacedNotice = $('sigh-paced-notice'), announcement = $('breathing-announcement');
+  if (!next || !languageSelect || !$('manual-notice') || !guidance || !ownPace || !followPace || !returnSelfPaced || !pacedNotice || !announcement) return;
   const patternButtons = createChoices();
   const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
   const requestedLanguage = new URL(window.location.href).searchParams.get('lang');
   let language = contract.languages.includes(requestedLanguage) ? requestedLanguage : 'en';
   let practice = contract.getPractice(), pattern = contract.getPattern();
   let running = false, animation = null, startedAt = 0, lastTick = 0, lastPhase = '', lastSecond = -1, instruction = 0;
-  let sequence = [];
+  let sequence = [], guidanceMode = 'manual';
   const local = value => value[language];
-  const ui = (key, values = {}) => local(contract.ui[key]).replace(/\{([a-z]+)\}/g, (match, name) => Object.hasOwn(values, name) ? String(values[name]) : match);
-  const isManual = () => practice.mode === 'manual';
+  const number = value => language === 'pa' ? String(value).replace(/[0-9]/g, digit => '੦੧੨੩੪੫੬੭੮੯'[Number(digit)]) : String(value);
+  const ui = (key, values = {}) => {
+    const message = values.seconds === 1 && ['phaseSeconds', 'phaseAccessible'].includes(key) ? key + 'One' : key;
+    return local(contract.ui[message]).replace(/\{([a-z]+)\}/g, (match, name) => Object.hasOwn(values, name) ? (typeof values[name] === 'number' ? number(values[name]) : String(values[name])) : match);
+  };
+  const hasOptionalPace = () => practice.mode === 'manual' && practice.paces.length > 0;
+  const isManual = () => practice.mode === 'manual' && (!hasOptionalPace() || guidanceMode === 'manual');
+  const isPacedSigh = () => hasOptionalPace() && !isManual();
 
   function createChoices() {
     const options = [], buttons = [];
@@ -59,6 +67,7 @@
     phase.textContent = ui(paused ? 'pausedPhase' : 'readyPhase');
     detail.textContent = ui(paused ? 'pausedDetail' : 'readyDetail');
     count.textContent = '';
+    announcement.textContent = '';
     sequence.forEach(item => item.removeAttribute('aria-current'));
     start.hidden = false; start.textContent = ui(paused ? 'restart' : 'begin');
     pause.hidden = true; stop.hidden = !paused; next.hidden = true;
@@ -72,7 +81,7 @@
   }
 
   function phaseSummary(record, descriptor) {
-    if (record.mode === 'manual') return ui('manualPace');
+    if (!descriptor) return ui('manualPace');
     return descriptor.phases.map(part => ui('phaseSeconds', {seconds: part.durationMs / 1000, label: local(part.shortLabels).toLocaleLowerCase(language)})).join(' · ')
       + ' · ' + ui(descriptor.hasHolds ? 'includesHolds' : 'noHolds');
   }
@@ -82,6 +91,7 @@
     focusView(root.dataset.focusGuide === 'on');
     paceSelect.querySelector('[value="standard"]').textContent = ui('standardPace');
     paceSelect.querySelector('[value="shorter"]').textContent = ui('shorterPace');
+    returnSelfPaced.textContent = ui('returnSelfPaced');
     document.querySelector('.practice-choices').setAttribute('aria-label', ui('patternsLabel'));
     for (const button of patternButtons) {
       const record = contract.getPractice(button.dataset.pattern);
@@ -103,33 +113,45 @@
     }
   }
 
-  function updatePattern(messageKey = 'selectedStatus') {
+  function updatePattern(messageKey = 'selectedStatus', resetMode = false) {
     finish(messageKey);
     try {
       if (!contract.languages.includes(languageSelect.value)) throw new RangeError('Unsupported language.');
       practice = contract.getPractice(patternSelect.value);
-      pattern = practice.mode === 'paced' ? contract.getPattern(practice.id, paceSelect.value) : null;
+      if (resetMode) { guidanceMode = 'manual'; if (hasOptionalPace()) paceSelect.value = 'standard'; }
+      pattern = isManual() ? null : contract.getPattern(practice.id, paceSelect.value);
     } catch {
       start.disabled = true; next.hidden = true;
       state.textContent = ui('unavailable');
       return;
     }
     start.disabled = false; paceSelect.disabled = isManual();
-    stage.dataset.pattern = practice.id; stage.dataset.mode = practice.mode; card.dataset.mode = practice.mode;
+    const mode = isManual() ? 'manual' : 'paced';
+    stage.dataset.pattern = practice.id; stage.dataset.mode = mode; card.dataset.mode = mode;
+    guidance.hidden = !hasOptionalPace(); ownPace.checked = guidanceMode === 'manual'; followPace.checked = guidanceMode === 'paced';
+    returnSelfPaced.hidden = !isPacedSigh(); pacedNotice.hidden = !isPacedSigh();
+    pacedNotice.textContent = ui('sighPacedNotice');
+    $('sigh-timing-note').hidden = !isPacedSigh();
+    $('sigh-timing-note').textContent = ui(paceSelect.value === 'shorter' ? 'sighShorterNote' : 'sighTimingNote');
+    paceSelect.querySelector('[value="standard"]').textContent = ui(isPacedSigh() ? 'sighStandardPace' : 'standardPace');
+    paceSelect.querySelector('[value="shorter"]').textContent = ui(isPacedSigh() ? 'sighShorterPace' : 'shorterPace');
+    // The one-second second sip is shown visually. The spoken inhale cue includes it,
+    // avoiding a separate short cue and an accumulating live-region speech queue.
+    phase.setAttribute('aria-live', isPacedSigh() ? 'off' : 'polite');
     $('pattern-title').textContent = local(practice.name);
     $('pattern-description').textContent = local(practice.description);
-    $('pattern-evidence').textContent = local(practice.evidence);
+    $('pattern-evidence').textContent = isPacedSigh() ? ui('sighPacedEvidence') : local(practice.evidence);
     const hasHolds = Boolean(pattern?.hasHolds);
     $('hold-notice').hidden = !hasHolds; $('manual-notice').hidden = !isManual();
     $('manual-notice').textContent = ui('manualNotice');
-    start.setAttribute('aria-describedby', 'comfort caution' + (hasHolds ? ' hold-notice' : isManual() ? ' manual-notice' : ''));
+    start.setAttribute('aria-describedby', 'comfort caution' + (hasHolds ? ' hold-notice' : isManual() ? ' manual-notice' : isPacedSigh() ? ' sigh-paced-notice sigh-timing-note phase-sequence' : ''));
     $('skip-holds').hidden = !hasHolds;
     patternButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.pattern === practice.id)));
     $('pace-label').textContent = phaseSummary(practice, pattern);
-    $('pace-adaptation').textContent = pattern?.adapted ? ui('shorterNote') : local(practice.adaptation);
+    $('pace-adaptation').textContent = isPacedSigh() ? ui(paceSelect.value === 'shorter' ? 'sighShorterNote' : 'sighTimingNote') : pattern?.adapted ? ui('shorterNote') : local(practice.adaptation);
     $('phase-sequence').setAttribute('aria-label', ui(isManual() ? 'manualSequence' : 'patternSeconds'));
     const sourceLink = $('practice-source-link');
-    if (sourceLink) { sourceLink.href = 'practice-sources.html#' + practice.sourceIds[0]; sourceLink.textContent = ui('sourceLink'); }
+    if (sourceLink) { sourceLink.href = 'practice-sources.html#' + (isPacedSigh() ? practice.paces[0].sourceId : practice.sourceIds[0]); sourceLink.textContent = ui('sourceLink'); }
     $('phase-sequence').replaceChildren(...practice.phases.map((part, index) => {
       const item = document.createElement('li');
       if (isManual()) {
@@ -162,7 +184,8 @@
   function render(now) {
     if (!running) return;
     // A suspended or stalled screen must never jump into a missed hold or instruction.
-    if (now - lastTick > 1500) { finish('interruption'); return; }
+    const maximumGap = pattern ? Math.min(1500, ...pattern.phases.map(part => part.durationMs)) : 1500;
+    if (now - lastTick > maximumGap) { finish('interruption'); return; }
     lastTick = now;
     if (!isManual()) {
       const value = contract.frame(now - startedAt, pattern);
@@ -171,11 +194,13 @@
         orb.style.transform = 'scale(' + value.scale.toFixed(5) + ')';
         if (pattern.hasHolds) { dot.setAttribute('cx', String(7 + 86 * value.boxX)); dot.setAttribute('cy', String(7 + 86 * value.boxY)); }
       }
-      if (lastSecond !== value.remainingSeconds) { count.textContent = String(value.remainingSeconds); lastSecond = value.remainingSeconds; }
+      if (lastSecond !== value.remainingSeconds) { count.textContent = number(value.remainingSeconds); lastSecond = value.remainingSeconds; }
       if (lastPhase !== value.phase) {
-        phase.textContent = local(value.labels); detail.textContent = local(value.details);
+        phase.textContent = local(value.labels);
+        detail.textContent = isPacedSigh() ? ui(value.phase === 'in' ? 'sighInDetail' : value.phase === 'top-up' ? 'sighSipDetail' : 'sighOutDetail') : local(value.details);
         sequence.forEach((item, index) => index === value.phaseIndex ? item.setAttribute('aria-current', 'step') : item.removeAttribute('aria-current'));
         lastPhase = value.phase;
+        if (isPacedSigh() && value.phase !== 'top-up') announcement.textContent = ui(value.phase === 'in' ? 'sighInCue' : 'sighOutCue');
       }
     }
     animation = window.requestAnimationFrame(render);
@@ -188,10 +213,17 @@
   patternSelect.disabled = false; paceSelect.disabled = false; languageSelect.disabled = false; $('focus-guide').disabled = false;
   patternButtons.forEach(button => {
     button.disabled = false;
-    button.addEventListener('click', () => { patternSelect.value = button.dataset.pattern; updatePattern('patternChanged'); });
+    button.addEventListener('click', () => { patternSelect.value = button.dataset.pattern; updatePattern('patternChanged', true); });
   });
-  patternSelect.addEventListener('change', () => updatePattern('patternChanged'));
+  patternSelect.addEventListener('change', () => updatePattern('patternChanged', true));
   paceSelect.addEventListener('change', () => updatePattern('paceChanged'));
+  for (const input of [ownPace, followPace]) input.addEventListener('change', () => {
+    if (!hasOptionalPace()) return;
+    guidanceMode = followPace.checked ? 'paced' : 'manual'; updatePattern('modeChanged');
+  });
+  returnSelfPaced.addEventListener('click', () => {
+    guidanceMode = 'manual'; updatePattern('selfPacedSelected'); start.focus({preventScroll: true});
+  });
   languageSelect.addEventListener('change', () => {
     if (!contract.languages.includes(languageSelect.value)) { finish('unavailable'); start.disabled = true; return; }
     language = languageSelect.value; root.lang = language; root.dataset.language = language;

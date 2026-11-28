@@ -10,7 +10,7 @@ export const DATA_DIRECTORY=path.join(root,'practice-data/breathing');
 export const OUTPUT_FILE=path.join(root,'js/breathing-practices.js');
 const LANGUAGES=Object.freeze(['en','pa']);
 const RECORD_KEYS=['schema','id','order','mode','sourceIds','name','description','evidence','choiceNote','adaptation','phases','paces'];
-const MESSAGE_KEYS=['readyPhase','pausedPhase','readyDetail','pausedDetail','begin','restart','pause','stop','focus','leaveFocus','skipHolds','nextInstruction','firstInstruction','readyStatus','stoppedStatus','pausedStatus','manualPausedStatus','patternChanged','paceChanged','unavailable','interruption','hidden','left','returned','offscreen','selectedStatus','runningStatus','manualRunningStatus','languageChanged','noHoldsSelected','shorterNote','includesHolds','noHolds','phaseSeconds','phaseAccessible','shortSeconds','manualPace','manualReady','manualDetail','sourceLink','standardPace','shorterPace','patternSeconds','manualSequence','patternsLabel','manualNotice'];
+const MESSAGE_KEYS=['readyPhase','pausedPhase','readyDetail','pausedDetail','begin','restart','pause','stop','focus','leaveFocus','skipHolds','nextInstruction','firstInstruction','readyStatus','stoppedStatus','pausedStatus','manualPausedStatus','patternChanged','paceChanged','unavailable','interruption','hidden','left','returned','offscreen','selectedStatus','runningStatus','manualRunningStatus','languageChanged','noHoldsSelected','shorterNote','includesHolds','noHolds','phaseSeconds','phaseAccessible','shortSeconds','manualPace','manualReady','manualDetail','sourceLink','standardPace','shorterPace','patternSeconds','manualSequence','patternsLabel','manualNotice','modeChanged','selfPacedSelected','sighStandardPace','sighShorterPace','sighTimingNote','sighShorterNote','sighPacedNotice','returnSelfPaced','sighPacedEvidence','sighInCue','sighOutCue','sighInDetail','sighSipDetail','sighOutDetail','phaseSecondsOne','phaseAccessibleOne'];
 
 function fail(message){throw new Error('Breathing catalogue: '+message);}
 function object(value,name){if(!value||typeof value!=='object'||Array.isArray(value)||Object.getPrototypeOf(value)!==Object.prototype)fail(name+' must be a plain object.');}
@@ -25,7 +25,7 @@ export function validateInterface(value){
  if(JSON.stringify(value.languages)!==JSON.stringify(LANGUAGES))fail('Interface languages must be en and pa in that order.');
  keys(value.messages,MESSAGE_KEYS,'interface.messages');
  for(const key of MESSAGE_KEYS)localized(value.messages[key],'interface.messages.'+key);
- for(const key of ['phaseSeconds','phaseAccessible'])for(const language of LANGUAGES){
+ for(const key of ['phaseSeconds','phaseAccessible','phaseSecondsOne','phaseAccessibleOne'])for(const language of LANGUAGES){
   if(!value.messages[key][language].includes('{seconds}')||!value.messages[key][language].includes('{label}'))fail(key+' requires both placeholders in '+language+'.');
  }
  for(const language of LANGUAGES)if(!value.messages.shortSeconds[language].includes('{seconds}'))fail('shortSeconds requires its seconds placeholder.');
@@ -53,21 +53,33 @@ export function validatePractice(value,{filename,sourceAnchors}={}){
  }
  if(!Array.isArray(value.paces))fail('Paces must be an array.');
  const sequence=value.phases.map(phase=>phase.kind).join(',');
+ const sigh=sequence==='in,top-up,out';
  if(value.mode==='manual'){
-  if(sequence!=='in,top-up,out'||value.paces.length!==0)fail('Manual sigh instructions require in, top-up, out with no timed paces or holds.');
+  if(!sigh)fail('Manual sigh instructions require in, top-up, out, without holds.');
  }else{
   if(!['in,out','in,hold-in,out,hold-out'].includes(sequence))fail('Paced phases must be an inhale/exhale pair or the four ordered box phases.');
+ }
+ // Timed sighs are optional on a manual-first record. A record cannot silently
+ // replace its untimed default or treat approximate study timing as a replica.
+ if(value.mode==='paced'||value.paces.length>0){
   if(value.paces.length!==2||value.paces[0].id!=='standard'||value.paces[1].id!=='shorter')fail('Paced practice requires standard and shorter variants.');
   for(const pace of value.paces){
    keys(pace,['id','durationsMs','evidenceRelationship','sourceId'],value.id+'.pace');
-   if(!Array.isArray(pace.durationsMs)||pace.durationsMs.length!==value.phases.length||pace.durationsMs.some(duration=>!Number.isSafeInteger(duration)||duration<1000||duration>6000))fail('Each timed phase must be between 1 and 6 seconds.');
+   if(!Array.isArray(pace.durationsMs)||pace.durationsMs.length!==value.phases.length||pace.durationsMs.some((duration,index)=>{
+    const maximum=sigh&&value.phases[index].kind==='out'?8000:6000;
+    return !Number.isSafeInteger(duration)||duration<1000||duration>maximum;
+   }))fail('Each timed phase must be between 1 and 6 seconds, except a sigh exhale up to 8 seconds.');
+   if(sigh&&pace.durationsMs[1]!==1000)fail('The optional second sip uses a one-second cue, without a hold.');
    if(pace.durationsMs.reduce((sum,duration)=>sum+duration,0)>20000)fail('A timed cycle cannot exceed 20 seconds.');
    if(pace.id==='standard'){
-    if(pace.evidenceRelationship!=='studied-pattern'||!value.sourceIds.includes(pace.sourceId))fail('The standard variant requires a named study from its sourceIds.');
+    const relationship=sigh?'study-timing-adaptation':'studied-pattern';
+    if(pace.evidenceRelationship!==relationship||!value.sourceIds.includes(pace.sourceId))fail('The standard variant requires its explicit evidence relationship and a named study from its sourceIds.');
    }else if(pace.evidenceRelationship!=='comfort-adaptation'||pace.sourceId!==null)fail('The shorter variant must be labelled as an adaptation, without a studied-protocol claim.');
    if(sequence.includes('hold')&&new Set(pace.durationsMs).size!==1)fail('The four box phases must have equal lengths.');
   }
-  if(value.paces[1].durationsMs.some((duration,index)=>duration>=value.paces[0].durationsMs[index]))fail('Every shorter phase must be shorter than its standard phase.');
+  if(value.paces[1].durationsMs.some((duration,index)=>sigh&&value.phases[index].kind==='top-up'
+   ?duration!==value.paces[0].durationsMs[index]:duration>=value.paces[0].durationsMs[index]))
+   fail('Every shorter phase must be shorter than its standard phase, apart from the unchanged one-second sip.');
  }
  return value;
 }

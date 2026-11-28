@@ -16,3 +16,35 @@ html[data-focus-guide=on] .tool-header,html[data-focus-guide=on] .page-intro,htm
 @media(max-width:540px){.tool-header{padding:9px 17px;gap:10px}.tool-header a{font-size:.8125rem}main{padding:0 16px}.page-intro{padding:27px 0 24px}.page-intro h1{font-size:39px;margin:14px 0}.page-intro>p:not(.eyebrow){font-size:.9375rem;margin-top:14px}.page-intro .preview-label{font-size:.75rem}.pacer-card{padding:13px 17px 20px;border-radius:20px;scroll-margin-top:8px}.pacer-card h2{font-size:29px}.pattern-description{font-size:.875rem}.mobile-pattern{margin-bottom:14px}.pacer-stage{height:240px;margin-top:9px}.pacer-rings{width:210px;height:210px}.pacer-orb{width:206px;height:206px}.box-track{width:226px;height:226px}.pacer-copy{max-width:185px}.pacer-copy #phase{font-size:27px}.pacer-copy #phase-count{font-size:38px;margin:5px 0}.pacer-copy #phase-detail{font-size:.8125rem}.pacer-stage[data-pattern=box] #phase{font-size:24px}.pacer-stage[data-pattern=box] .pacer-copy{max-width:168px}.phase-sequence{gap:2px}.phase-sequence li{min-width:52px;padding:3px 5px}.phase-sequence li span{margin-left:1px}.pace-label{font-size:.8125rem;margin:8px 0 14px}.controls button{padding:10px 16px}.controls{gap:10px}.status{font-size:.8125rem;margin:12px 0 14px}.instructions{font-size:.8125rem}.practice-evidence{grid-template-columns:1fr;gap:12px;margin:32px 0 20px;padding:27px 0}.practice-evidence h2{font-size:31px;margin-bottom:6px}.practice-evidence p:not(.eyebrow){font-size:.9375rem}.room-links{flex-direction:column;gap:0}.research-table table{font-size:.875rem}.research-table th,.research-table td{padding:10px 7px}.research-table th:first-child{min-width:0}.evidence-card h2{font-size:27px}.research-page .page-intro h1{font-size:39px}footer{padding:24px 20px 30px}.hold-notice{font-size:.8125rem;padding:10px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pacer-orb{transform:scale(.84)!important;will-change:auto}.box-dot{display:none}*,*:before,*:after{animation:none!important;transition:none!important}}
 @media print{.tool-header,.preview-label,.controls,.motion-choice,.pacer-stage,.phase-sequence,.pace-label,.status,footer,.skip-link,.practice-library,.guide-toolbar,.mobile-pattern,.guide-settings,#skip-holds{display:none!important}body{background:white;color:black;font-size:11pt}main{max-width:none;padding:0}.practice-layout{display:block}.pacer-card{border:0;box-shadow:none;padding:0}.page-intro{padding:0 0 12pt}.practice-evidence{display:block;border:0;margin:20pt 0}a{color:black}h1,h2{break-after:avoid}.references li,.caution,.evidence-card{break-inside:avoid}@page{margin:18mm}}
+
+/* Optional sigh pacing remains a deliberate choice; instructions are the default. */
+.sigh-guidance{border:0;padding:0;margin:20px 0;min-width:0}
+.sigh-guidance legend{font-size:1rem;font-weight:600;margin-bottom:9px}
+.guidance-options{display:flex;flex-wrap:wrap;gap:8px}
+.guidance-options label{display:flex;align-items:center;gap:9px;min-height:48px;padding:9px 13px;border:1px solid var(--line);border-radius:12px;font-size:1rem;cursor:pointer;flex:1 1 190px}
+.guidance-options label:has(input:checked){background:var(--soft);border-color:var(--accent)}
+.guidance-options input{width:19px;height:19px;flex:none;accent-color:var(--accent)}
+.guidance-options label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.sigh-paced-notice,.sigh-timing-note{font-size:1rem;line-height:1.65;margin:13px 0;overflow-wrap:anywhere}
+.sigh-paced-notice{padding:12px 15px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 10px 10px 0}
+.sigh-timing-note{color:var(--muted)}
+#return-self-paced{display:block;margin:8px auto 0;min-height:48px;font-size:1rem}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-copy #phase{font-size:1.5rem}
+.pacer-stage[data-pattern="cyclic-sigh"][data-mode="paced"] .pacer-copy #phase-detail{font-size:.875rem;line-height:1.4}
+@media(max-width:540px){.guidance-options label{flex-basis:100%}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence li{min-width:0;font-size:.875rem;padding:6px 3px;overflow-wrap:anywhere}.pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])) .phase-sequence li span{display:block}.sigh-timing-note,.sigh-paced-notice{font-size:.9375rem}}
+@media print{.sigh-guidance,#return-self-paced,.sr-only{display:none!important}}
+/* Keep the cue and both exits together on a small screen, as in the manual guide. */
+@media(max-width:540px){
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden])){display:flex;flex-direction:column}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>*{order:10}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>:is(.guide-toolbar,.mobile-pattern,h2,.pattern-description,.sigh-guidance){order:0}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.pacer-stage{order:1}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.controls{order:2;margin-top:10px}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>#return-self-paced{order:3}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.sigh-paced-notice{order:4}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.phase-sequence{order:5}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.pace-label{order:6}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.sigh-timing-note{order:7}
+ .pacer-card[data-mode="paced"]:has(#sigh-guidance:not([hidden]))>.status{order:8}
+}

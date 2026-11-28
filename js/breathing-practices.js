@@ -192,7 +192,7 @@ return freeze({
       },
       "evidence": {
         "en": "A small 2026 laboratory trial found less stress reactivity with box breathing. That does not establish lasting benefits or an ideal pattern for everyone.",
-        "pa": "2026 ਦੇ ਇੱਕ ਛੋਟੇ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਤਣਾਅ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਘੱਟ ਮਿਲੀ। ਇਸ ਨਾਲ ਲੰਮੇ ਸਮੇਂ ਦੇ ਲਾਭ ਜਾਂ ਹਰ ਕਿਸੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵੀਂ ਲੈਅ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ।"
+        "pa": "੨੦੨੬ ਦੇ ਇੱਕ ਛੋਟੇ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਤਣਾਅ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਘੱਟ ਮਿਲੀ। ਇਸ ਨਾਲ ਲੰਮੇ ਸਮੇਂ ਦੇ ਲਾਭ ਜਾਂ ਹਰ ਕਿਸੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵੀਂ ਲੈਅ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ।"
       },
       "choiceNote": {
         "en": "Includes holds · Choose deliberately",
@@ -295,7 +295,8 @@ return freeze({
       "order": 40,
       "mode": "manual",
       "sourceIds": [
-        "study-balban"
+        "study-balban",
+        "study-wang"
       ],
       "name": {
         "en": "Cyclic sighing",
@@ -307,15 +308,15 @@ return freeze({
       },
       "evidence": {
         "en": "In one small 2023 trial, cyclic sighing improved positive mood more than that study’s mindfulness comparison. This does not establish it as the best method or promise a benefit.",
-        "pa": "2023 ਦੇ ਇੱਕ ਛੋਟੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਚੰਗੇ ਮਨੋਭਾਵਾਂ ਵਿੱਚ ਵਾਧਾ ਉਸ ਅਧਿਐਨ ਦੇ ਧਿਆਨ ਵਾਲੇ ਤੁਲਨਾ-ਗਰੁੱਪ ਤੋਂ ਵੱਧ ਸੀ। ਇਸ ਨਾਲ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+        "pa": "੨੦੨੩ ਦੇ ਇੱਕ ਛੋਟੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਤਰੀਕੇ ਨਾਲ ਚੰਗੇ ਮਨੋਭਾਵਾਂ ਵਿੱਚ ਵਾਧਾ ਉਸ ਅਧਿਐਨ ਦੇ ਧਿਆਨ ਵਾਲੇ ਤੁਲਨਾ-ਗਰੁੱਪ ਤੋਂ ਵੱਧ ਸੀ। ਇਸ ਨਾਲ ਇਹ ਸਭ ਤੋਂ ਵਧੀਆ ਤਰੀਕਾ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਲਾਭ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
       },
       "choiceNote": {
-        "en": "Your own pace · No holds or countdown",
-        "pa": "ਆਪਣੀ ਲੈਅ · ਨਾ ਸਾਹ ਰੋਕਣਾ, ਨਾ ਉਲਟੀ ਗਿਣਤੀ"
+        "en": "Your own pace first · Optional visual pace",
+        "pa": "ਪਹਿਲਾਂ ਆਪਣੀ ਲੈਅ · ਚਾਹੋ ਤਾਂ ਦ੍ਰਿਸ਼ ਲੈਅ ਚੁਣੋ"
       },
       "adaptation": {
-        "en": "A gentle, self-paced introduction. The study used repeated practice for five minutes; it did not prescribe seconds for each phase. This guide avoids maximal breaths and fixed timing, so it is an adaptation. This guide has not been clinically tested.",
-        "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਹੌਲਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇੱਥੇ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
+        "en": "A gentle, self-paced introduction. The 2023 study used repeated practice for five minutes; it did not prescribe seconds for each phase. This introduction avoids maximal breaths and fixed timing, so it is an adaptation. The optional visual pace draws its timing from a different 2026 study. This guide has not been clinically tested.",
+        "pa": "ਇਹ ਆਪਣੀ ਲੈਅ ਵਿੱਚ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਸੌਖਾ ਜਾਣ-ਪਛਾਣ ਅਭਿਆਸ ਹੈ। ੨੦੨੩ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਪੰਜ ਮਿੰਟ ਅਭਿਆਸ ਦੁਹਰਾਇਆ ਗਿਆ ਸੀ; ਹਰ ਪੜਾਅ ਲਈ ਸਕਿੰਟ ਨਿਰਧਾਰਤ ਨਹੀਂ ਸਨ। ਇਸ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਬਹੁਤ ਡੂੰਘੇ ਸਾਹ ਅਤੇ ਨਿਰਧਾਰਤ ਸਮਾਂ ਨਹੀਂ ਵਰਤੇ ਜਾਂਦੇ, ਇਸ ਲਈ ਇਹ ਮੂਲ ਤਰੀਕੇ ਦਾ ਰੂਪਾਂਤਰ ਹੈ। ਚਾਹੋ ਤਾਂ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਦ੍ਰਿਸ਼ ਲੈਅ ਦਾ ਸਮਾਂ ੨੦੨੬ ਦੇ ਇੱਕ ਵੱਖਰੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਗਾਈਡ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਹੈ।"
       },
       "phases": [
         {
@@ -364,7 +365,28 @@ return freeze({
           }
         }
       ],
-      "paces": []
+      "paces": [
+        {
+          "id": "standard",
+          "durationsMs": [
+            4000,
+            1000,
+            8000
+          ],
+          "evidenceRelationship": "study-timing-adaptation",
+          "sourceId": "study-wang"
+        },
+        {
+          "id": "shorter",
+          "durationsMs": [
+            3000,
+            1000,
+            6000
+          ],
+          "evidenceRelationship": "comfort-adaptation",
+          "sourceId": null
+        }
+      ]
     }
   ],
   "ui": {
@@ -486,7 +508,7 @@ return freeze({
     },
     "noHoldsSelected": {
       "en": "Switched to even breathing: 4 seconds in, 4 out, with no holds. Breathe normally; begin again only if you choose.",
-      "pa": "ਬਰਾਬਰ ਲੈਅ ਵਾਲਾ ਸਾਹ ਚੁਣਿਆ ਗਿਆ ਹੈ: 4 ਸਕਿੰਟ ਅੰਦਰ, 4 ਬਾਹਰ, ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ; ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+      "pa": "ਬਰਾਬਰ ਲੈਅ ਵਾਲਾ ਸਾਹ ਚੁਣਿਆ ਗਿਆ ਹੈ: ੪ ਸਕਿੰਟ ਅੰਦਰ, ੪ ਬਾਹਰ, ਸਾਹ ਰੋਕਣ ਤੋਂ ਬਿਨਾਂ। ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ; ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
     },
     "shorterNote": {
       "en": "Shorter phases are a comfort adaptation, not the exact timing tested in the comparison study. Stop if this still feels strained.",
@@ -551,13 +573,77 @@ return freeze({
     "manualNotice": {
       "en": "Breathe normally while reading. Do not hold your breath while waiting to tap. These are instructions to read, not a timer.",
       "pa": "ਪੜ੍ਹਦੇ ਸਮੇਂ ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਅਗਲੀ ਹਦਾਇਤ ਤੇ ਟੈਪ ਕਰਨ ਦੀ ਉਡੀਕ ਵਿੱਚ ਸਾਹ ਨਾ ਰੋਕੋ। ਇਹ ਪੜ੍ਹਨ ਲਈ ਹਦਾਇਤਾਂ ਹਨ, ਸਮਾਂ ਦੱਸਣ ਵਾਲਾ ਸਾਧਨ ਨਹੀਂ।"
+    },
+    "modeChanged": {
+      "en": "Guidance changed. Breathe normally, and begin again only when you choose.",
+      "pa": "ਸੇਧ ਬਦਲ ਗਈ ਹੈ। ਆਮ ਸਾਹ ਲਓ ਅਤੇ ਕੇਵਲ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ।"
+    },
+    "selfPacedSelected": {
+      "en": "The timer has stopped. Read the three instructions and practise at your own pace; do not hold while reading.",
+      "pa": "ਸਮੇਂ ਵਾਲੀ ਸੇਧ ਰੁਕ ਗਈ ਹੈ। ਤਿੰਨਾਂ ਹਦਾਇਤਾਂ ਨੂੰ ਪੜ੍ਹੋ ਅਤੇ ਆਪਣੀ ਲੈਅ ਨਾਲ ਅਭਿਆਸ ਕਰੋ; ਪੜ੍ਹਦਿਆਂ ਸਾਹ ਨਾ ਰੋਕੋ।"
+    },
+    "sighStandardPace": {
+      "en": "4–1–8 · timings from a 2026 study",
+      "pa": "੪–੧–੮ · ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਦੇ ਸਮੇਂ"
+    },
+    "sighShorterPace": {
+      "en": "3–1–6 · shorter timing, app adaptation",
+      "pa": "੩–੧–੬ · ਛੋਟਾ ਸਮਾਂ, ਐਪ ਲਈ ਬਦਲਾਅ"
+    },
+    "sighTimingNote": {
+      "en": "The approximate 4–1–8 timing comes from a 2026 study of university language learners. That study used training and an audio guide. Our gentle visual guide is an adaptation, not a clinically tested programme.",
+      "pa": "ਲਗਭਗ ੪–੧–੮ ਦਾ ਸਮਾਂ ਭਾਸ਼ਾ ਸਿੱਖਦੇ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਹੈ। ਉੱਥੇ ਸਿਖਲਾਈ ਅਤੇ ਆਵਾਜ਼ ਵਾਲੀ ਸੇਧ ਵਰਤੀ ਗਈ ਸੀ। ਇੱਥੇ ਸਹਿਜ ਦ੍ਰਿਸ਼ ਸੇਧ ਢਾਲਿਆ ਹੋਇਆ ਰੂਪ ਹੈ; ਇਸ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+    },
+    "sighShorterNote": {
+      "en": "The 3–1–6 timing is an app adaptation. It was not tested in the 2026 study and is not known to work better. Choose your own pace whenever the counts feel uncomfortable.",
+      "pa": "੩–੧–੬ ਦਾ ਸਮਾਂ ਐਪ ਲਈ ਕੀਤਾ ਬਦਲਾਅ ਹੈ। ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਵਿੱਚ ਇਸ ਦੀ ਜਾਂਚ ਨਹੀਂ ਹੋਈ ਅਤੇ ਇਹ ਵਧੀਆ ਅਸਰ ਕਰਦਾ ਹੈ, ਇਸ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਗਿਣਤੀ ਅਸੁਖਾਵੀਂ ਲੱਗੇ ਤਾਂ ਆਪਣੀ ਲੈਅ ਚੁਣੋ।"
+    },
+    "sighPacedNotice": {
+      "en": "The second sip is optional. Breathe out whenever you need to; never hold or force a breath to match the screen.",
+      "pa": "ਦੂਜੀ ਵਾਰ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਲੈਣਾ ਆਪਣੀ ਮਰਜ਼ੀ ਹੈ। ਲੋੜ ਪਵੇ ਤਾਂ ਸਾਹ ਬਾਹਰ ਛੱਡ ਦਿਓ; ਸਕਰੀਨ ਨਾਲ ਚੱਲਣ ਲਈ ਸਾਹ ਨਾ ਰੋਕੋ ਅਤੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ।"
+    },
+    "returnSelfPaced": {
+      "en": "Return to your own pace",
+      "pa": "ਆਪਣੀ ਲੈਅ ਵੱਲ ਮੁੜੋ"
+    },
+    "sighPacedEvidence": {
+      "en": "A 2026 trial in 84 university language learners found less anxiety around learning sessions than learning as usual. It did not compare breathing against an equally supported break. This visual guide and its shorter timing have not been clinically tested.",
+      "pa": "ਭਾਸ਼ਾ ਸਿੱਖ ਰਹੇ ੮੪ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਵਿੱਚ, ਪੜ੍ਹਾਈ ਦੇ ਸੈਸ਼ਨਾਂ ਦੇ ਆਸ-ਪਾਸ ਸਾਹ ਦਾ ਅਭਿਆਸ ਕਰਨ ਵਾਲਿਆਂ ਨੇ ਆਮ ਪੜ੍ਹਾਈ ਵਾਲੇ ਗਰੁੱਪ ਨਾਲੋਂ ਘੱਟ ਚਿੰਤਾ ਦੱਸੀ। ਸਾਹ ਦੇ ਅਭਿਆਸ ਦੀ ਤੁਲਨਾ ਬਰਾਬਰ ਸਮੇਂ ਅਤੇ ਸਹਾਇਤਾ ਵਾਲੇ ਵਿਰਾਮ ਨਾਲ ਨਹੀਂ ਕੀਤੀ ਗਈ। ਇਸ ਦ੍ਰਿਸ਼ ਸੇਧ ਅਤੇ ਛੋਟੀ ਲੈਅ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ।"
+    },
+    "sighInCue": {
+      "en": "Ease in; a small second sip if comfortable.",
+      "pa": "ਹੌਲੀ ਅੰਦਰ; ਸਹਿਜ ਹੋਵੇ ਤਾਂ ਥੋੜ੍ਹਾ ਹੋਰ।"
+    },
+    "sighOutCue": {
+      "en": "Breathe out gently.",
+      "pa": "ਹੌਲੀ ਸਾਹ ਬਾਹਰ ਛੱਡੋ।"
+    },
+    "sighInDetail": {
+      "en": "Through your nose, without strain.",
+      "pa": "ਨੱਕ ਰਾਹੀਂ, ਬਿਨਾਂ ਜ਼ੋਰ ਲਾਏ।"
+    },
+    "sighSipDetail": {
+      "en": "Only if comfortable.",
+      "pa": "ਕੇਵਲ ਜੇ ਸਹਿਜ ਹੋਵੇ।"
+    },
+    "sighOutDetail": {
+      "en": "Gently, through your mouth or nose.",
+      "pa": "ਮੂੰਹ ਜਾਂ ਨੱਕ ਰਾਹੀਂ, ਸਹਿਜ ਨਾਲ।"
+    },
+    "phaseSecondsOne": {
+      "en": "{seconds} second {label}",
+      "pa": "{label} · {seconds} ਸਕਿੰਟ"
+    },
+    "phaseAccessibleOne": {
+      "en": "{label}, {seconds} second",
+      "pa": "{label}, {seconds} ਸਕਿੰਟ"
     }
   },
   "sourceSha256": {
-    "box.json": "7ee8b5f5dd8267f9bd00e5568434b11bbccf750525706439b2742c8ebf7f50b2",
-    "cyclic-sigh.json": "589954db20f471e3ce025cd2ac1e2a9c6641bb6aa4a5315f87005693c50b02d3",
+    "box.json": "3d98eee9dc98bca8c49b28d272b96e568d23e07fe4528840abc0e7dcd4b39617",
+    "cyclic-sigh.json": "31c59703f0c0078f72dac87ef3cb9afadc485650b740ca247a96f94166be832c",
     "even.json": "342be4f330a205654f7a7467f42c85c61e94abd72dacb3628b4167971be86e46",
-    "interface.json": "bcbad5fad3ffed02715b021424e76a01a5d4bc4357e652a14699d847ad0a27fc",
+    "interface.json": "18cd3c37ddb67307a18a64af36e470d743829cabeb67fe1cc4ba26955974949c",
     "longer-exhale.json": "0c6d49d69e79088415e739d32b35d1b6d8937e16179230240225b7bd395b9395"
   }
 });
