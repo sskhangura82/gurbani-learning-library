@@ -1,4 +1,4 @@
-/* Silent on-screen guidance. Patterns are allowlisted; all state is transient. */
+/* Silent on-screen guidance. Authored practice data is validated before compilation. */
 (() => {
   'use strict';
   const contract = window.GLP_BREATHING;
@@ -7,18 +7,36 @@
   const $ = id => document.getElementById(id);
   const stage = $('pacer-stage'), card = $('pacer-card'), orb = $('pacer-orb'), dot = $('box-dot');
   const phase = $('phase'), detail = $('phase-detail'), count = $('phase-count'), state = $('breathing-state');
-  const start = $('breathing-start'), pause = $('breathing-pause'), stop = $('breathing-stop');
-  const patternSelect = $('breathing-pattern'), paceSelect = $('breathing-pace'), motion = $('show-motion');
-  const patternButtons = [...document.querySelectorAll('[data-pattern].practice-choice')];
+  const start = $('breathing-start'), pause = $('breathing-pause'), stop = $('breathing-stop'), next = $('breathing-next');
+  const patternSelect = $('breathing-pattern'), paceSelect = $('breathing-pace'), motion = $('show-motion'), languageSelect = $('breathing-language');
+  if (!next || !languageSelect || !$('manual-notice')) return;
+  const patternButtons = createChoices();
   const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const notes = Object.freeze({
-    even: Object.freeze({description: 'Give the in-breath and out-breath equal space, with no holding.', evidence: 'Researchers have studied this rhythm. Changes in heart-rate variability do not guarantee that you will feel calmer.'}),
-    'longer-exhale': Object.freeze({description: 'Let the out-breath take a little longer, without pushing the air out.', evidence: 'This is another studied rhythm. A longer out-breath is an option, not a requirement or a promise of greater benefit.'}),
-    box: Object.freeze({description: 'Four equal phases: breathe in, hold, breathe out, hold. The holds are always optional.', evidence: 'A small 2026 laboratory trial found less stress reactivity with box breathing. That does not establish lasting benefits or an ideal pattern for everyone.'})
-  });
-  const phaseNames = Object.freeze({in: 'In', out: 'Out', 'hold-in': 'Hold', 'hold-out': 'Hold'});
-  let pattern = contract.getPattern(), running = false, animation = null, startedAt = 0, lastTick = 0, lastPhase = '', lastSecond = -1;
+  const requestedLanguage = new URL(window.location.href).searchParams.get('lang');
+  let language = contract.languages.includes(requestedLanguage) ? requestedLanguage : 'en';
+  let practice = contract.getPractice(), pattern = contract.getPattern();
+  let running = false, animation = null, startedAt = 0, lastTick = 0, lastPhase = '', lastSecond = -1, instruction = 0;
   let sequence = [];
+  const local = value => value[language];
+  const ui = (key, values = {}) => local(contract.ui[key]).replace(/\{([a-z]+)\}/g, (match, name) => Object.hasOwn(values, name) ? String(values[name]) : match);
+  const isManual = () => practice.mode === 'manual';
+
+  function createChoices() {
+    const options = [], buttons = [];
+    for (const id of contract.practiceIds) {
+      const record = contract.getPractice(id), hasHolds = record.phases.some(part => part.kind.startsWith('hold'));
+      const option = document.createElement('option'); option.value = id; option.textContent = record.name.en; options.push(option);
+      const button = document.createElement('button'), symbol = document.createElement('span'), copy = document.createElement('span');
+      button.type = 'button'; button.className = 'practice-choice'; button.dataset.pattern = id; button.setAttribute('aria-pressed', String(id === contract.spec.id));
+      symbol.className = 'choice-symbol' + (hasHolds ? ' box-symbol' : ''); symbol.setAttribute('aria-hidden', 'true');
+      symbol.textContent = record.mode === 'manual' ? '↝' : hasHolds ? '□' : '◯';
+      const name = document.createElement('strong'), summary = document.createElement('small'), note = document.createElement('span');
+      note.className = 'choice-note'; copy.append(name, summary, note); button.append(symbol, copy); buttons.push(button);
+    }
+    document.querySelector('.practice-choices').replaceChildren(...buttons);
+    patternSelect.replaceChildren(...options); patternSelect.value = contract.spec.id;
+    return buttons;
+  }
 
   function cancelFrame() {
     if (animation !== null) window.cancelAnimationFrame(animation);
@@ -26,135 +44,179 @@
   }
 
   function setMotion() {
-    motion.disabled = preference.matches;
+    motion.disabled = preference.matches || isManual();
     $('motion-note').hidden = !preference.matches;
-    stage.dataset.motion = motion.checked && !preference.matches ? 'on' : 'off';
+    stage.dataset.motion = motion.checked && !preference.matches && !isManual() ? 'on' : 'off';
   }
 
-  function finish(message = 'Stopped. Return to your normal breathing whenever you choose.', paused = false) {
-    running = false;
-    cancelFrame();
-    lastPhase = ''; lastSecond = -1;
+  function finish(messageKey = 'stoppedStatus', paused = false) {
+    running = false; cancelFrame();
+    lastPhase = ''; lastSecond = -1; instruction = 0;
     stage.dataset.state = paused ? 'paused' : 'ready';
     delete stage.dataset.phase;
     orb.style.transform = 'scale(.66)';
     dot.setAttribute('cx', '7'); dot.setAttribute('cy', '7');
-    phase.textContent = paused ? 'Breathe naturally' : 'Ready when you are';
-    detail.textContent = paused ? 'Restart when comfortable' : 'No need to follow a pace';
+    phase.textContent = ui(paused ? 'pausedPhase' : 'readyPhase');
+    detail.textContent = ui(paused ? 'pausedDetail' : 'readyDetail');
     count.textContent = '';
     sequence.forEach(item => item.removeAttribute('aria-current'));
-    start.hidden = false;
-    start.textContent = paused ? 'Restart breathing guide' : 'Begin breathing guide';
-    pause.hidden = true; stop.hidden = !paused;
-    state.textContent = message;
+    start.hidden = false; start.textContent = ui(paused ? 'restart' : 'begin');
+    pause.hidden = true; stop.hidden = !paused; next.hidden = true;
+    state.textContent = ui(messageKey);
   }
 
   function focusView(enabled) {
     root.dataset.focusGuide = enabled ? 'on' : 'off';
     $('focus-guide').setAttribute('aria-pressed', String(enabled));
-    $('focus-guide').textContent = enabled ? 'Leave focus view' : 'Focus view';
+    $('focus-guide').textContent = ui(enabled ? 'leaveFocus' : 'focus');
   }
 
-  function updatePattern(message) {
-    finish(message || 'Ready. Begin this pattern only while it feels comfortable.');
+  function phaseSummary(record, descriptor) {
+    if (record.mode === 'manual') return ui('manualPace');
+    return descriptor.phases.map(part => ui('phaseSeconds', {seconds: part.durationMs / 1000, label: local(part.shortLabels).toLocaleLowerCase(language)})).join(' · ')
+      + ' · ' + ui(descriptor.hasHolds ? 'includesHolds' : 'noHolds');
+  }
+
+  function translateChoices() {
+    pause.textContent = ui('pause'); stop.textContent = ui('stop'); $('skip-holds').textContent = ui('skipHolds');
+    focusView(root.dataset.focusGuide === 'on');
+    paceSelect.querySelector('[value="standard"]').textContent = ui('standardPace');
+    paceSelect.querySelector('[value="shorter"]').textContent = ui('shorterPace');
+    document.querySelector('.practice-choices').setAttribute('aria-label', ui('patternsLabel'));
+    for (const button of patternButtons) {
+      const record = contract.getPractice(button.dataset.pattern);
+      const descriptor = record.mode === 'paced' ? contract.getPattern(record.id) : null;
+      button.querySelector('strong').textContent = local(record.name);
+      button.querySelector('small').textContent = phaseSummary(record, descriptor);
+      button.querySelector('.choice-note').textContent = local(record.choiceNote);
+    }
+    for (const option of patternSelect.options) {
+      const record = contract.getPractice(option.value);
+      const hasHolds = record.phases.some(part => part.kind.startsWith('hold'));
+      option.textContent = local(record.name) + ' · ' + (record.mode === 'manual' ? ui('manualPace') : ui(hasHolds ? 'includesHolds' : 'noHolds'));
+    }
+    for (const link of document.querySelectorAll('a[href]')) {
+      const url = new URL(link.getAttribute('href'), window.location.href);
+      if (url.origin !== window.location.origin || !url.pathname.endsWith('/meditation.html')) continue;
+      if (language === 'pa') url.searchParams.set('lang', 'pa'); else url.searchParams.delete('lang');
+      link.setAttribute('href', 'meditation.html' + url.search + url.hash);
+    }
+  }
+
+  function updatePattern(messageKey = 'selectedStatus') {
+    finish(messageKey);
     try {
-      pattern = contract.getPattern(patternSelect.value, paceSelect.value);
+      if (!contract.languages.includes(languageSelect.value)) throw new RangeError('Unsupported language.');
+      practice = contract.getPractice(patternSelect.value);
+      pattern = practice.mode === 'paced' ? contract.getPattern(practice.id, paceSelect.value) : null;
     } catch {
-      start.disabled = true;
-      state.textContent = 'Choose one of the available patterns and paces before beginning.';
+      start.disabled = true; next.hidden = true;
+      state.textContent = ui('unavailable');
       return;
     }
-    start.disabled = false;
-    stage.dataset.pattern = pattern.id;
-    $('pattern-title').textContent = pattern.name;
-    $('pattern-description').textContent = notes[pattern.id].description;
-    $('pattern-evidence').textContent = notes[pattern.id].evidence;
-    $('hold-notice').hidden = !pattern.hasHolds;
-    start.setAttribute('aria-describedby', pattern.hasHolds ? 'comfort caution hold-notice' : 'comfort caution');
-    $('skip-holds').hidden = !pattern.hasHolds;
-    patternButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.pattern === pattern.id)));
-    $('pace-label').textContent = pattern.phases.map(part => `${part.durationMs / 1000} seconds ${phaseNames[part.kind].toLowerCase()}`).join(' · ') + (pattern.hasHolds ? ' · Includes holds' : ' · No holds');
-    $('pace-adaptation').textContent = pattern.adapted
-      ? 'Shorter phases are a comfort adaptation, not the exact timing tested in the comparison study. Stop if this still feels strained.'
-      : 'The standard timings have been studied. No single pace suits everyone.';
-    $('phase-sequence').replaceChildren(...pattern.phases.map(part => {
-      const item = document.createElement('li'), duration = document.createElement('span');
-      item.append(document.createTextNode(phaseNames[part.kind] + ' '));
-      duration.textContent = part.durationMs / 1000 + 's'; item.append(duration);
-      if (part.kind === 'hold-in') item.setAttribute('aria-label', 'Hold after inhaling, ' + part.durationMs / 1000 + ' seconds');
-      if (part.kind === 'hold-out') item.setAttribute('aria-label', 'Hold after exhaling, ' + part.durationMs / 1000 + ' seconds');
+    start.disabled = false; paceSelect.disabled = isManual();
+    stage.dataset.pattern = practice.id; stage.dataset.mode = practice.mode; card.dataset.mode = practice.mode;
+    $('pattern-title').textContent = local(practice.name);
+    $('pattern-description').textContent = local(practice.description);
+    $('pattern-evidence').textContent = local(practice.evidence);
+    const hasHolds = Boolean(pattern?.hasHolds);
+    $('hold-notice').hidden = !hasHolds; $('manual-notice').hidden = !isManual();
+    $('manual-notice').textContent = ui('manualNotice');
+    start.setAttribute('aria-describedby', 'comfort caution' + (hasHolds ? ' hold-notice' : isManual() ? ' manual-notice' : ''));
+    $('skip-holds').hidden = !hasHolds;
+    patternButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.pattern === practice.id)));
+    $('pace-label').textContent = phaseSummary(practice, pattern);
+    $('pace-adaptation').textContent = pattern?.adapted ? ui('shorterNote') : local(practice.adaptation);
+    $('phase-sequence').setAttribute('aria-label', ui(isManual() ? 'manualSequence' : 'patternSeconds'));
+    const sourceLink = $('practice-source-link');
+    if (sourceLink) { sourceLink.href = 'practice-sources.html#' + practice.sourceIds[0]; sourceLink.textContent = ui('sourceLink'); }
+    $('phase-sequence').replaceChildren(...practice.phases.map((part, index) => {
+      const item = document.createElement('li');
+      if (isManual()) {
+        const title = document.createElement('strong'), description = document.createElement('span');
+        title.textContent = local(part.label); description.textContent = local(part.detail); description.className = 'manual-step-detail';
+        item.append(title, description);
+      } else {
+        const duration = document.createElement('span'), seconds = pattern.phases[index].durationMs / 1000;
+        item.append(document.createTextNode(local(part.shortLabel) + ' '));
+        duration.textContent = ui('shortSeconds', {seconds}); item.append(duration);
+        item.setAttribute('aria-label', ui('phaseAccessible', {label: local(part.label), seconds}));
+      }
       return item;
     }));
     sequence = [...$('phase-sequence').children];
+    setMotion();
+  }
+
+  function markInstruction() {
+    const value = contract.manualFrame(instruction, practice);
+    stage.dataset.phase = value.phase;
+    phase.textContent = ui('manualReady'); detail.textContent = local(value.labels);
+    count.textContent = '';
+    sequence.forEach((item, index) => index === value.phaseIndex ? item.setAttribute('aria-current', 'step') : item.removeAttribute('aria-current'));
+    next.textContent = ui(instruction === practice.phases.length - 1 ? 'firstInstruction' : 'nextInstruction');
+    // This is instructional emphasis, not a physiological timing cue. The complete sequence stays visible.
+    state.textContent = ui('manualRunningStatus');
   }
 
   function render(now) {
     if (!running) return;
-    // A suspended or stalled screen must never jump into a missed hold.
-    if (now - lastTick > 1500) {
-      finish('The guide stopped after an interruption. Breathe naturally, then begin again if you choose.');
-      return;
-    }
+    // A suspended or stalled screen must never jump into a missed hold or instruction.
+    if (now - lastTick > 1500) { finish('interruption'); return; }
     lastTick = now;
-    const value = contract.frame(now - startedAt, pattern);
-    stage.dataset.phase = value.phase;
-    if (stage.dataset.motion === 'on') {
-      orb.style.transform = 'scale(' + value.scale.toFixed(5) + ')';
-      if (pattern.id === 'box') {
-        dot.setAttribute('cx', String(7 + 86 * value.boxX));
-        dot.setAttribute('cy', String(7 + 86 * value.boxY));
+    if (!isManual()) {
+      const value = contract.frame(now - startedAt, pattern);
+      stage.dataset.phase = value.phase;
+      if (stage.dataset.motion === 'on') {
+        orb.style.transform = 'scale(' + value.scale.toFixed(5) + ')';
+        if (pattern.hasHolds) { dot.setAttribute('cx', String(7 + 86 * value.boxX)); dot.setAttribute('cy', String(7 + 86 * value.boxY)); }
       }
-    }
-    if (lastSecond !== value.remainingSeconds) {
-      count.textContent = String(value.remainingSeconds);
-      lastSecond = value.remainingSeconds;
-    }
-    if (lastPhase !== value.phase) {
-      phase.textContent = value.label;
-      detail.textContent = value.phase.startsWith('hold') ? 'Only while comfortable' : value.phase === 'in' ? 'A gentle, ordinary breath' : 'Let the air leave gently';
-      sequence.forEach((item, index) => index === value.phaseIndex ? item.setAttribute('aria-current', 'step') : item.removeAttribute('aria-current'));
-      lastPhase = value.phase;
+      if (lastSecond !== value.remainingSeconds) { count.textContent = String(value.remainingSeconds); lastSecond = value.remainingSeconds; }
+      if (lastPhase !== value.phase) {
+        phase.textContent = local(value.labels); detail.textContent = local(value.details);
+        sequence.forEach((item, index) => index === value.phaseIndex ? item.setAttribute('aria-current', 'step') : item.removeAttribute('aria-current'));
+        lastPhase = value.phase;
+      }
     }
     animation = window.requestAnimationFrame(render);
   }
 
-  motion.checked = !preference.matches; setMotion();
+  languageSelect.value = language; root.lang = language; root.dataset.language = language;
+  motion.checked = !preference.matches;
   motion.addEventListener('change', setMotion);
   preference.addEventListener('change', () => { if (preference.matches) motion.checked = false; setMotion(); });
-  patternSelect.disabled = false; paceSelect.disabled = false; $('focus-guide').disabled = false;
+  patternSelect.disabled = false; paceSelect.disabled = false; languageSelect.disabled = false; $('focus-guide').disabled = false;
   patternButtons.forEach(button => {
     button.disabled = false;
-    button.addEventListener('click', () => {
-      patternSelect.value = button.dataset.pattern;
-      updatePattern('Pattern changed. The guide is stopped; begin again when comfortable.');
-    });
+    button.addEventListener('click', () => { patternSelect.value = button.dataset.pattern; updatePattern('patternChanged'); });
   });
-  patternSelect.addEventListener('change', () => updatePattern('Pattern changed. The guide is stopped; begin again when comfortable.'));
-  paceSelect.addEventListener('change', () => updatePattern('Pace changed. The guide is stopped; begin again when comfortable.'));
+  patternSelect.addEventListener('change', () => updatePattern('patternChanged'));
+  paceSelect.addEventListener('change', () => updatePattern('paceChanged'));
+  languageSelect.addEventListener('change', () => {
+    if (!contract.languages.includes(languageSelect.value)) { finish('unavailable'); start.disabled = true; return; }
+    language = languageSelect.value; root.lang = language; root.dataset.language = language;
+    translateChoices(); updatePattern('languageChanged');
+  });
   $('focus-guide').addEventListener('click', () => { focusView(root.dataset.focusGuide !== 'on'); card.scrollIntoView({block: 'start', behavior: 'instant'}); });
   $('skip-holds').addEventListener('click', () => {
-    patternSelect.value = 'even'; paceSelect.value = 'shorter';
-    updatePattern('Switched to even breathing: 4 seconds in, 4 out, with no holds. Breathe normally; begin again only if you choose.');
-    start.focus({preventScroll: true});
+    patternSelect.value = 'even'; paceSelect.value = 'shorter'; updatePattern('noHoldsSelected'); start.focus({preventScroll: true});
   });
   start.addEventListener('click', () => {
     if (running || document.hidden || start.disabled) return;
-    running = true;
-    startedAt = performance.now(); lastTick = startedAt; lastPhase = ''; lastSecond = -1;
-    stage.dataset.state = 'running';
-    start.hidden = true; pause.hidden = false; stop.hidden = false;
+    running = true; startedAt = performance.now(); lastTick = startedAt; lastPhase = ''; lastSecond = -1; instruction = 0;
+    stage.dataset.state = 'running'; start.hidden = true; pause.hidden = false; stop.hidden = false; next.hidden = !isManual();
     $('guide-settings').open = false;
-    state.textContent = 'Follow only while comfortable. Stop or pause whenever you choose.';
-    // On a phone, bring the cue and its adjacent Stop/no-hold controls together
-    // into view; the longer preparation copy must not push Stop below the screen.
+    state.textContent = ui(isManual() ? 'manualRunningStatus' : 'runningStatus');
+    if (isManual()) markInstruction();
+    // On a phone, keep the cue and its adjacent exit controls together in view.
     (window.matchMedia('(max-width: 850px)').matches ? stage : card).scrollIntoView({block: 'start', behavior: 'instant'});
-    stop.focus({preventScroll: true});
-    render(startedAt);
+    stop.focus({preventScroll: true}); render(startedAt);
   });
-  pause.addEventListener('click', () => {
-    finish('Guide paused. Breathe normally. Restart begins with a fresh in-breath, never halfway through a hold.', true);
-    start.focus({preventScroll: true});
+  next.addEventListener('click', () => {
+    if (!running || !isManual()) return;
+    instruction = (instruction + 1) % practice.phases.length; markInstruction();
   });
+  pause.addEventListener('click', () => { finish(isManual() ? 'manualPausedStatus' : 'pausedStatus', true); start.focus({preventScroll: true}); });
   stop.addEventListener('click', () => { finish(); start.focus({preventScroll: true}); });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
@@ -162,16 +224,16 @@
     if (root.dataset.focusGuide === 'on') focusView(false);
   });
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden && (running || stage.dataset.state === 'paused')) finish('Stopped when this page was hidden. Begin again only if you choose.');
+    if (document.hidden && (running || stage.dataset.state === 'paused')) finish('hidden');
   });
-  window.addEventListener('pagehide', () => finish('Stopped when you left this page. Begin again only if you choose.'));
-  window.addEventListener('pageshow', event => { if (event.persisted) finish('Ready. Begin again only if you choose.'); });
+  window.addEventListener('pagehide', () => finish('left'));
+  window.addEventListener('pageshow', event => { if (event.persisted) finish('returned'); });
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(entries => {
       if (!running || entries.every(entry => entry.isIntersecting)) return;
       const bounds = stage.getBoundingClientRect();
-      if (bounds.bottom <= 0 || bounds.top >= window.innerHeight) finish('The guide stopped when it moved off screen. Breathe normally; begin again if you choose.');
+      if (bounds.bottom <= 0 || bounds.top >= window.innerHeight) finish('offscreen');
     }).observe(stage);
   }
-  updatePattern('Ready. The guide is silent and saves nothing.');
+  translateChoices(); updatePattern('readyStatus');
 })();

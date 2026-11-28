@@ -1,4 +1,5 @@
 import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';import crypto from 'node:crypto';
+import {meditationReviewR2Scope} from './helpers/meditation-review-r2-scope.mjs';
 const root=new URL('../',import.meta.url),source=fs.readFileSync(new URL('sw.js',root),'utf8'),scope='https://example.test/gurbani/';
 // Frozen prior release inventory from e0a6cff22771d42ce3a2fe91ad96863daae214ed.
 // Keep the independently enumerated URLs in the test: deriving only a count
@@ -97,8 +98,13 @@ const openCollections=['./collections/dasam/','./collections/dasam/index.html','
 const originalReaderShells=['./collections/sggs/','./collections/sggs/index.html','./collections/dasam/read.html','./collections/source-reader/reader.css','./collections/source-reader/reader.bundle.mjs'];
 const publicPsychology=['./psychology/intellectual-humility.html','./psychology/attention.html','./psychology/emotion-regulation.html','./psychology/study.css'];
 const practiceRooms=['./meditation.html','./practice-sources.html','./css/meditation.css','./js/meditation.js'];
-const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms];
+const reviewR2Assets=['./js/breathing-practices.js',
+ './practice-data/breathing/even.json','./practice-data/breathing/longer-exhale.json',
+ './practice-data/breathing/box.json','./practice-data/breathing/cyclic-sigh.json','./practice-data/breathing/interface.json',
+ './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json'];
+const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets];
 const expected=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]),version=source.match(/const VERSION="([^"]+)";/)[1];
+await meditationReviewR2Scope();
 assert.equal(new Set(requiredAssets).size,requiredAssets.length,'Release inventory contains no duplicate URLs');
 assert.deepEqual(Object.keys(expected).sort(),[...requiredAssets].sort(),'The complete prior release, bundled Knowledge and Daily shell must remain present');
 assert.ok(!Object.keys(expected).some(name=>/^\.\/hukamnama\/(events|sources|receipts)\//.test(name)),'Dynamic Daily records must never be frozen into the shell');
@@ -135,4 +141,4 @@ for(const relative of ['private-library','private-library/','private-library/ind
  assert.equal(privateIntercepted,false,'Private request must bypass even a stale public cache: '+relative);
 }
 let bad=harness(true);bad.events.install({waitUntil:p=>pending=p});await assert.rejects(pending,/hash mismatch/);assert.deepEqual(bad.calls.filter(x=>x.deleted),[{deleted:'glp-static:'+scope+':'+version}],'A failed install requests deletion only of its candidate cache, never the previous release');assert.ok(!bad.calls.includes('skip'));assert.ok(!bad.calls.includes('claim'));
-const result={environment:'Node service-worker simulation; not a physical offline test',checks:['Exact prior 85-asset inventory plus bundled library, Knowledge, Daily, Farid, Explore, and five open collection entries; every on-disk and cached body hash and release URL checked','Every installation fetch bypasses stale HTTP cache','No automatic skipWaiting on install','Activation removes only this app scope caches','Only explicit update message activates','Reader serves exact cached bytes','Cross-origin requests untouched','Private requests bypass public cache, including encoded paths','Corrupted installation rejects, deletes only the candidate cache and never activates; actual prior-worker preservation is separately browser-tested'].map(name=>({name,status:'PASS'}))};fs.writeFileSync(new URL('evidence/service-worker-verification.json',root),JSON.stringify(result,null,2));console.log(JSON.stringify({total:result.checks.length,status:'PASS'}));
+const result={environment:'Node service-worker simulation; not a physical offline test',checks:['Exact prior 85-asset inventory plus all independently enumerated library, study, room and nine R2 additions; every on-disk and cached body hash and release URL checked','Every installation fetch bypasses stale HTTP cache','No automatic skipWaiting on install','Activation removes only this app scope caches','Only explicit update message activates','Reader serves exact cached bytes','Cross-origin requests untouched','Private requests bypass public cache, including encoded paths','Corrupted installation rejects, deletes only the candidate cache and never activates; actual prior-worker preservation is separately browser-tested'].map(name=>({name,status:'PASS'}))};fs.mkdirSync(new URL('evidence/meditation-review-r2/contracts/',root),{recursive:true});fs.writeFileSync(new URL('evidence/meditation-review-r2/contracts/service-worker-verification.json',root),JSON.stringify(result,null,2));console.log(JSON.stringify({total:result.checks.length,status:'PASS'}));

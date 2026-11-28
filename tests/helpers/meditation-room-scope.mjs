@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {beforeMeditationReviewR2} from './meditation-review-r2-scope.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const MEDITATION_ROOM_BASE = 'cfded3e2186c1f6e325d135f1fa62da1f03d34bb';
@@ -56,6 +57,7 @@ async function verifyWorker(current, readFile) {
 }
 
 export async function meditationRoomScope({readFile = read} = {}) {
+  ({readFile} = await beforeMeditationReviewR2({readFile}));
   const record = JSON.parse(await readFile(MEDITATION_ROOM_RECORD));
   assert.equal(record.schema, 'glp.meditation-breathing.change-scope.v1');
   assert.equal(record.base, MEDITATION_ROOM_BASE);

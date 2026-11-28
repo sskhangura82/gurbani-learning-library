@@ -1,0 +1,69 @@
+{
+  "schema": "glp.gurmat-breath.browser-check.v1",
+  "checkedAt": "2026-11-28T15:20:28.833Z",
+  "checks": [
+    {
+      "name": "All five bilingual lessons render with scripts disabled",
+      "status": "passed"
+    },
+    {
+      "name": "Every Gurmukhi text node has Punjabi language metadata",
+      "status": "passed"
+    },
+    {
+      "name": "No horizontal overflow at 1440px",
+      "status": "passed"
+    },
+    {
+      "name": "No horizontal overflow at 768px",
+      "status": "passed"
+    },
+    {
+      "name": "No horizontal overflow at 390px",
+      "status": "passed"
+    },
+    {
+      "name": "No horizontal overflow at 320px",
+      "status": "passed"
+    },
+    {
+      "name": "Full Ang 1343 context opens without scripting and includes both Rahao lines",
+      "status": "passed"
+    },
+    {
+      "name": "All 23 concordance rows are accessible through native disclosure",
+      "status": "passed"
+    },
+    {
+      "name": "Stable lesson anchor navigation works without scripting",
+      "status": "passed"
+    },
+    {
+      "name": "Only the local page and stylesheet are requested; no page errors",
+      "status": "passed"
+    }
+  ],
+  "requests": [
+    "/gurmat-breath.html",
+    "/css/gurmat-breath.css"
+  ],
+  "errors": [],
+  "screenshots": [
+    "evidence/meditation-review-r2/gurmat/desktop.png",
+    "evidence/meditation-review-r2/gurmat/mobile.png",
+    "evidence/meditation-review-r2/gurmat/mobile-reading.png",
+    "evidence/meditation-review-r2/gurmat/rahao-mobile.png",
+    "evidence/meditation-review-r2/gurmat/concordance-desktop.png"
+  ],
+  "limitations": [
+    "Headless desktop Chromium viewport emulation; not physical iPhone, Safari or VoiceOver validation.",
+    "Script-disabled reading is checked; whole-site offline installation is handled by integration tests.",
+    "This verifies source display and navigation, not theological agreement or clinical outcomes."
+  ],
+  "inputSha256": {
+    "gurmat-breath.html": "034f4a7bc4a6e2d29bdd1d135b7e10da0e1ac37b5e7e0d3122370ba7e4163365",
+    "css/gurmat-breath.css": "2dc15e79d1895e61c3cef4e5b2ca64a0858bc413a5d3fb93ce69c4baf73d05bb",
+    "practice-data/gurmat-breath.json": "8e1c408af5a645404bde5658f384b47c5f4a380f00666d4edad38577c6fbd5e8"
+  },
+  "browser": "158.0.8127.0"
+}

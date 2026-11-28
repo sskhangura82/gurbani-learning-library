@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root = path.resolve(fileURLToPath(new URL('../', import.meta.url)));
-const out = path.join(root, 'evidence/meditation-room');
+const out = path.join(root, 'evidence/meditation-review-r2/meditation');
 const inputs = ['meditation.html', 'css/meditation.css', 'js/meditation.js', 'tests/meditation-room.mjs'];
 const report = {
   startedAt: new Date().toISOString(), browser: null, checks: [], runtimeErrors: [], externalRequests: [], screenshots: [],
@@ -52,7 +52,7 @@ async function makePage(options = {}) {
 }
 async function screenshot(page, filename) {
   await page.screenshot({path: path.join(out, filename), fullPage: true});
-  report.screenshots.push('evidence/meditation-room/' + filename);
+  report.screenshots.push('evidence/meditation-review-r2/meditation/' + filename);
 }
 async function assertIdle(page) {
   assert.equal(await page.locator('#natural-attention').getAttribute('data-state'), 'idle');
@@ -99,7 +99,9 @@ try {
   await check('The hub keeps Simran, physiological breathing and modern attention as distinct entrances', async () => {
     const links = await page.locator('.entrances .entrance-link').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')));
     assert.deepEqual(links, ['simran.html', 'breathing.html', '#natural-attention']);
-    assert.match(await page.locator('.entrance-simran').textContent(), /awaiting specialist review/);
+    assert.match(await page.locator('.entrance-simran').textContent(), /Begin with Gurbani/);
+    assert.doesNotMatch(await page.locator('.entrance-simran').textContent(), /awaiting specialist review/);
+    assert.equal(await page.locator('.gurmat-foundation a[href="gurmat-breath.html"]').count(), 1);
     assert.match(await page.locator('#attention-comfort').textContent(), /eyes can stay open.*choose surroundings.*end at any time/s);
     assert.equal(await page.locator('audio, video, iframe').count(), 0);
     await assertIdle(page);
@@ -230,6 +232,52 @@ try {
     await assertIdle(refused);
     await refused.close();
   });
+  await check('Punjabi changes the visible interface, document language and all manual attention steps', async () => {
+    await page.locator('#meditation-language').selectOption('pa');
+    assert.equal(await page.locator('html').getAttribute('lang'),'pa');
+    assert.equal(await page.getByRole('button',{name:'ਧਿਆਨ ਦੀ ਸੇਧ ਸ਼ੁਰੂ ਕਰੋ',exact:true}).count(),1);
+    assert.match(await page.locator('.gurmat-foundation').innerText(),/ਗੁਰਬਾਣੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ/);
+    assert.doesNotMatch(await page.locator('.gurmat-foundation').innerText(),/Begin with Gurbani/);
+    assert.equal(await page.locator('.entrance-breathing a').getAttribute('href'),'breathing.html?lang=pa');
+    for(const anchor of ['breath','surroundings']){
+      await page.locator('input[value="'+anchor+'"]').check();
+      await page.locator('#attention-start').click();
+      for(let i=0;i<5;i++){
+        const visible=await page.locator('#attention-panel').innerText();
+        assert.match(visible,/[\u0a00-\u0a7f]/);
+        assert.doesNotMatch(visible,/Arrive|Continue|Finish|Breathe|attention/);
+        const heading=await page.locator('#attention-heading').textContent();
+        await page.clock.runFor(10000);
+        assert.equal(await page.locator('#attention-heading').textContent(),heading);
+        await page.locator('#attention-next').click();
+      }
+      await assertIdle(page);
+    }
+  });
+  await check('Changing language ends active guidance; a new start uses the chosen language without retaining progress',async()=>{
+    await page.locator('#attention-start').click();
+    await page.locator('#attention-next').click();
+    await page.locator('#meditation-language').selectOption('en');
+    await assertIdle(page);
+    assert.match(await page.locator('#attention-state').textContent(),/language changed/);
+    await page.locator('#attention-start').click();
+    assert.equal(await page.locator('#attention-heading').textContent(),'Arrive as you are.');
+    await page.locator('#attention-end').click();
+    await page.locator('#meditation-language').selectOption('pa');
+    for(const width of [320,390,820]){
+      await page.setViewportSize({width,height:844});
+      assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);
+      assert.ok((await page.locator('#meditation-language').boundingBox()).height>=44);
+      await page.locator('#attention-start').click();
+      await page.locator('#attention-next').click();
+      assert.ok((await page.locator('#attention-end').boundingBox()).height>=44);
+      if(width===390)await screenshot(page,'attention-punjabi-390.png');
+      await page.locator('#attention-end').click();
+    }
+    await page.setViewportSize({width:1440,height:1000});
+    await screenshot(page,'room-punjabi-1440.png');
+    await page.locator('#meditation-language').selectOption('en');
+  });
   await check('The guide performs no persistence or data fetch, creates no cookies and requests no external resources', async () => {
     for (const item of [page, reduced]) {
       assert.deepEqual(await item.evaluate(() => window.__attentionObservations), {storageReads: 0, storageWrites: 0, fetches: 0, indexedDB: 0});
@@ -249,6 +297,6 @@ try {
   report.failed = report.checks.filter(item => item.status === 'failed').length;
   await fs.mkdir(out, {recursive: true});
   await fs.writeFile(path.join(out, 'report.json'), JSON.stringify(report, null, 2) + '\n');
-  console.log(JSON.stringify({passed: report.passed, failed: report.failed, failures: report.checks.filter(item => item.status === 'failed'), report: 'evidence/meditation-room/report.json'}));
+  console.log(JSON.stringify({passed: report.passed, failed: report.failed, failures: report.checks.filter(item => item.status === 'failed'), report: 'evidence/meditation-review-r2/meditation/report.json'}));
   if (report.failed) process.exitCode = 1;
 }

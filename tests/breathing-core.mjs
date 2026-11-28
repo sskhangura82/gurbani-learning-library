@@ -1,9 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import os from 'node:os';
+import vm from 'node:vm';
+import {createHash} from 'node:crypto';
+import {validatePractice,validateInterface,readCatalogue,renderCatalogue,DATA_DIRECTORY,OUTPUT_FILE} from '../tools/build-breathing-practices.mjs';
 
 const require=createRequire(import.meta.url);
 const core=require('../js/breathing-core.js');
+const compiled=require('../js/breathing-practices.js');
 const close=(actual,expected,tolerance=1e-9)=>assert.ok(Math.abs(actual-expected)<=tolerance,`${actual} is not close to ${expected}`);
 const timings={
  even:{standard:[['in',5000],['out',5000]],shorter:[['in',4000],['out',4000]]},
@@ -137,4 +144,127 @@ test('Exported configuration, phases and frames cannot be mutated',()=>{
    assert.equal(core.getPattern(id,pace),pattern);
   }
  }
+});
+
+test('The generated static catalogue exactly reproduces all source records and their hashes',async()=>{
+ const catalogue=await readCatalogue();
+ assert.equal(await fs.readFile(OUTPUT_FILE,'utf8'),renderCatalogue(catalogue));
+ assert.deepEqual(catalogue.practices.map(practice=>practice.id),['even','longer-exhale','box','cyclic-sigh']);
+ assert.deepEqual(catalogue.languages,['en','pa']);
+ assert.equal(catalogue.schema,'glp.breathing-catalogue.v1');
+ for(const [filename,digest] of Object.entries(compiled.sourceSha256)){
+  assert.equal(createHash('sha256').update(await fs.readFile(path.join(DATA_DIRECTORY,filename))).digest('hex'),digest);
+ }
+ assert.deepEqual(JSON.parse(JSON.stringify(compiled)),catalogue);
+});
+
+test('Practice data rejects absent languages, extra fields, malformed metadata and unresolved sources',()=>{
+ const original=structuredClone(compiled.practices[0]);
+ const mutations=[
+  item=>{item.retentionMs=30000;},
+  item=>{delete item.name.pa;},
+  item=>{item.name.pa='Even breathing';},
+  item=>{item.description.fr='Breathe';},
+  item=>{item.evidence.en='<script>run()</script>';},
+  item=>{item.id='../outside';},
+  item=>{item.id='__proto__';},
+  item=>{item.order=0;},
+  item=>{item.sourceIds=['https://example.test'];},
+  item=>{item.sourceIds=[];},
+  item=>{item.sourceIds=['study-marchant','study-marchant'];},
+  item=>{item.mode='uncontrolled';}
+ ];
+ for(const mutate of mutations){const value=structuredClone(original);mutate(value);assert.throws(()=>validatePractice(value));}
+ assert.throws(()=>validatePractice(original,{filename:'other.json'}),/Filename/);
+ assert.throws(()=>validatePractice(original,{sourceAnchors:new Set()}),/Source anchor/);
+ assert.equal(validatePractice(original,{filename:'even.json',sourceAnchors:new Set(original.sourceIds)}),original);
+});
+
+test('Paced data rejects arbitrary retention, missing phases and unsupported research labels',()=>{
+ const original=structuredClone(compiled.practices.find(item=>item.id==='box'));
+ const mutations=[
+  item=>{item.phases[0].kind='out';},
+  item=>{item.phases[1].kind='top-up';},
+  item=>{item.phases[0].durationMs=4000;},
+  item=>{item.paces[0].durationsMs=[4000,30000,4000,30000];},
+  item=>{item.paces[0].durationsMs[0]=0;},
+  item=>{item.paces[0].durationsMs[0]=3.5;},
+  item=>{item.paces[0].durationsMs[0]=Infinity;},
+  item=>{item.paces[0].durationsMs=[4000,4000];},
+  item=>{item.paces[0].durationsMs=[4000,3000,4000,3000];},
+  item=>{item.paces[0].sourceId='study-unlisted';},
+  item=>{item.paces[1].sourceId='study-marchant';},
+  item=>{item.paces[1].evidenceRelationship='studied-pattern';},
+  item=>{item.paces[1].durationsMs=[4000,4000,4000,4000];},
+  item=>{item.paces.push({id:'custom',durationsMs:[4000,4000,4000,4000],evidenceRelationship:'studied-pattern',sourceId:'study-marchant'});}
+ ];
+ for(const mutate of mutations){const value=structuredClone(original);mutate(value);assert.throws(()=>validatePractice(value));}
+});
+
+test('The interface contract requires both languages and every controller message',()=>{
+ const original={schema:'glp.breathing-interface.v1',languages:[...compiled.languages],messages:structuredClone(compiled.ui)};
+ assert.equal(validateInterface(original),original);
+ for(const mutate of [
+  item=>{delete item.messages.stop;},item=>{item.messages.stop.pa='Stop';},
+  item=>{item.messages.futureClaim={en:'Cures everything',pa:'ਸਭ ਠੀਕ'};},
+  item=>{item.messages.phaseSeconds.pa='ਸਕਿੰਟ';},item=>{item.languages=['en'];}
+ ]){const value=structuredClone(original);mutate(value);assert.throws(()=>validateInterface(value));}
+});
+
+test('The source reader rejects duplicate order values, mismatched filenames and invalid JSON',async()=>{
+ const directory=await fs.mkdtemp(path.join(os.tmpdir(),'glp-breathing-contract-'));
+ try{
+  const files=(await fs.readdir(DATA_DIRECTORY)).filter(filename=>filename.endsWith('.json'));
+  for(const filename of files)await fs.copyFile(path.join(DATA_DIRECTORY,filename),path.join(directory,filename));
+  const even=JSON.parse(await fs.readFile(path.join(directory,'even.json'),'utf8'));
+  const box=JSON.parse(await fs.readFile(path.join(directory,'box.json'),'utf8'));
+  const additional=structuredClone(even);additional.id='test-copy';additional.order=50;
+  await fs.writeFile(path.join(directory,'test-copy.json'),JSON.stringify(additional));
+  const expanded=await readCatalogue({directory});assert.equal(expanded.practices.length,5);assert.equal(expanded.practices.at(-1).id,'test-copy');
+  await fs.rm(path.join(directory,'test-copy.json'));
+  box.order=even.order;await fs.writeFile(path.join(directory,'box.json'),JSON.stringify(box));
+  await assert.rejects(readCatalogue({directory}),/unique/);
+  await fs.copyFile(path.join(DATA_DIRECTORY,'box.json'),path.join(directory,'box.json'));
+  await fs.writeFile(path.join(directory,'extra.json'),JSON.stringify(even));
+  await assert.rejects(readCatalogue({directory}),/Filename/);
+  await fs.rm(path.join(directory,'extra.json'));
+  await fs.writeFile(path.join(directory,'even.json'),'{');
+  await assert.rejects(readCatalogue({directory}),/Invalid JSON/);
+ }finally{await fs.rm(directory,{recursive:true,force:true});}
+});
+
+test('Manual sigh instructions have no invented timing, hold phase or moving-circle prescription',()=>{
+ const practice=core.getPractice('cyclic-sigh');
+ assert.deepEqual(core.practiceIds,['even','longer-exhale','box','cyclic-sigh']);
+ assert.equal(practice.mode,'manual');assert.deepEqual(practice.paces,[]);
+ assert.deepEqual(practice.phases.map(part=>part.kind),['in','top-up','out']);
+ assert.deepEqual(practice.sourceIds,['study-balban']);
+ assert.match(practice.adaptation.en,/did not prescribe seconds.*adaptation.*not been clinically tested/s);
+ assert.throws(()=>core.getPattern('cyclic-sigh'),RangeError);
+ const initial=core.manualFrame(0,practice);
+ for(let step=0;step<3;step++){
+  const value=core.manualFrame(step,practice);
+  assert.equal(value.phase,'instruction');assert.equal(value.phaseIndex,step);
+  assert.equal(value.scale,.84);assert.equal(value.remainingMs,null);assert.equal(value.remainingSeconds,null);
+  assert.ok(Object.isFrozen(value));assert.match(value.labels.pa,/[\u0a00-\u0a7f]/u);
+ }
+ assert.deepEqual(core.manualFrame(0,practice),initial,'Reading later instructions must not mutate the first instruction.');
+ for(const step of [-1,3,NaN,Infinity,0.5,'1',null])assert.throws(()=>core.manualFrame(step,practice),RangeError);
+ for(const invalid of [{...practice},core.getPractice('box'),{},null])assert.throws(()=>core.manualFrame(0,invalid),RangeError);
+ for(const mutate of [
+  item=>{item.paces=[{id:'standard',durationsMs:[4000,2000,6000],evidenceRelationship:'studied-pattern',sourceId:'study-balban'}];},
+  item=>{item.phases[1].kind='hold-in';},item=>{item.phases[0].durationMs=4000;}
+ ]){const value=structuredClone(practice);mutate(value);assert.throws(()=>validatePractice(value));}
+});
+
+test('Practice data and translations are deeply frozen and missing browser data fails closed',async()=>{
+ for(const id of core.practiceIds){
+  const practice=core.getPractice(id);
+  assert.ok(Object.isFrozen(practice)&&Object.isFrozen(practice.name)&&Object.isFrozen(practice.phases)&&Object.isFrozen(practice.phases[0].label));
+  assert.throws(()=>{practice.name.pa='ਬਦਲੋ';},TypeError);
+ }
+ assert.equal(core.getPattern().phases[0].labels.pa,'ਸਾਹ ਅੰਦਰ ਲਓ');
+ const context=vm.createContext({});
+ vm.runInContext(await fs.readFile(new URL('../js/breathing-core.js',import.meta.url),'utf8'),context);
+ assert.equal(context.GLP_BREATHING,null);
 });

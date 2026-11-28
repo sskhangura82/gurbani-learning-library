@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url)),prefix='/glp-review/';
-const out=path.join(root,'evidence/learning-practice');
+const out=path.join(root,'evidence/meditation-review-r2/offline');
 const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8',
  '.mjs':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webmanifest':'application/manifest+json'};
 const report={checkedAt:new Date().toISOString(),engine:'Desktop Chromium',checks:[],runtimeErrors:[],
@@ -34,6 +34,8 @@ async function verifiedReleaseCache(page){
  for(const asset of [
   './library/app.bundle.mjs','./articles/app.bundle.mjs','./knowledge/','./knowledge/index.html',
   './knowledge/style.css','./knowledge/app.bundle.mjs','./knowledge/scripture.json','./knowledge/pilot.json',
+  './js/breathing-practices.js','./gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json',
+  ...['even','longer-exhale','box','cyclic-sigh','interface'].map(name=>'./practice-data/breathing/'+name+'.json'),
   ...['jaap','savaiye','chaupai','anand','rehras','sohila'].map(name=>'./nitnem/data/'+name+'.json')
  ])assert.ok(Object.hasOwn(expected,asset),'Required offline asset: '+asset);
  const rows=[];
@@ -103,6 +105,19 @@ try{
  await page.locator('#breathing-stop').click();
  assert.equal(await page.locator('#pacer-stage').getAttribute('data-state'),'ready');
  report.checks.push({name:'Breathing opens from its cached home link and starts/stops with the network unavailable',status:'PASS'});
+ await page.locator('#breathing-language').selectOption('pa');
+ await page.locator('#breathing-pattern').selectOption('cyclic-sigh');
+ await page.locator('#breathing-start').click();
+ assert.equal(await page.locator('#pacer-stage').getAttribute('data-mode'),'manual');
+ assert.equal(await page.locator('#phase-count').textContent(),'');
+ assert.equal(await page.locator('#phase-sequence li').count(),3);
+ assert.match(await page.locator('#phase-sequence').textContent(),/[\u0a00-\u0a7f]/);
+ await page.locator('#breathing-next').click();
+ assert.equal(await page.locator('#breathing-stop').isVisible(),true);
+ await page.screenshot({path:path.join(out,'cyclic-offline-punjabi-390.png'),fullPage:false});
+ await page.locator('#breathing-stop').click();
+ await page.locator('#breathing-language').selectOption('en');
+ report.checks.push({name:'The generated catalogue and self-paced cyclic-sigh guide work in Punjabi offline without a countdown',status:'PASS'});
  const [roomResponse]=await Promise.all([page.waitForResponse(r=>new URL(r.url()).pathname===prefix+'meditation.html'),page.locator('.tool-header a[href="meditation.html"]').click()]);
  assert.equal(roomResponse.fromServiceWorker(),true);
  await page.locator('#attention-start').click();
@@ -112,6 +127,26 @@ try{
  await page.locator('#attention-end').click();
  assert.equal(await page.locator('#natural-attention').getAttribute('data-state'),'idle');
  report.checks.push({name:'The new room and manually advanced attention guide work offline',status:'PASS'});
+ await page.locator('#meditation-language').selectOption('pa');
+ await page.locator('#attention-start').click();
+ await page.locator('#attention-next').click();
+ assert.match(await page.locator('#attention-instruction').textContent(),/[\u0a00-\u0a7f]/);
+ await page.locator('#attention-end').click();
+ report.checks.push({name:'Punjabi attention instructions and stopping work with the network unavailable',status:'PASS'});
+ const [gurmatResponse]=await Promise.all([page.waitForResponse(r=>new URL(r.url()).pathname===prefix+'gurmat-breath.html'),page.locator('.gurmat-foundation a').click()]);
+ assert.equal(gurmatResponse.fromServiceWorker(),true);
+ assert.equal(await page.locator('script').count(),0);
+ assert.equal(await page.locator('.lesson-section').count(),5);
+ assert.ok(await page.locator('.gurbani-line').count()>115);
+ assert.match(await page.locator('#remembrance').textContent(),/ਸਾਸਿ ਸਾਸਿ/);
+ assert.equal(await page.locator('#rahao [data-quote-kind=focus] [data-line-id=KDKN]').count(),1);
+ assert.equal(await page.locator('#rahao [data-quote-kind=focus] [data-line-id=NP4K]').count(),1);
+ for(const context of await page.locator('.full-context').all())await context.locator('summary').click();
+ assert.equal(await page.locator('[data-quote-kind=context] .gurbani-line').count(),115);
+ assert.match(await page.locator('#concordance').textContent(),/23/);
+ await page.screenshot({path:path.join(out,'gurmat-offline-390.png'),fullPage:false});
+ report.checks.push({name:'All five bilingual Gurmat lessons,115 exact context rows,both Rahao lines and23references remain readable offline',status:'PASS'});
+ await page.locator('.lesson-header a[href="meditation.html"]').click();
  const [sourcesResponse]=await Promise.all([page.waitForResponse(r=>new URL(r.url()).pathname===prefix+'practice-sources.html'),page.locator('.room-header a[href="practice-sources.html"]').click()]);
  assert.equal(sourcesResponse.fromServiceWorker(),true);
  for(const id of ['study-marchant','study-mcallister','traditions','natural-attention'])assert.equal(await page.locator('#'+id).count(),1);
