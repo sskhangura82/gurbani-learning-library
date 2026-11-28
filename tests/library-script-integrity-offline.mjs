@@ -24,7 +24,7 @@ const additions=[
  './knowledge/','./knowledge/index.html','./knowledge/style.css',
  './knowledge/app.bundle.mjs','./knowledge/scripture.json','./knowledge/pilot.json',
  './hukamnama/','./hukamnama/index.html','./hukamnama/style.css','./hukamnama/reader.bundle.mjs',
- './salok-farid/','./salok-farid/index.html','./salok-farid/data/library.json','./salok-farid/data/salok-farid.json',
+ './salok-farid/','./salok-farid/index.html','./salok-farid/data/library.json','./salok-farid/data/salok-farid.json','./salok-farid/learning/course.draft.json',
  './collections/dasam/','./collections/dasam/index.html','./collections/collections.css','./psychology/','./psychology/index.html',
  './collections/sggs/','./collections/sggs/index.html','./collections/dasam/read.html',
  './collections/source-reader/reader.css','./collections/source-reader/reader.bundle.mjs'
@@ -121,7 +121,7 @@ try{
  prior=workerSpec(await read('prior','sw.js'));candidate=workerSpec(await read('candidate','sw.js'));
  report.prior=prior;report.candidate=candidate;
  report.testSha256=sha(await fs.readFile(fileURLToPath(import.meta.url)));
- await check('Candidate inventory preserves the prior release, Knowledge/Daily shell and exact Farid source-only additions',async()=>{
+ await check('Candidate inventory preserves the prior release, Knowledge/Daily shell and exact Farid source and teaching additions',async()=>{
   assert.notEqual(candidate.version,prior.version,'A changed release needs a distinct cache version');
   assert.notEqual(candidate.workerSha256,prior.workerSha256);
   assert.equal(Object.keys(prior.expected).length,85,'Frozen prior reference contains the known 85-asset release');
