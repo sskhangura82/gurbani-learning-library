@@ -34,7 +34,7 @@
    if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
    event.preventDefault();setDepth(a.dataset.depth,true);
   }));
-  addEventListener('popstate',()=>{const now=new URLSearchParams(location.search);params.delete('depth');if(now.has('depth'))params.set('depth',now.get('depth'));theme=now.get('theme')==='day'?'day':'night';setDepth(now.get('depth'));});
+  addEventListener('popstate',()=>{const now=new URLSearchParams(location.search);for(const key of [...params.keys()])params.delete(key);now.forEach((value,key)=>params.set(key,value));theme=now.get('theme')==='day'?'day':'night';setDepth(now.get('depth'));});
  }
 
  const query=document.querySelector('[data-search]');
@@ -62,16 +62,23 @@
  const promptText=document.querySelector('[data-prompt-text]');
  const undoButton=document.querySelector('[data-undo]');
  const dialog=document.querySelector('[data-import-dialog]');
- let undo='',pending=null,dirty=false;
+ let undo=null,pending=null,dirty=false;
  const say=message=>{status.textContent=message;};
  const choosePrompt=()=>{promptText.textContent=selector.options[selector.selectedIndex].dataset.prompt;};
+ const snapshot=()=>({writing:writing.value,prompt:promptText.textContent,dirty});
+ const restorePrompt=text=>{
+  const existing=[...selector.options].find(option=>option.dataset.prompt===text);
+  if(existing){selector.value=existing.value;}
+  else{const option=document.createElement('option');option.value='imported';option.textContent=t('Saved prompt','ਰੱਖਿਆ ਹੋਇਆ ਸਵਾਲ');option.dataset.prompt=text;selector.querySelector('[value="imported"]')?.remove();selector.append(option);selector.value='imported';}
+  choosePrompt();
+ };
  selector.addEventListener('change',choosePrompt);choosePrompt();
  writing.addEventListener('input',()=>{dirty=Boolean(writing.value);say(t('Writing stays in this tab until you download it.','ਲਿਖਤ ਡਾਊਨਲੋਡ ਕਰਨ ਤੱਕ ਇਸ ਟੈਬ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।'));});
  addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
  document.querySelector('[data-clear-writing]').addEventListener('click',()=>{
-  undo=writing.value;writing.value='';dirty=false;undoButton.disabled=!undo;say(t('Cleared. Undo is available until another clear or import.','ਸਾਫ਼ ਹੋ ਗਿਆ। ਅਗਲੀ ਸਫ਼ਾਈ ਜਾਂ ਆਯਾਤ ਤੱਕ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।'));writing.focus();
+  undo=snapshot();writing.value='';dirty=false;undoButton.disabled=!undo.writing;say(t('Cleared. Undo is available until another clear or import.','ਸਾਫ਼ ਹੋ ਗਿਆ। ਅਗਲੀ ਸਫ਼ਾਈ ਜਾਂ ਆਯਾਤ ਤੱਕ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।'));writing.focus();
  });
- undoButton.addEventListener('click',()=>{writing.value=undo;undo='';dirty=Boolean(writing.value);undoButton.disabled=true;say(t('Writing restored.','ਲਿਖਤ ਵਾਪਸ ਆ ਗਈ।'));writing.focus();});
+ undoButton.addEventListener('click',()=>{if(!undo)return;writing.value=undo.writing;restorePrompt(undo.prompt);dirty=undo.dirty;undo=null;undoButton.disabled=true;say(t('Writing and prompt restored.','ਲਿਖਤ ਅਤੇ ਸਵਾਲ ਵਾਪਸ ਆ ਗਏ।'));writing.focus();});
  const download=(format)=>{
   if(!writing.value.trim()){say(t('Write something before downloading.','ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੁਝ ਲਿਖੋ।'));writing.focus();return;}
   const record={schema:'glp.psychology.reflection.v1',createdAt:new Date().toISOString(),language:pa?'pa':'en',prompt:promptText.textContent,writing:writing.value};
@@ -83,8 +90,8 @@
  document.querySelector('[data-download-json]').addEventListener('click',()=>download('json'));
  document.querySelector('[data-download-text]').addEventListener('click',()=>download('txt'));
  const replaceWriting=()=>{
-  if(!pending)return;undo=writing.value;undoButton.disabled=!undo;writing.value=pending.writing;dirty=false;
-  if(pending.prompt){const option=document.createElement('option');option.value='imported';option.textContent=t('Imported prompt','ਆਯਾਤ ਕੀਤਾ ਸਵਾਲ');option.dataset.prompt=pending.prompt;selector.querySelector('[value="imported"]')?.remove();selector.append(option);selector.value='imported';choosePrompt();}
+  if(!pending)return;undo=snapshot();undoButton.disabled=!undo.writing;writing.value=pending.writing;dirty=false;
+  restorePrompt(pending.prompt);
   pending=null;say(t('Reflection opened locally. Nothing was uploaded.','ਵਿਚਾਰ-ਲਿਖਤ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਖੁੱਲ੍ਹ ਗਈ। ਕੁਝ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ।'));writing.focus();
  };
  document.querySelector('[data-import]').addEventListener('change',async event=>{

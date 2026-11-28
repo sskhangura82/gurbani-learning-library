@@ -43,6 +43,10 @@ try{
   await page.locator('[data-depth="study"]').click();assert.equal(await page.locator('[data-depth-section="study"]').isVisible(),true);
   await page.goBack();assert.equal(await page.locator('[data-depth-section="detail"]').isVisible(),true);
   await page.locator('[data-theme-toggle]').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'day');
+  await page.locator('[data-depth="study"]').click();await page.goBack();await page.goBack();
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'night');
+  await page.locator('[data-depth="detail"]').click();assert.notEqual(new URL(page.url()).searchParams.get('theme'),'day');
+  await page.locator('[data-theme-toggle]').click();
   await page.locator('[data-language]').click();assert.equal(await page.locator('html').getAttribute('lang'),'pa');
   assert.equal(await page.locator('[data-depth-section="detail"]').isVisible(),true);assert.equal(await page.locator('html').getAttribute('data-theme'),'day');
   await page.locator('[data-theme-toggle]').click();await page.screenshot({path:path.join(out,'lesson-punjabi-phone.png'),fullPage:true});
@@ -59,6 +63,7 @@ try{
   const before=await page.evaluate(()=>JSON.stringify(Object.entries(localStorage)));
   const writing=page.locator('[data-writing]'),literal='Synthetic reflection <img src=x onerror="window.__injected=true">';
   await writing.fill(literal);await page.selectOption('[data-prompt-select]','1');
+  const originalPrompt=await page.locator('[data-prompt-text]').textContent();
   const downloadPromise=page.waitForEvent('download');await page.locator('[data-download-json]').click();const downloaded=await downloadPromise;
   const record=JSON.parse(await fs.readFile(await downloaded.path(),'utf8'));assert.equal(record.writing,literal);assert.equal(record.schema,'glp.psychology.reflection.v1');
   await page.locator('[data-clear-writing]').click();assert.equal(await writing.inputValue(),'');await page.locator('[data-undo]').click();assert.equal(await writing.inputValue(),literal);
@@ -66,6 +71,10 @@ try{
   await page.locator('[data-import]').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(imported))});await page.locator('[data-import-dialog]').waitFor({state:'visible'});
   await page.locator('[data-import-cancel]').click();assert.equal(await writing.inputValue(),literal);
   await page.locator('[data-import]').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(imported))});await page.locator('[data-import-confirm]').click();assert.equal(await writing.inputValue(),imported.writing);
+  await page.locator('[data-undo]').click();assert.equal(await writing.inputValue(),literal);assert.equal(await page.locator('[data-prompt-text]').textContent(),originalPrompt);
+  const undoDownload=page.waitForEvent('download');await page.locator('[data-download-json]').click();const restoredFile=await undoDownload;
+  const restored=JSON.parse(await fs.readFile(await restoredFile.path(),'utf8'));assert.equal(restored.prompt,originalPrompt);assert.equal(restored.writing,literal);
+  await page.locator('[data-import]').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(imported))});await page.locator('[data-import-confirm]').click();
   assert.equal(await page.evaluate(()=>window.__injected),undefined);assert.equal(await page.locator('[data-prompt-text] script').count(),0);
   await page.locator('[data-import]').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{"schema":"glp.psychology.reflection.v1","writing":"bad","prompt":"x","__proto__":{"polluted":true}}')});assert.match(await page.locator('[data-practice-status]').textContent(),/could not be opened/);assert.equal(await writing.inputValue(),imported.writing);
   await page.locator('[data-import]').setInputFiles({name:'oversize.json',mimeType:'application/json',buffer:Buffer.alloc(200001,32)});assert.match(await page.locator('[data-practice-status]').textContent(),/could not be opened/);
