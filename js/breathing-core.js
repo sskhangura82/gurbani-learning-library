@@ -1,28 +1,34 @@
-/* Silent physiological pacing only. Timings are allowlisted; no sacred text or session state. */
-(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.GLP_BREATHING=api;})(typeof globalThis!=='undefined'?globalThis:this,function(){
+/* Timing and instruction mechanics. Editable practice content lives in the validated catalogue. */
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./breathing-practices.js'));else root.GLP_BREATHING=factory(root.GLP_BREATHING_PRACTICES);})(typeof globalThis!=='undefined'?globalThis:this,function(data){
  'use strict';
-
- const ids=Object.freeze(['even','longer-exhale','box']);
+ if(!data||data.schema!=='glp.breathing-catalogue.v1')return null;
+ const records=new Map(data.practices.map(record=>[record.id,record]));
+ const practiceIds=Object.freeze([...records.keys()]);
+ const ids=Object.freeze(data.practices.filter(record=>record.mode==='paced').map(record=>record.id));
  const paces=Object.freeze(['standard','shorter']);
- const labels=Object.freeze({in:'Breathe in',out:'Breathe out','hold-in':'Hold after inhaling','hold-out':'Hold after exhaling'});
- const definitions={
-  even:{name:'Even breathing',standard:[['in',5],['out',5]],shorter:[['in',4],['out',4]]},
-  'longer-exhale':{name:'Longer exhale',standard:[['in',4],['out',6]],shorter:[['in',3],['out',4]]},
-  box:{name:'Box breathing',standard:[['in',4],['hold-in',4],['out',4],['hold-out',4]],shorter:[['in',3],['hold-in',3],['out',3],['hold-out',3]]}
- };
  const catalogue=new Map();
  for(const id of ids){
-  for(const pace of paces){
-   const definition=definitions[id];
-   const phases=Object.freeze(definition[pace].map(([kind,seconds])=>Object.freeze({kind,durationMs:seconds*1000,label:labels[kind]})));
-   catalogue.set(id+':'+pace,Object.freeze({
-    kind:'physiology-tool',practice:'paced-breathing',id,name:definition.name,pace,
-    adapted:pace==='shorter',hasHolds:id==='box',
+  const record=records.get(id);
+  for(const pace of record.paces){
+   const phases=Object.freeze(record.phases.map((phase,index)=>Object.freeze({
+    kind:phase.kind,durationMs:pace.durationsMs[index],label:phase.label.en,
+    labels:phase.label,shortLabels:phase.shortLabel,details:phase.detail
+   })));
+   catalogue.set(id+':'+pace.id,Object.freeze({
+    kind:'physiology-tool',practice:'paced-breathing',id,name:record.name.en,names:record.name,pace:pace.id,mode:'paced',
+    adapted:pace.evidenceRelationship==='comfort-adaptation',hasHolds:phases.some(phase=>phase.kind.startsWith('hold')),
+    sourceIds:record.sourceIds,evidenceRelationship:pace.evidenceRelationship,
     cycleMs:phases.reduce((total,phase)=>total+phase.durationMs,0),phases
    }));
   }
  }
  const allowed=new Set(catalogue.values());
+ const allowedRecords=new Set(records.values());
+
+ function getPractice(id='even'){
+  if(typeof id!=='string'||!records.has(id))throw new RangeError('Choose an available breathing practice.');
+  return records.get(id);
+ }
 
  function getPattern(id='even',pace='standard'){
   if(typeof id!=='string'||typeof pace!=='string'||!ids.includes(id)||!paces.includes(pace))
@@ -48,9 +54,9 @@
   const scale=phase.kind==='in'?.66+.34*eased:
    phase.kind==='out'?.66+.34*(1-eased):phase.kind==='hold-in'?1:.66;
   const remainingMs=phase.durationMs-phaseElapsed;
-  const value={phase:phase.kind,label:phase.label,scale,phaseIndex,phaseProgress,
+  const value={phase:phase.kind,label:phase.label,labels:phase.labels,details:phase.details,scale,phaseIndex,phaseProgress,
    remainingMs,remainingSeconds:Math.ceil(remainingMs/1000),cycleProgress:cycle/pattern.cycleMs};
-  if(pattern.id==='box'){
+  if(pattern.hasHolds){
    // Clockwise from the top-left corner: in, hold after in, out, hold after out.
    value.boxX=phaseIndex===0?phaseProgress:phaseIndex===1?1:phaseIndex===2?1-phaseProgress:0;
    value.boxY=phaseIndex===0?0:phaseIndex===1?phaseProgress:phaseIndex===2?1:1-phaseProgress;
@@ -58,5 +64,14 @@
   return Object.freeze(value);
  }
 
- return Object.freeze({ids,paces,spec,getPattern,frame});
+ function manualFrame(index=0,practice=getPractice('cyclic-sigh')){
+  if(!allowedRecords.has(practice)||practice.mode!=='manual'||!Number.isSafeInteger(index)||index<0||index>=practice.phases.length)
+   throw new RangeError('Choose an available manual instruction.');
+  const phase=practice.phases[index];
+  return Object.freeze({mode:'manual',phase:'instruction',instructionId:phase.kind,phaseIndex:index,
+   label:phase.label.en,labels:phase.label,detail:phase.detail.en,details:phase.detail,
+   scale:.84,remainingMs:null,remainingSeconds:null});
+ }
+
+ return Object.freeze({ids,paces,spec,getPattern,frame,practiceIds,getPractice,manualFrame,languages:data.languages,ui:data.ui});
 });

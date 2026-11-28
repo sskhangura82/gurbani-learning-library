@@ -13,14 +13,15 @@ import {chromium} from 'playwright';
 const require=createRequire(import.meta.url);
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const core=require('../js/breathing-core.js');
-const out=path.join(root,'evidence/breathing');
+const outRelative='evidence/meditation-review-r2/breathing';
+const out=path.join(root,outRelative);
 const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeErrors:[],requestFailures:[],externalRequests:[],privacyChecks:[],accessibleDescriptions:[],screenshots:[],limitations:[
  'Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.',
  'Lifecycle checks include synthetic visibility/page transition events and an emulated delayed animation frame. Real device suspension still needs acceptance.',
  'Research and traditional-context copy require independent review. Browser tests do not establish clinical efficacy, individual safety or religious authority.',
  'Links are checked for local destinations and named external source addresses. This suite does not establish continuing remote source availability.'
 ]};
-const inputs=['breathing.html','css/breathing.css','js/breathing-core.js','js/breathing.js','meditation.html','practice-sources.html','tests/breathing-browser.mjs'];
+const inputs=['breathing.html','css/breathing.css','js/breathing-practices.js','js/breathing-core.js','js/breathing.js','meditation.html','practice-sources.html','tests/breathing-browser.mjs','tools/build-breathing-practices.mjs',...['even','longer-exhale','box','cyclic-sigh','interface'].map(id=>'practice-data/breathing/'+id+'.json')];
 const contexts=new Set();let server,browser,origin;
 const stage=page=>page.locator('#pacer-stage');
 const phase=page=>page.locator('#phase');
@@ -88,14 +89,15 @@ async function begin(page){await page.locator('#breathing-start').click();assert
 async function stopped(page){
  assert.equal(await stage(page).getAttribute('data-state'),'ready');
  assert.equal(await stage(page).getAttribute('data-phase'),null);
- assert.equal(await phase(page).textContent(),'Ready when you are');
+ const language=await page.locator('html').getAttribute('data-language')||'en';
+ assert.equal(await phase(page).textContent(),core.ui.readyPhase[language]);
  assert.equal(await page.locator('#phase-count').textContent(),'');
  assert.equal(await page.locator('#breathing-start').isVisible(),true);
  assert.equal(await page.locator('#breathing-stop').isVisible(),false);
 }
 async function stop(page){await page.locator('#breathing-stop').click();await stopped(page);}
 async function screenshot(page,name,fullPage=true){
- await page.screenshot({path:path.join(out,name),fullPage});report.screenshots.push('evidence/breathing/'+name);
+ await page.screenshot({path:path.join(out,name),fullPage});report.screenshots.push(outRelative+'/'+name);
 }
 async function fits(page){assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'The document must fit the viewport width.');}
 async function reachableControl(page,selector,label){
@@ -133,6 +135,10 @@ try{
    // Negative document-boundary test only. Runtime scripts and SRI pins are always served unchanged.
    if(relative==='breathing.html'&&url.searchParams.has('wrong-layer'))body=Buffer.from(body.toString().replace('data-content-layer="physiology-tool"','data-content-layer="scripture"'));
    if(relative==='breathing.html'&&url.searchParams.has('wrong-practice'))body=Buffer.from(body.toString().replace('data-practice-kind="paced-breathing"','data-practice-kind="simran"'));
+   if(relative==='breathing.html'&&url.searchParams.has('missing-catalogue'))body=Buffer.from(body.toString().replace(/<script src="js\/breathing-practices\.js"[^>]*><\/script>/u,''));
+   if(relative==='breathing.html'&&url.searchParams.has('no-fallback-choices'))body=Buffer.from(body.toString()
+    .replace(/(<div class="practice-choices"[^>]*>)[\s\S]*?(<\/div>)/u,'$1$2')
+    .replace(/(<select id="breathing-pattern"[^>]*>)[\s\S]*?(<\/select>)/u,'$1$2'));
    const types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml'};
    response.writeHead(200,{'Content-Type':types[path.extname(filename)]||'application/octet-stream','Cache-Control':'no-store'});response.end(body);
   }catch{response.writeHead(404);response.end('Not found');}
@@ -151,6 +157,13 @@ try{
   assert.equal(await page.locator('#phase-count').getAttribute('aria-hidden'),'true');
   assert.equal(await page.locator('#phase').getAttribute('aria-live'),'polite');
   await screenshot(page,'ready-390.png');
+ });
+
+ await scenario('The validated catalogue builds all choices even when HTML fallback choices are absent',async page=>{
+  await page.goto(origin+'/breathing.html?no-fallback-choices=1');await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);
+  assert.deepEqual(await page.locator('#breathing-pattern option').evaluateAll(elements=>elements.map(element=>element.value)),[...core.practiceIds]);
+  assert.deepEqual(await page.locator('.practice-choice').evaluateAll(elements=>elements.map(element=>element.dataset.pattern)),[...core.practiceIds]);
+  for(const id of core.practiceIds){await selectPattern(page,id);assert.equal(await page.locator('#pattern-title').textContent(),core.getPractice(id).name.en);}
  });
 
  await scenario('Chromium exposes the box hold warning to assistive technology only when box breathing is selected',async page=>{
@@ -178,6 +191,120 @@ try{
    assert.equal(await page.locator('#breathing-pattern').inputValue(),'even');
    assert.doesNotMatch(await startDescription('even after switching away from holds'),/Box breathing includes two holds|Do not strain or wait for the cue/);
   }finally{await accessibility.detach();}
+ });
+
+ await scenario('The manual sigh uses the whole source-backed sequence without a prescribed clock or holds',async page=>{
+  await useClock(page);await selectPattern(page,'cyclic-sigh');
+  assert.equal(await stage(page).getAttribute('data-mode'),'manual');
+  assert.equal(await page.locator('#breathing-pace').isDisabled(),true);
+  assert.equal(await page.locator('#hold-notice').isVisible(),false);assert.equal(await page.locator('#skip-holds').isVisible(),false);
+  assert.equal(await page.locator('#manual-notice').isVisible(),true);
+  assert.match(await page.locator('#manual-notice').textContent(),/Breathe normally while reading.*Do not hold your breath while waiting to tap/s);
+  assert.match(await page.locator('#pace-adaptation').textContent(),/did not prescribe seconds.*adaptation.*not been clinically tested/s);
+  const record=core.getPractice('cyclic-sigh');
+  assert.equal(await page.locator('#phase-sequence li').count(),3);
+  for(let index=0;index<3;index++){
+   assert.equal(await page.locator('#phase-sequence li').nth(index).isVisible(),true);
+   assert.equal(await page.locator('#phase-sequence li strong').nth(index).textContent(),record.phases[index].label.en);
+   assert.equal(await page.locator('#phase-sequence .manual-step-detail').nth(index).textContent(),record.phases[index].detail.en);
+  }
+  assert.match(await page.locator('#pattern-evidence').textContent(),/small 2023 trial.*does not establish.*promise/s);
+  assert.equal(await page.locator('#practice-source-link').getAttribute('href'),'practice-sources.html#study-balban');
+  await begin(page);
+  assert.equal(await stage(page).getAttribute('data-phase'),'instruction');
+  assert.equal(await stage(page).getAttribute('data-motion'),'off');
+  assert.equal(await page.locator('#phase-count').textContent(),'');
+  const before=await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform);
+  await page.clock.runFor(20000);
+  assert.equal(await page.locator('#phase-sequence li').nth(0).getAttribute('aria-current'),'step');
+  assert.equal(await page.locator('#phase-count').textContent(),'');
+  assert.equal(await page.locator('#pacer-orb').evaluate(element=>getComputedStyle(element).transform),before);
+  for(const index of [1,2,0]){
+   await page.locator('#breathing-next').click();
+   assert.equal(await page.locator('#phase-sequence li').nth(index).getAttribute('aria-current'),'step');
+   assert.equal(await page.locator('#phase-sequence li[aria-current]').count(),1);
+   for(const item of await page.locator('#phase-sequence li').all())assert.equal(await item.isVisible(),true);
+   assert.equal(await page.locator('#phase-count').textContent(),'');
+  }
+  await stop(page);assert.equal(await page.locator('#breathing-next').isVisible(),false);
+ });
+
+ await scenario('Manual pause, restart and delayed-frame recovery do not advance instructions or create a hold',async page=>{
+  await useClock(page);await selectPattern(page,'cyclic-sigh');await begin(page);await page.locator('#breathing-next').click();
+  await page.locator('#breathing-pause').click();
+  assert.equal(await phase(page).textContent(),'Breathe naturally');assert.equal(await page.locator('#breathing-next').isVisible(),false);
+  await begin(page);assert.equal(await page.locator('#phase-sequence li').nth(0).getAttribute('aria-current'),'step');
+  await page.clock.fastForward(5000);await stopped(page);assert.match(await page.locator('#breathing-state').textContent(),/interruption/);
+  await begin(page);await page.locator('#breathing-next').click();
+  await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:true});document.dispatchEvent(new Event('visibilitychange'));});await stopped(page);
+  await page.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,value:false});document.dispatchEvent(new Event('visibilitychange'));});
+  await page.clock.runFor(15000);await stopped(page);
+ });
+
+ await scenario('Punjabi changes visible instructions and controls, stops a hold, and never persists the choice',async page=>{
+  await useClock(page);await selectPattern(page,'box');await begin(page);await page.clock.runFor(4100);
+  await page.locator('#breathing-language').selectOption('pa');await stopped(page);
+  assert.equal(await page.locator('html').getAttribute('lang'),'pa');assert.equal(await page.locator('html').getAttribute('data-language'),'pa');
+  assert.equal(await page.locator('#pattern-title').textContent(),core.getPractice('box').name.pa);
+  assert.equal(await page.locator('#breathing-start').textContent(),core.ui.begin.pa);
+  assert.equal(await page.locator('#breathing-stop').textContent(),core.ui.stop.pa);
+  assert.equal(await page.locator('#breathing-pace option[value="shorter"]').textContent(),core.ui.shorterPace.pa);
+  assert.equal(await page.locator('#page-title [data-lang="en"]').isVisible(),false);
+  assert.equal(await page.locator('#page-title [data-lang="pa"]').isVisible(),true);
+  await begin(page);assert.equal(await phase(page).textContent(),core.getPattern('box').phases[0].labels.pa);
+  await page.clock.runFor(4100);assert.equal(await phase(page).textContent(),core.getPattern('box').phases[1].labels.pa);
+  await stop(page);await page.reload();await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);
+  assert.equal(await page.locator('html').getAttribute('lang'),'en');assert.equal(await page.locator('#breathing-language').inputValue(),'en');
+ });
+
+ await scenario('Punjabi manual instructions all remain visible and language changes reset their emphasis',async page=>{
+  await useClock(page);await page.locator('#breathing-language').selectOption('pa');await selectPattern(page,'cyclic-sigh');
+  const record=core.getPractice('cyclic-sigh');
+  for(let index=0;index<3;index++)assert.equal(await page.locator('#phase-sequence .manual-step-detail').nth(index).textContent(),record.phases[index].detail.pa);
+  await begin(page);assert.equal(await page.locator('#breathing-next').textContent(),core.ui.nextInstruction.pa);
+  await page.locator('#breathing-next').click();assert.equal(await page.locator('#phase-detail').textContent(),record.phases[1].label.pa);
+  await page.locator('#breathing-language').selectOption('en');await stopped(page);
+  assert.equal(await page.locator('#phase-sequence li[aria-current]').count(),0);
+  await begin(page);assert.equal(await page.locator('#phase-sequence li').nth(0).getAttribute('aria-current'),'step');await stop(page);
+ });
+
+ await scenario('Actual Punjabi accessible descriptions contain the chosen-language warning only for the relevant practice',async page=>{
+  await page.locator('#breathing-language').selectOption('pa');
+  const accessibility=await page.context().newCDPSession(page);
+  try{
+   async function descriptionFor(id){
+    await selectPattern(page,id);
+    const {nodes}=await accessibility.send('Accessibility.getFullAXTree');
+    const startNode=nodes.find(node=>!node.ignored&&node.role?.value==='button'&&node.name?.value===core.ui.begin.pa);
+    assert.ok(startNode,'The translated Start button must be exposed.');
+    const value=startNode.description?.value;assert.equal(typeof value,'string');assert.match(value,/[\u0a00-\u0a7f]/u);
+    assert.doesNotMatch(value,/Keep the breath gentle|Box breathing includes two holds|Breathe normally while reading/);
+    report.accessibleDescriptions.push({selection:'Punjabi '+id,description:value});return value;
+   }
+   assert.doesNotMatch(await descriptionFor('even'),/ਗਰਭਵਤੀ|ਟੈਪ ਕਰਨ/);
+   assert.match(await descriptionFor('box'),/ਗਰਭਵਤੀ/);
+   const manual=await descriptionFor('cyclic-sigh');assert.match(manual,/ਟੈਪ ਕਰਨ/);assert.doesNotMatch(manual,/ਗਰਭਵਤੀ/);
+  }finally{await accessibility.detach();}
+ });
+
+ await scenario('An invalid language cannot start a session and a supported language restores the guide',async page=>{
+  await begin(page);
+  await page.locator('#breathing-language').evaluate(element=>{element.value='unsupported';element.dispatchEvent(new Event('change',{bubbles:true}));});
+  await stopped(page);assert.equal(await page.locator('#breathing-start').isDisabled(),true);
+  await page.locator('#breathing-language').selectOption('pa');await stopped(page);assert.equal(await page.locator('#breathing-start').isDisabled(),false);
+ });
+
+ await scenario('Allowlisted language links open Punjabi without storage and preserve the return-language choice',async page=>{
+  await page.goto(origin+'/breathing.html?lang=pa');await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);
+  assert.equal(await page.locator('html').getAttribute('lang'),'pa');assert.equal(await page.locator('#breathing-language').inputValue(),'pa');
+  assert.equal(await page.locator('#breathing-start').textContent(),core.ui.begin.pa);
+  const returns=page.locator('a[href^="meditation.html"]');assert.ok(await returns.count()>0);
+  for(const href of await returns.evaluateAll(elements=>elements.map(element=>element.getAttribute('href'))))assert.equal(new URL(href,locationOrigin()).searchParams.get('lang'),'pa');
+  await page.locator('#breathing-language').selectOption('en');
+  for(const href of await returns.evaluateAll(elements=>elements.map(element=>element.getAttribute('href'))))assert.equal(new URL(href,locationOrigin()).searchParams.has('lang'),false);
+  await page.goto(origin+'/breathing.html?lang=unsupported');await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);
+  assert.equal(await page.locator('html').getAttribute('lang'),'en');
+  function locationOrigin(){return origin+'/breathing.html';}
  });
 
  for(const id of core.ids){
@@ -366,6 +493,31 @@ try{
   }
  }
 
+ for(const language of ['en','pa']){
+  for(const mode of ['normal','focus']){
+   await scenario(`${language} manual ${mode} view at 320×568: Stop and Next remain reachable`,async page=>{
+    await useClock(page);await page.locator('#breathing-language').selectOption(language);await selectPattern(page,'cyclic-sigh');
+    if(mode==='focus')await page.locator('#focus-guide').click();
+    await begin(page);
+    await reachableControl(page,'#breathing-stop','Stop');await reachableControl(page,'#breathing-next','Next instruction');await fits(page);
+    assert.equal(await page.locator('#phase-sequence li').count(),3);
+    await screenshot(page,`manual-${language}-${mode}-320.png`,false);
+    await stop(page);
+   },{viewport:{width:320,height:568}});
+  }
+ }
+
+ for(const mode of ['normal','focus']){
+  await scenario(`Punjabi box ${mode} view at 320×568: Stop and switching away from holds remain reachable`,async page=>{
+   await useClock(page);await page.locator('#breathing-language').selectOption('pa');await selectPattern(page,'box');
+   if(mode==='focus')await page.locator('#focus-guide').click();
+   await begin(page);
+   await reachableControl(page,'#breathing-stop','Stop');await reachableControl(page,'#skip-holds','Switch to no holds');await fits(page);
+   if(mode==='focus')await screenshot(page,'box-pa-focus-320.png',false);
+   await stop(page);
+  },{viewport:{width:320,height:568}});
+ }
+
  await scenario('The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts',async page=>{
   await fits(page);await screenshot(page,'ready-1440.png');await selectPattern(page,'longer-exhale');
   assert.equal(await page.locator('#breathing-pattern').inputValue(),'longer-exhale');
@@ -384,7 +536,7 @@ try{
   assert.match(await page.locator('#pattern-evidence').textContent(),/do not guarantee/);
   await selectPattern(page,'longer-exhale');assert.match(await page.locator('#pattern-evidence').textContent(),/not a requirement|promise/);
   await selectPattern(page,'box');assert.match(await page.locator('#pattern-evidence').textContent(),/small 2026 laboratory trial.*does not establish lasting benefits.*ideal pattern/s);
-  assert.match(await page.locator('.practice-evidence').textContent(),/2025.*no meaningful.*mood.*blood pressure/s);
+  assert.match(await page.locator('.practice-evidence').innerText(),/three timed rhythms.*2025.*Cyclic sighing.*2023.*adaptation/s);
   assert.doesNotMatch(await page.locator('main').textContent(),/scientifically proven|cures? anxiety|reset your nervous system/i);
   const links=await page.locator('a[href]').evaluateAll(elements=>elements.map(element=>element.getAttribute('href')));
   for(const href of links){
@@ -399,10 +551,11 @@ try{
   }
   const sourceHTML=await fs.readFile(path.join(root,'practice-sources.html'),'utf8');
   assert.match(sourceHTML,/has not been clinically validated/);
+  assert.match(sourceHTML,/no meaningful mood or blood-pressure improvement/);
   for(const source of ['s10484-025-09688-z','s41598-023-49279-8','PMC9873947','PMC13321280','breathing-exercises-for-stress'])assert.ok(sourceHTML.includes(source),source);
  });
 
- for(const parameter of ['wrong-layer','wrong-practice']){
+ for(const parameter of ['wrong-layer','wrong-practice','missing-catalogue']){
   await scenario(`An incorrect document boundary (${parameter}) cannot activate the controller`,async page=>{
    await page.goto(origin+'/breathing.html?'+parameter+'=1');await page.waitForLoadState('load');
    assert.equal(await page.locator('#breathing-start').isDisabled(),true);assert.equal(await page.locator('#breathing-pattern').isDisabled(),true);
@@ -421,6 +574,6 @@ finally{
  if(server)await new Promise(resolve=>server.close(resolve));
  report.finishedAt=new Date().toISOString();report.passed=report.checks.filter(item=>item.status==='passed').length;report.failed=report.checks.filter(item=>item.status==='failed').length;
  await fs.mkdir(out,{recursive:true});await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({passed:report.passed,failed:report.failed,failures:report.checks.filter(item=>item.status==='failed'),report:'evidence/breathing/report.json'}));
+ console.log(JSON.stringify({passed:report.passed,failed:report.failed,failures:report.checks.filter(item=>item.status==='failed'),report:outRelative+'/report.json'}));
  if(report.failed)process.exitCode=1;
 }

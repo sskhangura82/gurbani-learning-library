@@ -10,6 +10,7 @@ import {
   meditationRoomScope, readBeforeMeditationRoom, readBeforeMeditationWorker,
   MEDITATION_ROOM_BASE, MEDITATION_ROOM_PATHS, MEDITATION_ROOM_ADDITIONS, MEDITATION_ROOM_RECORD
 } from './helpers/meditation-room-scope.mjs';
+import {beforeMeditationReviewR2, MEDITATION_REVIEW_R2_RECORD} from './helpers/meditation-review-r2-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -23,13 +24,14 @@ test('The room declares exact five-path amendments, four additions and a generat
 
 test('Every earlier application file outside the exact room scope remains byte-identical', async () => {
   await meditationRoomScope();
+  const beforeR2 = await beforeMeditationReviewR2();
   const previous = git('ls-tree', '-r', '--name-only', MEDITATION_ROOM_BASE).toString().trim().split('\n').filter(application);
-  const current = git('ls-files', '--cached', '--others', '--exclude-standard').toString().trim().split('\n').filter(application);
+  const current = beforeR2.files;
   assert.ok(previous.length > 300, 'the check covers the complete application and scripture inventory');
   assert.deepEqual([...new Set(current)].sort(), [...previous, ...MEDITATION_ROOM_ADDITIONS].sort(), 'exact application inventory, including no deleted or unexpected files');
   const amended = new Set([...MEDITATION_ROOM_PATHS, 'sw.js']);
   for (const name of previous) {
-    if (!amended.has(name)) assert.deepEqual(await read(name), git('show', MEDITATION_ROOM_BASE + ':' + name), name + ' unchanged');
+    if (!amended.has(name)) assert.deepEqual(await beforeR2.readFile(name), git('show', MEDITATION_ROOM_BASE + ':' + name), name + ' unchanged');
   }
 });
 
@@ -76,7 +78,7 @@ test('A freshly repinned worker still rejects changed behavior, missing assets o
   ]) {
     await assert.rejects(() => meditationRoomScope({readFile: async name => {
       if (name === 'sw.js') return Buffer.from(worker);
-      if (name !== MEDITATION_ROOM_RECORD) return read(name);
+      if (name !== MEDITATION_REVIEW_R2_RECORD) return read(name);
       const record = JSON.parse(await read(name)); record.worker.afterSha256 = hash(worker);
       return Buffer.from(JSON.stringify(record));
     }}));

@@ -11,11 +11,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Exact room preservation checks read the frozen learning candidate.
+          # Exact room and R2 preservation checks read their frozen Git inputs.
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check reproducible bilingual practice data and script-free Gurmat study
+        run: |
+          node tools/build-breathing-practices.mjs
+          node tools/build-gurmat-breath.mjs --check
       - name: Scripture, retained learning and storage boundaries
         run: |
           node tests/verify.mjs
@@ -31,7 +35,7 @@ jobs:
           node tests/salok-mahalla9-content.mjs
           node tests/salok-kabir-content.mjs
           node tests/salok-kabir-bindings.mjs
-          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs
+          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/gurmat-breath.mjs tests/gurbani-learning-inputs.mjs
           node tests/service-worker.mjs
       - name: Verify reproducible shared-script pins and complete offline shell
         run: |
@@ -41,6 +45,7 @@ jobs:
           git diff --exit-code -- salok-mahalla9/index.html salok-kabir/index.html sw.js
           node --check js/japji-full.js
           node --check js/simran.js
+          node --check js/breathing-practices.js
           node --check js/breathing-core.js
           node --check js/breathing.js
           node --check js/meditation.js
@@ -69,6 +74,7 @@ jobs:
           node tests/breathing-browser.mjs
           node tests/meditation-room.mjs
           node tests/learning-practice-offline.mjs
+          node tests/library-script-integrity-offline.mjs
       - name: Retain focused evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -81,6 +87,8 @@ jobs:
             evidence/breathing/
             evidence/meditation-room/
             evidence/meditation-breathing-room/
+            evidence/meditation-review-r2/
+            evidence/library-script-integrity/offline/
             evidence/learning-practice/
           if-no-files-found: warn
   shared-readers:

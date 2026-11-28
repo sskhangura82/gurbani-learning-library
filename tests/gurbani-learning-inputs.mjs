@@ -7,6 +7,7 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {meditationRoomScope,readBeforeMeditationRoom,readBeforeMeditationWorker,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';
+import {beforeMeditationReviewR2} from './helpers/meditation-review-r2-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const base = '68f47ffba4782271651716c71a97bc1825f96f48';
@@ -45,8 +46,9 @@ test('Learning continuation declares exact modified and new application bytes fr
 
 test('Every other existing application file, including scripture, private pack and saved-learning code, remains byte-identical', async () => {
   await meditationRoomScope();
+  const beforeR2 = await beforeMeditationReviewR2();
   const previousNames = git('ls-tree', '-r', '--name-only', base).toString().trim().split('\n').filter(application);
-  const currentNames = git('ls-files', '--cached', '--others', '--exclude-standard').toString().trim().split('\n').filter(application).filter(name => !MEDITATION_ROOM_ADDITIONS.includes(name));
+  const currentNames = beforeR2.files.filter(name => !MEDITATION_ROOM_ADDITIONS.includes(name));
   assert.deepEqual([...new Set(currentNames)].sort(), [...previousNames, ...added].sort(), 'No extra application files or deleted old inputs');
   const exempt = new Set(modified);
   for (const name of previousNames) {
