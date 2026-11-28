@@ -2,10 +2,10 @@
 """Prepare the isolated QA6 public tree. Never push or change the source checkout.
 
 Examples:
-  python preview-package.py --source /path/to/integration --output /path/to/qa \
-    --guide /path/to/preview6-guide.html --allow-uncommitted
-  python preview-package.py --source /path/to/integration --output /path/to/qa \
-    --guide /path/to/preview6-guide.html --replace-generated
+  python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
+    --guide tools/preview/guide.template --allow-uncommitted
+  python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
+    --guide tools/preview/guide.template --replace-generated
 
 The first command permits a clearly labelled provisional runtime snapshot for
 local visual checks. The second requires committed runtime files, proves that
