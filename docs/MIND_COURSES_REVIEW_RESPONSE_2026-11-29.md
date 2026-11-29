@@ -61,3 +61,11 @@ Actual Claude re-examined the bounded technical, clinical and books corrections.
 | The offline browser exercise did not follow the help route | The real-worker offline block now follows the in-body urgent-help link from both language versions, verifies the destination language and visible urgent-help anchor. Both routes passed in the final browser run. |
 
 The existing room Day palette and course fallback were also compared directly and are identical. Both urgent-help pages are declared in the retained offline inventory. The complete final local run passed 64 contract tests, eight new-course browser checks with 26 privacy audits, six package tests, 15 appearance checks and six packaged-browser checks. The actual final input hashes are recorded with those results. The final focused independent follow-up separately checks the AA corrections against primary passages and these three technical remedies.
+
+## Release follow-up outcome
+
+The final actual Claude follow-up read the complete AA correction diff, the specified primary passages, both complete Traditions/Concepts forms, relevant paired Punjabi fields, the three technical corrections and five generated pages. It found no definite blocker and closed all three technical items. The exact scope, optional editorial refinements and review limits are preserved in `release-followup-review.md`, with metadata and the root-verified input manifest beside it. No further runtime changes were made after this review: the published source is `420cd2b0422bd996654acf150275acc5d79d7997`.
+
+The review's remaining suggestions are explicitly nonblocking editorial refinements and remain visible in its report; they are not represented as completed. This release does not claim exhaustive line-by-line commentary, a full recording audit, or qualified human acceptance.
+
+All fourteen hosted source workflows passed that runtime commit. QA11 was published by normal fast-forward to `d24711deac6cb7d95276157010b53e7a0610fc61`; GitHub Pages deployment succeeded. Twenty-one selected live routes, metadata files and the worker returned HTTP 200 and matched the tested package bytes. Publication receipts are under `evidence/mind-courses/final/`.

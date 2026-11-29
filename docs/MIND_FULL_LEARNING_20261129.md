@@ -41,3 +41,9 @@ The release adds 152 static bilingual HTML pages and a course stylesheet. The so
 Automated results, immutable review snapshots and final publication receipts are recorded under `evidence/mind-courses/`. Preliminary checks against the pre-correction snapshot are identified as preliminary. Final acceptance depends on the actual corrected candidate and its independent reviews, not on historical test results.
 
 The work remains an AI-assisted educational draft. Actual Claude review is identified separately from author checks and software tests. Qualified clinical review, fluent Punjabi review and physical-device acceptance are not claimed. Those limitations are visible without adding an account, payment requirement or diagnostic gate to reading.
+
+## Published preview
+
+The completed course build is available at https://glp001-iphone-qa.github.io/glp001-iphone-test/psychology/courses/index.html, with Punjabi at `index-pa.html`. It contains 70 units, 458 teaching sections, 70 original worked cases, 219 answered study checks and 86,065 substantive English teaching words plus paired Punjabi. The counts describe the authored curriculum, not a professional qualification or a claim to reproduce every source.
+
+Runtime source: `420cd2b0422bd996654acf150275acc5d79d7997`. QA commit: `d24711deac6cb7d95276157010b53e7a0610fc61`. All fourteen hosted source workflows and the Pages deployment passed; selected live routes were hash-compared with the prepared package. Draft source PR: https://github.com/sskhangura82/gurbani-learning-library/pull/94. This isolated preview publication does not merge production `main`. Detailed review and publication evidence is retained in `evidence/mind-courses/`.
