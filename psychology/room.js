@@ -34,6 +34,8 @@
   const depth=['simple','detail','study'].includes(requested)?requested:'simple';
   panels.forEach(el=>{el.hidden=el.dataset.depthSection!==depth;});
   document.querySelectorAll('[data-depth]').forEach(el=>el.setAttribute('aria-current',String(el.dataset.depth===depth)));
+  const announcement=document.querySelector('[data-depth-status]');
+  if(announcement)announcement.textContent={simple:t('Simple reading selected.','ਸੌਖਾ ਪੱਧਰ ਚੁਣਿਆ ਗਿਆ।'),detail:t('More detail selected.','ਹੋਰ ਵੇਰਵਾ ਚੁਣਿਆ ਗਿਆ।'),study:t('Deeper study selected.','ਡੂੰਘਾ ਅਧਿਐਨ ਚੁਣਿਆ ਗਿਆ।')}[depth];
   if(update){params.set('depth',depth);history.pushState(null,'',location.pathname+'?'+params+'#reading');}
   applyTheme();
  };
@@ -71,35 +73,38 @@
  const promptText=document.querySelector('[data-prompt-text]');
  const undoButton=document.querySelector('[data-undo]');
  const dialog=document.querySelector('[data-import-dialog]');
- let undo=null,pending=null,dirty=false;
+ let undo=null,pending=null,dirty=false,entry=null,downloadSequence=0;
  const say=message=>{status.textContent=message;};
  const choosePrompt=()=>{promptText.textContent=selector.options[selector.selectedIndex].dataset.prompt;};
- const snapshot=()=>({writing:writing.value,prompt:promptText.textContent,dirty});
+ const touch=()=>{const now=new Date().toISOString();if(entry)entry.updatedAt=now;else entry={createdAt:now,language:pa?'pa':'en'};};
+ const snapshot=()=>({writing:writing.value,prompt:promptText.textContent,dirty,entry:entry?{...entry}:null});
  const restorePrompt=text=>{
   const existing=[...selector.options].find(option=>option.dataset.prompt===text);
   if(existing){selector.value=existing.value;}
   else{const option=document.createElement('option');option.value='imported';option.textContent=t('Saved prompt','ਰੱਖਿਆ ਹੋਇਆ ਸਵਾਲ');option.dataset.prompt=text;selector.querySelector('[value="imported"]')?.remove();selector.append(option);selector.value='imported';}
   choosePrompt();
  };
- selector.addEventListener('change',choosePrompt);choosePrompt();
- writing.addEventListener('input',()=>{dirty=Boolean(writing.value);say(t('Writing stays in this tab until you download it.','ਲਿਖਤ ਡਾਊਨਲੋਡ ਕਰਨ ਤੱਕ ਇਸ ਟੈਬ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।'));});
+ selector.addEventListener('change',()=>{choosePrompt();if(writing.value){touch();dirty=true;}});choosePrompt();
+ writing.addEventListener('input',()=>{touch();dirty=Boolean(writing.value);say(t('Writing stays in this tab until you download it.','ਲਿਖਤ ਡਾਊਨਲੋਡ ਕਰਨ ਤੱਕ ਇਸ ਟੈਬ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।'));});
  addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
  document.querySelector('[data-clear-writing]').addEventListener('click',()=>{
-  undo=snapshot();writing.value='';dirty=false;undoButton.disabled=!undo.writing;say(t('Cleared. Undo is available until another clear or import.','ਸਾਫ਼ ਹੋ ਗਿਆ। ਅਗਲੀ ਸਫ਼ਾਈ ਜਾਂ ਆਯਾਤ ਤੱਕ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।'));writing.focus();
+  undo=snapshot();writing.value='';dirty=false;entry=null;undoButton.disabled=!undo.writing;say(t('Cleared. Undo is available until another clear or import.','ਸਾਫ਼ ਹੋ ਗਿਆ। ਅਗਲੀ ਸਫ਼ਾਈ ਜਾਂ ਆਯਾਤ ਤੱਕ ਵਾਪਸ ਲਿਆ ਸਕਦੇ ਹੋ।'));writing.focus();
  });
- undoButton.addEventListener('click',()=>{if(!undo)return;writing.value=undo.writing;restorePrompt(undo.prompt);dirty=undo.dirty;undo=null;undoButton.disabled=true;say(t('Writing and prompt restored.','ਲਿਖਤ ਅਤੇ ਸਵਾਲ ਵਾਪਸ ਆ ਗਏ।'));writing.focus();});
+ undoButton.addEventListener('click',()=>{if(!undo)return;writing.value=undo.writing;restorePrompt(undo.prompt);dirty=undo.dirty;entry=undo.entry;undo=null;undoButton.disabled=true;say(t('Writing and prompt restored.','ਲਿਖਤ ਅਤੇ ਸਵਾਲ ਵਾਪਸ ਆ ਗਏ।'));writing.focus();});
  const download=(format)=>{
   if(!writing.value.trim()){say(t('Write something before downloading.','ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਕੁਝ ਲਿਖੋ।'));writing.focus();return;}
-  const record={schema:'glp.psychology.reflection.v1',createdAt:new Date().toISOString(),language:pa?'pa':'en',prompt:promptText.textContent,writing:writing.value};
+  if(!entry)touch();
+  const record={schema:'glp.psychology.reflection.v1',...entry,prompt:promptText.textContent,writing:writing.value};
   const data=format==='json'?JSON.stringify(record,null,2):`${t('Psychology Room reflection','ਮਨੋਵਿਗਿਆਨ ਕਮਰੇ ਦੀ ਵਿਚਾਰ-ਲਿਖਤ')}\n${record.prompt}\n\n${record.writing}\n`;
   const url=URL.createObjectURL(new Blob([data],{type:format==='json'?'application/json;charset=utf-8':'text/plain;charset=utf-8'}));
-  const a=document.createElement('a');a.href=url;a.download='psychology-reflection-'+new Date().toISOString().slice(0,10)+'.'+format;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+  const a=document.createElement('a');a.href=url;a.download='psychology-reflection-'+new Date().toISOString().replace(/[:.]/g,'-')+'-'+(++downloadSequence)+'.'+format;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
   dirty=false;say(t('Download requested. Keep the file somewhere private; it is not encrypted.','ਡਾਊਨਲੋਡ ਦੀ ਬੇਨਤੀ ਹੋ ਗਈ। ਫ਼ਾਈਲ ਨਿੱਜੀ ਥਾਂ ਰੱਖੋ; ਇਹ ਇਨਕ੍ਰਿਪਟ ਨਹੀਂ ਹੈ।'));
  };
  document.querySelector('[data-download-json]').addEventListener('click',()=>download('json'));
  document.querySelector('[data-download-text]').addEventListener('click',()=>download('txt'));
  const replaceWriting=()=>{
   if(!pending)return;undo=snapshot();undoButton.disabled=!undo.writing;writing.value=pending.writing;dirty=false;
+  entry=pending.entry;
   restorePrompt(pending.prompt);
   pending=null;say(t('Reflection opened locally. Nothing was uploaded.','ਵਿਚਾਰ-ਲਿਖਤ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਖੁੱਲ੍ਹ ਗਈ। ਕੁਝ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ।'));writing.focus();
  };
@@ -108,8 +113,9 @@
   try{
    if(file.size>200000)throw Error('size');
    const record=JSON.parse(await file.text());
-   if(!record||Array.isArray(record)||Object.getPrototypeOf(record)!==Object.prototype||record.schema!=='glp.psychology.reflection.v1'||typeof record.writing!=='string'||record.writing.length>30000||typeof record.prompt!=='string'||record.prompt.length>3000||Object.keys(record).some(k=>!['schema','createdAt','language','prompt','writing'].includes(k)))throw Error('shape');
-   pending={writing:record.writing,prompt:record.prompt};
+   const validDate=value=>typeof value==='string'&&value.length<=40&&/^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z)?$/.test(value)&&Number.isFinite(Date.parse(value));
+   if(!record||Array.isArray(record)||Object.getPrototypeOf(record)!==Object.prototype||record.schema!=='glp.psychology.reflection.v1'||typeof record.writing!=='string'||record.writing.length>30000||typeof record.prompt!=='string'||record.prompt.length>3000||!validDate(record.createdAt)||!['en','pa'].includes(record.language)||('updatedAt' in record&&!validDate(record.updatedAt))||Object.keys(record).some(k=>!['schema','createdAt','updatedAt','language','prompt','writing'].includes(k)))throw Error('shape');
+   pending={writing:record.writing,prompt:record.prompt,entry:{createdAt:record.createdAt,language:record.language,...('updatedAt' in record?{updatedAt:record.updatedAt}:{})}};
    if(writing.value){dialog.showModal();}else{replaceWriting();}
   }catch{pending=null;say(t('This file could not be opened. Choose a Psychology Room JSON reflection under 200 KB, with no more than 30,000 characters.','ਇਹ ਫ਼ਾਈਲ ਨਹੀਂ ਖੁੱਲ੍ਹੀ। ਮਨੋਵਿਗਿਆਨ ਕਮਰੇ ਦੀ 200 KB ਤੋਂ ਛੋਟੀ JSON ਵਿਚਾਰ-ਲਿਖਤ ਚੁਣੋ, ਜਿਸ ਵਿੱਚ 30,000 ਤੋਂ ਵੱਧ ਅੱਖਰ ਨਾ ਹੋਣ।'));}
   finally{input.value='';}

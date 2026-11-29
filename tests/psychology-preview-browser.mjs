@@ -51,6 +51,7 @@ try{
   await page.locator('[data-theme-toggle]').click();
   assert.equal(await page.evaluate(()=>localStorage.getItem('glp001.home.theme')),'amrit');
   await page.locator('[data-depth="study"]').click();await page.goBack();await page.goBack();
+  await page.waitForFunction(()=>new URL(location.href).searchParams.get('theme')==='night'&&document.documentElement.dataset.previewTheme==='amrit');
   assert.equal(new URL(page.url()).searchParams.get('theme'),'night');
   assert.equal(await page.locator('html').getAttribute('data-preview-theme'),'amrit');
   await page.locator('[data-depth="detail"]').click();assert.equal(new URL(page.url()).searchParams.get('theme'),'night');

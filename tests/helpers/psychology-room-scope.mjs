@@ -26,6 +26,12 @@ const blobs=new Map();
 const prior=name=>{if(!blobs.has(name))blobs.set(name,git('show',PSYCHOLOGY_BASE+':'+name));return Buffer.from(blobs.get(name));};
 const oldAssets=JSON.parse(prior('sw.js').toString().match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
 const behavior=text=>text.replace(/^const VERSION="[^"\n]+";$/m,'VERSION').replace(/^const EXPECTED=\{[^\n]+\};$/m,'EXPECTED');
+const expectedCSP="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
+const generatorFiles=Object.freeze([
+ 'tools/build-psychology-room.py','tools/psychology-inventory.mjs','psychology/room.js',
+ ...['clinical','recovery','authors'].map(lane=>'psychology/content/'+lane+'.json'),
+ ...PSYCHOLOGY_HTML,'psychology/catalog.json','tools/preview/psychology-pages.json'
+]);
 
 function expectedBuilder(){return prior('tools/build-offline.mjs').toString()
  .replace("import {fileURLToPath} from 'node:url';","import {fileURLToPath} from 'node:url';\nimport {PSYCHOLOGY_ASSETS} from './psychology-inventory.mjs';")
@@ -50,7 +56,10 @@ export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
   const text=(await current(page)).toString();
   assert.equal((text.match(/<script\b/g)||[]).length,1,page+' single script');
   assert.ok(text.includes('<script src="room.js" defer integrity="'+pin+'" crossorigin="anonymous"></script>'),page+' exact current script pin');
-  assert.ok(text.includes("connect-src 'none'"),page+' no remote connections');
+  const policies=[...text.matchAll(/<meta\b[^>]*>/gi)].map(match=>match[0])
+   .filter(tag=>/\shttp-equiv\s*=\s*(["'])Content-Security-Policy\1(?=\s|\/?>)/i.test(tag))
+   .map(tag=>tag.match(/\scontent\s*=\s*(["'])(.*?)\1/i)?.[2]);
+  assert.deepEqual(policies,[expectedCSP],page+' exact closed Content-Security-Policy');
  }
  const catalog=JSON.parse(await current('psychology/catalog.json'));
  assert.equal(catalog.lessonCount,61);assert.deepEqual(catalog.pages,PSYCHOLOGY_HTML);
@@ -72,6 +81,19 @@ export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
   const target=name.endsWith('/')?name.slice(2)+'index.html':name.slice(2);
   assert.equal(assets[name],sha(await current(target)),name+' exact current offline bytes');
  }
+ // Preserve the injected-input checks above and their diagnostic precedence.
+ // The generator reads disk, so bind every generator input/output in the supplied
+ // view to the same disk bytes; a clean build cannot bless a resealed virtual edit.
+ const generatedView=await Promise.all(generatorFiles.map(async name=>[name,await current(name)]));
+ const generated=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8',maxBuffer:8*1024*1024}));
+ assert.equal(generated.status,'PASS','Psychology Room generator passed');
+ assert.equal(generated.mode,'check','Psychology Room generator ran without writing');
+ assert.equal(generated.htmlPages,PSYCHOLOGY_HTML.length,'complete generated HTML inventory');
+ assert.equal(generated.lessons,PSYCHOLOGY_LESSONS.length,'complete generated lesson inventory');
+ assert.deepEqual(generated.languages,['en','pa'],'complete generated language inventory');
+ await Promise.all(generatedView.map(async([name,bytes])=>{
+  assert.equal(sha(bytes),sha(await read(name)),name+' exact generator-checked current bytes');
+ }));
  return Object.freeze({applicationCount:before.length+PSYCHOLOGY_ADDITIONS.length,offlineAssets:expected.length,
   files:Object.freeze(names.filter(n=>!PSYCHOLOGY_ADDITIONS.includes(n))),
   readFile:name=>['psychology/index.html','sw.js','tools/build-offline.mjs','tools/script-integrity/policy.mjs'].includes(name)?Promise.resolve(prior(name)):current(name)});

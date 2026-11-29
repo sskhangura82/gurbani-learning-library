@@ -33,6 +33,8 @@ The design follows the quiet navy/gold entrance. The integrated preview preserve
 
 The optional reflection page is a scratchpad. Its writing exists only in memory in the open tab. There are no localStorage, sessionStorage, IndexedDB, cookie, service-worker message or network writes from the room's script. A reader can explicitly download a JSON or plain-text file. Import accepts only the bounded reflection schema, rejects unexpected keys and oversized files, and treats every imported string as text. Replacing an existing entry requires an in-page confirmation, and one-step Undo is available. Leaving a changed unsaved entry triggers the browser's standard navigation warning. Downloaded files are not encrypted; the page explains that fact.
 
+JSON round trips retain the entry's original creation date and language, including when it is opened in the other interface language. Edits add an update timestamp. Undo restores this metadata with the writing and prompt; download filenames include a precise timestamp and sequence to distinguish repeat exports. Reading-depth changes update a polite screen-reader status. Source-type labels are displayed in both languages while original English source titles and inspection notes carry their own language attributes. A short urgent-help route appears in the guide and reflection space, with links from the relevant trauma and borderline lessons.
+
 The public service-worker inventory adds the room's static pages, CSS and script. Personal writing and exported files are never cache assets. All prior scripture, private reading assets and learning code remain unchanged. The worker's behaviour stays byte-identical after its version and explicit hash manifest are removed for comparison.
 
 ## Build and verification
@@ -66,5 +68,5 @@ The welcome page keeps its established quiet layout and adds a visible Psycholog
 - New editorial text: AI-assisted draft; clinical and Punjabi review pending.
 - Existing older study labels: unchanged.
 - Builder verification: recorded with exact results in the current delivery report.
-- Actual Claude review: only recorded if the external CLI produced a review against the candidate; builder agents are not called Claude or independent qualified reviewers.
+- Actual Claude review: the external Claude CLI (Opus 5) reviewed candidate `e607aecbd6435b889a17098dccc39c830db00e34` read-only and returned **pass with non-blocking findings**. Its report and limits are preserved in `evidence/psychology-room/claude-review-e607aec.md` and the companion metadata file. This was a model review, not qualified clinical or Punjabi approval; it did not run tests. Later integration and repairs have separate verification.
 - Family production release: not performed by this change.

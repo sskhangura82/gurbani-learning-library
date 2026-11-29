@@ -31,6 +31,21 @@ KIND = {
  'recovery-tradition': ('Recovery tradition', 'ਰਿਕਵਰੀ ਦੀ ਪਰੰਪਰਾ'),
  'original-reflection': ('Original reflection', 'ਮੌਲਿਕ ਵਿਚਾਰ'),
 }
+SOURCE_KIND = {
+ 'author-perspective': ('Author perspective', 'ਲੇਖਕ ਦੀ ਪਹੁੰਚ'),
+ 'clinical-education': ('Clinical education', 'ਕਲੀਨਿਕਲ ਸਿੱਖਿਆ'),
+ 'clinical-guidance': ('Clinical guidance', 'ਕਲੀਨਿਕਲ ਮਾਰਗਦਰਸ਼ਨ'),
+ 'clinical-reference': ('Clinical reference', 'ਕਲੀਨਿਕਲ ਹਵਾਲਾ'),
+ 'official-recovery-guidance': ('Official recovery guidance', 'ਰਿਕਵਰੀ ਲਈ ਅਧਿਕਾਰਤ ਮਾਰਗਦਰਸ਼ਨ'),
+ 'primary-recovery-text': ('Original recovery text', 'ਰਿਕਵਰੀ ਬਾਰੇ ਮੂਲ ਪਾਠ'),
+ 'professional-guidance': ('Professional guidance', 'ਪੇਸ਼ੇਵਰ ਮਾਰਗਦਰਸ਼ਨ'),
+ 'recovery-tradition': ('Recovery tradition', 'ਰਿਕਵਰੀ ਦੀ ਪਰੰਪਰਾ'),
+ 'research': ('Research', 'ਖੋਜ'),
+ 'rights-policy': ('Use and permissions', 'ਵਰਤੋਂ ਅਤੇ ਇਜਾਜ਼ਤਾਂ'),
+ 'systematic-review': ('Systematic review', 'ਖੋਜ ਦੀ ਯੋਜਨਾਬੱਧ ਸਮੀਖਿਆ'),
+ 'theoretical-reference': ('Theory reference', 'ਸਿਧਾਂਤਕ ਹਵਾਲਾ'),
+ 'therapy-framework': ('Therapy framework', 'ਥੈਰੇਪੀ ਦਾ ਢਾਂਚਾ'),
+}
 PROMPTS = [
  ('Notice a reaction', 'ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ ਵੇਖੋ', 'What happened? What did I notice in my body, feelings and thoughts? Which parts are observations, and which are my interpretation?', 'ਕੀ ਹੋਇਆ? ਸਰੀਰ, ਭਾਵਨਾਵਾਂ ਅਤੇ ਵਿਚਾਰਾਂ ਵਿੱਚ ਮੈਂ ਕੀ ਵੇਖਿਆ? ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਨਿਰੀਖਣ ਹਨ ਅਤੇ ਕਿਹੜੀਆਂ ਮੇਰੀ ਵਿਆਖਿਆ ਹਨ?'),
  ('Understand a defense', 'ਬਚਾਅ ਦੇ ਢੰਗ ਨੂੰ ਸਮਝੋ', 'What might my reaction be trying to protect? What did it help with, and what did it cost? What is one less harmful response I could try?', 'ਮੇਰੀ ਪ੍ਰਤੀਕਿਰਿਆ ਕਿਸ ਚੀਜ਼ ਦੀ ਰੱਖਿਆ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੀ ਹੋ ਸਕਦੀ ਹੈ? ਇਸ ਨੇ ਕਿੱਥੇ ਮਦਦ ਕੀਤੀ ਅਤੇ ਕੀ ਨੁਕਸਾਨ ਹੋਇਆ? ਮੈਂ ਕਿਹੜਾ ਘੱਟ ਨੁਕਸਾਨ ਵਾਲਾ ਜਵਾਬ ਅਜ਼ਮਾ ਸਕਦਾ ਜਾਂ ਸਕਦੀ ਹਾਂ?'),
@@ -139,6 +154,8 @@ def hero(lang,kicker,title,summary,actions=''):
     return f'<header class="hero"><p class="eyebrow">{e(kicker)}</p><h1>{e(title)}</h1><p>{e(summary)}</p>{actions}</header>'
 def editorial(lang):
     return '<aside class="editorial"><strong>'+tr(lang,'Learning material, with sources. ','ਸਰੋਤਾਂ ਨਾਲ ਸਿੱਖਣ ਦੀ ਸਮੱਗਰੀ। ')+'</strong>'+tr(lang,'New English and Punjabi text is an AI-assisted draft. Clinical, Punjabi-language and independent editorial review are not recorded as complete. This room supports learning and reflection; it does not diagnose or provide individual treatment.','ਨਵਾਂ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ ਪਾਠ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣਿਆ ਖਰੜਾ ਹੈ। ਕਲੀਨਿਕਲ, ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਸੁਤੰਤਰ ਸੰਪਾਦਕੀ ਸਮੀਖਿਆ ਪੂਰੀ ਦਰਜ ਨਹੀਂ ਹੈ। ਇਹ ਕਮਰਾ ਸਿੱਖਣ ਅਤੇ ਵਿਚਾਰ ਲਈ ਹੈ; ਇਹ ਨਿਦਾਨ ਜਾਂ ਵਿਅਕਤੀਗਤ ਇਲਾਜ ਨਹੀਂ ਕਰਦਾ।')+' '+link('about',lang,tr(lang,'Read the scope','ਦਾਇਰਾ ਪੜ੍ਹੋ'))+'</aside>'
+def urgent_help(lang):
+    return '<aside class="editorial" id="urgent-help"><h2>'+tr(lang,'Urgent help','ਤੁਰੰਤ ਮਦਦ')+'</h2><p>'+tr(lang,'If you are in immediate danger or cannot keep yourself safe, contact local emergency services now. Writing here does not alert a clinician or emergency service.','ਜੇ ਤੁਸੀਂ ਤੁਰੰਤ ਖ਼ਤਰੇ ਵਿੱਚ ਹੋ ਜਾਂ ਆਪਣੇ ਆਪ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਰੱਖ ਸਕਦੇ, ਤਾਂ ਹੁਣੇ ਸਥਾਨਕ ਐਮਰਜੈਂਸੀ ਸੇਵਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ। ਇੱਥੇ ਲਿਖਣ ਨਾਲ ਕਿਸੇ ਕਲੀਨੀਸ਼ਨ ਜਾਂ ਐਮਰਜੈਂਸੀ ਸੇਵਾ ਨੂੰ ਸੂਚਨਾ ਨਹੀਂ ਜਾਂਦੀ।')+'</p><p><a data-room-link href="'+file_for('sources',lang)+'#c-nimh-bpd">'+tr(lang,'Source and guidance','ਸਰੋਤ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ')+'</a></p></aside>'
 def search(lang,total,directory=False):
     return '<div class="search-box"><label for="lesson-search">'+tr(lang,'Find a topic','ਵਿਸ਼ਾ ਲੱਭੋ')+'</label><div class="search-row"><input id="lesson-search" data-search type="search" maxlength="150" autocomplete="off" placeholder="'+tr(lang,'Try shame, Jung, AA, trauma…','ਸ਼ਰਮ, Jung, AA, ਸਦਮਾ…')+'"><button type="button" data-clear-search>'+tr(lang,'Clear','ਸਾਫ਼ ਕਰੋ')+'</button></div><p class="search-hint">'+tr(lang,'Search titles, summaries and topic words in English or Punjabi.','ਸਿਰਲੇਖ, ਸਾਰ ਅਤੇ ਵਿਸ਼ੇ ਦੇ ਸ਼ਬਦ ਅੰਗਰੇਜ਼ੀ ਜਾਂ ਪੰਜਾਬੀ ਵਿੱਚ ਲੱਭੋ।')+'</p><p data-search-status class="search-status" role="status" aria-live="polite"></p><noscript><p>'+tr(lang,'Use the directory below or your browser’s Find command.','ਹੇਠਾਂ ਦਿੱਤੀ ਸੂਚੀ ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਦਾ ਲੱਭਣ ਵਾਲਾ ਕਮਾਂਡ ਵਰਤੋ।')+'</p></noscript></div>'
 def rows(lang,items):
@@ -172,7 +189,7 @@ def section_page(lang,section,lessons):
 def lesson_page(lang,lesson,lessons,sources):
     key=lesson['id']
     out='<div class="reading-layout">'+hero(lang,KIND[lesson['kind']][lang=='pa'],lesson['title'][lang],lesson['summary'][lang])
-    out+='<nav class="depth-nav" aria-label="'+tr(lang,'Reading depth','ਪੜ੍ਹਨ ਦਾ ਪੱਧਰ')+'">'+''.join('<a href="#'+depth+'" data-depth="'+depth+'">'+label+'</a>' for depth,label in [('simple',tr(lang,'Simple','ਸੌਖਾ')),('detail',tr(lang,'More detail','ਹੋਰ ਵੇਰਵਾ')),('study',tr(lang,'Deeper study','ਡੂੰਘਾ ਅਧਿਐਨ'))])+'</nav><div id="reading">'
+    out+='<nav class="depth-nav" aria-label="'+tr(lang,'Reading depth','ਪੜ੍ਹਨ ਦਾ ਪੱਧਰ')+'">'+''.join('<a href="#'+depth+'" data-depth="'+depth+'">'+label+'</a>' for depth,label in [('simple',tr(lang,'Simple','ਸੌਖਾ')),('detail',tr(lang,'More detail','ਹੋਰ ਵੇਰਵਾ')),('study',tr(lang,'Deeper study','ਡੂੰਘਾ ਅਧਿਐਨ'))])+'</nav><p class="sr-only" data-depth-status role="status" aria-live="polite" aria-atomic="true"></p><div id="reading">'
     out+='<section id="simple" class="reading-panel" data-depth-section="simple"><h2>'+tr(lang,'The central idea','ਮੁੱਖ ਵਿਚਾਰ')+'</h2>'+para(lesson['simple'][lang])+'</section>'
     for depth in ('detail','study'):
         out+='<section id="'+depth+'" class="reading-panel" data-depth-section="'+depth+'"><h2>'+tr(lang,'Understand the detail' if depth=='detail' else 'Read, compare and question','ਵੇਰਵਾ ਸਮਝੋ' if depth=='detail' else 'ਪੜ੍ਹੋ, ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਸਵਾਲ ਪੁੱਛੋ')+'</h2>'
@@ -183,12 +200,13 @@ def lesson_page(lang,lesson,lessons,sources):
     out+='<section class="reflection"><h2>'+tr(lang,'Try a small reflection','ਛੋਟਾ ਜਿਹਾ ਵਿਚਾਰ ਅਜ਼ਮਾਓ')+'</h2><ol>'+''.join('<li>'+e(x)+'</li>' for x in lesson['practice'][lang])+'</ol><p>'+link('practice',lang,tr(lang,'Open the optional writing space','ਆਪਣੀ ਮਰਜ਼ੀ ਦੀ ਲਿਖਣ ਵਾਲੀ ਥਾਂ ਖੋਲ੍ਹੋ'))+'</p></section>'
     out+='<section class="limits"><h2>'+tr(lang,'Where this idea has limits','ਇਸ ਵਿਚਾਰ ਦੀਆਂ ਹੱਦਾਂ')+'</h2><p>'+e(lesson['limits'][lang])+'</p></section><section class="related"><h2>'+tr(lang,'Sources & further reading','ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ')+'</h2><ol class="source-list">'
     for sourceid in lesson['sources']:
-        s=sources[sourceid];out+='<li><a href="'+e(s['url'])+'" rel="noreferrer">'+e(s['title'])+'</a><small>'+link('sources',lang,tr(lang,'Source scope','ਸਰੋਤ ਦਾ ਦਾਇਰਾ'),' data-source-ref="'+e(sourceid)+'"')+'</small></li>'
+        s=sources[sourceid];out+='<li><a href="'+e(s['url'])+'" lang="en" rel="noreferrer">'+e(s['title'])+'</a><small>'+link('sources',lang,tr(lang,'Source scope','ਸਰੋਤ ਦਾ ਦਾਇਰਾ'),' data-source-ref="'+e(sourceid)+'"')+'</small></li>'
     out+='</ol></section><section class="related"><h2>'+tr(lang,'Connect this lesson','ਇਸ ਪਾਠ ਨਾਲ ਜੋੜੋ')+'</h2><ul>'+''.join('<li>'+link(i,lang,lessons[i]['title'][lang])+'</li>' for i in lesson['related'])+'</ul></section>'
     if key.startswith('aa-') and key[3:].isdigit():
         step=int(key[3:]);out+='<nav class="step-nav" aria-label="'+tr(lang,'Step pathway','ਕਦਮਾਂ ਦਾ ਰਾਹ')+'">'
         prev='aa-'+str(step-1).zfill(2) if step>1 else 'aa-overview';nxt='aa-'+str(step+1).zfill(2) if step<12 else 'returning-to-support'
         out+=link(prev,lang,'← '+lessons[prev]['title'][lang])+link(nxt,lang,lessons[nxt]['title'][lang]+' →')+'</nav>'
+    if key in ('pd-borderline','safety-grounding','understanding-trauma'): out+='<p class="quiet-note"><a data-room-link href="'+file_for('about',lang)+'#urgent-help">'+tr(lang,'Finding urgent help','ਤੁਰੰਤ ਮਦਦ ਲੈਣ ਬਾਰੇ')+'</a></p>'
     return out+editorial(lang)+'</div>'
 
 def sources_page(lang,lessons,sources):
@@ -196,7 +214,7 @@ def sources_page(lang,lessons,sources):
     out+='<div class="editorial">'+tr(lang,'A source-check date records when the authoring process consulted the indicated material. It is not a clinical approval, a translation review, or a claim that every linked book was read in full. Source titles and inspection notes below retain their original English wording. Official full books and programmes remain with their rights holders.','ਸਰੋਤ-ਜਾਂਚ ਦੀ ਮਿਤੀ ਦੱਸਦੀ ਹੈ ਕਿ ਲੇਖਨ ਦੌਰਾਨ ਦਿੱਤੀ ਸਮੱਗਰੀ ਕਦੋਂ ਵੇਖੀ ਗਈ। ਇਹ ਕਲੀਨਿਕਲ ਮਨਜ਼ੂਰੀ, ਅਨੁਵਾਦ ਸਮੀਖਿਆ ਜਾਂ ਹਰ ਕਿਤਾਬ ਪੂਰੀ ਪੜ੍ਹਨ ਦਾ ਦਾਅਵਾ ਨਹੀਂ। ਹੇਠਲੇ ਸਰੋਤ-ਸਿਰਲੇਖ ਅਤੇ ਜਾਂਚ ਨੋਟ ਆਪਣੀ ਮੂਲ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ। ਅਧਿਕਾਰਤ ਪੂਰੀਆਂ ਕਿਤਾਬਾਂ ਅਤੇ ਪ੍ਰੋਗਰਾਮ ਆਪਣੇ ਹੱਕਦਾਰਾਂ ਕੋਲ ਹਨ।')+'</div><ol class="source-list">'
     for source in sources.values():
         used=[l for l in lessons.values() if source['id'] in l['sources']]
-        out+='<li id="'+e(source['id'])+'"><a href="'+e(source['url'])+'" rel="noreferrer">'+e(source['title'])+'</a><small>'+e(source['kind'])+' · '+e(source['checked'])+'</small><p lang="en">'+e(source['note'])+'</p><small>'+tr(lang,'Used in: ','ਇਨ੍ਹਾਂ ਪਾਠਾਂ ਵਿੱਚ: ')+', '.join(link(l['id'],lang,l['title'][lang]) for l in used)+'</small></li>'
+        out+='<li id="'+e(source['id'])+'"><a href="'+e(source['url'])+'" lang="en" rel="noreferrer">'+e(source['title'])+'</a><small>'+e(SOURCE_KIND[source['kind']][lang=='pa'])+' · '+tr(lang,'Source checked: ','ਸਰੋਤ ਵੇਖਿਆ: ')+'<time datetime="'+e(source['checked'])+'">'+e(source['checked'])+'</time></small><p lang="en">'+e(source['note'])+'</p><small>'+tr(lang,'Used in: ','ਇਨ੍ਹਾਂ ਪਾਠਾਂ ਵਿੱਚ: ')+', '.join(link(l['id'],lang,l['title'][lang]) for l in used)+'</small></li>'
     return out+'</ol>'
 
 def practice_page(lang):
@@ -206,6 +224,7 @@ def practice_page(lang):
     out+='</select><div class="prompt"><p data-prompt-text>'+e(PROMPTS[0][2+(lang=='pa')])+'</p></div><label for="writing">'+tr(lang,'Your reflection','ਤੁਹਾਡੀ ਵਿਚਾਰ-ਲਿਖਤ')+'</label><textarea id="writing" data-writing maxlength="30000" spellcheck="false" autocomplete="off" aria-describedby="writing-note"></textarea><p id="writing-note" class="search-hint">'+tr(lang,'Up to 30,000 characters. There is no score, diagnosis or automated interpretation.','30,000 ਅੱਖਰਾਂ ਤੱਕ। ਕੋਈ ਅੰਕ, ਨਿਦਾਨ ਜਾਂ ਆਪਣੇ ਆਪ ਵਿਆਖਿਆ ਨਹੀਂ ਹੁੰਦੀ।')+'</p><div class="practice-tools"><button type="button" data-download-json>'+tr(lang,'Save JSON file','JSON ਫ਼ਾਈਲ ਰੱਖੋ')+'</button><button type="button" data-download-text>'+tr(lang,'Save text file','ਟੈਕਸਟ ਫ਼ਾਈਲ ਰੱਖੋ')+'</button><input class="file-input" id="reflection-import" data-import type="file" accept=".json,application/json"><label class="file-button" for="reflection-import">'+tr(lang,'Open saved JSON','ਰੱਖੀ JSON ਖੋਲ੍ਹੋ')+'</label><button type="button" data-clear-writing>'+tr(lang,'Clear writing','ਲਿਖਤ ਸਾਫ਼ ਕਰੋ')+'</button><button type="button" data-undo disabled>'+tr(lang,'Undo','ਵਾਪਸ ਲਿਆਓ')+'</button></div><p class="practice-status" data-practice-status role="status" aria-live="polite"></p><noscript><p class="noscript">'+tr(lang,'The writing box works, but saving, opening files and changing prompts need JavaScript. Copy your writing before leaving. All lesson text remains readable without JavaScript.','ਲਿਖਣ ਵਾਲਾ ਖਾਨਾ ਕੰਮ ਕਰਦਾ ਹੈ, ਪਰ ਫ਼ਾਈਲ ਰੱਖਣ, ਖੋਲ੍ਹਣ ਅਤੇ ਸਵਾਲ ਬਦਲਣ ਲਈ JavaScript ਚਾਹੀਦਾ ਹੈ। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣੀ ਲਿਖਤ ਕਾਪੀ ਕਰੋ। ਸਾਰੇ ਪਾਠ JavaScript ਤੋਂ ਬਿਨਾਂ ਵੀ ਪੜ੍ਹੇ ਜਾ ਸਕਦੇ ਹਨ।')+'</p></noscript></section><aside class="card"><h2>'+tr(lang,'A gentle sequence','ਸਹਿਜ ਕ੍ਰਮ')+'</h2><ol>'
     sequence=[('Notice the situation.','ਹਾਲਤ ਨੂੰ ਵੇਖੋ।'),('Name a feeling without judging it.','ਨਿਰਣਾ ਕੀਤੇ ਬਿਨਾਂ ਭਾਵਨਾ ਨੂੰ ਨਾਂ ਦਿਓ।'),('Separate what happened from what you assumed.','ਜੋ ਹੋਇਆ ਉਸ ਨੂੰ ਆਪਣੇ ਅੰਦਾਜ਼ੇ ਤੋਂ ਵੱਖ ਕਰੋ।'),('Consider what you need and what is yours to change.','ਆਪਣੀ ਲੋੜ ਅਤੇ ਆਪਣੇ ਵੱਸ ਵਿੱਚ ਬਦਲਾਅ ਬਾਰੇ ਸੋਚੋ।'),('Choose one small, realistic next action.','ਇੱਕ ਛੋਟਾ, ਹਕੀਕਤੀ ਅਗਲਾ ਕਦਮ ਚੁਣੋ।')]
     out+=''.join('<li>'+tr(lang,*x)+'</li>' for x in sequence)+'</ol><p>'+tr(lang,'You can stop at any point. If writing increases distress, set it aside and return to ordinary surroundings or suitable support.','ਕਿਸੇ ਵੀ ਵੇਲੇ ਰੁਕ ਸਕਦੇ ਹੋ। ਜੇ ਲਿਖਣ ਨਾਲ ਪਰੇਸ਼ਾਨੀ ਵਧੇ, ਇਸ ਨੂੰ ਪਾਸੇ ਰੱਖੋ ਅਤੇ ਆਮ ਮਾਹੌਲ ਜਾਂ ਢੁਕਵੇਂ ਸਹਿਯੋਗ ਵੱਲ ਮੁੜੋ।')+'</p><p>'+link('safety-grounding',lang,tr(lang,'Read about grounding','ਵਰਤਮਾਨ ਨਾਲ ਜੁੜਨ ਬਾਰੇ ਪੜ੍ਹੋ'))+'</p></aside></div>'
+    out+=urgent_help(lang)
     out+='<dialog data-import-dialog aria-labelledby="replace-title"><h2 id="replace-title">'+tr(lang,'Replace the current writing?','ਮੌਜੂਦਾ ਲਿਖਤ ਬਦਲਣੀ ਹੈ?')+'</h2><p>'+tr(lang,'The saved file will replace the writing in this tab. You can use Undo once to restore the previous writing.','ਰੱਖੀ ਫ਼ਾਈਲ ਇਸ ਟੈਬ ਦੀ ਲਿਖਤ ਦੀ ਥਾਂ ਆਵੇਗੀ। ਪਿਛਲੀ ਲਿਖਤ ਵਾਪਸ ਲਿਆਉਣ ਲਈ ਇੱਕ ਵਾਰ Undo ਵਰਤ ਸਕਦੇ ਹੋ।')+'</p><div class="action-row"><button type="button" data-import-cancel autofocus>'+tr(lang,'Keep current writing','ਮੌਜੂਦਾ ਲਿਖਤ ਰੱਖੋ')+'</button><button type="button" data-import-confirm>'+tr(lang,'Open saved file','ਰੱਖੀ ਫ਼ਾਈਲ ਖੋਲ੍ਹੋ')+'</button></div></dialog>'
     return out
 
@@ -220,7 +239,9 @@ def about_page(lang):
       ('Use reflection with choice','ਵਿਚਾਰ ਵਿੱਚ ਆਪਣੀ ਮਰਜ਼ੀ ਰੱਖੋ','The exercises are original learning prompts, not licensed therapy worksheets or a treatment programme. They do not ask for trauma disclosure, a moral score, contact with an unsafe person or a diagnosis. Personal writing is optional and remains in the tab unless you explicitly export it. There are no accounts, analytics, remote AI conversations or hidden progress tracking in this room.','ਅਭਿਆਸ ਮੌਲਿਕ ਸਿੱਖਣ ਵਾਲੇ ਸਵਾਲ ਹਨ, ਲਾਇਸੈਂਸ ਵਾਲੀਆਂ ਥੈਰੇਪੀ ਵਰਕਸ਼ੀਟਾਂ ਜਾਂ ਇਲਾਜ-ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ। ਇਹ ਸਦਮੇ ਦਾ ਖੁਲਾਸਾ, ਨੈਤਿਕ ਅੰਕ, ਅਸੁਰੱਖਿਅਤ ਵਿਅਕਤੀ ਨਾਲ ਸੰਪਰਕ ਜਾਂ ਨਿਦਾਨ ਨਹੀਂ ਮੰਗਦੇ। ਨਿੱਜੀ ਲਿਖਤ ਆਪਣੀ ਮਰਜ਼ੀ ਦੀ ਹੈ ਅਤੇ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਬਾਹਰ ਰੱਖਣ ਤੱਕ ਟੈਬ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ। ਇਸ ਕਮਰੇ ਵਿੱਚ ਖਾਤੇ, ਵਿਸ਼ਲੇਸ਼ਣੀ ਟ੍ਰੈਕਿੰਗ, ਰਿਮੋਟ AI ਗੱਲਬਾਤ ਜਾਂ ਲੁਕਵੀਂ ਤਰੱਕੀ-ਨਿਗਰਾਨੀ ਨਹੀਂ ਹੈ।'),
       ('What has and has not been reviewed','ਕੀ ਸਮੀਖਿਆ ਹੋਈ ਹੈ ਅਤੇ ਕੀ ਬਾਕੀ ਹੈ','The new room has original AI-assisted English and Punjabi editorial text and an explicit source ledger. Software tests and builder review are separate from clinical accuracy, idiomatic Punjabi review and an independent editorial decision. Those content approvals are not recorded as complete. Existing older studies retain their own review labels. The source ledger describes the material actually consulted, including where only official summaries or indexed excerpts were available.','ਨਵੇਂ ਕਮਰੇ ਵਿੱਚ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣਿਆ ਮੌਲਿਕ ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ ਸੰਪਾਦਕੀ ਪਾਠ ਅਤੇ ਸਪਸ਼ਟ ਸਰੋਤ-ਸੂਚੀ ਹੈ। ਸਾਫਟਵੇਅਰ ਜਾਂਚ ਅਤੇ ਬਣਾਉਣ ਵਾਲੇ ਦੀ ਸਮੀਖਿਆ ਕਲੀਨਿਕਲ ਸ਼ੁੱਧਤਾ, ਸੁਭਾਵਿਕ ਪੰਜਾਬੀ ਦੀ ਜਾਂਚ ਅਤੇ ਸੁਤੰਤਰ ਸੰਪਾਦਕੀ ਫ਼ੈਸਲੇ ਤੋਂ ਵੱਖ ਹਨ। ਸਮੱਗਰੀ ਦੀਆਂ ਇਹ ਮਨਜ਼ੂਰੀਆਂ ਪੂਰੀਆਂ ਦਰਜ ਨਹੀਂ ਹਨ। ਪੁਰਾਣੇ ਅਧਿਐਨਾਂ ਦੇ ਆਪਣੇ ਸਮੀਖਿਆ ਲੇਬਲ ਕਾਇਮ ਹਨ। ਸਰੋਤ-ਸੂਚੀ ਅਸਲ ਵਿੱਚ ਵੇਖੀ ਸਮੱਗਰੀ ਦੱਸਦੀ ਹੈ, ਜਿੱਥੇ ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਸਾਰ ਜਾਂ ਇੰਡੈਕਸ ਕੀਤੇ ਹਿੱਸੇ ਮਿਲੇ ਉਹ ਵੀ।'),
     ]
-    for en_h,pa_h,en_p,pa_p in blocks: out+='<section class="reading-panel"><h2>'+tr(lang,en_h,pa_h)+'</h2><p>'+tr(lang,en_p,pa_p)+'</p></section>'
+    for en_h,pa_h,en_p,pa_p in blocks:
+        out+='<section class="reading-panel"><h2>'+tr(lang,en_h,pa_h)+'</h2><p>'+tr(lang,en_p,pa_p)+'</p></section>'
+        if en_h=='Use reflection with choice': out+=urgent_help(lang)
     out+='<section class="related"><h2>'+tr(lang,'Other spaces in the library','ਲਾਇਬ੍ਰੇਰੀ ਦੀਆਂ ਹੋਰ ਥਾਵਾਂ')+'</h2><ul><li><a href="../collections/sggs/index.html">'+tr(lang,'Sri Guru Granth Sahib reader','ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਪਾਠਕ')+'</a></li><li><a href="../knowledge/index.html#item=concept.humility">'+tr(lang,'Existing humility study','ਨਿਮਰਤਾ ਬਾਰੇ ਮੌਜੂਦਾ ਅਧਿਐਨ')+'</a></li><li><a href="../breathing.html">'+tr(lang,'Optional breathing practices','ਆਪਣੀ ਮਰਜ਼ੀ ਦੇ ਸਾਹ-ਅਭਿਆਸ')+'</a></li></ul></section></div>'
     return out
 
