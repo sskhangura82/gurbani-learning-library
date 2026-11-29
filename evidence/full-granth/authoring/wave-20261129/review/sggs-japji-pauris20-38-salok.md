@@ -213,7 +213,7 @@ Pinned source unit SHA-256: `e869f5463bad3dfcc128d64013631f5e4ac11767d105dfbac9a
 
 #### Simple
 
-Pilgrimage, austerity, compassion and giving are named here. These alone bring, at most, a little standing. Listen, receive the teaching and give love a place within. In this way, bathe deeply at the inward pilgrimage-place. All virtues are Yours; I have no capacity of my own. Unless You bring virtues forth within me, I cannot practise devotion. Homage to You, the source of material existence, speech and creation. You endure in beauty, with delight ever present.
+Pilgrimage, austerity, compassion and giving are named here. These alone bring, at most, a little standing. Listen, receive the teaching and give love a place within. In this way, bathe deeply at the inward pilgrimage-place. All virtues are Yours; I have no capacity of my own. Unless You bring virtues forth within me, I cannot practise devotion. Homage to You, the source of maya (material existence), speech and creation. You endure in beauty, with delight ever present.
 
 ਇੱਥੇ ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਦੀ ਗੱਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਹਨਾਂ ਨਾਲ ਹੀ ਵੱਧ ਤੋਂ ਵੱਧ ਥੋੜ੍ਹਾ ਜਿਹਾ ਮਾਣ ਮਿਲ ਸਕਦਾ ਹੈ। ਸੁਣੋ, ਸਿੱਖਿਆ ਨੂੰ ਮੰਨੋ ਅਤੇ ਮਨ ਵਿੱਚ ਪਿਆਰ ਵਸਾਓ। ਇਸ ਤਰ੍ਹਾਂ ਅੰਦਰਲੇ ਤੀਰਥ ਉੱਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਇਸ਼ਨਾਨ ਹੁੰਦਾ ਹੈ। ਸਾਰੇ ਗੁਣ ਤੇਰੇ ਹਨ; ਮੇਰੀ ਆਪਣੀ ਕੋਈ ਸਮਰੱਥਾ ਨਹੀਂ। ਜੇ ਤੂੰ ਮੇਰੇ ਅੰਦਰ ਗੁਣ ਪੈਦਾ ਨਾ ਕਰੇਂ, ਤਾਂ ਮੈਥੋਂ ਭਗਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਦਾ ਮੂਲ ਤੂੰ ਹੀ ਹੈਂ। ਤੂੰ ਸਦਾ ਕਾਇਮ ਅਤੇ ਸੁੰਦਰ ਹੈਂ; ਤੇਰੇ ਅੰਦਰ ਸਦਾ ਖਿੜਾਉ ਹੈ।
 
@@ -221,7 +221,7 @@ Pilgrimage, austerity, compassion and giving are named here. These alone bring, 
 
 #### Detailed
 
-Pilgrimage, austerity, compassion and giving open the passage, but their possible recognition is described as small. Listening, acceptance and love then become an inward bathing. The speaker addresses the Divine as the source of every virtue and acknowledges having no capacity of their own. In Sahib Singh’s reading, devotion depends on the Divine bringing those virtues forth within the speaker. The salutation gathers material existence, speech and creative agency into that address, ending in truth, beauty and enduring delight.
+Pilgrimage, austerity, compassion and giving open the passage, but their possible recognition is described as small. Listening, acceptance and love then become an inward bathing. The speaker addresses the Divine as the source of every virtue and acknowledges having no capacity of their own. In Sahib Singh’s reading, devotion depends on the Divine bringing those virtues forth within the speaker. The salutation gathers maya, understood here as material existence, together with speech and creative agency into that address, ending in truth, beauty and enduring delight.
 
 ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਨਾਲ ਪਾਠ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਪਰ ਇਨ੍ਹਾਂ ਤੋਂ ਮਿਲ ਸਕਦੇ ਮਾਣ ਨੂੰ ਥੋੜ੍ਹਾ ਕਿਹਾ ਗਿਆ ਹੈ। ਸੁਣਨਾ, ਮੰਨਣਾ ਅਤੇ ਪਿਆਰ ਫਿਰ ਅੰਦਰਲੇ ਇਸ਼ਨਾਨ ਦਾ ਰੂਪ ਲੈਂਦੇ ਹਨ। ਕਹਿਣ ਵਾਲਾ ਸਾਰੇ ਗੁਣਾਂ ਦੇ ਮੂਲ ਪਰਮਾਤਮਾ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਾ ਅਤੇ ਆਪਣੀ ਕੋਈ ਸਮਰੱਥਾ ਨਾ ਹੋਣ ਦਾ ਇਕਰਾਰ ਕਰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਭਗਤੀ ਪਰਮਾਤਮਾ ਵੱਲੋਂ ਬੋਲਣ ਵਾਲੇ ਅੰਦਰ ਗੁਣ ਪੈਦਾ ਕਰਨ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਨਮਸਕਾਰ ਵਿੱਚ ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਉਸੇ ਵੱਲ ਜੁੜਦੇ ਹਨ; ਅੱਗੇ ਸੱਚ, ਸੁੰਦਰਤਾ ਅਤੇ ਸਦਾ ਖਿੜਾਉ ਦੀ ਉਸਤਤ ਹੈ।
 
@@ -1016,7 +1016,7 @@ The passage uses a shared religious vocabulary to place even celebrated speakers
 
 Even if as many more beings were created— None could complete the account. The Divine’s greatness is as boundless as its own will. Nanak: the enduring One alone knows. If someone boasts of having the full answer— Such a speaker is reckoned a fool at the head of fools.
 
-ਜੇ ਇੰਨੇ ਹੋਰ ਜੀਵ ਵੀ ਪੈਦਾ ਕਰ ਦਿੱਤੇ ਜਾਣ— ਫਿਰ ਵੀ ਕੋਈ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਕਰਤਾਰ ਦੀ ਵਡਿਆਈ ਉਸ ਦੀ ਆਪਣੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਬੇਹੱਦ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਉਹ ਸਦਾ ਕਾਇਮ ਇੱਕ ਆਪ ਜਾਣਦਾ ਹੈ। ਜੇ ਕੋਈ ਪੂਰਾ ਅੰਤ ਜਾਣਨ ਦੀ ਵੱਡੀ ਗੱਲ ਕਰੇ— ਉਹ ਦਾਅਵਾ ਉਸ ਨੂੰ ਮੂਰਖਾਂ ਵਿੱਚੋਂ ਵੀ ਵੱਡਾ ਮੂਰਖ ਬਣਾਉਂਦਾ ਹੈ।
+ਜੇ ਇੰਨੇ ਹੋਰ ਜੀਵ ਵੀ ਪੈਦਾ ਕਰ ਦਿੱਤੇ ਜਾਣ— ਫਿਰ ਵੀ ਕੋਈ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਕਰਤਾਰ ਦੀ ਵਡਿਆਈ ਉਸ ਦੀ ਆਪਣੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਬੇਹੱਦ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਉਹ ਸਦਾ ਕਾਇਮ ਇੱਕ ਆਪ ਜਾਣਦਾ ਹੈ। ਜੇ ਕੋਈ ਪੂਰਾ ਅੰਤ ਜਾਣਨ ਦੀ ਵੱਡੀ ਗੱਲ ਕਰੇ— ਉਹ ਮਨੁੱਖ ਮੂਰਖਾਂ-ਸਿਰ-ਮੂਰਖ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।
 
 *Source rows: 4YZF, F5CB, M1HS, JCDQ, 33KG, G676. References: original, project-draft, darpan-6.*
 

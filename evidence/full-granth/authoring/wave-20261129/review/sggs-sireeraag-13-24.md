@@ -90,25 +90,25 @@ Pinned source unit SHA-256: `16ae356d86ba96124ace64abfc7c73eed1abb45733af9159606
 
 #### Simple
 
-In this Siree Raag hymn of the First Guru, the soul caught in another attachment is compared to a separated bride and a crumbling salt wall. Without the Shabad and the Beloved, suffering remains. The refrain asks what adornment achieves without that relationship: falsehood gives no lasting shelter or honour.
+This Siree Raag hymn of the First Guru rebukes the life of the separated soul-bride who has been cheated by attachment to another. Her condition resembles a crumbling salt wall. Without the Shabad and the Beloved, suffering remains; the refrain asks what adornment can achieve without that relationship, since falsehood gives no lasting shelter or honour.
 
-ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਇਸ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਵਿੱਚ ਹੋਰ ਮੋਹ ਵਿੱਚ ਫਸੀ ਜਿੰਦ ਨੂੰ ਵਿਛੁੜੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਅਤੇ ਕਿਰਦੀ ਕੱਲਰ ਦੀ ਕੰਧ ਨਾਲ ਸਮਝਾਇਆ ਹੈ। ਸਬਦ ਅਤੇ ਪਿਆਰੇ ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾ ਦੁੱਖ ਨਹੀਂ ਮਿਟਦਾ। ਰਹਾਉ ਪੁੱਛਦਾ ਹੈ ਕਿ ਸਬੰਧ ਤੋਂ ਬਿਨਾ ਸ਼ਿੰਗਾਰ ਕੀ ਕਰੇਗਾ: ਕੂੜ ਟਿਕਿਆ ਆਸਰਾ ਜਾਂ ਮਾਣ ਨਹੀਂ ਦਿੰਦਾ।
+ਪਹਿਲੇ ਗੁਰੂ ਦਾ ਇਹ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਹੋਰ ਮੋਹ ਵਿੱਚ ਠੱਗੀ ਗਈ ਵਿਛੁੜੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੇ ਜੀਵਨ ਨੂੰ ਫਿਟਕਾਰ ਦੇ ਯੋਗ ਆਖਦਾ ਹੈ। ਉਸ ਦੀ ਹਾਲਤ ਕਿਰਦੀ ਕੱਲਰ ਦੀ ਕੰਧ ਵਰਗੀ ਹੈ। ਸਬਦ ਅਤੇ ਪਿਆਰੇ ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾ ਦੁੱਖ ਨਹੀਂ ਮਿਟਦਾ; ਰਹਾਉ ਪੁੱਛਦਾ ਹੈ ਕਿ ਸਬੰਧ ਤੋਂ ਬਿਨਾ ਸ਼ਿੰਗਾਰ ਕੀ ਕਰ ਸਕਦਾ ਹੈ, ਜਦ ਕੂੜ ਟਿਕਿਆ ਆਸਰਾ ਜਾਂ ਮਾਣ ਨਹੀਂ ਦਿੰਦਾ।
 
 *Source rows: 4JVT, YSFY, AF2E, AXGY, EP5V, KVSA. References: original, darpan.*
 
 #### Detailed
 
-The heading identifies the musical setting and First Guru. The opening moves from a relationship damaged by divided love to a wall losing its substance day and night. The refrain makes the governing question explicit: outward preparation cannot replace the Beloved. Door, house and court extend the search for a secure place, but falsehood cannot provide it. The soul-bride image addresses the learner’s relation to the Divine.
+The heading identifies Siree Raag and the First Guru. The opening calls the estranged soul-bride’s life worthy of reproach: love directed elsewhere has deceived and robbed her. The salt wall then makes that loss visible, crumbling day and night. The next line denies peace without Shabad and relief from sorrow without the Beloved. The refrain asks what adornment can accomplish when that relationship is absent. Door, house and court extend the search for shelter and acceptance, but falsehood finds no refuge and is disgraced in the Divine court. These images address the learner’s relation to the Divine.
 
-ਸਿਰਲੇਖ ਰਾਗ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੀ ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਆਰੰਭ ਵੰਡੇ ਪਿਆਰ ਨਾਲ ਟੁੱਟਦੇ ਸਬੰਧ ਤੋਂ ਦਿਨ-ਰਾਤ ਆਪਣੀ ਮਜ਼ਬੂਤੀ ਗੁਆਉਂਦੀ ਕੰਧ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਰਹਾਉ ਮੁੱਖ ਸਵਾਲ ਖੋਲ੍ਹਦਾ ਹੈ: ਬਾਹਰਲੀ ਤਿਆਰੀ ਪਿਆਰੇ ਦਾ ਬਦਲ ਨਹੀਂ। ਦਰ, ਘਰ ਅਤੇ ਦਰਗਾਹ ਟਿਕਾਣੇ ਦੀ ਖੋਜ ਨੂੰ ਅੱਗੇ ਲੈਂਦੇ ਹਨ, ਪਰ ਕੂੜ ਉਹ ਟਿਕਾਣਾ ਨਹੀਂ ਦਿੰਦਾ। ਜੀਵ-ਇਸਤ੍ਰੀ ਦਾ ਚਿੱਤਰ ਸਿੱਖਣ ਵਾਲੇ ਦੇ ਰੱਬ ਨਾਲ ਸਬੰਧ ਬਾਰੇ ਹੈ।
+ਸਿਰਲੇਖ ਸਿਰੀਰਾਗੁ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੀ ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਆਰੰਭ ਵਿਛੁੜੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੇ ਜੀਵਨ ਨੂੰ ਫਿਟਕਾਰ ਦੇ ਯੋਗ ਆਖਦਾ ਹੈ: ਹੋਰ ਪਾਸੇ ਲੱਗੇ ਪਿਆਰ ਨੇ ਉਸ ਨੂੰ ਠੱਗ ਲਿਆ ਹੈ। ਕੱਲਰ ਦੀ ਕੰਧ ਦਿਨ-ਰਾਤ ਕਿਰ ਕੇ ਉਸ ਘਾਟ ਨੂੰ ਦਿਸਦਾ ਰੂਪ ਦਿੰਦੀ ਹੈ। ਅਗਲੀ ਤੁਕ ਸਬਦ ਤੋਂ ਬਿਨਾ ਸੁਖ ਅਤੇ ਪਿਆਰੇ ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾ ਦੁੱਖ ਮਿਟਣ ਨੂੰ ਨਕਾਰਦੀ ਹੈ। ਰਹਾਉ ਪੁੱਛਦਾ ਹੈ ਕਿ ਉਹ ਸਬੰਧ ਨਾ ਹੋਵੇ ਤਾਂ ਸ਼ਿੰਗਾਰ ਕੀ ਕਰੇਗਾ। ਦਰ, ਘਰ ਅਤੇ ਦਰਗਾਹ ਆਸਰੇ ਤੇ ਪ੍ਰਵਾਨਗੀ ਦੀ ਖੋਜ ਨੂੰ ਅੱਗੇ ਲੈਂਦੇ ਹਨ, ਪਰ ਕੂੜ ਨੂੰ ਟਿਕਾਣਾ ਨਹੀਂ ਮਿਲਦਾ ਅਤੇ ਉਹ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਖੁਆਰ ਹੁੰਦਾ ਹੈ। ਇਹ ਚਿੱਤਰ ਸਿੱਖਣ ਵਾਲੇ ਦੇ ਰੱਬ ਨਾਲ ਸਬੰਧ ਬਾਰੇ ਹਨ।
 
 *Source rows: 4JVT, YSFY, AF2E, AXGY, EP5V, KVSA. References: original, darpan.*
 
 #### Deep Study
 
-The two images test integrity from different directions: the wall loses cohesion, while adornment lacks its relational purpose. This is why the refrain governs the later list of cosmetics. Reading the bride figure as the soul’s condition keeps the First Guru’s challenge open to every reader; it is not a judgment on women’s marital status. The harsh opening evaluates estrangement and falsehood, and the closing will identify the love that restores the relationship.
+The two images test integrity from different directions: the wall loses cohesion, while adornment lacks its relational purpose. This is why the refrain governs the later list of cosmetics. Reading the bride figure as the soul’s condition keeps the First Guru’s challenge open to every reader; it is not a judgment on women’s marital status. ਧ੍ਰਿਗੁ delivers a verdict of reproach, while ਮੁਠੀ describes having been deceived; neither is merely an expression of sadness. The closing will identify the love that restores the relationship.
 
-ਦੋ ਚਿੱਤਰ ਅੰਦਰਲੀ ਸਾਬਤੀ ਨੂੰ ਵੱਖਰੇ ਪਾਸਿਆਂ ਤੋਂ ਪਰਖਦੇ ਹਨ: ਕੰਧ ਦੀ ਪਕੜ ਖੁੱਸਦੀ ਹੈ ਅਤੇ ਸ਼ਿੰਗਾਰ ਦਾ ਸਬੰਧ ਵਾਲਾ ਮਨੋਰਥ ਗੁੰਮ ਹੈ। ਇਸ ਲਈ ਰਹਾਉ ਅੱਗੇ ਆਉਂਦੀ ਸਜਾਵਟ ਦੀ ਸੂਚੀ ਦਾ ਅਰਥ ਸੰਭਾਲਦਾ ਹੈ। ਦੁਲਹਨ ਨੂੰ ਜਿੰਦ ਦੀ ਅਵਸਥਾ ਵਜੋਂ ਪੜ੍ਹਿਆਂ ਪਹਿਲੇ ਗੁਰੂ ਦੀ ਸੇਧ ਹਰ ਪਾਠਕ ਲਈ ਖੁੱਲ੍ਹੀ ਹੈ; ਇਹ ਔਰਤਾਂ ਦੀ ਵਿਆਹੁਤਾ ਹਾਲਤ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ। ਤਿੱਖਾ ਆਰੰਭ ਵਿਛੋੜੇ ਅਤੇ ਕੂੜ ਨੂੰ ਪਰਖਦਾ ਹੈ; ਅੰਤ ਸਬੰਧ ਜੋੜਨ ਵਾਲਾ ਪਿਆਰ ਪਛਾਣਾਵੇਗਾ।
+ਦੋ ਚਿੱਤਰ ਅੰਦਰਲੀ ਸਾਬਤੀ ਨੂੰ ਵੱਖਰੇ ਪਾਸਿਆਂ ਤੋਂ ਪਰਖਦੇ ਹਨ: ਕੰਧ ਦੀ ਪਕੜ ਖੁੱਸਦੀ ਹੈ ਅਤੇ ਸ਼ਿੰਗਾਰ ਦਾ ਸਬੰਧ ਵਾਲਾ ਮਨੋਰਥ ਗੁੰਮ ਹੈ। ਇਸ ਲਈ ਰਹਾਉ ਅੱਗੇ ਆਉਂਦੀ ਸਜਾਵਟ ਦੀ ਸੂਚੀ ਦਾ ਅਰਥ ਸੰਭਾਲਦਾ ਹੈ। ਦੁਲਹਨ ਨੂੰ ਜਿੰਦ ਦੀ ਅਵਸਥਾ ਵਜੋਂ ਪੜ੍ਹਿਆਂ ਪਹਿਲੇ ਗੁਰੂ ਦੀ ਸੇਧ ਹਰ ਪਾਠਕ ਲਈ ਖੁੱਲ੍ਹੀ ਹੈ; ਇਹ ਔਰਤਾਂ ਦੀ ਵਿਆਹੁਤਾ ਹਾਲਤ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ। ਧ੍ਰਿਗੁ ਫਿਟਕਾਰ ਦਾ ਫ਼ੈਸਲਾ ਦਿੰਦਾ ਹੈ ਅਤੇ ਮੁਠੀ ਠੱਗੀ ਜਾਣਾ ਦੱਸਦਾ ਹੈ; ਇਹ ਕੇਵਲ ਉਦਾਸੀ ਦੇ ਬੋਲ ਨਹੀਂ। ਅੰਤ ਸਬੰਧ ਜੋੜਨ ਵਾਲਾ ਪਿਆਰ ਪਛਾਣਾਵੇਗਾ।
 
 *Source rows: 4JVT, YSFY, AF2E, AXGY, EP5V, KVSA. References: original, darpan.*
 
@@ -174,17 +174,17 @@ The emphasis on knowing yet not acknowledging complicates a simple contrast betw
 
 #### Simple
 
-Sandalwood, saffron, vermilion, perfume, betel and camphor can all be bought and assembled. If the bride’s relationship with the Beloved is absent, the display is empty. Pleasures and adornments fail while the Shabad has not touched the heart. Blessed are the soul-brides who love their Divine Spouse.
+Sandalwood, saffron, vermilion in the hair-parting, perfume, betel and camphor can all be bought and assembled. If the bride’s relationship with the Beloved is absent, the display is empty. Pleasures and adornments fail while the Shabad has not touched the heart. Blessed are the soul-brides who love their Divine Spouse.
 
-ਚੰਦਨ, ਕੇਸਰ, ਸੰਧੂਰ, ਅਤਰ, ਪਾਨ ਅਤੇ ਕਪੂਰ ਸਭ ਮੁੱਲ ਲੈ ਕੇ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ। ਜੇ ਜੀਵ-ਇਸਤ੍ਰੀ ਦਾ ਪਿਆਰੇ ਨਾਲ ਸਬੰਧ ਨਹੀਂ, ਵਿਖਾਵਾ ਖਾਲੀ ਹੈ। ਜਦ ਤੱਕ ਸਬਦ ਹਿਰਦੇ ਨੂੰ ਨਹੀਂ ਵਿੰਨ੍ਹਦਾ, ਰਸ ਅਤੇ ਸ਼ਿੰਗਾਰ ਕੰਮ ਨਹੀਂ ਆਉਂਦੇ। ਧੰਨ ਉਹ ਜੀਵ-ਇਸਤ੍ਰੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਪ੍ਰਭੂ-ਪਤੀ ਨਾਲ ਪਿਆਰ ਹੈ।
+ਚੰਦਨ, ਕੇਸਰ, ਮਾਂਗ ਵਿੱਚ ਸੰਧੂਰ, ਅਤਰ, ਪਾਨ ਅਤੇ ਕਪੂਰ ਸਭ ਮੁੱਲ ਲੈ ਕੇ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ। ਜੇ ਜੀਵ-ਇਸਤ੍ਰੀ ਦਾ ਪਿਆਰੇ ਨਾਲ ਸਬੰਧ ਨਹੀਂ, ਵਿਖਾਵਾ ਖਾਲੀ ਹੈ। ਜਦ ਤੱਕ ਸਬਦ ਹਿਰਦੇ ਨੂੰ ਨਹੀਂ ਵਿੰਨ੍ਹਦਾ, ਰਸ ਅਤੇ ਸ਼ਿੰਗਾਰ ਕੰਮ ਨਹੀਂ ਆਉਂਦੇ। ਧੰਨ ਉਹ ਜੀਵ-ਇਸਤ੍ਰੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਦਾ ਪ੍ਰਭੂ-ਪਤੀ ਨਾਲ ਪਿਆਰ ਹੈ।
 
 *Source rows: 8MTR, UNDV, TXGX, GADR, CCZ7, GFS2. References: original, darpan.*
 
 #### Detailed
 
-The detailed inventory makes the cost and abundance of preparation visible. The condition that follows overturns its value: being pleasing in relationship cannot be purchased with the materials. The final stanza joins this lesson to the Guru’s door and the heart pierced by Shabad. The positive ending answers the opening estrangement with love, so the poem’s aim is a restored relation rather than a general rejection of beauty.
+Buying sandalwood and saffron, placing vermilion in the hair-parting, and assembling perfume, betel and camphor make the cost and abundance of adornment visible. The condition that follows overturns its value: being pleasing in relationship cannot be purchased with the materials. The final stanza joins this lesson to the Guru’s door and the heart pierced by Shabad. The positive ending answers the opening estrangement with love, so the poem’s aim is a restored relation rather than a general rejection of beauty.
 
-ਵਿਸਥਾਰ ਵਾਲੀ ਸੂਚੀ ਤਿਆਰੀ ਦਾ ਖ਼ਰਚ ਅਤੇ ਬਹੁਤਾਤ ਦਿਖਾਉਂਦੀ ਹੈ। ਅੱਗੇ ਆਈ ਸ਼ਰਤ ਇਸ ਦਾ ਮੁੱਲ ਉਲਟ ਦਿੰਦੀ ਹੈ: ਸਬੰਧ ਵਿੱਚ ਪ੍ਰਵਾਨ ਹੋਣਾ ਸਮੱਗਰੀ ਨਾਲ ਖ਼ਰੀਦਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਅੰਤਲਾ ਬੰਦ ਇਸ ਸੇਧ ਨੂੰ ਗੁਰੂ ਦੇ ਦਰ ਅਤੇ ਸਬਦ ਨਾਲ ਵਿੱਝੇ ਹਿਰਦੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਕਾਰਾਤਮਕ ਅੰਤ ਸ਼ੁਰੂ ਦੇ ਵਿਛੋੜੇ ਦਾ ਜਵਾਬ ਪਿਆਰ ਨਾਲ ਦਿੰਦਾ ਹੈ; ਇਸ ਲਈ ਮਨੋਰਥ ਸਬੰਧ ਜੋੜਨਾ ਹੈ, ਹਰ ਸੁੰਦਰਤਾ ਨੂੰ ਰੱਦ ਕਰਨਾ ਨਹੀਂ।
+ਚੰਦਨ ਅਤੇ ਕੇਸਰ ਖ਼ਰੀਦਣਾ, ਮਾਂਗ ਵਿੱਚ ਸੰਧੂਰ ਲਾਉਣਾ ਅਤੇ ਅਤਰ, ਪਾਨ ਤੇ ਕਪੂਰ ਜੋੜਨਾ ਸ਼ਿੰਗਾਰ ਦਾ ਖ਼ਰਚ ਅਤੇ ਬਹੁਤਾਤ ਦਿਖਾਉਂਦੇ ਹਨ। ਅੱਗੇ ਆਈ ਸ਼ਰਤ ਇਸ ਦਾ ਮੁੱਲ ਉਲਟ ਦਿੰਦੀ ਹੈ: ਸਬੰਧ ਵਿੱਚ ਪ੍ਰਵਾਨ ਹੋਣਾ ਸਮੱਗਰੀ ਨਾਲ ਖ਼ਰੀਦਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਅੰਤਲਾ ਬੰਦ ਇਸ ਸੇਧ ਨੂੰ ਗੁਰੂ ਦੇ ਦਰ ਅਤੇ ਸਬਦ ਨਾਲ ਵਿੱਝੇ ਹਿਰਦੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਕਾਰਾਤਮਕ ਅੰਤ ਸ਼ੁਰੂ ਦੇ ਵਿਛੋੜੇ ਦਾ ਜਵਾਬ ਪਿਆਰ ਨਾਲ ਦਿੰਦਾ ਹੈ; ਇਸ ਲਈ ਮਨੋਰਥ ਸਬੰਧ ਜੋੜਨਾ ਹੈ, ਹਰ ਸੁੰਦਰਤਾ ਨੂੰ ਰੱਦ ਕਰਨਾ ਨਹੀਂ।
 
 *Source rows: 8MTR, UNDV, TXGX, GADR, CCZ7, GFS2. References: original, darpan.*
 
@@ -201,6 +201,8 @@ The verbs of buying and bringing contrast with being pierced by the Shabad: one 
 - **ਦੋਹਾਗਣੀ** — The separated or unfortunate bride in the soul-bride image. ਜੀਵ-ਇਸਤ੍ਰੀ ਦੇ ਚਿੱਤਰ ਵਿੱਚ ਵਿਛੁੜੀ ਜਾਂ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ। (row YSFY)
 - **ਕਿਰਸਾਣੁ** — Cultivator or farmer. ਕਿਸਾਨ। (row 3DS0)
 - **ਭੇਦੀਐ** — To be pierced or deeply affected. ਵਿੱਝਣਾ ਜਾਂ ਡੂੰਘਾ ਅਸਰ ਲੈਣਾ। (row CCZ7)
+- **ਧ੍ਰਿਗੁ** — Worthy of reproach, in Sahib Singh’s gloss. The verdict concerns the estranged spiritual life described here. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਅਨੁਸਾਰ ਫਿਟਕਾਰ ਦੇ ਯੋਗ। ਇੱਥੇ ਫ਼ੈਸਲਾ ਦੱਸੇ ਗਏ ਵਿਛੁੜੇ ਆਤਮਕ ਜੀਵਨ ਦਾ ਹੈ। (row YSFY)
+- **ਮੁਠੀ** — Cheated or robbed: attachment to another has deceived the soul-bride. ਠੱਗੀ ਗਈ: ਹੋਰ ਮੋਹ ਨੇ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੂੰ ਠੱਗ ਲਿਆ ਹੈ। (row YSFY)
 
 ### Reflection — separate from scripture
 
@@ -211,7 +213,7 @@ What is the difference between decorating a spiritual life and preparing its inn
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group NHE; Ang 18, 19. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala1 Shabad 13 beginning ਧ੍ਰਿਗੁ ਜੀਵਣੁ ਦੋਹਾਗਣੀ; ਮੁਠੀ ਦੂਜੈ ਭਾਇ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:56:42.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala 1 Shabad 13 beginning ਧ੍ਰਿਗੁ ਜੀਵਣੁ ਦੋਹਾਗਣੀ; ਮੁਠੀ ਦੂਜੈ ਭਾਇ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:56:42.000Z.
 
 ## N2F — Siree Raag 14 — Mortality and the ending of ego
 
@@ -410,7 +412,7 @@ How does the hymn distinguish the body’s ending from the ending of ego and pos
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group N2F; Ang 19. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala1 Shabad 14 beginning ਸੁੰਞੀ ਦੇਹ ਡਰਾਵਣੀ; ਜਾ ਜੀਉ ਵਿਚਹੁ ਜਾਇ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:01.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala 1 Shabad 14 beginning ਸੁੰਞੀ ਦੇਹ ਡਰਾਵਣੀ; ਜਾ ਜੀਉ ਵਿਚਹੁ ਜਾਇ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:01.000Z.
 
 ## JTN — Siree Raag 15 — From burning attachment to inward light
 
@@ -609,7 +611,7 @@ How does the ending transform the opening images of the mind, body and faults?
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group JTN; Ang 19, 20. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala1 Shabad 15 beginning ਤਨੁ ਜਲਿ ਬਲਿ. ਮਾਟੀ ਭਇਆ; ਮਨੁ ਮਾਇਆ ਮੋਹਿ ਮਨੂਰੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:01.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala 1 Shabad 15 beginning ਤਨੁ ਜਲਿ ਬਲਿ. ਮਾਟੀ ਭਇਆ; ਮਨੁ ਮਾਇਆ ਮੋਹਿ ਮਨੂਰੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:01.000Z.
 
 ## 1Y3 — Siree Raag 16 — The boat of truth
 
@@ -699,17 +701,17 @@ Pinned source unit SHA-256: `52c9946979ed995cb84025052e9844959eaffe0b455f2c595ab
 
 #### Simple
 
-This First Guru hymn in Siree Raag calls truth a boat and the Guru’s teaching the way across. Boatloads of beings come and go in pride; stubborn self-direction sinks them. The refrain asks for the Divine’s protection, knowing no other final support.
+This First Guru hymn in Siree Raag presents remembrance of the True One as a boat and the Guru’s teaching as guidance across. Boatloads of beings come and go in pride: stubborn self-direction sinks them, while the True One carries those who turn toward the Guru across. The refrain seeks protection, acknowledging that crossing and peace come through the Guru and that no other final support is known.
 
-ਪਹਿਲੇ ਗੁਰੂ ਦਾ ਇਹ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਸੱਚ ਨੂੰ ਬੇੜੀ ਅਤੇ ਗੁਰੂ ਦੀ ਵਿਚਾਰ ਨੂੰ ਪਾਰ ਲੰਘਣ ਦੀ ਸੇਧ ਦੱਸਦਾ ਹੈ। ਹੰਕਾਰ ਨਾਲ ਭਰੇ ਜੀਵਾਂ ਦੇ ਪੂਰ ਆਉਂਦੇ-ਜਾਂਦੇ ਹਨ; ਆਪਣੇ ਮਨ ਦਾ ਹਠ ਡੋਬਦਾ ਹੈ। ਰਹਾਉ ਹੋਰ ਅੰਤਿਮ ਆਸਰਾ ਨਾ ਜਾਣਦਿਆਂ ਰੱਬੀ ਰਾਖੀ ਮੰਗਦਾ ਹੈ।
+ਪਹਿਲੇ ਗੁਰੂ ਦਾ ਇਹ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਸਿਮਰਨ ਨੂੰ ਬੇੜੀ ਅਤੇ ਗੁਰੂ ਦੀ ਵਿਚਾਰ ਨੂੰ ਪਾਰ ਲੰਘਣ ਦੀ ਸੇਧ ਦੱਸਦਾ ਹੈ। ਹੰਕਾਰ ਨਾਲ ਭਰੇ ਜੀਵਾਂ ਦੇ ਪੂਰ ਆਉਂਦੇ-ਜਾਂਦੇ ਹਨ: ਮਨ ਦਾ ਹਠ ਡੋਬਦਾ ਹੈ, ਪਰ ਸੱਚਾ ਪ੍ਰਭੂ ਗੁਰੂ ਵੱਲ ਮੁੜਿਆਂ ਨੂੰ ਤਾਰ ਲੈਂਦਾ ਹੈ। ਰਹਾਉ ਗੁਰੂ ਰਾਹੀਂ ਹੀ ਪਾਰ ਲੰਘਣ ਅਤੇ ਸੁਖ ਮਿਲਣ ਨੂੰ ਮੰਨ ਕੇ ਰੱਬੀ ਰਾਖੀ ਮੰਗਦਾ ਹੈ; ਹੋਰ ਅੰਤਿਮ ਆਸਰਾ ਨਹੀਂ ਸੁੱਝਦਾ।
 
 *Source rows: YTMH, DEPL, 7HCH, RQAA, N1CJ, K4BU. References: original, darpan.*
 
 #### Detailed
 
-The heading gives the raga and First Guru’s voice. The boat image links truth with a guided way of understanding, while the repeated crowds show that numbers do not make pride seaworthy. The refrain changes description into direct prayer: keep me as You will. Crossing and peace are thus approached through teachability and trust rather than confidence in stubborn opinion.
+The heading gives the raga and the First Guru’s voice. The boat image joins remembrance of the True One with understanding guided by the Guru. Crowds filled with pride continue coming and going; their numbers do not make them seaworthy. The closing half-line answers the sinking image: the True One carries the Guru-oriented across. The refrain explicitly says that without the Guru there is neither crossing nor peace, then turns into direct prayer: keep me as You will, for I know no other support. Teachability and trust take the place of confidence in stubborn opinion.
 
-ਸਿਰਲੇਖ ਰਾਗ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਬੋਲ ਦੀ ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਬੇੜੀ ਦਾ ਚਿੱਤਰ ਸੱਚ ਨੂੰ ਸੇਧ ਵਾਲੀ ਸਮਝ ਨਾਲ ਜੋੜਦਾ ਹੈ; ਪੂਰਾਂ ਦਾ ਦੁਹਰਾਉ ਦੱਸਦਾ ਹੈ ਕਿ ਗਿਣਤੀ ਹੰਕਾਰ ਨੂੰ ਤਰਨ ਜੋਗਾ ਨਹੀਂ ਕਰਦੀ। ਰਹਾਉ ਬਿਆਨ ਨੂੰ ਸਿੱਧੀ ਅਰਦਾਸ ਬਣਾਉਂਦਾ ਹੈ: ਜਿਵੇਂ ਭਾਵੇ ਤਿਵੇਂ ਰੱਖ। ਇਸ ਤਰ੍ਹਾਂ ਪਾਰ ਲੰਘਣਾ ਅਤੇ ਸੁਖ ਸਿੱਖਣ ਦੀ ਤਿਆਰੀ ਅਤੇ ਭਰੋਸੇ ਨਾਲ ਜੁੜਦੇ ਹਨ, ਆਪਣੇ ਹਠੀ ਖ਼ਿਆਲ ਉੱਤੇ ਮਾਣ ਨਾਲ ਨਹੀਂ।
+ਸਿਰਲੇਖ ਰਾਗ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਬੋਲ ਦੀ ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਬੇੜੀ ਦਾ ਚਿੱਤਰ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਸਿਮਰਨ ਨੂੰ ਗੁਰੂ ਦੀ ਸੇਧ ਵਾਲੀ ਸਮਝ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਹੰਕਾਰ ਨਾਲ ਭਰੇ ਪੂਰ ਆਉਂਦੇ-ਜਾਂਦੇ ਹਨ; ਉਹਨਾਂ ਦੀ ਗਿਣਤੀ ਉਹਨਾਂ ਨੂੰ ਤਰਨ ਜੋਗਾ ਨਹੀਂ ਕਰਦੀ। ਅੰਤਲੀ ਅੱਧੀ ਤੁਕ ਡੁੱਬਣ ਵਾਲੇ ਚਿੱਤਰ ਨੂੰ ਜਵਾਬ ਦਿੰਦੀ ਹੈ: ਸੱਚਾ ਪ੍ਰਭੂ ਗੁਰਮੁਖ ਨੂੰ ਤਾਰ ਲੈਂਦਾ ਹੈ। ਰਹਾਉ ਸਪਸ਼ਟ ਕਹਿੰਦਾ ਹੈ ਕਿ ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਨਾ ਪਾਰ ਲੰਘਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਨਾ ਸੁਖ ਮਿਲਦਾ ਹੈ; ਫਿਰ ਸਿੱਧੀ ਅਰਦਾਸ ਹੈ ਕਿ ਜਿਵੇਂ ਭਾਵੇ ਤਿਵੇਂ ਰੱਖ, ਹੋਰ ਕੋਈ ਆਸਰਾ ਨਹੀਂ ਸੁੱਝਦਾ। ਆਪਣੇ ਹਠੀ ਖ਼ਿਆਲ ਉੱਤੇ ਮਾਣ ਦੀ ਥਾਂ ਸਿੱਖਣ ਦੀ ਤਿਆਰੀ ਅਤੇ ਭਰੋਸਾ ਆਉਂਦੇ ਹਨ।
 
 *Source rows: YTMH, DEPL, 7HCH, RQAA, N1CJ, K4BU. References: original, darpan.*
 
@@ -848,7 +850,7 @@ How does the opening problem of stubborn pride change by the time mind and body 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 1Y3; Ang 20. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala1 Shabad 16 beginning ਨਾਨਕ. ਬੇੜੀ ਸਚ ਕੀ; ਤਰੀਐ ਗੁਰ ਵੀਚਾਰਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:07.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0019.html). Commentary webpage 19; full Siree Raag Mahala 1 Shabad 16 beginning ਨਾਨਕ. ਬੇੜੀ ਸਚ ਕੀ; ਤਰੀਐ ਗੁਰ ਵੀਚਾਰਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:07.000Z.
 
 ## 36H — Siree Raag 17 — Use the present opportunity
 
@@ -1047,7 +1049,7 @@ When does learning become a genuine gain rather than another way for ego to accu
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 36H; Ang 20. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0020.html). Commentary webpage 20; full Siree Raag Mahala1 Shabad 17 beginning ਸੁਣਿ ਮਨ ਮਿਤ੍ਰ ਪਿਆਰਿਆ; ਮਿਲੁ ਵੇਲਾ ਹੈ ਏਹ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:07.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0020.html). Commentary webpage 20; full Siree Raag Mahala 1 Shabad 17 beginning ਸੁਣਿ ਮਨ ਮਿਤ੍ਰ ਪਿਆਰਿਆ; ਮਿਲੁ ਵੇਲਾ ਹੈ ਏਹ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:57:07.000Z.
 
 ## 6JP — Siree Raag 18 — Freedom from fear and inner hunger
 
@@ -1221,17 +1223,17 @@ Anhad imagery is read here through continuity of praise, following Sahib Singh�
 
 #### Simple
 
-The speaker sees beings entangled with material attachment. The body is bound within the three qualities, and worldly life takes this shape of play. Self-directed beings remain separated in distress and do not find union.
+Wherever the speaker looks, beings are absorbed in attachment to maya. The body is bound within the three qualities, and worldly life takes this shape of play. Self-directed beings remain separated in distress and do not find union.
 
-ਬੋਲਣ ਵਾਲਾ ਜੀਵਾਂ ਨੂੰ ਮਾਇਆ ਦੇ ਮੋਹ ਨਾਲ ਗੁੱਥਿਆ ਵੇਖਦਾ ਹੈ। ਤਨ ਤਿੰਨ ਗੁਣਾਂ ਵਿੱਚ ਬੱਝਾ ਹੈ ਅਤੇ ਜਗਤ ਦੀ ਖੇਡ ਇਸੇ ਰੂਪ ਚੱਲਦੀ ਹੈ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦੇ ਜੀਵ ਵਿਛੋੜੇ ਦੇ ਦੁੱਖ ਵਿੱਚ ਰਹਿੰਦੇ ਅਤੇ ਮਿਲਾਪ ਨਹੀਂ ਲੱਭਦੇ।
+ਜਿੱਧਰ ਵੀ ਬੋਲਣ ਵਾਲਾ ਨਜ਼ਰ ਕਰਦਾ ਹੈ, ਜੀਵ ਮਾਇਆ ਦੇ ਮੋਹ ਨਾਲ ਗੁੱਥੇ ਦਿੱਸਦੇ ਹਨ। ਤਨ ਤਿੰਨ ਗੁਣਾਂ ਵਿੱਚ ਬੱਝਾ ਹੈ ਅਤੇ ਜਗਤ ਦੀ ਖੇਡ ਇਸੇ ਰੂਪ ਚੱਲਦੀ ਹੈ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦੇ ਜੀਵ ਵਿਛੋੜੇ ਦੇ ਦੁੱਖ ਵਿੱਚ ਰਹਿੰਦੇ ਅਤੇ ਮਿਲਾਪ ਨਹੀਂ ਲੱਭਦੇ।
 
 *Source rows: H7P7, KLTW, D9RH. References: original, darpan.*
 
 #### Detailed
 
-This stanza contrasts the preceding service with the surrounding pattern of attachment. For ਸਿਵ ਸਕਤੀ, this lesson follows Sahib Singh’s reading of the living self entangled with maya. The three qualities describe that conditioned field. The issue is the mind’s allegiance within it: the self-directed orientation perpetuates separation instead of the union and acceptance described just before.
+The stanza places a far-reaching pattern of attachment beside the preceding service: wherever the speaker looks, the living self and maya are entangled. This follows Sahib Singh’s explanation of ਸਿਵ as the living self and ਸਕਤੀ as maya; his account describes beings absorbed in that conjunction on every side. The body is bound within maya’s three qualities, and self-directed life plays out in that conditioned field. Such an orientation maintains painful separation instead of the union and acceptance described just before.
 
-ਇਹ ਬੰਦ ਪਹਿਲਾਂ ਦੀ ਸੇਵਾ ਦੇ ਸਾਹਮਣੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਮੋਹ ਰੱਖਦਾ ਹੈ। “ਸਿਵ ਸਕਤੀ” ਲਈ ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਜੀਵਾਤਮਾ ਅਤੇ ਮਾਇਆ ਦੇ ਗਠਜੋੜ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਹੈ। ਤਿੰਨ ਗੁਣ ਉਸ ਬੱਝੇ ਖੇਤਰ ਨੂੰ ਦੱਸਦੇ ਹਨ। ਸਵਾਲ ਉਸ ਵਿੱਚ ਮਨ ਦੇ ਰੁਖ ਦਾ ਹੈ: ਆਪਣੇ ਮਨ ਦੀ ਹਕੂਮਤ ਪਹਿਲਾਂ ਦੱਸੇ ਮਿਲਾਪ ਅਤੇ ਆਦਰ ਦੀ ਥਾਂ ਵਿਛੋੜਾ ਕਾਇਮ ਰੱਖਦੀ ਹੈ।
+ਬੰਦ ਪਹਿਲਾਂ ਦੀ ਸੇਵਾ ਦੇ ਨਾਲ ਮੋਹ ਦਾ ਹਰ ਪਾਸੇ ਦਿੱਸਦਾ ਦ੍ਰਿਸ਼ ਰੱਖਦਾ ਹੈ: ਜਿੱਧਰ ਨਜ਼ਰ ਜਾਂਦੀ ਹੈ, ਜੀਵਾਤਮਾ ਅਤੇ ਮਾਇਆ ਦਾ ਗਠਜੋੜ ਦਿੱਸਦਾ ਹੈ। ਇਹ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਸਿਵ ਨੂੰ ਜੀਵਾਤਮਾ ਅਤੇ ਸਕਤੀ ਨੂੰ ਮਾਇਆ ਵਜੋਂ ਖੋਲ੍ਹਣ ਵਾਲੀ ਪੜ੍ਹਤ ਹੈ; ਉਹ ਹਰ ਪਾਸੇ ਜੀਵਾਂ ਦਾ ਇਸ ਮੇਲ ਵਿੱਚ ਮਸਤ ਹੋਣਾ ਦੱਸਦੇ ਹਨ। ਤਨ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਵਿੱਚ ਬੱਝਾ ਹੈ ਅਤੇ ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ ਜੀਵਨ ਉਸੇ ਖੇਤਰ ਵਿੱਚ ਖੇਡਦਾ ਹੈ। ਇਹ ਰੁਖ ਪਹਿਲਾਂ ਦੱਸੇ ਮਿਲਾਪ ਅਤੇ ਆਦਰ ਦੀ ਥਾਂ ਦੁਖਦਾਈ ਵਿਛੋੜਾ ਕਾਇਮ ਰੱਖਦਾ ਹੈ।
 
 *Source rows: H7P7, KLTW, D9RH. References: original, darpan.*
 
@@ -1286,7 +1288,7 @@ How do remembrance and understanding make the mind at home, rather than merely f
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 6JP; Ang 20, 21. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala1 Shabad 18 beginning ਮਰਣੈ ਕੀ ਚਿੰਤਾ ਨਹੀ; ਜੀਵਣ ਕੀ ਨਹੀ ਆਸ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:02:22.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala 1 Shabad 18 beginning ਮਰਣੈ ਕੀ ਚਿੰਤਾ ਨਹੀ; ਜੀਵਣ ਕੀ ਨਹੀ ਆਸ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:02:22.000Z.
 
 ## DHQ — Siree Raag 19 — From greed to the treasure of virtues
 
@@ -1473,7 +1475,7 @@ The account image does not supply a numerical scoring system for devotion. Its c
 ### Word notes
 
 - **ਗੁਣੀ ਨਿਧਾਨੁ** — Treasury of virtues; the Divine. ਗੁਣਾਂ ਦਾ ਖ਼ਜ਼ਾਨਾ, ਪ੍ਰਭੂ। (row 65LS)
-- **ਸਰਵਰੁ** — Pool or lake, here an image of the Guru’s cleansing refuge. ਸਰੋਵਰ; ਇੱਥੇ ਗੁਰੂ ਦੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲੇ ਆਸਰੇ ਦਾ ਚਿੱਤਰ। (row J5QZ)
+- **ਸਰਵਰੁ** — Pool; Sahib Singh glosses it as the supreme pool. Reading it here as a cleansing refuge is this lesson’s interpretation of the pool beside the opening image of a mind that does not become wet with Shabad. ਸਰੋਵਰ; ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਸ੍ਰੇਸ਼ਟ ਤਾਲਾਬ ਦੱਸਦੇ ਹਨ। ਇੱਥੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲੇ ਆਸਰੇ ਦਾ ਭਾਵ ਇਸ ਪਾਠ ਦੀ ਪੜ੍ਹਤ ਹੈ, ਜੋ ਸਰੋਵਰ ਨੂੰ ਆਰੰਭ ਦੇ ਸਬਦ ਨਾਲ ਨਾ ਭਿੱਜਣ ਵਾਲੇ ਮਨ ਦੇ ਨਾਲ ਰੱਖਦੀ ਹੈ। (row J5QZ)
 - **ਖੁਲਹਾਨੁ** — Crushing or threshing down in the punitive image. ਚਿੱਤਰ ਵਿੱਚ ਮਾਰ ਕੇ ਭੋਹ ਕਰਨ ਦਾ ਭਾਵ। (row 332L)
 
 ### Reflection — separate from scripture
@@ -1485,7 +1487,7 @@ How does the hymn change the meaning of wealth, enjoyment and honour as the mind
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group DHQ; Ang 21. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala1 Shabad 19 beginning ਏਹੁ ਮਨੋ ਮੂਰਖੁ ਲੋਭੀਆ; ਲੋਭੇ ਲਗਾ ਲੋੁਭਾਨੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:05:41.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala 1 Shabad 19 beginning ਏਹੁ ਮਨੋ ਮੂਰਖੁ ਲੋਭੀਆ; ਲੋਭੇ ਲਗਾ ਲੋੁਭਾਨੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:05:41.000Z.
 
 ## 4U1 — Siree Raag 20 — Remembrance that cools the inner fires
 
@@ -1647,7 +1649,7 @@ The warning against attachment must be read alongside the body’s positive role
 
 #### Simple
 
-Receive the Divine water through the Guru and extinguish the four fires. The inner lotus opens and fills with life-giving nectar. Nanak asks us to make the True Guru our friend and so enter the presence of the True One.
+Receive the Divine water through the Guru and extinguish the four fires and end craving’s rule. The inner lotus opens and fills with life-giving nectar. Nanak asks us to make the True Guru our friend and so enter the presence of the True One.
 
 ਗੁਰੂ ਰਾਹੀਂ ਹਰਿ-ਜਲ ਲੈ ਕੇ ਚਾਰ ਅੱਗਾਂ ਬੁਝਾਓ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਹਕੂਮਤ ਮਿਟਾਓ। ਅੰਦਰਲਾ ਕੌਲ ਖਿੜਦਾ ਅਤੇ ਅੰਮ੍ਰਿਤ ਨਾਲ ਰੱਜਦਾ ਹੈ। ਨਾਨਕ ਸਤਿਗੁਰੂ ਨੂੰ ਮਿੱਤਰ ਬਣਾਕੇ ਸੱਚੇ ਦੀ ਹਜ਼ੂਰੀ ਪਾਉਣ ਲਈ ਕਹਿੰਦੇ ਹਨ।
 
@@ -1684,7 +1686,7 @@ Why does the hymn connect inward union with the ending of cruelty, and cooling t
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 4U1; Ang 21, 22. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala1 Shabad 20 beginning ਇਕੁ ਤਿਲੁ ਪਿਆਰਾ ਵੀਸਰੈ; ਰੋਗੁ ਵਡਾ ਮਨ ਮਾਹਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:05:41.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0021.html). Commentary webpage 21; full Siree Raag Mahala 1 Shabad 20 beginning ਇਕੁ ਤਿਲੁ ਪਿਆਰਾ ਵੀਸਰੈ; ਰੋਗੁ ਵਡਾ ਮਨ ਮਾਹਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:05:41.000Z.
 
 ## 4H1 — Siree Raag 21 — The priceless jewel and the touchstone
 
@@ -1883,7 +1885,7 @@ How do truthful testing, humble service and compassion cooperate in recognizing 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 4H1; Ang 22. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0022.html). Commentary webpage 22; full Siree Raag Mahala1 Shabad 21 beginning ਹਰਿ ਹਰਿ ਜਪਹੁ ਪਿਆਰਿਆ; ਗੁਰਮਤਿ ਲੇ ਹਰਿ ਬੋਲਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:02.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0022.html). Commentary webpage 22; full Siree Raag Mahala 1 Shabad 21 beginning ਹਰਿ ਹਰਿ ਜਪਹੁ ਪਿਆਰਿਆ; ਗੁਰਮਤਿ ਲੇ ਹਰਿ ਬੋਲਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:02.000Z.
 
 ## TBP — Siree Raag 22 — The inward fire and the priceless life
 
@@ -1961,25 +1963,25 @@ Pinned source unit SHA-256: `5382db169995f439a2cf069522a37ec10cc601422217a1b3b79
 
 #### Simple
 
-This First Guru hymn in Siree Raag says that wandering through distant lands cannot by itself extinguish craving or cleanse the inner stain. An unchanged life and religious appearance remain empty. The refrain calls the mind to receive the Guru’s teaching inwardly, ending ego and the thirst for more.
+This First Guru hymn in Siree Raag says that wandering through distant lands cannot by itself extinguish craving or cleanse the inner stain. While the inward stain remains, the hymn calls both that life and that outward garb worthy of reproach. The refrain calls the mind to receive the Guru’s teaching inwardly, ending ego and the thirst for more.
 
-ਪਹਿਲੇ ਗੁਰੂ ਦਾ ਇਹ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਕਹਿੰਦਾ ਹੈ ਕਿ ਦੂਰ ਦੇਸਾਂ ਵਿੱਚ ਫਿਰਨਾ ਆਪਣੇ ਆਪ ਤ੍ਰਿਸ਼ਨਾ ਨਹੀਂ ਬੁਝਾਉਂਦਾ ਅਤੇ ਅੰਦਰਲੀ ਮੈਲ ਨਹੀਂ ਲਾਹੁੰਦਾ। ਅਣਬਦਲਿਆ ਜੀਵਨ ਅਤੇ ਧਾਰਮਿਕ ਵੇਸ ਖਾਲੀ ਰਹਿੰਦੇ ਹਨ। ਰਹਾਉ ਗੁਰੂ ਦਾ ਕਹਿਆ ਮਨ ਵਿੱਚ ਵਸਾ ਕੇ ਹਉਮੈ ਅਤੇ ਹੋਰ ਦੀ ਭੁੱਖ ਮਿਟਾਉਣ ਨੂੰ ਕਹਿੰਦਾ ਹੈ।
+ਪਹਿਲੇ ਗੁਰੂ ਦਾ ਇਹ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਕਹਿੰਦਾ ਹੈ ਕਿ ਦੂਰ ਦੇਸਾਂ ਵਿੱਚ ਫਿਰਨਾ ਆਪਣੇ ਆਪ ਤ੍ਰਿਸ਼ਨਾ ਨਹੀਂ ਬੁਝਾਉਂਦਾ ਅਤੇ ਅੰਦਰਲੀ ਮੈਲ ਨਹੀਂ ਲਾਹੁੰਦਾ। ਜਦ ਅੰਦਰਲੀ ਮੈਲ ਨਾ ਲਹੇ, ਸ਼ਬਦ ਉਸ ਜੀਵਨ ਅਤੇ ਉਸ ਵੇਸ ਦੋਹਾਂ ਨੂੰ ਫਿਟਕਾਰ ਦੇ ਯੋਗ ਆਖਦਾ ਹੈ। ਰਹਾਉ ਗੁਰੂ ਦਾ ਕਹਿਆ ਮਨ ਵਿੱਚ ਵਸਾ ਕੇ ਹਉਮੈ ਅਤੇ ਹੋਰ ਦੀ ਭੁੱਖ ਮਿਟਾਉਣ ਨੂੰ ਕਹਿੰਦਾ ਹੈ।
 
 *Source rows: 5LAQ, 7AQH, JBF5, 5YYH, YJJV, D8ZW. References: original, darpan.*
 
 #### Detailed
 
-The heading sets the hymn in Siree Raag and the First Guru’s voice. Its opening examines distance and appearance as substitutes for inward change. The decisive condition is the True Guru’s instruction. The refrain then names the fire as ego and craving and places the remedy within the mind’s reception of the teaching. A change of location cannot do the work of changed orientation.
+The heading sets the hymn in Siree Raag and the First Guru’s voice. Travelling from land to land cannot quench craving or remove the inward stain by itself. The repeated ਧ੍ਰਿਗੁ delivers its rebuke twice: first to that life, then to its outward garb. The next line states that devotion cannot be obtained apart from the True Guru’s teaching. The refrain answers the double rebuke with a way forward: receive the Guru’s saying in the mind and end the fire of ego and craving. The change required reaches the mind’s orientation, beyond a change of location or appearance.
 
-ਸਿਰਲੇਖ ਸ਼ਬਦ ਨੂੰ ਸਿਰੀਰਾਗੁ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਬੋਲ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਆਰੰਭ ਦੂਰੀ ਅਤੇ ਵੇਸ ਨੂੰ ਅੰਦਰਲੇ ਬਦਲਾਅ ਦੇ ਬਦਲ ਵਜੋਂ ਪਰਖਦਾ ਹੈ। ਨਿਰਣਾਇਕ ਸ਼ਰਤ ਸਤਿਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਹੈ। ਰਹਾਉ ਅੱਗ ਨੂੰ ਹਉਮੈ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਨਾਲ ਜੋੜਦਾ ਅਤੇ ਉਪਾਅ ਮਨ ਵਿੱਚ ਸਿੱਖਿਆ ਵੱਸਣ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਥਾਂ ਬਦਲਣਾ ਰੁਖ ਬਦਲਣ ਦੀ ਕਾਰ ਨਹੀਂ ਕਰ ਸਕਦਾ।
+ਸਿਰਲੇਖ ਸ਼ਬਦ ਨੂੰ ਸਿਰੀਰਾਗੁ ਅਤੇ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਬੋਲ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਦੇਸਾਂ-ਦੇਸਾਂ ਵਿੱਚ ਫਿਰਨਾ ਆਪਣੇ ਆਪ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਅੱਗ ਜਾਂ ਅੰਦਰਲੀ ਮੈਲ ਨਹੀਂ ਮਿਟਾਉਂਦਾ। ਦੁਹਰਾਇਆ ਧ੍ਰਿਗੁ ਦੋ ਵਾਰ ਫਿਟਕਾਰ ਦਿੰਦਾ ਹੈ: ਪਹਿਲਾਂ ਉਸ ਜੀਵਨ ਨੂੰ, ਫਿਰ ਉਸ ਦੇ ਬਾਹਰਲੇ ਵੇਸ ਨੂੰ। ਅਗਲੀ ਤੁਕ ਸਤਿਗੁਰੂ ਦੇ ਉਪਦੇਸ਼ ਤੋਂ ਬਿਨਾ ਭਗਤੀ ਪ੍ਰਾਪਤ ਨਾ ਹੋਣ ਦੀ ਗੱਲ ਕਹਿੰਦੀ ਹੈ। ਰਹਾਉ ਦੂਹਰੀ ਫਿਟਕਾਰ ਨੂੰ ਅੱਗੇ ਦਾ ਰਾਹ ਦਿੰਦਾ ਹੈ: ਗੁਰੂ ਦਾ ਕਹਿਆ ਮਨ ਵਿੱਚ ਵਸਾ ਕੇ ਹਉਮੈ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਅੱਗ ਮਿਟਾਓ। ਲੋੜੀਂਦਾ ਬਦਲਾਅ ਮਨ ਦੇ ਰੁਖ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ, ਕੇਵਲ ਥਾਂ ਜਾਂ ਦਿੱਖ ਤੱਕ ਨਹੀਂ।
 
 *Source rows: 5LAQ, 7AQH, JBF5, 5YYH, YJJV, D8ZW. References: original, darpan.*
 
 #### Deep Study
 
-The contrast need not become hostility to travel or clothing. The poem tests what these can accomplish when the inward condition remains the same. “The Guru’s saying dwells in the mind” describes more than hearing an instruction once: it becomes an orienting presence. The opening therefore invites the learner to distinguish an outward sign of seeking from the transformation the sign is meant to serve.
+The contrast need not become hostility to travel or clothing. The poem tests what these can accomplish when the inward condition remains the same. The doubled ਧ੍ਰਿਗੁ keeps that test severe: a respected appearance does not shield the life beneath it from reproach. “The Guru’s saying dwells in the mind” describes more than hearing an instruction once: it becomes an orienting presence. The opening therefore invites the learner to distinguish an outward sign of seeking from the transformation the sign is meant to serve.
 
-ਇਹ ਫ਼ਰਕ ਯਾਤਰਾ ਜਾਂ ਪਹਿਰਾਵੇ ਨਾਲ ਵੈਰ ਨਹੀਂ ਬਣਾਉਣਾ। ਸ਼ਬਦ ਪਰਖਦਾ ਹੈ ਕਿ ਅੰਦਰਲੀ ਹਾਲਤ ਉਹੀ ਹੋਵੇ ਤਾਂ ਇਹ ਕੀ ਕਰ ਸਕਦੇ ਹਨ। ਗੁਰੂ ਦਾ ਕਹਿਆ ਮਨ ਵਿੱਚ ਵੱਸਣਾ ਇਕ ਵਾਰ ਹਦਾਇਤ ਸੁਣਨ ਨਾਲੋਂ ਵੱਧ ਹੈ: ਉਹ ਦਿਸ਼ਾ ਦੇਣ ਵਾਲੀ ਹਾਜ਼ਰੀ ਬਣਦਾ ਹੈ। ਇਸ ਲਈ ਆਰੰਭ ਖੋਜ ਦੀ ਬਾਹਰਲੀ ਨਿਸ਼ਾਨੀ ਅਤੇ ਉਸ ਬਦਲਾਅ ਦਾ ਫ਼ਰਕ ਸਿਖਾਉਂਦਾ ਹੈ ਜਿਸ ਦੀ ਸੇਵਾ ਲਈ ਨਿਸ਼ਾਨੀ ਹੋਣੀ ਸੀ।
+ਇਹ ਫ਼ਰਕ ਯਾਤਰਾ ਜਾਂ ਪਹਿਰਾਵੇ ਨਾਲ ਵੈਰ ਨਹੀਂ ਬਣਾਉਣਾ। ਸ਼ਬਦ ਪਰਖਦਾ ਹੈ ਕਿ ਅੰਦਰਲੀ ਹਾਲਤ ਉਹੀ ਹੋਵੇ ਤਾਂ ਇਹ ਕੀ ਕਰ ਸਕਦੇ ਹਨ। ਦੋ ਵਾਰ ਆਇਆ ਧ੍ਰਿਗੁ ਇਸ ਪਰਖ ਦੀ ਤਿੱਖ ਬਚਾਈ ਰੱਖਦਾ ਹੈ: ਮਾਣਯੋਗ ਦਿੱਖ ਅੰਦਰਲੇ ਜੀਵਨ ਨੂੰ ਫਿਟਕਾਰ ਤੋਂ ਨਹੀਂ ਬਚਾ ਸਕਦੀ। ਗੁਰੂ ਦਾ ਕਹਿਆ ਮਨ ਵਿੱਚ ਵੱਸਣਾ ਇਕ ਵਾਰ ਹਦਾਇਤ ਸੁਣਨ ਨਾਲੋਂ ਵੱਧ ਹੈ: ਉਹ ਦਿਸ਼ਾ ਦੇਣ ਵਾਲੀ ਹਾਜ਼ਰੀ ਬਣਦਾ ਹੈ। ਇਸ ਲਈ ਆਰੰਭ ਖੋਜ ਦੀ ਬਾਹਰਲੀ ਨਿਸ਼ਾਨੀ ਅਤੇ ਉਸ ਬਦਲਾਅ ਦਾ ਫ਼ਰਕ ਸਿਖਾਉਂਦਾ ਹੈ ਜਿਸ ਦੀ ਸੇਵਾ ਲਈ ਨਿਸ਼ਾਨੀ ਹੋਣੀ ਸੀ।
 
 *Source rows: 5LAQ, 7AQH, JBF5, 5YYH, YJJV, D8ZW. References: original, darpan.*
 
@@ -2072,6 +2074,7 @@ The sound is linked to love, discernment and the Guru’s guidance rather than t
 - **ਸਲਲ** — Water. ਪਾਣੀ। (row L04A)
 - **ਕਉਡੀ** — A small shell used as a token of very little value. ਬਹੁਤ ਥੋੜ੍ਹੇ ਮੁੱਲ ਦਾ ਚਿੰਨ੍ਹ, ਕੌਡੀ। (row CS5G)
 - **ਨੀਸਾਣੁ** — Here, in the inspected Darpan reading: a drum. ਇੱਥੇ ਪੜ੍ਹੀ ਦਰਪਣ ਵਿਆਖਿਆ ਵਿੱਚ: ਧੌਂਸਾ। (row UV9S)
+- **ਧ੍ਰਿਗੁ** — Worthy of reproach. Its repetition separately rebukes the unchanged life and the garb that does not cleanse the inner stain. ਫਿਟਕਾਰ ਦੇ ਯੋਗ। ਦੁਹਰਾਉ ਅਣਬਦਲੇ ਜੀਵਨ ਅਤੇ ਅੰਦਰਲੀ ਮੈਲ ਨਾ ਲਾਹੁਣ ਵਾਲੇ ਵੇਸ ਦੋਹਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਫਿਟਕਾਰਦਾ ਹੈ। (row JBF5)
 
 ### Reflection — separate from scripture
 
@@ -2082,7 +2085,7 @@ Where does the hymn place the difference between appearing to seek and allowing 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group TBP; Ang 22. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0022.html). Commentary webpage 22; full Siree Raag Mahala1 Shabad 22 beginning ਭਰਮੇ. ਭਾਹਿ ਨ ਵਿਝਵੈ; ਜੇ ਭਵੈ. ਦਿਸੰਤਰ ਦੇਸੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:02.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0022.html). Commentary webpage 22; full Siree Raag Mahala 1 Shabad 22 beginning ਭਰਮੇ. ਭਾਹਿ ਨ ਵਿਝਵੈ; ਜੇ ਭਵੈ. ਦਿਸੰਤਰ ਦੇਸੁ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:02.000Z.
 
 ## FVR — Siree Raag 23 — The trade that endures
 
@@ -2224,17 +2227,17 @@ Counterfeit coins do not enter the treasury. In the same way, false dealing brin
 
 #### Detailed
 
-The merchant image now becomes a test of currency. A coin’s appearance cannot make its metal genuine, and a claimed identity cannot make dishonest conduct sound. The word about ਜਾਤਿ belongs within this evaluation of standing and worth; the stanza’s criterion is ਖੋਟ, repeated falseness. Its warning concerns what one does and becomes, rather than an inherited permission to look down on another community.
+The merchant image becomes a test of currency. Counterfeit coins are excluded from the treasury; the parallel is denial of the Divine and Guru’s vision and of honour to false dealing. Sahib Singh explains ਜਾਤਿ through the false person’s ਅਸਲਾ, their unsound underlying character. Within the poem’s coin image, the contrast between a pleasing surface and bad metal helps explain that judgment. Falseness brings no success; repeated dishonest dealing becomes a habit and ends in lost honour. The criterion is the ਖੋਟ that shapes one’s conduct, not a hereditary right to rank another community below oneself.
 
-ਵਣਜ ਦਾ ਚਿੱਤਰ ਹੁਣ ਸਿੱਕੇ ਦੀ ਪਰਖ ਹੈ। ਸਿੱਕੇ ਦੀ ਦਿੱਖ ਉਸ ਦੀ ਧਾਤ ਖਰੀ ਨਹੀਂ ਕਰ ਸਕਦੀ ਅਤੇ ਦੱਸੀ ਪਛਾਣ ਬੇਈਮਾਨ ਕਰਨੀ ਨੂੰ ਚੰਗੀ ਨਹੀਂ ਕਰਦੀ। ਜਾਤਿ ਦਾ ਬੋਲ ਇਸ ਦਰਜੇ ਅਤੇ ਮੁੱਲ ਦੀ ਪਰਖ ਵਿੱਚ ਹੈ; ਬੰਦ ਦਾ ਮਾਪ ਖੋਟ, ਦੁਹਰਾਈ ਬੇਈਮਾਨੀ, ਹੈ। ਚੇਤਾਵਨੀ ਕਰਨੀ ਅਤੇ ਬਣਦੇ ਸੁਭਾਉ ਦੀ ਹੈ, ਜਨਮ ਤੋਂ ਮਿਲੇ ਕਿਸੇ ਹੱਕ ਨਾਲ ਹੋਰ ਭਾਈਚਾਰੇ ਨੂੰ ਹੇਠਾਂ ਦਿਖਾਉਣ ਦੀ ਨਹੀਂ।
+ਵਣਜ ਦਾ ਚਿੱਤਰ ਸਿੱਕੇ ਦੀ ਪਰਖ ਬਣਦਾ ਹੈ। ਖੋਟੇ ਸਿੱਕੇ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੇ; ਨਾਲ ਹੀ ਖੋਟੀ ਚਾਲ ਲਈ ਹਰਿ-ਗੁਰੂ ਦੇ ਦਰਸ ਅਤੇ ਪਤਿ ਤੋਂ ਵਾਂਝਾ ਰਹਿਣਾ ਕਿਹਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਜਾਤਿ ਨੂੰ ਖੋਟੇ ਮਨੁੱਖ ਦੇ ਅਸਲੇ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ, ਭਾਵ ਅੰਦਰਲਾ ਸੁਭਾਉ ਖਰਾ ਨਹੀਂ। ਸ਼ਬਦ ਦੇ ਸਿੱਕੇ ਵਾਲੇ ਚਿੱਤਰ ਵਿੱਚ ਚੰਗੀ ਦਿੱਸਦੀ ਸਤਹ ਅਤੇ ਖੋਟੀ ਧਾਤ ਦਾ ਫ਼ਰਕ ਉਸ ਪਰਖ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ। ਖੋਟ ਨਾਲ ਸਫਲਤਾ ਨਹੀਂ ਮਿਲਦੀ; ਦੁਹਰਾਈ ਖੋਟੀ ਕਰਨੀ ਆਦਤ ਬਣ ਕੇ ਆਦਰ ਗੁਆਉਂਦੀ ਹੈ। ਮਾਪ ਕਰਨੀ ਵਿੱਚ ਰਚਦੀ ਖੋਟ ਹੈ, ਜਨਮ ਤੋਂ ਮਿਲਿਆ ਕਿਸੇ ਹੋਰ ਭਾਈਚਾਰੇ ਨੂੰ ਹੇਠਾਂ ਰੱਖਣ ਦਾ ਹੱਕ ਨਹੀਂ।
 
 *Source rows: 1G10, SEQX, VM75. References: original, darpan.*
 
 #### Deep Study
 
-The repeated ਖੋਟੇ and ਖੋਟੁ make habitual falseness the organising term. The third line depicts the consequence of repetition rather than sealing a permanent essence that could never change; the closing stanza immediately offers instruction for the mind. Keeping that next movement in view allows the severe coin test to serve correction, not fatalism or social exclusion.
+The repeated ਖੋਟੇ and ਖੋਟੁ make habitual falseness the organising term. Darpan’s ਅਸਲਾ sharpens the concern with what the person has become within, while the surrounding coin metaphor makes that concern concrete. The previous stanza already said that false trade makes mind and body false; the closing stanza immediately offers the mind instruction through Shabad. Reading those movements together keeps the severe assessment of character open to correction. It need not become a claim that a person is beyond change or a basis for inherited social exclusion.
 
-ਖੋਟੇ ਅਤੇ ਖੋਟੁ ਦਾ ਦੁਹਰਾਉ ਪੱਕੀ ਖੋਟੀ ਚਾਲ ਨੂੰ ਕੇਂਦਰੀ ਸ਼ਬਦ ਬਣਾਉਂਦਾ ਹੈ। ਤੀਜੀ ਤੁਕ ਦੁਹਰਾਉ ਦਾ ਫਲ ਦੱਸਦੀ ਹੈ, ਸਦਾ ਲਈ ਨਾ ਬਦਲ ਸਕਣ ਵਾਲੇ ਅਸਲੇ ਦੀ ਮੋਹਰ ਨਹੀਂ; ਅਗਲਾ ਬੰਦ ਤੁਰੰਤ ਮਨ ਲਈ ਸਿੱਖਿਆ ਦਿੰਦਾ ਹੈ। ਉਹ ਅਗਲੀ ਚਾਲ ਨਾਲ ਰੱਖਿਆਂ ਸਿੱਕੇ ਦੀ ਤਿੱਖੀ ਪਰਖ ਸੁਧਾਰ ਲਈ ਹੈ, ਲਾਚਾਰੀ ਜਾਂ ਸਮਾਜਕ ਬਾਹਰਕੱਢ ਲਈ ਨਹੀਂ।
+ਖੋਟੇ ਅਤੇ ਖੋਟੁ ਦਾ ਦੁਹਰਾਉ ਪੱਕੀ ਖੋਟੀ ਚਾਲ ਨੂੰ ਕੇਂਦਰ ਬਣਾਉਂਦਾ ਹੈ। ਦਰਪਣ ਦਾ ਅਸਲਾ ਮਨੁੱਖ ਦੇ ਅੰਦਰ ਬਣੇ ਸੁਭਾਉ ਵੱਲ ਧਿਆਨ ਤਿੱਖਾ ਕਰਦਾ ਹੈ ਅਤੇ ਸਿੱਕੇ ਦੀ ਗੁਆਂਢੀ ਉਪਮਾ ਉਸ ਪਰਖ ਨੂੰ ਠੋਸ ਚਿੱਤਰ ਦਿੰਦੀ ਹੈ। ਪਿਛਲਾ ਬੰਦ ਕਹਿ ਚੁੱਕਾ ਹੈ ਕਿ ਖੋਟੇ ਵਣਜ ਨਾਲ ਮਨ ਅਤੇ ਤਨ ਖੋਟੇ ਹੁੰਦੇ ਹਨ; ਅੰਤਲਾ ਬੰਦ ਤੁਰੰਤ ਮਨ ਨੂੰ ਸਬਦ ਰਾਹੀਂ ਸਿੱਖਿਆ ਦਿੰਦਾ ਹੈ। ਇਹ ਚਾਲਾਂ ਇਕੱਠੀਆਂ ਪੜ੍ਹਿਆਂ ਸੁਭਾਉ ਦੀ ਤਿੱਖੀ ਪਰਖ ਸੁਧਾਰ ਲਈ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਮਨੁੱਖ ਦੇ ਕਦੇ ਨਾ ਬਦਲ ਸਕਣ ਦਾ ਦਾਅਵਾ ਜਾਂ ਜਨਮ-ਆਧਾਰਿਤ ਸਮਾਜਕ ਬਾਹਰਕੱਢ ਦਾ ਆਧਾਰ ਨਹੀਂ ਬਣਾਉਣਾ।
 
 *Source rows: 1G10, SEQX, VM75. References: original, darpan.*
 
@@ -2281,7 +2284,7 @@ What kind of trade do repeated habits make of a life, and what would it mean to 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group FVR; Ang 22, 23. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0023.html). Commentary webpage 23; full Siree Raag Mahala1 Shabad 23 beginning ਵਣਜੁ ਕਰਹੁ ਵਣਜਾਰਿਹੋ; ਵਖਰੁ ਲੇਹੁ ਸਮਾਲਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:08.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0023.html). Commentary webpage 23; full Siree Raag Mahala 1 Shabad 23 beginning ਵਣਜੁ ਕਰਹੁ ਵਣਜਾਰਿਹੋ; ਵਖਰੁ ਲੇਹੁ ਸਮਾਲਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:08.000Z.
 
 ## 2C9 — Siree Raag 24 — Brief youth and the bundle of virtues
 
@@ -2343,7 +2346,7 @@ Pinned source unit SHA-256: `c4e66a904feda1028396782f70514b0a4bc98e10982005a1d90
 
 #### Simple
 
-The heading marks this First Guru hymn in Siree Raag as Ghar2. Wealth, youth and a flower are brief guests, like waterside leaves that wither and pass. The refrain asks the beloved learner to enjoy spiritual colour while life is fresh: the days shorten and the bodily garment grows old.
+The heading marks this First Guru hymn in Siree Raag as Ghar 2. Wealth, youth and a flower are brief guests, like waterside leaves that wither and pass. The refrain asks the beloved learner to enjoy spiritual colour while life is fresh: the days shorten and the bodily garment grows old.
 
 ਸਿਰਲੇਖ ਪਹਿਲੇ ਗੁਰੂ ਦੇ ਇਸ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਨੂੰ ਘਰੁ ੨ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਧਨ, ਜਵਾਨੀ ਅਤੇ ਫੁੱਲ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੇ ਪਰਾਹੁਣੇ ਹਨ, ਜਿਵੇਂ ਪਾਣੀ-ਕੰਢੇ ਦੇ ਪੱਤੇ ਕੁਮਲਾ ਕੇ ਚਲੇ ਜਾਂਦੇ ਹਨ। ਰਹਾਉ ਪਿਆਰੇ ਨੂੰ ਜੀਵਨ ਤਾਜ਼ਾ ਹੁੰਦਿਆਂ ਆਤਮਕ ਰੰਗ ਮਾਣਨ ਨੂੰ ਕਹਿੰਦਾ ਹੈ: ਦਿਨ ਘਟਦੇ ਅਤੇ ਤਨ ਦਾ ਚੋਲਾ ਪੁਰਾਣਾ ਹੁੰਦਾ ਹੈ।
 
@@ -2454,6 +2457,7 @@ The final image leaves a present choice open even while depicting a wasted depar
 - **ਨਾਠੀਅੜੇ** — Guests or temporary visitors. ਪਰਾਹੁਣੇ। (row CLJC)
 - **ਜੀਰਾਣਿ** — In the burial ground. ਕਬਰਿਸਤਾਨ ਵਿੱਚ। (row DLVJ)
 - **ਗੰਠੜੀ** — A small tied bundle. ਬੰਨ੍ਹੀ ਹੋਈ ਨਿੱਕੀ ਪੋਟਲੀ। (row ZPJL)
+- **ਪਬਣਿ** — Sahib Singh identifies this as chaupatti, a plant growing at the water’s edge. Its wilting leaves give the hymn a concrete image of passing beauty and vitality. ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਪਾਣੀ ਦੇ ਕੰਢੇ ਉੱਗਦੀ ਚੌਪੱਤੀ ਦੱਸਦੇ ਹਨ। ਉਸ ਦੇ ਕੁਮਲਾਉਂਦੇ ਪੱਤੇ ਲੰਘਦੀ ਸੁੰਦਰਤਾ ਅਤੇ ਤਾਜ਼ਗੀ ਦਾ ਠੋਸ ਚਿੱਤਰ ਹਨ। (row WTTY)
 
 ### Reflection — separate from scripture
 
@@ -2464,4 +2468,4 @@ What would it mean to protect and cultivate the bundle of virtues while acknowle
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 2C9; Ang 23. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0023.html). Commentary webpage 23; full Siree Raag Mahala1 Shabad 24 beginning ਧਨੁ ਜੋਬਨੁ ਅਰੁ ਫੁਲੜਾ; ਨਾਠੀਅੜੇ ਦਿਨ ਚਾਰਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:08.000Z.
+- **darpan**: [Professor Sahib Singh, Sri Guru Granth Darpan — named concise checkpoints and vocabulary](https://www.gurugranthdarpan.net/0023.html). Commentary webpage 23; full Siree Raag Mahala 1 Shabad 24 beginning ਧਨੁ ਜੋਬਨੁ ਅਰੁ ਫੁਲੜਾ; ਨਾਠੀਅੜੇ ਦਿਨ ਚਾਰਿ ॥. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:10:08.000Z.
