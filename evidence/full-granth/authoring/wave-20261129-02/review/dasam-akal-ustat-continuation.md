@@ -8,7 +8,7 @@ The three complete provider groups preserve 243 source rows, including three hea
 
 ਅਕਾਲ ਉਸਤਤ 31–50 — ਨਾਮ ਦਾ ਆਧਾਰ
 
-Canonical draft SHA-256: `c61293b6850a30b6b433c374e3dc8aab97fad8e7295259ee598b8e0a6ba8f74e`
+Canonical draft SHA-256: `b0b658ea6e888c9a840b19570319c5699c237b876e024c91d6843839f1a83665`
 
 Original unit SHA-256: `ef7d5806714ffc61deab2b86cbfb73f4ea8b17dcd47261b075c7d48909436352`
 
@@ -424,41 +424,41 @@ The immeasurable One remains unaffected, is supreme among the world's devotees, 
 
 ਅਪਾਰ ਪ੍ਰਭੂ ਮਾਇਆ ਦੇ ਪ੍ਰਭਾਵ ਤੋਂ ਅਭਿੱਜ, ਜਗਤ ਦੇ ਭਗਤਾਂ ਦਾ ਮਹਾਨ ਆਸਰਾ, ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਧਾਰਕ ਅਤੇ ਪ੍ਰਕਾਸ਼ ਹੈ। ਸਭ ਵਿਦਿਆਵਾਂ ਦਾ ਖ਼ਜ਼ਾਨਾ ਉਸ ਵਿੱਚ ਹੈ।
 
-*Source rows: 3E3Q, 6H2A, WCFF, 3QQB. References: original, h-32, h-35.*
+*Source rows: 3E3Q, 6H2A, WCFF, 3QQB. References: original, h-32.*
 
 #### Detailed
 
-Anabhij describes an unaffected, unsoaked nature here; durant points to a limit that cannot be reached.
+Harbans Singh locally glosses anabhij as unaffected or unsoaked. His word list gives durant as much or great, while his running explanation calls the form boundless; no meaning needs importing from another chhand.
 
-ਇੱਥੇ ਅਨਭਿਜ ਤੋਂ ਭਾਵ ਪ੍ਰਭਾਵਾਂ ਵਿੱਚ ਨਾ ਭਿੱਜਣ ਵਾਲਾ ਸਰੂਪ ਹੈ; ਦੁਰੰਤ ਉਹ ਹੈ ਜਿਸ ਦਾ ਅੰਤ ਪਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।
+ਹਰਬੰਸ ਸਿੰਘ ਇੱਥੇ ਹੀ ਅਨਭਿਜ ਨੂੰ ਭਿੱਜਣ ਤੋਂ ਰਹਿਤ ਲੈਂਦੇ ਹਨ। ਪਦ-ਅਰਥ ਵਿੱਚ ਦੁਰੰਤ ਬਹੁਤ ਜਾਂ ਮਹਾਨ ਹੈ, ਜਦਕਿ ਚੱਲਦੇ ਅਰਥ ਸਰੂਪ ਨੂੰ ਬੇਅੰਤ ਕਹਿੰਦੇ ਹਨ; ਦੂਜੇ ਛੰਦ ਤੋਂ ਅਰਥ ਲਿਆਉਣ ਦੀ ਲੋੜ ਨਹੀਂ।
 
-*Source rows: 3E3Q. References: original, h-32, h-35.*
+*Source rows: 3E3Q. References: original, h-32.*
 
 The One is great among, and the sovereign support of, devotees throughout the world; spiritual greatness derives from that relationship.
 
 ਉਹ ਸਾਰੇ ਜਗਤ ਦੇ ਭਗਤਾਂ ਵਿੱਚ ਮਹਾਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਸੁਆਮੀ-ਆਸਰਾ ਹੈ; ਭਗਤੀ ਦੀ ਮਹਾਨਤਾ ਉਸ ਨਾਲ ਸੰਬੰਧ ਤੋਂ ਹੈ।
 
-*Source rows: 6H2A. References: original, h-32, h-35.*
+*Source rows: 6H2A. References: original, h-32.*
 
 The Divine is the ornament of praise, the bearer of the earth, and its illuminating radiance. These are images of honour, support and light.
 
 ਪ੍ਰਭੂ ਜਸ ਦਾ ਤਿਲਕ, ਧਰਤੀ ਨੂੰ ਧਾਰਨ ਕਰਨ ਵਾਲਾ ਅਤੇ ਪ੍ਰਕਾਸ਼ ਹੈ। ਇਹ ਵਡਿਆਈ, ਆਸਰੇ ਅਤੇ ਚਾਨਣ ਦੇ ਬਿੰਬ ਹਨ।
 
-*Source rows: WCFF. References: original, h-32, h-35.*
+*Source rows: WCFF. References: original, h-32.*
 
 The repeated eighteen-fold learning is now called a treasury: knowledge is grounded in the One, not exhausted by its human classifications.
 
 ਅਠਾਰਾਂ ਵਿਦਿਆਵਾਂ ਨੂੰ ਹੁਣ ਨਿਧਾਨ ਕਿਹਾ ਹੈ: ਗਿਆਨ ਦਾ ਮੂਲ ਇੱਕ ਪ੍ਰਭੂ ਹੈ, ਮਨੁੱਖ ਦੀਆਂ ਵੰਡਾਂ ਉਸ ਨੂੰ ਮੁਕਾ ਨਹੀਂ ਦਿੰਦੀਆਂ।
 
-*Source rows: 3QQB. References: original, h-32, h-35.*
+*Source rows: 3QQB. References: original, h-32.*
 
 #### Deep Study
 
-Harbans Singh's printed Chhand 32 has anachhij, 'undiminished', where the pinned edition has anabhij. His Chhand 35 explains anabhij as unaffected; that supplies the lexical sense used here without altering the original. The stanza moves from an unbounded nature to concrete relations—devotees, earth, light and learning—so transcendence accompanies sustaining presence.
+Harbans Singh’s Chhand 32 itself prints and explains anabhij as unaffected. His local running explanation also calls the form boundless. From these qualities the stanza moves to devotees, earth, light and learning: freedom from worldly entanglement accompanies sustaining presence rather than indifference to creation.
 
-ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਛਪੇ ਛੰਦ 32 ਵਿੱਚ ਅਨਛਿੱਜ ਹੈ, ਜਦਕਿ ਸਾਡੇ ਮੂਲ ਪਾਠ ਵਿੱਚ ਅਨਭਿਜ ਹੈ। ਉਹ ਛੰਦ 35 ਵਿੱਚ ਅਨਭਿੱਜ ਦਾ ਅਰਥ ਪ੍ਰਭਾਵਾਂ ਤੋਂ ਅਲਿੱਪਤ ਕਰਦੇ ਹਨ; ਇੱਥੇ ਉਸੇ ਸ਼ਬਦ-ਅਰਥ ਨੂੰ ਲਿਆ ਹੈ, ਮੂਲ ਨਹੀਂ ਬਦਲਿਆ। ਬੇਹੱਦ ਸਰੂਪ ਤੋਂ ਗੱਲ ਭਗਤਾਂ, ਧਰਤੀ, ਚਾਨਣ ਅਤੇ ਵਿਦਿਆ ਤੱਕ ਆਉਂਦੀ ਹੈ: ਪ੍ਰਭੂ ਦੀ ਅਤੀਤਤਾ ਉਸ ਦੀ ਸੰਭਾਲ ਨਾਲ ਜੁੜੀ ਹੈ।
+ਹਰਬੰਸ ਸਿੰਘ ਛੰਦ 32 ਵਿੱਚ ਹੀ ਅਨਭਿੱਜ ਛਾਪ ਕੇ ਭਿੱਜਣ ਤੋਂ ਰਹਿਤ ਸਮਝਾਉਂਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਸਥਾਨਕ ਚੱਲਦੇ ਅਰਥ ਸਰੂਪ ਨੂੰ ਬੇਅੰਤ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਗੁਣਾਂ ਤੋਂ ਛੰਦ ਭਗਤਾਂ, ਧਰਤੀ, ਚਾਨਣ ਅਤੇ ਵਿਦਿਆ ਵੱਲ ਜਾਂਦਾ ਹੈ: ਸੰਸਾਰੀ ਫਸਾਵੇ ਤੋਂ ਪਰੇ ਹੋਣਾ ਰਚਨਾ ਦੀ ਸੰਭਾਲ ਨਾਲ ਹੈ, ਬੇਪਰਵਾਹੀ ਨਾਲ ਨਹੀਂ।
 
-*Source rows: 3E3Q, 6H2A, WCFF, 3QQB. References: original, h-32, h-35.*
+*Source rows: 3E3Q, 6H2A, WCFF, 3QQB. References: original, h-32.*
 
 ### Chhand 33 — Beyond limitation, aware of conduct
 
@@ -750,9 +750,9 @@ Seas, mountains, cosmic creatures, sages and avatars appear in vast multiplicity
 
 #### Detailed
 
-The list begins with seas, the Vindhya range and great mountains such as Meru: even apparently immovable grandeur is many, not ultimate.
+The list begins with seas, mountains and mountain-kings such as Meru. Harbans Singh glosses bindh simply as mountains and nagindra as Sumeru: even apparently immovable grandeur is many, not ultimate.
 
-ਸੂਚੀ ਸਮੁੰਦਰਾਂ, ਵਿੰਧਿਆ ਅਤੇ ਮੇਰੂ ਵਰਗੇ ਮਹਾਨ ਪਹਾੜਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ; ਅਡੋਲ ਦਿੱਸਦੀ ਵਡਿਆਈ ਵੀ ਅਨੇਕ ਹੈ, ਅੰਤਮ ਮੂਲ ਨਹੀਂ।
+ਗਿਣਤੀ ਸਮੁੰਦਰਾਂ, ਪਹਾੜਾਂ ਅਤੇ ਸੁਮੇਰ ਵਰਗੇ ਪਹਾੜ-ਰਾਜਿਆਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਬਿੰਧ ਨੂੰ ਪਹਾੜ ਅਤੇ ਨਗਿੰਦ੍ਰ ਨੂੰ ਸੁਮੇਰ ਲੈਂਦੇ ਹਨ: ਅਡੋਲ ਦਿੱਸਦੀ ਵਡਿਆਈ ਵੀ ਅਨੇਕ ਹੈ, ਅੰਤਮ ਨਹੀਂ।
 
 *Source rows: WXVP. References: original, h-39.*
 
@@ -762,11 +762,11 @@ Fish and tortoise forms recall Matsya and Kurma; phanindra is the serpent lord S
 
 *Source rows: 8VMY. References: original, h-39.*
 
-Deities and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence.
+Goddesses and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence. Harbans Singh’s local devi gloss is specifically goddesses; Sardara Singh speaks of gods and goddesses.
 
-ਦੇਵਤੇ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਇਸ ਬਹੁਤਾਤ ਵਿੱਚ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਨੂੰ ਜੋੜਦੇ ਹਨ।
+ਦੇਵੀਆਂ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਗਿਣਤੀ ਨੂੰ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਦੇਵਿ ਅਰਥ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਦੇਵੀਆਂ ਹੈ; ਸਰਦਾਰਾ ਸਿੰਘ ਦੇਵ-ਦੇਵੀਆਂ ਲੈਂਦੇ ਹਨ।
 
-*Source rows: KVXE. References: original, h-39.*
+*Source rows: KVXE. References: original, h-39, sardara-16.*
 
 Krishnas and manifestations associated with Vishnu complete this sequence of forms within the Divine's unlimited creation.
 
@@ -808,9 +808,9 @@ Many Vedas and four-faced Brahmas belong to this vast order; sacred learning als
 
 *Source rows: 3PVK. References: original, h-40.*
 
-Many Rudras appear as lesser forms in relation to the limitless source; chhudr is relational smallness here.
+Many Rudras appear as insignificant forms: Harbans Singh explicitly glosses chhudr as tuchh. This lesson frames that smallness in relation to the limitless source, preserving the sharp comparison without extending it into contempt for worshippers.
 
-ਅਨੇਕ ਰੁਦ੍ਰ ਬੇਅੰਤ ਮੂਲ ਦੇ ਸਾਹਮਣੇ ਛੋਟੇ ਸਰੂਪ ਹਨ; ਛੁਦ੍ਰ ਇੱਥੇ ਉਸ ਤੁਲਨਾ ਵਿੱਚ ਛੋਟਾਪਣ ਹੈ।
+ਅਨੇਕ ਰੁਦ੍ਰ ਤੁੱਛ ਸਰੂਪਾਂ ਵਜੋਂ ਹਨ: ਹਰਬੰਸ ਸਿੰਘ ਛੁਦ੍ਰ ਦਾ ਸਪਸ਼ਟ ਅਰਥ ਤੁੱਛ ਕਰਦੇ ਹਨ। ਇਹ ਸਿੱਖਿਆ ਉਸ ਛੋਟੇਪਣ ਨੂੰ ਅਪਾਰ ਮੂਲ ਦੇ ਮੁਕਾਬਲੇ ਸਮਝਾਉਂਦੀ ਹੈ; ਤੀਖੀ ਤੁਲਨਾ ਰੱਖਦੀ ਹੈ ਪਰ ਉਸ ਨੂੰ ਭਗਤਾਂ ਦੀ ਹੇਠੀ ਤੱਕ ਨਹੀਂ ਵਧਾਉਂਦੀ।
 
 *Source rows: 913K. References: original, h-40.*
 
@@ -842,9 +842,9 @@ People expound poetry, teachings about desire, Vedic secrets and many sacred tex
 
 #### Detailed
 
-Some speak of Koka, a traditional work on desire, and of poetry; the range includes literary and worldly arts.
+Some recite Koka’s teaching about desire and poetry. Harbans Singh identifies Koka as the author of a work on desire, while his running explanation refers to Koka poetry; the range includes literary and worldly arts.
 
-ਕਈ ਕੋਕ, ਅਰਥਾਤ ਕਾਮ-ਵਿਸ਼ੇ ਦੇ ਪਰੰਪਰਾਗਤ ਗ੍ਰੰਥ, ਅਤੇ ਕਾਵਿ ਦੀ ਚਰਚਾ ਕਰਦੇ ਹਨ; ਲੜੀ ਵਿੱਚ ਸਾਹਿਤਕ ਅਤੇ ਸੰਸਾਰੀ ਕਲਾਵਾਂ ਵੀ ਹਨ।
+ਕਈ ਕੋਕ ਦੀ ਕਾਮ-ਵਿਸ਼ੇ ਦੀ ਸਿੱਖਿਆ ਅਤੇ ਕਾਵਿ ਉਚਾਰਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕੋਕ ਨੂੰ ਕਾਮ-ਸ਼ਾਸਤਰ ਦਾ ਕਰਤਾ ਪਛਾਣਦੇ ਹਨ ਅਤੇ ਚੱਲਦੇ ਅਰਥ ਕੋਕ ਕਾਵਿ ਦਾ ਜ਼ਿਕਰ ਕਰਦੇ ਹਨ; ਗਿਣਤੀ ਵਿੱਚ ਸਾਹਿਤਕ ਅਤੇ ਸੰਸਾਰੀ ਕਲਾਵਾਂ ਹਨ।
 
 *Source rows: T51A. References: original, h-41.*
 
@@ -940,11 +940,11 @@ Nauli is a yogic abdominal cleansing practice; the line names a bodily technique
 
 *Source rows: 2L7C. References: original, h-43.*
 
-Some undertake the severe austerity described as living on air, a traditional expression for extreme restriction of food.
+Some live on air in the idiom of austerity. Sardara Singh interprets this as difficult tapas; Harbans Singh’s word list gives durant as hard to reach the end of, while his running arth emphasizes countless air-diet practitioners. The draft’s severity emphasis follows Sardara’s explicit reading.
 
-ਕਈ ਪਵਣ-ਆਹਾਰ ਵਾਲਾ ਕਠੋਰ ਤਪ ਕਰਦੇ ਹਨ; ਇਹ ਭੋਜਨ ਬਹੁਤ ਘਟਾਉਣ ਨਾਲ ਜੁੜੀ ਪਰੰਪਰਾਗਤ ਬੋਲੀ ਹੈ।
+ਕਈ ਤਪ ਦੀ ਬੋਲੀ ਵਿੱਚ ਪਉਣ-ਆਹਾਰੀ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਇਸ ਨੂੰ ਕਠਿਨ ਤਪ ਲੈਂਦੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਪਦ-ਅਰਥ ਵਿੱਚ ਦੁਰੰਤ ਦਾ ਅੰਤ ਪਾਉਣਾ ਔਖਾ ਹੈ, ਜਦਕਿ ਚੱਲਦੇ ਅਰਥ ਬੇਅੰਤ ਪਉਣ-ਆਹਾਰੀ ਦੱਸਦੇ ਹਨ। ਇੱਥੇ ਕਠਿਨਤਾ ਦਾ ਜ਼ੋਰ ਸਰਦਾਰਾ ਸਿੰਘ ਦੀ ਸਪਸ਼ਟ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਹੈ।
 
-*Source rows: ZC3Z. References: original, h-43.*
+*Source rows: ZC3Z. References: original, h-43, sardara-16.*
 
 Others give abundantly at places of pilgrimage, joining religious travel with acts of donation.
 
@@ -1210,9 +1210,9 @@ Vedic reciters, sheikhs uttering the Name, renunciants and wandering ascetics co
 
 #### Detailed
 
-Many recite the Vedas. Sardara Singh explains Brahm here as Brahmans, while Harbans Singh retains the Brahm designation in his exposition.
+Many recite the Vedas. This explanation follows Sardara Singh’s Brahman reading for Brahm; Harbans Singh’s running arth instead names Brahma reading the Vedas. These are distinct interpretations, not a neutral retention of the same designation.
 
-ਕਈ ਵੇਦ ਰਟਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਇੱਥੇ ਬ੍ਰਹਮ ਨੂੰ ਬ੍ਰਾਹਮਣ ਸਮਝਾਉਂਦੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਆਪਣੇ ਅਰਥ ਵਿੱਚ ਬ੍ਰਹਮ ਦਾ ਸੰਬੋਧਨ ਰੱਖਦੇ ਹਨ।
+ਕਈ ਵੇਦ ਰਟਦੇ ਹਨ। ਇਹ ਵਿਆਖਿਆ ਬ੍ਰਹਮ ਲਈ ਸਰਦਾਰਾ ਸਿੰਘ ਦਾ ਬ੍ਰਾਹਮਣ ਅਰਥ ਲੈਂਦੀ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਇਸ ਦੀ ਥਾਂ ਬ੍ਰਹਮਾ ਨੂੰ ਵੇਦ ਪੜ੍ਹਦੇ ਦੱਸਦੇ ਹਨ। ਇਹ ਵੱਖ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਇੱਕੋ ਨਾਂ ਨੂੰ ਨਿਰਪੱਖ ਰੱਖਣਾ ਨਹੀਂ।
 
 *Source rows: DQ6U. References: original, h-49, sardara-17.*
 
@@ -1300,11 +1300,11 @@ Ten plus four plus four: eighteen traditional branches of learning in Harbans Si
 
 #### ਅਨਭਿਜ — row 3E3Q
 
-The pinned spelling is retained. Harbans Singh prints anachhij at 32 but glosses anabhij at 35 as unaffected; the latter lexical sense is used here, not “uninformed”.
+Unaffected or unsoaked, explained locally in Harbans Singh’s Chhand 32. His printed ਅਨਭਿੱਜ and the pinned ਅਨਭਿਜ are the same word with a spelling difference. The sense concerns freedom from entanglement, not being uninformed.
 
-ਮੂਲ ਸਪੈਲਿੰਗ ਰੱਖੀ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ 32 ਵਿੱਚ ਅਨਛਿੱਜ ਛਾਪਦੇ ਪਰ 35 ਵਿੱਚ ਅਨਭਿੱਜ ਨੂੰ ਅਲਿੱਪਤ ਲੈਂਦੇ ਹਨ; ਇੱਥੇ ਉਹ ਸ਼ਬਦੀ ਅਰਥ ਹੈ, ਅਣਜਾਣ ਨਹੀਂ।
+ਅਭਿੱਜ ਜਾਂ ਭਿੱਜਣ ਤੋਂ ਰਹਿਤ, ਜਿਸ ਦਾ ਅਰਥ ਹਰਬੰਸ ਸਿੰਘ ਛੰਦ 32 ਵਿੱਚ ਹੀ ਦਿੰਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਅਨਭਿੱਜ ਅਤੇ ਮੂਲ ਅਨਭਿਜ ਸਪੈਲਿੰਗ ਦੇ ਫ਼ਰਕ ਨਾਲ ਇੱਕੋ ਸ਼ਬਦ ਹਨ। ਭਾਵ ਫਸਾਵੇ ਤੋਂ ਰਹਿਤਤਾ ਹੈ, ਅਣਜਾਣ ਹੋਣਾ ਨਹੀਂ।
 
-*References: original, h-32, h-35.*
+*References: original, h-32.*
 
 #### ਕਲ ਕਾਲ — row P38T
 
@@ -1364,7 +1364,7 @@ Which achievement in this sequence most tempts you to treat its outward success 
 
 - **original**: [Sri Dasam Granth · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 3XH; Page 13 Inspection: PINNED_ORIGINAL_VERIFIED.
 - **h-31**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 31; PDF page(s) 49; printed page(s) 44. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
-- **h-32**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 32; PDF page(s) 49; printed page(s) 44. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
+- **h-32**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 32; PDF page(s) 49; printed page(s) 44. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Rechecked: Chhand 32 itself prints/glosses ਅਨਭਿੱਜ; ਅਨਛਿੱਜ is in Chhand 31 on this page. Durant: word list ਬਹੁਤ; running arth ਬੇਅੰਤ. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:55.000Z.
 - **h-33**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 33; PDF page(s) 50; printed page(s) 45. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-34**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 34; PDF page(s) 50; printed page(s) 45. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-35**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 35; PDF page(s) 50, 51; printed page(s) 45, 46. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
@@ -1383,14 +1383,14 @@ Which achievement in this sequence most tempts you to treat its outward success 
 - **h-48**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 48; PDF page(s) 56; printed page(s) 51. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-49**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 49; PDF page(s) 56; printed page(s) 51. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-50**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 50; PDF page(s) 56, 57; printed page(s) 51, 52. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
-- **sardara-16**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 16, complete spread, printed pages 28–29; Chhands 37–44 and beginning 45; seed image at 37 and inverted austerity at 42. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
+- **sardara-16**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 16, complete spread, printed pages 28–29; Chhands 37–44 complete, followed by the full Chhand 45 stanza and padarth and the beginning of its arth. Rechecked for 39 goddesses/mountains, 40 chhudr, 41 Koka, 43 difficult tapas and this exact boundary. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:55.000Z.
 - **sardara-17**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 17, complete spread, printed pages 30–31; tail 45 through 55; action/actionlessness at 47, Brahman at 49, and apal/abhed at 55. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
 
 ## PHY — Akal Ustat 51–70 — Hari everywhere, You alone
 
 ਅਕਾਲ ਉਸਤਤ 51–70 — ਹਰ ਥਾਂ ਹਰੀ, ਤੂੰ ਹੀ
 
-Canonical draft SHA-256: `ea97e53a3a8aba0d1efb63018ad7e8073c1b85cf56e1b616ed122fc149862233`
+Canonical draft SHA-256: `e0cfd1fb503b180c436cae83c646b061a293c529c729950144d23e0af130112f`
 
 Original unit SHA-256: `8f8a69fb5c9e11106cc8c2b806d2ae2041514cb3101b4e14fd7f650618ae7350`
 
@@ -2538,43 +2538,43 @@ This stanza balances the earlier affirmations of presence in water, trees, inhab
 
 #### Simple
 
-You are the ground toward which restraint, vows, liberation and ways of understanding point. Spiritual practices and their hoped-for fruit cannot be separated from the One.
+You alone are the bearer of restraint and vows, the giver of liberation and the One described through religious understandings. Harbans Singh reads each phrase as a direct declaration about You.
 
-ਜਤ, ਵਰਤ, ਮੁਕਤੀ ਅਤੇ ਸਮਝ ਦੇ ਰਾਹਾਂ ਦਾ ਮੂਲ ਤੂੰ ਹੈਂ। ਆਤਮਕ ਸਾਧਨਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਚਾਹੇ ਫਲ ਨੂੰ ਇੱਕ ਤੋਂ ਵੱਖ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।
+ਤੂੰ ਹੀ ਜਤਧਾਰੀ, ਤੂੰ ਹੀ ਬ੍ਰਤਧਾਰੀ, ਤੂੰ ਹੀ ਮੁਕਤੀ ਕਰਨ ਵਾਲਾ ਅਤੇ ਮਤਾਂ ਵਾਲਾ ਹੈਂ। ਹਰਬੰਸ ਸਿੰਘ ਹਰ ਵਾਕ ਨੂੰ ਸਿੱਧਾ ਤੇਰੇ ਬਾਰੇ ਕਥਨ ਲੈਂਦੇ ਹਨ।
 
 *Source rows: CQ89, 1ZWA, GE3S, NJ6S. References: original, h-68.*
 
 #### Detailed
 
-Jatas brings bodily or moral restraint into direct address to You.
+Jatas addresses You as the bearer of restraint, following Harbans Singh’s jatdhari gloss. It directly predicates disciplined restraint of the One.
 
-ਜਤਸ ਸਰੀਰਕ ਜਾਂ ਨੈਤਿਕ ਸੰਜਮ ਨੂੰ ਸਿੱਧੇ ਤੇਰੇ ਸੰਬੋਧਨ ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ।
+ਜਤਸ ਤੈਨੂੰ ਜਤਧਾਰੀ ਕਹਿੰਦਾ ਹੈ, ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਸਥਾਨਕ ਅਰਥ ਅਨੁਸਾਰ। ਇਹ ਸੰਜਮ ਨੂੰ ਸਿੱਧਾ ਇੱਕ ਦਾ ਗੁਣ ਕਹਿੰਦਾ ਹੈ।
 
 *Source rows: CQ89. References: original, h-68.*
 
-Bratas includes vows and observances, now referred to their Divine ground.
+Bratas likewise addresses You as the bearer of vows or observances. The repeated You alone carries the predication, rather than merely pointing away from a human practice.
 
-ਬ੍ਰਤਸ ਵਰਤਾਂ ਅਤੇ ਨੇਮਾਂ ਨੂੰ ਲੈਂਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਰੱਬੀ ਆਧਾਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+ਬ੍ਰਤਸ ਵੀ ਤੈਨੂੰ ਬ੍ਰਤ ਜਾਂ ਨੇਮ ਧਾਰਨ ਕਰਨ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ। ਦੁਹਰਾ ਤੂੰ ਹੀ ਗੁਣ ਦਾ ਸਿੱਧਾ ਕਥਨ ਹੈ, ਕੇਵਲ ਮਨੁੱਖੀ ਕਿਰਿਆ ਤੋਂ ਕਿਸੇ ਹੋਰ ਵੱਲ ਇਸ਼ਾਰਾ ਨਹੀਂ।
 
 *Source rows: 1ZWA. References: original, h-68.*
 
-Gatas names release or the ultimate spiritual destination rather than merely movement through a place.
+Gatas is interpreted by Harbans Singh as the One who liberates. The line names the giver or agent of release, not only liberation as a state.
 
-ਗਤਸ ਮੁਕਤੀ ਜਾਂ ਅੰਤਮ ਆਤਮਕ ਪਦ ਹੈ, ਕੇਵਲ ਕਿਸੇ ਥਾਂ ਵਿੱਚ ਚੱਲਣਾ ਨਹੀਂ।
+ਹਰਬੰਸ ਸਿੰਘ ਗਤਸ ਨੂੰ ਮੁਕਤੀ ਕਰਨ ਵਾਲਾ ਲੈਂਦੇ ਹਨ। ਪੰਕਤੀ ਮੁਕਤੀ ਦੇਣ ਵਾਲੇ ਨੂੰ ਕਹਿੰਦੀ ਹੈ, ਕੇਵਲ ਮੁਕਤੀ ਦੀ ਅਵਸਥਾ ਨੂੰ ਨਹੀਂ।
 
 *Source rows: GE3S. References: original, h-68.*
 
-Matas includes understandings or paths of conviction; these too are addressed in relation to You.
+Matas addresses You as the One of the mats or religious understandings, in Harbans Singh’s wording. The phrase continues the direct You-statements; it does not explain how every doctrine relates to every other.
 
-ਮਤਸ ਮਤਾਂ, ਸਮਝਾਂ ਜਾਂ ਮੰਨੇ ਰਾਹਾਂ ਨੂੰ ਲੈਂਦਾ ਹੈ; ਇਹ ਵੀ ਤੇਰੇ ਨਾਲ ਸੰਬੰਧ ਵਿੱਚ ਕਹੇ ਹਨ।
+ਮਤਸ ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਤੈਨੂੰ ਮਤਾਂ ਜਾਂ ਧਰਮਾਂ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ। ਇਹ ਸਿੱਧੇ ਤੂੰ-ਕਥਨ ਜਾਰੀ ਰੱਖਦਾ ਹੈ; ਹਰ ਸਿਧਾਂਤ ਦਾ ਹਰ ਦੂਜੇ ਨਾਲ ਸੰਬੰਧ ਨਹੀਂ ਖੋਲ੍ਹਦਾ।
 
 *Source rows: NJ6S. References: original, h-68.*
 
 #### Deep Study
 
-The sequence joins means and end: discipline and vow are followed by release and understanding. This does not cancel Chhand 50 by declaring every practice automatically effective. Rather, the repeated You names the support that a self-sufficient ritual would miss. Nor must the line be expanded into a claim that all doctrinal propositions are interchangeable.
+Harbans Singh reads all four lines as direct predicates: You bear restraint, You bear vows, You liberate, You are described through mats. The third line is especially active: the giver of release joins the preceding disciplines. Read with Chhand 50’s Name-foundation, these declarations do not make an isolated human observance automatically effective or all doctrinal propositions interchangeable.
 
-ਲੜੀ ਸਾਧਨ ਅਤੇ ਫਲ ਜੋੜਦੀ ਹੈ: ਜਤ ਅਤੇ ਵਰਤ ਤੋਂ ਬਾਅਦ ਗਤ ਅਤੇ ਮਤ ਹਨ। ਇਹ ਹਰ ਕਰਮ ਨੂੰ ਆਪਣੇ ਆਪ ਸਫਲ ਕਹਿ ਕੇ ਛੰਦ 50 ਨਹੀਂ ਮਿਟਾਉਂਦੀ। ਮੁੜ ਮੁੜ ਤੂੰ ਉਸ ਆਸਰੇ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਆਪਣੇ ਆਪ ਪੂਰੀ ਮੰਨੀ ਰਸਮ ਗੁਆ ਦਿੰਦੀ ਹੈ। ਪੰਕਤੀ ਤੋਂ ਇਹ ਦਾਅਵਾ ਵੀ ਨਹੀਂ ਵਧਾਉਣਾ ਕਿ ਹਰ ਸਿਧਾਂਤਕ ਗੱਲ ਬਿਨਾ ਫ਼ਰਕ ਇੱਕੋ ਹੈ।
+ਹਰਬੰਸ ਸਿੰਘ ਚਾਰੇ ਵਾਕ ਸਿੱਧੇ ਗੁਣ-ਕਥਨ ਲੈਂਦੇ ਹਨ: ਤੂੰ ਜਤਧਾਰੀ, ਤੂੰ ਬ੍ਰਤਧਾਰੀ, ਤੂੰ ਮੁਕਤੀ ਕਰਨ ਵਾਲਾ, ਤੂੰ ਮਤਾਂ ਵਾਲਾ ਹੈਂ। ਤੀਜੀ ਪੰਕਤੀ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਕਰਤਾ ਦੱਸਦੀ ਹੈ: ਪਹਿਲੇ ਸੰਜਮਾਂ ਨਾਲ ਮੁਕਤੀ ਦੇਣ ਵਾਲਾ ਹੈ। ਛੰਦ 50 ਦੇ ਨਾਮ-ਆਧਾਰ ਨਾਲ ਪੜ੍ਹਿਆਂ ਇਹ ਕਿਸੇ ਇਕੱਲੇ ਮਨੁੱਖੀ ਨੇਮ ਨੂੰ ਆਪਣੇ ਆਪ ਫਲਦਾਰ ਜਾਂ ਸਭ ਸਿਧਾਂਤਾਂ ਨੂੰ ਬਦਲਵੇਂ ਨਹੀਂ ਬਣਾਉਂਦਾ।
 
 *Source rows: CQ89, 1ZWA, GE3S, NJ6S. References: original, h-68.*
 
@@ -2780,7 +2780,7 @@ Choose one ordinary place named here and one Divine attribute that prevents you 
 
 ਅਕਾਲ ਉਸਤਤ 71–90 — ਭਗਤੀ ਦੀ ਪਰਖ ਅਤੇ ਇੱਕ ਮਨੁੱਖਤਾ
 
-Canonical draft SHA-256: `b0bc57ffa2db00d3c74f9030430a03289e578667749cdad249764dee1bd41140`
+Canonical draft SHA-256: `42c8c85a07860ac3495a98c490fedd239a3322d0f5cec23197da330d812054ae`
 
 Original unit SHA-256: `21b9c4a43ef3f9c38bf303266e1688b319437f43dcc096f1e9f0aae93828b986`
 
@@ -3166,15 +3166,15 @@ The owl occupies a secluded building like a monastery-dweller, deer roam like wa
 
 *Source rows: 508K. References: original, h-71.*
 
-If retaining sexual fluid alone proved attainment, the poem polemically asks what distinction that gives over a eunuch; if bare feet proved it, monkeys would qualify. The historical comparison tests bodily criteria, and must not be turned into a judgment on anyone's human worth or gender identity.
+If retaining sexual fluid alone proved attainment, the poem asks what distinction that gives over a person named by the historical term hiij, glossed as hijra by Harbans Singh; if bare feet proved it, monkeys would qualify. The bodily comparison must not become a judgment on anyone’s human worth or a fixed definition of modern gender identity.
 
-ਜੇ ਬਿੰਦ ਰੱਖਣਾ ਹੀ ਸਿੱਧੀ ਹੋਵੇ ਤਾਂ ਕਾਵਿ ਤੀਖੇ ਢੰਗ ਨਾਲ ਨਪੁੰਸਕ ਵਿਅਕਤੀ ਨਾਲ ਤੁਲਨਾ ਪੁੱਛਦਾ ਹੈ; ਜੇ ਨੰਗੇ ਪੈਰ ਕਸੌਟੀ ਹੋਣ ਤਾਂ ਬਾਂਦਰ ਵੀ ਪੂਰੇ ਉਤਰਦੇ ਹਨ। ਇਤਿਹਾਸਕ ਤੁਲਨਾ ਸਰੀਰਕ ਕਸੌਟੀ ਦੀ ਪਰਖ ਹੈ; ਇਸ ਨੂੰ ਕਿਸੇ ਦੀ ਮਨੁੱਖੀ ਮਰਿਆਦਾ ਜਾਂ ਲਿੰਗ-ਪਛਾਣ ਦਾ ਨਿਰਣਾ ਨਹੀਂ ਬਣਾਉਣਾ।
+ਜੇ ਬਿੰਦ ਰੱਖਣਾ ਇਕੱਲਾ ਹੀ ਪ੍ਰਾਪਤੀ ਦਾ ਸਬੂਤ ਹੁੰਦਾ, ਤਾਂ ਛੰਦ ਪੁਰਾਣੇ ਹੀਜ ਪਦ ਨਾਲ ਦੱਸੇ ਵਿਅਕਤੀ ਤੋਂ ਕੀ ਵੱਖਰਾ ਹੋਇਆ ਪੁੱਛਦਾ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਨੂੰ ਹੀਜੜੇ ਲੈਂਦੇ ਹਨ। ਜੇ ਨੰਗੇ ਪੈਰ ਕਾਫ਼ੀ ਹੁੰਦੇ ਤਾਂ ਬਾਂਦਰ ਵੀ ਪੂਰੇ ਹੁੰਦੇ। ਇਹ ਸਰੀਰਕ ਤੁਲਨਾ ਕਿਸੇ ਦੀ ਮਨੁੱਖੀ ਕਦਰ ਜਾਂ ਅੱਜ ਦੀ ਲਿੰਗੀ ਪਛਾਣ ਦੀ ਪੱਕੀ ਪਰਿਭਾਸ਼ਾ ਨਹੀਂ ਬਣਾਉਣੀ।
 
 *Source rows: 6CD4. References: original, h-71.*
 
-The addressed men remain under desire for women and skilled in lust and anger. Without the One's knowledge, how will such spiritually weakened people cross over? The target is their captivity to passion, not a claim that women themselves prevent spiritual life.
+The line describes the addressed men as subject to woman and adept in lust and anger. Read with those next words, this lesson interprets the captivity ethically as desire dominating them. Without the One’s knowledge, how will they cross over? That framing concerns their passions, not a claim that women themselves prevent spiritual life.
 
-ਸੰਬੋਧਿਤ ਪੁਰਸ਼ ਇਸਤ੍ਰੀ-ਕਾਮਨਾ ਦੇ ਅਧੀਨ ਅਤੇ ਕਾਮ ਕ੍ਰੋਧ ਵਿੱਚ ਪ੍ਰਬੀਨ ਰਹਿੰਦੇ ਹਨ। ਇੱਕ ਦੇ ਗਿਆਨ ਤੋਂ ਖਾਲੀ ਇਹ ਆਤਮਕ ਤੌਰ ਉੱਤੇ ਨਿਰਬਲ ਲੋਕ ਕਿਵੇਂ ਪਾਰ ਹੋਣਗੇ? ਨਿਸ਼ਾਨਾ ਉਨ੍ਹਾਂ ਦਾ ਵਿਕਾਰਾਂ ਦਾ ਗੁਲਾਮ ਹੋਣਾ ਹੈ, ਇਸਤ੍ਰੀ ਨੂੰ ਆਪ ਆਤਮਕ ਜੀਵਨ ਦੀ ਰੋਕ ਕਹਿਣਾ ਨਹੀਂ।
+ਪੰਕਤੀ ਸੰਬੋਧੇ ਮਰਦਾਂ ਨੂੰ ਇਸਤ੍ਰੀ ਦੇ ਅਧੀਨ ਅਤੇ ਕਾਮ ਕ੍ਰੋਧ ਵਿੱਚ ਪ੍ਰਵੀਣ ਦੱਸਦੀ ਹੈ। ਅਗਲੇ ਸ਼ਬਦਾਂ ਨਾਲ ਪੜ੍ਹ ਕੇ ਇਹ ਸਿੱਖਿਆ ਉਸ ਅਧੀਨਤਾ ਨੂੰ ਵਾਸਨਾ ਦੇ ਵੱਸ ਹੋਣ ਦੀ ਨੈਤਿਕ ਵਿਆਖਿਆ ਦਿੰਦੀ ਹੈ। ਇੱਕ ਦੇ ਗਿਆਨ ਤੋਂ ਬਿਨਾ ਉਹ ਕਿਵੇਂ ਤਰਨਗੇ? ਇਹ ਸਮਝ ਉਨ੍ਹਾਂ ਦੇ ਵਿਕਾਰਾਂ ਬਾਰੇ ਹੈ, ਇਸਤ੍ਰੀਆਂ ਨੂੰ ਆਤਮਕ ਜੀਵਨ ਦੀ ਰੁਕਾਵਟ ਕਹਿਣ ਬਾਰੇ ਨਹੀਂ।
 
 *Source rows: DPQW. References: original, h-71.*
 
@@ -3264,9 +3264,9 @@ The water-traveller resembles the gangeri, a water-striding insect; the fire-eat
 
 *Source rows: LB9G. References: original, h-73, sardara-20.*
 
-A sun-attender is compared with the lotus and a moon-attender with the night-blooming water-lily. Kavi here names that flower, not a poet; worship-like orientation alone cannot certify realization.
+A sun-attender is compared with the lotus and a moon-attender with a night-blooming flower. Sardara Singh identifies kavi through that nocturnal flowering; this explanation does not assign a modern plant species. Worship-like orientation alone cannot certify realization.
 
-ਸੂਰਜ ਦੇ ਉਪਾਸਕ ਦੀ ਕਮਲ ਨਾਲ ਅਤੇ ਚੰਦ ਦੇ ਉਪਾਸਕ ਦੀ ਰਾਤ ਖਿੜਦੀ ਕੁਮੁਦਨੀ ਨਾਲ ਤੁਲਨਾ ਹੈ। ਇੱਥੇ ਕਵੀ ਉਸ ਫੁੱਲ ਦਾ ਨਾਂ ਹੈ, ਕਵਿਤਾ ਲਿਖਣ ਵਾਲਾ ਨਹੀਂ; ਉਪਾਸਨਾ ਵਰਗਾ ਰੁਖ ਹੀ ਪ੍ਰਾਪਤੀ ਦਾ ਸਬੂਤ ਨਹੀਂ।
+ਸੂਰਜ ਵੱਲ ਮੂੰਹ ਕਰਨ ਵਾਲਾ ਕਮਲ ਨਾਲ ਅਤੇ ਚੰਦ ਵੱਲ ਵਾਲਾ ਰਾਤ ਨੂੰ ਖਿੜਦੇ ਫੁੱਲ ਨਾਲ ਤੁਲਿਆ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਕਵੀ ਦੀ ਪਛਾਣ ਰਾਤ ਦੇ ਖਿੜਨ ਰਾਹੀਂ ਕਰਦੇ ਹਨ; ਇੱਥੇ ਆਧੁਨਿਕ ਬੋਟਨੀ ਦੀ ਕੋਈ ਜਾਤੀ ਨਹੀਂ ਮਿਥੀ। ਪੂਜਾ ਵਰਗੀ ਦਿਸ਼ਾ ਇਕੱਲੀ ਪ੍ਰਾਪਤੀ ਦਾ ਸਬੂਤ ਨਹੀਂ।
 
 *Source rows: WY1N. References: original, h-73, sardara-20.*
 
@@ -3310,9 +3310,9 @@ Madhav is applied to a bee, Kanhaiya to the long-legged spider called ateru, and
 
 *Source rows: TJDV. References: original, h-74, sardara-20.*
 
-The foolish beat up a loud display but fail to discover the hidden depth, and neglect worship of the One whose protection sustains their very life. The positive centre is that sustaining One, not merely the dismantling of titles.
+The foolish noisily insist on names yet miss the hidden depth and neglect the One whose protection sustains them. Harbans Singh reads rurhi through a loud drum-like display; Sardara Singh reads conventional names. The two images converge on the failure to recognize the actual Sustainer.
 
-ਮੂਰਖ ਰੌਲੇ ਦੀ ਧੂਮ ਪਾਉਂਦੇ ਪਰ ਗੂੜ੍ਹਾ ਭੇਦ ਨਹੀਂ ਲੱਭਦੇ ਅਤੇ ਉਸ ਦੀ ਪੂਜਾ ਨਹੀਂ ਕਰਦੇ ਜਿਸ ਦੀ ਰੱਖਿਆ ਨਾਲ ਜੀਉਂਦੇ ਹਨ। ਸਕਾਰਾਤਮਕ ਕੇਂਦਰ ਉਹ ਸੰਭਾਲਣ ਵਾਲਾ ਇੱਕ ਹੈ, ਕੇਵਲ ਉਪਾਧੀਆਂ ਨੂੰ ਤੋੜਨਾ ਨਹੀਂ।
+ਮੂਰਖ ਨਾਵਾਂ ਦਾ ਰੌਲਾ ਕਰਕੇ ਵੀ ਗੁਪਤ ਭੇਦ ਨਹੀਂ ਜਾਣਦੇ ਅਤੇ ਆਪਣੀ ਰੱਖਿਆ ਕਰਨ ਵਾਲੇ ਦੀ ਪੂਜਾ ਨਹੀਂ ਕਰਦੇ। ਹਰਬੰਸ ਸਿੰਘ ਰੂੜ੍ਹਿ ਨੂੰ ਨਗਾਰੇ ਵਰਗੇ ਉੱਚੇ ਪ੍ਰਦਰਸ਼ਨ ਨਾਲ ਲੈਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਰਿਵਾਜੀ ਨਾਮ ਕਰਦੇ ਹਨ। ਦੋਵੇਂ ਬਿੰਬ ਅਸਲ ਰਖਵਾਲਾ ਨਾ ਪਛਾਣਨ ਦੀ ਘਾਟ ਵੱਲ ਹਨ।
 
 *Source rows: 7H11. References: original, h-74, sardara-20.*
 
@@ -3494,17 +3494,17 @@ Harbans Singh identifies Maan with Mandhata; Dilip is another exemplary sovereig
 
 *Source rows: 5SGY. References: original, h-78, sardara-21, mahan-dara.*
 
-Dara, Delhi's sovereign type and the proud Duryodhana evoke further imperial pride. Harbans Singh and Mahan Kosh associate Dara here with a Persian king, not automatically Dara Shikoh. All enjoy earthly power and finally merge into earth.
+Harbans Singh reads Dara as a Persian king and dilisar as Delhi’s king; Mahan Kosh supports the Persian-Dara identification. Sardara Singh instead gives Dara as Iran’s army commander and the next title as lord of forces. Whichever reading is followed, these figures and proud Duryodhana enjoy the earth and finally return to it.
 
-ਦਾਰਾ, ਦਿੱਲੀ ਦੇ ਸੁਆਮੀ ਵਰਗੀ ਹਸਤੀ ਅਤੇ ਮਾਣਧਾਰੀ ਦੁਰਯੋਧਨ ਹੋਰ ਰਾਜਸੀ ਅਭਿਮਾਨ ਯਾਦ ਕਰਾਉਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਇੱਥੋਂ ਦੇ ਦਾਰਾ ਨੂੰ ਫ਼ਾਰਸੀ ਰਾਜੇ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਆਪਣੇ ਆਪ ਦਾਰਾ ਸ਼ਿਕੋਹ ਨਾਲ ਨਹੀਂ। ਸਭ ਧਰਤੀ ਦੇ ਭੋਗ ਭੋਗ ਕੇ ਅੰਤ ਧਰਤੀ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।
+ਹਰਬੰਸ ਸਿੰਘ ਦਾਰਾ ਨੂੰ ਫ਼ਾਰਸ ਦਾ ਰਾਜਾ ਅਤੇ ਦਿਲੀਸਰ ਨੂੰ ਦਿੱਲੀ ਦਾ ਰਾਜਾ ਲੈਂਦੇ ਹਨ; ਮਹਾਨ ਕੋਸ਼ ਫ਼ਾਰਸੀ ਦਾਰੇ ਦੀ ਪਛਾਣ ਦਾ ਸਾਥ ਦਿੰਦਾ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਦਾਰਾ ਈਰਾਨ ਦੀ ਫ਼ੌਜ ਦਾ ਸੈਨਾਪਤੀ ਅਤੇ ਅਗਲਾ ਪਦ ਦਲਾਂ ਦਾ ਮਾਲਕ ਕਰਦੇ ਹਨ। ਜਿਸ ਪੜ੍ਹਤ ਨੂੰ ਲਿਆ ਜਾਵੇ, ਇਹ ਹਸਤੀਆਂ ਅਤੇ ਹੰਕਾਰੀ ਦੁਰਯੋਧਨ ਧਰਤੀ ਭੋਗ ਕੇ ਅੰਤ ਉਸੇ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।
 
 *Source rows: 5VKK. References: original, h-78, sardara-21, mahan-dara.*
 
 #### Deep Study
 
-The stanza parallels Chhand 77: sacred eminence and imperial eminence share an embodied limit. Legendary names and hyperbole create a scale of power, not a warrant to reconstruct unsupported historical events. Mahan Kosh illustrates its Persian Dara sense with this passage; the teaching reports that identification without claiming that a Persian Darius ruled Delhi. The decisive contrast is between possessing lands and being unable to avoid return to the land itself. Pride in the arm's strength cannot change that relation.
+Sacred eminence and imperial eminence share an embodied limit. The king-versus-commander differences are interpretive alternatives, not proof that a Persian Darius ruled Delhi. Sardara Singh attaches his Delhi-city association to Dilip instead; that separate historical attribution is reported only as his claim. The decisive contrast remains possessing lands while being unable to avoid return to the land itself.
 
-ਛੰਦ 77 ਨਾਲ ਇਹ ਜੋੜ ਹੈ: ਧਾਰਮਿਕ ਅਤੇ ਰਾਜਸੀ ਮਹਾਨਤਾ ਦੀ ਦੇਹਧਾਰੀ ਸੀਮਾ ਸਾਂਝੀ ਹੈ। ਕਥਾਤਮਕ ਨਾਂ ਅਤੇ ਅਤਿਕਥਨ ਸ਼ਕਤੀ ਦਾ ਪੈਮਾਨਾ ਬਣਾਉਂਦੇ ਹਨ, ਬੇਸਬੂਤ ਇਤਿਹਾਸ ਘੜਨ ਦਾ ਹੱਕ ਨਹੀਂ। ਮਹਾਨ ਕੋਸ਼ ਇਸ ਪੰਕਤੀ ਨੂੰ ਫ਼ਾਰਸੀ ਦਾਰਾ ਦੇ ਅਰਥ ਨਾਲ ਦਿੰਦਾ ਹੈ; ਵਿਆਖਿਆ ਉਹ ਪਛਾਣ ਦੱਸਦੀ ਹੈ, ਫ਼ਾਰਸੀ ਦਾਰਾ ਦੇ ਦਿੱਲੀ ਰਾਜ ਕਰਨ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦੀ। ਮੁੱਖ ਭੇਦ ਦੇਸਾਂ ਦਾ ਮਾਲਕ ਹੋਣ ਅਤੇ ਆਪ ਧਰਤੀ ਵਿੱਚ ਮੁੜਨ ਤੋਂ ਨਾ ਬਚ ਸਕਣ ਦਾ ਹੈ। ਬਾਹੂ-ਬਲ ਦਾ ਮਾਣ ਇਹ ਸੰਬੰਧ ਨਹੀਂ ਬਦਲਦਾ।
+ਧਾਰਮਿਕ ਅਤੇ ਰਾਜਸੀ ਮਹਾਨਤਾ ਦੇਹ ਦੀ ਹੱਦ ਸਾਂਝੀ ਕਰਦੀਆਂ ਹਨ। ਰਾਜੇ ਅਤੇ ਸੈਨਾਪਤੀ ਦੇ ਅਰਥ ਵੱਖ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਫ਼ਾਰਸੀ ਦਾਰੇ ਦੇ ਦਿੱਲੀ ਰਾਜ ਕਰਨ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਸਰਦਾਰਾ ਸਿੰਘ ਦਿੱਲੀ ਵਸਾਉਣ ਦੀ ਗੱਲ ਦਿਲੀਪ ਨਾਲ ਜੋੜਦੇ ਹਨ; ਉਹ ਵੱਖ ਇਤਿਹਾਸਕ ਪਛਾਣ ਕੇਵਲ ਉਨ੍ਹਾਂ ਦੇ ਦਾਅਵੇ ਵਜੋਂ ਦੱਸੀ ਹੈ। ਨਿਰਣਾਇਕ ਭੇਦ ਜ਼ਮੀਨਾਂ ਦਾ ਮਾਲਕ ਹੋ ਕੇ ਵੀ ਜ਼ਮੀਨ ਵਿੱਚ ਮੁੜਨ ਤੋਂ ਨਾ ਬਚ ਸਕਣਾ ਹੈ।
 
 *Source rows: K6LS, XUU5, 5SGY, 5VKK. References: original, h-78, sardara-21, mahan-dara.*
 
@@ -3534,11 +3534,11 @@ A wrestler performs many dand exercises, but these are not thereby an eight-limb
 
 *Source rows: AVAV. References: original, h-79.*
 
-An ill person lies face upward, yet that position alone does not show that the mind has bowed to the primal Lord. The point distinguishes posture from intention; it does not blame someone for being ill.
+Harbans Singh and Sardara Singh both interpret the ill person’s uradh mukh here as lying face-down. Even that prostration-like position does not establish that the mind has bowed to the primal Lord. The comparison distinguishes posture from inward reverence; it does not blame a person for illness.
 
-ਰੋਗੀ ਮੂੰਹ ਉੱਪਰ ਕਰਕੇ ਪਿਆ ਹੈ, ਪਰ ਉਹ ਹਾਲਤ ਆਪਣੇ ਆਪ ਨਹੀਂ ਦੱਸਦੀ ਕਿ ਮਨ ਆਦਿ ਈਸ਼ ਨੂੰ ਨਿਵਿਆ ਹੈ। ਗੱਲ ਆਸਣ ਅਤੇ ਮਨੋਰਥ ਦਾ ਭੇਦ ਹੈ, ਰੋਗੀ ਨੂੰ ਰੋਗ ਲਈ ਦੋਸ਼ ਦੇਣਾ ਨਹੀਂ।
+ਹਰਬੰਸ ਸਿੰਘ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਦੋਵੇਂ ਇੱਥੇ ਰੋਗੀ ਦੇ ਉਰਧ ਮੁਖ ਨੂੰ ਮੂੰਧੇ ਮੂੰਹ ਪੈਣਾ ਲੈਂਦੇ ਹਨ। ਡੰਡਉਤ ਵਰਗੀ ਉਹ ਅਵਸਥਾ ਵੀ ਮਨੋਂ ਆਦਿ ਈਸ਼ਵਰ ਅੱਗੇ ਝੁਕਣ ਦਾ ਸਬੂਤ ਨਹੀਂ। ਤੁਲਨਾ ਆਸਣ ਅਤੇ ਅੰਦਰਲੀ ਸ਼ਰਧਾ ਵੱਖ ਕਰਦੀ ਹੈ, ਰੋਗ ਲਈ ਮਨੁੱਖ ਨੂੰ ਦੋਸ਼ ਨਹੀਂ ਦਿੰਦੀ।
 
-*Source rows: ASUE. References: original, h-79.*
+*Source rows: ASUE. References: original, h-79, sardara-22.*
 
 People ruled by desires and skilled in ensnaring others lack the inward bhavana needed to approach the world's Lord. Damna is trapping or entangling here, not simply possessing wealth.
 
@@ -3548,11 +3548,11 @@ People ruled by desires and skilled in ensnaring others lack the inward bhavana 
 
 #### Deep Study
 
-The four rows separate physical resemblance, social performance and inward intention. The gunner and wrestler may simply be doing their work; the critique arises when a similar shape is treated as proof of worship. The final line targets desire and deception, locating the ethical problem precisely. Harbans Singh's Athtees gloss points to the supreme Lord, while the pinned spelling is preserved. The reader should therefore examine the heart's direction without policing another person's health, occupation or visible posture.
+The gunner, wrestler and ill person separate bodily resemblance from inward reverence. Both local commentaries interpret uradh mukh here as face-down, making the comparison with prostration explicit; that contextual reading is attributed while the original wording is preserved. The final line locates the ethical failure in desire and deception. The reader is asked to examine the heart’s direction without policing someone’s health or occupation.
 
-ਚਾਰ ਪੰਕਤੀਆਂ ਸਰੀਰਕ ਮਿਲਤ, ਲੋਕਾਂ ਅੱਗੇ ਦਿੱਖ ਅਤੇ ਅੰਦਰਲੇ ਮਨੋਰਥ ਨੂੰ ਵੱਖ ਕਰਦੀਆਂ ਹਨ। ਤੋਪਚੀ ਅਤੇ ਪਹਿਲਵਾਨ ਆਪਣਾ ਕੰਮ ਕਰਦੇ ਹੋ ਸਕਦੇ ਹਨ; ਸਮੀਖਿਆ ਤਦ ਹੈ ਜਦੋਂ ਮਿਲਦਾ ਰੂਪ ਹੀ ਪੂਜਾ ਦਾ ਸਬੂਤ ਬਣੇ। ਅੰਤਲਾ ਭਾਗ ਕਾਮਨਾ ਅਤੇ ਧੋਖੇ ਨੂੰ ਨਿਸ਼ਾਨਾ ਬਣਾ ਕੇ ਨੈਤਿਕ ਸਮੱਸਿਆ ਸਾਫ਼ ਕਰਦਾ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਅਥਤੀਸ-ਸੰਬੰਧੀ ਅਰਥ ਪਰਮ ਸੁਆਮੀ ਵੱਲ ਹੈ; ਮੂਲ ਸਪੈਲਿੰਗ ਰੱਖੀ ਹੈ। ਇਸ ਲਈ ਮਨ ਦੀ ਦਿਸ਼ਾ ਪਰਖਣੀ ਹੈ, ਦੂਜੇ ਦੀ ਸਿਹਤ, ਕਿੱਤੇ ਜਾਂ ਦਿੱਸਦੇ ਆਸਣ ਉੱਤੇ ਫ਼ੈਸਲਾ ਨਹੀਂ ਕਰਨਾ।
+ਤੋਪਚੀ, ਪਹਿਲਵਾਨ ਅਤੇ ਰੋਗੀ ਦੇ ਉਦਾਹਰਣ ਸਰੀਰਕ ਮਿਲਾਪ ਨੂੰ ਅੰਦਰਲੀ ਸ਼ਰਧਾ ਤੋਂ ਵੱਖ ਕਰਦੇ ਹਨ। ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਉਰਧ ਮੁਖ ਇੱਥੇ ਮੂੰਧੇ ਮੂੰਹ ਲੈਂਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਡੰਡਉਤ ਦੀ ਤੁਲਨਾ ਸਪਸ਼ਟ ਹੁੰਦੀ ਹੈ; ਇਹ ਪ੍ਰਸੰਗੀ ਅਰਥ ਨਾਂ ਦੇ ਕੇ ਲਿਆ ਹੈ ਅਤੇ ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਨੈਤਿਕ ਘਾਟ ਵਾਸਨਾ ਅਤੇ ਠੱਗੀ ਵਿੱਚ ਰੱਖਦੀ ਹੈ। ਪਾਠਕ ਮਨ ਦੀ ਦਿਸ਼ਾ ਪਰਖੇ, ਕਿਸੇ ਦੀ ਸਿਹਤ ਜਾਂ ਕਿੱਤੇ ਉੱਤੇ ਪਹਿਰਾ ਨਾ ਲਾਏ।
 
-*Source rows: HTZM, AVAV, ASUE, MYJJ. References: original, h-79.*
+*Source rows: HTZM, AVAV, ASUE, MYJJ. References: original, h-79, sardara-22.*
 
 ### Chhand 80 — Distress and diet can imitate devotion
 
@@ -3706,9 +3706,9 @@ Repeated cries and even extreme bodily suffering cannot replace knowledge and si
 
 #### Detailed
 
-A jackal is said to cry five times in the cold season, while elephants and donkeys repeatedly call out. Both consulted commentaries explain the seasonal jackal image; the five is not silently turned into an accusation against a present-day community's prayers.
+Sardara Singh explains the jackal’s five cries in the cold season. Harbans Singh instead reports the belief that five cries portend cold and famine, glossing kaal as famine. Elephants and donkeys also cry repeatedly. The numeral remains part of this named animal comparison, not an invented accusation against a community’s prayers.
 
-ਸਰਦੀ ਵਿੱਚ ਗਿੱਦੜ ਪੰਜ ਵਾਰ ਪੁਕਾਰਦਾ ਕਿਹਾ ਹੈ ਅਤੇ ਹਾਥੀ ਤੇ ਖੋਤਾ ਅਨੇਕ ਵਾਰ ਬੋਲਦੇ ਹਨ। ਦੋਵੇਂ ਵੇਖੇ ਟੀਕੇ ਰੁੱਤ ਵਾਲਾ ਗਿੱਦੜ-ਬਿੰਬ ਸਮਝਾਉਂਦੇ ਹਨ; ਪੰਜ ਨੂੰ ਚੁੱਪਚਾਪ ਕਿਸੇ ਅੱਜ ਦੇ ਭਾਈਚਾਰੇ ਦੀ ਨਮਾਜ਼ ਉੱਤੇ ਦੋਸ਼ ਨਹੀਂ ਬਣਾਇਆ।
+ਸਰਦਾਰਾ ਸਿੰਘ ਗਿੱਦੜ ਦੀਆਂ ਪੰਜ ਪੁਕਾਰਾਂ ਠੰਢੀ ਰੁੱਤ ਵਿੱਚ ਸਮਝਾਉਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਪੰਜ ਪੁਕਾਰਾਂ ਨੂੰ ਸਰਦੀ ਅਤੇ ਕਾਲ ਦੇ ਆਉਣ ਦਾ ਲੋਕ-ਵਿਸ਼ਵਾਸ ਦੱਸਦੇ ਅਤੇ ਕਾਲ ਦਾ ਅਰਥ ਕੈਹਤ ਕਰਦੇ ਹਨ। ਹਾਥੀ ਅਤੇ ਖੋਤੇ ਵੀ ਮੁੜ ਬੋਲਦੇ ਹਨ। ਅੰਕ ਇਸ ਨਾਂਵਾਲੀ ਪਸ਼ੂ-ਤੁਲਨਾ ਵਿੱਚ ਹੈ, ਕਿਸੇ ਭਾਈਚਾਰੇ ਦੀ ਅਰਦਾਸ ਉੱਤੇ ਘੜਿਆ ਇਲਜ਼ਾਮ ਨਹੀਂ।
 
 *Source rows: XAZK. References: original, h-83, sardara-23.*
 
@@ -3732,9 +3732,9 @@ The conclusion pictures the ignorant as drowning in a hellish current: without r
 
 #### Deep Study
 
-The counterexamples become grave because the claimed religious means are destructive. The logic remains exact: if suffering or death alone saved, victims of ordinary violence would automatically demonstrate that claim. The verse instead insists on knowledge, reflection and bhavana. These are historical descriptions under criticism, not procedural advice. The seasonal animal image in the first line is kept within the inspected commentaries' scope; a specific unstated communal target is not invented from the numeral five.
+The counterexamples become grave because the claimed religious means are destructive. If suffering or death alone saved, victims of ordinary violence would automatically demonstrate that claim. The verse instead insists on knowledge, reflection and bhavana. The jackal readings concern season or an omen of cold and famine, as the two commentaries differ; neither supplies a named communal target. The harmful rites remain historical descriptions under criticism, not procedures to imitate.
 
-ਵਿਰੋਧੀ ਉਦਾਹਰਣ ਗੰਭੀਰ ਹਨ ਕਿਉਂਕਿ ਮੰਨੇ ਧਾਰਮਿਕ ਸਾਧਨ ਨਾਸਕ ਹਨ। ਤਰਕ ਉਹੀ ਹੈ: ਜੇ ਦੁੱਖ ਜਾਂ ਮੌਤ ਇਕੱਲੀ ਤਾਰਦੀ ਹੋਵੇ ਤਾਂ ਆਮ ਹਿੰਸਾ ਦੇ ਸ਼ਿਕਾਰ ਵੀ ਉਸ ਦਾ ਆਪਣੇ ਆਪ ਪ੍ਰਮਾਣ ਹੋਣ। ਪਰ ਛੰਦ ਗਿਆਨ, ਵਿਚਾਰ ਅਤੇ ਭਾਵਨਾ ਮੰਗਦਾ ਹੈ। ਇਹ ਸਮੀਖਿਆ ਹੇਠ ਇਤਿਹਾਸਕ ਵਰਣਨ ਹਨ, ਵਿਧੀ ਦੀ ਸਲਾਹ ਨਹੀਂ। ਪਹਿਲੀ ਪੰਕਤੀ ਦਾ ਰੁੱਤੀ ਪਸ਼ੂ-ਬਿੰਬ ਵੇਖੇ ਟੀਕਿਆਂ ਦੀ ਹੱਦ ਵਿੱਚ ਰੱਖਿਆ ਹੈ; ਪੰਜ ਅੰਕ ਤੋਂ ਨਾ ਕਿਹਾ ਖ਼ਾਸ ਭਾਈਚਾਰਕ ਨਿਸ਼ਾਨਾ ਨਹੀਂ ਘੜਿਆ।
+ਵਿਰੋਧੀ ਉਦਾਹਰਣ ਗੰਭੀਰ ਹੁੰਦੇ ਹਨ ਕਿਉਂਕਿ ਦੱਸੇ ਧਾਰਮਿਕ ਸਾਧਨ ਨੁਕਸਾਨ ਕਰਦੇ ਹਨ। ਜੇ ਦੁੱਖ ਜਾਂ ਮੌਤ ਇਕੱਲੀ ਤਾਰਦੀ, ਤਾਂ ਆਮ ਹਿੰਸਾ ਦੇ ਪੀੜਤ ਆਪਣੇ ਆਪ ਉਸ ਦਾਅਵੇ ਦਾ ਸਬੂਤ ਹੁੰਦੇ। ਪਾਠ ਗਿਆਨ, ਵਿਚਾਰ ਅਤੇ ਭਾਵਨਾ ਮੰਗਦਾ ਹੈ। ਦੋਵੇਂ ਟੀਕਿਆਂ ਦੇ ਫ਼ਰਕ ਅਨੁਸਾਰ ਗਿੱਦੜ ਦਾ ਬਿੰਬ ਰੁੱਤ ਜਾਂ ਸਰਦੀ-ਕਾਲ ਦੇ ਸ਼ਗਨ ਬਾਰੇ ਹੈ; ਕਿਸੇ ਵਿੱਚ ਨਾਂਵਾਲਾ ਭਾਈਚਾਰਕ ਨਿਸ਼ਾਨਾ ਨਹੀਂ। ਨੁਕਸਾਨਦਾਇਕ ਰੀਤਾਂ ਸਮੀਖਿਆ ਹੇਠ ਇਤਿਹਾਸਕ ਵਰਣਨ ਹਨ, ਦੁਹਰਾਉਣ ਦੀਆਂ ਵਿਧੀਆਂ ਨਹੀਂ।
 
 *Source rows: XAZK, RVJ0, 0JYF, E9DP. References: original, h-83, sardara-23.*
 
@@ -3870,9 +3870,9 @@ Allah and the One beyond garb are the same ultimate reality; Puran and Quran are
 
 #### Deep Study
 
-Chhand 85's recognition of one humanity now receives bodily and cultural explanation. Difference of worship-form is not denied; its use to split humanity at the root is denied. The source check matters here: Harbans Singh's running paraphrase substitutes teeth and expands to five elements, whereas the pinned row says ears and names four. Sardara Singh's explanation follows ears and the four listed materials. The draft therefore retains the original's precise terms while taking the common theological argument from both commentaries.
+Chhand 85’s one humanity now receives bodily and cultural explanation. The pinned line says ears and names earth, air, fire and water. Harbans Singh’s running arth substitutes teeth and expands to five elements. Sardara Singh keeps ears and glosses the four named materials, but his running arth also says five elements, adding “etc.” to the list. This draft follows the original enumeration rather than either running paraphrase’s expansion.
 
-ਛੰਦ 85 ਦੀ ਇੱਕ ਮਨੁੱਖਤਾ ਦੀ ਪਛਾਣ ਹੁਣ ਸਰੀਰ ਅਤੇ ਸਭਿਆਚਾਰ ਰਾਹੀਂ ਸਮਝਾਈ ਹੈ। ਉਪਾਸਨਾ-ਰੂਪ ਦਾ ਫ਼ਰਕ ਨਹੀਂ ਨਕਾਰਿਆ; ਉਸ ਨਾਲ ਮਨੁੱਖਤਾ ਨੂੰ ਮੂਲੋਂ ਵੰਡਣਾ ਨਕਾਰਿਆ ਹੈ। ਇੱਥੇ ਮੂਲ ਜਾਂਚ ਮਹੱਤਵ ਰੱਖਦੀ ਹੈ: ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਕੰਨਾਂ ਦੀ ਥਾਂ ਦੰਦ ਅਤੇ ਚਾਰ ਦੀ ਥਾਂ ਪੰਜ ਤੱਤ ਲਿਆਉਂਦੇ ਹਨ, ਪਰ ਸਾਡੀ ਮੂਲ ਪੰਕਤੀ ਕੰਨ ਅਤੇ ਚਾਰ ਨਾਂ ਦਿੰਦੀ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਕੰਨ ਅਤੇ ਦਿੱਤੇ ਚਾਰ ਪਦਾਰਥ ਰੱਖਦੇ ਹਨ। ਇਸ ਲਈ ਸਾਂਝਾ ਧਾਰਮਿਕ ਭਾਵ ਦੋਹਾਂ ਤੋਂ ਲੈ ਕੇ ਮੂਲ ਦੇ ਸਹੀ ਸ਼ਬਦ ਰੱਖੇ ਹਨ।
+ਛੰਦ 85 ਦੀ ਇੱਕ ਮਨੁੱਖਤਾ ਨੂੰ ਹੁਣ ਦੇਹ ਅਤੇ ਸੰਸਕ੍ਰਿਤੀ ਦੀ ਵਿਆਖਿਆ ਮਿਲਦੀ ਹੈ। ਮੂਲ ਪੰਕਤੀ ਕੰਨ ਅਤੇ ਮਿੱਟੀ, ਹਵਾ, ਅੱਗ, ਪਾਣੀ ਦੇ ਨਾਂ ਦਿੰਦੀ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਦੰਦ ਅਤੇ ਪੰਜ ਤੱਤ ਕਰਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਕੰਨ ਰੱਖਦੇ ਅਤੇ ਚਾਰ ਨਾਂਵਾਲੇ ਪਦਾਰਥਾਂ ਦੇ ਪਦ-ਅਰਥ ਕਰਦੇ ਹਨ, ਪਰ ਉਨ੍ਹਾਂ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵੀ ਆਦਿ ਜੋੜ ਕੇ ਪੰਜ ਤੱਤ ਕਹਿੰਦੇ ਹਨ। ਇੱਥੇ ਦੋਹਾਂ ਚੱਲਦੇ ਅਰਥਾਂ ਦਾ ਵਾਧਾ ਲੈਣ ਦੀ ਥਾਂ ਮੂਲ ਗਿਣਤੀ ਰੱਖੀ ਹੈ।
 
 *Source rows: QUUF, 6LEJ, 3S5A, A7KR. References: original, h-86, sardara-24.*
 
@@ -3936,9 +3936,9 @@ Water and sky teem with creatures that are born, fly, eat and are eaten. All dom
 
 #### Detailed
 
-There are many tortoises and fish, and many creatures that consume them. Bird young acquire wings and fly; Harbans Singh explains achh vachh through Garud or anal-type birds and their young, while Sardara Singh's printed text has and vachh and explains bird young. The pinned achh vachh is preserved.
+There are many tortoises and fish, and creatures that consume them. Bird young grow wings and fly. Harbans Singh explains achh vachh through Garud or anal-type birds and their young. Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), glosses ਅੰਡ as eggs and ਵੱਛ as young, then explains fledgling birds. The pinned ਅਛ ਵਛ remains unchanged.
 
-ਅਨੇਕ ਕੱਛ ਅਤੇ ਮੱਛ ਹਨ ਅਤੇ ਅਨੇਕ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭਾਂ ਨਾਲ ਉੱਡਦੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ-ਵਰਗੇ ਪੰਛੀਆਂ ਅਤੇ ਬੱਚਿਆਂ ਰਾਹੀਂ ਲੈਂਦੇ ਹਨ, ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਛਪੇ ਅੰਡ ਵਛ ਦੇ ਅਰਥ ਪੰਛੀ-ਬੱਚੇ ਹਨ। ਸਾਡਾ ਮੂਲ ਅਛ ਵਛ ਰੱਖਿਆ ਹੈ।
+ਅਨੇਕ ਕੱਛੂ ਅਤੇ ਮੱਛੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵ ਵੀ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭ ਲੈ ਕੇ ਉੱਡਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ ਕਿਸਮ ਦੇ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਅੰਡ ਦਾ ਅਰਥ ਅੰਡੇ ਅਤੇ ਵੱਛ ਦਾ ਬੱਚੇ ਕਰਦੇ ਹਨ, ਫਿਰ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਮੂਲ ਅਛ ਵਛ ਨਹੀਂ ਬਦਲਿਆ।
 
 *Source rows: QG89. References: original, h-88, sardara-24.*
 
@@ -3962,9 +3962,9 @@ As light merges into darkness and darkness into light, all arise from and return
 
 #### Deep Study
 
-The source-and-return teaching of Chhand 87 now acquires the unsettling reality of predation and death. None of the habitats praised earlier exempts embodied life from change. The first line has a textual difference between the inspected commentaries, so the bird reading and its witnesses are named without silently replacing the pinned words. The closing light/darkness image completes the argument about manifestation and disappearance. Calling Kaal the ultimate power does not prescribe violence; it locates life's dependence and finitude within the poem's account of the One.
+The source-and-return teaching of Chhand 87 now includes predation and death. None of the habitats exempts life from change. Sardara Singh’s ਅੰਡ ਵੱਛ differs from the pinned ਅਛ ਵਛ; the distinct print and bird-young explanation are recorded without emending the scripture. The light/darkness image completes the movement from appearance to disappearance. Kaal as ultimate power locates life’s dependence and finitude; it does not prescribe violence.
 
-ਛੰਦ 87 ਦੇ ਮੂਲ ਅਤੇ ਵਾਪਸੀ ਵਾਲੇ ਭਾਵ ਵਿੱਚ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਦੀ ਔਖੀ ਹਕੀਕਤ ਆਉਂਦੀ ਹੈ। ਪਹਿਲਾਂ ਸਲਾਹੇ ਕਿਸੇ ਵਾਸ ਵਿੱਚ ਦੇਹਧਾਰੀ ਜੀਵਨ ਤਬਦੀਲੀ ਤੋਂ ਛੁੱਟਾ ਨਹੀਂ। ਪਹਿਲੀ ਪੰਕਤੀ ਦੇ ਵੇਖੇ ਟੀਕਿਆਂ ਵਿੱਚ ਪਾਠ-ਫ਼ਰਕ ਹੈ, ਇਸ ਲਈ ਪੰਛੀ ਵਾਲਾ ਅਰਥ ਅਤੇ ਉਸ ਦੇ ਗਵਾਹ ਨਾਂ ਨਾਲ ਹਨ, ਮੂਲ ਸ਼ਬਦ ਚੁੱਪਚਾਪ ਨਹੀਂ ਬਦਲੇ। ਅੰਤਲਾ ਚਾਨਣ-ਹਨੇਰਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਅਤੇ ਮਿਟਣ ਦੀ ਦਲੀਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਕਾਲ ਨੂੰ ਪਰਮ ਸ਼ਕਤੀ ਕਹਿਣਾ ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ; ਇਹ ਇੱਕ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ।
+ਛੰਦ 87 ਦੀ ਮੂਲ ਤੋਂ ਉਪਜਣ ਅਤੇ ਮੁੜਨ ਦੀ ਸਿੱਖਿਆ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਲੈਂਦੀ ਹੈ। ਕੋਈ ਵਾਸ-ਥਾਂ ਜੀਵਨ ਨੂੰ ਬਦਲਾਅ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦੀ। ਸਰਦਾਰਾ ਸਿੰਘ ਦਾ ਅੰਡ ਵੱਛ ਮੂਲ ਅਛ ਵਛ ਤੋਂ ਵੱਖ ਹੈ; ਵੱਖ ਛਪਾਈ ਅਤੇ ਪੰਛੀ-ਬੱਚਿਆਂ ਦਾ ਅਰਥ ਦਰਜ ਹਨ, ਬਾਣੀ ਸੋਧੇ ਬਿਨਾ। ਚਾਨਣ-ਹਨੇਰੇ ਦਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਤੋਂ ਲੀਨ ਹੋਣ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਪਰਮ ਸ਼ਕਤੀ ਵਜੋਂ ਕਾਲ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ, ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ।
 
 *Source rows: QG89, QQAZ, HW25, ESF4. References: original, h-88, sardara-24.*
 
@@ -4088,9 +4088,9 @@ A water-striding insect in the inspected glosses, used as a counterexample to su
 
 #### ਕਵੀ — row WY1N
 
-The moon-responsive night-blooming water-lily, following the local glosses; not a poet in this line.
+A night-blooming flower associated with the moon in Sardara Singh’s local explanation; not a poet here. This note follows that description without assigning a modern botanical species.
 
-ਸਥਾਨਕ ਅਰਥਾਂ ਅਨੁਸਾਰ ਚੰਦ ਨਾਲ ਖਿੜਨ ਵਾਲੀ ਕੁਮੁਦਨੀ; ਇਸ ਪੰਕਤੀ ਵਿੱਚ ਕਵਿਤਾ ਲਿਖਣ ਵਾਲਾ ਨਹੀਂ।
+ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਸਥਾਨਕ ਅਰਥ ਵਿੱਚ ਚੰਦ ਨਾਲ ਜੁੜਿਆ ਰਾਤ ਨੂੰ ਖਿੜਦਾ ਫੁੱਲ; ਇੱਥੇ ਕਵਿਤਾ ਲਿਖਣ ਵਾਲਾ ਨਹੀਂ। ਇਹ ਟਿੱਪਣੀ ਉਸ ਵਰਣਨ ਅਨੁਸਾਰ ਹੈ, ਆਧੁਨਿਕ ਬੋਟਨੀ ਦੀ ਕੋਈ ਜਾਤੀ ਮਿਥੇ ਬਿਨਾ।
 
 *References: original, h-73, sardara-20.*
 
@@ -4144,9 +4144,9 @@ Commanders: the Mahan Kosh sense illustrated by this Akal Ustat phrase. Other se
 
 #### ਦਾਰਾ — row 5VKK
 
-The Persian-king identification in Harbans Singh and Mahan Kosh is reported as their reading. It is not automatically Dara Shikoh or proof that a Persian king ruled Delhi.
+Harbans Singh and Mahan Kosh identify a Persian king; Sardara Singh identifies Iran’s army commander and reads the following title as lord of forces. These named alternatives are retained without automatically choosing Dara Shikoh or inventing a Persian-Darius reign in Delhi.
 
-ਹਰਬੰਸ ਸਿੰਘ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਦੀ ਫ਼ਾਰਸੀ ਰਾਜੇ ਵਾਲੀ ਪਛਾਣ ਉਨ੍ਹਾਂ ਦੀ ਵਿਆਖਿਆ ਵਜੋਂ ਹੈ। ਇਹ ਆਪਣੇ ਆਪ ਦਾਰਾ ਸ਼ਿਕੋਹ ਜਾਂ ਫ਼ਾਰਸੀ ਰਾਜੇ ਦੇ ਦਿੱਲੀ ਰਾਜ ਕਰਨ ਦਾ ਸਬੂਤ ਨਹੀਂ।
+ਹਰਬੰਸ ਸਿੰਘ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਫ਼ਾਰਸੀ ਰਾਜਾ ਪਛਾਣਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਈਰਾਨ ਦਾ ਸੈਨਾਪਤੀ ਅਤੇ ਅਗਲਾ ਪਦ ਦਲਾਂ ਦਾ ਮਾਲਕ ਲੈਂਦੇ ਹਨ। ਇਹ ਨਾਂਵਾਲੇ ਵਿਕਲਪ ਰੱਖੇ ਹਨ, ਆਪਣੇ ਆਪ ਦਾਰਾ ਸ਼ਿਕੋਹ ਚੁਣੇ ਜਾਂ ਫ਼ਾਰਸੀ ਦਾਰੇ ਦਾ ਦਿੱਲੀ ਰਾਜ ਘੜੇ ਬਿਨਾ।
 
 *References: original, h-78, sardara-21, mahan-dara.*
 
@@ -4216,9 +4216,9 @@ Harbans Singh’s local reading is inert and conscious existence, encompassing b
 
 #### ਅਛ ਵਛ — row QG89
 
-Pinned text preserved. Harbans Singh explains mythic birds and their young; Sardara Singh prints and vachh and explains bird young. This draft does not silently emend the original to the alternate reading.
+Pinned wording preserved. Harbans Singh explains mythic birds and their young; Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), with the explicit padarth ਅੰਡ–ਅੰਡੇ and ਵੱਛ–ਬੱਚੇ. His running arth explains fledgling birds. The alternate print is recorded without changing the original.
 
-ਮੂਲ ਰੱਖਿਆ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵਛ ਛਾਪ ਕੇ ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਵਿਕਲਪੀ ਪਾਠ ਨਾਲ ਮੂਲ ਚੁੱਪਚਾਪ ਨਹੀਂ ਸੋਧਿਆ।
+ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਸਪਸ਼ਟ ਪਦ-ਅਰਥ ਅੰਡ–ਅੰਡੇ ਅਤੇ ਵੱਛ–ਬੱਚੇ ਦਿੰਦੇ ਹਨ। ਚੱਲਦੇ ਅਰਥ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਵੱਖ ਛਪਾਈ ਮੂਲ ਬਦਲੇ ਬਿਨਾ ਦਰਜ ਕੀਤੀ ਹੈ।
 
 *References: original, h-88, sardara-24.*
 
@@ -4273,6 +4273,7 @@ Consider a spiritual sign you have admired or judged in another person. What can
 - **mahan-madar**: [Bhai Kahn Singh Nabha — Mahan Kosh, online reproduction at Punjabi.com](https://punjabi.com/dictionary/wordmeaning?search=ਮਦਾਰ). Entry ਮਦਾਰ, complete Mahan Kosh numbered senses; sense 7, commander, explicitly illustrated by the Akal phrase. The separately displayed Bhai Maya Singh dictionary saint sense is not substituted. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:49:31.000Z.
 - **mahan-dara**: [Bhai Kahn Singh Nabha — Mahan Kosh, online reproduction at Punjabi.com](https://punjabi.com/dictionary/wordmeaning?search=ਦਾਰਾ). Entry ਦਾਰਾ, full Mahan Kosh section; sense 4 Persian kings includes Akal quotation; sense 5 separately names Dara Shikoh. No historical date claims from this entry are adopted. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:49:31.000Z.
 - **sardara-23**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 23, complete spread, printed pages 42–43; tail 82, full 83–84, and 85 through its continuing arth; seasonal jackal, bird analogies and Shia/Sunni terms. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
-- **sardara-24**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 24, complete spread, printed pages 44–45; final 85 arth, full 86–88, and beginning 89. Ears/four materials at 86; river/waves at 87; alternate and vachh and bird young at 88. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
+- **sardara-24**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 24, full spread, printed pages 44–45; final 85 arth, full 86–88 and beginning 89. Rechecked: 86 retains ears and four lexical materials, but its running arth says five elements plus ਆਦਿ. At 88 the high-resolution stanza and padarth read ਅੰਡ ਵੱਛ / ਅੰਡ–ਅੰਡੇ, ਵੱਛ–ਬੱਚੇ; the arth explains fledgling birds. This confirms the variant relative to the pinned ਅਛ ਵਛ. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.
 - **mahan-imamsafi**: [Bhai Kahn Singh Nabha — Mahan Kosh, Punjabi University online reproduction](https://punjabipedia.org/topic.aspx?txt=ਇਮਾਮਸਾਫੀ). Entry ਇਮਾਮਸਾਫੀ, complete Mahan Kosh entry inspected in the earlier source session (web reference turn620952187view0); Imam Shafi and Sunni adherent sense, with Akal example. Subsequent 20:49 UTC refresh returned 502, not new content; original inspection is not revoked or replaced by that error. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
-- **sardara-25**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 25, complete spread, printed pages 46–47; completion 89 and full 90, then 91–93 beyond this cohort. Used only for 89–90 contextual comparison, not as agreement with Harbans Singh on sodh. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
+- **sardara-25**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 25, complete spread, printed pages 46–47; completion 89 and full 90, followed by 91–93 beyond this cohort. At 90, ਸੋਧਿ–ਸੁਧਾਈ ਕਰਦੇ and the running arth about deities purifying themselves corroborate the purification sense used in this draft. No teaching beyond90 is admitted by this source record. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.
+- **sardara-22**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 22, complete spread, printed pages 40–41. Newly inspected for the continuation of Chhand 79: padarth ਉਰਧਮੁਖਿ = ਮੂਧੇ ਮੂੰਹ and running arth likewise places the ill person face-down. Full spread also contains Chhands 80–81 and beginning 82, not newly adopted as other claims. PDF SHA-256 838ba9136d53f47b90f95984e465c015cf791a829097bd8f1f2ee0c556a9edfa. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.

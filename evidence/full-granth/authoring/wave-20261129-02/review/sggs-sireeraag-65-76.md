@@ -8,9 +8,9 @@ Commentary actually read: Professor Sahib Singh, Sri Guru Granth Darpan, complet
 
 The explanations are newly authored from the exact originals, with brief attributed grammatical and interpretive checkpoints from Darpan. They are not copied translations. The research receipt records precise inputs, inspection times, boundaries and limits.
 
-## N1W — Siree Raag 65 — Longing that becomes a prayer for all
+## N1W — Longing that becomes a prayer for all
 
-ਸਿਰੀਰਾਗੁ ੬੫ — ਸਭਨਾਂ ਲਈ ਅਰਦਾਸ ਬਣਦੀ ਤਾਂਘ
+ਸਭਨਾਂ ਲਈ ਅਰਦਾਸ ਬਣਦੀ ਤਾਂਘ
 
 Source identity: shabados-5.0.0-next.0-SGGS-SSA2; group N1W; SHA-256 90fc84157ebf944f10e12c2eac5df7dd924f959e597389b7ebc45a9bb313ee60.
 Original Angs: 39, 40. Provider Siree Raag order: 65. Mahalla 4; provider author RAMD.
@@ -67,7 +67,7 @@ The Mahala 4 heading begins Guru Ram Das’s Siree Raag sequence. The speaker fe
 #### Deep Study
 
 **English**
-The voice is personal and questioning, unlike a detached description of someone else’s devotion. Its repeated question about means prepares the later rejection of forceful methods. The preceding webpage’s author-count note closes Guru Amar Das’s sequence; this new heading must not inherit the previous speaker attribution. The interpretation of the heart-home follows Sahib Singh’s full commentary on webpage 39.
+The voice is personal and questioning, unlike a detached description of someone else’s devotion. Its repeated question about means prepares the later rejection of forceful methods. The preceding author-count note on the same webpage closes Guru Amar Das’s sequence; this new heading must not inherit the previous speaker attribution. The interpretation of the heart-home follows Sahib Singh’s full commentary on webpage 39.
 
 **ਪੰਜਾਬੀ**
 ਬੋਲੀ ਨਿੱਜੀ ਅਤੇ ਸਵਾਲ ਕਰਦੀ ਹੈ, ਕਿਸੇ ਹੋਰ ਦੀ ਭਗਤੀ ਦਾ ਦੂਰੋਂ ਵਰਣਨ ਨਹੀਂ। ਰਾਹ ਬਾਰੇ ਸਵਾਲ ਅੱਗੇ ਹਠ ਵਾਲੀਆਂ ਜੁਗਤਾਂ ਦੀ ਪਰਖ ਤਿਆਰ ਕਰਦਾ ਹੈ। ਉਸੇ ਵੈੱਬਪੰਨੇ ਦੀ ਪਿਛਲੀ ਗਿਣਤੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਭਾਗ ਮੁਕਾਉਂਦੀ ਹੈ; ਨਵੇਂ ਸਿਰਲੇਖ ਨੂੰ ਪਿਛਲੇ ਕਰਤਾ ਨਾਲ ਨਹੀਂ ਜੋੜਨਾ। ਹਿਰਦੇ-ਘਰ ਦੀ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਵੈੱਬਪੰਨਾ ੩੯ ਵਾਲੇ ਪੂਰੇ ਟੀਕੇ ਅਨੁਸਾਰ ਹੈ।
@@ -290,9 +290,9 @@ Personal reflection, separate from Gurbani: Can my own longing make me more atte
 
 ---
 
-## DPP — Siree Raag 66 — The priceless jewel and the cleansing pool
+## DPP — The priceless jewel and the cleansing pool
 
-ਸਿਰੀਰਾਗੁ ੬੬ — ਅਮੋਲਕ ਰਤਨ ਅਤੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲਾ ਸਰੋਵਰ
+ਅਮੋਲਕ ਰਤਨ ਅਤੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲਾ ਸਰੋਵਰ
 
 Source identity: shabados-5.0.0-next.0-SGGS-SSA2; group DPP; SHA-256 d539a648f1934500379cc5e74dc2d1d02a3625fae917b62d22ec22658b12d771.
 Original Angs: 40. Provider Siree Raag order: 66. Mahalla 4; provider author RAMD.
@@ -991,10 +991,10 @@ The refrain holds yearning and fulfilment in one voice rather than supplying a d
 #### Simple
 
 **English**
-I would lay aside pride and fall at the perfect True Guru’s feet. The Guru gives honour and encouragement to those without a claim to greatness. I cannot tire of praising the Guru, who brings me near the Lord.
+I would lay aside pride and fall at the perfect True Guru’s feet. The Guru gives honour and encouragement to those without a claim to greatness. I cannot tire of praising the Guru, who unites me with the Lord already dwelling near.
 
 **ਪੰਜਾਬੀ**
-ਮੈਂ ਮਾਣ ਛੱਡ ਕੇ ਪੂਰੇ ਸਤਿਗੁਰੂ ਦੇ ਚਰਨਾਂ ਉੱਤੇ ਢਹਿ ਪਵਾਂ। ਗੁਰੂ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਾਬਾਸ਼ ਦਿੰਦਾ ਹੈ। ਮੈਂ ਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਰਦਾ ਨਹੀਂ ਰੱਜਦਾ, ਜੋ ਮੈਨੂੰ ਨੇੜੇ ਵੱਸਦੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ।
+ਮੈਂ ਮਾਣ ਛੱਡ ਕੇ ਪੂਰੇ ਸਤਿਗੁਰੂ ਦੇ ਚਰਨਾਂ ਉੱਤੇ ਢਹਿ ਪਵਾਂ। ਗੁਰੂ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਾਬਾਸ਼ ਦਿੰਦਾ ਹੈ। ਮੈਂ ਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਰਦੀ ਨਹੀਂ ਰੱਜਦੀ, ਜੋ ਮੈਨੂੰ ਨੇੜੇ ਵੱਸਦੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ।
 
 *Rows: WEXP, 7GGS, RZU8 · Sources: original, darpan*
 
@@ -1190,7 +1190,7 @@ Commentary: [Professor Sahib Singh, Darpan webpage 41](https://www.gurugranthdar
 The life-giving taste of Naam is supremely good; how can I receive and savour it? Ask the fulfilled soul-brides how the Lord came to meet them. They are self-possessed and do not readily speak; I would lovingly wash their feet as I seek their help.
 
 **ਪੰਜਾਬੀ**
-ਨਾਮ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਰਸ ਬਹੁਤ ਚੰਗਾ ਹੈ; ਇਹ ਕਿਵੇਂ ਮਿਲੇ ਅਤੇ ਚੱਖਿਆ ਜਾਵੇ? ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਜੀਵ-ਇਸਤਰੀਆਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਪ੍ਰਭੂ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਆ ਮਿਲਿਆ। ਉਹ ਬੇਪਰਵਾਹ ਹਨ ਅਤੇ ਛੇਤੀ ਬੋਲਦੀਆਂ ਨਹੀਂ; ਉਨ੍ਹਾਂ ਦੀ ਮਦਦ ਲੋਚਦਾ ਮੈਂ ਪ੍ਰੇਮ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਪੈਰ ਧੋਵਾਂ।
+ਨਾਮ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਰਸ ਬਹੁਤ ਚੰਗਾ ਹੈ; ਇਹ ਕਿਵੇਂ ਮਿਲੇ ਅਤੇ ਚੱਖਿਆ ਜਾਵੇ? ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਜੀਵ-ਇਸਤਰੀਆਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਪ੍ਰਭੂ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਆ ਮਿਲਿਆ। ਉਹ ਬੇਪਰਵਾਹ ਹਨ ਅਤੇ ਛੇਤੀ ਬੋਲਦੀਆਂ ਨਹੀਂ; ਉਨ੍ਹਾਂ ਦੀ ਮਦਦ ਲੋਚਦੀ ਮੈਂ ਪ੍ਰੇਮ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਪੈਰ ਧੋਵਾਂ।
 
 *Rows: K1T4, UKR2, VLDT, ADUN · Sources: original, darpan*
 
@@ -1327,20 +1327,20 @@ Compassion turns the companions’ reserve into a shared path. Their answer does
 #### Simple
 
 **English**
-This Divine taste is present throughout the forests, the grasses and everywhere, yet the unfortunate do not savour it. Without the True Guru it is not received; self-directed people remain in distress. They will not bow before the Guru because the calamity of anger lives within them.
+This Divine taste is present throughout the forests, the grasses and everywhere, yet the unfortunate soul-bride does not savour it. Without the True Guru it is not received; self-directed people remain in distress. They will not bow before the Guru because the calamity of anger lives within them.
 
 **ਪੰਜਾਬੀ**
-ਇਹ ਹਰੀ ਰਸ ਜੰਗਲਾਂ, ਘਾਹ ਅਤੇ ਹਰ ਥਾਂ ਹੈ, ਪਰ ਭਾਗਹੀਣ ਇਸ ਨੂੰ ਨਹੀਂ ਚੱਖਦੇ। ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਇਹ ਪੱਲੇ ਨਹੀਂ ਪੈਂਦਾ; ਮਨਮੁਖ ਵਿਲਕਦੇ ਰਹਿੰਦੇ ਹਨ। ਉਹ ਗੁਰੂ ਅੱਗੇ ਨਹੀਂ ਨਿਵਦੇ ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਅੰਦਰ ਕ੍ਰੋਧ ਦੀ ਬਲਾ ਵੱਸਦੀ ਹੈ।
+ਇਹ ਹਰੀ ਰਸ ਜੰਗਲਾਂ, ਘਾਹ ਅਤੇ ਹਰ ਥਾਂ ਹੈ, ਪਰ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤਰੀ ਇਸ ਨੂੰ ਨਹੀਂ ਚੱਖਦੀ। ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਇਹ ਪੱਲੇ ਨਹੀਂ ਪੈਂਦਾ; ਮਨਮੁਖ ਵਿਲਕਦੇ ਰਹਿੰਦੇ ਹਨ। ਉਹ ਗੁਰੂ ਅੱਗੇ ਨਹੀਂ ਨਿਵਦੇ ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਅੰਦਰ ਕ੍ਰੋਧ ਦੀ ਬਲਾ ਵੱਸਦੀ ਹੈ।
 
 *Rows: 0GBD, KC8Z, AV38 · Sources: original, darpan*
 
 #### Detailed
 
 **English**
-ਵਣਿ ਤਿਣਿ ਸਭਤੁ spreads the field of Divine presence beyond any private possession. Darpan illustrates its life-giving effect through vegetation refreshed by water. The stanza then names the obstacle precisely: those ruled by their own mind refuse to bow, and ਕ੍ਰੋਧੁ ਬਲਾਇ dwells within. Availability and reception are therefore distinct.
+ਵਣਿ ਤਿਣਿ ਸਭਤੁ spreads the field of Divine presence beyond any private possession. Darpan illustrates its life-giving effect through vegetation refreshed by water. The stanza then names the obstacle precisely: those ruled by their own mind refuse to bow, and ਕ੍ਰੋਧੁ ਬਲਾਇ dwells within. Availability and reception are therefore distinct. Here Darpan takes ਭਾਗਹੀਣ as the unfortunate soul-bride in the singular.
 
 **ਪੰਜਾਬੀ**
-ਵਣਿ ਤਿਣਿ ਸਭਤੁ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਕਿਸੇ ਨਿੱਜੀ ਮਲਕੀਅਤ ਤੋਂ ਪਾਰ ਹਰ ਥਾਂ ਫੈਲਾਉਂਦਾ ਹੈ। ਦਰਪਨ ਪਾਣੀ ਨਾਲ ਹਰੀ ਹੋਈ ਬਨਸਪਤੀ ਰਾਹੀਂ ਇਸ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅਸਰ ਸਮਝਾਉਂਦਾ ਹੈ। ਫਿਰ ਪਦਾ ਰੁਕਾਵਟ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ: ਆਪਣੀ ਮਤਿ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਨਿਵਣ ਤੋਂ ਇਨਕਾਰ ਕਰਦੇ ਹਨ ਅਤੇ ਅੰਦਰ ਕ੍ਰੋਧੁ ਬਲਾਇ ਹੈ। ਇਸ ਲਈ ਰਸ ਦਾ ਹਾਜ਼ਰ ਹੋਣਾ ਅਤੇ ਉਸ ਨੂੰ ਲੈ ਸਕਣਾ ਵੱਖ ਹਨ।
+ਵਣਿ ਤਿਣਿ ਸਭਤੁ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਕਿਸੇ ਨਿੱਜੀ ਮਲਕੀਅਤ ਤੋਂ ਪਾਰ ਹਰ ਥਾਂ ਫੈਲਾਉਂਦਾ ਹੈ। ਦਰਪਨ ਪਾਣੀ ਨਾਲ ਹਰੀ ਹੋਈ ਬਨਸਪਤੀ ਰਾਹੀਂ ਇਸ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅਸਰ ਸਮਝਾਉਂਦਾ ਹੈ। ਫਿਰ ਪਦਾ ਰੁਕਾਵਟ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ: ਆਪਣੀ ਮਤਿ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਨਿਵਣ ਤੋਂ ਇਨਕਾਰ ਕਰਦੇ ਹਨ ਅਤੇ ਅੰਦਰ ਕ੍ਰੋਧੁ ਬਲਾਇ ਹੈ। ਇਸ ਲਈ ਰਸ ਦਾ ਹਾਜ਼ਰ ਹੋਣਾ ਅਤੇ ਉਸ ਨੂੰ ਲੈ ਸਕਣਾ ਵੱਖ ਹਨ। ਇੱਥੇ ਦਰਪਨ ਭਾਗਹੀਣ ਨੂੰ ਇਕਵਚਨ ਵਿਚ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤਰੀ ਕਰਦਾ ਹੈ।
 
 *Rows: 0GBD, KC8Z, AV38 · Sources: original, darpan*
 
@@ -1378,7 +1378,7 @@ The stanza’s tension is deliberate: what fills the world can still be missed. 
 The Lord Himself is the Divine taste. In mercy He gives it; through the Guru, life-giving nectar flows. As that Lord comes to dwell in the mind, the whole body and mind become green and flourishing.
 
 **ਪੰਜਾਬੀ**
-ਪ੍ਰਭੂ ਆਪ ਹੀ ਹਰੀ ਰਸ ਹੈ। ਉਹ ਦਇਆ ਕਰਕੇ ਇਹ ਦਾਤ ਦਿੰਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅੰਮ੍ਰਿਤ ਚੋਦਾ ਹੈ। ਜਦੋਂ ਉਹ ਹਰੀ ਮਨ ਵਿਚ ਵੱਸਦਾ ਹੈ ਤਾਂ ਸਾਰਾ ਤਨ ਮਨ ਹਰਾ ਭਰਾ ਹੁੰਦਾ ਹੈ।
+ਪ੍ਰਭੂ ਆਪ ਹੀ ਹਰੀ ਰਸ ਹੈ। ਉਹ ਦਇਆ ਕਰਕੇ ਇਹ ਦਾਤ ਦਿੰਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅੰਮ੍ਰਿਤ ਚੋਂਦਾ ਹੈ। ਜਦੋਂ ਉਹ ਹਰੀ ਮਨ ਵਿਚ ਵੱਸਦਾ ਹੈ ਤਾਂ ਸਾਰਾ ਤਨ ਮਨ ਹਰਾ ਭਰਾ ਹੁੰਦਾ ਹੈ।
 
 *Rows: URJD, XW37, 4KZM · Sources: original, darpan*
 
@@ -1629,10 +1629,10 @@ The open ਪੰਥੁ and absence of ਠਾਕ develop the previous stanza’s a
 #### Deep Study
 
 **English**
-The verse does not describe an isolated extraordinary sound as a credential. It places the music within a life already occupied by Naam, and then locates honour at the True court. The repeated ਦਰਿ connects access, welcome and renown, making the sustained relation to the Divine the centre of the imagery.
+The verse does not describe an isolated extraordinary sound as a credential. It places the music within a life already occupied by Naam, and then locates honour at the True court. Darpan distinguishes the uses of ਦਰਿ: the music sounds within the devotees’ hearts, while the surrounding references concern access and honour at the Lord’s door. Inward praise and Divine acceptance belong together without making all three locations identical.
 
 **ਪੰਜਾਬੀ**
-ਤੁਕ ਕਿਸੇ ਇਕ ਅਨੋਖੀ ਆਵਾਜ਼ ਨੂੰ ਯੋਗਤਾ ਦਾ ਪ੍ਰਮਾਣ ਬਣਾ ਕੇ ਨਹੀਂ ਦਿੰਦੀ। ਧੁਨ ਉਸ ਜੀਵਨ ਅੰਦਰ ਹੈ ਜੋ ਪਹਿਲਾਂ ਹੀ ਨਾਮ ਨਾਲ ਭਰਿਆ ਹੈ, ਅਤੇ ਸੋਭਾ ਸੱਚੇ ਦਰ ਉੱਤੇ ਹੈ। ਦੁਹਰਾਇਆ ਦਰਿ ਪਹੁੰਚ, ਪ੍ਰਵਾਨਗੀ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਜੋੜਦਾ ਹੈ; ਚਿੱਤਰਾਂ ਦਾ ਕੇਂਦਰ ਪ੍ਰਭੂ ਨਾਲ ਟਿਕਿਆ ਰਿਸ਼ਤਾ ਹੈ।
+ਤੁਕ ਕਿਸੇ ਇਕ ਅਨੋਖੀ ਆਵਾਜ਼ ਨੂੰ ਯੋਗਤਾ ਦਾ ਪ੍ਰਮਾਣ ਬਣਾ ਕੇ ਨਹੀਂ ਦਿੰਦੀ। ਧੁਨ ਉਸ ਜੀਵਨ ਅੰਦਰ ਹੈ ਜੋ ਪਹਿਲਾਂ ਹੀ ਨਾਮ ਨਾਲ ਭਰਿਆ ਹੈ, ਅਤੇ ਸੋਭਾ ਸੱਚੇ ਦਰ ਉੱਤੇ ਹੈ। ਦਰਪਨ ਦਰਿ ਦੇ ਅਰਥ ਵੱਖ ਰੱਖਦਾ ਹੈ: ਧੁਨ ਭਗਤਾਂ ਦੇ ਹਿਰਦਿਆਂ ਅੰਦਰ ਹੈ, ਜਦਕਿ ਆਲੇ ਦੁਆਲੇ ਦੇ ਹਵਾਲੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਉੱਤੇ ਪਹੁੰਚ ਅਤੇ ਸੋਭਾ ਦੇ ਹਨ। ਅੰਦਰਲੀ ਸਿਫ਼ਤ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਪ੍ਰਵਾਨਗੀ ਜੁੜਦੀਆਂ ਹਨ, ਪਰ ਤਿੰਨੇ ਥਾਵਾਂ ਇਕੋ ਨਹੀਂ ਬਣਦੀਆਂ।
 
 *Rows: T760, K3KQ, UNGF · Sources: original, darpan*
 
@@ -2327,10 +2327,10 @@ Commentary: [Professor Sahib Singh, Darpan webpage 43](https://www.gurugranthdar
 #### Simple
 
 **English**
-Each morning the body is carefully nourished, yet without understanding life’s purpose the person remains unknowing. The Creator is not remembered, and the body will finally be left in the cremation ground. Join your attention to the True Guru now and enjoy enduring spiritual joy.
+Each morning the body is carefully nourished, yet without understanding life’s purpose the person remains unknowing. The Lord is not remembered, and the body will finally be left in the cremation ground. Join your attention to the True Guru now and enjoy enduring spiritual joy.
 
 **ਪੰਜਾਬੀ**
-ਹਰ ਸਵੇਰ ਸਰੀਰ ਨੂੰ ਉੱਦਮ ਨਾਲ ਪਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਜੀਵਨ ਦਾ ਮਨੋਰਥ ਸਮਝੇ ਬਿਨਾ ਮਨੁੱਖ ਬੇਸਮਝ ਰਹਿੰਦਾ ਹੈ। ਕਰਤਾਰ ਚੇਤੇ ਨਹੀਂ ਆਉਂਦਾ ਅਤੇ ਸਰੀਰ ਅਖ਼ੀਰ ਮਸਾਣਾਂ ਵਿਚ ਛੱਡਿਆ ਜਾਵੇਗਾ। ਹੁਣ ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜ ਅਤੇ ਸਦਾ ਕਾਇਮ ਆਤਮਕ ਆਨੰਦ ਮਾਣ।
+ਹਰ ਸਵੇਰ ਸਰੀਰ ਨੂੰ ਉੱਦਮ ਨਾਲ ਪਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਜੀਵਨ ਦਾ ਮਨੋਰਥ ਸਮਝੇ ਬਿਨਾ ਮਨੁੱਖ ਬੇਸਮਝ ਰਹਿੰਦਾ ਹੈ। ਪ੍ਰਭੂ ਚੇਤੇ ਨਹੀਂ ਆਉਂਦਾ ਅਤੇ ਸਰੀਰ ਅਖ਼ੀਰ ਮਸਾਣਾਂ ਵਿਚ ਛੱਡਿਆ ਜਾਵੇਗਾ। ਹੁਣ ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜ ਅਤੇ ਸਦਾ ਕਾਇਮ ਆਤਮਕ ਆਨੰਦ ਮਾਣ।
 
 *Rows: HZ0D, LGVW, 3QZ5, FHT8 · Sources: original, darpan*
 
@@ -2528,7 +2528,7 @@ No other rescuer can be seen. After searching in all four directions, I have com
 Darpan supplies rescue from maya’s powerful attachment as the context of ਰਖਿ and the search. ਚਾਰੇ ਕੁੰਡਾ gathers the whole world into the completed seeking. Its explicit gloss of ਸਚੈ ਪਾਤਿਸਾਹਿ is the True Guru as rescuer. The form ਪਾਤਿਸਾਹਿ names the one who acts; the first-person drowning seeker is the one rescued.
 
 **ਪੰਜਾਬੀ**
-ਦਰਪਨ ਰਖਿ ਅਤੇ ਭਾਲ ਦਾ ਪ੍ਰਸੰਗ ਮਾਇਆ ਦੇ ਪ੍ਰਬਲ ਮੋਹ ਤੋਂ ਬਚਾਅ ਕਰਦਾ ਹੈ। ਚਾਰੇ ਕੁੰਡਾ ਪੂਰੀ ਦੁਨੀਆ ਨੂੰ ਹੋ ਚੁੱਕੀ ਭਾਲ ਵਿਚ ਲੈਂਦਾ ਹੈ। ਸਚੈ ਪਾਤਿਸਾਹਿ ਦਾ ਉਸ ਦਾ ਸਪਸ਼ਟ ਅਰਥ ਬਚਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ। ਪਾਤਿਸਾਹਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੰਮ ਕੌਣ ਕਰਦਾ ਹੈ; ਡੁੱਬਦਾ ਮੈਂ ਉਸ ਕੰਮ ਨੂੰ ਪਾਉਣ ਵਾਲਾ ਜੀਵ ਹੈ।
+ਦਰਪਨ ਰਖਿ ਅਤੇ ਭਾਲ ਦਾ ਪ੍ਰਸੰਗ ਮਾਇਆ ਦੇ ਪ੍ਰਬਲ ਮੋਹ ਤੋਂ ਬਚਾਅ ਕਰਦਾ ਹੈ। ਚਾਰੇ ਕੁੰਡਾ ਪੂਰੀ ਦੁਨੀਆ ਨੂੰ ਹੋ ਚੁੱਕੀ ਭਾਲ ਵਿਚ ਲੈਂਦਾ ਹੈ। ਸਚੈ ਪਾਤਿਸਾਹਿ ਦਾ ਉਸ ਦਾ ਸਪਸ਼ਟ ਅਰਥ ਬਚਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ। ਪਾਤਿਸਾਹਿ ਦੱਸਦਾ ਹੈ ਕਿ ਬਚਾਉਣ ਵਾਲਾ ਕੌਣ ਹੈ; ਬੋਲਣ ਵਾਲਾ ਡੁੱਬਦਾ ਜੀਵ ਉਸ ਬਚਾਅ ਨੂੰ ਪਾਉਂਦਾ ਹੈ।
 
 *Rows: 9B41, GX9M, U9T1 · Sources: original, darpan*
 

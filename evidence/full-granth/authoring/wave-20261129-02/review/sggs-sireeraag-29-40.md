@@ -2,7 +2,7 @@
 
 Original bilingual teaching draft for independent review. English and Punjabi; Simple, Detailed and Deep Study.
 
-Source-checked revisions following Claude’s first model editorial pass. Focused model recheck pending. All formal review gates remain PENDING; publication is disallowed. Reflections remain separate from scripture.
+Source-checked revision 2 following Claude’s completed second focused model pass. These bounded amendments follow that report. All formal review gates remain PENDING; publication is disallowed. Reflections are separate from scripture.
 
 Scope: 12 complete provider groups; 210 unchanged original rows; 63 sections; 189 bilingual paragraph pairs; 24 word notes.
 
@@ -11,7 +11,7 @@ Scope: 12 complete provider groups; 210 unchanged original rows; 63 sections; 18
 ਕਰਤਾਰ ਅੱਗੇ ਆਪਣੀ ਕਰਣੀ ਦੀ ਪਛਾਣ
 
 Canonical draft: drafts/sggs/FKC.json
-Canonical SHA-256: 7cbd2b33c80ff93ea7eff78e523c052fc877e0c809b3fb57d60dfa706ef6e894
+Canonical SHA-256: a91c289451d21e8666ff7ee64b6925687ba4a5c96179d0b5d6d98c5c2196fec4
 Pinned original unit SHA-256: 108575e3aa6c20d13f8d90f676743ea50740268b7c120d2751711d49cd257c63
 
 ### stanza-1 — The companions of greed
@@ -89,7 +89,7 @@ Rows: ZSFU, HGP5, C2DT, EV3Y. Sources: original, darpan-24.
 
 **English**
 
-The Rahao turns from the frightening, distorted form the Rahao itself names to the possibility of rescue. Counsel and conduct stand together: knowing advice without acting on it leaves the distorted life intact. The movement from repeated ਮੈ to ਤੇਰਾ names a support the speaker cannot manufacture from self-praise.
+The Rahao moves from the frightening, distorted form named in its second line toward the possibility of rescue. Counsel and conduct stand together: knowing advice without acting on it leaves the distorted life intact. The movement from repeated ਮੈ to ਤੇਰਾ names a support the speaker cannot manufacture from self-praise.
 
 **ਪੰਜਾਬੀ**
 
@@ -291,7 +291,7 @@ Where does an outwardly respectable appearance hide a habit of taking advantage?
 ਮਿਲੀ ਹੋਈ ਸੂਝ ਅਤੇ ਕਮਾਈ ਹੋਈ ਕਰਣੀ
 
 Canonical draft: drafts/sggs/AD1.json
-Canonical SHA-256: e6918ab56d4e6025991dd2904af60bfaafe6f61aa87ca7bac6b0d7e62047539f
+Canonical SHA-256: 47a6a12c54c0809a6cb90b587484e8f6e81575b6f85732b2d00db69094d664d5
 Pinned original unit SHA-256: ff6c2d54ebe75d2567b4e7d51a889450d9468c7904361f940cbad182ae666bb6
 
 ### stanza-1 — The gift of awareness
@@ -426,11 +426,11 @@ Rows: NP5N, 2HNV, V2KG, YP6L. Sources: original, darpan-25.
 
 **English**
 
-Darpan develops this as the Lord’s refusal to react in offended anger to creatures’ boasting. The text supports that reading through its repeated possessives, rather than a theory that wrongdoing has no consequences. The speaker’s confidence comes from belonging to the One who gives awareness, not from proving personal innocence.
+Darpan develops this as the Lord’s refusal to react in offended anger to creatures’ pride in their God-given understanding. The text supports that reading through its repeated possessives, rather than a theory that wrongdoing has no consequences. The speaker’s confidence comes from belonging to the One who gives awareness, not from proving personal innocence.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਇਸ ਨੂੰ ਜੀਵਾਂ ਦੀ ਬੜਬੋਲੀ ਉੱਤੇ ਵੀ ਸਾਹਿਬ ਦੇ ਰੋਹ ਵਿਚ ਨਾ ਆਉਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਤੇਰੇ ਅਤੇ ਤੇਰਾ ਇਹ ਪੜ੍ਹਤ ਸੰਭਾਲਦੇ ਹਨ; ਮੰਦੀ ਕਰਣੀ ਦੇ ਕੋਈ ਫਲ ਨਾ ਹੋਣ ਦਾ ਸਿਧਾਂਤ ਨਹੀਂ ਬਣਦਾ। ਭਰੋਸਾ ਆਪਣੀ ਨਿਰਦੋਸ਼ਤਾ ਸਾਬਤ ਕਰਨ ਤੋਂ ਨਹੀਂ, ਸੂਝ ਦੇਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਹੋਣ ਤੋਂ ਆਉਂਦਾ ਹੈ।
+ਦਰਪਣ ਇਸ ਨੂੰ ਜੀਵਾਂ ਨੂੰ ਮਿਲੀ ਸੂਝ ਦੇ ਮਾਣ ਉੱਤੇ ਵੀ ਸਾਹਿਬ ਦੇ ਰੋਹ ਵਿਚ ਨਾ ਆਉਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਤੇਰੇ ਅਤੇ ਤੇਰਾ ਇਹ ਪੜ੍ਹਤ ਸੰਭਾਲਦੇ ਹਨ; ਮੰਦੀ ਕਰਣੀ ਦੇ ਕੋਈ ਫਲ ਨਾ ਹੋਣ ਦਾ ਸਿਧਾਂਤ ਨਹੀਂ ਬਣਦਾ। ਭਰੋਸਾ ਆਪਣੀ ਨਿਰਦੋਸ਼ਤਾ ਸਾਬਤ ਕਰਨ ਤੋਂ ਨਹੀਂ, ਸੂਝ ਦੇਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਹੋਣ ਤੋਂ ਆਉਂਦਾ ਹੈ।
 
 Rows: NP5N, 2HNV, V2KG, YP6L. Sources: original, darpan-25.
 
@@ -569,7 +569,7 @@ What understanding do you claim in words but still need to practise? Choose one 
 ਬੇਅੰਤ ਦਰਿਆ ਵਿਚ ਮੱਛੀ
 
 Canonical draft: drafts/sggs/A4F.json
-Canonical SHA-256: 341c01ed47f647ea5e9eb9f023a79a697073f0bfd57445c3b3fbe300c9b6b2a4
+Canonical SHA-256: cbbd6409cc758ea020c1a2756d0a5e9556553996ecc60aae68627c3051059774
 Pinned original unit SHA-256: e6f09b17294135ff2a573eab9a7665b5d76b97b9eb28814015bbd56ce3a3b02f
 
 ### stanza-1 — A life held within the river
@@ -749,11 +749,11 @@ Rows: W3N2, 1G1F, T34Y, NT10. Sources: original, darpan-25.
 
 **English**
 
-After the admission of neglect, the prayer does not offer a bargaining payment. It recognises that the person making the prayer is already sustained. This makes the one request a reorientation of relationship. The absence of another door gathers the prayer into one address; the final ਜੀਉ ਪਿੰਡੁ places both life and body in that same Divine care.
+Stanza 2 confessed acts performed before the all-seeing Divine while attention neglected service and Naam. Here the same person recognises that life and body are already sustained by the Giver. The sole door and the entrusted ਜੀਉ ਪਿੰਡੁ make prayer an act of return: an existing relation is acknowledged and given direction. Dependence and responsibility remain joined; the care already received calls forth a response in remembrance and conduct.
 
 **ਪੰਜਾਬੀ**
 
-ਅਣਗਹਿਲੀ ਮੰਨਣ ਪਿੱਛੋਂ ਅਰਦਾਸ ਕਿਸੇ ਸੌਦੇ ਦੀ ਕੀਮਤ ਨਹੀਂ ਦਿੰਦੀ। ਉਹ ਪਛਾਣਦੀ ਹੈ ਕਿ ਅਰਦਾਸ ਕਰਨ ਵਾਲਾ ਆਪ ਪਹਿਲਾਂ ਹੀ ਦਾਤ ਨਾਲ ਟਿਕਿਆ ਹੈ। ਇਕ ਬੇਨਤੀ ਇਸ ਤਰ੍ਹਾਂ ਸੰਬੰਧ ਦਾ ਰੁਖ ਸਵਾਰਦੀ ਹੈ। ਹੋਰ ਦਰ ਨਾ ਹੋਣ ਨਾਲ ਅਰਦਾਸ ਇਕੋ ਸੰਬੋਧਨ ਵਿਚ ਇਕੱਠੀ ਹੁੰਦੀ ਹੈ; ਅੰਤਲਾ ਜੀਉ ਪਿੰਡੁ ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਦੋਵੇਂ ਉਸੇ ਪ੍ਰਭੂ ਦੇ ਆਸਰੇ ਰੱਖਦਾ ਹੈ।
+ਦੂਜੇ ਬੰਦ ਵਿਚ ਸਭ ਵੇਖਦੇ ਪ੍ਰਭੂ ਅੱਗੇ ਕਰਮ ਕਰਦਿਆਂ ਵੀ ਸੇਵਾ ਅਤੇ ਨਾਮ ਤੋਂ ਅਣਗਹਿਲੀ ਮੰਨੀ ਸੀ। ਇੱਥੇ ਉਹੀ ਮਨੁੱਖ ਪਛਾਣਦਾ ਹੈ ਕਿ ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਪਹਿਲਾਂ ਹੀ ਦਾਤੇ ਦੇ ਆਸਰੇ ਹਨ। ਇਕੋ ਦਰ ਅਤੇ ਉਸ ਦੇ ਹਵਾਲੇ ਕੀਤਾ ਜੀਉ ਪਿੰਡੁ ਅਰਦਾਸ ਨੂੰ ਮੁੜਨ ਦੀ ਕਿਰਿਆ ਬਣਾਉਂਦੇ ਹਨ: ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਸਾਂਝ ਪਛਾਣੀ ਅਤੇ ਸਹੀ ਦਿਸ਼ਾ ਵਿਚ ਲਿਆਂਦੀ ਜਾਂਦੀ ਹੈ। ਟੇਕ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀ ਇਕੱਠੇ ਰਹਿੰਦੇ ਹਨ; ਪਹਿਲਾਂ ਹੀ ਮਿਲੀ ਸੰਭਾਲ ਦਾ ਜਵਾਬ ਸਿਮਰਨ ਅਤੇ ਕਰਣੀ ਵਿਚ ਦੇਣਾ ਹੈ।
 
 Rows: W3N2, 1G1F, T34Y, NT10. Sources: original, darpan-25.
 
@@ -1402,7 +1402,7 @@ Which part of the lamp image challenges you most: putting teaching into practice
 ਨਾਮ ਮੰਗੋ ਅਤੇ ਘਰ ਵਿਚ ਨਿਰਲੇਪ ਰਹੋ
 
 Canonical draft: drafts/sggs/TUL.json
-Canonical SHA-256: 0f9db0c97c24d3dfea387b5074aa7d5e16a400865f19ae07d61b7c61d970eef4
+Canonical SHA-256: becd799da327eab262d027a2a206d7e580fec09033d3666719ed909ff3f6c8e3
 Pinned original unit SHA-256: 0d17b70c42e92e011b0ea07c497d4ede8a5885f7c4c326021bb1dd9c16a29ef0
 
 ### stanza-1 — What to ask of the Guru
@@ -1422,7 +1422,7 @@ Pinned original unit SHA-256: 0d17b70c42e92e011b0ea07c497d4ede8a5885f7c4c326021b
 
 **English**
 
-The Third Mehl section opens with the One and the Guru’s grace. The speaker turns to the True Guru with undivided love. The Guru is a place of fulfilment, and the stanza directs the request towards the Name, through which the mind rests in steadiness. This understanding comes to the person whom the Guru enables to understand.
+The Third Mehl section opens with the One and the Guru’s grace. The speaker turns to the True Guru with undivided love. The Guru is a place of fulfilment, and the stanza directs the request towards the Name, through which the mind rests in steadiness. The person whom the Guru teaches gains this insight.
 
 **ਪੰਜਾਬੀ**
 
@@ -2321,7 +2321,7 @@ Where has learning become a way to win an argument while leaving a habit unchang
 ਸੁਣਨਾ ਜੋ ਜੀਵਨ ਦਾ ਟਿਕਾਅ ਬਣੇ
 
 Canonical draft: drafts/sggs/3HE.json
-Canonical SHA-256: 7fe72bf2c6409aefa69aa1a47b7aa1eef2f46e97bf731bce347c8ae07865e03d
+Canonical SHA-256: 46dabdbef217c1624777c20dbaae219462fa2759f541486d42e68f411170d81e
 Pinned original unit SHA-256: 1aef7561ceb72b26011a3940244c40f4728759d6b697b1c7888bfca376f93bed
 
 ### stanza-1 — Hearing and making it one’s own
@@ -2550,11 +2550,11 @@ Rows: 5Y9G, KBBG, QT07, Z68G. Sources: original, darpan-27.
 
 **English**
 
-The slipping foot brings bodily life’s ending into view. Darpan reads ਆਗੈ ਠਉਰੁ as a place or refuge in the Divine court beyond this life, lost when the opportunity for remembrance has been neglected. The final line turns from this warning to the person upon whom the Divine bestows grace: loving attention is established and that person is rescued. The Rahao’s ਲਿਵ thus returns as the living response to a moment that cannot be recovered.
+The precious birth and the absence of a place ahead give the warning two horizons: the opportunity available now and acceptance beyond this life. Darpan explicitly locates ਆਗੈ ਠਉਰੁ in the Divine court. The return of ਲਿਵ in the final line links threatened loss to the Rahao’s remembered orientation, with grace opening release. This is the shabad’s general warning and invitation; it does not authorise the reader to pronounce another person’s final destiny.
 
 **ਪੰਜਾਬੀ**
 
-ਪੈਰ ਤਿਲਕਣ ਦਾ ਬਿੰਬ ਸਰੀਰਕ ਜੀਵਨ ਦਾ ਅੰਤ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਆਗੈ ਠਉਰੁ ਨੂੰ ਇਸ ਜੀਵਨ ਤੋਂ ਅੱਗੇ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਵਿਚ ਥਾਂ ਜਾਂ ਆਸਰਾ ਲੈਂਦਾ ਹੈ, ਜੋ ਸਿਮਰਨ ਦਾ ਮੌਕਾ ਗੁਆਉਣ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ। ਅੰਤਲੀ ਤੁਕ ਚੇਤਾਵਨੀ ਤੋਂ ਉਸ ਮਨੁੱਖ ਵੱਲ ਮੁੜਦੀ ਹੈ ਜਿਸ ਉੱਤੇ ਪ੍ਰਭੂ ਮਿਹਰ ਕਰਦਾ ਹੈ: ਲਿਵ ਜੁੜਦੀ ਹੈ ਅਤੇ ਉਹ ਉਬਰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਰਹਾਉ ਦੀ ਲਿਵ ਮੁੜ ਨਾ ਮਿਲਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਜੀਊਂਦਾ ਜਵਾਬ ਬਣ ਕੇ ਆਉਂਦੀ ਹੈ।
+ਕੀਮਤੀ ਜਨਮ ਅਤੇ ਅੱਗੇ ਥਾਂ ਨਾ ਮਿਲਣ ਨੂੰ ਇਕੱਠੇ ਪੜ੍ਹਿਆਂ ਚੇਤਾਵਨੀ ਦੇ ਦੋ ਪਾਸੇ ਖੁੱਲ੍ਹਦੇ ਹਨ: ਹੁਣ ਮਿਲਿਆ ਮੌਕਾ ਅਤੇ ਇਸ ਜੀਵਨ ਤੋਂ ਅੱਗੇ ਦੀ ਕਬੂਲੀਅਤ। ਦਰਪਣ ਆਗੈ ਠਉਰੁ ਨੂੰ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਵਿਚ ਰੱਖਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਵਿਚ ਮੁੜ ਆਈ ਲਿਵ ਇਸ ਗੁਆਉਣ ਦੇ ਖ਼ਤਰੇ ਨੂੰ ਰਹਾਉ ਦੀ ਸਿਮਰਨ ਵਾਲੀ ਸੁਰਤਿ ਨਾਲ ਜੋੜਦੀ ਹੈ ਅਤੇ ਮਿਹਰ ਉਬਾਰ ਦਾ ਰਾਹ ਖੋਲ੍ਹਦੀ ਹੈ। ਇਹ ਸ਼ਬਦ ਦੀ ਸਾਂਝੀ ਚੇਤਾਵਨੀ ਅਤੇ ਸੱਦਾ ਹੈ; ਇਸ ਤੋਂ ਪਾਠਕ ਕਿਸੇ ਹੋਰ ਮਨੁੱਖ ਦੀ ਅੰਤਲੀ ਗਤੀ ਦਾ ਫ਼ੈਸਲਾ ਦੇਣ ਵਾਲਾ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।
 
 Rows: 5Y9G, KBBG, QT07, Z68G. Sources: original, darpan-27.
 
@@ -2920,7 +2920,7 @@ Where do inward devotion and outward behaviour fail to agree? Choose one relatio
 ਸਿਮਰਨ ਦਾ ਅਮੁੱਕ ਵਣਜ
 
 Canonical draft: drafts/sggs/32L.json
-Canonical SHA-256: e82b2dbf21ee25d8cb26881c21331e0f2061e1f13d7bd22fcea21572c5ecc017
+Canonical SHA-256: ade758f2820cc4d323184aa834afe0c43673120be74351cf81f64b3d0bd136f8
 Pinned original unit SHA-256: d610451dc18f2c631676c0a60dad9f65357258a5a04dc07dd8c06e1242335eea
 
 ### stanza-1 — Capital, merchandise and treasure
@@ -3087,11 +3087,11 @@ Rows: 9J7K, P2TS, KTCK. Sources: original, darpan-28.
 
 **English**
 
-ਉਰਿ ਧਾਰਿ gives service its inward place, and ਮਨੁ ਤਨੁ ਸਉਪੇ gives it the whole person’s participation. ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ identifies what must be relinquished. ਧਨੁ here means blessed, distinct from the wealth image of stanza 1; ਜਿ introduces the person who does not return defeated. Darpan explicitly cautions the reader to distinguish this relative ਜਿ from the conditional ਜੇ.
+ਉਰਿ ਧਾਰਿ gives service its inward place, and ਮਨੁ ਤਨੁ ਸਉਪੇ gives it the whole person’s participation. ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ identifies what must be relinquished. ਧਨੁ here means blessed, distinct from the wealth image of stanza 1; ਜਿ introduces the person who does not return defeated. Darpan asks readers to keep the difference between ਜਿ and ਜੇ in mind. Its printed glossary headword is ਜੇ with the gloss ਜੇਹੜਾ; the running explanation supports the relative sense of the original row’s ਜਿ here.
 
 **ਪੰਜਾਬੀ**
 
-ਉਰਿ ਧਾਰਿ ਸੇਵਾ ਦੀ ਅੰਦਰਲੀ ਥਾਂ ਅਤੇ ਮਨੁ ਤਨੁ ਸਉਪੇ ਪੂਰੇ ਮਨੁੱਖ ਦੀ ਸ਼ਮੂਲੀਅਤ ਦਿੰਦੇ ਹਨ। ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਛੱਡਣਾ ਹੈ। ਧਨੁ ਇੱਥੇ ਭਾਗਾਂ ਵਾਲਾ ਹੈ, ਪਹਿਲੇ ਬੰਦ ਦੇ ਧਨ-ਰੂਪਕ ਤੋਂ ਵੱਖਰਾ; ਜਿ ਉਸ ਜਨ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਹਾਰ ਕੇ ਨਹੀਂ ਆਉਂਦਾ। ਦਰਪਣ ਇੱਥੇ ਸੰਬੰਧ ਦੱਸਣ ਵਾਲੇ ਜਿ ਅਤੇ ਸ਼ਰਤ ਦੱਸਣ ਵਾਲੇ ਜੇ ਦਾ ਫ਼ਰਕ ਚੇਤੇ ਰੱਖਣ ਦੀ ਸਪਸ਼ਟ ਟਿੱਪਣੀ ਕਰਦਾ ਹੈ।
+ਉਰਿ ਧਾਰਿ ਸੇਵਾ ਦੀ ਅੰਦਰਲੀ ਥਾਂ ਅਤੇ ਮਨੁ ਤਨੁ ਸਉਪੇ ਪੂਰੇ ਮਨੁੱਖ ਦੀ ਸ਼ਮੂਲੀਅਤ ਦਿੰਦੇ ਹਨ। ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਛੱਡਣਾ ਹੈ। ਧਨੁ ਇੱਥੇ ਭਾਗਾਂ ਵਾਲਾ ਹੈ, ਪਹਿਲੇ ਬੰਦ ਦੇ ਧਨ-ਰੂਪਕ ਤੋਂ ਵੱਖਰਾ; ਜਿ ਉਸ ਜਨ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਹਾਰ ਕੇ ਨਹੀਂ ਆਉਂਦਾ। ਦਰਪਣ ਜਿ ਅਤੇ ਜੇ ਦਾ ਫ਼ਰਕ ਚੇਤੇ ਰੱਖਣ ਲਈ ਆਖਦਾ ਹੈ। ਉਸ ਦੇ ਛਪੇ ਪਦ-ਅਰਥ ਵਿਚ ਜੇ ਦੇ ਨਾਲ ਜੇਹੜਾ ਦਿੱਤਾ ਹੈ; ਪੂਰੇ ਬੰਦ ਦੇ ਅਰਥ ਵੀ ਇੱਥੇ ਮੂਲ ਪੰਕਤੀ ਦੇ ਜਿ ਨੂੰ ਜੇਹੜਾ ਵਾਲਾ ਭਾਵ ਦਿੰਦੇ ਹਨ।
 
 Rows: 9J7K, P2TS, KTCK. Sources: original, darpan-28.
 
@@ -3186,7 +3186,7 @@ What do you treat as the capital of your life: reputation, possessions, clever s
 
 - **darpan-28: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical and interpretive checks**
   https://gurugranthdarpan.net/0028.html
-  Locator: Complete Mahala 3 shabad 6, cumulative 39, including original Ang 29 ending; commercial vocabulary, ਦੁਬਿਧਾ ਬੋਲੁ, ਰਲਾਇਆ ਨਾ ਰਲੈ, ਧਨੁ, relative ਜਿ, and ਕਰਮਿ as grace. Complete page text directly inspected; source retrieval hashes and exact inspection scope are recorded in research/sggs-sireeraag-29-40-sources.json. Main teaching is original close reading of the pinned Gurbani.
+  Locator: Complete Mahala 3 shabad 6, cumulative 39, including original Ang 29 ending; commercial vocabulary, ਦੁਬਿਧਾ ਬੋਲੁ, ਰਲਾਇਆ ਨਾ ਰਲੈ, ਧਨੁ, the printed glossary ਜੇ = ਜੇਹੜਾ and its note on distinguishing ਜਿ/ਜੇ alongside the running explanation of the original row’s ਜਿ, and ਕਰਮਿ as grace. Complete page text directly inspected; source retrieval hashes and exact inspection scope are recorded in research/sggs-sireeraag-29-40-sources.json. Main teaching is original close reading of the pinned Gurbani.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T20:10:46.000Z
 
 ## 1V7 — The ocean of peace and the light of understanding
