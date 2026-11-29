@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-11-29T23:09:00Z",
+  "repository": "sskhangura82/gurbani-learning-library",
+  "pullRequest": 95,
+  "candidateCommit": "1728da5219fd587384ca22e0842572cfc6d3f2c8",
+  "frozenParentCommit": "ab0a0d0ff56dee9a34b38d55da6fc414b2153406",
+  "ciMergeCommit": "878298730dc8b4524da8da5f5c44f8d91abeb415",
+  "failedWorkflow": {
+    "id": 46320416804,
+    "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46320416804",
+    "contracts": "passed"
+  },
+  "parentHostedWorkflow": {
+    "id": 46295596405,
+    "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46295596405",
+    "contracts": "passed",
+    "focusedBrowser": "passed",
+    "sharedReaders": "passed"
+  },
+  "focusedBrowser": {
+    "jobId": 141526988610,
+    "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46320416804/job/141526988610",
+    "classification": "Introduced test selector ambiguity after adding the yoga-library companion link.",
+    "observed": "The broad .entrance-breathing a locator matched the existing breathing guide and the new library link. The expected guide href was still present.",
+    "originalResult": {
+      "meditationPassed": 15,
+      "meditationFailed": 1
+    },
+    "repair": {
+      "file": "tests/meditation-room.mjs",
+      "selector": ".entrance-breathing .entrance-link",
+      "assertedCount": 1,
+      "expectedHref": "breathing.html?lang=pa",
+      "note": "The guide destination assertion is unchanged. The test now distinguishes the primary guide from the companion link."
+    },
+    "ciExcerpt": [
+      "2026-11-29T22:56:10.2056928Z   \"finishedAt\": \"2026-11-29T22:56:10.180Z\",",
+      "2026-11-29T22:56:10.2057189Z   \"passed\": 10,",
+      "2026-11-29T22:56:10.2057386Z   \"failed\": 0",
+      "2026-11-29T22:56:10.2057558Z }",
+      "2026-11-29T23:00:12.9643429Z {\"passed\":106,\"failed\":0,\"failures\":[],\"report\":\"evidence/yoga-library-integration/breathing/report.json\"}",
+      "2026-11-29T23:00:28.0394530Z {\"passed\":15,\"failed\":1,\"failures\":[{\"name\":\"Punjabi changes the visible interface, document language and all manual attention steps\",\"status\":\"failed\",\"error\":\"locator.getAttribute: Error: strict mode violation: locator('.entrance-breathing a') resolved to 2 elements:\\n    1) <a class=\\\"entrance-link\\\" href=\\\"breathing.html?lang=pa\\\">…</a> aka getByRole('link', { name: 'ਸਾਹ ਦੀ ਸੇਧ ਖੋਲ੍ਹੋ' })\\n    2) <a href=\\\"yoga-library.html?lang=pa\\\">…</a> aka getByRole('link', { name: 'ਯੋਗ, ਸਾਹ ਅਤੇ ਹੌਲੇ ਰੋਜ਼ਾਨਾ ਅਭਿਆਸ ਵੇਖੋ' })\\n\\nCall log:\\n  - waiting for locator('.entrance-breathing a')\\n\\n    at /home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/meditation-room.mjs:241:62\\n    at async check (/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/meditation-room.mjs:26:9)\\n    at async file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/meditation-room.mjs:235:3\"}],\"report\":\"evidence/mind-integration/meditation/report.json\"}",
+      "2026-11-29T23:00:28.0589324Z ##[error]Process completed with exit code 1.",
+      "2026-11-29T23:00:28.0648814Z ##[group]Run actions/upload-artifact@v4",
+      "2026-11-29T23:00:28.0648992Z with:",
+      "2026-11-29T23:00:28.0649137Z   name: learning-practice-focused-evidence",
+      "2026-11-29T23:00:28.0649995Z   path: evidence/mind-integration/",
+      "evidence/japji-history/"
+    ],
+    "validation": {
+      "startedAt": "2026-11-29T23:06:35.479Z",
+      "completedAt": null,
+      "browser": "151.0.7922.34",
+      "passed": 16,
+      "failed": 0,
+      "runtimeErrors": [],
+      "relevantChecks": [
+        {
+          "name": "Punjabi changes the visible interface, document language and all manual attention steps",
+          "status": "passed"
+        }
+      ],
+      "inputSha256": {
+        "meditation.html": "d5ebfa48d1feceb3e87fd55a54be23100a58db181e8211404afc9dced87ec8c8",
+        "css/meditation.css": "d2b7d5e1d0861735d3a92202cb4a2c8b61d13b40b6b4b89aebaf8cb36905e544",
+        "js/meditation.js": "c78fed88b2a13b00674b45cdef17e073345fc8edcc2ad912bf5029ecec662019",
+        "tests/meditation-room.mjs": "b1c13dc8a75249c93f93e76b33fea69811fcc3e93c8dff152191cd91fc4a579b"
+      }
+    }
+  },
+  "sharedReaders": {
+    "jobId": 141526988551,
+    "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46320416804/job/141526988551",
+    "classification": "Unresolved intermittent CI failure; neither an introduced runtime regression nor a failing parent baseline was reproduced.",
+    "observed": "The keyboard Escape/Jump scenario timed out waiting for the Jump dialog to close and unit to reach 56 (Salok 57). The preceding Nitnem suite passed 64/64; Salok M9 passed 37/38.",
+    "ciExcerpt": [
+      "2026-11-29T22:57:10.6981933Z   \"passed\": 37,",
+      "2026-11-29T22:57:10.6982365Z   \"failed\": 1,",
+      "2026-11-29T22:57:10.6982714Z   \"browser\": \"151.0.7922.34\",",
+      "2026-11-29T22:57:10.6983409Z   \"failures\": [",
+      "2026-11-29T22:57:10.6983839Z     {",
+      "2026-11-29T22:57:10.6984515Z       \"name\": \"Escape returns focus to the same meaning; keyboard Jump reaches Salok 57\",",
+      "2026-11-29T22:57:10.6985518Z       \"status\": \"failed\",",
+      "2026-11-29T22:57:10.6988038Z       \"error\": \"page.waitForFunction: Timeout 20000ms exceeded.\\n    at /home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/salok-mahalla9-browser.mjs:257:180\\n    at async check (/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/salok-mahalla9-browser.mjs:53:6)\\n    at async file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/salok-mahalla9-browser.mjs:255:2\"",
+      "2026-11-29T22:57:10.6990656Z     }",
+      "2026-11-29T22:57:10.6991052Z   ]",
+      "2026-11-29T22:57:10.6991424Z }",
+      "2026-11-29T22:57:10.7154800Z ##[error]Process completed with exit code 1."
+    ],
+    "sourceComparison": {
+      "command": "git diff --name-only ab0a0d0ff56dee9a34b38d55da6fc414b2153406 1728da5219fd587384ca22e0842572cfc6d3f2c8 -- salok-mahalla9 nitnem manifest.webmanifest icons tests/salok-mahalla9-browser.mjs",
+      "changedPaths": [],
+      "serviceWorker": "Root sw.js changed as expected, but this failing modal scenario creates a context with serviceWorkers: block.",
+      "gitHistory": "The Salok M9 browser test reads filesystem inputs and does not use Git history; no evidence supports shallow checkout as the cause."
+    },
+    "frozenParentValidation": {
+      "startedAt": "2026-11-29T23:06:02.816Z",
+      "completedAt": "2026-11-29T23:06:21.655Z",
+      "browser": "151.0.7922.34",
+      "passed": 38,
+      "failed": 0,
+      "runtimeErrors": [],
+      "relevantChecks": [
+        {
+          "name": "Escape returns focus to the same meaning; keyboard Jump reaches Salok 57",
+          "status": "passed"
+        }
+      ],
+      "inputSha256": {
+        "salok-mahalla9/data/salok-mahalla9.json": "f72690bb730b24e6631fbbabf574798e5451837987d227a807a3bcf49a366e75",
+        "salok-mahalla9/learning/course.complete.json": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
+        "salok-mahalla9/data/library.json": "abba1e752d13bd6a3dadef63d287d992fd20ac8a2408163239d501db2971769e",
+        "salok-mahalla9/index.html": "4e93939302c27b55754f7d6be052ac36414438e20fd82f2ce66894e89b1c2595",
+        "nitnem/reader.js": "2efb9cc7731fe6f0d2326f627bd5a3fdc0c15f59c0c77371f86cd3b1a78e39cd",
+        "nitnem/reader.css": "73977e4d6e3cd78286807a0af8d8bc58e7008daf96e8b84f364811a6a5076d57",
+        "nitnem/learning/learning-ui.js": "ce683cf611245a218b456eee32ea971ce089da809160905143eb39fe3e7a8d84",
+        "sw.js": "1236dc34d46f20d0d5ec196792b28cdf8e072fbb1ba5a1e8e2fe6d058b2a409b",
+        "tests/salok-mahalla9-browser.mjs": "16bb11d72bd92662d9dc281ea66db72a5e32b12a65830b66ef1f31d74a6a92a7"
+      }
+    },
+    "candidateValidation": {
+      "startedAt": "2026-11-29T23:06:50.828Z",
+      "completedAt": "2026-11-29T23:07:09.250Z",
+      "browser": "151.0.7922.34",
+      "passed": 38,
+      "failed": 0,
+      "runtimeErrors": [],
+      "relevantChecks": [
+        {
+          "name": "Escape returns focus to the same meaning; keyboard Jump reaches Salok 57",
+          "status": "passed"
+        }
+      ],
+      "inputSha256": {
+        "salok-mahalla9/data/salok-mahalla9.json": "f72690bb730b24e6631fbbabf574798e5451837987d227a807a3bcf49a366e75",
+        "salok-mahalla9/learning/course.complete.json": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
+        "salok-mahalla9/data/library.json": "abba1e752d13bd6a3dadef63d287d992fd20ac8a2408163239d501db2971769e",
+        "salok-mahalla9/index.html": "4e93939302c27b55754f7d6be052ac36414438e20fd82f2ce66894e89b1c2595",
+        "nitnem/reader.js": "2efb9cc7731fe6f0d2326f627bd5a3fdc0c15f59c0c77371f86cd3b1a78e39cd",
+        "nitnem/reader.css": "73977e4d6e3cd78286807a0af8d8bc58e7008daf96e8b84f364811a6a5076d57",
+        "nitnem/learning/learning-ui.js": "ce683cf611245a218b456eee32ea971ce089da809160905143eb39fe3e7a8d84",
+        "sw.js": "cc5840a0eec2f95bd91e8cfa217a606f62cbb0df0402af229cbfeaa34c88d7e0",
+        "tests/salok-mahalla9-browser.mjs": "16bb11d72bd92662d9dc281ea66db72a5e32b12a65830b66ef1f31d74a6a92a7"
+      }
+    },
+    "boundedParentProbe": {
+      "startedAt": "2026-11-29T23:07:41.995Z",
+      "completedAt": "2026-11-29T23:07:55.295Z",
+      "attempts": 40,
+      "passed": 81,
+      "failed": 0,
+      "description": "One source-shape assertion and 40 repetitions of the existing long-meaning dialog and Escape/keyboard Jump scenario in fresh browser contexts. Added focus, keyboard and dialog event observation; application files were unchanged.",
+      "inference": "No failure was reproduced and no trace-supported cause was found. This does not establish a proven baseline failure."
+    },
+    "decision": "Leave Salok M9 runtime/test and learning-practice workflow unchanged; the next hosted run remains the required recheck."
+  },
+  "validationEnvironment": {
+    "os": "macOS",
+    "node": "22.15.0",
+    "chromium": "151.0.7922.34",
+    "playwright": "1.62.1",
+    "source": "Separate git archives of the frozen parent and candidate, outside the active worktree.",
+    "limitations": [
+      "Local macOS browser validation does not reproduce every Ubuntu hosted runner timing condition.",
+      "No physical iPhone, Safari or assistive-technology acceptance is claimed.",
+      "No preservation suites were run while their inputs were being updated."
+    ]
+  },
+  "changeScope": {
+    "sourceFiles": [
+      "tests/meditation-room.mjs"
+    ],
+    "runtimeChanges": [],
+    "workflowChanges": [],
+    "commitsOrPushes": 0
+  }
+}

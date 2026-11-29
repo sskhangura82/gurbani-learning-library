@@ -85,7 +85,7 @@ test('Frozen application, source, private and original editorial bytes cannot di
   'knowledge/scripture.json','private-library/collection.enc.json'
  ])await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name)}),/exact current parent application bytes|exact current offline bytes/,name);
  await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-breathing-practices.mjs')}),/exact inherited tooling bytes/);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact appearance inventory count update/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact appearance inventory count update|tools\/preview\/appearance_overlay\.py exact current parent application bytes/);
 });
 
 test('The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling',async()=>{

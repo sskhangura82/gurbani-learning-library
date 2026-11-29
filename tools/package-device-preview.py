@@ -52,7 +52,7 @@ ROOT_FILES = {
     ".nojekyll", "index.html", "full-japji.html", "sukhmani.html",
     "gurdwara.html", "gurdwaras.html", "simran.html", "breathing.html",
     "pauri-2-lesson.html", "meditation.html", "gurmat-breath.html",
-    "practice-sources.html", "manifest.webmanifest", "sw.js",
+    "practice-sources.html", "yoga-library.html", "manifest.webmanifest", "sw.js",
 }
 RUNTIME_DIRS = {
     "articles", "collections", "css", "hukamnama", "icons", "js",
@@ -354,7 +354,7 @@ def main() -> None:
             "Runtime files are uncommitted; use explicit provisional mode for local QA only.")
     if not args.allow_uncommitted:
         require(not git_text(source, "status", "--porcelain=v1", "--untracked-files=all", "--",
-                             "tools/package-device-preview.py", "tools/preview"),
+                             "tools/package-device-preview.py", "tools/yoga-integration-inventory.mjs", "tools/preview"),
                 "Preview packaging tools must be committed before publication.")
     preview_sources = source / "tools/preview"
     helper = preview_sources / "latest-hukamnama.mjs"
@@ -370,11 +370,11 @@ def main() -> None:
         asset = preview_sources / filename
         require(asset.is_file() and not asset.is_symlink(), "Missing ordinary packaging input: " + filename)
         packaging_inputs["tools/preview/" + filename] = sha(asset.read_bytes())
-    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs"]:
+    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs", "tools/yoga-integration-inventory.mjs"]:
         packaging_inputs[filename] = sha((source / filename).read_bytes())
     mind_inventory = json.loads(subprocess.check_output([
         "node", "--input-type=module", "-e",
-        "import {MIND_OFFLINE_ASSETS} from './tools/mind-integration-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS}));"
+        "import {MIND_OFFLINE_ASSETS} from './tools/mind-integration-inventory.mjs'; import {YOGA_OFFLINE_ADDITIONS} from './tools/yoga-integration-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:[...MIND_OFFLINE_ASSETS,...YOGA_OFFLINE_ADDITIONS],pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS}));"
     ], cwd=source, text=True))
     source_head = git_text(source, "rev-parse", "HEAD")
     ancestor_checks = {name: git(source, "merge-base", "--is-ancestor", commit, source_head,
@@ -464,7 +464,7 @@ def main() -> None:
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(sorted(expected_source) == sorted(mind_inventory["assets"]), "The exact combined Mind and Breathing offline inventory is required.")
+        require(sorted(expected_source) == sorted(mind_inventory["assets"]), "The exact combined Mind, Breathing and Yoga offline inventory is required.")
         psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
         require(psychology_catalog["lessonCount"] == 171 and psychology_catalog["pages"] == mind_inventory["pages"]
                 and [item["id"] for item in psychology_catalog["lessons"]] == mind_inventory["lessons"],

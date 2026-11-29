@@ -28,7 +28,8 @@ out={}
 for name in m.TRANSFORMED_FILES:
     source='tools/preview/home.js' if name=='qa-home.js' else name
     before=(root/source).read_bytes()
-    frozen=subprocess.check_output(['git','show',m.APPEARANCE_BASELINE+':'+source],cwd=root)
+    baseline=m.APPEARANCE_INPUT_BASELINES.get(name,m.APPEARANCE_BASELINE)
+    frozen=subprocess.check_output(['git','show',baseline+':'+source],cwd=root)
     assert before==frozen, source+' changed outside the staging overlay'
     assert hashlib.sha256(frozen).hexdigest()==m.BASELINE_SHA256[name]
     after=m.apply_theme_overlay(name,before)
@@ -42,9 +43,15 @@ for name in m.TRANSFORMED_FILES:
         assert restored.count(new)==1
         restored=restored.replace(new,old,1)
     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
-    subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
+    if name.endswith('.css'):
+        assert name=='css/yoga-library.css', 'No other stylesheet overlay is declared'
+        assert '@media(prefers-color-scheme:dark)' not in after.decode()
+        assert '@media screen{html[data-preview-theme="amrit"]{color-scheme:dark;' in after.decode()
+    else:
+        subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
     out[name]=after.decode()
-assert len(m.PAGE_FAMILIES)==414
+assert len(m.PAGE_FAMILIES)==415
+assert m.appearance_page('yoga-library.html')=='yoga-library'
 assert m.appearance_page('simran.html') is None
 for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
@@ -184,10 +191,11 @@ function environment({saved = {}, darkOS = false, family = 'home', blocked = fal
     reads, writes, data, run, sendStorage, os};
 }
 
-check('414 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
-  assert.equal(Object.keys(fixture.families).length, 414);
+check('415 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
+  assert.equal(Object.keys(fixture.families).length, 415);
   assert.equal(fixture.families['simran.html'], null);
-  assert.equal(Object.keys(fixture.scripts).length, 8);
+  assert.equal(Object.keys(fixture.scripts).filter(name => !name.endsWith('.css')).length, 8);
+  assert.deepEqual(Object.keys(fixture.scripts).filter(name => name.endsWith('.css')), ['css/yoga-library.css']);
   assert.ok(!fixture.native.includes('hukamnama/index.html'));
   assert.ok(fixture.native.includes('salok-farid/index.html'));
   assert.ok(fixture.native.includes('start.html'));
@@ -196,7 +204,7 @@ check('414 pages are classified explicitly; Simran and all unrelated bytes pass 
 check('Packaged shared appearance runs after CSP and before native consumers on every supported page', () => {
   // The Python package-order assertions above use each actual source HTML page
   // and the current packager, including the four early Nitnem-family scripts.
-  assert.equal(Object.values(fixture.families).filter(Boolean).length, 413);
+  assert.equal(Object.values(fixture.families).filter(Boolean).length, 414);
 });
 
 check('Six restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI', () => {
@@ -437,4 +445,4 @@ check('New palette and small breathing instruction text meet normal-text contras
 });
 
 console.log(JSON.stringify({status: 'PASS', checks: checks.length, transformedExecutables: 8,
-  classifiedPages: 414, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));
+  transformedStylesheets: 1, classifiedPages: 415, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));

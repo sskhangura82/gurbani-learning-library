@@ -1,0 +1,21 @@
+{
+  "schema": "glp.yoga-ci-repair.v1",
+  "workflow": "Open collections and private reading",
+  "runId": 46320416732,
+  "jobId": 141526988294,
+  "candidate": "1728da5219fd587384ca22e0842572cfc6d3f2c8",
+  "classification": "introduced incomplete test fixture",
+  "failure": "tests/private-offline-boundary.mjs copied build-offline.mjs without its newly imported tools/yoga-integration-inventory.mjs; ERR_MODULE_NOT_FOUND occurred before the private-cache refusal could run.",
+  "repair": "Copied the explicit new dependency into the same synthetic temporary fixture. All three private/encoded-path refusal checks and no-rewrite checks remain unchanged.",
+  "runtimeChanged": false,
+  "workflowOrGatesBypassed": false,
+  "localVerification": {
+    "command": "node --test tests/library-catalog.mjs tests/private-offline-boundary.mjs",
+    "exitCode": 0,
+    "passed": 17,
+    "failed": 0,
+    "node": "v24.22.3"
+  },
+  "hostedRerunStatus": "pending new commit and hosted run",
+  "testSha256": "d8e9b4371a2d317fd96ba40d946b2fdf6ba95876f04078af87b4fef65e0975f6"
+}

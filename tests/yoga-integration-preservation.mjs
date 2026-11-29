@@ -32,7 +32,7 @@ test('Yoga candidate binds a closed file inventory and reproduces its bundle',as
 });
 
 test('Navigation and deep-link extensions reject any other inherited executable edits',async()=>{
- for(const name of ['index.html','breathing.html','js/breathing.js','meditation.html','js/meditation.js','tools/build-offline.mjs','tools/script-integrity/policy.mjs']){
+ for(const name of ['index.html','breathing.html','js/breathing.js','meditation.html','js/meditation.js','tools/build-offline.mjs','tools/script-integrity/policy.mjs','tools/package-device-preview.py','tools/preview/appearance_overlay.py']){
   await assert.rejects(()=>yogaIntegrationScope({readFile:mutate(name)}),/only the exact reviewed parent additions/,name);
  }
 });

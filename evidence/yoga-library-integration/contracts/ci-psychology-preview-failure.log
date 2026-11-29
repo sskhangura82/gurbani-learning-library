@@ -1,0 +1,40 @@
+2026-11-29T22:56:26.3548175Z No services need to be restarted.
+2026-11-29T22:56:26.3548581Z 
+2026-11-29T22:56:26.3548838Z No containers need to be restarted.
+2026-11-29T22:56:26.3549043Z 
+2026-11-29T22:56:26.3549278Z No user sessions are running outdated binaries.
+2026-11-29T22:56:26.3549538Z 
+2026-11-29T22:56:26.3550080Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-11-29T22:56:27.2643787Z ##[group]Run node tests/psychology-room-browser.mjs
+2026-11-29T22:56:27.2644190Z [36;1mnode tests/psychology-room-browser.mjs[0m
+2026-11-29T22:56:27.2644550Z [36;1mnode tests/mind-room-browser.mjs[0m
+2026-11-29T22:56:27.2645048Z [36;1mnode tests/psychology-preview-browser.mjs[0m
+2026-11-29T22:56:27.2670114Z shell: /usr/bin/bash -e {0}
+2026-11-29T22:56:27.2670500Z env:
+2026-11-29T22:56:27.2670767Z   PYTHONDONTWRITEBYTECODE: 1
+2026-11-29T22:56:27.2671103Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-29T22:56:27.2671497Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-11-29T22:56:27.2671889Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-29T22:56:27.2672255Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-29T22:56:27.2672612Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-11-29T22:56:27.2672958Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-11-29T22:56:27.2673354Z ##[endgroup]
+2026-11-29T22:56:39.9938879Z {"status":"PASS","checks":8,"report":"evidence/mind-integration/psychology/browser/report.json"}
+2026-11-29T22:56:45.9020694Z {"status":"PASS","checks":9,"privacyAudits":24,"report":"evidence/mind-integration/connections-browser/report.json"}
+2026-11-29T22:56:47.8573362Z node:internal/errors:983
+2026-11-29T22:56:47.8574339Z   const err = new Error(message);
+2026-11-29T22:56:47.8574838Z               ^
+2026-11-29T22:56:47.8575480Z 
+2026-11-29T22:56:47.8577630Z Error: Command failed: python3 -B tools/package-device-preview.py --source /home/runner/work/gurbani-learning-library/gurbani-learning-library/ --output /tmp/psychology-preview-xlEH63/site --guide /home/runner/work/gurbani-learning-library/gurbani-learning-library/tools/preview/guide.template --local-preview --allow-uncommitted
+2026-11-29T22:56:47.8579783Z Traceback (most recent call last):
+2026-11-29T22:56:47.8581001Z   File "/home/runner/work/gurbani-learning-library/gurbani-learning-library/tools/package-device-preview.py", line 604, in <module>
+2026-11-29T22:56:47.8581672Z     main()
+2026-11-29T22:56:47.8582363Z   File "/home/runner/work/gurbani-learning-library/gurbani-learning-library/tools/package-device-preview.py", line 467, in main
+2026-11-29T22:56:47.8583392Z     require(sorted(expected_source) == sorted(mind_inventory["assets"]), "The exact combined Mind and Breathing offline inventory is required.")
+2026-11-29T22:56:47.8584310Z   File "/home/runner/work/gurbani-learning-library/gurbani-learning-library/tools/package-device-preview.py", line 89, in require
+2026-11-29T22:56:47.8584951Z     raise RuntimeError(message)
+2026-11-29T22:56:47.8585650Z RuntimeError: The exact combined Mind and Breathing offline inventory is required.
+2026-11-29T22:56:47.8586049Z 
+2026-11-29T22:56:47.8586206Z     at genericNodeError (node:internal/errors:983:15)
+2026-11-29T22:56:47.8586619Z     at wrappedFn (node:internal/errors:537:14)
+2026-11-29T22:56:47.8586975Z     at checkExecSyncError (node:child_process:916:11)

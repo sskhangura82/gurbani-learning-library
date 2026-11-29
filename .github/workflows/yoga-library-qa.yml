@@ -1,0 +1,57 @@
+name: Yoga library and breathing links
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+defaults:
+  run:
+    shell: bash
+jobs:
+  yoga-content-and-browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Record and verify the exact candidate
+        env:
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          mkdir -p evidence/yoga-library-integration/ci
+          git rev-parse HEAD | tee evidence/yoga-library-integration/ci/candidate-sha.txt
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+      - name: Check deterministic Yoga delivery without rewriting it
+        run: node tools/build-yoga-library.mjs --check | tee evidence/yoga-library-integration/ci/bundle-check.log
+      - name: Verify content, safety mutations and complete application preservation
+        run: |
+          node --test tests/yoga-library.mjs tests/yoga-integration-preservation.mjs tests/integration-preservation.mjs | tee evidence/yoga-library-integration/ci/contracts.log
+      - name: Install pinned Chromium tooling and Gurmukhi fonts
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Check bilingual Yoga browsing and practice boundaries
+        run: node tests/yoga-library-browser.mjs | tee evidence/yoga-library-integration/ci/library-browser.log
+      - name: Check deliberate breathing-guide navigation
+        run: node tests/yoga-guide-links-browser.mjs | tee evidence/yoga-library-integration/ci/guide-links-browser.log
+      - name: Retain Yoga evidence including failures
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: yoga-library-evidence
+          path: |
+            evidence/yoga-library/
+            evidence/yoga-library-integration/
+          if-no-files-found: error

@@ -80,10 +80,25 @@ The application source at `5a8b50c2c43ce9e474848075527fdd4f09429fa6` passed the 
 | Guide links, deliberate start, language, and synthetic wake-lock checks | 25 / 25 |
 | Existing breathing-room browser regression scenarios | 106 / 106 |
 | Actual desktop service-worker and offline browser scenarios | 8 / 8 |
+| Packaged-preview compatibility, including English/Punjabi and both saved appearances | 9 / 9 |
+| Meditation navigation after the explicit primary-guide selector repair | 16 / 16 |
+| Unchanged Salok Mahalla 9 candidate suite after the hosted timeout | 38 / 38 |
 
 Browser runs used Chromium `151.0.7922.34` on the authorized Mac, in fresh test contexts with synthetic state. The new UI was visually inspected in desktop and Punjabi phone-sized screenshots. The offline run exercised rejected corrupt/missing updates, retained prior caches and synthetic learning, explicit activation, and offline Yoga navigation.
 
 The first guide-link run failed because its new test assumed the inherited screen-awake preference was unchecked. The application had always shown that preference checked. The corrected test preserves the preference and measures actual behavior: zero wake-lock requests on link opening and one request after explicit Start, released after Stop. The initial failed report is retained alongside the passing final report. No application change was made to satisfy that correction.
+
+### Continuous checks and preview compatibility
+
+The dedicated `Yoga library and breathing links` workflow checks the exact pull-request head with full history. It verifies deterministic delivery, bilingual content and mutation contracts, complete application preservation, then both focused Yoga browser suites. It retains Yoga evidence even when a check fails.
+
+The first hosted run also exposed integration assumptions outside those new suites. The private-offline test fixture needed the builder's newly imported inventory dependency. The meditation test needed to select the primary breathing-guide link explicitly after the library added a second link to that section. Neither correction changes application behavior or removes an assertion.
+
+The device-preview packager now includes exactly the 11 declared public Yoga assets: 528 inherited source assets become 539, and the nine preview assets bring its cache to 548. The single new HTML page brings the packaged page count to 415. Missing, undeclared and private inventory entries still fail before a partial preview can be emitted. The preview's appearance adapter binds the Yoga stylesheet to its existing digest and changes only how the frozen dark palette follows the preview's saved appearance choice. The original application stylesheet is unchanged.
+
+Initial hosted results and narrowly scoped repairs are retained under `evidence/yoga-library-integration/contracts/`. One hosted Salok Mahalla 9 keyboard Jump timeout did not reproduce in full 38-scenario parent and candidate runs, or a bounded 40-attempt parent probe. The relevant reader/test bytes are identical; no reader, test or workflow change was made without a trace-supported cause. This does not establish a failing baseline. The next hosted run remains its required recheck.
+
+Current hosted outcomes belong to the exact head shown on PR #95; the original builder browser reports retain their own input hashes and are not represented as physical-device acceptance.
 
 ## Rollback and review handoff
 
