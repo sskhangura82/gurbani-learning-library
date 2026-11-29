@@ -1,0 +1,63 @@
+{
+  "schema": "glp.yoga-integration-validation.v1",
+  "base": "ab0a0d0ff56dee9a34b38d55da6fc414b2153406",
+  "generatedAtUTC": "2026-11-29T22:46:10.604577+00:00",
+  "status": "PASS",
+  "offlineAssets": 539,
+  "newPinnedRuntimeDataToolFiles": 13,
+  "suites": [
+    {
+      "path": "tests/yoga-integration-preservation.mjs",
+      "passed": 6
+    },
+    {
+      "path": "tests/mind-integration-preservation.mjs",
+      "passed": 8
+    },
+    {
+      "path": "tests/integration-preservation.mjs",
+      "passed": 9
+    },
+    {
+      "path": "tests/psychology-room.mjs",
+      "passed": 8
+    },
+    {
+      "path": "tests/library-script-integrity.mjs",
+      "passed": 8
+    },
+    {
+      "path": "tests/breathing-core.mjs",
+      "passed": 55
+    },
+    {
+      "path": "tests/gurmat-breath.mjs",
+      "passed": 11
+    },
+    {
+      "path": "tests/meditation-preservation.mjs",
+      "passed": 6
+    },
+    {
+      "path": "tests/meditation-review-r2-preservation.mjs",
+      "passed": 8
+    },
+    {
+      "path": "tests/meditation-review-r3-preservation.mjs",
+      "passed": 11
+    },
+    {
+      "path": "tests/service-worker.mjs",
+      "passed": 9,
+      "kind": "simulation assertions"
+    }
+  ],
+  "testRunNotes": [
+    "infrastructure-initial.log records 38 passes and one old Mind negative-test diagnostic expectation. The candidate correctly rejected a resealed parent page earlier than the old test expected.",
+    "The Mind test now separately checks script-pin/CSP rejection and earlier parent-cache binding rejection; all eight Mind tests passed in mind-preservation.log.",
+    "The separate required inheritance run passed all 91 tests; service-worker simulation passed all nine assertions.",
+    "Base PR93 script-integrity passed 8/8 after installing the repository-locked development dependencies. The handoff's reported base failure did not reproduce here."
+  ],
+  "browserStatus": "NOT_RUN_ON_THIS_HOST",
+  "browserLimitation": "Chromium executable was absent and normal Playwright browser download returned network 403. Prepared isolated-origin browser tests must run on the authorized Mac. No physical iPhone/Safari/VoiceOver claim."
+}

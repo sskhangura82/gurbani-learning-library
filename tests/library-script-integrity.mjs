@@ -11,6 +11,7 @@ import {createRequire} from 'node:module';
 import {buildAppBundle,buildAppBundles} from '../tools/build-app-bundles.mjs';
 import {APP_SCRIPT_POLICY,pinAppHTML,refreshAppSRI} from '../tools/refresh-app-sri.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
+import {YOGA_ADDITIONS} from '../tools/yoga-integration-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const require=createRequire(new URL('../tools/script-integrity/package.json',import.meta.url));
@@ -24,6 +25,7 @@ const expected={
  'pauri-2-lesson.html':['js/content.js','js/core.js','js/gurdwaras.js','js/places.js','js/app.js'],
  'simran.html':['js/simran.js'],
  'breathing.html':['js/breathing-practices.js','js/breathing-core.js','js/breathing.js'],
+ 'yoga-library.html':['js/yoga-library-data.js','js/yoga-library.js'],
  'meditation.html':['js/meditation.js'],
  'practice-sources.html':[],
  'gurmat-breath.html':[],
@@ -51,13 +53,13 @@ const tags=html=>[...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)].ma
 const attr=(tag,name)=>tag.match(new RegExp('\\b'+name+'="([^"]*)"'))?.[1];
 function walk(node,visit){if(!node||typeof node!=='object')return;visit(node);for(const value of Object.values(node))if(Array.isArray(value))value.forEach(x=>walk(x,visit));else if(value&&typeof value==='object')walk(value,visit);}
 
-test('The 28 prior application pages and 383 added room pages carry exactly 448 script pins',async()=>{
+test('The prior application pages, room pages and Yoga library carry exactly 450 script pins',async()=>{
  assert.deepEqual(APP_SCRIPT_POLICY.map(p=>p.page).sort(),Object.keys(expected).sort());
  let total=0,baselineUnpinned=0;
  for(const [page,ordered] of Object.entries(expected)){
   const html=(await read(page)).toString(),list=tags(html);
   assert.deepEqual(list.map(tag=>attr(tag,'src')),ordered,page);
-  if(!PSYCHOLOGY_HTML.includes(page)&&!['hukamnama/index.html','salok-farid/index.html','collections/dasam/index.html','collections/dasam/read.html','collections/sggs/index.html','psychology/index.html','psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','private-library/index.html','listen/index.html','meditation.html','practice-sources.html','gurmat-breath.html'].includes(page)){
+  if(!PSYCHOLOGY_HTML.includes(page)&&!['yoga-library.html','hukamnama/index.html','salok-farid/index.html','collections/dasam/index.html','collections/dasam/read.html','collections/sggs/index.html','psychology/index.html','psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','private-library/index.html','listen/index.html','meditation.html','practice-sources.html','gurmat-breath.html'].includes(page)){
    const previous=execFileSync('git',['show',baseline+':'+page],{cwd:root,encoding:'utf8'});
    baselineUnpinned+=tags(previous).filter(tag=>!attr(tag,'integrity')).length;
   }
@@ -71,7 +73,7 @@ test('The 28 prior application pages and 383 added room pages carry exactly 448 
    total++;
   }
  }
- assert.equal(total,448);
+ assert.equal(total,450);
  assert.equal(baselineUnpinned,15,'negative baseline confirms this extends the existing 36 reader pins');
 });
 
@@ -141,7 +143,7 @@ test('Bundling rejects unexpected dependencies and unresolved dynamic executable
 test('Extra HTML and stale source cannot silently pass default checks',async()=>{
  const fixture=await fs.mkdtemp(path.join(os.tmpdir(),'glp-script-contract-'));
  try{
-  const files=execFileSync('git',['ls-tree','-r','--name-only',baseline],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(n=>!n.startsWith('evidence/'));
+  const files=[...execFileSync('git',['ls-tree','-r','--name-only',baseline],{cwd:root,encoding:'utf8'}).trim().split('\n').filter(n=>!n.startsWith('evidence/')),...YOGA_ADDITIONS];
   for(const name of [...files,...PSYCHOLOGY_ASSETS,...['passage-ui.mjs','passages.mjs','passage-contracts.mjs','search.mjs','kinds.mjs','complete-passages.json'].map(n=>'library/'+n),'meditation.html','practice-sources.html','css/meditation.css','js/meditation.js','js/breathing-practices.js','gurmat-breath.html','css/gurmat-breath.css','practice-data/gurmat-breath.json',...['even','longer-exhale','box','cyclic-sigh','interface'].map(n=>'practice-data/breathing/'+n+'.json'),'listen/index.html','listen/read-along.css','salok-farid/index.html','knowledge/journey.mjs','knowledge/learning.mjs','knowledge/json.mjs','tools/script-integrity/app-graphs.json','collections/dasam/index.html','psychology/index.html','private-library/index.html','private-library/app.mjs','collections/dasam/read.html','collections/sggs/index.html','psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html',...['reader.mjs','core.mjs','source-lock.mjs','reader.bundle.mjs','learning.mjs','lesson-core.mjs','lesson-data.mjs','read-along.mjs','read-along-bani.mjs','read-along-bani-lock.mjs','read-along-core.mjs','read-along-source.mjs','read-along-player.mjs','read-along-config.mjs','read-along.bundle.mjs'].map(n=>'collections/source-reader/'+n),...['library','articles','knowledge'].map(n=>n+'/app.bundle.mjs'),...['index.html','reader.mjs','reader.bundle.mjs','core.mjs','delivery.mjs','learning.mjs','json.mjs','publication-key.mjs','style.css'].map(n=>'hukamnama/'+n)]){
    let bytes;try{bytes=await read(name);}catch(error){if(error.code==='ENOENT')continue;throw error;}
    const destination=path.join(fixture,name);await fs.mkdir(path.dirname(destination),{recursive:true});await fs.writeFile(destination,bytes);

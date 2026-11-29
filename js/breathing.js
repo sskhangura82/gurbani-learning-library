@@ -24,7 +24,10 @@
   const patternButtons = createChoices();
   const feelingButtons = createFeelingScale();
   const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const requestedLanguage = new URL(window.location.href).searchParams.get('lang');
+  const request = new URL(window.location.href).searchParams;
+  const requestedLanguage = request.get('lang');
+  // A library link selects an existing practice; beginning still needs a user gesture.
+  const requestedPractice = request.getAll('practice').length === 1 ? request.get('practice') : null;
   // A gentle ending: finish the current round, then a short period of ordinary breathing.
   const CLOSING_MS = 20000, LENGTHS = ['0', '1', '2', '3', '5', '10'];
   const TONE_HZ = {in: 392, 'top-up': 440, out: 330, 'hold-in': 294, 'hold-out': 294, end: 262};
@@ -292,9 +295,10 @@
     if (!feelingResult.hidden) showFeelingResult();
     for (const link of document.querySelectorAll('a[href]')) {
       const url = new URL(link.getAttribute('href'), window.location.href);
-      if (url.origin !== window.location.origin || !url.pathname.endsWith('/meditation.html')) continue;
+      const page = ['meditation.html', 'yoga-library.html'].find(name => url.pathname.endsWith('/' + name));
+      if (url.origin !== window.location.origin || !page) continue;
       if (language === 'pa') url.searchParams.set('lang', 'pa'); else url.searchParams.delete('lang');
-      link.setAttribute('href', 'meditation.html' + url.search + url.hash);
+      link.setAttribute('href', page + url.search + url.hash);
     }
   }
 
@@ -548,5 +552,6 @@
       if (bounds.bottom <= 0 || bounds.top >= window.innerHeight) finish('offscreen');
     }).observe(stage);
   }
-  translateChoices(); updatePattern('readyStatus');
+  if (contract.practiceIds.includes(requestedPractice)) patternSelect.value = requestedPractice;
+  translateChoices(); updatePattern('readyStatus', true);
 })();

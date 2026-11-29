@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {yogaParentView} from './yoga-integration-scope.mjs';
 import {
  MIND_VERSION, MIND_ADDITIONS, MIND_GENERATED_APPLICATION,
  MIND_GENERATOR_INPUTS, MIND_GENERATOR_OUTPUTS, MIND_EDITABLE_APPLICATION,
@@ -171,6 +172,9 @@ export async function mindIntegrationArchivedEvidence(options={}){
  return verifyArchives(options);
 }
 export async function mindIntegrationScope({readFile=read,listFiles=listCurrent}={}){
+ const yoga=await yogaParentView({readFile,listFiles});
+ readFile=yoga.readFile;
+ listFiles=()=>yoga.files;
  const plan=releasePlan(),reads=new Map();
  const current=name=>{
   if(!reads.has(name))reads.set(name,Promise.resolve().then(()=>readFile(name)).then(bytes=>Buffer.from(bytes)));
@@ -234,14 +238,14 @@ export async function mindIntegrationScope({readFile=read,listFiles=listCurrent}
  // A disk-only generator must never bless an injected or self-resealed alternate view.
  const generatedFiles=[...new Set([...plan.inputs,...plan.outputs,...plan.editable,...plan.tools,...NEW_TOOLS])];
  const snapshot=await Promise.all(generatedFiles.map(async name=>[name,await current(name)]));
- for(const [name,bytes] of snapshot)assert.equal(sha(bytes),sha(await read(name)),name+' exact generator-checked current bytes');
+ for(const [name,bytes] of snapshot)assert.equal(sha(bytes),sha(await yoga.readDisk(name)),name+' exact generator-checked current bytes');
  const generated=JSON.parse(execFileSync('python3',['-B','tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024}));
  assert.equal(generated.status,'PASS','Mind deterministic generator passed');
  assert.equal(generated.mode,'check','Mind generator runs without writing');
  assert.equal(generated.htmlPages,PSYCHOLOGY_HTML.length,'complete generated bilingual HTML inventory');
  assert.equal(generated.lessons,PSYCHOLOGY_LESSONS.length,'complete generated lesson inventory');
  assert.deepEqual(generated.languages,['en','pa'],'complete generated language inventory');
- for(const [name,bytes] of snapshot)assert.equal(sha(bytes),sha(await read(name)),name+' exact generator-checked current bytes after validation');
+ for(const [name,bytes] of snapshot)assert.equal(sha(bytes),sha(await yoga.readDisk(name)),name+' exact generator-checked current bytes after validation');
  const archives=await verifyArchives({readFile:current,listFiles:()=>actual});
  return Object.freeze({
   base:MIND_BASE,parents:MIND_PARENTS,version:MIND_VERSION,

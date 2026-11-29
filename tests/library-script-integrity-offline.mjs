@@ -11,6 +11,7 @@ import {promisify} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 import {PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
+import {YOGA_OFFLINE_ADDITIONS} from '../tools/yoga-integration-inventory.mjs';
 import {meditationRoomScope,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';
 import {BREATHING_COMPLETION_ADDITIONS,breathingCompletionScope} from './helpers/breathing-completion-scope.mjs';
 import {meditationReviewR2Scope,MEDITATION_REVIEW_R2_ADDITIONS} from './helpers/meditation-review-r2-scope.mjs';
@@ -19,9 +20,10 @@ const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const priorRef='e0a6cff22771d42ce3a2fe91ad96863daae214ed';
 const prefix='/library-offline-review/';
 const stamp=new Date().toISOString().replace(/[:.]/g,'-');
-const out=path.join(root,'evidence/mind-integration/library-offline',stamp);
+const out=path.join(root,'evidence/yoga-library-integration/library-offline',stamp);
 const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const additions=[
+ ...YOGA_OFFLINE_ADDITIONS,
  ...PSYCHOLOGY_ASSETS.map(name=>'./'+name),
  './library/app.bundle.mjs','./articles/app.bundle.mjs',
  './library/complete-passages.json','./library/passage-contracts.mjs','./library/passages.mjs',
@@ -271,6 +273,21 @@ try{
   assert.deepEqual(await snapshot(cacheName(candidate)),expectedCache(candidate));
   assert.deepEqual(await storage(),storageBefore,'Offline study never changes saved learning');
   return {pages,publicAccess:true,savedLearningUnchanged:true};
+ });
+ await check('Yoga library cards and practice links remain usable from the verified public shell offline',async()=>{
+  const response=await page.goto(origin+prefix+'yoga-library.html?lang=pa');
+  assert.equal(response.fromServiceWorker(),true);
+  await page.waitForFunction(()=>document.getElementById('library-search')?.disabled===false);
+  assert.equal(await page.locator('html').getAttribute('lang'),'pa');
+  assert.equal(await page.locator('#library-tabs button').count(),6);
+  assert.equal(await page.locator('#library-results details.practice-card').count(),31);
+  await page.locator('#library-tabs button[data-section="posture"]').click();
+  assert.equal(await page.locator('#library-results details.practice-card').count(),31);
+  await page.locator('#library-tabs button[data-section="sequence"]').click();
+  assert.equal(await page.locator('#library-results details.practice-card').count(),9);
+  assert.deepEqual(await snapshot(cacheName(candidate)),expectedCache(candidate));
+  assert.deepEqual(await storage(),storageBefore,'Offline Yoga study never changes saved learning');
+  return {breathingCards:31,postures:31,routines:9,language:'pa',savedLearningUnchanged:true};
  });
 }catch(error){report.failure=error.stack||String(error);process.exitCode=1;}
 finally{

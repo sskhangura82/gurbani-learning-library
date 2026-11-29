@@ -357,6 +357,7 @@ const nonreaders=[
   {page:'private-library/index.html',scripts:[module('./app.mjs','private-library')]},
   {page:'hukamnama/index.html',scripts:[module('./reader.bundle.mjs','hukamnama')]},
   {page:'breathing.html',scripts:[classic('js/breathing-practices.js',true),classic('js/breathing-core.js',true),classic('js/breathing.js',true)]},
+  {page:'yoga-library.html',scripts:[classic('js/yoga-library-data.js',true),classic('js/yoga-library.js',true)]},
   {page:'meditation.html',scripts:[classic('js/meditation.js',true)]},
   {page:'practice-sources.html',scripts:[]},
   {page:'gurmat-breath.html',scripts:[]},
