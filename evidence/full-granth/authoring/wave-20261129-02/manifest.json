@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-29T23:10:36.477Z",
+  "recordedAt": "2026-11-29T23:30:42.045Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "f0ba44253ab050b49df95704f37b0557f62a4fad",
+  "headBeforeManifest": "38df94015dbb19622355dcddb33111c450e50e6e",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -126,18 +126,18 @@
     }
   ],
   "reviewCoverage": {
-    "currentWaveFirstPassCohorts": 9,
-    "currentWaveFirstPassGroups": 66,
-    "currentWaveSuccessfulReports": 25,
+    "currentWaveFirstPassCohorts": 10,
+    "currentWaveFirstPassGroups": 78,
+    "currentWaveSuccessfulReports": 27,
     "currentWaveFailedReportsPreserved": 0,
     "priorWaveSuccessfulReports": 25,
     "priorWaveFailedReportsPreserved": 1,
-    "currentWaveCohortsWithFollowups": 8,
+    "currentWaveCohortsWithFollowups": 9,
     "qualifiedApprovals": 0,
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "c51800c22a9c03de0754fc587cebd5cd33a7846d25718f558743a945f23f952b"
+      "sha256": "eb057e008edfe22b9d8ae6773310a9534f67d4168fa3bf62eccb364d0a98afa8"
     }
   },
   "firstWave": {
@@ -1422,7 +1422,7 @@
       ],
       "manuscript": "review/dasam-akal-ustat-91-160.md",
       "initialReceipt": "research/dasam-akal-ustat-91-160-receipt.json",
-      "currentRevisionEvidence": "review/claude-akal-ustat-91-160-r1-author-response.json",
+      "currentRevisionEvidence": "review/claude-akal-ustat-91-160-r2-author-response.json",
       "counts": {
         "groups": 3,
         "sourceRows": 283,
@@ -1432,8 +1432,8 @@
       },
       "manuscriptEvidence": {
         "path": "review/dasam-akal-ustat-91-160.md",
-        "sha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
-        "bytes": 345492,
+        "sha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+        "bytes": 348193,
         "verifiedTeachingNoteReflectionStrings": 684
       },
       "initialReceiptEvidence": {
@@ -1448,9 +1448,24 @@
           "bytes": 38568
         },
         {
+          "path": "review/claude-akal-ustat-91-160-focused-findings.md",
+          "sha256": "ebdc454868a904b23b49eab2bbe3291544c445be0c4b6dbb57e4f39cfb92df06",
+          "bytes": 19820
+        },
+        {
           "path": "review/claude-akal-ustat-91-160-focused-request.txt",
           "sha256": "ac97a39bf6265f912ca575c5a6c42e1a7138401d22c7c319ee1485c8cc630fa2",
           "bytes": 4608
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-focused-result.json",
+          "sha256": "520126154f843d8a99bf212f0f503371544cec634b4e18b8866f9e373816715d",
+          "bytes": 22820
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-precision-request.txt",
+          "sha256": "fd987f23e04d9bc1ddd2e649483228590bd3974885054d54b2ab6ff784b5a42a",
+          "bytes": 3818
         },
         {
           "path": "review/claude-akal-ustat-91-160-r1-author-response.json",
@@ -1461,6 +1476,21 @@
           "path": "review/claude-akal-ustat-91-160-r1-revision-pack.txt",
           "sha256": "c689e3b33cf14f9bd0c9d45f16ebe112c961d1f1f37dec1789fc43fd3460a708",
           "bytes": 200065
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-r2-author-response.json",
+          "sha256": "c81f03e85e6d5003ab6c2dc609535c01d5692829fb45c90fc71e94b223287201",
+          "bytes": 41653
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-r2-historical-response-correction.md",
+          "sha256": "944a676376c192d219fbd05c307032bce3b0d40d2bd60a2febe00477a92354ee",
+          "bytes": 3745
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-r2-revision-pack.txt",
+          "sha256": "4bf41889831ef849228a4d83e08409217f3baf3e659f1340a7aecbdf2ab5edd6",
+          "bytes": 27864
         },
         {
           "path": "review/claude-akal-ustat-91-160-request.txt",
@@ -1493,14 +1523,29 @@
           "bytes": 4872
         },
         {
+          "path": "review/dasam-akal-ustat-91-160-r2-handoff.json",
+          "sha256": "3743314fa3594e9e06135da2c4c29cf85eee282efcad0ba021c7ae678f27dff2",
+          "bytes": 2036
+        },
+        {
+          "path": "review/dasam-akal-ustat-91-160-r2-manuscript-parity.json",
+          "sha256": "6e8437d17660f0e164599aa828e36c460e3e3461eef1f246a0b83921d2d3e0ef",
+          "bytes": 662
+        },
+        {
+          "path": "review/dasam-akal-ustat-91-160-r2-validation.json",
+          "sha256": "78c33641541d91efc6935b9c6f8e1709cd06c8e3ed4b0681c93bd07e5f813a2d",
+          "bytes": 4872
+        },
+        {
           "path": "review/dasam-akal-ustat-91-160-validation.json",
           "sha256": "1f4c47fc19e44f1f586b52d3b4b9b06155dd771b5e7d71e7ef397d78f1072085",
           "bytes": 4872
         },
         {
           "path": "review/dasam-akal-ustat-91-160.md",
-          "sha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
-          "bytes": 345492
+          "sha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+          "bytes": 348193
         },
         {
           "path": "research/akal-ustat-91-160-root-source-spot-check.json",
@@ -1523,6 +1568,16 @@
           "bytes": 16479
         },
         {
+          "path": "research/dasam-akal-ustat-91-160-r2-changes.json",
+          "sha256": "3db2c8eb2888331055e346c14c1f1b006cd95ce68d062ae39b26eede670655e2",
+          "bytes": 22086
+        },
+        {
+          "path": "research/dasam-akal-ustat-91-160-r2-source-reinspection.json",
+          "sha256": "12fdb25678e8240329ef481fc06be4a712c5ffec17e7fad3715c6ec8be8bd106",
+          "bytes": 10693
+        },
+        {
           "path": "research/dasam-akal-ustat-91-160-receipt.json",
           "sha256": "c285263131b5fd0afae64f3d55b02a791d398dd34a3317b48d772df198224f23",
           "bytes": 80501
@@ -1534,6 +1589,18 @@
         }
       ],
       "modelReports": [
+        {
+          "path": "review/claude-akal-ustat-91-160-focused-result.json",
+          "sha256": "520126154f843d8a99bf212f0f503371544cec634b4e18b8866f9e373816715d",
+          "bytes": 22820,
+          "successful": true,
+          "subtype": "success",
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "isApproval": false
+        },
         {
           "path": "review/claude-akal-ustat-91-160-result.json",
           "sha256": "3144d09496e46014fa40e178f2eeb7e33da20993268a4df0260b1f66a0df9563",
@@ -1590,6 +1657,21 @@
       },
       "relatedEvidence": [
         {
+          "path": "review/claude-sireeraag-89-100-findings.md",
+          "sha256": "92b1091491a2b5beda26cf6d6c2acabf98d88597ebe1a5b31020b6dc55189229",
+          "bytes": 15072
+        },
+        {
+          "path": "review/claude-sireeraag-89-100-request.txt",
+          "sha256": "d13ff75e18e2190625fe010058441475e3263a1b4c9e517bb61acfac01dbda26",
+          "bytes": 3671
+        },
+        {
+          "path": "review/claude-sireeraag-89-100-result.json",
+          "sha256": "bb542fa57b585825880dc1a8240cbbd61fdbd8a5d83f4a242e91375e4eb0bfc0",
+          "bytes": 17996
+        },
+        {
           "path": "review/sggs-sireeraag-89-100-manuscript-parity.json",
           "sha256": "38780402e79bc7476f399965806f5d776c54a0db426b44714330738d1c34f3b3",
           "bytes": 3653
@@ -1620,7 +1702,20 @@
           "bytes": 1876
         }
       ],
-      "modelReports": [],
+      "modelReports": [
+        {
+          "path": "review/claude-sireeraag-89-100-result.json",
+          "sha256": "bb542fa57b585825880dc1a8240cbbd61fdbd8a5d83f4a242e91375e4eb0bfc0",
+          "bytes": 17996,
+          "successful": true,
+          "subtype": "success",
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "isApproval": false
+        }
+      ],
       "formalReview": "PENDING",
       "publicationAllowed": false
     },
@@ -1663,6 +1758,11 @@
         "bytes": 54437
       },
       "relatedEvidence": [
+        {
+          "path": "review/claude-akal-ustat-161-210-request.txt",
+          "sha256": "086adda1ca9098192b231f9298189e03bb8280546e36f72fe36be2cb4c84f06c",
+          "bytes": 4049
+        },
         {
           "path": "review/dasam-akal-ustat-161-210-manuscript-parity.json",
           "sha256": "787cdabee862dbdc3df42d7c7169058928a4f1ec80c3f984bde5fce5e588af9f",
@@ -1740,7 +1840,9 @@
       "reason": "Complete initial receipt and manuscript not both present; not counted."
     }
   ],
-  "excludedUnfinishedDraftFiles": [],
+  "excludedUnfinishedDraftFiles": [
+    "dasam/MJV"
+  ],
   "units": [
     {
       "collection": "sggs",
@@ -5464,8 +5566,8 @@
       "id": "LEZ",
       "cohort": "akal-ustat-91-160",
       "path": "drafts/dasam/LEZ.json",
-      "sha256": "f7971ad0aef921857222cac453f2159b929b8125bc52854992dd96cd2302221b",
-      "bytes": 187509,
+      "sha256": "5e35951216a2d312a01c68d4e8caa5bb1df1345313a41a4443a8efce01cef14c",
+      "bytes": 189408,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -5509,7 +5611,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "09daf622a8fd8560f8ed196ca697a14a3394c9ef9bfd3e99c72c6e08c7ed4afd",
+        "draftSha256": "67f994853f7ee5412f57a651291ca51ba34a880051bfbd43fce43e81f8153fcb",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
@@ -5523,8 +5625,8 @@
       "id": "GAU",
       "cohort": "akal-ustat-91-160",
       "path": "drafts/dasam/GAU.json",
-      "sha256": "57e30c337547b613943ae2f20841feb7b7d6c117253b0827171e8c5d380b96af",
-      "bytes": 126558,
+      "sha256": "38a9ef445320814a8b7ff1bc3c4918f3a2d48413317e320fbcf251fa6b0e843f",
+      "bytes": 127360,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -5568,7 +5670,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "466dd8891702470acbaeb53063122b33ad9bdb62b783359aa01d4a2432d42e5a",
+        "draftSha256": "bac8c5dba30fc4a416697bdd678f1995a498642dd8a20eef606f69c305e1edfe",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",

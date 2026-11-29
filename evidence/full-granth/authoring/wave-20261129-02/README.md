@@ -2,7 +2,7 @@
 
 **This continuation contains 90 completed source-bound draft groups covering 1,868 original rows, with Simple, Detailed and Deep Study explanations in English and Punjabi. Across the two authoring waves, 193 new drafts cover 3,774 original rows. Both complete Granths still require substantial authoring and qualified review.**
 
-The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T23:10:36.477Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
+The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T23:30:42.045Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
 
 ## Current writing
 
@@ -18,8 +18,8 @@ This wave contains 561 teaching sections, 1,983 paired English/Punjabi explanati
 | [Siree Raag, groups 65–76](review/sggs-sireeraag-65-76.md) | 12 | 184 | 180 | [Report 1](review/claude-sireeraag-65-76-findings.md); [Report 2](review/claude-sireeraag-65-76-focused-findings.md) | Focused recheck verified the nine dispositions and found no remaining material finding. |
 | [Siree Raag, groups 77–88](review/sggs-sireeraag-77-88.md) | 12 | 188 | 180 | [Report 1](review/claude-sireeraag-77-88-findings.md); [Report 2](review/claude-sireeraag-77-88-focused-findings.md); [Report 3](review/claude-sireeraag-77-88-grammar-findings.md); [Report 4](review/claude-sireeraag-77-88-precision-findings.md) | Source corrections and attribution refinements closed in the precision recheck; passive-construction fix closed in the one-field recheck. Qualified language questions remain. |
 | [Akal Ustat, Chhands 31–90](review/dasam-akal-ustat-continuation.md) | 3 | 243 | 369 | [Report 1](review/claude-akal-ustat-31-90-findings.md); [Report 2](review/claude-akal-ustat-31-90-focused-findings.md); [Report 3](review/claude-akal-ustat-31-90-precision-findings.md) | Precision recheck found no remaining material error in the eleven changed fields; scan uncertainty remains held. |
-| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | [Report 1](review/claude-akal-ustat-91-160-findings.md) | Author R1 records 38 dispositions and corrects 156 prose strings after full source reinspection; independent focused recheck pending. |
-| [Siree Raag, groups 89–100](review/sggs-sireeraag-89-100.md) | 12 | 164 | 180 | Pending | Written; first independent Claude review not yet performed. |
+| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | [Report 1](review/claude-akal-ustat-91-160-findings.md); [Report 2](review/claude-akal-ustat-91-160-focused-findings.md) | Focused recheck closed all seven material findings and verified the recorded variants/alternatives. Bounded R2 addresses its remaining attribution refinements; actual R2 recheck pending. |
+| [Siree Raag, groups 89–100](review/sggs-sireeraag-89-100.md) | 12 | 164 | 180 | [Report 1](review/claude-sireeraag-89-100-findings.md) | Complete first model review found one material clause-function discrepancy in WJD stanza3; author correction pending. |
 | [Akal Ustat, Chhands 161–210](review/dasam-akal-ustat-161-210.md) | 12 | 192 | 236 | Pending | Written; first independent Claude review not yet performed. |
 | **Current wave total** | **90** | **1868** | **1983** | | |
 
@@ -50,7 +50,7 @@ Opening Jap, So Dar, So Purakh and Sohila have complete draft coverage in their 
 
 ## Claude review and source corrections
 
-The current wave has 25 successful saved Claude CLI reports, including first-pass coverage for 66 groups in 9 cohorts; 8 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The [review status register](review/review-status.json) links the current manuscript hashes to their report and response chains.
+The current wave has 27 successful saved Claude CLI reports, including first-pass coverage for 78 groups in 10 cohorts; 9 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The [review status register](review/review-status.json) links the current manuscript hashes to their report and response chains.
 
 Source checks distinguish the pinned Gurbani, a named commentator’s reading, and the author’s explanation. Corrections in this wave include Divine/Guru agency, condition and consequence, grammatical subjects, Punjabi phrasing, and differences between printed verses and a commentary’s running explanation. Akal Ustat checks also compare the actual Harbans Singh and Sardara Singh pages; a disputed reading is checked against the source image rather than decided by model confidence.
 

@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-29T23:10:33.506Z",
+  "recordedAt": "2026-11-29T23:30:38.816Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 25,
+  "reportCount": 27,
   "qualifiedApprovals": 0,
   "newAdmissions": 0,
   "newPublications": 0,
@@ -569,16 +569,16 @@
       "title": "Akal Ustat, Chhands 91–160",
       "groups": 3,
       "currentManuscript": "review/dasam-akal-ustat-91-160.md",
-      "currentManuscriptSha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
-      "currentManuscriptBytes": 345492,
-      "modelStatus": "Author R1 records 38 dispositions and corrects 156 prose strings after full source reinspection; independent focused recheck pending.",
-      "reviewedManuscriptSha256": "ff936ec04548f47a9057168f988938f31f5a2432c6d748f949047df85ac652aa",
+      "currentManuscriptSha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+      "currentManuscriptBytes": 348193,
+      "modelStatus": "Focused recheck closed all seven material findings and verified the recorded variants/alternatives. Bounded R2 addresses its remaining attribution refinements; actual R2 recheck pending.",
+      "reviewedManuscriptSha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
       "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "213 canonical fields changed, including 156 teaching or word-note strings and source metadata. The current R1 manuscript awaits its own focused recheck.",
+      "postReviewChange": "R2 changes eight EN/PA prose strings and six source locators; already-correct141 Deep and all TKA bytes remain unchanged. A separate note corrects historical R1 headword transcription. No R2 model recheck claimed yet.",
       "latestAmendment": {
-        "path": "review/claude-akal-ustat-91-160-r1-author-response.json",
-        "sha256": "5cd4fde4efa42bdfb5ae7758058b70f0c2c1fa3594df6b15bb32866f9a34e7c1",
-        "bytes": 271054
+        "path": "review/claude-akal-ustat-91-160-r2-author-response.json",
+        "sha256": "c81f03e85e6d5003ab6c2dc609535c01d5692829fb45c90fc71e94b223287201",
+        "bytes": 41653
       },
       "reportChain": [
         {
@@ -593,12 +593,26 @@
           ],
           "findings": "review/claude-akal-ustat-91-160-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-focused-result.json",
+          "sha256": "520126154f843d8a99bf212f0f503371544cec634b4e18b8866f9e373816715d",
+          "bytes": 22820,
+          "phase": "focused",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "findings": "review/claude-akal-ustat-91-160-focused-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
       "openQuestions": [
-        "R1 addresses all seven material findings, eleven consequential variants and seventeen alternative groups with source-specific dispositions. Claude A1 is partly declined because Harbans gives the house sense at92/98 and no geham occurs at105. All dispositions remain subject to actual recheck.",
-        "Qualified questions include 101 ਭਾਇਅੰ, 146/154 directions and worlds, 147 line-end variants, 159 ਜਪਿ/ਭਜਿ, 160 ਬ੍ਰਤੀ/ਬ੍ਰਿਤੀ, and historical terminology at 114/118/150.",
-        "The first report read all 42 images and the complete teaching manuscript but only part of the long source receipt; it did not verify hashes or full canonical parity."
+        "Focused Claude read all42 source images and the full R1 change pack, but only about1430 of4100 manuscript lines; no canonical/hash verification by that report.",
+        "The focused reviewer withdrew its overbroad geham finding; Harbans house senses at92/98 remain supported.",
+        "R2 precision questions concern110 padarth/arth split,128 local Puranic attribution,91 deceit, already-present141 sky/mountain alternative, and the historical92/98 headword correction.",
+        "Qualified questions include101 ਭਾਇਅੰ,146/154 directions and worlds,147 line-end variants,159 ਜਪਿ/ਭਜਿ,160 ਬ੍ਰਤੀ/ਬ੍ਰਿਤੀ, and historical terminology at114/118/150."
       ],
       "formalReview": "PENDING",
       "gates": {
@@ -615,18 +629,35 @@
       "currentManuscript": "review/sggs-sireeraag-89-100.md",
       "currentManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
       "currentManuscriptBytes": 264569,
-      "modelStatus": "Written; first independent Claude review not yet performed.",
-      "reviewedManuscriptSha256": null,
-      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "modelStatus": "Complete first model review found one material clause-function discrepancy in WJD stanza3; author correction pending.",
+      "reviewedManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
+      "currentManuscriptMatchesLatestReviewedBytes": true,
       "postReviewChange": null,
       "latestAmendment": {
         "path": "research/sggs-sireeraag-89-100-receipt.json",
         "sha256": "32527805d4ecbe7d8acbc487db84c04bcc85ad73acf0dd7651a6709a7d389960",
         "bytes": 42904
       },
-      "reportChain": [],
+      "reportChain": [
+        {
+          "path": "review/claude-sireeraag-89-100-result.json",
+          "sha256": "bb542fa57b585825880dc1a8240cbbd61fdbd8a5d83f4a242e91375e4eb0bfc0",
+          "bytes": 17996,
+          "phase": "first",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "findings": "review/claude-sireeraag-89-100-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        }
+      ],
       "openQuestions": [
-        "First model review and all qualified review remain outstanding."
+        "WJD ਸੁਖਿ ਵਸੁ: Simple currently uses a second imperative where Darpan gives a future consequence of remembrance.",
+        "Eleven optional precision observations and several printed/extraction differences are recorded in the report; no change or resolution is yet claimed.",
+        "Qualified questions include MPH ਅਭਿਮਾਨ, previous-birth framing, Guru-as-Divine-form predicates and6CH referents.",
+        "Claude read the entire manuscript, receipt and five Darpan text pages, but did not read canonical JSON, HTML or scripts or verify hashes."
       ],
       "formalReview": "PENDING",
       "gates": {
