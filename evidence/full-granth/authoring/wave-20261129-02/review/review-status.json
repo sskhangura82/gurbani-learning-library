@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-29T23:30:38.816Z",
+  "recordedAt": "2026-11-29T23:37:10.350Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 27,
   "qualifiedApprovals": 0,
@@ -627,16 +627,16 @@
       "title": "Siree Raag, groups 89–100",
       "groups": 12,
       "currentManuscript": "review/sggs-sireeraag-89-100.md",
-      "currentManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
-      "currentManuscriptBytes": 264569,
-      "modelStatus": "Complete first model review found one material clause-function discrepancy in WJD stanza3; author correction pending.",
+      "currentManuscriptSha256": "5beed4edba61cd9aa28f7be1c98f9ff25a8b62f6ef75bb348c990a91b63a340f",
+      "currentManuscriptBytes": 265416,
+      "modelStatus": "Author R1 corrects the one material clause-function finding and one local softening qualifier; actual focused model recheck pending.",
       "reviewedManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
-      "currentManuscriptMatchesLatestReviewedBytes": true,
-      "postReviewChange": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": "Six EN/PA prose strings and one source locator changed in WJD only. Other11 canonical drafts and all initial author/review evidence preserved.",
       "latestAmendment": {
-        "path": "research/sggs-sireeraag-89-100-receipt.json",
-        "sha256": "32527805d4ecbe7d8acbc487db84c04bcc85ad73acf0dd7651a6709a7d389960",
-        "bytes": 42904
+        "path": "review/claude-sireeraag-89-100-r1-author-response.json",
+        "sha256": "78bb9a9f85c0bfc5c8cf6546bd9d1858007a09b7dcc97d705c7335dc26696958",
+        "bytes": 32592
       },
       "reportChain": [
         {
@@ -654,10 +654,10 @@
         }
       ],
       "openQuestions": [
-        "WJD ਸੁਖਿ ਵਸੁ: Simple currently uses a second imperative where Darpan gives a future consequence of remembrance.",
-        "Eleven optional precision observations and several printed/extraction differences are recorded in the report; no change or resolution is yet claimed.",
+        "The corrected WJD ਸੁਖਿ ਵਸੁ now follows Darpan’s future consequential reading, with attribution in Detailed; actual model recheck remains pending.",
+        "Ten optional precision observations remain for qualified/editorial judgment; no unperformed correction is claimed.",
         "Qualified questions include MPH ਅਭਿਮਾਨ, previous-birth framing, Guru-as-Divine-form predicates and6CH referents.",
-        "Claude read the entire manuscript, receipt and five Darpan text pages, but did not read canonical JSON, HTML or scripts or verify hashes."
+        "The author’s R1 reread covers complete Darpan50 only; other source observations remain in the actual full first report."
       ],
       "formalReview": "PENDING",
       "gates": {
@@ -682,6 +682,34 @@
         "path": "research/dasam-akal-ustat-161-210-receipt.json",
         "sha256": "3104fb587719f1832c2e1a88f938e3fa23f79b8577acc2c08e17383481865245",
         "bytes": 54437
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "First model review and all qualified review remain outstanding."
+      ],
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-109-116",
+      "title": "Siree Raag, groups 109–116",
+      "groups": 8,
+      "currentManuscript": "review/sggs-sireeraag-109-116.md",
+      "currentManuscriptSha256": "093205db3b39903a14bbdd4a3e41954274172400cc4388fab9de4c7bbdfdd909",
+      "currentManuscriptBytes": 317758,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestAmendment": {
+        "path": "research/sggs-sireeraag-109-116-receipt.json",
+        "sha256": "44616607caf672ed4a2e87ea5f0707cbdd83459519335ae46cfba97f1a029e8f",
+        "bytes": 41209
       },
       "reportChain": [],
       "openQuestions": [

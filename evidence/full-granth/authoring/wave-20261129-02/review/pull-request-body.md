@@ -7,16 +7,16 @@ The full-reader source and curriculum foundation exists, but most source groups 
 | Scope | Draft groups | Pinned original rows | Teaching sections | Paired EN/PA paragraphs | Bilingual word notes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Frozen first authoring wave | 103 | 1,906 | 477 | 2,183 | 410 |
-| Continuation wave | 90 | 1,868 | 561 | 1,983 | 323 |
-| **All new work** | **193** | **3,774** | **1038** | **4,166** | **733** |
+| Continuation wave | 98 | 2,093 | 636 | 2,208 | 347 |
+| **All new work** | **201** | **3,999** | **1113** | **4,391** | **757** |
 
-Each group also has a separate bilingual reflection, source locators and an inspection record. The new continuation extends Siree Raag through provider group 100 and Akal Ustat through cumulative Chhand 210. The original Gurbani is preserved; explanatory wording and source variations remain separate.
+Each group also has a separate bilingual reflection, source locators and an inspection record. The new continuation extends Siree Raag through provider group 116 and Akal Ustat through cumulative Chhand 210. The original Gurbani is preserved; explanatory wording and source variations remain separate.
 
 - [Current continuation report](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129-02/README.md) and [exact current manifest](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129-02/manifest.json)
 - [Frozen first-wave report](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129/README.md)
 - [Authoring and review contract](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/docs/FULL_GRANTH_AUTHORING_CONTRACT_20261129.md)
 
-Including the two earlier admitted SGGS drafts and the separately held KKH candidate, located draft coverage is **196 of 11,019 source groups (1.78%)** and **3,800 of 128,313 original rows (2.96%)**. **10,823 groups still need a located complete three-level bilingual draft.** The existing standalone Bani courses are separate editions and are not added to these counts. Unfinished templates are excluded.
+Including the two earlier admitted SGGS drafts and the separately held KKH candidate, located draft coverage is **204 of 11,019 source groups (1.85%)** and **4,025 of 128,313 original rows (3.14%)**. **10,815 groups still need a located complete three-level bilingual draft.** The existing standalone Bani courses are separate editions and are not added to these counts. Unfinished templates are excluded.
 
 ## Actual Claude review
 

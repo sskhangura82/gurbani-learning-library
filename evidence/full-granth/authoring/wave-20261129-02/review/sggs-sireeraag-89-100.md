@@ -1115,7 +1115,7 @@ How does calling human life both brief and rare change the way you read the inst
 ਕਾਇਆਂ, ਜਿੰਦ ਅਤੇ ਪਿਆਰੇ ਦਾ ਨਿਵਾਸ
 
 Canonical draft: drafts/sggs/WJD.json
-Canonical SHA-256: 508b7b213f34f599956c28df22a8a47da05ba9f82e3377cf1dd435dd0e52ddb4
+Canonical SHA-256: 4266e269bca4109d090c3acd29c3e60de92d076d9aa7590d2e879e98d66019f2
 Pinned original unit SHA-256: 764939ba7ab970d5ccac4c21ddb8e64ebbf2a2b23cfecc7a0212d751adf5a5c2
 
 ### stanza-1 — The companion within the body
@@ -1222,11 +1222,11 @@ Rows: NTAU, J3BP. Sources: original, darpan-50.
 
 **English**
 
-Body, while the soul-husband lives in your house, everyone addresses you respectfully. When that vulnerable companion leaves, no one continues to ask after you in the same way.
+Body, while the soul-husband lives in your house, everyone addresses you respectfully. When that vulnerable companion leaves, no one asks after you.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਕਾਇਆਂ, ਜਿਤਨਾ ਚਿਰ ਜੀਵਾਤਮਾ-ਕੰਤ ਤੇਰੇ ਘਰ ਵਿੱਚ ਹੈ, ਹਰ ਕੋਈ ਤੈਨੂੰ ਆਦਰ ਨਾਲ ਬੁਲਾਉਂਦਾ ਹੈ। ਉਹ ਨਿਮਾਣਾ ਸਾਥੀ ਤੁਰ ਜਾਵੇ ਤਾਂ ਤੇਰੀ ਵਾਤ ਉਸੇ ਤਰ੍ਹਾਂ ਕੋਈ ਨਹੀਂ ਪੁੱਛਦਾ।
+ਹੇ ਕਾਇਆਂ, ਜਿਤਨਾ ਚਿਰ ਜੀਵਾਤਮਾ-ਕੰਤ ਤੇਰੇ ਘਰ ਵਿੱਚ ਹੈ, ਹਰ ਕੋਈ ਤੈਨੂੰ ਆਦਰ ਨਾਲ ਬੁਲਾਉਂਦਾ ਹੈ। ਉਹ ਨਿਮਾਣਾ ਸਾਥੀ ਤੁਰ ਜਾਵੇ ਤਾਂ ਤੇਰੀ ਵਾਤ ਕੋਈ ਨਹੀਂ ਪੁੱਛਦਾ।
 
 Rows: 5HHL, V8MN. Sources: original, darpan-50.
 
@@ -1267,11 +1267,11 @@ Rows: 5HHL, V8MN. Sources: original, darpan-50.
 
 **English**
 
-Soul, remember the Divine Husband while you are in this world, pictured as your parental home, and dwell peacefully in the hereafter, pictured as the marital home. Meet the Guru and learn good conduct and how to live; then suffering will not overtake you.
+Soul, remember the Divine Husband while you are in this world, pictured as your parental home; you will then dwell peacefully in the hereafter, pictured as the marital home. Meet the Guru and learn good conduct and how to live; then suffering will not overtake you.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਜਿੰਦੇ, ਇਸ ਲੋਕ ਦੇ ਪੇਕੇ ਘਰ ਵਿੱਚ ਰਹਿੰਦਿਆਂ ਖਸਮ-ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰ ਅਤੇ ਪਰਲੋਕ ਦੇ ਸਹੁਰੇ ਘਰ ਵਿੱਚ ਸੁਖ ਨਾਲ ਵੱਸ। ਗੁਰੂ ਨੂੰ ਮਿਲ ਕੇ ਚੰਗਾ ਆਚਰਨ ਅਤੇ ਜੀਵਨ-ਜਾਚ ਸਿੱਖ; ਫਿਰ ਦੁੱਖ ਤੈਨੂੰ ਨਹੀਂ ਪੋਹੇਗਾ।
+ਹੇ ਜਿੰਦੇ, ਇਸ ਲੋਕ ਦੇ ਪੇਕੇ ਘਰ ਵਿੱਚ ਰਹਿੰਦਿਆਂ ਖਸਮ-ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰ; ਫਿਰ ਪਰਲੋਕ ਦੇ ਸਹੁਰੇ ਘਰ ਵਿੱਚ ਤੂੰ ਸੁਖ ਨਾਲ ਵੱਸੇਂਗੀ। ਗੁਰੂ ਨੂੰ ਮਿਲ ਕੇ ਚੰਗਾ ਆਚਰਨ ਅਤੇ ਜੀਵਨ-ਜਾਚ ਸਿੱਖ; ਫਿਰ ਦੁੱਖ ਤੈਨੂੰ ਨਹੀਂ ਪੋਹੇਗਾ।
 
 Rows: 9647, FV4H. Sources: original, darpan-50.
 
@@ -1279,11 +1279,11 @@ Rows: 9647, FV4H. Sources: original, darpan-50.
 
 **English**
 
-Darpan explicitly shifts the address to the soul. ਪੇਈਅੜੈ is this world, ਸਾਹੁਰੜੈ the hereafter, and ਸਹੁ now means the Divine Husband. ਚਜੁ concerns the manner of living and ਅਚਾਰੁ good conduct. Its grammatical note identifies ਸਿਖੁ as a singular imperative, learn; the instruction is directed to the soul that must make this journey.
+Darpan explicitly shifts the address to the soul. ਪੇਈਅੜੈ is this world, ਸਾਹੁਰੜੈ the hereafter, and ਸਹੁ now means the Divine Husband. Its running explanation renders ਸੁਖਿ ਵਸੁ as the future dwelling in peace that follows remembrance here. ਚਜੁ concerns the manner of living and ਅਚਾਰੁ good conduct. Its grammatical note identifies ਸਿਖੁ as a singular imperative, learn; that instruction is directed to the soul that must make this journey.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਸੰਬੋਧਨ ਜਿੰਦ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਪੇਈਅੜੈ ਇਹ ਲੋਕ, ਸਾਹੁਰੜੈ ਪਰਲੋਕ ਅਤੇ ਸਹੁ ਹੁਣ ਖਸਮ-ਪ੍ਰਭੂ ਹੈ। ਚਜੁ ਜੀਵਨ ਚਲਾਉਣ ਦੀ ਜਾਚ ਅਤੇ ਅਚਾਰੁ ਚੰਗਾ ਚਲਨ ਹੈ। ਉਸ ਦੀ ਵਿਆਕਰਨੀ ਟਿੱਪਣੀ ਸਿਖੁ ਨੂੰ ਇਕਵਚਨ ਹੁਕਮ, ਸਿੱਖ, ਦੱਸਦੀ ਹੈ; ਇਹ ਹੁਕਮ ਉਸ ਜਿੰਦ ਨੂੰ ਹੈ ਜਿਸ ਨੇ ਸਫ਼ਰ ਕਰਨਾ ਹੈ।
+ਦਰਪਣ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਸੰਬੋਧਨ ਜਿੰਦ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਪੇਈਅੜੈ ਇਹ ਲੋਕ, ਸਾਹੁਰੜੈ ਪਰਲੋਕ ਅਤੇ ਸਹੁ ਹੁਣ ਖਸਮ-ਪ੍ਰਭੂ ਹੈ। ਉਸ ਦਾ ਚੱਲਦਾ ਅਰਥ ਸੁਖਿ ਵਸੁ ਨੂੰ ਇੱਥੇ ਸਿਮਰਨ ਕਰਨ ਮਗਰੋਂ ਅੱਗੇ ਸੁਖੀ ਵੱਸਣ ਦੇ ਫਲ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਚਜੁ ਜੀਵਨ ਚਲਾਉਣ ਦੀ ਜਾਚ ਅਤੇ ਅਚਾਰੁ ਚੰਗਾ ਚਲਨ ਹੈ। ਉਸ ਦੀ ਵਿਆਕਰਨੀ ਟਿੱਪਣੀ ਸਿਖੁ ਨੂੰ ਇਕਵਚਨ ਹੁਕਮ, ਸਿੱਖ, ਦੱਸਦੀ ਹੈ; ਉਹ ਹੁਕਮ ਉਸ ਜਿੰਦ ਨੂੰ ਹੈ ਜਿਸ ਨੇ ਸਫ਼ਰ ਕਰਨਾ ਹੈ।
 
 Rows: 9647, FV4H. Sources: original, darpan-50.
 
@@ -1379,7 +1379,7 @@ What changes when you distinguish the body–soul relationship in the opening fr
 - **darpan-50: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0050.html
-  Locator: Darpan page 50, complete Siree Raag Mahalla 5 shabad ਤਿਚਰੁ ਵਸਹਿ ਸੁਹੇਲੜੀ, ending 4/23/93. Its full commentary is hosted on page 50 although the pinned closing row is on Ang 51. Read the two body–soul stanzas, Rahao, explicit shift to the soul addressing the Divine Husband, imperative ਸਿਖੁ and the final soul-bride image. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-89-100-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 50, complete Siree Raag Mahalla 5 shabad ਤਿਚਰੁ ਵਸਹਿ ਸੁਹੇਲੜੀ, ending 4/23/93. Its full commentary is hosted on page 50 although the pinned closing row is on Ang 51. Read the two body–soul stanzas, Rahao, explicit shift to the soul addressing the Divine Husband, imperative ਸਿਖੁ and the final soul-bride image. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-89-100-sources.json. The teaching is newly authored close reading of the pinned original. Bounded R1 reinspection by ChatGPT /root: complete cached Darpan page50 text read at 2026-11-29T23:32:37.000Z, including WJD pad arth, running arth, grammatical note and the surrounding complete shabads. Stanza3 now preserves Darpan’s future-result reading of ਸੁਖਿ ਵਸੁ; stanza2 removes the unsupported softening qualifier. The inspectedAt field retains the earlier original full-cohort author inspection time. This later reread is recorded separately in review/claude-sireeraag-89-100-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T22:40:20.000Z
 
 ## AJW — The Guru’s teaching as the heart’s support
