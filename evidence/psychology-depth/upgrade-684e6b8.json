@@ -1,0 +1,25 @@
+{
+  "schema": "glp.psychology.depth-upgrade.v1",
+  "fromQaCommit": "3c7191649319d727cf6266533ad0b4cf56700a70",
+  "toSourceCommit": "684e6b81e4390626ea43335076e8a64a70af271a",
+  "toCacheVersion": "iphone-qa9-684e6b8-20261129-015152",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "The real QA8 shell installs and shows the original 61-lesson room",
+      "status": "PASS"
+    },
+    {
+      "name": "Existing visible update controls install QA9 without clearing saved state",
+      "status": "PASS"
+    },
+    {
+      "name": "The upgraded worker serves expanded scripts, paths and an unvisited Punjabi chapter offline",
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "Desktop Chromium on a temporary local HTTPS origin; synthetic state only. No physical-device acceptance is claimed."
+  ],
+  "consoleErrors": []
+}
