@@ -66,9 +66,9 @@ The hymn sees the beloved One throughout life: in the one who enjoys and what is
 
 #### Detailed
 
-The heading places the hymn in Siree Raag, Mahala 1, Ghar 2. The first stanza repeatedly says ਆਪੇ: the One is the presence full of savour, the savour itself and the enjoyer. In the bridal image, ਚੋਲੜਾ names a woman’s garment and, in Sahib Singh’s explanation, the woman herself; the bed and the husband complete the scene. Every part belongs within this all-embracing presence.
+The heading places the hymn in Siree Raag, Mahala 1, Ghar 2. The first stanza repeatedly says ਆਪੇ: the One is the presence full of savour, the savour itself and the enjoyer. In the bridal image, ਚੋਲੜਾ names a woman’s garment and, in Sahib Singh’s explanation, the woman herself. In that explanation, the One is the woman, the bed and the husband who enjoys: each part of the scene is identified with the One.
 
-ਸਿਰਲੇਖ ਸ਼ਬਦ ਨੂੰ ਸਿਰੀਰਾਗੁ, ਮਹਲਾ ਪਹਿਲਾ, ਘਰ ਦੂਜਾ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਪਹਿਲਾ ਬੰਦ ਆਪੇ ਨੂੰ ਦੁਹਰਾਉਂਦਾ ਹੈ: ਉਹੀ ਰਸ ਨਾਲ ਭਰਿਆ ਹੋਇਆ, ਰਸ ਅਤੇ ਰਸ ਮਾਣਨ ਵਾਲਾ ਹੈ। ਵਿਆਹਕ ਤਸਵੀਰ ਵਿੱਚ ਚੋਲੜਾ ਇਸਤ੍ਰੀ ਦੀ ਚੋਲੀ ਹੈ ਅਤੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਇਸਤ੍ਰੀ ਆਪ ਵੀ; ਸੇਜ ਅਤੇ ਪਤੀ ਨਾਲ ਦ੍ਰਿਸ਼ ਪੂਰਾ ਹੁੰਦਾ ਹੈ। ਹਰ ਪੱਖ ਇਸ ਸਭ ਵਿੱਚ ਸਮਾਈ ਹਾਜ਼ਰੀ ਅੰਦਰ ਹੈ।
+ਸਿਰਲੇਖ ਸ਼ਬਦ ਨੂੰ ਸਿਰੀਰਾਗੁ, ਮਹਲਾ ਪਹਿਲਾ, ਘਰ ਦੂਜਾ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਪਹਿਲਾ ਬੰਦ ਆਪੇ ਨੂੰ ਦੁਹਰਾਉਂਦਾ ਹੈ: ਉਹੀ ਰਸ ਨਾਲ ਭਰਿਆ ਹੋਇਆ, ਰਸ ਅਤੇ ਰਸ ਮਾਣਨ ਵਾਲਾ ਹੈ। ਵਿਆਹਕ ਤਸਵੀਰ ਵਿੱਚ ਚੋਲੜਾ ਇਸਤ੍ਰੀ ਦੀ ਚੋਲੀ ਹੈ ਅਤੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਇਸਤ੍ਰੀ ਆਪ ਵੀ। ਇਸ ਵਿਆਖਿਆ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਹੀ ਇਸਤ੍ਰੀ ਦਾ ਰੂਪ ਹੈ, ਪ੍ਰਭੂ ਹੀ ਸੇਜ ਹੈ ਅਤੇ ਉਹੀ ਰਸ ਮਾਣਨ ਵਾਲਾ ਖਸਮ ਹੈ; ਦ੍ਰਿਸ਼ ਦਾ ਹਰ ਪੱਖ ਉਸੇ ਇੱਕ ਦੀ ਹੋਂਦ ਵਜੋਂ ਪੜ੍ਹਿਆ ਹੈ।
 
 *Source rows: W1CX, W0SS, U56G. References: original, darpan-23.*
 
@@ -78,15 +78,15 @@ The rahao names the beloved Sovereign as steeped in love and fully present throu
 
 *Source rows: LXAB. References: original, darpan-23.*
 
-The scene changes to fishing: fisher, fish, water, net, its weights and the lure within it. The repeated ਆਪੇ now includes both sides of an encounter and the whole setting that holds them. In this stanza, Sahib Singh reads ਲਾਲੁ as a morsel of flesh used as bait; its sense changes in the next stanza.
+The scene changes to fishing: fisher, fish, water, net, its weights and the morsel of flesh used as bait within it. The repeated ਆਪੇ now includes both sides of an encounter and the whole setting that holds them. In this stanza, Sahib Singh reads ਲਾਲੁ as a morsel of flesh used as bait; its sense changes in the next stanza.
 
-ਦ੍ਰਿਸ਼ ਮੱਛੀ ਫੜਨ ਵੱਲ ਮੁੜਦਾ ਹੈ: ਮਾਛੀ, ਮੱਛੀ, ਪਾਣੀ, ਜਾਲ, ਉਸ ਦੇ ਮਣਕੇ ਅਤੇ ਉਸ ਅੰਦਰ ਚਾਰਾ। ਦੁਹਰਾਇਆ ਆਪੇ ਹੁਣ ਮਿਲਾਪ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਪੂਰਾ ਪ੍ਰਸੰਗ ਆਪਣੇ ਵਿੱਚ ਲੈਂਦਾ ਹੈ। ਇਸ ਬੰਦ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਲਾਲੁ ਨੂੰ ਮੱਛੀ ਫਸਾਉਣ ਲਈ ਮਾਸ ਦੀ ਬੋਟੀ ਸਮਝਦੇ ਹਨ; ਅਗਲੇ ਬੰਦ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਬਦਲਦਾ ਹੈ।
+ਦ੍ਰਿਸ਼ ਮੱਛੀ ਫੜਨ ਵੱਲ ਮੁੜਦਾ ਹੈ: ਮਾਛੀ, ਮੱਛੀ, ਪਾਣੀ, ਜਾਲ, ਉਸ ਦੇ ਮਣਕੇ ਅਤੇ ਉਸ ਅੰਦਰ ਮਾਸ ਦੀ ਬੋਟੀ। ਦੁਹਰਾਇਆ ਆਪੇ ਹੁਣ ਮਿਲਾਪ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਪੂਰਾ ਪ੍ਰਸੰਗ ਆਪਣੇ ਵਿੱਚ ਲੈਂਦਾ ਹੈ। ਇਸ ਬੰਦ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਲਾਲੁ ਨੂੰ ਮੱਛੀ ਫਸਾਉਣ ਲਈ ਮਾਸ ਦੀ ਬੋਟੀ ਸਮਝਦੇ ਹਨ; ਅਗਲੇ ਬੰਦ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਬਦਲਦਾ ਹੈ।
 
 *Source rows: MBVW, RLLJ. References: original, darpan-23.*
 
-Addressing a companion, the speaker calls the beloved ਲਾਲੁ playful in many ways. In Sahib Singh’s reading, the Beloved continually meets the fortunate soul-brides, while the speaker asks the companion to notice the speaker’s own condition. A personal ache appears within the vision of universal presence.
+Addressing a companion, the speaker calls the beloved ਲਾਲੁ playful in many ways. In Sahib Singh’s reading, the Beloved continually meets the fortunate soul-brides, while the speaker asks the companion to notice the condition of soul-brides like the speaker. A personal ache appears within the vision of universal presence.
 
-ਸਖੀ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਬੋਲਣ ਵਾਲਾ ਪਿਆਰੇ ਲਾਲੁ ਨੂੰ ਅਨੇਕ ਚੋਜਾਂ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਿਆਰਾ ਪ੍ਰਭੂ ਸੁਹਾਗਣਾਂ ਨੂੰ ਸਦਾ ਮਿਲਦਾ ਹੈ, ਪਰ ਬੋਲਣ ਵਾਲਾ ਸਖੀ ਨੂੰ ਆਪਣੀ ਹਾਲਤ ਵੇਖਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਸਭ ਵਿੱਚ ਹਾਜ਼ਰੀ ਦੀ ਦ੍ਰਿਸ਼ਟੀ ਅੰਦਰ ਨਿੱਜੀ ਤਾਂਘ ਉੱਭਰਦੀ ਹੈ।
+ਸਖੀ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਬੋਲਣ ਵਾਲਾ ਪਿਆਰੇ ਲਾਲੁ ਨੂੰ ਅਨੇਕ ਚੋਜਾਂ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਿਆਰਾ ਪ੍ਰਭੂ ਸੁਹਾਗਣਾਂ ਨੂੰ ਸਦਾ ਮਿਲਦਾ ਹੈ, ਪਰ ਬੋਲਣ ਵਾਲਾ ਸਖੀ ਨੂੰ ਆਪਣੇ ਵਰਗੀਆਂ ਜੀਵ-ਇਸਤ੍ਰੀਆਂ ਦੀ ਹਾਲਤ ਵੇਖਣ ਲਈ ਕਹਿੰਦਾ ਹੈ। ਸਭ ਵਿੱਚ ਹਾਜ਼ਰੀ ਦੀ ਦ੍ਰਿਸ਼ਟੀ ਅੰਦਰ ਨਿੱਜੀ ਤਾਂਘ ਉੱਭਰਦੀ ਹੈ।
 
 *Source rows: EJJ3, 6BAX. References: original, darpan-23.*
 
@@ -98,11 +98,11 @@ Guru Nanak Sahib ends in petition: You are the pool, the swan, ਕਉਲੁ and 
 
 #### Deep Study
 
-The images cross relations that usually separate subject, object and setting: tasting, intimate companionship and fishing. The refrain holds these scenes together as praise of pervasive presence. The fishing scene includes both the captured life and the means of capture. In Sahib Singh’s contextual glosses, the same written ਲਾਲੁ first names the bait and then the Beloved. The word’s changed role accompanies the movement from the fishing scene into the speaker’s longing for closeness.
+The images cross relations that usually separate subject, object and setting: tasting, intimate companionship and fishing. The refrain holds these scenes together as praise of pervasive presence. The fishing scene includes both the captured life and the means of capture. In Sahib Singh’s contextual glosses, the same written ਲਾਲੁ first names the morsel used as bait and then the Beloved. The word’s changed role accompanies the movement from the fishing scene into the speaker’s longing for closeness.
 
-ਤਸਵੀਰਾਂ ਰਸ ਮਾਣਨ, ਨੇੜਲੀ ਸਾਂਝ ਅਤੇ ਮੱਛੀ ਫੜਨ ਵਿੱਚ ਕਰਤਾ, ਵਸਤੂ ਅਤੇ ਪ੍ਰਸੰਗ ਦੇ ਆਮ ਨਿਖੇੜ ਲੰਘਦੀਆਂ ਹਨ। ਰਹਾਉ ਇਨ੍ਹਾਂ ਨੂੰ ਵਿਆਪਕ ਹਾਜ਼ਰੀ ਦੀ ਸਿਫ਼ਤ ਵਜੋਂ ਜੋੜਦਾ ਹੈ। ਮੱਛੀ ਫੜਨ ਦੀ ਤਸਵੀਰ ਵਿੱਚ ਫਸਿਆ ਜੀਵ ਅਤੇ ਫਸਾਉਣ ਦੇ ਸਾਧਨ ਦੋਵੇਂ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਪ੍ਰਸੰਗਕ ਅਰਥਾਂ ਵਿੱਚ ਉਹੀ ਲਿਖਿਆ ਲਫ਼ਜ਼ ਲਾਲੁ ਪਹਿਲਾਂ ਚਾਰੇ ਲਈ ਅਤੇ ਫਿਰ ਪਿਆਰੇ ਲਈ ਹੈ। ਲਫ਼ਜ਼ ਦਾ ਬਦਲਦਾ ਕੰਮ ਮੱਛੀ ਫੜਨ ਦੇ ਦ੍ਰਿਸ਼ ਤੋਂ ਬੋਲਣ ਵਾਲੇ ਦੀ ਨੇੜਤਾ ਦੀ ਤਾਂਘ ਵੱਲ ਜਾਣ ਦੇ ਨਾਲ ਹੈ।
+ਤਸਵੀਰਾਂ ਰਸ ਮਾਣਨ, ਨੇੜਲੀ ਸਾਂਝ ਅਤੇ ਮੱਛੀ ਫੜਨ ਵਿੱਚ ਕਰਤਾ, ਵਸਤੂ ਅਤੇ ਪ੍ਰਸੰਗ ਦੇ ਆਮ ਨਿਖੇੜ ਲੰਘਦੀਆਂ ਹਨ। ਰਹਾਉ ਇਨ੍ਹਾਂ ਨੂੰ ਵਿਆਪਕ ਹਾਜ਼ਰੀ ਦੀ ਸਿਫ਼ਤ ਵਜੋਂ ਜੋੜਦਾ ਹੈ। ਮੱਛੀ ਫੜਨ ਦੀ ਤਸਵੀਰ ਵਿੱਚ ਫਸਿਆ ਜੀਵ ਅਤੇ ਫਸਾਉਣ ਦੇ ਸਾਧਨ ਦੋਵੇਂ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਪ੍ਰਸੰਗਕ ਅਰਥਾਂ ਵਿੱਚ ਉਹੀ ਲਿਖਿਆ ਲਫ਼ਜ਼ ਲਾਲੁ ਪਹਿਲਾਂ ਬੋਟੀ ਲਈ ਅਤੇ ਫਿਰ ਪਿਆਰੇ ਲਈ ਹੈ। ਲਫ਼ਜ਼ ਦਾ ਬਦਲਦਾ ਕੰਮ ਮੱਛੀ ਫੜਨ ਦੇ ਦ੍ਰਿਸ਼ ਤੋਂ ਬੋਲਣ ਵਾਲੇ ਦੀ ਨੇੜਤਾ ਦੀ ਤਾਂਘ ਵੱਲ ਜਾਣ ਦੇ ਨਾਲ ਹੈ।
 
-*Source rows: W1CX, W0SS, U56G, LXAB, MBVW, RLLJ. References: original, darpan-23.*
+*Source rows: W1CX, W0SS, U56G, LXAB, MBVW, RLLJ, EJJ3, 6BAX. References: original, darpan-23.*
 
 Universal presence does not erase the difference between knowing a teaching and living in its intimacy. The speaker’s longing interrupts a sequence that might otherwise sound fully settled. The closing prayer keeps that tension alive: the One is already everywhere, and still the speaker asks from a position of need.
 
@@ -238,7 +238,7 @@ The poem moves from sowing to weeding, guarding, flowering and sustained gatheri
 - **ਕਿਰਸਾਣੁ** — Farmer or cultivator. ਕਿਸਾਨ, ਖੇਤੀ ਕਰਨ ਵਾਲਾ। (row 0Q6G)
 - **ਕਿਰਖਾ** — Weeding or removing in the field image. ਖੇਤ ਦੀ ਤਸਵੀਰ ਵਿੱਚ ਨਦੀਨ ਪੁੱਟਣਾ। (row YGPG)
 - **ਸੰਜਮੁ** — Restraint or disciplined self-governance. ਸੰਜਮ, ਵਿਕਾਰਾਂ ਵੱਲੋਂ ਆਪਣੇ ਆਪ ਨੂੰ ਰੋਕਣਾ। (row L97U)
-- **ਸਾਰਿੰਗਪਾਣੀ** — A name for the Divine here; Sahib Singh connects the watering with remembrance of the Divine Name. ਇੱਥੇ ਪ੍ਰਭੂ ਲਈ ਨਾਂ; ਸਾਹਿਬ ਸਿੰਘ ਸਿੰਜਣ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਦੇ ਸਿਮਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। (row AYSX)
+- **ਸਾਰਿੰਗਪਾਣੀ** — A name for the Divine here. Sahib Singh explains the irrigation image as watering with the Divine Name. ਇੱਥੇ ਪ੍ਰਭੂ ਲਈ ਨਾਂ। ਸਾਹਿਬ ਸਿੰਘ ਸਿੰਜਣ ਦੀ ਤਸਵੀਰ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਨਾਮ-ਜਲ ਨਾਲ ਪਾਲਣ ਵਜੋਂ ਸਮਝਾਉਂਦੇ ਹਨ। (row AYSX)
 - **ਆਪਾਉ** — Watering or irrigation in the cultivation image. ਖੇਤੀ ਦੀ ਤਸਵੀਰ ਵਿੱਚ ਸਿੰਜਣਾ। (row AYSX)
 - **ਆਤਮੈ** — Within oneself; the consulted reading describes becoming inwardly one-pointed. ਆਪਣੇ ਅੰਦਰ; ਵੇਖੀ ਪੜ੍ਹਤ ਅੰਦਰੋਂ ਇਕ-ਚਿੱਤ ਹੋਣ ਦੀ ਹੈ। (row YGPG)
 - **ਬੀਸ ਸਪਤਾਹਰੋ** — Twenty-seven, interpreted by Sahib Singh through the lunar mansions and daily remembrance. ਸਤਾਈ; ਸਾਹਿਬ ਸਿੰਘ ਨਛੱਤਰਾਂ ਰਾਹੀਂ ਹਰ ਰੋਜ਼ ਸਿਮਰਨ ਕਰਨ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। (row 4PWD)
@@ -246,6 +246,7 @@ The poem moves from sowing to weeding, guarding, flowering and sustained gatheri
 - **ਦਸ ਅਠਾਰ** — In the consulted reading, ten joins four Vedas and six Shastras; eighteen names the Puranas. ਵੇਖੀ ਪੜ੍ਹਤ ਵਿੱਚ ਦਸ ਚਾਰ ਵੇਦ ਤੇ ਛੇ ਸ਼ਾਸਤ੍ਰ ਹਨ; ਅਠਾਰਾਂ ਪੁਰਾਣਾਂ ਲਈ ਹੈ। (row 7MM8)
 - **ਕਾਲਤ੍ਰ** — Wife in this list of family relationships. ਪਰਿਵਾਰਕ ਰਿਸ਼ਤਿਆਂ ਦੀ ਇਸ ਸੂਚੀ ਵਿੱਚ ਪਤਨੀ। (row LAFX)
 - **ਮਧੁ ਆਸ੍ਰਮਾਈ** — Sweetness dripping; Sahib Singh connects the honey image with spiritual joy. ਰਸ ਦਾ ਸਿੰਮਣਾ; ਸਾਹਿਬ ਸਿੰਘ ਸ਼ਹਿਦ ਦੀ ਤਸਵੀਰ ਨੂੰ ਆਤਮਕ ਆਨੰਦ ਨਾਲ ਜੋੜਦੇ ਹਨ। (row L97U)
+- **ਬਾਸਰੋ** — Day; part of the stanza’s instruction to gather remembrance every day in Sahib Singh’s reading. ਦਿਨ; ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਨਾਮ-ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੀ ਸੇਧ ਦਾ ਹਿੱਸਾ। (row 4PWD)
 
 ### Reflection — separate from scripture
 
@@ -326,9 +327,9 @@ Faith is pictured as a crop grown through conduct, Shabad and truth. Words and r
 
 #### Detailed
 
-The Siree Raag, Mahala 1, Ghar 3 opening makes conduct the soil and Shabad the seed. In Sahib Singh’s reading, ਆਬ is the inner radiance arising from remembrance: that beauty becomes the water continually nourishing the field. Faith is to be grown by becoming an active cultivator. The direct address ਮੂੜੇ, O foolish one, says that through this cultivation one will understand paradise and hell.
+The Siree Raag, Mahala 1, Ghar 3 opening makes conduct the soil and Shabad the seed. In Sahib Singh’s reading, ਆਬ is the inner radiance arising from remembrance: that beauty becomes the water continually nourishing the field. Faith is to be grown by becoming an active cultivator. The direct address ਮੂੜੇ, O foolish one, says that only through this cultivation will one understand paradise and hell.
 
-ਸਿਰੀਰਾਗੁ, ਮਹਲਾ ਪਹਿਲਾ, ਘਰ ਤੀਜਾ ਦਾ ਆਰੰਭ ਅਮਲ ਨੂੰ ਧਰਤੀ ਅਤੇ ਸ਼ਬਦ ਨੂੰ ਬੀਜ ਬਣਾਉਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਆਬ ਸਿਮਰਨ ਤੋਂ ਉਪਜੀ ਅੰਦਰਲੀ ਸੁੰਦਰਤਾ ਹੈ; ਇਹ ਸੋਭਾ ਖੇਤ ਨੂੰ ਲਗਾਤਾਰ ਪਾਲਣ ਵਾਲਾ ਜਲ ਬਣਦੀ ਹੈ। ਉੱਦਮੀ ਕਿਸਾਨ ਬਣ ਕੇ ਈਮਾਨ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਮੂੜੇ, ਭਾਵ ਹੇ ਮੂਰਖ, ਦਾ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਹਿੰਦਾ ਹੈ ਕਿ ਇਸ ਖੇਤੀ ਰਾਹੀਂ ਬਹਿਸ਼ਤ ਅਤੇ ਦੋਜ਼ਖ਼ ਦੀ ਪਛਾਣ ਹੋਵੇਗੀ।
+ਸਿਰੀਰਾਗੁ, ਮਹਲਾ ਪਹਿਲਾ, ਘਰ ਤੀਜਾ ਦਾ ਆਰੰਭ ਅਮਲ ਨੂੰ ਧਰਤੀ ਅਤੇ ਸ਼ਬਦ ਨੂੰ ਬੀਜ ਬਣਾਉਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਆਬ ਸਿਮਰਨ ਤੋਂ ਉਪਜੀ ਅੰਦਰਲੀ ਸੁੰਦਰਤਾ ਹੈ; ਇਹ ਸੋਭਾ ਖੇਤ ਨੂੰ ਲਗਾਤਾਰ ਪਾਲਣ ਵਾਲਾ ਜਲ ਬਣਦੀ ਹੈ। ਉੱਦਮੀ ਕਿਸਾਨ ਬਣ ਕੇ ਈਮਾਨ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ। ਮੂੜੇ, ਭਾਵ ਹੇ ਮੂਰਖ, ਦਾ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਹਿੰਦਾ ਹੈ ਕਿ ਕੇਵਲ ਇਸ ਖੇਤੀ ਰਾਹੀਂ ਬਹਿਸ਼ਤ ਅਤੇ ਦੋਜ਼ਖ਼ ਦੀ ਪਛਾਣ ਹੋਵੇਗੀ।
 
 *Source rows: 07U9, SGZF, CTTA. References: original, darpan-24.*
 
@@ -350,9 +351,9 @@ Speaking and listening can pass like air while the mind remains coloured by maya
 
 *Source rows: 6EK5, Y6PF. References: original, darpan-24.*
 
-The closing stanza refers to thirty fasts and five prayers. Sahib Singh reads the concern about the name Satan as the hope that perhaps the label of a bad person might be removed. The observances are counted with that hoped-for change of reputation in view. Guru Nanak Sahib’s concluding direction is to walk the path, with a question about the purpose of accumulated wealth. Observance is examined alongside actual conduct.
+The closing stanza refers to thirty fasts and five prayers. Sahib Singh presents their counting as a display for public reputation: the speaker hopes that perhaps others will see a good Muslim and the bad name will fall away. The criticism therefore concerns observance used for show. Guru Nanak Sahib’s concluding direction is to walk the path, with a question about the purpose of accumulated wealth. Observance is examined alongside actual conduct.
 
-ਅੰਤਲਾ ਬੰਦ ਤੀਹ ਰੋਜ਼ਿਆਂ ਅਤੇ ਪੰਜ ਨਿਮਾਜ਼ਾਂ ਦਾ ਸੰਕੇਤ ਕਰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਸ਼ੈਤਾਨ ਦੇ ਨਾਂ ਵਾਲੀ ਗੱਲ ਨੂੰ ਇਸ ਆਸ ਨਾਲ ਪੜ੍ਹਦੇ ਹਨ ਕਿ ਸ਼ਾਇਦ ਮਾੜੇ ਬੰਦੇ ਦਾ ਨਾਂ ਕੱਟ ਜਾਵੇ। ਧਾਰਮਿਕ ਅਭਿਆਸ ਉਸ ਚੰਗੇ ਨਾਂ ਦੀ ਆਸ ਨਾਲ ਗਿਣੇ ਗਏ ਹਨ। ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦੀ ਅੰਤਲੀ ਸੇਧ ਰਾਹ ਉੱਤੇ ਤੁਰਨ ਦੀ ਹੈ ਅਤੇ ਇਕੱਠੇ ਮਾਲ ਦਾ ਮਨੋਰਥ ਪੁੱਛਦੀ ਹੈ। ਅਭਿਆਸ ਨੂੰ ਅਸਲ ਕਰਣੀ ਦੇ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ।
+ਅੰਤਲਾ ਬੰਦ ਤੀਹ ਰੋਜ਼ਿਆਂ ਅਤੇ ਪੰਜ ਨਿਮਾਜ਼ਾਂ ਦਾ ਸੰਕੇਤ ਕਰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਲੋਕਾਂ ਅੱਗੇ ਧਰਮੀ ਦਿਸਣ ਦਾ ਵਿਖਾਵਾ ਬਣਦੀ ਹੈ: ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਆਸ ਹੈ ਕਿ ਸ਼ਾਇਦ ਲੋਕ ਉਸ ਨੂੰ ਚੰਗਾ ਮੁਸਲਮਾਨ ਮੰਨਣ ਅਤੇ ਮਾੜਾ ਨਾਂ ਲਹਿ ਜਾਵੇ। ਇਸ ਲਈ ਆਲੋਚਨਾ ਦਿਖਾਵੇ ਲਈ ਵਰਤੇ ਧਾਰਮਿਕ ਅਭਿਆਸ ਦੀ ਹੈ। ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦੀ ਅੰਤਲੀ ਸੇਧ ਰਾਹ ਉੱਤੇ ਤੁਰਨ ਦੀ ਹੈ ਅਤੇ ਇਕੱਠੇ ਮਾਲ ਦਾ ਮਨੋਰਥ ਪੁੱਛਦੀ ਹੈ। ਅਭਿਆਸ ਨੂੰ ਅਸਲ ਕਰਣੀ ਦੇ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ।
 
 *Source rows: GAW0, ZSTQ. References: original, darpan-24.*
 
@@ -473,9 +474,9 @@ The rahao addresses the mullah with the repeated reminder of death. It directs f
 
 *Source rows: UFD7, ZLDS. References: original, darpan-24.*
 
-Being a mullah or qazi is connected with knowing the Divine Name. Extensive reading alone cannot make a person remain when the measure is filled. Sahib Singh explains ਭਰੀਐ ਪਾਈ through a water-clock vessel filling and sinking, and relates its full measure to the completion of one’s allotted breaths. The image gives life a limit that learning cannot cancel.
+Only when you know the Divine Name are you truly a mullah, only then a qazi. Sahib Singh understands this knowing as deep communion with the Name. Extensive reading alone cannot make a person remain when the measure is filled. He explains ਭਰੀਐ ਪਾਈ through a water-clock vessel filling and sinking, and relates its full measure to the completion of one’s allotted breaths. The image gives life a limit that learning cannot cancel.
 
-ਮੁੱਲਾਂ ਜਾਂ ਕਾਜ਼ੀ ਹੋਣਾ ਖ਼ੁਦਾ ਦੇ ਨਾਮ ਨੂੰ ਜਾਣਨ ਨਾਲ ਜੋੜਿਆ ਹੈ। ਮਾਪ ਭਰ ਜਾਣ ਉੱਤੇ ਬਹੁਤ ਪੜ੍ਹਿਆ ਹੋਣਾ ਵੀ ਕਿਸੇ ਨੂੰ ਰੋਕ ਨਹੀਂ ਸਕਦਾ। ਸਾਹਿਬ ਸਿੰਘ ਭਰੀਐ ਪਾਈ ਨੂੰ ਭਰ ਕੇ ਡੁੱਬਦੀ ਪਨ-ਘੜੀ ਨਾਲ ਸਮਝਾਉਂਦੇ ਅਤੇ ਉਸ ਦਾ ਮਾਪ ਭਰਨ ਨੂੰ ਸੁਆਸ ਪੂਰੇ ਹੋਣ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਤਸਵੀਰ ਜੀਵਨ ਦੀ ਉਹ ਹੱਦ ਦੱਸਦੀ ਹੈ ਜਿਸ ਨੂੰ ਪੜ੍ਹਾਈ ਮਿਟਾ ਨਹੀਂ ਸਕਦੀ।
+ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਤੂੰ ਤਦੋਂ ਹੀ ਮੁੱਲਾਂ, ਤਦੋਂ ਹੀ ਕਾਜ਼ੀ ਹੈਂ, ਜਦੋਂ ਖ਼ੁਦਾ ਦੇ ਨਾਮ ਨਾਲ ਡੂੰਘੀ ਸਾਂਝ ਬਣੇ। ਮਾਪ ਭਰ ਜਾਣ ਉੱਤੇ ਬਹੁਤ ਪੜ੍ਹਿਆ ਹੋਣਾ ਵੀ ਕਿਸੇ ਨੂੰ ਰੋਕ ਨਹੀਂ ਸਕਦਾ। ਉਹ ਭਰੀਐ ਪਾਈ ਨੂੰ ਭਰ ਕੇ ਡੁੱਬਦੀ ਪਨ-ਘੜੀ ਨਾਲ ਸਮਝਾਉਂਦੇ ਅਤੇ ਉਸ ਦਾ ਮਾਪ ਭਰਨ ਨੂੰ ਸੁਆਸ ਪੂਰੇ ਹੋਣ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਤਸਵੀਰ ਜੀਵਨ ਦੀ ਉਹ ਹੱਦ ਦੱਸਦੀ ਹੈ ਜਿਸ ਨੂੰ ਪੜ੍ਹਾਈ ਮਿਟਾ ਨਹੀਂ ਸਕਦੀ।
 
 *Source rows: WTKU, 5GE7. References: original, darpan-24.*
 

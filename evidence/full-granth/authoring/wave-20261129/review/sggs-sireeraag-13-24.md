@@ -1475,7 +1475,7 @@ The account image does not supply a numerical scoring system for devotion. Its c
 ### Word notes
 
 - **ਗੁਣੀ ਨਿਧਾਨੁ** — Treasury of virtues; the Divine. ਗੁਣਾਂ ਦਾ ਖ਼ਜ਼ਾਨਾ, ਪ੍ਰਭੂ। (row 65LS)
-- **ਸਰਵਰੁ** — Pool; Sahib Singh glosses it as the supreme pool. Reading it here as a cleansing refuge is this lesson’s interpretation of the pool beside the opening image of a mind that does not become wet with Shabad. ਸਰੋਵਰ; ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਸ੍ਰੇਸ਼ਟ ਤਾਲਾਬ ਦੱਸਦੇ ਹਨ। ਇੱਥੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲੇ ਆਸਰੇ ਦਾ ਭਾਵ ਇਸ ਪਾਠ ਦੀ ਪੜ੍ਹਤ ਹੈ, ਜੋ ਸਰੋਵਰ ਨੂੰ ਆਰੰਭ ਦੇ ਸਬਦ ਨਾਲ ਨਾ ਭਿੱਜਣ ਵਾਲੇ ਮਨ ਦੇ ਨਾਲ ਰੱਖਦੀ ਹੈ। (row J5QZ)
+- **ਸਰਵਰੁ** — Pool. Sahib Singh’s word gloss is the supreme pool; his explanation of the refrain identifies the Guru as the pool that purifies the soul and urges the mind to take that refuge. This lesson links that pool with the opening image of a mind that does not become wet with Shabad. ਸਰੋਵਰ। ਸਾਹਿਬ ਸਿੰਘ ਪਦ-ਅਰਥ ਵਿੱਚ ਇਸ ਨੂੰ ਸ੍ਰੇਸ਼ਟ ਤਾਲਾਬ ਆਖਦੇ ਹਨ; ਰਹਾਉ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਗੁਰੂ ਨੂੰ ਆਤਮਾ ਨੂੰ ਪਵਿੱਤਰ ਕਰਨ ਵਾਲਾ ਸਰੋਵਰ ਦੱਸ ਕੇ ਉਸ ਦੀ ਸਰਨ ਪੈਣ ਲਈ ਆਖਦੇ ਹਨ। ਇਹ ਪਾਠ ਉਸ ਸਰੋਵਰ ਨੂੰ ਆਰੰਭ ਦੇ ਸਬਦ ਨਾਲ ਨਾ ਭਿੱਜਣ ਵਾਲੇ ਮਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। (row J5QZ)
 - **ਖੁਲਹਾਨੁ** — Crushing or threshing down in the punitive image. ਚਿੱਤਰ ਵਿੱਚ ਮਾਰ ਕੇ ਭੋਹ ਕਰਨ ਦਾ ਭਾਵ। (row 332L)
 
 ### Reflection — separate from scripture
