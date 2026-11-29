@@ -4,12 +4,14 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import http from 'node:http';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const output=path.join(root,'evidence/yoga-library-integration/browser-links');
-const report={startedAt:new Date().toISOString(),checks:[],errors:[],externalRequests:[],limitations:['Desktop Chromium with 390px viewport. No physical iPhone, Safari or VoiceOver acceptance.']};
+const inputs=['breathing.html','css/breathing.css','js/breathing-practices.js','js/breathing-core.js','js/breathing.js','meditation.html','css/meditation.css','js/meditation.js','tests/yoga-guide-links-browser.mjs'];
+const report={startedAt:new Date().toISOString(),checks:[],errors:[],externalRequests:[],inputHashes:{},limitations:['Desktop Chromium with 390px viewport. No physical iPhone, Safari or VoiceOver acceptance.','Wake Lock is instrumented with a synthetic API before navigation. This checks when the controller requests/releases it, not physical screen-sleep behavior.']};
 const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.mjs':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png'};
 let browser;
 const server=http.createServer(async(req,res)=>{
@@ -24,15 +26,30 @@ await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const origin='http://127.0.0.1:'+server.address().port;
 async function check(name,fn){try{await fn();report.checks.push({name,status:'PASS'});}catch(error){report.checks.push({name,status:'FAIL',error:error.stack||String(error)});}}
 try{
+ for(const name of inputs)report.inputHashes[name]=createHash('sha256').update(await fs.readFile(path.join(root,name))).digest('hex');
  browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
  report.browser=browser.version();
  const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
+ await context.addInitScript(()=>{
+  // A checked preference is not an active wake-lock request. Observe the
+  // controller's calls without acquiring a device capability during this test.
+  window.__guideWakeAudit={requests:[],active:0,releases:0};
+  Object.defineProperty(navigator,'wakeLock',{configurable:true,value:{
+   request:async type=>{
+    const audit=window.__guideWakeAudit;
+    audit.requests.push(type);audit.active++;
+    return {released:false,release:async function(){
+     if(!this.released){this.released=true;audit.active--;audit.releases++;}
+    }};
+   }
+  }});
+ });
  context.on('request',req=>{if(new URL(req.url()).origin!==origin)report.externalRequests.push(req.url());});
  const page=await context.newPage();page.setDefaultTimeout(8000);
  page.on('pageerror',error=>report.errors.push(error.message));
  const selected=()=>page.locator('#pacer-stage').getAttribute('data-pattern');
  async function open(query){await page.goto(origin+'/breathing.html?'+query);await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);}
- async function ready(id,lang='en'){
+ async function ready(id,lang='en',{wakeRequests=0}={}){
   assert.equal(await selected(),id);
   assert.equal(await page.locator('#breathing-pattern').inputValue(),id);
   assert.equal(await page.locator('html').getAttribute('lang'),lang);
@@ -41,7 +58,8 @@ try{
   assert.equal(await page.locator('#breathing-stop').isVisible(),false);
   assert.equal(await page.locator('#soft-tones').isChecked(),false);
   assert.equal(await page.locator('#gentle-vibration').isChecked(),false);
-  assert.equal(await page.locator('#keep-awake').isChecked(),false);
+  assert.equal(await page.locator('#keep-awake').isChecked(),true,'The existing checked screen-awake preference is preserved.');
+  assert.deepEqual(await page.evaluate(()=>window.__guideWakeAudit),{requests:Array(wakeRequests).fill('screen'),active:0,releases:wakeRequests},'A ready guide holds no wake lock; following a link never requests one.');
  }
  for(const lang of ['en','pa'])for(const id of ['belly-breathing','even','longer-exhale','box','find-your-pace','cyclic-sigh','alternate-nostril','humming']){
   await check(id+' link opens deliberately in '+lang,async()=>{
@@ -62,7 +80,8 @@ try{
   await page.locator('#skip-holds').click();await ready('even');
   await page.locator('#breathing-start').click();
   assert.equal(await page.locator('#pacer-stage').getAttribute('data-state'),'running');
-  await page.locator('#breathing-stop').click();await ready('even');
+  assert.deepEqual(await page.evaluate(()=>window.__guideWakeAudit),{requests:['screen'],active:1,releases:0},'The checked preference requests a screen wake lock only after explicit Start.');
+  await page.locator('#breathing-stop').click();await ready('even','en',{wakeRequests:1});
  });
  await check('Language switch updates the return link and does not start a guide',async()=>{
   await open('practice=humming');await page.locator('#breathing-language').selectOption('pa');await ready('humming','pa');

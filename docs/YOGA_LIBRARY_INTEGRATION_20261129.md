@@ -67,6 +67,24 @@ node tests/library-script-integrity-offline.mjs
 
 `CHROMIUM_PATH` may name an installed test browser. Browser reports identify the actual engine and limitations. Desktop Chromium with narrow viewports does not constitute physical iPhone, Safari or VoiceOver acceptance. Reports for this candidate belong under `evidence/yoga-library-integration/`; inherited evidence is preserved.
 
+### Recorded result
+
+The application source at `5a8b50c2c43ce9e474848075527fdd4f09429fa6` passed the following checks. Later evidence commits record the browser results and correct a test assumption; they do not change application behavior.
+
+| Verification | Result |
+| --- | --- |
+| Bilingual content and mutation contracts | 15 / 15 |
+| Integration, preservation, script integrity and inherited content/core tests | 130 / 130 |
+| Service-worker simulation assertions | 9 / 9 |
+| New library browser scenarios, including all 87 cards in both languages at 320 px | 10 / 10 |
+| Guide links, deliberate start, language, and synthetic wake-lock checks | 25 / 25 |
+| Existing breathing-room browser regression scenarios | 106 / 106 |
+| Actual desktop service-worker and offline browser scenarios | 8 / 8 |
+
+Browser runs used Chromium `151.0.7922.34` on the authorized Mac, in fresh test contexts with synthetic state. The new UI was visually inspected in desktop and Punjabi phone-sized screenshots. The offline run exercised rejected corrupt/missing updates, retained prior caches and synthetic learning, explicit activation, and offline Yoga navigation.
+
+The first guide-link run failed because its new test assumed the inherited screen-awake preference was unchecked. The application had always shown that preference checked. The corrected test preserves the preference and measures actual behavior: zero wake-lock requests on link opening and one request after explicit Start, released after Stop. The initial failed report is retained alongside the passing final report. No application change was made to satisfy that correction.
+
 ## Rollback and review handoff
 
 The parent branch and production deployment have not been changed by this source candidate. Discarding the branch removes the proposed library integration. Do not republish the candidate service worker into a live origin as a rollback experiment.

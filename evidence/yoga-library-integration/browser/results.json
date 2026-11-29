@@ -1,0 +1,70 @@
+{
+  "startedAt": "2026-11-29T22:48:20.784Z",
+  "checks": [
+    {
+      "name": "English and Punjabi, every section and expanded card remain within a 320px viewport",
+      "status": "PASS"
+    },
+    {
+      "name": "Cautions precede instructions; read-only cards offer no practice or guide; hold badges are explicit",
+      "status": "PASS"
+    },
+    {
+      "name": "Search, empty results, category and no-intentional-holds filters work in both languages",
+      "status": "PASS"
+    },
+    {
+      "name": "Deep links, keyboard expansion, related entries and history navigation work",
+      "status": "PASS"
+    },
+    {
+      "name": "Routines expose component cautions, source evidence, and linked practice navigation",
+      "status": "PASS"
+    },
+    {
+      "name": "Matching guide links preserve language and never add autoplay requests",
+      "status": "PASS"
+    },
+    {
+      "name": "Book coverage exposes pending source pages and stays navigable",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid and malformed entry links leave the library usable",
+      "status": "PASS"
+    },
+    {
+      "name": "Desktop, phone, Punjabi and dark reduced-motion previews render",
+      "status": "PASS"
+    },
+    {
+      "name": "No unexpected runtime failures or external requests",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "evidence/yoga-library-integration/browser/desktop-library.png",
+    "evidence/yoga-library-integration/browser/phone-english.png",
+    "evidence/yoga-library-integration/browser/phone-punjabi.png",
+    "evidence/yoga-library-integration/browser/phone-chair-cautions.png",
+    "evidence/yoga-library-integration/browser/phone-dark-practice.png"
+  ],
+  "runtimeErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "inputHashes": {
+    "yoga-library.html": "f977b10d33cef383fffa844e3e76aa072b1692ba5d81d6b20b1bea0443f79857",
+    "css/yoga-library.css": "b943823f1cf0cd62f984c66f7769bd54d05b355864fe138a6f350600c404c3a7",
+    "js/yoga-library.js": "b254c4aca4aa2f69829e36eb145c9d57b5e3ebe75aa60cad289aacd29a776384",
+    "js/yoga-library-data.js": "e7551f28bbc643f3a1fa04210f4e3d579361d133b3982ec1e721a4bdfb4fa5cb",
+    "tests/yoga-library-browser.mjs": "38ec6581a66ab35a3000d4e663706d94f6717d0f2db981df068168b97bdb5ad2"
+  },
+  "limitations": [
+    "Desktop Chromium with narrow viewport emulation. No physical iPhone, Safari, VoiceOver, or clinical acceptance.",
+    "Source links are verified as rendered citations; this suite does not fetch remote sources or establish their continued availability.",
+    "No real reflections, saved learning, account data, or production service worker are used."
+  ],
+  "browser": "151.0.7922.34",
+  "finishedAt": "2026-11-29T22:48:23.408Z",
+  "status": "PASS"
+}

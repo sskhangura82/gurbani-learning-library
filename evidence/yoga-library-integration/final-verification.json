@@ -1,0 +1,52 @@
+{
+  "schema": "glp.yoga-final-verification.v1",
+  "sourceCheckpoint": "5a8b50c2c43ce9e474848075527fdd4f09429fa6",
+  "parent": "ab0a0d0ff56dee9a34b38d55da6fc414b2153406",
+  "verifiedAtUTC": "2026-11-29T22:54:26.446172+00:00",
+  "status": "PASS",
+  "contentContractTests": 15,
+  "inheritedAndIntegrationNodeTests": 130,
+  "workerSimulationAssertions": 9,
+  "browserScenarios": 149,
+  "browserReports": [
+    {
+      "report": "evidence/yoga-library-integration/browser/results.json",
+      "sha256": "ac787ec91225361210302bfd3c406335ac246160b71042c997b6326d7300cae9",
+      "passed": 10,
+      "failed": 0,
+      "boundInputFiles": 5
+    },
+    {
+      "report": "evidence/yoga-library-integration/browser-links/report.json",
+      "sha256": "706748200025b59f3f0b7cc5c1a619feb2f194590e43784929397d1a5a80100a",
+      "passed": 25,
+      "failed": 0,
+      "boundInputFiles": 9
+    },
+    {
+      "report": "evidence/yoga-library-integration/breathing/report.json",
+      "sha256": "38e03de681a7358bdac8d6d3da990b5daa6d53899a95cdb7f3587b262cbb0d89",
+      "passed": 106,
+      "failed": 0,
+      "boundInputFiles": 18
+    },
+    {
+      "report": "evidence/yoga-library-integration/library-offline/2026-11-29T22-48-36-993Z/report.json",
+      "sha256": "a29c794496b3d27281fa60c77551cb172199e06be0d298e6e981063fa05b8aca",
+      "passed": 8,
+      "failed": 0,
+      "boundInputFiles": 0
+    }
+  ],
+  "scopeSha256": "7cf16ecddaab3f26b69f291e924b2eea8084a1d498a4a3df94b3e45a9545e914",
+  "limitations": [
+    "Builder verification, not independent approval.",
+    "Desktop Chromium 151.0.7922.34 on macOS with synthetic state; physical iPhone, Safari, VoiceOver and physical airplane-mode acceptance not performed.",
+    "Targeted evidence corrections; not independent verification of every research reference or clinical clearance.",
+    "Full 37-exercise book coverage remains unverified."
+  ],
+  "notes": [
+    "The initial guide-link test had an incorrect unchecked-screen-awake preference assumption; the corrected test preserves the baseline preference and verifies actual wake-lock requests. Its initial report is preserved.",
+    "Application bytes did not change during browser verification; final evidence commit changes only the guide-link test, documentation and evidence."
+  ]
+}
