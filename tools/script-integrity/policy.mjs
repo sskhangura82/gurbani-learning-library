@@ -1,5 +1,6 @@
 // Frozen against the combined reviewed-input baseline; edits require explicit review.
 import {READER_SCRIPT_POLICY} from '../refresh-reader-sri.mjs';
+import {PSYCHOLOGY_HTML} from '../psychology-inventory.mjs';
 
 export const BASELINE_COMMIT='44401e35690322fb3dbc29c443bff86d73279fcb';
 export const TOOL_VERSIONS=Object.freeze({esbuild:'0.28.2',acorn:'8.19.0'});
@@ -348,7 +349,7 @@ const nonreaders=[
   {page:'collections/dasam/index.html',scripts:[]},
   {page:'collections/dasam/read.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},
   {page:'collections/sggs/index.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},
-  {page:'psychology/index.html',scripts:[]},
+  ...PSYCHOLOGY_HTML.map(page=>({page,scripts:[classic('room.js',true)]})),
   {page:'psychology/intellectual-humility.html',scripts:[]},
   {page:'psychology/attention.html',scripts:[]},
   {page:'psychology/emotion-regulation.html',scripts:[]},

@@ -10,6 +10,7 @@ import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
+import {PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
 import {meditationRoomScope,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';
 import {meditationReviewR2Scope,MEDITATION_REVIEW_R2_ADDITIONS} from './helpers/meditation-review-r2-scope.mjs';
 
@@ -20,6 +21,7 @@ const stamp=new Date().toISOString().replace(/[:.]/g,'-');
 const out=path.join(root,'evidence/library-script-integrity/offline',stamp);
 const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const additions=[
+ ...PSYCHOLOGY_ASSETS.map(name=>'./'+name),
  './library/app.bundle.mjs','./articles/app.bundle.mjs',
  './library/complete-passages.json','./library/passage-contracts.mjs','./library/passages.mjs',
  './library/passage-ui.mjs','./library/search.mjs','./library/kinds.mjs',

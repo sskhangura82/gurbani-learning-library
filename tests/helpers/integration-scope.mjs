@@ -7,6 +7,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {psychologyRoomScope} from './psychology-room-scope.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const INTEGRATION_BASE = '68f47ffba4782271651716c71a97bc1825f96f48';
@@ -149,6 +150,10 @@ const historicalRecord = name => name.startsWith('evidence/')
   && /(?:scope\.json|source-verification\.json)$/.test(name);
 
 export async function integrationScope({readFile = read, listFiles = files} = {}) {
+  // The new room must pass its real current-byte boundary before old review views.
+  const room = await psychologyRoomScope({readFile, listFiles});
+  readFile = room.readFile;
+  listFiles = () => room.files;
   const expected = unionPlan(), reads = new Map();
   const current = name => {
     if (!reads.has(name)) reads.set(name, Promise.resolve().then(() => readFile(name)).then(value => Buffer.from(value)));

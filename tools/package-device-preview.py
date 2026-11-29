@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA6 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA8 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
-    --guide tools/preview/guide.template --allow-uncommitted
+    --guide tools/preview/guide.template --local-preview --allow-uncommitted
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
     --guide tools/preview/guide.template --replace-generated
 
@@ -19,22 +19,26 @@ from datetime import datetime, timezone
 import hashlib
 from html import escape
 from html.parser import HTMLParser
+import importlib.util
 import json
 import os
 from pathlib import Path, PurePosixPath
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 from urllib.parse import unquote, urljoin, urlparse
 
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "c9aac7334836f96d698588ba3e85c940ae03d110"
-BRANCH = "preview/qa6-quiet-home-20261128"
-PACKAGE_MARKER = "glp001-qa6-static-runtime-v2"
+PREDECESSOR = "2b487acee138b6e19634dac7f3924f58f67fc4ec"
+BRANCH = "preview/qa8-psychology-room-20261128"
+PACKAGE_MARKER = "glp001-qa8-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
+    "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
     "PR76_source_learning_and_psychology": "cfded3e2186c1f6e325d135f1fa62da1f03d34bb",
     "PR78_listen_along_B1_L6_repairs": "dee066bf1e89bc3f0e0f88a52ceaae3c11b5dcfb",
@@ -64,8 +68,15 @@ PRIVATE_RUNTIME_FILES = {
     "private-library/index.html", "private-library/private-library.css",
     "private-library/app.mjs", "private-library/collection.enc.json",
 }
-QA_ASSETS = {"./preview.html", "./welcome.html", "./qa-banner.css", "./qa-build.json",
-             "./qa-home.css", "./qa-home.js"}
+ENTRANCES = {"start.html", "welcome.html", "preview.html"}
+CSP_APPEARANCE_ONLY_PAGES = {
+    "collections/dasam/index.html", "psychology/attention.html",
+    "psychology/emotion-regulation.html", "psychology/intellectual-humility.html",
+    "practice-sources.html", "gurmat-breath.html",
+}
+QA_ASSETS = {"./" + name for name in ENTRANCES} | {
+    "./qa-banner.css", "./qa-build.json", "./qa-home.css", "./qa-home.js",
+    "./qa-appearance.css", "./qa-appearance.js"}
 EXPECTED_RE = re.compile(r"const EXPECTED=(\{[^\n]+\});")
 VERSION_RE = re.compile(r'const VERSION="[^"]+";')
 
@@ -108,7 +119,19 @@ def file_map(root: Path) -> dict[str, str]:
             and p.name != "qa-verification.json"}
 
 
-def guard_output(output: Path, replace_generated: bool) -> None:
+def guard_output(output: Path, replace_generated: bool, local_preview: bool = False) -> None:
+    require(output.is_dir() and not output.is_symlink(), "Output must be an ordinary directory.")
+    if local_preview:
+        require(not (output / ".git").exists(), "Local preview must not replace a Git checkout.")
+        if not any(output.iterdir()):
+            return
+        require(replace_generated, "Nonempty local preview requires --replace-generated.")
+        receipt = json.loads((output / "qa-verification.json").read_text())
+        require(receipt.get("packageMarker") == PACKAGE_MARKER and receipt.get("localPreviewOnly") is True,
+                "Refusing to replace a folder not created by this local QA8 packager.")
+        require(receipt["publishedFilesSha256"] == file_map(output),
+                "Local preview was edited after packaging; preserve those edits first.")
+        return
     require((output / ".git").exists(), "Output must be an isolated QA Git clone.")
     remote = git_text(output, "remote", "get-url", "origin").removesuffix(".git")
     require(remote in {"https://github.com/" + QA_REPOSITORY,
@@ -122,7 +145,7 @@ def guard_output(output: Path, replace_generated: bool) -> None:
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA6 packager.")
+            "Refusing to replace files not created by this QA8 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -186,24 +209,110 @@ def validate_html(root: Path) -> dict[str, int]:
     return {"htmlPages": pages, "localReferencesVerified": references, "scriptPinsVerified": pins}
 
 
-def overlay_html(text: str, relative: str, date_label: str) -> str:
+def pin_local_scripts(text: str, relative: str, root: Path) -> str:
+    """Pin the final staged bytes, preserving each existing digest algorithm."""
+    def pin(match: re.Match) -> str:
+        tag = match[0]
+        parsed = References()
+        parsed.feed(tag)
+        if not parsed.scripts:
+            return tag
+        script = parsed.scripts[0]
+        target = local_target(root, relative, script["src"])
+        if target is None:
+            return tag
+        require(target.is_file(), "Missing script while pinning: " + relative + ": " + script["src"])
+        algorithms = [p.split("-", 1)[0] for p in script.get("integrity", "sha384-").split()]
+        require(all(a in {"sha256", "sha384", "sha512"} for a in algorithms), "Unknown script digest.")
+        integrity = " ".join(a + "-" + base64.b64encode(hashlib.new(a, target.read_bytes()).digest()).decode()
+                             for a in algorithms)
+        if "integrity" in script:
+            tag = re.sub(r'\bintegrity\s*=\s*(["\']).*?\1', 'integrity="' + integrity + '"', tag, count=1)
+        else:
+            tag = tag[:-1] + ' integrity="' + integrity + '">'
+        if "crossorigin" not in script:
+            tag = tag[:-1] + ' crossorigin="anonymous">'
+        return tag
+    return re.sub(r"<script\b[^>]*>", pin, text, flags=re.I)
+
+
+def latest_home_card(latest: dict) -> str:
+    if latest["latest"] is None:
+        return ('<a class="hukam-card" href="hukamnama/index.html"><span class="section-kicker">DAILY GURBANI</span>'
+                '<h2>Daily Hukamnama</h2><p>Check the dated reading’s availability.</p>'
+                '<span class="feature-link">Open Daily Hukamnama</span></a>')
+    return ('<a class="hukam-card" href="hukamnama/index.html?date=' + escape(latest["latest"], quote=True) + '">'
+            '<span class="section-kicker">LATEST VERIFIED READING</span><h2>Daily Hukamnama</h2><p>'
+            + escape(latest["displayLabel"]) + ' · Sri Harmandir Sahib</p>'
+            '<span class="feature-link">Read the latest verified Hukamnama</span></a>')
+
+
+def overlay_html(text: str, relative: str, appearance: object, latest: dict,
+                 appearance_digest: str | None = None) -> str:
     up = "../" * (len(PurePosixPath(relative).parts) - 1)
+    family = appearance.appearance_page(relative)
+    # frame-ancestors cannot be enforced by a meta CSP. Preserve every effective
+    # directive while removing only this ignored directive and its console warning.
+    def clean_meta(match: re.Match) -> str:
+        tag = re.sub(r"frame-ancestors\s+'none'\s*;?\s*", "", match[0], flags=re.I)
+        if relative in CSP_APPEARANCE_ONLY_PAGES:
+            require(appearance_digest is not None and re.fullmatch(r"sha384-[A-Za-z0-9+/]{64}", appearance_digest),
+                    "Restricted page requires the exact appearance script digest.")
+            content = re.search(r'\bcontent=(["\'])(.*?)\1', tag, re.I)
+            require(content is not None, "Missing CSP content: " + relative)
+            directives = [item.strip() for item in content[2].split(";") if item.strip()]
+            scripts = [item for item in directives if item.split()[0] == "script-src"]
+            require(scripts in [[], ["script-src 'none'"]], "Restricted page script policy changed: " + relative)
+            require(scripts or "default-src 'none'" in directives,
+                    "Unexpected static page default policy: " + relative)
+            if scripts:
+                directives.remove(scripts[0])
+            directives.append("script-src '" + appearance_digest + "'")
+            tag = tag[:content.start(2)] + "; ".join(directives) + tag[content.end(2):]
+        return tag
+    text = re.sub(r'<meta\b[^>]*http-equiv=["\']Content-Security-Policy["\'][^>]*>', clean_meta, text, flags=re.I)
+    if family is not None:
+        text, count = re.subn(r"<html\b", '<html data-preview-page="' + family + '"', text, count=1, flags=re.I)
+        require(count == 1, "Missing HTML root: " + relative)
+        # The CSP appears before this synchronous script; styles follow it, so
+        # the saved appearance is available before the page can first paint.
+        first_style = re.search(r'<script\b|<link\b[^>]*\brel=["\']stylesheet["\']', text, re.I)
+        require(first_style is not None, "Missing early appearance anchor: " + relative)
+        csp = re.search(r'<meta\b[^>]*http-equiv=["\']Content-Security-Policy["\'][^>]*>', text, re.I)
+        require(csp is not None and csp.end() < first_style.start(), "CSP must precede the appearance script: " + relative)
+        script = '<script src="' + up + 'qa-appearance.js"></script>\n'
+        text = text[:first_style.start()] + script + text[first_style.start():]
     head = re.search(r"</head\s*>", text, re.I)
     require(head is not None, f"Missing HTML head: {relative}")
     additions = '<link rel="stylesheet" href="' + up + 'qa-banner.css">\n'
+    if family is not None:
+        additions += '<link rel="stylesheet" href="' + up + 'qa-appearance.css">\n'
     if not re.search(r'<meta\b[^>]*\bname=["\']robots["\']', text, re.I):
         additions += '<meta name="robots" content="noindex,nofollow">\n'
     text = text[:head.start()] + additions + text[head.start():]
     text, count = re.subn(r"(<title\b[^>]*>)(.*?)(</title>)",
-                         lambda m: m[1] + ("" if "Preview 6" in m[2] else "Preview 6 · ") + m[2] + m[3],
+                         lambda m: m[1] + ("" if "Preview 8" in m[2] else "Preview 8 · ") + m[2] + m[3],
                          text, count=1, flags=re.I | re.S)
     require(count == 1, f"Missing HTML title: {relative}")
     body = re.search(r"<body\b[^>]*>", text, re.I)
     require(body is not None, f"Missing HTML body: {relative}")
+    toggle = ('<button type="button" data-preview-appearance-toggle '
+              'aria-label="Switch to Day appearance" aria-pressed="true">☀ Day</button>') \
+        if family is not None and not appearance.appearance_has_native_control(relative) else ""
     banner = ('\n<aside class="glp-qa-banner" role="note" aria-label="Isolated development preview">'
-              '<a href="' + up + 'welcome.html#preview-details">Test preview · Details &amp; updates</a>'
-              '</aside>\n')
-    return text[:body.end()] + banner + text[body.end():]
+              '<a href="' + up + 'start.html#preview-details">Test preview · Details &amp; updates</a>'
+              + toggle + '</aside>\n')
+    text = text[:body.end()] + banner + text[body.end():]
+    if relative == "hukamnama/index.html" and latest["latest"] is not None:
+        marker = '<details id="date-controls"'
+        require(text.count(marker) == 1, "Daily date controls anchor changed.")
+        card = ('<aside class="preview-latest-hukamnama no-print" aria-label="Latest verified Hukamnama">'
+                '<p>Latest verified reading</p><a href="index.html?date=' + escape(latest["latest"], quote=True)
+                + '">Read ' + escape(latest["displayLabel"]) + '</a>'
+                '<p>This is the latest verified reading in this preview. Today’s availability is checked separately.</p>'
+                '</aside>\n  ')
+        text = text.replace(marker, card + marker, 1)
+    return text
 
 
 def main() -> None:
@@ -213,13 +322,23 @@ def main() -> None:
     parser.add_argument("--guide", type=Path, required=True)
     parser.add_argument("--allow-uncommitted", action="store_true")
     parser.add_argument("--replace-generated", action="store_true")
+    parser.add_argument("--local-preview", action="store_true",
+                        help="Prepare a disposable local folder, never a publishable Git checkout.")
     args = parser.parse_args()
     source, output, guide = args.source.resolve(), args.output.resolve(), args.guide.resolve()
-    require(source != output and not output.is_relative_to(source), "Output must be separate from source.")
+    require(source != output and not output.is_relative_to(source) and not source.is_relative_to(output),
+            "Output must be separate from source.")
+    require(not args.output.is_symlink(), "Output may not be a symbolic link.")
+    require(not args.allow_uncommitted or args.local_preview,
+            "Uncommitted snapshots are for local preview only; publication requires committed source.")
     require(guide.is_file(), "Preview guide is not ready.")
+    require(guide == source / "tools/preview/guide.template", "Use the source-owned preview guide.")
     if not output.exists():
-        subprocess.run(["git", "clone", "https://github.com/" + QA_REPOSITORY + ".git", str(output)], check=True)
-    guard_output(output, args.replace_generated)
+        if args.local_preview:
+            output.mkdir(parents=True)
+        else:
+            subprocess.run(["git", "clone", "https://github.com/" + QA_REPOSITORY + ".git", str(output)], check=True)
+    guard_output(output, args.replace_generated, args.local_preview)
     tracked = git(source, "ls-files", "-z").stdout.decode().split("\0")
     names = sorted(set(name for name in tracked if name and included(name)))
     require(ROOT_FILES.issubset(names), "An expected root runtime file is missing.")
@@ -230,6 +349,24 @@ def main() -> None:
     dirty_runtime = sorted(changed.intersection(names))
     require(args.allow_uncommitted or not dirty_runtime,
             "Runtime files are uncommitted; use explicit provisional mode for local QA only.")
+    if not args.allow_uncommitted:
+        require(not git_text(source, "status", "--porcelain=v1", "--untracked-files=all", "--",
+                             "tools/package-device-preview.py", "tools/preview"),
+                "Preview packaging tools must be committed before publication.")
+    preview_sources = source / "tools/preview"
+    helper = preview_sources / "latest-hukamnama.mjs"
+    require(helper.is_file() and not helper.is_symlink(), "Missing latest verified reading helper.")
+    sys.dont_write_bytecode = True
+    spec = importlib.util.spec_from_file_location("preview_appearance", preview_sources / "appearance_overlay.py")
+    require(spec is not None and spec.loader is not None, "Missing bounded appearance adapter.")
+    appearance = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(appearance)
+    packaging_inputs = {"tools/package-device-preview.py": sha(Path(__file__).read_bytes())}
+    for filename in ["guide.template", "banner.css", "home.css", "home.js", "appearance.js",
+                     "appearance.css", "appearance_overlay.py", "psychology-pages.json", "latest-hukamnama.mjs", "routes.json"]:
+        asset = preview_sources / filename
+        require(asset.is_file() and not asset.is_symlink(), "Missing ordinary packaging input: " + filename)
+        packaging_inputs["tools/preview/" + filename] = sha(asset.read_bytes())
     source_head = git_text(source, "rev-parse", "HEAD")
     ancestor_checks = {name: git(source, "merge-base", "--is-ancestor", commit, source_head,
                                 check=False).returncode == 0
@@ -238,9 +375,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa6-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa8-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa6-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa8-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -257,15 +394,36 @@ def main() -> None:
         require(re.search(r"export\s+const\s+YOUTUBE_DATA_API_KEY\s*=\s*(['\"])\1\s*;",
                           (stage / "collections/source-reader/read-along-config.mjs").read_text()),
                 "YouTube configuration changed; revise the guide and availability metadata before packaging.")
-        preview_sources = source / "tools/preview"
+        # Verify exactly what will be shipped, not additional untracked local
+        # event files that could otherwise produce a link to an absent date.
+        latest_run = subprocess.run(["node", str(helper), "--source", str(stage)], check=True,
+                                    stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+        latest = json.loads(latest_run.stdout)
+        require(latest.get("schema") == "glp.preview-latest-hukamnama.v1", "Unknown verified reading result.")
         for origin, destination in [("banner.css", "qa-banner.css"), ("home.css", "qa-home.css"),
-                                    ("home.js", "qa-home.js")]:
+                                    ("home.js", "qa-home.js"), ("appearance.js", "qa-appearance.js"),
+                                    ("appearance.css", "qa-appearance.css")]:
             asset = preview_sources / origin
             require(asset.is_file() and not asset.is_symlink(), "Missing preview source: " + origin)
             (stage / destination).write_bytes(asset.read_bytes())
-        # A fresh path can load through an older cache-first worker without deleting saved data.
-        for entrance in ["preview.html", "welcome.html"]:
-            (stage / entrance).write_bytes(guide.read_bytes())
+        presentation_transformations = []
+        for relative in appearance.TRANSFORMED_FILES:
+            original = (stage / relative).read_bytes()
+            adapted = appearance.apply_theme_overlay(relative, original)
+            (stage / relative).write_bytes(adapted)
+            presentation_transformations.append({"path": relative, "sourceSha256": sha(original),
+                                                 "previewSha256": sha(adapted)})
+        # A fresh path can load through an older cache-first worker. The existing
+        # update control offers safe activation without deleting saved learning.
+        entrance_text = guide.read_text()
+        for marker, replacement in {
+            "<!--GLP_LATEST_HUKAMNAMA-->": latest_home_card(latest),
+            "<!--GLP_LATEST_INLINE-->": (escape(latest["displayLabel"]) if latest["latest"] else "not yet available"),
+        }.items():
+            require(entrance_text.count(marker) == 1, "Missing unique guide placeholder: " + marker)
+            entrance_text = entrance_text.replace(marker, replacement, 1)
+        for entrance in sorted(ENTRANCES):
+            (stage / entrance).write_text(entrance_text)
         (stage / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
         (stage / ".nojekyll").touch()
         manifest_path = stage / "manifest.webmanifest"
@@ -275,33 +433,38 @@ def main() -> None:
         manifest.update(name="Gurbani Learning Library — Test", short_name="Gurbani Test")
         write_json(manifest_path, manifest)
         html_adaptations = []
+        appearance_digest = "sha384-" + base64.b64encode(hashlib.sha384((stage / "qa-appearance.js").read_bytes()).digest()).decode()
         for page in sorted(stage.rglob("*.html")):
             name = page.relative_to(stage).as_posix()
             original = page.read_bytes()
             text = original.decode()
-            if name in {"preview.html", "welcome.html"}:
-                for script in ["qa-home.js", "js/pwa.js"]:
-                    digest = base64.b64encode(hashlib.sha256((stage / script).read_bytes()).digest()).decode()
-                    pattern = r'<script\b[^>]*\bsrc=["\'](?:\./)?' + re.escape(script) + r'["\'][^>]*>\s*</script>'
-                    replacement = '<script src="' + script + '" integrity="sha256-' + digest + '" crossorigin="anonymous"></script>'
-                    text, count = re.subn(pattern, replacement, text, count=1, flags=re.I)
-                    require(count == 1, "Preview script missing: " + script)
+            if name in ENTRANCES:
                 for control in ["offline-status", "check-update", "apply-update"]:
-                    require(re.search(r'\bid=["\']' + control + r'["\']', text), "Guide update control missing: " + control)
-            text = overlay_html(text, name, now.strftime("%d %b %Y"))
+                    require(len(re.findall(r'\bid=["\']' + control + r'["\']', text)) == 1,
+                            "Guide update control missing or duplicated: " + control)
+            text = overlay_html(text, name, appearance, latest, appearance_digest)
+            text = pin_local_scripts(text, name, stage)
+            if appearance.appearance_page(name) is not None:
+                parsed = References()
+                parsed.feed(text)
+                require(parsed.scripts[0]["src"].endswith("qa-appearance.js"),
+                        "Shared appearance must precede every native script: " + name)
             page.write_text(text)
             html_adaptations.append({"path": name, "sourceSha256": sha(original), "previewSha256": sha(page.read_bytes())})
         source_worker = (source / "sw.js").read_text()
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(len(expected_source) == 139, "Expected the reviewed 139-asset integrated offline inventory.")
+        require(len(expected_source) == 284, "Expected the 139 inherited and 145 new Psychology Room offline assets.")
+        psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
+        require(psychology_catalog["lessonCount"] == 61 and len(psychology_catalog["pages"]) == 144,
+                "The complete bilingual Psychology Room is required.")
         offline_names = sorted(set(expected_source) | QA_ASSETS)
         for name in offline_names:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa6-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa8-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -309,16 +472,23 @@ def main() -> None:
             "componentHeads": COMPONENT_HEADS, "componentHeadsAreAncestors": ancestor_checks,
             "previousQaCommit": PREDECESSOR, "cacheVersion": cache_version,
             "sourceRuntimeDigest": sha(json.dumps(source_hashes, sort_keys=True, separators=(",", ":")).encode()),
-            "publicPreviewUrl": QA_URL, "phoneGuide": "welcome.html", "previousGuideAlias": "preview.html",
+            "publicPreviewUrl": QA_URL, "phoneGuide": "start.html", "previousGuideAlias": "preview.html",
+            "guideAliases": ["welcome.html", "preview.html"],
             "previewEntrance": "quiet-home", "newVisitorAppearance": "amrit",
+            "previewAppearanceShared": True, "sharedAppearanceKey": "glp001.home.theme",
+            "presentationAdapterBaseline": appearance.APPEARANCE_BASELINE,
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
             "meditationAndBreathingIncluded": True, "gurmatBreathStudyIncluded": True,
+            "psychologyRoomIncluded": True, "psychologyNewLessons": 61,
+            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 144,
+            "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
-            "dailyDatedReaderIncluded": True, "dailyAvailableDates": ["2026-11-27"],
+            "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
+            "latestVerifiedHukamnama": latest["latest"],
             "automaticDailyPublisherEnabled": False, "physicalIphoneAcceptance": "NOT_RECORDED",
             "physicalIpadAcceptance": "NOT_RECORDED", "familySiteRelease": False,
-            "previewAuthorization": "Founder requested the integrated phone/iPad preview and a return to the quiet navy-and-gold entrance, 28 November 2026.",
+            "previewAuthorization": "Founder requested the complete Psychology Room, preserving the current visible collection entrances, shared appearance and latest verified Hukamnama in the isolated phone/iPad preview, 28 November 2026.",
         }
         write_json(stage / "qa-build.json", build)
         expected = {}
@@ -334,22 +504,36 @@ def main() -> None:
                 "QA packaging changed service-worker behavior.")
         (stage / "sw.js").write_text(worker)
         report = validate_html(stage)
-        immutable = [name for name in names if not name.endswith(".html") and name not in {"manifest.webmanifest", "sw.js"}]
+        nonhtml = [name for name in names if not name.endswith(".html") and name not in {"manifest.webmanifest", "sw.js"}]
+        immutable = [name for name in nonhtml if name not in appearance.TRANSFORMED_FILES]
         require(all(sha((stage / name).read_bytes()) == source_hashes[name] for name in immutable),
                 "An application, scripture, teaching, data or ciphertext byte changed during packaging.")
+        require(all((stage / name).read_bytes() == appearance.apply_theme_overlay(name, (source / name).read_bytes())
+                    for name in nonhtml), "A non-HTML change exceeds the exact declared presentation transforms.")
         require(all(sha((source / name).read_bytes()) == digest for name, digest in source_hashes.items()),
                 "Source changed while it was being packaged; rerun against a stable snapshot.")
+        require(all(sha((source / name).read_bytes()) == digest for name, digest in packaging_inputs.items()),
+                "Preview tools changed while packaging; rerun against a stable snapshot.")
         (stage / "README.md").write_text(
-            "# GLP-001 — Integrated phone and iPad preview 6\n\n"
+            "# GLP-001 — Integrated phone and iPad preview 8\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
-            "Open " + QA_URL + "welcome.html for the quiet entrance and optional update controls. "
-            "The previous preview.html link remains an alias.\n\n"
+            "Open " + QA_URL + "start.html for the quiet entrance and visible collection cards. "
+            "The previous welcome.html and preview.html links remain aliases. If an update is offered, "
+            "finish open reflections and choose Load the updated library.\n\n"
             "Exact source provenance and current limitations are in `qa-build.json`. "
             "Runtime file digests, script pins, subpath references and overlay adaptations "
             "are recorded in `qa-verification.json`.\n\n"
             "Previous QA commit: `" + PREDECESSOR + "`. PWA identity, storage keys "
-            "and source worker behavior are preserved. Only QA labels, noindex metadata, "
-            "Test PWA names, the preview entrance/appearance and regenerated cache fingerprints are adapted.\n\n"
+            "and source worker behavior are preserved. Original source application bytes remain frozen. "
+            "The published preview explicitly adapts eight staged scripts for shared appearance, "
+            "pins their final bytes and records each source/output digest. HTML receives QA labels, "
+            "noindex metadata, appearance controls and a verified dated Hukamnama link. "
+            "The manifest retains its identity with Test PWA names; cache fingerprints are regenerated.\n\n"
+            "This baseline artifact has no YouTube API key. The source-owned configure-youtube.mjs "
+            "helper and inactive workflow template prepare a separately verified deployment overlay. "
+            "Any configured artifact must retain its baseline receipt digest and inventory inside "
+            "the helper’s extended verification receipt, documenting the exact additional bundle, "
+            "SRI and cache changes.\n\n"
             "Rollback restores the complete predecessor runtime in a new commit with a "
             "fresh cache version and regenerated hashes. Never force-push or clear device storage.\n\n"
             "No source PR is merged into the family production branch by this preview. "
@@ -357,10 +541,17 @@ def main() -> None:
             "Private plaintext and the owner's PIN are never published.\n")
         verification = {
             "packageMarker": PACKAGE_MARKER, "preparedAtUtc": now.isoformat(),
+            "localPreviewOnly": args.local_preview,
             "previousQaCommit": PREDECESSOR, "sourceCommit": build["sourceCommit"],
             "sourceRuntimeFilesSha256": source_hashes, "sourceRuntimeDigest": build["sourceRuntimeDigest"],
             "immutableRuntimeCount": len(immutable), "immutableRuntimeSha256Match": True,
+            "presentationTransformations": presentation_transformations,
+            "nonHtmlRuntimeMatchesExactDeclaredOverlay": True,
+            "packagingInputsSha256": packaging_inputs,
             "htmlAdaptations": html_adaptations, "workerLogicUnchangedFromIntegratedSource": True,
+            "staticPageAppearanceScriptHashAllowances": sorted(CSP_APPEARANCE_ONLY_PAGES),
+            "staticPageAppearanceScriptCspHash": appearance_digest,
+            "latestVerifiedHukamnama": latest,
             "sourceOfflineAssets": len(expected_source), "cacheAssetCount": len(expected),
             "cacheFingerprintsMatch": True, "manifestIdentityPreserved": True,
             "privateAndOnDemandAssetsExcludedFromPublicShell": True,
@@ -373,8 +564,8 @@ def main() -> None:
         }
         write_json(stage / "qa-verification.json", verification)
         # Repeat the guard immediately before replacing this isolated working tree.
-        guard_output(output, args.replace_generated)
-        if git_text(output, "branch", "--show-current") != BRANCH:
+        guard_output(output, args.replace_generated, args.local_preview)
+        if not args.local_preview and git_text(output, "branch", "--show-current") != BRANCH:
             git(output, "checkout", "-b", BRANCH, PREDECESSOR)
         for child in output.iterdir():
             if child.name == ".git":
