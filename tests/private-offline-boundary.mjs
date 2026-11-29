@@ -22,6 +22,7 @@ test('Offline regeneration refuses private entries inherited from any earlier in
     await fs.mkdir(path.join(directory,'tools'));
     await fs.copyFile(path.join(root,'tools/build-offline.mjs'),path.join(directory,'tools/build-offline.mjs'));
     await fs.copyFile(path.join(root,'tools/psychology-inventory.mjs'),path.join(directory,'tools/psychology-inventory.mjs'));
+    await fs.copyFile(path.join(root,'tools/full-granth-inventory.mjs'),path.join(directory,'tools/full-granth-inventory.mjs'));
     const worker=await fs.readFile(path.join(root,'sw.js'),'utf8');
     for(const entry of ['./private-library/collection.enc.json','./%70rivate-library/index.html','./private-library%2Fapp.mjs']){
       const invalid=worker.replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify({[entry]:'0'.repeat(64)})+';');

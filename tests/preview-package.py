@@ -150,6 +150,72 @@ class PreviewPackage(unittest.TestCase):
         for key in original_manifest.keys() - {"name", "short_name"}:
             self.assertEqual(manifest[key], original_manifest[key], key)
 
+    def test_qa10_carries_the_exact_study_delta_and_keeps_its_native_appearance(self):
+        self.assertEqual(package.PREDECESSOR, "afd924ae4399b1f11abcf0af33be1669f1f1862c")
+        self.assertEqual(package.BRANCH, "preview/qa10-full-granth-20261129")
+        self.assertEqual(package.PACKAGE_MARKER, "glp001-qa10-static-runtime-v1")
+        self.assertEqual(self.build["previousQaCommit"], package.PREDECESSOR)
+        self.assertTrue(self.build["buildId"].startswith("qa10-"))
+        self.assertTrue(self.build["cacheVersion"].startswith("iphone-qa10-"))
+        self.assertEqual(self.receipt["sourceOfflineAssets"], 496)
+        self.assertEqual(self.receipt["cacheAssetCount"], 505)
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 383)
+        expected = json.loads(package.EXPECTED_RE.search((self.output / "sw.js").read_text())[1])
+        self.assertTrue(package.FULL_GRANTH_ASSETS.issubset(expected))
+        catalog_path = "collections/learning/catalog.json"
+        catalog_bytes = (self.output / catalog_path).read_bytes()
+        self.assertEqual(catalog_bytes, (self.source / catalog_path).read_bytes())
+        catalog = json.loads(catalog_bytes)
+        self.assertEqual(self.build["fullGranthTeachingStatus"], "INCOMPLETE_TEACHING")
+        self.assertEqual(self.build["fullGranthCoverage"], catalog["summary"])
+        self.assertEqual(catalog["summary"]["admittedDraftGroups"], 2)
+        self.assertEqual(catalog["summary"]["missingTeachingGroups"], 11017)
+        page = (self.output / "collections/learning/index.html").read_text()
+        self.assertIn('data-catalog-sha256="' + sha(catalog_bytes) + '"', page)
+        self.assertIn('data-catalog-bytes="' + str(len(catalog_bytes)) + '"', page)
+        self.assertNotIn("qa-appearance.js", page)
+        self.assertNotIn("data-preview-appearance-toggle", page)
+        self.assertIn('id="appearance"', page)
+        self.assertIn('data-theme="dark"', page)
+        self.assertEqual(self.build["nativeSessionAppearancePages"], ["collections/learning/index.html"])
+        self.assertEqual(self.receipt["nativeSessionAppearancePages"], ["collections/learning/index.html"])
+        for relative in ["collections/learning/learning.js", "collections/learning/learning.css"]:
+            self.assertEqual((self.output / relative).read_bytes(), (self.source / relative).read_bytes())
+        for entrance in package.ENTRANCES:
+            text = (self.output / entrance).read_text()
+            self.assertIn("Preview 10", text)
+            self.assertNotIn("Preview 8", text)
+
+    def test_replacing_a_study_cache_asset_cannot_pass_the_count_guard(self):
+        worker = self.source / "sw.js"
+        original = worker.read_text()
+        values = json.loads(package.EXPECTED_RE.search(original)[1])
+        values["./synthetic-replacement.js"] = values.pop("./collections/learning/learning.js")
+        self.assertEqual(len(values), 496)
+        changed = package.EXPECTED_RE.sub(lambda _: "const EXPECTED=" + json.dumps(values, separators=(",", ":")) + ";", original)
+        output = self.root / "missing-study-cache-entry"
+        try:
+            worker.write_text(changed)
+            result = self.run_package(output)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("All four full-collection study assets", result.stderr)
+            self.assertEqual(list(output.iterdir()), [])
+        finally:
+            worker.write_text(original)
+
+    def test_stale_study_catalog_pin_is_refused_before_output_replacement(self):
+        target = self.source / "collections/learning/catalog.json"
+        original = target.read_bytes()
+        output = self.root / "stale-study-catalog"
+        try:
+            target.write_bytes(original + b"\n")
+            result = self.run_package(output)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("study catalog must match", result.stderr)
+            self.assertEqual(list(output.iterdir()), [])
+        finally:
+            target.write_bytes(original)
+
     def test_untracked_valid_date_cannot_be_advertised_without_being_packaged(self):
         # Keep an authentic signed record on disk but remove it from this throwaway
         # index. A source-directory scan formerly selected it even though the

@@ -105,7 +105,8 @@ const reviewR2Assets=['./js/breathing-practices.js',
  './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json'];
 const readAlongShell=['./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs'];
 const completePsychology=PSYCHOLOGY_ASSETS.map(name=>'./'+name).filter(name=>name!=='./psychology/index.html');
-const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell,...completePsychology];
+const fullGranthStudy=['./collections/learning/index.html','./collections/learning/learning.js','./collections/learning/learning.css','./collections/learning/catalog.json'];
+const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell,...completePsychology,...fullGranthStudy];
 const expected=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]),version=source.match(/const VERSION="([^"]+)";/)[1];
 await meditationReviewR2Scope();
 assert.equal(new Set(requiredAssets).size,requiredAssets.length,'Release inventory contains no duplicate URLs');

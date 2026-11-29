@@ -346,6 +346,7 @@ const nonreaders=[
   {page:'articles/index.html',scripts:[module('app.bundle.mjs','articles')]},
   {page:'articles/article.html',scripts:[module('app.bundle.mjs','articles')]},
   {page:'knowledge/index.html',scripts:[module('app.bundle.mjs','knowledge')]},
+  {page:'collections/learning/index.html',scripts:[classic('learning.js',true)]},
   {page:'collections/dasam/index.html',scripts:[]},
   {page:'collections/dasam/read.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},
   {page:'collections/sggs/index.html',scripts:[module('../source-reader/reader.bundle.mjs','source-reader')]},

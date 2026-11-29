@@ -7,6 +7,7 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {PSYCHOLOGY_ASSETS,PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS,PSYCHOLOGY_CONTENT_LANES,PSYCHOLOGY_PATHWAYS} from '../../tools/psychology-inventory.mjs';
+import {fullGranthScope} from './full-granth-scope.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 export const PSYCHOLOGY_BASE='086c3177d0a448fdb33adab615cfd94f6ff36f57';
@@ -43,6 +44,8 @@ function expectedPolicy(){return prior('tools/script-integrity/policy.mjs').toSt
  .replace("  {page:'psychology/index.html',scripts:[]},","  ...PSYCHOLOGY_HTML.map(page=>({page,scripts:[classic('room.js',true)]})),");}
 
 export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
+ const latest=await fullGranthScope({readFile,listFiles});
+ readFile=latest.readFile;listFiles=()=>latest.files;
  const cache=new Map(),current=name=>{if(!cache.has(name))cache.set(name,Promise.resolve().then(()=>readFile(name)).then(x=>Buffer.from(x)));return cache.get(name);};
  const names=[...new Set(await listFiles())];
  const before=[...tree.keys()].filter(app).sort();

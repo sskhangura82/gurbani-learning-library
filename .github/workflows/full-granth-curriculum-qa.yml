@@ -1,0 +1,33 @@
+name: Full Granth curriculum inventory
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-bound-curriculum:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned static integrity dependencies
+        run: npm ci --prefix tools/script-integrity --ignore-scripts --no-audit --no-fund
+      - name: Verify source inventory, intake and study navigation
+        run: |
+          node tools/build-full-granth-curriculum.mjs --check
+          node --test tests/full-granth-curriculum.mjs tests/full-granth-intake.mjs tests/full-granth-ui.mjs
+          node tools/full-granth-lesson-intake.mjs validate evidence/full-granth/authoring/KKH/candidate.json
+      - name: Preserve prior application and checked offline assets
+        run: |
+          node --test tests/integration-preservation.mjs tests/psychology-room.mjs
+          node tools/build-app-bundles.mjs --check
+          node tools/refresh-app-sri.mjs --check
