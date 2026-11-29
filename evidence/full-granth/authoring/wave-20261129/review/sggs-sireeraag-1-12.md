@@ -995,17 +995,17 @@ Pinned source unit SHA-256: `99c7635a73648e8597c7f23fcdb73d616741306f6541359ec7a
 
 #### Simple
 
-The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door and meet the enduring True One.
+The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door; the enduring True One meets them.
 
-ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਦੇ ਹਨ।
+ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਦਾ ਕਾਇਮ ਸੱਚ ਮਿਲ ਪੈਂਦਾ ਹੈ।
 
 *Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original, darpan-15.*
 
 #### Detailed
 
-Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row's meeting with ਸਚੁ answers the previous row's short-lived delight, while the reference to ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.
+Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row then says that ਸਚੁ, the enduring True One, meets these people. That meeting answers the previous row's short-lived delight, while ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.
 
-ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਪੰਕਤੀ ਦਾ ਸਚੁ ਨਾਲ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।
+ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਫਿਰ ਪੰਕਤੀ ਦੱਸਦੀ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਸਚੁ, ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ, ਮਿਲ ਪੈਂਦਾ ਹੈ। ਇਹ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।
 
 *Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original, darpan-15.*
 
@@ -1144,7 +1144,7 @@ Which pleasures leave you more awake to gratitude and responsibility, and which 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group KPT; Ang 15, 16. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Shabad5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and complete first stanza arth; subsequent praise/intoxication reversal. Commentary continues across original Ang16. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Shabad 5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and full first-stanza arth; subsequent praise/intoxication reversal. Complete page inspected at 2026-11-29T19:05:41.000Z. Latest targeted reinspection reads the complete Shabad 5 commentary, especially 9PHL: the True One is the subject of ਮਿਲਿਆ and the people attending the door are those whom the Divine meets. Commentary includes the original Ang 16 continuation. The second-pass agency correction is recorded in review/claude-sireeraag-1-12-recheck-author-response.json.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:36:17.000Z.
 
 ## UN2 — Siree Raag · 6: Writing the account of a life
 

@@ -1,0 +1,75 @@
+{
+  "schema": "glp.final-model-check-author-response.v1",
+  "respondedAt": "2026-11-29T19:41:26.552Z",
+  "author": "ChatGPT",
+  "reviewReport": "review/claude-sireeraag-25-28-source-recheck-findings.md",
+  "reviewReportSha256": "b15621b386008404cb4ca4bcf467d851797405d294901c12cf5ec3dc81f14b2e",
+  "publicationAllowed": false,
+  "modelOutcome": "The focused final check resolved all eight declared decisions and found one minor English/Punjabi object mismatch in the new day note.",
+  "findingResponses": [
+    {
+      "id": "R1",
+      "disposition": "ACCEPT_CORRECTED",
+      "reason": "The Punjabi and the complete Darpan23 final-stanza explanation name the wealth of the Divine Name as the gathered object. English now names that same object; no other teaching claim changes."
+    },
+    {
+      "id": "optional-style-and-reference",
+      "disposition": "RETAINED_NONBLOCKING",
+      "reason": "The report explicitly treats the Punjabi collocations and speaker/addressed-person reference as optional; existing named attribution and context remain. No change is represented as a new review of unaffected material."
+    }
+  ],
+  "source": {
+    "url": "https://www.gurugranthdarpan.net/0023.html",
+    "locator": "Shabad26 final stanza complete running arth: daily gathering of Naam wealth.",
+    "inspection": "Root retained primary retrieval was read for this clause during the preceding final correction."
+  },
+  "changes": [
+    {
+      "groupId": "VYY",
+      "path": "/wordNotes/11",
+      "before": {
+        "lineId": "4PWD",
+        "term": "ਬਾਸਰੋ",
+        "meaning": {
+          "en": "Day; part of the stanza’s instruction to gather remembrance every day in Sahib Singh’s reading.",
+          "pa": "ਦਿਨ; ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਨਾਮ-ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੀ ਸੇਧ ਦਾ ਹਿੱਸਾ।"
+        },
+        "sourceIds": [
+          "original",
+          "darpan-23"
+        ]
+      },
+      "after": {
+        "lineId": "4PWD",
+        "term": "ਬਾਸਰੋ",
+        "meaning": {
+          "en": "Day; part of the stanza’s instruction to gather the wealth of the Divine Name every day in Sahib Singh’s reading.",
+          "pa": "ਦਿਨ; ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਨਾਮ-ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੀ ਸੇਧ ਦਾ ਹਿੱਸਾ।"
+        },
+        "sourceIds": [
+          "original",
+          "darpan-23"
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "groupId": "VYY",
+      "path": "drafts/sggs/VYY.json",
+      "beforeSha256": "e5685e231a8c6d65f1f19ca3c8e842229c5e2c3d92dfa59a1825d75de6114c66",
+      "afterSha256": "2f1dcf1710094d3bbfa3e920f1b9ea82f13e0a9f3458494844be595a9578b44f",
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    }
+  ],
+  "limits": [
+    "This is one bounded author correction after the focused final Claude check; no fourth model pass is claimed.",
+    "Original scripture, source identity, other teaching, review controls and publication settings remain unchanged.",
+    "All formal reviews remain PENDING; no qualified or rights approval is implied."
+  ],
+  "currentArtifacts": {
+    "manuscript": "review/sggs-sireeraag-25-28.md",
+    "bytes": 52180,
+    "sha256": "d78c7ebbd1243a11f720089919ad40d70ea7df4a5893a9e893328049e41b8789"
+  }
+}

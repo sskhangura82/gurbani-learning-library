@@ -1,0 +1,852 @@
+{
+  "schema": "glp.author-response.v1",
+  "cohort": "sggs-sireeraag-1-12",
+  "author": "ChatGPT",
+  "responseType": "BOUNDED_SOURCE_CONFIRMED_AUTHOR_CORRECTION_AFTER_SECOND_MODEL_PASS",
+  "baselineCommit": "dd50cd595e9ff8c751ae7dbd294a203769f502f9",
+  "reviewReport": "review/claude-sireeraag-1-12-recheck-findings.md",
+  "reviewReportSha256": "7eb2278b1f839803092a97a3fb74b42ccf4d7f47beb83b3c93b90333e25c9b7a",
+  "sourceInspectionCompletedAt": "2026-11-29T19:36:17.000Z",
+  "scope": "Complete 98-line recheck report read. KPT s1 Simple, Detailed, Deep and all related notes checked for 9PHL agency. Only Simple/Detailed prose and its source locator changed; the other eleven drafts are byte-identical.",
+  "approval": "NOT_GRANTED",
+  "reviewStatus": "PENDING_QUALIFIED_REVIEW",
+  "publicationAllowed": false,
+  "followsSecondModelPass": true,
+  "thirdIndependentModelReviewPerformed": false,
+  "summary": {
+    "validatedGroups": 12,
+    "sourceRows": 187,
+    "sections": 59,
+    "changedDrafts": 1,
+    "changedBilingualParagraphPairs": 2,
+    "changedWordNotes": 0,
+    "changedSourceDeclarations": 1,
+    "allOriginalsAndFlagsUnchanged": true,
+    "strictValidation": "12/12 STRUCTURALLY_VALID_DRAFT_ONLY"
+  },
+  "findings": [
+    {
+      "findingId": "i",
+      "decision": "ACCEPTED_WITH_NATURAL_ACTIVE_ENGLISH",
+      "units": [
+        "KPT"
+      ],
+      "sourceRow": "9PHL",
+      "reason": "The full Darpan arth retains the True One as subject of the meeting and presents the people as those whom the Divine meets. Simple now says the enduring True One meets them, with the parallel ਉਨ੍ਹਾਂ ਨੂੰ ... ਸੱਚ ਮਿਲ ਪੈਂਦਾ ਹੈ. Detailed makes the same agency explicit. Did not adopt the reviewer’s awkward English passive. Deep and the word notes already describe attendance/remembrance without reversing the meeting’s agency and therefore remain unchanged.",
+      "sourceUrl": "https://gurugranthdarpan.net/0015.html",
+      "sourceLocator": "Complete Shabad 5 stanza1 running arth; exact original 9PHL and its padd-arth; adjoining Rahao retained separately.",
+      "inspectedAt": "2026-11-29T19:36:17.000Z"
+    },
+    {
+      "findingId": "ii",
+      "decision": "REVIEWER_ACCESS_LIMIT_NOT_A_PROVEN_ERROR",
+      "units": [
+        "9YX"
+      ],
+      "reason": "No attribution change. Earlier direct raw-HTML inspection is preserved through its hashes and actual parsed name=t selected-option witness, reproduced below. The second reviewer corroborated the different translation content but could not reliably inspect the selected attribute."
+    }
+  ],
+  "optionalObservations": [
+    {
+      "item": 1,
+      "decision": "NO_CHANGE_NEEDED_FOR_THIS_BOUNDED_CORRECTION",
+      "reason": "STK already directs the confession towards the speaker’s own conduct and explicitly rejects birth/occupation as measures of worth. The additional Darpan parenthesis would add corroboration without resolving a remaining gap."
+    },
+    {
+      "item": 2,
+      "decision": "NO_CHANGE_NEEDED",
+      "reason": "The two caste-term notes have separate anchored functions; an additional lexical cross-link is optional and their independence is not a semantic error."
+    },
+    {
+      "item": 3,
+      "decision": "RETAIN_FOR_QUALIFIED_PUNJABI_REVIEW",
+      "reason": "English provides a plain-language gloss of the technical Punjabi term. No new full lexical review is claimed in this narrowly scoped agency amendment."
+    },
+    {
+      "item": 4,
+      "decision": "NO_GRAMMATICAL_ERROR_IDENTIFIED",
+      "reason": "In STK Detailed, their refers to the two inherited terms and his refers to the speaker. The distinct antecedents do not require a pronoun change."
+    },
+    {
+      "item": 5,
+      "decision": "OUTSIDE_THIS_CHANGED_TEXT_SCOPE",
+      "reason": "The review explicitly identifies these observations as unchanged teaching. They are preserved as qualified-review suggestions; no broad rewrite is performed as part of the single KPT agency correction."
+    },
+    {
+      "item": 6,
+      "decision": "PINNED_FORM_RETAINED",
+      "reason": "The source-side commentary numeral inconsistency is not propagated into the pinned original. No scripture change is needed or authorized."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "sourceId": "darpan-15",
+      "url": "https://gurugranthdarpan.net/0015.html",
+      "inspectedAt": "2026-11-29T19:36:17.000Z",
+      "scope": "Complete Shabad 5 commentary on the cached page: all four stanzas, Rahao, padd-arth and bhav; especially the full first-stanza agency clause. Fresh web opening also attempted; the complete direct-download text, not a selective mediated excerpt, supplies the inspection.",
+      "localTextSha256": "97bb56f7703e3f6bdf5007fed3503ca97fa86db843ea0699d25b592c24172923"
+    }
+  ],
+  "translatorEvidence": {
+    "decision": "NO_ATTRIBUTION_CHANGE",
+    "reason": "The second reviewer corroborates the distinct t=2 content and explicitly identifies its inconsistent selected-option extraction as an access limitation. The earlier direct-HTML selector evidence identifies Bhai Manmohan Singh; it is preserved here with its original hashes, rather than replacing a checked attribution with a mediated-summary result.",
+    "originalManmohanDownload": {
+      "id": "srigranth-15-manmohan",
+      "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&g=1&h=0&k=1&p=0&r=0&t=2",
+      "sha256": "cefbcf2b531cba126a7c06c372e291eb2adfca801e5c971be5df86db42d3647f",
+      "textSha256": "5e6066fa95a8bbc9ca7226501cb8702353e63b189eb76589a36b5ee8a952453c",
+      "bytes": 106459,
+      "lines": 186
+    },
+    "originalT1Download": {
+      "id": "srigranth-15-normalized",
+      "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&g=1&h=0&k=1&p=0&r=0&t=1",
+      "sha256": "9161c120205f2f65463516ecf05458489fee5a1815587f715e776e4fa849aa94",
+      "textSha256": "42617a6c57c34f575d4e2155ddc7e8666530756b5ab3bf07279a1704076212f0",
+      "bytes": 106701,
+      "lines": 186
+    },
+    "selectorWitnesses": [
+      {
+        "originalLocalEvidence": "srigranth-15-normalized-selects.json",
+        "sha256": "9e06bb756e0dd9e9887b9445811d046a7edee46b560706c00b16408d6919017e",
+        "method": "Preserved parsed selector witness from the earlier direct raw-HTML inspection; the English select is identified specifically by name=t.",
+        "englishSelect": {
+          "attrs": {
+            "onchange": "top.location.href = this.options[this.selectedIndex].value;",
+            "name": "t",
+            "style": "font-size:10px"
+          },
+          "options": [
+            {
+              "attrs": {
+                "selected": null,
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=1&p=0&k=1"
+              },
+              "text": "Dr. Sant Singh Khalsa"
+            },
+            {
+              "attrs": {
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=2&p=0&k=1"
+              },
+              "text": "Bhai Manmohan Singh"
+            },
+            {
+              "attrs": {
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=0&p=0&k=1"
+              },
+              "text": "None"
+            }
+          ]
+        },
+        "selectedLabel": "Dr. Sant Singh Khalsa",
+        "originalInspectionCompletedAt": "2026-11-29T19:05:41.000Z"
+      },
+      {
+        "originalLocalEvidence": "srigranth-15-manmohan-selects.json",
+        "sha256": "6e08cd285faa5a92111fade25e9efd389f0d4d5444fa9e0f9f8da4b5305a0844",
+        "method": "Preserved parsed selector witness from the earlier direct raw-HTML inspection; the English select is identified specifically by name=t.",
+        "englishSelect": {
+          "attrs": {
+            "onchange": "top.location.href = this.options[this.selectedIndex].value;",
+            "name": "t",
+            "style": "font-size:10px"
+          },
+          "options": [
+            {
+              "attrs": {
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=1&p=0&k=1"
+              },
+              "text": "Dr. Sant Singh Khalsa"
+            },
+            {
+              "attrs": {
+                "selected": null,
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=2&p=0&k=1"
+              },
+              "text": "Bhai Manmohan Singh"
+            },
+            {
+              "attrs": {
+                "value": "gurbani.gurbani?Action=Page&Param=15&g=1&h=0&r=0&t=0&p=0&k=1"
+              },
+              "text": "None"
+            }
+          ]
+        },
+        "selectedLabel": "Bhai Manmohan Singh",
+        "originalInspectionCompletedAt": "2026-11-29T19:05:41.000Z"
+      }
+    ],
+    "newTranslatorRetrievalClaimed": false
+  },
+  "changes": [
+    {
+      "unitId": "KPT",
+      "kind": "TEACHING_PARAGRAPH",
+      "path": "/sections/0/simple/0",
+      "findingIds": [
+        "i"
+      ],
+      "lineIds": [
+        "6L29",
+        "KR2R",
+        "GJ0W",
+        "9PHL"
+      ],
+      "before": {
+        "text": {
+          "en": "The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door and meet the enduring True One.",
+          "pa": "ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਦੇ ਹਨ।"
+        },
+        "lineIds": [
+          "6L29",
+          "KR2R",
+          "GJ0W",
+          "9PHL"
+        ],
+        "sourceIds": [
+          "original",
+          "darpan-15"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door; the enduring True One meets them.",
+          "pa": "ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਦਾ ਕਾਇਮ ਸੱਚ ਮਿਲ ਪੈਂਦਾ ਹੈ।"
+        },
+        "lineIds": [
+          "6L29",
+          "KR2R",
+          "GJ0W",
+          "9PHL"
+        ],
+        "sourceIds": [
+          "original",
+          "darpan-15"
+        ]
+      }
+    },
+    {
+      "unitId": "KPT",
+      "kind": "TEACHING_PARAGRAPH",
+      "path": "/sections/0/detailed/0",
+      "findingIds": [
+        "i"
+      ],
+      "lineIds": [
+        "6L29",
+        "KR2R",
+        "GJ0W",
+        "9PHL"
+      ],
+      "before": {
+        "text": {
+          "en": "Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row's meeting with ਸਚੁ answers the previous row's short-lived delight, while the reference to ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.",
+          "pa": "ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਪੰਕਤੀ ਦਾ ਸਚੁ ਨਾਲ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।"
+        },
+        "lineIds": [
+          "6L29",
+          "KR2R",
+          "GJ0W",
+          "9PHL"
+        ],
+        "sourceIds": [
+          "original",
+          "darpan-15"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row then says that ਸਚੁ, the enduring True One, meets these people. That meeting answers the previous row's short-lived delight, while ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.",
+          "pa": "ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਫਿਰ ਪੰਕਤੀ ਦੱਸਦੀ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਸਚੁ, ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ, ਮਿਲ ਪੈਂਦਾ ਹੈ। ਇਹ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।"
+        },
+        "lineIds": [
+          "6L29",
+          "KR2R",
+          "GJ0W",
+          "9PHL"
+        ],
+        "sourceIds": [
+          "original",
+          "darpan-15"
+        ]
+      }
+    },
+    {
+      "unitId": "KPT",
+      "kind": "SOURCE_DECLARATION",
+      "path": "/sources/1",
+      "findingIds": [
+        "i"
+      ],
+      "before": {
+        "id": "darpan-15",
+        "kind": "COMMENTARY",
+        "label": "Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks",
+        "url": "https://gurugranthdarpan.net/0015.html",
+        "locator": "Shabad5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and complete first stanza arth; subsequent praise/intoxication reversal. Commentary continues across original Ang16. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.",
+        "inspection": "AUTHOR_REPORTS_INSPECTED",
+        "inspectedAt": "2026-11-29T19:05:41.000Z"
+      },
+      "after": {
+        "id": "darpan-15",
+        "kind": "COMMENTARY",
+        "label": "Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks",
+        "url": "https://gurugranthdarpan.net/0015.html",
+        "locator": "Shabad 5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and full first-stanza arth; subsequent praise/intoxication reversal. Complete page inspected at 2026-11-29T19:05:41.000Z. Latest targeted reinspection reads the complete Shabad 5 commentary, especially 9PHL: the True One is the subject of ਮਿਲਿਆ and the people attending the door are those whom the Divine meets. Commentary includes the original Ang 16 continuation. The second-pass agency correction is recorded in review/claude-sireeraag-1-12-recheck-author-response.json.",
+        "inspection": "AUTHOR_REPORTS_INSPECTED",
+        "inspectedAt": "2026-11-29T19:36:17.000Z"
+      }
+    }
+  ],
+  "changeInventory": [
+    {
+      "unitId": "KPT",
+      "path": "/sources/1/locator",
+      "before": "Shabad5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and complete first stanza arth; subsequent praise/intoxication reversal. Commentary continues across original Ang16. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.",
+      "after": "Shabad 5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and full first-stanza arth; subsequent praise/intoxication reversal. Complete page inspected at 2026-11-29T19:05:41.000Z. Latest targeted reinspection reads the complete Shabad 5 commentary, especially 9PHL: the True One is the subject of ਮਿਲਿਆ and the people attending the door are those whom the Divine meets. Commentary includes the original Ang 16 continuation. The second-pass agency correction is recorded in review/claude-sireeraag-1-12-recheck-author-response.json.",
+      "findingIds": [
+        "i"
+      ]
+    },
+    {
+      "unitId": "KPT",
+      "path": "/sources/1/inspectedAt",
+      "before": "2026-11-29T19:05:41.000Z",
+      "after": "2026-11-29T19:36:17.000Z",
+      "findingIds": [
+        "i"
+      ]
+    },
+    {
+      "unitId": "KPT",
+      "path": "/sections/0/simple/0/text/en",
+      "before": "The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door and meet the enduring True One.",
+      "after": "The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door; the enduring True One meets them.",
+      "findingIds": [
+        "i"
+      ]
+    },
+    {
+      "unitId": "KPT",
+      "path": "/sections/0/simple/0/text/pa",
+      "before": "ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਦੇ ਹਨ।",
+      "after": "ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਦਾ ਕਾਇਮ ਸੱਚ ਮਿਲ ਪੈਂਦਾ ਹੈ।",
+      "findingIds": [
+        "i"
+      ]
+    },
+    {
+      "unitId": "KPT",
+      "path": "/sections/0/detailed/0/text/en",
+      "before": "Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row's meeting with ਸਚੁ answers the previous row's short-lived delight, while the reference to ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.",
+      "after": "Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row then says that ਸਚੁ, the enduring True One, meets these people. That meeting answers the previous row's short-lived delight, while ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.",
+      "findingIds": [
+        "i"
+      ]
+    },
+    {
+      "unitId": "KPT",
+      "path": "/sections/0/detailed/0/text/pa",
+      "before": "ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਪੰਕਤੀ ਦਾ ਸਚੁ ਨਾਲ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।",
+      "after": "ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਫਿਰ ਪੰਕਤੀ ਦੱਸਦੀ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਸਚੁ, ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ, ਮਿਲ ਪੈਂਦਾ ਹੈ। ਇਹ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।",
+      "findingIds": [
+        "i"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "unitId": "4ZR",
+      "file": "drafts/sggs/4ZR.json",
+      "changed": false,
+      "beforeSha256": "f4aa7341f8df5aefc3d0d20cb514f7df95cf6d65446b8cf7b4c77e8290cb812f",
+      "afterSha256": "f4aa7341f8df5aefc3d0d20cb514f7df95cf6d65446b8cf7b4c77e8290cb812f",
+      "sourceRows": 16,
+      "sections": 5,
+      "originalUnitSha256": "9e761743faf47ac051b14f0d26e898e130bda7ead28c4dcc92c5bace5c8e9595",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "4ZR",
+          "unitSha256": "9e761743faf47ac051b14f0d26e898e130bda7ead28c4dcc92c5bace5c8e9595"
+        },
+        "sections": 5,
+        "sourceRows": 16,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "4472b7375622c5527cbb523290d2657bb038fd3cf5ebebb86e251812b90bc8e3",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "9VE",
+      "file": "drafts/sggs/9VE.json",
+      "changed": false,
+      "beforeSha256": "72d533cbb37953137a0cf36f8cdfb151a0da07851e562b40e2aaf62a1f4dfab5",
+      "afterSha256": "72d533cbb37953137a0cf36f8cdfb151a0da07851e562b40e2aaf62a1f4dfab5",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "55ccd5609ca8b9279cec85989b97a10d17b875086643b5a791f9b7c3f878b8b3",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "9VE",
+          "unitSha256": "55ccd5609ca8b9279cec85989b97a10d17b875086643b5a791f9b7c3f878b8b3"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0f5ec531c6735af89476959e6e0c6244ec01c022ff091291e6b659443f5a9b73",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "9YX",
+      "file": "drafts/sggs/9YX.json",
+      "changed": false,
+      "beforeSha256": "de837b2f3d1061b8dfb9f87c4e12d8d34f14e7406bd5ab7aa92383594ea37920",
+      "afterSha256": "de837b2f3d1061b8dfb9f87c4e12d8d34f14e7406bd5ab7aa92383594ea37920",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "b401c9fd63cb2172fbfef11a4983e18716b11c0a28fb0c6db746d0111f2dfd7c",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "9YX",
+          "unitSha256": "b401c9fd63cb2172fbfef11a4983e18716b11c0a28fb0c6db746d0111f2dfd7c"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "397a15336d70c84bbf3fd3b924e01787d8904ac4905264586bca2ceaa8a42b88",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "STK",
+      "file": "drafts/sggs/STK.json",
+      "changed": false,
+      "beforeSha256": "9644077e6bed46a1774952ec50fee6bf36b098b9153484be991684500baa513e",
+      "afterSha256": "9644077e6bed46a1774952ec50fee6bf36b098b9153484be991684500baa513e",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "270f215f2a13e51ad0775ac3a71a60a98153b083fd9153717029e32de3eb5119",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "STK",
+          "unitSha256": "270f215f2a13e51ad0775ac3a71a60a98153b083fd9153717029e32de3eb5119"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "10fa2e13167d86003ebc68468316d35937721c59f9ab63db16e4b482b5638341",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "KPT",
+      "file": "drafts/sggs/KPT.json",
+      "changed": true,
+      "beforeSha256": "80043963cbb9cc639fe53aa8b8e05340975b8665db925700bc9f5fb976365081",
+      "afterSha256": "fbf8d2bf90728cb033393abd47fc1cd3902c3f66663f3bd77644e984f8ced275",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "99c7635a73648e8597c7f23fcdb73d616741306f6541359ec7af9017afde0ed3",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "KPT",
+          "unitSha256": "99c7635a73648e8597c7f23fcdb73d616741306f6541359ec7af9017afde0ed3"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "04a2db6a2adce3c9ae9802e361e5ff02fa830be454218754280586bf1368be65",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "UN2",
+      "file": "drafts/sggs/UN2.json",
+      "changed": false,
+      "beforeSha256": "422f3e7aef38503cbf320b53e33e1d764f3ee6949326f7764e1925d3b0ba7613",
+      "afterSha256": "422f3e7aef38503cbf320b53e33e1d764f3ee6949326f7764e1925d3b0ba7613",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "fe32c093ee47752c69bbf287f91cc0505640ca0d8c9277771e61bd631bd934c3",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "UN2",
+          "unitSha256": "fe32c093ee47752c69bbf287f91cc0505640ca0d8c9277771e61bd631bd934c3"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "413b2b781363d88157e39e18117c0d44de326169066e462ea40f5788f7a378f0",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "MDE",
+      "file": "drafts/sggs/MDE.json",
+      "changed": false,
+      "beforeSha256": "0d35e8c237465a12a16004724d5a1c4f9a31670e4d2ac8821a1d708970bbfc2d",
+      "afterSha256": "0d35e8c237465a12a16004724d5a1c4f9a31670e4d2ac8821a1d708970bbfc2d",
+      "sourceRows": 21,
+      "sections": 4,
+      "originalUnitSha256": "b67ca34c405ecf4b0bdf28a6bdf899cb25d8b249e887d834dd67af6a89a275aa",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "MDE",
+          "unitSha256": "b67ca34c405ecf4b0bdf28a6bdf899cb25d8b249e887d834dd67af6a89a275aa"
+        },
+        "sections": 4,
+        "sourceRows": 21,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "3857283511aa40a8f72fd8b28309c983ed935ced5653b1a112117e4fc64e5621",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "412",
+      "file": "drafts/sggs/412.json",
+      "changed": false,
+      "beforeSha256": "bd221eaba7284050fe6cd179cee1f193c7b3d8ab1be22c3c1e0269dedc377c7e",
+      "afterSha256": "bd221eaba7284050fe6cd179cee1f193c7b3d8ab1be22c3c1e0269dedc377c7e",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "615e5d4524aed7cfc836593a4e21840e585fb0c220f05dee6ca3b2b208e695c7",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "412",
+          "unitSha256": "615e5d4524aed7cfc836593a4e21840e585fb0c220f05dee6ca3b2b208e695c7"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "6f1a64abe51d55c622e613ddfd7d0c3609ef6781b04cca661358a096559d4352",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "21S",
+      "file": "drafts/sggs/21S.json",
+      "changed": false,
+      "beforeSha256": "41fce3f598e711b75e447a543efdb33cd7a881e6c20ef2745ec1520d353d9051",
+      "afterSha256": "41fce3f598e711b75e447a543efdb33cd7a881e6c20ef2745ec1520d353d9051",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "6120b7f1218f41181de3d3899626c015a5e5768c4da1a69ae9195d34dde59042",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "21S",
+          "unitSha256": "6120b7f1218f41181de3d3899626c015a5e5768c4da1a69ae9195d34dde59042"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0c24269e87ac83a760afcc8930a016a9534aeb0d9542fa4334448567ce4515bd",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "A5J",
+      "file": "drafts/sggs/A5J.json",
+      "changed": false,
+      "beforeSha256": "5a79a45a550ec97ec3e98ca6967d0f2da4fd661c312e710723162f83436a7b54",
+      "afterSha256": "5a79a45a550ec97ec3e98ca6967d0f2da4fd661c312e710723162f83436a7b54",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "056a2c7489b125d48f35cb5549baabc19c6a653b88b8f7f5a9070ee0784a69f5",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "A5J",
+          "unitSha256": "056a2c7489b125d48f35cb5549baabc19c6a653b88b8f7f5a9070ee0784a69f5"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "aa11f6f79f6e9a187723a62a8a2ee74fc1f351fb939e16c2264514b7e8f48e18",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "CWQ",
+      "file": "drafts/sggs/CWQ.json",
+      "changed": false,
+      "beforeSha256": "9b5140013fd9d615e8ee2d170e4f53ed0f99ba91ad27b41396bbe2c61c86000f",
+      "afterSha256": "9b5140013fd9d615e8ee2d170e4f53ed0f99ba91ad27b41396bbe2c61c86000f",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "2707f0eee0f585f526c692a1e452d25a5d85440d1cb830af109c18a7410be9c9",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "CWQ",
+          "unitSha256": "2707f0eee0f585f526c692a1e452d25a5d85440d1cb830af109c18a7410be9c9"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "26da73b0479322af93006a6069d8212171815821fee2b9dd7a7deef84c12cd29",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "KWS",
+      "file": "drafts/sggs/KWS.json",
+      "changed": false,
+      "beforeSha256": "65899aec98bde52d630824babad878e8de5169857e443831ca96fecf73e3edea",
+      "afterSha256": "65899aec98bde52d630824babad878e8de5169857e443831ca96fecf73e3edea",
+      "sourceRows": 15,
+      "sections": 5,
+      "originalUnitSha256": "8ddd99ff09fd9bbcb11a4354a98855e4429a11f859d6099de21958e58d901bd1",
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "KWS",
+          "unitSha256": "8ddd99ff09fd9bbcb11a4354a98855e4429a11f859d6099de21958e58d901bd1"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "3e0966ea0c22cae92e8a72f4560af5ae8bf49b36e698e72b2cdccd2ce284f9a5",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "preservedEvidence": [
+    {
+      "file": "review/claude-sireeraag-1-12-findings.md",
+      "sha256": "734157bab307d9a6c5151d8029aeaa68669741b0eb3ede2a8046c5ce7a17ad35"
+    },
+    {
+      "file": "review/claude-sireeraag-1-12-author-response.json",
+      "sha256": "1e952efdaf2aa1d4b49137e00f4c865135211c754a39ab0e02db0a51daedf2e3"
+    },
+    {
+      "file": "review/claude-sireeraag-1-12-revision-pack.txt",
+      "sha256": "13ce6b91fa1bef43709c8e6bb6c948a882f73680159ec8b7c6c90f035eb902b2"
+    },
+    {
+      "file": "review/claude-sireeraag-1-12-recheck-findings.md",
+      "sha256": "7eb2278b1f839803092a97a3fb74b42ccf4d7f47beb83b3c93b90333e25c9b7a"
+    },
+    {
+      "file": "research/sggs-sireeraag-1-12.json",
+      "sha256": "8ef608c53a9d3349c1afea5fae32db2651a836a632584a9574ab8585dd570436"
+    }
+  ],
+  "limits": "This bounded correction follows the second independent model pass and has not received a third model review. Structural validation is not qualified Gurbani/Punjabi, copying, rights or publication approval. Every canonical review flag remains PENDING."
+}

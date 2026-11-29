@@ -246,7 +246,7 @@ The poem moves from sowing to weeding, guarding, flowering and sustained gatheri
 - **ਦਸ ਅਠਾਰ** — In the consulted reading, ten joins four Vedas and six Shastras; eighteen names the Puranas. ਵੇਖੀ ਪੜ੍ਹਤ ਵਿੱਚ ਦਸ ਚਾਰ ਵੇਦ ਤੇ ਛੇ ਸ਼ਾਸਤ੍ਰ ਹਨ; ਅਠਾਰਾਂ ਪੁਰਾਣਾਂ ਲਈ ਹੈ। (row 7MM8)
 - **ਕਾਲਤ੍ਰ** — Wife in this list of family relationships. ਪਰਿਵਾਰਕ ਰਿਸ਼ਤਿਆਂ ਦੀ ਇਸ ਸੂਚੀ ਵਿੱਚ ਪਤਨੀ। (row LAFX)
 - **ਮਧੁ ਆਸ੍ਰਮਾਈ** — Sweetness dripping; Sahib Singh connects the honey image with spiritual joy. ਰਸ ਦਾ ਸਿੰਮਣਾ; ਸਾਹਿਬ ਸਿੰਘ ਸ਼ਹਿਦ ਦੀ ਤਸਵੀਰ ਨੂੰ ਆਤਮਕ ਆਨੰਦ ਨਾਲ ਜੋੜਦੇ ਹਨ। (row L97U)
-- **ਬਾਸਰੋ** — Day; part of the stanza’s instruction to gather remembrance every day in Sahib Singh’s reading. ਦਿਨ; ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਨਾਮ-ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੀ ਸੇਧ ਦਾ ਹਿੱਸਾ। (row 4PWD)
+- **ਬਾਸਰੋ** — Day; part of the stanza’s instruction to gather the wealth of the Divine Name every day in Sahib Singh’s reading. ਦਿਨ; ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਹਰ ਰੋਜ਼ ਨਾਮ-ਧਨ ਇਕੱਠਾ ਕਰਨ ਵਾਲੀ ਸੇਧ ਦਾ ਹਿੱਸਾ। (row 4PWD)
 
 ### Reflection — separate from scripture
 
