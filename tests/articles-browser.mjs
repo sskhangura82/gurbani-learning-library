@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url))),prefix='/article-review/';
-const out=path.join(root,'evidence/mind-integration/articles'),pdfOut=path.join(out,'print');
+const out=path.join(root,'evidence/mind-courses/regression/articles'),pdfOut=path.join(out,'print');
 const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.mjs':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webmanifest':'application/manifest+json'};
 const cases=[
  {id:'haumai-source-sheet',composition:'salok-mahalla9',ordinal:19,ref:'glp.article-ref.salok-mahalla9.019'},
@@ -58,7 +58,7 @@ async function unavailable(page){
 }
 async function capture(page,name){
  await page.evaluate(()=>document.fonts.ready);
- await page.screenshot({path:path.join(out,name),fullPage:false});report.screenshots.push('evidence/mind-integration/articles/'+name);
+ await page.screenshot({path:path.join(out,name),fullPage:false});report.screenshots.push('evidence/mind-courses/regression/articles/'+name);
 }
 async function noOverflow(page,width){
  await page.setViewportSize({width,height:900});
@@ -194,7 +194,7 @@ try{
    for(const format of ['A4','Letter']){
     const name=c.id+'-'+format.toLowerCase()+'.pdf';
     await page.pdf({path:path.join(pdfOut,name),format,printBackground:false,displayHeaderFooter:false,preferCSSPageSize:false});
-    report.pdfs.push({file:'evidence/mind-integration/articles/print/'+name,expectations:'evidence/mind-integration/articles/print/'+c.id+'-pairs.json',kind:'actual source reading sheet',format});
+    report.pdfs.push({file:'evidence/mind-courses/regression/articles/print/'+name,expectations:'evidence/mind-courses/regression/articles/print/'+c.id+'-pairs.json',kind:'actual source reading sheet',format});
    }
    await page.emulateMedia({media:'screen'});
   });
@@ -218,7 +218,7 @@ try{
   for(const format of ['A4','Letter']){
    const name='pagination-stress-'+format.toLowerCase()+'.pdf';
    await page.pdf({path:path.join(pdfOut,name),format,printBackground:false,displayHeaderFooter:false,preferCSSPageSize:false});
-   report.pdfs.push({file:'evidence/mind-integration/articles/print/'+name,expectations:'evidence/mind-integration/articles/print/'+c.id+'-pairs.json',kind:'synthetic blank-space pagination fixture; source unchanged',format});
+   report.pdfs.push({file:'evidence/mind-courses/regression/articles/print/'+name,expectations:'evidence/mind-courses/regression/articles/print/'+c.id+'-pairs.json',kind:'synthetic blank-space pagination fixture; source unchanged',format});
   }
   await page.evaluate(()=>document.getElementById('print-boundary-fixture').remove());await page.emulateMedia({media:'screen'});
  });
@@ -290,6 +290,6 @@ finally{
   report.inputSha256[file]=createHash('sha256').update(await fs.readFile(path.join(root,file))).digest('hex');
  }
  await fs.mkdir(out,{recursive:true});await fs.writeFile(path.join(out,'browser.json'),JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({passed:report.passed,failed:report.failed,failures:report.checks.filter(c=>c.status==='FAIL'),report:'evidence/mind-integration/articles/browser.json'}));
+ console.log(JSON.stringify({passed:report.passed,failed:report.failed,failures:report.checks.filter(c=>c.status==='FAIL'),report:'evidence/mind-courses/regression/articles/browser.json'}));
  if(report.failed)process.exitCode=1;
 }

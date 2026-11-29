@@ -49,8 +49,12 @@ PSYCHOLOGY_PAGES = json.loads((Path(__file__).parent / "psychology-pages.json").
 if len(PSYCHOLOGY_PAGES) != 384 or len(set(PSYCHOLOGY_PAGES)) != 384:
     raise ValueError("Incomplete Psychology Room appearance inventory")
 PAGE_FAMILIES.update({name: "psychology-room" for name in PSYCHOLOGY_PAGES})
+COURSE_PAGES = json.loads((Path(__file__).parent / "course-pages.json").read_text())
+if len(COURSE_PAGES) != 152 or len(set(COURSE_PAGES)) != 152:
+    raise ValueError("Incomplete Mind course appearance inventory")
+PAGE_FAMILIES.update({name: "psychology-room" for name in COURSE_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
-                                 if family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
+                                 if name not in COURSE_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
 
 
 def appearance_page(relative: str) -> str | None:

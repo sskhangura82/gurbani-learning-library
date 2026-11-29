@@ -59,5 +59,5 @@ for(const a of anchors){
 }
 assert.equal(matched,19);
 const report={status:"PASS",commit,sourceFiles:receipts,passages:anchors,matchedOccurrences:matched,limitations:"Pinned digital witness only, not print collation or independent scholarly review. Only hashes and original selected scripture are retained."};
-await fs.mkdir(new URL("../evidence/mind-integration/knowledge/registry/",import.meta.url),{recursive:true});await fs.writeFile(new URL("../evidence/mind-integration/knowledge/registry/witness.json",import.meta.url),JSON.stringify(report,null,2)+"\n");
+await fs.mkdir(new URL("../evidence/mind-courses/regression/knowledge/registry/",import.meta.url),{recursive:true});await fs.writeFile(new URL("../evidence/mind-courses/regression/knowledge/registry/witness.json",import.meta.url),JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify({status:"PASS",pinnedFiles:receipts.length,matchedOccurrences:matched,passages:anchors.length}));

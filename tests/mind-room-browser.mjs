@@ -6,7 +6,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/mind-integration/connections-browser');
+const out=path.join(root,'evidence/mind-courses/regression/connections-browser');
 await fs.mkdir(out,{recursive:true});
 const prefix='/mind-review/';
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
@@ -141,5 +141,5 @@ finally{
  report.runtimeErrors=errors;report.externalRequests=external;
  await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');
  await context.close();await browser.close();await new Promise(resolve=>server.close(resolve));
- console.log(JSON.stringify({status:report.status,checks:report.checks.length,privacyAudits:report.privacyAudits,report:'evidence/mind-integration/connections-browser/report.json'}));
+ console.log(JSON.stringify({status:report.status,checks:report.checks.length,privacyAudits:report.privacyAudits,report:'evidence/mind-courses/regression/connections-browser/report.json'}));
 }

@@ -10,6 +10,7 @@ import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
+import {COURSE_ASSETS} from '../tools/mind-course-inventory.mjs';
 import {PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
 import {meditationRoomScope,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';
 import {BREATHING_COMPLETION_ADDITIONS,breathingCompletionScope} from './helpers/breathing-completion-scope.mjs';
@@ -19,9 +20,10 @@ const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const priorRef='e0a6cff22771d42ce3a2fe91ad96863daae214ed';
 const prefix='/library-offline-review/';
 const stamp=new Date().toISOString().replace(/[:.]/g,'-');
-const out=path.join(root,'evidence/mind-integration/library-offline',stamp);
+const out=path.join(root,'evidence/mind-courses/regression/library-offline',stamp);
 const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const additions=[
+ ...COURSE_ASSETS.map(name=>'./'+name),
  ...PSYCHOLOGY_ASSETS.map(name=>'./'+name),
  './library/app.bundle.mjs','./articles/app.bundle.mjs',
  './library/complete-passages.json','./library/passage-contracts.mjs','./library/passages.mjs',

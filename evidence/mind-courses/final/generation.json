@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "sourceInputSHA256": {
+    "recovery": "1e3db98ab2a3630417c77fbf2d286218b4529851f8df15dbf333ed61e504a17a",
+    "clinical": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
+    "books": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b"
+  },
+  "runs": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/build-psychology-room.py",
+        "--check"
+      ],
+      "exit": 0,
+      "stdout": "{\"status\": \"PASS\", \"mode\": \"check\", \"lessons\": 171, \"sources\": 323, \"htmlPages\": 384, \"languages\": [\"en\", \"pa\"]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "tools/build-mind-courses.py"
+      ],
+      "exit": 0,
+      "stdout": "{\"status\": \"PASS\", \"mode\": \"write\", \"modules\": 70, \"htmlPages\": 152, \"englishTeachingWords\": 86065, \"languages\": [\"en\", \"pa\"]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-offline.mjs"
+      ],
+      "exit": 0,
+      "stdout": "{\"assets\":681,\"status\":\"hashes regenerated\"}\n",
+      "stderr": ""
+    }
+  ]
+}

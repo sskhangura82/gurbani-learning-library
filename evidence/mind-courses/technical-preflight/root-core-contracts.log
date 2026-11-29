@@ -1,0 +1,308 @@
+TAP version 13
+# Subtest: Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory
+ok 1 - Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory
+  ---
+  duration_ms: 9025.633209
+  type: 'test'
+  ...
+# Subtest: All 1,307 historical evidence artifacts retain their exact parent bytes
+ok 2 - All 1,307 historical evidence artifacts retain their exact parent bytes
+  ---
+  duration_ms: 157.574125
+  type: 'test'
+  ...
+# Subtest: Each historical branch view is exact and available only after checking the actual combined application
+ok 3 - Each historical branch view is exact and available only after checking the actual combined application
+  ---
+  duration_ms: 2304.052583
+  type: 'test'
+  ...
+# Subtest: Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections
+ok 4 - Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections
+  ---
+  duration_ms: 1066.381709
+  type: 'test'
+  ...
+# Subtest: Inventories reject a removed old asset and an undeclared new application file
+ok 5 - Inventories reject a removed old asset and an undeclared new application file
+  ---
+  duration_ms: 145.507208
+  type: 'test'
+  ...
+# Subtest: Homepage, offline builder and script policy admit only their exact mechanical merges
+ok 6 - Homepage, offline builder and script policy admit only their exact mechanical merges
+  ---
+  duration_ms: 693.225708
+  type: 'test'
+  ...
+# Subtest: Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release
+not ok 7 - Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release
+  ---
+  duration_ms: 966.750042
+  type: 'test'
+  location: '/Users/stevekhangura/Projects/glp001-mind-courses-20261129/technical-preflight/tests/integration-preservation.mjs:81:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected rejection.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'rejects'
+  stack: |-
+    async TestContext.<anonymous> (file:///Users/stevekhangura/Projects/glp001-mind-courses-20261129/technical-preflight/tests/integration-preservation.mjs:93:6)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Historical records and provider configuration are preserved rather than silently resealed or enabled
+ok 8 - Historical records and provider configuration are preserved rather than silently resealed or enabled
+  ---
+  duration_ms: 901.58875
+  type: 'test'
+  ...
+# Subtest: Historical negative-test fixtures cannot suppress verification of actual combined bytes
+ok 9 - Historical negative-test fixtures cannot suppress verification of actual combined bytes
+  ---
+  duration_ms: 122.07525
+  type: 'test'
+  ...
+# node:internal/modules/package_json_reader:268
+#   throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+#         ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'esbuild' imported from /Users/stevekhangura/Projects/glp001-mind-courses-20261129/technical-preflight/tools/script-integrity/build.mjs
+#     at Object.getPackageJSONURL (node:internal/modules/package_json_reader:268:9)
+#     at packageResolve (node:internal/modules/esm/resolve:768:81)
+#     at moduleResolve (node:internal/modules/esm/resolve:854:18)
+#     at defaultResolve (node:internal/modules/esm/resolve:984:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+#   code: 'ERR_MODULE_NOT_FOUND'
+# }
+# Node.js v22.15.0
+# Subtest: tests/library-script-integrity.mjs
+not ok 2 - tests/library-script-integrity.mjs
+  ---
+  duration_ms: 31.915958
+  type: 'test'
+  location: '/Users/stevekhangura/Projects/glp001-mind-courses-20261129/technical-preflight/tests/library-script-integrity.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Seventy complete bilingual units have original teaching, application and reasoned answers
+ok 11 - Seventy complete bilingual units have original teaching, application and reasoned answers
+  ---
+  duration_ms: 1.049917
+  type: 'test'
+  ...
+# Subtest: AA assigned reading closes every printed core page1–164 and all12 Step units
+ok 12 - AA assigned reading closes every printed core page1–164 and all12 Step units
+  ---
+  duration_ms: 0.450458
+  type: 'test'
+  ...
+# Subtest: The book course declares all20 trauma-book anchors and distinguishes access from full-text reading
+ok 13 - The book course declares all20 trauma-book anchors and distinguishes access from full-text reading
+  ---
+  duration_ms: 0.206959
+  type: 'test'
+  ...
+# Subtest: Prerequisites form an acyclic learning graph and point to real modules
+ok 14 - Prerequisites form an acyclic learning graph and point to real modules
+  ---
+  duration_ms: 0.160208
+  type: 'test'
+  ...
+# Subtest: Every generated internal link and fragment resolves, with unique page anchors and no executable additions
+ok 15 - Every generated internal link and fragment resolves, with unique page anchors and no executable additions
+  ---
+  duration_ms: 260.181
+  type: 'test'
+  ...
+# Subtest: Current candidate validation preserves the full parent and exact expanded offline release
+ok 16 - Current candidate validation preserves the full parent and exact expanded offline release
+  ---
+  duration_ms: 898.601666
+  type: 'test'
+  ...
+# Subtest: New course input, stylesheet and page mutations cannot hide behind a resealed worker
+ok 17 - New course input, stylesheet and page mutations cannot hide behind a resealed worker
+  ---
+  duration_ms: 1944.482708
+  type: 'test'
+  ...
+# Subtest: Course scripts and weakened CSP are rejected even if their public hash is recomputed
+ok 18 - Course scripts and weakened CSP are rejected even if their public hash is recomputed
+  ---
+  duration_ms: 169.457417
+  type: 'test'
+  ...
+# Subtest: An injected worker cannot substitute different bytes for the on-disk release worker
+ok 19 - An injected worker cannot substitute different bytes for the on-disk release worker
+  ---
+  duration_ms: 355.167333
+  type: 'test'
+  ...
+# Subtest: Bilingual validation rejects missing counterparts and source IDs substituted for Punjabi teaching
+ok 20 - Bilingual validation rejects missing counterparts and source IDs substituted for Punjabi teaching
+  ---
+  duration_ms: 33.92125
+  type: 'test'
+  ...
+# Subtest: Mind archives: both reviewed parents retain every inherited report and image
+ok 21 - Mind archives: both reviewed parents retain every inherited report and image
+  ---
+  duration_ms: 743.096833
+  type: 'test'
+  ...
+# Subtest: The actual course candidate preserves the Mind union and adds complete deterministic bilingual output
+ok 22 - The actual course candidate preserves the Mind union and adds complete deterministic bilingual output
+  ---
+  duration_ms: 846.3715
+  type: 'test'
+  ...
+# Subtest: Historical common-base and Breathing views are exact and are exposed only after current validation
+ok 23 - Historical common-base and Breathing views are exact and are exposed only after current validation
+  ---
+  duration_ms: 2288.85825
+  type: 'test'
+  ...
+# Subtest: Frozen application, source, private and original editorial bytes cannot disappear behind projections
+ok 24 - Frozen application, source, private and original editorial bytes cannot disappear behind projections
+  ---
+  duration_ms: 1814.911083
+  type: 'test'
+  ...
+# Subtest: The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling
+ok 25 - The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling
+  ---
+  duration_ms: 28.774625
+  type: 'test'
+  ...
+# Subtest: Freshly resealed workers still reject changed behavior, reused versions, omissions, private additions and wrong bytes
+ok 26 - Freshly resealed workers still reject changed behavior, reused versions, omissions, private additions and wrong bytes
+  ---
+  duration_ms: 2789.108292
+  type: 'test'
+  ...
+# Subtest: Frozen Mind editorial bytes and reviewed generators reject alternate injected views
+ok 27 - Frozen Mind editorial bytes and reviewed generators reject alternate injected views
+  ---
+  duration_ms: 1057.729167
+  type: 'test'
+  ...
+# Subtest: A resealed page still needs the current script pin and one exact closed CSP
+ok 28 - A resealed page still needs the current script pin and one exact closed CSP
+  ---
+  duration_ms: 50.640083
+  type: 'test'
+  ...
+# Subtest: Committed private pack has only a valid encrypted envelope
+ok 29 - Committed private pack has only a valid encrypted envelope
+  ---
+  duration_ms: 341.301875
+  type: 'test'
+  ...
+# Subtest: Offline regeneration refuses private entries inherited from any earlier inventory
+ok 30 - Offline regeneration refuses private entries inherited from any earlier inventory
+  ---
+  duration_ms: 81.658167
+  type: 'test'
+  ...
+# Subtest: Saved Day normalizes a stale night URL, depth links and Back without writing preferences
+ok 31 - Saved Day normalizes a stale night URL, depth links and Back without writing preferences
+  ---
+  duration_ms: 3.836
+  type: 'test'
+  ...
+# Subtest: Each explicit Day or Night click writes the shared preference exactly once
+ok 32 - Each explicit Day or Night click writes the shared preference exactly once
+  ---
+  duration_ms: 1.185042
+  type: 'test'
+  ...
+# Subtest: Back to an older night entry keeps shared Day and normalizes the next depth navigation
+ok 33 - Back to an older night entry keeps shared Day and normalizes the next depth navigation
+  ---
+  duration_ms: 1.141041
+  type: 'test'
+  ...
+# Subtest: A shared appearance update from another document updates URLs without echoing a storage write
+ok 34 - A shared appearance update from another document updates URLs without echoing a storage write
+  ---
+  duration_ms: 1.242916
+  type: 'test'
+  ...
+# Subtest: Standalone depth and Back follow URL themes and never read or write saved learning data
+ok 35 - Standalone depth and Back follow URL themes and never read or write saved learning data
+  ---
+  duration_ms: 0.803125
+  type: 'test'
+  ...
+# Subtest: Six complete study paths cover every expansion lesson and the named AA and book sequences
+ok 36 - Six complete study paths cover every expansion lesson and the named AA and book sequences
+  ---
+  duration_ms: 2.555833
+  type: 'test'
+  ...
+# Subtest: Every promised topic has meaningful English and Punjabi content at all three depths
+ok 37 - Every promised topic has meaningful English and Punjabi content at all three depths
+  ---
+  duration_ms: 59.531084
+  type: 'test'
+  ...
+# Subtest: Punjabi field guards reject token translations, padding, English substitution and untranslated expansion
+ok 38 - Punjabi field guards reject token translations, padding, English substitution and untranslated expansion
+  ---
+  duration_ms: 2.645917
+  type: 'test'
+  ...
+# Subtest: Punjabi depth guards require substantial bodies in every block and distinct teaching levels
+ok 39 - Punjabi depth guards require substantial bodies in every block and distinct teaching levels
+  ---
+  duration_ms: 0.539292
+  type: 'test'
+  ...
+# Subtest: All generated pages reproduce byte-for-byte and all local links and fragments resolve
+ok 40 - All generated pages reproduce byte-for-byte and all local links and fragments resolve
+  ---
+  duration_ms: 548.827875
+  type: 'test'
+  ...
+# Subtest: Every public room page pins one closed local script and restricts remote capabilities
+ok 41 - Every public room page pins one closed local script and restricts remote capabilities
+  ---
+  duration_ms: 69.343125
+  type: 'test'
+  ...
+# Subtest: Existing sources, learning code, encrypted collection and the three earlier studies stay exact
+ok 42 - Existing sources, learning code, encrypted collection and the three earlier studies stay exact
+  ---
+  duration_ms: 1015.622416
+  type: 'test'
+  ...
+# Subtest: The room boundary rejects source drift, undeclared files, loader tampering and cache drift
+ok 43 - The room boundary rejects source drift, undeclared files, loader tampering and cache drift
+  ---
+  duration_ms: 791.557334
+  type: 'test'
+  ...
+# {"total":9,"status":"PASS"}
+# Subtest: tests/service-worker.mjs
+ok 8 - tests/service-worker.mjs
+  ---
+  duration_ms: 9815.768417
+  type: 'test'
+  ...
+1..44
+# tests 44
+# suites 0
+# pass 42
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 15507.710958

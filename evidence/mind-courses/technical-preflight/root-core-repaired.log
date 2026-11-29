@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory
+ok 1 - Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory
+  ---
+  duration_ms: 6578.083958
+  type: 'test'
+  ...
+# Subtest: All 1,307 historical evidence artifacts retain their exact parent bytes
+ok 2 - All 1,307 historical evidence artifacts retain their exact parent bytes
+  ---
+  duration_ms: 151.559708
+  type: 'test'
+  ...
+# Subtest: Each historical branch view is exact and available only after checking the actual combined application
+ok 3 - Each historical branch view is exact and available only after checking the actual combined application
+  ---
+  duration_ms: 2218.125458
+  type: 'test'
+  ...
+# Subtest: Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections
+ok 4 - Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections
+  ---
+  duration_ms: 1107.165209
+  type: 'test'
+  ...
+# Subtest: Inventories reject a removed old asset and an undeclared new application file
+ok 5 - Inventories reject a removed old asset and an undeclared new application file
+  ---
+  duration_ms: 166.631417
+  type: 'test'
+  ...
+# Subtest: Homepage, offline builder and script policy admit only their exact mechanical merges
+ok 6 - Homepage, offline builder and script policy admit only their exact mechanical merges
+  ---
+  duration_ms: 740.852958
+  type: 'test'
+  ...
+# Subtest: Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release
+ok 7 - Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release
+  ---
+  duration_ms: 1439.119875
+  type: 'test'
+  ...
+# Subtest: Historical records and provider configuration are preserved rather than silently resealed or enabled
+ok 8 - Historical records and provider configuration are preserved rather than silently resealed or enabled
+  ---
+  duration_ms: 884.766667
+  type: 'test'
+  ...
+# Subtest: Historical negative-test fixtures cannot suppress verification of actual combined bytes
+ok 9 - Historical negative-test fixtures cannot suppress verification of actual combined bytes
+  ---
+  duration_ms: 122.955083
+  type: 'test'
+  ...
+# Subtest: 563 application pages retain448 script pins; all152 new course pages are script-free
+ok 10 - 563 application pages retain448 script pins; all152 new course pages are script-free
+  ---
+  duration_ms: 306.295375
+  type: 'test'
+  ...
+# Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+ok 11 - Generated modules reproduce exactly and contain no executable import or export-from edges
+  ---
+  duration_ms: 355.33525
+  type: 'test'
+  ...
+# Subtest: Ordinary check mode writes neither bundles nor HTML
+ok 12 - Ordinary check mode writes neither bundles nor HTML
+  ---
+  duration_ms: 468.684417
+  type: 'test'
+  ...
+# Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+ok 13 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+  ---
+  duration_ms: 17.633542
+  type: 'test'
+  ...
+# Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+ok 14 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+  ---
+  duration_ms: 2.544459
+  type: 'test'
+  ...
+# Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+ok 15 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+  ---
+  duration_ms: 8.011333
+  type: 'test'
+  ...
+# Subtest: Extra HTML and stale source cannot silently pass default checks
+ok 16 - Extra HTML and stale source cannot silently pass default checks
+  ---
+  duration_ms: 972.944209
+  type: 'test'
+  ...
+# Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+ok 17 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+  ---
+  duration_ms: 27.150417
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13489.416958

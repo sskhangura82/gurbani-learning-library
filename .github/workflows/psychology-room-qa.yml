@@ -9,7 +9,7 @@ env:
 jobs:
   content-and-browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -26,6 +26,8 @@ jobs:
       - name: Verify complete content, deterministic pages and preserved sources
         run: |
           python3 tools/build-psychology-room.py --check
+          python3 tools/build-mind-courses.py --check
+          node --test tests/mind-courses.mjs
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs
       - name: Install the browser test tool
         run: |
@@ -36,6 +38,7 @@ jobs:
         run: |
           node tests/psychology-room-browser.mjs
           node tests/mind-room-browser.mjs
+          node tests/mind-courses-browser.mjs
           node tests/psychology-preview-browser.mjs
       - name: Keep synthetic browser evidence
         if: always()
@@ -44,5 +47,5 @@ jobs:
           name: psychology-depth-browser
           path: |
             evidence/psychology-depth/
-            evidence/mind-integration/
+            evidence/mind-courses/
           if-no-files-found: error

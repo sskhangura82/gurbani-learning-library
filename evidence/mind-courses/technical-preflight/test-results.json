@@ -1,0 +1,42 @@
+{
+  "schema": "glp.mind-courses.technical-preflight.tests.v1",
+  "status": "PRELIMINARY",
+  "scope": "Isolated technical verification with frozen pre-correction clinical content. Not final content acceptance or release approval.",
+  "worktree": "/Users/stevekhangura/Projects/glp001-mind-courses-20261129/technical-preflight",
+  "tests": [
+    {
+      "name": "preview-package",
+      "command": [
+        "python3",
+        "-B",
+        "tests/preview-package.py"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T20:39:00.003527+00:00",
+      "durationSeconds": 5.977,
+      "log": "evidence/mind-courses/technical-preflight/preview-package.log"
+    },
+    {
+      "name": "preview-appearance",
+      "command": [
+        "node",
+        "tests/preview-appearance.mjs"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T20:39:05.980699+00:00",
+      "durationSeconds": 1.035,
+      "log": "evidence/mind-courses/technical-preflight/preview-appearance.log"
+    },
+    {
+      "name": "psychology-preview-browser",
+      "command": [
+        "node",
+        "tests/psychology-preview-browser.mjs"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T20:39:07.016063+00:00",
+      "durationSeconds": 5.905,
+      "log": "evidence/mind-courses/technical-preflight/psychology-preview-browser.log"
+    }
+  ]
+}

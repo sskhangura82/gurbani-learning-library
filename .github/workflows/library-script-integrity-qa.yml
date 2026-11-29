@@ -43,7 +43,7 @@ jobs:
           name: library-script-integrity-contracts
           path: |
             evidence/library-script-integrity/
-            evidence/mind-integration/
+            evidence/mind-courses/regression/
           if-no-files-found: error
   browser-enforcement-and-update-preservation:
     needs: frozen-inputs-and-delivery-contracts
@@ -78,7 +78,7 @@ jobs:
         with:
           name: library-script-integrity-browser
           path: |
-            evidence/mind-integration/
+            evidence/mind-courses/regression/
             evidence/library-script-integrity/
             evidence/articles/
             evidence/learning-practice/

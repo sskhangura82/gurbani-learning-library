@@ -12,8 +12,8 @@ let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,537);assert.equal(receipt.validation.htmlPages,414);
-const out=path.join(source,'evidence/mind-integration/psychology-preview');await fs.mkdir(out,{recursive:true});
+assert.equal(receipt.cacheAssetCount,690);assert.equal(receipt.validation.htmlPages,566);
+const out=path.join(source,'evidence/mind-courses/regression/psychology-preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{try{
@@ -80,21 +80,43 @@ try{
   assert.equal(await page.locator('html').getAttribute('data-preview-theme'),'amrit');
   assert.equal(await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved')),'Synthetic learning remains unchanged');
  });
+ await check('New static courses honor explicit Day and Amrit choices on either OS scheme',async()=>{
+  const before=await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved'));
+  for(const scheme of ['light','dark']){
+   await page.emulateMedia({colorScheme:scheme});
+   await page.goto(base+'psychology/courses/aa-core-step-09.html');
+   assert.equal(await page.locator('script').count(),1,'Only the pinned shared appearance script');
+   assert.equal(await page.locator('[data-preview-appearance-toggle]').count(),1);
+   await page.evaluate(()=>window.GLP_APPEARANCE.set('amrit'));
+   assert.equal(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(10, 20, 36)');
+   await page.locator('[data-preview-appearance-toggle]').click();
+   assert.equal(await page.locator('html').getAttribute('data-preview-theme'),'day');
+   assert.equal(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(246, 243, 235)');
+   await page.getByRole('link',{name:'ਪੰਜਾਬੀ',exact:true}).click();
+   assert.equal(await page.locator('html').getAttribute('lang'),'pa');
+   assert.equal(await page.locator('html').getAttribute('data-preview-theme'),'day');
+   await page.locator('#teaching-answers summary').first().click();
+   assert.notEqual(await page.locator('#teaching-answers details').first().getAttribute('open'),null);
+   assert.equal(await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved')),before);
+  }
+  await page.screenshot({path:path.join(out,'packaged-course-punjabi-day.png')});
+ });
  await check('Packaged banners, native controls and Punjabi fit phone and tablet',async()=>{
   for(const width of [320,390,834]){
    await page.setViewportSize({width,height:900});
-   for(const file of ['start.html','psychology/index.html','psychology/index-pa.html','psychology/aa-01-pa.html','psychology/practice.html','psychology/path-body-keeps-score-pa.html','psychology/book-mentalization-treatment-pa.html']){
+   for(const file of ['start.html','psychology/index.html','psychology/index-pa.html','psychology/aa-01-pa.html','psychology/practice.html','psychology/path-body-keeps-score-pa.html','psychology/book-mentalization-treatment-pa.html','psychology/courses/index.html','psychology/courses/clinical-case-formulation-pa.html','psychology/courses/coverage.html']){
     await page.goto(base+file);assert.equal(await page.locator('.glp-qa-banner').count(),1);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,width+' '+file);
    }
   }
   await page.setViewportSize({width:390,height:844});await page.goto(base+'psychology/index.html');await page.screenshot({path:path.join(out,'packaged-room-phone.png'),fullPage:true});
   await page.goto(base+'start.html');await page.screenshot({path:path.join(out,'packaged-entrance-phone.png'),fullPage:true});
+  await page.goto(base+'psychology/courses/index.html');await page.screenshot({path:path.join(out,'packaged-courses-phone.png')});
   assert.deepEqual(errors,[]);
  });
 }catch(error){failure=error.stack;throw error;}
 finally{
  await fs.writeFile(path.join(out,'report.json'),JSON.stringify({schema:'glp.psychology.preview-browser.v1',status:failure?'FAIL':'PASS',checks,failure,sourceCommit:receipt.sourceCommit,limits:['Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed.']},null,2)+'\n');
  await context.close();await browser.close();await new Promise(resolve=>server.close(resolve));if(temporary)await fs.rm(temporary,{recursive:true,force:true});
- console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/mind-integration/psychology-preview/report.json'}));
+ console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/mind-courses/regression/psychology-preview/report.json'}));
 }
