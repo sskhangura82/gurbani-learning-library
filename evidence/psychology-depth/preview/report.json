@@ -1,0 +1,31 @@
+{
+  "schema": "glp.psychology.preview-browser.v1",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Latest visible collection cards and Psychology entry are retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Saved appearance follows into the room and stale URL appearance is canonicalized",
+      "status": "PASS"
+    },
+    {
+      "name": "Room appearance transfers to an existing reader without touching learning",
+      "status": "PASS"
+    },
+    {
+      "name": "Expanded paths preserve chapter depth and language under the shared appearance controller",
+      "status": "PASS"
+    },
+    {
+      "name": "Packaged banners, native controls and Punjabi fit phone and tablet",
+      "status": "PASS"
+    }
+  ],
+  "failure": null,
+  "sourceCommit": "684e6b81e4390626ea43335076e8a64a70af271a",
+  "limits": [
+    "Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed."
+  ]
+}

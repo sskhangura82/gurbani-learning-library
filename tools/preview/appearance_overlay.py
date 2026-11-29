@@ -46,7 +46,7 @@ PAGE_FAMILIES = {
     "simran.html": None,
 }
 PSYCHOLOGY_PAGES = json.loads((Path(__file__).parent / "psychology-pages.json").read_text())
-if len(PSYCHOLOGY_PAGES) != 144 or len(set(PSYCHOLOGY_PAGES)) != 144:
+if len(PSYCHOLOGY_PAGES) != 352 or len(set(PSYCHOLOGY_PAGES)) != 352:
     raise ValueError("Incomplete Psychology Room appearance inventory")
 PAGE_FAMILIES.update({name: "psychology-room" for name in PSYCHOLOGY_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()

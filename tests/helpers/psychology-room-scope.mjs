@@ -6,14 +6,15 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {PSYCHOLOGY_ASSETS,PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../../tools/psychology-inventory.mjs';
+import {PSYCHOLOGY_ASSETS,PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS,PSYCHOLOGY_CONTENT_LANES,PSYCHOLOGY_PATHWAYS} from '../../tools/psychology-inventory.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 export const PSYCHOLOGY_BASE='086c3177d0a448fdb33adab615cfd94f6ff36f57';
-export const PSYCHOLOGY_VERSION='0.36-psychology-room-20261128-1';
+export const PSYCHOLOGY_PREVIOUS='558327dfe0d74a2aa3583038d10bcbe8e0d8f75e';
+export const PSYCHOLOGY_VERSION='0.37-psychology-depth-20261128-1';
 export const PSYCHOLOGY_ADDITIONS=Object.freeze([
  ...PSYCHOLOGY_ASSETS.filter(p=>p!=='psychology/index.html'),
- 'psychology/catalog.json','psychology/content/clinical.json','psychology/content/recovery.json','psychology/content/authors.json'
+ 'psychology/catalog.json','psychology/content/pathways.json',...PSYCHOLOGY_CONTENT_LANES.map(lane=>'psychology/content/'+lane+'.json')
 ].sort());
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:128*1024*1024});
 const read=name=>fs.readFile(path.join(root,name));
@@ -29,7 +30,7 @@ const behavior=text=>text.replace(/^const VERSION="[^"\n]+";$/m,'VERSION').repla
 const expectedCSP="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const generatorFiles=Object.freeze([
  'tools/build-psychology-room.py','tools/psychology-inventory.mjs','psychology/room.js','psychology/room.css',
- ...['clinical','recovery','authors'].map(lane=>'psychology/content/'+lane+'.json'),
+ ...PSYCHOLOGY_CONTENT_LANES.map(lane=>'psychology/content/'+lane+'.json'),'psychology/content/pathways.json',
  ...PSYCHOLOGY_HTML,'psychology/catalog.json','tools/preview/psychology-pages.json'
 ]);
 
@@ -51,6 +52,10 @@ export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
  }));
  assert.equal((await current('tools/build-offline.mjs')).toString(),expectedBuilder(),'exact three-parent additions and version plus bounded Psychology Room assets');
  assert.equal((await current('tools/script-integrity/policy.mjs')).toString(),expectedPolicy(),'exact meditation page block plus closed Psychology Room policy');
+ for(const lane of ['clinical','recovery','authors']){
+  const name='psychology/content/'+lane+'.json';
+  assert.equal(sha(await current(name)),sha(git('show',PSYCHOLOGY_PREVIOUS+':'+name)),name+' first-room editorial source preserved');
+ }
  const js=await current('psychology/room.js'),pin='sha384-'+createHash('sha384').update(js).digest('base64');
  for(const page of PSYCHOLOGY_HTML){
   const text=(await current(page)).toString();
@@ -62,11 +67,12 @@ export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
   assert.deepEqual(policies,[expectedCSP],page+' exact closed Content-Security-Policy');
  }
  const catalog=JSON.parse(await current('psychology/catalog.json'));
- assert.equal(catalog.lessonCount,61);assert.deepEqual(catalog.pages,PSYCHOLOGY_HTML);
+ assert.equal(catalog.lessonCount,158);assert.deepEqual(catalog.pages,PSYCHOLOGY_HTML);
+ assert.deepEqual(catalog.pathways.map(p=>p.id),PSYCHOLOGY_PATHWAYS);
  assert.deepEqual(catalog.lessons.map(x=>x.id),PSYCHOLOGY_LESSONS);
  const lessons=[];
- for(const lane of ['clinical','recovery','authors'])lessons.push(...JSON.parse(await current('psychology/content/'+lane+'.json')).lessons);
- assert.deepEqual(lessons.map(x=>x.id).sort(),[...PSYCHOLOGY_LESSONS].sort(),'all 61 complete lesson records');
+ for(const lane of PSYCHOLOGY_CONTENT_LANES)lessons.push(...JSON.parse(await current('psychology/content/'+lane+'.json')).lessons);
+ assert.deepEqual(lessons.map(x=>x.id).sort(),[...PSYCHOLOGY_LESSONS].sort(),'all 158 complete lesson records');
  for(const lesson of lessons)for(const lang of ['en','pa']){
   assert.ok(lesson.title[lang]&&lesson.summary[lang]&&lesson.simple[lang].length&&lesson.detail[lang].length>=2&&lesson.study[lang].length>=2&&lesson.practice[lang].length&&lesson.example[lang]&&lesson.limits[lang],lesson.id+' substantive bilingual fields');
  }

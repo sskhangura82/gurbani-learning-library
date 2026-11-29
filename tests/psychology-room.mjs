@@ -6,14 +6,39 @@ import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
-import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../tools/psychology-inventory.mjs';
+import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS,PSYCHOLOGY_CONTENT_LANES,PSYCHOLOGY_PATHWAYS,PSYCHOLOGY_INITIAL_LESSONS,PSYCHOLOGY_AA_EXPANSION,PSYCHOLOGY_BOOK_EXPANSION,PSYCHOLOGY_PERSONALITY_EXPANSION} from '../tools/psychology-inventory.mjs';
 import {psychologyRoomScope,PSYCHOLOGY_BASE,PSYCHOLOGY_VERSION} from './helpers/psychology-room-scope.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name),'utf8');
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:128*1024*1024});
-const contents=await Promise.all(['clinical','recovery','authors'].map(async lane=>JSON.parse(await read('psychology/content/'+lane+'.json'))));
+const contents=await Promise.all(PSYCHOLOGY_CONTENT_LANES.map(async lane=>JSON.parse(await read('psychology/content/'+lane+'.json'))));
 const lessons=contents.flatMap(c=>c.lessons),sources=contents.flatMap(c=>c.sources);
 const textOf=value=>typeof value==='string'?value:Array.isArray(value)?value.map(textOf).join(' '):value&&typeof value==='object'?Object.values(value).map(textOf).join(' '):'';
+
+test('Six complete study paths cover every expansion lesson and the named AA and book sequences',async()=>{
+ const data=JSON.parse(await read('psychology/content/pathways.json'));
+ assert.equal(data.schema,'glp.psychology.paths.v1');assert.deepEqual(data.paths.map(p=>p.id),PSYCHOLOGY_PATHWAYS);
+ const maps=new Map(data.paths.map(p=>[p.id,p.groups.flatMap(g=>g.lessons)]));
+ assert.deepEqual(Object.fromEntries([...maps].map(([id,items])=>[id,items.length])),{aa:65,'body-keeps-score':21,personality:23,'brene-brown':7,jung:6,'therapy-books':12});
+ const all=[...maps.values()].flat();assert.equal(new Set(all).size,all.length,'one primary path per guided lesson');
+ assert.equal(PSYCHOLOGY_INITIAL_LESSONS.length,61);assert.equal(PSYCHOLOGY_AA_EXPANSION.length,48);assert.equal(PSYCHOLOGY_BOOK_EXPANSION.length,31);assert.equal(PSYCHOLOGY_PERSONALITY_EXPANSION.length,18);
+ for(const id of [...PSYCHOLOGY_AA_EXPANSION,...PSYCHOLOGY_BOOK_EXPANSION,...PSYCHOLOGY_PERSONALITY_EXPANSION])assert.ok(all.includes(id),id+' visible in a study path');
+ for(const path of data.paths){
+  assert.equal(new Set(path.groups.map(g=>g.id)).size,path.groups.length);
+  for(const lang of ['en','pa'])for(const key of ['title','summary','scope'])assert.ok(path[key][lang].trim(),path.id+' '+key+' '+lang);
+  for(const group of path.groups)for(const id of group.lessons)assert.ok(PSYCHOLOGY_LESSONS.includes(id),id+' exists');
+ }
+ const aa=data.paths.find(p=>p.id==='aa'),group=id=>aa.groups.find(g=>g.id===id).lessons;
+ const numbered=(prefix,start,end)=>Array.from({length:end-start+1},(_,i)=>prefix+String(i+start).padStart(2,'0'));
+ assert.deepEqual(group('steps'),numbered('aa-',1,12));
+ assert.deepEqual(group('traditions').filter(x=>x.startsWith('aa-tradition-')),numbered('aa-tradition-',1,12));
+ assert.deepEqual(group('concepts'),numbered('aa-concept-',1,12));
+ assert.deepEqual(group('big-book'),numbered('aa-bigbook-',0,11));
+ const body=data.paths.find(p=>p.id==='body-keeps-score');
+ assert.deepEqual(body.groups.slice(1).map(g=>g.lessons),[[1,3],[4,6],[7,10],[11,12],[13,20]].map(([start,end])=>numbered('tbks-',start,end)));
+ assert.equal(maps.get('personality').filter(x=>x.startsWith('pd-')).length,10);
+ assert.equal(maps.get('brene-brown').filter(x=>x.startsWith('book-brown-')).length,6);
+});
 const teachingFields=['simple','detail','study','example','practice','limits'];
 // These broad completeness bounds allow different sentence lengths in each language.
 // Count normalized letters/marks, not words, punctuation, whitespace or zero-width padding.
@@ -70,7 +95,7 @@ function assertLessonContent(lesson){
 }
 
 test('Every promised topic has meaningful English and Punjabi content at all three depths',()=>{
- assert.equal(lessons.length,61);assert.equal(new Set(lessons.map(l=>l.id)).size,61);
+ assert.equal(lessons.length,158);assert.equal(new Set(lessons.map(l=>l.id)).size,158);
  assert.deepEqual(lessons.map(l=>l.id).sort(),[...PSYCHOLOGY_LESSONS].sort());
  assert.equal(lessons.filter(l=>/^pd-/.test(l.id)).length,10);
  assert.deepEqual(lessons.filter(l=>/^aa-\d\d$/.test(l.id)).map(l=>l.id).sort(),Array.from({length:12},(_,i)=>'aa-'+String(i+1).padStart(2,'0')));
@@ -117,7 +142,7 @@ test('Punjabi depth guards require substantial bodies in every block and distinc
 });
 
 test('All generated pages reproduce byte-for-byte and all local links and fragments resolve',async()=>{
- const result=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,144);
+ const result=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,352);
  const targets=new Map();
  for(const page of PSYCHOLOGY_HTML)targets.set(page,await read(page));
  for(const [page,text] of targets){
@@ -147,7 +172,7 @@ test('Every public room page pins one closed local script and restricts remote c
 });
 
 test('Existing sources, learning code, encrypted collection and the three earlier studies stay exact',async()=>{
- const checked=await psychologyRoomScope();assert.equal(checked.offlineAssets,284);assert.equal(checked.applicationCount,564);
+ const checked=await psychologyRoomScope();assert.equal(checked.offlineAssets,492);assert.equal(checked.applicationCount,776);
  for(const file of ['psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','psychology/study.css','knowledge/scripture.json','private-library/collection.enc.json']){
   assert.deepEqual(await fs.readFile(path.join(root,file)),git('show',PSYCHOLOGY_BASE+':'+file),file);
  }

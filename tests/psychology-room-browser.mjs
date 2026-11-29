@@ -6,7 +6,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/psychology-room/browser');await fs.mkdir(out,{recursive:true});
+const out=path.join(root,'evidence/psychology-depth/browser');await fs.mkdir(out,{recursive:true});
 const prefix='/psychology-review/';
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
 const server=http.createServer(async(req,res)=>{
@@ -30,7 +30,7 @@ try{
   await page.locator('[data-search]').fill('Jung');assert.ok(await page.locator('[data-search-row]:visible').count()>=1);
   assert.equal(await page.locator('[data-directory]').getAttribute('open'),'');
   await page.locator('[data-search]').fill('zzzz-no-such-topic');assert.equal(await page.locator('[data-search-row]:visible').count(),0);assert.match(await page.locator('[data-search-status]').textContent(),/No matching/);
-  await page.locator('[data-clear-search]').click();assert.equal(await page.locator('[data-search-row]:visible').count(),61);
+  await page.locator('[data-clear-search]').click();assert.equal(await page.locator('[data-search-row]:visible').count(),158);
   assert.equal(await page.locator('[data-search]').evaluate(e=>document.activeElement===e),true);
   await page.locator('[data-search]').fill('ਸ਼ਰਮ');assert.ok(await page.locator('[data-search-row]:visible').count()>0);
   await page.locator('[data-clear-search]').click();await page.locator('[data-directory]').evaluate(e=>{e.open=false;});
@@ -56,7 +56,7 @@ try{
   await page.goto(base+'psychology/section-recovery.html');assert.equal(await page.locator('.chapter-links a').count(),12);
   await page.goto(base+'psychology/aa-01.html');assert.equal(await page.locator('.step-nav a').nth(1).getAttribute('href').then(x=>x.split('?')[0]),'/psychology-review/psychology/aa-02.html');
   await page.locator('.step-nav a').nth(1).click();assert.ok(page.url().includes('aa-02.html'));
-  await page.goto(base+'psychology/aa-12.html');assert.ok((await page.locator('.step-nav a').nth(1).getAttribute('href')).includes('returning-to-support.html'));
+  await page.goto(base+'psychology/aa-12.html');assert.ok((await page.locator('.step-nav a').nth(1).getAttribute('href')).includes('meetings-sponsorship.html'));
  });
  await check('Reflection export, import, replace/cancel, undo and safe untrusted text',async()=>{
   await page.goto(base+'psychology/practice.html');
@@ -90,10 +90,28 @@ try{
   await page.screenshot({path:path.join(out,'reflection-phone.png'),fullPage:true});
   await page.reload();assert.equal(await page.locator('[data-writing]').inputValue(),'');
  });
+ await check('Complete study paths expose AA principles, all book chapter topics and sequential bilingual reading',async()=>{
+  await page.goto(base+'psychology/index.html');await page.getByRole('link',{name:'Start with AA',exact:true}).click();
+  assert.ok(page.url().includes('path-aa.html'));
+  assert.equal(await page.locator('.path-group [data-search-row]').count(),65);
+  for(const [group,prefix,count] of [['steps','aa-',12],['traditions','aa-tradition-',12],['concepts','aa-concept-',12],['big-book','aa-bigbook-',12]])assert.equal(await page.locator('#'+group+' a[href*="'+prefix+'"]').count(),count);
+  await page.goto(base+'psychology/path-body-keeps-score.html');assert.equal(await page.locator('.path-group [data-search-row]').count(),21);
+  assert.equal(await page.locator('.path-group a[href*="tbks-"]').count(),20);
+  await page.locator('.path-group a[href*="tbks-15.html"]').click();await page.waitForLoadState('load');
+  assert.equal(await page.locator('[data-study-path="body-keeps-score"]').count(),1);
+  assert.ok((await page.locator('.step-nav a').nth(1).getAttribute('href')).includes('tbks-16.html'));
+  await page.locator('[data-depth="study"]').click();await page.locator('[data-language]').click();
+  assert.equal(await page.locator('html').getAttribute('lang'),'pa');assert.equal(await page.locator('[data-depth-section="study"]').isVisible(),true);
+  await page.locator('.step-nav a').nth(1).click();assert.ok(page.url().includes('tbks-16-pa.html'));
+  assert.equal(await page.locator('[data-depth-section="study"]').isVisible(),true,'chosen depth follows the next chapter');
+  await page.goto(base+'psychology/path-personality.html');assert.equal(await page.locator('.path-group [data-search-row]').count(),23);
+  await page.goto(base+'psychology/paths-pa.html');assert.equal(await page.locator('.study-path-cards .card').count(),6);
+  await page.screenshot({path:path.join(out,'study-paths-punjabi-phone.png'),fullPage:true});
+ });
  await check('Responsive pages fit 320px, phone, tablet and desktop widths',async()=>{
   for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
-   for(const route of ['index.html','index-pa.html','pd-borderline-pa.html','sources.html','practice-pa.html']){
+   for(const route of ['index.html','index-pa.html','pd-borderline-pa.html','sources.html','practice-pa.html','path-aa.html','path-body-keeps-score-pa.html','book-mentalization-treatment-pa.html']){
     await page.goto(base+'psychology/'+route);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,width+' '+route+' no horizontal overflow');
    }
   }
@@ -107,8 +125,9 @@ try{
   for(const file of ['aa-01.html','author-carl-jung-pa.html','pd-ocpd.html']){
    await plain.goto(base+'psychology/'+file);assert.equal(await plain.locator('[data-depth-section]:visible').count(),3);assert.ok((await plain.locator('main').innerText()).length>1500);assert.equal(await plain.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   }
-  await plain.goto(base+'psychology/index.html');await plain.locator('[data-directory] summary').click();assert.equal(await plain.locator('[data-search-row]:visible').count(),61);
+  await plain.goto(base+'psychology/index.html');await plain.locator('[data-directory] summary').click();assert.equal(await plain.locator('[data-search-row]:visible').count(),158);
+  await plain.goto(base+'psychology/path-aa.html');assert.equal(await plain.locator('#concepts a[href*="aa-concept-"]:visible').count(),12);
  });await nojs.close();
  report.status='PASS';
 }catch(error){report.status='FAIL';report.error=error.stack;throw error;}
-finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/psychology-room/browser/report.json'}));}
+finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/psychology-depth/browser/report.json'}));}

@@ -12,8 +12,8 @@ let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,293);assert.equal(receipt.validation.htmlPages,174);
-const out=path.join(source,'evidence/psychology-room/preview');await fs.mkdir(out,{recursive:true});
+assert.equal(receipt.cacheAssetCount,501);assert.equal(receipt.validation.htmlPages,382);
+const out=path.join(source,'evidence/psychology-depth/preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{try{
@@ -66,10 +66,24 @@ try{
   assert.equal(await page.evaluate(()=>JSON.stringify(Object.entries(localStorage).sort())),before);
   await page.locator('[data-clear-writing]').click();
  });
+ await check('Expanded paths preserve chapter depth and language under the shared appearance controller',async()=>{
+  await page.goto(base+'psychology/path-aa.html');
+  assert.equal(await page.locator('.path-group [data-search-row]').count(),65);
+  assert.equal(await page.locator('#concepts a[href*="aa-concept-"]').count(),12);
+  await page.goto(base+'psychology/tbks-19.html?depth=study');
+  assert.equal(await page.locator('[data-depth-section="study"]').isVisible(),true);
+  await page.locator('[data-language]').click();await page.waitForLoadState('load');
+  assert.equal(await page.locator('html').getAttribute('lang'),'pa');
+  await page.locator('.step-nav a').nth(1).click();await page.waitForLoadState('load');
+  assert.ok(page.url().includes('tbks-20-pa.html'));
+  assert.equal(await page.locator('[data-depth-section="study"]').isVisible(),true);
+  assert.equal(await page.locator('html').getAttribute('data-preview-theme'),'amrit');
+  assert.equal(await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved')),'Synthetic learning remains unchanged');
+ });
  await check('Packaged banners, native controls and Punjabi fit phone and tablet',async()=>{
   for(const width of [320,390,834]){
    await page.setViewportSize({width,height:900});
-   for(const file of ['start.html','psychology/index.html','psychology/index-pa.html','psychology/aa-01-pa.html','psychology/practice.html']){
+   for(const file of ['start.html','psychology/index.html','psychology/index-pa.html','psychology/aa-01-pa.html','psychology/practice.html','psychology/path-body-keeps-score-pa.html','psychology/book-mentalization-treatment-pa.html']){
     await page.goto(base+file);assert.equal(await page.locator('.glp-qa-banner').count(),1);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,width+' '+file);
    }
@@ -82,5 +96,5 @@ try{
 finally{
  await fs.writeFile(path.join(out,'report.json'),JSON.stringify({schema:'glp.psychology.preview-browser.v1',status:failure?'FAIL':'PASS',checks,failure,sourceCommit:receipt.sourceCommit,limits:['Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed.']},null,2)+'\n');
  await context.close();await browser.close();await new Promise(resolve=>server.close(resolve));if(temporary)await fs.rm(temporary,{recursive:true,force:true});
- console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/psychology-room/preview/report.json'}));
+ console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/psychology-depth/preview/report.json'}));
 }
