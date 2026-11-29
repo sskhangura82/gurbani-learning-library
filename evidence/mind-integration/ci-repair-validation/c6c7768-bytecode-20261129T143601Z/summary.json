@@ -1,0 +1,70 @@
+{
+  "base": "c6c7768550b4766d2a6c453fa4bf099aa299f1d0",
+  "status": "PASS",
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "ABSENT",
+    "PYTHONPYCACHEPREFIX": "ABSENT"
+  },
+  "toolBytecodeBefore": [],
+  "runs": [
+    {
+      "name": "preview-appearance-no-env",
+      "command": [
+        "node",
+        "tests/preview-appearance.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.799,
+      "toolBytecodeAfter": [],
+      "log": "evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/preview-appearance-no-env.log"
+    },
+    {
+      "name": "hukamnama-ingest-no-env",
+      "command": [
+        "python3",
+        "tests/hukamnama-ingest.py"
+      ],
+      "exitCode": 0,
+      "seconds": 0.144,
+      "toolBytecodeAfter": [],
+      "log": "evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/hukamnama-ingest-no-env.log"
+    },
+    {
+      "name": "mind-preservation-no-env",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-integration-preservation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.274,
+      "toolBytecodeAfter": [],
+      "log": "evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/mind-preservation-no-env.log"
+    },
+    {
+      "name": "downstream-scope-no-env",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-catalog.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 33.42,
+      "toolBytecodeAfter": [],
+      "log": "evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/downstream-scope-no-env.log"
+    },
+    {
+      "name": "workflow-coverage",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.086,
+      "toolBytecodeAfter": [],
+      "log": "evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/workflow-coverage.log"
+    }
+  ]
+}

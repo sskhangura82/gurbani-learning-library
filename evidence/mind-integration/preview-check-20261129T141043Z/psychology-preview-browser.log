@@ -1,0 +1,58 @@
+node:internal/errors:983
+  const err = new Error(message);
+              ^
+
+Error: Command failed: python3 -B tools/package-device-preview.py --source /Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/ --output /var/folders/hk/7t90scbj1wbd5q1wh0ztvxz80000gn/T/psychology-preview-MrZIYv/site --guide /Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/tools/preview/guide.template --local-preview --allow-uncommitted
+Traceback (most recent call last):
+  File "/Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/tools/package-device-preview.py", line 604, in <module>
+    main()
+    ~~~~^^
+  File "/Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/tools/package-device-preview.py", line 366, in main
+    spec.loader.exec_module(appearance)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/tools/preview/appearance_overlay.py", line 50, in <module>
+    raise ValueError("Incomplete Psychology Room appearance inventory")
+ValueError: Incomplete Psychology Room appearance inventory
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:882:11)
+    at execFileSync (node:child_process:918:15)
+    at file:///Users/stevekhangura/Projects/glp001-mind-integration-20261129/source/tests/psychology-preview-browser.mjs:13:40 {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    Buffer(0) [Uint8Array] [],
+    Buffer(823) [Uint8Array] [
+       84, 114,  97,  99, 101,  98,  97,  99, 107,  32,  40, 109,
+      111, 115, 116,  32, 114, 101,  99, 101, 110, 116,  32,  99,
+       97, 108, 108,  32, 108,  97, 115, 116,  41,  58,  10,  32,
+       32,  70, 105, 108, 101,  32,  34,  47,  85, 115, 101, 114,
+      115,  47, 115, 116, 101, 118, 101, 107, 104,  97, 110, 103,
+      117, 114,  97,  47,  80, 114, 111, 106, 101,  99, 116, 115,
+       47, 103, 108, 112,  48,  48,  49,  45, 109, 105, 110, 100,
+       45, 105, 110, 116, 101, 103, 114,  97, 116, 105, 111, 110,
+       45,  50,  48,  50,
+      ... 723 more items
+    ]
+  ],
+  pid: 34329,
+  stdout: Buffer(0) [Uint8Array] [],
+  stderr: Buffer(823) [Uint8Array] [
+     84, 114,  97,  99, 101,  98,  97,  99, 107,  32,  40, 109,
+    111, 115, 116,  32, 114, 101,  99, 101, 110, 116,  32,  99,
+     97, 108, 108,  32, 108,  97, 115, 116,  41,  58,  10,  32,
+     32,  70, 105, 108, 101,  32,  34,  47,  85, 115, 101, 114,
+    115,  47, 115, 116, 101, 118, 101, 107, 104,  97, 110, 103,
+    117, 114,  97,  47,  80, 114, 111, 106, 101,  99, 116, 115,
+     47, 103, 108, 112,  48,  48,  49,  45, 109, 105, 110, 100,
+     45, 105, 110, 116, 101, 103, 114,  97, 116, 105, 111, 110,
+     45,  50,  48,  50,
+    ... 723 more items
+  ]
+}
+
+Node.js v22.15.0

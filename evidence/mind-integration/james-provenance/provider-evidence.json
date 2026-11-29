@@ -1,0 +1,98 @@
+{
+  "schema": "glp.james-provider-provenance.v1",
+  "checkedAtUtc": "2026-11-29T14:42:59.236123+00:00",
+  "sourceId": "varietiesofrelig00jameuoft",
+  "scope": "Public HTTP responses, primary provider BookReader runtime and page data, pinned source XML, and three directly inspected page images. No account, private session or external browser rendering used.",
+  "retrievedSources": [
+    {
+      "retrievedAs": "archive-item-metadata.json",
+      "url": "https://archive.org/metadata/varietiesofrelig00jameuoft",
+      "bytes": 104950,
+      "sha256": "0ae8c6fb5570286f9eda76811659a6bdc12d04ab4716c970409c7d3670e42fd4",
+      "retention": "Hash, URL and relevant factual observations retained; full response removed to keep evidence compact"
+    },
+    {
+      "retrievedAs": "details-n17.html",
+      "url": "https://archive.org/details/varietiesofrelig00jameuoft/page/n17/mode/1up",
+      "bytes": 262176,
+      "sha256": "00a41d1915695a84a771bdbc487d01133c20990427143f01a7f368011c0bad39",
+      "retention": "Hash, URL and relevant factual observations retained; full response removed to keep evidence compact"
+    },
+    {
+      "retrievedAs": "archive-bookreader-data.json",
+      "url": "https://ia600105.us.archive.org/BookReader/BookReaderJSIA.php?id=varietiesofrelig00jameuoft&itemPath=%2F8%2Fitems%2Fvarietiesofrelig00jameuoft&server=ia600105.us.archive.org&format=json&subPrefix=varietiesofrelig00jameuoft&requestUri=%2Fdetails%2Fvarietiesofrelig00jameuoft%2Fpage%2Fn17%2Fmode%2F1up",
+      "bytes": 199838,
+      "sha256": "a43bda80e34c8ad042cd55cd264159591e11b79221d1d0ed2f669deae1dcf37c",
+      "retention": "Hash, URL and relevant factual observations retained; full response removed to keep evidence compact"
+    },
+    {
+      "retrievedAs": "details-bookreader-live.min.js",
+      "url": "https://archive.org/includes/build/js/details-bookreader.min.js?v=a8144b4f",
+      "bytes": 2609910,
+      "sha256": "ba4906a19997b6a3be064f60448cc4bd2d2e2ca54ad16b43daffc635124d00b4",
+      "retention": "Hash, URL and relevant factual observations retained; full response removed to keep evidence compact"
+    }
+  ],
+  "parserSemantics": {
+    "getPageIndices": "A token beginning with n is parsed as the zero-based flattened display index. It is not a source scanner leaf identifier.",
+    "parsePageString": "A token beginning with leaf resolves via leafNumToIndex, which finds the matching source leafNum in the flattened provider data.",
+    "extendParams": "Incoming page tokens are normalized using the book parsePageString function before navigation.",
+    "assessment": "The old n{storedLeaf} construction is off by one for this edition. leaf{storedLeaf} is the provider-supported direct identifier construction."
+  },
+  "mappingEvidence": {
+    "scandataLeafCount": 562,
+    "providerAccessiblePageCount": 556,
+    "firstAccessibleLeaf": 1,
+    "excludedSourceLeaves": [
+      0,
+      557,
+      558,
+      559,
+      560,
+      561
+    ],
+    "readerPageCount": 542,
+    "all542ReaderLeafIdsPresentInProviderData": true,
+    "all542CurrentDisplayIndicesEqualSourceLeafMinusOne": true
+  },
+  "samples": [
+    {
+      "sourceLeaf": 17,
+      "correctDisplayIndex": 16,
+      "bookPage": 1,
+      "oldUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n17/mode/1up",
+      "oldUrlSelectsLeaf": 18,
+      "oldUrlSelectsBookPage": 2,
+      "correctLeafUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf17/mode/1up",
+      "alternateCorrectIndexUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n16/mode/1up",
+      "imageWitness": "archive-leaf-0017.jpg",
+      "visualObservation": "Lecture I opening, Religion and Neurology; numeral 1 is not printed on this opening page. Provider BookReader identifies it as page 1."
+    },
+    {
+      "sourceLeaf": 275,
+      "correctDisplayIndex": 274,
+      "bookPage": 259,
+      "oldUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n275/mode/1up",
+      "oldUrlSelectsLeaf": 276,
+      "oldUrlSelectsBookPage": 260,
+      "correctLeafUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf275/mode/1up",
+      "alternateCorrectIndexUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n274/mode/1up",
+      "imageWitness": "archive-leaf-0275.jpg",
+      "visualObservation": "Lectures XI, XII and XIII opening, Saintliness; opening page has no visible printed number. Scandata and BookReader identify page 259. A handwritten marginal note is visible and the OCR retains its imperfect reading."
+    },
+    {
+      "sourceLeaf": 550,
+      "correctDisplayIndex": 549,
+      "bookPage": 534,
+      "oldUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n550/mode/1up",
+      "oldUrlSelectsLeaf": 551,
+      "oldUrlSelectsBookPage": null,
+      "correctLeafUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf550/mode/1up",
+      "alternateCorrectIndexUrl": "https://archive.org/details/varietiesofrelig00jameuoft/page/n549/mode/1up",
+      "imageWitness": "archive-leaf-0550.jpg",
+      "visualObservation": "Index page; printed numeral 534 is clearly visible at top left. The entry range and layout agree with the stored OCR page."
+    }
+  ],
+  "visualReviewLimit": "Only the three image witnesses were visually inspected in this follow-up. The two opening-page numbers are provider/sequence labels, not visible printed numerals. This does not claim full OCR proofreading or a rendered browser click-through.",
+  "originalImporterStatus": "No original standalone importer was recovered from the retained task source directory or the committed application. The new verification recipe is explicitly a reconstruction; its exact-byte reproduction result does not establish custody of the original executable command."
+}

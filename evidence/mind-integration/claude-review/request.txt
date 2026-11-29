@@ -1,0 +1,22 @@
+Perform a read-only, independent release review of this combined Mind Room candidate. Do not edit files, commit, push, publish, send messages or change settings. Your tools are restricted to Read, Glob and Grep. Do not attempt to bypass a tool restriction.
+
+Repository root: /Users/stevekhangura/Projects/glp001-mind-integration-20261129/source
+Exact candidate commit: 85f85d8c757ba8dc696ca15a9a128c622ed6afac
+Parents: Psychology a3d9309997f456d23f9c07df78fa72987294acbe and Breathing bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729.
+Scope: combine the existing reviewed158-lesson Psychology Room and reviewed Breathing/Simran completion; add13 original bilingual lessons, source-bound Gurbani comparisons, one complete historical James reader, and an edition-specific external reading shelf. Publish only to existing isolated QA after independent review. Production is unchanged.
+
+Read docs/MIND_ROOM_INTEGRATION_20261129.md first. Inspect the actual authored code, not only the report. Prioritize:
+- tools/mind_room_pages.py; tools/build-psychology-room.py
+- tools/psychology-inventory.mjs and tools/mind-integration-inventory.mjs
+- tests/helpers/mind-integration-scope.mjs and tests/mind-integration-preservation.mjs
+- tests/helpers/{integration-scope,psychology-room-scope,breathing-completion-scope}.mjs
+- tools/package-device-preview.py; tools/preview/appearance_overlay.py
+- tests/mind-room-browser.mjs; tests/preview-package.py; tests/psychology-preview-browser.mjs
+- new content psychology/content/{connections,evidence-history}.json and psychology/library/catalog.json
+- generated sample comparison, James and shelf pages where needed (James full HTML is large; source renderer is more useful).
+
+Check exact source binding/full context, escaping and script/CSP boundaries, actual-candidate validation before historic projections, closed inventories and worker inclusion/exclusion, old records/private data preservation, source vs QA behavior, edition/completeness claims, optional/non-diagnostic educational framing and any material English/Punjabi inconsistency you can establish. Distinguish a concrete defect from an unverified human acceptance item. Do not treat lack of physical device acceptance or qualified human clinical/Punjabi/Sikh review as a surprise: they are explicitly outstanding and QA is labeled.
+
+Tests completed so far:127-contract batch had126passes and one expected-diagnostic mismatch; the repaired entire9-test integration file passes. New preservation8passed before exact appearance guard update (rerun underway), Mind browser9checks24privacy audits, Psychology browser8, library offline7, preview package6, packaged Psychology browser5 (537assets414HTML). Deterministic generation171lessons323source records384HTML, six app bundles41source inputs, SRI411pages448scripts allpass. Breathing106/Simran10/offline12/worker9 suites are running. Current report files under evidence/mind-integration/ are untracked outputs; application changes are committed.
+
+Report your actual inspection scope and a clear verdict: blocking findings with severity, exact file references, reproducible impact and minimal remedy; or no blocking findings. Include any important nonblocking limitation separately. Do not claim to have run tests or verified external source contents you did not inspect. This is independent AI review, not clinical or human acceptance.

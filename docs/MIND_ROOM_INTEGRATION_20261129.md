@@ -77,7 +77,7 @@ Visual inspection covered actual captures of the phone homepage, historical shel
 
 Two AI builder peer reviews found no material content issues in the new lessons. One covered all six comparisons in English/Punjabi and all six source contexts; the other covered the seven evidence/history lessons and targeted primary-source checks. These are not qualified human clinical, language or Sikh-specialist approvals.
 
-Final runtime, package, repository CI and separate Claude review results are recorded in the accompanying release receipt once complete.
+Final runtime, package, all 14 successful repository workflows, independent Claude follow-up and QA publication are recorded in the [complete delivery record](MIND_ROOM_DELIVERY_20261129.md) and its linked evidence. The delivery record lists the initial stale test expectations, Python-bytecode issue and archive scan-link defect with their verified repairs.
 
 ## Acceptance limits
 

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "runs": [
+    {
+      "test": "breathing-browser.mjs",
+      "exitCode": 0,
+      "seconds": 291.706,
+      "log": "evidence/mind-integration/logs/runtime-20261129T141046Z/breathing-browser.mjs.log",
+      "report": "evidence/mind-integration/breathing/report.json",
+      "checks": 106,
+      "failed": 0,
+      "failure": null
+    },
+    {
+      "test": "simran-session-browser.mjs",
+      "exitCode": 0,
+      "seconds": 2.292,
+      "log": "evidence/mind-integration/logs/runtime-20261129T141046Z/simran-session-browser.mjs.log",
+      "report": "evidence/mind-integration/simran/report.json",
+      "checks": 10,
+      "failed": 0,
+      "failure": null
+    },
+    {
+      "test": "learning-practice-offline.mjs",
+      "exitCode": 0,
+      "seconds": 2.362,
+      "log": "evidence/mind-integration/logs/runtime-20261129T141046Z/learning-practice-offline.mjs.log",
+      "report": "evidence/mind-integration/offline/offline.json",
+      "checks": 12,
+      "failed": 0,
+      "failure": null
+    },
+    {
+      "test": "service-worker.mjs",
+      "exitCode": 0,
+      "seconds": 1.711,
+      "log": "evidence/mind-integration/logs/runtime-20261129T141046Z/service-worker.mjs.log",
+      "report": "evidence/mind-integration/contracts/service-worker-verification.json",
+      "checks": 9,
+      "failed": 0,
+      "failure": null
+    }
+  ],
+  "preservation": {
+    "command": "node --test tests/mind-integration-preservation.mjs",
+    "exitCode": 0,
+    "log": "evidence/mind-integration/logs/runtime-20261129T141046Z/mind-integration-preservation-final.log"
+  },
+  "completedAt": "2026-11-29T14:16:33.075760+00:00"
+}

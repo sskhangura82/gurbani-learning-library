@@ -1,0 +1,384 @@
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	﻿2026-11-29T14:17:43.6097037Z ##[group]Run node --test tests/salok-farid-content.mjs tests/salok-farid-teaching.mjs tests/salok-kabir-bindings.mjs tests/reader-sri.mjs tests/library-script-integrity.mjs tests/library-script-integrity-inputs.mjs
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6098247Z ^[[36;1mnode --test tests/salok-farid-content.mjs tests/salok-farid-teaching.mjs tests/salok-kabir-bindings.mjs tests/reader-sri.mjs tests/library-script-integrity.mjs tests/library-script-integrity-inputs.mjs^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6098928Z ^[[36;1mnode tests/salok-kabir-content.mjs^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6099198Z ^[[36;1mnode tests/salok-mahalla9-content.mjs^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6099457Z ^[[36;1mnode tools/refresh-app-sri.mjs^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6099686Z ^[[36;1mnode tools/build-offline.mjs^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6099913Z ^[[36;1mgit diff --exit-code -- sw.js^[[0m
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6130320Z shell: /usr/bin/bash -e {0}
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6130572Z ##[endgroup]
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:43.6654898Z TAP version 13
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6476558Z # Subtest: Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6490841Z ok 1 - Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6492067Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6493025Z   duration_ms: 924.860705
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6493575Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6494241Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6789043Z # Subtest: The current public Knowledge amendment has exactly its declared before/after bytes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6791353Z ok 2 - The current public Knowledge amendment has exactly its declared before/after bytes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6792151Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6792768Z   duration_ms: 30.510542
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6801941Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:44.6802332Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0888374Z # Subtest: Continuation navigation has exact before/after bytes independently of loader pins
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0889892Z ok 3 - Continuation navigation has exact before/after bytes independently of loader pins
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0890712Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0891145Z   duration_ms: 5409.951211
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0891818Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:50.0892207Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8922924Z # Subtest: Named-edition reader navigation has exact bytes and preserves earlier review scopes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8926778Z ok 4 - Named-edition reader navigation has exact bytes and preserves earlier review scopes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8927828Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8928545Z   duration_ms: 1803.143256
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8929203Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:51.8929807Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7606234Z # Subtest: Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7607967Z ok 5 - Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7608823Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7609725Z   duration_ms: 2868.115459
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7610084Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:17:54.7610872Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5455853Z # Subtest: Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5457722Z ok 6 - Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5458608Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5459137Z   duration_ms: 29784.264685
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5459393Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:24.5459572Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0958423Z # Subtest: Reader loader contract and reviewed original module closures remain exact
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0959650Z ok 7 - Reader loader contract and reviewed original module closures remain exact
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0960281Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0960550Z   duration_ms: 17550.717806
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0960864Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.0961215Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1414560Z # Subtest: The 28 prior application pages and 351 added room pages carry exactly 416 script pins
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1416454Z not ok 8 - The 28 prior application pages and 351 added room pages carry exactly 416 script pins
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1417087Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1417356Z   duration_ms: 379.050212
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1417650Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1418424Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity.mjs:54:1'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1419212Z   failureType: 'testCodeFailure'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1419561Z   error: |-
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1419885Z     Expected values to be strictly equal:
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1420231Z     
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1420459Z     448 !== 416
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1420701Z     
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1420932Z   code: 'ERR_ASSERTION'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1421232Z   name: 'AssertionError'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1421529Z   expected: 416
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1421811Z   actual: 448
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1422078Z   operator: 'strictEqual'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1422369Z   stack: |-
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1423458Z     TestContext.<anonymous> (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity.mjs:74:9)
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1424444Z     async Test.run (node:internal/test_runner/test:1054:7)
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1425144Z     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1425667Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1426349Z # Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1427357Z ok 9 - Generated modules reproduce exactly and contain no executable import or export-from edges
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1427936Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1428198Z   duration_ms: 1314.893478
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1428490Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1428729Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1429151Z # Subtest: Ordinary check mode writes neither bundles nor HTML
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1429751Z ok 10 - Ordinary check mode writes neither bundles nor HTML
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1430167Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1430415Z   duration_ms: 1563.183968
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1430711Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1430960Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1431624Z # Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1432795Z ok 11 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1433377Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1433624Z   duration_ms: 50.695644
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1433903Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1434153Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1434836Z # Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1435872Z ok 12 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1436459Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1436702Z   duration_ms: 5.321916
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1436979Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1437534Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1438151Z # Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1439076Z ok 13 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1439618Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1439851Z   duration_ms: 26.775169
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1440121Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1440360Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1440834Z # Subtest: Extra HTML and stale source cannot silently pass default checks
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1441567Z ok 14 - Extra HTML and stale source cannot silently pass default checks
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1442016Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1442259Z   duration_ms: 2448.123888
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1442728Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1442975Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1443585Z # Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1444498Z ok 15 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1445321Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1445558Z   duration_ms: 108.201977
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1445812Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1446016Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1446611Z # Subtest: All 42 ordered classic reader script occurrences have exact file pins and anonymous CORS
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1447474Z ok 16 - All 42 ordered classic reader script occurrences have exact file pins and anonymous CORS
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1448023Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1448241Z   duration_ms: 49.904918
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1448512Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1448713Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1449304Z # Subtest: Pinning changes no reader markup, source wording or script order beyond integrity attributes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1450226Z ok 17 - Pinning changes no reader markup, source wording or script order beyond integrity attributes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1450768Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1450995Z   duration_ms: 27.874001
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1451264Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1451490Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1451950Z # Subtest: Check mode reproduces all pins without writing page bytes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1452781Z ok 18 - Check mode reproduces all pins without writing page bytes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1453215Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1453457Z   duration_ms: 53.047975
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1453749Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1453985Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1454628Z # Subtest: The generator refuses missing, extra, inline, module and reordered script inventories
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1455713Z ok 19 - The generator refuses missing, extra, inline, module and reordered script inventories
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1456270Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1456526Z   duration_ms: 2.139919
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1456804Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1457042Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1457629Z # Subtest: The generator cannot refresh a changed frozen source or verifier into acceptance
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1458514Z ok 20 - The generator cannot refresh a changed frozen source or verifier into acceptance
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1459059Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1459312Z   duration_ms: 12.818362
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1459590Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1459822Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1460380Z # Subtest: The frozen intake, quarantine, prior sources and teaching bytes are unchanged
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1461212Z ok 21 - The frozen intake, quarantine, prior sources and teaching bytes are unchanged
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1461709Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1461952Z   duration_ms: 5216.285044
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1462242Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1462477Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1463265Z # Subtest: Every original is retained exactly once, with one explicitly located closing line inserted
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1464245Z ok 22 - Every original is retained exactly once, with one explicitly located closing line inserted
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1464760Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1465009Z   duration_ms: 2.923165
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1465283Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1465518Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1466496Z # Subtest: The complete 130-unit sequence preserves variable lengths, every ending and all eleven Mahalla headings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1467648Z ok 23 - The complete 130-unit sequence preserves variable lengths, every ending and all eleven Mahalla headings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1468285Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1468519Z   duration_ms: 1.758893
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1468789Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1469026Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1469736Z # Subtest: Fresh full secondary display exposes six unresolved differences and makes no independent-lineage claim
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1470865Z ok 24 - Fresh full secondary display exposes six unresolved differences and makes no independent-lineage claim
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1471503Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1471736Z   duration_ms: 0.523333
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1472007Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1472244Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1473056Z # Subtest: The original source and selection seals reproduce exactly with teaching kept in a separate asset
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1474122Z ok 25 - The original source and selection seals reproduce exactly with teaching kept in a separate asset
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1474990Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1483366Z   duration_ms: 12.998114
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1483744Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1484015Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1484674Z # Subtest: Actual reader loads all originals before the separately verified partial teaching asset
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1485657Z ok 26 - Actual reader loads all originals before the separately verified partial teaching asset
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1486225Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1486475Z   duration_ms: 119.70571
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1486761Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1487026Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1487651Z # Subtest: Missing, duplicated and reordered originals fail despite renewed outer and line seals
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1488606Z ok 27 - Missing, duplicated and reordered originals fail despite renewed outer and line seals
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1489157Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1489417Z   duration_ms: 197.859997
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1489728Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1489975Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1490787Z # Subtest: Editorial heading substitutions and every Mahalla relocation, omission or abbreviation change fail after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1492062Z ok 28 - Editorial heading substitutions and every Mahalla relocation, omission or abbreviation change fail after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1492948Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1493215Z   duration_ms: 1292.988289
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1493505Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1493750Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1494465Z # Subtest: A locator repair, inferred author, hidden discrepancy or claimed approval cannot be silently resealed
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1495570Z ok 29 - A locator repair, inferred author, hidden discrepancy or claimed approval cannot be silently resealed
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1496194Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1496447Z   duration_ms: 318.694561
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1496727Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1496972Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1497558Z # Subtest: Secondary private-use nasal glyphs cannot overwrite selected original Unicode
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1498427Z ok 30 - Secondary private-use nasal glyphs cannot overwrite selected original Unicode
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1498950Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1499204Z   duration_ms: 180.59603
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1499484Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1499719Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1500471Z # Subtest: The assembled partial course reproduces and binds exactly 64 studies, 141 meaning pairs and all 13 headings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1501634Z ok 31 - The assembled partial course reproduces and binds exactly 64 studies, 141 meaning pairs and all 13 headings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1502287Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1502677Z   duration_ms: 44.558906
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1502956Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1503194Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1503870Z # Subtest: Every authored entry has paired languages, in-source vocabulary and traceable named-source references
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1505156Z ok 32 - Every authored entry has paired languages, in-source vocabulary and traceable named-source references
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1505762Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1506005Z   duration_ms: 1.560973
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1506288Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1506530Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1507305Z # Subtest: Frozen author drafts and all review/amendment inputs retain their exact inventory, hashes and authority boundary
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1508464Z ok 33 - Frozen author drafts and all review/amendment inputs retain their exact inventory, hashes and authority boundary
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1509104Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1509336Z   duration_ms: 9.032702
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1509613Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1509844Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1510471Z # Subtest: Actual Farid loader accepts the complete reviewed partial course and its separate draft URL
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1511460Z ok 34 - Actual Farid loader accepts the complete reviewed partial course and its separate draft URL
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1512354Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1512904Z   duration_ms: 75.412697
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1513181Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1513412Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1514082Z # Subtest: Missing or corrupt teaching fails independently while all original source remains verifiable
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1515097Z ok 35 - Missing or corrupt teaching fails independently while all original source remains verifiable
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1515693Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1515927Z   duration_ms: 173.86142
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1516207Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1516445Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1517202Z # Subtest: Missing, extra and foreign studies, meanings or heading entries fail even after renewing the outer teaching hash
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1518281Z ok 36 - Missing, extra and foreign studies, meanings or heading entries fail even after renewing the outer teaching hash
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1518916Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1519126Z   duration_ms: 494.142386
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1519389Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1519611Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1520323Z # Subtest: A count-preserving swap into pending Salok 65 cannot manufacture a reviewed study or line meaning
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1521421Z ok 37 - A count-preserving swap into pending Salok 65 cannot manufacture a reviewed study or line meaning
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1522053Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1522298Z   duration_ms: 88.736585
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1522724Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1522979Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1523742Z # Subtest: Every line of the 8/3/4/3/5-line authored Saloks is required; first-line-only passage binding is rejected
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1524953Z ok 38 - Every line of the 8/3/4/3/5-line authored Saloks is required; first-line-only passage binding is rejected
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1525600Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1525835Z   duration_ms: 488.014402
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1526120Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1526374Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1527094Z # Subtest: Swapped bindings, a wrong passage anchor, and pending heading 75 with the wrong enclosing unit all fail
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1528125Z ok 39 - Swapped bindings, a wrong passage anchor, and pending heading 75 with the wrong enclosing unit all fail
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1528756Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1529001Z   duration_ms: 380.070666
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1529297Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1529506Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1530171Z # Subtest: Renewed outer seals cannot promote publication, human approval, reviewed counts or complete coverage
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1531265Z ok 40 - Renewed outer seals cannot promote publication, human approval, reviewed counts or complete coverage
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1531880Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1532105Z   duration_ms: 592.5323
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1532396Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1532779Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1533493Z # Subtest: Frozen raw draft pins and the full review/amendment input inventory survive an erroneous outer reseal
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1534575Z ok 41 - Frozen raw draft pins and the full review/amendment input inventory survive an erroneous outer reseal
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1535406Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1535661Z   duration_ms: 563.045859
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1535932Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1536149Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1536885Z # Subtest: The assembler refuses frozen-draft changes and a review with missing coverage even when its ledger hash is renewed
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1537832Z ok 42 - The assembler refuses frozen-draft changes and a review with missing coverage even when its ledger hash is renewed
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1538291Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1538519Z   duration_ms: 88.143767
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1538799Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1539080Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1539863Z # Subtest: The assembler rejects an invented human review, a source-changing ledger and an amendment before-value mismatch
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1540917Z ok 43 - The assembler rejects an invented human review, a source-changing ledger and an amendment before-value mismatch
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1541747Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1541961Z   duration_ms: 150.634408
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1542228Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1542459Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1543411Z # Subtest: Actual renderer preserves all 297 originals, 141 meanings, 64 studies and 66 bilingual pending notices in both teaching modes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1544688Z ok 44 - Actual renderer preserves all 297 originals, 141 meanings, 64 studies and 66 bilingual pending notices in both teaching modes
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1545370Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1545595Z   duration_ms: 109.587868
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1545874Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1546095Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1546714Z # Subtest: Actual one-passage rendering keeps variable endings and pending navigation boundaries intact
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1547669Z ok 45 - Actual one-passage rendering keeps variable endings and pending navigation boundaries intact
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1548229Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1548449Z   duration_ms: 49.45646
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1548706Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1548925Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1549644Z # Subtest: Actual line details retain named cautions and the whole enclosing study, including final lines in longer Saloks
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1550755Z ok 46 - Actual line details retain named cautions and the whole enclosing study, including final lines in longer Saloks
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1551355Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1551580Z   duration_ms: 3.219076
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1551833Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1552057Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1552732Z # Subtest: All494 real originals and complete independently sealed synthetic teaching pass
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1553571Z ok 47 - All494 real originals and complete independently sealed synthetic teaching pass
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1554062Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1554279Z   duration_ms: 122.538743
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1554536Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1554757Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1555169Z # Subtest: An editorial-only reseal cannot change the source seal
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1555799Z ok 48 - An editorial-only reseal cannot change the source seal
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1556191Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1556419Z   duration_ms: 134.178174
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1556676Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1556894Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1557612Z # Subtest: Every Mahalla heading is protected against relocation, abbreviation substitution and omission after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1558712Z ok 49 - Every Mahalla heading is protected against relocation, abbreviation substitution and omission after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1559323Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1559543Z   duration_ms: 948.152362
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1559798Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1560013Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1560712Z # Subtest: Heading/invocation reversal and re-insertion of the excluded Farid occurrence fail despite renewed seals
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1561809Z ok 50 - Heading/invocation reversal and re-insertion of the excluded Farid occurrence fail despite renewed seals
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1562815Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1563037Z   duration_ms: 91.361971
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1563304Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1563524Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1564104Z # Subtest: The retained nasal Unicode mark cannot be silently replaced by a private-use character
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1564993Z ok 51 - The retained nasal Unicode mark cannot be silently replaced by a private-use character
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1565527Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1565746Z   duration_ms: 54.833945
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1566035Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1566244Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1566740Z # Subtest: All ten split digital-Ang units reject collapse onto either Ang after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1567510Z ok 52 - All ten split digital-Ang units reject collapse onto either Ang after resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1567997Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1568217Z   duration_ms: 917.889393
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1568477Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1568692Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1569324Z # Subtest: Printed extents cannot replace the recorded digital locator or be promoted to full collation
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1570505Z ok 53 - Printed extents cannot replace the recorded digital locator or be promoted to full collation
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1571059Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1571277Z   duration_ms: 73.193533
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1571519Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1571728Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1572342Z # Subtest: A Guru heading cannot be inherited by an unheaded Salok or inferred from a name in a verse
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1573382Z ok 54 - A Guru heading cannot be inherited by an unheaded Salok or inferred from a name in a verse
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1573895Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1574147Z   duration_ms: 110.387809
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1574390Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1574591Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1575182Z # Subtest: Source and teaching cannot be promoted to publication or human-reviewed authority by resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1576078Z ok 55 - Source and teaching cannot be promoted to publication or human-reviewed authority by resealing
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1576450Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1576603Z   duration_ms: 232.797548
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1576779Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1576935Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1577267Z # Subtest: Missing or extra studies, meanings and heading contexts fail complete coverage
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1577787Z ok 56 - Missing or extra studies, meanings and heading contexts fail complete coverage
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1578101Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1578259Z   duration_ms: 300.85525
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1578453Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1578624Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1579248Z # Subtest: Swapped map values and first-line-only study bindings cannot misattach meanings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1580102Z ok 57 - Swapped map values and first-line-only study bindings cannot misattach meanings
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1580547Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1580712Z   duration_ms: 204.446326
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1580903Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1581076Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1581408Z # Subtest: A correct heading hash still needs the exact enclosing Salok and draft status
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1581893Z ok 58 - A correct heading hash still needs the exact enclosing Salok and draft status
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1582200Z   ---
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1582356Z   duration_ms: 108.097089
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1582825Z   type: 'test'
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583043Z   ...
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583196Z 1..58
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583354Z # tests 58
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583514Z # suites 0
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583726Z # pass 57
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1583932Z # fail 1
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1584141Z # cancelled 0
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1584372Z # skipped 0
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1584596Z # todo 0
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1584849Z # duration_ms 58496.656116
+verify-candidate	Check complete originals, partial teaching, failed custody mutations and old collection preservation	2026-11-29T14:18:42.1595578Z ##[error]Process completed with exit code 1.

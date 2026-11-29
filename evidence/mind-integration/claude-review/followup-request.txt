@@ -1,0 +1,21 @@
+Perform a narrowly scoped read-only follow-up to the completed independent Mind Room review. Do not write files, run code, publish or change settings. Read/Glob/Grep only. This is a follow-up on concrete findings, not a fresh audit of the full library.
+
+Exact new candidate: 3926dbfbc38a79639260007bc3a5412c06ee9a5b.
+Original reviewed candidate: 85f85d8c757ba8dc696ca15a9a128c622ed6afac.
+Current checkout is stable at the new candidate.
+Your earlier full report is evidence/mind-integration/claude-review/review-85f85d8.md.
+
+Read ../claude-followup-diff.patch (15 KB), which contains the complete authored code/test/workflow changes since the full review. Generated pages and worker hashes were reproduced; no old content/source/Breathing/Simran bytes changed.
+
+Determine only whether the identified blockers and the source-scan defect are repaired, and whether the small new rendering changes introduce a concrete issue:
+1. B1: exact SRI counts now448; description383.
+2. B2: exact appearance414/413 counts.
+3. B3: workflow safeguards in Hukamnama/Psychology/TrustedLibrary; local ingestion sets dont_write_bytecode before imports; preview-appearance invokes python-B. Both local producers were run with both suppression environment variables ABSENT, then preservation and downstream scopes passed without creating any tool bytecode. See evidence/mind-integration/ci-repair-validation/c6c7768-bytecode-20261129T143601Z/ files. Fourteen CI workflows passed at c6c7768 before those additional local safeguards (evidence/mind-integration/verification/ci-c6c7768.json); all14 are running on this latest runtime.
+4. A source spot-check confirmed Internet Archive nN means display index, whereas stored leaf is source leafNum. Provider excludes leaf0. Renderer now uses /page/leaf17/mode/1up, etc., to request the source leaf directly. See evidence/mind-integration/james-provenance/provider-evidence.json, image-witnesses.json, deep-link-http-check.json and reproduction-result.json. Three source-image witnesses confirm leaf17/printed1, leaf275/printed259, leaf550/printed534. Newly reconstructed verification reproduces the entire pinned James JSON byte-for-byte from freshly hash-matched source XML plus explicit authored bilingual TOC/framing; it is honestly labelled a new verifier, not the original script.
+5. Existing bilingual focus-group labels now render before their escaped Gurbani quotations, making two non-contiguous selections explicit. Exact original lines/full context are unchanged.
+6. The home now states the approved intended audience (adults and older teens) in both languages; no age lock.
+7. The report corrects Jung translator spelling to Godwin.
+
+Targeted validation on the changed runtime: generator171lessons323sources384HTML; worker528; SRI411pages448pins;21contract/preservation checks;9Mind browser checks24privacy audits. Browser now verifies every542 source-scan URL uses its own source leaf and every bilingual focus label matches its authored field. The actual537asset/414HTML QA package is rebuilt and its browser checks are running.
+
+Please give a concise final review of this bounded delta, confirming which earlier blockers are closed and identifying any remaining concrete blocker. Distinguish your read-only inspection from builder test evidence and qualified human/device acceptance. It is acceptable to make publication conditional on the latest14 CI workflows completing successfully. Avoid re-reading unrelated full lessons, the whole James book, unrelated runtime or old reviewer evidence.

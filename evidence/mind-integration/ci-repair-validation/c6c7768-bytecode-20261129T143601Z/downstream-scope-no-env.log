@@ -1,0 +1,142 @@
+TAP version 13
+# Subtest: the directory names ten distinct existing readers and does not duplicate Japji
+ok 1 - the directory names ten distinct existing readers and does not duplicate Japji
+  ---
+  duration_ms: 0.9215
+  type: 'test'
+  ...
+# Subtest: every reader route exists and Saved entry preserves its exact reading route
+ok 2 - every reader route exists and Saved entry preserves its exact reading route
+  ---
+  duration_ms: 1.582167
+  type: 'test'
+  ...
+# Subtest: each source binding matches exact file bytes and declared identity
+ok 3 - each source binding matches exact file bytes and declared identity
+  ---
+  duration_ms: 14.339875
+  type: 'test'
+  ...
+# Subtest: source package metadata and existing manifests agree with the directory bindings
+ok 4 - source package metadata and existing manifests agree with the directory bindings
+  ---
+  duration_ms: 0.412375
+  type: 'test'
+  ...
+# Subtest: Nitnem preserves its mixed source families instead of relabelling everything SGGS
+ok 5 - Nitnem preserves its mixed source families instead of relabelling everything SGGS
+  ---
+  duration_ms: 0.107208
+  type: 'test'
+  ...
+# Subtest: directory records contain navigation metadata, not verse copies or authority claims
+ok 6 - directory records contain navigation metadata, not verse copies or authority claims
+  ---
+  duration_ms: 0.359208
+  type: 'test'
+  ...
+# Subtest: all catalog arrays, records and nested aliases/bindings are immutable
+ok 7 - all catalog arrays, records and nested aliases/bindings are immutable
+  ---
+  duration_ms: 0.06675
+  type: 'test'
+  ...
+# Subtest: whole-token directory search rejects substring traps and unrelated metadata
+ok 8 - whole-token directory search rejects substring traps and unrelated metadata
+  ---
+  duration_ms: 2.138916
+  type: 'test'
+  ...
+# Subtest: explicit Punjabi and transliterated title aliases resolve without searching descriptions
+ok 9 - explicit Punjabi and transliterated title aliases resolve without searching descriptions
+  ---
+  duration_ms: 0.452792
+  type: 'test'
+  ...
+# Subtest: empty search shows readers, punctuation-only and invalid input do not
+ok 10 - empty search shows readers, punctuation-only and invalid input do not
+  ---
+  duration_ms: 0.237208
+  type: 'test'
+  ...
+# Subtest: only one explicit valid view is accepted; ambiguous and malformed view state defaults to Today
+ok 11 - only one explicit valid view is accepted; ambiguous and malformed view state defaults to Today
+  ---
+  duration_ms: 0.116083
+  type: 'test'
+  ...
+# Subtest: Explore only links existing destinations and preserves literal-topic status
+ok 12 - Explore only links existing destinations and preserves literal-topic status
+  ---
+  duration_ms: 0.274916
+  type: 'test'
+  ...
+# Subtest: Simran and physiology remain distinct navigation categories
+ok 13 - Simran and physiology remain distinct navigation categories
+  ---
+  duration_ms: 0.092625
+  type: 'test'
+  ...
+# Subtest: planned modules are unavailable metadata rather than functioning links or substitutes
+ok 14 - planned modules are unavailable metadata rather than functioning links or substitutes
+  ---
+  duration_ms: 0.253041
+  type: 'test'
+  ...
+# Subtest: lookup helpers only return the declared catalogue entry
+ok 15 - lookup helpers only return the declared catalogue entry
+  ---
+  duration_ms: 0.073125
+  type: 'test'
+  ...
+# Subtest: Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+ok 16 - Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+  ---
+  duration_ms: 1784.743292
+  type: 'test'
+  ...
+# Subtest: The current public Knowledge amendment has exactly its declared before/after bytes
+ok 17 - The current public Knowledge amendment has exactly its declared before/after bytes
+  ---
+  duration_ms: 42.306834
+  type: 'test'
+  ...
+# Subtest: Continuation navigation has exact before/after bytes independently of loader pins
+ok 18 - Continuation navigation has exact before/after bytes independently of loader pins
+  ---
+  duration_ms: 2301.252834
+  type: 'test'
+  ...
+# Subtest: Named-edition reader navigation has exact bytes and preserves earlier review scopes
+ok 19 - Named-edition reader navigation has exact bytes and preserves earlier review scopes
+  ---
+  duration_ms: 677.117458
+  type: 'test'
+  ...
+# Subtest: Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+ok 20 - Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+  ---
+  duration_ms: 1410.789334
+  type: 'test'
+  ...
+# Subtest: Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+ok 21 - Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+  ---
+  duration_ms: 16911.458667
+  type: 'test'
+  ...
+# Subtest: Reader loader contract and reviewed original module closures remain exact
+ok 22 - Reader loader contract and reviewed original module closures remain exact
+  ---
+  duration_ms: 10164.368125
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 33352.499583

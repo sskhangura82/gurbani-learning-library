@@ -1,0 +1,442 @@
+isolated-browser	Set up job	﻿2026-11-29T14:17:47.2034423Z Current runner version: '2.338.2'
+isolated-browser	Set up job	2026-11-29T14:17:47.2069010Z ##[group]Runner Image Provisioner
+isolated-browser	Set up job	2026-11-29T14:17:47.2070403Z Hosted Compute Agent
+isolated-browser	Set up job	2026-11-29T14:17:47.2071396Z Version: 20261111.635
+isolated-browser	Set up job	2026-11-29T14:17:47.2072817Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+isolated-browser	Set up job	2026-11-29T14:17:47.2074089Z Build Date: 2026-11-11T01:49:01Z
+isolated-browser	Set up job	2026-11-29T14:17:47.2075361Z Worker ID: {4b432e8e-42d4-441b-9a10-7a561df1f9cb}
+isolated-browser	Set up job	2026-11-29T14:17:47.2076595Z Region: eastus
+isolated-browser	Set up job	2026-11-29T14:17:47.2077498Z Cloud: Azure
+isolated-browser	Set up job	2026-11-29T14:17:47.2078464Z ##[endgroup]
+isolated-browser	Set up job	2026-11-29T14:17:47.2081133Z ##[group]Operating System
+isolated-browser	Set up job	2026-11-29T14:17:47.2082383Z Ubuntu
+isolated-browser	Set up job	2026-11-29T14:17:47.2083282Z 24.04.5
+isolated-browser	Set up job	2026-11-29T14:17:47.2084203Z LTS
+isolated-browser	Set up job	2026-11-29T14:17:47.2085097Z ##[endgroup]
+isolated-browser	Set up job	2026-11-29T14:17:47.2086094Z ##[group]Runner Image
+isolated-browser	Set up job	2026-11-29T14:17:47.2087238Z Image: ubuntu-24.04
+isolated-browser	Set up job	2026-11-29T14:17:47.2088181Z Version: 20261122.23.1
+isolated-browser	Set up job	2026-11-29T14:17:47.2090080Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+isolated-browser	Set up job	2026-11-29T14:17:47.2093284Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+isolated-browser	Set up job	2026-11-29T14:17:47.2095031Z ##[endgroup]
+isolated-browser	Set up job	2026-11-29T14:17:47.2096828Z ##[group]GITHUB_TOKEN Permissions
+isolated-browser	Set up job	2026-11-29T14:17:47.2099782Z Contents: read
+isolated-browser	Set up job	2026-11-29T14:17:47.2100789Z Metadata: read
+isolated-browser	Set up job	2026-11-29T14:17:47.2101750Z ##[endgroup]
+isolated-browser	Set up job	2026-11-29T14:17:47.2104909Z Secret source: Actions
+isolated-browser	Set up job	2026-11-29T14:17:47.2106520Z Cache mode: write
+isolated-browser	Set up job	2026-11-29T14:17:47.2108171Z Prepare workflow directory
+isolated-browser	Set up job	2026-11-29T14:17:47.2581770Z Prepare all required actions
+isolated-browser	Set up job	2026-11-29T14:17:47.2652744Z Getting action download info
+isolated-browser	Set up job	2026-11-29T14:17:47.4754653Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+isolated-browser	Set up job	2026-11-29T14:17:47.6847816Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+isolated-browser	Set up job	2026-11-29T14:17:47.8977523Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+isolated-browser	Set up job	2026-11-29T14:17:48.2293679Z Complete job name: isolated-browser
+isolated-browser	Run actions/checkout@v4	﻿2026-11-29T14:17:48.3314790Z ##[group]Run actions/checkout@v4
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3315731Z with:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3316225Z   ref: 85f85d8c757ba8dc696ca15a9a128c622ed6afac
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3316854Z   persist-credentials: false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3317446Z   repository: sskhangura82/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3321250Z   token: ***
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3321705Z   ssh-strict: true
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3322329Z   ssh-user: git
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3322757Z   clean: true
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3323207Z   sparse-checkout-cone-mode: true
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3323751Z   fetch-depth: 1
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3324187Z   fetch-tags: false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3324650Z   show-progress: true
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3325104Z   lfs: false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3325522Z   submodules: false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3325973Z   set-safe-directory: true
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3326474Z   allow-unsafe-pr-checkout: false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.3327253Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8518480Z Syncing repository: sskhangura82/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8522928Z ##[group]Getting Git version info
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8525584Z Working directory is '/home/runner/work/gurbani-learning-library/gurbani-learning-library'
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8529254Z [command]/usr/bin/git version
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8594028Z git version 2.56.1
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8617726Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8632430Z Temporarily overriding HOME='/home/runner/work/_temp/f29a7bb7-e2c1-4687-9621-a4dba1b03bcf' before making global git config changes
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8637624Z Adding repository directory to the temporary git global config as a safe directory
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8643134Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gurbani-learning-library/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8689975Z Deleting the contents of '/home/runner/work/gurbani-learning-library/gurbani-learning-library'
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8695608Z ##[group]Initializing the repository
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8699725Z [command]/usr/bin/git init /home/runner/work/gurbani-learning-library/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8844293Z hint: Using 'master' as the name for the initial branch. This default branch name
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8847926Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8851539Z hint: to use in all of your new repositories, which will suppress this warning,
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8854060Z hint: call:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8855247Z hint:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8857174Z hint: 	git config --global init.defaultBranch <name>
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8859025Z hint:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8860914Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8865143Z hint: 'development'. The just-created branch can be renamed via this command:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8869242Z hint:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8871429Z hint: 	git branch -m <name>
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8883780Z hint:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8886384Z hint: Disable this message with "git config set advice.defaultBranchName false"
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8891395Z Initialized empty Git repository in /home/runner/work/gurbani-learning-library/gurbani-learning-library/.git/
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8900467Z [command]/usr/bin/git remote add origin https://github.com/sskhangura82/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8922227Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8925615Z ##[group]Disabling automatic garbage collection
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8928907Z [command]/usr/bin/git config --local gc.auto 0
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8967689Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8970266Z ##[group]Setting up auth
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.8975512Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.9030766Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.9435912Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.9487906Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.9763792Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:48.9811781Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:49.0057549Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:49.0106861Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:49.0108709Z ##[group]Fetching the repository
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:49.0120525Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin 85f85d8c757ba8dc696ca15a9a128c622ed6afac
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5883131Z From https://github.com/sskhangura82/gurbani-learning-library
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5884030Z  * branch            85f85d8c757ba8dc696ca15a9a128c622ed6afac -> FETCH_HEAD
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5888147Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5888973Z ##[group]Determining the checkout info
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5890999Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5904748Z [command]/usr/bin/git sparse-checkout disable
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.5971366Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.6008892Z ##[group]Checking out the ref
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:52.6012970Z [command]/usr/bin/git checkout --progress --force 85f85d8c757ba8dc696ca15a9a128c622ed6afac
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1752801Z Note: switching to '85f85d8c757ba8dc696ca15a9a128c622ed6afac'.
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1753567Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1754048Z You are in 'detached HEAD' state. You can look around, make experimental
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1755583Z changes and commit them, and you can discard any commits you make in this
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1757188Z state without impacting any branches by switching back to a branch.
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1758180Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1758944Z If you want to create a new branch to retain commits you create, you may
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1760286Z do so (now or later) by using -c with the switch command. Example:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1761193Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1761885Z   git switch -c <new-branch-name>
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1764295Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1765026Z Or undo this operation with:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1765516Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1765760Z   git switch -
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1766049Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1766503Z Turn off this advice by setting config variable advice.detachedHead to false
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1767136Z 
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1767628Z HEAD is now at 85f85d8 Integrate Mind Room learning, source-bound connections and breathing completion
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1787703Z ##[endgroup]
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1850402Z [command]/usr/bin/git log -1 --format=%H
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1888779Z 85f85d8c757ba8dc696ca15a9a128c622ed6afac
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1907363Z ##[group]Removing auth
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1908111Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.1956166Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2243139Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2258327Z http.https://github.com/.extraheader
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2344155Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2347864Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2572424Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2615411Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+isolated-browser	Run actions/checkout@v4	2026-11-29T14:17:53.2851747Z ##[endgroup]
+isolated-browser	Run actions/setup-node@v4	﻿2026-11-29T14:17:53.3115109Z ##[group]Run actions/setup-node@v4
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3115417Z with:
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3115622Z   node-version: 22
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3115834Z   always-auth: false
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3116042Z   check-latest: false
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3118345Z   token: ***
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.3118550Z ##[endgroup]
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.4864839Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.4869647Z (node:2404) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.4870824Z (Use `node --trace-deprecation ...` to show where the warning was created)
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:53.4872415Z ##[group]Environment details
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:56.1260485Z node: v22.23.5
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:56.1260977Z npm: 10.9.9
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:56.1261289Z yarn: 1.22.22
+isolated-browser	Run actions/setup-node@v4	2026-11-29T14:17:56.1262938Z ##[endgroup]
+isolated-browser	Install isolated browser test tools	﻿2026-11-29T14:17:56.1410792Z ##[group]Run npm install --no-save --package-lock=false playwright@1.62.1
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:56.1411441Z ^[[36;1mnpm install --no-save --package-lock=false playwright@1.62.1^[[0m
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:56.1411894Z ^[[36;1mnpm ci --prefix tools/script-integrity^[[0m
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:56.1412860Z ^[[36;1mnpx playwright install --with-deps chromium^[[0m
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:56.1544765Z shell: /usr/bin/bash -e {0}
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:56.1545105Z ##[endgroup]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:58.8817587Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:58.8827876Z added 2 packages in 3s
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:59.5183921Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:59.5184933Z added 3 packages, and audited 4 packages in 536ms
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:59.5192963Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:17:59.5193296Z found 0 vulnerabilities
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.3445080Z Installing dependencies...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.3536220Z Switching to root user to install dependencies...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.4392594Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.4814066Z Hit:2 http://azure.archive.ubuntu.com/ubuntu noble InRelease
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.4883257Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.4913259Z Get:6 https://packages.microsoft.com/ubuntu/24.04/prod noble InRelease [3600 B]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.4914767Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.5005525Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.6396736Z Get:7 https://packages.microsoft.com/ubuntu/24.04/prod noble/main arm64 Packages [804 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.6583597Z Get:8 https://packages.microsoft.com/ubuntu/24.04/prod noble/main amd64 Packages [882 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.6938163Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1501 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.7025703Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [321 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.7044823Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1716 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.7133753Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [1968 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.7260714Z Get:13 http://azure.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [448 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8206494Z Get:14 http://azure.archive.ubuntu.com/ubuntu noble-security/main amd64 Packages [1239 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8302512Z Get:15 http://azure.archive.ubuntu.com/ubuntu noble-security/main Translation-en [243 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8327802Z Get:16 http://azure.archive.ubuntu.com/ubuntu noble-security/universe amd64 Packages [1233 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8404872Z Get:17 http://azure.archive.ubuntu.com/ubuntu noble-security/universe Translation-en [249 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8433700Z Get:18 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [1861 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:00.8985697Z Get:19 http://azure.archive.ubuntu.com/ubuntu noble-security/restricted Translation-en [429 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:05.3171240Z Fetched 13.3 MB in 1s (9965 kB/s)
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:06.6879397Z Reading package lists...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:06.7192927Z Reading package lists...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:06.9894722Z Building dependency tree...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:06.9901605Z Reading state information...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1293660Z libatk-bridge2.0-0t64 is already the newest version (2.52.0-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1295235Z libatk-bridge2.0-0t64 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1296480Z libatk1.0-0t64 is already the newest version (2.52.0-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1297683Z libatk1.0-0t64 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1299341Z libatspi2.0-0t64 is already the newest version (2.52.0-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1300865Z libatspi2.0-0t64 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1302347Z libcairo2 is already the newest version (1.18.0-3build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1303589Z libcairo2 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1304819Z libcups2t64 is already the newest version (2.4.7-1.2ubuntu7.14).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1306872Z libcups2t64 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1308291Z libdbus-1-3 is already the newest version (1.14.10-4ubuntu4.1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1309559Z libdbus-1-3 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1310911Z libdrm2 is already the newest version (2.4.125-1ubuntu0.1~24.04.2).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1311697Z libdrm2 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1312522Z libgbm1 is already the newest version (25.2.8-0ubuntu0.24.04.5).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1312961Z libgbm1 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1313416Z libglib2.0-0t64 is already the newest version (2.80.0-6ubuntu3.10).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1313878Z libglib2.0-0t64 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1314354Z libnspr4 is already the newest version (2:4.35-1.1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1314766Z libnspr4 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1315408Z libnss3 is already the newest version (2:3.98-1ubuntu0.3).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1315812Z libnss3 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1316261Z libpango-1.0-0 is already the newest version (1.52.1+ds-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1316718Z libpango-1.0-0 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1317165Z libx11-6 is already the newest version (2:1.8.7-1ubuntu0.1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1317576Z libx11-6 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1317966Z libxcb1 is already the newest version (1.15-1ubuntu2).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1318583Z libxcb1 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1319369Z libxcomposite1 is already the newest version (1:0.4.5-1build3).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1320175Z libxcomposite1 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1320946Z libxdamage1 is already the newest version (1:1.1.6-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1321697Z libxdamage1 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1322642Z libxext6 is already the newest version (2:1.3.4-1build2).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1323397Z libxext6 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1324128Z libxfixes3 is already the newest version (1:6.0.0-2build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1324858Z libxfixes3 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1325626Z libxkbcommon0 is already the newest version (1.6.0-1build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1326364Z libxkbcommon0 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1327093Z libxrandr2 is already the newest version (2:1.5.2-2build1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1327805Z libxrandr2 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1328523Z xvfb is already the newest version (2:21.1.12-1ubuntu1.9).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1329538Z fonts-noto-color-emoji is already the newest version (2.047-0ubuntu0.24.04.1).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1330621Z libfontconfig1 is already the newest version (2.15.0-1.1ubuntu2).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1331401Z libfontconfig1 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1332447Z libfreetype6 is already the newest version (2.13.2+dfsg-1ubuntu0.2).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1333250Z libfreetype6 set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1334047Z fonts-liberation is already the newest version (1:2.1.5-3).
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1334789Z fonts-liberation set to manually installed.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1335540Z The following additional packages will be installed:
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1336270Z   libasound2-data xfonts-encodings xfonts-utils
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1336854Z Suggested packages:
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1337323Z   alsa-utils libasound2-plugins
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1337829Z Recommended packages:
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1338550Z   fonts-ipafont-mincho fonts-tlwg-loma alsa-ucm-conf alsa-topology-conf
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1536111Z The following NEW packages will be installed:
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1537094Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1542748Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1543446Z   xfonts-utils
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1546099Z The following packages will be upgraded:
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1550752Z   libasound2-data libasound2t64
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1752330Z 2 upgraded, 9 newly installed, 0 to remove and 40 not upgraded.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1753347Z Need to get 21.5 MB of archives.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1754060Z After this operation, 79.6 MB of additional disk space will be used.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1754620Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.1950825Z Get:2 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-ipafont-gothic all 00303-21ubuntu1 [3513 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.2614744Z Get:3 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 fonts-freefont-ttf all 20211204+svn4273-2 [5641 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.3587114Z Get:4 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-tlwg-loma-otf all 1:0.7.3-1 [107 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.3611232Z Get:5 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-unifont all 1:15.1.01-1build1 [2993 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.4066432Z Get:6 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 fonts-wqy-zenhei all 0.9.45-8 [7472 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5191498Z Get:7 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.5 [400 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5228280Z Get:8 http://azure.archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.5 [21.6 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5245167Z Get:9 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-encodings all 1:1.0.5-0ubuntu2 [578 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5290256Z Get:10 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-utils amd64 1:7.7+6build3 [94.4 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5310693Z Get:11 http://azure.archive.ubuntu.com/ubuntu noble/universe amd64 xfonts-cyrillic all 1:1.0.5+nmu1 [384 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.5346360Z Get:12 http://azure.archive.ubuntu.com/ubuntu noble/main amd64 xfonts-scalable all 1:1.0.3-1.3 [304 kB]
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8069321Z Fetched 21.5 MB in 0s (57.5 MB/s)
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8315964Z Selecting previously unselected package fonts-ipafont-gothic.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8614474Z (Reading database ... 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8614966Z (Reading database ... 5%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8615301Z (Reading database ... 10%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8615590Z (Reading database ... 15%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8615870Z (Reading database ... 20%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8616144Z (Reading database ... 25%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8616412Z (Reading database ... 30%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8616683Z (Reading database ... 35%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8617099Z (Reading database ... 40%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8617534Z (Reading database ... 45%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8617970Z (Reading database ... 50%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:07.8657954Z (Reading database ... 55%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.0204156Z (Reading database ... 60%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.1205896Z (Reading database ... 65%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.3229601Z (Reading database ... 70%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.5192842Z (Reading database ... 75%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.6648269Z (Reading database ... 80%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:08.8425361Z (Reading database ... 85%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.0723791Z (Reading database ... 90%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.2250890Z (Reading database ... 95%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.2251707Z (Reading database ... 100%
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.2252847Z (Reading database ... 217196 files and directories currently installed.)
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.2298488Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-21ubuntu1_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.2412541Z Unpacking fonts-ipafont-gothic (00303-21ubuntu1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.4751661Z Selecting previously unselected package fonts-freefont-ttf.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.4891442Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-2_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.4899012Z Unpacking fonts-freefont-ttf (20211204+svn4273-2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.5795342Z Selecting previously unselected package fonts-tlwg-loma-otf.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.5935191Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.5942648Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.6222855Z Selecting previously unselected package fonts-unifont.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.6361555Z Preparing to unpack .../03-fonts-unifont_1%3a15.1.01-1build1_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.6369485Z Unpacking fonts-unifont (1:15.1.01-1build1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.7590201Z Selecting previously unselected package fonts-wqy-zenhei.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.7730523Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:09.7839280Z Unpacking fonts-wqy-zenhei (0.9.45-8) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.2740845Z Preparing to unpack .../05-libasound2t64_1.2.11-1ubuntu0.5_amd64.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.2822860Z Unpacking libasound2t64:amd64 (1.2.11-1ubuntu0.5) over (1.2.11-1ubuntu0.3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.3385742Z Preparing to unpack .../06-libasound2-data_1.2.11-1ubuntu0.5_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.3408783Z Unpacking libasound2-data (1.2.11-1ubuntu0.5) over (1.2.11-1ubuntu0.3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4163671Z Selecting previously unselected package xfonts-encodings.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4348179Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu2_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4370611Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4731900Z Selecting previously unselected package xfonts-utils.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4873636Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+6build3_amd64.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.4881533Z Unpacking xfonts-utils (1:7.7+6build3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.5376199Z Selecting previously unselected package xfonts-cyrillic.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.5517681Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.5532925Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.5944501Z Selecting previously unselected package xfonts-scalable.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6087360Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3_all.deb ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6095727Z Unpacking xfonts-scalable (1:1.0.3-1.3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6660816Z Setting up fonts-wqy-zenhei (0.9.45-8) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6792408Z Setting up fonts-freefont-ttf (20211204+svn4273-2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6817402Z Setting up libasound2-data (1.2.11-1ubuntu0.5) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6837214Z Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.5) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6857890Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6877198Z Setting up xfonts-encodings (1:1.0.5-0ubuntu2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6903406Z Setting up fonts-ipafont-gothic (00303-21ubuntu1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6969979Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.6987703Z Setting up fonts-unifont (1:15.1.01-1build1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.7009534Z Setting up xfonts-utils (1:7.7+6build3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.7054926Z Setting up xfonts-cyrillic (1:1.0.5+nmu1) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.7403611Z Setting up xfonts-scalable (1:1.0.3-1.3) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.7773021Z Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.8325604Z Processing triggers for man-db (2.12.0-4build2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.8347764Z Not building database; man-db/auto-update is not 'true'.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:10.8361653Z Processing triggers for fontconfig (2.15.0-1.1ubuntu2) ...
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7106179Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7106922Z Running kernel seems to be up-to-date.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7107274Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7107490Z No services need to be restarted.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7107746Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7113057Z No containers need to be restarted.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7113470Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7113872Z No user sessions are running outdated binaries.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7114339Z 
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:11.7114959Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:12.7169607Z Downloading Chrome for Testing 151.0.7922.34 (playwright chromium v1234) from https://cdn.playwright.dev/builds/cft/151.0.7922.34/linux64/chrome-linux64.zip
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:13.7129377Z |                                                                                |   0% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:13.8542403Z |■■■■■■■■                                                                        |  10% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:13.9419408Z |■■■■■■■■■■■■■■■■                                                                |  20% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.0071140Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.0814060Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.1522594Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.2213001Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.2843642Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.3563335Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.4296056Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:14.4963969Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 184.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:17.0949306Z Chrome for Testing 151.0.7922.34 (playwright chromium v1234) downloaded to /home/runner/.cache/ms-playwright/chromium-1234
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:17.0957881Z Downloading FFmpeg (playwright ffmpeg v1011) from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-linux.zip
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0688358Z |                                                                                |   0% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0732958Z |■■■■■■■■                                                                        |  10% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0819293Z |■■■■■■■■■■■■■■■■                                                                |  20% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0861695Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0887902Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0903230Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0919168Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0935851Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0959367Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0973041Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.0983728Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 2.3 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.1622438Z FFmpeg (playwright ffmpeg v1011) downloaded to /home/runner/.cache/ms-playwright/ffmpeg-1011
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:18.1625810Z Downloading Chrome Headless Shell 151.0.7922.34 (playwright chromium-headless-shell v1234) from https://cdn.playwright.dev/builds/cft/151.0.7922.34/linux64/chrome-headless-shell-linux64.zip
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.1632737Z |                                                                                |   0% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.3101173Z |■■■■■■■■                                                                        |  10% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.3805353Z |■■■■■■■■■■■■■■■■                                                                |  20% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.4358594Z |■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.4934317Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.5366880Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.5827853Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.6239167Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.6657850Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.7074842Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:19.7534935Z |■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 114.7 MiB
+isolated-browser	Install isolated browser test tools	2026-11-29T14:18:21.5959720Z Chrome Headless Shell 151.0.7922.34 (playwright chromium-headless-shell v1234) downloaded to /home/runner/.cache/ms-playwright/chromium_headless_shell-1234
+isolated-browser	Exercise synthetic private reading and open collection navigation	﻿2026-11-29T14:18:21.6282606Z ##[group]Run node tests/private-library-browser.mjs
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6283153Z ^[[36;1mnode tests/private-library-browser.mjs^[[0m
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6283530Z ^[[36;1mnode tests/private-library-navigation-smoke.mjs^[[0m
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6283885Z ^[[36;1mnode tests/source-reader-browser.mjs^[[0m
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6284216Z ^[[36;1mnode tests/gurbani-learning-browser.mjs^[[0m
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6284830Z ^[[36;1mGLP_YOUTUBE_OUTPUT="$GITHUB_WORKSPACE/evidence/youtube-read-along/browser/ci" node tests/youtube-read-along-browser.mjs^[[0m
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6327564Z shell: /usr/bin/bash -e {0}
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:21.6327834Z ##[endgroup]
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:27.4468367Z Private library browser: 18 checks passed.
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5667526Z Combined navigation smoke failed: Expected values to be strictly equal:
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5668306Z + actual - expected
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5668555Z 
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5669008Z + 'ਮਨ · The Mind'
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5669358Z - 'The Psychology Room'
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5669673Z 
+isolated-browser	Exercise synthetic private reading and open collection navigation	2026-11-29T14:18:29.5862327Z ##[error]Process completed with exit code 1.
+isolated-browser	Run actions/upload-artifact@v4	﻿2026-11-29T14:18:29.5965821Z ##[group]Run actions/upload-artifact@v4
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5966142Z with:
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5966364Z   name: trusted-library-synthetic-browser
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5967302Z   path: evidence/mind-integration/
+isolated-browser	Run actions/upload-artifact@v4	evidence/private-library/browser/
+isolated-browser	Run actions/upload-artifact@v4	evidence/continuation-navigation-smoke/
+isolated-browser	Run actions/upload-artifact@v4	evidence/source-readers/browser/
+isolated-browser	Run actions/upload-artifact@v4	evidence/gurbani-learning/browser/
+isolated-browser	Run actions/upload-artifact@v4	evidence/youtube-read-along/browser/
+isolated-browser	Run actions/upload-artifact@v4	
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5968228Z   if-no-files-found: error
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5968460Z   compression-level: 6
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5968669Z   overwrite: false
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5968879Z   include-hidden-files: false
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.5969117Z ##[endgroup]
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7650942Z (node:3321) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7652549Z (Use `node --trace-deprecation ...` to show where the warning was created)
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7980164Z Multiple search paths detected. Calculating the least common ancestor of all paths
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7985042Z The least common ancestor is /home/runner/work/gurbani-learning-library/gurbani-learning-library/evidence. This will be the root directory of the artifact
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7986656Z With the provided path, there will be 80 files uploaded
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7987952Z Artifact name is valid!
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:29.7988768Z Root directory input is valid!
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.0127373Z Beginning upload of artifact content to blob storage
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.2540553Z (node:3321) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.3938101Z Uploaded bytes 3964372
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.4116907Z Finished uploading artifact content to blob storage!
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.4118208Z SHA256 digest of uploaded artifact zip is cc626c14e5acb1a6c619e736cc00e038b8af10ea065a236d7bb0af6d8d832ba6
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.4119729Z Finalizing artifact upload
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.7894244Z Artifact trusted-library-synthetic-browser.zip successfully finalized. Artifact ID 15314462482
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.7895910Z Artifact trusted-library-synthetic-browser has been successfully uploaded! Final size is 3964372 bytes. Artifact ID is 15314462482
+isolated-browser	Run actions/upload-artifact@v4	2026-11-29T14:18:30.7900923Z Artifact download URL: https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46271925381/artifacts/15314462482
+isolated-browser	Post Run actions/checkout@v4	﻿2026-11-29T14:18:30.8130477Z Post job cleanup.
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.8997092Z [command]/usr/bin/git version
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9045761Z git version 2.56.1
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9090686Z Temporarily overriding HOME='/home/runner/work/_temp/7597e15a-fe5b-4a63-8876-e3622157846a' before making global git config changes
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9092453Z Adding repository directory to the temporary git global config as a safe directory
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9096659Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gurbani-learning-library/gurbani-learning-library
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9137280Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9176888Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9464185Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9513726Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9796288Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+isolated-browser	Post Run actions/checkout@v4	2026-11-29T14:18:30.9846087Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+isolated-browser	Complete job	﻿2026-11-29T14:18:31.0285386Z Cleaning up orphan processes
+isolated-browser	Complete job	2026-11-29T14:18:31.0803438Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

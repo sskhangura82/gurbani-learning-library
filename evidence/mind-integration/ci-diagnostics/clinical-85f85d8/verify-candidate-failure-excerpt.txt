@@ -1,0 +1,66 @@
+48: ok 7 - Reader loader contract and reviewed original module closures remain exact
+49:   ---
+50:   duration_ms: 17550.717806
+51:   type: 'test'
+52:   ...
+53: # Subtest: The 28 prior application pages and 351 added room pages carry exactly 416 script pins
+54: not ok 8 - The 28 prior application pages and 351 added room pages carry exactly 416 script pins
+55:   ---
+56:   duration_ms: 379.050212
+57:   type: 'test'
+58:   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity.mjs:54:1'
+59:   failureType: 'testCodeFailure'
+60:   error: |-
+61:     Expected values to be strictly equal:
+62:     
+63:     448 !== 416
+64:     
+65:   code: 'ERR_ASSERTION'
+66:   name: 'AssertionError'
+67:   expected: 416
+68:   actual: 448
+69:   operator: 'strictEqual'
+70:   stack: |-
+71:     TestContext.<anonymous> (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity.mjs:74:9)
+72:     async Test.run (node:internal/test_runner/test:1054:7)
+73:     async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+74:   ...
+75: # Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+76: ok 9 - Generated modules reproduce exactly and contain no executable import or export-from edges
+77:   ---
+78:   duration_ms: 1314.893478
+79:   type: 'test'
+80:   ...
+81: # Subtest: Ordinary check mode writes neither bundles nor HTML
+82: ok 10 - Ordinary check mode writes neither bundles nor HTML
+83:   ---
+84:   duration_ms: 1563.183968
+85:   type: 'test'
+86:   ...
+87: # Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+88: ok 11 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+89:   ---
+90:   duration_ms: 50.695644
+91:   type: 'test'
+92:   ...
+93: # Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+94: ok 12 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+95:   ---
+96:   duration_ms: 5.321916
+97:   type: 'test'
+98:   ...
+99: # Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+100: ok 13 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+101:   ---
+102:   duration_ms: 26.775169
+103:   type: 'test'
+104:   ...
+105: # Subtest: Extra HTML and stale source cannot silently pass default checks
+106: ok 14 - Extra HTML and stale source cannot silently pass default checks
+107:   ---
+108:   duration_ms: 2448.123888
+109:   type: 'test'
+110:   ...
+111: # Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+112: ok 15 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+113:   ---

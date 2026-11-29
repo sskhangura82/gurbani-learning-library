@@ -1,0 +1,42 @@
+{
+  "schema": "glp.ci-diagnostic.v1",
+  "reviewMode": "read-only source review; evidence files only",
+  "repository": "sskhangura82/gurbani-learning-library",
+  "pullRequest": 91,
+  "runId": 46271925381,
+  "jobId": 141374809535,
+  "jobName": "isolated-browser",
+  "headSha": "85f85d8c757ba8dc696ca15a9a128c622ed6afac",
+  "jobUrl": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46271925381/job/141374809535",
+  "status": "FAILURE_DIAGNOSED",
+  "failure": {
+    "command": "node tests/private-library-navigation-smoke.mjs",
+    "file": "tests/private-library-navigation-smoke.mjs",
+    "line": 46,
+    "expected": "The Psychology Room",
+    "actual": "ਮਨ · The Mind",
+    "cause": "The navigation smoke assertion retains the former room title. The committed combined room intentionally renders the bilingual Mind title.",
+    "logLines": [
+      391,
+      397
+    ]
+  },
+  "precedingPassed": {
+    "command": "node tests/private-library-browser.mjs",
+    "checks": 18
+  },
+  "notExecutedAfterFailure": [
+    "node tests/source-reader-browser.mjs",
+    "node tests/gurbani-learning-browser.mjs",
+    "node tests/youtube-read-along-browser.mjs"
+  ],
+  "minimalRepair": "Change only the strict expected h1 string at tests/private-library-navigation-smoke.mjs:46 from The Psychology Room to ਮਨ · The Mind. Preserve all other navigation, password, ciphertext, network and overflow assertions.",
+  "verificationAfterRepair": "Run the navigation smoke with a fresh GLP_SMOKE_OUTPUT evidence directory, then allow the complete isolated-browser CI job to exercise the commands that were skipped.",
+  "excludedCauses": "This job log does not show Python bytecode pollution or an appearance-inventory count failure; those belong to separately assigned jobs.",
+  "logFile": "evidence/mind-integration/ci-diagnostics/isolated-browser-run46271925381-job141374809535.log",
+  "logSha256": "fa556f2639cf7b4523ca3731ea42128ad9883a81cb8872e7d74d1c22f73cf04d",
+  "sourceEdits": false,
+  "testsRerun": false,
+  "committed": false,
+  "published": false
+}

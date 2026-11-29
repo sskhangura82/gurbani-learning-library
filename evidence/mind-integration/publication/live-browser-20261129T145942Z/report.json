@@ -1,0 +1,166 @@
+{
+  "schema": "glp.mind-live-browser-smoke.v1",
+  "status": "PASS",
+  "startedAtUtc": "2026-11-29T14:59:42.870Z",
+  "baseUrl": "https://glp001-iphone-qa.github.io/glp001-iphone-test/",
+  "expectedSourceCommit": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
+  "browser": "151.0.7922.34",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "freshContext": true,
+  "existingProfileUsed": false,
+  "serviceWorkers": "blocked",
+  "checks": [
+    {
+      "name": "Published build identifies the expected source",
+      "status": "PASS",
+      "evidence": {
+        "sourceCommit": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
+        "buildId": "qa10-3926dbf",
+        "preparedAtUtc": "2026-11-29T14:43:36.360575+00:00"
+      }
+    },
+    {
+      "name": "Mind opens with the intended title and 171 lesson rows",
+      "status": "PASS",
+      "evidence": {
+        "heading": "ਮਨ · The Mind",
+        "lessonRows": 171
+      }
+    },
+    {
+      "name": "AA path retains 65 entries and all twelve Concepts",
+      "status": "PASS",
+      "evidence": {
+        "entries": 65,
+        "concepts": 12
+      }
+    },
+    {
+      "name": "Six connection lessons are available",
+      "status": "PASS",
+      "evidence": {
+        "cards": 6
+      }
+    },
+    {
+      "name": "Punjabi connections fit a 390-pixel phone viewport",
+      "status": "PASS",
+      "evidence": {
+        "viewportWidth": 390,
+        "documentWidth": 390,
+        "bodyWidth": 390
+      }
+    },
+    {
+      "name": "James contains 542 pages and uses source-leaf scan links",
+      "status": "PASS",
+      "evidence": {
+        "pages": 542,
+        "samples": [
+          {
+            "leaf": 17,
+            "href": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf17/mode/1up"
+          },
+          {
+            "leaf": 275,
+            "href": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf275/mode/1up"
+          },
+          {
+            "leaf": 550,
+            "href": "https://archive.org/details/varietiesofrelig00jameuoft/page/leaf550/mode/1up"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Breathing exposes eight distinct selectable practices",
+      "status": "PASS",
+      "evidence": {
+        "optionCount": 8,
+        "selected": [
+          {
+            "id": "even",
+            "title": "Even breathing"
+          },
+          {
+            "id": "longer-exhale",
+            "title": "Longer exhale"
+          },
+          {
+            "id": "humming",
+            "title": "Humming breath"
+          },
+          {
+            "id": "find-your-pace",
+            "title": "Find your pace"
+          },
+          {
+            "id": "cyclic-sigh",
+            "title": "Cyclic sighing"
+          },
+          {
+            "id": "belly-breathing",
+            "title": "Belly breathing lesson"
+          },
+          {
+            "id": "box",
+            "title": "Box breathing"
+          },
+          {
+            "id": "alternate-nostril",
+            "title": "Alternate-nostril breathing"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Simran companion defaults off and changes manually when enabled",
+      "status": "PASS",
+      "evidence": {
+        "offByDefault": true,
+        "firstWord": "ਵਾਹਿ",
+        "wordAfterTap": "ਗੁਰੂ",
+        "restoredOff": true
+      }
+    },
+    {
+      "name": "Visited pages have no runtime or console errors",
+      "status": "PASS",
+      "evidence": {
+        "runtimeErrors": 0,
+        "consoleErrors": 0
+      }
+    }
+  ],
+  "routes": [
+    "psychology/index.html",
+    "psychology/path-aa.html",
+    "psychology/connections.html",
+    "psychology/connections-pa.html",
+    "psychology/library-james.html",
+    "breathing.html",
+    "simran.html"
+  ],
+  "limits": [
+    "Focused live smoke only; comprehensive source, offline and packaged suites are recorded separately.",
+    "Fresh synthetic desktop Chromium at phone CSS dimensions; physical Apple-device acceptance is not claimed.",
+    "External historical-book links were inspected as href values and were not followed."
+  ],
+  "sourceCommit": "3926dbfbc38a79639260007bc3a5412c06ee9a5b",
+  "buildId": "qa10-3926dbf",
+  "screenshot": "connections-punjabi-390.png",
+  "finishedAtUtc": "2026-11-29T14:59:45.266Z",
+  "runtimeErrors": [],
+  "consoleErrors": [],
+  "failedRequests": [],
+  "externalRequests": [],
+  "screenshotSha256": "f0cbeef1352f0d4de6121db24202f646070b9af85b60ad6413c75db52db8eda6",
+  "visualReview": {
+    "status": "PASS",
+    "scope": "Direct inspection of the captured 390 by 844 Punjabi viewport only",
+    "finding": "Punjabi shaping, heading, navigation and visible comparison cards are legible; no horizontal clipping or crowding is apparent. The next card continues below the viewport normally."
+  }
+}
