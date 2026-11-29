@@ -110,25 +110,25 @@ The spiritual test is located in the beholder's attention. The speaker does not 
 
 #### Simple
 
-Without the Divine, the soul burns in distress. Having asked the Guru, the speaker finds no other refuge that answers this separation. These Rahao rows provide the centre from which the surrounding scenes of pleasure and power are understood.
+The speaker tells Hari of his own life burning in separation. Having asked his own Guru, he has found no other refuge for this longing. These Rahao rows are the personal centre of the shabad: every imagined pleasure and power is measured against the need to remain with the Divine.
 
-ਪ੍ਰਭੂ ਤੋਂ ਬਿਨਾਂ ਜਿੰਦ ਅੰਦਰਲੇ ਸਾੜ ਵਿਚ ਹੈ। ਗੁਰੂ ਨੂੰ ਪੁੱਛ ਕੇ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਸਮਝ ਆਈ ਹੈ ਕਿ ਇਸ ਵਿਛੋੜੇ ਦਾ ਹੋਰ ਆਸਰਾ ਨਹੀਂ। ਰਹਾਉ ਦੀਆਂ ਇਹ ਪੰਕਤੀਆਂ ਉਹ ਕੇਂਦਰ ਹਨ ਜਿਸ ਤੋਂ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਸੁਖ ਅਤੇ ਤਾਕਤ ਦੇ ਚਿੱਤਰ ਸਮਝਣੇ ਹਨ।
+ਬੋਲਣ ਵਾਲਾ ਹਰਿ ਅੱਗੇ ਵਿਛੋੜੇ ਵਿਚ ਆਪਣੀ ਜਿੰਦ ਦੇ ਸੜ-ਬਲ ਜਾਣ ਦੀ ਪੀੜ ਰੱਖਦਾ ਹੈ। ਆਪਣੇ ਗੁਰੂ ਨੂੰ ਪੁੱਛ ਕੇ ਉਸ ਨੂੰ ਇਸ ਤਾਂਘ ਲਈ ਹੋਰ ਕੋਈ ਆਸਰਾ ਨਹੀਂ ਲੱਭਿਆ। ਰਹਾਉ ਸ਼ਬਦ ਦਾ ਨਿੱਜੀ ਕੇਂਦਰ ਹੈ: ਕਲਪਿਤ ਹਰ ਸੁਖ ਅਤੇ ਤਾਕਤ ਨੂੰ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜੇ ਰਹਿਣ ਦੀ ਲੋੜ ਸਾਹਮਣੇ ਪਰਖਿਆ ਹੈ।
 
 *Source rows: HSEE, Y5V4. References: original.*
 
 #### Detailed
 
-The burning language expresses the cost of estrangement from Hari. The next row makes inquiry of the Guru part of the response: this is a stated understanding reached through guidance. No other thau, or place of refuge, replaces that relation. The Rahao therefore gives the repeated fear of forgetting a concrete reason.
+The explicit ਮੈ and ਆਪਣਾ ਗੁਰੁ place the inquiry within the speaker's own testimony. The burning is the pain of separation from Hari, and the Guru is the one whose instruction makes the refuge clear. Darpan connects asking the Guru with becoming certain that remembrance answers this separation. The surrounding warnings therefore have a personal object: may these attractions never make Your Name leave my mind.
 
-ਸੜਨ ਦੀ ਬੋਲੀ ਹਰਿ ਤੋਂ ਵਿਛੋੜੇ ਦੀ ਅੰਦਰਲੀ ਪੀੜ ਦੱਸਦੀ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਵਿਚ ਗੁਰੂ ਨੂੰ ਪੁੱਛਣਾ ਇਸ ਦਾ ਜਵਾਬ ਹੈ: ਸੇਧ ਰਾਹੀਂ ਸਮਝ ਅਤੇ ਨਿਸ਼ਚਾ ਮਿਲਿਆ ਹੈ। ਕੋਈ ਹੋਰ ਥਾਉ ਉਸ ਸੰਬੰਧ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ। ਇਸ ਤਰ੍ਹਾਂ ਰਹਾਉ ਨਾਮ ਭੁੱਲਣ ਦੀ ਮੁੜਦੀ ਚਿੰਤਾ ਦਾ ਕਾਰਨ ਖੋਲ੍ਹਦਾ ਹੈ।
+ਸਾਫ਼ ਆਏ ਮੈ ਅਤੇ ਆਪਣਾ ਗੁਰੁ ਨਾਲ ਪੁੱਛਣਾ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਪਣੀ ਗਵਾਹੀ ਵਿਚ ਟਿਕਦਾ ਹੈ। ਸਾੜ ਹਰਿ ਤੋਂ ਵਿਛੋੜੇ ਦੀ ਪੀੜ ਹੈ ਅਤੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਨਾਲ ਆਸਰਾ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ। ਦਰਪਣ ਗੁਰੂ ਨੂੰ ਪੁੱਛਣ ਨਾਲ ਯਕੀਨ ਆਉਣਾ ਜੋੜਦਾ ਹੈ ਕਿ ਇਸ ਵਿਛੋੜੇ ਦਾ ਆਸਰਾ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਹੈ। ਇਸ ਲਈ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਚੇਤਾਵਨੀ ਨਿੱਜੀ ਅਰਦਾਸ ਬਣਦੀ ਹੈ: ਇਹ ਖਿੱਚਾਂ ਕਿਤੇ ਤੇਰਾ ਨਾਮ ਮੇਰੇ ਚਿਤ ਤੋਂ ਨਾ ਵਿਸਾਰ ਦੇਣ।
 
 *Source rows: HSEE, Y5V4. References: original, darpan-14.*
 
 #### Deep Study
 
-Read the surrounding wealth through this pause. The issue is whether a possession can provide the spiritual shelter being sought; its attractiveness does not settle that question. The burning image belongs to devotional speech about separation, not a direction to injure the body. The Guru's instruction redirects the search towards remembrance.
+The splendour outside and the burning within belong to the same speaker. Pearls, a beloved companion, yogic success and a throne cannot answer the longing to remain with Hari. This devotional language of separation gives the repeated ਤੇਰਾ its force: the poem keeps addressing the One whose presence is desired. The Guru's guidance turns each imagined achievement back towards that living relationship and the remembrance it requires.
 
-ਆਲੇ-ਦੁਆਲੇ ਦੇ ਧਨ ਵਾਲੇ ਚਿੱਤਰ ਇਸ ਠਹਿਰਾਉ ਰਾਹੀਂ ਪੜ੍ਹੋ। ਸਵਾਲ ਹੈ ਕਿ ਕੋਈ ਪ੍ਰਾਪਤੀ ਲੋੜੀਂਦਾ ਆਤਮਕ ਆਸਰਾ ਦੇ ਸਕਦੀ ਹੈ ਜਾਂ ਨਹੀਂ; ਉਸ ਦਾ ਸੋਹਣਾ ਲੱਗਣਾ ਹੀ ਜਵਾਬ ਨਹੀਂ। ਸਾੜ ਦਾ ਚਿੱਤਰ ਵਿਛੋੜੇ ਦੀ ਭਗਤੀ-ਬੋਲੀ ਹੈ, ਸਰੀਰ ਨੂੰ ਹਾਨੀ ਦੇਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ। ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਖੋਜ ਨੂੰ ਯਾਦ ਵੱਲ ਮੋੜਦੀ ਹੈ।
+ਬਾਹਰਲਾ ਠਾਠ ਅਤੇ ਅੰਦਰਲਾ ਸਾੜ ਇਕੋ ਬੋਲਣ ਵਾਲੇ ਦੇ ਹਨ। ਮੋਤੀ, ਪਿਆਰਾ ਸਾਥ, ਜੋਗ ਦੀ ਸਫ਼ਲਤਾ ਅਤੇ ਤਖ਼ਤ ਹਰਿ ਨਾਲ ਜੁੜੇ ਰਹਿਣ ਦੀ ਤਾਂਘ ਨਹੀਂ ਪੂਰੀ ਕਰਦੇ। ਵਿਛੋੜੇ ਦੀ ਇਹ ਭਗਤੀ-ਬੋਲੀ ਮੁੜਦੇ ਤੇਰਾ ਨੂੰ ਭਾਰ ਦਿੰਦੀ ਹੈ: ਕਾਵਿ ਉਸੇ ਇਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਰਹਿੰਦਾ ਹੈ ਜਿਸ ਦੀ ਹਜ਼ੂਰੀ ਲੋੜੀਂਦੀ ਹੈ। ਗੁਰੂ ਦੀ ਸੇਧ ਹਰ ਕਲਪਿਤ ਪ੍ਰਾਪਤੀ ਨੂੰ ਉਸ ਜੀਊਂਦੇ ਸੰਬੰਧ ਅਤੇ ਉਸ ਦੀ ਯਾਦ ਵੱਲ ਮੋੜਦੀ ਹੈ।
 
 *Source rows: HSEE, Y5V4. References: original, darpan-14.*
 
@@ -194,9 +194,9 @@ The sharp point is that an achievement labelled spiritual may still feed forgetf
 
 #### Simple
 
-The final scene imagines armies, a throne and the power to issue commands. Nanak calls such grandeur empty when it draws the mind away from the Divine. The same warning closes the shabad, joining political power to every earlier form of distraction.
+The final scene imagines armies, a throne and the power to issue commands. Nanak declares all this grandeur futile, then repeats the fear that seeing it may make the Divine Name slip from his mind. Political authority joins the earlier pleasures and powers under the same searching question about remembrance.
 
-ਅਖੀਰਲਾ ਚਿੱਤਰ ਫ਼ੌਜਾਂ, ਤਖ਼ਤ ਅਤੇ ਹੁਕਮ ਚਲਾਉਣ ਦਾ ਹੈ। ਜੇ ਇਹ ਠਾਠ ਸੁਰਤ ਨੂੰ ਪ੍ਰਭੂ ਤੋਂ ਹਟਾਉਂਦਾ ਹੈ, ਨਾਨਕ ਇਸ ਨੂੰ ਵਿਅਰਥ ਦੱਸਦਾ ਹੈ। ਉਹੀ ਚੇਤਾਵਨੀ ਸ਼ਬਦ ਮੁਕਾਉਂਦੀ ਹੈ ਅਤੇ ਰਾਜਸੀ ਤਾਕਤ ਨੂੰ ਪਹਿਲੀਆਂ ਸਾਰੀਆਂ ਖਿੱਚਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ।
+ਅਖੀਰਲਾ ਚਿੱਤਰ ਫ਼ੌਜਾਂ, ਤਖ਼ਤ ਅਤੇ ਹੁਕਮ ਚਲਾਉਣ ਦਾ ਹੈ। ਨਾਨਕ ਇਹ ਸਾਰਾ ਠਾਠ ਵਿਅਰਥ ਆਖਦਾ ਹੈ, ਫਿਰ ਉਹੀ ਚਿੰਤਾ ਦੁਹਰਾਉਂਦਾ ਹੈ ਕਿ ਇਸ ਨੂੰ ਵੇਖ ਕੇ ਕਿਤੇ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਚਿਤ ਤੋਂ ਨਾ ਵਿਸਰ ਜਾਏ। ਰਾਜਸੀ ਅਧਿਕਾਰ ਵੀ ਪਹਿਲੇ ਸੁਖਾਂ ਅਤੇ ਤਾਕਤਾਂ ਨਾਲ ਨਾਮ ਦੀ ਯਾਦ ਵਾਲੀ ਇਕੋ ਪਰਖ ਹੇਠ ਆਉਂਦਾ ਹੈ।
 
 *Source rows: YSFS, 0YTQ, 38DF. References: original.*
 
@@ -230,7 +230,7 @@ Which form of success most easily absorbs your attention, and how can remembranc
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 4ZR; Ang 14. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-14**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0014.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 1; source opening ਰਾਗੁ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਪਹਿਲਾ ੧ ਘਰੁ ੧ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-14**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0014.html). Shabad1, complete Rahao and all four repeated ਮਤੁ warnings; distinction between ਤ and ਮਤੁ; final ਵਾਉ declaration. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## 9VE — Siree Raag · 2: Beyond the measure of austerity
 
@@ -308,17 +308,17 @@ Pinned source unit SHA-256: `55ccd5609ca8b9279cec85989b97a10d17b875086643b5a791f
 
 #### Simple
 
-The shabad imagines immense longevity, living on air, remaining in a dark cave and going without sleep. Even such an extreme life would not let the speaker measure the Divine. The imagined accomplishments expose a limit rather than provide a spiritual programme.
+The shabad imagines a life lasting crores of years, sustained by air, hidden from sun and moon in a cave, with no place for sleep even in a dream. Even such an extreme life would not let the speaker measure the Divine. Every imagined achievement returns to that inability.
 
-ਸ਼ਬਦ ਬੇਹੱਦ ਲੰਮੀ ਉਮਰ, ਹਵਾ ਦੇ ਆਸਰੇ ਜੀਊਣਾ, ਹਨੇਰੀ ਗੁਫ਼ਾ ਵਿਚ ਰਹਿਣਾ ਅਤੇ ਨੀਂਦ ਤੋਂ ਬਿਨਾਂ ਜੀਵਨ ਕਲਪਦਾ ਹੈ। ਇੰਨੀ ਅਤਿ ਵਾਲਾ ਜੀਵਨ ਵੀ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਅੰਤ ਮਾਪਣ ਜੋਗਾ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਇਹ ਪ੍ਰਾਪਤੀਆਂ ਹੱਦ ਦਿਖਾਉਂਦੀਆਂ ਹਨ, ਸਾਧਨਾ ਦੀ ਕਾਰਜ-ਸੂਚੀ ਨਹੀਂ ਦਿੰਦੀਆਂ।
+ਸ਼ਬਦ ਕਰੋੜਾਂ ਸਾਲਾਂ ਦੀ ਉਮਰ, ਹਵਾ ਦੇ ਆਸਰੇ ਜੀਊਣਾ, ਗੁਫ਼ਾ ਵਿਚ ਚੰਦ-ਸੂਰਜ ਨਾ ਵੇਖਣਾ ਅਤੇ ਸੁਪਨੇ ਵਿਚ ਵੀ ਸੌਣ ਲਈ ਥਾਂ ਨਾ ਹੋਣਾ ਕਲਪਦਾ ਹੈ। ਇੰਨਾ ਅਤਿ ਵਾਲਾ ਜੀਵਨ ਵੀ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਅੰਤ ਮਾਪਣ ਜੋਗਾ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਹਰ ਕਲਪਿਤ ਪ੍ਰਾਪਤੀ ਮੁੜ ਇਸ ਅਸਮਰੱਥਾ ਉੱਤੇ ਆਉਂਦੀ ਹੈ।
 
 *Source rows: 6Z4H, C6X7, 08AQ, 7XC0. References: original.*
 
 #### Detailed
 
-Under the Siree Raag, First Guru heading, repeated conditions enlarge the duration and intensity of austerity. The concluding bhi, even then, is decisive: the Divine worth remains beyond appraisal. Darpan explains nau here through greatness or renown. The stanza concerns the inadequacy of the proposed measure, not advice to avoid food, sleep or daylight.
+Under the First Guru's Siree Raag heading, ਕੋਟਿ ਕੋਟੀ expands the imagined lifespan into crores of years; a crore is ten million. ਸੁਪਨੈ intensifies sleeplessness: there is no resting place even in a dream. Darpan reads the repeated ਨਾਉ through the Divine's greatness. The decisive ਭੀ means that even these extraordinary conditions leave that greatness beyond valuation. The conditions are hypothetical tests of an inadequate measure, not instructions to abandon food or sleep.
 
-ਸਿਰੀਰਾਗੁ ਪਹਿਲੇ ਮਹਲੇ ਦੇ ਸਿਰਲੇਖ ਹੇਠ ਸ਼ਰਤਾਂ ਤਪ ਦੀ ਮਿਆਦ ਅਤੇ ਤੀਬਰਤਾ ਵਧਾਉਂਦੀਆਂ ਹਨ। ਅਖੀਰ ਦਾ ਭੀ ਨਿਰਣਾਇਕ ਹੈ: ਇੰਨਾ ਹੋਣ ਉੱਤੇ ਵੀ ਪ੍ਰਭੂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਪੈਂਦਾ। ਦਰਪਣ ਇੱਥੇ ਨਾਉ ਨੂੰ ਨਾਮਣੇ ਜਾਂ ਵਡਿਆਈ ਰਾਹੀਂ ਸਮਝਾਉਂਦਾ ਹੈ। ਬੰਦ ਉਸ ਮਾਪ ਦੀ ਅਸਮਰੱਥਾ ਬਾਰੇ ਹੈ, ਭੋਜਨ, ਨੀਂਦ ਜਾਂ ਚਾਨਣ ਛੱਡਣ ਦੀ ਸਲਾਹ ਨਹੀਂ।
+ਪਹਿਲੇ ਮਹਲੇ ਦੇ ਸਿਰੀਰਾਗੁ ਸਿਰਲੇਖ ਹੇਠ ਕੋਟਿ ਕੋਟੀ ਕਲਪਿਤ ਉਮਰ ਨੂੰ ਕਰੋੜਾਂ ਸਾਲਾਂ ਤੱਕ ਵਧਾਉਂਦਾ ਹੈ; ਇਕ ਕਰੋੜ ਸੌ ਲੱਖ ਹੁੰਦਾ ਹੈ। ਸੁਪਨੈ ਨੀਂਦ ਦੀ ਅਣਹੋਂਦ ਹੋਰ ਤਿੱਖੀ ਕਰਦਾ ਹੈ: ਸੁਪਨੇ ਵਿਚ ਵੀ ਆਰਾਮ ਦੀ ਥਾਂ ਨਹੀਂ। ਦਰਪਣ ਮੁੜਦੇ ਨਾਉ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਰਾਹੀਂ ਪੜ੍ਹਦਾ ਹੈ। ਨਿਰਣਾਇਕ ਭੀ ਦੱਸਦਾ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਅਸਾਧਾਰਣ ਹਾਲਤਾਂ ਵਿਚ ਵੀ ਉਹ ਵਡਿਆਈ ਮਾਪ ਤੋਂ ਪਰੇ ਹੈ। ਇਹ ਅਧੂਰੇ ਮਾਪ ਦੀਆਂ ਕਲਪਿਤ ਪਰਖਾਂ ਹਨ, ਭੋਜਨ ਜਾਂ ਨੀਂਦ ਛੱਡਣ ਦੀਆਂ ਹਦਾਇਤਾਂ ਨਹੀਂ।
 
 *Source rows: 6Z4H, C6X7, 08AQ, 7XC0. References: original, darpan-14.*
 
@@ -428,11 +428,11 @@ The final stanza imagines enormous quantities of paper, repeated study, endless 
 
 #### Detailed
 
-The final proposal concerns knowledge and expression rather than bodily feats. Reading, interpreting and writing are expanded beyond ordinary limits, yet the conclusion is unchanged. The poem does not abandon speech: it is itself a careful act of speech. It abandons the claim that enough speech could produce a complete valuation of the Divine.
+ਲਖ ਮਣਾ imagines hundreds of thousands of maunds of paper, enlarging writing through an immense weight of material. Repeated reading and interpretation accompany inexhaustible ink. Darpan takes the wind as the pen itself; Dr. Sant Singh Khalsa's English on Sri Granth instead describes a pen moving like wind. The Simple paragraph follows Darpan's reading, while this comparison keeps the alternative visible. Neither imagined form of unending writing can complete the appraisal denied by the closing ਭੀ.
 
-ਅਖੀਰਲੀ ਕਲਪਨਾ ਸਰੀਰਕ ਕਰਤੱਬਾਂ ਦੀ ਥਾਂ ਗਿਆਨ ਅਤੇ ਬਿਆਨ ਬਾਰੇ ਹੈ। ਪੜ੍ਹਨਾ, ਵਿਚਾਰਨਾ ਅਤੇ ਲਿਖਣਾ ਆਮ ਹੱਦ ਤੋਂ ਅੱਗੇ ਵਧਾਏ ਹਨ, ਪਰ ਨਤੀਜਾ ਨਹੀਂ ਬਦਲਦਾ। ਕਾਵਿ ਬੋਲਣਾ ਨਹੀਂ ਛੱਡਦਾ; ਇਹ ਆਪ ਸੁਚੇਤ ਬੋਲਣ ਦੀ ਰਚਨਾ ਹੈ। ਇਹ ਉਹ ਦਾਅਵਾ ਛੱਡਦਾ ਹੈ ਕਿ ਕਾਫ਼ੀ ਬੋਲ ਜੋੜ ਕੇ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਮੁੱਲ ਤੈਅ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।
+ਲਖ ਮਣਾ ਕਾਗ਼ਜ਼ ਦੀ ਮਾਤਰਾ ਨੂੰ ਲੱਖਾਂ ਮਣਾਂ ਦੇ ਵੱਡੇ ਤੋਲ ਵਿਚ ਕਲਪਦਾ ਹੈ। ਅਮੁੱਕ ਸਿਆਹੀ ਨਾਲ ਮੁੜ ਪੜ੍ਹਨਾ ਅਤੇ ਵਿਚਾਰ ਕਰਨਾ ਵੀ ਹੈ। ਦਰਪਣ ਹਵਾ ਨੂੰ ਆਪ ਕਲਮ ਬਣਾਉਣਾ ਪੜ੍ਹਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਲਮ ਦਾ ਹਵਾ ਵਾਂਗ ਚੱਲਣਾ ਦੱਸਦਾ ਹੈ। ਸਰਲ ਪੈਰਾ ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ ਅਤੇ ਇੱਥੇ ਦੂਜੀ ਪੜ੍ਹਤ ਵੀ ਸਪਸ਼ਟ ਹੈ। ਬੇਅੰਤ ਲਿਖਣ ਦੇ ਦੋਹਾਂ ਕਲਪਿਤ ਰੂਪਾਂ ਨਾਲ ਵੀ ਉਹ ਪੂਰਾ ਮੁੱਲ ਨਹੀਂ ਪੈਂਦਾ ਜਿਸ ਦਾ ਅਖੀਰਲੇ ਭੀ ਨਾਲ ਇਨਕਾਰ ਹੈ।
 
-*Source rows: V17S, E3JV, 3VSK. References: original, darpan-14.*
+*Source rows: V17S, E3JV, 3VSK. References: original, darpan-14, srigranth-15.*
 
 #### Deep Study
 
@@ -456,7 +456,8 @@ How can sustained study deepen your understanding while preserving the humility 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 9VE; Ang 14, 15. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-14**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0014.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 2; source opening ਕੋਟਿ ਕੋਟੀ ਮੇਰੀ ਆਰਜਾ; ਪਵਣੁ ਪੀਅਣੁ ਅਪਿਆਉ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-14**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0014.html). Shabad2, complete arth and padd-arth for ਕੋਟਿ ਕੋਟੀ, ਸੁਪਨੈ, ਲਖ ਮਣਾ and the wind/pen construction. The final stanza is on original Ang15 but its complete Darpan commentary is on this page. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **srigranth-15**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; translator verified in selected HTML option and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&g=1&h=0&k=1&p=0&r=0&t=1). Ang15 continuation of shabad2, E3JV corresponding row beginning ਮਸੂ ਤੋਟਿ: pen moving like wind, compared with Darpan0014 wind made pen. Exact English option t=1 and matching displayed text inspected; credits at https://www.srigranth.org/guru_granth_sahib.html. Only brief interpretive comparison, no copied translation.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## 9YX — Siree Raag · 3: A measured life and care for the lowest
 
@@ -550,11 +551,11 @@ The First Guru's Siree Raag stanza repeats lekhai before ordinary actions, endin
 
 #### Deep Study
 
-The list makes finitude immediate rather than remote. It concerns the next sentence, meal or breath, not only a final moment in the future. The practical inference is attentiveness to how limited life is used. Nothing here supplies a personal death date or excuses inaction by making responsibility disappear.
+The repeated ਲੇਖੈ draws speech, food, travel, hearing, sight and breath into one measured life. The list moves from visible activities to the breath sustaining them, making mortality present in ordinary action. The Rahao then asks what deserves this limited life, and the later account asks how it has been spent. Remembering Naam gives these finite actions their devotional direction.
 
-ਸੂਚੀ ਜੀਵਨ ਦੀ ਹੱਦ ਨੂੰ ਦੂਰ ਦੀ ਥਾਂ ਨੇੜਲੀ ਗੱਲ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਅਗਲੇ ਬੋਲ, ਭੋਜਨ ਜਾਂ ਸਾਹ ਨਾਲ ਜੁੜਦੀ ਹੈ, ਕੇਵਲ ਭਵਿੱਖ ਦੇ ਅਖੀਰਲੇ ਪਲ ਨਾਲ ਨਹੀਂ। ਜੀਵਨ ਕਿਵੇਂ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ, ਇਸ ਵੱਲ ਸਾਵਧਾਨੀ ਅਮਲੀ ਵਿਚਾਰ ਬਣਦੀ ਹੈ। ਇੱਥੇ ਕਿਸੇ ਦੀ ਮੌਤ ਦੀ ਤਾਰੀਖ ਨਹੀਂ ਦਿੱਤੀ ਅਤੇ ਨਾ ਜ਼ਿੰਮੇਵਾਰੀ ਮਿਟਾ ਕੇ ਨਿਸ਼ਕਿਰਿਆਤਾ ਦਾ ਬਹਾਨਾ ਬਣਾਇਆ ਹੈ।
+ਮੁੜਦਾ ਲੇਖੈ ਬੋਲ, ਭੋਜਨ, ਸਫ਼ਰ, ਸੁਣਨਾ, ਵੇਖਣਾ ਅਤੇ ਸਾਹ ਇਕ ਗਿਣੇ ਹੋਏ ਜੀਵਨ ਵਿਚ ਲਿਆਉਂਦਾ ਹੈ। ਸੂਚੀ ਦਿੱਸਦੀਆਂ ਕਿਰਿਆਵਾਂ ਤੋਂ ਉਨ੍ਹਾਂ ਨੂੰ ਚਲਾਉਂਦੇ ਸਾਹ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ ਅਤੇ ਰੋਜ਼ ਦੀ ਕਰਨੀ ਵਿਚ ਮਰਣਹਾਰਤਾ ਸਾਹਮਣੇ ਕਰਦੀ ਹੈ। ਫਿਰ ਰਹਾਉ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇਹ ਥੋੜ੍ਹੀ ਉਮਰ ਕਿਸ ਨਾਲ ਜੋੜੀਏ ਅਤੇ ਅੱਗੇ ਦਾ ਲੇਖਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇਸ ਨੂੰ ਕਿਵੇਂ ਵਰਤਿਆ। ਨਾਮ ਦੀ ਯਾਦ ਇਨ੍ਹਾਂ ਸੀਮਤ ਕਿਰਿਆਵਾਂ ਨੂੰ ਭਗਤੀ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੀ ਹੈ।
 
-*Source rows: 260S, E1AC, J72A, Q6E1. References: original, darpan-15, srigranth-15.*
+*Source rows: 260S, E1AC, J72A, Q6E1. References: original, darpan-15.*
 
 ### Rahao: the deception of possession
 
@@ -562,27 +563,27 @@ The list makes finitude immediate rather than remote. It concerns the next sente
 
 #### Simple
 
-The play of Maya deceives the person who forgets Naam within it. Neither possessions nor the neglected Divine remembrance becomes a lasting support. The image of blindness concerns failure to recognize this situation.
+Maya's passing play deceives the person who forgets Naam within it. Following Darpan here, neither does that Maya stay with the person nor has the forgotten Name been received. The image of blindness names this failure of recognition. A different, named reading of this/that appears in Detailed.
 
-ਮਾਇਆ ਦੀ ਖੇਡ ਵਿਚ ਨਾਮ ਭੁੱਲਣ ਵਾਲਾ ਮਨੁੱਖ ਧੋਖਾ ਖਾਂਦਾ ਹੈ। ਨਾ ਇਕੱਠੇ ਪਦਾਰਥ ਸਦਾ ਦਾ ਸਾਥ ਬਣਦੇ ਹਨ ਅਤੇ ਨਾ ਵਿਸਾਰਿਆ ਨਾਮ ਹੀ ਜੀਵਨ ਵਿਚ ਟਿਕਦਾ ਹੈ। ਅੰਨ੍ਹੇਪਣ ਦਾ ਚਿੱਤਰ ਇਸ ਹਾਲਤ ਨੂੰ ਨਾ ਪਛਾਣਨ ਬਾਰੇ ਹੈ।
+ਮਾਇਆ ਦੀ ਲੰਘ ਜਾਣ ਵਾਲੀ ਖੇਡ ਵਿਚ ਨਾਮ ਭੁੱਲਣ ਵਾਲਾ ਮਨੁੱਖ ਧੋਖਾ ਖਾਂਦਾ ਹੈ। ਇੱਥੇ ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਨਾ ਉਹ ਮਾਇਆ ਨਾਲ ਨਿਭਦੀ ਹੈ ਅਤੇ ਨਾ ਵਿਸਾਰਿਆ ਨਾਮ ਮਿਲਿਆ ਹੈ। ਅੰਨ੍ਹੇਪਣ ਦਾ ਚਿੱਤਰ ਇਸ ਹਾਲਤ ਨੂੰ ਨਾ ਪਛਾਣਨ ਲਈ ਹੈ। ਏਹ ਅਤੇ ਓਹੁ ਦੀ ਹੋਰ ਨਾਮਜ਼ਦ ਪੜ੍ਹਤ ਵਿਸਥਾਰ ਵਿਚ ਦਿੱਤੀ ਹੈ।
 
-*Source rows: VULP, 2JP8. References: original.*
+*Source rows: VULP, 2JP8. References: original, darpan-15.*
 
 #### Detailed
 
-The pause names the error that gives the opening list urgency: treating a passing arrangement as secure while losing the relation to Naam. The paired eh and oh contrast what the person clings to with what has been forgotten. The verse critiques deluded attachment; it need not be read as denying that other people or their suffering are real.
+Darpan explicitly identifies ਏਹ with Maya and ਓਹੁ with the Divine Name: the former does not accompany the person, while the latter has been forgotten and not received. Bhai Manmohan Singh's English translation on Sri Granth instead understands a loss of peace in both this world and the next. These are distinct interpretations of the pair. The draft follows Darpan in Simple and records the other reading without ranking their prevalence. Both precede the stanza about death and the account no companion can answer.
 
-ਠਹਿਰਾਉ ਉਹ ਭੁੱਲ ਦੱਸਦਾ ਹੈ ਜਿਸ ਨਾਲ ਪਹਿਲੀ ਸੂਚੀ ਜ਼ਰੂਰੀ ਬਣਦੀ ਹੈ: ਲੰਘ ਜਾਣ ਵਾਲੀ ਬਣਤਰ ਨੂੰ ਪੱਕਾ ਆਸਰਾ ਮੰਨਣਾ ਅਤੇ ਨਾਮ ਨਾਲ ਸੰਬੰਧ ਗੁਆ ਲੈਣਾ। ਏਹ ਅਤੇ ਓਹੁ ਚਿੰਬੜੇ ਹੋਏ ਪਦਾਰਥ ਅਤੇ ਵਿਸਾਰੀ ਗਈ ਯਾਦ ਦਾ ਫ਼ਰਕ ਰੱਖਦੇ ਹਨ। ਬਚਨ ਮੋਹ ਦੇ ਭੁਲੇਖੇ ਨੂੰ ਪਰਖਦੇ ਹਨ; ਦੂਜੇ ਮਨੁੱਖਾਂ ਜਾਂ ਉਨ੍ਹਾਂ ਦੀ ਪੀੜ ਨੂੰ ਅਸਲ ਨਾ ਮੰਨਣਾ ਇੱਥੋਂ ਲਾਜ਼ਮੀ ਨਹੀਂ ਨਿਕਲਦਾ।
+ਦਰਪਣ ਏਹ ਨੂੰ ਮਾਇਆ ਅਤੇ ਓਹੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਸਪਸ਼ਟ ਪੜ੍ਹਦਾ ਹੈ: ਮਾਇਆ ਨਾਲ ਨਹੀਂ ਨਿਭਦੀ ਅਤੇ ਨਾਮ ਵਿਸਾਰਿਆ ਹੋਣ ਕਰਕੇ ਮਿਲਿਆ ਨਹੀਂ। ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਇਸ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਦੋਹਾਂ ਵਿਚ ਸ਼ਾਂਤੀ ਨਾ ਮਿਲਣਾ ਸਮਝਦਾ ਹੈ। ਜੋੜੀ ਦੀਆਂ ਇਹ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ। ਸਰਲ ਵਿਚ ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਲਈ ਹੈ ਅਤੇ ਦੂਜੀ ਵੀ ਦਰਜ ਹੈ; ਕਿਸੇ ਨੂੰ ਵੱਧ ਪ੍ਰਚਲਿਤ ਹੋਣ ਦਾ ਦਰਜਾ ਨਹੀਂ ਦਿੱਤਾ। ਦੋਹਾਂ ਤੋਂ ਅੱਗੇ ਮੌਤ ਅਤੇ ਉਸ ਲੇਖੇ ਦਾ ਬੰਦ ਆਉਂਦਾ ਹੈ ਜਿਸ ਦਾ ਜਵਾਬ ਕੋਈ ਸਾਥੀ ਸਾਡੀ ਥਾਂ ਨਹੀਂ ਦੇ ਸਕਦਾ।
 
-*Source rows: VULP, 2JP8. References: original, darpan-15, srigranth-15.*
+*Source rows: VULP, 2JP8. References: original, darpan-15, manmohan-15.*
 
 #### Deep Study
 
-The final stanza will make care for socially excluded people central. That ending prevents an inward reading of Maya from becoming indifference towards society. Freedom from possessiveness and attention to vulnerable neighbours can belong to the same movement: less attachment to status, more willingness to keep company with those denied it.
+The pause stands between measured breaths and the reckoning after departure. Its loss therefore reaches beyond temporary disappointment with possessions. The final stanza also gives remembrance a social consequence: Nanak keeps company with those denied rank, and grace is associated with their care. The account of a life, the relation to Naam and solidarity with disregarded people belong to the shabad's connected movement.
 
-ਅਖੀਰਲੇ ਬੰਦ ਵਿਚ ਸਮਾਜ ਵੱਲੋਂ ਨੀਵੇਂ ਗਿਣੇ ਲੋਕਾਂ ਦੀ ਸੰਭਾਲ ਕੇਂਦਰ ਬਣੇਗੀ। ਉਹ ਅੰਤ ਮਾਇਆ ਦੀ ਅੰਦਰਲੀ ਪਰਖ ਨੂੰ ਸਮਾਜ ਪ੍ਰਤੀ ਬੇਪਰਵਾਹੀ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਮਾਲਕੀ ਦੇ ਮੋਹ ਤੋਂ ਛੁਟਕਾਰਾ ਅਤੇ ਅਣਗੌਲੇ ਮਨੁੱਖਾਂ ਦੀ ਸਾਰ ਇਕੋ ਦਿਸ਼ਾ ਵਿਚ ਹਨ: ਦਰਜੇ ਨਾਲ ਘੱਟ ਮੋਹ ਅਤੇ ਦਰਜੇ ਤੋਂ ਵਾਂਜੇ ਲੋਕਾਂ ਨਾਲ ਵੱਧ ਸਾਥ।
+ਠਹਿਰਾਉ ਗਿਣੇ ਸਾਹਾਂ ਅਤੇ ਤੁਰਨ ਪਿੱਛੋਂ ਦੇ ਲੇਖੇ ਵਿਚਕਾਰ ਹੈ। ਇਸ ਲਈ ਇੱਥੇ ਘਾਟ ਪਦਾਰਥਾਂ ਬਾਰੇ ਥੋੜ੍ਹੀ ਨਿਰਾਸ਼ਾ ਤੋਂ ਅੱਗੇ ਜਾਂਦੀ ਹੈ। ਅਖੀਰਲਾ ਬੰਦ ਯਾਦ ਦਾ ਸਮਾਜਕ ਫਲ ਵੀ ਦਿੰਦਾ ਹੈ: ਨਾਨਕ ਦਰਜੇ ਤੋਂ ਵਾਂਜੇ ਜਨਾਂ ਦਾ ਸਾਥ ਲੈਂਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸੰਭਾਲ ਨਾਲ ਮਿਹਰ ਜੁੜਦੀ ਹੈ। ਜੀਵਨ ਦਾ ਲੇਖਾ, ਨਾਮ ਨਾਲ ਸੰਬੰਧ ਅਤੇ ਅਣਗੌਲੇ ਲੋਕਾਂ ਨਾਲ ਸਾਥ ਸ਼ਬਦ ਦੀ ਇਕ ਜੁੜੀ ਗਤੀ ਹਨ।
 
-*Source rows: VULP, 2JP8. References: original, darpan-15, srigranth-15.*
+*Source rows: VULP, 2JP8. References: original, darpan-15, manmohan-15.*
 
 ### The account no companion can carry
 
@@ -590,17 +591,17 @@ The final stanza will make care for socially excluded people central. That endin
 
 #### Simple
 
-Life reaches a point where possessions and companions cannot answer its account for us. Mourning cannot carry that responsibility away. The stanza turns attention towards how life is lived while there is still time to respond.
+At life's departure, possessions and companions cannot answer the person's account. Those left mourning cannot carry that reckoning away. The stanza places the life now being lived before an accountability that survives its worldly arrangements.
 
-ਜੀਵਨ ਉਹ ਥਾਂ ਪਹੁੰਚਦਾ ਹੈ ਜਿੱਥੇ ਧਨ ਅਤੇ ਸਾਥੀ ਸਾਡਾ ਲੇਖਾ ਸਾਡੀ ਥਾਂ ਨਹੀਂ ਦੇ ਸਕਦੇ। ਰੋਣਾ ਉਹ ਜ਼ਿੰਮੇਵਾਰੀ ਚੁੱਕ ਕੇ ਦੂਰ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਬੰਦ ਜੀਊਂਦਿਆਂ ਦੇ ਆਚਰਨ ਵੱਲ ਧਿਆਨ ਮੋੜਦਾ ਹੈ, ਜਦੋਂ ਜਵਾਬ ਦੇਣ ਦਾ ਸਮਾਂ ਹੈ।
+ਜੀਵਨ ਤੋਂ ਤੁਰਨ ਵੇਲੇ ਧਨ ਅਤੇ ਸਾਥੀ ਮਨੁੱਖ ਦਾ ਲੇਖਾ ਉਸ ਦੀ ਥਾਂ ਨਹੀਂ ਦੇ ਸਕਦੇ। ਪਿੱਛੇ ਰੋਣ ਵਾਲੇ ਵੀ ਉਹ ਲੇਖਾ ਚੁੱਕ ਕੇ ਦੂਰ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਬੰਦ ਅੱਜ ਜੀਏ ਜਾ ਰਹੇ ਜੀਵਨ ਨੂੰ ਉਸ ਜਵਾਬਦੇਹੀ ਸਾਹਮਣੇ ਰੱਖਦਾ ਹੈ ਜੋ ਦੁਨਿਆਵੀ ਬਣਤਰਾਂ ਦੇ ਮੁੱਕਣ ਉੱਤੇ ਵੀ ਰਹਿੰਦੀ ਹੈ।
 
 *Source rows: C9TN, ZTBF, YG3A. References: original.*
 
 #### Detailed
 
-The opening row has a source difference: Darpan reads lifelong preoccupation with consumption; the inspected Sri Granth English reads consumption by Death. Both lead into an account to which nobody accompanies the person. The straw-bundle image then stresses the inability of mourners to alter that account. It should not be turned into contempt for a grieving person's love.
+The first row has a source difference: Darpan reads lifelong preoccupation with gathering provisions; Dr. Sant Singh Khalsa's English on Sri Granth reads all here being consumed by Death. Both readings lead to the departed person's account, where no companion follows to answer for that life. The straw-bundle image emphasizes the mourners' inability to change the reckoning. Its severity addresses that limit, while the closing shabad still makes care for others central.
 
-ਪਹਿਲੀ ਪੰਕਤੀ ਵਿਚ ਸਰੋਤਾਂ ਦਾ ਫ਼ਰਕ ਹੈ: ਦਰਪਣ ਸਾਰੀ ਉਮਰ ਖਾਣ-ਪਦਾਰਥਾਂ ਦੇ ਆਹਰ ਵਿਚ ਲੱਗਣਾ ਪੜ੍ਹਦਾ ਹੈ; ਵੇਖਿਆ ਸ੍ਰੀ ਗ੍ਰੰਥ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਮੌਤ ਵੱਲੋਂ ਖਾ ਲਏ ਜਾਣਾ ਪੜ੍ਹਦਾ ਹੈ। ਦੋਵੇਂ ਅੱਗੇ ਉਸ ਲੇਖੇ ਨਾਲ ਜੁੜਦੇ ਹਨ ਜਿੱਥੇ ਕੋਈ ਨਾਲ ਨਹੀਂ ਜਾਂਦਾ। ਪਰਾਲੀ ਦੀ ਪੰਡ ਦਾ ਚਿੱਤਰ ਰੋਣ ਵਾਲਿਆਂ ਦੀ ਉਸ ਲੇਖੇ ਨੂੰ ਬਦਲ ਨਾ ਸਕਣ ਦੀ ਹੱਦ ਦੱਸਦਾ ਹੈ; ਦੁਖੀ ਮਨੁੱਖ ਦੇ ਪਿਆਰ ਦਾ ਤਿਰਸਕਾਰ ਨਹੀਂ ਬਣਾਉਣਾ ਚਾਹੀਦਾ।
+ਪਹਿਲੀ ਪੰਕਤੀ ਵਿਚ ਸਰੋਤਾਂ ਦਾ ਫ਼ਰਕ ਹੈ: ਦਰਪਣ ਸਾਰੀ ਉਮਰ ਖਾਣ-ਪਦਾਰਥ ਜੋੜਨ ਦੇ ਆਹਰ ਵਿਚ ਲੱਗਣਾ ਪੜ੍ਹਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਇੱਥੇ ਸਭ ਕੁਝ ਮੌਤ ਵੱਲੋਂ ਖਾ ਲਿਆ ਜਾਣਾ ਪੜ੍ਹਦਾ ਹੈ। ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਤੋਂ ਅੱਗੇ ਤੁਰ ਗਏ ਮਨੁੱਖ ਦਾ ਲੇਖਾ ਹੈ, ਜਿੱਥੇ ਕੋਈ ਸਾਥੀ ਉਸ ਜੀਵਨ ਦਾ ਜਵਾਬ ਦੇਣ ਨਾਲ ਨਹੀਂ ਜਾਂਦਾ। ਪਰਾਲੀ ਦੀ ਪੰਡ ਦਾ ਚਿੱਤਰ ਰੋਣ ਵਾਲਿਆਂ ਦੀ ਉਸ ਲੇਖੇ ਨੂੰ ਬਦਲਣ ਦੀ ਅਸਮਰੱਥਾ ਉਭਾਰਦਾ ਹੈ। ਤਿੱਖਾਪਣ ਉਸ ਹੱਦ ਲਈ ਹੈ, ਜਦਕਿ ਸ਼ਬਦ ਦੇ ਅੰਤ ਵਿਚ ਦੂਜਿਆਂ ਦੀ ਸੰਭਾਲ ਕੇਂਦਰ ਵਿਚ ਰਹਿੰਦੀ ਹੈ।
 
 *Source rows: C9TN, ZTBF, YG3A. References: original, darpan-15, srigranth-15.*
 
@@ -626,9 +627,9 @@ The stanza considers human claims about more and greatness, then addresses the o
 
 #### Detailed
 
-Darpan reads the first two rows as never-ending requests for wealth. Sri Granth's displayed English reads declarations of God's greatness that cannot increase that greatness. These are distinct interpretations. The third row directly addresses the one True Master; it should not be used to hide the difference by silently combining the two preceding senses.
+Darpan reads the first two rows as unending requests for wealth. Dr. Sant Singh Khalsa's English translation on Sri Granth reads declarations of God's greatness that cannot increase that greatness. These interpretations remain separately attributed. The third row directly addresses the one enduring Master amid countless beings and worlds; this shared conclusion gives each reading a place in the stanza without making the preceding meanings identical.
 
-ਦਰਪਣ ਪਹਿਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਨੂੰ ਧਨ ਲਈ ਨਾ ਮੁੱਕਣ ਵਾਲੀ ਮੰਗ ਵਜੋਂ ਪੜ੍ਹਦਾ ਹੈ। ਸ੍ਰੀ ਗ੍ਰੰਥ ਦੇ ਵੇਖੇ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਵਿਚ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਆਖੀ ਜਾਂਦੀ ਹੈ ਪਰ ਆਖਣ ਨਾਲ ਉਹ ਵਧਦੀ ਨਹੀਂ। ਇਹ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ। ਤੀਜੀ ਪੰਕਤੀ ਇਕ ਸੱਚੇ ਮਾਲਕ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦੀ ਹੈ; ਇਸ ਦੀ ਸਾਂਝ ਨਾਲ ਪਹਿਲੇ ਫ਼ਰਕ ਨੂੰ ਚੁੱਪਚਾਪ ਰਲਾ ਕੇ ਨਹੀਂ ਮਿਟਾਉਣਾ ਚਾਹੀਦਾ।
+ਦਰਪਣ ਪਹਿਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਨੂੰ ਧਨ ਲਈ ਨਾ ਮੁੱਕਣ ਵਾਲੀ ਮੰਗ ਪੜ੍ਹਦਾ ਹੈ। ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦੇ ਉਹ ਐਲਾਨ ਪੜ੍ਹਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨਾਲ ਉਹ ਵਡਿਆਈ ਵਧਦੀ ਨਹੀਂ। ਇਹ ਵਿਆਖਿਆਵਾਂ ਆਪਣੇ ਵੱਖਰੇ ਸਰੋਤਾਂ ਨਾਲ ਰਹਿੰਦੀਆਂ ਹਨ। ਤੀਜੀ ਪੰਕਤੀ ਅਣਗਿਣਤ ਜੀਵਾਂ ਅਤੇ ਲੋਕਾਂ ਵਿਚ ਇਕ ਸਦਾ ਕਾਇਮ ਮਾਲਕ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦੀ ਹੈ; ਇਹ ਸਾਂਝਾ ਅੰਤ ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਨੂੰ ਬੰਦ ਵਿਚ ਥਾਂ ਦਿੰਦਾ ਹੈ ਪਰ ਪਹਿਲੇ ਅਰਥ ਇਕੋ ਨਹੀਂ ਬਣਾ ਦਿੰਦਾ।
 
 *Source rows: VXLH, 4BJV, ZZ8J. References: original, darpan-15, srigranth-15.*
 
@@ -672,6 +673,7 @@ This ending gives mortality a social consequence. Recognizing that wealth and ra
 
 - **ਲੇਖੈ** — Within an account or measure; Darpan emphasizes limited duration here. ਲੇਖੇ ਜਾਂ ਮਿਣਤੀ ਵਿਚ; ਦਰਪਣ ਇੱਥੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਹੋਣਾ ਉਭਾਰਦਾ ਹੈ। (row E1AC)
 - **ਸਮਾਲੀਅਨਿ** — Are cared for or attended to. ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ; ਸਾਰ ਲਈ ਜਾਂਦੀ ਹੈ। (row PY7S)
+- **ਏਹ** — This. Darpan identifies ਏਹ with Maya and the paired ਓਹੁ with Naam. Bhai Manmohan Singh's English instead reads the pair as this world and the next. These are separately attributed interpretations. ਇਹ। ਦਰਪਣ ਏਹ ਨੂੰ ਮਾਇਆ ਅਤੇ ਨਾਲ ਦੇ ਓਹੁ ਨੂੰ ਨਾਮ ਪੜ੍ਹਦਾ ਹੈ। ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਜੋੜੀ ਨੂੰ ਇਸ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਵਜੋਂ ਪੜ੍ਹਦਾ ਹੈ। ਦੋਵੇਂ ਅਰਥ ਵੱਖਰੇ ਸਰੋਤਾਂ ਨਾਲ ਦਰਜ ਹਨ। (row 2JP8)
 
 ### Reflection — separate from scripture
 
@@ -682,8 +684,9 @@ Whose company or needs might you overlook because of social rank, and what would
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 9YX; Ang 15. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 3; source opening ਲੇਖੈ ਬੋਲਣੁ ਬੋਲਣਾ; ਲੇਖੈ ਖਾਣਾ ਖਾਉ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
-- **srigranth-15**: [Sri Granth, displayed English translation column; translator not established in this retrieval](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&id=650&punjabi=t). Ang15, rows beginning ਸਭੁ ਕੋ ਆਖੈ and ਕੀਮਤਿ; also opening of stanza2. Distinct readings compared, not merged.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:15.000Z.
+- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Shabad3, exact ਏਹ/ਓਹੁ Maya/Naam pair, stanza2 lifespan/consumption and account, stanza3 requests for wealth, and final caste/companionship/care stanza. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **srigranth-15**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; translator verified in selected HTML option and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&g=1&h=0&k=1&p=0&r=0&t=1). Ang15 shabad3, stanza2 C9TN corresponding ਜੀਵਣ ਮਰਣਾ row and stanza3 VXLH/4BJV corresponding ਸਭੁ ਕੋ ਆਖੈ and ਕੀਮਤਿ rows; alternatives to Darpan retained separately. Exact English option t=1 and matching displayed text inspected; credits at https://www.srigranth.org/guru_granth_sahib.html. Only brief interpretive comparison, no copied translation.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **manmohan-15**: [Bhai Manmohan Singh, English translation displayed by Sri Granth; translator verified through selected option t=2](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=15&g=1&h=0&k=1&p=0&r=0&t=2). Ang15 shabad3 Rahao, 2JP8 corresponding ਅੰਧੈ ਨਾਮੁ ਵਿਸਾਰਿਆ row: peace absent in this world and the next, compared with Darpan’s Maya/Naam pair. Selected HTML English option and site credits both inspected.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## STK — Siree Raag · 4: Turning the judgment towards one’s own conduct
 
@@ -769,19 +772,19 @@ The speaker names personal greed, falsehood, fraud, slander, anger, indulgence a
 
 #### Detailed
 
-Under the First Guru's heading, greed becomes a dog, fraudulent gain becomes carrion, slander becomes another's filth in one's mouth, and anger becomes fire. The original also uses harsh caste-status vocabulary for falsehood and anger. Its concluding these are my deeds anchors all these images in self-examination. The historical wording remains visible without being adopted as a label for hereditary communities.
+Greed becomes a dog, fraudulent gain becomes carrion, and slander becomes another's filth carried in the mouth. Falsehood is called ਚੂਹੜਾ, a caste designation associated with sweeping and refuse work; fiery anger is called ਚੰਡਾਲੁ, another term carrying inherited caste exclusion and contempt. The word notes identify these terms through Mahan Kosh. The speaker directs their severe imagery towards his own conduct before the Creator: ਏ ਕਰਮ ਮੇਰੇ. That confession does not establish a community's worth by birth or occupation.
 
-ਪਹਿਲੇ ਮਹਲੇ ਦੇ ਸਿਰਲੇਖ ਹੇਠ ਲਬ ਕੁੱਤਾ, ਠੱਗੀ ਦਾ ਖਾਧਾ ਮੁਰਦਾਰ, ਨਿੰਦਾ ਆਪਣੇ ਮੂੰਹ ਵਿਚ ਪਰਾਈ ਮੈਲ ਅਤੇ ਕ੍ਰੋਧ ਅੱਗ ਬਣਦੇ ਹਨ। ਮੂਲ ਵਿਚ ਕੂੜ ਅਤੇ ਕ੍ਰੋਧ ਲਈ ਜਾਤੀ ਦਰਜੇ ਦੀ ਤਿੱਖੀ ਬੋਲੀ ਵੀ ਹੈ। ਅਖੀਰਲਾ ਏ ਕਰਮ ਮੇਰੇ ਸਾਰੇ ਚਿੱਤਰ ਆਪਣੇ ਆਪ ਦੀ ਜਾਂਚ ਵਿਚ ਟਿਕਾਉਂਦਾ ਹੈ। ਪੁਰਾਣੇ ਬਚਨ ਸਾਹਮਣੇ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਸੇ ਖ਼ਾਨਦਾਨੀ ਭਾਈਚਾਰੇ ਦਾ ਅੱਜ ਦਾ ਨਾਂ ਨਹੀਂ ਬਣਾਇਆ ਜਾਂਦਾ।
+ਲਬ ਕੁੱਤਾ, ਠੱਗੀ ਦਾ ਖਾਧਾ ਮੁਰਦਾਰ ਅਤੇ ਨਿੰਦਾ ਮੂੰਹ ਵਿਚ ਪਾਈ ਪਰਾਈ ਮੈਲ ਬਣਦੇ ਹਨ। ਕੂੜ ਲਈ ਚੂਹੜਾ ਆਇਆ ਹੈ, ਜੋ ਹੂੰਝਣ ਅਤੇ ਕੂੜਾ ਚੁੱਕਣ ਦੇ ਕੰਮ ਨਾਲ ਜੋੜਿਆ ਜਾਤੀ ਨਾਂ ਹੈ; ਅੱਗ ਵਰਗੇ ਕ੍ਰੋਧ ਲਈ ਚੰਡਾਲੁ ਆਇਆ ਹੈ, ਜਿਸ ਨਾਲ ਵੀ ਜਾਤ ਅਨੁਸਾਰ ਬਾਹਰ ਰੱਖਣ ਦੀ ਪੁਰਾਣੀ ਰੀਤ ਅਤੇ ਤਿਰਸਕਾਰ ਜੁੜੇ ਹਨ। ਸ਼ਬਦ-ਨੋਟ ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਨੂੰ ਮਹਾਨ ਕੋਸ਼ ਦੇ ਹਵਾਲੇ ਨਾਲ ਖੋਲ੍ਹਦੇ ਹਨ। ਬੋਲਣ ਵਾਲਾ ਇਹ ਤਿੱਖੇ ਚਿੱਤਰ ਕਰਤਾਰ ਅੱਗੇ ਆਪਣੇ ਹੀ ਆਚਰਨ ਵੱਲ ਮੋੜਦਾ ਹੈ: ਏ ਕਰਮ ਮੇਰੇ। ਇਹ ਕਬੂਲੀਅਤ ਕਿਸੇ ਭਾਈਚਾਰੇ ਦਾ ਮੁੱਲ ਜਨਮ ਜਾਂ ਕਿੱਤੇ ਨਾਲ ਤੈਅ ਨਹੀਂ ਕਰਦੀ।
 
-*Source rows: 2A5Q, 96RT, X0YP, W6PF. References: original, darpan-15.*
+*Source rows: 2A5Q, 96RT, X0YP, W6PF. References: original, darpan-15, mahankosh-choohra, mahankosh-chandal.*
 
 #### Deep Study
 
-The preceding shabad places Nanak with those called lowest by caste. That immediate context matters when reading this stanza's socially charged metaphors. Here the speaker relocates disgrace within greed and deceit in the self. The educational task is to explain that movement while acknowledging the severity of the inherited vocabulary, rather than repeating it as a judgment on someone's birth.
+The repeated accusation comes home to the speaker in ਮੇਰੇ and is addressed to ਕਰਤਾਰ. Mahan Kosh records both a caste sense and a harsh-disposition sense for ਚੰਡਾਲ; the verse's immediate object is anger burning within this confessing self. The preceding shabad's companionship with those ranked lowest supplies a crucial nearby context. Teaching must name the inherited contempt in these images while following their movement into self-examination, never renewing that contempt towards people.
 
-ਪਿਛਲਾ ਸ਼ਬਦ ਨਾਨਕ ਦਾ ਸਾਥ ਜਾਤ ਕਰਕੇ ਨੀਵੇਂ ਆਖੇ ਜਨਾਂ ਨਾਲ ਰੱਖਦਾ ਹੈ। ਇਸ ਬੰਦ ਦੇ ਸਮਾਜਕ ਭਾਰ ਵਾਲੇ ਰੂਪਕ ਪੜ੍ਹਦਿਆਂ ਉਹ ਨੇੜਲਾ ਪ੍ਰਸੰਗ ਜ਼ਰੂਰੀ ਹੈ। ਇੱਥੇ ਬੋਲਣ ਵਾਲਾ ਹੀਣਤਾ ਆਪਣੇ ਅੰਦਰ ਦੇ ਲਾਲਚ ਅਤੇ ਝੂਠ ਵਿਚ ਰੱਖਦਾ ਹੈ। ਸਿੱਖਿਆ ਵਿਚ ਉਸ ਮੋੜ ਨੂੰ ਸਮਝਾਉਣਾ ਅਤੇ ਤਿੱਖੀ ਪੁਰਾਣੀ ਬੋਲੀ ਨੂੰ ਮੰਨਣਾ ਦੋਵੇਂ ਚਾਹੀਦੇ ਹਨ; ਉਸ ਨੂੰ ਕਿਸੇ ਦੇ ਜਨਮ ਬਾਰੇ ਫ਼ੈਸਲਾ ਬਣਾ ਕੇ ਨਹੀਂ ਦੁਹਰਾਉਣਾ।
+ਦੁਹਰਾਇਆ ਦੋਸ਼ ਮੇਰੇ ਨਾਲ ਬੋਲਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਅੰਦਰ ਆਉਂਦਾ ਹੈ ਅਤੇ ਕਰਤਾਰ ਨੂੰ ਆਖਿਆ ਜਾਂਦਾ ਹੈ। ਮਹਾਨ ਕੋਸ਼ ਚੰਡਾਲ ਲਈ ਜਾਤੀ ਵਾਲਾ ਅਤੇ ਤਾਮਸੀ ਸੁਭਾਉ ਵਾਲਾ ਦੋਵੇਂ ਅਰਥ ਦਰਜ ਕਰਦਾ ਹੈ; ਇੱਥੇ ਤੁਰੰਤ ਵਿਸ਼ਾ ਆਪਣਾ ਹਾਲ ਮੰਨਦੇ ਮਨੁੱਖ ਵਿਚ ਬਲਦਾ ਕ੍ਰੋਧ ਹੈ। ਪਿਛਲੇ ਸ਼ਬਦ ਦਾ ਸਭ ਤੋਂ ਨੀਵੇਂ ਗਿਣੇ ਜਨਾਂ ਨਾਲ ਸਾਥ ਨੇੜਲਾ ਜ਼ਰੂਰੀ ਪ੍ਰਸੰਗ ਹੈ। ਸਿੱਖਿਆ ਵਿਚ ਇਨ੍ਹਾਂ ਚਿੱਤਰਾਂ ਦੇ ਪੁਰਾਣੇ ਤਿਰਸਕਾਰ ਨੂੰ ਪਛਾਣ ਕੇ ਉਨ੍ਹਾਂ ਦਾ ਆਪਣੇ ਅੰਦਰ ਦੀ ਪਰਖ ਵੱਲ ਮੋੜ ਸਮਝਾਉਣਾ ਹੈ, ਲੋਕਾਂ ਵੱਲ ਉਹ ਤਿਰਸਕਾਰ ਮੁੜ ਲਾਉਣਾ ਨਹੀਂ।
 
-*Source rows: 2A5Q, 96RT, X0YP, W6PF. References: original, darpan-15.*
+*Source rows: 2A5Q, 96RT, X0YP, W6PF. References: original, darpan-15, mahankosh-chandal.*
 
 ### Rahao: speech and conduct that carry honour
 
@@ -817,25 +820,25 @@ Read this pause as the criterion governing the harsh opening. Its purpose is not
 
 #### Simple
 
-Gold, silver, sexual attraction, fragrance, horses, soft beds, grand houses and rich tastes fill the list of appetites. The question is where Naam can dwell when so many cravings occupy the heart. The emphasis falls on consuming attachment.
+Gold, silver, sexual attraction, fragrance, horses, beds, grand houses, sweet foods and meat fill the list of appetites. The question is where Naam can dwell when these cravings crowd the heart. The same repeated ਰਸੁ asks how each pleasure can become an absorbing attachment.
 
-ਸੋਨਾ, ਚਾਂਦੀ, ਕਾਮ ਦੀ ਖਿੱਚ, ਸੁਗੰਧ, ਘੋੜੇ, ਨਰਮ ਸੇਜਾਂ, ਮਹਲ ਅਤੇ ਸੁਆਦ ਚਸਕਿਆਂ ਦੀ ਸੂਚੀ ਭਰਦੇ ਹਨ। ਸਵਾਲ ਹੈ ਕਿ ਇੰਨੀਆਂ ਲਗਨਾਂ ਨਾਲ ਘਿਰੇ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਕਿੱਥੇ ਟਿਕੇ। ਜ਼ੋਰ ਮਨ ਨੂੰ ਖਾ ਜਾਂਦੀ ਚਾਹ ਉੱਤੇ ਹੈ।
+ਸੋਨਾ, ਚਾਂਦੀ, ਕਾਮ ਦੀ ਖਿੱਚ, ਸੁਗੰਧ, ਘੋੜੇ, ਸੇਜਾਂ, ਮਹਲ, ਮਿੱਠੇ ਭੋਜਨ ਅਤੇ ਮਾਸ ਚਸਕਿਆਂ ਦੀ ਸੂਚੀ ਭਰਦੇ ਹਨ। ਸਵਾਲ ਹੈ ਕਿ ਇਨ੍ਹਾਂ ਲਗਨਾਂ ਨਾਲ ਘਿਰੇ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਕਿੱਥੇ ਟਿਕੇ। ਮੁੜਦਾ ਰਸੁ ਹਰ ਸੁਖ ਨਾਲ ਪੁੱਛਦਾ ਹੈ ਕਿ ਉਹ ਕਿਵੇਂ ਮਨ ਨੂੰ ਆਪਣੇ ਵੱਸ ਕਰਦੀ ਲਗਨ ਬਣ ਸਕਦਾ ਹੈ।
 
 *Source rows: 54GX, A6DW, KYHU. References: original.*
 
 #### Detailed
 
-The repeated ras links possessions, sensations, status and food under one pattern of craving. The final question turns the catalogue inward towards the heart's capacity for Naam. Because these different appetites are presented together, isolating one item to settle a complete dietary or social rule would lose the stanza's wider structure.
+The repeated ਰਸੁ puts wealth, sensual attraction, comfort, sweets and ਮਾਸੁ, meat, within the same catalogue. Darpan's closing note for this shabad distinguishes bodily needs from becoming caught in a craving, applying that distinction across the list, including meat. This is that commentator's contextual reading. The final ਕੈ ਘਟਿ then asks which heart has room for Naam amid such dominating appetites. The teaching retains the named food while explaining the common test applied to every item.
 
-ਰਸੁ ਦਾ ਦੁਹਰਾਅ ਧਨ, ਇੰਦਰੀ ਸੁਖ, ਦਰਜੇ ਅਤੇ ਭੋਜਨ ਨੂੰ ਚਸਕੇ ਦੇ ਇਕ ਕ੍ਰਮ ਵਿਚ ਜੋੜਦਾ ਹੈ। ਅਖੀਰਲਾ ਸਵਾਲ ਸੂਚੀ ਨੂੰ ਅੰਦਰ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਦੀ ਥਾਂ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਇਹ ਵੱਖ-ਵੱਖ ਲਗਨਾਂ ਇਕੱਠੀਆਂ ਆਈਆਂ ਹਨ; ਇਕ ਵਸਤ ਚੁਣ ਕੇ ਪੂਰਾ ਖਾਣ-ਪੀਣ ਜਾਂ ਸਮਾਜਕ ਨਿਯਮ ਤੈਅ ਕਰਨਾ ਬੰਦ ਦੀ ਚੌੜੀ ਬਣਤਰ ਗੁਆ ਦੇਵੇਗਾ।
+ਮੁੜਦਾ ਰਸੁ ਧਨ, ਇੰਦਰੀ ਖਿੱਚ, ਆਰਾਮ, ਮਿੱਠੇ ਅਤੇ ਮਾਸੁ ਨੂੰ ਇਕੋ ਸੂਚੀ ਵਿਚ ਰੱਖਦਾ ਹੈ। ਇਸ ਸ਼ਬਦ ਦੇ ਅੰਤਲੇ ਨੋਟ ਵਿਚ ਦਰਪਣ ਸਰੀਰ ਦੀ ਲੋੜ ਅਤੇ ਚਸਕੇ ਵਿਚ ਫਸ ਜਾਣ ਦਾ ਫ਼ਰਕ ਕਰਦਾ ਹੈ ਅਤੇ ਮਾਸ ਸਮੇਤ ਸਾਰੀ ਸੂਚੀ ਉੱਤੇ ਉਹ ਫ਼ਰਕ ਲਾਉਂਦਾ ਹੈ। ਇਹ ਉਸ ਟੀਕਾਕਾਰ ਦੀ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਪੜ੍ਹਤ ਹੈ। ਫਿਰ ਅਖੀਰਲਾ ਕੈ ਘਟਿ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇੰਨੀਆਂ ਵੱਸ ਕਰਦੀਆਂ ਲਗਨਾਂ ਵਿਚ ਕਿਸ ਹਿਰਦੇ ਅੰਦਰ ਨਾਮ ਲਈ ਥਾਂ ਹੈ। ਵਿਆਖਿਆ ਖਾਣੇ ਦਾ ਆਇਆ ਨਾਂ ਵੀ ਰੱਖਦੀ ਹੈ ਅਤੇ ਹਰ ਵਸਤ ਉੱਤੇ ਲੱਗਦੀ ਸਾਂਝੀ ਪਰਖ ਵੀ ਖੋਲ੍ਹਦੀ ਹੈ।
 
 *Source rows: 54GX, A6DW, KYHU. References: original, darpan-15.*
 
 #### Deep Study
 
-The question asks what dominates attention. It is possible to discuss wealth, pleasure or food while missing the appetite that keeps demanding more of each. A reflective application is to notice when enjoyment becomes an organizing demand that crowds out gratitude, remembrance and care. That application follows the stanza's repeated pattern rather than adding a new list of forbidden objects.
+The catalogue crosses several areas of life, so its unity lies in the repeated appetite rather than in one class of objects. The opening confession has already named self-praise among the speaker's habits; this stanza now asks what those habits leave in the heart for the Divine Name. The movement is from naming attractions to examining their rule over the self, and from that examination towards a heart able to remember.
 
-ਸਵਾਲ ਹੈ ਕਿ ਸੁਰਤ ਉੱਤੇ ਕਿਸ ਦਾ ਕਬਜ਼ਾ ਹੈ। ਧਨ, ਸੁਖ ਜਾਂ ਖਾਣੇ ਦੀ ਗੱਲ ਕਰਦਿਆਂ ਹਰ ਇਕ ਵਿਚ ਹੋਰ ਮੰਗਦੀ ਚਾਹ ਅਣਵੇਖੀ ਰਹਿ ਸਕਦੀ ਹੈ। ਅਮਲੀ ਵਿਚਾਰ ਇਹ ਹੈ ਕਿ ਚਾਉ ਕਦੋਂ ਅਜਿਹੀ ਮੰਗ ਬਣਦਾ ਹੈ ਜੋ ਸ਼ੁਕਰ, ਯਾਦ ਅਤੇ ਸੰਭਾਲ ਲਈ ਥਾਂ ਘਟਾਉਂਦੀ ਹੈ। ਇਹ ਵਿਚਾਰ ਬੰਦ ਦੇ ਦੁਹਰਾਏ ਕ੍ਰਮ ਤੋਂ ਹੈ, ਮਨਾਹੀ ਵਾਲੀਆਂ ਵਸਤਾਂ ਦੀ ਨਵੀਂ ਸੂਚੀ ਨਹੀਂ।
+ਸੂਚੀ ਜੀਵਨ ਦੇ ਕਈ ਖੇਤਰਾਂ ਵਿਚ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਉਸ ਦੀ ਏਕਤਾ ਇਕ ਕਿਸਮ ਦੀਆਂ ਚੀਜ਼ਾਂ ਨਾਲੋਂ ਮੁੜਦੇ ਚਸਕੇ ਵਿਚ ਹੈ। ਆਰੰਭ ਦੀ ਕਬੂਲੀਅਤ ਵਿਚ ਆਪ-ਵਡਿਆਈ ਵੀ ਬੋਲਣ ਵਾਲੇ ਦੀਆਂ ਆਦਤਾਂ ਵਿਚ ਆਈ ਸੀ; ਹੁਣ ਬੰਦ ਪੁੱਛਦਾ ਹੈ ਕਿ ਇਹ ਆਦਤਾਂ ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਲਈ ਕਿੰਨੀ ਥਾਂ ਛੱਡਦੀਆਂ ਹਨ। ਗਤੀ ਖਿੱਚਾਂ ਦੇ ਨਾਂ ਲੈਣ ਤੋਂ ਆਪਣੇ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵੱਸ ਦੀ ਪਰਖ ਵੱਲ ਅਤੇ ਉਸ ਪਰਖ ਤੋਂ ਯਾਦ ਵਿਚ ਜੁੜ ਸਕਦੇ ਹਿਰਦੇ ਵੱਲ ਹੈ।
 
 *Source rows: 54GX, A6DW, KYHU. References: original, darpan-15.*
 
@@ -899,6 +902,9 @@ The shabad moves from confession to a positive description of transformed worth.
 
 - **ਲਬੁ** — Greedy appetite. ਖਾਣ ਜਾਂ ਲੈਣ ਦਾ ਲਾਲਚ। (row 96RT)
 - **ਦਾਨਿ** — In the given gifts or possessions in this context. ਇਸ ਪ੍ਰਸੰਗ ਵਿਚ ਮਿਲੀ ਦਾਤ ਜਾਂ ਪਦਾਰਥ ਵਿਚ। (row SGMH)
+- **ਚੂਹੜਾ** — An inherited caste designation associated with sweeping and refuse removal; Mahan Kosh cross-refers it to ਚੂਹਰਾ. Here it names the speaker's own falsehood within a confession. The term carries historical contempt and is not an acceptable label for people's worth or occupation. ਹੂੰਝਣ ਅਤੇ ਕੂੜਾ ਚੁੱਕਣ ਦੇ ਕੰਮ ਨਾਲ ਜੋੜਿਆ ਪੁਰਾਣਾ ਜਾਤੀ ਨਾਂ; ਮਹਾਨ ਕੋਸ਼ ਇਸ ਲਈ ਚੂਹਰਾ ਵੀ ਦਿੰਦਾ ਹੈ। ਇੱਥੇ ਆਪਣੀ ਕਬੂਲੀਅਤ ਵਿਚ ਬੋਲਣ ਵਾਲੇ ਦੇ ਕੂੜ ਦਾ ਰੂਪਕ ਹੈ। ਇਸ ਬੋਲ ਨਾਲ ਪੁਰਾਣਾ ਤਿਰਸਕਾਰ ਜੁੜਿਆ ਹੈ; ਲੋਕਾਂ ਦਾ ਮੁੱਲ ਜਾਂ ਕਿੱਤਾ ਨੀਵਾਂ ਦੱਸਣ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਠੀਕ ਨਹੀਂ। (row 96RT)
+- **ਚੰਡਾਲੁ** — Mahan Kosh records a caste sense and a harsh or dark disposition among this term's senses. Here the image belongs to the speaker's own fiery anger. Its inherited disparagement is being named and examined, not endorsed as a judgment about anyone's birth. ਮਹਾਨ ਕੋਸ਼ ਇਸ ਬੋਲ ਦੇ ਅਰਥਾਂ ਵਿਚ ਜਾਤੀ ਵਾਲਾ ਅਰਥ ਅਤੇ ਤਾਮਸੀ ਸੁਭਾਉ ਦਰਜ ਕਰਦਾ ਹੈ। ਇੱਥੇ ਚਿੱਤਰ ਬੋਲਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਅੱਗ ਵਰਗੇ ਕ੍ਰੋਧ ਲਈ ਹੈ। ਪੁਰਾਣੇ ਤਿਰਸਕਾਰ ਨੂੰ ਪਛਾਣ ਕੇ ਸਮਝਾਇਆ ਹੈ, ਕਿਸੇ ਦੇ ਜਨਮ ਬਾਰੇ ਫ਼ੈਸਲੇ ਵਜੋਂ ਮੰਨਿਆ ਨਹੀਂ। (row X0YP)
+- **ਮਾਸੁ** — Meat. It appears beside sweets among a longer list of cravings. Darpan's concluding note applies the distinction between bodily need and consuming attachment across the list, including this item. ਮਾਸ। ਚਸਕਿਆਂ ਦੀ ਲੰਮੀ ਸੂਚੀ ਵਿਚ ਮਿੱਠੇ ਦੇ ਨਾਲ ਆਇਆ ਹੈ। ਦਰਪਣ ਦਾ ਅੰਤਲਾ ਨੋਟ ਸਰੀਰ ਦੀ ਲੋੜ ਅਤੇ ਚਸਕੇ ਦੇ ਵੱਸ ਹੋਣ ਦਾ ਫ਼ਰਕ ਇਸ ਵਸਤ ਸਮੇਤ ਸਾਰੀ ਸੂਚੀ ਉੱਤੇ ਲਾਉਂਦਾ ਹੈ। (row A6DW)
 
 ### Reflection — separate from scripture
 
@@ -909,7 +915,9 @@ Which habit named in the opening can you examine honestly without directing cont
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group STK; Ang 15. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 4; source opening ਲਬੁ ਕੁਤਾ. ਕੂੜੁ ਚੂਹੜਾ; ਠਗਿ ਖਾਧਾ ਮੁਰਦਾਰੁ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Shabad4, complete self-confession, caste imagery, stanza2 sweets/meat catalogue, and final note on bodily needs versus cravings. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **mahankosh-choohra**: [Bhai Kahan Singh Nabha, Mahan Kosh; named encyclopedia entries on Sri Granth](https://www.srigranth.org/servlet/gurbani.dictionary?Param=%E0%A8%9A%E0%A9%82%E0%A8%B9%E0%A8%B0%E0%A8%BE). Mahan Kosh block under ਚੂਹਰਾ: refuse-removal occupation and synonym ਚੂਹੜਾ. Companion entry ਚੂਹੜਾ cross-refers to ਚੂਹਰਾ. Other dictionary blocks are not silently attributed to Mahan Kosh; historical caste vocabulary is explained without endorsing it.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **mahankosh-chandal**: [Bhai Kahan Singh Nabha, Mahan Kosh; named encyclopedia entry on Sri Granth](https://www.srigranth.org/servlet/gurbani.dictionary?Param=%E0%A8%9A%E0%A9%B0%E0%A8%A1%E0%A8%BE%E0%A8%B2). Mahan Kosh block under ਚੰਡਾਲ, senses1–2: disposition and caste sense. Used to explain the term in STK X0YP’s anger image; historical caste classifications are not endorsed.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## KPT — Siree Raag · 5: Sobriety, praise and the gift of Naam
 
@@ -987,25 +995,25 @@ Pinned source unit SHA-256: `99c7635a73648e8597c7f23fcdb73d616741306f6541359ec7a
 
 #### Simple
 
-Attachment to the passing world is pictured as an intoxicating pellet given within the Giver's creation. Under its influence the soul forgets death and celebrates a brief life. Those who become sober from that attachment seek the Divine court and encounter the enduring Truth.
+The Giver has given the intoxicating pellet pictured here as attachment to the passing world. In its intoxication, the soul forgets death and delights in a brief life. Those who become sober from that attachment devote themselves to taking their place at the Divine door and meet the enduring True One.
 
-ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਦੇਣਹਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਮਿਲੇ ਨਸ਼ੇ ਦੇ ਗੋਲੇ ਵਾਂਗ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਦੇ ਅਤੇ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਦੇ ਹਨ।
+ਦੇਣਹਾਰ ਨੇ ਨਸ਼ੇ ਦਾ ਉਹ ਗੋਲਾ ਦਿੱਤਾ ਹੈ ਜਿਸ ਨੂੰ ਇੱਥੇ ਨਾਸਵੰਤ ਜਗਤ ਦਾ ਮੋਹ ਚਿਤਰਿਆ ਹੈ। ਉਸ ਦੀ ਮਸਤੀ ਵਿਚ ਜਿੰਦ ਮਰਣਾ ਭੁੱਲ ਕੇ ਥੋੜ੍ਹੇ ਦਿਨ ਖ਼ੁਸ਼ੀ ਮਾਣਦੀ ਹੈ। ਉਸ ਮੋਹ ਤੋਂ ਸੋਫੀ ਹੋਏ ਜਨ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਦਾ ਆਹਰ ਕਰਦੇ ਹਨ ਅਤੇ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਦੇ ਹਨ।
 
-*Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original.*
+*Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original, darpan-15.*
 
 #### Detailed
 
-The First Guru's stanza links intoxication with false permanence and forgotten mortality. Darpan explains the sofi here as one freed from worldly infatuation. The contrast is between forms of awareness, not merely between beverages. The verse includes the Giver in its account of the world while still distinguishing forgetfulness from the life turned towards the Divine door.
+Darpan reads ਸੋਫੀਆ as people who have left the intoxication of worldly attachment. It glosses ਰਾਖਣ ਕਉ through taking one's place and ਦਰਵਾਰੁ as the Divine door; its full explanation describes their effort to remain there. The court is approached as a place of sustained attendance. The row's meeting with ਸਚੁ answers the previous row's short-lived delight, while the reference to ਦੇਵਣਹਾਰਿ keeps the whole situation within the Giver's creation.
 
-ਪਹਿਲੇ ਮਹਲੇ ਦਾ ਬੰਦ ਨਸ਼ੇ ਨੂੰ ਝੂਠੇ ਪੱਕੇਪਣ ਅਤੇ ਭੁੱਲੀ ਮੌਤ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਦਰਪਣ ਇੱਥੇ ਸੋਫੀ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਛੁੱਟਿਆ ਜਨ ਸਮਝਾਉਂਦਾ ਹੈ। ਫ਼ਰਕ ਸੁਰਤ ਦੀਆਂ ਹਾਲਤਾਂ ਦਾ ਹੈ, ਕੇਵਲ ਪੀਣ ਵਾਲੀਆਂ ਵਸਤਾਂ ਦਾ ਨਹੀਂ। ਜਗਤ ਦੀ ਗੱਲ ਵਿਚ ਦੇਣਹਾਰ ਵੀ ਹੈ, ਪਰ ਭੁੱਲ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਵੱਲ ਮੁੜੇ ਜੀਵਨ ਦਾ ਫ਼ਰਕ ਕਾਇਮ ਹੈ।
+ਦਰਪਣ ਸੋਫੀਆ ਨੂੰ ਜਗਤ ਦੇ ਮੋਹ-ਨਸ਼ੇ ਤੋਂ ਹਟੇ ਜਨ ਪੜ੍ਹਦਾ ਹੈ। ਉਹ ਰਾਖਣ ਕਉ ਨੂੰ ਦਰ ਮੱਲਣ ਅਤੇ ਦਰਵਾਰੁ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਦਰ ਸਮਝਾਉਂਦਾ ਹੈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਉਸ ਦਰ ਵੱਲ ਮੁੜਨਾ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਉੱਦਮ ਬਣਦਾ ਹੈ। ਪੰਕਤੀ ਦਾ ਸਚੁ ਨਾਲ ਮਿਲਾਪ ਪਿਛਲੇ ਬਚਨ ਦੀ ਥੋੜ੍ਹੇ ਦਿਨਾਂ ਦੀ ਖ਼ੁਸ਼ੀ ਦਾ ਜਵਾਬ ਹੈ, ਜਦਕਿ ਦੇਵਣਹਾਰਿ ਸਾਰੀ ਹਾਲਤ ਨੂੰ ਦਾਤਾਰ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦਾ ਹੈ।
 
 *Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original, darpan-15.*
 
 #### Deep Study
 
-The opening cannot be reduced to the claim that people create every circumstance by themselves. Nor does the reference to the Giver make forgetfulness harmless. The stanza's own movement directs the person from intoxicated absorption towards recognition of what endures. That direction is the practical centre of the image.
+The stanza moves through gift, forgetfulness and a return to the Giver's door. The same world received as a gift can hold the soul in a brief intoxication, while the True One remains enduring. Taking one's place at that door gives sobriety a positive devotional content: it is a renewed relation of attendance and remembrance. This prepares the later reversal in which praise itself becomes the mind's joyful intoxication.
 
-ਆਰੰਭ ਨੂੰ ਕੇਵਲ ਇਹ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਕਿ ਮਨੁੱਖ ਆਪਣੀਆਂ ਸਾਰੀਆਂ ਹਾਲਤਾਂ ਆਪ ਹੀ ਬਣਾਉਂਦਾ ਹੈ। ਦੇਣਹਾਰ ਦਾ ਜ਼ਿਕਰ ਭੁੱਲ ਨੂੰ ਬੇਨੁਕਸਾਨ ਵੀ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਬੰਦ ਦਾ ਆਪਣਾ ਕ੍ਰਮ ਮਸਤੀ ਵਿਚ ਖੋਈ ਸੁਰਤ ਨੂੰ ਸਦਾ ਕਾਇਮ ਰਹਿਣ ਵਾਲੇ ਦੀ ਪਛਾਣ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਉਸ ਦਿਸ਼ਾ ਵਿਚ ਚਿੱਤਰ ਦਾ ਅਮਲੀ ਭਾਵ ਹੈ।
+ਬੰਦ ਦਾਤ, ਵਿਸਾਰ ਅਤੇ ਮੁੜ ਦਾਤਾਰ ਦੇ ਦਰ ਵੱਲ ਆਉਣ ਦਾ ਕ੍ਰਮ ਬਣਾਉਂਦਾ ਹੈ। ਦਾਤ ਵਿਚ ਮਿਲਿਆ ਉਹੀ ਜਗਤ ਜਿੰਦ ਨੂੰ ਥੋੜ੍ਹੀ ਮਸਤੀ ਵਿਚ ਫਸਾ ਸਕਦਾ ਹੈ, ਜਦਕਿ ਸੱਚ ਸਦਾ ਕਾਇਮ ਹੈ। ਉਸ ਦਰ ਨੂੰ ਮੱਲਣਾ ਸੋਫੀ ਹੋਣ ਦਾ ਉਸਾਰੂ ਭਗਤੀ-ਅਰਥ ਦਿੰਦਾ ਹੈ: ਹਾਜ਼ਰੀ ਅਤੇ ਯਾਦ ਦਾ ਨਵਾਂ ਸੰਬੰਧ। ਇਸ ਨਾਲ ਅੱਗੇ ਦੀ ਉਲਟ ਤਿਆਰ ਹੁੰਦੀ ਹੈ ਜਿੱਥੇ ਸਾਲਾਹ ਆਪ ਮਨ ਦੀ ਹੁਲਾਰੇ ਵਾਲੀ ਮਸਤੀ ਬਣਦੀ ਹੈ।
 
 *Source rows: 6L29, KR2R, GJ0W, 9PHL. References: original, darpan-15.*
 
@@ -1125,6 +1133,7 @@ The final criterion clarifies the shabad's changing images. The point is not the
 
 - **ਸੋਫੀਆ** — Those sober from the intoxication of attachment in this context. ਇਸ ਪ੍ਰਸੰਗ ਵਿਚ ਮੋਹ ਦੇ ਨਸ਼ੇ ਤੋਂ ਬਚੇ ਜਨ। (row 9PHL)
 - **ਖੀਵਾ** — Intoxicated or absorbed; here the mind’s joy in Divine presence. ਮਸਤ; ਇੱਥੇ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ ਮਨ ਦਾ ਹੁਲਾਰਾ। (row 0K0T)
+- **ਰਾਖਣ ਕਉ** — In Darpan's reading, for taking one's place at the Divine door; its running explanation describes the effort to remain there. Together with ਦਰਵਾਰੁ, the phrase presents sustained attendance at that door. ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਦਰ ਮੱਲਣ ਲਈ; ਪੂਰੇ ਅਰਥ ਵਿਚ ਉੱਥੇ ਟਿਕਣ ਦਾ ਆਹਰ ਹੈ। ਦਰਵਾਰੁ ਨਾਲ ਇਹ ਬੋਲੀ ਉਸ ਦਰ ਉੱਤੇ ਲਗਾਤਾਰ ਹਾਜ਼ਰੀ ਦਾ ਚਿੱਤਰ ਬਣਾਉਂਦੀ ਹੈ। (row 9PHL)
 
 ### Reflection — separate from scripture
 
@@ -1135,7 +1144,7 @@ Which pleasures leave you more awake to gratitude and responsibility, and which 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group KPT; Ang 15, 16. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 5; source opening ਅਮਲੁ ਗਲੋਲਾ ਕੂੜ ਕਾ; ਦਿਤਾ ਦੇਵਣਹਾਰਿ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-15**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0015.html). Shabad5, exact ਸੋਫੀ, ਰਾਖਣ ਕਉ and ਦਰਵਾਰੁ padd-arth and complete first stanza arth; subsequent praise/intoxication reversal. Commentary continues across original Ang16. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## UN2 — Siree Raag · 6: Writing the account of a life
 
@@ -1333,9 +1342,9 @@ The ending confronts fear and the wearing down of the body. Even rulers known as
 
 #### Detailed
 
-The first row needs an attributed distinction. Darpan reads distance from the Divine as exposing one to worldly anxiety; the inspected Sri Granth English reads fearful dread of God. The draft retains both rather than treating them as one translation. The following rows are clear about the mortality of high status and the ending of false attachments.
+The first row needs an attributed distinction. Darpan reads distance from the Divine as exposing one to worldly anxiety; Dr. Sant Singh Khalsa's English translation on Sri Granth reads fearful dread of God. The draft retains the two interpretations separately. The following rows confront the mortality of sultans and khans and the breaking of false attachments at departure, returning the shabad's concern to the lasting account written through Naam.
 
-ਪਹਿਲੀ ਪੰਕਤੀ ਦਾ ਅਰਥ ਸਰੋਤ ਸਮੇਤ ਵੱਖਰਾ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਦਰਪਣ ਪ੍ਰਭੂ ਤੋਂ ਦੂਰ ਰਹਿਣ ਨਾਲ ਜਗਤ ਦਾ ਤੌਖ਼ਲਾ ਪੈਣਾ ਪੜ੍ਹਦਾ ਹੈ; ਵੇਖਿਆ ਸ੍ਰੀ ਗ੍ਰੰਥ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਪ੍ਰਭੂ ਦੇ ਡਰ ਨਾਲ ਘਬਰਾਹਟ ਪੜ੍ਹਦਾ ਹੈ। ਖਰੜੇ ਵਿਚ ਦੋਹਾਂ ਨੂੰ ਇਕ ਅਨੁਵਾਦ ਨਹੀਂ ਰਲਾਇਆ। ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਵੱਡੇ ਦਰਜੇ ਦੀ ਮਰਣਹਾਰਤਾ ਅਤੇ ਕੂੜੇ ਮੋਹ ਦੇ ਟੁੱਟਣ ਬਾਰੇ ਸਾਫ਼ ਹਨ।
+ਪਹਿਲੀ ਪੰਕਤੀ ਦਾ ਅਰਥ ਸਰੋਤ ਸਮੇਤ ਵੱਖਰਾ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਦਰਪਣ ਪ੍ਰਭੂ ਤੋਂ ਦੂਰ ਰਹਿਣ ਨਾਲ ਜਗਤ ਦਾ ਤੌਖ਼ਲਾ ਪੈਣਾ ਪੜ੍ਹਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਪ੍ਰਭੂ ਦੇ ਡਰ ਨਾਲ ਘਬਰਾਹਟ ਪੜ੍ਹਦਾ ਹੈ। ਖਰੜਾ ਦੋਹਾਂ ਵਿਆਖਿਆਵਾਂ ਨੂੰ ਵੱਖਰਾ ਰੱਖਦਾ ਹੈ। ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਸੁਲਤਾਨਾਂ-ਖ਼ਾਨਾਂ ਦੀ ਮਰਣਹਾਰਤਾ ਅਤੇ ਤੁਰਨ ਵੇਲੇ ਕੂੜੇ ਮੋਹ ਦੇ ਟੁੱਟਣ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਨਾਮ ਨਾਲ ਲਿਖੇ ਟਿਕਵੇਂ ਲੇਖੇ ਵੱਲ ਸ਼ਬਦ ਨੂੰ ਮੁੜ ਲਿਆਉਂਦੀਆਂ ਹਨ।
 
 *Source rows: PWH0, 0FR6, 1JE5. References: original, darpan-16, srigranth-16.*
 
@@ -1362,8 +1371,8 @@ What are your daily habits writing into your attention, and what would it mean t
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group UN2; Ang 16. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-16**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0016.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 6; source opening ਜਾਲਿ ਮੋਹੁ. ਘਸਿ ਮਸੁ ਕਰਿ; ਮਤਿ ਕਾਗਦੁ ਕਰਿ ਸਾਰੁ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
-- **srigranth-16**: [Sri Granth, displayed English translation column; translator not established in this retrieval](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16&g=1&h=&k=1&p=0&r=1&t=1). Ang16, row beginning ਭੈ ਤੇਰੈ. Distinct reading of fear compared with Darpan, not merged.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:15.000Z.
+- **darpan-16**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0016.html). Shabad6, complete commentary, particularly final ਭੈ ਤੇਰੈ/ਡਰੁ ਅਗਲਾ interpretation and heading form ਮਹਲੁ ੧. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
+- **srigranth-16**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; translator verified in selected HTML option and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=16&g=1&h=0&k=1&p=0&r=0&t=1). Ang16 shabad6 final stanza PWH0 corresponding ਭੈ ਤੇਰੈ row; fearful dread of God compared with Darpan’s distance/worldly-anxiety reading. Exact English option t=1 and matching displayed text inspected; credits at https://www.srigranth.org/guru_granth_sahib.html. Only brief interpretive comparison, no copied translation.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## MDE — Siree Raag · 7: The tastes and garments of remembrance
 
@@ -1549,25 +1558,25 @@ The stanza changes the basis of distinction rather than simply wishing for more 
 
 #### Simple
 
-Joy in Naam becomes the house and mansion; gracious regard becomes family. True command lies in what pleases the Divine. The final Rahao questions indulgent repose that harms body and mind, completing the shabad's four linked examinations of pleasure.
+Joy in Naam becomes the house and mansion, and the Divine's gracious gaze becomes family. In Darpan's reading, living in what pleases You takes the place of the pleasure of issuing command after command. The True King accepts that life. The final Rahao examines the indulgent repose that harms body and mind, completing the four linked tests of pleasure.
 
-ਨਾਮ ਦੀ ਖ਼ੁਸ਼ੀ ਘਰ ਅਤੇ ਮਹਿਲ ਬਣਦੀ ਹੈ ਅਤੇ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਪਰਵਾਰ। ਸੱਚਾ ਹੁਕਮ ਉਹ ਹੈ ਜੋ ਪ੍ਰਭੂ ਨੂੰ ਭਾਵੇ। ਅਖੀਰਲਾ ਰਹਾਉ ਉਸ ਐਸ਼-ਆਰਾਮ ਨੂੰ ਪਰਖਦਾ ਹੈ ਜੋ ਤਨ ਅਤੇ ਮਨ ਨੂੰ ਹਾਨੀ ਦੇਵੇ; ਇਸ ਨਾਲ ਚਾਉ ਦੀਆਂ ਚਾਰ ਜੁੜੀਆਂ ਪਰਖਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।
+ਨਾਮ ਦੀ ਖ਼ੁਸ਼ੀ ਘਰ ਅਤੇ ਮਹਿਲ ਬਣਦੀ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਪਰਵਾਰ। ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਹੁਕਮ ਉੱਤੇ ਹੁਕਮ ਚਲਾਉਣ ਦੇ ਚਾਉ ਦੀ ਥਾਂ ਤੇਰੀ ਰਜ਼ਾ ਵਿਚ ਰਹਿਣਾ ਆਉਂਦਾ ਹੈ। ਸੱਚਾ ਪਾਤਿਸ਼ਾਹ ਉਹ ਜੀਵਨ ਪਰਵਾਨ ਕਰਦਾ ਹੈ। ਅਖੀਰਲਾ ਰਹਾਉ ਤਨ ਅਤੇ ਮਨ ਨੂੰ ਹਾਨੀ ਦੇਣ ਵਾਲੀ ਐਸ਼ ਨੂੰ ਪਰਖ ਕੇ ਚਾਉ ਦੀਆਂ ਚਾਰ ਜੁੜੀਆਂ ਪਰਖਾਂ ਪੂਰੀਆਂ ਕਰਦਾ ਹੈ।
 
-*Source rows: RB70, TEUS, XFMC, 68RC, 1M4Y. References: original.*
+*Source rows: RB70, TEUS, XFMC, 68RC, 1M4Y. References: original, darpan-16.*
 
 #### Detailed
 
-The final set of images concerns dwelling, belonging and authority. Darpan reads the True King's lack of further inquiry as acceptance of such a life. The fourth Rahao then returns to the effects of indulgent repose. Its sleep image belongs with the shabad's treatment of enjoyment; it does not declare ordinary restorative sleep spiritually wrong.
+The images bring dwelling, kinship and authority into the same exchange. Darpan takes ਹੋਰੁ ਆਖਣੁ as further words of command: however numerous those orders, their pleasure is replaced here by contentment in what pleases the Divine. Both clauses therefore continue the transformation of familiar worldly enjoyments. Darpan reads the True King's lack of further questioning as acceptance of such a life. The fourth Rahao then tests indulgent repose by its effects on body and mind; its subject is enjoyment that causes harm, rather than ordinary restorative sleep.
 
-ਅਖੀਰਲੇ ਚਿੱਤਰ ਨਿਵਾਸ, ਸਾਂਝ ਅਤੇ ਹੁਕਮ ਬਾਰੇ ਹਨ। ਦਰਪਣ ਸੱਚੇ ਪਾਤਿਸ਼ਾਹ ਵੱਲੋਂ ਹੋਰ ਪੁੱਛ-ਵਿਚਾਰ ਨਾ ਕਰਨ ਨੂੰ ਅਜਿਹੇ ਜੀਵਨ ਦੀ ਪ੍ਰਵਾਨਗੀ ਪੜ੍ਹਦਾ ਹੈ। ਚੌਥਾ ਰਹਾਉ ਫਿਰ ਐਸ਼-ਆਰਾਮ ਦੇ ਅਸਰ ਵੱਲ ਆਉਂਦਾ ਹੈ। ਸੌਣ ਦਾ ਚਿੱਤਰ ਸ਼ਬਦ ਦੇ ਮੌਜ-ਚਾਉ ਵਾਲੇ ਵਿਸ਼ੇ ਵਿਚ ਹੈ; ਸਰੀਰ ਨੂੰ ਲੋੜੀਂਦੀ ਆਮ ਨੀਂਦ ਨੂੰ ਆਤਮਕ ਤੌਰ ਉੱਤੇ ਮਾੜਾ ਨਹੀਂ ਕਹਿੰਦਾ।
+ਚਿੱਤਰ ਨਿਵਾਸ, ਕੁਟੰਬ ਅਤੇ ਅਧਿਕਾਰ ਨੂੰ ਇਕੋ ਬਦਲਾਅ ਵਿਚ ਲਿਆਉਂਦੇ ਹਨ। ਦਰਪਣ ਹੋਰੁ ਆਖਣੁ ਨੂੰ ਹੋਰ ਹੁਕਮ ਦੇ ਬੋਲ ਪੜ੍ਹਦਾ ਹੈ: ਉਹ ਹੁਕਮ ਭਾਵੇਂ ਕਿੰਨੇ ਹੋਣ, ਇੱਥੇ ਉਨ੍ਹਾਂ ਦੇ ਚਾਉ ਦੀ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਾਜ਼ੀ ਰਹਿਣਾ ਆਉਂਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਪੰਕਤੀ ਦੇ ਦੋਵੇਂ ਹਿੱਸੇ ਜਾਣੀਆਂ ਦੁਨਿਆਵੀ ਖ਼ੁਸ਼ੀਆਂ ਦਾ ਰੂਪਾਂਤਰ ਜਾਰੀ ਰੱਖਦੇ ਹਨ। ਦਰਪਣ ਸੱਚੇ ਪਾਤਿਸ਼ਾਹ ਦੀ ਹੋਰ ਪੁੱਛ-ਵਿਚਾਰ ਨਾ ਕਰਨ ਨੂੰ ਅਜਿਹੇ ਜੀਵਨ ਦੀ ਪ੍ਰਵਾਨਗੀ ਪੜ੍ਹਦਾ ਹੈ। ਚੌਥਾ ਰਹਾਉ ਫਿਰ ਐਸ਼ ਨੂੰ ਤਨ ਅਤੇ ਮਨ ਉੱਤੇ ਉਸ ਦੇ ਅਸਰ ਨਾਲ ਪਰਖਦਾ ਹੈ; ਵਿਸ਼ਾ ਹਾਨੀ ਕਰਦੀ ਮੌਜ ਹੈ, ਸਰੀਰ ਨੂੰ ਲੋੜੀਂਦੀ ਆਮ ਨੀਂਦ ਨਹੀਂ।
 
 *Source rows: RB70, TEUS, XFMC, 68RC, 1M4Y. References: original, darpan-16.*
 
 #### Deep Study
 
-Across all four sections, the poet keeps familiar goods while changing their organizing meaning. Taste, colour, equipment and home become ways to speak of love, generosity, virtue and remembrance. The repeated pauses then test pleasure by what it produces. The whole pattern asks for discernment in daily life, not a hatred of embodied existence.
+Authority is the last possession transformed. The speaker's pleasure in having orders obeyed gives way to living within the pleasure of the ਸਚਾ ਪਾਤਿਸਾਹੁ. This relation completes the earlier exchanges of flavours, clothing and riding equipment for love, generosity, contentment and praise. Each of the four Rahao passages then returns these images to lived consequences. The stanza's home in Naam includes both the joy of belonging and the surrender of the demand to command everything around oneself.
 
-ਚਾਰਾਂ ਹਿੱਸਿਆਂ ਵਿਚ ਜਾਣੀਆਂ ਚੀਜ਼ਾਂ ਰਹਿੰਦੀਆਂ ਹਨ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲਾ ਅਰਥ ਬਦਲਦਾ ਹੈ। ਸੁਆਦ, ਰੰਗ, ਸਾਜ਼ ਅਤੇ ਘਰ ਪ੍ਰੇਮ, ਦਾਨ, ਗੁਣ ਅਤੇ ਯਾਦ ਦੀ ਬੋਲੀ ਬਣਦੇ ਹਨ। ਮੁੜਦੇ ਠਹਿਰਾਉ ਚਾਉ ਨੂੰ ਉਸ ਦੇ ਫਲ ਨਾਲ ਪਰਖਦੇ ਹਨ। ਪੂਰੀ ਬਣਤਰ ਰੋਜ਼ ਦੇ ਜੀਵਨ ਵਿਚ ਸੂਝ ਮੰਗਦੀ ਹੈ, ਸਰੀਰ ਵਾਲੇ ਜੀਵਨ ਨਾਲ ਨਫ਼ਰਤ ਨਹੀਂ।
+ਅਧਿਕਾਰ ਅਖੀਰਲੀ ਪ੍ਰਾਪਤੀ ਹੈ ਜਿਸ ਦਾ ਰੂਪ ਬਦਲਦਾ ਹੈ। ਆਪਣੇ ਹੁਕਮ ਮਨਾਉਣ ਦੇ ਚਾਉ ਦੀ ਥਾਂ ਸਚਾ ਪਾਤਿਸਾਹੁ ਦੇ ਭਾਣੇ ਵਿਚ ਜੀਊਣਾ ਆਉਂਦਾ ਹੈ। ਇਹ ਸੰਬੰਧ ਪਹਿਲੇ ਸੁਆਦਾਂ, ਪੁਸ਼ਾਕਾਂ ਅਤੇ ਸਵਾਰੀ ਦੇ ਸਾਜ਼ ਨੂੰ ਪ੍ਰੇਮ, ਦਾਨ, ਸੰਤੋਖ ਅਤੇ ਸਾਲਾਹ ਵਿਚ ਬਦਲਣ ਵਾਲੇ ਕ੍ਰਮ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ। ਚਾਰੇ ਰਹਾਉ ਫਿਰ ਇਨ੍ਹਾਂ ਚਿੱਤਰਾਂ ਨੂੰ ਜੀਵਨ ਵਿਚ ਉਨ੍ਹਾਂ ਦੇ ਫਲ ਵੱਲ ਲਿਆਉਂਦੇ ਹਨ। ਨਾਮ ਦੇ ਇਸ ਘਰ ਵਿਚ ਸਾਂਝ ਦੀ ਖ਼ੁਸ਼ੀ ਵੀ ਹੈ ਅਤੇ ਆਪਣੇ ਆਲੇ-ਦੁਆਲੇ ਸਭ ਕੁਝ ਹੁਕਮ ਨਾਲ ਚਲਾਉਣ ਦੀ ਮੰਗ ਛੱਡਣਾ ਵੀ।
 
 *Source rows: RB70, TEUS, XFMC, 68RC, 1M4Y. References: original, darpan-16.*
 
@@ -1576,6 +1585,7 @@ Across all four sections, the poet keeps familiar goods while changing their org
 - **ਮਾਰਣ** — Spices in the feast metaphor. ਭੋਜਨ ਦੇ ਰੂਪਕ ਵਿਚ ਮਸਾਲੇ। (row 9DUG)
 - **ਕਮਰਬੰਦੁ** — A waist-belt; here made of contentment. ਲੱਕ ਦਾ ਪਟਕਾ; ਇੱਥੇ ਸੰਤੋਖ ਦਾ। (row 8U97)
 - **ਕਰਮੁ** — Grace or mercy in this contrast with social rank. ਜਾਤ ਦੇ ਮੁਕਾਬਲੇ ਇਸ ਬਚਨ ਵਿਚ ਮਿਹਰ। (row PR73)
+- **ਹੋਰੁ ਆਖਣੁ** — Darpan reads further words of command in the stanza's authority image. Their abundance is transformed into the contentment of living in the Divine's pleasure, continuing the earlier exchanges of worldly enjoyments for Naam. ਬੰਦ ਦੇ ਅਧਿਕਾਰ ਵਾਲੇ ਚਿੱਤਰ ਵਿਚ ਦਰਪਣ ਹੋਰ ਹੁਕਮ ਦੇ ਬੋਲ ਪੜ੍ਹਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਬਹੁਤਾਤ ਦੇ ਚਾਉ ਦੀ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਵਿਚ ਰਾਜ਼ੀ ਰਹਿਣਾ ਆਉਂਦਾ ਹੈ; ਇਹ ਨਾਮ ਨਾਲ ਦੁਨਿਆਵੀ ਸੁਖਾਂ ਦੇ ਪਹਿਲੇ ਰੂਪਾਂਤਰ ਨੂੰ ਅੱਗੇ ਲੈਂਦਾ ਹੈ। (row TEUS)
 
 ### Reflection — separate from scripture
 
@@ -1586,7 +1596,7 @@ Choose one everyday enjoyment: does it encourage contentment and responsible att
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group MDE; Ang 16, 17. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-16**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0016.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 7; source opening ਸਭਿ ਰਸ ਮਿਠੇ ਮੰਨਿਐ; ਸੁਣਿਐ ਸਾਲੋਣੇ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-16**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0016.html). Shabad7, all four stanza/Rahao movements; closing ਹੁਕਮੁ and ਹੋਰੁ ਆਖਣੁ command imagery, Divine acceptance, and fourth sleep/repose Rahao. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## 412 — Siree Raag · 8: Inward flowering beyond public reverence
 
@@ -1664,25 +1674,25 @@ Pinned source unit SHA-256: `615e5d4524aed7cfc836593a4e21840e585fb0c220f05dee6ca
 
 #### Simple
 
-The shabad imagines a saffron-like body, a jewelled tongue, fragrant breath and the mark of many pilgrimages. These images lead to an understanding that blossoms and praises the True Name, the treasury of virtues. The focus is a life inwardly made receptive to praise.
+A body like saffron, a tongue adorned with jewels of praise, fragrant breath and the forehead-mark of sixty-eight pilgrimages form the opening image. Within such a life, understanding blossoms and praises the True Name, the treasury of virtues. The preciousness belongs to a life filled with remembrance.
 
-ਸ਼ਬਦ ਕੇਸਰ ਵਰਗੀ ਕਾਇਆ, ਰਤਨਾਂ ਵਾਲੀ ਜੀਭ, ਸੁਗੰਧਿਤ ਸਾਹ ਅਤੇ ਤੀਰਥਾਂ ਦੇ ਟਿੱਕੇ ਦਾ ਚਿੱਤਰ ਰੱਖਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਤੋਂ ਖਿੜੀ ਮਤਿ ਆਉਂਦੀ ਹੈ ਜੋ ਸੱਚੇ ਨਾਮ ਅਤੇ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਾਲਾਹ ਕਰਦੀ ਹੈ। ਕੇਂਦਰ ਅੰਦਰੋਂ ਸਾਲਾਹ ਲਈ ਖੁੱਲ੍ਹਿਆ ਜੀਵਨ ਹੈ।
+ਕੇਸਰ ਵਰਗੀ ਕਾਇਆ, ਸਾਲਾਹ ਦੇ ਰਤਨਾਂ ਨਾਲ ਸਜੀ ਜੀਭ, ਸੁਗੰਧਿਤ ਸਾਹ ਅਤੇ ਅਠਾਹਠ ਤੀਰਥਾਂ ਦਾ ਮੱਥੇ ਉੱਤੇ ਟਿੱਕਾ ਆਰੰਭਲਾ ਚਿੱਤਰ ਬਣਾਉਂਦੇ ਹਨ। ਅਜਿਹੇ ਜੀਵਨ ਅੰਦਰ ਮਤਿ ਖਿੜਦੀ ਅਤੇ ਸੱਚੇ ਨਾਮ, ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਾਲਾਹ ਕਰਦੀ ਹੈ। ਕੀਮਤ ਨਾਮ ਦੀ ਯਾਦ ਨਾਲ ਭਰੇ ਜੀਵਨ ਦੀ ਹੈ।
 
-*Source rows: 28QX, L30U, TXG1, BKJN. References: original.*
+*Source rows: 28QX, L30U, TXG1, BKJN. References: original, darpan-17.*
 
 #### Detailed
 
-The heading identifies Siree Raag of the First Guru. Precious substances, scent and pilgrimage marks are gathered around body, tongue and breath. Darpan reads these as images of a life purified through Naam. The final row clarifies their purpose: the blossomed understanding praises the source of virtues. A purely cosmetic reading would stop before that explicit movement.
+Darpan glosses ਰਤਨ here as praise of the Divine, so the tongue's jewels are the praise it voices. ਅਠਸਠਿ means sixty-eight; its pilgrimage mark gathers a conventional total of sacred bathing places into one image. The commentary understands Naam as bringing a purity beyond those pilgrimages. Body, tongue and breath converge in ਮਤਿ ਵਿਗਾਸੁ, the flowering of understanding; ਓਤੁ ਮਤੀ then carries that same understanding into praise of the enduring treasury of virtues.
 
-ਸਿਰਲੇਖ ਪਹਿਲੇ ਮਹਲੇ ਦਾ ਸਿਰੀਰਾਗੁ ਦੱਸਦਾ ਹੈ। ਕੀਮਤੀ ਪਦਾਰਥ, ਸੁਗੰਧ ਅਤੇ ਤੀਰਥਾਂ ਦੇ ਚਿੰਨ੍ਹ ਤਨ, ਜੀਭ ਅਤੇ ਸਾਹ ਨਾਲ ਜੋੜੇ ਹਨ। ਦਰਪਣ ਇਨ੍ਹਾਂ ਨੂੰ ਨਾਮ ਨਾਲ ਸੰਵਰੇ ਜੀਵਨ ਦੇ ਚਿੱਤਰ ਪੜ੍ਹਦਾ ਹੈ। ਅਖੀਰਲੀ ਪੰਕਤੀ ਉਦੇਸ਼ ਖੋਲ੍ਹਦੀ ਹੈ: ਖਿੜੀ ਮਤਿ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਾਲਾਹ ਕਰਦੀ ਹੈ। ਕੇਵਲ ਬਾਹਰਲੀ ਸਜਾਵਟ ਵਾਲੀ ਪੜ੍ਹਤ ਉਸ ਸਾਫ਼ ਗਤੀ ਤੋਂ ਪਹਿਲਾਂ ਰੁਕ ਜਾਵੇਗੀ।
+ਦਰਪਣ ਇੱਥੇ ਰਤਨ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸਾਲਾਹ ਪੜ੍ਹਦਾ ਹੈ, ਇਸ ਲਈ ਜੀਭ ਦੇ ਰਤਨ ਉਸ ਦੀ ਉਚਾਰੀ ਸਾਲਾਹ ਹਨ। ਅਠਸਠਿ ਦਾ ਅਰਥ ਅਠਾਹਠ ਹੈ; ਤੀਰਥਾਂ ਦਾ ਟਿੱਕਾ ਪਵਿੱਤਰ ਇਸ਼ਨਾਨ-ਥਾਵਾਂ ਦੀ ਰਵਾਇਤੀ ਗਿਣਤੀ ਨੂੰ ਇਕ ਚਿੱਤਰ ਵਿਚ ਲਿਆਉਂਦਾ ਹੈ। ਟੀਕਾ ਨਾਮ ਨਾਲ ਉਨ੍ਹਾਂ ਤੀਰਥਾਂ ਤੋਂ ਵਧੀਕ ਪਵਿੱਤਰ ਹੋਣਾ ਸਮਝਾਉਂਦਾ ਹੈ। ਤਨ, ਜੀਭ ਅਤੇ ਸਾਹ ਮਤਿ ਵਿਗਾਸੁ, ਮਤਿ ਦੇ ਖਿੜਾਉ ਵਿਚ ਮਿਲਦੇ ਹਨ; ਫਿਰ ਓਤੁ ਮਤੀ ਉਸੇ ਮਤਿ ਨੂੰ ਸਦਾ ਕਾਇਮ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਾਲਾਹ ਨਾਲ ਜੋੜਦਾ ਹੈ।
 
 *Source rows: 28QX, L30U, TXG1, BKJN. References: original, darpan-17.*
 
 #### Deep Study
 
-The stanza draws the signs of sacred accomplishment into the faculties that speak, breathe and understand. Their convergence is more significant than any one ornament. The learner can ask what makes understanding capable of praise, rather than treating a visible mark or costly substance as sufficient proof of spiritual realization.
+The opening ornaments are attached to the faculties through which praise becomes lived: the body bears its fragrance, the tongue voices its jewels and each breath carries remembrance. The flowering understanding in the second row is taken up by the third row's ਓਤੁ ਮਤੀ. That link makes praise both the tongue's wealth and the activity of the awakened understanding, preparing the contrast with outward reputation in the later stanzas.
 
-ਬੰਦ ਪਵਿੱਤਰ ਪ੍ਰਾਪਤੀ ਦੇ ਚਿੰਨ੍ਹਾਂ ਨੂੰ ਬੋਲਣ, ਸਾਹ ਲੈਣ ਅਤੇ ਸਮਝਣ ਵਾਲੀਆਂ ਸਮਰੱਥਾਵਾਂ ਵਿਚ ਲਿਆਉਂਦਾ ਹੈ। ਕਿਸੇ ਇਕ ਗਹਿਣੇ ਨਾਲੋਂ ਉਨ੍ਹਾਂ ਦਾ ਇਕੱਠਾ ਜੋੜ ਵੱਧ ਅਰਥਪੂਰਨ ਹੈ। ਸਿੱਖ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਮਤਿ ਨੂੰ ਸਾਲਾਹ ਦੇ ਯੋਗ ਕੀ ਬਣਾਉਂਦਾ ਹੈ, ਬਾਹਰਲੇ ਚਿੰਨ੍ਹ ਜਾਂ ਮਹਿੰਗੀ ਵਸਤ ਨੂੰ ਪੂਰੀ ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਦਾ ਸਬੂਤ ਮੰਨੇ ਬਿਨਾਂ।
+ਆਰੰਭ ਦੇ ਗਹਿਣੇ ਉਨ੍ਹਾਂ ਸਮਰੱਥਾਵਾਂ ਨਾਲ ਜੁੜੇ ਹਨ ਜਿਨ੍ਹਾਂ ਰਾਹੀਂ ਸਾਲਾਹ ਜੀਵਨ ਬਣਦੀ ਹੈ: ਤਨ ਸੁਗੰਧ ਧਾਰਦਾ, ਜੀਭ ਰਤਨ ਉਚਾਰਦੀ ਅਤੇ ਹਰ ਸਾਹ ਯਾਦ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਦੂਜੀ ਪੰਕਤੀ ਦੀ ਖਿੜੀ ਮਤਿ ਨੂੰ ਤੀਜੀ ਦਾ ਓਤੁ ਮਤੀ ਅੱਗੇ ਲੈਂਦਾ ਹੈ। ਇਸ ਜੋੜ ਨਾਲ ਸਾਲਾਹ ਜੀਭ ਦਾ ਧਨ ਵੀ ਹੈ ਅਤੇ ਜਾਗੀ ਮਤਿ ਦੀ ਕਰਨੀ ਵੀ; ਅੱਗੇ ਦੇ ਬੰਦਾਂ ਵਿਚ ਬਾਹਰਲੇ ਨਾਮਣੇ ਨਾਲ ਫ਼ਰਕ ਦੀ ਤਿਆਰੀ ਇੱਥੇ ਹੁੰਦੀ ਹੈ।
 
 *Source rows: 28QX, L30U, TXG1, BKJN. References: original, darpan-17.*
 
@@ -1802,6 +1812,8 @@ The whole shabad contrasts flowering understanding with reputation-building. Mor
 
 - **ਲਲਿਤਾ** — Tongue in this image. ਇਸ ਚਿੱਤਰ ਵਿਚ ਜੀਭ। (row L30U)
 - **ਥਾਪਿਆ** — Established or affirmed by the True Guru. ਸਤਿਗੁਰੂ ਵੱਲੋਂ ਟਿਕਾਇਆ ਜਾਂ ਥਾਪਣਾ ਦਿੱਤੀ। (row CARQ)
+- **ਰਤਨਾ** — Jewels; Darpan identifies these with Divine praise. The tongue is therefore adorned by the praise it speaks. ਰਤਨ; ਦਰਪਣ ਇਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸਾਲਾਹ ਪੜ੍ਹਦਾ ਹੈ। ਇਸ ਲਈ ਜੀਭ ਦੀ ਸਜਾਵਟ ਉਸ ਦੀ ਉਚਾਰੀ ਸਾਲਾਹ ਹੈ। (row L30U)
+- **ਅਠਸਠਿ** — Sixty-eight, the conventional total of pilgrimage places gathered into this image of the forehead-mark. ਅਠਾਹਠ; ਇਸ ਟਿੱਕੇ ਦੇ ਚਿੱਤਰ ਵਿਚ ਆਈ ਤੀਰਥਾਂ ਦੀ ਰਵਾਇਤੀ ਗਿਣਤੀ। (row TXG1)
 
 ### Reflection — separate from scripture
 
@@ -1812,7 +1824,7 @@ What would change if you measured a practice by the understanding and conduct it
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 412; Ang 17. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 8; source opening ਕੁੰਗੂ ਕੀ ਕਾਂਇਆ, ਰਤਨਾ ਕੀ ਲਲਿਤਾ; ਅਗਰਿ ਵਾਸੁ ਤਨਿ ਸਾਸੁ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Shabad8, ਰਤਨ as praise, ਅਠਸਠਿ as sixty-eight, full jeweled-tongue/fragrant-breath arth, and ਮਤਿ ਵਿਗਾਸੁ/ਓਤੁ ਮਤੀ connection. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## 21S — Siree Raag · 9: The Guru as ladder and vessel
 
@@ -1954,9 +1966,9 @@ The Divine is pictured as a beautiful temple filled with precious stones and sur
 
 #### Detailed
 
-The poem changes from a crossing to an ascent. Its temple, jewels and fort describe the richness and desirability of the Divine relation. Darpan explicitly treats Hari as the beautiful temple in this metaphor. The question about a ladder makes the image one of access, not a description of a named historical building.
+The poem changes from a crossing to an ascent. ਹਰਿਮੰਦਰੁ is the beautiful sanctuary through which the verse pictures ਪ੍ਰਭੁ; Darpan explicitly treats Hari Himself as this temple. Its jewels and golden fort express the richness of the Divine sought by the soul-bride. The question about the missing ladder is answered by the next stanza's repeated ਗੁਰੁ: the Guru supplies the means of access. The image is a devotional relation, rather than the identification of a particular building.
 
-ਕਾਵਿ ਪਾਰ ਲੰਘਣ ਤੋਂ ਉੱਪਰ ਚੜ੍ਹਨ ਵੱਲ ਚਿੱਤਰ ਬਦਲਦਾ ਹੈ। ਮੰਦਰ, ਰਤਨ ਅਤੇ ਗੜ੍ਹ ਰੱਬੀ ਸੰਬੰਧ ਦੀ ਭਰਪੂਰਤਾ ਅਤੇ ਖਿੱਚ ਦੱਸਦੇ ਹਨ। ਦਰਪਣ ਇਸ ਰੂਪਕ ਵਿਚ ਹਰਿ ਨੂੰ ਹੀ ਸੋਹਣਾ ਮੰਦਰ ਸਮਝਾਉਂਦਾ ਹੈ। ਪੌੜੀ ਦਾ ਸਵਾਲ ਪਹੁੰਚ ਬਾਰੇ ਹੈ, ਕਿਸੇ ਨਾਮੀ ਇਤਿਹਾਸਕ ਇਮਾਰਤ ਦਾ ਨਕਸ਼ਾ ਨਹੀਂ।
+ਕਾਵਿ ਪਾਰ ਲੰਘਣ ਤੋਂ ਉੱਪਰ ਚੜ੍ਹਨ ਵੱਲ ਚਿੱਤਰ ਬਦਲਦਾ ਹੈ। ਹਰਿਮੰਦਰੁ ਉਹ ਸੋਹਣਾ ਅਸਥਾਨ ਹੈ ਜਿਸ ਰਾਹੀਂ ਬਚਨ ਪ੍ਰਭੁ ਨੂੰ ਚਿਤਰਦਾ ਹੈ; ਦਰਪਣ ਹਰਿ ਨੂੰ ਹੀ ਇਸ ਮੰਦਰ ਦਾ ਰੂਪ ਪੜ੍ਹਦਾ ਹੈ। ਉਸ ਦੇ ਰਤਨ ਅਤੇ ਸੋਨੇ ਦਾ ਗੜ੍ਹ ਜੀਵ-ਇਸਤ੍ਰੀ ਵੱਲੋਂ ਲੋੜੇ ਪ੍ਰਭੂ ਦੀ ਭਰਪੂਰਤਾ ਦੱਸਦੇ ਹਨ। ਗੁੰਮ ਪੌੜੀ ਦੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਅਗਲੇ ਬੰਦ ਦਾ ਮੁੜਦਾ ਗੁਰੁ ਹੈ: ਪਹੁੰਚ ਦਾ ਵਸੀਲਾ ਗੁਰੂ ਦਿੰਦਾ ਹੈ। ਚਿੱਤਰ ਭਗਤੀ ਦਾ ਸੰਬੰਧ ਹੈ, ਕਿਸੇ ਖ਼ਾਸ ਇਮਾਰਤ ਦੀ ਪਛਾਣ ਨਹੀਂ।
 
 *Source rows: 0GH4, MMBG, BHMQ. References: original, darpan-17.*
 
@@ -2028,6 +2040,7 @@ Read together, the shabad's images answer one another: no vessel becomes Guru as
 
 - **ਤੁਲਹੜਾ** — A raft or makeshift support for crossing water. ਪਾਣੀ ਪਾਰ ਕਰਨ ਲਈ ਤੁਲਹਾ ਜਾਂ ਲੱਕੜਾਂ ਦਾ ਆਸਰਾ। (row UU89)
 - **ਪਉੜੀ** — A ladder or stair in the ascent image. ਚੜ੍ਹਨ ਦੇ ਚਿੱਤਰ ਵਿਚ ਪੌੜੀ। (row F0QZ)
+- **ਹਰਿਮੰਦਰੁ** — The Divine sanctuary. In this row Darpan reads Hari Himself as a beautiful temple rich with jewels; the following ladder image asks how that Divine presence is reached. ਹਰਿ ਦਾ ਮੰਦਰ। ਇਸ ਪੰਕਤੀ ਵਿਚ ਦਰਪਣ ਹਰਿ ਨੂੰ ਹੀ ਰਤਨਾਂ ਨਾਲ ਭਰਪੂਰ ਸੋਹਣੇ ਮੰਦਰ ਵਾਂਗ ਪੜ੍ਹਦਾ ਹੈ; ਅੱਗੇ ਦੀ ਪੌੜੀ ਉਸ ਹਜ਼ੂਰੀ ਤੱਕ ਪਹੁੰਚ ਦਾ ਸਵਾਲ ਹੈ। (row 0GH4)
 
 ### Reflection — separate from scripture
 
@@ -2038,7 +2051,7 @@ Where do you need guidance rather than another display of effort, and what quali
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 21S; Ang 17. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 9; source opening ਗੁਣਵੰਤੀ. ਗੁਣ ਵੀਥਰੈ; ਅਉਗੁਣਵੰਤੀ ਝੂਰਿ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Shabad9, Hari Himself as beautiful temple, jeweled fort and the missing ladder answered by Guru in the following stanza. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## A5J — Siree Raag · 10: Companions in remembrance
 
@@ -2144,25 +2157,25 @@ The devotional feminine voice can be inhabited by listeners of any gender. Its i
 
 #### Simple
 
-Everyone lives within the Creator's power. Reflect on the one Shabad: with the Divine as support, what ultimate claim can others make over the seeker? The pause gathers the companions' conversation into trust and contemplation.
+Everyone lives within the Creator's power. ਏਕੁ ਸਬਦੁ calls for reflection on the Word of praise of the One, heard through the Guru. With You as the protecting support, what power can others claim? The companions' conversation rests in this trust in the Creator.
 
-ਹਰੇਕ ਜੀਵ ਕਰਤਾਰ ਦੇ ਜ਼ੋਰ ਵਿਚ ਹੈ। ਇਕ ਸ਼ਬਦ ਨੂੰ ਵਿਚਾਰੋ: ਪ੍ਰਭੂ ਦਾ ਆਸਰਾ ਹੋਣ ਉੱਤੇ ਹੋਰਾਂ ਦਾ ਅਖੀਰਲਾ ਵੱਸ ਕੀ ਹੈ? ਠਹਿਰਾਉ ਸਹੇਲੀਆਂ ਦੀ ਗੱਲਬਾਤ ਨੂੰ ਭਰੋਸੇ ਅਤੇ ਵਿਚਾਰ ਵਿਚ ਜੋੜਦਾ ਹੈ।
+ਹਰੇਕ ਜੀਵ ਕਰਤਾਰ ਦੇ ਜ਼ੋਰ ਵਿਚ ਹੈ। ਏਕੁ ਸਬਦੁ ਗੁਰੂ ਰਾਹੀਂ ਸੁਣੀ ਇਕ ਪ੍ਰਭੂ ਦੀ ਸਾਲਾਹ ਦੀ ਬਾਣੀ ਵਿਚਾਰਨ ਲਈ ਹੈ। ਤੂੰ ਰਾਖਾ ਅਤੇ ਆਸਰਾ ਹੋਵੇਂ ਤਾਂ ਹੋਰਾਂ ਦਾ ਕਿਹੜਾ ਵੱਸ? ਸਹੇਲੀਆਂ ਦੀ ਗੱਲਬਾਤ ਕਰਤਾਰ ਦੇ ਇਸ ਭਰੋਸੇ ਵਿਚ ਟਿਕਦੀ ਹੈ।
 
-*Source rows: WTHP, QT7D. References: original.*
+*Source rows: WTHP, QT7D. References: original, darpan-17.*
 
 #### Detailed
 
-The address turns directly to the Creator. Reflection on the Shabad follows recognition that all depend upon the Divine. The final rhetorical question expresses trust within that dependence. It does not provide a guarantee that a devoted person will never face conflict, loss or bodily harm.
+Darpan explains ਏਕੁ ਸਬਦੁ here as the utterance of Divine praise. The following stanza makes hearing the Guru's Shabad the means through which the Beloved is met, and the ending returns to ਗੁਰਬਚਨੀ, the Guru's instruction. Reflection therefore concerns praise received and lived through that instruction. The direct ਕਰਤਾ turns companionship into an address to the Creator; ਜਾ ਤੂ then expresses confidence in the Divine as protector of those who live within that power.
 
-ਸੰਬੋਧਨ ਸਿੱਧਾ ਕਰਤਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸਭ ਉਸ ਦੇ ਆਸਰੇ ਹਨ, ਇਸ ਪਛਾਣ ਪਿੱਛੋਂ ਸ਼ਬਦ ਦੀ ਵਿਚਾਰ ਆਉਂਦੀ ਹੈ। ਅਖੀਰਲਾ ਸਵਾਲ ਉਸ ਆਸਰੇ ਦਾ ਭਰੋਸਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਗਾਰੰਟੀ ਨਹੀਂ ਕਿ ਭਗਤ ਨੂੰ ਕਦੇ ਟਕਰਾਅ, ਘਾਟ ਜਾਂ ਸਰੀਰਕ ਨੁਕਸਾਨ ਨਹੀਂ ਆਵੇਗਾ।
+ਦਰਪਣ ਇੱਥੇ ਏਕੁ ਸਬਦੁ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸਾਲਾਹ ਦੀ ਬਾਣੀ ਸਮਝਾਉਂਦਾ ਹੈ। ਅਗਲਾ ਬੰਦ ਪਿਰ ਦੇ ਮਿਲਾਪ ਲਈ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਸੁਣਨਾ ਦੱਸਦਾ ਹੈ ਅਤੇ ਅੰਤ ਗੁਰਬਚਨੀ, ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਇਸ ਲਈ ਵਿਚਾਰ ਉਸ ਸਾਲਾਹ ਦੀ ਹੈ ਜੋ ਸਿੱਖਿਆ ਰਾਹੀਂ ਸੁਣੀ ਅਤੇ ਜੀਵੀ ਜਾਂਦੀ ਹੈ। ਸਿੱਧਾ ਕਰਤਾ ਸਹੇਲੀਆਂ ਦੇ ਮਿਲਾਪ ਨੂੰ ਕਰਤਾਰ ਦੇ ਸੰਬੋਧਨ ਵਿਚ ਬਦਲਦਾ ਹੈ; ਫਿਰ ਜਾ ਤੂ ਉਸੇ ਜ਼ੋਰ ਅੰਦਰ ਜੀਊਂਦੇ ਜਨਾਂ ਲਈ ਪ੍ਰਭੂ ਦੇ ਰਾਖੇ ਹੋਣ ਦਾ ਭਰੋਸਾ ਹੈ।
 
 *Source rows: WTHP, QT7D. References: original, darpan-17.*
 
 #### Deep Study
 
-The companionship of the opening is held within a larger dependence shared by everyone. This makes the Shabad's unity more than a slogan: it directs attention away from fear of rival powers towards the One on whom all lives rest. The following stanza will express that trust through concrete qualities.
+The One is praised within a company of many companions. Their gathering gains its unity from a shared Creator, while the Shabad gives their speech its content. The sequence goes from speaking together, to reflecting on praise, to asking how union is lived. The next stanza answers with steadiness, contentment and sweetness of speech, so contemplation becomes visible in the character of the companions' life.
 
-ਆਰੰਭ ਦੀ ਸਾਂਝ ਉਸ ਵੱਡੇ ਆਸਰੇ ਅੰਦਰ ਹੈ ਜੋ ਹਰ ਜੀਵ ਲਈ ਹੈ। ਇਸ ਨਾਲ ਇਕ ਸ਼ਬਦ ਦੀ ਗੱਲ ਕੇਵਲ ਨਾਅਰਾ ਨਹੀਂ: ਧਿਆਨ ਮੁਕਾਬਲੇ ਦੀਆਂ ਤਾਕਤਾਂ ਦੇ ਡਰ ਤੋਂ ਉਸ ਇਕ ਵੱਲ ਜਾਂਦਾ ਹੈ ਜਿਸ ਉੱਤੇ ਸਭ ਜੀਵਨ ਟਿਕੇ ਹਨ। ਅਗਲਾ ਬੰਦ ਭਰੋਸੇ ਨੂੰ ਠੋਸ ਗੁਣਾਂ ਵਿਚ ਵਿਖਾਏਗਾ।
+ਬਹੁਤ ਸਹੇਲੀਆਂ ਦੀ ਸੰਗਤ ਅੰਦਰ ਇਕ ਦੀ ਸਾਲਾਹ ਹੁੰਦੀ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਮਿਲਾਪ ਨੂੰ ਸਾਂਝੇ ਕਰਤਾਰ ਤੋਂ ਏਕਤਾ ਮਿਲਦੀ ਹੈ ਅਤੇ ਸ਼ਬਦ ਉਨ੍ਹਾਂ ਦੀ ਗੱਲ ਦਾ ਵਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਕ੍ਰਮ ਮਿਲ ਕੇ ਬੋਲਣ ਤੋਂ ਸਾਲਾਹ ਵਿਚਾਰਨ ਅਤੇ ਫਿਰ ਮਿਲਾਪ ਜੀਵਨ ਵਿਚ ਕਿਵੇਂ ਆਇਆ ਹੈ ਪੁੱਛਣ ਵੱਲ ਹੈ। ਅਗਲਾ ਬੰਦ ਅਡੋਲਤਾ, ਸੰਤੋਖ ਅਤੇ ਮਿੱਠੇ ਬੋਲ ਨਾਲ ਜਵਾਬ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਵਿਚਾਰ ਸਹੇਲੀਆਂ ਦੇ ਜੀਵਨ-ਆਚਰਨ ਵਿਚ ਦਿੱਸਦੀ ਹੈ।
 
 *Source rows: WTHP, QT7D. References: original, darpan-17.*
 
@@ -2254,6 +2267,7 @@ The shabad holds shared learning, personal conduct and Divine initiative togethe
 
 - **ਸਹਜਿ** — In steadiness or settled spiritual balance. ਅਡੋਲਤਾ ਜਾਂ ਟਿਕੀ ਆਤਮਕ ਅਵਸਥਾ ਵਿਚ। (row 8T7Z)
 - **ਰੀਸਾਲੂ** — Full of beautiful, joy-giving delight. ਸੁੰਦਰ ਰਸ ਅਤੇ ਆਨੰਦ ਦੇਣ ਵਾਲਾ। (row VVJN)
+- **ਏਕੁ ਸਬਦੁ** — Darpan reads the utterance of Divine praise. The surrounding stanzas connect it with hearing the Guru's Shabad and living by the Guru's instruction. ਦਰਪਣ ਪ੍ਰਭੂ ਦੀ ਸਾਲਾਹ ਦੀ ਬਾਣੀ ਪੜ੍ਹਦਾ ਹੈ। ਆਲੇ-ਦੁਆਲੇ ਦੇ ਬੰਦ ਇਸ ਨੂੰ ਗੁਰੂ ਦਾ ਸ਼ਬਦ ਸੁਣਨ ਅਤੇ ਗੁਰਬਚਨਾਂ ਅਨੁਸਾਰ ਜੀਊਣ ਨਾਲ ਜੋੜਦੇ ਹਨ। (row QT7D)
 
 ### Reflection — separate from scripture
 
@@ -2264,7 +2278,7 @@ Who helps you cultivate steadiness, contentment and truthful sweetness of speech
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group A5J; Ang 17, 18. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 10; source opening ਆਵਹੁ ਭੈਣੇ. ਗਲਿ ਮਿਲਹ; ਅੰਕਿ ਸਹੇਲੜੀਆਹ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-17**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0017.html). Shabad10, ਏਕੁ ਸਬਦੁ as Divine praise, Guru-Shabad hearing, companion virtues, and closing ਗੁਰਬਚਨੀ/ਭਉ ਖਾਇ. Commentary includes continuation onto original Ang18. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## CWQ — Siree Raag · 11: Reverence, freedom from fear and the true trade
 
@@ -2370,25 +2384,25 @@ The language of service describes a changed relation to impulses, not a boast ab
 
 #### Simple
 
-The mind is told that meeting the True One removes fear. Yet the verse also asks how fearlessness can come without bhau. Reverent awareness of the Divine, formed through the Guru's Shabad, is distinguished from the anxieties that dominate a person.
+The mind is told that meeting the enduring True One removes worldly fear. The next row asks how freedom from such fear can arise without reverence for the Divine. Through the Guru, the mind joins the Shabad and learns this awe before the One who sustains it.
 
-ਮਨ ਨੂੰ ਕਿਹਾ ਹੈ ਕਿ ਸੱਚ ਮਿਲਣ ਨਾਲ ਡਰ ਜਾਂਦਾ ਹੈ। ਪਰ ਨਾਲ ਪੁੱਛਿਆ ਹੈ ਕਿ ਭਉ ਬਿਨਾਂ ਨਿਰਭਉ ਕਿਵੇਂ ਹੋਈਏ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਬਣਦਾ ਪ੍ਰਭੂ ਦਾ ਅਦਬ ਉਸ ਸਹਮ ਤੋਂ ਵੱਖਰਾ ਹੈ ਜੋ ਮਨੁੱਖ ਨੂੰ ਵੱਸ ਕਰ ਲੈਂਦਾ ਹੈ।
+ਮਨ ਨੂੰ ਕਿਹਾ ਹੈ ਕਿ ਸਦਾ ਕਾਇਮ ਸੱਚ ਨੂੰ ਮਿਲਿਆਂ ਜਗਤ ਦਾ ਡਰ ਦੂਰ ਹੁੰਦਾ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਪੁੱਛਦੀ ਹੈ ਕਿ ਪ੍ਰਭੂ ਦਾ ਡਰ-ਅਦਬ ਹੋਣ ਤੋਂ ਬਿਨਾਂ ਅਜਿਹੇ ਡਰ ਤੋਂ ਨਿਰਭਉ ਕਿਵੇਂ ਹੋਈਏ। ਗੁਰੂ ਰਾਹੀਂ ਮਨ ਸ਼ਬਦ ਨਾਲ ਜੁੜਦਾ ਅਤੇ ਆਪਣੇ ਪਾਲਣਹਾਰ ਦਾ ਅਦਬ ਸਿੱਖਦਾ ਹੈ।
 
-*Source rows: ZUAZ, HKFM. References: original.*
+*Source rows: ZUAZ, HKFM. References: original, darpan-18.*
 
 #### Detailed
 
-The seeming paradox gives the Rahao its force. Darpan distinguishes reverent Divine fear from worldly dread. The final phrase supplies the setting in which that distinction becomes lived: through the Guru, absorbed in the Shabad. Fearlessness is related to this transformed orientation rather than to denying that anything can hurt us.
+Darpan's full Rahao explanation explicitly distinguishes the world's dread from reverent fear of the Divine. This is a contextual distinction within these two rows: it does not assign one fixed meaning to ਭਉ everywhere in Gurbani. Its explanation also links the arising of reverence with joining the Shabad through the Guru. Thus ਸਚੁ ਮਿਲੈ, ਭਉ ਜਾਇ and ਸਬਦਿ ਸਮਾਇ form one movement: meeting the True One, release from worldly dread and absorption in the Guru's Word.
 
-ਦਿੱਸਦੀ ਉਲਟ ਗੱਲ ਰਹਾਉ ਨੂੰ ਤਾਕਤ ਦਿੰਦੀ ਹੈ। ਦਰਪਣ ਰੱਬੀ ਡਰ-ਅਦਬ ਨੂੰ ਸੰਸਾਰਕ ਸਹਮ ਤੋਂ ਵੱਖਰਾ ਕਰਦਾ ਹੈ। ਅਖੀਰਲੀ ਬੋਲੀ ਉਹ ਥਾਂ ਦਿੰਦੀ ਹੈ ਜਿੱਥੇ ਇਹ ਫ਼ਰਕ ਜੀਵਨ ਵਿਚ ਆਉਂਦਾ ਹੈ: ਗੁਰੂ ਰਾਹੀਂ ਸ਼ਬਦ ਵਿਚ ਜੁੜਨਾ। ਨਿਰਭਉਤਾ ਬਦਲੀ ਦਿਸ਼ਾ ਨਾਲ ਹੈ, ਇਹ ਨਕਾਰਨ ਨਾਲ ਨਹੀਂ ਕਿ ਸਾਨੂੰ ਕੋਈ ਹਾਨੀ ਹੋ ਸਕਦੀ ਹੈ।
+ਦਰਪਣ ਦੇ ਪੂਰੇ ਰਹਾਉ-ਅਰਥ ਵਿਚ ਜਗਤ ਦੇ ਸਹਮ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਡਰ-ਅਦਬ ਦਾ ਫ਼ਰਕ ਸਪਸ਼ਟ ਹੈ। ਇਹ ਇਨ੍ਹਾਂ ਦੋ ਪੰਕਤੀਆਂ ਦੇ ਪ੍ਰਸੰਗ ਦਾ ਫ਼ਰਕ ਹੈ; ਗੁਰਬਾਣੀ ਵਿਚ ਹਰ ਥਾਂ ਭਉ ਦਾ ਇਕੋ ਅਰਥ ਨਹੀਂ ਬੰਨ੍ਹਦਾ। ਟੀਕਾ ਅਦਬ ਪੈਦਾ ਹੋਣ ਨੂੰ ਗੁਰੂ ਰਾਹੀਂ ਸ਼ਬਦ ਨਾਲ ਜੁੜਨ ਨਾਲ ਵੀ ਜੋੜਦਾ ਹੈ। ਇਸ ਲਈ ਸਚੁ ਮਿਲੈ, ਭਉ ਜਾਇ ਅਤੇ ਸਬਦਿ ਸਮਾਇ ਇਕ ਗਤੀ ਬਣਦੇ ਹਨ: ਸੱਚ ਨੂੰ ਮਿਲਣਾ, ਦੁਨੀਆ ਦੇ ਸਹਮ ਤੋਂ ਖੁੱਲ੍ਹ ਅਤੇ ਗੁਰੂ ਦੇ ਬਚਨ ਵਿਚ ਜੁੜਨਾ।
 
 *Source rows: ZUAZ, HKFM. References: original, darpan-18.*
 
 #### Deep Study
 
-The passage asks what deserves the mind's deepest regard. Reverence can displace the sovereignty of passing threats by rooting life in the True One. This is a devotional claim about orientation; it should not be converted into a judgment that every distressed person lacks faith or into an invitation to manufacture terror.
+The paradox concerns whom the mind holds in awe. Meeting the True One changes the authority that worldly threats exercise over it, while the Guru's Word sustains the relation to the Divine. The Rahao joins the opening trust in the True Guru to the later remembrance of the Giver of life and breath. Reverence is thus a lived relation of dependence, love and accountability before the Divine; it is more than a rearrangement of attention.
 
-ਬਚਨ ਪੁੱਛਦਾ ਹੈ ਕਿ ਮਨ ਦਾ ਡੂੰਘਾ ਅਦਬ ਕਿਸ ਵੱਲ ਹੋਵੇ। ਸੱਚ ਵਿਚ ਜੀਵਨ ਟਿਕਣ ਨਾਲ ਲੰਘਦੇ ਡਰਾਂ ਦਾ ਅਖੀਰਲਾ ਵੱਸ ਘਟਦਾ ਹੈ। ਇਹ ਦਿਸ਼ਾ ਬਾਰੇ ਭਗਤੀ ਦਾ ਬਚਨ ਹੈ; ਇਸ ਨੂੰ ਹਰ ਦੁਖੀ ਮਨੁੱਖ ਵਿਚ ਵਿਸ਼ਵਾਸ ਦੀ ਘਾਟ ਦਾ ਫ਼ੈਸਲਾ ਜਾਂ ਆਪਣੇ ਅੰਦਰ ਦਹਿਸ਼ਤ ਪੈਦਾ ਕਰਨ ਦਾ ਸੱਦਾ ਨਹੀਂ ਬਣਾਉਣਾ।
+ਦਿੱਸਦੀ ਉਲਟ ਇਸ ਗੱਲ ਵਿਚ ਹੈ ਕਿ ਮਨ ਕਿਸ ਦਾ ਅਦਬ ਧਾਰਦਾ ਹੈ। ਸੱਚ ਨੂੰ ਮਿਲਿਆਂ ਸੰਸਾਰਕ ਡਰਾਂ ਦਾ ਮਨ ਉੱਤੇ ਵੱਸ ਬਦਲਦਾ ਹੈ ਅਤੇ ਗੁਰੂ ਦਾ ਬਚਨ ਪ੍ਰਭੂ ਨਾਲ ਸੰਬੰਧ ਟਿਕਾਉਂਦਾ ਹੈ। ਰਹਾਉ ਆਰੰਭ ਦੇ ਸਤਿਗੁਰੂ ਉੱਤੇ ਭਰੋਸੇ ਨੂੰ ਅੱਗੇ ਜਿੰਦ ਅਤੇ ਪ੍ਰਾਣ ਦੇ ਦਾਤਾਰ ਦੀ ਯਾਦ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਅਦਬ ਪ੍ਰਭੂ ਅੱਗੇ ਆਸਰੇ, ਪ੍ਰੇਮ ਅਤੇ ਜਵਾਬਦੇਹੀ ਦਾ ਜੀਵਿਆ ਸੰਬੰਧ ਹੈ; ਗੱਲ ਧਿਆਨ ਦੀ ਤਰਤੀਬ ਬਦਲਣ ਨਾਲੋਂ ਡੂੰਘੀ ਹੈ।
 
 *Source rows: ZUAZ, HKFM. References: original, darpan-18.*
 
@@ -2434,17 +2448,17 @@ The world is like a dream and a play that can change in a moment. Connections br
 
 #### Detailed
 
-Dream and play describe passing, unstable arrangements. The next row makes that impermanence concrete through meeting and departure. The final row acknowledges the Divine pleasure as the wider order. The images do not require denying the reality of another person's grief or declaring every harmful choice morally acceptable.
+Dream and play give the world's arrangements a passing duration. Meeting and departure then make that impermanence concrete in relationships. Darpan relates the joining and parting to Divine power. The final ਜੋ ਤਿਸੁ ਭਾਣਾ names that same Divine pleasure as the limit of independent control: the gathered company cannot compel itself to remain together for ever. This returns the mind to the enduring One addressed in the Rahao.
 
-ਸੁਪਨਾ ਅਤੇ ਬਾਜ਼ੀ ਲੰਘ ਜਾਣ ਵਾਲੀਆਂ, ਅਸਥਿਰ ਬਣਤਰਾਂ ਦੇ ਚਿੱਤਰ ਹਨ। ਅਗਲੀ ਪੰਕਤੀ ਮਿਲਣ ਅਤੇ ਤੁਰਨ ਨਾਲ ਇਹ ਗੱਲ ਨੇੜੇ ਕਰਦੀ ਹੈ। ਅਖੀਰਲਾ ਬਚਨ ਰੱਬੀ ਭਾਣੇ ਨੂੰ ਵੱਡਾ ਆਧਾਰ ਮੰਨਦਾ ਹੈ। ਇਹ ਚਿੱਤਰ ਦੂਜੇ ਦੇ ਦੁੱਖ ਨੂੰ ਝੂਠਾ ਆਖਣ ਜਾਂ ਹਰ ਹਾਨੀਕਾਰਕ ਚੋਣ ਨੂੰ ਚੰਗਾ ਮੰਨਣ ਲਈ ਨਹੀਂ ਕਹਿੰਦੇ।
+ਸੁਪਨਾ ਅਤੇ ਬਾਜ਼ੀ ਜਗਤ ਦੀਆਂ ਬਣਤਰਾਂ ਦਾ ਲੰਘ ਜਾਣ ਵਾਲਾ ਸਮਾਂ ਦੱਸਦੇ ਹਨ। ਫਿਰ ਮਿਲਣਾ ਅਤੇ ਤੁਰਨਾ ਸੰਬੰਧਾਂ ਵਿਚ ਉਹ ਅਸਥਿਰਤਾ ਸਾਹਮਣੇ ਕਰਦੇ ਹਨ। ਦਰਪਣ ਸੰਜੋਗ ਅਤੇ ਵਿਜੋਗ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸੱਤਿਆ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅਖੀਰਲਾ ਜੋ ਤਿਸੁ ਭਾਣਾ ਉਸੇ ਰੱਬੀ ਭਾਣੇ ਨੂੰ ਆਪਣੇ ਸੁਤੰਤਰ ਵੱਸ ਦੀ ਹੱਦ ਦੱਸਦਾ ਹੈ: ਇਕੱਠੇ ਹੋਏ ਜੀਵ ਆਪਣੇ ਬਲ ਨਾਲ ਸਦਾ ਇਕੱਠੇ ਨਹੀਂ ਰਹਿ ਸਕਦੇ। ਇਸ ਨਾਲ ਮਨ ਰਹਾਉ ਦੇ ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜਦਾ ਹੈ।
 
 *Source rows: BVFN, BFYK, 784K. References: original, darpan-18.*
 
 #### Deep Study
 
-The shabad's freedom from anxious dependence is tested precisely where control is limited. Acceptance of that limit can coexist with care and responsible action within a relationship. The text places the self inside a larger order; it does not make the self the author of every meeting or separation.
+The change from innumerable requests in the previous stanza to passing meetings here deepens the question of dependence. Neither receiving every desired object nor keeping every companion can give the world permanence. The closing stanza therefore calls Naam the true merchandise and capital. The shabad traces a change from anxious possession to a relation with the True One that can be carried through life's changing company.
 
-ਤੌਖ਼ਲੇ ਦੀ ਮੁਥਾਜੀ ਤੋਂ ਖੁੱਲ੍ਹ ਦੀ ਪਰਖ ਉੱਥੇ ਹੈ ਜਿੱਥੇ ਵੱਸ ਸੀਮਤ ਹੈ। ਉਸ ਹੱਦ ਨੂੰ ਮੰਨਣਾ ਸੰਬੰਧ ਵਿਚ ਸੰਭਾਲ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰ ਕਰਨੀ ਨਾਲ ਇਕੱਠਾ ਰਹਿ ਸਕਦਾ ਹੈ। ਬਚਨ ਮਨੁੱਖ ਨੂੰ ਵੱਡੀ ਵਿਵਸਥਾ ਦੇ ਅੰਦਰ ਰੱਖਦਾ ਹੈ; ਹਰ ਸੰਜੋਗ ਜਾਂ ਵਿਜੋਗ ਦਾ ਰਚਣ ਵਾਲਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।
+ਪਿਛਲੇ ਬੰਦ ਦੀਆਂ ਬੇਅੰਤ ਮੰਗਾਂ ਤੋਂ ਇੱਥੇ ਲੰਘਦੇ ਮਿਲਾਪਾਂ ਵੱਲ ਮੋੜ ਆਸਰੇ ਦਾ ਸਵਾਲ ਹੋਰ ਖੋਲ੍ਹਦਾ ਹੈ। ਹਰ ਮੰਗੀ ਵਸਤ ਮਿਲਣਾ ਜਾਂ ਹਰ ਸਾਥੀ ਨੂੰ ਰੋਕ ਰੱਖਣਾ ਜਗਤ ਨੂੰ ਸਦਾ ਕਾਇਮ ਨਹੀਂ ਕਰ ਸਕਦੇ। ਇਸ ਲਈ ਅੰਤਲਾ ਬੰਦ ਨਾਮ ਨੂੰ ਸੱਚਾ ਵਖਰ ਅਤੇ ਰਾਸਿ ਆਖਦਾ ਹੈ। ਸ਼ਬਦ ਤੌਖ਼ਲੇ ਵਾਲੀ ਮਾਲਕੀ ਤੋਂ ਸੱਚ ਨਾਲ ਉਸ ਸੰਬੰਧ ਤੱਕ ਜਾਂਦਾ ਹੈ ਜੋ ਜੀਵਨ ਦੇ ਬਦਲਦੇ ਸਾਥਾਂ ਵਿਚ ਨਿਭਾਇਆ ਜਾਂਦਾ ਹੈ।
 
 *Source rows: BVFN, BFYK, 784K. References: original, darpan-18.*
 
@@ -2481,6 +2495,7 @@ The final recognition is participatory: one learns the value by living in relati
 - **ਵੇਸਾਹੁ** — Trust or assurance in this stanza. ਇਸ ਬੰਦ ਵਿਚ ਭਰੋਸਾ ਜਾਂ ਦਿਲਾਸਾ। (row 8RVK)
 - **ਵਖਰੁ** — Merchandise or goods in the trading metaphor. ਵਣਜ ਦੇ ਰੂਪਕ ਵਿਚ ਸੌਦਾ ਜਾਂ ਮਾਲ। (row WA6A)
 - **ਰਾਸਿ** — Capital for the trade. ਵਣਜ ਦੀ ਪੂੰਜੀ। (row WA6A)
+- **ਭੈ** — Reverent fear of the Divine in Darpan's contextual reading of this Rahao, distinguished there from the worldly dread removed by meeting the True One. The word's sense must be established afresh in other passages. ਇਸ ਰਹਾਉ ਦੀ ਦਰਪਣ ਵਾਲੀ ਪ੍ਰਸੰਗਕ ਪੜ੍ਹਤ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਡਰ-ਅਦਬ; ਇਸ ਨੂੰ ਸੱਚ ਮਿਲਿਆਂ ਮੁੱਕਦੇ ਸੰਸਾਰਕ ਸਹਮ ਤੋਂ ਵੱਖਰਾ ਕੀਤਾ ਹੈ। ਹੋਰ ਪੰਕਤੀਆਂ ਵਿਚ ਇਸ ਬੋਲ ਦਾ ਅਰਥ ਉਨ੍ਹਾਂ ਦੇ ਆਪਣੇ ਪ੍ਰਸੰਗ ਨਾਲ ਲੈਣਾ ਹੈ। (row HKFM)
 
 ### Reflection — separate from scripture
 
@@ -2491,7 +2506,7 @@ What receives the deepest authority in your mind, and how would reverence for th
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group CWQ; Ang 18. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-18**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0018.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 11; source opening ਭਲੀ ਸਰੀ. ਜਿ ਉਬਰੀ; ਹਉਮੈ ਮੁਈ ਘਰਾਹੁ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-18**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0018.html). Shabad11, full Rahao arth explicitly distinguishes worldly dread and Divine reverence and links reverence with Guru/Shabad; full joining/parting and closing trade sequence. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
 
 ## KWS — Siree Raag · 12: A lasting colour and the inward home
 
@@ -2577,9 +2592,9 @@ As metal rejoins metal, praise joins the seeker with the One who possesses all v
 
 #### Detailed
 
-The First Guru's stanza brings two material images together: reunion of like metal and the taking of a lasting dye. They express a relation formed through praise, not a change in chemical composition. The final row gives that relation its lived qualities: contentment, remembrance of Hari and love directed towards the One.
+The pinned heading reads ਮਹਲੁ ੧, retaining the same form seen in shabad 6; Darpan notes this spelling too. The stanza joins two material images: an ornament's metal merging again with its own metal, and a deep red dye that remains. Through praise the seeker joins the Possessor of virtues. The final row identifies the qualities of that relation: contentment, remembrance of Hari and continuous love for the One.
 
-ਪਹਿਲੇ ਮਹਲੇ ਦਾ ਬੰਦ ਦੋ ਪਦਾਰਥਕ ਚਿੱਤਰ ਜੋੜਦਾ ਹੈ: ਆਪਣੀ ਧਾਤ ਨਾਲ ਮਿਲਣਾ ਅਤੇ ਪੱਕਾ ਰੰਗ ਚੜ੍ਹਨਾ। ਇਹ ਸਾਲਾਹ ਨਾਲ ਬਣਦਾ ਸੰਬੰਧ ਦੱਸਦੇ ਹਨ, ਰਸਾਇਣਕ ਬਣਤਰ ਬਦਲਣ ਦੀ ਗੱਲ ਨਹੀਂ। ਅਖੀਰਲਾ ਬਚਨ ਉਸ ਦੇ ਜੀਵਨੀਕ ਗੁਣ ਦਿੰਦਾ ਹੈ: ਸੰਤੋਖ, ਹਰਿ ਦਾ ਜਪ ਅਤੇ ਇਕ ਵੱਲ ਟਿਕਿਆ ਭਾਉ।
+ਸਿਰਲੇਖ ਵਿਚ ਮਹਲੁ ੧ ਹੈ, ਉਹੀ ਰੂਪ ਜੋ ਛੇਵੇਂ ਸ਼ਬਦ ਵਿਚ ਵੀ ਆਇਆ ਹੈ; ਦਰਪਣ ਵੀ ਇਹ ਲਿਖਤ ਨੋਟ ਕਰਦਾ ਹੈ। ਬੰਦ ਦੋ ਪਦਾਰਥਕ ਚਿੱਤਰ ਜੋੜਦਾ ਹੈ: ਗਹਿਣੇ ਦੀ ਧਾਤ ਮੁੜ ਆਪਣੀ ਧਾਤ ਨਾਲ ਮਿਲਣਾ ਅਤੇ ਗੂੜ੍ਹਾ ਪੱਕਾ ਲਾਲ ਰੰਗ ਚੜ੍ਹਨਾ। ਸਾਲਾਹ ਰਾਹੀਂ ਮਨੁੱਖ ਗੁਣਾਂ ਦੇ ਮਾਲਕ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਅਖੀਰਲੀ ਪੰਕਤੀ ਉਸ ਸੰਬੰਧ ਦੇ ਗੁਣ ਦਿੰਦੀ ਹੈ: ਸੰਤੋਖ, ਹਰਿ ਦਾ ਜਪ ਅਤੇ ਇਕ ਨਾਲ ਲਗਾਤਾਰ ਪ੍ਰੇਮ।
 
 *Source rows: 33AV, 4TPZ, 2RSN, YK0Y. References: original, darpan-18.*
 
@@ -2718,4 +2733,4 @@ What would a lasting change in contentment, conduct and attention look like in y
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group KWS; Ang 18. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-18**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0018.html). Complete commentary for Siree Raag, Guru Nanak, shabad ending 12; source opening ਧਾਤੁ ਮਿਲੈ. ਫੁਨਿ ਧਾਤੁ ਕਉ; ਸਿਫਤੀ ਸਿਫਤਿ ਸਮਾਇ ॥. Main explanation is original close reading of the pinned primary rows, with brief named commentary observations.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:59:00.000Z.
+- **darpan-18**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed checks](https://gurugranthdarpan.net/0018.html). Shabad12, heading note ਮਹਲੁ ੧, metal/dye images, and contextual ਤ੍ਰਿਕੁਟੀ/ਨਿਜ ਘਰਿ interpretation. Reinspection used the complete directly fetched Punjabi text, not only model-mediated excerpts; main teaching remains an original close reading of the pinned Gurbani.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T19:05:41.000Z.
