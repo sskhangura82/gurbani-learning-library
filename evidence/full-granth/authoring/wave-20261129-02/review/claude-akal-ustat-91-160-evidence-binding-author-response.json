@@ -1,0 +1,549 @@
+{
+  "schema": "glp.evidence-binding-author-response.v1",
+  "cohort": "dasam-akal-ustat-91-160",
+  "amendment": "EVIDENCE_BINDING_AFTER_R2_PRECISION_REVIEW",
+  "author": "ChatGPT",
+  "evidenceSnapshotAt": "2026-11-29T23:48:46.369Z",
+  "baselineCommit": "4159b08314ade09dbf626818be405ea65ac5dfa9",
+  "status": "BOUNDED_METADATA_BINDINGS_COMPLETED_NO_NEW_PROSE_REVIEW_CLAIM",
+  "precisionReview": {
+    "path": "review/claude-akal-ustat-91-160-precision-findings.md",
+    "sha256": "9b3f395dab7decfea615c7168f7bb90fc9f4f5c90e5592ba331b7b7d3a4a64c6",
+    "bytes": 18842,
+    "reviewedManuscript": {
+      "path": "review/dasam-akal-ustat-91-160.md",
+      "sha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+      "bytes": 348193,
+      "lines": 4100
+    },
+    "readThisTask": "Complete report read to EOF, including disclosed coverage and limits.",
+    "coverage": "Actual Claude bounded R2 precision review: all fourteen prior changed fields, twelve source images and approximately 900 of 4100 manuscript lines. The reviewer explicitly did not verify hashes, canonical JSON equality or timestamps.",
+    "reviewedProseUnchanged": true,
+    "postEditMetadataBytesReviewedByClaude": false
+  },
+  "findings": [
+    {
+      "id": "I-1",
+      "status": "EVIDENCE_BINDING_COMPLETED",
+      "disposition": "Appended existing h-111-115 source ID to LEZ chhand 110 Deep and word note 11. Added the existing historical R2 chhand 115 comparison inspection to that source locator. No prose change.",
+      "pointers": [
+        "/sections/20/deep/0/sourceIds",
+        "/wordNotes/11/sourceIds",
+        "/sources/5/locator"
+      ]
+    },
+    {
+      "id": "I-2",
+      "status": "EVIDENCE_BINDING_COMPLETED",
+      "disposition": "Added the existing historical R2 Harbans PDF 83–84 inspection for chhand 98 to h-96-100’s locator. Its original inspectedAt remains the complete-range R1 time.",
+      "pointers": [
+        "/sources/2/locator"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "id": "LEZ",
+      "pointer": "/sections/20/deep/0/sourceIds",
+      "before": [
+        "original",
+        "h-106-110",
+        "s-28"
+      ],
+      "after": [
+        "original",
+        "h-106-110",
+        "s-28",
+        "h-111-115"
+      ],
+      "finding": "I-1"
+    },
+    {
+      "id": "LEZ",
+      "pointer": "/wordNotes/11/sourceIds",
+      "before": [
+        "original",
+        "h-106-110",
+        "s-28"
+      ],
+      "after": [
+        "original",
+        "h-106-110",
+        "s-28",
+        "h-111-115"
+      ],
+      "finding": "I-1"
+    },
+    {
+      "id": "LEZ",
+      "pointer": "/sources/2/locator",
+      "before": "Cumulative Chhands 96–100; PDF pages 82–85, printed pages 77–80. Exact per-chhand mapping: 96: PDF 82,83; 97: PDF 83; 98: PDF 83,84; 99: PDF 84; 100: PDF 84,85. Complete stanzas, padarth, arth, continuations and local notes visually read. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. R1 rereading and corrections: research/dasam-akal-ustat-91-160-r1-source-reinspection.json and review/claude-akal-ustat-91-160-r1-author-response.json.",
+      "after": "Cumulative Chhands 96–100; PDF pages 82–85, printed pages 77–80. Exact per-chhand mapping: 96: PDF 82,83; 97: PDF 83; 98: PDF 83,84; 99: PDF 84; 100: PDF 84,85. Complete stanzas, padarth, arth, continuations and local notes visually read. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. R1 rereading and corrections: research/dasam-akal-ustat-91-160-r1-source-reinspection.json and review/claude-akal-ustat-91-160-r1-author-response.json. Historical bounded R2 rereading already recorded: Harbans Singh PDF pages 83–84 (printed pages 78–79), specifically chhand 98 and its continuation for the historical-response correction, completed 2026-11-29T23:22:10.611Z; see research/dasam-akal-ustat-91-160-r2-source-reinspection.json. This evidence-binding amendment reports that earlier inspection and does not claim a new scan reading. The inspectedAt field retains the earlier complete-range R1 inspection time.",
+      "finding": "I-2"
+    },
+    {
+      "id": "LEZ",
+      "pointer": "/sources/5/locator",
+      "before": "Cumulative Chhands 111–115; PDF pages 89–91, printed pages 84–86. Exact per-chhand mapping: 111: PDF 89,90; 112: PDF 90; 113: PDF 90; 114: PDF 90,91; 115: PDF 91. Complete stanzas, padarth, arth, continuations and local notes visually read. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. R1 rereading and corrections: research/dasam-akal-ustat-91-160-r1-source-reinspection.json and review/claude-akal-ustat-91-160-r1-author-response.json.",
+      "after": "Cumulative Chhands 111–115; PDF pages 89–91, printed pages 84–86. Exact per-chhand mapping: 111: PDF 89,90; 112: PDF 90; 113: PDF 90; 114: PDF 90,91; 115: PDF 91. Complete stanzas, padarth, arth, continuations and local notes visually read. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. R1 rereading and corrections: research/dasam-akal-ustat-91-160-r1-source-reinspection.json and review/claude-akal-ustat-91-160-r1-author-response.json. Historical bounded R2 rereading already recorded: Harbans Singh PDF page 91 (printed page 86), specifically the chhand 115 disease-removal comparison cited in chhand 110 Deep Study and its word note, completed 2026-11-29T23:22:10.611Z; see research/dasam-akal-ustat-91-160-r2-source-reinspection.json. This evidence-binding amendment reports that earlier inspection and does not claim a new scan reading. The inspectedAt field retains the earlier complete-range R1 inspection time.",
+      "finding": "I-1"
+    }
+  ],
+  "historicalR2Inspection": {
+    "path": "research/dasam-akal-ustat-91-160-r2-source-reinspection.json",
+    "sha256": "12fdb25678e8240329ef481fc06be4a712c5ffec17e7fad3715c6ec8be8bd106",
+    "completedAt": "2026-11-29T23:22:10.611Z",
+    "records": [
+      {
+        "author": "Harbans Singh",
+        "pdfPath": "/tmp/akal-ustat-harbans.pdf",
+        "pdfSha256": "8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef",
+        "pdfPage": 83,
+        "printedPages": [
+          78
+        ],
+        "imagePath": "/tmp/pdfs/akal-continuation/harbans-083.png",
+        "imageSha256": "54cbcbce740e3e5adb9ad219a35c7c8d76a262380f0319ba9a0a3654a418c9d4",
+        "imageBytes": 430267,
+        "inspectedAt": "2026-11-29T23:22:10.611Z",
+        "method": "Full-page or full-spread image displayed and visually read this R2 turn, including all visible stanza, padarth and running-arth text; no crop-only claim."
+      },
+      {
+        "author": "Harbans Singh",
+        "pdfPath": "/tmp/akal-ustat-harbans.pdf",
+        "pdfSha256": "8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef",
+        "pdfPage": 84,
+        "printedPages": [
+          79
+        ],
+        "imagePath": "/tmp/pdfs/akal-continuation/harbans-084.png",
+        "imageSha256": "ef91644ec6a676f74c511eaa5abffa82c2f2362e48603250b483d16465f4eaa0",
+        "imageBytes": 421438,
+        "inspectedAt": "2026-11-29T23:22:10.611Z",
+        "method": "Full-page or full-spread image displayed and visually read this R2 turn, including all visible stanza, padarth and running-arth text; no crop-only claim."
+      },
+      {
+        "author": "Harbans Singh",
+        "pdfPath": "/tmp/akal-ustat-harbans.pdf",
+        "pdfSha256": "8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef",
+        "pdfPage": 91,
+        "printedPages": [
+          86
+        ],
+        "imagePath": "/tmp/pdfs/akal-continuation/harbans-091.png",
+        "imageSha256": "24bf7be684d54286280084fd900940a324683182dd2665aa45ef8ba41ba69b8d",
+        "imageBytes": 373371,
+        "inspectedAt": "2026-11-29T23:22:10.611Z",
+        "method": "Full-page or full-spread image displayed and visually read this R2 turn, including all visible stanza, padarth and running-arth text; no crop-only claim."
+      }
+    ],
+    "interpretation": "These are existing historical R2 inspection records. This evidence-binding task does not claim a new inspection of scans.",
+    "newScanInspectionPerformed": false,
+    "method": "Read and bound the existing R2 inspection record to the canonical references and locators; no new visual reading of scans is claimed."
+  },
+  "files": [
+    {
+      "id": "LEZ",
+      "path": "drafts/dasam/LEZ.json",
+      "beforeRawSha256": "5e35951216a2d312a01c68d4e8caa5bb1df1345313a41a4443a8efce01cef14c",
+      "afterRawSha256": "ead30ba0f2514027cc1823bf8806f8947a5792ca5ae563e235193c6fbd6fa55b",
+      "beforeNormalizedSha256": "67f994853f7ee5412f57a651291ca51ba34a880051bfbd43fce43e81f8153fcb",
+      "afterNormalizedSha256": "c76e4a01c051b8db2765202a493137d6811129599d0f2c7e8febc2b4437d14a3",
+      "beforeBytes": 189408,
+      "afterBytes": 190409,
+      "changed": true,
+      "proseBeforeSha256": "39ea1242ba53082289d61967857a67422e8b447b802607699f44af3a6607a7d5",
+      "proseAfterSha256": "39ea1242ba53082289d61967857a67422e8b447b802607699f44af3a6607a7d5",
+      "proseUnchanged": true,
+      "originalAndIdentityUnchanged": true
+    },
+    {
+      "id": "GAU",
+      "path": "drafts/dasam/GAU.json",
+      "beforeRawSha256": "38a9ef445320814a8b7ff1bc3c4918f3a2d48413317e320fbcf251fa6b0e843f",
+      "afterRawSha256": "38a9ef445320814a8b7ff1bc3c4918f3a2d48413317e320fbcf251fa6b0e843f",
+      "beforeNormalizedSha256": "bac8c5dba30fc4a416697bdd678f1995a498642dd8a20eef606f69c305e1edfe",
+      "afterNormalizedSha256": "bac8c5dba30fc4a416697bdd678f1995a498642dd8a20eef606f69c305e1edfe",
+      "beforeBytes": 127360,
+      "afterBytes": 127360,
+      "changed": false,
+      "proseBeforeSha256": "180041ee9c86022f11700ca1f8e87dbe6ca1d6fe90d288f2c5ce22c9688fd6eb",
+      "proseAfterSha256": "180041ee9c86022f11700ca1f8e87dbe6ca1d6fe90d288f2c5ce22c9688fd6eb",
+      "proseUnchanged": true,
+      "originalAndIdentityUnchanged": true
+    },
+    {
+      "id": "TKA",
+      "path": "drafts/dasam/TKA.json",
+      "beforeRawSha256": "7d67d9047d64c001fc5a397692dabeafe3fb670fb0617db0c77af0996a7d004f",
+      "afterRawSha256": "7d67d9047d64c001fc5a397692dabeafe3fb670fb0617db0c77af0996a7d004f",
+      "beforeNormalizedSha256": "13fe0d85482d7d4e2161ca955d24911a59fbf55a4cdc013777610a51bb1c5277",
+      "afterNormalizedSha256": "13fe0d85482d7d4e2161ca955d24911a59fbf55a4cdc013777610a51bb1c5277",
+      "beforeBytes": 144646,
+      "afterBytes": 144646,
+      "changed": false,
+      "proseBeforeSha256": "32d7a11fea8a18afbabc9742aa6aa4d3a517f22be03fcd3f615fcc5e8689ee8d",
+      "proseAfterSha256": "32d7a11fea8a18afbabc9742aa6aa4d3a517f22be03fcd3f615fcc5e8689ee8d",
+      "proseUnchanged": true,
+      "originalAndIdentityUnchanged": true
+    }
+  ],
+  "manuscript": {
+    "path": "review/dasam-akal-ustat-91-160.md",
+    "beforeSha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+    "afterSha256": "814d6f0c2df7cdca54efe4ffd035a52add733129739287a6e19ae8424e5938f1",
+    "beforeBytes": 348193,
+    "afterBytes": 349170,
+    "lines": 4100,
+    "exactlyOneFinalNewline": true,
+    "canonicalNormalizedHeaderUpdated": true,
+    "authoredProseUnchanged": true
+  },
+  "artifacts": [
+    {
+      "path": "review/dasam-akal-ustat-91-160-evidence-binding-validation.json",
+      "sha256": "130f0f81a09348bbf85c64951d2a1d0d6c3587966fa1cfe00ded2c4ff4bb5e28",
+      "bytes": 4623,
+      "lines": 119
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-evidence-binding-manuscript-parity.json",
+      "sha256": "d76e6a7e9677e0a22f27138cb997b3c906ed4b9fcfd0829c5fea23fa30ea5333",
+      "bytes": 3570,
+      "lines": 72
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-evidence-binding-pack.txt",
+      "sha256": "ee9c893b892cbe46f26cb852e0f7ad3e061f9d3dfe8cd3883e7a8547e397a906",
+      "bytes": 4460,
+      "lines": 48
+    }
+  ],
+  "inputs": {
+    "path": "research/dasam-akal-ustat-91-160-evidence-binding-inputs.json",
+    "sha256": "1bb0962f341b5a0fb08e55218034f022caf366d0129de887fec1ab5bb91043c9"
+  },
+  "script": {
+    "path": "research/rebind-akal-91-160-evidence.mjs",
+    "sha256": "da84d680796df994797c729fee98bc6705074d5a9899b9e3ad8c21e29da45373"
+  },
+  "historicalEvidencePreserved": [
+    {
+      "path": "research/akal-ustat-91-160-root-source-spot-check.json",
+      "sha256": "db4fd8d719e4b2054982e0c3e184f341e984437b35cf149ee80b790ef6937f03",
+      "bytes": 1878
+    },
+    {
+      "path": "research/author-akal-91-160.py",
+      "sha256": "db71d86f0dce427864d0af60026a6d0d893c8abaa21b8c20c51c30ff278255ae",
+      "bytes": 234489
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-authoring-checkpoint.json",
+      "sha256": "44f209b897678c0935717a3b18b0e6608116c3ce487680335c3ef4398df3240a",
+      "bytes": 845
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-r1-changes.json",
+      "sha256": "00be07435ce0ee630eaa7b9b974ba65d69067928cc2a6695a6ad474cbf1de7b7",
+      "bytes": 208717
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-r1-source-reinspection.json",
+      "sha256": "755abc2faeed477df07424d68aaeddc4ba5fb4bc40f60ec97091721a771e3c92",
+      "bytes": 16479
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-r2-changes.json",
+      "sha256": "3db2c8eb2888331055e346c14c1f1b006cd95ce68d062ae39b26eede670655e2",
+      "bytes": 22086
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-r2-source-reinspection.json",
+      "sha256": "12fdb25678e8240329ef481fc06be4a712c5ffec17e7fad3715c6ec8be8bd106",
+      "bytes": 10693
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-receipt.json",
+      "sha256": "c285263131b5fd0afae64f3d55b02a791d398dd34a3317b48d772df198224f23",
+      "bytes": 80501
+    },
+    {
+      "path": "research/dasam-akal-ustat-91-160-research-checkpoint.json",
+      "sha256": "889ce4e9c0c6ed3a9140bf82e0df8ea77556a7e9ac16334f1b7c6aefce3bf770",
+      "bytes": 12009
+    },
+    {
+      "path": "research/package-akal-91-160-r1.py",
+      "sha256": "f188bf23ef41e6f35a83373ebd10d3d945d177926252e46b10896138d1c603f4",
+      "bytes": 26450
+    },
+    {
+      "path": "research/package-akal-91-160-r2.py",
+      "sha256": "1d52d97bfe2fd5bc3b0d829a8503f48e43d6a765661fdf62f2f6c471b7e78e7a",
+      "bytes": 11164
+    },
+    {
+      "path": "research/record-akal-91-160.py",
+      "sha256": "1dfffc06b8316580110047c6cc806df07b1821407b7a96465855857dd917b98e",
+      "bytes": 19006
+    },
+    {
+      "path": "research/render-akal-91-160-r1.mjs",
+      "sha256": "7eeecfecf43b454097d9709aa026d81338ed315449c13b0bd0d94e28f7aaf267",
+      "bytes": 5857
+    },
+    {
+      "path": "research/render-akal-91-160-r2.mjs",
+      "sha256": "1f3429c3bb778658947ea130e447c5380db3fe31a3651c955caa8e266f5ef910",
+      "bytes": 5857
+    },
+    {
+      "path": "research/render-akal-91-160.mjs",
+      "sha256": "be17fab22a05b25900230d8aec1285d751c8a2ab1a68820db23749a93299c6c6",
+      "bytes": 5551
+    },
+    {
+      "path": "research/revise-akal-91-160-r1.py",
+      "sha256": "e1254a39d16817907c96122d93a4da4ce812c9762010e640d02d264c8d67be5a",
+      "bytes": 88013
+    },
+    {
+      "path": "research/revise-akal-91-160-r2.py",
+      "sha256": "b6161123773a5057b34a2f9001f07ad1958f7bc6d42aa7a170f2c9538f2b2ebd",
+      "bytes": 11985
+    },
+    {
+      "path": "research/validate-akal-91-160-r1.mjs",
+      "sha256": "df27bb66491ef0c6308bace64b076234ff721b8a1e0e2cec92e4eb7262ca4312",
+      "bytes": 2336
+    },
+    {
+      "path": "research/validate-akal-91-160-r2.mjs",
+      "sha256": "decd557788abd32434829c2c6c2ae43177a17211bce18a3b82ed4395b90865ea",
+      "bytes": 2336
+    },
+    {
+      "path": "research/validate-akal-91-160.mjs",
+      "sha256": "498a70535bfb99ebd56b0c128518487a50c23d41ea5528b9c82cbe357c10201f",
+      "bytes": 2310
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-findings.md",
+      "sha256": "1e909be4257eb23d7d3ef92e62c154953f581ea2deaa62cf0dac0c7c87c06154",
+      "bytes": 38568
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-focused-findings.md",
+      "sha256": "ebdc454868a904b23b49eab2bbe3291544c445be0c4b6dbb57e4f39cfb92df06",
+      "bytes": 19820
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-focused-request.txt",
+      "sha256": "ac97a39bf6265f912ca575c5a6c42e1a7138401d22c7c319ee1485c8cc630fa2",
+      "bytes": 4608
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-focused-result.json",
+      "sha256": "520126154f843d8a99bf212f0f503371544cec634b4e18b8866f9e373816715d",
+      "bytes": 22820
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-precision-findings.md",
+      "sha256": "9b3f395dab7decfea615c7168f7bb90fc9f4f5c90e5592ba331b7b7d3a4a64c6",
+      "bytes": 18842
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-precision-request.txt",
+      "sha256": "fd987f23e04d9bc1ddd2e649483228590bd3974885054d54b2ab6ff784b5a42a",
+      "bytes": 3818
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-precision-result.json",
+      "sha256": "94220a04b0e93be86971538c33c7e997da24d3984a3303de9905aaf286140ca0",
+      "bytes": 21770
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-r1-author-response.json",
+      "sha256": "5cd4fde4efa42bdfb5ae7758058b70f0c2c1fa3594df6b15bb32866f9a34e7c1",
+      "bytes": 271054
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-r1-revision-pack.txt",
+      "sha256": "c689e3b33cf14f9bd0c9d45f16ebe112c961d1f1f37dec1789fc43fd3460a708",
+      "bytes": 200065
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-r2-author-response.json",
+      "sha256": "c81f03e85e6d5003ab6c2dc609535c01d5692829fb45c90fc71e94b223287201",
+      "bytes": 41653
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-r2-historical-response-correction.md",
+      "sha256": "944a676376c192d219fbd05c307032bce3b0d40d2bd60a2febe00477a92354ee",
+      "bytes": 3745
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-r2-revision-pack.txt",
+      "sha256": "4bf41889831ef849228a4d83e08409217f3baf3e659f1340a7aecbdf2ab5edd6",
+      "bytes": 27864
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-request.txt",
+      "sha256": "fa5b501f5eded771e046151f6f3314b0d695b80ec628f383068f4ac808d54cc0",
+      "bytes": 3454
+    },
+    {
+      "path": "review/claude-akal-ustat-91-160-result.json",
+      "sha256": "3144d09496e46014fa40e178f2eeb7e33da20993268a4df0260b1f66a0df9563",
+      "bytes": 41834
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-manuscript-parity.json",
+      "sha256": "ff7979b481eaf4946017a2b1c77fd07e8a3e3c10eaea21d278870f6899105d11",
+      "bytes": 435
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r1-handoff.json",
+      "sha256": "b50b8c76e2e2240fa8a0bdc4b4f24773e04d9a56931763a26b6f463adc53b079",
+      "bytes": 2380
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r1-manuscript-parity.json",
+      "sha256": "2a9db1d7ab72277f777e1d2de66ef0f5d9a2a36d00f71740c7b64038af9f0867",
+      "bytes": 662
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r1-validation.json",
+      "sha256": "ab8ad9b92b434e1d4296e577f917a5a7f632649c3ee33c97a93400a174047a22",
+      "bytes": 4872
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r2-handoff.json",
+      "sha256": "3743314fa3594e9e06135da2c4c29cf85eee282efcad0ba021c7ae678f27dff2",
+      "bytes": 2036
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r2-manuscript-parity.json",
+      "sha256": "6e8437d17660f0e164599aa828e36c460e3e3461eef1f246a0b83921d2d3e0ef",
+      "bytes": 662
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-r2-validation.json",
+      "sha256": "78c33641541d91efc6935b9c6f8e1709cd06c8e3ed4b0681c93bd07e5f813a2d",
+      "bytes": 4872
+    },
+    {
+      "path": "review/dasam-akal-ustat-91-160-validation.json",
+      "sha256": "1f4c47fc19e44f1f586b52d3b4b9b06155dd771b5e7d71e7ef397d78f1072085",
+      "bytes": 4872
+    }
+  ],
+  "frozenSireeraag101to108": [
+    {
+      "path": "drafts/sggs/G6Z.json",
+      "sha256": "6de74460e75bc5e49a2f2854758c9299a6c96756734b49af952ceced48381a98",
+      "bytes": 43684
+    },
+    {
+      "path": "drafts/sggs/9BG.json",
+      "sha256": "132361388f12c0f99430279eefa0a98d7526d45e86d1a350a63bde2a9f8e19a6",
+      "bytes": 47682
+    },
+    {
+      "path": "drafts/sggs/3V9.json",
+      "sha256": "34af3320239a8d6e9d589487e28b9d7cfeae0438ccaa765a99914f70fb0bca1b",
+      "bytes": 47210
+    },
+    {
+      "path": "drafts/sggs/BFC.json",
+      "sha256": "40ff06981f92172be94572c16ee39ed2ae006e332c9614717e2ff84ea5a90f76",
+      "bytes": 48042
+    },
+    {
+      "path": "drafts/sggs/22S.json",
+      "sha256": "a8ee15eb1e5df66ad2e0620681c07cd0aeee1979661bfad5eedb04e7cec96f6b",
+      "bytes": 47346
+    },
+    {
+      "path": "drafts/sggs/LA0.json",
+      "sha256": "b2fccc00af9163069b17d71d76b0233a016e434a282753aaa1e44bd64b40632f",
+      "bytes": 47909
+    },
+    {
+      "path": "drafts/sggs/K4B.json",
+      "sha256": "150a87a3e0a761843709792df55f95801b4f4af194e0e7f4afbacfb65f8c09bd",
+      "bytes": 48720
+    },
+    {
+      "path": "drafts/sggs/3Q1.json",
+      "sha256": "c57ef78db5618f9637d28fe66a59cae2119227d1f380a0a7ed8bdb5f36632eea",
+      "bytes": 48153
+    },
+    {
+      "path": "research/author-sireeraag-101-108.mjs",
+      "sha256": "e7ffd2e30d0cc2e1f1cf02f129f3ff2fb6563cb5f7792c7bb3134c6294c0e34f",
+      "bytes": 21382
+    },
+    {
+      "path": "research/content-sireeraag-101-108.mjs",
+      "sha256": "2df60be34b613ebbe5a9311ebd2d01df575c6dcd70cd370ef3da510bd9215a80",
+      "bytes": 240360
+    },
+    {
+      "path": "research/sggs-sireeraag-101-108-receipt.json",
+      "sha256": "9ed95b8d56b23f2afc4acfc78d12edd64cefb32fc6f4c095134a221863489e3d",
+      "bytes": 35495
+    },
+    {
+      "path": "research/sggs-sireeraag-101-108-sources.json",
+      "sha256": "f4475fc5bec66daff5a7e3922eedca527d7aa72254400364f339b4881a48d0f9",
+      "bytes": 7455
+    },
+    {
+      "path": "review/sggs-sireeraag-101-108-manuscript-parity.json",
+      "sha256": "c1f6427bdd4750de44afce7a9130ef10e0d5f9d7636e5c0ebf01432436322e3a",
+      "bytes": 2711
+    },
+    {
+      "path": "review/sggs-sireeraag-101-108-validation.json",
+      "sha256": "37c87c5b8ba613e25314bba34f893200b9f28009ea3dd22f4a59b69482acbc28",
+      "bytes": 11000
+    },
+    {
+      "path": "review/sggs-sireeraag-101-108.md",
+      "sha256": "893a3ad450eb98d5563426a07285568254062bd6d0df54a200e656f02598ba00",
+      "bytes": 299531
+    }
+  ],
+  "verification": {
+    "strictIntake": "3/3 STRUCTURALLY_VALID_DRAFT_ONLY",
+    "changedDrafts": 1,
+    "changedFields": 4,
+    "changedSourceIdArrays": 2,
+    "changedSourceLocators": 2,
+    "authoredProseFieldsChanged": 0,
+    "originalRowsPreserved": 283,
+    "teachingNoteReflectionStrings": 684,
+    "titleStrings": 152,
+    "sourceRecords": 30,
+    "allOtherCanonicalFieldsUnchanged": true,
+    "GAUAndTKAByteIdentical": true,
+    "existingInspectionTimestampsUnchanged": true,
+    "firstR1AndR2EvidencePreserved": true,
+    "globalRegistersOrManifestsEdited": false
+  },
+  "review": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING"
+  },
+  "publicationAllowed": false,
+  "limits": [
+    "This is an evidence-binding amendment, not a new interpretation or an additional scan inspection.",
+    "The historical R2 reading time is reported from its existing record and is not backfilled as this task’s inspection time.",
+    "The actual precision review applies to the pre-amendment snapshot and its disclosed coverage. New metadata bytes have not been reviewed by Claude.",
+    "Qualified residual questions remain for the named qualified gates. No optional style or prose cycle was undertaken.",
+    "No admissions, publication, commits, global registers or manifests are changed."
+  ]
+}
