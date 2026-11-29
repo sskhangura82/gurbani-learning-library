@@ -136,4 +136,3 @@ test('Every Japji companion opens the preserved reader with explicit Contents gu
     assert.equal(companion.navigationNote, undefined);
   }
 });
-

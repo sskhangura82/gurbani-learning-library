@@ -1,0 +1,86 @@
+glp-full-granth-packaging-tests.log
+test_cache_and_script_pins_cover_final_staged_bytes (__main__.PreviewPackage.test_cache_and_script_pins_cover_final_staged_bytes) ... ok
+test_generated_receipt_and_exact_nonhtml_changes_describe_actual_bytes (__main__.PreviewPackage.test_generated_receipt_and_exact_nonhtml_changes_describe_actual_bytes) ... ok
+test_latest_links_describe_the_verified_staged_date_and_keep_today_separate (__main__.PreviewPackage.test_latest_links_describe_the_verified_staged_date_and_keep_today_separate) ... ok
+test_local_replacement_requires_an_unedited_generated_receipt (__main__.PreviewPackage.test_local_replacement_requires_an_unedited_generated_receipt) ... ok
+test_qa10_carries_the_exact_study_delta_and_keeps_its_native_appearance (__main__.PreviewPackage.test_qa10_carries_the_exact_study_delta_and_keeps_its_native_appearance) ... ok
+test_replacing_a_study_cache_asset_cannot_pass_the_count_guard (__main__.PreviewPackage.test_replacing_a_study_cache_asset_cannot_pass_the_count_guard) ... ok
+test_stale_study_catalog_pin_is_refused_before_output_replacement (__main__.PreviewPackage.test_stale_study_catalog_pin_is_refused_before_output_replacement) ... ok
+test_unsafe_output_locations_and_provisional_publication_fail_before_writes (__main__.PreviewPackage.test_unsafe_output_locations_and_provisional_publication_fail_before_writes) ... ok
+test_untracked_valid_date_cannot_be_advertised_without_being_packaged (__main__.PreviewPackage.test_untracked_valid_date_cannot_be_advertised_without_being_packaged) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.311s
+
+OK
+
+glp-full-granth-appearance-tests.log
+{
+  "status": "PASS",
+  "checks": 15,
+  "transformedExecutables": 8,
+  "classifiedPages": 383,
+  "unchangedSimran": true,
+  "nativeStudyAppearance": true,
+  "browserAutomation": false,
+  "assertions": [
+    "383 pages are classified explicitly; Simran, native study appearance and unrelated bytes pass through",
+    "Packaged shared appearance runs after CSP and before native consumers on every supported page",
+    "Six restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI",
+    "Fresh light-OS visit is dark before the body exists; initialization writes no storage",
+    "Explicit Day wins a dark OS on every family and persists to the next page",
+    "Home choice wins legacy Nitnem; a standalone legacy choice is honored without modifying it",
+    "Malformed/blocked storage remains usable; controls write only the canonical preference",
+    "Cross-tab changes, removals and explicit system preference update without writes",
+    "Both native home buttons synchronize; preview disclosure and hash navigation still work",
+    "Nitnem family native controls delegate once and preserve its header measurement",
+    "Japji rendering and native setting use the global choice without saving learning",
+    "Sukhmani mode/size repaints cannot revert theme; native choice does not save a record",
+    "Source reader source and shipped bundle carry the identical functional adapter",
+    "Pauri 2 keeps halo and topic meanings; appearance/system controls share the preference",
+    "New palette and small breathing instruction text meet normal-text contrast"
+  ]
+}
+
+glp-full-granth-hukamnama-preview-tests.log
+PASS latest is the greatest fully verified date, honestly labelled in Amritsar
+PASS historical latest stays explicitly historical while today has no record
+PASS future staging fails closed across Amritsar midnight, with no older fallback
+PASS tampered newer signature refuses the whole result instead of choosing an older record
+PASS a signed event renamed to another date is refused
+PASS source-byte tampering refuses a valid signed event
+PASS even a resealed source requires the complete continuation and witnesses
+PASS missing source and orphan source are refused
+PASS invalid calendar dates and ambiguous alternate filenames are refused
+PASS symlinked event, source and directories cannot supply a staged record
+PASS empty sets are explicit and do not synthesize today's reading
+PASS verification has no network access and captures its clock once
+PASS CLI emits only pinned-key JSON and offers no date or key bypass
+Preview latest Hukamnama: 13 passed, 0 failed.
+
+glp-full-granth-youtube-preview-tests.log
+✔ configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA7) (40.264935ms)
+✔ configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA6) (27.94443ms)
+✔ absent, whitespace, script-like, too-short, and oversized keys fail without writes or log exposure (92.706452ms)
+✔ CLI succeeds without exposing the key or artifact bytes (64.502298ms)
+✔ refuses source checkout, staging inside any repository, and ambiguous paths (13.988129ms)
+✔ refuses symlinked staging, linked files, and hard links (10.778009ms)
+✔ rejects wrong host before touching the artifact (11.957107ms)
+✔ rejects provisional input before touching the artifact (9.802048ms)
+✔ rejects receipt traversal before touching the artifact (9.822349ms)
+✔ rejects extra unreceipted file before touching the artifact (15.143271ms)
+✔ rejects tampered source bytes before touching the artifact (9.623158ms)
+✔ rejects stale cache fingerprint before touching the artifact (11.565878ms)
+✔ rejects missing directory-style listen cache alias before touching the artifact (9.184156ms)
+✔ rejects stale listen SRI before touching the artifact (9.658102ms)
+✔ rejects missing empty compiled slot before touching the artifact (12.533506ms)
+✔ rejects duplicate empty compiled slot before touching the artifact (11.400313ms)
+✔ rejects unrecognized guide sentence before touching the artifact (13.72947ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 381.730495

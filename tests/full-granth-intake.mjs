@@ -80,6 +80,14 @@ test('Own declarations cannot promote review, release or copied-commentary right
   }
 });
 
+test('Damaged Unicode in authored prose is rejected without changing the original text', async () => {
+  const draft = await synthetic();
+  const original = structuredClone(draft.original);
+  draft.sections[0].simple[0].text.pa += ' ਸ\ufffd਼ਾਹ';
+  await assert.rejects(() => validateDraft(draft), /INTAKE_BILINGUAL_PROSE/);
+  assert.deepEqual(draft.original, original);
+});
+
 test('Sections cannot omit, duplicate or borrow source rows and word notes use exact written terms', async () => {
   for (const mutate of [
     d => { d.sections.push(structuredClone(d.sections[0])); d.sections[1].id = 'duplicate-ownership'; },

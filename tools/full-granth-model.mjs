@@ -38,4 +38,3 @@ export function depthState(status = 'MISSING') {
   return Object.fromEntries(LANGUAGES.map(language => [language,
     Object.fromEntries(LEVELS.map(level => [level, status]))]));
 }
-

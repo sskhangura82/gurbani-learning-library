@@ -22,6 +22,8 @@ const out=path.join(root,'evidence/library-script-integrity/offline',stamp);
 const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const additions=[
  ...PSYCHOLOGY_ASSETS.map(name=>'./'+name),
+ './collections/learning/index.html','./collections/learning/learning.js',
+ './collections/learning/learning.css','./collections/learning/catalog.json',
  './library/app.bundle.mjs','./articles/app.bundle.mjs',
  './library/complete-passages.json','./library/passage-contracts.mjs','./library/passages.mjs',
  './library/passage-ui.mjs','./library/search.mjs','./library/kinds.mjs',

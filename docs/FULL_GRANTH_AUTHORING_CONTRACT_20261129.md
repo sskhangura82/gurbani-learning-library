@@ -59,9 +59,9 @@ sources, sections, wordNotes, reflection, review, rights
 - `status`: `AI_ASSISTED_DRAFT`; `publicationAllowed`: `false`.
 - `title`: substantive `en` and `pa` text.
 - `author`: the actual author's `name`, with `method: ORIGINAL_SOURCE_GROUNDED_EXPLANATION`.
-- `sources`: unique records with `id`, `kind`, `label`, `url`, `locator`, `inspection`, and `inspectedAt`. The template supplies the original-edition record. Add actually consulted commentary, historical research, or lexical references with precise locators and genuine inspection times. Author declarations are not independent proof that a source was read.
+- `sources`: unique records with `id`, `kind`, `label`, `url`, `locator`, `inspection`, and `inspectedAt`. Keep the template's original-edition record, including `inspection: PINNED_ORIGINAL_VERIFIED` and `inspectedAt: null`. Additional sources use kind `COMMENTARY`, `HISTORICAL_RESEARCH`, or `LEXICON`, with `inspection: AUTHOR_REPORTS_INSPECTED`. Their genuine inspection times must use the full UTC form `YYYY-MM-DDTHH:mm:ss.sssZ`. Identify mediated translations in `label` and precise page/section locations in `locator`; do not invent new enum values. Author declarations are not independent proof that a source was read.
 - `sections`: ordered subdivisions covering every source row exactly once. Each section has `id`, bilingual `title`, ordered `lineIds`, and `simple`, `detailed`, and `deep` paragraph arrays. Every paragraph contains bilingual `text`, ordered `lineIds`, and `sourceIds`. Each depth accounts for every row in its section; every paragraph references the original, and Detailed and Deep Study reference consulted scholarship. The three depth bodies must differ.
-- `wordNotes`: optional exact words or phrases occurring in their named original `lineId`, bilingual `meaning`, and resolving `sourceIds`. A substring anchor establishes textual location, not semantic accuracy.
+- `wordNotes`: optional records with exactly `lineId`, `term`, bilingual `meaning`, and resolving `sourceIds`. The `term` is an exact word or phrase occurring in the named original row. A substring anchor establishes textual location, not semantic accuracy.
 - `reflection`: substantive `en` and `pa` prose, separate from scripture.
 - `review`: `independentEditorial`, `qualifiedGurbani`, and `qualifiedPunjabi` are all `PENDING` on first intake. The author cannot self-approve.
 - `rights`: `kind: ORIGINAL_EXPLANATION`, `copiedModernCommentary: false`. This declaration still needs editorial verification.
@@ -74,6 +74,8 @@ node tools/full-granth-lesson-intake.mjs validate /absolute/completed-draft.json
 ```
 
 The template command refuses to overwrite a file. Its empty fields are explicitly unfinished and must fail validation; it is never a published lesson or a completed batch. Supply the original researched teaching before validating.
+
+If the authoring environment cannot establish a genuine inspection timestamp, preserve the raw submission and state that limitation. An editor may re-open the source and record the actual later inspection in a separately attributed amendment. Never backfill a guessed author inspection time. Keep every rejected raw draft unchanged, record who made each correction, and reject damaged Unicode replacement characters in explanatory prose. The KKH evidence directory demonstrates this process without treating a structural pass as publication approval.
 
 A passing result is `STRUCTURALLY_VALID_DRAFT_ONLY`, with review pending and publication disallowed. The command does not import the record, change the catalog, publish the site, or mark any lesson reviewed. Do not submit copied modern translations, fabricated inspection records, executable markup, replacement source bytes, or publication instructions.
 

@@ -25,6 +25,7 @@ jobs:
         run: |
           node tools/build-full-granth-curriculum.mjs --check
           node --test tests/full-granth-curriculum.mjs tests/full-granth-intake.mjs tests/full-granth-ui.mjs
+          node tools/full-granth-lesson-intake.mjs validate evidence/full-granth/authoring/KKH/candidate.json
       - name: Preserve prior application and checked offline assets
         run: |
           node --test tests/integration-preservation.mjs tests/psychology-room.mjs

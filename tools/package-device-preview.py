@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA9 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA10 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
@@ -33,10 +33,11 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "3c7191649319d727cf6266533ad0b4cf56700a70"
-BRANCH = "preview/qa9-psychology-depth-20261128"
-PACKAGE_MARKER = "glp001-qa9-static-runtime-v1"
+PREDECESSOR = "afd924ae4399b1f11abcf0af33be1669f1f1862c"
+BRANCH = "preview/qa10-full-granth-20261129"
+PACKAGE_MARKER = "glp001-qa10-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR88_psychology_depth": "a3d9309997f456d23f9c07df78fa72987294acbe",
     "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
     "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
@@ -78,6 +79,11 @@ CSP_APPEARANCE_ONLY_PAGES = {
 QA_ASSETS = {"./" + name for name in ENTRANCES} | {
     "./qa-banner.css", "./qa-build.json", "./qa-home.css", "./qa-home.js",
     "./qa-appearance.css", "./qa-appearance.js"}
+FULL_GRANTH_ASSETS = {
+    "./collections/learning/index.html", "./collections/learning/learning.js",
+    "./collections/learning/learning.css", "./collections/learning/catalog.json",
+}
+NATIVE_SESSION_APPEARANCE_PAGES = ["collections/learning/index.html"]
 EXPECTED_RE = re.compile(r"const EXPECTED=(\{[^\n]+\});")
 VERSION_RE = re.compile(r'const VERSION="[^"]+";')
 
@@ -129,7 +135,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
         require(replace_generated, "Nonempty local preview requires --replace-generated.")
         receipt = json.loads((output / "qa-verification.json").read_text())
         require(receipt.get("packageMarker") == PACKAGE_MARKER and receipt.get("localPreviewOnly") is True,
-                "Refusing to replace a folder not created by this local QA9 packager.")
+                "Refusing to replace a folder not created by this local QA10 packager.")
         require(receipt["publishedFilesSha256"] == file_map(output),
                 "Local preview was edited after packaging; preserve those edits first.")
         return
@@ -146,7 +152,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA9 packager.")
+            "Refusing to replace files not created by this QA10 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -292,7 +298,7 @@ def overlay_html(text: str, relative: str, appearance: object, latest: dict,
         additions += '<meta name="robots" content="noindex,nofollow">\n'
     text = text[:head.start()] + additions + text[head.start():]
     text, count = re.subn(r"(<title\b[^>]*>)(.*?)(</title>)",
-                         lambda m: m[1] + ("" if "Preview 8" in m[2] else "Preview 8 · ") + m[2] + m[3],
+                         lambda m: m[1] + ("" if "Preview 10" in m[2] else "Preview 10 · ") + m[2] + m[3],
                          text, count=1, flags=re.I | re.S)
     require(count == 1, f"Missing HTML title: {relative}")
     body = re.search(r"<body\b[^>]*>", text, re.I)
@@ -376,9 +382,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa9-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa10-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa9-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa10-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -390,6 +396,19 @@ def main() -> None:
             destination.write_bytes(data)
         require(len(list((stage / "collections/source-data").rglob("*.json"))) == 157,
                 "The two source manifests and all 155 original-text chunks are required.")
+        require(len(list(stage.rglob("*.html"))) == 380,
+                "Expected the 379 inherited HTML pages and the full-collection study page.")
+        catalog_bytes = (stage / "collections/learning/catalog.json").read_bytes()
+        study_page = (stage / "collections/learning/index.html").read_text()
+        catalog_pin = re.search(r'\bdata-catalog-sha256="([a-f0-9]{64})"', study_page)
+        catalog_size = re.search(r'\bdata-catalog-bytes="([0-9]+)"', study_page)
+        require(catalog_pin is not None and catalog_size is not None
+                and catalog_pin[1] == sha(catalog_bytes) and int(catalog_size[1]) == len(catalog_bytes),
+                "The study catalog must match the source page's exact digest and byte bound.")
+        full_granth_catalog = json.loads(catalog_bytes)
+        require(full_granth_catalog.get("schema") == "glp.full-granth-curriculum.v1"
+                and full_granth_catalog.get("status") == "INCOMPLETE_TEACHING",
+                "The full-collection study catalog must retain its incomplete teaching status.")
         require((stage / "private-library/collection.enc.json").stat().st_size == 6953017,
                 "The verified encrypted collection asset changed; inspect before publication.")
         require(re.search(r"export\s+const\s+YOUTUBE_DATA_API_KEY\s*=\s*(['\"])\1\s*;",
@@ -417,6 +436,8 @@ def main() -> None:
         # A fresh path can load through an older cache-first worker. The existing
         # update control offers safe activation without deleting saved learning.
         entrance_text = guide.read_text()
+        require(entrance_text.count("Preview 8") == 2, "The inherited entrance version labels changed.")
+        entrance_text = entrance_text.replace("Preview 8", "Preview 10")
         for marker, replacement in {
             "<!--GLP_LATEST_HUKAMNAMA-->": latest_home_card(latest),
             "<!--GLP_LATEST_INLINE-->": (escape(latest["displayLabel"]) if latest["latest"] else "not yet available"),
@@ -456,7 +477,9 @@ def main() -> None:
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(len(expected_source) == 492, "Expected the 139 inherited and 353 Psychology Room offline additions.")
+        require(len(expected_source) == 496, "Expected the 492 inherited offline assets and four full-collection study assets.")
+        require(FULL_GRANTH_ASSETS.issubset(expected_source),
+                "All four full-collection study assets must be in the verified source shell.")
         psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
         require(psychology_catalog["lessonCount"] == 158 and len(psychology_catalog["pages"]) == 352,
                 "The complete bilingual Psychology Room is required.")
@@ -465,7 +488,7 @@ def main() -> None:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa9-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa10-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -477,6 +500,7 @@ def main() -> None:
             "guideAliases": ["welcome.html", "preview.html"],
             "previewEntrance": "quiet-home", "newVisitorAppearance": "amrit",
             "previewAppearanceShared": True, "sharedAppearanceKey": "glp001.home.theme",
+            "nativeSessionAppearancePages": NATIVE_SESSION_APPEARANCE_PAGES,
             "presentationAdapterBaseline": appearance.APPEARANCE_BASELINE,
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
@@ -484,12 +508,14 @@ def main() -> None:
             "psychologyRoomIncluded": True, "psychologyNewLessons": 158, "psychologyAddedLessons": 97, "psychologyStudyPaths": 6,
             "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 352,
             "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
+            "fullGranthStudyIncluded": True, "fullGranthTeachingStatus": full_granth_catalog["status"],
+            "fullGranthCoverage": full_granth_catalog["summary"],
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
             "latestVerifiedHukamnama": latest["latest"],
             "automaticDailyPublisherEnabled": False, "physicalIphoneAcceptance": "NOT_RECORDED",
             "physicalIpadAcceptance": "NOT_RECORDED", "familySiteRelease": False,
-            "previewAuthorization": "Founder requested the complete Psychology Room, preserving the current visible collection entrances, shared appearance and latest verified Hukamnama in the isolated phone/iPad preview, 28 November 2026.",
+            "previewAuthorization": "Founder requested completing SGGS and Dasam teaching at three levels, 29 November 2026. This prepares the study catalog for the existing isolated phone/iPad preview; it neither publishes nor merges. Original collections and earlier teaching are preserved, and incomplete teaching remains explicit.",
         }
         write_json(stage / "qa-build.json", build)
         expected = {}
@@ -505,6 +531,8 @@ def main() -> None:
                 "QA packaging changed service-worker behavior.")
         (stage / "sw.js").write_text(worker)
         report = validate_html(stage)
+        require(report["htmlPages"] == 383 and len(expected) == 505,
+                "Expected 383 packaged HTML pages and 505 final offline assets.")
         nonhtml = [name for name in names if not name.endswith(".html") and name not in {"manifest.webmanifest", "sw.js"}]
         immutable = [name for name in nonhtml if name not in appearance.TRANSFORMED_FILES]
         require(all(sha((stage / name).read_bytes()) == source_hashes[name] for name in immutable),
@@ -516,7 +544,7 @@ def main() -> None:
         require(all(sha((source / name).read_bytes()) == digest for name, digest in packaging_inputs.items()),
                 "Preview tools changed while packaging; rerun against a stable snapshot.")
         (stage / "README.md").write_text(
-            "# GLP-001 — Integrated phone and iPad preview 8\n\n"
+            "# GLP-001 — Integrated phone and iPad preview 10\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
             "Open " + QA_URL + "start.html for the quiet entrance and visible collection cards. "
             "The previous welcome.html and preview.html links remain aliases. If an update is offered, "
@@ -530,6 +558,10 @@ def main() -> None:
             "pins their final bytes and records each source/output digest. HTML receives QA labels, "
             "noindex metadata, appearance controls and a verified dated Hukamnama link. "
             "The manifest retains its identity with Test PWA names; cache fingerprints are regenerated.\n\n"
+            "The full-collection study catalog preserves its own native Day/Night control for this version. "
+            "That appearance lasts for the current page session and writes no personal storage. "
+            "Existing shared-appearance pages retain their prior behavior. The catalog reports actual "
+            "three-level availability; a companion link is not a completed new lesson.\n\n"
             "This baseline artifact has no YouTube API key. The source-owned configure-youtube.mjs "
             "helper and inactive workflow template prepare a separately verified deployment overlay. "
             "Any configured artifact must retain its baseline receipt digest and inventory inside "
@@ -547,6 +579,7 @@ def main() -> None:
             "sourceRuntimeFilesSha256": source_hashes, "sourceRuntimeDigest": build["sourceRuntimeDigest"],
             "immutableRuntimeCount": len(immutable), "immutableRuntimeSha256Match": True,
             "presentationTransformations": presentation_transformations,
+            "nativeSessionAppearancePages": NATIVE_SESSION_APPEARANCE_PAGES,
             "nonHtmlRuntimeMatchesExactDeclaredOverlay": True,
             "packagingInputsSha256": packaging_inputs,
             "htmlAdaptations": html_adaptations, "workerLogicUnchangedFromIntegratedSource": True,

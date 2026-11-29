@@ -26,6 +26,9 @@ PAGE_FAMILIES = {
     "collections/sggs/index.html": "source",
     "collections/dasam/read.html": "source",
     "collections/dasam/index.html": "collections",
+    # The new study page owns a session-only dark/light control. Its source
+    # script and CSS remain unchanged; do not force a shared day/amrit value.
+    "collections/learning/index.html": None,
     "psychology/index.html": "collections",
     "psychology/attention.html": "collections",
     "psychology/emotion-regulation.html": "collections",
@@ -54,7 +57,7 @@ NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
 
 
 def appearance_page(relative: str) -> str | None:
-    """Return the reviewed CSS family, or None for unchanged Simran."""
+    """Return the reviewed CSS family, or None for a preserved native appearance."""
     if relative not in PAGE_FAMILIES:
         raise ValueError("Unreviewed appearance page: " + relative)
     return PAGE_FAMILIES[relative]

@@ -12,7 +12,7 @@ let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,501);assert.equal(receipt.validation.htmlPages,382);
+assert.equal(receipt.cacheAssetCount,505);assert.equal(receipt.validation.htmlPages,383);
 const out=path.join(source,'evidence/psychology-depth/preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};

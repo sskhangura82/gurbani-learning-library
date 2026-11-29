@@ -17,7 +17,7 @@ function object(value, fields, code = 'INTAKE_SCHEMA') {
 }
 function prose(value, code = 'INTAKE_TEXT', min = 1, max = 12000) {
   need(typeof value === 'string' && value.trim().length >= min && value.length <= max, code);
-  need(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u202a-\u202e\u2066-\u2069]/u.test(value), code);
+  need(!/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f\u202a-\u202e\u2066-\u2069\ufffd]/u.test(value), code);
   for (const char of value) need(char.codePointAt(0) < 0xd800 || char.codePointAt(0) > 0xdfff, code);
   need(!/^(?:TODO|TBD|PENDING|MISSING|INSERT(?: HERE)?|PLACEHOLDER|\.\.\.)$/i.test(value.trim()), code);
 }

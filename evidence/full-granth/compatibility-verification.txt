@@ -1,0 +1,138 @@
+Compatibility verification for PR90
+The initial combined contracts run lacked two frozen historical Git objects. Both exact objects were fetched and the two affected tests passed on targeted rerun. No historical expectation was changed. The logs below preserve that sequence. Full browser upgrade acceptance is left to CI.
+
+glp-pr90-ci-contracts.tap
+
+fatal: bad object b68e080043bb0b4e5cb3d17977e65c8cd62c15b3
+✖ Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input (13.085247ms)
+✔ The current public Knowledge amendment has exactly its declared before/after bytes (25.253637ms)
+✔ Continuation navigation has exact before/after bytes independently of loader pins (9918.137241ms)
+✔ Named-edition reader navigation has exact bytes and preserves earlier review scopes (4170.445282ms)
+✔ Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition (3064.857618ms)
+✔ Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes (55538.667295ms)
+fatal: path 'hukamnama/core.mjs' exists on disk, but not in 'fb49ef41bd890db879d7f93a861585915ef81622'
+✖ Reader loader contract and reviewed original module closures remain exact (39480.603092ms)
+✔ The 28 prior application pages, 351 room pages and one full-granth study page carry exactly 417 script pins (517.017455ms)
+✔ Generated modules reproduce exactly and contain no executable import or export-from edges (1288.548118ms)
+✔ Ordinary check mode writes neither bundles nor HTML (1361.900917ms)
+✔ Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts (76.254253ms)
+✔ The practice sources and Gurmat study pages remain script-free under attempted loader injection (7.151575ms)
+✔ Bundling rejects unexpected dependencies and unresolved dynamic executable loading (16.728828ms)
+✔ Extra HTML and stale source cannot silently pass default checks (2019.004834ms)
+✔ A pinned bundle cannot retain secondary imports or recover an inline execution path (64.57416ms)
+✔ Committed private pack has only a valid encrypted envelope (1934.603743ms)
+✔ Offline regeneration refuses private entries inherited from any earlier inventory (242.031127ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 15
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 112492.021187
+
+✖ failing tests:
+
+test at tests/library-script-integrity-inputs.mjs:51:1
+✖ Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input (13.085247ms)
+  Error: Command failed: git diff --name-status a3476ac4b9be90dde350fb35dd13ce0b672c120d b68e080043bb0b4e5cb3d17977e65c8cd62c15b3
+  fatal: bad object b68e080043bb0b4e5cb3d17977e65c8cd62c15b3
+
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:943:11)
+      at execFileSync (node:child_process:979:15)
+      at git (file:///workspace/scratch/ee5d5191b8ba/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:20:22)
+      at TestContext.<anonymous> (file:///workspace/scratch/ee5d5191b8ba/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:56:14)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    status: 128,
+    signal: null,
+    output: [ null, <Buffer >, <Buffer 66 61 74 61 6c 3a 20 62 61 64 20 6f 62 6a 65 63 74 20 62 36 38 65 30 38 30 30 34 33 62 62 30 62 34 65 35 63 62 33 64 31 37 39 37 37 65 36 35 63 38 63 ... 9 more bytes> ],
+    pid: 53,
+    stdout: <Buffer >,
+    stderr: <Buffer 66 61 74 61 6c 3a 20 62 61 64 20 6f 62 6a 65 63 74 20 62 36 38 65 30 38 30 30 34 33 62 62 30 62 34 65 35 63 62 33 64 31 37 39 37 37 65 36 35 63 38 63 ... 9 more bytes>
+  }
+
+test at tests/library-script-integrity-inputs.mjs:154:1
+✖ Reader loader contract and reviewed original module closures remain exact (39480.603092ms)
+  Error: Command failed: git show fb49ef41bd890db879d7f93a861585915ef81622:hukamnama/core.mjs
+  fatal: path 'hukamnama/core.mjs' exists on disk, but not in 'fb49ef41bd890db879d7f93a861585915ef81622'
+
+      at genericNodeError (node:internal/errors:986:15)
+      at wrappedFn (node:internal/errors:540:14)
+      at checkExecSyncError (node:child_process:943:11)
+      at execFileSync (node:child_process:979:15)
+      at git (file:///workspace/scratch/ee5d5191b8ba/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:20:22)
+      at TestContext.<anonymous> (file:///workspace/scratch/ee5d5191b8ba/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:167:37)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    status: 128,
+    signal: null,
+    output: [ null, <Buffer >, <Buffer 66 61 74 61 6c 3a 20 70 61 74 68 20 27 68 75 6b 61 6d 6e 61 6d 61 2f 63 6f 72 65 2e 6d 6a 73 27 20 65 78 69 73 74 73 20 6f 6e 20 64 69 73 6b 2c 20 62 ... 53 more bytes> ],
+    pid: 2321,
+    stdout: <Buffer >,
+    stderr: <Buffer 66 61 74 61 6c 3a 20 70 61 74 68 20 27 68 75 6b 61 6d 6e 61 6d 61 2f 63 6f 72 65 2e 6d 6a 73 27 20 65 78 69 73 74 73 20 6f 6e 20 64 69 73 6b 2c 20 62 ... 53 more bytes>
+  }
+
+
+
+glp-pr90-ci-knowledge.tap
+
+✔ Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input (586.669445ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 725.779015
+
+
+
+glp-pr90-ci-reader-contract.tap
+
+✔ Reader loader contract and reviewed original module closures remain exact (37733.171424ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37879.71371
+
+
+
+glp-pr90-ci-preservation.tap
+
+✔ Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory (2950.27653ms)
+✔ All 1,307 historical evidence artifacts retain their exact parent bytes (601.277477ms)
+✔ Each historical branch view is exact and available only after checking the actual combined application (7668.199568ms)
+✔ Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections (17466.943379ms)
+✔ Inventories reject a removed old asset and an undeclared new application file (1770.259791ms)
+✔ Homepage, offline builder and script policy admit only their exact mechanical merges (2013.160003ms)
+✔ Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release (2154.117573ms)
+✔ Historical records and provider configuration are preserved rather than silently resealed or enabled (9121.912622ms)
+✔ Historical negative-test fixtures cannot suppress verification of actual combined bytes (2206.941189ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 46281.6105
+
+
+
+glp-pr90-ci-worker.log
+
+{"total":9,"status":"PASS"}
+
+
+
+glp-pr90-ci-offline-inventory.log
+
+{"status":"PASS","expectedAssets":496,"check":"Offline browser test exact candidate inventory preflight; no browser launched"}

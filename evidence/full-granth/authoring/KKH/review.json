@@ -1,0 +1,91 @@
+{
+  "schema": "glp.full-granth-editorial-attempt.v1",
+  "recordedAt": "2026-11-29T14:10:13.000Z",
+  "status": "AMENDED_DRAFT_HELD_FOR_REVIEW",
+  "runtimeAdmitted": false,
+  "publicationAllowed": false,
+  "identity": {
+    "collectionId": "dasam",
+    "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+    "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+    "unitId": "KKH",
+    "unitSha256": "8b27e6d5c13e2d2ed0b7d7fef49c741a29d3b3943d0baad0aad865d1fd763850"
+  },
+  "files": {
+    "claude-response.md": "c8c81b7a4311d192d4992ded0c6525d49353d4d5a2b137e912155212ed2e1461",
+    "submitted.json": "cdea8b556d389b2b1db70ccf3df5914c36a50a6cddb79f2c3e3e2fd5b2cd62f8",
+    "candidate.json": "92118e6e8642e56b2ea2e6ddadee8cd3f476ecbfaf141d5974c4314cadb982e3",
+    "validation.json": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308"
+  },
+  "authorExecution": {
+    "author": "Claude CLI",
+    "version": "2.1.266",
+    "scope": "One Dasam source group, KKH, including opening headings and Chhand 1",
+    "result": "success",
+    "durationMs": 546596,
+    "turns": 8,
+    "sessionPersisted": false,
+    "toolsAllowed": [
+      "Read",
+      "WebFetch"
+    ],
+    "finished": true,
+    "remainingBatchJobsLaunched": false
+  },
+  "rawSubmission": {
+    "status": "REJECTED_BY_STRICT_INTAKE",
+    "firstFailure": "INTAKE_ORIGINAL_REFERENCE",
+    "otherStructuralCorrections": [
+      "Restored original source inspectedAt to null.",
+      "Mapped the mediated commentary to the existing COMMENTARY kind and preserved its mediation label.",
+      "Used the documented inspection enum with actual ChatGPT reinspection timestamps; no precise Claude inspection time was invented.",
+      "Changed wordNotes.word to the required term property."
+    ],
+    "originalSourceUnchanged": true
+  },
+  "editorialAmendments": {
+    "actor": "ChatGPT engineering and independent editorial review lane",
+    "reasons": [
+      "The raw experiential gloss lacked support in the only commentary it had inspected. The amendment separately attributes self-existence to the mediated Vir Singh presentation, self-luminosity to Neki’s translation and experiential illumination to Neki’s p.101 discussion; it does not declare the experiential reading invalid.",
+      "Corrected the plural rulers-as-speakers reading of ਤ੍ਰਿਭਵਣ ਮਹੀਪ to the Divine Lord; named source locators support that distinction.",
+      "Removed the inference that passive verb forms make praise merely reported, doubtful or insecure.",
+      "Repaired the Punjabi U+FFFD corruption and added an intake regression check for damaged authored prose.",
+      "Removed the unsupported grammatical transformation/intentional wordplay claim for ਬਰਨ and ਬਰਨਤ.",
+      "Made the different ਸੁਮਤਿ presentations explicit rather than silently merging the two commentators.",
+      "Removed unsupported etymology, source-row-count-as-prosody reasoning, and an unrelated general authorship discussion.",
+      "After peer reread, made the denied marks explicit in the ਨਹਿਨ ਜਿਹ word note and Punjabi Detailed paragraph."
+    ],
+    "sourceInspections": [
+      {
+        "sourceId": "virsingh-aaeenaa",
+        "actor": "ChatGPT",
+        "inspectedAt": "2026-11-29T14:06:03.000Z",
+        "locator": "Context: First Chhand, opening headings and Chhand 1 commentary; rechecked by ChatGPT during editorial amendment. Claude's earlier inspection is recorded separately in the immutable response."
+      },
+      {
+        "sourceId": "neki-jaap",
+        "actor": "ChatGPT",
+        "inspectedAt": "2026-11-29T14:07:17.000Z",
+        "locator": "Printed pp. 22–24 (PDF indices 16–18), opening and Chhand 1; printed pp. 101–102 (PDF indices 95–96), discussion and footnotes 1 and 10. English text inspected; extracted Gurmukhi is not used as an original-text authority."
+      }
+    ],
+    "rawSourceLimitationPreserved": "The immutable Claude response correctly reports that it could not inspect the Neki PDF. ChatGPT added that source during amendment, using the English text only; no extracted PDF Gurmukhi was substituted."
+  },
+  "independentModelPeerCheck": {
+    "scope": "Source original, named-source fidelity and bounded bilingual reread; not qualified approval",
+    "reviewedCandidateFileSha256": "42bec920d952f4a98801f2b1a053cbbcefbbe6c4068a6351fcdf167ef0b8bdbc",
+    "finding": "One inherited ambiguous ਨਹਿਨ ਜਿਹ gloss remained; root corrected the exact three affected fields after the reread. No other concrete new meaning or bilingual inconsistency was identified.",
+    "finalCandidateFileSha256": "92118e6e8642e56b2ea2e6ddadee8cd3f476ecbfaf141d5974c4314cadb982e3"
+  },
+  "review": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING"
+  },
+  "limits": [
+    "All formal review fields remain PENDING. A model peer check is not qualified Gurbani or Punjabi approval.",
+    "This evidence-only draft is not in the runtime catalog and does not reduce the 11017 missing native groups.",
+    "The 682-batch inventory is not a running or scheduled queue. Only the bounded KKH authoring attempt described here was executed.",
+    "The primary Punjabi Vir Singh volume was not inspected; the mediated English source is labeled as such."
+  ]
+}
