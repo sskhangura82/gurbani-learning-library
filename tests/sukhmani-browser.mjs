@@ -11,7 +11,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
-const evidence=path.join(root,'evidence/mind-integration/sukhmani'),shots=path.join(evidence,'screenshots','sukhmani');
+const evidence=path.join(root,'evidence/mind-courses/regression/sukhmani'),shots=path.join(evidence,'screenshots','sukhmani');
 const KEY='glp001.sukhmani.v1',JAPJI='glp001.continuous.v2',PREFIX='/gurbani-learning-library/';
 const sentinel='SYNTHETIC JAPJI SENTINEL — DO NOT CHANGE';
 const report={startedAt:new Date().toISOString(),engine:'chromium',browserVersion:null,fixture:'Ephemeral localhost server under /gurbani-learning-library/, fresh nonpersistent browser contexts',checks:[],screenshots:[],setupDiagnostics:[],runtimeErrors:[],limitations:['No physical iPhone, Safari Home Screen, VoiceOver or actual airplane-mode acceptance.','Hidden-page guide behavior uses an explicitly simulated document.hidden signal.','Offline service worker is explicitly registered by this test at trusted localhost; production pwa.js registers automatically on HTTPS.']};
@@ -88,7 +88,7 @@ async function fresh(viewport,{serviceWorkers='block',initial=null}={}){
   throw error;
  }
 }
-async function screenshot(page,name){await page.screenshot({path:path.join(shots,name+'.png'),fullPage:false});report.screenshots.push('evidence/mind-integration/sukhmani/screenshots/sukhmani/'+name+'.png');}
+async function screenshot(page,name){await page.screenshot({path:path.join(shots,name+'.png'),fullPage:false});report.screenshots.push('evidence/mind-courses/regression/sukhmani/screenshots/sukhmani/'+name+'.png');}
 async function closeDialog(page){if(await page.locator('#sk-dialog').evaluate(d=>d.open)){await page.locator('#sk-dialog-close').click();await page.waitForFunction(()=>!document.getElementById('sk-dialog').open);}}
 async function tools(page){await closeDialog(page);await page.locator('#sk-tools').click();await page.locator('#sk-theme').waitFor();}
 async function openLine(page,id){await closeDialog(page);await page.locator(lineSelector(id)+' p.tuk').click();await page.locator('#sk-save-reflection').waitFor();}

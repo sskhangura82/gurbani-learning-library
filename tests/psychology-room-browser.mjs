@@ -6,7 +6,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/mind-integration/psychology/browser');await fs.mkdir(out,{recursive:true});
+const out=path.join(root,'evidence/mind-courses/regression/psychology/browser');await fs.mkdir(out,{recursive:true});
 const prefix='/psychology-review/';
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
 const server=http.createServer(async(req,res)=>{
@@ -92,7 +92,9 @@ try{
  });
  await check('Complete study paths expose AA principles, all book chapter topics and sequential bilingual reading',async()=>{
   await page.goto(base+'psychology/index.html');await page.getByRole('link',{name:'Start with AA',exact:true}).click();
-  assert.ok(page.url().includes('path-aa.html'));
+  assert.ok(page.url().includes('courses/aa-core-course.html'));
+  assert.equal(await page.locator('.module-list li').count(),26);
+  await page.goto(base+'psychology/path-aa.html');
   assert.equal(await page.locator('.path-group [data-search-row]').count(),65);
   for(const [group,prefix,count] of [['steps','aa-',12],['traditions','aa-tradition-',12],['concepts','aa-concept-',12],['big-book','aa-bigbook-',12]])assert.equal(await page.locator('#'+group+' a[href*="'+prefix+'"]').count(),count);
   await page.goto(base+'psychology/path-body-keeps-score.html');assert.equal(await page.locator('.path-group [data-search-row]').count(),21);
@@ -130,4 +132,4 @@ try{
  });await nojs.close();
  report.status='PASS';
 }catch(error){report.status='FAIL';report.error=error.stack;throw error;}
-finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/mind-integration/psychology/browser/report.json'}));}
+finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/mind-courses/regression/psychology/browser/report.json'}));}

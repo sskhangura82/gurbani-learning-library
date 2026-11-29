@@ -142,7 +142,7 @@ test('Punjabi depth guards require substantial bodies in every block and distinc
 });
 
 test('All generated pages reproduce byte-for-byte and all local links and fragments resolve',async()=>{
- const result=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,384);
+ const result=JSON.parse(execFileSync('python3',['-B','tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,384);
  const targets=new Map();
  for(const page of PSYCHOLOGY_HTML)targets.set(page,await read(page));
  for(const [page,text] of targets){
@@ -188,7 +188,7 @@ test('The room boundary rejects source drift, undeclared files, loader tampering
  assert.ok(Object.hasOwn(manifest,'./psychology/room.css'));
  manifest['./psychology/room.css']=createHash('sha256').update(changedCss).digest('hex');
  const resealedWorker=worker.replace(/^const EXPECTED=\{[^\n]+\};$/m,'const EXPECTED='+JSON.stringify(manifest)+';');
- await assert.rejects(()=>psychologyRoomScope({readFile:name=>name==='psychology/room.css'?Promise.resolve(Buffer.from(changedCss)):name==='sw.js'?Promise.resolve(Buffer.from(resealedWorker)):fs.readFile(path.join(root,name))}),/room\.css exact generator-checked current bytes/);
+ await assert.rejects(()=>psychologyRoomScope({readFile:name=>name==='psychology/room.css'?Promise.resolve(Buffer.from(changedCss)):name==='sw.js'?Promise.resolve(Buffer.from(resealedWorker)):fs.readFile(path.join(root,name))}),/psychology\/room\.css exact current parent application bytes/);
  const files=git('ls-files','--cached','--others','--exclude-standard','-z').toString().split('\0').filter(Boolean);
  await assert.rejects(()=>psychologyRoomScope({listFiles:()=>[...files,'psychology/unapproved.js']}),/no deleted prior paths or undeclared application additions/);
 });

@@ -1,0 +1,93 @@
+{
+  "schema": "glp.mind-courses.canonical-final-preview.v1",
+  "scope": "Final technical preview checks against the corrected canonical source; separate from preliminary frozen-clinical preflight. Does not claim qualified clinical/Punjabi approval or physical Apple-device acceptance.",
+  "canonicalRoot": "/Users/stevekhangura/Projects/glp001-mind-courses-20261129/source",
+  "repositoryHead": "51aac12bc667f394d93a22eb3c32dcbd94a8aa94",
+  "sourceInputSHA256": {
+    "recovery-course": "14636cd9b8ee58ab1c496e74f039c97ec1cf17b049b1a9e880eb042099ba5f75",
+    "clinical-course": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
+    "books-course": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b"
+  },
+  "inputSHA256": {
+    "psychology/courses/content/books-course.json": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b",
+    "psychology/courses/content/clinical-course.json": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
+    "psychology/courses/content/recovery-course.json": "14636cd9b8ee58ab1c496e74f039c97ec1cf17b049b1a9e880eb042099ba5f75",
+    "psychology/courses/catalog.json": "0e5c09b7572a456e20044db592d39124f7fe15ef53691824beb37bd059137e58",
+    "tools/build-mind-courses.py": "e58925bd26a5668651cc313abc7904e8d1f1dc52c61cdb06bb79aae2e8986c8f",
+    "tools/build-psychology-room.py": "7a1991ea2312b7ef787a6d4ddaf83024c58dd443f0cee038db297ed66eae5816",
+    "tools/build-offline.mjs": "6f39d7d2f5ef6a624649c9c43fba31ca5e44243f30ebc9724092569146815833",
+    "tools/package-device-preview.py": "439483c00dcbc793411edbc7489edbdbcc271547e3bcd8b6a9eae1e6b3539e81",
+    "sw.js": "356440c4e6b2c62b3c5d507a36a538a9f3c13b8702f3c5d78b6c08e97d79ab05",
+    "tests/preview-package.py": "40733cef28a25a14c2fe0e0d5de9db3d89fa69d2f70a3edd9600bd8e894d1ed8",
+    "tests/preview-appearance.mjs": "ad000564b2036e99d51722281a7e2b2fc817c2c4183b02d49657a2bd703aafdc",
+    "tests/psychology-preview-browser.mjs": "4ef1ccf086079fa2d619b7ffcdb0c14bf612a83c33f571877d7c5f39c641acc6"
+  },
+  "tests": [
+    {
+      "name": "preview-package",
+      "command": [
+        "python3",
+        "-B",
+        "tests/preview-package.py"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T21:13:07.766199+00:00",
+      "durationSeconds": 6.098,
+      "log": "evidence/mind-courses/regression/final-preview/preview-package.log"
+    },
+    {
+      "name": "preview-appearance",
+      "command": [
+        "node",
+        "tests/preview-appearance.mjs"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T21:13:13.865156+00:00",
+      "durationSeconds": 1.034,
+      "log": "evidence/mind-courses/regression/final-preview/preview-appearance.log"
+    },
+    {
+      "name": "psychology-preview-browser",
+      "command": [
+        "node",
+        "tests/psychology-preview-browser.mjs"
+      ],
+      "exitCode": 0,
+      "startedUTC": "2026-11-29T21:13:14.899069+00:00",
+      "durationSeconds": 5.498,
+      "log": "evidence/mind-courses/regression/final-preview/psychology-preview-browser.log"
+    }
+  ],
+  "status": "PASS",
+  "completedUTC": "2026-11-29T21:15:33.195790+00:00",
+  "inputsUnchangedDuringRun": true,
+  "testSummary": {
+    "packageTests": 6,
+    "appearanceChecks": 15,
+    "browserChecks": 6,
+    "packagedCacheAssetsAsserted": 690,
+    "packagedHTMLPagesAsserted": 566,
+    "restrictiveStaticPagesAsserted": 158,
+    "transformedExecutables": 8
+  },
+  "visualInspection": [
+    {
+      "path": "evidence/mind-courses/regression/psychology-preview/packaged-course-punjabi-day.png",
+      "scope": "Packaged Punjabi AA course question and expanded answer, phone Day appearance",
+      "finding": "Visible Gurmukhi shaping, line spacing and answer borders are readable; no visible horizontal clipping.",
+      "sha256": "41e2cb83e7f51d8dd15903eb99b7b848498c346a948289ef25d411262fb5029f"
+    },
+    {
+      "path": "evidence/mind-courses/regression/psychology-preview/packaged-courses-phone.png",
+      "scope": "Packaged English course index, phone Day appearance",
+      "finding": "Title, introductory copy, AA course card and urgent-help navigation are readable; wrapping stays within the viewport.",
+      "sha256": "1848ed373dbedddee63d7b1aeec58358acc1f308c2b27fb85eadf3dad38ec5ec"
+    },
+    {
+      "path": "evidence/mind-courses/browser/clinical-reading-mobile-en.png",
+      "scope": "English clinical lesson section crop from the parallel final canonical course suite",
+      "finding": "Heading, sustained teaching paragraph and source-link wrapping are readable. This is an element crop, so surrounding page margins are outside the image.",
+      "sha256": "73df70b8948ae448d5b25a04c08751500252e9c3646207a811801487f3debf16"
+    }
+  ]
+}

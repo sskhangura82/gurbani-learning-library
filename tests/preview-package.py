@@ -47,7 +47,7 @@ class PreviewPackage(unittest.TestCase):
             shutil.copyfile(REPO / name, target)
         (cls.source / "tools").mkdir()
         shutil.copyfile(REPO / "tools/package-device-preview.py", cls.source / "tools/package-device-preview.py")
-        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs"):
+        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "mind-course-inventory.mjs"):
             shutil.copyfile(REPO / "tools" / filename, cls.source / "tools" / filename)
         shutil.copytree(REPO / "tools/preview", cls.source / "tools/preview",
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
@@ -87,6 +87,8 @@ class PreviewPackage(unittest.TestCase):
         self.assertIsNone(receipt["sourceCommit"])
         self.assertEqual(build["sourceState"], "PROVISIONAL_WORKING_TREE_SNAPSHOT")
         self.assertEqual(receipt["physicalDeviceTesting"], "NOT_PERFORMED")
+        self.assertEqual(receipt["staticPageAppearanceScriptHashAllowances"], sorted(package.CSP_APPEARANCE_ONLY_PAGES))
+        self.assertEqual(receipt["courseAppearanceScriptHashAllowances"], sorted(appearance.COURSE_PAGES))
         self.assertFalse(build["youtubeProviderKeyConfigured"])
         originals = receipt["sourceRuntimeFilesSha256"]
         self.assertEqual(set(originals), set(self.runtime))
@@ -130,6 +132,8 @@ class PreviewPackage(unittest.TestCase):
         self.assertEqual(normalize(sw), normalize(original))
         expected = json.loads(package.EXPECTED_RE.search(sw)[1])
         self.assertEqual(len(expected), self.receipt["cacheAssetCount"])
+        self.assertEqual(self.receipt["cacheAssetCount"], 690)
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 566)
         for name, digest in expected.items():
             relative = name.removeprefix("./")
             target = self.output / (relative + "index.html" if name.endswith("/") else relative)

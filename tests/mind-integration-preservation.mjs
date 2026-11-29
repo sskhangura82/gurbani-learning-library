@@ -7,13 +7,14 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {
- MIND_BASE,MIND_PARENTS,MIND_VERSION,mindIntegrationScope,
- mindCommonBaseView,mindBreathingParentView,mindIntegrationArchivedEvidence,
- expectedMindBuilder
+ MIND_BASE,MIND_PARENTS,
+ mindCommonBaseView,mindBreathingParentView,mindIntegrationArchivedEvidence
 } from './helpers/mind-integration-scope.mjs';
 import {
  MIND_ADDITIONS,MIND_OFFLINE_ASSETS,MIND_GENERATED_APPLICATION
 } from '../tools/mind-integration-inventory.mjs';
+import {mindCourseScope as mindIntegrationScope} from './helpers/mind-course-scope.mjs';
+import {COURSE_VERSION as MIND_VERSION,COURSE_OFFLINE_ASSETS as CURRENT_OFFLINE_ASSETS} from '../tools/mind-course-inventory.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../tools/psychology-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -48,15 +49,16 @@ test('Mind archives: both reviewed parents retain every inherited report and ima
  await assert.rejects(()=>mindIntegrationArchivedEvidence({listFiles:()=>names.filter(name=>name!==archivedBreathing)}),/historical evidence remains present/);
 });
 
-test('The actual Mind candidate is the declared union with complete deterministic bilingual output',async()=>{
+test('The actual course candidate preserves the Mind union and adds complete deterministic bilingual output',async()=>{
  const result=await mindIntegrationScope();
  assert.equal(result.version,MIND_VERSION);
- assert.equal(result.offlineAssets,MIND_OFFLINE_ASSETS.length);
+ assert.equal(result.offlineAssets,CURRENT_OFFLINE_ASSETS.length);
  assert.equal(result.applicationCount,result.applicationFiles.length);
  assert.equal(PSYCHOLOGY_LESSONS.length,171);
  assert.equal(PSYCHOLOGY_HTML.length,384);
  for(const name of MIND_ADDITIONS)assert.ok(result.applicationFiles.includes(name),name+' is present');
- assert.deepEqual(await read('tools/build-offline.mjs'),expectedMindBuilder());
+ const toolPins=JSON.parse(await read('tests/fixtures/mind-course-tool-digests.json'));
+ assert.equal(sha(await read('tools/build-offline.mjs')),toolPins['tools/build-offline.mjs']);
  assert.equal(new Set(MIND_GENERATED_APPLICATION).size,MIND_GENERATED_APPLICATION.length);
 });
 
@@ -81,7 +83,7 @@ test('Frozen application, source, private and original editorial bytes cannot di
   'knowledge/scripture.json','private-library/collection.enc.json'
  ])await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name)}),/exact current parent application bytes/,name);
  await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-breathing-practices.mjs')}),/exact inherited tooling bytes/);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact appearance inventory count update/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact reviewed course tooling/);
 });
 
 test('The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling',async()=>{
@@ -108,17 +110,18 @@ test('Freshly resealed workers still reject changed behavior, reused versions, o
   [manifest(wrong),/exact current offline bytes/]
  ];
  for(const [source,error] of cases)await assert.rejects(()=>mindIntegrationScope({readFile:name=>name==='sw.js'?Promise.resolve(Buffer.from(source)):read(name)}),error);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-offline.mjs')}),/only the exact reviewed parent additions/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-offline.mjs')}),/exact reviewed course tooling/);
 });
 
-test('Disk generation cannot bless a different injected stylesheet, output, editorial input or generator',async()=>{
+test('Frozen Mind editorial bytes and reviewed generators reject alternate injected views',async()=>{
  for(const name of ['psychology/room.css','psychology/aa-01.html']){
   const suffix=name.endsWith('.css')?'\n/* synthetic resealed view */\n':'\n<!-- synthetic resealed view -->\n';
   const bytes=Buffer.concat([await read(name),Buffer.from(suffix)]);
-  await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,bytes)}),/exact generator-checked current bytes/,name);
+  await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,bytes)}),/exact current parent application bytes/,name);
  }
  for(const name of ['psychology/content/connections.json','psychology/library/texts/james-1902.json','tools/build-psychology-room.py','tools/mind-integration-inventory.mjs']){
-  await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name,bytes=>Buffer.concat([bytes,Buffer.from('\n')]))}),/exact generator-checked current bytes/,name);
+  const expected=name==='tools/build-psychology-room.py'?/exact reviewed course tooling/:name.startsWith('tools/')?/exact inherited tooling bytes/:/exact current parent application bytes/;
+  await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name,bytes=>Buffer.concat([bytes,Buffer.from('\n')]))}),expected,name);
  }
 });
 

@@ -10,7 +10,7 @@ import {integrationScope, integratedParentView, integrationArchivedEvidence,
   INTEGRATION_MERGED_APPLICATION} from './helpers/integration-scope.mjs';
 import {meditationReviewR3Scope} from './helpers/meditation-review-r3-scope.mjs';
 import {readAlongScope} from './helpers/youtube-read-along-scope.mjs';
-import {MIND_VERSION} from './helpers/mind-integration-scope.mjs';
+import {COURSE_VERSION} from '../tools/mind-course-inventory.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -70,13 +70,13 @@ test('Inventories reject a removed old asset and an undeclared new application f
 
 test('Homepage, offline builder and script policy admit only their exact mechanical merges', async () => {
   for (const [name, reason] of [['index.html', /exact current parent application bytes/],
-    ['tools/build-offline.mjs', /exact reviewed parent additions/],
-    ['tools/script-integrity/policy.mjs', /exact inherited tooling bytes/]]) {
+    ['tools/build-offline.mjs', /exact reviewed course tooling/],
+    ['tools/script-integrity/policy.mjs', /exact reviewed course tooling/]]) {
     await assert.rejects(() => integrationScope({readFile: mutation(name)}), reason);
   }
 });
 
-// The generated worker now belongs to the breathing-room completion layer, which checks it before
+// The generated worker now belongs to the complete course layer, which checks it before
 // projecting the combined-preview worker; the same five repinning attempts must still be refused.
 test('Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release', async () => {
   const original = (await read('sw.js')).toString();
@@ -87,10 +87,13 @@ test('Worker behavior, version, assets and current-byte bindings cannot be repin
   const manifest = values => original.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(values) + ';');
   for (const [worker, reason] of [
     [original + '\n// changed worker behavior\n', /worker behavior and private exclusions/],
-    [original.replace(MIND_VERSION, 'old-version'), /exact fresh combined worker version/],
+    [original.replace(COURSE_VERSION, 'old-version'), /exact fresh combined worker version/],
     [manifest(missing), /exact Mind offline inventory/], [manifest(extra), /exact Mind offline inventory/],
     [manifest(wrongHash), /exact current offline bytes/]
-  ]) await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);
+  ]) {
+    assert.notEqual(worker, original, 'Each worker mutation changes the candidate bytes');
+    await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);
+  }
 });
 
 test('Historical records and provider configuration are preserved rather than silently resealed or enabled', async () => {

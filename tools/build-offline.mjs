@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {PSYCHOLOGY_ASSETS} from './psychology-inventory.mjs';
+import {COURSE_ASSETS,COURSE_VERSION} from './mind-course-inventory.mjs';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const file=path.join(root,'sw.js'),source=fs.readFileSync(file,'utf8');
 const previous=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]);
@@ -41,6 +42,7 @@ additions.push('./collections/sggs/','./collections/sggs/index.html','./collecti
 additions.push('./psychology/intellectual-humility.html','./psychology/attention.html','./psychology/emotion-regulation.html','./psychology/study.css');
 // Original public bilingual lessons; reflection writing is never a cache asset.
 additions.push(...PSYCHOLOGY_ASSETS.map(name=>'./'+name));
+additions.push(...COURSE_ASSETS.map(name=>'./'+name));
 // The optional YouTube companion shell contains no video, provider scripts or
 // provider metadata. Playback and the full-source corpus require a connection.
 additions.push('./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs');
@@ -57,5 +59,5 @@ for(const name of inventory){
  const filename=path.join(root,name.endsWith('/')?name+'index.html':name);
  expected[name]=crypto.createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
 }
-const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="0.38-mind-integrated-20261129-1";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
+const next=source.replace(/const VERSION="[^"]+";/,'const VERSION='+JSON.stringify(COURSE_VERSION)+';').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

@@ -1,0 +1,45 @@
+[
+  {
+    "step": "build-psychology-room",
+    "command": [
+      "python3",
+      "-B",
+      "tools/build-psychology-room.py"
+    ],
+    "exitCode": 0,
+    "startedUTC": "2026-11-29T20:37:26.738176+00:00",
+    "output": "{\"status\": \"PASS\", \"mode\": \"write\", \"lessons\": 171, \"sources\": 323, \"htmlPages\": 384, \"languages\": [\"en\", \"pa\"]}\n"
+  },
+  {
+    "step": "build-mind-courses",
+    "command": [
+      "python3",
+      "-B",
+      "tools/build-mind-courses.py"
+    ],
+    "exitCode": 0,
+    "startedUTC": "2026-11-29T20:37:26.916606+00:00",
+    "output": "{\"status\": \"PASS\", \"mode\": \"write\", \"modules\": 70, \"htmlPages\": 152, \"englishTeachingWords\": 80660, \"languages\": [\"en\", \"pa\"]}\n"
+  },
+  {
+    "step": "build-mind-courses-refreshed",
+    "command": [
+      "python3",
+      "-B",
+      "tools/build-mind-courses.py"
+    ],
+    "exitCode": 0,
+    "startedUTC": "2026-11-29T20:38:42.029425+00:00",
+    "output": "{\"status\": \"PASS\", \"mode\": \"write\", \"modules\": 70, \"htmlPages\": 152, \"englishTeachingWords\": 80660, \"languages\": [\"en\", \"pa\"]}\n"
+  },
+  {
+    "step": "build-offline",
+    "command": [
+      "node",
+      "tools/build-offline.mjs"
+    ],
+    "exitCode": 0,
+    "startedUTC": "2026-11-29T20:38:42.211902+00:00",
+    "output": "{\"assets\":681,\"status\":\"hashes regenerated\"}\n"
+  }
+]

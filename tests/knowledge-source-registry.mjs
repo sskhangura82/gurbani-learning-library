@@ -79,5 +79,5 @@ await test("Passage display identity is the original incipit, editorial titles a
  const i=buildIndex(await accept());for(const p of i.passages){assert.equal(p.title,i.occ.get(p.incipitId).text);assert.ok(p.editorialTitle&&p.title!==p.editorialTitle);}
 });
 const report={status:"PASS",checks:checks.length,tests:checks,scope:"Digital pilot only, independent source pin and editorial bindings. Not scholarly authentication."};
-await fs.mkdir(new URL("../evidence/mind-integration/knowledge/registry/",import.meta.url),{recursive:true});await fs.writeFile(new URL("../evidence/mind-integration/knowledge/registry/contracts.json",import.meta.url),JSON.stringify(report,null,2)+"\n");
+await fs.mkdir(new URL("../evidence/mind-courses/regression/knowledge/registry/",import.meta.url),{recursive:true});await fs.writeFile(new URL("../evidence/mind-courses/regression/knowledge/registry/contracts.json",import.meta.url),JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify({status:"PASS",checks:checks.length,sourceMutations:sourceMutations.length,staleEditorialMutations:stale.length}));

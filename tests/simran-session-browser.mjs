@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const evidence=path.join(root,'evidence/mind-integration/simran');
+const evidence=path.join(root,'evidence/mind-courses/regression/simran');
 const baseline=process.env.SIMRAN_TEST_BASELINE==='1';
 const original=execFileSync('git',['show','792afa209c98bb53f257a8dfd5500bef10bfc8e3:simran.html'],{cwd:root,encoding:'utf8'});
 const originalLine=original.match(/<p class="gurbani-line" lang="pa">([^<]+)<\/p>/)[1];
