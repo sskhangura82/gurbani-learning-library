@@ -213,17 +213,17 @@ Pinned source unit SHA-256: `e869f5463bad3dfcc128d64013631f5e4ac11767d105dfbac9a
 
 #### Simple
 
-Pilgrimage, austerity, compassion and giving are named here. These alone bring, at most, a little standing. Listen, receive the teaching and give love a place within. In this way, bathe deeply at the inward pilgrimage-place. Every virtue is Yours; I claim none as my own. Without virtues taking root, devotion does not take shape. Homage to You, the source of material existence, speech and creation. You endure in beauty, with delight ever present.
+Pilgrimage, austerity, compassion and giving are named here. These alone bring, at most, a little standing. Listen, receive the teaching and give love a place within. In this way, bathe deeply at the inward pilgrimage-place. All virtues are Yours; I have no capacity of my own. Unless You bring virtues forth within me, I cannot practise devotion. Homage to You, the source of material existence, speech and creation. You endure in beauty, with delight ever present.
 
-ਇੱਥੇ ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਦੀ ਗੱਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਹਨਾਂ ਨਾਲ ਹੀ ਵੱਧ ਤੋਂ ਵੱਧ ਥੋੜ੍ਹਾ ਜਿਹਾ ਮਾਣ ਮਿਲ ਸਕਦਾ ਹੈ। ਸੁਣੋ, ਸਿੱਖਿਆ ਨੂੰ ਮੰਨੋ ਅਤੇ ਮਨ ਵਿੱਚ ਪਿਆਰ ਵਸਾਓ। ਇਸ ਤਰ੍ਹਾਂ ਅੰਦਰਲੇ ਤੀਰਥ ਉੱਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਇਸ਼ਨਾਨ ਹੁੰਦਾ ਹੈ। ਸਾਰੇ ਗੁਣ ਤੇਰੇ ਹਨ; ਮੈਂ ਕਿਸੇ ਨੂੰ ਆਪਣਾ ਕਰਕੇ ਨਹੀਂ ਜਤਾਉਂਦਾ। ਗੁਣ ਪੈਦਾ ਹੋਏ ਬਿਨਾ ਭਗਤੀ ਦਾ ਜੀਵਨ ਨਹੀਂ ਬਣਦਾ। ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਦਾ ਮੂਲ ਤੂੰ ਹੀ ਹੈਂ। ਤੂੰ ਸਦਾ ਕਾਇਮ ਅਤੇ ਸੁੰਦਰ ਹੈਂ; ਤੇਰੇ ਅੰਦਰ ਸਦਾ ਖਿੜਾਉ ਹੈ।
+ਇੱਥੇ ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਦੀ ਗੱਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਹਨਾਂ ਨਾਲ ਹੀ ਵੱਧ ਤੋਂ ਵੱਧ ਥੋੜ੍ਹਾ ਜਿਹਾ ਮਾਣ ਮਿਲ ਸਕਦਾ ਹੈ। ਸੁਣੋ, ਸਿੱਖਿਆ ਨੂੰ ਮੰਨੋ ਅਤੇ ਮਨ ਵਿੱਚ ਪਿਆਰ ਵਸਾਓ। ਇਸ ਤਰ੍ਹਾਂ ਅੰਦਰਲੇ ਤੀਰਥ ਉੱਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਇਸ਼ਨਾਨ ਹੁੰਦਾ ਹੈ। ਸਾਰੇ ਗੁਣ ਤੇਰੇ ਹਨ; ਮੇਰੀ ਆਪਣੀ ਕੋਈ ਸਮਰੱਥਾ ਨਹੀਂ। ਜੇ ਤੂੰ ਮੇਰੇ ਅੰਦਰ ਗੁਣ ਪੈਦਾ ਨਾ ਕਰੇਂ, ਤਾਂ ਮੈਥੋਂ ਭਗਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਦਾ ਮੂਲ ਤੂੰ ਹੀ ਹੈਂ। ਤੂੰ ਸਦਾ ਕਾਇਮ ਅਤੇ ਸੁੰਦਰ ਹੈਂ; ਤੇਰੇ ਅੰਦਰ ਸਦਾ ਖਿੜਾਉ ਹੈ।
 
-*Source rows: 9RPP, 79QT, ND4F, W7L9, 6MYT, BCM6, E30D, 4SDK. References: original, project-draft.*
+*Source rows: 9RPP, 79QT, ND4F, W7L9, 6MYT, BCM6, E30D, 4SDK. References: original, project-draft, darpan-4.*
 
 #### Detailed
 
-Pilgrimage, austerity, compassion and giving open the passage, but their possible recognition is described as small. Listening, acceptance and love then become an inward bathing. The speaker turns directly to the Divine as the source of every virtue, and links devotion with virtues taking shape. The salutation gathers material existence, speech and creative agency into that address, ending in truth, beauty and enduring delight.
+Pilgrimage, austerity, compassion and giving open the passage, but their possible recognition is described as small. Listening, acceptance and love then become an inward bathing. The speaker addresses the Divine as the source of every virtue and acknowledges having no capacity of their own. In Sahib Singh’s reading, devotion depends on the Divine bringing those virtues forth within the speaker. The salutation gathers material existence, speech and creative agency into that address, ending in truth, beauty and enduring delight.
 
-ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਨਾਲ ਪਾਠ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਪਰ ਇਨ੍ਹਾਂ ਤੋਂ ਮਿਲ ਸਕਦੇ ਮਾਣ ਨੂੰ ਥੋੜ੍ਹਾ ਕਿਹਾ ਗਿਆ ਹੈ। ਸੁਣਨਾ, ਮੰਨਣਾ ਅਤੇ ਪਿਆਰ ਫਿਰ ਅੰਦਰਲੇ ਇਸ਼ਨਾਨ ਦਾ ਰੂਪ ਲੈਂਦੇ ਹਨ। ਕਹਿਣ ਵਾਲਾ ਸਾਰੇ ਗੁਣਾਂ ਦੇ ਮੂਲ ਪਰਮਾਤਮਾ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ ਅਤੇ ਭਗਤੀ ਨੂੰ ਗੁਣ ਪੈਦਾ ਹੋਣ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਨਮਸਕਾਰ ਵਿੱਚ ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਉਸੇ ਵੱਲ ਜੁੜਦੇ ਹਨ; ਅੱਗੇ ਸੱਚ, ਸੁੰਦਰਤਾ ਅਤੇ ਸਦਾ ਖਿੜਾਉ ਦੀ ਉਸਤਤ ਹੈ।
+ਤੀਰਥ, ਤਪ, ਦਇਆ ਅਤੇ ਦਾਨ ਨਾਲ ਪਾਠ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਪਰ ਇਨ੍ਹਾਂ ਤੋਂ ਮਿਲ ਸਕਦੇ ਮਾਣ ਨੂੰ ਥੋੜ੍ਹਾ ਕਿਹਾ ਗਿਆ ਹੈ। ਸੁਣਨਾ, ਮੰਨਣਾ ਅਤੇ ਪਿਆਰ ਫਿਰ ਅੰਦਰਲੇ ਇਸ਼ਨਾਨ ਦਾ ਰੂਪ ਲੈਂਦੇ ਹਨ। ਕਹਿਣ ਵਾਲਾ ਸਾਰੇ ਗੁਣਾਂ ਦੇ ਮੂਲ ਪਰਮਾਤਮਾ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਾ ਅਤੇ ਆਪਣੀ ਕੋਈ ਸਮਰੱਥਾ ਨਾ ਹੋਣ ਦਾ ਇਕਰਾਰ ਕਰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਭਗਤੀ ਪਰਮਾਤਮਾ ਵੱਲੋਂ ਬੋਲਣ ਵਾਲੇ ਅੰਦਰ ਗੁਣ ਪੈਦਾ ਕਰਨ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਨਮਸਕਾਰ ਵਿੱਚ ਮਾਇਆ, ਬਾਣੀ ਅਤੇ ਸਿਰਜਣਾ ਉਸੇ ਵੱਲ ਜੁੜਦੇ ਹਨ; ਅੱਗੇ ਸੱਚ, ਸੁੰਦਰਤਾ ਅਤੇ ਸਦਾ ਖਿੜਾਉ ਦੀ ਉਸਤਤ ਹੈ।
 
 *Source rows: 9RPP, 79QT, ND4F, W7L9, 6MYT, BCM6, E30D, 4SDK. References: original, darpan-4.*
 
@@ -241,17 +241,17 @@ The section does not end with an improved self congratulating itself. ਸਭਿ 
 
 #### Simple
 
-What was that moment, that date and that day? In which season and month did this creation appear? The pandits did not find that time so as to set it down in a Purana. The qazis did not discover that time to record in a Quranic account. Neither yogis nor anyone else knows the date, season or month. The One who forms the world alone knows its beginning.
+What was that moment, that date and that day? In which season and month did this creation appear? The pandits did not find that time; otherwise they would have composed a Purana account of it. The qazis did not find it either; otherwise they would have written an account of it comparable to the Quran. Neither yogis nor anyone else knows the date, weekday, season or month. The One who forms the world alone knows its beginning.
 
-ਉਹ ਕਿਹੜਾ ਸਮਾਂ, ਕਿਹੜੀ ਥਿਤ ਅਤੇ ਕਿਹੜਾ ਦਿਨ ਸੀ? ਉਹ ਕਿਹੜੀ ਰੁੱਤ ਅਤੇ ਕਿਹੜਾ ਮਹੀਨਾ ਸੀ ਜਦੋਂ ਇਹ ਜਗਤ ਹੋਂਦ ਵਿੱਚ ਆਇਆ? ਪੰਡਿਤਾਂ ਨੂੰ ਉਹ ਸਮਾਂ ਨਹੀਂ ਲੱਭਾ ਕਿ ਉਸ ਦਾ ਲੇਖ ਕਿਸੇ ਪੁਰਾਣ ਵਿੱਚ ਲਿਖ ਦਿੰਦੇ। ਕਾਜ਼ੀਆਂ ਨੂੰ ਵੀ ਉਹ ਵਕਤ ਨਹੀਂ ਲੱਭਾ ਕਿ ਉਸ ਦਾ ਲੇਖ ਕੁਰਾਨ ਵਾਂਗ ਲਿਖ ਦਿੰਦੇ। ਜੋਗੀ ਵੀ ਥਿਤ ਤੇ ਦਿਨ ਨਹੀਂ ਜਾਣਦੇ; ਰੁੱਤ ਤੇ ਮਹੀਨਾ ਵੀ ਕੋਈ ਨਹੀਂ ਦੱਸਦਾ। ਜਿਹੜਾ ਕਰਤਾਰ ਜਗਤ ਰਚਦਾ ਹੈ, ਉਹ ਆਪ ਹੀ ਉਸ ਦਾ ਮੁੱਢ ਜਾਣਦਾ ਹੈ।
+ਉਹ ਕਿਹੜਾ ਸਮਾਂ, ਕਿਹੜੀ ਥਿਤ ਅਤੇ ਕਿਹੜਾ ਦਿਨ ਸੀ? ਉਹ ਕਿਹੜੀ ਰੁੱਤ ਅਤੇ ਕਿਹੜਾ ਮਹੀਨਾ ਸੀ ਜਦੋਂ ਇਹ ਜਗਤ ਹੋਂਦ ਵਿੱਚ ਆਇਆ? ਪੰਡਿਤਾਂ ਨੂੰ ਉਹ ਸਮਾਂ ਨਹੀਂ ਲੱਭਾ; ਨਹੀਂ ਤਾਂ ਉਸ ਬਾਰੇ ਪੁਰਾਣ-ਰੂਪ ਲੇਖ ਰਚ ਦਿੰਦੇ। ਕਾਜ਼ੀਆਂ ਨੂੰ ਵੀ ਉਹ ਵਕਤ ਨਹੀਂ ਲੱਭਾ; ਨਹੀਂ ਤਾਂ ਉਸ ਦਾ ਲੇਖ ਕੁਰਾਨ ਵਾਂਗ ਲਿਖ ਦਿੰਦੇ। ਜੋਗੀ ਵੀ ਥਿਤ ਤੇ ਦਿਨ ਨਹੀਂ ਜਾਣਦੇ; ਰੁੱਤ ਤੇ ਮਹੀਨਾ ਵੀ ਕੋਈ ਨਹੀਂ ਦੱਸਦਾ। ਜਿਹੜਾ ਕਰਤਾਰ ਜਗਤ ਰਚਦਾ ਹੈ, ਉਹ ਆਪ ਹੀ ਉਸ ਦਾ ਮੁੱਢ ਜਾਣਦਾ ਹੈ।
 
-*Source rows: V7HC, G0TE, WN0J, MP96, S0KM, YXDC. References: original, project-draft.*
+*Source rows: V7HC, G0TE, WN0J, MP96, S0KM, YXDC. References: original, project-draft, darpan-4.*
 
 #### Detailed
 
-The questions run through moment, calendar date, weekday, season and month. The references to pandits, qazis and yogis distribute the question across different claims to religious expertise. None is given possession of the originating moment. The answer names the Creator: the One who forms the world knows its beginning. The passage’s changing time vocabulary belongs to this repeated question, not to several separate creations.
+The questions run through moment, calendar date, weekday, season and month. The references to pandits, qazis and yogis distribute the question across different claims to religious expertise. The Purana and Quran clauses are conditional: had that time been found, an account of it would have been written. None of these speakers is given possession of the originating moment. The answer names the Creator: the One who forms the world knows its beginning. The passage’s changing time vocabulary belongs to this repeated question, not to several separate creations.
 
-ਸਵਾਲ ਵੇਲੇ, ਥਿਤ, ਵਾਰ, ਰੁੱਤ ਅਤੇ ਮਹੀਨੇ ਤੱਕ ਜਾਂਦੇ ਹਨ। ਪੰਡਿਤਾਂ, ਕਾਜ਼ੀਆਂ ਅਤੇ ਜੋਗੀਆਂ ਦਾ ਜ਼ਿਕਰ ਧਾਰਮਿਕ ਜਾਣਕਾਰੀ ਦੇ ਵੱਖਰੇ ਦਾਅਵਿਆਂ ਅੱਗੇ ਇੱਕੋ ਸਵਾਲ ਰੱਖਦਾ ਹੈ। ਕਿਸੇ ਨੂੰ ਵੀ ਮੁੱਢਲੇ ਵੇਲੇ ਦਾ ਪੂਰਾ ਮਾਲਕ ਨਹੀਂ ਦੱਸਿਆ ਗਿਆ। ਉੱਤਰ ਕਰਤਾਰ ਵੱਲ ਹੈ: ਜਿਹੜਾ ਜਗਤ ਰਚਦਾ ਹੈ, ਉਹ ਇਸ ਦਾ ਮੁੱਢ ਜਾਣਦਾ ਹੈ। ਸਮੇਂ ਲਈ ਬਦਲਦੇ ਸ਼ਬਦ ਇਸੇ ਸਵਾਲ ਨੂੰ ਦੁਹਰਾਉਂਦੇ ਹਨ; ਇਹ ਵੱਖਰੀਆਂ ਰਚਨਾਵਾਂ ਦੀ ਗਿਣਤੀ ਨਹੀਂ।
+ਸਵਾਲ ਵੇਲੇ, ਥਿਤ, ਵਾਰ, ਰੁੱਤ ਅਤੇ ਮਹੀਨੇ ਤੱਕ ਜਾਂਦੇ ਹਨ। ਪੰਡਿਤਾਂ, ਕਾਜ਼ੀਆਂ ਅਤੇ ਜੋਗੀਆਂ ਦਾ ਜ਼ਿਕਰ ਧਾਰਮਿਕ ਜਾਣਕਾਰੀ ਦੇ ਵੱਖਰੇ ਦਾਅਵਿਆਂ ਅੱਗੇ ਇੱਕੋ ਸਵਾਲ ਰੱਖਦਾ ਹੈ। ਪੁਰਾਣ ਅਤੇ ਕੁਰਾਨ ਵਾਲੀਆਂ ਤੁਕਾਂ ਸ਼ਰਤ ਵਾਲੀਆਂ ਹਨ: ਜੇ ਉਹ ਸਮਾਂ ਲੱਭ ਜਾਂਦਾ ਤਾਂ ਉਸ ਦਾ ਲੇਖ ਲਿਖਿਆ ਜਾਂਦਾ। ਕਿਸੇ ਨੂੰ ਵੀ ਮੁੱਢਲੇ ਵੇਲੇ ਦਾ ਪੂਰਾ ਮਾਲਕ ਨਹੀਂ ਦੱਸਿਆ ਗਿਆ। ਉੱਤਰ ਕਰਤਾਰ ਵੱਲ ਹੈ: ਜਿਹੜਾ ਜਗਤ ਰਚਦਾ ਹੈ, ਉਹ ਇਸ ਦਾ ਮੁੱਢ ਜਾਣਦਾ ਹੈ। ਸਮੇਂ ਲਈ ਬਦਲਦੇ ਸ਼ਬਦ ਇਸੇ ਸਵਾਲ ਨੂੰ ਦੁਹਰਾਉਂਦੇ ਹਨ; ਇਹ ਵੱਖਰੀਆਂ ਰਚਨਾਵਾਂ ਦੀ ਗਿਣਤੀ ਨਹੀਂ।
 
 *Source rows: V7HC, G0TE, WN0J, MP96, S0KM, YXDC. References: original, darpan-4.*
 
@@ -305,8 +305,8 @@ How can careful learning and an honest acknowledgement of limits belong together
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 1ZF; Ang 4, 5. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0004.html). Ang 4; Japji Pauri 21; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:45.000Z.
-- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 21; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:09.000Z.
+- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0004.html). Ang 4; Japji Pauri 21; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:31:53.000Z.
+- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 21; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:23:40.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri21; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:45.000Z.
 
 ## 345 — Japji Pauri22: A creation beyond the final count
@@ -353,9 +353,9 @@ Depths beneath depths, and skies beyond skies, stretch without our measure. Sear
 
 #### Detailed
 
-Depths beneath depths and skies beyond skies open the account. The Pauri then reports reckonings associated with Vedas and Kateb before questioning whether a total can be written at all. The reference to eighteen thousand belongs within that reported reckoning. The ending gives complete self-knowledge to the One called great. The movement is from proposed descriptions to the limit of their completeness.
+Depths beneath depths and skies beyond skies open the account. Those searching for the farthest limits grow weary; the Vedas speak together of the limitless depths and skies. The pauri then reports the Kateb reckoning before questioning whether a total can be written at all. The reference to eighteen thousand belongs within that reported reckoning. The ending gives complete self-knowledge to the One called great. The movement is from proposed descriptions to the limit of their completeness.
 
-ਪਾਤਾਲਾਂ ਹੇਠ ਪਾਤਾਲ ਅਤੇ ਆਕਾਸ਼ਾਂ ਤੋਂ ਅੱਗੇ ਆਕਾਸ਼ ਨਾਲ ਲੇਖਾ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਫਿਰ ਵੇਦਾਂ ਅਤੇ ਕਤੇਬਾਂ ਨਾਲ ਜੁੜੀਆਂ ਗਿਣਤੀਆਂ ਦਾ ਜ਼ਿਕਰ ਆਉਂਦਾ ਹੈ ਅਤੇ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਪੂਰਾ ਲੇਖਾ ਲਿਖਿਆ ਹੀ ਕਿਵੇਂ ਜਾਵੇ। ਅਠਾਰਾਂ ਹਜ਼ਾਰ ਦਾ ਜ਼ਿਕਰ ਇਸੇ ਦੱਸੀ ਜਾਂਦੀ ਗਿਣਤੀ ਵਿੱਚ ਹੈ। ਅੰਤ ਉਸ ਨੂੰ ਪੂਰਾ ਜਾਣਨ ਵਾਲਾ ਉਸੇ ਵੱਡੇ ਆਖੇ ਜਾਂਦੇ ਇੱਕ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਗਤੀ ਵਰਣਨਾਂ ਤੋਂ ਉਨ੍ਹਾਂ ਦੇ ਪੂਰੇ ਹੋਣ ਦੀ ਸੀਮਾ ਵੱਲ ਹੈ।
+ਪਾਤਾਲਾਂ ਹੇਠ ਪਾਤਾਲ ਅਤੇ ਆਕਾਸ਼ਾਂ ਤੋਂ ਅੱਗੇ ਆਕਾਸ਼ ਨਾਲ ਲੇਖਾ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਅਖ਼ੀਰਲੇ ਬੰਨੇ ਲੱਭਣ ਵਾਲੇ ਥੱਕ ਜਾਂਦੇ ਹਨ; ਵੇਦ ਬੇਅੰਤ ਪਾਤਾਲਾਂ ਅਤੇ ਆਕਾਸ਼ਾਂ ਬਾਰੇ ਇਕ-ਜ਼ਬਾਨ ਗੱਲ ਕਰਦੇ ਹਨ। ਫਿਰ ਕਤੇਬਾਂ ਦੀ ਦੱਸੀ ਗਿਣਤੀ ਆਉਂਦੀ ਅਤੇ ਪੁੱਛਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਪੂਰਾ ਲੇਖਾ ਲਿਖਿਆ ਹੀ ਕਿਵੇਂ ਜਾਵੇ। ਅਠਾਰਾਂ ਹਜ਼ਾਰ ਦਾ ਜ਼ਿਕਰ ਇਸੇ ਦੱਸੀ ਜਾਂਦੀ ਗਿਣਤੀ ਵਿੱਚ ਹੈ। ਅੰਤ ਉਸ ਨੂੰ ਪੂਰਾ ਜਾਣਨ ਵਾਲਾ ਉਸੇ ਵੱਡੇ ਆਖੇ ਜਾਂਦੇ ਇੱਕ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਗਤੀ ਵਰਣਨਾਂ ਤੋਂ ਉਨ੍ਹਾਂ ਦੇ ਪੂਰੇ ਹੋਣ ਦੀ ਸੀਮਾ ਵੱਲ ਹੈ।
 
 *Source rows: YB5R, CWGK, 2B00, 1H1W, WR3V. References: original, darpan-5.*
 
@@ -380,7 +380,7 @@ Which part of this Pauri prevents a reported number from becoming your claim to 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 345; Ang 5. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 22; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:09.000Z.
+- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 22; full explanation and concluding ਭਾਵ of the limits of thousands/lakhs and exhaustive reckoning. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:23:40.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri22; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:45.000Z.
 
 ## EJT — Japji Pauri23: Praise, the sea and the small life
@@ -590,17 +590,17 @@ The passage does not flatter the most persistent describer as the person who fin
 
 #### Simple
 
-The Sovereign is great; the dwelling is exalted. Above every height stands the glory of the Name. If anyone could stand at that same height— Only such a one could fully know that exalted One. Only the Divine knows the full extent of its own greatness. Nanak: the gift comes through the Giver’s gracious regard.
+The Sovereign is great; the dwelling is exalted. The Sovereign’s renown rises beyond every height. If anyone could stand at that same height— Only such a one could fully know that exalted One. Only the Divine knows the full extent of its own greatness. Nanak: the gift comes through the Giver’s gracious regard.
 
-ਮਾਲਕ ਮਹਾਨ ਹੈ ਅਤੇ ਉਸ ਦਾ ਟਿਕਾਣਾ ਉੱਚਾ ਹੈ। ਹਰ ਉਚਾਈ ਤੋਂ ਉੱਤੇ ਉਸ ਨਾਮ ਦੀ ਵਡਿਆਈ ਹੈ। ਜੇ ਕੋਈ ਉਸ ਦੇ ਬਰਾਬਰ ਉੱਚਾ ਹੋ ਸਕੇ— ਉਹੀ ਉਸ ਉੱਚੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜਾਣ ਸਕੇ। ਆਪਣੀ ਪੂਰੀ ਵਡਿਆਈ ਕਰਤਾਰ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਦਾਤ ਮਿਹਰ ਕਰਨ ਵਾਲੇ ਦੀ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ ਮਿਲਦੀ ਹੈ।
+ਮਾਲਕ ਮਹਾਨ ਹੈ ਅਤੇ ਉਸ ਦਾ ਟਿਕਾਣਾ ਉੱਚਾ ਹੈ। ਹਰ ਉਚਾਈ ਤੋਂ ਉੱਤੇ ਸਾਹਿਬ ਦਾ ਨਾਮਣਾ ਅਤੇ ਵਡਿਆਈ ਹੈ। ਜੇ ਕੋਈ ਉਸ ਦੇ ਬਰਾਬਰ ਉੱਚਾ ਹੋ ਸਕੇ— ਉਹੀ ਉਸ ਉੱਚੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜਾਣ ਸਕੇ। ਆਪਣੀ ਪੂਰੀ ਵਡਿਆਈ ਕਰਤਾਰ ਆਪ ਹੀ ਜਾਣਦਾ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਦਾਤ ਮਿਹਰ ਕਰਨ ਵਾਲੇ ਦੀ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ ਮਿਲਦੀ ਹੈ।
 
-*Source rows: 0W15, E6WZ, BLFR, J79G, RMD4, W145. References: original, project-draft.*
+*Source rows: 0W15, E6WZ, BLFR, J79G, RMD4, W145. References: original, project-draft, darpan-5.*
 
 #### Detailed
 
-The image of height now asks who could stand at an equal vantage point to know the exalted One. The answer withdraws that possibility from the human claimant: the Divine knows its own greatness. The last line turns from measuring to receiving. ਨਦਰੀ and ਕਰਮੀ connect the gift with gracious regard and generosity.
+The Sovereign is great, the dwelling exalted, and the renown beyond every height; Sahib Singh glosses ਨਾਉ here as renown or glory. The image of height now asks who could stand at an equal vantage point to know the exalted One. The answer withdraws that possibility from the human claimant: the Divine knows its own greatness. The last line turns from measuring to receiving. ਨਦਰੀ and ਕਰਮੀ connect the gift with gracious regard and generosity.
 
-ਉਚਾਈ ਦੀ ਮਿਸਾਲ ਪੁੱਛਦੀ ਹੈ ਕਿ ਉਸ ਉੱਚੇ ਨੂੰ ਜਾਣਨ ਲਈ ਉਸ ਦੇ ਬਰਾਬਰ ਕੌਣ ਹੋ ਸਕਦਾ ਹੈ। ਉੱਤਰ ਮਨੁੱਖੀ ਦਾਅਵੇ ਤੋਂ ਇਹ ਪੂਰੀ ਸਮਰੱਥਾ ਹਟਾ ਕੇ ਪਰਮਾਤਮਾ ਦੇ ਆਪਣੇ ਆਪ ਨੂੰ ਜਾਣਨ ਵੱਲ ਰੱਖਦਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਪੰਕਤੀ ਮਿਣਨ ਤੋਂ ਦਾਤ ਲੈਣ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਨਦਰੀ ਅਤੇ ਕਰਮੀ ਦਾਤ ਨੂੰ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਅਤੇ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ ਜੋੜਦੇ ਹਨ।
+ਸਾਹਿਬ ਵੱਡਾ, ਉਸ ਦਾ ਟਿਕਾਣਾ ਉੱਚਾ ਅਤੇ ਉਸ ਦਾ ਨਾਮਣਾ ਹਰ ਉਚਾਈ ਤੋਂ ਪਰੇ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਨਾਉ ਦਾ ਅਰਥ ਨਾਮਣਾ ਜਾਂ ਵਡਿਆਈ ਕਰਦੇ ਹਨ। ਉਚਾਈ ਦੀ ਮਿਸਾਲ ਪੁੱਛਦੀ ਹੈ ਕਿ ਉਸ ਉੱਚੇ ਨੂੰ ਜਾਣਨ ਲਈ ਉਸ ਦੇ ਬਰਾਬਰ ਕੌਣ ਹੋ ਸਕਦਾ ਹੈ। ਉੱਤਰ ਮਨੁੱਖੀ ਦਾਅਵੇ ਤੋਂ ਇਹ ਪੂਰੀ ਸਮਰੱਥਾ ਹਟਾ ਕੇ ਪਰਮਾਤਮਾ ਦੇ ਆਪਣੇ ਆਪ ਨੂੰ ਜਾਣਨ ਵੱਲ ਰੱਖਦਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਪੰਕਤੀ ਮਿਣਨ ਤੋਂ ਦਾਤ ਲੈਣ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਨਦਰੀ ਅਤੇ ਕਰਮੀ ਦਾਤ ਨੂੰ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਅਤੇ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ ਜੋੜਦੇ ਹਨ।
 
 *Source rows: 0W15, E6WZ, BLFR, J79G, RMD4, W145. References: original, darpan-5.*
 
@@ -615,7 +615,8 @@ The contrast of measurer and recipient is a useful way to read this ending. Darp
 ### Word notes
 
 - **ਪਾਰਾਵਾਰੁ** — The farther and nearer limits. ਪਾਰਲਾ ਅਤੇ ਉਰਲਾ ਬੰਨਾ। (row 5T92)
-- **ਕਰਮੀ** — Through grace in this closing expression. ਇਸ ਅੰਤਲੇ ਵਾਕ ਵਿੱਚ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ। (row W145)
+- **ਕਰਮੀ** — Through divine grace or bounty in this closing expression. ਇਸ ਅੰਤਲੇ ਬੋਲ ਵਿੱਚ ਰੱਬੀ ਮਿਹਰ ਜਾਂ ਬਖ਼ਸ਼ਸ਼ ਨਾਲ। (row W145)
+- **ਨਾਉ** — Here: renown or glory, in Sahib Singh’s contextual reading. ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਸੰਦਰਭੀ ਪੜ੍ਹਤ ਵਿੱਚ ਨਾਮਣਾ ਜਾਂ ਵਡਿਆਈ। (row E6WZ)
 
 ### Reflection — separate from scripture
 
@@ -626,7 +627,7 @@ How does the final word ਦਾਤਿ change the posture of someone trying to mea
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group DD0; Ang 5. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 24; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:09.000Z.
+- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 24; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:23:40.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri24; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:45.000Z.
 
 ## KP5 — Pauri 25 — Giving, suffering and the gift of praise
@@ -965,9 +966,9 @@ Divine qualities cannot be priced, nor the trade in them. Beyond price are those
 
 #### Detailed
 
-The repeated “priceless” moves through a whole exchange: qualities, trade, traders, stores, arrivals, departure with treasure, love and absorption. It then enters the court of justice, naming the court, scales, standard, grace, sign and command. Nothing here can be reduced to a purchasable price or a human estimate. Even concentrated speaking cannot finish the description. The commercial and judicial images bring familiar measures before a greatness those measures cannot contain.
+The repeated “priceless” moves through a whole exchange: qualities, trade, traders, stores, arrivals, departure with treasure, love and absorption. It then enters the court of justice, naming the court, scales, standard, blessing, sign of blessing, mercy and command. Nothing here can be reduced to a purchasable price or a human estimate. Even concentrated speaking cannot finish the description. The commercial and judicial images bring familiar measures before a greatness those measures cannot contain.
 
-“ਅਮੁਲ” ਦਾ ਦੁਹਰਾਉ ਪੂਰੇ ਵਣਜ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਗੁਣ, ਵਾਪਾਰ, ਵਾਪਾਰੀ, ਭੰਡਾਰ, ਆਉਣਾ, ਧਨ ਲੈ ਜਾਣਾ, ਪਿਆਰ ਅਤੇ ਸਮਾਉਣਾ। ਫਿਰ ਧਰਮ, ਦਰਬਾਰ, ਤੱਕੜ, ਵੱਟਾ, ਬਖ਼ਸ਼ਸ਼, ਨਿਸ਼ਾਨ ਅਤੇ ਫ਼ੁਰਮਾਨ ਆਉਂਦੇ ਹਨ। ਇੱਥੇ ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਖ਼ਰੀਦਣ ਦੀ ਕੀਮਤ ਜਾਂ ਮਨੁੱਖੀ ਅੰਦਾਜ਼ੇ ਤੱਕ ਘਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਲਿਵ ਜੋੜ ਕੇ ਆਖਣ ਨਾਲ ਵੀ ਵਰਣਨ ਮੁੱਕਦਾ ਨਹੀਂ। ਵਣਜ ਅਤੇ ਅਦਾਲਤ ਦੇ ਜਾਣੇ ਮਾਪ ਉਸ ਵਡਿਆਈ ਸਾਹਮਣੇ ਆਉਂਦੇ ਹਨ ਜਿਸ ਨੂੰ ਉਹ ਪੂਰਾ ਨਹੀਂ ਘੇਰ ਸਕਦੇ।
+“ਅਮੁਲ” ਦਾ ਦੁਹਰਾਉ ਪੂਰੇ ਵਣਜ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਗੁਣ, ਵਾਪਾਰ, ਵਾਪਾਰੀ, ਭੰਡਾਰ, ਆਉਣਾ, ਧਨ ਲੈ ਜਾਣਾ, ਪਿਆਰ ਅਤੇ ਸਮਾਉਣਾ। ਫਿਰ ਧਰਮ, ਦਰਬਾਰ, ਤੱਕੜ, ਵੱਟਾ, ਬਖ਼ਸ਼ਸ਼, ਬਖ਼ਸ਼ਸ਼ ਦਾ ਨਿਸ਼ਾਨ, ਮਿਹਰ ਅਤੇ ਫ਼ੁਰਮਾਨ ਆਉਂਦੇ ਹਨ। ਇੱਥੇ ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਖ਼ਰੀਦਣ ਦੀ ਕੀਮਤ ਜਾਂ ਮਨੁੱਖੀ ਅੰਦਾਜ਼ੇ ਤੱਕ ਘਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਲਿਵ ਜੋੜ ਕੇ ਆਖਣ ਨਾਲ ਵੀ ਵਰਣਨ ਮੁੱਕਦਾ ਨਹੀਂ। ਵਣਜ ਅਤੇ ਅਦਾਲਤ ਦੇ ਜਾਣੇ ਮਾਪ ਉਸ ਵਡਿਆਈ ਸਾਹਮਣੇ ਆਉਂਦੇ ਹਨ ਜਿਸ ਨੂੰ ਉਹ ਪੂਰਾ ਨਹੀਂ ਘੇਰ ਸਕਦੇ।
 
 *Source rows: MU2K, XEQ3, EU2A, T80Z, 0T04, YH93, 7UZX, NKLS, ABFZ, D11C. References: original, darpan-5.*
 
@@ -1013,11 +1014,11 @@ The passage uses a shared religious vocabulary to place even celebrated speakers
 
 #### Simple
 
-Even if as many more beings were created— None could complete the account. The Divine’s greatness is as boundless as its own will. Nanak: the enduring One alone knows. If someone boasts of having the full answer— That boast places the speaker among the most unwise.
+Even if as many more beings were created— None could complete the account. The Divine’s greatness is as boundless as its own will. Nanak: the enduring One alone knows. If someone boasts of having the full answer— Such a speaker is reckoned a fool at the head of fools.
 
 ਜੇ ਇੰਨੇ ਹੋਰ ਜੀਵ ਵੀ ਪੈਦਾ ਕਰ ਦਿੱਤੇ ਜਾਣ— ਫਿਰ ਵੀ ਕੋਈ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਕਰਤਾਰ ਦੀ ਵਡਿਆਈ ਉਸ ਦੀ ਆਪਣੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਬੇਹੱਦ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਉਹ ਸਦਾ ਕਾਇਮ ਇੱਕ ਆਪ ਜਾਣਦਾ ਹੈ। ਜੇ ਕੋਈ ਪੂਰਾ ਅੰਤ ਜਾਣਨ ਦੀ ਵੱਡੀ ਗੱਲ ਕਰੇ— ਉਹ ਦਾਅਵਾ ਉਸ ਨੂੰ ਮੂਰਖਾਂ ਵਿੱਚੋਂ ਵੀ ਵੱਡਾ ਮੂਰਖ ਬਣਾਉਂਦਾ ਹੈ।
 
-*Source rows: 4YZF, F5CB, M1HS, JCDQ, 33KG, G676. References: original, project-draft.*
+*Source rows: 4YZF, F5CB, M1HS, JCDQ, 33KG, G676. References: original, project-draft, darpan-6.*
 
 #### Detailed
 
@@ -1040,6 +1041,7 @@ The imagined multiplication is a test of method: adding more finite accounts nev
 - **ਅਮੁਲ** — Beyond price or final valuation. ਜਿਸ ਦਾ ਮੁੱਲ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ। (row MU2K)
 - **ਦੀਬਾਣੁ** — Court or assembly of judgment. ਦਰਬਾਰ ਜਾਂ ਨਿਆਂ ਦੀ ਸਭਾ। (row 0T04)
 - **ਪਰਵਾਣੁ** — Here: the weight or standard used with the scales. ਇੱਥੇ: ਤੱਕੜ ਨਾਲ ਵਰਤਿਆ ਵੱਟਾ ਜਾਂ ਮਾਪ। (row YH93)
+- **ਬੋਲੁਵਿਗਾੜੁ** — A boastful, overconfident speaker in this line. ਇਸ ਤੁਕ ਵਿੱਚ ਵੱਡੀਆਂ ਗੱਲਾਂ ਕਰਨ ਵਾਲਾ ਬੜਬੋਲਾ। (row 33KG)
 
 ### Reflection — separate from scripture
 
@@ -1050,8 +1052,8 @@ Which familiar ways of measuring value appear here, and how does the refrain pre
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group LCC; Ang 5, 6. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 26; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:09.000Z.
-- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 26; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:38.000Z.
+- **darpan-5**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0005.html). Ang 5; Japji Pauri 26; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:35:25.000Z.
+- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 26; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:31:42.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri26; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:38:18.000Z.
 
 ## F7J — Pauri 27 — The doorway of the universal song
@@ -1174,9 +1176,9 @@ The opening asks about the doorway and dwelling from which all are cared for. It
 
 #### Deep Study
 
-Sahib Singh reads the elements’ singing through their working within divine command. This brief interpretive checkpoint helps the reader hear more than human voices in the repeated verb. The judging and recording figures also sing: even the imagery of accountability is placed within praise rather than made an independent power. The question about a door therefore becomes a way of re-seeing the world already before us, including its sustaining elements and the weight of our actions.
+In Darpan’s appended note to this pauri, Sahib Singh explicitly explains the elements’ praise through their moving in divine will. This brief interpretive checkpoint helps the reader hear more than human voices in the repeated verb. The judging and recording figures also sing: even the imagery of accountability is placed within praise rather than made an independent power. The question about a door therefore becomes a way of re-seeing the world already before us, including its sustaining elements and the weight of our actions.
 
-ਸਾਹਿਬ ਸਿੰਘ ਤੱਤਾਂ ਦੇ ਗਾਇਨ ਨੂੰ ਰੱਬੀ ਹੁਕਮ ਵਿੱਚ ਉਹਨਾਂ ਦੀ ਕਾਰ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਹ ਸੰਖੇਪ ਵਿਆਖਿਆ ਦੁਹਰਾਏ ਕਿਰਿਆ-ਸ਼ਬਦ ਵਿੱਚ ਮਨੁੱਖੀ ਆਵਾਜ਼ ਤੋਂ ਵੱਡਾ ਭਾਵ ਸੁਣਨ ਵਿੱਚ ਸਹਾਇਕ ਹੈ। ਪਰਖਣ ਅਤੇ ਲਿਖਣ ਵਾਲੇ ਪਾਤਰ ਵੀ ਗਾਉਂਦੇ ਹਨ: ਕਰਮਾਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵਾਲਾ ਚਿੱਤਰ ਵੀ ਸੁਤੰਤਰ ਸ਼ਕਤੀ ਬਣਨ ਦੀ ਥਾਂ ਸਿਫ਼ਤ ਅੰਦਰ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਦਰ ਦਾ ਸਵਾਲ ਸਾਡੇ ਸਾਹਮਣੇ ਪਏ ਜਗਤ ਨੂੰ ਮੁੜ ਵੇਖਣ ਦਾ ਢੰਗ ਬਣਦਾ ਹੈ—ਉਸ ਦੇ ਜੀਵਨ ਸੰਭਾਲਦੇ ਤੱਤਾਂ ਅਤੇ ਸਾਡੇ ਅਮਲ ਦੀ ਗੰਭੀਰਤਾ ਸਮੇਤ।
+ਦਰਪਨ ਵਿੱਚ ਇਸ ਪਉੜੀ ਨਾਲ ਲੱਗੇ ਨੋਟ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਤੱਤਾਂ ਦੀ ਸਿਫ਼ਤ ਨੂੰ ਉਹਨਾਂ ਦੇ ਰੱਬੀ ਰਜ਼ਾ ਵਿੱਚ ਤੁਰਨ ਨਾਲ ਸਪਸ਼ਟ ਜੋੜਦੇ ਹਨ। ਇਹ ਸੰਖੇਪ ਵਿਆਖਿਆ ਦੁਹਰਾਏ ਕਿਰਿਆ-ਸ਼ਬਦ ਵਿੱਚ ਮਨੁੱਖੀ ਆਵਾਜ਼ ਤੋਂ ਵੱਡਾ ਭਾਵ ਸੁਣਨ ਵਿੱਚ ਸਹਾਇਕ ਹੈ। ਪਰਖਣ ਅਤੇ ਲਿਖਣ ਵਾਲੇ ਪਾਤਰ ਵੀ ਗਾਉਂਦੇ ਹਨ: ਕਰਮਾਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵਾਲਾ ਚਿੱਤਰ ਵੀ ਸੁਤੰਤਰ ਸ਼ਕਤੀ ਬਣਨ ਦੀ ਥਾਂ ਸਿਫ਼ਤ ਅੰਦਰ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਦਰ ਦਾ ਸਵਾਲ ਸਾਡੇ ਸਾਹਮਣੇ ਪਏ ਜਗਤ ਨੂੰ ਮੁੜ ਵੇਖਣ ਦਾ ਢੰਗ ਬਣਦਾ ਹੈ—ਉਸ ਦੇ ਜੀਵਨ ਸੰਭਾਲਦੇ ਤੱਤਾਂ ਅਤੇ ਸਾਡੇ ਅਮਲ ਦੀ ਗੰਭੀਰਤਾ ਸਮੇਤ।
 
 *Source rows: G6UD, 3HYE, 4DUL, WXCD, VNN6. References: original, darpan-6.*
 
@@ -1214,17 +1216,17 @@ The sequence neither erases differences nor needs to award every named figure th
 
 #### Simple
 
-Captivating beauties across heaven, earth and the depths sing to You. Your created jewels and the sixty-eight pilgrimage places sing. Great warriors sing, as do beings of all four traditional life-origins. Regions, worlds and universes sing, formed and sustained by You. Your loving devotees truly sing in a way that pleases You. Many more sing beyond my recollection; what could Nanak fully consider?
+Captivating beauties across heaven, earth and the depths sing to You. Your created jewels and the sixty-eight pilgrimage places sing. Great warriors sing, as do beings of all four traditional life-origins. Regions, worlds and universes sing, formed and sustained by You. Your devotees, steeped in love and delight, sing in a way that pleases You. Many more sing beyond my recollection; what could Nanak fully consider?
 
-ਸੁਰਗ, ਧਰਤੀ ਅਤੇ ਪਾਤਾਲ ਦੀਆਂ ਮਨਮੋਹਣੀਆਂ ਵੀ ਤੈਨੂੰ ਗਾਉਂਦੀਆਂ ਹਨ। ਤੇਰੇ ਰਚੇ ਰਤਨ ਅਤੇ ਅਠਾਹਠ ਤੀਰਥ ਵੀ ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ। ਮਹਾਬਲੀ ਸੂਰਮੇ ਗਾਉਂਦੇ ਹਨ ਅਤੇ ਚਾਰਾਂ ਖਾਣੀਆਂ ਦੇ ਜੀਵ ਵੀ ਗਾਉਂਦੇ ਹਨ। ਤੇਰੇ ਰਚੇ ਤੇ ਟਿਕਾਏ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਿਮੰਡ ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ। ਤੇਰੇ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਭਗਤ ਉਹ ਗਾਇਨ ਕਰਦੇ ਹਨ ਜੋ ਤੈਨੂੰ ਭਾਉਂਦਾ ਹੈ। ਹੋਰ ਅਨੇਕ ਗਾਉਂਦੇ ਹਨ ਜੋ ਮੇਰੇ ਚਿੱਤ ਵਿੱਚ ਨਹੀਂ ਆ ਸਕਦੇ; ਨਾਨਕ ਕੀ ਪੂਰਾ ਵਿਚਾਰ ਕਰੇ?
+ਸੁਰਗ, ਧਰਤੀ ਅਤੇ ਪਾਤਾਲ ਦੀਆਂ ਮਨਮੋਹਣੀਆਂ ਵੀ ਤੈਨੂੰ ਗਾਉਂਦੀਆਂ ਹਨ। ਤੇਰੇ ਰਚੇ ਰਤਨ ਅਤੇ ਅਠਾਹਠ ਤੀਰਥ ਵੀ ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ। ਮਹਾਬਲੀ ਸੂਰਮੇ ਗਾਉਂਦੇ ਹਨ ਅਤੇ ਚਾਰਾਂ ਖਾਣੀਆਂ ਦੇ ਜੀਵ ਵੀ ਗਾਉਂਦੇ ਹਨ। ਤੇਰੇ ਰਚੇ ਤੇ ਟਿਕਾਏ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਿਮੰਡ ਤੈਨੂੰ ਗਾਉਂਦੇ ਹਨ। ਤੇਰੇ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਰਸੀਏ ਭਗਤ ਉਹ ਗਾਇਨ ਕਰਦੇ ਹਨ ਜੋ ਤੈਨੂੰ ਭਾਉਂਦਾ ਹੈ। ਹੋਰ ਅਨੇਕ ਗਾਉਂਦੇ ਹਨ ਜੋ ਮੇਰੇ ਚਿੱਤ ਵਿੱਚ ਨਹੀਂ ਆ ਸਕਦੇ; ਨਾਨਕ ਕੀ ਪੂਰਾ ਵਿਚਾਰ ਕਰੇ?
 
-*Source rows: BZ16, RURG, T08A, 99PA, SP1N, TB32. References: original, project-draft.*
+*Source rows: BZ16, RURG, T08A, 99PA, SP1N, TB32. References: original, project-draft, darpan-6.*
 
 #### Detailed
 
-Beauty throughout the imagined realms, created jewels, the sixty-eight pilgrimage places, mighty warriors, the four traditional origins of living beings, and whole worlds join the song. The focus then becomes intimate: devotees are coloured by love and sing in a way pleasing to the One. Finally Nanak acknowledges singers beyond recollection. The list is deliberately open. Cosmic breadth does not remove the importance of loving attention, and loving attention does not authorize us to count every other singer.
+Beauty throughout the imagined realms, created jewels, the sixty-eight pilgrimage places, mighty warriors, the four traditional origins of living beings, and whole worlds join the song. The focus then becomes intimate: devotees are coloured by love, filled with devotional relish, and sing in a way pleasing to the One. Finally Nanak acknowledges singers beyond recollection. The list is deliberately open. Cosmic breadth does not remove the importance of loving attention, and loving attention does not authorize us to count every other singer.
 
-ਲੋਕਾਂ-ਪਰਲੋਕਾਂ ਦੀ ਸੁੰਦਰਤਾ, ਰਚੇ ਰਤਨ, ਅਠਾਹਠ ਤੀਰਥ, ਮਹਾਬਲੀ ਸੂਰਮੇ, ਜੀਵਨ ਦੀਆਂ ਚਾਰ ਰਵਾਇਤੀ ਖਾਣੀਆਂ ਅਤੇ ਸਾਰੇ ਖੰਡ-ਮੰਡਲ ਗਾਇਨ ਵਿੱਚ ਜੁੜਦੇ ਹਨ। ਫਿਰ ਗੱਲ ਨੇੜੇ ਆਉਂਦੀ ਹੈ: ਭਗਤ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਹਨ ਅਤੇ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਗਾਇਨ ਕਰਦੇ ਹਨ। ਅੰਤ ਨਾਨਕ ਅਜਿਹੇ ਗਾਇਕਾਂ ਨੂੰ ਵੀ ਮੰਨਦੇ ਹਨ ਜੋ ਚਿੱਤ ਵਿੱਚ ਨਹੀਂ ਆ ਸਕਦੇ। ਸੂਚੀ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਜਗਤ ਦੀ ਵਿਸ਼ਾਲਤਾ ਪਿਆਰ-ਭਰੀ ਸੁਰਤ ਦੀ ਅਹਿਮੀਅਤ ਨਹੀਂ ਮਿਟਾਉਂਦੀ, ਅਤੇ ਪਿਆਰ-ਭਰੀ ਸੁਰਤ ਸਾਨੂੰ ਹੋਰ ਸਭ ਗਾਇਕ ਗਿਣ ਲੈਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦੀ।
+ਲੋਕਾਂ-ਪਰਲੋਕਾਂ ਦੀ ਸੁੰਦਰਤਾ, ਰਚੇ ਰਤਨ, ਅਠਾਹਠ ਤੀਰਥ, ਮਹਾਬਲੀ ਸੂਰਮੇ, ਜੀਵਨ ਦੀਆਂ ਚਾਰ ਰਵਾਇਤੀ ਖਾਣੀਆਂ ਅਤੇ ਸਾਰੇ ਖੰਡ-ਮੰਡਲ ਗਾਇਨ ਵਿੱਚ ਜੁੜਦੇ ਹਨ। ਫਿਰ ਗੱਲ ਨੇੜੇ ਆਉਂਦੀ ਹੈ: ਭਗਤ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਰਸੀਏ ਹਨ ਅਤੇ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਗਾਇਨ ਕਰਦੇ ਹਨ। ਅੰਤ ਨਾਨਕ ਅਜਿਹੇ ਗਾਇਕਾਂ ਨੂੰ ਵੀ ਮੰਨਦੇ ਹਨ ਜੋ ਚਿੱਤ ਵਿੱਚ ਨਹੀਂ ਆ ਸਕਦੇ। ਸੂਚੀ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਜਗਤ ਦੀ ਵਿਸ਼ਾਲਤਾ ਪਿਆਰ-ਭਰੀ ਸੁਰਤ ਦੀ ਅਹਿਮੀਅਤ ਨਹੀਂ ਮਿਟਾਉਂਦੀ, ਅਤੇ ਪਿਆਰ-ਭਰੀ ਸੁਰਤ ਸਾਨੂੰ ਹੋਰ ਸਭ ਗਾਇਕ ਗਿਣ ਲੈਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦੀ।
 
 *Source rows: BZ16, RURG, T08A, 99PA, SP1N, TB32. References: original, darpan-6.*
 
@@ -1242,17 +1244,17 @@ The four origins are a traditional classification of life within the poem’s wo
 
 #### Simple
 
-That same Sovereign endures, true in being and glory. The Creator is here and will remain, neither born nor passing away. The world is fashioned in many colours, kinds and forms. The Creator cares for what is made, in accordance with divine greatness. What pleases the One unfolds; we cannot command the Divine. Nanak: the Sovereign above rulers calls us to live within that will.
+That same Sovereign endures, true in being and glory. The Creator is here and will remain, neither born nor passing away. The Creator fashions maya, this created world, in many colours, kinds and forms. The Creator cares for what is made, in accordance with divine greatness. What pleases the One unfolds; we cannot command the Divine. Nanak: the Sovereign is above rulers; living within that will is fitting.
 
-ਉਹੀ ਮਾਲਕ ਸਦਾ ਕਾਇਮ ਹੈ; ਉਸ ਦੀ ਹਸਤੀ ਅਤੇ ਵਡਿਆਈ ਸੱਚੀ ਹੈ। ਰਚਨਾ ਰਚਣ ਵਾਲਾ ਹੁਣ ਵੀ ਹੈ ਅਤੇ ਰਹੇਗਾ; ਨਾ ਜੰਮਦਾ ਹੈ, ਨਾ ਮਰਦਾ ਹੈ। ਜਗਤ ਅਨੇਕ ਰੰਗਾਂ, ਕਿਸਮਾਂ ਅਤੇ ਰੂਪਾਂ ਵਿੱਚ ਰਚਿਆ ਗਿਆ ਹੈ। ਕਰਤਾਰ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਆਪਣੀ ਵਡਿਆਈ ਅਨੁਸਾਰ ਸੰਭਾਲਦਾ ਹੈ। ਜੋ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਹੈ ਉਹੀ ਹੁੰਦਾ ਹੈ; ਅਸੀਂ ਕਰਤਾਰ ਉੱਤੇ ਹੁਕਮ ਨਹੀਂ ਚਲਾ ਸਕਦੇ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਸ਼ਾਹਾਂ ਦੇ ਪਾਤਿਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਜੀਉਣਾ ਹੀ ਬਣਦਾ ਹੈ।
+ਉਹੀ ਮਾਲਕ ਸਦਾ ਕਾਇਮ ਹੈ; ਉਸ ਦੀ ਹਸਤੀ ਅਤੇ ਵਡਿਆਈ ਸੱਚੀ ਹੈ। ਰਚਨਾ ਰਚਣ ਵਾਲਾ ਹੁਣ ਵੀ ਹੈ ਅਤੇ ਰਹੇਗਾ; ਨਾ ਜੰਮਦਾ ਹੈ, ਨਾ ਮਰਦਾ ਹੈ। ਕਰਤਾਰ ਨੇ ਮਾਇਆ-ਰੂਪ ਜਗਤ ਅਨੇਕ ਰੰਗਾਂ, ਕਿਸਮਾਂ ਅਤੇ ਰੂਪਾਂ ਵਿੱਚ ਰਚਿਆ ਹੈ। ਕਰਤਾਰ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਆਪਣੀ ਵਡਿਆਈ ਅਨੁਸਾਰ ਸੰਭਾਲਦਾ ਹੈ। ਜੋ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਹੈ ਉਹੀ ਹੁੰਦਾ ਹੈ; ਅਸੀਂ ਕਰਤਾਰ ਉੱਤੇ ਹੁਕਮ ਨਹੀਂ ਚਲਾ ਸਕਦੇ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਸ਼ਾਹਾਂ ਦੇ ਪਾਤਿਸ਼ਾਹ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਜੀਉਣਾ ਹੀ ਬਣਦਾ ਹੈ।
 
-*Source rows: 3BSB, Q2ZY, MC85, 9GWC, 5GNH, DT5S. References: original, project-draft.*
+*Source rows: 3BSB, Q2ZY, MC85, 9GWC, 5GNH, DT5S. References: original, project-draft, darpan-6.*
 
 #### Detailed
 
-After the changing chorus comes the enduring Sovereign: present now and continuing, beyond birth and passing away. The Creator fashions diverse colours and kinds, then beholds and cares for this creation. Nothing in the chorus can command its source. The final instruction is to live within divine will. The doorway question has led to a practical orientation: recognize the greatness that sustains diversity and let one’s life answer to it.
+After the changing chorus comes the enduring Sovereign: present now and continuing, beyond birth and passing away. The Creator fashions maya in diverse colours and kinds, then beholds and cares for this creation. Nothing in the chorus can command its source. The close makes living within divine will the fitting response. The doorway question has led to a practical orientation: recognize the greatness that sustains diversity and let one’s life answer to it.
 
-ਬਦਲਦੇ ਗਾਇਕਾਂ ਤੋਂ ਬਾਅਦ ਸਦਾ ਕਾਇਮ ਸਾਹਿਬ ਦਾ ਬਿਆਨ ਆਉਂਦਾ ਹੈ: ਹੁਣ ਵੀ ਹੈ, ਅੱਗੇ ਵੀ ਰਹੇਗਾ, ਜੰਮਣ ਅਤੇ ਮਰਨ ਤੋਂ ਪਰੇ ਹੈ। ਕਰਤਾਰ ਅਨੇਕ ਰੰਗ ਅਤੇ ਕਿਸਮਾਂ ਰਚਦਾ ਅਤੇ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ-ਸੰਭਾਲਦਾ ਹੈ। ਇਸ ਗਾਇਨ ਦਾ ਕੋਈ ਪਾਤਰ ਆਪਣੇ ਸਰੋਤ ਉੱਤੇ ਹੁਕਮ ਨਹੀਂ ਚਲਾ ਸਕਦਾ। ਅੰਤ ਦੀ ਸੇਧ ਰਜ਼ਾ ਵਿੱਚ ਰਹਿਣ ਦੀ ਹੈ। ਦਰ ਦਾ ਸਵਾਲ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਬਣਿਆ ਹੈ: ਅਨੇਕਤਾ ਸੰਭਾਲਦੀ ਵਡਿਆਈ ਪਛਾਣੋ ਅਤੇ ਆਪਣਾ ਜੀਵਨ ਉਸ ਦੇ ਅਨੁਕੂਲ ਕਰੋ।
+ਬਦਲਦੇ ਗਾਇਕਾਂ ਤੋਂ ਬਾਅਦ ਸਦਾ ਕਾਇਮ ਸਾਹਿਬ ਦਾ ਬਿਆਨ ਆਉਂਦਾ ਹੈ: ਹੁਣ ਵੀ ਹੈ, ਅੱਗੇ ਵੀ ਰਹੇਗਾ, ਜੰਮਣ ਅਤੇ ਮਰਨ ਤੋਂ ਪਰੇ ਹੈ। ਕਰਤਾਰ ਅਨੇਕ ਰੰਗਾਂ ਅਤੇ ਕਿਸਮਾਂ ਦੀ ਮਾਇਆ ਰਚਦਾ ਅਤੇ ਆਪਣੀ ਰਚਨਾ ਨੂੰ ਵੇਖਦਾ-ਸੰਭਾਲਦਾ ਹੈ। ਇਸ ਗਾਇਨ ਦਾ ਕੋਈ ਪਾਤਰ ਆਪਣੇ ਸਰੋਤ ਉੱਤੇ ਹੁਕਮ ਨਹੀਂ ਚਲਾ ਸਕਦਾ। ਅੰਤ ਦੀ ਸੇਧ ਰਜ਼ਾ ਵਿੱਚ ਰਹਿਣ ਦੀ ਹੈ। ਦਰ ਦਾ ਸਵਾਲ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਬਣਿਆ ਹੈ: ਅਨੇਕਤਾ ਸੰਭਾਲਦੀ ਵਡਿਆਈ ਪਛਾਣੋ ਅਤੇ ਆਪਣਾ ਜੀਵਨ ਉਸ ਦੇ ਅਨੁਕੂਲ ਕਰੋ।
 
 *Source rows: 3BSB, Q2ZY, MC85, 9GWC, 5GNH, DT5S. References: original, darpan-6.*
 
@@ -1269,6 +1271,7 @@ The pauri distinguishes the multiplicity of created forms from the constancy of 
 - **ਸਮਾਲੇ** — Cares for or sustains. ਸੰਭਾਲ ਕਰਦਾ ਹੈ। (row G6UD)
 - **ਬੈਸੰਤਰੁ** — Fire. ਅੱਗ। (row WXCD)
 - **ਰਜਾਈ** — Within divine will or pleasure. ਰਜ਼ਾ ਅਨੁਸਾਰ। (row DT5S)
+- **ਰਸਾਲੇ** — Filled with devotional relish or delight. ਭਗਤੀ ਦੇ ਰਸ ਨਾਲ ਭਰੇ, ਰਸੀਏ। (row SP1N)
 
 ### Reflection — separate from scripture
 
@@ -1279,7 +1282,7 @@ Follow the movement from the opening doorway question to the closing instruction
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group F7J; Ang 6. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 27; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:38.000Z.
+- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 27; full line commentary, appended note on the singing of air/water/fire, and concluding ਭਾਵ on assigned work within Hukam. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:31:42.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri27; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:41:28.000Z.
 
 ## DJQ — Pauri 28 — Inner discipline and fellowship
@@ -1318,17 +1321,17 @@ Pinned source unit SHA-256: `60e368f565fbb49c1a6c65910093b554aa8d2f79f0b8ef8b4a6
 
 #### Simple
 
-Wear contentment as earrings, effort as bowl and bag, and meditation as sacred ash. Let awareness of death be your patched cloak, a body unspoiled by corrupting habits your discipline, and trust your staff. Let everyone be your companion; mastering the mind is the meaningful victory.
+Wear contentment as earrings, effort as bowl and bag, and meditation as sacred ash. Let awareness of death be your patched cloak, a body unspoiled by corrupting habits your discipline, and trust your staff. Let regarding everyone as a companion be your Aai Panth; mastering the mind is the meaningful victory.
 
-ਸੰਤੋਖ ਨੂੰ ਮੁੰਦਰਾਂ, ਉੱਦਮ ਨੂੰ ਖੱਪਰ ਤੇ ਝੋਲੀ, ਅਤੇ ਧਿਆਨ ਨੂੰ ਸੁਆਹ ਬਣਾਓ। ਮੌਤ ਦੀ ਚੇਤਨਾ ਖਿੰਥਾ ਹੋਵੇ, ਵਿਕਾਰਾਂ ਤੋਂ ਅਛੂਤੀ ਕਾਇਆ ਜੀਵਨ ਦੀ ਜੁਗਤ ਹੋਵੇ, ਅਤੇ ਭਰੋਸਾ ਡੰਡਾ ਹੋਵੇ। ਸਭ ਨੂੰ ਆਪਣੀ ਜਮਾਤ ਦੇ ਸੰਗੀ ਮੰਨੋ; ਮਨ ਜਿੱਤਿਆ ਤਾਂ ਜਗਤ ਜਿੱਤਿਆ।
+ਸੰਤੋਖ ਨੂੰ ਮੁੰਦਰਾਂ, ਉੱਦਮ ਨੂੰ ਖੱਪਰ ਤੇ ਝੋਲੀ, ਅਤੇ ਧਿਆਨ ਨੂੰ ਸੁਆਹ ਬਣਾਓ। ਮੌਤ ਦੀ ਚੇਤਨਾ ਖਿੰਥਾ ਹੋਵੇ, ਵਿਕਾਰਾਂ ਤੋਂ ਅਛੂਤੀ ਕਾਇਆ ਜੀਵਨ ਦੀ ਜੁਗਤ ਹੋਵੇ, ਅਤੇ ਭਰੋਸਾ ਡੰਡਾ ਹੋਵੇ। ਸਭ ਨੂੰ ਆਪਣਾ ਜਮਾਤੀ ਮੰਨਣਾ ਹੀ ਤੁਹਾਡਾ ਆਈ ਪੰਥ ਹੋਵੇ; ਮਨ ਜਿੱਤਿਆ ਤਾਂ ਜਗਤ ਜਿੱਤਿਆ।
 
-*Source rows: 2Y9L, ZEPX, UNDR. References: original, project-draft.*
+*Source rows: 2Y9L, ZEPX, UNDR. References: original, project-draft, darpan-6.*
 
 #### Detailed
 
-The pauri addresses a seeker through the familiar equipment of yogic life. Earrings become contentment; bowl and bag become effort; ash becomes meditation. The patched cloak recalls mortality, the body is kept free of corrupting habits, and trust becomes a supporting staff. Fellowship then widens to everyone. The decisive conquest is of the mind, so the equipment points toward inner formation and shared humanity rather than a badge of separation.
+The pauri addresses a seeker through the familiar equipment of yogic life. Earrings become contentment; bowl and bag become effort; ash becomes meditation. The patched cloak recalls mortality, the body is kept free of corrupting habits, and trust becomes a supporting staff. The reference to Aai Panth also becomes an inward criterion: Darpan identifies a yogic order and reads treating all beings as companions as its true expression. The decisive conquest is of the mind, so the equipment points toward inner formation and shared humanity rather than a badge of separation.
 
-ਪਉੜੀ ਜੋਗੀ ਜੀਵਨ ਦੀ ਜਾਣੀ ਸਮੱਗਰੀ ਰਾਹੀਂ ਸਾਧਕ ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ। ਮੁੰਦਰਾਂ ਸੰਤੋਖ ਹਨ, ਖੱਪਰ-ਝੋਲੀ ਉੱਦਮ ਹਨ ਅਤੇ ਸੁਆਹ ਧਿਆਨ ਹੈ। ਖਿੰਥਾ ਮੌਤ ਦੀ ਚੇਤਨਾ ਨਾਲ ਜੁੜਦੀ ਹੈ, ਕਾਇਆ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਅਛੂਤਾ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਭਰੋਸਾ ਆਸਰੇ ਦਾ ਡੰਡਾ ਹੈ। ਫਿਰ ਸਾਥ ਸਭ ਲੋਕਾਂ ਤੱਕ ਫੈਲਦਾ ਹੈ। ਅਸਲ ਜਿੱਤ ਮਨ ਦੀ ਹੈ; ਇਸ ਲਈ ਇਹ ਸਮੱਗਰੀ ਵੱਖਰੇਪਨ ਦੀ ਨਿਸ਼ਾਨੀ ਬਣਨ ਦੀ ਥਾਂ ਅੰਦਰਲੀ ਘਾੜਤ ਅਤੇ ਸਾਂਝੀ ਮਨੁੱਖਤਾ ਵੱਲ ਦਿਖਾਉਂਦੀ ਹੈ।
+ਪਉੜੀ ਜੋਗੀ ਜੀਵਨ ਦੀ ਜਾਣੀ ਸਮੱਗਰੀ ਰਾਹੀਂ ਸਾਧਕ ਨਾਲ ਗੱਲ ਕਰਦੀ ਹੈ। ਮੁੰਦਰਾਂ ਸੰਤੋਖ ਹਨ, ਖੱਪਰ-ਝੋਲੀ ਉੱਦਮ ਹਨ ਅਤੇ ਸੁਆਹ ਧਿਆਨ ਹੈ। ਖਿੰਥਾ ਮੌਤ ਦੀ ਚੇਤਨਾ ਨਾਲ ਜੁੜਦੀ ਹੈ, ਕਾਇਆ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਅਛੂਤਾ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਭਰੋਸਾ ਆਸਰੇ ਦਾ ਡੰਡਾ ਹੈ। ਆਈ ਪੰਥੀ ਦਾ ਸੰਕੇਤ ਵੀ ਅੰਦਰਲੀ ਪਰਖ ਬਣਦਾ ਹੈ: ਦਰਪਨ ਇਸ ਨੂੰ ਜੋਗੀਆਂ ਦੇ ਆਈ ਪੰਥ ਨਾਲ ਜੋੜਦਾ ਅਤੇ ਸਭ ਜੀਵਾਂ ਨੂੰ ਸੰਗੀ ਮੰਨਣ ਨੂੰ ਇਸ ਦੀ ਸੱਚੀ ਪਛਾਣ ਦੱਸਦਾ ਹੈ। ਅਸਲ ਜਿੱਤ ਮਨ ਦੀ ਹੈ; ਇਸ ਲਈ ਇਹ ਸਮੱਗਰੀ ਵੱਖਰੇਪਨ ਦੀ ਨਿਸ਼ਾਨੀ ਬਣਨ ਦੀ ਥਾਂ ਅੰਦਰਲੀ ਘਾੜਤ ਅਤੇ ਸਾਂਝੀ ਮਨੁੱਖਤਾ ਵੱਲ ਦਿਖਾਉਂਦੀ ਹੈ।
 
 *Source rows: 2Y9L, ZEPX, UNDR. References: original, darpan-6.*
 
@@ -1373,6 +1376,7 @@ The language of beginning is carefully layered: the One is the source of all whi
 - **ਸਰਮੁ** — Here: effort or exertion. ਇੱਥੇ: ਉੱਦਮ ਜਾਂ ਮਿਹਨਤ। (row 2Y9L)
 - **ਖਿੰਥਾ** — A patched cloak used in the ascetic image. ਜੋਗੀ ਦੇ ਚਿੱਤਰ ਵਿੱਚ ਟਾਕੀਆਂ ਵਾਲਾ ਚੋਲਾ। (row ZEPX)
 - **ਪਰਤੀਤਿ** — Trust or faith. ਭਰੋਸਾ ਜਾਂ ਵਿਸ਼ਵਾਸ। (row ZEPX)
+- **ਆਈ ਪੰਥੀ** — In Darpan: belonging to the Aai Panth, a yogic order; the line reorients affiliation toward companionship with all. ਦਰਪਨ ਵਿੱਚ: ਜੋਗੀਆਂ ਦੇ ਆਈ ਪੰਥ ਨਾਲ ਸੰਬੰਧ ਵਾਲਾ; ਤੁਕ ਇਸ ਪਛਾਣ ਨੂੰ ਸਭ ਨਾਲ ਸਾਂਝ ਵੱਲ ਮੋੜਦੀ ਹੈ। (row UNDR)
 
 ### Reflection — separate from scripture
 
@@ -1383,7 +1387,7 @@ How do effort, contentment and treating everyone as a companion keep one another
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group DJQ; Ang 6. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 28; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:38.000Z.
+- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 28; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:31:42.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri28; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:41:28.000Z.
 
 ## EG0 — Pauri 29 — Understanding served with compassion
@@ -1474,7 +1478,7 @@ Repetition changes its local emphasis even when the words remain the same. In th
 
 ### Word notes
 
-- **ਭੁਗਤਿ** — Food or the communal meal in the ascetic imagery. ਜੋਗੀ ਸੰਦਰਭ ਵਿੱਚ ਭੋਜਨ ਜਾਂ ਭੰਡਾਰੇ ਦੀ ਰੋਟੀ। (row FFJA)
+- **ਭੁਗਤਿ** — Churma in Sahib Singh’s gloss; food in the yogic communal-meal imagery. ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਚੂਰਮਾ; ਜੋਗੀਆਂ ਦੇ ਭੰਡਾਰੇ ਦਾ ਭੋਜਨ। (row FFJA)
 - **ਭੰਡਾਰਣਿ** — The one who keeps or serves the store of food. ਭੋਜਨ ਦਾ ਭੰਡਾਰ ਸੰਭਾਲਣ ਜਾਂ ਵਰਤਾਉਣ ਵਾਲੀ। (row FFJA)
 - **ਸੰਜੋਗੁ ਵਿਜੋਗੁ** — Meeting and separation. ਮਿਲਾਪ ਅਤੇ ਵਿਛੋੜਾ। (row 8TCX)
 
@@ -1487,8 +1491,8 @@ If understanding is food and compassion serves it, how should that change the wa
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group EG0; Ang 6, 7. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 29; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:38.000Z.
-- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 29; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:00.000Z.
+- **darpan-6**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0006.html). Ang 6; Japji Pauri 29; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:31:42.000Z.
+- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 29; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri29; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:41:28.000Z.
 
 ## ELX — Pauri 30 — Many functions under one command
@@ -1531,17 +1535,17 @@ Pinned source unit SHA-256: `773a57d0050cb99e5db46054a507d43eb22c784ec64395e9414
 
 #### Simple
 
-The familiar story speaks of one mother bringing forth three recognized figures. One creates, one provides, and one presides over judgment and ending. Yet the whole proceeds as the One wills and commands. The One sees them but is unseen by them: a profound wonder.
+The familiar story speaks of Maya as one mother bringing forth three recognized figures. One creates, one provides, and one presides over judgment and ending. Yet the whole proceeds as the One wills and commands. The One sees them but is unseen by them: a profound wonder.
 
-ਪ੍ਰਚਲਿਤ ਕਥਾ ਇੱਕ ਮਾਈ ਤੋਂ ਤਿੰਨ ਮੰਨੇ ਹੋਏ ਰੂਪ ਪੈਦਾ ਹੋਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇੱਕ ਰਚਦਾ, ਇੱਕ ਪਾਲਦਾ ਅਤੇ ਇੱਕ ਨਿਬੇੜੇ ਤੇ ਸੰਘਾਰ ਦੀ ਕਾਰ ਕਰਦਾ ਹੈ। ਪਰ ਸਾਰੀ ਕਾਰ ਉਸ ਇੱਕ ਦੀ ਰਜ਼ਾ ਅਤੇ ਫੁਰਮਾਣ ਅਨੁਸਾਰ ਚੱਲਦੀ ਹੈ। ਉਹ ਇੱਕ ਉਹਨਾਂ ਨੂੰ ਵੇਖਦਾ ਹੈ ਪਰ ਉਹਨਾਂ ਨੂੰ ਨਹੀਂ ਦਿੱਸਦਾ—ਇਹ ਵੱਡਾ ਅਚਰਜ ਹੈ।
+ਪ੍ਰਚਲਿਤ ਕਥਾ ਮਾਇਆ ਨੂੰ ਇੱਕ ਮਾਈ ਆਖ ਕੇ ਉਸ ਤੋਂ ਤਿੰਨ ਮੰਨੇ ਹੋਏ ਰੂਪ ਪੈਦਾ ਹੋਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇੱਕ ਰਚਦਾ, ਇੱਕ ਪਾਲਦਾ ਅਤੇ ਇੱਕ ਨਿਬੇੜੇ ਤੇ ਸੰਘਾਰ ਦੀ ਕਾਰ ਕਰਦਾ ਹੈ। ਪਰ ਸਾਰੀ ਕਾਰ ਉਸ ਇੱਕ ਦੀ ਰਜ਼ਾ ਅਤੇ ਫੁਰਮਾਣ ਅਨੁਸਾਰ ਚੱਲਦੀ ਹੈ। ਉਹ ਇੱਕ ਉਹਨਾਂ ਨੂੰ ਵੇਖਦਾ ਹੈ ਪਰ ਉਹਨਾਂ ਨੂੰ ਨਹੀਂ ਦਿੱਸਦਾ—ਇਹ ਵੱਡਾ ਅਚਰਜ ਹੈ।
 
-*Source rows: 7F2E, VRZR, 6Q3P, YMXX. References: original, project-draft.*
+*Source rows: 7F2E, VRZR, 6Q3P, YMXX. References: original, project-draft, darpan-7.*
 
 #### Detailed
 
-The pauri recalls the familiar religious picture of one mother and three recognized figures, associated with bringing forth, providing and ending or judgment. It immediately places their activity within the One’s will and command. The One beholds them while remaining beyond their sight. Thus the wonder is not only the division of cosmic tasks, but the relation of all those tasks to a source none of the named powers contains.
+The pauri recalls a familiar religious picture in which Maya is the one mother from whom three recognized figures arise, associated with bringing forth, providing and ending or judgment. It immediately places their activity within the One’s will and command. The One beholds them while remaining beyond their sight. Thus the wonder is not only the division of cosmic tasks, but the relation of all those tasks to a source none of the named powers contains.
 
-ਪਉੜੀ ਇੱਕ ਮਾਈ ਅਤੇ ਤਿੰਨ ਮੰਨੇ ਪਾਤਰਾਂ ਦਾ ਜਾਣਿਆ ਧਾਰਮਿਕ ਚਿੱਤਰ ਲੈਂਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨਾਲ ਰਚਨਾ, ਪਾਲਣਾ ਅਤੇ ਨਿਬੇੜੇ ਜਾਂ ਸੰਘਾਰ ਦੀ ਕਾਰ ਜੁੜੀ ਹੈ। ਤੁਰੰਤ ਉਹਨਾਂ ਦੀ ਕਾਰ ਇੱਕ ਦੀ ਰਜ਼ਾ ਅਤੇ ਫ਼ੁਰਮਾਨ ਅਧੀਨ ਰੱਖੀ ਜਾਂਦੀ ਹੈ। ਉਹ ਇੱਕ ਉਹਨਾਂ ਨੂੰ ਵੇਖਦਾ ਹੈ, ਪਰ ਉਹਨਾਂ ਦੀ ਨਿਗਾਹ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਇਸ ਲਈ ਅਚਰਜ ਕੇਵਲ ਜਗਤ ਦੀਆਂ ਕਾਰਾਂ ਦੀ ਵੰਡ ਨਹੀਂ, ਸਾਰੀਆਂ ਕਾਰਾਂ ਦਾ ਉਸ ਸਰੋਤ ਨਾਲ ਸਬੰਧ ਹੈ ਜਿਸ ਨੂੰ ਕੋਈ ਨਾਮੀ ਸ਼ਕਤੀ ਆਪਣੇ ਅੰਦਰ ਪੂਰਾ ਨਹੀਂ ਘੇਰਦੀ।
+ਪਉੜੀ ਇੱਕ ਜਾਣਿਆ ਧਾਰਮਿਕ ਚਿੱਤਰ ਲੈਂਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਮਾਇਆ ਇੱਕ ਮਾਈ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਤਿੰਨ ਮੰਨੇ ਪਾਤਰ ਪੈਦਾ ਹੁੰਦੇ ਦੱਸੇ ਜਾਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਨਾਲ ਰਚਨਾ, ਪਾਲਣਾ ਅਤੇ ਨਿਬੇੜੇ ਜਾਂ ਸੰਘਾਰ ਦੀ ਕਾਰ ਜੁੜੀ ਹੈ। ਤੁਰੰਤ ਉਹਨਾਂ ਦੀ ਕਾਰ ਇੱਕ ਦੀ ਰਜ਼ਾ ਅਤੇ ਫ਼ੁਰਮਾਨ ਅਧੀਨ ਰੱਖੀ ਜਾਂਦੀ ਹੈ। ਉਹ ਇੱਕ ਉਹਨਾਂ ਨੂੰ ਵੇਖਦਾ ਹੈ, ਪਰ ਉਹਨਾਂ ਦੀ ਨਿਗਾਹ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਇਸ ਲਈ ਅਚਰਜ ਕੇਵਲ ਜਗਤ ਦੀਆਂ ਕਾਰਾਂ ਦੀ ਵੰਡ ਨਹੀਂ, ਸਾਰੀਆਂ ਕਾਰਾਂ ਦਾ ਉਸ ਸਰੋਤ ਨਾਲ ਸਬੰਧ ਹੈ ਜਿਸ ਨੂੰ ਕੋਈ ਨਾਮੀ ਸ਼ਕਤੀ ਆਪਣੇ ਅੰਦਰ ਪੂਰਾ ਨਹੀਂ ਘੇਰਦੀ।
 
 *Source rows: 7F2E, VRZR, 6Q3P, YMXX. References: original, darpan-7.*
 
@@ -1583,9 +1587,10 @@ The refrain prevents a catalogue of functions from becoming a catalogue of compe
 
 ### Word notes
 
-- **ਸੰਸਾਰੀ** — The figure associated here with bringing forth the world. ਇੱਥੇ ਜਗਤ ਦੀ ਰਚਨਾ ਨਾਲ ਜੁੜਿਆ ਪਾਤਰ। (row VRZR)
+- **ਸੰਸਾਰੀ** — Householder; in the reported picture, the figure associated with bringing forth living beings. ਘਰਬਾਰੀ; ਦੱਸੀ ਕਥਾ ਵਿੱਚ ਜੀਵ ਪੈਦਾ ਕਰਨ ਨਾਲ ਜੁੜਿਆ ਪਾਤਰ। (row VRZR)
 - **ਭੰਡਾਰੀ** — Keeper or provider of the store. ਭੰਡਾਰ ਸੰਭਾਲਣ ਜਾਂ ਪਾਲਣਾ ਕਰਨ ਵਾਲਾ। (row VRZR)
 - **ਵਿਡਾਣੁ** — Wonder or marvel. ਅਚਰਜ। (row YMXX)
+- **ਏਕਾ ਮਾਈ** — In Darpan’s reported-story reading: Maya alone, pictured as the one mother. ਦਰਪਨ ਦੀ ਪ੍ਰਚੱਲਤ ਕਥਾ ਵਾਲੀ ਪੜ੍ਹਤ ਵਿੱਚ ਇਕੱਲੀ ਮਾਇਆ, ਜਿਸ ਦਾ ਚਿੱਤਰ ਇੱਕ ਮਾਈ ਦਾ ਹੈ। (row 7F2E)
 
 ### Reflection — separate from scripture
 
@@ -1596,7 +1601,7 @@ How do the third line and the closing salutation change the way the opening thre
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group ELX; Ang 7. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 30; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:00.000Z.
+- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 30; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri30; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:44:44.000Z.
 
 ## J2V — Pauri 31 — Provision throughout creation
@@ -1771,17 +1776,17 @@ Sahib Singh’s reading challenges reliance on counted repetition as self-suffic
 
 #### Simple
 
-The steps toward the Beloved are climbed by becoming at one. Hearing of the skies, even tiny creatures wish to reach them. Nanak: union is received through grace; false self-importance remains empty.
+The steps toward the Beloved are climbed by becoming at one and letting go of ego. Hearing of the skies, even tiny creatures wish to reach them. Nanak: union is received through grace; false self-importance remains empty.
 
-ਪਿਆਰੇ ਮਾਲਕ ਵੱਲ ਦੀਆਂ ਪੌੜੀਆਂ ਇਕਰੂਪ ਹੋ ਕੇ ਚੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਆਕਾਸ਼ ਦੀਆਂ ਗੱਲਾਂ ਸੁਣ ਕੇ ਕੀੜਿਆਂ ਨੂੰ ਵੀ ਉੱਥੇ ਪਹੁੰਚਣ ਦੀ ਰੀਸ ਆਉਂਦੀ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਮਿਲਾਪ ਮਿਹਰ ਨਾਲ ਹੁੰਦਾ ਹੈ; ਕੂੜੇ ਦਾ ਆਪਣਾ ਮਾਣ ਕੂੜਾ ਹੀ ਹੈ।
+ਪਿਆਰੇ ਮਾਲਕ ਵੱਲ ਦੀਆਂ ਪੌੜੀਆਂ ਇਕਰੂਪ ਹੋ ਕੇ ਅਤੇ ਆਪਾ-ਭਾਵ ਛੱਡ ਕੇ ਚੜ੍ਹੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਆਕਾਸ਼ ਦੀਆਂ ਗੱਲਾਂ ਸੁਣ ਕੇ ਕੀੜਿਆਂ ਨੂੰ ਵੀ ਉੱਥੇ ਪਹੁੰਚਣ ਦੀ ਰੀਸ ਆਉਂਦੀ ਹੈ। ਨਾਨਕ ਆਖਦੇ ਹਨ: ਮਿਲਾਪ ਮਿਹਰ ਨਾਲ ਹੁੰਦਾ ਹੈ; ਕੂੜੇ ਦਾ ਆਪਣਾ ਮਾਣ ਕੂੜਾ ਹੀ ਹੈ।
 
-*Source rows: 6PAP, AGTS, HT8B. References: original, project-draft.*
+*Source rows: 6PAP, AGTS, HT8B. References: original, project-draft, darpan-7.*
 
 #### Detailed
 
-The way to the Beloved is pictured as steps climbed through becoming at one. The image of tiny creatures longing for the sky then exposes the distance between aspiration and attainment. The closing explicitly places receiving within grace and calls false self-importance empty. Together the images redirect the imagined power of many tongues toward surrender of ego and openness to the One.
+The way to the Beloved is pictured as steps climbed through becoming at one; Darpan explains this through relinquishing ego. The image of tiny creatures longing for the sky then exposes the distance between aspiration and attainment. The closing explicitly places receiving within grace and calls false self-importance empty. Together the images redirect the imagined power of many tongues toward surrender of ego and openness to the One.
 
-ਪਿਆਰੇ ਮਾਲਕ ਵੱਲ ਦੇ ਰਾਹ ਨੂੰ ਇਕਰੂਪ ਹੋ ਕੇ ਚੜ੍ਹੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਪੌੜੀਆਂ ਦਾ ਚਿੱਤਰ ਦਿੱਤਾ ਗਿਆ ਹੈ। ਫਿਰ ਆਕਾਸ਼ ਦੀ ਰੀਸ ਕਰਨ ਵਾਲੇ ਕੀੜਿਆਂ ਦਾ ਚਿੱਤਰ ਚਾਹ ਅਤੇ ਪਹੁੰਚ ਵਿਚਕਾਰ ਵਿੱਥ ਦਿਖਾਉਂਦਾ ਹੈ। ਅੰਤ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ ਕਿ ਪ੍ਰਾਪਤੀ ਮਿਹਰ ਨਾਲ ਹੈ ਅਤੇ ਝੂਠਾ ਆਪਣਾ ਮਾਣ ਖਾਲੀ ਹੈ। ਇਕੱਠੇ ਪੜ੍ਹਿਆਂ ਇਹ ਚਿੱਤਰ ਬਹੁਤ ਜੀਭਾਂ ਦੀ ਕਲਪਿਤ ਸ਼ਕਤੀ ਨੂੰ ਹਉਮੈ ਛੱਡਣ ਅਤੇ ਇੱਕ ਵੱਲ ਖੁੱਲ੍ਹਣ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੇ ਹਨ।
+ਪਿਆਰੇ ਮਾਲਕ ਵੱਲ ਦੇ ਰਾਹ ਨੂੰ ਇਕਰੂਪ ਹੋ ਕੇ ਚੜ੍ਹੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਪੌੜੀਆਂ ਦਾ ਚਿੱਤਰ ਦਿੱਤਾ ਗਿਆ ਹੈ; ਦਰਪਨ ਇਸ ਨੂੰ ਆਪਾ-ਭਾਵ ਛੱਡਣ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਫਿਰ ਆਕਾਸ਼ ਦੀ ਰੀਸ ਕਰਨ ਵਾਲੇ ਕੀੜਿਆਂ ਦਾ ਚਿੱਤਰ ਚਾਹ ਅਤੇ ਪਹੁੰਚ ਵਿਚਕਾਰ ਵਿੱਥ ਦਿਖਾਉਂਦਾ ਹੈ। ਅੰਤ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ ਕਿ ਪ੍ਰਾਪਤੀ ਮਿਹਰ ਨਾਲ ਹੈ ਅਤੇ ਝੂਠਾ ਆਪਣਾ ਮਾਣ ਖਾਲੀ ਹੈ। ਇਕੱਠੇ ਪੜ੍ਹਿਆਂ ਇਹ ਚਿੱਤਰ ਬਹੁਤ ਜੀਭਾਂ ਦੀ ਕਲਪਿਤ ਸ਼ਕਤੀ ਨੂੰ ਹਉਮੈ ਛੱਡਣ ਅਤੇ ਇੱਕ ਵੱਲ ਖੁੱਲ੍ਹਣ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੇ ਹਨ।
 
 *Source rows: 6PAP, AGTS, HT8B. References: original, darpan-7.*
 
@@ -1798,6 +1803,7 @@ The way to the Beloved is pictured as steps climbed through becoming at one. The
 - **ਜਗਦੀਸ** — Master of the world. ਜਗਤ ਦਾ ਮਾਲਕ। (row QG45)
 - **ਨਦਰੀ** — Through the gracious regard of the Divine. ਰੱਬੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ। (row HT8B)
 - **ਠੀਸ** — An empty boast or self-important claim. ਖਾਲੀ ਗੱਪ ਜਾਂ ਆਪਣੇ ਮਾਣ ਦਾ ਦਾਅਵਾ। (row HT8B)
+- **ਹੋਇ ਇਕੀਸ** — In the cited Darpan reading: becoming one through letting go of ego. ਹਵਾਲੇ ਵਾਲੀ ਦਰਪਨ ਪੜ੍ਹਤ ਵਿੱਚ ਆਪਾ-ਭਾਵ ਛੱਡ ਕੇ ਇਕਰੂਪ ਹੋਣਾ। (row 6PAP)
 
 ### Reflection — separate from scripture
 
@@ -1808,7 +1814,7 @@ How can a regular remembrance practice remain attentive to grace rather than tre
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 5XX; Ang 7. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 32; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:00.000Z.
+- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 32; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri32; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:44:44.000Z.
 
 ## A8N — Pauri 33 — The limits of personal power
@@ -2042,6 +2048,7 @@ The neighbouring forms ਕਰਮੀ ਕਰਮੀ and ਨਦਰੀ ਕਰਮਿ n
 - **ਧਰਮ ਸਾਲ** — Place for practising dharam or responsible living. ਧਰਮ ਕਮਾਉਣ ਦਾ ਅਸਥਾਨ। (row U8TR)
 - **ਕਰਮੀ ਕਰਮੀ** — According to the deeds performed. ਕੀਤੇ ਹੋਏ ਕਰਮਾਂ ਅਨੁਸਾਰ। (row AKMD)
 - **ਕਚ ਪਕਾਈ** — Unripeness and ripeness; an image of maturity. ਕੱਚੇਪਣ ਅਤੇ ਪੱਕੇਪਣ ਦਾ ਫ਼ਰਕ। (row U24Q)
+- **ਪੰਚ** — Here, saintly or spiritually eminent persons in Darpan’s reading, rather than a count of five. ਇੱਥੇ ਦਰਪਨ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਸੰਤ ਜਨ ਜਾਂ ਉੱਚੇ ਜੀਵਨ ਵਾਲੇ, ਪੰਜ ਦੀ ਗਿਣਤੀ ਨਹੀਂ। (row 7RB7)
 
 ### Reflection — separate from scripture
 
@@ -2052,7 +2059,7 @@ Why does the pauri place diverse earthly life before the scene of judgment, and 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group F40; Ang 7. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 34; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:00.000Z.
+- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 34; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:35:25.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri34; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:44:44.000Z.
 
 ## 8MC — Pauri 35 — Knowledge widens the horizon
@@ -2263,9 +2270,9 @@ The realm of formation takes the character of beauty. There, a remarkably beauti
 
 #### Detailed
 
-Saram Khand is characterized by beauty and an extraordinary shaping. The repeated language of formation gives the passage a craftsman’s movement: something in the person is being worked upon. Yet its condition cannot be fully narrated, and the claim to complete description ends in regret. The learner is given an orientation toward formation while the narrator’s language remains consciously limited.
+Saram Khand is characterized by beauty and an extraordinary shaping. The repeated language of formation gives the passage a craftsman’s movement: the mind is being shaped and refined. Yet its condition cannot be fully narrated, and the claim to complete description ends in regret. The learner is given an orientation toward formation while the narrator’s language remains consciously limited.
 
-ਸਰਮ ਖੰਡ ਦੀ ਪਛਾਣ ਸੁੰਦਰਤਾ ਅਤੇ ਅਨੋਖੀ ਘਾੜਤ ਹੈ। ਘੜਨ ਦੀ ਦੁਹਰਾਈ ਬੋਲੀ ਪਾਠ ਨੂੰ ਕਾਰੀਗਰੀ ਦੀ ਚਾਲ ਦਿੰਦੀ ਹੈ: ਮਨੁੱਖ ਦੇ ਅੰਦਰ ਕੁਝ ਘੜਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਫਿਰ ਵੀ ਇਸ ਅਵਸਥਾ ਦਾ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਪੂਰਾ ਕਹਿ ਦੇਣ ਦਾ ਦਾਅਵਾ ਪਛਤਾਵੇ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਸਿੱਖਣ ਵਾਲੇ ਨੂੰ ਘਾੜਤ ਵੱਲ ਸੇਧ ਮਿਲਦੀ ਹੈ ਅਤੇ ਬਿਆਨ ਕਰਨ ਵਾਲੇ ਦੀ ਬੋਲੀ ਆਪਣੀ ਹੱਦ ਮੰਨਦੀ ਰਹਿੰਦੀ ਹੈ।
+ਸਰਮ ਖੰਡ ਦੀ ਪਛਾਣ ਸੁੰਦਰਤਾ ਅਤੇ ਅਨੋਖੀ ਘਾੜਤ ਹੈ। ਘੜਨ ਦੀ ਦੁਹਰਾਈ ਬੋਲੀ ਪਾਠ ਨੂੰ ਕਾਰੀਗਰੀ ਦੀ ਚਾਲ ਦਿੰਦੀ ਹੈ: ਮਨੁੱਖ ਦਾ ਮਨ ਘੜਿਆ ਅਤੇ ਨਿਖਾਰਿਆ ਜਾ ਰਿਹਾ ਹੈ। ਫਿਰ ਵੀ ਇਸ ਅਵਸਥਾ ਦਾ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਪੂਰਾ ਕਹਿ ਦੇਣ ਦਾ ਦਾਅਵਾ ਪਛਤਾਵੇ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਸਿੱਖਣ ਵਾਲੇ ਨੂੰ ਘਾੜਤ ਵੱਲ ਸੇਧ ਮਿਲਦੀ ਹੈ ਅਤੇ ਬਿਆਨ ਕਰਨ ਵਾਲੇ ਦੀ ਬੋਲੀ ਆਪਣੀ ਹੱਦ ਮੰਨਦੀ ਰਹਿੰਦੀ ਹੈ।
 
 *Source rows: RZ2R, L3PT, C8DN, Z1ZK. References: original, darpan-8.*
 
@@ -2310,6 +2317,7 @@ The repeated “is shaped” gives these faculties a formative rather than posse
 - **ਪਰਚੰਡੁ** — Intense, strong or radiant. ਪ੍ਰਬਲ, ਤੇਜ਼ ਜਾਂ ਬਲਵਾਨ। (row RSBW)
 - **ਘਾੜਤਿ** — Shaping or formation. ਘੜਨ ਦੀ ਕਾਰ ਜਾਂ ਬਣਤਰ। (row L3PT)
 - **ਸੁਧਿ** — Awareness, understanding or insight. ਸੂਝ ਜਾਂ ਸਮਝ। (row AMXU)
+- **ਬਾਣੀ** — Here, formation or character of the realm in Darpan’s contextual gloss. ਇੱਥੇ ਦਰਪਨ ਦੀ ਸੰਦਰਭੀ ਵਿਆਖਿਆ ਵਿੱਚ ਖੰਡ ਦੀ ਬਣਤਰ ਜਾਂ ਸੁਭਾਉ। (row RZ2R)
 
 ### Reflection — separate from scripture
 
@@ -2320,8 +2328,8 @@ What is the difference between knowing an explanation and allowing it to reshape
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group L9B; Ang 7, 8. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 36; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:00.000Z.
-- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 36; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:32.000Z.
+- **darpan-7**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0007.html). Ang 7; Japji Pauri 36; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
+- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 36; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri36; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:48:45.000Z.
 
 ## GCL — Pauri 37 — Grace, strength and the realm of Truth
@@ -2440,17 +2448,17 @@ Here Sahib Singh takes ਕਰਮ as grace. The warrior language then portrays st
 
 #### Simple
 
-They are thoroughly woven into divine praise. Their beauty cannot be fully described. They are neither spiritually overcome nor deceived— Those whose hearts are home to the Divine. Devotees from many realms dwell there. They rejoice with the enduring One held within.
+They are thoroughly woven into divine praise. Their beauty cannot be fully described. They are neither spiritually overcome nor deceived by maya— Those whose hearts are home to the Divine. Devotees from many realms dwell there. They rejoice with the enduring One held within.
 
-ਉਹ ਮਹਿਮਾ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਰੋਏ ਹੋਏ ਹਨ। ਉਹਨਾਂ ਦੇ ਰੂਪ ਦੀ ਸੋਭਾ ਪੂਰੀ ਕਹੀ ਨਹੀਂ ਜਾਂਦੀ। ਉਹ ਨਾ ਆਤਮਕ ਤੌਰ ਉੱਤੇ ਮਰਦੇ ਹਨ, ਨਾ ਠੱਗੇ ਜਾਂਦੇ ਹਨ— ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿੱਚ ਰਾਮ ਵੱਸਦਾ ਹੈ। ਉੱਥੇ ਅਨੇਕ ਲੋਕਾਂ ਦੇ ਭਗਤ ਵੱਸਦੇ ਹਨ। ਮਨ ਵਿੱਚ ਸੱਚੇ ਇੱਕ ਨੂੰ ਰੱਖ ਕੇ ਉਹ ਆਨੰਦ ਕਰਦੇ ਹਨ।
+ਉਹ ਮਹਿਮਾ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਰੋਏ ਹੋਏ ਹਨ। ਉਹਨਾਂ ਦੇ ਰੂਪ ਦੀ ਸੋਭਾ ਪੂਰੀ ਕਹੀ ਨਹੀਂ ਜਾਂਦੀ। ਉਹ ਨਾ ਆਤਮਕ ਤੌਰ ਉੱਤੇ ਮਰਦੇ ਹਨ, ਨਾ ਮਾਇਆ ਦੇ ਧੋਖੇ ਵਿੱਚ ਆਉਂਦੇ ਹਨ— ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿੱਚ ਰਾਮ ਵੱਸਦਾ ਹੈ। ਉੱਥੇ ਅਨੇਕ ਲੋਕਾਂ ਦੇ ਭਗਤ ਵੱਸਦੇ ਹਨ। ਮਨ ਵਿੱਚ ਸੱਚੇ ਇੱਕ ਨੂੰ ਰੱਖ ਕੇ ਉਹ ਆਨੰਦ ਕਰਦੇ ਹਨ।
 
-*Source rows: WE5M, 9LXP, YCB7, 7V61, MT5G, UMUK. References: original, project-draft.*
+*Source rows: WE5M, 9LXP, YCB7, 7V61, MT5G, UMUK. References: original, project-draft, darpan-8.*
 
 #### Detailed
 
-The people described are thoroughly woven into praise; their beauty resists a complete account. With the Divine dwelling in the heart, they are not spiritually overcome or deceived. Devotees of many realms dwell in this condition and rejoice with the True One within. The imagery makes strength inseparable from praise, inward steadiness and joy rather than from an outward claim to invulnerability.
+The people described are thoroughly woven into praise; their beauty resists a complete account. With the Divine dwelling in the heart, they are not spiritually overcome or deceived by maya. Devotees of many realms dwell in this condition and rejoice with the True One within. The imagery makes strength inseparable from praise, inward steadiness and joy rather than from an outward claim to invulnerability.
 
-ਦੱਸੇ ਮਨੁੱਖ ਮਹਿਮਾ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਰੋਏ ਹੋਏ ਹਨ; ਉਹਨਾਂ ਦੀ ਸੋਭਾ ਪੂਰੀ ਕਹੀ ਨਹੀਂ ਜਾਂਦੀ। ਮਨ ਵਿੱਚ ਰਾਮ ਵੱਸਣ ਨਾਲ ਉਹ ਆਤਮਕ ਮੌਤ ਜਾਂ ਠੱਗੀ ਦੇ ਵੱਸ ਨਹੀਂ ਪੈਂਦੇ। ਅਨੇਕ ਲੋਕਾਂ ਦੇ ਭਗਤ ਇਸ ਅਵਸਥਾ ਵਿੱਚ ਵੱਸਦੇ ਅਤੇ ਮਨ ਵਿੱਚ ਸੱਚੇ ਨੂੰ ਰੱਖ ਕੇ ਆਨੰਦ ਕਰਦੇ ਹਨ। ਚਿੱਤਰ ਬਲ ਨੂੰ ਸਿਫ਼ਤ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਨੰਦ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਬਾਹਰੋਂ ਸੱਟ ਨਾ ਲੱਗ ਸਕਣ ਦੇ ਦਾਅਵੇ ਨਾਲ ਨਹੀਂ।
+ਦੱਸੇ ਮਨੁੱਖ ਮਹਿਮਾ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਰੋਏ ਹੋਏ ਹਨ; ਉਹਨਾਂ ਦੀ ਸੋਭਾ ਪੂਰੀ ਕਹੀ ਨਹੀਂ ਜਾਂਦੀ। ਮਨ ਵਿੱਚ ਰਾਮ ਵੱਸਣ ਨਾਲ ਉਹ ਆਤਮਕ ਮੌਤ ਜਾਂ ਮਾਇਆ ਦੀ ਠੱਗੀ ਦੇ ਵੱਸ ਨਹੀਂ ਪੈਂਦੇ। ਅਨੇਕ ਲੋਕਾਂ ਦੇ ਭਗਤ ਇਸ ਅਵਸਥਾ ਵਿੱਚ ਵੱਸਦੇ ਅਤੇ ਮਨ ਵਿੱਚ ਸੱਚੇ ਨੂੰ ਰੱਖ ਕੇ ਆਨੰਦ ਕਰਦੇ ਹਨ। ਚਿੱਤਰ ਬਲ ਨੂੰ ਸਿਫ਼ਤ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਨੰਦ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਬਾਹਰੋਂ ਸੱਟ ਨਾ ਲੱਗ ਸਕਣ ਦੇ ਦਾਅਵੇ ਨਾਲ ਨਹੀਂ।
 
 *Source rows: WE5M, 9LXP, YCB7, 7V61, MT5G, UMUK. References: original, darpan-8.*
 
@@ -2492,9 +2500,10 @@ The sequence brings the Formless and the many forms into the same field of atten
 
 ### Word notes
 
-- **ਸੀਤੋ ਸੀਤਾ** — In the cited Darpan reading: thoroughly stitched or woven. ਹਵਾਲੇ ਵਾਲੀ ਦਰਪਣ ਪੜ੍ਹਤ ਵਿੱਚ: ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੀਤਾ ਜਾਂ ਪਰੋਇਆ ਹੋਇਆ। (row WE5M)
+- **ਸੀਤੋ ਸੀਤਾ** — In the cited Darpan reading: thoroughly stitched or woven. ਹਵਾਲੇ ਵਾਲੀ ਦਰਪਨ ਪੜ੍ਹਤ ਵਿੱਚ: ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੀਤਾ ਜਾਂ ਪਰੋਇਆ ਹੋਇਆ। (row WE5M)
 - **ਨਿਰੰਕਾਰੁ** — The One without form. ਆਕਾਰ ਤੋਂ ਰਹਿਤ ਇੱਕ। (row RQ4A)
 - **ਸਾਰੁ** — Here, in the final image: iron. ਇੱਥੇ ਅੰਤਲੇ ਚਿੱਤਰ ਵਿੱਚ: ਲੋਹਾ। (row 9AJ4)
+- **ਬਾਣੀ** — Here, formation or character of the realm in Darpan’s contextual gloss. ਇੱਥੇ ਦਰਪਨ ਦੀ ਸੰਦਰਭੀ ਵਿਆਖਿਆ ਵਿੱਚ ਖੰਡ ਦੀ ਬਣਤਰ ਜਾਂ ਸੁਭਾਉ। (row 5ULX)
 
 ### Reflection — separate from scripture
 
@@ -2505,7 +2514,7 @@ How does the pauri qualify its images of strength with praise, inward presence, 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group GCL; Ang 8. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 37; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:32.000Z.
+- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 37; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri37; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:48:45.000Z.
 
 ## KR0 — Pauri 38 — The workshop of transformed living
@@ -2546,31 +2555,31 @@ Pinned source unit SHA-256: `4c08d304fa36149121b529c52ce6024ca1d4f615d816fa28fdc
 
 ਨਾਨਕ ਨਦਰੀ; ਨਦਰਿ ਨਿਹਾਲ ॥੩੮॥
 
-### The tools, fire and vessel
+### The tools, fire and crucible
 
-ਸੰਦ, ਅੱਗ ਅਤੇ ਭਾਂਡਾ
+ਸੰਦ, ਅੱਗ ਅਤੇ ਕੁਠਾਲੀ
 
 #### Simple
 
-Make self-restraint the workshop and patience the goldsmith. Let discernment be the anvil and knowledge the shaping tool. Let reverence be the bellows, and sustained discipline the fire. Make love the vessel; pour the life-giving nectar into it.
+Make self-restraint the workshop and patience the goldsmith. Let discernment be the anvil and knowledge the hammer. Let reverence be the bellows, and sustained discipline the fire. Make love the crucible; melt and cast the life-giving nectar of Naam within it.
 
-ਜਤ ਨੂੰ ਕਾਰਖਾਨਾ ਅਤੇ ਧੀਰਜ ਨੂੰ ਸੁਨਿਆਰਾ ਬਣਾਓ। ਮਤ ਅਹਰਣ ਬਣੇ ਅਤੇ ਗਿਆਨ ਘੜਨ ਵਾਲਾ ਹਥਿਆਰ। ਭਉ ਧੌਂਕਣੀ ਬਣੇ ਅਤੇ ਘਾਲ ਦੀ ਤਪਸ਼ ਅੱਗ। ਪਿਆਰ ਨੂੰ ਭਾਂਡਾ ਬਣਾਓ ਅਤੇ ਉਸ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਢਾਲੋ।
+ਜਤ ਨੂੰ ਕਾਰਖਾਨਾ ਅਤੇ ਧੀਰਜ ਨੂੰ ਸੁਨਿਆਰਾ ਬਣਾਓ। ਮਤ ਅਹਰਣ ਬਣੇ ਅਤੇ ਗਿਆਨ ਹਥੌੜਾ। ਭਉ ਧੌਂਕਣੀ ਬਣੇ ਅਤੇ ਘਾਲ ਦੀ ਤਪਸ਼ ਅੱਗ। ਪਿਆਰ ਨੂੰ ਕੁਠਾਲੀ ਬਣਾਓ ਅਤੇ ਉਸ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਨਾਮ ਢਾਲੋ।
 
-*Source rows: BEWM, XXEE, 0VWK, 9762. References: original, project-draft.*
+*Source rows: BEWM, XXEE, 0VWK, 9762. References: original, project-draft, darpan-8.*
 
 #### Detailed
 
-A complete workshop becomes an image of practice. Restraint is the workplace and patience the goldsmith; discernment is the anvil and knowledge the tool. Reverence supplies the bellows, disciplined effort the heat, and love the vessel that receives life-giving nectar. Each part contributes to the work. Heat without patience or a vessel without love would miss the arrangement the pauri gives.
+A complete workshop becomes an image of practice. Restraint is the workplace and patience the goldsmith; discernment is the anvil and knowledge the hammer. Reverence supplies the bellows, disciplined effort the heat, and love the crucible in which the life-giving nectar of Naam is melted and cast. Each part contributes to the work. Heat without patience or a crucible without love would miss the arrangement the pauri gives.
 
-ਪੂਰਾ ਕਾਰਖਾਨਾ ਸਾਧਨਾ ਦਾ ਚਿੱਤਰ ਬਣਦਾ ਹੈ। ਜਤ ਕੰਮ ਦੀ ਥਾਂ ਹੈ ਅਤੇ ਧੀਰਜ ਸੁਨਿਆਰਾ; ਮਤ ਅਹਰਣ ਹੈ ਅਤੇ ਗਿਆਨ ਘੜਨ ਵਾਲਾ ਸੰਦ। ਭਉ ਧੌਂਕਣੀ ਹੈ, ਘਾਲ ਤਪਸ਼ ਹੈ ਅਤੇ ਪਿਆਰ ਉਹ ਭਾਂਡਾ ਹੈ ਜਿਸ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਢਲਦਾ ਹੈ। ਹਰ ਹਿੱਸਾ ਕਾਰ ਵਿੱਚ ਯੋਗਦਾਨ ਪਾਉਂਦਾ ਹੈ। ਧੀਰਜ ਤੋਂ ਬਿਨਾ ਤਪਸ਼ ਜਾਂ ਪਿਆਰ ਤੋਂ ਖਾਲੀ ਭਾਂਡਾ, ਪਉੜੀ ਵੱਲੋਂ ਦਿੱਤੀ ਬਣਤਰ ਨੂੰ ਗੁਆ ਦੇਵੇਗਾ।
+ਪੂਰਾ ਕਾਰਖਾਨਾ ਸਾਧਨਾ ਦਾ ਚਿੱਤਰ ਬਣਦਾ ਹੈ। ਜਤ ਕੰਮ ਦੀ ਥਾਂ ਹੈ ਅਤੇ ਧੀਰਜ ਸੁਨਿਆਰਾ; ਮਤ ਅਹਰਣ ਹੈ ਅਤੇ ਗਿਆਨ ਹਥੌੜਾ। ਭਉ ਧੌਂਕਣੀ ਹੈ, ਘਾਲ ਤਪਸ਼ ਹੈ ਅਤੇ ਪਿਆਰ ਉਹ ਕੁਠਾਲੀ ਹੈ ਜਿਸ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਨਾਮ ਢਲਦਾ ਹੈ। ਹਰ ਹਿੱਸਾ ਕਾਰ ਵਿੱਚ ਯੋਗਦਾਨ ਪਾਉਂਦਾ ਹੈ। ਧੀਰਜ ਤੋਂ ਬਿਨਾ ਤਪਸ਼ ਜਾਂ ਪਿਆਰ ਤੋਂ ਖਾਲੀ ਕੁਠਾਲੀ, ਪਉੜੀ ਵੱਲੋਂ ਦਿੱਤੀ ਬਣਤਰ ਨੂੰ ਗੁਆ ਦੇਵੇਗਾ।
 
 *Source rows: BEWM, XXEE, 0VWK, 9762. References: original, darpan-8.*
 
 #### Deep Study
 
-The near-sounding ਭਉ and ਭਾਉ perform different tasks: reverence energizes the work, while love receives and holds its nectar. Their distinction matters more than reducing both to one vague emotion. Sahib Singh glosses ਵੇਦੁ here as knowledge, a contextual reading used for the tool image. The workshop is an ethical and devotional metaphor: its tools explain how distinct virtues cooperate in shaping a life.
+The near-sounding ਭਉ and ਭਾਉ perform different tasks: reverence energizes the work, while love is the crucible in which its nectar is cast. Their distinction matters more than reducing both to one vague emotion. Sahib Singh glosses ਵੇਦੁ here as knowledge, a contextual reading used for the tool image. The workshop is an ethical and devotional metaphor: its tools explain how distinct virtues cooperate in shaping a life.
 
-ਨੇੜੇ ਸੁਣਾਈ ਦਿੰਦੇ “ਭਉ” ਅਤੇ “ਭਾਉ” ਵੱਖਰੀ ਕਾਰ ਕਰਦੇ ਹਨ: ਆਦਰ-ਭਰੀ ਰੱਬੀ ਚੇਤਨਾ ਕੰਮ ਨੂੰ ਤਪਸ਼ ਦਿੰਦੀ ਹੈ ਅਤੇ ਪਿਆਰ ਅੰਮ੍ਰਿਤ ਨੂੰ ਲੈਂਦਾ-ਸੰਭਾਲਦਾ ਹੈ। ਦੋਹਾਂ ਨੂੰ ਇੱਕ ਅਸਪਸ਼ਟ ਭਾਵਨਾ ਕਰ ਦੇਣ ਨਾਲੋਂ ਇਹ ਫ਼ਰਕ ਸਮਝਣਾ ਅਹਿਮ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਵੇਦੁ ਦਾ ਅਰਥ ਗਿਆਨ ਲੈਂਦੇ ਹਨ; ਸੰਦ ਵਾਲੇ ਚਿੱਤਰ ਵਿੱਚ ਇਹ ਸੰਦਰਭੀ ਪੜ੍ਹਤ ਵਰਤੀ ਹੈ। ਕਾਰਖਾਨਾ ਨੈਤਿਕ ਅਤੇ ਭਗਤੀ ਦਾ ਰੂਪਕ ਹੈ: ਇਸ ਦੇ ਸੰਦ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਵੱਖਰੇ ਗੁਣ ਜੀਵਨ ਘੜਨ ਵਿੱਚ ਇਕੱਠੇ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ।
+ਨੇੜੇ ਸੁਣਾਈ ਦਿੰਦੇ “ਭਉ” ਅਤੇ “ਭਾਉ” ਵੱਖਰੀ ਕਾਰ ਕਰਦੇ ਹਨ: ਆਦਰ-ਭਰੀ ਰੱਬੀ ਚੇਤਨਾ ਕੰਮ ਨੂੰ ਤਪਸ਼ ਦਿੰਦੀ ਹੈ ਅਤੇ ਪਿਆਰ ਉਹ ਕੁਠਾਲੀ ਹੈ ਜਿਸ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਢਲਦਾ ਹੈ। ਦੋਹਾਂ ਨੂੰ ਇੱਕ ਅਸਪਸ਼ਟ ਭਾਵਨਾ ਕਰ ਦੇਣ ਨਾਲੋਂ ਇਹ ਫ਼ਰਕ ਸਮਝਣਾ ਅਹਿਮ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਵੇਦੁ ਦਾ ਅਰਥ ਗਿਆਨ ਲੈਂਦੇ ਹਨ; ਸੰਦ ਵਾਲੇ ਚਿੱਤਰ ਵਿੱਚ ਇਹ ਸੰਦਰਭੀ ਪੜ੍ਹਤ ਵਰਤੀ ਹੈ। ਕਾਰਖਾਨਾ ਨੈਤਿਕ ਅਤੇ ਭਗਤੀ ਦਾ ਰੂਪਕ ਹੈ: ਇਸ ਦੇ ਸੰਦ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਵੱਖਰੇ ਗੁਣ ਜੀਵਨ ਘੜਨ ਵਿੱਚ ਇਕੱਠੇ ਕਿਵੇਂ ਕੰਮ ਕਰਦੇ ਹਨ।
 
 *Source rows: BEWM, XXEE, 0VWK, 9762. References: original, darpan-8.*
 
@@ -2606,7 +2615,9 @@ The closing grace lines protect the workshop from becoming a mechanical recipe: 
 
 - **ਅਹਰਣਿ** — The anvil on which metal is shaped. ਧਾਤ ਘੜਨ ਲਈ ਵਰਤੀ ਅਹਰਣ। (row XXEE)
 - **ਭਉ** — Reverent awe in this workshop image. ਇਸ ਟਕਸਾਲ ਦੇ ਚਿੱਤਰ ਵਿੱਚ ਆਦਰ-ਭਰੀ ਰੱਬੀ ਚੇਤਨਾ। (row 0VWK)
-- **ਭਾਉ** — Love; the vessel in this image. ਪਿਆਰ; ਇਸ ਚਿੱਤਰ ਵਿੱਚ ਭਾਂਡਾ। (row 9762)
+- **ਭਾਉ** — Love, figured here as the crucible. ਪਿਆਰ, ਇੱਥੇ ਕੁਠਾਲੀ ਦਾ ਰੂਪਕ। (row 9762)
+- **ਭਾਂਡਾ** — Here, the goldsmith’s crucible in Sahib Singh’s contextual gloss. ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਸੰਦਰਭੀ ਵਿਆਖਿਆ ਵਿੱਚ ਸੁਨਿਆਰੇ ਦੀ ਕੁਠਾਲੀ। (row 9762)
+- **ਜਤੁ** — Restraint of the bodily senses from corrupting habits in the cited Darpan reading. ਦਰਪਨ ਦੀ ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਸਰੀਰਕ ਇੰਦ੍ਰਿਆਂ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਰੋਕਣਾ। (row BEWM)
 
 ### Reflection — separate from scripture
 
@@ -2617,7 +2628,7 @@ Which pair of workshop qualities needs to work together in a situation you face�
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group KR0; Ang 8. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 38; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:32.000Z.
+- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; Japji Pauri 38; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). pauri38; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:49:05.000Z.
 
 ## BB8 — Closing Salok — Care, responsibility and shared release
@@ -2664,17 +2675,17 @@ Pinned source unit SHA-256: `50a642efe773df2294499cfcc82e0f993ab8856e369cac51635
 
 #### Simple
 
-Salok — the heading of the closing verse. Air is named as guru, water as father, and the great earth as mother. Day and night are the two carers in whose care the whole world plays.
+Salok — the heading of Japji Sahib’s closing verse. Air is named as guru, water as father, and the great earth as mother. Day and night are the two attendants who tend the whole world at play.
 
-ਸਲੋਕੁ — ਅੰਤਲੀ ਬਾਣੀ ਦਾ ਸਿਰਲੇਖ। ਪਵਣ ਨੂੰ ਗੁਰੂ, ਪਾਣੀ ਨੂੰ ਪਿਤਾ ਅਤੇ ਵੱਡੀ ਧਰਤੀ ਨੂੰ ਮਾਤਾ ਕਿਹਾ ਗਿਆ ਹੈ। ਦਿਨ ਅਤੇ ਰਾਤ ਦੋ ਪਾਲਣਹਾਰ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਗੋਦ ਵਿੱਚ ਸਾਰਾ ਜਗਤ ਖੇਡਦਾ ਹੈ।
+ਸਲੋਕੁ — ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਅੰਤਲੇ ਸਲੋਕ ਦਾ ਸਿਰਲੇਖ। ਪਵਣ ਨੂੰ ਗੁਰੂ, ਪਾਣੀ ਨੂੰ ਪਿਤਾ ਅਤੇ ਵੱਡੀ ਧਰਤੀ ਨੂੰ ਮਾਤਾ ਕਿਹਾ ਗਿਆ ਹੈ। ਦਿਨ ਅਤੇ ਰਾਤ ਦੋ ਖਿਡਾਉਣ ਵਾਲੇ ਪਾਲਕ ਹਨ, ਜਿਨ੍ਹਾਂ ਦੀ ਗੋਦ ਵਿੱਚ ਸਾਰਾ ਜਗਤ ਖੇਡਦਾ ਹੈ।
 
-*Source rows: XQLL, 62FB, 8TXG. References: original, project-draft.*
+*Source rows: XQLL, 62FB, 8TXG. References: original, project-draft, darpan-8.*
 
 #### Detailed
 
-The heading marks this as a Salok, the closing verse. Air is named guru, water father and the great Earth mother. Day and night are the two carers within whose keeping the whole world plays. Familiar relations express how life is taught, sustained and sheltered. The speaker’s world begins in dependence and care, preparing the following attention to how we act within that received life.
+The heading marks this as the Salok that closes Japji Sahib. Air is named guru, water father and the great Earth mother. Day and night are the two attendants who tend the world as it plays. Familiar relations express how life is taught, sustained and sheltered. The speaker’s world begins in dependence and care, preparing the following attention to how we act within that received life.
 
-ਸਿਰਲੇਖ ਇਸ ਨੂੰ ਸਲੋਕ, ਅੰਤਲੀ ਬਾਣੀ, ਵਜੋਂ ਪਛਾਣਾਉਂਦਾ ਹੈ। ਪਵਣ ਗੁਰੂ, ਪਾਣੀ ਪਿਤਾ ਅਤੇ ਵੱਡੀ ਧਰਤੀ ਮਾਤਾ ਕਹੀ ਗਈ ਹੈ। ਦਿਨ ਅਤੇ ਰਾਤ ਦੋ ਪਾਲਣਹਾਰ ਹਨ ਜਿਨ੍ਹਾਂ ਦੀ ਸੰਭਾਲ ਵਿੱਚ ਸਾਰਾ ਜਗਤ ਖੇਡਦਾ ਹੈ। ਜਾਣੇ ਸਬੰਧ ਦੱਸਦੇ ਹਨ ਕਿ ਜੀਵਨ ਕਿਵੇਂ ਸਿੱਖਦਾ, ਪਲਦਾ ਅਤੇ ਆਸਰਾ ਲੈਂਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਦਾ ਜਗਤ ਨਿਰਭਰਤਾ ਅਤੇ ਸੰਭਾਲ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ; ਇਸ ਤੋਂ ਅੱਗੇ ਮਿਲੇ ਜੀਵਨ ਵਿੱਚ ਆਪਣੀ ਕਰਨੀ ਦਾ ਸਵਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ।
+ਸਿਰਲੇਖ ਇਸ ਨੂੰ ਜਪੁਜੀ ਸਾਹਿਬ ਦੇ ਅੰਤਲੇ ਸਲੋਕ ਵਜੋਂ ਪਛਾਣਾਉਂਦਾ ਹੈ। ਪਵਣ ਗੁਰੂ, ਪਾਣੀ ਪਿਤਾ ਅਤੇ ਵੱਡੀ ਧਰਤੀ ਮਾਤਾ ਕਹੀ ਗਈ ਹੈ। ਦਿਨ ਅਤੇ ਰਾਤ ਖਿਡਾਉਣ ਵਾਲੇ ਦੋ ਪਾਲਕ ਹਨ ਜਿਨ੍ਹਾਂ ਦੀ ਸੰਭਾਲ ਵਿੱਚ ਸਾਰਾ ਜਗਤ ਖੇਡਦਾ ਹੈ। ਜਾਣੇ ਸਬੰਧ ਦੱਸਦੇ ਹਨ ਕਿ ਜੀਵਨ ਕਿਵੇਂ ਸਿੱਖਦਾ, ਪਲਦਾ ਅਤੇ ਆਸਰਾ ਲੈਂਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਦਾ ਜਗਤ ਨਿਰਭਰਤਾ ਅਤੇ ਸੰਭਾਲ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ; ਇਸ ਤੋਂ ਅੱਗੇ ਮਿਲੇ ਜੀਵਨ ਵਿੱਚ ਆਪਣੀ ਕਰਨੀ ਦਾ ਸਵਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ।
 
 *Source rows: XQLL, 62FB, 8TXG. References: original, darpan-8.*
 
@@ -2747,6 +2758,7 @@ The radiant face is an image of honour and fulfilment, not a test based on skin 
 - **ਮਹਤੁ** — Great or vast, qualifying Earth in this line. ਇਸ ਤੁਕ ਵਿੱਚ ਧਰਤੀ ਲਈ ਵੱਡੀ ਜਾਂ ਵਿਸ਼ਾਲ। (row 62FB)
 - **ਹਦੂਰਿ** — In the presence of the Divine. ਰੱਬੀ ਹਜ਼ੂਰੀ ਵਿੱਚ। (row Q495)
 - **ਮਸਕਤਿ** — Earnest labour or striving. ਮਿਹਨਤ ਜਾਂ ਘਾਲ। (row V9TG)
+- **ਦਾਈ ਦਾਇਆ** — The pair of attendants or nurses who tend the world at play. ਜਗਤ ਨੂੰ ਖਿਡਾਉਂਦੇ ਅਤੇ ਸੰਭਾਲਦੇ ਖਿਡਾਵੇ-ਖਿਡਾਵੀ ਦੀ ਜੋੜੀ। (row 8TXG)
 
 ### Reflection — separate from scripture
 
@@ -2757,5 +2769,5 @@ How does the salok connect the care that sustains us, our responsibility for dee
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group BB8; Ang 8. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; closing Salok; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:29:32.000Z.
+- **darpan-8**: [Professor Sahib Singh, Sri Guru Granth Darpan — Punjabi commentary; concise attributed checkpoints only](https://www.gurugranthdarpan.net/0008.html). Ang 8; closing Salok; vocabulary and relevant explanatory paragraphs. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:50.000Z.
 - **project-draft**: [GLP-001 original AI-assisted English/Punjabi draft line meanings, held for human review; not independent scholarship](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/line-meanings.js). closing; each source row independently compared after the recorded pause-mark projection. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:49:05.000Z.
