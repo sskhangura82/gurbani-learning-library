@@ -23,7 +23,7 @@ export const BREATHING_COMPLETION_ADDITIONS = Object.freeze([
 ]);
 export const BREATHING_COMPLETION_TOOLS = Object.freeze(['tools/build-breathing-practices.mjs', 'tools/build-offline.mjs']);
 export const BREATHING_COMPLETION_RECORD = 'evidence/breathing-room-completion/change-scope.json';
-export const BREATHING_COMPLETION_VERSION = '0.36-breathing-completion-20261128-1';
+export const BREATHING_COMPLETION_VERSION = '0.36-breathing-completion-20261129-2';
 const BUILDER_ANCHOR = " './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json');\n";
 const BUILDER_ADDITION = "// Completed breathing room: humming, pace chooser, belly-breathing lesson and alternate-nostril records.\n"
   + "additions.push('./practice-data/breathing/humming.json','./practice-data/breathing/find-your-pace.json',\n"

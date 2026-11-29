@@ -13,7 +13,7 @@ import {chromium} from 'playwright';
 const require=createRequire(import.meta.url);
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const core=require('../js/breathing-core.js');
-const outRelative='evidence/breathing-room-completion/browser';
+const outRelative='evidence/breathing-completion-review/browser';
 const out=path.join(root,outRelative);
 const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeErrors:[],requestFailures:[],externalRequests:[],privacyChecks:[],accessibleDescriptions:[],screenshots:[],limitations:[
  'Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.',
@@ -955,6 +955,122 @@ try{
   assert.equal(await page.locator('#feeling-result').textContent(),'Before 5. '+core.ui.feelingNotSaved.en);
   await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide')));
   assert.equal(await page.locator('#feeling-result').isVisible(),false,'Leaving the page forgets the numbers.');
+ });
+
+
+
+ for(const language of ['en','pa']){
+  await scenario('Each untimed lesson step announces its title and complete instruction ('+language+')',async page=>{
+   await useClock(page);
+   if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await selectPattern(page,'belly-breathing');
+   await begin(page);
+   assert.equal(await phase(page).getAttribute('aria-live'),'off','There must be one coherent lesson announcement, not competing live regions.');
+   assert.equal(await page.locator('#breathing-announcement').getAttribute('aria-live'),'polite');
+   const steps=core.getPractice('belly-breathing').phases;
+   for(let index=0;index<steps.length;index++){
+    if(index)await page.locator('#breathing-next').click();
+    const announced=await page.locator('#breathing-announcement').textContent();
+    assert.ok(announced.includes(steps[index].label[language]));
+    assert.ok(announced.includes(steps[index].detail[language]));
+    assert.equal(await page.locator('#phase-count').textContent(),'');
+   }
+   await stop(page);
+  });
+ }
+
+ await scenario('The before-and-after result receives accessible focus when it is shown',async page=>{
+  await useClock(page);await openSettings(page);await page.locator('#feeling-check').check();
+  await page.locator('#breathing-start').click();await page.locator('.feeling-value[data-value="4"]').click();
+  await page.locator('#breathing-stop').click();await page.locator('.feeling-value[data-value="6"]').click();
+  assert.equal(await page.locator('#feeling-result').evaluate(element=>element===document.activeElement),true);
+  assert.match(await page.locator('#feeling-result').textContent(),/^Before 4 · After 6\./);
+  await page.locator('#breathing-start').click();await page.locator('#feeling-skip').click();
+  await page.locator('#breathing-stop').click();await page.locator('#feeling-skip').click();
+  assert.equal(await page.locator('#feeling-result').isVisible(),false);
+  assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+ });
+ // Independent review regressions: cancellation, live opt-outs and delayed closing.
+ for(const language of ['en','pa']){
+  await scenario('Cancelling a pending before check restores Begin without starting a session ('+language+')',async page=>{
+   await useClock(page);
+   if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await openSettings(page);await page.locator('#feeling-check').check();
+   await page.locator('#breathing-start').click();
+   assert.equal(await page.locator('#feeling-panel').isVisible(),true);
+   assert.equal(await page.locator('#breathing-start').isVisible(),false);
+   await openSettings(page);await page.locator('#feeling-check').uncheck();
+   assert.equal(await page.locator('#feeling-panel').isVisible(),false);
+   assert.equal(await page.locator('#feeling-result').isVisible(),false);
+   await stopped(page);
+   assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+   await begin(page);await stop(page);
+  });
+ }
+
+ await scenario('Turning off tones and screen wake during a session takes effect immediately',async page=>{
+  await withDevices(page);await useClock(page);
+  await openSettings(page);await page.locator('#soft-tones').check();
+  await begin(page);await page.clock.runFor(64);
+  assert.deepEqual(await devices(page).then(x=>[x.contexts,x.closed,x.wakeRequests,x.wakeReleases]),[1,0,1,0]);
+  await openSettings(page);
+  assert.equal(await stage(page).getAttribute('data-state'),'running');
+  await page.locator('#soft-tones').uncheck();await page.locator('#keep-awake').uncheck();
+  const quiet=await devices(page);
+  assert.equal(quiet.closed,1,'Opting out closes the existing tone context immediately.');
+  assert.equal(quiet.wakeReleases,1,'Opting out releases the current screen lock immediately.');
+  await page.clock.runFor(6000);
+  assert.equal(await stage(page).getAttribute('data-state'),'running');
+  assert.equal((await devices(page)).tones.length,quiet.tones.length,'No later phase makes a tone after opt-out.');
+  await page.locator('#soft-tones').check();await page.locator('#keep-awake').check();
+  await page.clock.runFor(6000);
+  const resumed=await devices(page);
+  assert.equal(resumed.contexts,2);assert.equal(resumed.wakeRequests,2);
+  assert.ok(resumed.tones.length>quiet.tones.length);
+  await stop(page);
+  assert.equal((await devices(page)).closed,2);assert.equal((await devices(page)).wakeReleases,2);
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('Opting out cancels a pending vibration pulse',async page=>{
+  await withDevices(page);await useClock(page);
+  await openSettings(page);await page.locator('#gentle-vibration').check();
+  await begin(page);await page.clock.runFor(5050);
+  await openSettings(page);await page.locator('#gentle-vibration').uncheck();
+  const optedOut=await devices(page);
+  assert.equal(optedOut.vibrations.at(-1),0);
+  await page.clock.runFor(6000);
+  assert.equal((await devices(page)).vibrations.length,optedOut.vibrations.length);
+  await stop(page);
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('A screen-lock request resolved after opt-out is released without becoming active',async page=>{
+  await page.addInitScript(()=>{
+   window.__pendingWake={requests:0,releases:0,resolve:null};
+   Object.defineProperty(Navigator.prototype,'wakeLock',{configurable:true,get(){return {request(){
+    window.__pendingWake.requests++;
+    return new Promise(resolve=>{window.__pendingWake.resolve=()=>resolve({release(){window.__pendingWake.releases++;return Promise.resolve();}});});
+   }};}});
+  });
+  await page.reload();await useClock(page);
+  await begin(page);await openSettings(page);await page.locator('#keep-awake').uncheck();
+  await page.evaluate(()=>window.__pendingWake.resolve());
+  assert.deepEqual(await page.evaluate(()=>[window.__pendingWake.requests,window.__pendingWake.releases]),[1,1]);
+  await stop(page);
+  assert.equal(await page.evaluate(()=>window.__pendingWake.releases),1,'The stale request is released exactly once.');
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('A short delayed frame during normal breathing does not shorten the twenty-second ending',async page=>{
+  await useClock(page);await selectPattern(page,'humming');
+  await page.locator('#session-length').selectOption('1');await begin(page);
+  await page.clock.runFor(60200);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing');
+  await page.clock.fastForward(2500);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing','A missed paced cue cannot prematurely complete an untimed closing period.');
+  assert.equal(await phase(page).textContent(),core.ui.closingPhase.en);
+  await page.clock.runFor(16500);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing');
+  await page.clock.runFor(1200);
+  await stopped(page);assert.equal(await page.locator('#breathing-state').textContent(),core.ui.completeStatus.en);
  });
 
  for(const [id,language] of [['humming','en'],['find-your-pace','en'],['humming','pa'],['belly-breathing','pa']]){

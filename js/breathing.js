@@ -109,11 +109,11 @@
 
   // The screen wake request needs a secure page and a user gesture; it is released whenever the guide ends.
   function holdScreen() {
-    if (!awake.checked) return;
+    if (!awake.checked || !running || document.hidden || wake) return;
     if (!navigator.wakeLock || typeof navigator.wakeLock.request !== 'function') { note(ui('wakeUnsupported')); return; }
     const session = ++wakeSession;
     navigator.wakeLock.request('screen').then(lock => {
-      if (!running || session !== wakeSession) { lock.release().catch(() => {}); return; }
+      if (!running || !awake.checked || document.hidden || session !== wakeSession) { lock.release().catch(() => {}); return; }
       wake = lock;
     }, () => { if (running && session === wakeSession) note(ui('wakeFailed')); });
   }
@@ -124,9 +124,9 @@
     if (lock) lock.release().catch(() => {});
   }
 
-  // Generated sine tones only: no recordings, voices or downloads. Created inside the Begin gesture.
+  // Generated sine tones only: no recordings, voices or downloads. Created inside a user gesture.
   function openAudio() {
-    if (!tones.checked || isManual()) return;
+    if (!tones.checked || isManual() || audio) return;
     const Context = window.AudioContext || window.webkitAudioContext;
     if (typeof Context !== 'function') { note(ui('tonesUnsupported')); return; }
     try {
@@ -141,7 +141,7 @@
   }
 
   function tone(kind) {
-    if (!audio || audio.state === 'closed' || !Object.hasOwn(TONE_HZ, kind)) return;
+    if (!tones.checked || !audio || audio.state === 'closed' || !Object.hasOwn(TONE_HZ, kind)) return;
     try {
       const now = audio.currentTime, oscillator = audio.createOscillator(), gain = audio.createGain();
       const peak = kind.startsWith('hold') ? .03 : .06, length = kind === 'end' ? 1.6 : .9;
@@ -187,10 +187,12 @@
     if (!which) return;
     hideFeeling();
     if (which === 'before') { ratings.before = value; start.hidden = false; begin(); return; }
-    ratings.after = value; showFeelingResult(); start.focus({preventScroll: true});
+    ratings.after = value; showFeelingResult();
+    (feelingResult.hidden ? start : feelingResult).focus({preventScroll: false});
   }
 
   function forgetFeelings() {
+    if (feelingStage === 'before') start.hidden = false;
     ratings = {before: null, after: null}; hideFeeling();
     feelingResult.hidden = true; feelingResult.textContent = '';
   }
@@ -328,7 +330,7 @@
     lengthRow.hidden = isManual();
     // The one-second second sip is shown visually. The spoken inhale cue includes it,
     // avoiding a separate short cue and an accumulating live-region speech queue.
-    phase.setAttribute('aria-live', isPacedSigh() ? 'off' : 'polite');
+    phase.setAttribute('aria-live', isPacedSigh() || isLesson() ? 'off' : 'polite');
     $('pattern-title').textContent = local(practice.name);
     $('pattern-description').textContent = local(practice.description);
     caution.textContent = local(practice.caution);
@@ -368,7 +370,11 @@
   function markInstruction() {
     const value = contract.manualFrame(instruction, practice);
     stage.dataset.phase = value.phase;
-    if (isLesson()) { phase.textContent = ui('stepOf', {step: value.phaseIndex + 1, total: value.stepCount}); detail.textContent = local(value.labels); }
+    if (isLesson()) {
+      phase.textContent = ui('stepOf', {step: value.phaseIndex + 1, total: value.stepCount});
+      detail.textContent = local(value.labels);
+      announcement.textContent = [phase.textContent, local(value.labels), local(value.details)].join('. ');
+    }
     else { phase.textContent = ui('manualReady'); detail.textContent = local(value.labels); }
     count.textContent = '';
     sequence.forEach((item, index) => index === value.phaseIndex ? item.setAttribute('aria-current', 'step') : item.removeAttribute('aria-current'));
@@ -404,7 +410,9 @@
     if (!running) return;
     // A suspended or stalled screen must never jump into a missed hold or instruction.
     const maximumGap = pattern ? Math.min(1500, ...pattern.phases.map(part => part.durationMs)) : 1500;
-    if (now - lastTick > maximumGap) { if (closing) complete(); else finish('interruption'); return; }
+    // Ordinary breathing has no phase cue to miss. A delayed frame must still
+    // allow the full closing duration; visibility and pagehide retain their exits.
+    if (!closing && now - lastTick > maximumGap) { finish('interruption'); return; }
     lastTick = now;
     if (closing) {
       if (now - closingAt >= CLOSING_MS) { complete(); return; }
@@ -469,7 +477,26 @@
   patternSelect.addEventListener('change', () => updatePattern('patternChanged', true));
   paceSelect.addEventListener('change', () => updatePattern('paceChanged'));
   lengthSelect.addEventListener('change', () => { lengthTouched = true; });
-  feelingCheck.addEventListener('change', () => { if (!feelingCheck.checked) forgetFeelings(); });
+  feelingCheck.addEventListener('change', () => {
+    if (!feelingCheck.checked) {
+      const pending = feelingStage === 'before';
+      forgetFeelings();
+      if (pending) start.focus({preventScroll: false});
+    }
+  });
+  awake.addEventListener('change', () => {
+    if (!awake.checked) releaseScreen();
+    else if (running) holdScreen();
+  });
+  tones.addEventListener('change', () => {
+    if (!tones.checked) closeAudio();
+    else if (running) openAudio();
+  });
+  vibration.addEventListener('change', () => {
+    if (!vibration.checked && typeof navigator.vibrate === 'function') {
+      try { navigator.vibrate(0); } catch { /* optional */ }
+    }
+  });
   feelingSkip.addEventListener('click', () => chooseFeeling(null));
   for (const input of [ownPace, followPace]) input.addEventListener('change', () => {
     if (!hasOptionalPace()) return;

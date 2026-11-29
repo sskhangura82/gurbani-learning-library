@@ -321,8 +321,8 @@ return freeze({
         "pa": "ਇਹ ੧੯੯੦ ਦੇ ਦਹਾਕੇ ਦੇ ਅਖ਼ੀਰ ਤੋਂ ਵਿਕਸਿਤ ਹੋਈ ਦਿਲ ਦੀ ਧੜਕਣ ਦੀ ਬਾਇਓਫ਼ੀਡਬੈਕ ਖੋਜ ਤੋਂ ਹੈ। ਇਹ ਆਧੁਨਿਕ ਖੋਜ ਦਾ ਤਰੀਕਾ ਹੈ, ਕੋਈ ਪਰੰਪਰਾਗਤ ਅਭਿਆਸ ਨਹੀਂ।"
       },
       "caution": {
-        "en": "Slower is not better. If you feel short of breath or light-headed, choose a faster rate or breathe naturally.",
-        "pa": "ਵੱਧ ਹੌਲੀ ਹੋਣਾ ਵੱਧ ਚੰਗਾ ਨਹੀਂ। ਸਾਹ ਚੜ੍ਹੇ ਜਾਂ ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਤੇਜ਼ ਲੈਅ ਚੁਣੋ ਜਾਂ ਸੁਭਾਵਿਕ ਸਾਹ ਲਓ।"
+        "en": "Slower is not better. If you feel short of breath or light-headed, stop the guide and return to your normal breathing. Try another pace only after you feel comfortable.",
+        "pa": "ਵੱਧ ਹੌਲੀ ਹੋਣਾ ਵੱਧ ਚੰਗਾ ਨਹੀਂ। ਸਾਹ ਚੜ੍ਹੇ ਜਾਂ ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਗਾਈਡ ਰੋਕ ਕੇ ਆਪਣੇ ਸੁਭਾਵਿਕ ਸਾਹ ਵੱਲ ਮੁੜੋ। ਆਰਾਮ ਮਹਿਸੂਸ ਹੋਣ ਤੋਂ ਬਾਅਦ ਹੀ ਹੋਰ ਲੈਅ ਅਜ਼ਮਾਓ।"
       },
       "phases": [
         {
@@ -1300,7 +1300,7 @@ return freeze({
     "box.json": "8c529245b6d9b5b27dd1cf6110c023016a2044b092dc2cbf10bfc249a540a68e",
     "cyclic-sigh.json": "0877bdaa9b7192f78db8ca4e4c1454383da91a378e96d115d07fd48e1035747b",
     "even.json": "ae4c8a3f0e260e6f5f37e858a807ba8e1af1e6600730e166d6902c8db5fc3bac",
-    "find-your-pace.json": "d2a38a828ca552c4d2c2fa7ccb227b27ab0d0bd59767f04253006acacef1d1d0",
+    "find-your-pace.json": "9f8e6bdcc90a7a42df1b907c515bead0b5c5500c6f062b3cd1a6e95c5cf52ed8",
     "humming.json": "b140c4cc07bf1245b132ceca037f5d9950623727667df20bcf56ee6396bf312a",
     "interface.json": "c7ac555b097004657d725922c84be6bebea1c4a970f0c6d953ecbea792ff1858",
     "longer-exhale.json": "c6964d700a8cb8513dd51c477f9fd6d515687a78ac67c4ac38f31b9a0073f4d3"

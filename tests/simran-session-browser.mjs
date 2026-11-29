@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const evidence=path.join(root,'evidence/simran-session');
+const evidence=path.join(root,'evidence/breathing-completion-review/simran');
 const baseline=process.env.SIMRAN_TEST_BASELINE==='1';
 const original=execFileSync('git',['show','792afa209c98bb53f257a8dfd5500bef10bfc8e3:simran.html'],{cwd:root,encoding:'utf8'});
 const originalLine=original.match(/<p class="gurbani-line" lang="pa">([^<]+)<\/p>/)[1];
@@ -101,7 +101,7 @@ try{
   await page.locator('#sit-start').click();assert.equal(await page.locator('#companion').isVisible(),false);await page.locator('#sit-stop').click();
   await page.locator('#companion-in-out').check();
   const note=await page.locator('#companion-note').textContent();
-  assert.match(note,/given by the Panj Pyare at Amrit Sanchar/);assert.match(note,/other way round/);assert.match(note,/without linking it to the breath/);
+  assert.match(note,/Panj Pyare impart the name Waheguru and teach the Sikh discipline/);assert.match(note,/only if it fits your existing practice/);assert.match(note,/leave the companion off/);assert.doesNotMatch(note,/the way to practise it, are given/);
   await page.locator('#sit-start').click();await noClock();
   const word=()=>page.locator('#companion-word').textContent();
   assert.equal(await word(),'ਵਾਹਿ');assert.equal(await page.locator('#companion-word').getAttribute('lang'),'pa');
