@@ -134,9 +134,9 @@ Wind, water and fire begin the roll call. Dharam Raj and the figures associated 
 
 *Source rows: J190, 012K, NWQV, BV0B, 0458, 7AGV. References: original, darpan-8, darpan-9.*
 
-The list widens to learned readers of the Vedas and the rishis, then to enchanting forms of beauty associated with the heavens, this world and the nether regions. Created jewels, pilgrimage places, warriors and the four traditional categories of living beings follow, then regions, systems and whole worlds. These different kinds of greatness all appear within the Creator’s sustaining presence.
+The singers include learned readers of the Vedas and the rishis, then the enchanters of the mind in the heavens, this world and the nether regions. Created jewels, pilgrimage places, warriors and the four traditional categories of living beings follow, then regions, systems and whole worlds. These different kinds of greatness all appear within the Creator’s sustaining presence.
 
-ਸੂਚੀ ਵੇਦ ਪੜ੍ਹਨ ਵਾਲੇ ਪੰਡਿਤਾਂ ਅਤੇ ਰਿਖੀਆਂ ਤੋਂ ਮਨ ਮੋਹਣ ਵਾਲੀ ਸੁੰਦਰਤਾ ਵੱਲ ਫੈਲਦੀ ਹੈ, ਜਿਸ ਦਾ ਜ਼ਿਕਰ ਸੁਰਗ, ਮਾਤ-ਲੋਕ ਅਤੇ ਪਾਤਾਲ ਵਿੱਚ ਹੈ। ਫਿਰ ਪੈਦਾ ਕੀਤੇ ਰਤਨ, ਤੀਰਥ, ਜੋਧੇ ਅਤੇ ਜੀਵਾਂ ਦੀਆਂ ਚਾਰ ਪਰੰਪਰਾਗਤ ਖਾਣੀਆਂ ਆਉਂਦੀਆਂ ਹਨ; ਅੱਗੇ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਮੰਡ ਹਨ। ਵੱਖ-ਵੱਖ ਕਿਸਮ ਦੀ ਵਡਿਆਈ ਕਰਤਾਰ ਦੀ ਸੰਭਾਲ ਦੇ ਅੰਦਰ ਦਿਖਾਈ ਗਈ ਹੈ।
+ਗਾਉਣ ਵਾਲਿਆਂ ਵਿੱਚ ਵੇਦ ਪੜ੍ਹਨ ਵਾਲੇ ਪੰਡਿਤ ਅਤੇ ਰਿਖੀ ਹਨ, ਫਿਰ ਸੁਰਗ, ਮਾਤ-ਲੋਕ ਅਤੇ ਪਾਤਾਲ ਦੀਆਂ ਮਨ ਮੋਹਣ ਵਾਲੀਆਂ ਸੁੰਦਰੀਆਂ ਹਨ। ਅੱਗੇ ਪੈਦਾ ਕੀਤੇ ਰਤਨ, ਤੀਰਥ, ਜੋਧੇ ਅਤੇ ਜੀਵਾਂ ਦੀਆਂ ਚਾਰ ਪਰੰਪਰਾਗਤ ਖਾਣੀਆਂ ਆਉਂਦੀਆਂ ਹਨ; ਫਿਰ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਮੰਡ ਹਨ। ਵੱਖ-ਵੱਖ ਕਿਸਮ ਦੀ ਵਡਿਆਈ ਕਰਤਾਰ ਦੀ ਸੰਭਾਲ ਦੇ ਅੰਦਰ ਦਿਖਾਈ ਗਈ ਹੈ।
 
 *Source rows: 8JZZ, M1J8, J64E, WSFG, AEML. References: original, darpan-8, darpan-9.*
 
@@ -160,9 +160,9 @@ The repeated ਗਾਵਨਿ ਤੁਧਨੋ gives many different beings the sam
 
 *Source rows: 9ANB, GFAU, LH7J, 3HXF, GBW3, J190, 012K, NWQV, BV0B, 0458, 7AGV, 8JZZ, M1J8, J64E, WSFG, AEML. References: original, darpan-8, darpan-9.*
 
-Two turns prevent the catalogue from becoming a claim to possess complete knowledge: the admission that more singers remain unnamed, and the movement from description to ਰਹਣੁ ਰਜਾਈ. Sahib Singh connects the elements’ praise with their movement in Divine will in the Ang 8 explanation of wind, water and fire, and again in the concluding note on webpage 0009. That named reading connects the opening cosmic scene with the closing counsel, while this occurrence’s exact wording remains the basis of study.
+Two turns prevent the catalogue from becoming a claim to possess complete knowledge: the admission that more singers remain unnamed, and the movement from description to ਰਹਣੁ ਰਜਾਈ. Sahib Singh connects the elements’ praise with their movement in Divine will in webpage 0008’s explanation of wind, water and fire, and again in the concluding note on webpage 0009. That named reading connects the opening cosmic scene with the closing counsel, while this occurrence’s exact wording remains the basis of study.
 
-ਦੋ ਮੋੜ ਇਸ ਸੂਚੀ ਨੂੰ ਪੂਰਾ ਗਿਆਨ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਹੋਣ ਦਾ ਦਾਅਵਾ ਬਣਨ ਤੋਂ ਰੋਕਦੇ ਹਨ: ਅਨੇਕ ਗਾਇਕਾਂ ਦਾ ਨਾਂ ਨਾ ਗਿਣ ਸਕਣ ਦੀ ਮੰਨਤਾ, ਅਤੇ ਵਰਣਨ ਤੋਂ ਰਹਣੁ ਰਜਾਈ ਵੱਲ ਜਾਣਾ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਗ 8 ਉੱਤੇ ਪਵਣ, ਪਾਣੀ ਅਤੇ ਅੱਗ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਅਤੇ ਵੈੱਬ-ਸਫ਼ੇ 0009 ਦੇ ਅੰਤਲੇ ਨੋਟ ਵਿੱਚ ਤੱਤਾਂ ਦੇ ਗਾਉਣ ਨੂੰ ਰਜ਼ਾ ਵਿੱਚ ਤੁਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਹ ਨਾਂ ਸਮੇਤ ਦਿੱਤੀ ਪੜ੍ਹਤ ਸ਼ੁਰੂ ਦੀ ਕੁਦਰਤੀ ਤਸਵੀਰ ਨੂੰ ਅੰਤਲੀ ਸੇਧ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਅਧਿਐਨ ਦਾ ਆਧਾਰ ਇਸ ਸ਼ਬਦ ਦੇ ਆਪਣੇ ਅੱਖਰ ਹੀ ਰਹਿੰਦੇ ਹਨ।
+ਦੋ ਮੋੜ ਇਸ ਸੂਚੀ ਨੂੰ ਪੂਰਾ ਗਿਆਨ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਹੋਣ ਦਾ ਦਾਅਵਾ ਬਣਨ ਤੋਂ ਰੋਕਦੇ ਹਨ: ਅਨੇਕ ਗਾਇਕਾਂ ਦਾ ਨਾਂ ਨਾ ਗਿਣ ਸਕਣ ਦੀ ਮੰਨਤਾ, ਅਤੇ ਵਰਣਨ ਤੋਂ ਰਹਣੁ ਰਜਾਈ ਵੱਲ ਜਾਣਾ। ਸਾਹਿਬ ਸਿੰਘ ਵੈੱਬ-ਸਫ਼ੇ 0008 ਉੱਤੇ ਪਵਣ, ਪਾਣੀ ਅਤੇ ਅੱਗ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਅਤੇ ਵੈੱਬ-ਸਫ਼ੇ 0009 ਦੇ ਅੰਤਲੇ ਨੋਟ ਵਿੱਚ ਤੱਤਾਂ ਦੇ ਗਾਉਣ ਨੂੰ ਰਜ਼ਾ ਵਿੱਚ ਤੁਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਹ ਨਾਂ ਸਮੇਤ ਦਿੱਤੀ ਪੜ੍ਹਤ ਸ਼ੁਰੂ ਦੀ ਕੁਦਰਤੀ ਤਸਵੀਰ ਨੂੰ ਅੰਤਲੀ ਸੇਧ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਅਧਿਐਨ ਦਾ ਆਧਾਰ ਇਸ ਸ਼ਬਦ ਦੇ ਆਪਣੇ ਅੱਖਰ ਹੀ ਰਹਿੰਦੇ ਹਨ।
 
 *Source rows: S13U, 3407, 3MUK, DG4Z, 52A7, F8PK, RMED, K69L. References: original, darpan-8, darpan-9.*
 
@@ -470,9 +470,9 @@ The Divine does not die, and the stream of giving is never exhausted. The shabad
 
 *Source rows: D3SF, JCB0, KSKR, DEKT. References: original, darpan-9.*
 
-The measureless Giver’s gifts are recalled through day and night. The closing lines use socially charged vocabulary of low birth: those who forget the Master are called ਕਮਜਾਤਿ, and life without Naam is called ਸਨਾਤਿ. Here the terms are attached to forgetfulness and the direction of one’s life. Reading that connection explicitly keeps the rebuke directed toward spiritual neglect; it gives no basis for assigning a person’s worth by community of birth.
+The measureless Giver’s gifts are recalled through day and night. The closing lines use socially charged vocabulary: those who forget the Master are called ਕਮਜਾਤਿ, a term associated with low birth, and life without Naam is called ਸਨਾਤਿ, base or low. Here the terms are attached to forgetfulness and the direction of one’s life. Reading that connection explicitly keeps the rebuke directed toward spiritual neglect; it gives no basis for assigning a person’s worth by community of birth.
 
-ਬੇਅੰਤ ਦਾਤਾਰ ਦੀਆਂ ਦਾਤਾਂ ਦਿਨ ਅਤੇ ਰਾਤ ਰਾਹੀਂ ਯਾਦ ਆਉਂਦੀਆਂ ਹਨ। ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਨੀਵੀਂ ਜਾਤ ਨਾਲ ਜੁੜੀ ਤਿੱਖੀ ਸਮਾਜਕ ਬੋਲੀ ਵਰਤਦੀਆਂ ਹਨ: ਖਸਮ ਨੂੰ ਵਿਸਾਰਨ ਵਾਲਿਆਂ ਨੂੰ ਕਮਜਾਤਿ ਅਤੇ ਨਾਮ ਤੋਂ ਸੱਖਣੇ ਜੀਵਨ ਨੂੰ ਸਨਾਤਿ ਕਿਹਾ ਹੈ। ਇੱਥੇ ਲਫ਼ਜ਼ ਵਿਸਾਰਨ ਅਤੇ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਨਾਲ ਜੁੜੇ ਹਨ। ਇਹ ਜੋੜ ਸਪਸ਼ਟ ਪੜ੍ਹਨ ਨਾਲ ਫ਼ਿਟਕਾਰ ਆਤਮਕ ਅਣਗਹਿਲੀ ਵੱਲ ਰਹਿੰਦੀ ਹੈ; ਕਿਸੇ ਦੇ ਜਨਮ ਦੇ ਭਾਈਚਾਰੇ ਅਨੁਸਾਰ ਉਸ ਦੀ ਕਦਰ ਘਟਾਉਣ ਦਾ ਆਧਾਰ ਨਹੀਂ ਬਣਦਾ।
+ਬੇਅੰਤ ਦਾਤਾਰ ਦੀਆਂ ਦਾਤਾਂ ਦਿਨ ਅਤੇ ਰਾਤ ਰਾਹੀਂ ਯਾਦ ਆਉਂਦੀਆਂ ਹਨ। ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਤਿੱਖੀ ਸਮਾਜਕ ਬੋਲੀ ਵਰਤਦੀਆਂ ਹਨ: ਖਸਮ ਨੂੰ ਵਿਸਾਰਨ ਵਾਲਿਆਂ ਲਈ ਨੀਵੀਂ ਜਾਤ ਨਾਲ ਜੁੜਿਆ ਲਫ਼ਜ਼ ਕਮਜਾਤਿ ਹੈ ਅਤੇ ਨਾਮ ਤੋਂ ਸੱਖਣੇ ਜੀਵਨ ਲਈ ਸਨਾਤਿ, ਭਾਵ ਨੀਚ, ਹੈ। ਇੱਥੇ ਲਫ਼ਜ਼ ਵਿਸਾਰਨ ਅਤੇ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਨਾਲ ਜੁੜੇ ਹਨ। ਇਸ ਜੋੜ ਨੂੰ ਸਪਸ਼ਟ ਪੜ੍ਹਨ ਨਾਲ ਫ਼ਿਟਕਾਰ ਆਤਮਕ ਅਣਗਹਿਲੀ ਵੱਲ ਰਹਿੰਦੀ ਹੈ; ਇਸ ਤੋਂ ਕਿਸੇ ਦੇ ਜਨਮ ਦੇ ਭਾਈਚਾਰੇ ਅਨੁਸਾਰ ਉਸ ਦੀ ਕਦਰ ਘਟਾਉਣ ਦਾ ਆਧਾਰ ਨਹੀਂ ਬਣਦਾ।
 
 *Source rows: KAQZ, CSBR, PH3Z, ZTUC. References: original, darpan-9.*
 
@@ -1183,9 +1183,9 @@ Guru Nanak Sahib describes a life caught in burning desire and the mud of attach
 
 #### Detailed
 
-The Aasa, Mahala 1 hymn begins in a pool. Its water has become fire, and attachment is mire in which the feet cannot move. The speaker sees drowning there. These connected images describe a condition that promises refreshment but traps and burns.
+The Aasa, Mahala 1 hymn begins in a dreadful pool, following Sahib Singh’s reading of ਸਰਵਰੜੈ. Its water has become fire, and attachment is mire in which the feet cannot move. The speaker sees drowning there. These connected images describe a condition that promises refreshment but traps and burns.
 
-ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਦਾ ਸ਼ਬਦ ਸਰੋਵਰ ਦੀ ਤਸਵੀਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਉਸ ਦਾ ਪਾਣੀ ਅੱਗ ਬਣਿਆ ਹੈ ਅਤੇ ਮੋਹ ਐਸਾ ਚਿੱਕੜ ਹੈ ਜਿਸ ਵਿੱਚ ਪੈਰ ਨਹੀਂ ਤੁਰਦਾ। ਉੱਥੇ ਡੁੱਬਣਾ ਦਿਖਦਾ ਹੈ। ਜੁੜੀਆਂ ਤਸਵੀਰਾਂ ਐਸੀ ਹਾਲਤ ਖੋਲ੍ਹਦੀਆਂ ਹਨ ਜੋ ਠੰਢਕ ਦਾ ਭੁਲੇਖਾ ਦੇ ਕੇ ਫਸਾਉਂਦੀ ਅਤੇ ਸਾੜਦੀ ਹੈ।
+ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਦਾ ਸ਼ਬਦ ਸਰਵਰੜੈ ਦੀ ਸਾਹਿਬ ਸਿੰਘ ਵੱਲੋਂ ਦਿੱਤੀ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਭਿਆਨਕ ਸਰੋਵਰ ਦੀ ਤਸਵੀਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਉਸ ਦਾ ਪਾਣੀ ਅੱਗ ਬਣਿਆ ਹੈ ਅਤੇ ਮੋਹ ਐਸਾ ਚਿੱਕੜ ਹੈ ਜਿਸ ਵਿੱਚ ਪੈਰ ਨਹੀਂ ਤੁਰਦਾ। ਉੱਥੇ ਡੁੱਬਣਾ ਦਿਖਦਾ ਹੈ। ਜੁੜੀਆਂ ਤਸਵੀਰਾਂ ਐਸੀ ਹਾਲਤ ਖੋਲ੍ਹਦੀਆਂ ਹਨ ਜੋ ਠੰਢਕ ਦਾ ਭੁਲੇਖਾ ਦੇ ਕੇ ਫਸਾਉਂਦੀ ਅਤੇ ਸਾੜਦੀ ਹੈ।
 
 *Source rows: QMNP, C1M8, 3BMK. References: original, darpan-12.*
 
@@ -1220,6 +1220,7 @@ The hymn moves from witnessing entrapment to addressing one’s own mind, then t
 - **ਪਾਵਕੁ** — Fire. ਅੱਗ। (row C1M8)
 - **ਪੰਕਜੁ ਮੋਹ** — The mire of attachment in the consulted contextual reading. ਵੇਖੇ ਪ੍ਰਸੰਗਕ ਅਰਥ ਵਿੱਚ ਮੋਹ ਦਾ ਚਿੱਕੜ। (row 3BMK)
 - **ਗੁਣ ਗਲਿਆ** — Virtues wasting or dissolving away. ਗੁਣਾਂ ਦਾ ਗਲ ਕੇ ਨਾਸ ਹੋਣਾ। (row 35VY)
+- **ਸਰਵਰੜੈ** — In the dreadful pool, following the consulted commentary’s contextual gloss. ਵੇਖੀ ਵਿਆਖਿਆ ਦੇ ਪ੍ਰਸੰਗਕ ਅਰਥ ਅਨੁਸਾਰ ਭਿਆਨਕ ਸਰੋਵਰ ਵਿੱਚ। (row C1M8)
 
 ### Reflection — separate from scripture
 
@@ -1439,9 +1440,9 @@ Living beings are cared for continually by the Giver. The gift cannot be priced,
 
 *Source rows: QUH2, 1051. References: original, darpan-12.*
 
-The poem turns to a written wedding time, the gathering for anointing with oil, and friends’ blessings. In the departure-and-meeting reading developed here, the appointed time points to leaving this life, and the hoped-for marriage is the life-soul’s meeting with the Sovereign. The requested blessing is that union. Wedding preparation supplies a language in which leaving and meeting can be held together.
+The poem turns to a written wedding time, the gathering for anointing with oil, and friends’ blessings. In Sahib Singh’s commentary on this hymn, the appointed time points to leaving this life, and the hoped-for marriage is the life-soul’s meeting with the Sovereign. The requested blessing is that union. Wedding preparation supplies a language in which leaving and meeting can be held together.
 
-ਕਵਿਤਾ ਲਿਖੇ ਵਿਆਹ ਦੇ ਸਮੇਂ, ਤੇਲ ਪਾਉਣ ਲਈ ਇਕੱਠ ਅਤੇ ਮਿੱਤਰਾਂ ਦੀਆਂ ਅਸੀਸਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਇੱਥੇ ਖੋਲ੍ਹੀ ਵਿਦਾਇਗੀ ਅਤੇ ਮਿਲਾਪ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਮੁਕੱਰਰ ਵੇਲਾ ਇਸ ਜੀਵਨ ਤੋਂ ਵਿਦਾ ਹੋਣ ਵੱਲ ਹੈ ਅਤੇ ਆਸ ਵਾਲਾ ਵਿਆਹ ਜਿੰਦ ਦਾ ਸਾਹਿਬ ਨਾਲ ਮਿਲਾਪ ਹੈ। ਮੰਗੀ ਅਸੀਸ ਉਹ ਮਿਲਾਪ ਹੈ। ਵਿਆਹ ਦੀ ਤਿਆਰੀ ਐਸੀ ਬੋਲੀ ਦਿੰਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਵਿਛੋੜਾ ਅਤੇ ਮਿਲਾਪ ਇਕੱਠੇ ਰੱਖੇ ਜਾ ਸਕਦੇ ਹਨ।
+ਕਵਿਤਾ ਲਿਖੇ ਵਿਆਹ ਦੇ ਸਮੇਂ, ਤੇਲ ਪਾਉਣ ਲਈ ਇਕੱਠ ਅਤੇ ਮਿੱਤਰਾਂ ਦੀਆਂ ਅਸੀਸਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਇਸ ਸ਼ਬਦ ਬਾਰੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਮੁਕੱਰਰ ਵੇਲਾ ਇਸ ਜੀਵਨ ਤੋਂ ਵਿਦਾ ਹੋਣ ਵੱਲ ਹੈ ਅਤੇ ਆਸ ਵਾਲਾ ਵਿਆਹ ਜਿੰਦ ਦਾ ਸਾਹਿਬ ਨਾਲ ਮਿਲਾਪ ਹੈ। ਮੰਗੀ ਅਸੀਸ ਉਹ ਮਿਲਾਪ ਹੈ। ਵਿਆਹ ਦੀ ਤਿਆਰੀ ਐਸੀ ਬੋਲੀ ਦਿੰਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਵਿਛੋੜਾ ਅਤੇ ਮਿਲਾਪ ਇਕੱਠੇ ਰੱਖੇ ਜਾ ਸਕਦੇ ਹਨ।
 
 *Source rows: SW9M, N9S9. References: original, darpan-12.*
 

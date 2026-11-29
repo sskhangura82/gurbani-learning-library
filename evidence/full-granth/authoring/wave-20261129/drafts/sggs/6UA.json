@@ -75,9 +75,9 @@
       "kind": "COMMENTARY",
       "label": "Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only",
       "url": "https://gurugranthdarpan.net/0002.html",
-      "locator": "Commentary page 2; Japji Pauri 6, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.",
+      "locator": "Commentary page 2; Japji Pauri 6, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.",
       "inspection": "AUTHOR_REPORTS_INSPECTED",
-      "inspectedAt": "2026-11-29T17:28:43.000Z"
+      "inspectedAt": "2026-11-29T18:24:05.000Z"
     },
     {
       "id": "prior-japji",
@@ -87,6 +87,15 @@
       "locator": "lessons.pauri06: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri06. All row differences checked separately in research record.",
       "inspection": "AUTHOR_REPORTS_INSPECTED",
       "inspectedAt": "2026-11-29T17:31:07.000Z"
+    },
+    {
+      "id": "srigranth-2",
+      "kind": "COMMENTARY",
+      "label": "Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; identified through default-column match and site acknowledgements",
+      "url": "https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1",
+      "locator": "Japji Pauri6, original row beginning ਜੇਤੀ ਸਿਰਠਿ; English interpretation of ਵਿਣੁ ਕਰਮਾ compared with Darpan. Translator identification confirmed by site credits and matching default-page text. Translator attribution checked against the identical default Ang2 English text and https://www.srigranth.org/guru_granth_sahib.html, Dr. Sant Singh Khalsa credit.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-11-29T18:24:05.000Z"
     }
   ],
   "sections": [
@@ -104,8 +113,8 @@
       "simple": [
         {
           "text": {
-            "en": "Pilgrimage bathing is questioned through what pleases the Divine. All creation depends on grace. The precious treasure named here is within understanding, opened through hearing the Guru’s teaching.",
-            "pa": "ਤੀਰਥ ਦੇ ਇਸ਼ਨਾਨ ਨੂੰ ਪਰਮਾਤਮਾ ਦੀ ਰਜ਼ਾ ਦੇ ਸਵਾਲ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ। ਸਾਰੀ ਰਚਨਾ ਮਿਹਰ ਦੀ ਮੁਥਾਜ ਹੈ। ਇੱਥੇ ਕੀਮਤੀ ਰਤਨ ਮਤਿ ਵਿੱਚ ਹਨ, ਜੋ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਪਰਗਟ ਹੁੰਦੇ ਹਨ।"
+            "en": "Pilgrimage bathing is questioned through what pleases the Divine. In Darpan's reading, all creation depends on grace; another reading is explained below. The precious treasure named here is within understanding, opened through hearing the Guru's teaching.",
+            "pa": "ਤੀਰਥ ਦੇ ਇਸ਼ਨਾਨ ਨੂੰ ਪਰਮਾਤਮਾ ਦੀ ਰਜ਼ਾ ਦੇ ਸਵਾਲ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ। ਦਰਪਨ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਸਾਰੀ ਰਚਨਾ ਮਿਹਰ ਦੀ ਮੁਥਾਜ ਹੈ; ਦੂਜੀ ਪੜ੍ਹਤ ਹੇਠਾਂ ਖੋਲ੍ਹੀ ਹੈ। ਇੱਥੇ ਕੀਮਤੀ ਰਤਨ ਮਤਿ ਵਿਚ ਹਨ, ਜੋ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਪਰਗਟ ਹੁੰਦੇ ਹਨ।"
           },
           "lineIds": [
             "7NRN",
@@ -114,7 +123,8 @@
           ],
           "sourceIds": [
             "original",
-            "prior-japji"
+            "prior-japji",
+            "darpan-2"
           ]
         }
       ],
@@ -132,15 +142,16 @@
           "sourceIds": [
             "original",
             "darpan-2",
-            "prior-japji"
+            "prior-japji",
+            "srigranth-2"
           ]
         }
       ],
       "deep": [
         {
           "text": {
-            "en": "The treasure image changes what is being sought. Its location is explicitly ਮਤਿ ਵਿਚਿ, and its opening is explicitly linked with ਸਿਖ ਸੁਣੀ. The language supports an account of learned insight rather than a promise of jewels. Following the existing project reading, the question evaluates the act’s spiritual purpose without turning other pilgrims into targets of contempt.",
-            "pa": "ਰਤਨਾਂ ਦਾ ਰੂਪਕ ਭਾਲ ਦੇ ਵਿਸ਼ੇ ਨੂੰ ਬਦਲਦਾ ਹੈ। ਥਾਂ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਮਤਿ ਵਿਚਿ ਹੈ ਅਤੇ ਉਸ ਦੇ ਪਰਗਟ ਹੋਣ ਦਾ ਜੋੜ ਸਿਖ ਸੁਣੀ ਨਾਲ ਹੈ। ਇਸ ਲਈ ਇਹ ਸਿੱਖਿਆ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਸੂਝ ਦੀ ਗੱਲ ਹੈ, ਗਹਿਣੇ ਮਿਲਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ। ਪ੍ਰੋਜੈਕਟ ਦੇ ਪਹਿਲੇ ਪਾਠ ਅਨੁਸਾਰ ਇੱਥੇ ਕੰਮ ਦਾ ਆਤਮਕ ਮਕਸਦ ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ; ਹੋਰ ਤੀਰਥੀਆਂ ਨੂੰ ਤਿਰਸਕਾਰ ਦਾ ਵਿਸ਼ਾ ਨਹੀਂ ਬਣਾਇਆ ਜਾਂਦਾ।"
+            "en": "Darpan reads ਵਿਣੁ ਕਰਮਾ through Divine grace; Dr. Sant Singh Khalsa's English translation on Sri Granth reads it through good actions. This draft follows the first reading while recording the difference. The treasure is explicitly within understanding and is connected with hearing the Guru's instruction. It describes awakened insight, not a promise of material jewels or a reason to treat pilgrims with contempt.",
+            "pa": "ਦਰਪਨ ਵਿਣੁ ਕਰਮਾ ਨੂੰ ਰੱਬੀ ਮਿਹਰ ਰਾਹੀਂ ਪੜ੍ਹਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਇਸ ਨੂੰ ਚੰਗੇ ਕਰਮਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਖਰੜਾ ਪਹਿਲੀ ਪੜ੍ਹਤ ਲੈਂਦਿਆਂ ਫ਼ਰਕ ਵੀ ਦਰਜ ਕਰਦਾ ਹੈ। ਖ਼ਜ਼ਾਨਾ ਸਾਫ਼ ਤੌਰ ਉੱਤੇ ਮਤਿ ਵਿਚ ਹੈ ਅਤੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਇਹ ਜਾਗੀ ਸੂਝ ਹੈ, ਪਦਾਰਥਕ ਰਤਨਾਂ ਦਾ ਵਾਅਦਾ ਜਾਂ ਤੀਰਥੀਆਂ ਦੇ ਤਿਰਸਕਾਰ ਦਾ ਕਾਰਨ ਨਹੀਂ।"
           },
           "lineIds": [
             "7NRN",
@@ -150,7 +161,8 @@
           "sourceIds": [
             "original",
             "darpan-2",
-            "prior-japji"
+            "prior-japji",
+            "srigranth-2"
           ]
         }
       ]
@@ -194,7 +206,8 @@
           "sourceIds": [
             "original",
             "darpan-2",
-            "prior-japji"
+            "prior-japji",
+            "srigranth-2"
           ]
         }
       ],
@@ -211,7 +224,8 @@
           "sourceIds": [
             "original",
             "darpan-2",
-            "prior-japji"
+            "prior-japji",
+            "srigranth-2"
           ]
         }
       ]

@@ -258,9 +258,9 @@ The enduring One is approached through love. People keep asking for gifts, and t
 
 #### Deep Study
 
-The opening already raises a translation distinction. Darpan understands ਸਾਚੁ ਨਾਇ through the constancy of Divine order; the displayed Sri Granth English column reads it through the True Name. Keep the two readings attributed. Both are followed by love and giving, which remain the immediate context for this draft’s close reading.
+Darpan explains ਨਾਇ through justice as well as the enduring law governing the world's activity. Sri Granth's English translation by Dr. Sant Singh Khalsa reads the phrase through the True Name. These interpretations remain separately attributed. Love and giving immediately follow in the original, providing the common context for this draft's close reading.
 
-ਆਰੰਭ ਵਿੱਚ ਅਨੁਵਾਦ ਦਾ ਇੱਕ ਫ਼ਰਕ ਵੀ ਹੈ। ਦਰਪਨ ਸਾਚੁ ਨਾਇ ਨੂੰ ਪਰਮਾਤਮਾ ਦੇ ਅਟੱਲ ਨਿਯਮ ਨਾਲ ਜੋੜਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਦੇ ਵੇਖੇ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਵਿੱਚ ਸੱਚੇ ਨਾਮ ਦਾ ਭਾਵ ਹੈ। ਦੋਵਾਂ ਅਰਥਾਂ ਨੂੰ ਆਪਣੇ ਸਰੋਤ ਨਾਲ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਅੱਗੇ ਦੋਵਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਪ੍ਰੇਮ ਅਤੇ ਦਾਤ ਆਉਂਦੇ ਹਨ; ਇਸ ਖਰੜੇ ਦੀ ਨੇੜਲੀ ਵਿਚਾਰ ਦਾ ਸੰਦਰਭ ਇਹੀ ਹੈ।
+ਦਰਪਨ ਨਾਇ ਨੂੰ ਇਨਸਾਫ਼ ਅਤੇ ਸੰਸਾਰ ਦੀ ਕਾਰ ਚਲਾਉਣ ਵਾਲੇ ਅਟੱਲ ਨਿਯਮ ਦੋਹਾਂ ਰਾਹੀਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖਾਲਸਾ ਦੇ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਵਿਚ ਸੱਚੇ ਨਾਮ ਦਾ ਭਾਵ ਹੈ। ਇਹ ਅਰਥ ਆਪਣੇ ਸਰੋਤ ਨਾਲ ਵੱਖਰੇ ਰੱਖੇ ਹਨ। ਮੂਲ ਵਿਚ ਤੁਰੰਤ ਅੱਗੇ ਪ੍ਰੇਮ ਅਤੇ ਦਾਤ ਆਉਂਦੇ ਹਨ; ਇਸ ਖਰੜੇ ਦੀ ਨੇੜਲੀ ਪੜ੍ਹਤ ਦਾ ਸਾਂਝਾ ਪ੍ਰਸੰਗ ਉਹ ਹੈ।
 
 *Source rows: PU7L, AY0H. References: original, darpan-2, prior-japji, srigranth-2.*
 
@@ -298,9 +298,9 @@ The sequence matters: a gift already received cannot establish ownership over th
 
 #### Simple
 
-Give Amrit Vela to remembrance of the True Name and reflection on Divine greatness. The passage joins the gift described as clothing with grace and the opening of liberation, ending in recognition of the One throughout existence.
+The passage turns to remembrance of the True Name and contemplation of Divine greatness at Amrit Vela. It joins the gift described as clothing with grace and the opening of liberation, ending in recognition of the One throughout existence.
 
-ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਸੱਚੇ ਨਾਮ ਅਤੇ ਪਰਮਾਤਮਾ ਦੀ ਵਡਿਆਈ ਦੀ ਵਿਚਾਰ ਨਾਲ ਜੁੜੋ। ਕਪੜੇ ਦੇ ਰੂਪਕ ਵਾਲੀ ਦਾਤ ਦੇ ਨਾਲ ਮਿਹਰ ਅਤੇ ਮੋਖ ਦਾ ਦੁਆਰ ਆਉਂਦਾ ਹੈ। ਅੰਤ ਸਾਰੀ ਹੋਂਦ ਵਿੱਚ ਉਸ ਇੱਕ ਦੀ ਪਛਾਣ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ।
+ਪਾਠ ਅੰਮ੍ਰਿਤ ਵੇਲੇ ਸੱਚੇ ਨਾਮ ਅਤੇ ਪਰਮਾਤਮਾ ਦੀ ਵਡਿਆਈ ਦੀ ਵਿਚਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਕਪੜੇ ਦੇ ਰੂਪਕ ਵਾਲੀ ਦਾਤ ਦੇ ਨਾਲ ਮਿਹਰ ਅਤੇ ਮੋਖ ਦਾ ਦੁਆਰ ਆਉਂਦਾ ਹੈ। ਅੰਤ ਸਾਰੀ ਹੋਂਦ ਵਿੱਚ ਉਸ ਇੱਕ ਦੀ ਪਛਾਣ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ।
 
 *Source rows: Y0C8, L7P6, HJP9. References: original, prior-japji.*
 
@@ -314,9 +314,9 @@ Give Amrit Vela to remembrance of the True Name and reflection on Divine greatne
 
 #### Deep Study
 
-Darpan reads ਕਰਮੀ and ਕਪੜਾ as grace and a robe of praise. The inspected Sri Granth English column instead relates the robe to bodily existence through earlier deeds. These are distinct interpretations, not one combined translation. Both place ਮੋਖੁ ਦੁਆਰੁ with ਨਦਰੀ; preserve that shared emphasis while studying the difference.
+Darpan reads ਕਰਮੀ as grace and explains ਕਪੜਾ through both love and praise. The love image recalls ਭਾਉ in this Pauri's opening. Sri Granth's English translation by Dr. Sant Singh Khalsa instead connects the robe with bodily existence through earlier deeds. These are distinct interpretations. Both connect the gate of liberation with ਨਦਰੀ, the gracious gaze.
 
-ਦਰਪਨ ਕਰਮੀ ਅਤੇ ਕਪੜਾ ਨੂੰ ਮਿਹਰ ਅਤੇ ਸਿਫ਼ਤਿ ਦੇ ਪਟੋਲੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਵੇਖਿਆ ਸ੍ਰੀ ਗ੍ਰੰਥ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਪੜੇ ਨੂੰ ਪਹਿਲੇ ਕਰਮਾਂ ਰਾਹੀਂ ਮਿਲੇ ਸਰੀਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਦੋ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਇੱਕ ਰਲਿਆ ਅਨੁਵਾਦ ਨਹੀਂ। ਦੋਵਾਂ ਵਿੱਚ ਮੋਖੁ ਦੁਆਰੁ ਨਦਰੀ ਨਾਲ ਆਉਂਦਾ ਹੈ; ਫ਼ਰਕ ਪੜ੍ਹਦਿਆਂ ਇਹ ਸਾਂਝਾ ਜ਼ੋਰ ਵੀ ਯਾਦ ਰੱਖੋ।
+ਦਰਪਨ ਕਰਮੀ ਨੂੰ ਮਿਹਰ ਅਤੇ ਕਪੜਾ ਨੂੰ ਪ੍ਰੇਮ ਤੇ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਦੋਹਾਂ ਰਾਹੀਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਪ੍ਰੇਮ ਦਾ ਚਿੱਤਰ ਇਸ ਪਉੜੀ ਦੇ ਆਰੰਭ ਵਾਲੇ ਭਾਉ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਪੜੇ ਨੂੰ ਪਹਿਲੇ ਕਰਮਾਂ ਰਾਹੀਂ ਮਿਲੇ ਸਰੀਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ। ਦੋਵੇਂ ਮੋਖ ਦੇ ਦੁਆਰ ਨੂੰ ਨਦਰੀ, ਮਿਹਰ ਦੀ ਨਜ਼ਰ, ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ।
 
 *Source rows: Y0C8, L7P6, HJP9. References: original, darpan-2, prior-japji, srigranth-2.*
 
@@ -334,9 +334,9 @@ When you begin remembrance, what are you asking to receive, and what attention a
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group V2A; Ang 2. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 4, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 4, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri04: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri04. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
-- **srigranth-2**: [Sri Granth, Ang 2, displayed English translation column; translator identity not established by this retrieval](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1). Japji Pauri 4; English-column reading compared with the separately identified Darpan commentary. No modern translation imported.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
+- **srigranth-2**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; identified through default-column match and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1). Japji Pauri 4; English-column reading compared with the separately identified Darpan commentary. No modern translation imported. Translator attribution checked against the identical default Ang2 English text and https://www.srigranth.org/guru_granth_sahib.html, Dr. Sant Singh Khalsa credit.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 
 ## ZF2 — Japji Sahib · Pauri 5: Praise, listening and one Giver
 
@@ -426,9 +426,9 @@ These denials prepare a receptive posture for the rest of the Pauri. The passage
 
 #### Simple
 
-Serve the One and sing the treasure of virtues. Sing, listen, and keep love within the mind. This joined practice is described as removing sorrow and bringing peace into the heart.
+Service of the One is joined with honour and an invitation to sing the treasure of virtues. Singing, listening and inward love belong together. This joined practice is described as removing sorrow and bringing peace into the heart.
 
-ਇੱਕ ਦੀ ਸੇਵਾ ਕਰਕੇ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਉਸਤਤ ਕਰੋ। ਗਾਓ, ਸੁਣੋ ਅਤੇ ਮਨ ਵਿੱਚ ਪ੍ਰੇਮ ਰੱਖੋ। ਇਹ ਇਕੱਠੀ ਸਾਧਨਾ ਦੁੱਖ ਹਟਾ ਕੇ ਹਿਰਦੇ ਵਿੱਚ ਸੁਖ ਲਿਆਉਣ ਨਾਲ ਜੋੜੀ ਗਈ ਹੈ।
+ਇੱਕ ਦੀ ਸੇਵਾ ਨਾਲ ਮਾਣ ਅਤੇ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਾਲਾਹ ਦਾ ਸੱਦਾ ਜੁੜਿਆ ਹੈ। ਗਾਉਣਾ, ਸੁਣਨਾ ਅਤੇ ਮਨ ਵਿੱਚ ਪ੍ਰੇਮ ਰੱਖਣਾ ਇਕੱਠੇ ਹਨ। ਇਹ ਇਕੱਠੀ ਸਾਧਨਾ ਦੁੱਖ ਹਟਾ ਕੇ ਹਿਰਦੇ ਵਿੱਚ ਸੁਖ ਲਿਆਉਣ ਨਾਲ ਜੋੜੀ ਗਈ ਹੈ।
 
 *Source rows: TPDM, 3K42, H4D8, TE18. References: original, prior-japji.*
 
@@ -454,25 +454,25 @@ The grammatical invitations are shared: the reader is drawn into a practice, not
 
 #### Simple
 
-Through the Guru comes the approach to sacred sound, wisdom and pervading presence. The Guru is named beside familiar divine figures. Even understanding does not make a complete description of the Divine possible.
+Through the Guru come sacred understanding and recognition of the Divine's pervading presence. For the seeker, the Guru is Ishar, Gorakh, Brahma and Parbati Mai. Even understanding does not make a complete description of the Divine possible.
 
-ਗੁਰੂ ਰਾਹੀਂ ਨਾਮ ਦੀ ਧੁਨ, ਗਿਆਨ ਅਤੇ ਵਿਆਪਕ ਹਾਜ਼ਰੀ ਦੀ ਪਛਾਣ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਨਾਲ ਜਾਣੀਆਂ ਦੇਵ ਹਸਤੀਆਂ ਦੇ ਨਾਮ ਆਉਂਦੇ ਹਨ। ਸਮਝ ਆ ਜਾਣ ਨਾਲ ਵੀ ਪਰਮਾਤਮਾ ਦਾ ਪੂਰਾ ਕਥਨ ਕਰ ਲੈਣਾ ਸੰਭਵ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।
+ਗੁਰੂ ਰਾਹੀਂ ਪਵਿੱਤਰ ਸਮਝ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਵਿਆਪਕ ਹਾਜ਼ਰੀ ਦੀ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਭਾਲ ਕਰਨ ਵਾਲੇ ਲਈ ਗੁਰੂ ਹੀ ਈਸਰੁ, ਗੋਰਖੁ, ਬਰਮਾ ਅਤੇ ਪਾਰਬਤੀ ਮਾਈ ਹੈ। ਸਮਝ ਆ ਜਾਣ ਨਾਲ ਵੀ ਪਰਮਾਤਮਾ ਦਾ ਪੂਰਾ ਕਥਨ ਕਰ ਲੈਣਾ ਸੰਭਵ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।
 
 *Source rows: 3PHR, 5YV5, X1GF. References: original, prior-japji.*
 
 #### Detailed
 
-ਗੁਰਮੁਖਿ is repeated across sound, knowledge and pervasion. The following row names ਈਸਰੁ, ਗੋਰਖੁ, ਬਰਮਾ and ਪਾਰਬਤੀ ਮਾਈ with ਗੁਰੁ. The next row limits the speaker’s claim: knowing and being able to say everything are not equated. Read all three rows before moving to the final prayer.
+The repeated ਗੁਰਮੁਖਿ connects sound or Naam, knowledge and recognition of pervading presence with the Guru. The next row makes a statement: the Guru is Ishar, Gorakh, Brahma and Parbati Mai for the seeker, as Darpan explains it. The final row distinguishes understanding from being able to express the whole. All three claims lead towards the prayer concerning the one Giver.
 
-ਨਾਦ, ਗਿਆਨ ਅਤੇ ਵਿਆਪਕਤਾ ਨਾਲ ਗੁਰਮੁਖਿ ਦੁਹਰਾਇਆ ਗਿਆ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਈਸਰੁ, ਗੋਰਖੁ, ਬਰਮਾ ਅਤੇ ਪਾਰਬਤੀ ਮਾਈ ਦੇ ਨਾਲ ਗੁਰੁ ਰੱਖਦੀ ਹੈ। ਫਿਰ ਕਹਿਣ ਵਾਲੇ ਦੀ ਪਹੁੰਚ ਦੀ ਸੀਮਾ ਆਉਂਦੀ ਹੈ: ਜਾਣਨਾ ਅਤੇ ਸਭ ਕੁਝ ਕਹਿ ਸਕਣਾ ਇੱਕੋ ਨਹੀਂ ਬਣਦੇ। ਅੰਤਲੀ ਅਰਦਾਸ ਵੱਲ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨਾਂ ਪੰਕਤੀਆਂ ਨੂੰ ਇਕੱਠਾ ਪੜ੍ਹੋ।
+ਦੁਹਰਾਇਆ ਗੁਰਮੁਖਿ ਨਾਦ ਜਾਂ ਨਾਮ, ਗਿਆਨ ਅਤੇ ਵਿਆਪਕ ਹਾਜ਼ਰੀ ਦੀ ਪਛਾਣ ਨੂੰ ਗੁਰੂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅਗਲੀ ਪੰਕਤੀ ਸਾਫ਼ ਬਚਨ ਕਰਦੀ ਹੈ: ਭਾਲ ਕਰਨ ਵਾਲੇ ਲਈ ਗੁਰੂ ਹੀ ਈਸਰੁ, ਗੋਰਖੁ, ਬਰਮਾ ਅਤੇ ਪਾਰਬਤੀ ਮਾਈ ਹੈ, ਜਿਵੇਂ ਦਰਪਨ ਖੋਲ੍ਹਦਾ ਹੈ। ਅਖੀਰਲਾ ਬਚਨ ਸਮਝਣ ਅਤੇ ਪੂਰਾ ਬਿਆਨ ਕਰ ਸਕਣ ਦਾ ਫ਼ਰਕ ਰੱਖਦਾ ਹੈ। ਤਿੰਨੇ ਗੱਲਾਂ ਇਕ ਦਾਤਾਰ ਵਾਲੀ ਅਰਦਾਸ ਵੱਲ ਲੈ ਜਾਂਦੀਆਂ ਹਨ।
 
 *Source rows: 3PHR, 5YV5, X1GF. References: original, darpan-2, prior-japji.*
 
 #### Deep Study
 
-Darpan interprets ਗੁਰਮੁਖਿ here as through the Guru. The surrounding movement toward ਇਕੁ ਦਾਤਾ helps locate the divine names within the passage’s teaching about the Guru. A comparison with another tradition would need to preserve its differences; the row alone does not supply a complete comparative theology.
+Darpan includes both turning towards the Guru and receiving through the Guru in its explanation of ਗੁਰਮੁਖਿ. The divine names are predicates about the Guru's place for the seeker, not a bare list of neighbouring names. Read with the closing ਇਕੁ ਦਾਤਾ, the movement centres guidance and remembrance. A wider comparison with the traditions using those names would require further source-specific study.
 
-ਦਰਪਨ ਇੱਥੇ ਗੁਰਮੁਖਿ ਦਾ ਭਾਵ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਕਰਦਾ ਹੈ। ਆਲੇ-ਦੁਆਲੇ ਦੀ ਲੜੀ ਇਕੁ ਦਾਤਾ ਵੱਲ ਜਾਂਦੀ ਹੈ; ਇਸ ਨਾਲ ਦੇਵ-ਨਾਮਾਂ ਨੂੰ ਗੁਰੂ ਬਾਰੇ ਚੱਲ ਰਹੀ ਸਿੱਖਿਆ ਅੰਦਰ ਪੜ੍ਹਨ ਦੀ ਸੇਧ ਮਿਲਦੀ ਹੈ। ਕਿਸੇ ਹੋਰ ਪਰੰਪਰਾ ਨਾਲ ਤੁਲਨਾ ਲਈ ਉਸ ਦੇ ਫ਼ਰਕ ਵੀ ਰੱਖਣੇ ਪੈਣਗੇ; ਇਹ ਇੱਕ ਪੰਕਤੀ ਆਪਣੇ ਆਪ ਪੂਰੀ ਤੁਲਨਾਤਮਕ ਵਿਆਖਿਆ ਨਹੀਂ ਬਣਦੀ।
+ਦਰਪਨ ਗੁਰਮੁਖਿ ਵਿਚ ਗੁਰੂ ਵੱਲ ਮੁੜਨਾ ਅਤੇ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਪ੍ਰਾਪਤ ਕਰਨਾ ਦੋਵੇਂ ਅਰਥ ਰੱਖਦਾ ਹੈ। ਦੇਵ-ਨਾਮ ਭਾਲ ਕਰਨ ਵਾਲੇ ਲਈ ਗੁਰੂ ਦੀ ਥਾਂ ਬਾਰੇ ਬਚਨ ਹਨ, ਨਾਲ-ਨਾਲ ਆਏ ਨਾਵਾਂ ਦੀ ਖ਼ਾਲੀ ਸੂਚੀ ਨਹੀਂ। ਅੰਤ ਦੇ ਇਕੁ ਦਾਤਾ ਨਾਲ ਪੜ੍ਹਿਆਂ ਸੇਧ ਅਤੇ ਯਾਦ ਕੇਂਦਰ ਹਨ। ਇਨ੍ਹਾਂ ਨਾਵਾਂ ਦੀਆਂ ਪਰੰਪਰਾਵਾਂ ਨਾਲ ਵੱਡੀ ਤੁਲਨਾ ਲਈ ਹੋਰ ਖ਼ਾਸ ਸਰੋਤ ਪੜ੍ਹਨੇ ਪੈਣਗੇ।
 
 *Source rows: 3PHR, 5YV5, X1GF. References: original, darpan-2, prior-japji.*
 
@@ -518,7 +518,7 @@ During recitation, notice one moment when listening changes how you sing. How do
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group ZF2; Ang 2. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 5, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 5, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri05: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri05. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## 6UA — Japji Sahib · Pauri 6: The treasure of understanding
@@ -557,11 +557,11 @@ Pinned source unit SHA-256: `f35fd7f707694520aa9cf9cb23421e81b21affaf272afdcefbc
 
 #### Simple
 
-Pilgrimage bathing is questioned through what pleases the Divine. All creation depends on grace. The precious treasure named here is within understanding, opened through hearing the Guru’s teaching.
+Pilgrimage bathing is questioned through what pleases the Divine. In Darpan's reading, all creation depends on grace; another reading is explained below. The precious treasure named here is within understanding, opened through hearing the Guru's teaching.
 
-ਤੀਰਥ ਦੇ ਇਸ਼ਨਾਨ ਨੂੰ ਪਰਮਾਤਮਾ ਦੀ ਰਜ਼ਾ ਦੇ ਸਵਾਲ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ। ਸਾਰੀ ਰਚਨਾ ਮਿਹਰ ਦੀ ਮੁਥਾਜ ਹੈ। ਇੱਥੇ ਕੀਮਤੀ ਰਤਨ ਮਤਿ ਵਿੱਚ ਹਨ, ਜੋ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਪਰਗਟ ਹੁੰਦੇ ਹਨ।
+ਤੀਰਥ ਦੇ ਇਸ਼ਨਾਨ ਨੂੰ ਪਰਮਾਤਮਾ ਦੀ ਰਜ਼ਾ ਦੇ ਸਵਾਲ ਨਾਲ ਪਰਖਿਆ ਗਿਆ ਹੈ। ਦਰਪਨ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਸਾਰੀ ਰਚਨਾ ਮਿਹਰ ਦੀ ਮੁਥਾਜ ਹੈ; ਦੂਜੀ ਪੜ੍ਹਤ ਹੇਠਾਂ ਖੋਲ੍ਹੀ ਹੈ। ਇੱਥੇ ਕੀਮਤੀ ਰਤਨ ਮਤਿ ਵਿਚ ਹਨ, ਜੋ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਪਰਗਟ ਹੁੰਦੇ ਹਨ।
 
-*Source rows: 7NRN, 8HGP, J6KZ. References: original, prior-japji.*
+*Source rows: 7NRN, 8HGP, J6KZ. References: original, prior-japji, darpan-2.*
 
 #### Detailed
 
@@ -569,15 +569,15 @@ The conditional ਜੇ asks whether bathing accomplishes its intended purpose. T
 
 ਜੇ ਦੀ ਸ਼ਰਤ ਪੁੱਛਦੀ ਹੈ ਕਿ ਇਸ਼ਨਾਨ ਨਾਲ ਚਾਹਿਆ ਮਕਸਦ ਪੂਰਾ ਹੁੰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਅਗਲੀ ਪੰਕਤੀ ਸਾਰੀ ਰਚਨਾ ਅਤੇ ਉਸ ਨੂੰ ਮਿਲਦੀ ਦਾਤ ਤੱਕ ਗੱਲ ਵਧਾਉਂਦੀ ਹੈ। ਤੀਜੀ ਪੰਕਤੀ ਰਤਨ ਜਵਾਹਰ ਮਾਣਿਕ ਨੂੰ ਮਤਿ ਵਿੱਚ ਰੱਖਦੀ ਹੈ ਅਤੇ ਫਿਰ ਜੇ ਨਾਲ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਦੀ ਸ਼ਰਤ ਆਉਂਦੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਗਤੀ ਬਾਹਰਲੇ ਕੰਮ ਤੋਂ ਗ੍ਰਹਿਣ ਕਰਨ ਵਾਲੀ ਸਮਝ ਵੱਲ ਹੈ।
 
-*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji.*
+*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji, srigranth-2.*
 
 #### Deep Study
 
-The treasure image changes what is being sought. Its location is explicitly ਮਤਿ ਵਿਚਿ, and its opening is explicitly linked with ਸਿਖ ਸੁਣੀ. The language supports an account of learned insight rather than a promise of jewels. Following the existing project reading, the question evaluates the act’s spiritual purpose without turning other pilgrims into targets of contempt.
+Darpan reads ਵਿਣੁ ਕਰਮਾ through Divine grace; Dr. Sant Singh Khalsa's English translation on Sri Granth reads it through good actions. This draft follows the first reading while recording the difference. The treasure is explicitly within understanding and is connected with hearing the Guru's instruction. It describes awakened insight, not a promise of material jewels or a reason to treat pilgrims with contempt.
 
-ਰਤਨਾਂ ਦਾ ਰੂਪਕ ਭਾਲ ਦੇ ਵਿਸ਼ੇ ਨੂੰ ਬਦਲਦਾ ਹੈ। ਥਾਂ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਮਤਿ ਵਿਚਿ ਹੈ ਅਤੇ ਉਸ ਦੇ ਪਰਗਟ ਹੋਣ ਦਾ ਜੋੜ ਸਿਖ ਸੁਣੀ ਨਾਲ ਹੈ। ਇਸ ਲਈ ਇਹ ਸਿੱਖਿਆ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਸੂਝ ਦੀ ਗੱਲ ਹੈ, ਗਹਿਣੇ ਮਿਲਣ ਦਾ ਵਾਅਦਾ ਨਹੀਂ। ਪ੍ਰੋਜੈਕਟ ਦੇ ਪਹਿਲੇ ਪਾਠ ਅਨੁਸਾਰ ਇੱਥੇ ਕੰਮ ਦਾ ਆਤਮਕ ਮਕਸਦ ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ; ਹੋਰ ਤੀਰਥੀਆਂ ਨੂੰ ਤਿਰਸਕਾਰ ਦਾ ਵਿਸ਼ਾ ਨਹੀਂ ਬਣਾਇਆ ਜਾਂਦਾ।
+ਦਰਪਨ ਵਿਣੁ ਕਰਮਾ ਨੂੰ ਰੱਬੀ ਮਿਹਰ ਰਾਹੀਂ ਪੜ੍ਹਦਾ ਹੈ; ਸ੍ਰੀ ਗ੍ਰੰਥ ਉੱਤੇ ਡਾ. ਸੰਤ ਸਿੰਘ ਖਾਲਸਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਇਸ ਨੂੰ ਚੰਗੇ ਕਰਮਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਖਰੜਾ ਪਹਿਲੀ ਪੜ੍ਹਤ ਲੈਂਦਿਆਂ ਫ਼ਰਕ ਵੀ ਦਰਜ ਕਰਦਾ ਹੈ। ਖ਼ਜ਼ਾਨਾ ਸਾਫ਼ ਤੌਰ ਉੱਤੇ ਮਤਿ ਵਿਚ ਹੈ ਅਤੇ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਇਹ ਜਾਗੀ ਸੂਝ ਹੈ, ਪਦਾਰਥਕ ਰਤਨਾਂ ਦਾ ਵਾਅਦਾ ਜਾਂ ਤੀਰਥੀਆਂ ਦੇ ਤਿਰਸਕਾਰ ਦਾ ਕਾਰਨ ਨਹੀਂ।
 
-*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji.*
+*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji, srigranth-2.*
 
 ### The same prayer, renewed
 
@@ -597,7 +597,7 @@ The two rows repeat the ending of Pauri 5. Here they follow the question about b
 
 ਇਹ ਦੋ ਪੰਕਤੀਆਂ ਪੰਜਵੀਂ ਪਉੜੀ ਦਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਇਹ ਇਸ਼ਨਾਨ ਦੇ ਸਵਾਲ ਅਤੇ ਅੰਦਰਲੇ ਰਤਨਾਂ ਦੇ ਰੂਪਕ ਮਗਰੋਂ ਆਉਂਦੀਆਂ ਹਨ। ਦੁਹਰਾਈ ਦੋਵਾਂ ਪਉੜੀਆਂ ਨੂੰ ਇੱਕੋ ਮਕਸਦ ਵੱਲ ਲਿਆਉਂਦੀ ਹੈ: ਸਾਰੇ ਜੀਵਾਂ ਦੇ ਇੱਕ ਸਰੋਤ ਨੂੰ ਯਾਦ ਰੱਖਣਾ, ਤਾਂ ਜੋ ਬਾਹਰਲਾ ਕੰਮ ਹੀ ਸਾਰਾ ਮਕਸਦ ਨਾ ਬਣ ਜਾਵੇ।
 
-*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji.*
+*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji, srigranth-2.*
 
 #### Deep Study
 
@@ -605,7 +605,7 @@ Read the repetition as a deliberate return within the preserved sequence. The fi
 
 ਸੰਭਾਲੇ ਹੋਏ ਕ੍ਰਮ ਵਿੱਚ ਇਸ ਦੁਹਰਾਈ ਨੂੰ ਮੁੜ ਕੇ ਆਉਣ ਵਜੋਂ ਪੜ੍ਹੋ। ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ਵਿੱਚ ਨਿੱਜੀ ਮੰਗ ਲਗਾਤਾਰ ਸੰਬੰਧ ਦੀ ਹੈ; ਸਭਨਾ ਜੀਆ ਉਸ ਸੰਬੰਧ ਨੂੰ ਕੇਵਲ ਬੋਲਣ ਵਾਲੇ ਦਾ ਖ਼ਾਸ ਹੱਕ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਨਿੱਜੀ ਯਾਦ ਅਤੇ ਸਭ ਜੀਵਾਂ ਦਾ ਸਾਂਝਾ ਸਰੋਤ ਇੱਕੋ ਪੰਕਤੀ ਵਿੱਚ ਹਨ।
 
-*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji.*
+*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji, srigranth-2.*
 
 ### Word notes
 
@@ -621,8 +621,9 @@ What understanding has a practice actually helped you carry into the day? Identi
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 6UA; Ang 2. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 6, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 6, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri06: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri06. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
+- **srigranth-2**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; identified through default-column match and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1). Japji Pauri6, original row beginning ਜੇਤੀ ਸਿਰਠਿ; English interpretation of ਵਿਣੁ ਕਰਮਾ compared with Darpan. Translator identification confirmed by site credits and matching default-page text. Translator attribution checked against the identical default Ang2 English text and https://www.srigranth.org/guru_granth_sahib.html, Dr. Sant Singh Khalsa credit.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 
 ## MUY — Japji Sahib · Pauri 7: Beyond fame and long life
 
@@ -762,7 +763,7 @@ Name one quality you want to cultivate even if nobody praises it. How does the c
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group MUY; Ang 2. Inspection: PINNED_ORIGINAL_VERIFIED.
 - **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 7, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri07: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri07. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
-- **srigranth-2**: [Sri Granth, Ang 2, displayed English translation column; translator identity not established by this retrieval](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1). Japji Pauri 7; English-column reading compared with the separately identified Darpan commentary. No modern translation imported.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
+- **srigranth-2**: [Dr. Sant Singh Khalsa, English translation displayed by Sri Granth; identified through default-column match and site acknowledgements](https://www.srigranth.org/servlet/gurbani.gurbani?Action=Page&Param=2&g=1&h=0&k=1&p=0&r=0&t=1). Japji Pauri 7; English-column reading compared with the separately identified Darpan commentary. No modern translation imported. Translator attribution checked against the identical default Ang2 English text and https://www.srigranth.org/guru_granth_sahib.html, Dr. Sant Singh Khalsa credit.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 
 ## 2CT — Japji Sahib · Pauri 8: Listening opens a wider horizon
 
@@ -812,9 +813,9 @@ Deep listening is associated with spiritual attainment and a widening awareness 
 
 #### Detailed
 
-Each row begins ਸੁਣਿਐ. The first names ਸਿਧ, ਪੀਰ, ਸੁਰਿ and ਨਾਥ; the next two widen the scene to earth, its support, sky, lands, worlds and depths. The fourth speaks of freedom from the reach of ਕਾਲੁ. Together they enlarge the horizon beyond the reputation discussed in Pauri 7.
+Each row begins ਸੁਣਿਐ. The first names ਸਿਧ, ਪੀਰ, ਸੁਰਿ and ਨਾਥ; the next two widen the scene to earth, the supporting-bull image, sky, lands, worlds and depths. The fourth speaks of freedom from the reach of ਕਾਲੁ. Together they enlarge the horizon beyond the reputation discussed in Pauri 7.
 
-ਹਰ ਪੰਕਤੀ ਸੁਣਿਐ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਪਹਿਲੀ ਵਿੱਚ ਸਿਧ, ਪੀਰ, ਸੁਰਿ ਅਤੇ ਨਾਥ ਹਨ; ਅਗਲੀਆਂ ਵਿੱਚ ਧਰਤੀ, ਉਸ ਦਾ ਆਸਰਾ, ਅਕਾਸ਼, ਦੀਪ, ਲੋਕ ਅਤੇ ਪਾਤਾਲ ਆਉਂਦੇ ਹਨ। ਚੌਥੀ ਕਾਲੁ ਦੀ ਪਹੁੰਚ ਤੋਂ ਛੁਟਕਾਰੇ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇਹ ਲੜੀ ਸੱਤਵੀਂ ਪਉੜੀ ਦੇ ਨਾਮਣੇ ਤੋਂ ਅੱਗੇ ਦ੍ਰਿਸ਼ਟੀ ਨੂੰ ਵਿਸ਼ਾਲ ਕਰਦੀ ਹੈ।
+ਹਰ ਪੰਕਤੀ ਸੁਣਿਐ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਪਹਿਲੀ ਵਿੱਚ ਸਿਧ, ਪੀਰ, ਸੁਰਿ ਅਤੇ ਨਾਥ ਹਨ; ਅਗਲੀਆਂ ਵਿੱਚ ਧਰਤੀ, ਸਹਾਰੇ ਵਾਲੇ ਬਲਦ ਦਾ ਚਿੱਤਰ, ਅਕਾਸ਼, ਦੀਪ, ਲੋਕ ਅਤੇ ਪਾਤਾਲ ਆਉਂਦੇ ਹਨ। ਚੌਥੀ ਕਾਲੁ ਦੀ ਪਹੁੰਚ ਤੋਂ ਛੁਟਕਾਰੇ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਇਹ ਲੜੀ ਸੱਤਵੀਂ ਪਉੜੀ ਦੇ ਨਾਮਣੇ ਤੋਂ ਅੱਗੇ ਦ੍ਰਿਸ਼ਟੀ ਨੂੰ ਵਿਸ਼ਾਲ ਕਰਦੀ ਹੈ।
 
 *Source rows: ZYF3, A7FY, QYGU, F28C. References: original, darpan-2, prior-japji.*
 
@@ -858,6 +859,7 @@ The shared refrain is a guide to how listening is being understood: as receptive
 
 - **ਸੁਣਿਐ** — Through listening; the repeated opening of this sequence. ਸੁਣਨ ਨਾਲ; ਇਸ ਲੜੀ ਦਾ ਦੁਹਰਾਇਆ ਆਰੰਭ। (row ZYF3)
 - **ਵਿਗਾਸੁ** — Flourishing or blossoming in the devotional setting. ਭਗਤੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਖਿੜਾਉ। (row 3477)
+- **ਧਵਲ** — The bull in the traditional image of earth’s support; Pauri16 explicitly revisits this image. ਧਰਤੀ ਦੇ ਸਹਾਰੇ ਵਾਲੇ ਪੁਰਾਣੇ ਚਿੱਤਰ ਦਾ ਬਲਦ; ਪਉੜੀ16 ਵਿਚ ਇਸ ਚਿੱਤਰ ਦੀ ਮੁੜ ਵਿਚਾਰ ਹੈ। (row A7FY)
 
 ### Reflection — separate from scripture
 
@@ -868,7 +870,7 @@ Read the refrain once after each of Pauris8–11. What changes in the examples, 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 2CT; Ang 2. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 8, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-2**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0002.html). Commentary page 2; Japji Pauri 8, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri08: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri08. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## EWS — Japji Sahib · Pauri 9: Listening and transformed speech
@@ -1082,7 +1084,7 @@ Which of the three named qualities most needs room in your conduct today? Descri
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 4AZ; Ang 3. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 10, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 10, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri10: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri10. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## CQX — Japji Sahib · Pauri 11: Finding depth and direction
@@ -1133,9 +1135,9 @@ Listening deepens knowledge of virtues and gives direction where understanding w
 
 #### Detailed
 
-The opening joins ਸਰਾ ਗੁਣਾ to ਗਾਹ, an image of entering the depths of virtues. The second names ਸੇਖ, ਪੀਰ and ਪਾਤਿਸਾਹ. The next pair speaks of finding a path and gaining a sounding in the ਅਸਗਾਹੁ. The movement is from status toward orientation and depth of understanding.
+The opening joins pools of virtues, ਸਰਾ ਗੁਣਾ, with ਗਾਹ, understanding or familiarity with their depths. The second names ਸੇਖ, ਪੀਰ and ਪਾਤਿਸਾਹ. The next pair speaks of finding a path and gaining a sounding in the ਅਸਗਾਹੁ. The movement is from status toward orientation and depth of understanding.
 
-ਆਰੰਭ ਵਿੱਚ ਸਰਾ ਗੁਣਾ ਦੇ ਨਾਲ ਗਾਹ ਆਉਂਦਾ ਹੈ, ਜੋ ਗੁਣਾਂ ਦੀ ਡੂੰਘਾਈ ਵਿੱਚ ਜਾਣ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਦੂਜੀ ਪੰਕਤੀ ਸੇਖ, ਪੀਰ ਅਤੇ ਪਾਤਿਸਾਹ ਕਹਿੰਦੀ ਹੈ। ਅਗਲੀ ਜੋੜੀ ਰਾਹ ਲੱਭਣ ਅਤੇ ਅਸਗਾਹੁ ਦੀ ਥਾਹ ਪੈਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਲੜੀ ਦਰਜੇ ਤੋਂ ਦਿਸ਼ਾ ਅਤੇ ਸਮਝ ਦੀ ਡੂੰਘਾਈ ਵੱਲ ਜਾਂਦੀ ਹੈ।
+ਆਰੰਭ ਵਿੱਚ ਗੁਣਾਂ ਦੇ ਸਰੋਵਰ, ਸਰਾ ਗੁਣਾ, ਦੇ ਨਾਲ ਗਾਹ ਆਉਂਦਾ ਹੈ, ਜੋ ਉਨ੍ਹਾਂ ਦੀ ਸੂਝ ਜਾਂ ਵਾਕਫ਼ੀ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਦੂਜੀ ਪੰਕਤੀ ਸੇਖ, ਪੀਰ ਅਤੇ ਪਾਤਿਸਾਹ ਕਹਿੰਦੀ ਹੈ। ਅਗਲੀ ਜੋੜੀ ਰਾਹ ਲੱਭਣ ਅਤੇ ਅਸਗਾਹੁ ਦੀ ਥਾਹ ਪੈਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਲੜੀ ਦਰਜੇ ਤੋਂ ਦਿਸ਼ਾ ਅਤੇ ਸਮਝ ਦੀ ਡੂੰਘਾਈ ਵੱਲ ਜਾਂਦੀ ਹੈ।
 
 *Source rows: YAQ2, HCMF, PSFG, 7J2W. References: original, darpan-3, prior-japji.*
 
@@ -1179,6 +1181,7 @@ The sequence’s shape supports a useful distinction between receiving the teach
 
 - **ਅਸਗਾਹੁ** — That whose depth is difficult to fathom; the image of a vast sea. ਜਿਸ ਦੀ ਥਾਹ ਲੱਭਣੀ ਔਖੀ ਹੈ; ਵਿਸ਼ਾਲ ਸਮੁੰਦਰ ਦਾ ਰੂਪਕ। (row 7J2W)
 - **ਰਾਹੁ** — A way or direction to follow. ਤੁਰਨ ਲਈ ਰਸਤਾ ਜਾਂ ਸੇਧ। (row PSFG)
+- **ਸਰਾ** — Pools or reservoirs in the phrase describing the abundance of virtues. ਗੁਣਾਂ ਦੀ ਭਰਪੂਰਤਾ ਵਾਲੇ ਬਚਨ ਵਿੱਚ ਸਰੋਵਰ। (row YAQ2)
 
 ### Reflection — separate from scripture
 
@@ -1189,7 +1192,7 @@ Where do you currently need a clearer path rather than more information? Read th
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group CQX; Ang 3. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 11, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 11, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri11: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri11. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## 7XM — Japji Sahib · Pauri 12: The limit of description
@@ -1296,7 +1299,7 @@ What is the difference between describing a practice accurately and allowing its
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 7XM; Ang 3. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 12, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 12, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri12: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri12. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## MET — Japji Sahib · Pauri 13: Awakened understanding
@@ -1341,7 +1344,7 @@ Pinned source unit SHA-256: `700bbdba211f4a2e158d1ac997781f1a2ffbec851460884dfe1
 
 Inward trust in Naam awakens awareness and discernment. The Pauri speaks of understanding the worlds and freedom from degrading blows and the claim of death, within the language of spiritual liberation.
 
-ਨਾਮ ਵਿੱਚ ਅੰਦਰੋਂ ਪਤੀਜਣ ਨਾਲ ਸੁਰਤਿ ਅਤੇ ਬੁੱਧਿ ਜਾਗਦੀਆਂ ਹਨ। ਪਉੜੀ ਲੋਕਾਂ ਦੀ ਸੋਝੀ, ਚੋਟਾਂ ਤੋਂ ਛੁਟਕਾਰੇ ਅਤੇ ਜਮ ਦੀ ਪਕੜ ਤੋਂ ਆਜ਼ਾਦੀ ਦੀ ਗੱਲ ਆਤਮਕ ਮੁਕਤੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਕਰਦੀ ਹੈ।
+ਨਾਮ ਵਿੱਚ ਅੰਦਰੋਂ ਪਤੀਜਣ ਨਾਲ ਸੁਰਤਿ ਅਤੇ ਬੁੱਧਿ ਜਾਗਦੀਆਂ ਹਨ। ਪਉੜੀ ਸਾਰੇ ਭਵਨਾਂ ਦੀ ਸੋਝੀ, ਚੋਟਾਂ ਤੋਂ ਛੁਟਕਾਰੇ ਅਤੇ ਜਮ ਦੀ ਪਕੜ ਤੋਂ ਆਜ਼ਾਦੀ ਦੀ ਗੱਲ ਆਤਮਕ ਮੁਕਤੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਕਰਦੀ ਹੈ।
 
 *Source rows: 2GA0, V1LA, B3JS, VQ72. References: original, prior-japji.*
 
@@ -1403,8 +1406,8 @@ Where has attentive remembrance made you more awake to your own choices? Explain
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group MET; Ang 3. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 13, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
-- **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri13: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri13. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 13, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
+- **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri13: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri13. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 
 ## B09 — Japji Sahib · Pauri 14: A firm relation to dharam
 
@@ -1732,9 +1735,9 @@ Pinned source unit SHA-256: `c2dcb12a70c63068b557684fea537dd06c6817efb4616a5b1f0
 
 #### Simple
 
-The opening describes people who are accepted and honoured in the Divine court, with their attention gathered around the Guru. Their worth is not measured by a crowd's applause. The passage then turns to the Creator: however much someone speaks and reflects, the Creator's work cannot be completely counted.
+The opening describes people who are accepted and honoured in the Divine court, with their attention gathered around the Guru. The passage then turns to the Creator: however much someone speaks and reflects, the Creator’s work cannot be completely counted.
 
-ਆਰੰਭ ਵਿਚ ਉਨ੍ਹਾਂ ਜਨਾਂ ਦੀ ਗੱਲ ਹੈ ਜੋ ਰੱਬੀ ਦਰਬਾਰ ਵਿਚ ਪ੍ਰਵਾਨ ਅਤੇ ਆਦਰ ਵਾਲੇ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਦਾ ਧਿਆਨ ਗੁਰੂ ਉੱਤੇ ਟਿਕਿਆ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਮੁੱਲ ਲੋਕਾਂ ਦੀ ਵਾਹ-ਵਾਹ ਨਾਲ ਨਹੀਂ ਮਾਪਿਆ ਜਾਂਦਾ। ਫਿਰ ਬਚਨ ਕਰਤਾਰ ਵੱਲ ਮੁੜਦੇ ਹਨ: ਮਨੁੱਖ ਭਾਵੇਂ ਕਿੰਨਾ ਆਖੇ ਤੇ ਵਿਚਾਰੇ, ਕਰਤਾਰ ਦੀ ਰਚਨਾ ਦਾ ਪੂਰਾ ਹਿਸਾਬ ਨਹੀਂ ਕਰ ਸਕਦਾ।
+ਆਰੰਭ ਵਿੱਚ ਉਨ੍ਹਾਂ ਜਨਾਂ ਦੀ ਗੱਲ ਹੈ ਜੋ ਰੱਬੀ ਦਰਬਾਰ ਵਿੱਚ ਪ੍ਰਵਾਨ ਅਤੇ ਆਦਰ ਵਾਲੇ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਦਾ ਧਿਆਨ ਗੁਰੂ ਉੱਤੇ ਟਿਕਿਆ ਹੈ। ਫਿਰ ਬਚਨ ਕਰਤਾਰ ਵੱਲ ਮੁੜਦੇ ਹਨ: ਮਨੁੱਖ ਭਾਵੇਂ ਕਿੰਨਾ ਆਖੇ ਤੇ ਵਿਚਾਰੇ, ਕਰਤਾਰ ਦੀ ਰਚਨਾ ਦਾ ਪੂਰਾ ਹਿਸਾਬ ਨਹੀਂ ਕਰ ਸਕਦਾ।
 
 *Source rows: K3GP, 4XG0, SYQV, WBA3, VPS6, ZP00. References: original, prior-japji.*
 
@@ -1742,15 +1745,15 @@ The opening describes people who are accepted and honoured in the Divine court, 
 
 Acceptance, standing, honour and beauty before the royal court form a connected description. The court language places spiritual worth before the Divine, while the fourth row centres attention on the Guru. The next two rows prevent a mistaken conclusion: being spiritually honoured does not mean possessing a complete inventory of creation. Reflection remains worthwhile, but the work of the Creator exceeds the account that any speaker can give.
 
-ਪ੍ਰਵਾਨਗੀ, ਪ੍ਰਧਾਨਤਾ, ਮਾਣ ਅਤੇ ਦਰਬਾਰ ਵਿਚ ਸੋਭਾ ਇਕੋ ਵਰਣਨ ਦੀਆਂ ਕੜੀਆਂ ਹਨ। ਦਰਬਾਰ ਦੀ ਬੋਲੀ ਆਤਮਕ ਮੁੱਲ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਸਾਹਮਣੇ ਰੱਖਦੀ ਹੈ ਅਤੇ ਚੌਥੀ ਪੰਕਤੀ ਧਿਆਨ ਨੂੰ ਗੁਰੂ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਅਗਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਇਕ ਭੁਲੇਖਾ ਦੂਰ ਕਰਦੀਆਂ ਹਨ: ਆਤਮਕ ਆਦਰ ਮਿਲਣ ਦਾ ਅਰਥ ਰਚਨਾ ਦਾ ਪੂਰਾ ਖਾਤਾ ਜਾਣ ਲੈਣਾ ਨਹੀਂ। ਵਿਚਾਰ ਦੀ ਲੋੜ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਕਰਤਾਰ ਦਾ ਕੀਤਾ ਮਨੁੱਖ ਦੇ ਬਿਆਨ ਤੋਂ ਵੱਡਾ ਹੈ।
+ਪ੍ਰਵਾਨਗੀ, ਪ੍ਰਧਾਨਤਾ, ਮਾਣ ਅਤੇ ਦਰਬਾਰ ਵਿੱਚ ਸੋਭਾ ਇਕੋ ਵਰਣਨ ਦੀਆਂ ਕੜੀਆਂ ਹਨ। ਦਰਬਾਰ ਦੀ ਬੋਲੀ ਆਤਮਕ ਮੁੱਲ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਸਾਹਮਣੇ ਰੱਖਦੀ ਹੈ ਅਤੇ ਚੌਥੀ ਪੰਕਤੀ ਧਿਆਨ ਨੂੰ ਗੁਰੂ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਅਗਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਇੱਕ ਭੁਲੇਖਾ ਦੂਰ ਕਰਦੀਆਂ ਹਨ: ਆਤਮਕ ਆਦਰ ਮਿਲਣ ਦਾ ਅਰਥ ਰਚਨਾ ਦਾ ਪੂਰਾ ਖਾਤਾ ਜਾਣ ਲੈਣਾ ਨਹੀਂ। ਵਿਚਾਰ ਦੀ ਲੋੜ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਕਰਤਾਰ ਦਾ ਕੀਤਾ ਮਨੁੱਖ ਦੇ ਬਿਆਨ ਤੋਂ ਵੱਡਾ ਹੈ।
 
 *Source rows: K3GP, 4XG0, SYQV, WBA3, VPS6, ZP00. References: original, darpan-3, prior-japji.*
 
 #### Deep Study
 
-Darpan relates panch to the listeners and accepters described in the preceding pauris, rather than treating the word as a headcount. That contextual reading keeps this opening connected to the discipline of hearing and inwardly receiving Naam. The movement from honoured persons to uncountable creation also matters: spiritual maturity is joined to a limit on self-importance. The learner can grow in receptivity without claiming that devotion makes every mystery available for explanation.
+Darpan relates panch to the listeners and accepters described in the preceding Pauris, rather than treating the word as a headcount. That contextual reading keeps this opening connected to the discipline of hearing and inwardly receiving Naam. The movement from honoured persons to uncountable creation also matters: spiritual maturity is joined to a limit on self-importance. The learner can grow in receptivity without claiming that devotion makes every mystery available for explanation.
 
-ਦਰਪਣ ਵਿਚ ਪੰਚ ਨੂੰ ਪਿਛਲੀਆਂ ਪਉੜੀਆਂ ਦੇ ਸੁਣਨ ਅਤੇ ਮੰਨਣ ਵਾਲੇ ਜਨਾਂ ਨਾਲ ਜੋੜਿਆ ਹੈ, ਕੇਵਲ ਗਿਣਤੀ ਨਾਲ ਨਹੀਂ। ਇਹ ਪ੍ਰਸੰਗ ਆਰੰਭ ਨੂੰ ਨਾਮ ਸੁਣਨ ਅਤੇ ਅੰਦਰੋਂ ਮੰਨਣ ਦੀ ਸਾਧਨਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪ੍ਰਵਾਨ ਜਨਾਂ ਤੋਂ ਬੇਅੰਤ ਰਚਨਾ ਵੱਲ ਆਉਣਾ ਵੀ ਧਿਆਨਯੋਗ ਹੈ: ਆਤਮਕ ਪੱਕਾਪਣ ਆਪਣੇ ਆਪ ਨੂੰ ਵੱਡਾ ਸਮਝਣ ਦੀ ਹੱਦ ਪਛਾਣਦਾ ਹੈ। ਸਿੱਖ ਗ੍ਰਹਿਣ ਕਰਨ ਵਿਚ ਵਧ ਸਕਦਾ ਹੈ, ਪਰ ਭਗਤੀ ਦੇ ਆਸਰੇ ਹਰ ਭੇਤ ਜਾਣ ਲੈਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ।
+ਦਰਪਨ ਵਿੱਚ ਪੰਚ ਨੂੰ ਪਿਛਲੀਆਂ ਪਉੜੀਆਂ ਦੇ ਸੁਣਨ ਅਤੇ ਮੰਨਣ ਵਾਲੇ ਜਨਾਂ ਨਾਲ ਜੋੜਿਆ ਹੈ, ਕੇਵਲ ਗਿਣਤੀ ਨਾਲ ਨਹੀਂ। ਇਹ ਪ੍ਰਸੰਗ ਆਰੰਭ ਨੂੰ ਨਾਮ ਸੁਣਨ ਅਤੇ ਅੰਦਰੋਂ ਮੰਨਣ ਦੀ ਸਾਧਨਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪ੍ਰਵਾਨ ਜਨਾਂ ਤੋਂ ਬੇਅੰਤ ਰਚਨਾ ਵੱਲ ਆਉਣਾ ਵੀ ਧਿਆਨਯੋਗ ਹੈ: ਆਤਮਕ ਪੱਕਾਪਣ ਆਪਣੇ ਆਪ ਨੂੰ ਵੱਡਾ ਸਮਝਣ ਦੀ ਹੱਦ ਪਛਾਣਦਾ ਹੈ। ਪਾਠਕ ਗ੍ਰਹਿਣ ਕਰਨ ਵਿੱਚ ਵਧ ਸਕਦਾ ਹੈ, ਪਰ ਭਗਤੀ ਦੇ ਆਸਰੇ ਹਰ ਭੇਤ ਜਾਣ ਲੈਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ।
 
 *Source rows: K3GP, 4XG0, SYQV, WBA3, VPS6, ZP00. References: original, darpan-3, prior-japji.*
 
@@ -1760,17 +1763,17 @@ Darpan relates panch to the listeners and accepters described in the preceding p
 
 #### Simple
 
-The familiar image of a supporting bull is opened into dharam, compassion and contentment. The passage asks the listener to understand truthfully, then questions what a physical support could itself rest upon. Its questions draw attention beyond a simple picture of one object holding up another, towards the order that sustains creation.
+The bull said to support the world is identified with dharam, born of compassion. This ordered support establishes contentment. Understanding it opens the way to truthful living. The questions about a bull’s load and what would support it expose the limit of imagining one physical object beneath another.
 
-ਸੰਸਾਰ ਨੂੰ ਚੁੱਕਣ ਵਾਲੇ ਬਲਦ ਦੇ ਜਾਣੇ-ਪਛਾਣੇ ਚਿੱਤਰ ਨੂੰ ਧਰਮ, ਦਇਆ ਅਤੇ ਸੰਤੋਖ ਨਾਲ ਖੋਲ੍ਹਿਆ ਜਾਂਦਾ ਹੈ। ਬਚਨ ਸੱਚੀ ਸਮਝ ਵੱਲ ਸੱਦਦੇ ਹਨ ਅਤੇ ਫਿਰ ਪੁੱਛਦੇ ਹਨ ਕਿ ਕੋਈ ਸਰੀਰਕ ਸਹਾਰਾ ਆਪ ਕਿਸ ਉੱਤੇ ਟਿਕੇਗਾ। ਇਹ ਸਵਾਲ ਇਕ ਚੀਜ਼ ਹੇਠ ਦੂਜੀ ਚੀਜ਼ ਰੱਖਣ ਦੇ ਚਿੱਤਰ ਤੋਂ ਅੱਗੇ, ਰਚਨਾ ਨੂੰ ਟਿਕਾਈ ਰੱਖਣ ਵਾਲੀ ਵਿਵਸਥਾ ਵੱਲ ਧਿਆਨ ਲੈ ਜਾਂਦੇ ਹਨ।
+ਜਗਤ ਦਾ ਸਹਾਰਾ ਮੰਨਿਆ ਬਲਦ ਦਇਆ ਤੋਂ ਜਨਮੇ ਧਰਮ ਵਜੋਂ ਪਛਾਣਿਆ ਗਿਆ ਹੈ। ਇਹ ਨੇਮ ਵਾਲਾ ਆਧਾਰ ਸੰਤੋਖ ਟਿਕਾਉਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਸਮਝਣ ਨਾਲ ਸੱਚੀ ਜੀਵਨ-ਦਿਸ਼ਾ ਖੁੱਲ੍ਹਦੀ ਹੈ। ਬਲਦ ਦੇ ਭਾਰ ਅਤੇ ਉਸ ਹੇਠਲੇ ਸਹਾਰੇ ਦੇ ਸਵਾਲ ਇੱਕ ਵਸਤ ਹੇਠ ਹੋਰ ਵਸਤ ਕਲਪਣ ਦੀ ਹੱਦ ਦੱਸਦੇ ਹਨ।
 
 *Source rows: JUGS, BRQJ, M2D6, TH49, F3DS, DLGR. References: original, prior-japji.*
 
 #### Detailed
 
-Dhaul is placed beside dharam, and dharam is called the child of compassion. Contentment and the image of a holding thread add steadiness and connectedness. These lines are followed by questions about the weight on the supposed support, further earths, and the force beneath the load. Read together, the sequence does not simply repeat a physical model of the world. It asks what genuine understanding of support would require.
+The row identifies the supporting bull with dharam and calls dharam compassion’s child. Darpan takes ਜਿਨਿ to refer to dharam: it establishes contentment within order. The next condition, ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ, connects understanding with becoming receptive to truth. Only then come the questions about the weight on a supposed bull and the support needed beneath successive supports. The sequence reconsiders the physical picture rather than simply repeating it.
 
-ਧੌਲ ਦੇ ਨਾਲ ਧਰਮ ਰੱਖਿਆ ਗਿਆ ਹੈ ਅਤੇ ਧਰਮ ਨੂੰ ਦਇਆ ਦਾ ਪੁੱਤਰ ਕਿਹਾ ਗਿਆ ਹੈ। ਸੰਤੋਖ ਅਤੇ ਸੂਤ ਵਿਚ ਟਿਕਾ ਕੇ ਰੱਖਣ ਦਾ ਚਿੱਤਰ ਠਹਿਰਾਉ ਅਤੇ ਜੋੜ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ। ਫਿਰ ਉਸ ਸਹਾਰੇ ਦੇ ਭਾਰ, ਹੋਰ ਧਰਤੀਆਂ ਅਤੇ ਹੇਠਲੇ ਬਲ ਬਾਰੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ। ਪੂਰੇ ਕ੍ਰਮ ਨੂੰ ਪੜ੍ਹਿਆਂ ਇਹ ਕੇਵਲ ਜਗਤ ਦਾ ਕੋਈ ਸਰੀਰਕ ਨਕਸ਼ਾ ਨਹੀਂ ਦੁਹਰਾਉਂਦਾ; ਇਹ ਪੁੱਛਦਾ ਹੈ ਕਿ ਆਧਾਰ ਨੂੰ ਸੱਚਮੁੱਚ ਸਮਝਣ ਲਈ ਕੀ ਲੋੜੀਂਦਾ ਹੈ।
+ਪੰਕਤੀ ਸਹਾਰਾ ਦੇਣ ਵਾਲੇ ਬਲਦ ਨੂੰ ਧਰਮ ਆਖਦੀ ਹੈ ਅਤੇ ਧਰਮ ਨੂੰ ਦਇਆ ਦਾ ਪੁੱਤਰ। ਦਰਪਨ ਜਿਨਿ ਦਾ ਸੰਬੰਧ ਧਰਮ ਨਾਲ ਕਰਦਾ ਹੈ: ਉਸ ਨੇ ਮਰਯਾਦਾ ਵਿੱਚ ਸੰਤੋਖ ਟਿਕਾਇਆ ਹੈ। ਅਗਲੀ ਸ਼ਰਤ ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ ਸਮਝ ਨੂੰ ਸੱਚ ਦੇ ਪਰਕਾਸ਼ ਲਈ ਯੋਗ ਹੋਣ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਫਿਰ ਮੰਨੇ ਬਲਦ ਉੱਤੇ ਭਾਰ ਅਤੇ ਇੱਕ ਪਿੱਛੋਂ ਹੋਰ ਸਹਾਰੇ ਹੇਠ ਚਾਹੀਦੇ ਆਧਾਰ ਦੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ। ਕ੍ਰਮ ਸਰੀਰਕ ਚਿੱਤਰ ਨੂੰ ਮੁੜ ਪਰਖਦਾ ਹੈ, ਕੇਵਲ ਦੁਹਰਾਉਂਦਾ ਨਹੀਂ।
 
 *Source rows: JUGS, BRQJ, M2D6, TH49, F3DS, DLGR. References: original, darpan-3, prior-japji.*
 
@@ -1778,25 +1781,25 @@ Dhaul is placed beside dharam, and dharam is called the child of compassion. Con
 
 The explicit link between dharam and compassion is the interpretive anchor. A reading that praises order while forgetting compassion would lose the relationship the row itself establishes. The questions then expose the inadequacy of merely adding another support underneath a proposed support. This is a theological and reflective passage, not a calculation in astronomy. Its practical challenge is to examine whether our own ideas of firmness, duty and order are actually sustained by compassion and contentment.
 
-ਧਰਮ ਅਤੇ ਦਇਆ ਦਾ ਸਾਫ਼ ਸੰਬੰਧ ਇੱਥੇ ਅਰਥ ਸਮਝਣ ਦਾ ਆਧਾਰ ਹੈ। ਜੇ ਅਸੀਂ ਵਿਵਸਥਾ ਦੀ ਵਡਿਆਈ ਕਰੀਏ ਪਰ ਦਇਆ ਭੁੱਲ ਜਾਈਏ, ਤਾਂ ਪੰਕਤੀ ਦਾ ਆਪਣਾ ਜੋੜ ਟੁੱਟ ਜਾਂਦਾ ਹੈ। ਅਗਲੇ ਸਵਾਲ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਇਕ ਸਹਾਰੇ ਹੇਠ ਹੋਰ ਸਹਾਰਾ ਜੋੜ ਦੇਣਾ ਹੀ ਪੂਰੀ ਸਮਝ ਨਹੀਂ। ਇਹ ਰੱਬੀ ਰਚਨਾ ਬਾਰੇ ਵਿਚਾਰ ਹੈ, ਖਗੋਲ ਦੀ ਗਣਨਾ ਨਹੀਂ। ਆਪਣੇ ਜੀਵਨ ਵਿਚ ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਸਾਡੀ ਦ੍ਰਿੜਤਾ, ਫ਼ਰਜ਼ ਅਤੇ ਨੇਮ ਸੱਚਮੁੱਚ ਦਇਆ ਤੇ ਸੰਤੋਖ ਨਾਲ ਟਿਕੇ ਹਨ ਜਾਂ ਨਹੀਂ।
+ਧਰਮ ਅਤੇ ਦਇਆ ਦਾ ਸਾਫ਼ ਸੰਬੰਧ ਇੱਥੇ ਅਰਥ ਸਮਝਣ ਦਾ ਆਧਾਰ ਹੈ। ਜੇ ਅਸੀਂ ਵਿਵਸਥਾ ਦੀ ਵਡਿਆਈ ਕਰੀਏ ਪਰ ਦਇਆ ਭੁੱਲ ਜਾਈਏ, ਤਾਂ ਪੰਕਤੀ ਦਾ ਆਪਣਾ ਜੋੜ ਟੁੱਟ ਜਾਂਦਾ ਹੈ। ਅਗਲੇ ਸਵਾਲ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਇੱਕ ਸਹਾਰੇ ਹੇਠ ਹੋਰ ਸਹਾਰਾ ਜੋੜ ਦੇਣਾ ਹੀ ਪੂਰੀ ਸਮਝ ਨਹੀਂ। ਇਹ ਰੱਬੀ ਰਚਨਾ ਬਾਰੇ ਵਿਚਾਰ ਹੈ, ਖਗੋਲ ਦੀ ਗਣਨਾ ਨਹੀਂ। ਆਪਣੇ ਜੀਵਨ ਵਿੱਚ ਪੁੱਛਿਆ ਜਾ ਸਕਦਾ ਹੈ ਕਿ ਸਾਡੀ ਦ੍ਰਿੜਤਾ, ਫ਼ਰਜ਼ ਅਤੇ ਨੇਮ ਸੱਚਮੁੱਚ ਦਇਆ ਤੇ ਸੰਤੋਖ ਨਾਲ ਟਿਕੇ ਹਨ ਜਾਂ ਨਹੀਂ।
 
 *Source rows: JUGS, BRQJ, M2D6, TH49, F3DS, DLGR. References: original, darpan-3, prior-japji.*
 
 ### Many forms from one utterance
 
-ਇਕ ਕਵਾਉ ਤੋਂ ਬੇਅੰਤ ਪਸਾਰਾ
+ਇੱਕ ਕਵਾਉ ਤੋਂ ਬੇਅੰਤ ਪਸਾਰਾ
 
 #### Simple
 
 Living beings appear in many kinds, colours and names. No writer can finish an account of this diversity, the power and beauty of creation, or its gifts. The image then becomes wonderfully brief: one utterance brings forth a vast unfolding, with countless rivers flowing from it.
 
-ਜੀਵ ਅਨੇਕਾਂ ਕਿਸਮਾਂ, ਰੰਗਾਂ ਅਤੇ ਨਾਮਾਂ ਵਿਚ ਹਨ। ਇਸ ਵਿਭਿੰਨਤਾ, ਰਚਨਾ ਦੇ ਬਲ ਤੇ ਸੁੰਦਰਤਾ ਅਤੇ ਮਿਲਦੀਆਂ ਦਾਤਾਂ ਦਾ ਖਾਤਾ ਕੋਈ ਲਿਖਾਰੀ ਪੂਰਾ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਫਿਰ ਚਿੱਤਰ ਬਹੁਤ ਸੰਖੇਪ ਹੋ ਜਾਂਦਾ ਹੈ: ਇਕ ਕਵਾਉ ਨਾਲ ਵਿਸ਼ਾਲ ਪਸਾਰਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬੇਅੰਤ ਦਰਿਆ ਵਗ ਪੈਂਦੇ ਹਨ।
+ਜੀਵ ਅਨੇਕਾਂ ਕਿਸਮਾਂ, ਰੰਗਾਂ ਅਤੇ ਨਾਮਾਂ ਵਿੱਚ ਹਨ। ਇਸ ਵਿਭਿੰਨਤਾ, ਰਚਨਾ ਦੇ ਬਲ ਤੇ ਸੁੰਦਰਤਾ ਅਤੇ ਮਿਲਦੀਆਂ ਦਾਤਾਂ ਦਾ ਖਾਤਾ ਕੋਈ ਲਿਖਾਰੀ ਪੂਰਾ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਫਿਰ ਚਿੱਤਰ ਬਹੁਤ ਸੰਖੇਪ ਹੋ ਜਾਂਦਾ ਹੈ: ਇੱਕ ਕਵਾਉ ਨਾਲ ਵਿਸ਼ਾਲ ਪਸਾਰਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਉਸ ਤੋਂ ਬੇਅੰਤ ਦਰਿਆ ਵਗ ਪੈਂਦੇ ਹਨ।
 
 *Source rows: TU5M, 45QD, U280, 3EN4, KC1Y, RQ99, ADTJ, YG5R. References: original, prior-japji.*
 
 #### Detailed
 
-The passage first evokes an immense written account, then asks who could write it and how large that account would be. Further questions concern creative power, beautiful form and the measure of giving. The final pair holds two scales together: the oneness of the creative utterance and the multiplicity of the resulting rivers. The rivers belong to the poem's language of abundant emergence; the text supplies no physical timetable or numerical total.
+The passage first evokes an immense written account, then asks who could write it and how large that account would be. Further questions concern creative power, beautiful form and the measure of giving. The final pair holds two scales together: the oneness of the creative utterance and the multiplicity of the resulting rivers. The rivers belong to the poem’s language of abundant emergence; the text supplies no physical timetable or numerical total.
 
 ਪਹਿਲਾਂ ਬਹੁਤ ਵੱਡੇ ਲਿਖੇ ਜਾਣ ਵਾਲੇ ਖਾਤੇ ਦਾ ਚਿੱਤਰ ਹੈ, ਫਿਰ ਸਵਾਲ ਹੈ ਕਿ ਇਸ ਨੂੰ ਕੌਣ ਲਿਖੇ ਅਤੇ ਇਹ ਕਿੰਨਾ ਵੱਡਾ ਹੋਵੇ। ਅੱਗੇ ਰਚਨਾਤਮਕ ਬਲ, ਸੋਹਣੇ ਰੂਪ ਅਤੇ ਦਾਤਾਂ ਦੇ ਅੰਦਾਜ਼ੇ ਬਾਰੇ ਸਵਾਲ ਹਨ। ਅਖੀਰਲੀ ਜੋੜੀ ਦੋ ਪੱਖ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ: ਰਚਨਾ ਕਰਨ ਵਾਲੇ ਕਵਾਉ ਦੀ ਏਕਤਾ ਅਤੇ ਉਸ ਤੋਂ ਨਿਕਲਦੇ ਦਰਿਆਵਾਂ ਦੀ ਅਨੇਕਤਾ। ਦਰਿਆ ਪਸਾਰੇ ਦੀ ਭਰਪੂਰਤਾ ਦਾ ਕਾਵਿਕ ਚਿੱਤਰ ਹਨ; ਇੱਥੇ ਕੋਈ ਸਰੀਰਕ ਸਮਾਂ-ਸਾਰਣੀ ਜਾਂ ਕੁੱਲ ਅੰਕ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।
 
@@ -1804,9 +1807,9 @@ The passage first evokes an immense written account, then asks who could write i
 
 #### Deep Study
 
-The contrast between an unfinishable account and a single utterance repositions the speaker. Human description must follow creation detail by detail; the Creator is not presented as assembling that same ledger. This distinction protects both wonder and the value of careful attention. We can attend closely to a particular life or gift without turning that knowledge into ownership of the whole. The passage's repeated questions make humility an outcome of looking carefully, rather than an excuse to stop looking.
+The contrast between an unfinishable account and a single utterance repositions the speaker. Human description must follow creation detail by detail; the Creator is not presented as assembling that same ledger. This distinction protects both wonder and the value of careful attention. We can attend closely to a particular life or gift without turning that knowledge into ownership of the whole. The passage’s repeated questions make humility an outcome of looking carefully, rather than an excuse to stop looking.
 
-ਨਾ ਮੁੱਕ ਸਕਣ ਵਾਲੇ ਖਾਤੇ ਅਤੇ ਇਕ ਕਵਾਉ ਦਾ ਫ਼ਰਕ ਬੋਲਣ ਵਾਲੇ ਦੀ ਥਾਂ ਸਪੱਸ਼ਟ ਕਰਦਾ ਹੈ। ਮਨੁੱਖੀ ਵਰਣਨ ਨੂੰ ਰਚਨਾ ਦੇ ਵੇਰਵਿਆਂ ਪਿੱਛੇ ਇਕ-ਇਕ ਕਰਕੇ ਜਾਣਾ ਪੈਂਦਾ ਹੈ; ਕਰਤਾਰ ਨੂੰ ਉਹੋ ਖਾਤਾ ਜੋੜਦਾ ਹੋਇਆ ਨਹੀਂ ਦਰਸਾਇਆ ਗਿਆ। ਇਸ ਨਾਲ ਵਿਸਮਾਦ ਅਤੇ ਧਿਆਨ ਨਾਲ ਵੇਖਣ ਦੀ ਕਦਰ ਦੋਵੇਂ ਰਹਿੰਦੇ ਹਨ। ਕਿਸੇ ਜੀਵ ਜਾਂ ਦਾਤ ਨੂੰ ਨੇੜਿਓਂ ਸਮਝ ਸਕਦੇ ਹਾਂ, ਪਰ ਉਸ ਸਮਝ ਨਾਲ ਸਮੁੱਚੇ ਦੇ ਮਾਲਕ ਨਹੀਂ ਬਣਦੇ। ਮੁੜਦੇ ਸਵਾਲ ਨਿਮਰਤਾ ਨੂੰ ਗੌਰ ਨਾਲ ਵੇਖਣ ਦਾ ਫਲ ਬਣਾਉਂਦੇ ਹਨ, ਵੇਖਣਾ ਛੱਡਣ ਦਾ ਬਹਾਨਾ ਨਹੀਂ।
+ਨਾ ਮੁੱਕ ਸਕਣ ਵਾਲੇ ਖਾਤੇ ਅਤੇ ਇੱਕ ਕਵਾਉ ਦਾ ਫ਼ਰਕ ਬੋਲਣ ਵਾਲੇ ਦੀ ਥਾਂ ਸਪੱਸ਼ਟ ਕਰਦਾ ਹੈ। ਮਨੁੱਖੀ ਵਰਣਨ ਨੂੰ ਰਚਨਾ ਦੇ ਵੇਰਵਿਆਂ ਪਿੱਛੇ ਇੱਕ-ਇੱਕ ਕਰਕੇ ਜਾਣਾ ਪੈਂਦਾ ਹੈ; ਕਰਤਾਰ ਨੂੰ ਉਹੋ ਖਾਤਾ ਜੋੜਦਾ ਹੋਇਆ ਨਹੀਂ ਦਰਸਾਇਆ ਗਿਆ। ਇਸ ਨਾਲ ਵਿਸਮਾਦ ਅਤੇ ਧਿਆਨ ਨਾਲ ਵੇਖਣ ਦੀ ਕਦਰ ਦੋਵੇਂ ਰਹਿੰਦੇ ਹਨ। ਕਿਸੇ ਜੀਵ ਜਾਂ ਦਾਤ ਨੂੰ ਨੇੜਿਓਂ ਸਮਝ ਸਕਦੇ ਹਾਂ, ਪਰ ਉਸ ਸਮਝ ਨਾਲ ਸਮੁੱਚੇ ਦੇ ਮਾਲਕ ਨਹੀਂ ਬਣਦੇ। ਮੁੜਦੇ ਸਵਾਲ ਨਿਮਰਤਾ ਨੂੰ ਗੌਰ ਨਾਲ ਵੇਖਣ ਦਾ ਫਲ ਬਣਾਉਂਦੇ ਹਨ, ਵੇਖਣਾ ਛੱਡਣ ਦਾ ਬਹਾਨਾ ਨਹੀਂ।
 
 *Source rows: TU5M, 45QD, U280, 3EN4, KC1Y, RQ99, ADTJ, YG5R. References: original, darpan-3, prior-japji.*
 
@@ -1816,32 +1819,32 @@ The contrast between an unfinishable account and a single utterance repositions 
 
 #### Simple
 
-After the immense account of creation, the voice turns directly to the Formless One. It acknowledges its limited capacity to speak, offers itself in wonder, and recognizes what pleases the Divine as good. The pauri ends with the enduring Formless One, rather than with a claim that creation has now been explained.
+After the immense account of creation, the voice turns directly to the Formless One. It acknowledges its limited capacity to speak, offers itself in wonder, and recognizes what pleases the Divine as good. The Pauri ends with the enduring Formless One, rather than with a claim that creation has now been explained.
 
-ਰਚਨਾ ਦੇ ਵਿਸ਼ਾਲ ਵਰਣਨ ਪਿੱਛੋਂ ਬੋਲੀ ਸਿੱਧੀ ਨਿਰੰਕਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੀ ਥੋੜ੍ਹੀ ਸਮਰੱਥਾ ਮੰਨਦਾ, ਵਿਸਮਾਦ ਵਿਚ ਵਾਰਨੇ ਜਾਣ ਦੀ ਭਾਵਨਾ ਰੱਖਦਾ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਭਾਉਣ ਵਾਲੀ ਕਾਰ ਨੂੰ ਭਲਾ ਆਖਦਾ ਹੈ। ਪਉੜੀ ਦਾ ਅੰਤ ਸਦਾ ਸਲਾਮਤ ਨਿਰੰਕਾਰ ਨਾਲ ਹੁੰਦਾ ਹੈ, ਰਚਨਾ ਦਾ ਭੇਤ ਪੂਰਾ ਖੋਲ੍ਹ ਲੈਣ ਦੇ ਦਾਅਵੇ ਨਾਲ ਨਹੀਂ।
+ਰਚਨਾ ਦੇ ਵਿਸ਼ਾਲ ਵਰਣਨ ਪਿੱਛੋਂ ਬੋਲੀ ਸਿੱਧੀ ਨਿਰੰਕਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੀ ਥੋੜ੍ਹੀ ਸਮਰੱਥਾ ਮੰਨਦਾ, ਵਿਸਮਾਦ ਵਿੱਚ ਵਾਰਨੇ ਜਾਣ ਦੀ ਭਾਵਨਾ ਰੱਖਦਾ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਭਾਉਣ ਵਾਲੀ ਕਾਰ ਨੂੰ ਭਲਾ ਆਖਦਾ ਹੈ। ਪਉੜੀ ਦਾ ਅੰਤ ਸਦਾ ਸਲਾਮਤ ਨਿਰੰਕਾਰ ਨਾਲ ਹੁੰਦਾ ਹੈ, ਰਚਨਾ ਦਾ ਭੇਤ ਪੂਰਾ ਖੋਲ੍ਹ ਲੈਣ ਦੇ ਦਾਅਵੇ ਨਾਲ ਨਹੀਂ।
 
 *Source rows: WUJB, MF67, Y8MW, 33K1. References: original, prior-japji.*
 
 #### Detailed
 
-These four rows change the mode of speech from descriptions and questions to direct relationship. The speaker asks what capacity they have to consider such creation, says that even one complete self-offering exceeds them, and turns towards the Divine pleasure. Salamat and nirankar hold endurance and formlessness together. This ending will return in the following pauris, so it should be read as the chosen response to abundance, not as an unrelated closing formula.
+These four rows change the mode of speech from descriptions and questions to direct relationship. The speaker asks what capacity they have to consider such creation, says that even one complete self-offering exceeds them, and turns towards the Divine pleasure. Salamat and nirankar hold endurance and formlessness together. This ending will return in the following Pauris, so it should be read as the chosen response to abundance, not as an unrelated closing formula.
 
-ਇਹ ਚਾਰ ਪੰਕਤੀਆਂ ਵਰਣਨ ਅਤੇ ਸਵਾਲਾਂ ਤੋਂ ਸਿੱਧੇ ਸੰਬੋਧਨ ਵੱਲ ਲੈ ਜਾਂਦੀਆਂ ਹਨ। ਬੋਲਣ ਵਾਲਾ ਇੰਨੀ ਰਚਨਾ ਦੀ ਵਿਚਾਰ ਕਰਨ ਦੀ ਆਪਣੀ ਸਮਰੱਥਾ ਪੁੱਛਦਾ ਹੈ, ਇਕ ਵਾਰ ਵੀ ਪੂਰਾ ਸਦਕੇ ਜਾਣ ਤੋਂ ਅਸਮਰੱਥਤਾ ਮੰਨਦਾ ਹੈ ਅਤੇ ਰੱਬੀ ਭਾਣੇ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸਲਾਮਤ ਅਤੇ ਨਿਰੰਕਾਰ ਸਦਾ ਕਾਇਮ ਰਹਿਣ ਅਤੇ ਰੂਪ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਜੋੜਦੇ ਹਨ। ਇਹ ਅੰਤ ਅਗਲੀਆਂ ਪਉੜੀਆਂ ਵਿਚ ਵੀ ਆਉਂਦਾ ਹੈ; ਇਸ ਨੂੰ ਭਰਪੂਰ ਰਚਨਾ ਪ੍ਰਤੀ ਜਵਾਬ ਵਜੋਂ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ, ਵੱਖਰਾ ਰਸਮੀ ਅੰਤ ਸਮਝ ਕੇ ਨਹੀਂ।
+ਇਹ ਚਾਰ ਪੰਕਤੀਆਂ ਵਰਣਨ ਅਤੇ ਸਵਾਲਾਂ ਤੋਂ ਸਿੱਧੇ ਸੰਬੋਧਨ ਵੱਲ ਲੈ ਜਾਂਦੀਆਂ ਹਨ। ਬੋਲਣ ਵਾਲਾ ਇੰਨੀ ਰਚਨਾ ਦੀ ਵਿਚਾਰ ਕਰਨ ਦੀ ਆਪਣੀ ਸਮਰੱਥਾ ਪੁੱਛਦਾ ਹੈ, ਇੱਕ ਵਾਰ ਵੀ ਪੂਰਾ ਸਦਕੇ ਜਾਣ ਤੋਂ ਅਸਮਰੱਥਤਾ ਮੰਨਦਾ ਹੈ ਅਤੇ ਰੱਬੀ ਭਾਣੇ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸਲਾਮਤ ਅਤੇ ਨਿਰੰਕਾਰ ਸਦਾ ਕਾਇਮ ਰਹਿਣ ਅਤੇ ਰੂਪ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਜੋੜਦੇ ਹਨ। ਇਹ ਅੰਤ ਅਗਲੀਆਂ ਪਉੜੀਆਂ ਵਿੱਚ ਵੀ ਆਉਂਦਾ ਹੈ; ਇਸ ਨੂੰ ਭਰਪੂਰ ਰਚਨਾ ਪ੍ਰਤੀ ਜਵਾਬ ਵਜੋਂ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ, ਵੱਖਰਾ ਰਸਮੀ ਅੰਤ ਸਮਝ ਕੇ ਨਹੀਂ।
 
 *Source rows: WUJB, MF67, Y8MW, 33K1. References: original, darpan-3, prior-japji.*
 
 #### Deep Study
 
-The final movement offers an answer to the limit encountered throughout the pauri: a person need not possess the whole in order to respond faithfully within it. Attention can become gratitude, and the desire to master the account can become willingness to live in the Divine order. This is an interpretive connection between the questions and the address. It does not turn every human action into a good action; the pauri has already placed compassion at the heart of dharam.
+The final movement offers an answer to the limit encountered throughout the Pauri: a person need not possess the whole in order to respond faithfully within it. Attention can become gratitude, and the desire to master the account can become willingness to live in the Divine order. This is an interpretive connection between the questions and the address. It does not turn every human action into a good action; the Pauri has already placed compassion at the heart of dharam.
 
-ਪਉੜੀ ਭਰ ਆਈ ਹੱਦ ਦਾ ਅੰਤ ਵਿਚ ਜਵਾਬ ਮਿਲਦਾ ਹੈ: ਰਚਨਾ ਦੇ ਅੰਦਰ ਸੱਚੀ ਤਰ੍ਹਾਂ ਜੀਊਣ ਲਈ ਸਮੁੱਚੀ ਰਚਨਾ ਨੂੰ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿਚ ਸਮਝ ਲੈਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਧਿਆਨ ਸ਼ੁਕਰਾਨਾ ਬਣ ਸਕਦਾ ਹੈ ਅਤੇ ਸਾਰਾ ਹਿਸਾਬ ਆਪਣੇ ਵੱਸ ਕਰਨ ਦੀ ਇੱਛਾ ਰੱਬੀ ਹੁਕਮ ਵਿਚ ਤੁਰਨ ਦੀ ਰਜ਼ਾਮੰਦੀ ਬਣ ਸਕਦੀ ਹੈ। ਇਹ ਸਵਾਲਾਂ ਅਤੇ ਸੰਬੋਧਨ ਦਾ ਵਿਆਖਿਆਤਮਕ ਜੋੜ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਮਨੁੱਖੀ ਕਰਤੂਤ ਭਲੀ ਨਹੀਂ ਹੋ ਜਾਂਦੀ; ਪਉੜੀ ਪਹਿਲਾਂ ਹੀ ਧਰਮ ਦੇ ਕੇਂਦਰ ਵਿਚ ਦਇਆ ਰੱਖ ਚੁੱਕੀ ਹੈ।
+ਪਉੜੀ ਭਰ ਆਈ ਹੱਦ ਦਾ ਅੰਤ ਵਿੱਚ ਜਵਾਬ ਮਿਲਦਾ ਹੈ: ਰਚਨਾ ਦੇ ਅੰਦਰ ਸੱਚੀ ਤਰ੍ਹਾਂ ਜੀਊਣ ਲਈ ਸਮੁੱਚੀ ਰਚਨਾ ਨੂੰ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਸਮਝ ਲੈਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ। ਧਿਆਨ ਸ਼ੁਕਰਾਨਾ ਬਣ ਸਕਦਾ ਹੈ ਅਤੇ ਸਾਰਾ ਹਿਸਾਬ ਆਪਣੇ ਵੱਸ ਕਰਨ ਦੀ ਇੱਛਾ ਰੱਬੀ ਹੁਕਮ ਵਿੱਚ ਤੁਰਨ ਦੀ ਰਜ਼ਾਮੰਦੀ ਬਣ ਸਕਦੀ ਹੈ। ਇਹ ਸਵਾਲਾਂ ਅਤੇ ਸੰਬੋਧਨ ਦਾ ਵਿਆਖਿਆਤਮਕ ਜੋੜ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਮਨੁੱਖੀ ਕਰਤੂਤ ਭਲੀ ਨਹੀਂ ਹੋ ਜਾਂਦੀ; ਪਉੜੀ ਪਹਿਲਾਂ ਹੀ ਧਰਮ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਦਇਆ ਰੱਖ ਚੁੱਕੀ ਹੈ।
 
 *Source rows: WUJB, MF67, Y8MW, 33K1. References: original, darpan-3, prior-japji.*
 
 ### Word notes
 
 - **ਦਇਆ** — Compassion; explicitly joined here to dharam. ਦਇਆ; ਇੱਥੇ ਧਰਮ ਨਾਲ ਸਿੱਧੀ ਜੋੜੀ ਗਈ ਹੈ। (row JUGS)
-- **ਕਵਾਉ** — An utterance or command in the image of creation unfolding. ਰਚਨਾ ਦੇ ਪਸਾਰੇ ਵਾਲੇ ਚਿੱਤਰ ਵਿਚ ਬਚਨ ਜਾਂ ਹੁਕਮ। (row ADTJ)
+- **ਕਵਾਉ** — An utterance or command in the image of creation unfolding. ਰਚਨਾ ਦੇ ਪਸਾਰੇ ਵਾਲੇ ਚਿੱਤਰ ਵਿੱਚ ਬਚਨ ਜਾਂ ਹੁਕਮ। (row ADTJ)
 - **ਨਿਰੰਕਾਰ** — The Formless One. ਰੂਪ-ਆਕਾਰ ਤੋਂ ਪਰੇ ਪਰਮਾਤਮਾ। (row 33K1)
 
 ### Reflection — separate from scripture
@@ -1853,7 +1856,7 @@ Where could compassion make your understanding of duty more truthful, and where 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group CXN; Ang 3. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 16, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 16, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri16: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri16. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## 2VK — Japji Sahib · Pauri 17: Countless forms of devotion
@@ -1920,7 +1923,7 @@ Pinned source unit SHA-256: `92efd7cd582f7cde4f7893723b78aaa3d53ad93967bfdb20960
 
 #### Simple
 
-There are countless acts of remembrance, countless expressions of love, worship and demanding spiritual practice. There are many scriptures, recitations and paths of yogic withdrawal. The repeated word asankh widens the listener's attention: no small list can contain all the ways people direct themselves towards spiritual life.
+There are countless acts of remembrance, countless expressions of love, worship and demanding spiritual practice. There are many scriptures, recitations and paths of yogic withdrawal. The repeated word asankh widens the listener’s attention: no small list can contain all the ways people direct themselves towards spiritual life.
 
 ਬੇਅੰਤ ਜਪ ਹਨ, ਪ੍ਰੇਮ ਦੇ ਪ੍ਰਗਟਾਵੇ ਹਨ, ਪੂਜਾਵਾਂ ਅਤੇ ਕਠਿਨ ਸਾਧਨਾਵਾਂ ਹਨ। ਗ੍ਰੰਥ, ਪਾਠ ਅਤੇ ਮਨ ਨੂੰ ਨਿਰਲੇਪ ਕਰਨ ਵਾਲੇ ਜੋਗ ਦੇ ਢੰਗ ਵੀ ਅਨੇਕ ਹਨ। ਅਸੰਖ ਦਾ ਮੁੜ-ਮੁੜ ਆਉਣਾ ਸੁਣਨ ਵਾਲੇ ਦਾ ਧਿਆਨ ਫੈਲਾਉਂਦਾ ਹੈ: ਲੋਕ ਆਤਮਕ ਜੀਵਨ ਵੱਲ ਜਿਹੜੇ ਢੰਗਾਂ ਨਾਲ ਮੁੜਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਕੋਈ ਛੋਟੀ ਸੂਚੀ ਪੂਰਾ ਨਹੀਂ ਘੇਰ ਸਕਦੀ।
 
@@ -1928,19 +1931,19 @@ There are countless acts of remembrance, countless expressions of love, worship 
 
 #### Detailed
 
-The opening places inward love beside vocal repetition, and worship beside the heat or intensity of austerity. Reading and reciting sacred writings then appears alongside yogic detachment. These are distinct activities; the pauri does not collapse them into one technique. Its recurring asankh keeps extending the description. The emphasis in this section is the scale of the field being considered, rather than instructions to adopt every practice named.
+The opening places inward love beside vocal repetition, and worship beside the heat or intensity of austerity. Reading and reciting sacred writings then appears alongside yogic detachment. These are distinct activities; the Pauri does not collapse them into one technique. Its recurring asankh keeps extending the description. The emphasis in this section is the scale of the field being considered, rather than instructions to adopt every practice named.
 
-ਆਰੰਭ ਵਿਚ ਜਪ ਦੇ ਨਾਲ ਅੰਦਰਲਾ ਭਾਉ ਅਤੇ ਪੂਜਾ ਦੇ ਨਾਲ ਤਪ ਦੀ ਤੀਬਰਤਾ ਰੱਖੀ ਹੈ। ਫਿਰ ਧਾਰਮਿਕ ਗ੍ਰੰਥਾਂ ਦਾ ਪਾਠ ਅਤੇ ਜੋਗੀਆਂ ਦੀ ਨਿਰਲੇਪ ਮਨੋਦਸ਼ਾ ਆਉਂਦੀ ਹੈ। ਇਹ ਵੱਖ-ਵੱਖ ਕਿਰਿਆਵਾਂ ਹਨ; ਪਉੜੀ ਇਨ੍ਹਾਂ ਨੂੰ ਇਕੋ ਢੰਗ ਵਿਚ ਨਹੀਂ ਰਲਾਉਂਦੀ। ਹਰ ਅਸੰਖ ਵਰਣਨ ਨੂੰ ਹੋਰ ਅੱਗੇ ਵਧਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਜ਼ੋਰ ਵਿਚਾਰੇ ਜਾ ਰਹੇ ਖੇਤਰ ਦੀ ਵਿਸ਼ਾਲਤਾ ਉੱਤੇ ਹੈ; ਹਰ ਦੱਸੇ ਅਭਿਆਸ ਨੂੰ ਆਪ ਅਪਣਾਉਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ ਬਣਦੀ।
+ਆਰੰਭ ਵਿੱਚ ਜਪ ਦੇ ਨਾਲ ਅੰਦਰਲਾ ਭਾਉ ਅਤੇ ਪੂਜਾ ਦੇ ਨਾਲ ਤਪ ਦੀ ਤੀਬਰਤਾ ਰੱਖੀ ਹੈ। ਫਿਰ ਧਾਰਮਿਕ ਗ੍ਰੰਥਾਂ ਦਾ ਪਾਠ ਅਤੇ ਜੋਗੀਆਂ ਦੀ ਨਿਰਲੇਪ ਮਨੋਦਸ਼ਾ ਆਉਂਦੀ ਹੈ। ਇਹ ਵੱਖ-ਵੱਖ ਕਿਰਿਆਵਾਂ ਹਨ; ਪਉੜੀ ਇਨ੍ਹਾਂ ਨੂੰ ਇਕੋ ਢੰਗ ਵਿੱਚ ਨਹੀਂ ਰਲਾਉਂਦੀ। ਹਰ ਅਸੰਖ ਵਰਣਨ ਨੂੰ ਹੋਰ ਅੱਗੇ ਵਧਾਉਂਦਾ ਹੈ। ਇੱਥੇ ਜ਼ੋਰ ਵਿਚਾਰੇ ਜਾ ਰਹੇ ਖੇਤਰ ਦੀ ਵਿਸ਼ਾਲਤਾ ਉੱਤੇ ਹੈ; ਹਰ ਦੱਸੇ ਅਭਿਆਸ ਨੂੰ ਆਪ ਅਪਣਾਉਣ ਦੀ ਹਦਾਇਤ ਨਹੀਂ ਬਣਦੀ।
 
-*Source rows: 5Z42, 203N, G4FX, 011M. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: 5Z42, 203N, G4FX, 011M. References: original, darpan-3, prior-japji.*
 
 #### Deep Study
 
-This follows Pauri 16's movement from creation beyond counting to humble address. The inability to finish an account now includes religious activity itself. That placement challenges the learner's tendency to make a familiar practice the measure of the entire spiritual world. The verse's breadth does not supply a verdict that every practice has identical meaning or value. It first asks for the humility to recognize how much lies beyond one's own experience and description.
+This follows Pauri 16's movement from creation beyond counting to humble address. The inability to finish an account now includes religious activity itself. That placement challenges the learner’s tendency to make a familiar practice the measure of the entire spiritual world. The verse’s breadth does not supply a verdict that every practice has identical meaning or value. It first asks for the humility to recognize how much lies beyond one’s own experience and description.
 
-ਇਹ ਪਉੜੀ ਸੋਲ੍ਹਵੀਂ ਦੇ ਉਸ ਕ੍ਰਮ ਤੋਂ ਅੱਗੇ ਚੱਲਦੀ ਹੈ ਜਿਸ ਵਿਚ ਬੇਅੰਤ ਰਚਨਾ ਤੋਂ ਨਿਮਰ ਸੰਬੋਧਨ ਵੱਲ ਆਇਆ ਸੀ। ਹੁਣ ਪੂਰਾ ਹਿਸਾਬ ਨਾ ਕਰ ਸਕਣ ਵਿਚ ਧਾਰਮਿਕ ਕਿਰਿਆਵਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ। ਇਸ ਥਾਂ ਉਨ੍ਹਾਂ ਦਾ ਜ਼ਿਕਰ ਸਿੱਖ ਨੂੰ ਆਪਣੇ ਜਾਣੇ ਅਭਿਆਸ ਨਾਲ ਸਾਰਾ ਆਤਮਕ ਜਗਤ ਮਾਪਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਵਰਣਨ ਦੀ ਚੌੜਾਈ ਇਹ ਫ਼ੈਸਲਾ ਨਹੀਂ ਦਿੰਦੀ ਕਿ ਹਰ ਅਭਿਆਸ ਦਾ ਅਰਥ ਜਾਂ ਮੁੱਲ ਇਕੋ ਹੈ। ਪਹਿਲਾਂ ਇਹ ਮੰਨਣ ਦੀ ਨਿਮਰਤਾ ਆਉਂਦੀ ਹੈ ਕਿ ਆਪਣੇ ਅਨੁਭਵ ਅਤੇ ਬਿਆਨ ਤੋਂ ਬਾਹਰ ਵੀ ਬਹੁਤ ਕੁਝ ਹੈ।
+ਇਹ ਪਉੜੀ ਸੋਲ੍ਹਵੀਂ ਦੇ ਉਸ ਕ੍ਰਮ ਤੋਂ ਅੱਗੇ ਚੱਲਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਬੇਅੰਤ ਰਚਨਾ ਤੋਂ ਨਿਮਰ ਸੰਬੋਧਨ ਵੱਲ ਆਇਆ ਸੀ। ਹੁਣ ਪੂਰਾ ਹਿਸਾਬ ਨਾ ਕਰ ਸਕਣ ਵਿੱਚ ਧਾਰਮਿਕ ਕਿਰਿਆਵਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ। ਇਸ ਥਾਂ ਉਨ੍ਹਾਂ ਦਾ ਜ਼ਿਕਰ ਪਾਠਕ ਨੂੰ ਆਪਣੇ ਜਾਣੇ ਅਭਿਆਸ ਨਾਲ ਸਾਰਾ ਆਤਮਕ ਜਗਤ ਮਾਪਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਵਰਣਨ ਦੀ ਚੌੜਾਈ ਇਹ ਫ਼ੈਸਲਾ ਨਹੀਂ ਦਿੰਦੀ ਕਿ ਹਰ ਅਭਿਆਸ ਦਾ ਅਰਥ ਜਾਂ ਮੁੱਲ ਇਕੋ ਹੈ। ਪਹਿਲਾਂ ਇਹ ਮੰਨਣ ਦੀ ਨਿਮਰਤਾ ਆਉਂਦੀ ਹੈ ਕਿ ਆਪਣੇ ਅਨੁਭਵ ਅਤੇ ਬਿਆਨ ਤੋਂ ਬਾਹਰ ਵੀ ਬਹੁਤ ਕੁਝ ਹੈ।
 
-*Source rows: 5Z42, 203N, G4FX, 011M. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: 5Z42, 203N, G4FX, 011M. References: original, darpan-3, prior-japji.*
 
 ### Reflection, generosity, courage and stillness
 
@@ -1950,25 +1953,25 @@ This follows Pauri 16's movement from creation beyond counting to humble address
 
 The list continues with devotees who reflect on virtues and knowledge, people of truthfulness and generosity, courageous fighters who face steel, and silent practitioners absorbed in attention. Devotion appears through thought, giving, courage and stillness. These rows describe many lives; they do not ask the learner to imitate every outward form.
 
-ਅੱਗੇ ਗੁਣਾਂ ਅਤੇ ਗਿਆਨ ਦਾ ਵਿਚਾਰ ਕਰਨ ਵਾਲੇ ਭਗਤ, ਸਤ ਵਿਚ ਟਿਕੇ ਜਨ ਅਤੇ ਦਾਤੇ, ਲੋਹੇ ਦਾ ਸਾਹਮਣਾ ਕਰਨ ਵਾਲੇ ਸੂਰਮੇ ਅਤੇ ਲਿਵ ਲਾਉਣ ਵਾਲੇ ਮੋਨੀ ਆਉਂਦੇ ਹਨ। ਵਿਚਾਰ, ਦੇਣ, ਹਿੰਮਤ ਅਤੇ ਚੁੱਪ ਵਿਚ ਵੀ ਸਾਧਨਾ ਦੇ ਰੂਪ ਦਿਸਦੇ ਹਨ। ਇਹ ਪੰਕਤੀਆਂ ਅਨੇਕਾਂ ਜੀਵਨਾਂ ਦਾ ਵਰਣਨ ਕਰਦੀਆਂ ਹਨ; ਹਰ ਬਾਹਰਲਾ ਰੂਪ ਨਕਲ ਕਰਨ ਦਾ ਆਦੇਸ਼ ਨਹੀਂ ਦਿੰਦੀਆਂ।
+ਅੱਗੇ ਗੁਣਾਂ ਅਤੇ ਗਿਆਨ ਦਾ ਵਿਚਾਰ ਕਰਨ ਵਾਲੇ ਭਗਤ, ਸਤ ਵਿੱਚ ਟਿਕੇ ਜਨ ਅਤੇ ਦਾਤੇ, ਲੋਹੇ ਦਾ ਸਾਹਮਣਾ ਕਰਨ ਵਾਲੇ ਸੂਰਮੇ ਅਤੇ ਲਿਵ ਲਾਉਣ ਵਾਲੇ ਮੋਨੀ ਆਉਂਦੇ ਹਨ। ਵਿਚਾਰ, ਦੇਣ, ਹਿੰਮਤ ਅਤੇ ਚੁੱਪ ਵਿੱਚ ਵੀ ਸਾਧਨਾ ਦੇ ਰੂਪ ਦਿਸਦੇ ਹਨ। ਇਹ ਪੰਕਤੀਆਂ ਅਨੇਕਾਂ ਜੀਵਨਾਂ ਦਾ ਵਰਣਨ ਕਰਦੀਆਂ ਹਨ; ਹਰ ਬਾਹਰਲਾ ਰੂਪ ਨਕਲ ਕਰਨ ਦਾ ਆਦੇਸ਼ ਨਹੀਂ ਦਿੰਦੀਆਂ।
 
 *Source rows: GRXU, KRAN, 1F9S, LF7G. References: original, prior-japji.*
 
 #### Detailed
 
-The progression moves beyond formal practices to the qualities and commitments of people. Reflection on virtues is followed by upright living and generosity. The image of facing steel evokes the cost of courage, while the silent person's continuous attention gives a very different outward picture. Keeping those distinctions visible helps the reader hear the range of the catalogue. Sati is read here in its context of virtuous persons; this passage is not an instruction about widow-burning.
+The progression moves beyond formal practices to the qualities and commitments of people. Reflection on virtues is followed by upright living and generosity. The image of facing steel evokes the cost of courage, while the silent person’s continuous attention gives a very different outward picture. Keeping those distinctions visible helps the reader hear the range of the catalogue. Sati is read here in its context of virtuous persons; this passage is not an instruction about widow-burning.
 
-ਕ੍ਰਮ ਰਸਮੀ ਅਭਿਆਸਾਂ ਤੋਂ ਅੱਗੇ ਜਨਾਂ ਦੇ ਗੁਣਾਂ ਅਤੇ ਲਗਨ ਵੱਲ ਵਧਦਾ ਹੈ। ਗੁਣ-ਵਿਚਾਰ ਤੋਂ ਬਾਅਦ ਸਤ ਵਿਚ ਜੀਊਣ ਅਤੇ ਦਾਨ ਦੀ ਗੱਲ ਹੈ। ਲੋਹੇ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਸੂਰਮਤਾ ਦੀ ਕੀਮਤ ਦਾ ਚਿੱਤਰ ਹੈ, ਜਦਕਿ ਮੋਨੀ ਦੀ ਲਿਵ ਬਾਹਰੋਂ ਬਹੁਤ ਵੱਖਰਾ ਰੂਪ ਦਿਖਾਉਂਦੀ ਹੈ। ਇਹ ਫ਼ਰਕ ਕਾਇਮ ਰੱਖਣ ਨਾਲ ਸੂਚੀ ਦਾ ਵਿਸਥਾਰ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ। ਸਤੀ ਨੂੰ ਇੱਥੇ ਸਤ ਵਿਚ ਟਿਕੇ ਜਨਾਂ ਦੇ ਪ੍ਰਸੰਗ ਵਿਚ ਪੜ੍ਹਿਆ ਗਿਆ ਹੈ; ਇਹ ਵਿਧਵਾ ਨੂੰ ਸਾੜਨ ਦੀ ਰੀਤ ਦਾ ਹੁਕਮ ਨਹੀਂ।
+ਕ੍ਰਮ ਰਸਮੀ ਅਭਿਆਸਾਂ ਤੋਂ ਅੱਗੇ ਜਨਾਂ ਦੇ ਗੁਣਾਂ ਅਤੇ ਲਗਨ ਵੱਲ ਵਧਦਾ ਹੈ। ਗੁਣ-ਵਿਚਾਰ ਤੋਂ ਬਾਅਦ ਸਤ ਵਿੱਚ ਜੀਊਣ ਅਤੇ ਦਾਨ ਦੀ ਗੱਲ ਹੈ। ਲੋਹੇ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਸੂਰਮਤਾ ਦੀ ਕੀਮਤ ਦਾ ਚਿੱਤਰ ਹੈ, ਜਦਕਿ ਮੋਨੀ ਦੀ ਲਿਵ ਬਾਹਰੋਂ ਬਹੁਤ ਵੱਖਰਾ ਰੂਪ ਦਿਖਾਉਂਦੀ ਹੈ। ਇਹ ਫ਼ਰਕ ਕਾਇਮ ਰੱਖਣ ਨਾਲ ਸੂਚੀ ਦਾ ਵਿਸਥਾਰ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ। ਸਤੀ ਨੂੰ ਇੱਥੇ ਸਤ ਵਿੱਚ ਟਿਕੇ ਜਨਾਂ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਪੜ੍ਹਿਆ ਗਿਆ ਹੈ; ਇਹ ਵਿਧਵਾ ਨੂੰ ਸਾੜਨ ਦੀ ਰੀਤ ਦਾ ਹੁਕਮ ਨਹੀਂ।
 
-*Source rows: GRXU, KRAN, 1F9S, LF7G. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: GRXU, KRAN, 1F9S, LF7G. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-No single outward sign runs through all four rows. Speech may be present in reflection and absent in silence; public danger and inward stillness both enter the description. The common movement is the continued refusal to claim a final count. A useful reading therefore attends to each image's distinct commitment without using it to rank whole communities or to romanticize violence. The courage image remains a description of enduring danger, not permission to cause harm.
+No single outward sign runs through all four rows. Speech may be present in reflection and absent in silence; public danger and inward stillness both enter the description. The common movement is the continued refusal to claim a final count. A useful reading therefore attends to each image’s distinct commitment without using it to rank whole communities or to romanticize violence. The courage image remains a description of enduring danger, not permission to cause harm.
 
-ਇਨ੍ਹਾਂ ਚਾਰ ਪੰਕਤੀਆਂ ਵਿਚ ਇਕੋ ਬਾਹਰਲਾ ਨਿਸ਼ਾਨ ਨਹੀਂ ਚੱਲਦਾ। ਵਿਚਾਰ ਵਿਚ ਬੋਲਣਾ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਮੋਨ ਵਿਚ ਚੁੱਪ; ਸਾਹਮਣੇ ਆਇਆ ਖ਼ਤਰਾ ਅਤੇ ਅੰਦਰਲੀ ਟਿਕਾਉ ਦੋਵੇਂ ਵਰਣਨ ਵਿਚ ਆਉਂਦੇ ਹਨ। ਸਾਂਝਾ ਕ੍ਰਮ ਅਖੀਰਲੀ ਗਿਣਤੀ ਕਰ ਲੈਣ ਦਾ ਦਾਅਵਾ ਛੱਡਣਾ ਹੈ। ਇਸ ਲਈ ਹਰ ਚਿੱਤਰ ਦੀ ਖ਼ਾਸ ਲਗਨ ਨੂੰ ਵੇਖਣਾ ਚਾਹੀਦਾ ਹੈ, ਉਸ ਨਾਲ ਸਮੁੱਚੇ ਭਾਈਚਾਰਿਆਂ ਦਾ ਦਰਜਾ ਨਹੀਂ ਤੈਅ ਕਰਨਾ ਜਾਂ ਹਿੰਸਾ ਨੂੰ ਮਨਮੋਹਕ ਨਹੀਂ ਬਣਾਉਣਾ। ਸੂਰਮਤਾ ਦਾ ਚਿੱਤਰ ਖ਼ਤਰਾ ਸਹਿਣ ਦਾ ਵਰਣਨ ਹੈ, ਕਿਸੇ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।
+ਇਨ੍ਹਾਂ ਚਾਰ ਪੰਕਤੀਆਂ ਵਿੱਚ ਇਕੋ ਬਾਹਰਲਾ ਨਿਸ਼ਾਨ ਨਹੀਂ ਚੱਲਦਾ। ਵਿਚਾਰ ਵਿੱਚ ਬੋਲਣਾ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਮੋਨ ਵਿੱਚ ਚੁੱਪ; ਸਾਹਮਣੇ ਆਇਆ ਖ਼ਤਰਾ ਅਤੇ ਅੰਦਰਲੀ ਟਿਕਾਉ ਦੋਵੇਂ ਵਰਣਨ ਵਿੱਚ ਆਉਂਦੇ ਹਨ। ਸਾਂਝਾ ਕ੍ਰਮ ਅਖੀਰਲੀ ਗਿਣਤੀ ਕਰ ਲੈਣ ਦਾ ਦਾਅਵਾ ਛੱਡਣਾ ਹੈ। ਇਸ ਲਈ ਹਰ ਚਿੱਤਰ ਦੀ ਖ਼ਾਸ ਲਗਨ ਨੂੰ ਵੇਖਣਾ ਚਾਹੀਦਾ ਹੈ, ਉਸ ਨਾਲ ਸਮੁੱਚੇ ਭਾਈਚਾਰਿਆਂ ਦਾ ਦਰਜਾ ਨਹੀਂ ਤੈਅ ਕਰਨਾ ਜਾਂ ਹਿੰਸਾ ਨੂੰ ਮਨਮੋਹਕ ਨਹੀਂ ਬਣਾਉਣਾ। ਸੂਰਮਤਾ ਦਾ ਚਿੱਤਰ ਖ਼ਤਰਾ ਸਹਿਣ ਦਾ ਵਰਣਨ ਹੈ, ਕਿਸੇ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।
 
-*Source rows: GRXU, KRAN, 1F9S, LF7G. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: GRXU, KRAN, 1F9S, LF7G. References: original, darpan-4, prior-japji.*
 
 ### The catalogue returns to the Formless One
 
@@ -1984,19 +1987,19 @@ After naming so many kinds of spiritual effort, the speaker does not claim maste
 
 #### Detailed
 
-The last four rows repeat the ending of Pauri 16. Their position matters: a long inventory of devotion finishes in humility before the Divine. The statement about what pleases the Divine should therefore be heard within that address, not as the speaker's announcement that every item in the inventory has been equally endorsed. The catalogue broadens attention; the ending governs the posture from which the catalogue is spoken.
+The last four rows repeat the ending of Pauri 16. Their position matters: a long inventory of devotion finishes in humility before the Divine. The statement about what pleases the Divine should therefore be heard within that address, not as the speaker’s announcement that every item in the inventory has been equally endorsed. The catalogue broadens attention; the ending governs the posture from which the catalogue is spoken.
 
-ਅਖੀਰਲੀਆਂ ਚਾਰ ਪੰਕਤੀਆਂ ਸੋਲ੍ਹਵੀਂ ਪਉੜੀ ਦਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਅਰਥਪੂਰਨ ਹੈ: ਭਗਤੀ ਦਾ ਲੰਮਾ ਵਰਣਨ ਪ੍ਰਭੂ ਅੱਗੇ ਨਿਮਰਤਾ ਵਿਚ ਮੁੱਕਦਾ ਹੈ। ਪ੍ਰਭੂ ਨੂੰ ਭਾਉਣ ਵਾਲੀ ਕਾਰ ਦਾ ਬਚਨ ਉਸ ਸੰਬੋਧਨ ਵਿਚ ਹੀ ਸੁਣਨਾ ਚਾਹੀਦਾ ਹੈ; ਇਹ ਬੋਲਣ ਵਾਲੇ ਵੱਲੋਂ ਸੂਚੀ ਦੀ ਹਰ ਕਿਰਿਆ ਨੂੰ ਇੱਕੋ ਜਿਹੀ ਮਨਜ਼ੂਰੀ ਦੇਣਾ ਨਹੀਂ। ਸੂਚੀ ਧਿਆਨ ਵਧਾਉਂਦੀ ਹੈ ਅਤੇ ਅੰਤ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਵਰਣਨ ਕਿਸ ਨਿਮਰ ਅਵਸਥਾ ਤੋਂ ਕੀਤਾ ਗਿਆ ਹੈ।
+ਅਖੀਰਲੀਆਂ ਚਾਰ ਪੰਕਤੀਆਂ ਸੋਲ੍ਹਵੀਂ ਪਉੜੀ ਦਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਅਰਥਪੂਰਨ ਹੈ: ਭਗਤੀ ਦਾ ਲੰਮਾ ਵਰਣਨ ਪ੍ਰਭੂ ਅੱਗੇ ਨਿਮਰਤਾ ਵਿੱਚ ਮੁੱਕਦਾ ਹੈ। ਪ੍ਰਭੂ ਨੂੰ ਭਾਉਣ ਵਾਲੀ ਕਾਰ ਦਾ ਬਚਨ ਉਸ ਸੰਬੋਧਨ ਵਿੱਚ ਹੀ ਸੁਣਨਾ ਚਾਹੀਦਾ ਹੈ; ਇਹ ਬੋਲਣ ਵਾਲੇ ਵੱਲੋਂ ਸੂਚੀ ਦੀ ਹਰ ਕਿਰਿਆ ਨੂੰ ਇੱਕੋ ਜਿਹੀ ਮਨਜ਼ੂਰੀ ਦੇਣਾ ਨਹੀਂ। ਸੂਚੀ ਧਿਆਨ ਵਧਾਉਂਦੀ ਹੈ ਅਤੇ ਅੰਤ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਵਰਣਨ ਕਿਸ ਨਿਮਰ ਅਵਸਥਾ ਤੋਂ ਕੀਤਾ ਗਿਆ ਹੈ।
 
-*Source rows: 3NQR, 44CB, 86A1, 9Y0C. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: 3NQR, 44CB, 86A1, 9Y0C. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-Pauris 17 and 18 will place innumerable devotional efforts beside innumerable destructive behaviours. Their shared humility should not erase the difference between these kinds of conduct. Here the speaker learns to acknowledge spiritual abundance without appropriation: another person's effort is not material for declaring one's own superiority. The direct address leaves the final horizon with the Formless One, while the learner remains responsible for how they see and treat the people within creation.
+Pauris 17 and 18 will place innumerable devotional efforts beside innumerable destructive behaviours. Their shared humility should not erase the difference between these kinds of conduct. Here the speaker learns to acknowledge spiritual abundance without appropriation: another person’s effort is not material for declaring one’s own superiority. The direct address leaves the final horizon with the Formless One, while the learner remains responsible for how they see and treat the people within creation.
 
-ਸਤਾਰ੍ਹਵੀਂ ਅਤੇ ਅਠਾਰ੍ਹਵੀਂ ਪਉੜੀ ਅਣਗਿਣਤ ਭਗਤੀ-ਯਤਨਾਂ ਦੇ ਨਾਲ ਅਣਗਿਣਤ ਹਾਨੀਕਾਰਕ ਕਰਤੂਤਾਂ ਦਾ ਵਰਣਨ ਰੱਖਣਗੀਆਂ। ਉਨ੍ਹਾਂ ਦੀ ਸਾਂਝੀ ਨਿਮਰਤਾ ਚੰਗੇ ਅਤੇ ਮਾੜੇ ਆਚਰਨ ਦਾ ਫ਼ਰਕ ਮਿਟਾਉਂਦੀ ਨਹੀਂ। ਇੱਥੇ ਆਤਮਕ ਭਰਪੂਰਤਾ ਨੂੰ ਆਪਣੇ ਅਹੰਕਾਰ ਦੀ ਮਲਕੀਅਤ ਬਣਾਉਣ ਤੋਂ ਬਿਨਾਂ ਮੰਨਣਾ ਸਿੱਖਦੇ ਹਾਂ: ਕਿਸੇ ਹੋਰ ਦਾ ਯਤਨ ਆਪਣੇ ਆਪ ਨੂੰ ਉੱਚਾ ਦੱਸਣ ਦਾ ਸਾਧਨ ਨਹੀਂ। ਸਿੱਧੇ ਸੰਬੋਧਨ ਵਿਚ ਅਖੀਰਲਾ ਅਧਾਰ ਨਿਰੰਕਾਰ ਹੈ ਅਤੇ ਸਿੱਖ ਆਪਣੀ ਨਜ਼ਰ ਤੇ ਲੋਕਾਂ ਨਾਲ ਵਰਤਾਓ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਰਹਿੰਦਾ ਹੈ।
+ਸਤਾਰ੍ਹਵੀਂ ਅਤੇ ਅਠਾਰ੍ਹਵੀਂ ਪਉੜੀ ਅਣਗਿਣਤ ਭਗਤੀ-ਯਤਨਾਂ ਦੇ ਨਾਲ ਅਣਗਿਣਤ ਹਾਨੀਕਾਰਕ ਕਰਤੂਤਾਂ ਦਾ ਵਰਣਨ ਰੱਖਣਗੀਆਂ। ਉਨ੍ਹਾਂ ਦੀ ਸਾਂਝੀ ਨਿਮਰਤਾ ਚੰਗੇ ਅਤੇ ਮਾੜੇ ਆਚਰਨ ਦਾ ਫ਼ਰਕ ਮਿਟਾਉਂਦੀ ਨਹੀਂ। ਇੱਥੇ ਆਤਮਕ ਭਰਪੂਰਤਾ ਨੂੰ ਆਪਣੇ ਅਹੰਕਾਰ ਦੀ ਮਲਕੀਅਤ ਬਣਾਉਣ ਤੋਂ ਬਿਨਾਂ ਮੰਨਣਾ ਸਿੱਖਦੇ ਹਾਂ: ਕਿਸੇ ਹੋਰ ਦਾ ਯਤਨ ਆਪਣੇ ਆਪ ਨੂੰ ਉੱਚਾ ਦੱਸਣ ਦਾ ਸਾਧਨ ਨਹੀਂ। ਸਿੱਧੇ ਸੰਬੋਧਨ ਵਿੱਚ ਅਖੀਰਲਾ ਅਧਾਰ ਨਿਰੰਕਾਰ ਹੈ ਅਤੇ ਪਾਠਕ ਆਪਣੀ ਨਜ਼ਰ ਤੇ ਲੋਕਾਂ ਨਾਲ ਵਰਤਾਓ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਰਹਿੰਦਾ ਹੈ।
 
-*Source rows: 3NQR, 44CB, 86A1, 9Y0C. References: original, darpan-3, darpan-4, prior-japji.*
+*Source rows: 3NQR, 44CB, 86A1, 9Y0C. References: original, darpan-4, prior-japji.*
 
 ### Word notes
 
@@ -2012,8 +2015,8 @@ Can you recognize sincere effort beyond the forms most familiar to you, while ke
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 2VK; Ang 3, 4. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 17, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
-- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0004.html). Commentary page 4; Japji Pauri 17, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-3**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0003.html). Commentary page 3; Japji Pauri 17, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
+- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0004.html). Commentary page 4; Japji Pauri 17, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri17: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri17. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## 0HP — Japji Sahib · Pauri 18: Naming harm with humility
@@ -2080,9 +2083,9 @@ Pinned source unit SHA-256: `eee7acf4309add38dad9f3f189dd86c1526a124053311b792ea
 
 #### Simple
 
-The word asankh now introduces ignorance and wrongdoing: stealing, living on unjust gain, forcing commands upon others, killing and repeatedly doing harm. The change from the previous pauri is deliberate. The world contains countless forms of destructive conduct as well as countless forms of devotion, and their harmful character is named plainly.
+The word asankh now introduces ignorance and wrongdoing: stealing, living on unjust gain, forcing commands upon others, killing and repeatedly doing harm. The change from the previous Pauri is deliberate. The world contains countless forms of destructive conduct as well as countless forms of devotion, and their harmful character is named plainly.
 
-ਹੁਣ ਅਸੰਖ ਦੇ ਨਾਲ ਅਗਿਆਨ ਅਤੇ ਮਾੜੇ ਕਰਮ ਆਉਂਦੇ ਹਨ: ਚੋਰੀ, ਅਨਿਆਂ ਦੀ ਕਮਾਈ ਉੱਤੇ ਜੀਊਣਾ, ਹੋਰਨਾਂ ਉੱਤੇ ਹੁਕਮ ਦਾ ਜ਼ੋਰ ਚਲਾਉਣਾ, ਕਤਲ ਅਤੇ ਮੁੜ-ਮੁੜ ਪਾਪ ਕਰਨਾ। ਪਿਛਲੀ ਪਉੜੀ ਤੋਂ ਇਹ ਬਦਲਾਅ ਅਰਥਪੂਰਨ ਹੈ। ਜਗਤ ਵਿਚ ਭਗਤੀ ਦੇ ਅਣਗਿਣਤ ਰੂਪਾਂ ਦੇ ਨਾਲ ਨੁਕਸਾਨ ਕਰਨ ਵਾਲੀਆਂ ਕਰਤੂਤਾਂ ਵੀ ਬੇਅੰਤ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਬੁਰਾਈ ਸਾਫ਼ ਪਛਾਣੀ ਗਈ ਹੈ।
+ਹੁਣ ਅਸੰਖ ਦੇ ਨਾਲ ਅਗਿਆਨ ਅਤੇ ਮਾੜੇ ਕਰਮ ਆਉਂਦੇ ਹਨ: ਚੋਰੀ, ਅਨਿਆਂ ਦੀ ਕਮਾਈ ਉੱਤੇ ਜੀਊਣਾ, ਹੋਰਨਾਂ ਉੱਤੇ ਹੁਕਮ ਦਾ ਜ਼ੋਰ ਚਲਾਉਣਾ, ਕਤਲ ਅਤੇ ਮੁੜ-ਮੁੜ ਪਾਪ ਕਰਨਾ। ਪਿਛਲੀ ਪਉੜੀ ਤੋਂ ਇਹ ਬਦਲਾਅ ਅਰਥਪੂਰਨ ਹੈ। ਜਗਤ ਵਿੱਚ ਭਗਤੀ ਦੇ ਅਣਗਿਣਤ ਰੂਪਾਂ ਦੇ ਨਾਲ ਨੁਕਸਾਨ ਕਰਨ ਵਾਲੀਆਂ ਕਰਤੂਤਾਂ ਵੀ ਬੇਅੰਤ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਬੁਰਾਈ ਸਾਫ਼ ਪਛਾਣੀ ਗਈ ਹੈ।
 
 *Source rows: 77V0, BXZ6, SHAV, DUUN, WESS. References: original, prior-japji.*
 
@@ -2090,7 +2093,7 @@ The word asankh now introduces ignorance and wrongdoing: stealing, living on unj
 
 The opening uses deep blindness as an image of unawareness, then identifies acts that damage other lives. Theft and wrongful consumption concern taking and enjoying what is unjustly obtained. Amar, alongside force, concerns commands exercised coercively; it does not mean immortality here. The cutting of throats makes violence unmistakable, and the fifth row widens the account to persistent wrongdoing. These descriptions concern conduct; they do not identify a caste, ethnicity or present-day religious community.
 
-ਆਰੰਭ ਵਿਚ ਘੋਰ ਅੰਨ੍ਹੇਪਣ ਦਾ ਚਿੱਤਰ ਅਗਿਆਨ ਲਈ ਹੈ; ਫਿਰ ਦੂਜਿਆਂ ਦੇ ਜੀਵਨ ਨੂੰ ਹਾਨੀ ਪਹੁੰਚਾਉਣ ਵਾਲੇ ਕਰਮ ਦੱਸੇ ਹਨ। ਚੋਰੀ ਅਤੇ ਹਰਾਮਖੋਰੀ ਅਨਿਆਂ ਨਾਲ ਲਿਆ ਅਤੇ ਭੋਗਿਆ ਹੋਇਆ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਜ਼ੋਰ ਦੇ ਨਾਲ ਆਇਆ ਅਮਰ ਹੁਕਮ ਚਲਾਉਣ ਬਾਰੇ ਹੈ; ਇੱਥੇ ਇਸ ਦਾ ਅਰਥ ਕਦੇ ਨਾ ਮਰਨਾ ਨਹੀਂ। ਗਲ ਵੱਢਣ ਦਾ ਚਿੱਤਰ ਹਿੰਸਾ ਨੂੰ ਸਪੱਸ਼ਟ ਕਰਦਾ ਹੈ ਅਤੇ ਪੰਜਵੀਂ ਪੰਕਤੀ ਕਰਦੇ ਜਾਂਦੇ ਪਾਪਾਂ ਵੱਲ ਵਿਸਥਾਰ ਕਰਦੀ ਹੈ। ਇਹ ਵਰਣਨ ਆਚਰਨ ਦੇ ਹਨ, ਕਿਸੇ ਜਾਤ, ਨਸਲ ਜਾਂ ਅੱਜ ਦੇ ਧਾਰਮਿਕ ਭਾਈਚਾਰੇ ਦੀ ਪਛਾਣ ਨਹੀਂ।
+ਆਰੰਭ ਵਿੱਚ ਘੋਰ ਅੰਨ੍ਹੇਪਣ ਦਾ ਚਿੱਤਰ ਅਗਿਆਨ ਲਈ ਹੈ; ਫਿਰ ਦੂਜਿਆਂ ਦੇ ਜੀਵਨ ਨੂੰ ਹਾਨੀ ਪਹੁੰਚਾਉਣ ਵਾਲੇ ਕਰਮ ਦੱਸੇ ਹਨ। ਚੋਰੀ ਅਤੇ ਹਰਾਮਖੋਰੀ ਅਨਿਆਂ ਨਾਲ ਲਿਆ ਅਤੇ ਭੋਗਿਆ ਹੋਇਆ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਜ਼ੋਰ ਦੇ ਨਾਲ ਆਇਆ ਅਮਰ ਹੁਕਮ ਚਲਾਉਣ ਬਾਰੇ ਹੈ; ਇੱਥੇ ਇਸ ਦਾ ਅਰਥ ਕਦੇ ਨਾ ਮਰਨਾ ਨਹੀਂ। ਗਲ ਵੱਢਣ ਦਾ ਚਿੱਤਰ ਹਿੰਸਾ ਨੂੰ ਸਪੱਸ਼ਟ ਕਰਦਾ ਹੈ ਅਤੇ ਪੰਜਵੀਂ ਪੰਕਤੀ ਕਰਦੇ ਜਾਂਦੇ ਪਾਪਾਂ ਵੱਲ ਵਿਸਥਾਰ ਕਰਦੀ ਹੈ। ਇਹ ਵਰਣਨ ਆਚਰਨ ਦੇ ਹਨ, ਕਿਸੇ ਜਾਤ, ਨਸਲ ਜਾਂ ਅੱਜ ਦੇ ਧਾਰਮਿਕ ਭਾਈਚਾਰੇ ਦੀ ਪਛਾਣ ਨਹੀਂ।
 
 *Source rows: 77V0, BXZ6, SHAV, DUUN, WESS. References: original, darpan-4, prior-japji.*
 
@@ -2098,7 +2101,7 @@ The opening uses deep blindness as an image of unawareness, then identifies acts
 
 The repeated asankh carries the same sense of an unfinished account as in Pauri 17, but the moral content has changed. That formal parallel does not make devotion and exploitation equivalent. It prevents the speaker from imagining that either goodness or wrongdoing has been exhaustively catalogued. For a learner, the passage can direct scrutiny towards actual habits of taking, commanding and harming, rather than towards the pleasure of locating all evil in some other group.
 
-ਅਸੰਖ ਦਾ ਦੁਹਰਾਅ ਸਤਾਰ੍ਹਵੀਂ ਪਉੜੀ ਵਾਂਗ ਅਧੂਰੇ ਰਹਿਣ ਵਾਲੇ ਹਿਸਾਬ ਦਾ ਭਾਵ ਰੱਖਦਾ ਹੈ, ਪਰ ਕਰਮਾਂ ਦਾ ਨੈਤਿਕ ਰੂਪ ਬਦਲ ਗਿਆ ਹੈ। ਬੋਲੀ ਦੀ ਇਹ ਸਮਾਨਤਾ ਭਗਤੀ ਅਤੇ ਸ਼ੋਸ਼ਣ ਨੂੰ ਇਕੋ ਜਿਹਾ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਇਹ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਨਾ ਭਲਾਈ ਅਤੇ ਨਾ ਬੁਰਾਈ ਦੀ ਪੂਰੀ ਸੂਚੀ ਬਣਾ ਲੈਣ ਦਾ ਭਰਮ ਰੱਖਣ ਦਿੰਦੀ ਹੈ। ਸਿੱਖ ਲਈ ਇਹ ਆਪਣੇ ਲੈਣ, ਹੁਕਮ ਚਲਾਉਣ ਅਤੇ ਹਾਨੀ ਕਰਨ ਦੇ ਅਸਲ ਢੰਗਾਂ ਦੀ ਜਾਂਚ ਬਣ ਸਕਦੀ ਹੈ, ਸਾਰੀ ਬੁਰਾਈ ਕਿਸੇ ਹੋਰ ਟੋਲੇ ਵਿਚ ਲੱਭਣ ਦਾ ਸੁਖ ਨਹੀਂ।
+ਅਸੰਖ ਦਾ ਦੁਹਰਾਅ ਸਤਾਰ੍ਹਵੀਂ ਪਉੜੀ ਵਾਂਗ ਅਧੂਰੇ ਰਹਿਣ ਵਾਲੇ ਹਿਸਾਬ ਦਾ ਭਾਵ ਰੱਖਦਾ ਹੈ, ਪਰ ਕਰਮਾਂ ਦਾ ਨੈਤਿਕ ਰੂਪ ਬਦਲ ਗਿਆ ਹੈ। ਬੋਲੀ ਦੀ ਇਹ ਸਮਾਨਤਾ ਭਗਤੀ ਅਤੇ ਸ਼ੋਸ਼ਣ ਨੂੰ ਇਕੋ ਜਿਹਾ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਇਹ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਨਾ ਭਲਾਈ ਅਤੇ ਨਾ ਬੁਰਾਈ ਦੀ ਪੂਰੀ ਸੂਚੀ ਬਣਾ ਲੈਣ ਦਾ ਭਰਮ ਰੱਖਣ ਦਿੰਦੀ ਹੈ। ਪਾਠਕ ਲਈ ਇਹ ਆਪਣੇ ਲੈਣ, ਹੁਕਮ ਚਲਾਉਣ ਅਤੇ ਹਾਨੀ ਕਰਨ ਦੇ ਅਸਲ ਢੰਗਾਂ ਦੀ ਜਾਂਚ ਬਣ ਸਕਦੀ ਹੈ, ਸਾਰੀ ਬੁਰਾਈ ਕਿਸੇ ਹੋਰ ਟੋਲੇ ਵਿੱਚ ਲੱਭਣ ਦਾ ਸੁਖ ਨਹੀਂ।
 
 *Source rows: 77V0, BXZ6, SHAV, DUUN, WESS. References: original, darpan-4, prior-japji.*
 
@@ -2108,25 +2111,25 @@ The repeated asankh carries the same sense of an unfinished account as in Pauri 
 
 #### Simple
 
-The account continues with falsehood, defiling habits and slander that places a burden on the slanderer's own head. Then Nanak names himself lowly as he offers this reflection. The criticism of harmful action remains clear, while the speaker refuses a position of personal superiority over the whole world.
+The account continues with falsehood, defiling habits and slander that places a burden on the slanderer’s own head. Then Guru Nanak Sahib names himself lowly as he offers this reflection. The criticism of harmful action remains clear, while the speaker refuses a position of personal superiority over the whole world.
 
-ਅੱਗੇ ਕੂੜ ਵਿਚ ਫਿਰਦੇ ਲੋਕ, ਮਲੀਨ ਆਚਰਨ ਅਤੇ ਨਿੰਦਾ ਦਾ ਜ਼ਿਕਰ ਹੈ ਜੋ ਨਿੰਦਕ ਦੇ ਆਪਣੇ ਸਿਰ ਭਾਰ ਬਣਦੀ ਹੈ। ਫਿਰ ਨਾਨਕ ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਚ ਕਹਿ ਕੇ ਇਹ ਵਿਚਾਰ ਪੇਸ਼ ਕਰਦਾ ਹੈ। ਹਾਨੀਕਾਰਕ ਕਰਮ ਦੀ ਪਛਾਣ ਸਾਫ਼ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਬੋਲਣ ਵਾਲਾ ਸਾਰੇ ਜਗਤ ਤੋਂ ਆਪਣੇ ਆਪ ਨੂੰ ਉੱਚਾ ਮੰਨਣ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ।
+ਅੱਗੇ ਕੂੜ ਵਿੱਚ ਫਿਰਦੇ ਲੋਕ, ਮਲੀਨ ਆਚਰਨ ਅਤੇ ਨਿੰਦਾ ਦਾ ਜ਼ਿਕਰ ਹੈ ਜੋ ਨਿੰਦਕ ਦੇ ਆਪਣੇ ਸਿਰ ਭਾਰ ਬਣਦੀ ਹੈ। ਫਿਰ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਚ ਕਹਿ ਕੇ ਇਹ ਵਿਚਾਰ ਪੇਸ਼ ਕਰਦੇ ਹਨ। ਹਾਨੀਕਾਰਕ ਕਰਮ ਦੀ ਪਛਾਣ ਸਾਫ਼ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਬੋਲਣ ਵਾਲਾ ਸਾਰੇ ਜਗਤ ਤੋਂ ਆਪਣੇ ਆਪ ਨੂੰ ਉੱਚਾ ਮੰਨਣ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ।
 
 *Source rows: EKX0, 0HA1, XZLU, RT3D. References: original, prior-japji.*
 
 #### Detailed
 
-The rows name false living, the feeding of impurity, and the weight accumulated by slander. The harsh impurity vocabulary is read within this sequence of harmful conduct, not applied as a label for an inherited identity. In the ninth row, Darpan identifies neech as Nanak's self-description. This grammatical point matters: the line is not a new category of people whom the speaker is declaring socially inferior. It turns attention back to the one giving the account.
+The rows name false living, feeding on impurity and the burden accumulated by slander. Darpan explains ਮਲੇਛ through corrupted understanding; its gloss concerns the mind rather than inherited communal identity. Darpan also identifies ਨੀਚੁ as Guru Nanak Sahib’s humble self-description. The ninth row turns attention to the speaker, rather than adding a social group to be declared inferior.
 
-ਪੰਕਤੀਆਂ ਕੂੜੇ ਜੀਵਨ, ਮਲੀਨਤਾ ਨੂੰ ਖੁਰਾਕ ਬਣਾਉਣ ਅਤੇ ਨਿੰਦਾ ਨਾਲ ਚੜ੍ਹਦੇ ਭਾਰ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਮਲੀਨਤਾ ਦੀ ਤਿੱਖੀ ਬੋਲੀ ਨੂੰ ਇਸ ਹਾਨੀਕਾਰਕ ਆਚਰਨ ਦੇ ਕ੍ਰਮ ਵਿਚ ਪੜ੍ਹਿਆ ਹੈ, ਕਿਸੇ ਜਨਮ ਤੋਂ ਮਿਲੀ ਪਛਾਣ ਦਾ ਨਾਂ ਬਣਾ ਕੇ ਨਹੀਂ। ਨੌਵੀਂ ਪੰਕਤੀ ਵਿਚ ਦਰਪਣ ਨੀਚ ਨੂੰ ਨਾਨਕ ਦਾ ਆਪਣੇ ਲਈ ਵਰਤਿਆ ਵਿਸ਼ੇਸ਼ਣ ਸਮਝਾਉਂਦਾ ਹੈ। ਇਹ ਵਿਆਕਰਨਕ ਗੱਲ ਜ਼ਰੂਰੀ ਹੈ: ਇੱਥੇ ਸਮਾਜਕ ਤੌਰ ਉੱਤੇ ਨੀਵੇਂ ਘੋਸ਼ਿਤ ਕਰਨ ਲਈ ਲੋਕਾਂ ਦੀ ਹੋਰ ਸ਼੍ਰੇਣੀ ਨਹੀਂ ਜੋੜੀ ਗਈ। ਨਜ਼ਰ ਮੁੜ ਵਿਚਾਰ ਕਰਨ ਵਾਲੇ ਵੱਲ ਆਉਂਦੀ ਹੈ।
+ਪੰਕਤੀਆਂ ਕੂੜੇ ਜੀਵਨ, ਮਲੀਨਤਾ ਖਾਣ ਅਤੇ ਨਿੰਦਾ ਦੇ ਭਾਰ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਦਰਪਨ ਮਲੇਛ ਨੂੰ ਖੋਟੀ ਮਤਿ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ; ਇਹ ਅਰਥ ਮਨ ਦਾ ਹੈ, ਜਨਮ ਤੋਂ ਮਿਲੀ ਭਾਈਚਾਰਕ ਪਛਾਣ ਦਾ ਨਹੀਂ। ਦਰਪਨ ਨੀਚੁ ਨੂੰ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਆਪਣੇ ਲਈ ਨਿਮਰ ਬਚਨ ਵੀ ਦੱਸਦਾ ਹੈ। ਨੌਵੀਂ ਪੰਕਤੀ ਬੋਲਣ ਵਾਲੇ ਵੱਲ ਨਜ਼ਰ ਮੋੜਦੀ ਹੈ, ਨੀਵਾਂ ਘੋਸ਼ਿਤ ਕਰਨ ਲਈ ਹੋਰ ਸਮਾਜਕ ਟੋਲਾ ਨਹੀਂ ਜੋੜਦੀ।
 
 *Source rows: EKX0, 0HA1, XZLU, RT3D. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-Naming slander while speaking about wrongdoing creates a demanding discipline for the reader. Moral discernment must not quietly become enjoyment of another person's degradation. Nanak's lowly self-description interrupts that temptation without withdrawing the preceding criticism of theft, coercion and killing. The connection is a close-reading inference from the sequence: truthful judgment of an action and humility about one's own standing can remain together. Humility does not require pretending that harm has not occurred.
+Naming slander while speaking about wrongdoing creates a demanding discipline for the reader. Moral discernment must not quietly become enjoyment of another person’s degradation. Guru Nanak Sahib’s lowly self-description interrupts that temptation without withdrawing the preceding criticism of theft, coercion and killing. The connection is a close-reading inference from the sequence: truthful judgment of an action and humility about one’s own standing can remain together. Humility does not require pretending that harm has not occurred.
 
-ਬੁਰੇ ਕਰਮਾਂ ਬਾਰੇ ਬੋਲਦਿਆਂ ਨਿੰਦਾ ਨੂੰ ਵੀ ਨਾਮ ਦੇਣਾ ਪਾਠਕ ਲਈ ਕਠਿਨ ਸੰਜਮ ਰੱਖਦਾ ਹੈ। ਚੰਗੇ-ਮਾੜੇ ਦੀ ਪਛਾਣ ਚੁੱਪਚਾਪ ਦੂਜੇ ਨੂੰ ਹੇਠਾਂ ਲਾਉਣ ਦੇ ਆਨੰਦ ਵਿਚ ਨਹੀਂ ਬਦਲਣੀ ਚਾਹੀਦੀ। ਨਾਨਕ ਦਾ ਆਪਣੇ ਆਪ ਨੂੰ ਨਿਮਾਣਾ ਆਖਣਾ ਇਸ ਖਿੱਚ ਨੂੰ ਰੋਕਦਾ ਹੈ, ਚੋਰੀ, ਜ਼ੋਰ ਅਤੇ ਹੱਤਿਆ ਦੀ ਪਹਿਲੀ ਆਲੋਚਨਾ ਵਾਪਸ ਨਹੀਂ ਲੈਂਦਾ। ਇਹ ਕ੍ਰਮ ਤੋਂ ਕੀਤੀ ਵਿਆਖਿਆ ਹੈ: ਕਰਮ ਨੂੰ ਸੱਚਾਈ ਨਾਲ ਪਰਖਣਾ ਅਤੇ ਆਪਣੀ ਥਾਂ ਬਾਰੇ ਨਿਮਰ ਰਹਿਣਾ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ। ਨਿਮਰਤਾ ਲਈ ਹੋਈ ਹਾਨੀ ਨੂੰ ਅਣਹੋਈ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।
+ਬੁਰੇ ਕਰਮਾਂ ਬਾਰੇ ਬੋਲਦਿਆਂ ਨਿੰਦਾ ਨੂੰ ਵੀ ਨਾਮ ਦੇਣਾ ਪਾਠਕ ਲਈ ਕਠਿਨ ਸੰਜਮ ਰੱਖਦਾ ਹੈ। ਚੰਗੇ-ਮਾੜੇ ਦੀ ਪਛਾਣ ਚੁੱਪਚਾਪ ਦੂਜੇ ਨੂੰ ਹੇਠਾਂ ਲਾਉਣ ਦੇ ਆਨੰਦ ਵਿੱਚ ਨਹੀਂ ਬਦਲਣੀ ਚਾਹੀਦੀ। ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਆਪਣੇ ਆਪ ਨੂੰ ਨਿਮਾਣਾ ਆਖਣਾ ਇਸ ਖਿੱਚ ਨੂੰ ਰੋਕਦਾ ਹੈ, ਚੋਰੀ, ਜ਼ੋਰ ਅਤੇ ਹੱਤਿਆ ਦੀ ਪਹਿਲੀ ਆਲੋਚਨਾ ਵਾਪਸ ਨਹੀਂ ਲੈਂਦਾ। ਇਹ ਕ੍ਰਮ ਤੋਂ ਕੀਤੀ ਵਿਆਖਿਆ ਹੈ: ਕਰਮ ਨੂੰ ਸੱਚਾਈ ਨਾਲ ਪਰਖਣਾ ਅਤੇ ਆਪਣੀ ਥਾਂ ਬਾਰੇ ਨਿਮਰ ਰਹਿਣਾ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ। ਨਿਮਰਤਾ ਲਈ ਹੋਈ ਹਾਨੀ ਨੂੰ ਅਣਹੋਈ ਮੰਨਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ।
 
 *Source rows: EKX0, 0HA1, XZLU, RT3D. References: original, darpan-4, prior-japji.*
 
@@ -2136,7 +2139,7 @@ Naming slander while speaking about wrongdoing creates a demanding discipline fo
 
 #### Simple
 
-The pauri ends with the same self-offering and address to the ever-enduring Formless One. The speaker turns towards what pleases the Divine. This follows the naming of harmful deeds; it does not erase their harm or transfer the responsibility for them away from the people who act.
+The Pauri ends with the same self-offering and address to the ever-enduring Formless One. The speaker turns towards what pleases the Divine. This follows the naming of harmful deeds; it does not erase their harm or transfer the responsibility for them away from the people who act.
 
 ਪਉੜੀ ਦਾ ਅੰਤ ਫਿਰ ਵਾਰਨੇ ਜਾਣ ਦੀ ਭਾਵਨਾ ਅਤੇ ਸਦਾ ਸਲਾਮਤ ਨਿਰੰਕਾਰ ਦੇ ਸੰਬੋਧਨ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਰੱਬ ਨੂੰ ਭਾਉਣ ਵਾਲੀ ਕਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਇਹ ਅੰਤ ਮਾੜੇ ਕਰਮਾਂ ਦੀ ਪਛਾਣ ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਉਨ੍ਹਾਂ ਦੀ ਹਾਨੀ ਮਿਟਦੀ ਨਹੀਂ ਜਾਂ ਕਰਮ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦੂਰ ਨਹੀਂ ਹੁੰਦੀ।
 
@@ -2144,17 +2147,17 @@ The pauri ends with the same self-offering and address to the ever-enduring Form
 
 #### Detailed
 
-Pauri 18 varies the shared ending: Nanak's lowly self-description takes the place occupied by the question about the speaker's capacity in Pauris 16 and 17. The remaining three rows continue the familiar address. This variation makes humility personal just after an account of wrongdoers. The affirmation of the Divine pleasure belongs to that act of surrender and wonder; reading it as approval of every theft or killing would contradict the preceding description.
+Pauri 18 varies the shared ending: Guru Nanak Sahib’s lowly self-description takes the place occupied by the question about the speaker’s capacity in Pauris 16 and 17. The remaining three rows continue the familiar address. This variation makes humility personal just after an account of wrongdoers. The affirmation of the Divine pleasure belongs to that act of surrender and wonder; reading it as approval of every theft or killing would contradict the preceding description.
 
-ਅਠਾਰ੍ਹਵੀਂ ਪਉੜੀ ਸਾਂਝੇ ਅੰਤ ਵਿਚ ਫ਼ਰਕ ਕਰਦੀ ਹੈ: ਸੋਲ੍ਹਵੀਂ ਅਤੇ ਸਤਾਰ੍ਹਵੀਂ ਵਿਚ ਬੋਲਣ ਵਾਲੇ ਦੀ ਸਮਰੱਥਾ ਬਾਰੇ ਸਵਾਲ ਵਾਲੀ ਥਾਂ ਹੁਣ ਨਾਨਕ ਦਾ ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਚ ਕਹਿਣਾ ਹੈ। ਬਾਕੀ ਤਿੰਨ ਪੰਕਤੀਆਂ ਜਾਣਿਆ ਸੰਬੋਧਨ ਜਾਰੀ ਰੱਖਦੀਆਂ ਹਨ। ਮਾੜੇ ਕਰਮ ਕਰਨ ਵਾਲਿਆਂ ਦੇ ਵਰਣਨ ਪਿੱਛੋਂ ਇਹ ਫ਼ਰਕ ਨਿਮਰਤਾ ਨੂੰ ਆਪਣੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਰੱਬੀ ਭਾਣੇ ਨੂੰ ਭਲਾ ਕਹਿਣਾ ਉਸ ਸਮਰਪਣ ਅਤੇ ਵਿਸਮਾਦ ਦਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਨੂੰ ਹਰ ਚੋਰੀ ਜਾਂ ਹੱਤਿਆ ਦੀ ਮਨਜ਼ੂਰੀ ਪੜ੍ਹਨਾ ਪਹਿਲੀਆਂ ਪੰਕਤੀਆਂ ਨਾਲ ਨਹੀਂ ਮਿਲੇਗਾ।
+ਅਠਾਰ੍ਹਵੀਂ ਪਉੜੀ ਸਾਂਝੇ ਅੰਤ ਵਿੱਚ ਫ਼ਰਕ ਕਰਦੀ ਹੈ: ਸੋਲ੍ਹਵੀਂ ਅਤੇ ਸਤਾਰ੍ਹਵੀਂ ਵਿੱਚ ਬੋਲਣ ਵਾਲੇ ਦੀ ਸਮਰੱਥਾ ਬਾਰੇ ਸਵਾਲ ਵਾਲੀ ਥਾਂ ਹੁਣ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਦਾ ਆਪਣੇ ਆਪ ਨੂੰ ਨੀਚ ਕਹਿਣਾ ਹੈ। ਬਾਕੀ ਤਿੰਨ ਪੰਕਤੀਆਂ ਜਾਣਿਆ ਸੰਬੋਧਨ ਜਾਰੀ ਰੱਖਦੀਆਂ ਹਨ। ਮਾੜੇ ਕਰਮ ਕਰਨ ਵਾਲਿਆਂ ਦੇ ਵਰਣਨ ਪਿੱਛੋਂ ਇਹ ਫ਼ਰਕ ਨਿਮਰਤਾ ਨੂੰ ਆਪਣੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਰੱਬੀ ਭਾਣੇ ਨੂੰ ਭਲਾ ਕਹਿਣਾ ਉਸ ਸਮਰਪਣ ਅਤੇ ਵਿਸਮਾਦ ਦਾ ਹਿੱਸਾ ਹੈ; ਇਸ ਨੂੰ ਹਰ ਚੋਰੀ ਜਾਂ ਹੱਤਿਆ ਦੀ ਮਨਜ਼ੂਰੀ ਪੜ੍ਹਨਾ ਪਹਿਲੀਆਂ ਪੰਕਤੀਆਂ ਨਾਲ ਨਹੀਂ ਮਿਲੇਗਾ।
 
 *Source rows: 3N2N, QWLN, C9VV. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-The pauri holds three tasks together: seeing harmful conduct clearly, acknowledging how much exceeds one's account, and addressing the Divine without self-exaltation. Losing any one changes the passage. Humility alone could become avoidance; criticism alone could become contempt; a claim to total knowledge could make the catalogue a weapon. The full sequence offers a more exacting stance: responsibility for conduct within a creation that the speaker neither owns nor fully comprehends.
+The Pauri holds three tasks together: seeing harmful conduct clearly, acknowledging how much exceeds one’s account, and addressing the Divine without self-exaltation. Losing any one changes the passage. Humility alone could become avoidance; criticism alone could become contempt; a claim to total knowledge could make the catalogue a weapon. The full sequence offers a more exacting stance: responsibility for conduct within a creation that the speaker neither owns nor fully comprehends.
 
-ਪਉੜੀ ਤਿੰਨ ਕੰਮ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ: ਹਾਨੀਕਾਰਕ ਕਰਮ ਨੂੰ ਸਾਫ਼ ਵੇਖਣਾ, ਆਪਣੇ ਹਿਸਾਬ ਤੋਂ ਬਾਹਰ ਬਹੁਤ ਕੁਝ ਹੋਣਾ ਮੰਨਣਾ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਵਡਿਆਉਣ ਤੋਂ ਬਿਨਾਂ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਨ ਕਰਨਾ। ਕੋਈ ਇਕ ਗੱਲ ਛੱਡਣ ਨਾਲ ਅਰਥ ਬਦਲਦਾ ਹੈ। ਇਕੱਲੀ ਨਿਮਰਤਾ ਟਾਲਮਟੋਲ ਹੋ ਸਕਦੀ ਹੈ, ਇਕੱਲੀ ਆਲੋਚਨਾ ਤਿਰਸਕਾਰ ਅਤੇ ਸਭ ਕੁਝ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਸੂਚੀ ਨੂੰ ਹਥਿਆਰ ਬਣਾ ਸਕਦਾ ਹੈ। ਪੂਰਾ ਕ੍ਰਮ ਵੱਧ ਸੰਜਮ ਮੰਗਦਾ ਹੈ: ਉਸ ਰਚਨਾ ਵਿਚ ਆਪਣੇ ਕਰਮ ਲਈ ਜ਼ਿੰਮੇਵਾਰੀ ਜਿਸ ਨੂੰ ਬੋਲਣ ਵਾਲਾ ਨਾ ਆਪਣੀ ਮਲਕੀਅਤ ਅਤੇ ਨਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜਾਣਿਆ ਹੋਇਆ ਮੰਨ ਸਕਦਾ ਹੈ।
+ਪਉੜੀ ਤਿੰਨ ਕੰਮ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ: ਹਾਨੀਕਾਰਕ ਕਰਮ ਨੂੰ ਸਾਫ਼ ਵੇਖਣਾ, ਆਪਣੇ ਹਿਸਾਬ ਤੋਂ ਬਾਹਰ ਬਹੁਤ ਕੁਝ ਹੋਣਾ ਮੰਨਣਾ ਅਤੇ ਆਪਣੇ ਆਪ ਨੂੰ ਵਡਿਆਉਣ ਤੋਂ ਬਿਨਾਂ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਨ ਕਰਨਾ। ਕੋਈ ਇੱਕ ਗੱਲ ਛੱਡਣ ਨਾਲ ਅਰਥ ਬਦਲਦਾ ਹੈ। ਇਕੱਲੀ ਨਿਮਰਤਾ ਟਾਲਮਟੋਲ ਹੋ ਸਕਦੀ ਹੈ, ਇਕੱਲੀ ਆਲੋਚਨਾ ਤਿਰਸਕਾਰ ਅਤੇ ਸਭ ਕੁਝ ਜਾਣਨ ਦਾ ਦਾਅਵਾ ਸੂਚੀ ਨੂੰ ਹਥਿਆਰ ਬਣਾ ਸਕਦਾ ਹੈ। ਪੂਰਾ ਕ੍ਰਮ ਵੱਧ ਸੰਜਮ ਮੰਗਦਾ ਹੈ: ਉਸ ਰਚਨਾ ਵਿੱਚ ਆਪਣੇ ਕਰਮ ਲਈ ਜ਼ਿੰਮੇਵਾਰੀ ਜਿਸ ਨੂੰ ਬੋਲਣ ਵਾਲਾ ਨਾ ਆਪਣੀ ਮਲਕੀਅਤ ਅਤੇ ਨਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜਾਣਿਆ ਹੋਇਆ ਮੰਨ ਸਕਦਾ ਹੈ।
 
 *Source rows: 3N2N, QWLN, C9VV. References: original, darpan-4, prior-japji.*
 
@@ -2162,18 +2165,19 @@ The pauri holds three tasks together: seeing harmful conduct clearly, acknowledg
 
 - **ਅਮਰ** — Commands or authority exercised; the surrounding phrase concerns coercive force. ਹੁਕਮ ਚਲਾਉਣਾ; ਨਾਲ ਆਈ ਬੋਲੀ ਜ਼ੋਰ ਵਰਤਣ ਬਾਰੇ ਹੈ। (row SHAV)
 - **ਭਾਰੁ** — A burden; here the burden taken on through slander. ਬੋਝ; ਇੱਥੇ ਨਿੰਦਾ ਨਾਲ ਆਪਣੇ ਸਿਰ ਲਿਆ ਭਾਰ। (row XZLU)
-- **ਨੀਚੁ** — Lowly; in this row Nanak speaks humbly of himself. ਨਿਮਾਣਾ; ਇਸ ਪੰਕਤੀ ਵਿਚ ਨਾਨਕ ਆਪਣੇ ਲਈ ਨਿਮਰ ਬਚਨ ਵਰਤਦਾ ਹੈ। (row RT3D)
+- **ਨੀਚੁ** — Lowly; in this row Guru Nanak Sahib speaks humbly of himself. ਨਿਮਾਣਾ; ਇਸ ਪੰਕਤੀ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਸਾਹਿਬ ਆਪਣੇ ਲਈ ਨਿਮਰ ਬਚਨ ਵਰਤਦੇ ਹਨ। (row RT3D)
+- **ਮਲੇਛ** — People of corrupted understanding in Darpan’s gloss; the reference is to the mind. ਦਰਪਨ ਦੇ ਅਰਥ ਵਿੱਚ ਖੋਟੀ ਮਤਿ ਵਾਲੇ; ਸੰਕੇਤ ਮਨ ਵੱਲ ਹੈ। (row 0HA1)
 
 ### Reflection — separate from scripture
 
 Can you name a harmful action accurately while resisting slander and examining your own part in the situation?
 
-ਕੀ ਤੁਸੀਂ ਹਾਨੀਕਾਰਕ ਕਰਮ ਨੂੰ ਸਹੀ ਨਾਮ ਦੇ ਸਕਦੇ ਹੋ, ਨਾਲ ਹੀ ਨਿੰਦਾ ਤੋਂ ਬਚ ਕੇ ਉਸ ਹਾਲਤ ਵਿਚ ਆਪਣੇ ਹਿੱਸੇ ਦੀ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹੋ?
+ਕੀ ਤੁਸੀਂ ਹਾਨੀਕਾਰਕ ਕਰਮ ਨੂੰ ਸਹੀ ਨਾਮ ਦੇ ਸਕਦੇ ਹੋ, ਨਾਲ ਹੀ ਨਿੰਦਾ ਤੋਂ ਬਚ ਕੇ ਉਸ ਹਾਲਤ ਵਿੱਚ ਆਪਣੇ ਹਿੱਸੇ ਦੀ ਜਾਂਚ ਕਰ ਸਕਦੇ ਹੋ?
 
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 0HP; Ang 4. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0004.html). Commentary page 4; Japji Pauri 18, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:28:43.000Z.
+- **darpan-4**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, brief attributed observations only](https://gurugranthdarpan.net/0004.html). Commentary page 4; Japji Pauri 18, original passage and relevant pad-arth/arth notes. Main lesson prose is an original close reading, not a reproduction of this commentary. Re-inspected during the Claude-response amendment; see review/claude-japji-opening-author-response.json for issue-specific locators.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T18:24:05.000Z.
 - **prior-japji**: [GLP-001 existing AI-assisted Japji educational draft; project-owned adaptation input, with human review pending](https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/js/japji-lessons.js). lessons.pauri18: meaningEn, meaningPa, directSense, directSensePa, context and interpretations; original counterpart js/japji-full-data.js, pauri18. All row differences checked separately in research record.. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:31:07.000Z.
 
 ## 17Z — Japji Sahib · Pauri 19: Language, Naam and the unbounded creation
@@ -2252,15 +2256,15 @@ Pinned source unit SHA-256: `b553584e0f7810986da920a6476d5bc310d29924a5758c85012
 
 #### Simple
 
-There are countless names, places and worlds beyond our reach. Yet even calling them countless does not give a complete account. The pauri asks the listener to notice the limit of the very word repeated in the preceding two pauris: language can point towards vastness without containing it.
+There are countless names, places and worlds beyond our reach. Yet even calling them countless does not give a complete account. The Pauri asks the listener to notice the limit of the very word repeated in the preceding two Pauris: language can point towards vastness without containing it.
 
-ਨਾਮ, ਥਾਂ ਅਤੇ ਸਾਡੀ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਲੋਕ ਬੇਅੰਤ ਹਨ। ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਅਸੰਖ ਆਖ ਦੇਣ ਨਾਲ ਵੀ ਪੂਰਾ ਹਿਸਾਬ ਨਹੀਂ ਮਿਲ ਜਾਂਦਾ। ਪਉੜੀ ਪਿਛਲੀਆਂ ਦੋ ਪਉੜੀਆਂ ਵਿਚ ਦੁਹਰਾਏ ਸ਼ਬਦ ਦੀ ਹੱਦ ਵੀ ਪਛਾਣਨ ਲਈ ਕਹਿੰਦੀ ਹੈ: ਬੋਲੀ ਵਿਸ਼ਾਲਤਾ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਪੂਰਾ ਸਮੇਟ ਨਹੀਂ ਸਕਦੀ।
+ਨਾਮ, ਥਾਂ ਅਤੇ ਸਾਡੀ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਲੋਕ ਬੇਅੰਤ ਹਨ। ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਅਸੰਖ ਆਖ ਦੇਣ ਨਾਲ ਵੀ ਪੂਰਾ ਹਿਸਾਬ ਨਹੀਂ ਮਿਲ ਜਾਂਦਾ। ਪਉੜੀ ਪਿਛਲੀਆਂ ਦੋ ਪਉੜੀਆਂ ਵਿੱਚ ਦੁਹਰਾਏ ਸ਼ਬਦ ਦੀ ਹੱਦ ਵੀ ਪਛਾਣਨ ਲਈ ਕਹਿੰਦੀ ਹੈ: ਬੋਲੀ ਵਿਸ਼ਾਲਤਾ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਪੂਰਾ ਸਮੇਟ ਨਹੀਂ ਸਕਦੀ।
 
 *Source rows: VWZQ, 2YCD, 878C. References: original, prior-japji.*
 
 #### Detailed
 
-Names and places widen the scope beyond the earlier catalogues of human conduct. The doubled agamm stresses what lies beyond reach, while the third row returns to the speaker's act of saying asankh. The burden now concerns attempting to express this immeasurability adequately. It is not a prohibition on using the word: the pauri itself uses it. The issue is the claim that a word has finished the account of what it names.
+Names and places widen the scope beyond the earlier catalogues of human conduct. The doubled agamm stresses what lies beyond reach, while the third row returns to the speaker’s act of saying asankh. The burden now concerns attempting to express this immeasurability adequately. It is not a prohibition on using the word: the Pauri itself uses it. The issue is the claim that a word has finished the account of what it names.
 
 ਨਾਮ ਅਤੇ ਥਾਂ ਪਹਿਲਾਂ ਦੇ ਮਨੁੱਖੀ ਆਚਰਨ ਦੇ ਵਰਣਨ ਤੋਂ ਦਾਇਰਾ ਹੋਰ ਵਧਾਉਂਦੇ ਹਨ। ਅਗੰਮ ਦਾ ਦੁਹਰਾਅ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਉਭਾਰਦਾ ਹੈ ਅਤੇ ਤੀਜੀ ਪੰਕਤੀ ਅਸੰਖ ਕਹਿਣ ਵਾਲੇ ਦੀ ਕਿਰਿਆ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਹੁਣ ਭਾਰ ਇਸ ਬੇਅੰਤਤਾ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਿਆਨ ਕਰਨ ਦੇ ਯਤਨ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਸ਼ਬਦ ਵਰਤਣ ਉੱਤੇ ਪਾਬੰਦੀ ਨਹੀਂ, ਕਿਉਂਕਿ ਪਉੜੀ ਆਪ ਉਹ ਸ਼ਬਦ ਵਰਤਦੀ ਹੈ। ਗੱਲ ਉਸ ਦਾਅਵੇ ਦੀ ਹੈ ਕਿ ਨਾਮ ਦੇਣ ਵਾਲੇ ਸ਼ਬਦ ਨੇ ਨਾਮੀ ਚੀਜ਼ ਦਾ ਸਾਰਾ ਖਾਤਾ ਮੁਕਾ ਦਿੱਤਾ ਹੈ।
 
@@ -2268,9 +2272,9 @@ Names and places widen the scope beyond the earlier catalogues of human conduct.
 
 #### Deep Study
 
-This is a reflection on the limits of the poem's own language. After repeated asankh in Pauris 17 and 18, the text refuses to let that useful word become a final enclosure. The reader is therefore invited to distinguish acknowledgement from possession: saying that creation exceeds counting is a truthful orientation, but it is not a completed description of creation. That distinction prepares the next section, which affirms the indispensable work of language even after its limits have been exposed.
+This is a reflection on the limits of the poem’s own language. After repeated asankh in Pauris 17 and 18, the text refuses to let that useful word become a final enclosure. The reader is therefore invited to distinguish acknowledgement from possession: saying that creation exceeds counting is a truthful orientation, but it is not a completed description of creation. That distinction prepares the next section, which affirms the indispensable work of language even after its limits have been exposed.
 
-ਇਹ ਬਚਨ ਆਪਣੀ ਹੀ ਬੋਲੀ ਦੀ ਹੱਦ ਉੱਤੇ ਵਿਚਾਰ ਕਰਦੇ ਹਨ। ਸਤਾਰ੍ਹਵੀਂ ਅਤੇ ਅਠਾਰ੍ਹਵੀਂ ਵਿਚ ਵਾਰ-ਵਾਰ ਅਸੰਖ ਆਖਣ ਪਿੱਛੋਂ ਹੁਣ ਉਸ ਲਾਭਦਾਇਕ ਸ਼ਬਦ ਨੂੰ ਵੀ ਅਖੀਰਲਾ ਘੇਰਾ ਨਹੀਂ ਬਣਨ ਦਿੱਤਾ ਜਾਂਦਾ। ਪਾਠਕ ਮੰਨਣ ਅਤੇ ਮਾਲਕੀ ਕਰਨ ਦਾ ਫ਼ਰਕ ਸਿੱਖਦਾ ਹੈ: ਰਚਨਾ ਗਿਣਤੀ ਤੋਂ ਪਰੇ ਹੈ, ਇਹ ਕਹਿਣਾ ਸਹੀ ਦਿਸ਼ਾ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਰਚਨਾ ਦਾ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ। ਇਹ ਫ਼ਰਕ ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਲਈ ਤਿਆਰ ਕਰਦਾ ਹੈ, ਜਿੱਥੇ ਬੋਲੀ ਦੀ ਹੱਦ ਪਛਾਣ ਕੇ ਵੀ ਉਸ ਦੇ ਲਾਜ਼ਮੀ ਕੰਮ ਨੂੰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।
+ਇਹ ਬਚਨ ਆਪਣੀ ਹੀ ਬੋਲੀ ਦੀ ਹੱਦ ਉੱਤੇ ਵਿਚਾਰ ਕਰਦੇ ਹਨ। ਸਤਾਰ੍ਹਵੀਂ ਅਤੇ ਅਠਾਰ੍ਹਵੀਂ ਵਿੱਚ ਵਾਰ-ਵਾਰ ਅਸੰਖ ਆਖਣ ਪਿੱਛੋਂ ਹੁਣ ਉਸ ਲਾਭਦਾਇਕ ਸ਼ਬਦ ਨੂੰ ਵੀ ਅਖੀਰਲਾ ਘੇਰਾ ਨਹੀਂ ਬਣਨ ਦਿੱਤਾ ਜਾਂਦਾ। ਪਾਠਕ ਮੰਨਣ ਅਤੇ ਮਾਲਕੀ ਕਰਨ ਦਾ ਫ਼ਰਕ ਸਿੱਖਦਾ ਹੈ: ਰਚਨਾ ਗਿਣਤੀ ਤੋਂ ਪਰੇ ਹੈ, ਇਹ ਕਹਿਣਾ ਸਹੀ ਦਿਸ਼ਾ ਹੋ ਸਕਦੀ ਹੈ, ਪਰ ਰਚਨਾ ਦਾ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ। ਇਹ ਫ਼ਰਕ ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਲਈ ਤਿਆਰ ਕਰਦਾ ਹੈ, ਜਿੱਥੇ ਬੋਲੀ ਦੀ ਹੱਦ ਪਛਾਣ ਕੇ ਵੀ ਉਸ ਦੇ ਲਾਜ਼ਮੀ ਕੰਮ ਨੂੰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।
 
 *Source rows: VWZQ, 2YCD, 878C. References: original, darpan-4, prior-japji.*
 
@@ -2280,9 +2284,9 @@ This is a reflection on the limits of the poem's own language. After repeated as
 
 #### Simple
 
-Through words we speak Naam, offer praise, share understanding, sing and consider virtues. Writing and speaking also depend on them. Even the account of life's allotment is expressed through language. Words have limits, but they remain part of how human beings remember, learn, communicate and praise.
+Through words we speak Naam, offer praise, share understanding, sing and consider virtues. Writing and speaking also depend on them. Even the account of life’s allotment is expressed through language. Words have limits, but they remain part of how human beings remember, learn, communicate and praise.
 
-ਅੱਖਰਾਂ ਰਾਹੀਂ ਨਾਮ ਉਚਾਰਦੇ, ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਕਰਦੇ, ਗਿਆਨ ਸਾਂਝਾ ਕਰਦੇ, ਗੀਤ ਗਾਉਂਦੇ ਅਤੇ ਗੁਣ ਵਿਚਾਰਦੇ ਹਾਂ। ਲਿਖਣਾ ਅਤੇ ਬੋਲਣਾ ਵੀ ਉਨ੍ਹਾਂ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਜੀਵਨ ਦੇ ਸੰਜੋਗ ਦਾ ਲੇਖਾ ਵੀ ਬੋਲੀ ਰਾਹੀਂ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਸ਼ਬਦਾਂ ਦੀ ਹੱਦ ਹੈ, ਪਰ ਮਨੁੱਖੀ ਯਾਦ, ਸਿੱਖਿਆ, ਆਪਸੀ ਗੱਲਬਾਤ ਅਤੇ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਵਿਚ ਉਨ੍ਹਾਂ ਦੀ ਲੋੜ ਰਹਿੰਦੀ ਹੈ।
+ਅੱਖਰਾਂ ਰਾਹੀਂ ਨਾਮ ਉਚਾਰਦੇ, ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਕਰਦੇ, ਗਿਆਨ ਸਾਂਝਾ ਕਰਦੇ, ਗੀਤ ਗਾਉਂਦੇ ਅਤੇ ਗੁਣ ਵਿਚਾਰਦੇ ਹਾਂ। ਲਿਖਣਾ ਅਤੇ ਬੋਲਣਾ ਵੀ ਉਨ੍ਹਾਂ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਜੀਵਨ ਦੇ ਸੰਜੋਗ ਦਾ ਲੇਖਾ ਵੀ ਬੋਲੀ ਰਾਹੀਂ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ। ਸ਼ਬਦਾਂ ਦੀ ਹੱਦ ਹੈ, ਪਰ ਮਨੁੱਖੀ ਯਾਦ, ਸਿੱਖਿਆ, ਆਪਸੀ ਗੱਲਬਾਤ ਅਤੇ ਸਿਫ਼ਤਿ-ਸਾਲਾਹ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਲੋੜ ਰਹਿੰਦੀ ਹੈ।
 
 *Source rows: CYS8, ZZGR, UYP2, 7C0T. References: original, prior-japji.*
 
@@ -2290,7 +2294,7 @@ Through words we speak Naam, offer praise, share understanding, sing and conside
 
 The repeated akhari answers any temptation to reject language altogether. Naam and praise are followed by knowledge, song and the exploration of virtues; writing and speech then make the range explicit. Darpan glosses sanjog here as the inscription of destiny. That last row leads into the image of the One who writes, so this section should be read across the following boundary: human expression can describe the inscription without placing its Writer under a higher inscription.
 
-ਅਖਰੀ ਦਾ ਦੁਹਰਾਅ ਬੋਲੀ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਰੱਦ ਕਰਨ ਦੀ ਖਿੱਚ ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ। ਨਾਮ ਅਤੇ ਸਾਲਾਹ ਤੋਂ ਬਾਅਦ ਗਿਆਨ, ਗੀਤ ਅਤੇ ਗੁਣਾਂ ਦੀ ਵਿਚਾਰ ਆਉਂਦੀ ਹੈ; ਫਿਰ ਲਿਖਣਾ ਅਤੇ ਬੋਲਣਾ ਦਾਇਰੇ ਨੂੰ ਸਾਫ਼ ਕਰਦੇ ਹਨ। ਦਰਪਣ ਇੱਥੇ ਸੰਜੋਗ ਨੂੰ ਭਾਗਾਂ ਦੇ ਲੇਖ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਇਹ ਅਖੀਰਲੀ ਪੰਕਤੀ ਅੱਗੇ ਲਿਖਣ ਵਾਲੇ ਦੇ ਚਿੱਤਰ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਇਸ ਲਈ ਅਰਥ ਨੂੰ ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਤੱਕ ਜੋੜ ਕੇ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ: ਮਨੁੱਖੀ ਬੋਲੀ ਲੇਖ ਦਾ ਜ਼ਿਕਰ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਲਿਖਣ ਵਾਲੇ ਨੂੰ ਕਿਸੇ ਹੋਰ ਉੱਪਰਲੇ ਲੇਖ ਹੇਠ ਨਹੀਂ ਰੱਖ ਸਕਦੀ।
+ਅਖਰੀ ਦਾ ਦੁਹਰਾਅ ਬੋਲੀ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਰੱਦ ਕਰਨ ਦੀ ਖਿੱਚ ਦਾ ਜਵਾਬ ਦਿੰਦਾ ਹੈ। ਨਾਮ ਅਤੇ ਸਾਲਾਹ ਤੋਂ ਬਾਅਦ ਗਿਆਨ, ਗੀਤ ਅਤੇ ਗੁਣਾਂ ਦੀ ਵਿਚਾਰ ਆਉਂਦੀ ਹੈ; ਫਿਰ ਲਿਖਣਾ ਅਤੇ ਬੋਲਣਾ ਦਾਇਰੇ ਨੂੰ ਸਾਫ਼ ਕਰਦੇ ਹਨ। ਦਰਪਨ ਇੱਥੇ ਸੰਜੋਗ ਨੂੰ ਭਾਗਾਂ ਦੇ ਲੇਖ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਇਹ ਅਖੀਰਲੀ ਪੰਕਤੀ ਅੱਗੇ ਲਿਖਣ ਵਾਲੇ ਦੇ ਚਿੱਤਰ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਇਸ ਲਈ ਅਰਥ ਨੂੰ ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਤੱਕ ਜੋੜ ਕੇ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ: ਮਨੁੱਖੀ ਬੋਲੀ ਲੇਖ ਦਾ ਜ਼ਿਕਰ ਕਰ ਸਕਦੀ ਹੈ, ਪਰ ਲਿਖਣ ਵਾਲੇ ਨੂੰ ਕਿਸੇ ਹੋਰ ਉੱਪਰਲੇ ਲੇਖ ਹੇਠ ਨਹੀਂ ਰੱਖ ਸਕਦੀ।
 
 *Source rows: CYS8, ZZGR, UYP2, 7C0T. References: original, darpan-4, prior-japji.*
 
@@ -2298,7 +2302,7 @@ The repeated akhari answers any temptation to reject language altogether. Naam a
 
 The sequence allows two statements to stand together: no word exhausts creation, and words are needed for truthful learning and praise. Their tension is fruitful. A learner can revise an explanation, ask a more careful question, or sing without claiming that the explanation or song contains the Divine. This is not a rejection of thought. It is a discipline for using thought and language with awareness of their purpose and limit. The present explanation is itself subject to that discipline.
 
-ਕ੍ਰਮ ਦੋ ਗੱਲਾਂ ਨੂੰ ਇਕੱਠਾ ਰੱਖਦਾ ਹੈ: ਕੋਈ ਸ਼ਬਦ ਰਚਨਾ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਸਮੇਟਦਾ ਅਤੇ ਸੱਚੀ ਸਿੱਖਿਆ ਤੇ ਸਾਲਾਹ ਲਈ ਸ਼ਬਦ ਚਾਹੀਦੇ ਹਨ। ਦੋਹਾਂ ਨੂੰ ਨਾਲ ਰੱਖਣ ਨਾਲ ਸਮਝ ਵਧਦੀ ਹੈ। ਸਿੱਖ ਵਿਆਖਿਆ ਸੋਧ ਸਕਦਾ, ਹੋਰ ਧਿਆਨ ਨਾਲ ਸਵਾਲ ਪੁੱਛ ਸਕਦਾ ਜਾਂ ਗਾ ਸਕਦਾ ਹੈ, ਇਹ ਦਾਅਵਾ ਕੀਤੇ ਬਿਨਾਂ ਕਿ ਵਿਆਖਿਆ ਜਾਂ ਗੀਤ ਵਿਚ ਪ੍ਰਭੂ ਪੂਰਾ ਸਮਾ ਗਿਆ ਹੈ। ਵਿਚਾਰ ਰੱਦ ਨਹੀਂ ਹੁੰਦਾ। ਵਿਚਾਰ ਅਤੇ ਬੋਲੀ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਤੇ ਹੱਦ ਦੀ ਸੂਝ ਨਾਲ ਵਰਤਣ ਦਾ ਸੰਜਮ ਮਿਲਦਾ ਹੈ। ਇਹ ਮੌਜੂਦਾ ਵਿਆਖਿਆ ਵੀ ਉਸੇ ਸੰਜਮ ਹੇਠ ਹੈ।
+ਕ੍ਰਮ ਦੋ ਗੱਲਾਂ ਨੂੰ ਇਕੱਠਾ ਰੱਖਦਾ ਹੈ: ਕੋਈ ਸ਼ਬਦ ਰਚਨਾ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਸਮੇਟਦਾ ਅਤੇ ਸੱਚੀ ਸਿੱਖਿਆ ਤੇ ਸਾਲਾਹ ਲਈ ਸ਼ਬਦ ਚਾਹੀਦੇ ਹਨ। ਦੋਹਾਂ ਨੂੰ ਨਾਲ ਰੱਖਣ ਨਾਲ ਸਮਝ ਵਧਦੀ ਹੈ। ਪਾਠਕ ਵਿਆਖਿਆ ਸੋਧ ਸਕਦਾ, ਹੋਰ ਧਿਆਨ ਨਾਲ ਸਵਾਲ ਪੁੱਛ ਸਕਦਾ ਜਾਂ ਗਾ ਸਕਦਾ ਹੈ, ਇਹ ਦਾਅਵਾ ਕੀਤੇ ਬਿਨਾਂ ਕਿ ਵਿਆਖਿਆ ਜਾਂ ਗੀਤ ਵਿੱਚ ਪ੍ਰਭੂ ਪੂਰਾ ਸਮਾ ਗਿਆ ਹੈ। ਵਿਚਾਰ ਰੱਦ ਨਹੀਂ ਹੁੰਦਾ। ਵਿਚਾਰ ਅਤੇ ਬੋਲੀ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਤੇ ਹੱਦ ਦੀ ਸੂਝ ਨਾਲ ਵਰਤਣ ਦਾ ਸੰਜਮ ਮਿਲਦਾ ਹੈ। ਇਹ ਮੌਜੂਦਾ ਵਿਆਖਿਆ ਵੀ ਉਸੇ ਸੰਜਮ ਹੇਠ ਹੈ।
 
 *Source rows: CYS8, ZZGR, UYP2, 7C0T. References: original, darpan-4, prior-japji.*
 
@@ -2310,7 +2314,7 @@ The sequence allows two statements to stand together: no word exhausts creation,
 
 The One who writes the allotment is not under another such inscription. Beings receive according to the Divine command. The next rows join the whole created world with Naam and say that no place is outside it. The movement is from language about life towards the Divine presence throughout creation.
 
-ਜੀਵਾਂ ਦਾ ਲੇਖ ਲਿਖਣ ਵਾਲਾ ਆਪ ਕਿਸੇ ਹੋਰ ਅਜਿਹੇ ਲੇਖ ਹੇਠ ਨਹੀਂ। ਜੀਵ ਰੱਬੀ ਹੁਕਮ ਅਨੁਸਾਰ ਪਾਉਂਦੇ ਹਨ। ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਸਾਰੇ ਰਚੇ ਜਗਤ ਨੂੰ ਨਾਮ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ ਅਤੇ ਆਖਦੀਆਂ ਹਨ ਕਿ ਕੋਈ ਥਾਂ ਉਸ ਤੋਂ ਖ਼ਾਲੀ ਨਹੀਂ। ਕ੍ਰਮ ਜੀਵਨ ਬਾਰੇ ਬੋਲੀ ਤੋਂ ਰਚਨਾ ਵਿਚ ਹਰ ਥਾਂ ਰੱਬੀ ਹੋਂਦ ਵੱਲ ਵਧਦਾ ਹੈ।
+ਜੀਵਾਂ ਦਾ ਲੇਖ ਲਿਖਣ ਵਾਲਾ ਆਪ ਕਿਸੇ ਹੋਰ ਅਜਿਹੇ ਲੇਖ ਹੇਠ ਨਹੀਂ। ਜੀਵ ਰੱਬੀ ਹੁਕਮ ਅਨੁਸਾਰ ਪਾਉਂਦੇ ਹਨ। ਅਗਲੀਆਂ ਪੰਕਤੀਆਂ ਸਾਰੇ ਰਚੇ ਜਗਤ ਨੂੰ ਨਾਮ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ ਅਤੇ ਆਖਦੀਆਂ ਹਨ ਕਿ ਕੋਈ ਥਾਂ ਉਸ ਤੋਂ ਖ਼ਾਲੀ ਨਹੀਂ। ਕ੍ਰਮ ਜੀਵਨ ਬਾਰੇ ਬੋਲੀ ਤੋਂ ਰਚਨਾ ਵਿੱਚ ਹਰ ਥਾਂ ਰੱਬੀ ਹੋਂਦ ਵੱਲ ਵਧਦਾ ਹੈ।
 
 *Source rows: 4R85, PJLP, 15VH, 9D4Y. References: original, prior-japji.*
 
@@ -2318,15 +2322,15 @@ The One who writes the allotment is not under another such inscription. Beings r
 
 The writing image distinguishes the Creator from the created beings whose circumstances are being described. It then gives way to the scope of Naam: all that is made and every place. Darpan reads nau in these rows as Divine form or manifestation. On that reading, creation brings the Creator to awareness everywhere. The explanation retains this named interpretation instead of treating Naam as merely a human label or as a measurable physical substance.
 
-ਲਿਖਣ ਦਾ ਚਿੱਤਰ ਕਰਤਾਰ ਅਤੇ ਉਨ੍ਹਾਂ ਰਚੇ ਜੀਵਾਂ ਦਾ ਫ਼ਰਕ ਰੱਖਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਦੇ ਸੰਜੋਗ ਦੀ ਗੱਲ ਹੈ। ਫਿਰ ਨਾਮ ਦੇ ਵਿਸਥਾਰ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ: ਜੋ ਕੁਝ ਬਣਿਆ ਹੈ ਅਤੇ ਹਰ ਥਾਂ। ਦਰਪਣ ਇਨ੍ਹਾਂ ਪੰਕਤੀਆਂ ਵਿਚ ਨਾਉ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਸਰੂਪ ਵਜੋਂ ਸਮਝਾਉਂਦਾ ਹੈ। ਉਸ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਰਚਨਾ ਹਰ ਥਾਂ ਕਰਤਾਰ ਦੀ ਹੋਂਦ ਚੇਤੇ ਲਿਆਉਂਦੀ ਹੈ। ਇੱਥੇ ਉਹ ਨਾਮੀ ਵਿਆਖਿਆ ਸਪੱਸ਼ਟ ਰੱਖੀ ਹੈ; ਨਾਮ ਨੂੰ ਕੇਵਲ ਮਨੁੱਖ ਦਾ ਰੱਖਿਆ ਨਾਂ ਜਾਂ ਮਾਪੀ ਜਾਣ ਵਾਲਾ ਸਰੀਰਕ ਪਦਾਰਥ ਨਹੀਂ ਬਣਾਇਆ।
+ਲਿਖਣ ਦਾ ਚਿੱਤਰ ਕਰਤਾਰ ਅਤੇ ਉਨ੍ਹਾਂ ਰਚੇ ਜੀਵਾਂ ਦਾ ਫ਼ਰਕ ਰੱਖਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਦੇ ਸੰਜੋਗ ਦੀ ਗੱਲ ਹੈ। ਫਿਰ ਨਾਮ ਦੇ ਵਿਸਥਾਰ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ: ਜੋ ਕੁਝ ਬਣਿਆ ਹੈ ਅਤੇ ਹਰ ਥਾਂ। ਦਰਪਨ ਇਨ੍ਹਾਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਨਾਉ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਸਰੂਪ ਵਜੋਂ ਸਮਝਾਉਂਦਾ ਹੈ। ਉਸ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਰਚਨਾ ਹਰ ਥਾਂ ਕਰਤਾਰ ਦੀ ਹੋਂਦ ਚੇਤੇ ਲਿਆਉਂਦੀ ਹੈ। ਇੱਥੇ ਉਹ ਨਾਮੀ ਵਿਆਖਿਆ ਸਪੱਸ਼ਟ ਰੱਖੀ ਹੈ; ਨਾਮ ਨੂੰ ਕੇਵਲ ਮਨੁੱਖ ਦਾ ਰੱਖਿਆ ਨਾਂ ਜਾਂ ਮਾਪੀ ਜਾਣ ਵਾਲਾ ਸਰੀਰਕ ਪਦਾਰਥ ਨਹੀਂ ਬਣਾਇਆ।
 
 *Source rows: 4R85, PJLP, 15VH, 9D4Y. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-The row about the Writer prevents the metaphor of writing from enclosing the Divine within a superior rule-maker. The rows about Naam prevent the reader from imagining a part of creation wholly outside the Divine relation. Together they preserve a distinction without making separation absolute. This is a theological reading, not a formula equating God with a particular object or with physical energy. A reflective application is reverence towards creation, while the preceding pauri still requires discernment about harmful human conduct.
+The row about the Writer prevents the metaphor of writing from enclosing the Divine within a superior rule-maker. The rows about Naam prevent the reader from imagining a part of creation wholly outside the Divine relation. Together they preserve a distinction without making separation absolute. This is a theological reading, not a formula equating God with a particular object or with physical energy. A reflective application is reverence towards creation, while the preceding Pauri still requires discernment about harmful human conduct.
 
-ਲਿਖਣ ਵਾਲੇ ਬਾਰੇ ਪੰਕਤੀ ਲੇਖ ਦੇ ਚਿੱਤਰ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਨਹੀਂ ਵਧਣ ਦਿੰਦੀ ਕਿ ਪ੍ਰਭੂ ਉੱਪਰ ਵੀ ਕੋਈ ਹੋਰ ਨੇਮ ਬਣਾਉਣ ਵਾਲਾ ਬਿਠਾ ਦਿੱਤਾ ਜਾਵੇ। ਨਾਮ ਵਾਲੀਆਂ ਪੰਕਤੀਆਂ ਰਚਨਾ ਦਾ ਕੋਈ ਹਿੱਸਾ ਰੱਬੀ ਸੰਬੰਧ ਤੋਂ ਬਿਲਕੁਲ ਬਾਹਰ ਸੋਚਣ ਨਹੀਂ ਦਿੰਦੀਆਂ। ਦੋਵੇਂ ਮਿਲ ਕੇ ਫ਼ਰਕ ਰੱਖਦੀਆਂ ਹਨ, ਪਰ ਪੂਰੀ ਵਿੱਥ ਨਹੀਂ ਬਣਾਉਂਦੀਆਂ। ਇਹ ਰੱਬੀ ਹੋਂਦ ਬਾਰੇ ਪੜ੍ਹਤ ਹੈ, ਪਰਮਾਤਮਾ ਨੂੰ ਕਿਸੇ ਇਕ ਵਸਤੂ ਜਾਂ ਸਰੀਰਕ ਊਰਜਾ ਦੇ ਬਰਾਬਰ ਕਰਨ ਦਾ ਸੂਤਰ ਨਹੀਂ। ਰਚਨਾ ਪ੍ਰਤੀ ਆਦਰ ਇਸ ਤੋਂ ਕੀਤਾ ਜਾ ਸਕਣ ਵਾਲਾ ਜੀਵਨੀਕ ਵਿਚਾਰ ਹੈ; ਮਨੁੱਖ ਦੇ ਹਾਨੀਕਾਰਕ ਕਰਮ ਦੀ ਪਰਖ ਪਿਛਲੀ ਪਉੜੀ ਅਨੁਸਾਰ ਫਿਰ ਵੀ ਲੋੜੀਂਦੀ ਹੈ।
+ਲਿਖਣ ਵਾਲੇ ਬਾਰੇ ਪੰਕਤੀ ਲੇਖ ਦੇ ਚਿੱਤਰ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਨਹੀਂ ਵਧਣ ਦਿੰਦੀ ਕਿ ਪ੍ਰਭੂ ਉੱਪਰ ਵੀ ਕੋਈ ਹੋਰ ਨੇਮ ਬਣਾਉਣ ਵਾਲਾ ਬਿਠਾ ਦਿੱਤਾ ਜਾਵੇ। ਨਾਮ ਵਾਲੀਆਂ ਪੰਕਤੀਆਂ ਰਚਨਾ ਦਾ ਕੋਈ ਹਿੱਸਾ ਰੱਬੀ ਸੰਬੰਧ ਤੋਂ ਬਿਲਕੁਲ ਬਾਹਰ ਸੋਚਣ ਨਹੀਂ ਦਿੰਦੀਆਂ। ਦੋਵੇਂ ਮਿਲ ਕੇ ਫ਼ਰਕ ਰੱਖਦੀਆਂ ਹਨ, ਪਰ ਪੂਰੀ ਵਿੱਥ ਨਹੀਂ ਬਣਾਉਂਦੀਆਂ। ਇਹ ਰੱਬੀ ਹੋਂਦ ਬਾਰੇ ਪੜ੍ਹਤ ਹੈ, ਪਰਮਾਤਮਾ ਨੂੰ ਕਿਸੇ ਇੱਕ ਵਸਤੂ ਜਾਂ ਸਰੀਰਕ ਊਰਜਾ ਦੇ ਬਰਾਬਰ ਕਰਨ ਦਾ ਸੂਤਰ ਨਹੀਂ। ਰਚਨਾ ਪ੍ਰਤੀ ਆਦਰ ਇਸ ਤੋਂ ਕੀਤਾ ਜਾ ਸਕਣ ਵਾਲਾ ਜੀਵਨੀਕ ਵਿਚਾਰ ਹੈ; ਮਨੁੱਖ ਦੇ ਹਾਨੀਕਾਰਕ ਕਰਮ ਦੀ ਪਰਖ ਪਿਛਲੀ ਪਉੜੀ ਅਨੁਸਾਰ ਫਿਰ ਵੀ ਲੋੜੀਂਦੀ ਹੈ।
 
 *Source rows: 4R85, PJLP, 15VH, 9D4Y. References: original, darpan-4, prior-japji.*
 
@@ -2336,9 +2340,9 @@ The row about the Writer prevents the metaphor of writing from enclosing the Div
 
 #### Simple
 
-The final address returns to limited human capacity, self-offering, the Divine pleasure and the ever-enduring Formless One. After exploring the reach and limits of words, the pauri uses words to praise. It finishes in relationship and humility while leaving the vastness of creation open.
+The final address returns to limited human capacity, self-offering, the Divine pleasure and the ever-enduring Formless One. After exploring the reach and limits of words, the Pauri uses words to praise. It finishes in relationship and humility while leaving the vastness of creation open.
 
-ਅਖੀਰਲਾ ਸੰਬੋਧਨ ਫਿਰ ਮਨੁੱਖੀ ਸਮਰੱਥਾ ਦੀ ਹੱਦ, ਵਾਰਨੇ ਜਾਣ, ਰੱਬੀ ਭਾਣੇ ਅਤੇ ਸਦਾ ਸਲਾਮਤ ਨਿਰੰਕਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸ਼ਬਦਾਂ ਦੀ ਪਹੁੰਚ ਅਤੇ ਹੱਦ ਵਿਚਾਰਨ ਤੋਂ ਬਾਅਦ ਪਉੜੀ ਸ਼ਬਦਾਂ ਨਾਲ ਹੀ ਸਾਲਾਹ ਕਰਦੀ ਹੈ। ਅੰਤ ਸੰਬੰਧ ਅਤੇ ਨਿਮਰਤਾ ਵਿਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਰਚਨਾ ਦੀ ਵਿਸ਼ਾਲਤਾ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ।
+ਅਖੀਰਲਾ ਸੰਬੋਧਨ ਫਿਰ ਮਨੁੱਖੀ ਸਮਰੱਥਾ ਦੀ ਹੱਦ, ਵਾਰਨੇ ਜਾਣ, ਰੱਬੀ ਭਾਣੇ ਅਤੇ ਸਦਾ ਸਲਾਮਤ ਨਿਰੰਕਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸ਼ਬਦਾਂ ਦੀ ਪਹੁੰਚ ਅਤੇ ਹੱਦ ਵਿਚਾਰਨ ਤੋਂ ਬਾਅਦ ਪਉੜੀ ਸ਼ਬਦਾਂ ਨਾਲ ਹੀ ਸਾਲਾਹ ਕਰਦੀ ਹੈ। ਅੰਤ ਸੰਬੰਧ ਅਤੇ ਨਿਮਰਤਾ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਰਚਨਾ ਦੀ ਵਿਸ਼ਾਲਤਾ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ।
 
 *Source rows: 043J, 8F4V, BTSX, 15AZ. References: original, prior-japji.*
 
@@ -2346,15 +2350,15 @@ The final address returns to limited human capacity, self-offering, the Divine p
 
 These rows repeat the closing used in Pauris 16 and 17. Here their meaning is sharpened by the discussion of letters and Naam. The speaker has not fallen silent because language is worthless; speech has become an acknowledgement of dependence and wonder. The question about capacity, the incomplete self-offering, and the affirmation of the Formless One each resist the assumption that the account now possesses its subject.
 
-ਇਹ ਪੰਕਤੀਆਂ ਸੋਲ੍ਹਵੀਂ ਅਤੇ ਸਤਾਰ੍ਹਵੀਂ ਪਉੜੀ ਵਾਲਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਅੱਖਰਾਂ ਅਤੇ ਨਾਮ ਦੀ ਵਿਚਾਰ ਉਨ੍ਹਾਂ ਦਾ ਭਾਵ ਹੋਰ ਖੋਲ੍ਹਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਬੋਲੀ ਨੂੰ ਬੇਕਾਰ ਮੰਨ ਕੇ ਚੁੱਪ ਨਹੀਂ ਹੋਇਆ; ਬੋਲਣਾ ਆਸਰੇ ਅਤੇ ਵਿਸਮਾਦ ਨੂੰ ਮੰਨਣ ਦਾ ਢੰਗ ਬਣਿਆ ਹੈ। ਸਮਰੱਥਾ ਦਾ ਸਵਾਲ, ਪੂਰੇ ਸਦਕੇ ਜਾਣ ਤੋਂ ਅਸਮਰੱਥਤਾ ਅਤੇ ਨਿਰੰਕਾਰ ਦਾ ਸੰਬੋਧਨ—ਹਰ ਇਕ ਉਸ ਭਰਮ ਨੂੰ ਰੋਕਦਾ ਹੈ ਕਿ ਬਿਆਨ ਹੁਣ ਆਪਣੇ ਵਿਸ਼ੇ ਦਾ ਮਾਲਕ ਬਣ ਗਿਆ ਹੈ।
+ਇਹ ਪੰਕਤੀਆਂ ਸੋਲ੍ਹਵੀਂ ਅਤੇ ਸਤਾਰ੍ਹਵੀਂ ਪਉੜੀ ਵਾਲਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਅੱਖਰਾਂ ਅਤੇ ਨਾਮ ਦੀ ਵਿਚਾਰ ਉਨ੍ਹਾਂ ਦਾ ਭਾਵ ਹੋਰ ਖੋਲ੍ਹਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਬੋਲੀ ਨੂੰ ਬੇਕਾਰ ਮੰਨ ਕੇ ਚੁੱਪ ਨਹੀਂ ਹੋਇਆ; ਬੋਲਣਾ ਆਸਰੇ ਅਤੇ ਵਿਸਮਾਦ ਨੂੰ ਮੰਨਣ ਦਾ ਢੰਗ ਬਣਿਆ ਹੈ। ਸਮਰੱਥਾ ਦਾ ਸਵਾਲ, ਪੂਰੇ ਸਦਕੇ ਜਾਣ ਤੋਂ ਅਸਮਰੱਥਤਾ ਅਤੇ ਨਿਰੰਕਾਰ ਦਾ ਸੰਬੋਧਨ—ਹਰ ਇੱਕ ਉਸ ਭਰਮ ਨੂੰ ਰੋਕਦਾ ਹੈ ਕਿ ਬਿਆਨ ਹੁਣ ਆਪਣੇ ਵਿਸ਼ੇ ਦਾ ਮਾਲਕ ਬਣ ਗਿਆ ਹੈ।
 
 *Source rows: 043J, 8F4V, BTSX, 15AZ. References: original, darpan-4, prior-japji.*
 
 #### Deep Study
 
-Across Pauris 16–19, the repeated ending accompanies different subjects: cosmic support, devotional lives, destructive conduct, and the language used to describe them. Its recurrence gives the learner a stable posture amid those changes. Attention can be exact about a word or an action while remaining humble about the whole. That combination supports continued study: each explanation can be useful, accountable to its source and open to correction, without being mistaken for the final measure of the Guru's teaching.
+Across Pauris 16–19, the repeated ending accompanies different subjects: cosmic support, devotional lives, destructive conduct, and the language used to describe them. Its recurrence gives the learner a stable posture amid those changes. Attention can be exact about a word or an action while remaining humble about the whole. That combination supports continued study: each explanation can be useful, accountable to its source and open to correction, without being mistaken for the final measure of the Guru’s teaching.
 
-ਸੋਲ੍ਹਵੀਂ ਤੋਂ ਉੱਨੀਵੀਂ ਪਉੜੀ ਤੱਕ ਇਹ ਅੰਤ ਵੱਖ-ਵੱਖ ਵਿਸ਼ਿਆਂ ਨਾਲ ਆਉਂਦਾ ਹੈ: ਰਚਨਾ ਦਾ ਆਧਾਰ, ਭਗਤੀ ਵਾਲੇ ਜੀਵਨ, ਹਾਨੀਕਾਰਕ ਕਰਤੂਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਬਿਆਨ ਕਰਨ ਵਾਲੀ ਬੋਲੀ। ਮੁੜ ਆਉਣ ਨਾਲ ਬਦਲਦੇ ਵਿਸ਼ਿਆਂ ਵਿਚ ਸਿੱਖ ਲਈ ਇਕ ਟਿਕੀ ਦਿਸ਼ਾ ਬਣਦੀ ਹੈ। ਕਿਸੇ ਸ਼ਬਦ ਜਾਂ ਕਰਮ ਬਾਰੇ ਧਿਆਨ ਸਟੀਕ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਸਮੁੱਚੇ ਬਾਰੇ ਫਿਰ ਵੀ ਨਿਮਰ ਰਹਿ ਸਕਦਾ ਹੈ। ਇਹ ਜੋੜ ਅੱਗੇ ਦੀ ਪੜ੍ਹਾਈ ਨੂੰ ਸਹਾਰਦਾ ਹੈ: ਵਿਆਖਿਆ ਲਾਭਦਾਇਕ, ਆਪਣੇ ਸਰੋਤ ਅੱਗੇ ਜਵਾਬਦੇਹ ਅਤੇ ਸੋਧ ਲਈ ਖੁੱਲ੍ਹੀ ਹੋ ਸਕਦੀ ਹੈ, ਬਿਨਾਂ ਗੁਰੂ ਦੇ ਉਪਦੇਸ਼ ਦਾ ਅਖੀਰਲਾ ਮਾਪ ਬਣੇ।
+ਸੋਲ੍ਹਵੀਂ ਤੋਂ ਉੱਨੀਵੀਂ ਪਉੜੀ ਤੱਕ ਇਹ ਅੰਤ ਵੱਖ-ਵੱਖ ਵਿਸ਼ਿਆਂ ਨਾਲ ਆਉਂਦਾ ਹੈ: ਰਚਨਾ ਦਾ ਆਧਾਰ, ਭਗਤੀ ਵਾਲੇ ਜੀਵਨ, ਹਾਨੀਕਾਰਕ ਕਰਤੂਤਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਬਿਆਨ ਕਰਨ ਵਾਲੀ ਬੋਲੀ। ਮੁੜ ਆਉਣ ਨਾਲ ਬਦਲਦੇ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਪਾਠਕ ਲਈ ਇੱਕ ਟਿਕੀ ਦਿਸ਼ਾ ਬਣਦੀ ਹੈ। ਕਿਸੇ ਸ਼ਬਦ ਜਾਂ ਕਰਮ ਬਾਰੇ ਧਿਆਨ ਸਟੀਕ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਸਮੁੱਚੇ ਬਾਰੇ ਫਿਰ ਵੀ ਨਿਮਰ ਰਹਿ ਸਕਦਾ ਹੈ। ਇਹ ਜੋੜ ਅੱਗੇ ਦੀ ਪੜ੍ਹਾਈ ਨੂੰ ਸਹਾਰਦਾ ਹੈ: ਵਿਆਖਿਆ ਲਾਭਦਾਇਕ, ਆਪਣੇ ਸਰੋਤ ਅੱਗੇ ਜਵਾਬਦੇਹ ਅਤੇ ਸੋਧ ਲਈ ਖੁੱਲ੍ਹੀ ਹੋ ਸਕਦੀ ਹੈ, ਬਿਨਾਂ ਗੁਰੂ ਦੇ ਉਪਦੇਸ਼ ਦਾ ਅਖੀਰਲਾ ਮਾਪ ਬਣੇ।
 
 *Source rows: 043J, 8F4V, BTSX, 15AZ. References: original, darpan-4, prior-japji.*
 
