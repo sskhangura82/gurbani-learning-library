@@ -6,7 +6,7 @@ This contract supports the founder's request for the complete Sri Guru Granth Sa
 
 The original text is the pinned Shabad OS Database `5.0.0-next.0` snapshot already in the application. The source notice is `docs/SHABADOS_ORIGINAL_SOURCE_NOTICE_20261127.md`; the immutable manifest bindings are in `collections/source-reader/source-lock.mjs`.
 
-Claude's content lane writes original, source-grounded teaching. ChatGPT's engineering lane verifies the exact source links, coverage, intake behavior, and integration, and independently reviews the content as requested. Neither an automated structure check nor a model review constitutes qualified Punjabi or Sikh scholarship. Review status must name the review actually performed. Steve retains merge and release authority.
+For the authoring work requested on November 29, 2026, ChatGPT writes and adapts the original educational explanations; Claude is the subsequent independent review lane, as Steve explicitly requested. The previous KKH attempt retains its actual Claude authorship and ChatGPT amendment history. Engineering checks verify exact source links, coverage, intake behavior, and integration. Neither an automated structure check nor a model review constitutes qualified Punjabi or Sikh scholarship. Review status must name the review actually performed, and a writer cannot approve their own draft. Steve retains merge and release authority.
 
 Work by complete source group, then subdivide the teaching into meaningful passages within that group. Do not confuse a provider group with a universally established composition boundary or turn a page break into the end of a shabad. For longer narratives, preserve the distinction between the speaker, the narrator, literary form, and the interpretation being offered.
 
