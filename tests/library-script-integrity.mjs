@@ -51,7 +51,7 @@ const tags=html=>[...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)].ma
 const attr=(tag,name)=>tag.match(new RegExp('\\b'+name+'="([^"]*)"'))?.[1];
 function walk(node,visit){if(!node||typeof node!=='object')return;visit(node);for(const value of Object.values(node))if(Array.isArray(value))value.forEach(x=>walk(x,visit));else if(value&&typeof value==='object')walk(value,visit);}
 
-test('The 28 prior application pages and 351 added room pages carry exactly 416 script pins',async()=>{
+test('The 28 prior application pages and 383 added room pages carry exactly 448 script pins',async()=>{
  assert.deepEqual(APP_SCRIPT_POLICY.map(p=>p.page).sort(),Object.keys(expected).sort());
  let total=0,baselineUnpinned=0;
  for(const [page,ordered] of Object.entries(expected)){
@@ -71,7 +71,7 @@ test('The 28 prior application pages and 351 added room pages carry exactly 416 
    total++;
   }
  }
- assert.equal(total,416);
+ assert.equal(total,448);
  assert.equal(baselineUnpinned,15,'negative baseline confirms this extends the existing 36 reader pins');
 });
 

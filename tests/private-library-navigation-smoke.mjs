@@ -43,7 +43,7 @@ try{
   await check('Explore exposes Psychology and password-protected reading',async()=>{await go('index.html?view=explore','html[data-library-state="ready"]');assert.equal(await page.locator('[data-explore-id="psychology"]').getAttribute('href'),'psychology/index.html');assert.equal(await page.locator('[data-explore-id="private-reading"]').getAttribute('href'),'private-library/index.html');await overflow();await page.screenshot({path:path.join(out,'explore-320.png'),fullPage:true});});
   await check('Psychology opens directly without a password and preserves the earlier study route',async()=>{
     await page.locator('[data-explore-id="psychology"]').click();
-    assert.equal(await page.locator('h1').innerText(),'The Psychology Room');
+    assert.equal(await page.locator('h1').innerText(),'ਮਨ · The Mind');
     assert.equal(await page.locator('input[type="password"]').count(),0);
     await overflow();await page.screenshot({path:path.join(out,'psychology-320.png'),fullPage:true});
     await page.locator('a[href="intellectual-humility.html"]').click();
