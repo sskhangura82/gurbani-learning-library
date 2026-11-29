@@ -2,7 +2,7 @@
 
 **This continuation contains 66 completed source-bound draft groups covering 1,512 original rows, with Simple, Detailed and Deep Study explanations in English and Punjabi. Across the two authoring waves, 169 new drafts cover 3,418 original rows. Both complete Granths still require substantial authoring and qualified review.**
 
-The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T22:01:39.632Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
+The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T22:40:14.781Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
 
 ## Current writing
 
@@ -10,16 +10,18 @@ This wave contains 439 teaching sections, 1,567 paired English/Punjabi explanati
 
 | Manuscript | Groups | Original rows | Bilingual paragraphs | Actual Claude reports | Model review status |
 | --- | ---: | ---: | ---: | --- | --- |
-| [Siree Raag, groups 29–40](review/sggs-sireeraag-29-40.md) | 12 | 210 | 189 | [Report 1](review/claude-sireeraag-29-40-findings.md); [Report 2](review/claude-sireeraag-29-40-focused-findings.md); [Report 3](review/claude-sireeraag-29-40-precision-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 41–52](review/sggs-sireeraag-41-52.md) | 12 | 180 | 180 | [Report 1](review/claude-sireeraag-41-52-findings.md); [Report 2](review/claude-sireeraag-41-52-focused-findings.md); [Report 3](review/claude-sireeraag-41-52-precision-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 53–56](review/sggs-sireeraag-53-56.md) | 4 | 80 | 63 | [Report 1](review/claude-sireeraag-53-56-findings.md); [Report 2](review/claude-sireeraag-53-56-focused-findings.md); [Report 3](review/claude-sireeraag-53-56-precision-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 57–60](review/sggs-sireeraag-57-60.md) | 4 | 72 | 60 | [Report 1](review/claude-sireeraag-57-60-findings.md); [Report 2](review/claude-sireeraag-57-60-focused-findings.md); [Report 3](review/claude-sireeraag-57-60-precision-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 61–64](review/sggs-sireeraag-61-64.md) | 4 | 72 | 57 | [Report 1](review/claude-sireeraag-61-64-findings.md); [Report 2](review/claude-sireeraag-61-64-focused-findings.md); [Report 3](review/claude-sireeraag-61-64-precision-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 65–76](review/sggs-sireeraag-65-76.md) | 12 | 184 | 180 | [Report 1](review/claude-sireeraag-65-76-findings.md); [Report 2](review/claude-sireeraag-65-76-focused-findings.md) | See exact report and amendment scope |
-| [Siree Raag, groups 77–88](review/sggs-sireeraag-77-88.md) | 12 | 188 | 180 | [Report 1](review/claude-sireeraag-77-88-findings.md) | See exact report and amendment scope |
-| [Akal Ustat, Chhands 31–90](review/dasam-akal-ustat-continuation.md) | 3 | 243 | 369 | [Report 1](review/claude-akal-ustat-31-90-findings.md); [Report 2](review/claude-akal-ustat-31-90-focused-findings.md) | See exact report and amendment scope |
-| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | Pending | See exact report and amendment scope |
+| [Siree Raag, groups 29–40](review/sggs-sireeraag-29-40.md) | 12 | 210 | 189 | [Report 1](review/claude-sireeraag-29-40-findings.md); [Report 2](review/claude-sireeraag-29-40-focused-findings.md); [Report 3](review/claude-sireeraag-29-40-precision-findings.md) | Precision recheck found no new material error; qualified questions remain. |
+| [Siree Raag, groups 41–52](review/sggs-sireeraag-41-52.md) | 12 | 180 | 180 | [Report 1](review/claude-sireeraag-41-52-findings.md); [Report 2](review/claude-sireeraag-41-52-focused-findings.md); [Report 3](review/claude-sireeraag-41-52-precision-findings.md) | Precision recheck found no new material error; qualified questions remain. |
+| [Siree Raag, groups 53–56](review/sggs-sireeraag-53-56.md) | 4 | 80 | 63 | [Report 1](review/claude-sireeraag-53-56-findings.md); [Report 2](review/claude-sireeraag-53-56-focused-findings.md); [Report 3](review/claude-sireeraag-53-56-precision-findings.md) | Precision recheck found no new substantive error in the corrections; qualified questions remain. |
+| [Siree Raag, groups 57–60](review/sggs-sireeraag-57-60.md) | 4 | 72 | 60 | [Report 1](review/claude-sireeraag-57-60-findings.md); [Report 2](review/claude-sireeraag-57-60-focused-findings.md); [Report 3](review/claude-sireeraag-57-60-precision-findings.md) | Precision recheck discharged the seven correction items and found no new material regression. |
+| [Siree Raag, groups 61–64](review/sggs-sireeraag-61-64.md) | 4 | 72 | 57 | [Report 1](review/claude-sireeraag-61-64-findings.md); [Report 2](review/claude-sireeraag-61-64-focused-findings.md); [Report 3](review/claude-sireeraag-61-64-precision-findings.md) | Precision recheck found all seven correction items resolved and no new material error. |
+| [Siree Raag, groups 65–76](review/sggs-sireeraag-65-76.md) | 12 | 184 | 180 | [Report 1](review/claude-sireeraag-65-76-findings.md); [Report 2](review/claude-sireeraag-65-76-focused-findings.md) | Focused recheck verified the nine dispositions and found no remaining material finding. |
+| [Siree Raag, groups 77–88](review/sggs-sireeraag-77-88.md) | 12 | 188 | 180 | [Report 1](review/claude-sireeraag-77-88-findings.md); [Report 2](review/claude-sireeraag-77-88-focused-findings.md) | Author R2 corrects the four bounded items and related attribution precision; independent precision recheck pending. |
+| [Akal Ustat, Chhands 31–90](review/dasam-akal-ustat-continuation.md) | 3 | 243 | 369 | [Report 1](review/claude-akal-ustat-31-90-findings.md); [Report 2](review/claude-akal-ustat-31-90-focused-findings.md); [Report 3](review/claude-akal-ustat-31-90-precision-findings.md) | Precision recheck found no remaining material error in the eleven changed fields; scan uncertainty remains held. |
+| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | [Report 1](review/claude-akal-ustat-91-160-findings.md) | First review raised seven material findings and additional source variants and alternatives; author source checks and correction are underway. |
 | **Current wave total** | **66** | **1512** | **1567** | | |
+
+Unfinished work is excluded: sireeraag-89-100 (KV5, FG3, GP9, 0T7, WJD, AJW, 741, MPH, FYG, 26Z, LN4, 6CH); akal-ustat-161-210 (08E, 07J, FUG, 6FF, 4QB, KMZ, LQ3, 6RM, V9L, Y74, ALS, 5BH). Templates and research checkpoints do not count as completed teaching.
 
 The manifest links every initial research receipt and subsequent review, amendment and correction pack. Historical receipts describe the initial version; later source corrections explicitly supersede affected claims without rewriting the historical record.
 
@@ -46,7 +48,7 @@ Opening Jap, So Dar, So Purakh and Sohila have complete draft coverage in their 
 
 ## Claude review and source corrections
 
-The current wave has 20 successful saved Claude CLI reports, including first-pass coverage for 63 groups in 8 cohorts; 7 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The exact report and response chains govern review status; focused rechecks may still be running at this snapshot.
+The current wave has 23 successful saved Claude CLI reports, including first-pass coverage for 66 groups in 9 cohorts; 8 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The [review status register](review/review-status.json) links the current manuscript hashes to their report and response chains.
 
 Source checks distinguish the pinned Gurbani, a named commentator’s reading, and the author’s explanation. Corrections in this wave include Divine/Guru agency, condition and consequence, grammatical subjects, Punjabi phrasing, and differences between printed verses and a commentary’s running explanation. Akal Ustat checks also compare the actual Harbans Singh and Sardara Singh pages; a disputed reading is checked against the source image rather than decided by model confidence.
 

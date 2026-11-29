@@ -165,9 +165,10 @@ const latestSecondEvidence = {
   'sireeraag-41-52': 'research/sggs-sireeraag-41-52-revision-2.json',
   'sireeraag-53-56': 'review/claude-sireeraag-53-56-author-response-2.json',
   'sireeraag-57-60': 'review/claude-sireeraag-57-60-r2-author-response.json',
-  'sireeraag-61-64': 'review/claude-sireeraag-61-64-author-response.json',
+  'sireeraag-61-64': 'review/claude-sireeraag-61-64-r2-author-response.json',
   'sireeraag-65-76': 'research/sggs-sireeraag-65-76-revision-1.json',
-  'akal-ustat-31-90': 'review/claude-akal-ustat-31-90-author-response.json'
+  'sireeraag-77-88': 'review/claude-sireeraag-77-88-author-response.json',
+  'akal-ustat-31-90': 'review/claude-akal-ustat-31-90-post-review-spacing.json'
 };
 const canonical = [], excluded = [], cohortResults = [], historicalManuscriptDifferences = [];
 const canonicalFilesAtStart = [...scanDrafts(W1), ...scanDrafts(W2)];
@@ -179,7 +180,8 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
     const manuscriptPath = `${wave}/${config.manuscript}`;
     const initialReceiptPath = wave === W2 ? `${wave}/${config.initialReceipt}` : `${W1}/manifest.json`;
     const hasManuscript = exists(manuscriptPath), hasReceipt = exists(initialReceiptPath);
-    const evidencePath = wave === W2 && latestSecondEvidence[config.key] ? `${wave}/${latestSecondEvidence[config.key]}` : initialReceiptPath;
+    const currentRevision = config.currentRevisionEvidence ?? latestSecondEvidence[config.key];
+    const evidencePath = wave === W2 && currentRevision ? `${wave}/${currentRevision}` : initialReceiptPath;
     const completeEvidence = hasManuscript && hasReceipt && exists(evidencePath);
     let manuscript = null, manuscriptSha = null, expectedManuscriptSha = null, currentEvidence = null;
     if (completeEvidence) {
@@ -187,14 +189,14 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
       currentEvidence = wave === W1 ? firstManifest : json(evidencePath);
       if (wave === W1) expectedManuscriptSha = config.manuscriptSha256;
       else {
-        const m = currentEvidence.manuscript;
+        const m = currentEvidence.manuscript ?? currentEvidence.artifacts?.manuscript;
         expectedManuscriptSha = m?.afterSha256 ?? m?.sha256 ?? m?.current?.sha256;
         const initial = evidencePath === initialReceiptPath ? currentEvidence : json(initialReceiptPath);
-        const initialSha = initial.manuscript?.sha256 ?? initial.artifacts?.find(a => String(a.path).endsWith(config.manuscript))?.sha256;
+        const initialSha = initial.manuscript?.sha256 ?? initial.artifacts?.manuscript?.sha256 ?? (Array.isArray(initial.artifacts) ? initial.artifacts.find(a => String(a.path).endsWith(config.manuscript))?.sha256 : undefined);
         if (initialSha && initialSha !== manuscriptSha) historicalManuscriptDifferences.push({cohort: config.key,
           initialReceipt: initialReceiptPath, initialSha256: initialSha, currentSha256: manuscriptSha,
           supersedingEvidence: evidencePath, explanation: 'Historical input receipt is preserved; latest revision evidence is the current comparison.'});
-        const records = currentEvidence.files ?? currentEvidence.drafts ?? currentEvidence.canonicalOutputs ?? currentEvidence.units ?? [];
+        const records = currentEvidence.files ?? currentEvidence.drafts ?? currentEvidence.canonicalOutputs ?? currentEvidence.units ?? currentEvidence.groups ?? [];
         for (const item of records) {
           const id = item.id ?? item.groupId ?? item.unitId;
           const file = item.path ?? item.file ?? item.current?.path;
@@ -230,9 +232,34 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
         latestExpectedHashes.get(`${wave}/${config.collection}/${id}`);
       check(!!expected && expected.sha256 === sha(bytes), 'CURRENT_DRAFT_EVIDENCE_HASH_MISMATCH',
         {key, path: draftPath, evidencePath, expected: expected?.sha256, actual: sha(bytes)});
+      const groupHeading = `## ${id} — `;
+      const groupStart = manuscript.indexOf(groupHeading);
+      const nextGroup = groupStart < 0 ? -1 : manuscript.indexOf('\n## ', groupStart + groupHeading.length);
+      const groupBody = groupStart < 0 ? manuscript : manuscript.slice(groupStart, nextGroup < 0 ? undefined : nextGroup);
       const stringChecks = stringsFor(draft);
-      for (const item of stringChecks) if (!manuscript.includes(item.text)) missingStrings.push({key, pointer: item.pointer});
-      for (const row of original.lines) if (!manuscript.includes(row.text)) missingOriginalRows.push({key, rowId: row.id});
+      for (const item of stringChecks) if (!groupBody.includes(item.text)) missingStrings.push({key, pointer: item.pointer});
+      for (const row of original.lines) if (!groupBody.includes(row.text)) missingOriginalRows.push({key, rowId: row.id});
+      let canonicalHashHeaderChecked = false, sourceMetadataRecordsChecked = 0;
+      if (wave === W2) {
+        if (groupBody.includes('Canonical draft SHA-256:')) {
+          canonicalHashHeaderChecked = true;
+          check(groupBody.includes('Canonical draft SHA-256: `'+sha(JSON.stringify(draft))+'`'),
+            'MANUSCRIPT_CANONICAL_HASH_HEADER_MISMATCH', {key, manuscriptPath, serialization: 'JSON.stringify(parsed draft)'});
+        } else if (groupBody.includes('Canonical SHA-256:')) {
+          canonicalHashHeaderChecked = true;
+          check(groupBody.includes('Canonical SHA-256: '+sha(bytes)),
+            'MANUSCRIPT_CANONICAL_HASH_HEADER_MISMATCH', {key, manuscriptPath, serialization: 'raw canonical file bytes'});
+        }
+        const fullSourceMetadata = groupBody.includes('  Locator: ') ||
+          groupBody.includes('### Sources and review state') || groupBody.includes('### Sources and inspection declarations');
+        if (fullSourceMetadata) for (const source of draft.sources) {
+          sourceMetadataRecordsChecked++;
+          for (const field of ['label', 'url', 'locator', 'inspection', 'inspectedAt']) {
+            if (source[field] !== null) check(groupBody.includes(source[field]),
+              'MANUSCRIPT_SOURCE_METADATA_MISMATCH', {key, sourceId: source.id, field, manuscriptPath});
+          }
+        }
+      }
       const record = {key, wave: wave === W1 ? 'wave-20261129' : 'wave-20261129-02', cohort: config.key,
         path: draftPath, sha256: sha(bytes), bytes: bytes.length, identity: draft.identity,
         provider: {sectionId: original.sectionId, sectionOrder: original.sectionOrder, authorId: original.authorId,
@@ -241,7 +268,9 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
         exactOriginalSha256: draft.identity.unitSha256,
         sectionsAndEveryDepthCoverAllOriginalRows: true, substantiveLanguageStructure: ['en', 'pa'],
         validationStatus: validation.status, publicationAllowed: draft.publicationAllowed, review: draft.review,
-        batchId: batchMembership.get(key) ?? null};
+        batchId: batchMembership.get(key) ?? null,
+        displayedMetadata: {canonicalHashHeaderChecked, sourceMetadataRecordsChecked,
+          scope: 'Full displayed source records only; condensed source summaries are not asserted to reproduce all canonical metadata.'}};
       canonical.push(record); members.push(record);
     }
     check(missingStrings.length === 0, 'MANUSCRIPT_TEACHING_NOTE_REFLECTION_PARITY_MISMATCH',
@@ -423,8 +452,8 @@ const generatedProgressComparison = {manifest: inputs.get(progressPath), readme:
   localReadmeLinks, externalReadmeLinks, externalLinksNotOpened: true,
   progressEvidenceReferences, modelReportCounts, modelResultRecords: resultRecords,
   definitionNotes: [
-    '169 located groups combines 167 strict intake drafts (both waves plus held KKH) with two separately native-validated preexisting runtime lessons.',
-    'The 63 groups in the current wave have saved successful first-pass process results, not universal correctness or approval. Some later edits are still under focused review.',
+    `${groupOwner.size} located groups combines ${strictDrafts.length} strict intake drafts (both waves plus held KKH) with ${legacyRuntime.length} separately native-validated preexisting runtime lessons.`,
+    `The ${modelReportCounts.currentWaveFirstPassGroups} current-wave groups with saved first-pass process results have model review evidence, not universal correctness or approval. Later amendments must retain their own review scope.`,
     '682 writing batches exclude exactly DMP and LLL, which were already admitted. Batch completion measures located draft coverage, not editorial closure.'
   ]};
 
@@ -460,11 +489,11 @@ check(same(resultFilesAtStart, resultFilesAtEnd), 'MODEL_RESULT_FILE_SET_CHANGED
 const endedAt = new Date().toISOString(), headAtEnd = gitText('rev-parse', 'HEAD');
 const report = {schema: 'glp.independent-draft-coverage-audit.v1', startedAt, endedAt, headAtStart, headAtEnd,
   status: findings.length ? 'FINDINGS_RECORDED' : 'STRUCTURAL_COVERAGE_VERIFIED',
-  author: 'ChatGPT', role: 'Separate read-only recount; author of 41–52 and 65–76, not independent editorial approval',
+  author: 'ChatGPT', role: 'Separate structural recount by ChatGPT; this is not independent editorial approval or qualified source review',
   scope: {waves: [W1, W2], preexisting: ['sggs/DMP', 'sggs/LLL', 'dasam/KKH'],
     source: 'Every pinned manifest and all 155 original chunks were cryptographically verified.',
     canonicalDefinition: 'Completed cohort manuscript + receipt/current revision evidence, and a fresh strict intake pass. Historical before/after/review copies are not canonical drafts.',
-    manuscriptCheck: 'Current manuscript bytes compared with latest listed author revision evidence (first wave: frozen manifest); every canonical EN/PA teaching, word-note and reflection string plus every original row text checked for literal presence.',
+    manuscriptCheck: 'Current manuscript bytes compared with latest listed author revision evidence (first wave: frozen manifest); every canonical EN/PA teaching, note and reflection string plus original row checked within its group where group headings are present. Displayed current-wave canonical hash headers and full source metadata records are also checked; condensed source summaries are not claimed as full metadata parity.',
     mutation: 'No source, canonical draft, receipt, manuscript, manifest, README, catalog or runtime file was written. Only this audit script and new timestamped audit reports are authored.'},
   aggregate, corpus, byCollection, bySection, cohortResults,
   generatedProgressComparison,
@@ -510,7 +539,7 @@ const markdown = [
   `The pinned corpus contains **${corpusGroups} groups / ${corpusRows} original rows**. Located completed material covers **${groupOwner.size} distinct groups / ${rowOwner.size} distinct rows**, leaving **${aggregate.remainingGroupsWithoutLocatedCompletedDraft} groups / ${aggregate.remainingOriginalRowsWithoutLocatedCompletedDraft} rows** without a located completed draft.`, '',
   `There are **${admitted.length} previously admitted runtime lessons, zero newly admitted lessons, and zero qualified approvals**. The writing inventory contains ${batchMembership.size} groups in ${batchInventory.batches.length} batches because DMP and LLL were already admitted.`, '',
   '## Completion and exclusions', '',
-  'Siree Raag 77–88 is included because its complete manuscript, receipt, canonical hashes, original-row coverage, bilingual three-depth structure and manuscript parity now pass. Its completion does not imply editorial approval.', '',
+  'Only cohorts with complete manuscripts and source receipts or current revision evidence are counted. Their source identities, complete original rows, bilingual three-depth structure, current evidence hashes and manuscript parity are checked separately from semantic review.', '',
   ...excluded.map(item => `- **${item.key ?? item.path}** excluded: ${item.reason}; validator: ${item.validationError ?? item.validationStatus ?? 'not run'}; missing completion artifacts: ${(item.missingCompletionArtifacts ?? []).join(', ') || 'none'}.`), '',
   '## Integrity findings', '',
   `- Group or original-row overlaps across waves and the three old groups: **${overlaps.length}**.`,
@@ -521,7 +550,7 @@ const markdown = [
   `- Protected source, runtime, inventory and catalog baseline comparisons: **${protectedEvidence.every(item => item.matchesBaseline) ? 'all match' : 'see JSON findings'}**.`,
   `- Inputs changed while auditing: **${changedWhileAuditing.length}**.`, '',
   '## Generated progress report comparison', '',
-  `The root-owned manifest and README agree with this independent recount. ${localReadmeLinks.length} local README links resolve; ${progressEvidenceReferences.length} manifest file references were checked. External URLs were not opened.`, '',
+  `${generatedProgressComparison.independentCountsAgree ? 'The generated progress counts agree with this separate recount.' : 'The generated progress counts differ; see findings.'} ${localReadmeLinks.length} local README links and ${progressEvidenceReferences.length} manifest file references were checked. External URLs were not opened.`, '',
   `Saved Claude process records independently total ${modelReportCounts.priorWaveSuccessfulReports} successful plus ${modelReportCounts.priorWaveFailedReportsPreserved} failed in the frozen first wave, and ${modelReportCounts.currentWaveSuccessfulReports} successful plus ${modelReportCounts.currentWaveFailedReportsPreserved} failed in the second wave. The second wave has first-pass records for ${modelReportCounts.currentWaveFirstPassGroups} groups in ${modelReportCounts.currentWaveFirstPassCohorts} cohorts, with follow-up records in ${modelReportCounts.currentWaveCohortsWithFollowups} cohorts. These process counts do not grant approval.`, '',
   ...(findings.length ? ['### Recorded findings', '', ...findings.map(finding => `- \`${finding.code}\`: ${JSON.stringify(finding)}`), ''] : []),
   '## Scope limits', '', ...report.limits.map(limit => '- ' + limit), '',
