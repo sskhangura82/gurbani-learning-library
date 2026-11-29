@@ -15,6 +15,9 @@ additions.push('./js/breathing-practices.js',
  './practice-data/breathing/even.json','./practice-data/breathing/longer-exhale.json',
  './practice-data/breathing/box.json','./practice-data/breathing/cyclic-sigh.json','./practice-data/breathing/interface.json',
  './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json');
+// Completed breathing room: humming, pace chooser, belly-breathing lesson and alternate-nostril records.
+additions.push('./practice-data/breathing/humming.json','./practice-data/breathing/find-your-pace.json',
+ './practice-data/breathing/belly-breathing.json','./practice-data/breathing/alternate-nostril.json');
 additions.push('./salok-mahalla9/','./salok-mahalla9/index.html','./salok-mahalla9/data/library.json','./salok-mahalla9/data/salok-mahalla9.json','./salok-mahalla9/learning/course.complete.json');
 additions.push('./salok-kabir/','./salok-kabir/index.html','./salok-kabir/data/library.json','./salok-kabir/data/salok-kabir.json','./salok-kabir/learning/course.complete.json');
 additions.push('./salok-farid/','./salok-farid/index.html','./salok-farid/data/library.json','./salok-farid/data/salok-farid.json','./salok-farid/learning/course.draft.json');
@@ -51,5 +54,5 @@ for(const name of inventory){
  const filename=path.join(root,name.endsWith('/')?name+'index.html':name);
  expected[name]=crypto.createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
 }
-const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="0.35-device-preview-20261128-1";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
+const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="0.36-breathing-completion-20261128-1";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

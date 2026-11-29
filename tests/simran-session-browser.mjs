@@ -95,6 +95,31 @@ try{
    }
   }
  });
+ await checks('The optional word companion is off by default and turns only when tapped, with no timer, count or sound',async()=>{
+  await page.setViewportSize({width:390,height:844});
+  assert.equal(await page.locator('#companion-off').isChecked(),true);assert.equal(await page.locator('#companion-note').isVisible(),false);
+  await page.locator('#sit-start').click();assert.equal(await page.locator('#companion').isVisible(),false);await page.locator('#sit-stop').click();
+  await page.locator('#companion-in-out').check();
+  const note=await page.locator('#companion-note').textContent();
+  assert.match(note,/given by the Panj Pyare at Amrit Sanchar/);assert.match(note,/other way round/);assert.match(note,/without linking it to the breath/);
+  await page.locator('#sit-start').click();await noClock();
+  const word=()=>page.locator('#companion-word').textContent();
+  assert.equal(await word(),'ਵਾਹਿ');assert.equal(await page.locator('#companion-word').getAttribute('lang'),'pa');
+  assert.match(await page.locator('#companion-hint').textContent(),/^With the in-breath\./);
+  await page.locator('#companion-word').click();assert.equal(await word(),'ਗੁਰੂ');
+  assert.match(await page.locator('#companion-hint').textContent(),/^With the out-breath\./);
+  await page.clock.fastForward(30_000);assert.equal(await word(),'ਗੁਰੂ','The word never advances by itself.');
+  await page.locator('#companion-word').evaluate(element=>element.blur());await page.keyboard.press('Space');assert.equal(await word(),'ਵਾਹਿ');
+  assert.equal(await page.locator('audio,video').count(),0);await noClock();
+  await page.screenshot({path:path.join(evidence,'companion-390.png'),fullPage:false});
+  await page.locator('#sit-start').click();assert.equal(await page.locator('#companion').isVisible(),false,'Pausing hides the word.');
+  await page.locator('#sit-start').click();assert.equal(await word(),'ਵਾਹਿ','Resuming begins again with the first word.');
+  await page.locator('#sit-stop').click();assert.equal(await page.locator('#companion').isVisible(),false);
+  await page.locator('#companion-out-in').check();await page.locator('#sit-start').click();
+  assert.equal(await word(),'ਵਾਹਿ');assert.match(await page.locator('#companion-hint').textContent(),/^With the out-breath\./);
+  await page.locator('#sit-stop').click();await page.locator('#companion-off').check();
+  assert.equal(await page.locator('#companion-note').isVisible(),false);
+ });
  await checks('No session record, metrics or unrelated-learning change',async()=>{
   assert.deepEqual(await page.evaluate(()=>({local:{...localStorage},session:{...sessionStorage}})),storageBefore);
   assert.deepEqual(report.errors,[]);

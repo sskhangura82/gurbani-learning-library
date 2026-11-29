@@ -37,7 +37,7 @@ jobs:
           node tests/salok-mahalla9-content.mjs
           node tests/salok-kabir-content.mjs
           node tests/salok-kabir-bindings.mjs
-          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/meditation-review-r3-preservation.mjs tests/gurmat-breath.mjs tests/gurbani-learning-inputs.mjs
+          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/meditation-review-r3-preservation.mjs tests/gurmat-breath.mjs tests/gurbani-learning-inputs.mjs tests/integration-preservation.mjs
           node tests/service-worker.mjs
       - name: Verify reproducible shared-script pins and complete offline shell
         run: |
@@ -91,6 +91,7 @@ jobs:
             evidence/meditation-breathing-room/
             evidence/meditation-review-r2/
             evidence/meditation-review-r3/
+            evidence/breathing-room-completion/
             evidence/library-script-integrity/offline/
             evidence/learning-practice/
           if-no-files-found: warn

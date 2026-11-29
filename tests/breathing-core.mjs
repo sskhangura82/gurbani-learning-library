@@ -16,8 +16,13 @@ const timings={
  even:{standard:[['in',5000],['out',5000]],shorter:[['in',4000],['out',4000]]},
  'longer-exhale':{standard:[['in',4000],['out',6000]],shorter:[['in',3000],['out',4000]]},
  box:{standard:[['in',4000],['hold-in',4000],['out',4000],['hold-out',4000]],shorter:[['in',3000],['hold-in',3000],['out',3000],['hold-out',3000]]},
- 'cyclic-sigh':{standard:[['in',4000],['top-up',1000],['out',8000]],shorter:[['in',3000],['top-up',1000],['out',6000]]}
+ 'cyclic-sigh':{standard:[['in',4000],['top-up',1000],['out',8000]],shorter:[['in',3000],['top-up',1000],['out',6000]]},
+ humming:{standard:[['in',4000],['out',6000]],shorter:[['in',3000],['out',5000]]},
+ 'alternate-nostril':{standard:[['in',4000],['out',4000],['in',4000],['out',4000]],shorter:[['in',3000],['out',3000],['in',3000],['out',3000]]},
+ 'find-your-pace':Object.fromEntries([['bpm-7',4286],['bpm-6-5',4615],['bpm-6',5000],['bpm-5-5',5455],['bpm-5',6000],['bpm-4-5',6667]].map(([pace,half])=>[pace,[['in',half],['out',half]]]))
 };
+const studiedIds=new Set(['even','longer-exhale','box']);
+const allPatterns=()=>core.ids.flatMap(id=>core.pacesFor(id).map(pace=>core.getPattern(id,pace)));
 
 test('The existing no-hold default and content boundary remain available',()=>{
  assert.equal(core.spec,core.getPattern());
@@ -43,7 +48,7 @@ for(const [id,variants] of Object.entries(timings)){
    const pattern=core.getPattern(id,pace);
    assert.equal(pattern.id,id);
    assert.equal(pattern.pace,pace);
-   assert.equal(pattern.adapted,pace==='shorter'||id==='cyclic-sigh');
+   assert.equal(pattern.adapted,pace==='shorter'||!studiedIds.has(id));
    assert.equal(pattern.hasHolds,id==='box');
    assert.deepEqual(pattern.phases.map(({kind,durationMs})=>[kind,durationMs]),expected);
    assert.equal(pattern.cycleMs,expected.reduce((total,[,duration])=>total+duration,0));
@@ -57,7 +62,7 @@ for(const [id,variants] of Object.entries(timings)){
      assert.equal(atStart.phaseIndex,index);
      assert.equal(atStart.phaseProgress,0);
      assert.equal(atStart.remainingMs,duration);
-     assert.equal(atStart.remainingSeconds,duration/1000);
+     assert.equal(atStart.remainingSeconds,Math.ceil(duration/1000));
      const beforeEnd=core.frame(start+duration-1,pattern);
      assert.equal(beforeEnd.phase,kind);
      assert.equal(beforeEnd.remainingMs,1);
@@ -104,7 +109,7 @@ for(const [id,variants] of Object.entries(timings)){
 }
 
 test('Box position follows four sides and joins every corner continuously',()=>{
- for(const pace of core.paces){
+ for(const pace of core.pacesFor('box')){
   const pattern=core.getPattern('box',pace),duration=pattern.phases[0].durationMs;
   for(const [multiplier,x,y] of [[0,0,0],[.5,.5,0],[1,1,0],[1.5,1,.5],[2,1,1],[2.5,.5,1],[3,0,1],[3.5,0,.5],[4,0,0]]){
    const value=core.frame(duration*multiplier,pattern);
@@ -127,7 +132,7 @@ test('No unsupported timing pattern or invalid selection can enter the engine',(
 });
 
 test('Bad elapsed values return the initial frame; the engine never stores progress',()=>{
- for(const pattern of core.ids.flatMap(id=>core.paces.map(pace=>core.getPattern(id,pace)))){
+ for(const pattern of allPatterns()){
   const initial=core.frame(0,pattern);
   for(const elapsed of [-1,-Infinity,Infinity,NaN,undefined,null,'5000',{},1n])assert.deepEqual(core.frame(elapsed,pattern),initial);
   const earlier=core.frame(1234,pattern);
@@ -138,9 +143,9 @@ test('Bad elapsed values return the initial frame; the engine never stores progr
 });
 
 test('Exported configuration, phases and frames cannot be mutated',()=>{
- assert.ok(Object.isFrozen(core)&&Object.isFrozen(core.ids)&&Object.isFrozen(core.paces));
+ assert.ok(Object.isFrozen(core)&&Object.isFrozen(core.ids)&&core.ids.every(id=>Object.isFrozen(core.pacesFor(id))));
  for(const id of core.ids){
-  for(const pace of core.paces){
+  for(const pace of core.pacesFor(id)){
    const pattern=core.getPattern(id,pace);
    assert.ok(Object.isFrozen(pattern)&&Object.isFrozen(pattern.phases)&&pattern.phases.every(Object.isFrozen));
    assert.throws(()=>{pattern.phases[0].durationMs=999999;},TypeError);
@@ -156,9 +161,9 @@ test('Exported configuration, phases and frames cannot be mutated',()=>{
 test('The generated static catalogue exactly reproduces all source records and their hashes',async()=>{
  const catalogue=await readCatalogue();
  assert.equal(await fs.readFile(OUTPUT_FILE,'utf8'),renderCatalogue(catalogue));
- assert.deepEqual(catalogue.practices.map(practice=>practice.id),['even','longer-exhale','box','cyclic-sigh']);
+ assert.deepEqual(catalogue.practices.map(practice=>practice.id),['even','longer-exhale','humming','find-your-pace','cyclic-sigh','belly-breathing','box','alternate-nostril']);
  assert.deepEqual(catalogue.languages,['en','pa']);
- assert.equal(catalogue.schema,'glp.breathing-catalogue.v1');
+ assert.equal(catalogue.schema,'glp.breathing-catalogue.v2');
  for(const [filename,digest] of Object.entries(compiled.sourceSha256)){
   assert.equal(createHash('sha256').update(await fs.readFile(path.join(DATA_DIRECTORY,filename))).digest('hex'),digest);
  }
@@ -209,7 +214,7 @@ test('Paced data rejects arbitrary retention, missing phases and unsupported res
 });
 
 test('The interface contract requires both languages and every controller message',()=>{
- const original={schema:'glp.breathing-interface.v1',languages:[...compiled.languages],messages:structuredClone(compiled.ui)};
+ const original={schema:'glp.breathing-interface.v2',languages:[...compiled.languages],messages:structuredClone(compiled.ui)};
  assert.equal(validateInterface(original),original);
  for(const mutate of [
   item=>{delete item.messages.stop;},item=>{item.messages.stop.pa='Stop';},
@@ -225,9 +230,9 @@ test('The source reader rejects duplicate order values, mismatched filenames and
   for(const filename of files)await fs.copyFile(path.join(DATA_DIRECTORY,filename),path.join(directory,filename));
   const even=JSON.parse(await fs.readFile(path.join(directory,'even.json'),'utf8'));
   const box=JSON.parse(await fs.readFile(path.join(directory,'box.json'),'utf8'));
-  const additional=structuredClone(even);additional.id='test-copy';additional.order=50;
+  const additional=structuredClone(even);additional.id='test-copy';additional.order=90;
   await fs.writeFile(path.join(directory,'test-copy.json'),JSON.stringify(additional));
-  const expanded=await readCatalogue({directory});assert.equal(expanded.practices.length,5);assert.equal(expanded.practices.at(-1).id,'test-copy');
+  const expanded=await readCatalogue({directory});assert.equal(expanded.practices.length,9);assert.equal(expanded.practices.at(-1).id,'test-copy');
   await fs.rm(path.join(directory,'test-copy.json'));
   box.order=even.order;await fs.writeFile(path.join(directory,'box.json'),JSON.stringify(box));
   await assert.rejects(readCatalogue({directory}),/unique/);
@@ -242,7 +247,7 @@ test('The source reader rejects duplicate order values, mismatched filenames and
 
 test('Sigh practice defaults to untimed instructions while its explicit paced variants retain their provenance',()=>{
  const practice=core.getPractice('cyclic-sigh');
- assert.deepEqual(core.practiceIds,['even','longer-exhale','box','cyclic-sigh']);
+ assert.deepEqual(core.practiceIds,['even','longer-exhale','humming','find-your-pace','cyclic-sigh','belly-breathing','box','alternate-nostril']);
  assert.equal(practice.mode,'manual');
  assert.deepEqual(practice.phases.map(part=>part.kind),['in','top-up','out']);
  assert.deepEqual(practice.sourceIds,['study-balban','study-wang']);
@@ -300,7 +305,7 @@ test('Sigh pace data rejects false replica labels, holds and out-of-range or non
 test('The same-mode data extension supports untimed and optional paced sighs without practice-id branching',async()=>{
  const data=JSON.parse(JSON.stringify(compiled));
  const extra=structuredClone(data.practices.find(item=>item.id==='cyclic-sigh'));
- extra.id='test-sigh';extra.order=50;
+ extra.id='test-sigh';extra.order=95;
  validatePractice(extra,{filename:'test-sigh.json',sourceAnchors:new Set(extra.sourceIds)});
  data.practices.push(extra);
  const context=vm.createContext({});
@@ -325,4 +330,87 @@ test('Practice data and translations are deeply frozen and missing browser data 
  const context=vm.createContext({});
  vm.runInContext(await fs.readFile(new URL('../js/breathing-core.js',import.meta.url),'utf8'),context);
  assert.equal(context.GLP_BREATHING,null);
+});
+
+test('Find your pace offers only equal-half slow rates, labelled as comfort choices, starting at six a minute',()=>{
+ assert.deepEqual(core.pacesFor('find-your-pace'),['bpm-7','bpm-6-5','bpm-6','bpm-5-5','bpm-5','bpm-4-5']);
+ assert.equal(core.defaultPace('find-your-pace'),'bpm-6');
+ assert.equal(core.getPattern('find-your-pace'),core.getPattern('find-your-pace','bpm-6'));
+ assert.deepEqual(core.pacesFor('find-your-pace').map(pace=>core.getPattern('find-your-pace',pace).breathsPerMinute),[7,6.5,6,5.5,5,4.5]);
+ for(const pace of core.pacesFor('find-your-pace')){
+  const pattern=core.getPattern('find-your-pace',pace);
+  assert.equal(pattern.evidenceRelationship,'comfort-choice');assert.equal(pattern.sourceId,null);assert.equal(pattern.adapted,true);
+  assert.equal(pattern.phases[0].durationMs,pattern.phases[1].durationMs);assert.equal(pattern.hasHolds,false);
+ }
+ for(const pace of ['standard','shorter','bpm-8','bpm-4',''])assert.throws(()=>core.getPattern('find-your-pace',pace),RangeError);
+ assert.throws(()=>core.getPattern('even','bpm-6'),RangeError);
+ const original=structuredClone(core.getPractice('find-your-pace'));
+ for(const mutate of [
+  item=>{item.paces[2].durationsMs=[4000,6000];},item=>{item.paces[0].durationsMs=[4000,4000];},
+  item=>{item.paces[2].evidenceRelationship='studied-pattern';},item=>{item.paces[2].sourceId='study-shaffer';},
+  item=>{item.paces.pop();},item=>{item.paces.reverse();},item=>{item.paces.push({...item.paces[0],id:'bpm-4'});},
+  item=>{item.paceChoice='standard-and-shorter';},item=>{item.mode='manual';},
+  item=>{item.phases.push(structuredClone(item.phases[0]));}
+ ]){const value=structuredClone(original);mutate(value);assert.throws(()=>validatePractice(value));}
+});
+
+test('The belly-breathing lesson is untimed reading: every step is an instruction and no pace can be attached',()=>{
+ const lesson=core.getPractice('belly-breathing');
+ assert.equal(lesson.mode,'lesson');assert.equal(lesson.paceChoice,'none');assert.deepEqual(lesson.paces,[]);
+ assert.ok(!core.ids.includes('belly-breathing'));assert.throws(()=>core.getPattern('belly-breathing'),RangeError);assert.throws(()=>core.pacesFor('belly-breathing'),RangeError);
+ assert.equal(lesson.phases.length,5);
+ for(let step=0;step<lesson.phases.length;step++){
+  const value=core.manualFrame(step,lesson);
+  assert.equal(value.mode,'lesson');assert.equal(value.phase,'instruction');assert.equal(value.stepCount,5);
+  assert.equal(value.remainingMs,null);assert.equal(value.remainingSeconds,null);assert.match(value.details.pa,/[\u0a00-\u0a7f]/u);
+ }
+ for(const step of [-1,5,1.5])assert.throws(()=>core.manualFrame(step,lesson),RangeError);
+ for(const mutate of [
+  item=>{item.paces=[{id:'standard',durationsMs:[4000,4000,4000,4000,4000],evidenceRelationship:'comfort-adaptation',sourceId:null}];},
+  item=>{item.paceChoice='standard-and-shorter';},item=>{item.phases[2].kind='in';},
+  item=>{item.phases.push(structuredClone(item.phases[0]),structuredClone(item.phases[0]));},
+  item=>{item.phases=item.phases.slice(0,1);},item=>{item.mode='paced';}
+ ]){const value=structuredClone(lesson);mutate(value);assert.throws(()=>validatePractice(value));}
+ const paced=structuredClone(core.getPractice('even'));paced.phases[0].kind='step';
+ assert.throws(()=>validatePractice(paced),/Lesson steps/);
+});
+
+test('Alternate-nostril rounds keep side-specific cues by position, equal phases and the more-practices list',()=>{
+ const pattern=core.getPattern('alternate-nostril');
+ assert.deepEqual([0,4000,8000,12000,16000].map(time=>core.frame(time,pattern).labels.en),['Left in','Right out','Right in','Left out','Left in']);
+ assert.deepEqual([0,4000,8000,12000].map(time=>core.frame(time,pattern).phaseIndex),[0,1,2,3]);
+ assert.equal(pattern.evidenceRelationship,'tradition-adaptation');assert.equal(pattern.sourceId,'text-hatha-yoga-pradipika');
+ assert.equal(core.getPractice('alternate-nostril').group,'more');assert.equal(core.getPractice('box').group,'more');
+ const original=structuredClone(core.getPractice('alternate-nostril'));
+ for(const mutate of [
+  item=>{item.paces[0].durationsMs=[4000,6000,4000,6000];},item=>{item.paces[0].sourceId='study-nam';},
+  item=>{item.paces[0].evidenceRelationship='studied-pattern';},item=>{item.sourceIds=['text-hatha-yoga-pradipika'];},
+  item=>{item.phases[2].kind='out';}
+ ]){const value=structuredClone(original);mutate(value);assert.throws(()=>validatePractice(value));}
+ const coreBox=structuredClone(core.getPractice('box'));coreBox.group='core';
+ assert.throws(()=>validatePractice(coreBox),/more-practices/);
+});
+
+test('Every practice names its origin, a specific caution and at least one research summary in both languages',()=>{
+ for(const id of core.practiceIds){
+  const practice=core.getPractice(id);
+  for(const field of ['origin','caution'])for(const language of ['en','pa'])assert.ok(practice[field][language].length>20,id+'.'+field+'.'+language);
+  assert.match(practice.origin.pa,/[\u0a00-\u0a7f]/u);
+  assert.ok(practice.sourceIds.some(source=>source.startsWith('study-')),id+' names research');
+  assert.ok(['core','more'].includes(practice.group));
+ }
+ for(const mutate of [item=>{delete item.origin;},item=>{item.caution={en:'Careful',pa:'Careful'};},item=>{item.group='hidden';},item=>{item.paceChoice='free';}]){
+  const value=structuredClone(core.getPractice('humming'));mutate(value);assert.throws(()=>validatePractice(value));
+ }
+ assert.ok(core.getPractice('humming').sourceIds.includes('text-hatha-yoga-pradipika'));
+ assert.equal(core.getPattern('humming').evidenceRelationship,'tradition-adaptation');
+});
+
+test('New interface messages keep their placeholders in both languages',()=>{
+ const original={schema:'glp.breathing-interface.v2',languages:[...compiled.languages],messages:structuredClone(compiled.ui)};
+ for(const [key,placeholder] of [['bpmPace','{bpm}'],['stepOf','{total}'],['lengthMinutes','{minutes}'],['remainingMinutes','{minutes}'],['feelingValue','{value}'],['feelingBefore','{value}'],['alternateSummary','{seconds}']]){
+  const value=structuredClone(original);value.messages[key].pa=value.messages[key].pa.replace(placeholder,'');
+  assert.throws(()=>validateInterface(value),new RegExp(key));
+ }
+ assert.match(compiled.ui.readyStatus.en,/silent unless you turn on soft tones/);
 });

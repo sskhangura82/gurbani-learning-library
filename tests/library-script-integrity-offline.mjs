@@ -11,6 +11,7 @@ import {promisify} from 'node:util';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 import {meditationRoomScope,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';
+import {BREATHING_COMPLETION_ADDITIONS,breathingCompletionScope} from './helpers/breathing-completion-scope.mjs';
 import {meditationReviewR2Scope,MEDITATION_REVIEW_R2_ADDITIONS} from './helpers/meditation-review-r2-scope.mjs';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
@@ -33,7 +34,8 @@ const additions=[
  './psychology/intellectual-humility.html','./psychology/attention.html','./psychology/emotion-regulation.html','./psychology/study.css',
  ...MEDITATION_ROOM_ADDITIONS.map(name=>'./'+name),
  ...MEDITATION_REVIEW_R2_ADDITIONS.map(name=>'./'+name),
- './listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs'
+ './listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs',
+ ...BREATHING_COMPLETION_ADDITIONS.map(name=>'./'+name)
 ];
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8',
  '.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8',
@@ -130,6 +132,7 @@ try{
  await check('Candidate inventory preserves the prior release and exact declared library, study, rooms and Farid teaching additions',async()=>{
   // Validate the bounded amendment before extending this independent inventory;
   // the candidate worker's own EXPECTED object never defines the allowed set.
+  await breathingCompletionScope();
   await meditationReviewR2Scope();
   await meditationRoomScope();
   assert.notEqual(candidate.version,prior.version,'A changed release needs a distinct cache version');
