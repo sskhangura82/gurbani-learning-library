@@ -11,13 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Exact room and R2 preservation checks read their frozen Git inputs.
+          # Exact room and preservation checks read their frozen Git inputs.
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Verify frozen review archives before tests generate new reports
-        run: node --test tests/meditation-review-r3-archives.mjs
+        run: node --test tests/meditation-review-r3-archives.mjs tests/integration-preservation.mjs
       - name: Check reproducible bilingual practice data and script-free Gurmat study
         run: |
           node tools/build-breathing-practices.mjs
@@ -37,7 +37,7 @@ jobs:
           node tests/salok-mahalla9-content.mjs
           node tests/salok-kabir-content.mjs
           node tests/salok-kabir-bindings.mjs
-          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/meditation-review-r3-preservation.mjs tests/gurmat-breath.mjs tests/gurbani-learning-inputs.mjs tests/integration-preservation.mjs
+          node --test tests/breathing-core.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/meditation-review-r3-preservation.mjs tests/gurmat-breath.mjs tests/gurbani-learning-inputs.mjs
           node tests/service-worker.mjs
       - name: Verify reproducible shared-script pins and complete offline shell
         run: |
