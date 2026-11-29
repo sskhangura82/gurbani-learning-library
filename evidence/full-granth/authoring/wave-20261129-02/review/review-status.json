@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-29T22:52:46.721Z",
+  "recordedAt": "2026-11-29T22:59:35.435Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 23,
+  "reportCount": 24,
   "qualifiedApprovals": 0,
   "newAdmissions": 0,
   "newPublications": 0,
@@ -415,16 +415,16 @@
       "title": "Siree Raag, groups 77–88",
       "groups": 12,
       "currentManuscript": "review/sggs-sireeraag-77-88.md",
-      "currentManuscriptSha256": "dc340164d890a99e029300e40788cbc2ebf6da079618b09b7da3f5659a6c1cb5",
-      "currentManuscriptBytes": 292342,
-      "modelStatus": "Author R2 corrects the four bounded items and related attribution precision; independent precision recheck pending.",
-      "reviewedManuscriptSha256": "0741904994469797355901f713bd38757c79463672db4a35bbd4d165b3709907",
+      "currentManuscriptSha256": "a0c205572dce06b27aa3a85eff58299ec2d7fb80a48ae1d3034ed8d4e5a483f0",
+      "currentManuscriptBytes": 292352,
+      "modelStatus": "Precision recheck closed the four correction items and four attribution refinements; one Punjabi auxiliary correction awaits a bounded recheck.",
+      "reviewedManuscriptSha256": "dc340164d890a99e029300e40788cbc2ebf6da079618b09b7da3f5659a6c1cb5",
       "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "29 authored strings changed in eight drafts after the focused report; current R2 manuscript awaits its own bounded recheck.",
+      "postReviewChange": "One Punjabi passive auxiliary ਗਿਆ was added to the X4T stanza3 Detailed paragraph. All other canonical fields and the unchanged English meaning are preserved.",
       "latestAmendment": {
-        "path": "review/claude-sireeraag-77-88-r2-author-response.json",
-        "sha256": "61d8f63d4880a66410fd5f5862ca98b97199cb990377af41caff3ce7b4f7e60f",
-        "bytes": 81606
+        "path": "review/claude-sireeraag-77-88-grammar-author-response.json",
+        "sha256": "ab5bf14fc5306c009aecdf9e86d86f181159c82452538ef1638448b473b62c6a",
+        "bytes": 21701
       },
       "reportChain": [
         {
@@ -452,12 +452,26 @@
           ],
           "findings": "review/claude-sireeraag-77-88-focused-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-precision-result.json",
+          "sha256": "8c5b1fd39ed956f099f441c9340362065348f9628efd28fdda982ccd0ec57f5b",
+          "bytes": 20182,
+          "phase": "precision",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "findings": "review/claude-sireeraag-77-88-precision-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
       "openQuestions": [
-        "Author reports the four incomplete applications corrected: X4T ਹਉ voice; remaining ਜੀਊਂਦ- forms; ਘਟ consistency; K2W attribution of first-person rendering. The 29 changed strings require independent recheck.",
-        "2KY ਜਪਿ grammatical mood, MLH reader-register choice, and smaller source-attribution shades remain for qualified review.",
-        "The reviewer withdrew its blanket Nanak-vocative claim; each passage follows its own named source reading."
+        "Only the post-review one-field passive construction remains for the bounded model recheck.",
+        "2KY ਜਪਿ mood, MLH impersonal source mood versus reader imperative, and 4FH ਅਰਪੀ/ਵਾਰੀਐ distinction remain for qualified review.",
+        "The earlier blanket Nanak-vocative claim remains withdrawn; KEC recipient prayer is retained.",
+        "The historical R2-3 sourceRef combines Rahao and ending wording; the later amendment records the precision report’s clarification without rewriting that history."
       ],
       "formalReview": "PENDING",
       "gates": {

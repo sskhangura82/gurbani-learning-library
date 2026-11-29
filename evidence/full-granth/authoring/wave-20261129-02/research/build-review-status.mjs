@@ -15,7 +15,7 @@ for (const config of configs) {
   catch {continue;}
   const disposition=dispositions.cohorts.find(c=>c.key===config.key);
   const reportChain=[];
-  for(const phase of ['', '-focused', '-precision']) {
+  for(const phase of ['', '-focused', '-precision', '-grammar']) {
     const name=`claude-${config.key}${phase}-result.json`;
     if(!names.includes(name))continue;
     const result=await read('review/'+name);

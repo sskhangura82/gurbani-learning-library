@@ -20,7 +20,7 @@ Including the two earlier admitted SGGS drafts and the separately held KKH candi
 
 ## Actual Claude review
 
-ChatGPT is the author; the actual Claude CLI is the subsequent model reviewer. Every completed continuation cohort has a saved first-pass report. There are 23 successful saved continuation reports and 25 successful first-wave reports, with unsuccessful attempts preserved separately where applicable.
+ChatGPT is the author; the actual Claude CLI is the subsequent model reviewer. Every completed continuation cohort has a saved first-pass report. There are 24 successful saved continuation reports and 25 successful first-wave reports, with unsuccessful attempts preserved separately where applicable.
 
 Reviews and author responses preserve exact scope, complete before/after changes, source checks, disagreements and remaining questions. Follow-up reports cover their stated amendment sets; successful process completion is not approval. Current manuscript hashes and review status are recorded in the continuation evidence. Material source questions have been checked against complete local commentary passages and, for Akal Ustat, the actual Harbans Singh and Sardara Singh page images. Qualified Gurbani, qualified Punjabi, editorial and rights assessment remain outstanding.
 

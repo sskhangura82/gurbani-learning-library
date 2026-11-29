@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-29T22:52:49.081Z",
+  "recordedAt": "2026-11-29T22:59:38.012Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "d2deb7ff7cb0f0ddb1a96905ad9b8210decb44fc",
+  "headBeforeManifest": "73ec2365b834f7da99724e48b19a10323d4c83ff",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -128,7 +128,7 @@
   "reviewCoverage": {
     "currentWaveFirstPassCohorts": 9,
     "currentWaveFirstPassGroups": 66,
-    "currentWaveSuccessfulReports": 23,
+    "currentWaveSuccessfulReports": 24,
     "currentWaveFailedReportsPreserved": 0,
     "priorWaveSuccessfulReports": 25,
     "priorWaveFailedReportsPreserved": 1,
@@ -137,7 +137,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "96e5ee11a638e3630a0d5f49842b5b296e9fb5ffc90c058361f91e1066e7f8e7"
+      "sha256": "250f3158ec982bd8518dc77209429e402f27f587e63702706b6af499efaebfd8"
     }
   },
   "firstWave": {
@@ -1041,7 +1041,7 @@
       ],
       "manuscript": "review/sggs-sireeraag-77-88.md",
       "initialReceipt": "research/sggs-sireeraag-77-88-receipt.json",
-      "currentRevisionEvidence": "review/claude-sireeraag-77-88-r2-author-response.json",
+      "currentRevisionEvidence": "review/claude-sireeraag-77-88-grammar-author-response.json",
       "counts": {
         "groups": 12,
         "sourceRows": 188,
@@ -1051,8 +1051,8 @@
       },
       "manuscriptEvidence": {
         "path": "review/sggs-sireeraag-77-88.md",
-        "sha256": "dc340164d890a99e029300e40788cbc2ebf6da079618b09b7da3f5659a6c1cb5",
-        "bytes": 292342,
+        "sha256": "a0c205572dce06b27aa3a85eff58299ec2d7fb80a48ae1d3034ed8d4e5a483f0",
+        "bytes": 292352,
         "verifiedTeachingNoteReflectionStrings": 432
       },
       "initialReceiptEvidence": {
@@ -1087,9 +1087,29 @@
           "bytes": 18433
         },
         {
+          "path": "review/claude-sireeraag-77-88-grammar-author-response.json",
+          "sha256": "ab5bf14fc5306c009aecdf9e86d86f181159c82452538ef1638448b473b62c6a",
+          "bytes": 21701
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-grammar-revision-pack.txt",
+          "sha256": "b1b0b162ad9104052d40771cd4070c2c9bf25d772262d1efc92c5ac5eae0d64c",
+          "bytes": 3430
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-precision-findings.md",
+          "sha256": "23b6889f440a50676b9735ca8db33577ee6342539e7c662bdc40ba381ca4e8e8",
+          "bytes": 17215
+        },
+        {
           "path": "review/claude-sireeraag-77-88-precision-request.txt",
           "sha256": "0598471a6373d90720490528360635b99dea727dc779ce2cd10df1726b835f3b",
           "bytes": 3207
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-precision-result.json",
+          "sha256": "8c5b1fd39ed956f099f441c9340362065348f9628efd28fdda982ccd0ec57f5b",
+          "bytes": 20182
         },
         {
           "path": "review/claude-sireeraag-77-88-r2-author-response.json",
@@ -1123,8 +1143,8 @@
         },
         {
           "path": "review/sggs-sireeraag-77-88.md",
-          "sha256": "dc340164d890a99e029300e40788cbc2ebf6da079618b09b7da3f5659a6c1cb5",
-          "bytes": 292342
+          "sha256": "a0c205572dce06b27aa3a85eff58299ec2d7fb80a48ae1d3034ed8d4e5a483f0",
+          "bytes": 292352
         },
         {
           "path": "research/sggs-sireeraag-77-88-receipt.json",
@@ -1142,6 +1162,18 @@
           "path": "review/claude-sireeraag-77-88-focused-result.json",
           "sha256": "902a07bed29158849a4336621540c1940b557a616be502cf5cf651090c6d09b1",
           "bytes": 18433,
+          "successful": true,
+          "subtype": "success",
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "isApproval": false
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-precision-result.json",
+          "sha256": "8c5b1fd39ed956f099f441c9340362065348f9628efd28fdda982ccd0ec57f5b",
+          "bytes": 20182,
           "successful": true,
           "subtype": "success",
           "modelUsage": [
@@ -1387,6 +1419,11 @@
           "path": "review/claude-akal-ustat-91-160-findings.md",
           "sha256": "1e909be4257eb23d7d3ef92e62c154953f581ea2deaa62cf0dac0c7c87c06154",
           "bytes": 38568
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-focused-request.txt",
+          "sha256": "ac97a39bf6265f912ca575c5a6c42e1a7138401d22c7c319ee1485c8cc630fa2",
+          "bytes": 4608
         },
         {
           "path": "review/claude-akal-ustat-91-160-r1-author-response.json",
@@ -5052,8 +5089,8 @@
       "id": "X4T",
       "cohort": "sireeraag-77-88",
       "path": "drafts/sggs/X4T.json",
-      "sha256": "6aaad2f4a19e2f58bb0ec230347ef1f78b17798b4dec84f160696d5ed596f9f3",
-      "bytes": 34107,
+      "sha256": "35119b0d77861dcd4a07f5626e22b4d163eebde6e2142e665ce9ebc36968a7ac",
+      "bytes": 34117,
       "identity": {
         "collectionId": "sggs",
         "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
@@ -5097,7 +5134,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "96739187d299b1b2c310f75312b1de82093435b8e69839801b57970e179bedcb",
+        "draftSha256": "3e2b3e292133b0cda475f77080261d44ee44e2d7727a707a94f7d56876cb8937",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
