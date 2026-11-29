@@ -1,0 +1,154 @@
+{
+  "schema": "glp.yoga-local-results.v1",
+  "recordedAtUTC": "2026-11-29T22:46:49.654229+00:00",
+  "engine": {
+    "name": "Node.js",
+    "version": "v24.22.3",
+    "platform": "linux x64"
+  },
+  "candidateBase": "ab0a0d0ff56dee9a34b38d55da6fc414b2153406",
+  "candidateBranch": "feature/yoga-library-integration-20261129",
+  "candidateCommitted": false,
+  "scopeRecord": {
+    "path": "evidence/yoga-library-integration/change-scope.json",
+    "sha256": "7cf16ecddaab3f26b69f291e924b2eea8084a1d498a4a3df94b3e45a9545e914"
+  },
+  "candidateApplicationHashes": [
+    {
+      "path": "breathing.html",
+      "sha256": "9e0adcfaa5555abe39966cf83ea2de6b6e15ce7d22b438311f00a3d7dd31ff2f"
+    },
+    {
+      "path": "css/yoga-library.css",
+      "sha256": "b943823f1cf0cd62f984c66f7769bd54d05b355864fe138a6f350600c404c3a7"
+    },
+    {
+      "path": "index.html",
+      "sha256": "ce874f55589bb5aeb20ff52dcb1e85d2b140e18e6b366e4cfa0d558239d0a5be"
+    },
+    {
+      "path": "js/breathing.js",
+      "sha256": "a1dd2a5754f34277003c9edb9e7609eb43640feb38d7bff2ad53428cce0b454c"
+    },
+    {
+      "path": "js/meditation.js",
+      "sha256": "c78fed88b2a13b00674b45cdef17e073345fc8edcc2ad912bf5029ecec662019"
+    },
+    {
+      "path": "js/yoga-library-data.js",
+      "sha256": "e7551f28bbc643f3a1fa04210f4e3d579361d133b3982ec1e721a4bdfb4fa5cb"
+    },
+    {
+      "path": "js/yoga-library.js",
+      "sha256": "b254c4aca4aa2f69829e36eb145c9d57b5e3ebe75aa60cad289aacd29a776384"
+    },
+    {
+      "path": "meditation.html",
+      "sha256": "d5ebfa48d1feceb3e87fd55a54be23100a58db181e8211404afc9dced87ec8c8"
+    },
+    {
+      "path": "practice-data/yoga-library/book-coverage.json",
+      "sha256": "669bf50bb509f6d71957d3c701c6554b2b4acc6d6aa86d024b1a609728fc7538"
+    },
+    {
+      "path": "practice-data/yoga-library/breath.json",
+      "sha256": "d59dba0247ca7089da0964df82d4cdb4f7f854f95eef96058a5ffbcd505003d7"
+    },
+    {
+      "path": "practice-data/yoga-library/library.json",
+      "sha256": "ae13fb95820b4e1feaada2c56df617deb3795bae196a38a294df2c278c108699"
+    },
+    {
+      "path": "practice-data/yoga-library/postures.json",
+      "sha256": "b1b8e63471564bdeb55f3adda2d60e47741bed37acce966d0d8e7146ddcaac5c"
+    },
+    {
+      "path": "practice-data/yoga-library/sequences.json",
+      "sha256": "6e52a99765c58c02a5c19f9c427eb875bc0dc4176c2909fe3a6042efb71eb6ae"
+    },
+    {
+      "path": "practice-data/yoga-library/sources.json",
+      "sha256": "eed54f7a1798c6b9a9449b0aa8586a2465295795577f41ad8888a7336def0069"
+    },
+    {
+      "path": "practice-data/yoga-library/topics.json",
+      "sha256": "b2416f6b25dbdc84faae721d22fca3dddeb77fb150484c6118df74d6d1298645"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "cc5840a0eec2f95bd91e8cfa217a606f62cbb0df0402af229cbfeaa34c88d7e0"
+    },
+    {
+      "path": "yoga-library.html",
+      "sha256": "f977b10d33cef383fffa844e3e76aa072b1692ba5d81d6b20b1bea0443f79857"
+    }
+  ],
+  "commands": [
+    {
+      "command": "node --test tests/library-script-integrity.mjs",
+      "exitCode": 0,
+      "scope": "PR93 base before integration",
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "log": "evidence/yoga-library-integration/contracts/base-script-integrity.log",
+      "logSha256": "9192914d6ddb848cd1c8922d2e949036db773b719a4c7b87f508c00f5c1fef0c"
+    },
+    {
+      "command": "node --test tests/yoga-integration-preservation.mjs tests/mind-integration-preservation.mjs tests/integration-preservation.mjs tests/psychology-room.mjs tests/library-script-integrity.mjs",
+      "exitCode": 1,
+      "scope": "Candidate before adjusting one legacy test diagnostic expectation",
+      "total": 39,
+      "passed": 38,
+      "failed": 1,
+      "log": "evidence/yoga-library-integration/contracts/infrastructure-initial.log",
+      "logSha256": "09b8452848d3dcc73bb14c0782136ae007bc51d36205f765415cf181d40c62d3"
+    },
+    {
+      "command": "node --test tests/mind-integration-preservation.mjs",
+      "exitCode": 0,
+      "scope": "Final Mind controls, including direct script-pin/CSP rejection plus earlier reseal rejection",
+      "total": 8,
+      "passed": 8,
+      "failed": 0,
+      "log": "evidence/yoga-library-integration/contracts/mind-preservation.log",
+      "logSha256": "f161431a37cd43062ff1857b3fc91e741eed54384b5a04f7e2fc9affed45e50f"
+    },
+    {
+      "command": "node --test tests/breathing-core.mjs tests/gurmat-breath.mjs tests/meditation-preservation.mjs tests/meditation-review-r2-preservation.mjs tests/meditation-review-r3-preservation.mjs",
+      "exitCode": 0,
+      "scope": "Final required inherited contract checks",
+      "total": 91,
+      "passed": 91,
+      "failed": 0,
+      "log": "evidence/yoga-library-integration/contracts/breathing-and-inherited-preservation.log",
+      "logSha256": "a0c2d0524ae0553304deb7dd371972693137a24a991f26827a66449e6f77c692"
+    },
+    {
+      "command": "node tests/service-worker.mjs",
+      "exitCode": 0,
+      "scope": "Final Node service-worker simulation, not a browser test",
+      "total": 9,
+      "passed": 9,
+      "failed": 0,
+      "log": "evidence/yoga-library-integration/contracts/service-worker.log",
+      "logSha256": "b441a300e8f4b741b60177fe6d79d235d44dea7214520dfa95494fe1ca40c323"
+    }
+  ],
+  "resolvedResult": {
+    "uniqueNodeTestsPassed": 130,
+    "serviceWorkerSimulationAssertionsPassed": 9,
+    "outstandingTestFailures": 0,
+    "explanation": "One initially failing legacy test expected a later error after resealing a parent page. The earlier Yoga binding correctly rejected it. The final test now proves both direct script-pin/CSP rejection and earlier reseal rejection and passed. No negative test was removed."
+  },
+  "browser": {
+    "executed": false,
+    "checksExecuted": 0,
+    "reason": "Local Chromium binary absent; ordinary Playwright browser installation endpoint returned HTTP 403. Browser harness launch attempts ran no browser checks. Mac execution remains required.",
+    "physicalDeviceTested": false
+  },
+  "limitations": [
+    "Node simulation does not demonstrate actual browser service-worker lifecycle.",
+    "No clinical efficacy, medical safety or independent content approval follows from these code tests."
+  ]
+}
