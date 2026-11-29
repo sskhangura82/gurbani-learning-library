@@ -199,8 +199,8 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
         const records = currentEvidence.files ?? currentEvidence.drafts ?? currentEvidence.canonicalOutputs ?? currentEvidence.units ?? currentEvidence.groups ?? [];
         for (const item of records) {
           const id = item.id ?? item.groupId ?? item.unitId;
-          const file = item.path ?? item.file ?? item.current?.path;
-          const expectedSha = item.afterSha256 ?? item.afterRawSha256 ?? item.sha256 ?? item.rawSha256 ?? item.current?.sha256;
+          const file = item.path ?? item.file ?? item.draft?.path ?? item.current?.path;
+          const expectedSha = item.afterSha256 ?? item.afterRawSha256 ?? item.sha256 ?? item.rawSha256 ?? item.draft?.sha256 ?? item.current?.sha256;
           if (id && file && expectedSha) latestExpectedHashes.set(`${wave}/${config.collection}/${id}`,
             {path: resolveEvidenceFile(wave, file), sha256: expectedSha, evidencePath});
         }
@@ -230,7 +230,7 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
       check(same(draft.original, original), 'DRAFT_ORIGINAL_NOT_EXACT', {key});
       const expected = wave === W1 ? firstManifest.units.find(unit => unit.collection === config.collection && unit.id === id) :
         latestExpectedHashes.get(`${wave}/${config.collection}/${id}`);
-      check(!!expected && expected.sha256 === sha(bytes), 'CURRENT_DRAFT_EVIDENCE_HASH_MISMATCH',
+      check(!!expected && expected.sha256 === sha(bytes), expected ? 'CURRENT_DRAFT_EVIDENCE_HASH_MISMATCH' : 'CURRENT_DRAFT_EVIDENCE_HASH_NOT_PARSED',
         {key, path: draftPath, evidencePath, expected: expected?.sha256, actual: sha(bytes)});
       const groupHeading = `## ${id} — `;
       const groupStart = manuscript.indexOf(groupHeading);

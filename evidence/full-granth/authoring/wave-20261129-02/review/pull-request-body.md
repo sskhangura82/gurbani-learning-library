@@ -7,20 +7,20 @@ The full-reader source and curriculum foundation exists, but most source groups 
 | Scope | Draft groups | Pinned original rows | Teaching sections | Paired EN/PA paragraphs | Bilingual word notes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Frozen first authoring wave | 103 | 1,906 | 477 | 2,183 | 410 |
-| Continuation wave | 66 | 1,512 | 439 | 1,567 | 255 |
-| **All new work** | **169** | **3,418** | **916** | **3,750** | **665** |
+| Continuation wave | 90 | 1,868 | 561 | 1,983 | 323 |
+| **All new work** | **193** | **3,774** | **1038** | **4,166** | **733** |
 
-Each group also has a separate bilingual reflection, source locators and an inspection record. The new continuation extends Siree Raag through provider group 88 and Akal Ustat through cumulative Chhand 160. The original Gurbani is preserved; explanatory wording and source variations remain separate.
+Each group also has a separate bilingual reflection, source locators and an inspection record. The new continuation extends Siree Raag through provider group 100 and Akal Ustat through cumulative Chhand 210. The original Gurbani is preserved; explanatory wording and source variations remain separate.
 
 - [Current continuation report](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129-02/README.md) and [exact current manifest](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129-02/manifest.json)
 - [Frozen first-wave report](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/evidence/full-granth/authoring/wave-20261129/README.md)
 - [Authoring and review contract](https://github.com/sskhangura82/gurbani-learning-library/blob/feature/full-granth-authoring-20261129/docs/FULL_GRANTH_AUTHORING_CONTRACT_20261129.md)
 
-Including the two earlier admitted SGGS drafts and the separately held KKH candidate, located draft coverage is **172 of 11,019 source groups (1.56%)** and **3,444 of 128,313 original rows (2.68%)**. **10,847 groups still need a located complete three-level bilingual draft.** The existing standalone Bani courses are separate editions and are not added to these counts. Unfinished templates are excluded.
+Including the two earlier admitted SGGS drafts and the separately held KKH candidate, located draft coverage is **196 of 11,019 source groups (1.78%)** and **3,800 of 128,313 original rows (2.96%)**. **10,823 groups still need a located complete three-level bilingual draft.** The existing standalone Bani courses are separate editions and are not added to these counts. Unfinished templates are excluded.
 
 ## Actual Claude review
 
-ChatGPT is the author; the actual Claude CLI is the subsequent model reviewer. Every completed continuation cohort has a saved first-pass report. There are 24 successful saved continuation reports and 25 successful first-wave reports, with unsuccessful attempts preserved separately where applicable.
+ChatGPT is the author; the actual Claude CLI is the subsequent model reviewer. Saved first-pass reports currently cover 66 continuation groups in 9 cohorts. There are 25 successful saved continuation reports and 25 successful first-wave reports, with unsuccessful attempts preserved separately where applicable.
 
 Reviews and author responses preserve exact scope, complete before/after changes, source checks, disagreements and remaining questions. Follow-up reports cover their stated amendment sets; successful process completion is not approval. Current manuscript hashes and review status are recorded in the continuation evidence. Material source questions have been checked against complete local commentary passages and, for Akal Ustat, the actual Harbans Singh and Sardara Singh page images. Qualified Gurbani, qualified Punjabi, editorial and rights assessment remain outstanding.
 

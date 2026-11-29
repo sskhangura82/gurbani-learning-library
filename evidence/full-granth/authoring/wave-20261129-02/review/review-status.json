@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-29T22:59:35.435Z",
+  "recordedAt": "2026-11-29T23:10:33.506Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 24,
+  "reportCount": 25,
   "qualifiedApprovals": 0,
   "newAdmissions": 0,
   "newPublications": 0,
@@ -417,10 +417,10 @@
       "currentManuscript": "review/sggs-sireeraag-77-88.md",
       "currentManuscriptSha256": "a0c205572dce06b27aa3a85eff58299ec2d7fb80a48ae1d3034ed8d4e5a483f0",
       "currentManuscriptBytes": 292352,
-      "modelStatus": "Precision recheck closed the four correction items and four attribution refinements; one Punjabi auxiliary correction awaits a bounded recheck.",
-      "reviewedManuscriptSha256": "dc340164d890a99e029300e40788cbc2ebf6da079618b09b7da3f5659a6c1cb5",
-      "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "One Punjabi passive auxiliary ਗਿਆ was added to the X4T stanza3 Detailed paragraph. All other canonical fields and the unchanged English meaning are preserved.",
+      "modelStatus": "Source corrections and attribution refinements closed in the precision recheck; passive-construction fix closed in the one-field recheck. Qualified language questions remain.",
+      "reviewedManuscriptSha256": "a0c205572dce06b27aa3a85eff58299ec2d7fb80a48ae1d3034ed8d4e5a483f0",
+      "currentManuscriptMatchesLatestReviewedBytes": true,
+      "postReviewChange": null,
       "latestAmendment": {
         "path": "review/claude-sireeraag-77-88-grammar-author-response.json",
         "sha256": "ab5bf14fc5306c009aecdf9e86d86f181159c82452538ef1638448b473b62c6a",
@@ -465,10 +465,23 @@
           ],
           "findings": "review/claude-sireeraag-77-88-precision-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-grammar-result.json",
+          "sha256": "c9612c6a3bba82255016a8d04f48b25b1bba6ea170eace1327ade643f94520bc",
+          "bytes": 11510,
+          "phase": "grammar",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "findings": "review/claude-sireeraag-77-88-grammar-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
       "openQuestions": [
-        "Only the post-review one-field passive construction remains for the bounded model recheck.",
+        "The one-field recheck records preexisting word-order ambiguity around the unmarked ਮੈਂ gloss in X4T Detailed for qualified Punjabi review; the passive auxiliary correction itself is closed.",
         "2KY ਜਪਿ mood, MLH impersonal source mood versus reader imperative, and 4FH ਅਰਪੀ/ਵਾਰੀਐ distinction remain for qualified review.",
         "The earlier blanket Nanak-vocative claim remains withdrawn; KEC recipient prayer is retained.",
         "The historical R2-3 sourceRef combines Rahao and ending wording; the later amendment records the precision report’s clarification without rewriting that history."
@@ -586,6 +599,62 @@
         "R1 addresses all seven material findings, eleven consequential variants and seventeen alternative groups with source-specific dispositions. Claude A1 is partly declined because Harbans gives the house sense at92/98 and no geham occurs at105. All dispositions remain subject to actual recheck.",
         "Qualified questions include 101 ਭਾਇਅੰ, 146/154 directions and worlds, 147 line-end variants, 159 ਜਪਿ/ਭਜਿ, 160 ਬ੍ਰਤੀ/ਬ੍ਰਿਤੀ, and historical terminology at 114/118/150.",
         "The first report read all 42 images and the complete teaching manuscript but only part of the long source receipt; it did not verify hashes or full canonical parity."
+      ],
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-89-100",
+      "title": "Siree Raag, groups 89–100",
+      "groups": 12,
+      "currentManuscript": "review/sggs-sireeraag-89-100.md",
+      "currentManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
+      "currentManuscriptBytes": 264569,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestAmendment": {
+        "path": "research/sggs-sireeraag-89-100-receipt.json",
+        "sha256": "32527805d4ecbe7d8acbc487db84c04bcc85ad73acf0dd7651a6709a7d389960",
+        "bytes": 42904
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "First model review and all qualified review remain outstanding."
+      ],
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "akal-ustat-161-210",
+      "title": "Akal Ustat, Chhands 161–210",
+      "groups": 12,
+      "currentManuscript": "review/dasam-akal-ustat-161-210.md",
+      "currentManuscriptSha256": "15eabbc696e1ccfa0918015cfc9eb71124da86a2251cc47c9106168573b3b370",
+      "currentManuscriptBytes": 303332,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestAmendment": {
+        "path": "research/dasam-akal-ustat-161-210-receipt.json",
+        "sha256": "3104fb587719f1832c2e1a88f938e3fa23f79b8577acc2c08e17383481865245",
+        "bytes": 54437
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "First model review and all qualified review remain outstanding."
       ],
       "formalReview": "PENDING",
       "gates": {

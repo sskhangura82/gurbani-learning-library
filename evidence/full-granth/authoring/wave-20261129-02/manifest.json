@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-29T22:59:38.012Z",
+  "recordedAt": "2026-11-29T23:10:36.477Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "73ec2365b834f7da99724e48b19a10323d4c83ff",
+  "headBeforeManifest": "f0ba44253ab050b49df95704f37b0557f62a4fad",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 66,
-    "sourceRows": 1512,
-    "sections": 439,
-    "bilingualParagraphs": 1567,
-    "wordNotes": 255
+    "groups": 90,
+    "sourceRows": 1868,
+    "sections": 561,
+    "bilingualParagraphs": 1983,
+    "wordNotes": 323
   },
   "combinedNewCounts": {
-    "groups": 169,
-    "sourceRows": 3418,
-    "sections": 916,
-    "bilingualParagraphs": 3750,
-    "wordNotes": 665
+    "groups": 193,
+    "sourceRows": 3774,
+    "sections": 1038,
+    "bilingualParagraphs": 4166,
+    "wordNotes": 733
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 169,
-    "allLocatedDraftGroups": 172,
-    "allLocatedDraftSourceRows": 3444,
-    "groupsWithoutLocatedFullThreeLevelDraft": 10847,
-    "sourceRowsWithoutLocatedDraft": 124869,
-    "groupCoveragePercent": 1.560940194210001,
-    "rowCoveragePercent": 2.6840616305440603,
+    "newDraftGroups": 193,
+    "allLocatedDraftGroups": 196,
+    "allLocatedDraftSourceRows": 3800,
+    "groupsWithoutLocatedFullThreeLevelDraft": 10823,
+    "sourceRowsWithoutLocatedDraft": 124513,
+    "groupCoveragePercent": 1.7787458027044196,
+    "rowCoveragePercent": 2.9615081870114484,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -48,23 +48,23 @@
       "collection": "sggs",
       "totalGroups": 5549,
       "totalRows": 60555,
-      "newDraftGroups": 139,
-      "locatedDraftGroups": 141,
-      "locatedDraftRows": 1986,
-      "remainingGroups": 5408,
-      "groupCoveragePercent": 2.5409983780861416,
-      "rowCoveragePercent": 3.2796631161753775
+      "newDraftGroups": 151,
+      "locatedDraftGroups": 153,
+      "locatedDraftRows": 2150,
+      "remainingGroups": 5396,
+      "groupCoveragePercent": 2.757253559199856,
+      "rowCoveragePercent": 3.5504912889109077
     },
     {
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 30,
-      "locatedDraftGroups": 31,
-      "locatedDraftRows": 1458,
-      "remainingGroups": 5439,
-      "groupCoveragePercent": 0.56672760511883,
-      "rowCoveragePercent": 2.151775436110865
+      "newDraftGroups": 42,
+      "locatedDraftGroups": 43,
+      "locatedDraftRows": 1650,
+      "remainingGroups": 5427,
+      "groupCoveragePercent": 0.7861060329067643,
+      "rowCoveragePercent": 2.4351368104135305
     }
   ],
   "sectionCoverage": [
@@ -105,7 +105,7 @@
       "sectionId": "Y3BC",
       "title": "Siree Raag",
       "sourceGroups": 215,
-      "locatedDraftGroups": 88,
+      "locatedDraftGroups": 100,
       "completeDraftCoverage": false
     },
     {
@@ -121,14 +121,14 @@
       "sectionId": "VN4R",
       "title": "Akal Ustat",
       "sourceGroups": 26,
-      "locatedDraftGroups": 9,
+      "locatedDraftGroups": 21,
       "completeDraftCoverage": false
     }
   ],
   "reviewCoverage": {
     "currentWaveFirstPassCohorts": 9,
     "currentWaveFirstPassGroups": 66,
-    "currentWaveSuccessfulReports": 24,
+    "currentWaveSuccessfulReports": 25,
     "currentWaveFailedReportsPreserved": 0,
     "priorWaveSuccessfulReports": 25,
     "priorWaveFailedReportsPreserved": 1,
@@ -137,7 +137,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "250f3158ec982bd8518dc77209429e402f27f587e63702706b6af499efaebfd8"
+      "sha256": "c51800c22a9c03de0754fc587cebd5cd33a7846d25718f558743a945f23f952b"
     }
   },
   "firstWave": {
@@ -1092,6 +1092,21 @@
           "bytes": 21701
         },
         {
+          "path": "review/claude-sireeraag-77-88-grammar-findings.md",
+          "sha256": "6f83f62e18981e5b9cc111af019facaed9fe32cfbd85752f74f8a93eb803dced",
+          "bytes": 8663
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-grammar-request.txt",
+          "sha256": "fdbdfbdf5e25bf73010cd8c4b1976ae64d95f58fbf22a695ea17eb88751da1ca",
+          "bytes": 1780
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-grammar-result.json",
+          "sha256": "c9612c6a3bba82255016a8d04f48b25b1bba6ea170eace1327ade643f94520bc",
+          "bytes": 11510
+        },
+        {
           "path": "review/claude-sireeraag-77-88-grammar-revision-pack.txt",
           "sha256": "b1b0b162ad9104052d40771cd4070c2c9bf25d772262d1efc92c5ac5eae0d64c",
           "bytes": 3430
@@ -1162,6 +1177,18 @@
           "path": "review/claude-sireeraag-77-88-focused-result.json",
           "sha256": "902a07bed29158849a4336621540c1940b557a616be502cf5cf651090c6d09b1",
           "bytes": 18433,
+          "successful": true,
+          "subtype": "success",
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5"
+          ],
+          "isApproval": false
+        },
+        {
+          "path": "review/claude-sireeraag-77-88-grammar-result.json",
+          "sha256": "c9612c6a3bba82255016a8d04f48b25b1bba6ea170eace1327ade643f94520bc",
+          "bytes": 11510,
           "successful": true,
           "subtype": "success",
           "modelUsage": [
@@ -1522,11 +1549,11 @@
       ],
       "formalReview": "PENDING",
       "publicationAllowed": false
-    }
-  ],
-  "incompleteCohorts": [
+    },
     {
       "key": "sireeraag-89-100",
+      "title": "Siree Raag, groups 89–100",
+      "collection": "sggs",
       "ids": [
         "KV5",
         "FG3",
@@ -1541,10 +1568,66 @@
         "LN4",
         "6CH"
       ],
-      "reason": "Complete initial receipt and manuscript not both present; not counted."
+      "manuscript": "review/sggs-sireeraag-89-100.md",
+      "initialReceipt": "research/sggs-sireeraag-89-100-receipt.json",
+      "counts": {
+        "groups": 12,
+        "sourceRows": 164,
+        "sections": 60,
+        "bilingualParagraphs": 180,
+        "wordNotes": 24
+      },
+      "manuscriptEvidence": {
+        "path": "review/sggs-sireeraag-89-100.md",
+        "sha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
+        "bytes": 264569,
+        "verifiedTeachingNoteReflectionStrings": 432
+      },
+      "initialReceiptEvidence": {
+        "path": "research/sggs-sireeraag-89-100-receipt.json",
+        "sha256": "32527805d4ecbe7d8acbc487db84c04bcc85ad73acf0dd7651a6709a7d389960",
+        "bytes": 42904
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/sggs-sireeraag-89-100-manuscript-parity.json",
+          "sha256": "38780402e79bc7476f399965806f5d776c54a0db426b44714330738d1c34f3b3",
+          "bytes": 3653
+        },
+        {
+          "path": "review/sggs-sireeraag-89-100-validation.json",
+          "sha256": "5c4684b843f1b0c7856ad8dade558cf26d2e35d068f9441841698165c5c4b758",
+          "bytes": 16287
+        },
+        {
+          "path": "review/sggs-sireeraag-89-100.md",
+          "sha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
+          "bytes": 264569
+        },
+        {
+          "path": "research/sggs-sireeraag-89-100-receipt.json",
+          "sha256": "32527805d4ecbe7d8acbc487db84c04bcc85ad73acf0dd7651a6709a7d389960",
+          "bytes": 42904
+        },
+        {
+          "path": "research/sggs-sireeraag-89-100-sources.json",
+          "sha256": "e7e4e368e8ead0b4167c0ab7c1252523f3bc7538804625aaac3a7d43d3af8960",
+          "bytes": 6784
+        },
+        {
+          "path": "research/sireeraag-89-100-review-source-preparation.json",
+          "sha256": "6eb04e45a10b2baa1d40311958ebf4630282ee0510b9769230218b338a1ff5a6",
+          "bytes": 1876
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
     },
     {
       "key": "akal-ustat-161-210",
+      "title": "Akal Ustat, Chhands 161–210",
+      "collection": "dasam",
       "ids": [
         "08E",
         "07J",
@@ -1559,8 +1642,64 @@
         "ALS",
         "5BH"
       ],
-      "reason": "Complete initial receipt and manuscript not both present; not counted."
-    },
+      "manuscript": "review/dasam-akal-ustat-161-210.md",
+      "initialReceipt": "research/dasam-akal-ustat-161-210-receipt.json",
+      "counts": {
+        "groups": 12,
+        "sourceRows": 192,
+        "sections": 62,
+        "bilingualParagraphs": 236,
+        "wordNotes": 44
+      },
+      "manuscriptEvidence": {
+        "path": "review/dasam-akal-ustat-161-210.md",
+        "sha256": "15eabbc696e1ccfa0918015cfc9eb71124da86a2251cc47c9106168573b3b370",
+        "bytes": 303332,
+        "verifiedTeachingNoteReflectionStrings": 584
+      },
+      "initialReceiptEvidence": {
+        "path": "research/dasam-akal-ustat-161-210-receipt.json",
+        "sha256": "3104fb587719f1832c2e1a88f938e3fa23f79b8577acc2c08e17383481865245",
+        "bytes": 54437
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/dasam-akal-ustat-161-210-manuscript-parity.json",
+          "sha256": "787cdabee862dbdc3df42d7c7169058928a4f1ec80c3f984bde5fce5e588af9f",
+          "bytes": 437
+        },
+        {
+          "path": "review/dasam-akal-ustat-161-210-validation.json",
+          "sha256": "37ae0406290a99ed7cbbf656132f8761dcfd4089b6ddce4e37e4c5ff847b4bc3",
+          "bytes": 17916
+        },
+        {
+          "path": "review/dasam-akal-ustat-161-210.md",
+          "sha256": "15eabbc696e1ccfa0918015cfc9eb71124da86a2251cc47c9106168573b3b370",
+          "bytes": 303332
+        },
+        {
+          "path": "research/akal-ustat-161-210-review-source-preparation.json",
+          "sha256": "f00a3c460fae6f0ec4b0c6730bb76a2750a2d4cb71a7b08137bd7b84d30e2cfe",
+          "bytes": 10316
+        },
+        {
+          "path": "research/dasam-akal-ustat-161-210-receipt.json",
+          "sha256": "3104fb587719f1832c2e1a88f938e3fa23f79b8577acc2c08e17383481865245",
+          "bytes": 54437
+        },
+        {
+          "path": "research/dasam-akal-ustat-161-210-research-checkpoint.json",
+          "sha256": "3b4fa90e92f2b1bad103b3265e45533781ff615ef3143b35a8f4cafc84eac821",
+          "bytes": 14711
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    }
+  ],
+  "incompleteCohorts": [
     {
       "key": "sireeraag-101-108",
       "ids": [
@@ -5496,6 +5635,1422 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "sggs",
+      "id": "KV5",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/KV5.json",
+      "sha256": "9b645fc24bf931dd0ca3675aeed1e9582e1b196faa44c895c596499ea6d75875",
+      "bytes": 28485,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "KV5",
+        "unitSha256": "4a50c7a7087bc81f93b3e7a6793ed835672438a97faa6ee8f9fd214476324afd"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 89,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 15,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "KV5",
+          "unitSha256": "4a50c7a7087bc81f93b3e7a6793ed835672438a97faa6ee8f9fd214476324afd"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "05e420fca1213693f6bda357c84d3a11e4b7ba218a33b13f4d7be318d65f5831",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "FG3",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/FG3.json",
+      "sha256": "eca8b82d301365fe329e675a47a0ec6663eef0db1bd880942760dee0f3c1ea51",
+      "bytes": 30918,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "FG3",
+        "unitSha256": "7188f8ead8f77294b9ea9942547811caa6434555ae809a3842424ac828b1a15e"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 90,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "FG3",
+          "unitSha256": "7188f8ead8f77294b9ea9942547811caa6434555ae809a3842424ac828b1a15e"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "220f2462adc11f768967a87978132f3b221c85ab281fd867a5473a110100b951",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "GP9",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/GP9.json",
+      "sha256": "f6a2685a7d7fff852258c6526cb46e91025a8655cc325a20f21ed6936e73c8c9",
+      "bytes": 28485,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "GP9",
+        "unitSha256": "540bcc4b91a555fcbb40e0161c741760b14040679f1eae56c638cbd2fcae5de7"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 91,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 15,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "GP9",
+          "unitSha256": "540bcc4b91a555fcbb40e0161c741760b14040679f1eae56c638cbd2fcae5de7"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "cc276065aa3adcf0820ebdaf72a88d3594eb187458a97001f88c08f44300b031",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "0T7",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/0T7.json",
+      "sha256": "322aaa984b96f4bd8ccdc9a2daaa0c94c37eae3a4175659a27887756d1354c43",
+      "bytes": 26571,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "0T7",
+        "unitSha256": "6759d336f18e17e2c5a8dc0dd84e41cf4313eb24c7b9f4afe32f80bcec0bd8b1"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 92,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "0T7",
+          "unitSha256": "6759d336f18e17e2c5a8dc0dd84e41cf4313eb24c7b9f4afe32f80bcec0bd8b1"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "5a3445c6dcff3d219cfba6ac4ee70b293196418098d15f99a7aa610f76da7791",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "WJD",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/WJD.json",
+      "sha256": "508b7b213f34f599956c28df22a8a47da05ba9f82e3377cf1dd435dd0e52ddb4",
+      "bytes": 26453,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "WJD",
+        "unitSha256": "764939ba7ab970d5ccac4c21ddb8e64ebbf2a2b23cfecc7a0212d751adf5a5c2"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 93,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "WJD",
+          "unitSha256": "764939ba7ab970d5ccac4c21ddb8e64ebbf2a2b23cfecc7a0212d751adf5a5c2"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "7d5369b79a2d6d0d7ec57e33bfa2f33c1b49e748e373ea47f9662598f3733d13",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "AJW",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/AJW.json",
+      "sha256": "a8bbc63b9535265152f83cb08ca5044ff24719eeb5aae85f651925dde9205bd2",
+      "bytes": 25950,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "AJW",
+        "unitSha256": "dcda9752c9cf7f45b4a2f939c975a96a55cd917aa403466a3986d588e6bef13d"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 94,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "AJW",
+          "unitSha256": "dcda9752c9cf7f45b4a2f939c975a96a55cd917aa403466a3986d588e6bef13d"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "8c1612c4e445822b81495954f1cb908cb78f72d9012099a126567474c04ad438",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "741",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/741.json",
+      "sha256": "ed59fa7671e95f648f529ebdb4ce92309ab0a21bbb12c286b99fd14382bce19c",
+      "bytes": 26664,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "741",
+        "unitSha256": "dc51d1c2e0efd2a0137d72d13fe9afca8fbd3ada7a912039f028a51bcfc6f30d"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 95,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "741",
+          "unitSha256": "dc51d1c2e0efd2a0137d72d13fe9afca8fbd3ada7a912039f028a51bcfc6f30d"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "2960447e492b439e14ae3fed95aecacee8263f74d0325abb805ce7d5f7e559fd",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "MPH",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/MPH.json",
+      "sha256": "33d3dccc8855642540719e4e3702d888b0d2739b7dccfe9bea199e380c2b3511",
+      "bytes": 26958,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "MPH",
+        "unitSha256": "947da00c8faed427bd4eecf9330aaeedc15a2c43fae1974e1e9b6d21e97646c0"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 96,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "MPH",
+          "unitSha256": "947da00c8faed427bd4eecf9330aaeedc15a2c43fae1974e1e9b6d21e97646c0"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "5cc41e19799858caf788e2fce2e80f0e06fd2738efec76f1b457e0c6dd83566b",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "FYG",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/FYG.json",
+      "sha256": "5126df1c61873f4328c455d2d7b28515bea3491bb289e4597ee4d604e0f4ba74",
+      "bytes": 25773,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "FYG",
+        "unitSha256": "4ef77f5bd8fb691aac05f8feee77e31baadb3e3eb1090bac96d0809e5f753fe4"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 97,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "FYG",
+          "unitSha256": "4ef77f5bd8fb691aac05f8feee77e31baadb3e3eb1090bac96d0809e5f753fe4"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "89e6aa91e2cd7249bd122590d876a94b294e446a83cf3914b607f0705c418d73",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "26Z",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/26Z.json",
+      "sha256": "5e45d7316baa02132be24d32246ebd4eb5da2778f932526392a33209a7f43406",
+      "bytes": 28272,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "26Z",
+        "unitSha256": "62ec92aa0e9d683c93cf124e95d9a73b1d5480e77591087b9b67d50b841f9822"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 98,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 15,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "26Z",
+          "unitSha256": "62ec92aa0e9d683c93cf124e95d9a73b1d5480e77591087b9b67d50b841f9822"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "a7752c554a8e207ccf08abf52625656445fbd6c1b6775766004cff54f853193c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "LN4",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/LN4.json",
+      "sha256": "0d7c8833c375f744662e86484e71395e6707bbd1991221cd88ca1adfde8d174a",
+      "bytes": 31631,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "LN4",
+        "unitSha256": "16edfe2dc84a43dbc83a72534c706e428c6fe6c3d26048a7b9308f02af7b16a0"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 99,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "LN4",
+          "unitSha256": "16edfe2dc84a43dbc83a72534c706e428c6fe6c3d26048a7b9308f02af7b16a0"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "4620744973f7e8e7c8a02da6734d26d593584d208077341e915443ca726baa90",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "6CH",
+      "cohort": "sireeraag-89-100",
+      "path": "drafts/sggs/6CH.json",
+      "sha256": "21a42ea1c6cb601f94bd8e600ffab5d87f6781178c905aa5b50d5bbb22485ea8",
+      "bytes": 29173,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "6CH",
+        "unitSha256": "d0fded0a2ed5abe6e57853e61cc7655110dc85e2c0aeba1ae9fd805cdca0b648"
+      },
+      "sectionId": "Y3BC",
+      "providerSectionOrder": 100,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 15,
+        "sections": 5,
+        "bilingualParagraphs": 15,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "6CH",
+          "unitSha256": "d0fded0a2ed5abe6e57853e61cc7655110dc85e2c0aeba1ae9fd805cdca0b648"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "59adba15c1b232aecf37bc6b623c4dff7def63c497fef9018317b05f08997046",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "08E",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/08E.json",
+      "sha256": "6556d68d35f05512fb3305febf5ed7f36c9a9966ade739428c78e849308487a8",
+      "bytes": 132422,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "08E",
+        "unitSha256": "45a22fab1c13cd9f7b17affbd3ae2d9c56ee4a1c87d34e3bd97768ce5a7dfba8"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 10,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 81,
+        "sections": 21,
+        "bilingualParagraphs": 83,
+        "wordNotes": 20
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "08E",
+          "unitSha256": "45a22fab1c13cd9f7b17affbd3ae2d9c56ee4a1c87d34e3bd97768ce5a7dfba8"
+        },
+        "sections": 21,
+        "sourceRows": 81,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "1b5645d9ae1da548f3af4c23beec43937dab19bc788c904370fafcccdedc8b0c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "07J",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/07J.json",
+      "sha256": "c2d987dde7adb32eae5e1e4707cef2a4494041495cce7235ecadacf8498eb275",
+      "bytes": 132370,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "07J",
+        "unitSha256": "fe9b4dfcd8836e5aafff15b1c3fe848226f86cd391ec5ed9d561e1ec4f4316d0"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 11,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 81,
+        "sections": 21,
+        "bilingualParagraphs": 83,
+        "wordNotes": 15
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "07J",
+          "unitSha256": "fe9b4dfcd8836e5aafff15b1c3fe848226f86cd391ec5ed9d561e1ec4f4316d0"
+        },
+        "sections": 21,
+        "sourceRows": 81,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "adfe0f786c46ab4aa0e9ac4503ba11a29383ff4c670315df6d15bb396bcdbfa0",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "FUG",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/FUG.json",
+      "sha256": "1b012f38ed668ba7b1a01ed2ad12f9e3a140d3d5f019fa3c18335e23fdf76e27",
+      "bytes": 13793,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "FUG",
+        "unitSha256": "c653a7f5dafcacf74e095c38ace9ef296e66ec44b3c4ab72085c85910fa9aa2c"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 12,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "FUG",
+          "unitSha256": "c653a7f5dafcacf74e095c38ace9ef296e66ec44b3c4ab72085c85910fa9aa2c"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "54252bbd197d6951d2d656b96bb732b8a58e3220eb23c129e9a4919023871dcc",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "6FF",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/6FF.json",
+      "sha256": "1466adeeea928a9170fb9bb7bf1755caad305df4abae471a7ce5fbcb63a2e12b",
+      "bytes": 13115,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "6FF",
+        "unitSha256": "22ff82e4f8221753854a5c0e9c2bc8c544e21bb40e394d896c7bef7b61305930"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 13,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 0
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "6FF",
+          "unitSha256": "22ff82e4f8221753854a5c0e9c2bc8c544e21bb40e394d896c7bef7b61305930"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "fd85c277d04e915fd70ed0d17a7114a600f3551dbabcfa75aeece8ecaec29ddd",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "4QB",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/4QB.json",
+      "sha256": "a89fa1c7db8c7ab75fc270af95d2861a663c186a75e6ddb4c83abfad5595b4f2",
+      "bytes": 13373,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "4QB",
+        "unitSha256": "89f704cedb381e7e40d0cd074d4aa2e9f7eddb546bf9948c1926b67bd71e84e2"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 14,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "4QB",
+          "unitSha256": "89f704cedb381e7e40d0cd074d4aa2e9f7eddb546bf9948c1926b67bd71e84e2"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "f95f4be726fcd66b9297c0603ee6a2ebdf80a3c699aba277516c1ec5c88a85e4",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "KMZ",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/KMZ.json",
+      "sha256": "7d303de38fafade43ab2693864c16abcc9f864b393ea154b07d8e70ac5c28a9c",
+      "bytes": 13461,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "KMZ",
+        "unitSha256": "7fb81c6694b1deb284d6838f16a375142fa4be6898f28a52c502e84f2cde4e20"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 15,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "KMZ",
+          "unitSha256": "7fb81c6694b1deb284d6838f16a375142fa4be6898f28a52c502e84f2cde4e20"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0731b98300fbd65aa71c7b011db7635c887470bbd38dc9043b3945b998ab932f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "LQ3",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/LQ3.json",
+      "sha256": "39073abbc964a8f5a2cec785966c069d9fb0fbfbf15e8f796970270f3caa2c68",
+      "bytes": 13902,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "LQ3",
+        "unitSha256": "085eb10c75d6b0cafabc8083bb66e79c317a1213a2784f542e7e5fcd9e94854d"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 16,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "LQ3",
+          "unitSha256": "085eb10c75d6b0cafabc8083bb66e79c317a1213a2784f542e7e5fcd9e94854d"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "03ad97fd99136fdeb6ff5fdced370891c237a06b12a9267ccc7c33b10916bc4c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "6RM",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/6RM.json",
+      "sha256": "bcdd1f1cdf0731aac86df53248d8de98fb5cb78e8653a890cb3d0c3ad5e1c801",
+      "bytes": 14561,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "6RM",
+        "unitSha256": "aec046370daa6dfd22cec79bc81bc427926c0738daecc37932d280b569e36366"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 17,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "6RM",
+          "unitSha256": "aec046370daa6dfd22cec79bc81bc427926c0738daecc37932d280b569e36366"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "f40521ffa7de5036510573d49272bd1d59d34ff676cf3090b59635de54655363",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "V9L",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/V9L.json",
+      "sha256": "38c9c6c6adcd04c97e862fb4bef40a76f520bc499e83e07b70a8a73eb131c086",
+      "bytes": 13566,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "V9L",
+        "unitSha256": "e32351615b8906ce42dcbed086d036e02407220c0a0345c7bef9402de3fd0261"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 18,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "V9L",
+          "unitSha256": "e32351615b8906ce42dcbed086d036e02407220c0a0345c7bef9402de3fd0261"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "69f78cefccc3c4916a3faec9ae8b31b42a5920bec2303bd8f78cc446649abc78",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "Y74",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/Y74.json",
+      "sha256": "6d6d8c6ed42a07e37f5a0b2baf34a4aee78df558f66ae2c3ec4783d6a76347ab",
+      "bytes": 13529,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "Y74",
+        "unitSha256": "30eda9328d518b21860392e1e469de222bf02d4ef5ceee17b210d45c357a0cf9"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 19,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "Y74",
+          "unitSha256": "30eda9328d518b21860392e1e469de222bf02d4ef5ceee17b210d45c357a0cf9"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "4f61554b4651d4008530d3e1eb3c38c7dc0d0b248472a3ae6139cb1454571f15",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "ALS",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/ALS.json",
+      "sha256": "1ef721e5bc056d98f722195468a75223c4b9e53a4cda196a2e63f7e20e13ac3b",
+      "bytes": 13370,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "ALS",
+        "unitSha256": "e41e56d51a6564ef1455994c87b74944996086fd7a8896ad7edc0e1c12aa821e"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 20,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "ALS",
+          "unitSha256": "e41e56d51a6564ef1455994c87b74944996086fd7a8896ad7edc0e1c12aa821e"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0c2a726a71f83e0e1906c60a616edd91e33d2bf5907f7187a4094427c0338ab4",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "5BH",
+      "cohort": "akal-ustat-161-210",
+      "path": "drafts/dasam/5BH.json",
+      "sha256": "ee367b47866aadf0907f71a5043b386221078947f318377dabbe54fa6a8bb48a",
+      "bytes": 13896,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "5BH",
+        "unitSha256": "1b64a3f28453ce5d2235f1b536958c8a06e567961083dd9f225c45aa8831e348"
+      },
+      "sectionId": "VN4R",
+      "providerSectionOrder": 21,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 2,
+        "bilingualParagraphs": 7,
+        "wordNotes": 1
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "5BH",
+          "unitSha256": "1b64a3f28453ce5d2235f1b536958c8a06e567961083dd9f225c45aa8831e348"
+        },
+        "sections": 2,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0caea7dd7d76c6bc7ed47e879f8c4c69d9f1da742f7d9d49bf315730e3e9efaa",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -5738,6 +7293,30 @@
       "missingDrafts": []
     },
     {
+      "id": "sggs-batch-0012",
+      "collection": "sggs",
+      "section": "Siree Raag",
+      "groups": 14,
+      "draftsPresent": [
+        "KV5",
+        "FG3",
+        "GP9",
+        "0T7",
+        "WJD",
+        "AJW",
+        "741",
+        "MPH",
+        "FYG",
+        "26Z",
+        "LN4",
+        "6CH"
+      ],
+      "missingDrafts": [
+        "G6Z",
+        "9BG"
+      ]
+    },
+    {
       "id": "dasam-batch-0001",
       "collection": "dasam",
       "section": "Jaap",
@@ -5836,17 +7415,38 @@
       "section": "Akal Ustat",
       "groups": 2,
       "draftsPresent": [
-        "TKA"
+        "TKA",
+        "08E"
+      ],
+      "missingDrafts": []
+    },
+    {
+      "id": "dasam-batch-0009",
+      "collection": "dasam",
+      "section": "Akal Ustat",
+      "groups": 12,
+      "draftsPresent": [
+        "07J",
+        "FUG",
+        "6FF",
+        "4QB",
+        "KMZ",
+        "LQ3",
+        "6RM",
+        "V9L",
+        "Y74",
+        "ALS",
+        "5BH"
       ],
       "missingDrafts": [
-        "08E"
+        "QJ3"
       ]
     }
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 1512,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 3776,
+    "currentManuscriptOriginalRowsChecked": 1868,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 4792,
     "uniqueGroupsAndRows": true
   },
   "protected": {
