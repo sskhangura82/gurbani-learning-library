@@ -4,7 +4,10 @@
  const pa=document.documentElement.lang==='pa';
  const t=(en,punjabi)=>pa?punjabi:en;
  const params=new URLSearchParams(location.search);
- let theme=params.get('theme')==='day'?'day':'night';
+ // The isolated preview may supply its existing shared appearance controller.
+ // Only the reader's explicit theme action delegates a preference write to it.
+ const shared=window.GLP_APPEARANCE?.previewShared?window.GLP_APPEARANCE:null;
+ let theme=shared?(shared.get()==='day'?'day':'night'):(params.get('theme')==='day'?'day':'night');
  const applyTheme=()=>{
   document.documentElement.dataset.theme=theme;
   const button=document.querySelector('[data-theme-toggle]');
@@ -17,8 +20,13 @@
  };
  document.querySelector('[data-theme-toggle]')?.addEventListener('click',()=>{
   theme=theme==='day'?'night':'day';params.set('theme',theme);
-  history.replaceState(null,'',location.pathname+'?'+params+location.hash);applyTheme();
+  history.replaceState(null,'',location.pathname+'?'+params+location.hash);
+  if(shared)shared.set(theme==='day'?'day':'amrit');else applyTheme();
  });applyTheme();
+ if(shared)addEventListener('glp:appearance',()=>{
+  theme=shared.get()==='day'?'day':'night';params.set('theme',theme);
+  history.replaceState(null,'',location.pathname+'?'+params+location.hash);applyTheme();
+ });
 
  const panels=[...document.querySelectorAll('[data-depth-section]')];
  const setDepth=(requested,update=false)=>{
@@ -34,7 +42,7 @@
    if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
    event.preventDefault();setDepth(a.dataset.depth,true);
   }));
-  addEventListener('popstate',()=>{const now=new URLSearchParams(location.search);for(const key of [...params.keys()])params.delete(key);now.forEach((value,key)=>params.set(key,value));theme=now.get('theme')==='day'?'day':'night';setDepth(now.get('depth'));});
+  addEventListener('popstate',()=>{const now=new URLSearchParams(location.search);for(const key of [...params.keys()])params.delete(key);now.forEach((value,key)=>params.set(key,value));theme=shared?(shared.get()==='day'?'day':'night'):(now.get('theme')==='day'?'day':'night');setDepth(now.get('depth'));});
  }
 
  const query=document.querySelector('[data-search]');

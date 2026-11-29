@@ -247,6 +247,7 @@ def build():
     require(set(result)==set(inv['pages']),'Generated HTML inventory mismatch')
     catalog={'schema':'glp.psychology.catalog.v1','buildDate':'2026-11-28','editorialStatus':'AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING','languages':['en','pa'],'lessonCount':len(lessons),'sourceCount':len(sources),'pages':inv['pages'],'lessons':[{'id':l['id'],'section':l['section'],'title':l['title'],'kind':l['kind'],'sources':l['sources']} for l in lessons.values()]}
     result['psychology/catalog.json']=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()
+    result['tools/preview/psychology-pages.json']=(json.dumps(inv['pages'],indent=2)+'\n').encode()
     return result,len(lessons),len(sources)
 
 def main():
@@ -259,5 +260,5 @@ def main():
         else:
             target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(content)
     require(not stale,'Generated files are stale: '+', '.join(stale))
-    print(json.dumps({'status':'PASS','mode':'check' if args.check else 'write','lessons':count,'sources':sources,'htmlPages':len(outputs)-1,'languages':['en','pa']}))
+    print(json.dumps({'status':'PASS','mode':'check' if args.check else 'write','lessons':count,'sources':sources,'htmlPages':sum(name.endswith('.html') for name in outputs),'languages':['en','pa']}))
 if __name__=='__main__': main()

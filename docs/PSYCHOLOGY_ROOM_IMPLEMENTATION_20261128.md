@@ -29,7 +29,7 @@ The build contains original explanations and prompts, not copied books, propriet
 
 ## Interface and writing behaviour
 
-The design follows the quiet navy/gold entrance. Six area cards lead to readable directories. Search matches both languages, titles, summaries and tags entirely on the device. Day/night appearance and reading depth are carried in URLs. There is no account, PIN, analytics, tracking pixel, advertisement, streak or score in the room.
+The design follows the quiet navy/gold entrance. The integrated preview preserves PR #86’s visible collection cards, latest verified reading link and shared appearance. The room’s explicit Day/Night button delegates to that existing appearance preference when the preview controller is present; reflection writing is never stored by it. Six area cards lead to readable directories. Search matches both languages, titles, summaries and tags entirely on the device. Day/night appearance and reading depth are carried in URLs. There is no account, PIN, analytics, tracking pixel, advertisement, streak or score in the room.
 
 The optional reflection page is a scratchpad. Its writing exists only in memory in the open tab. There are no localStorage, sessionStorage, IndexedDB, cookie, service-worker message or network writes from the room's script. A reader can explicitly download a JSON or plain-text file. Import accepts only the bounded reflection schema, rejects unexpected keys and oversized files, and treats every imported string as text. Replacing an existing entry requires an in-page confirmation, and one-step Undo is available. Leaving a changed unsaved entry triggers the browser's standard navigation warning. Downloaded files are not encrypted; the page explains that fact.
 
@@ -57,7 +57,7 @@ The existing service-worker update suite includes the added public inventory and
 
 ## Isolated preview packaging
 
-`tools/package-device-preview.py` now requires the observed QA predecessor `511ef920cc8a31ab5c28baf171431dc11739bbb7`. It prepares Preview 7 on a separate QA checkout, verifies 61 lessons and 144 generated room pages, preserves all source data and encrypted private content, adds the QA banner/noindex metadata and regenerates the 290-asset preview manifest (284 source assets plus six preview assets). It refuses the wrong repository, unexpected predecessor or unrecognized dirty output.
+`tools/package-device-preview.py` now requires the observed QA predecessor `2b487acee138b6e19634dac7f3924f58f67fc4ec`. It prepares Preview 8 on a separate QA checkout, verifies 61 lessons and 144 generated room pages, preserves all source data and encrypted private content, adds the QA banner/noindex metadata and regenerates the 293-asset preview manifest (284 source assets plus nine preview assets). It refuses the wrong repository, unexpected predecessor or unrecognized dirty output.
 
 The welcome page keeps its established quiet layout and adds a visible Psychology Room entry in the existing discovery list. It does not remove any existing destination. Rollback should restore the complete recorded predecessor runtime in a new commit with a fresh cache version and matching hashes, without force-pushing or clearing device storage.
 
