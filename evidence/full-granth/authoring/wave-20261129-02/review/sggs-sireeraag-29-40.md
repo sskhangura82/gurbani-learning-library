@@ -2,7 +2,7 @@
 
 Original bilingual teaching draft for independent review. English and Punjabi; Simple, Detailed and Deep Study.
 
-All formal review gates remain PENDING. Publication is disallowed. Reflections are separate educational prompts, not scripture.
+Source-checked revisions following Claude’s first model editorial pass. Focused model recheck pending. All formal review gates remain PENDING; publication is disallowed. Reflections remain separate from scripture.
 
 Scope: 12 complete provider groups; 210 unchanged original rows; 63 sections; 189 bilingual paragraph pairs; 24 word notes.
 
@@ -11,7 +11,7 @@ Scope: 12 complete provider groups; 210 unchanged original rows; 63 sections; 18
 ਕਰਤਾਰ ਅੱਗੇ ਆਪਣੀ ਕਰਣੀ ਦੀ ਪਛਾਣ
 
 Canonical draft: drafts/sggs/FKC.json
-Canonical SHA-256: 9a33c5f593c17aa65d18100b2104c6f49e87e412e5d7fbc0ea2266a7a2538703
+Canonical SHA-256: 7cbd2b33c80ff93ea7eff78e523c052fc877e0c809b3fb57d60dfa706ef6e894
 Pinned original unit SHA-256: 108575e3aa6c20d13f8d90f676743ea50740268b7c120d2751711d49cd257c63
 
 ### stanza-1 — The companions of greed
@@ -30,11 +30,11 @@ Pinned original unit SHA-256: 108575e3aa6c20d13f8d90f676743ea50740268b7c120d2751
 
 **English**
 
-In this First Mehl shabad in Siree Raag, the speaker pictures greed and its restless desires as barking dogs. Falsehood becomes a knife, and taking another’s due becomes carrion. Addressing the Creator, the speaker confesses a life disfigured by these habits.
+In this First Mehl shabad in Siree Raag, the speaker pictures greed and its restless desires as barking dogs. Falsehood becomes a knife, and taking another’s due becomes carrion. Addressing the Creator, the speaker says that he goes about in this guise, using the charged ਧਾਣਕ image to confess his own conduct.
 
 **ਪੰਜਾਬੀ**
 
-ਸਿਰੀਰਾਗ ਦੇ ਮਹਲੇ ਪਹਿਲੇ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿਚ ਬੋਲਣ ਵਾਲਾ ਲੋਭ ਅਤੇ ਬੇਚੈਨ ਚਾਹਾਂ ਨੂੰ ਭੌਂਕਦੇ ਕੁੱਤਿਆਂ ਦੇ ਰੂਪ ਵਿਚ ਵੇਖਦਾ ਹੈ। ਝੂਠ ਛੁਰਾ ਬਣਦਾ ਹੈ ਅਤੇ ਪਰਾਇਆ ਹੱਕ ਮੁਰਦਾਰ। ਕਰਤਾਰ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਉਹ ਆਪਣੀ ਵਿਗੜੀ ਕਰਣੀ ਮੰਨਦਾ ਹੈ।
+ਸਿਰੀਰਾਗ ਦੇ ਮਹਲੇ ਪਹਿਲੇ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿਚ ਬੋਲਣ ਵਾਲਾ ਲੋਭ ਅਤੇ ਬੇਚੈਨ ਚਾਹਾਂ ਨੂੰ ਭੌਂਕਦੇ ਕੁੱਤਿਆਂ ਦੇ ਰੂਪ ਵਿਚ ਵੇਖਦਾ ਹੈ। ਝੂਠ ਛੁਰਾ ਬਣਦਾ ਹੈ ਅਤੇ ਪਰਾਇਆ ਹੱਕ ਮੁਰਦਾਰ। ਕਰਤਾਰ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਉਹ ਕਹਿੰਦਾ ਹੈ ਕਿ ਇਸੇ ਵੇਸ ਵਿਚ ਤੁਰਦਾ ਫਿਰਦਾ ਹੈ; ਧਾਣਕ ਦਾ ਤਿੱਖਾ ਬਿੰਬ ਆਪਣੀ ਕਰਣੀ ਦੇ ਇਕਰਾਰ ਲਈ ਵਰਤਦਾ ਹੈ।
 
 Rows: BHM8, 3818, P9H4, 8YDA, MZL8. Sources: original, darpan-24.
 
@@ -77,11 +77,11 @@ Rows: BHM8, 3818, P9H4, 8YDA, MZL8. Sources: original, darpan-24.
 
 **English**
 
-The speaker has neither followed the Lord’s counsel nor lived well. Yet confession does not end in hopelessness: the one Divine Name carries the world across, and this becomes the speaker’s hope and support.
+The speaker has neither followed the Lord’s counsel nor lived well, and remains in a frightening, distorted form. Yet confession does not end in hopelessness: the one Divine Name carries the world across, and this becomes the speaker’s hope and support.
 
 **ਪੰਜਾਬੀ**
 
-ਬੋਲਣ ਵਾਲੇ ਨੇ ਨਾ ਪ੍ਰਭੂ ਦੀ ਸਿੱਖਿਆ ਮੰਨੀ ਹੈ, ਨਾ ਕਰਣੀ ਸੁਚੱਜੀ ਬਣਾਈ ਹੈ। ਫਿਰ ਵੀ ਆਪਣੀ ਘਾਟ ਮੰਨ ਕੇ ਉਹ ਨਿਰਾਸ਼ ਨਹੀਂ ਰੁਕਦਾ। ਸੰਸਾਰ ਨੂੰ ਪਾਰ ਲੰਘਾਉਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦਾ ਇਕ ਨਾਮ ਹੀ ਉਸ ਦੀ ਆਸ ਤੇ ਟੇਕ ਹੈ।
+ਬੋਲਣ ਵਾਲੇ ਨੇ ਨਾ ਪ੍ਰਭੂ ਦੀ ਸਿੱਖਿਆ ਮੰਨੀ ਹੈ, ਨਾ ਕਰਣੀ ਸੁਚੱਜੀ ਬਣਾਈ ਹੈ; ਉਹ ਡਰਾਉਣੇ ਵਿਗੜੇ ਰੂਪ ਵਿਚ ਰਹਿੰਦਾ ਹੈ। ਫਿਰ ਵੀ ਆਪਣੀ ਘਾਟ ਮੰਨ ਕੇ ਉਹ ਨਿਰਾਸ਼ ਨਹੀਂ ਰੁਕਦਾ। ਸੰਸਾਰ ਨੂੰ ਪਾਰ ਲੰਘਾਉਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦਾ ਇਕ ਨਾਮ ਹੀ ਉਸ ਦੀ ਆਸ ਤੇ ਟੇਕ ਹੈ।
 
 Rows: ZSFU, HGP5, C2DT, EV3Y. Sources: original, darpan-24.
 
@@ -89,11 +89,11 @@ Rows: ZSFU, HGP5, C2DT, EV3Y. Sources: original, darpan-24.
 
 **English**
 
-The Rahao turns from the frightening condition described in stanza 1 to the possibility of rescue. Counsel and conduct stand together: knowing advice without acting on it leaves the distorted life intact. The movement from repeated ਮੈ to ਤੇਰਾ names a support the speaker cannot manufacture from self-praise.
+The Rahao turns from the frightening, distorted form the Rahao itself names to the possibility of rescue. Counsel and conduct stand together: knowing advice without acting on it leaves the distorted life intact. The movement from repeated ਮੈ to ਤੇਰਾ names a support the speaker cannot manufacture from self-praise.
 
 **ਪੰਜਾਬੀ**
 
-ਰਹਾਉ ਪਹਿਲੇ ਬੰਦ ਦੀ ਡਰਾਉਣੀ ਹਾਲਤ ਤੋਂ ਉਬਾਰ ਦੀ ਸੰਭਾਵਨਾ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਸਿੱਖਿਆ ਅਤੇ ਕਰਣੀ ਇਕੱਠੀਆਂ ਹਨ; ਸਿੱਖਿਆ ਸੁਣ ਕੇ ਅਮਲ ਨਾ ਕਰਨਾ ਵਿਗੜੇ ਜੀਵਨ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ। ਮੈ ਤੋਂ ਤੇਰਾ ਵੱਲ ਮੁੜਨਾ ਉਹ ਆਸਰਾ ਪਛਾਣਦਾ ਹੈ ਜੋ ਆਪਣੀ ਵਡਿਆਈ ਨਾਲ ਬਣਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।
+ਰਹਾਉ ਆਪਣੇ ਅੰਦਰ ਦੱਸੇ ਡਰਾਉਣੇ ਵਿਗੜੇ ਰੂਪ ਤੋਂ ਉਬਾਰ ਦੀ ਸੰਭਾਵਨਾ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਸਿੱਖਿਆ ਅਤੇ ਕਰਣੀ ਇਕੱਠੀਆਂ ਹਨ; ਸਿੱਖਿਆ ਸੁਣ ਕੇ ਅਮਲ ਨਾ ਕਰਨਾ ਵਿਗੜੇ ਜੀਵਨ ਨੂੰ ਨਹੀਂ ਬਦਲਦਾ। ਮੈ ਤੋਂ ਤੇਰਾ ਵੱਲ ਮੁੜਨਾ ਉਹ ਆਸਰਾ ਪਛਾਣਦਾ ਹੈ ਜੋ ਆਪਣੀ ਵਡਿਆਈ ਨਾਲ ਬਣਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।
 
 Rows: ZSFU, HGP5, C2DT, EV3Y. Sources: original, darpan-24.
 
@@ -136,11 +136,11 @@ Rows: EDLH, GH4M, 3RQQ, 4GE8. Sources: original, darpan-24.
 
 **English**
 
-Mouth, gaze and body give the stanza three locations of wrongdoing. ਨੀਚ ਸਨਾਤਿ and ਚੰਡਾਲ bring inherited language of social degradation into the confession; the second term is applied here to lust and anger dwelling within. The grammatical first person keeps the speaker accountable for conduct rather than assigning guilt to a birth group.
+Mouth, gaze and body give the stanza three locations of wrongdoing. ਨੀਚ ਸਨਾਤਿ and ਚੰਡਾਲ bring inherited language of social degradation into the confession; Darpan applies ਨੀਚ ਸਨਾਤਿ to the confessing speaker himself, while ਚੰਡਾਲ names the lust and anger dwelling within. The grammatical first person keeps the speaker accountable for conduct rather than assigning guilt to a birth group.
 
 **ਪੰਜਾਬੀ**
 
-ਮੂੰਹ, ਨਿਗਾਹ ਅਤੇ ਤਨ ਇਸ ਬੰਦ ਵਿਚ ਮੰਦੀ ਕਰਣੀ ਦੇ ਤਿੰਨ ਥਾਂ ਬਣਦੇ ਹਨ। ਨੀਚ ਸਨਾਤਿ ਅਤੇ ਚੰਡਾਲ ਸਮਾਜਕ ਹੀਣਤਾ ਦੀ ਪੁਰਾਣੀ ਸ਼ਬਦਾਵਲੀ ਲਿਆਉਂਦੇ ਹਨ; ਚੰਡਾਲ ਇੱਥੇ ਅੰਦਰ ਵੱਸਦੇ ਕਾਮ ਕ੍ਰੋਧ ਲਈ ਆਇਆ ਹੈ। ਪਹਿਲੇ ਪੁਰਖ ਦਾ ਬੋਲ ਆਪਣੀ ਕਰਣੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਰੱਖਦਾ ਹੈ, ਕਿਸੇ ਜਨਮ-ਸਮੂਹ ਉੱਤੇ ਦੋਸ਼ ਨਹੀਂ ਧਰਦਾ।
+ਮੂੰਹ, ਨਿਗਾਹ ਅਤੇ ਤਨ ਇਸ ਬੰਦ ਵਿਚ ਮੰਦੀ ਕਰਣੀ ਦੇ ਤਿੰਨ ਥਾਂ ਬਣਦੇ ਹਨ। ਨੀਚ ਸਨਾਤਿ ਅਤੇ ਚੰਡਾਲ ਸਮਾਜਕ ਹੀਣਤਾ ਦੀ ਪੁਰਾਣੀ ਸ਼ਬਦਾਵਲੀ ਲਿਆਉਂਦੇ ਹਨ; ਦਰਪਣ ਨੀਚ ਸਨਾਤਿ ਨੂੰ ਇਕਰਾਰ ਕਰਦੇ ਬੋਲਣ ਵਾਲੇ ਉੱਤੇ ਹੀ ਲਾਉਂਦਾ ਹੈ, ਜਦਕਿ ਚੰਡਾਲ ਅੰਦਰ ਵੱਸਦੇ ਕਾਮ ਕ੍ਰੋਧ ਲਈ ਹੈ। ਪਹਿਲੇ ਪੁਰਖ ਦਾ ਬੋਲ ਆਪਣੀ ਕਰਣੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਰੱਖਦਾ ਹੈ, ਕਿਸੇ ਜਨਮ-ਸਮੂਹ ਉੱਤੇ ਦੋਸ਼ ਨਹੀਂ ਧਰਦਾ।
 
 Rows: EDLH, GH4M, 3RQQ, 4GE8. Sources: original, darpan-24.
 
@@ -256,7 +256,7 @@ Rows: 5HU4, HYV8, GUZ5, JHLB. Sources: original, darpan-24.
 
 Darpan gives Sānsī, a community designation used here within the speaker’s self-accusatory imagery. It is not a judgement of anyone’s worth by ancestry.
 
-ਦਰਪਣ ਵਿਚ ਸਾਂਹਸੀ ਅਰਥ ਹੈ; ਇੱਥੇ ਇਹ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਤਮ-ਭਰਤਸਨਾ ਦੇ ਰੂਪਕ ਵਿਚ ਹੈ। ਇਸ ਨਾਲ ਕਿਸੇ ਦੀ ਵੰਸ਼ ਅਨੁਸਾਰ ਕੀਮਤ ਨਹੀਂ ਤੋਲੀ ਜਾਂਦੀ।
+ਦਰਪਣ ਵਿਚ ਸਾਂਹਸੀ ਅਰਥ ਹੈ; ਇੱਥੇ ਇਹ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਪਣੀ ਕਰਣੀ ਨੂੰ ਨਿੰਦਣ ਦੇ ਰੂਪਕ ਵਿਚ ਹੈ। ਇਸ ਨਾਲ ਕਿਸੇ ਦੀ ਵੰਸ਼ ਅਨੁਸਾਰ ਕੀਮਤ ਨਹੀਂ ਤੋਲੀ ਜਾਂਦੀ।
 
 Sources: original, darpan-24.
 
@@ -291,7 +291,7 @@ Where does an outwardly respectable appearance hide a habit of taking advantage?
 ਮਿਲੀ ਹੋਈ ਸੂਝ ਅਤੇ ਕਮਾਈ ਹੋਈ ਕਰਣੀ
 
 Canonical draft: drafts/sggs/AD1.json
-Canonical SHA-256: f0bc6e2f8534bc06b04047598c2fc79a3cdc48fc6a4c34ea07c2c02998cbcc74
+Canonical SHA-256: e6918ab56d4e6025991dd2904af60bfaafe6f61aa87ca7bac6b0d7e62047539f
 Pinned original unit SHA-256: ff6c2d54ebe75d2567b4e7d51a889450d9468c7904361f940cbad182ae666bb6
 
 ### stanza-1 — The gift of awareness
@@ -355,11 +355,11 @@ Rows: X87P, Q68D, 4C98, RAW6, YQLE. Sources: original, darpan-25.
 
 **English**
 
-The living being is asked why it boasts of cleverness. What has been received can be taken or given without delay; the source of understanding is beyond the creature’s control.
+The living being is asked why it boasts of cleverness. The Divine gives or withdraws the being’s understanding without delay; the source of understanding is beyond the creature’s control.
 
 **ਪੰਜਾਬੀ**
 
-ਜੀਵ ਨੂੰ ਪੁੱਛਿਆ ਹੈ ਕਿ ਚਤੁਰਾਈ ਦਾ ਮਾਣ ਕਿਉਂ ਕਰਦਾ ਹੈ। ਮਿਲੀ ਦਾਤ ਬਿਨਾ ਦੇਰ ਲਈ ਜਾਂ ਦਿੱਤੀ ਜਾ ਸਕਦੀ ਹੈ; ਸੂਝ ਦਾ ਦਾਤਾ ਜੀਵ ਦੇ ਵੱਸ ਵਿਚ ਨਹੀਂ।
+ਜੀਵ ਨੂੰ ਪੁੱਛਿਆ ਹੈ ਕਿ ਚਤੁਰਾਈ ਦਾ ਮਾਣ ਕਿਉਂ ਕਰਦਾ ਹੈ। ਪ੍ਰਭੂ ਜੀਵ ਦੀ ਸੂਝ ਬਿਨਾ ਦੇਰ ਦੇਂਦਾ ਜਾਂ ਲੈ ਲੈਂਦਾ ਹੈ; ਸੂਝ ਦਾ ਦਾਤਾ ਜੀਵ ਦੇ ਵੱਸ ਵਿਚ ਨਹੀਂ।
 
 Rows: ESBH, 8TS7. Sources: original, darpan-25.
 
@@ -402,11 +402,11 @@ Rows: ESBH, 8TS7. Sources: original, darpan-25.
 
 **English**
 
-All beings belong to the Lord, and the Lord belongs to them as their sustaining Master. The speaker asks: against whom would Divine anger turn, when all remain the Creator’s own? The repeated relationship frames the question.
+All beings belong to the Lord, and the Lord belongs to them as their Master. The speaker asks: against whom would Divine anger turn, when all remain the Creator’s own? The repeated relationship frames the question.
 
 **ਪੰਜਾਬੀ**
 
-ਸਾਰੇ ਜੀਵ ਸਾਹਿਬ ਦੇ ਹਨ ਅਤੇ ਸਾਹਿਬ ਉਨ੍ਹਾਂ ਦਾ ਪਾਲਣਹਾਰ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ: ਰੋਹ ਕਿਸ ਉੱਤੇ ਹੋਵੇ, ਜਦੋਂ ਸਾਰੇ ਕਰਤਾਰ ਦੇ ਆਪਣੇ ਹਨ? ਮੁੜ ਆਉਂਦਾ ਆਪਣਾਪਣ ਇਸ ਸਵਾਲ ਦਾ ਆਧਾਰ ਹੈ।
+ਸਾਰੇ ਜੀਵ ਸਾਹਿਬ ਦੇ ਹਨ ਅਤੇ ਸਾਹਿਬ ਉਨ੍ਹਾਂ ਦਾ ਮਾਲਕ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ: ਰੋਹ ਕਿਸ ਉੱਤੇ ਹੋਵੇ, ਜਦੋਂ ਸਾਰੇ ਕਰਤਾਰ ਦੇ ਆਪਣੇ ਹਨ? ਮੁੜ ਆਉਂਦਾ ਆਪਣਾਪਣ ਇਸ ਸਵਾਲ ਦਾ ਆਧਾਰ ਹੈ।
 
 Rows: NP5N, 2HNV, V2KG, YP6L. Sources: original, darpan-25.
 
@@ -430,7 +430,7 @@ Darpan develops this as the Lord’s refusal to react in offended anger to creat
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਇਸ ਨੂੰ ਜੀਵਾਂ ਦੀ ਬੜਬੋਲੀ ਉੱਤੇ ਸਾਹਿਬ ਦੇ ਅਹੰਕਾਰੀ ਰੋਹ ਵਿਚ ਨਾ ਆਉਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਤੇਰੇ ਅਤੇ ਤੇਰਾ ਇਹ ਪੜ੍ਹਤ ਸੰਭਾਲਦੇ ਹਨ; ਮੰਦੀ ਕਰਣੀ ਦੇ ਕੋਈ ਫਲ ਨਾ ਹੋਣ ਦਾ ਸਿਧਾਂਤ ਨਹੀਂ ਬਣਦਾ। ਭਰੋਸਾ ਆਪਣੀ ਨਿਰਦੋਸ਼ਤਾ ਸਾਬਤ ਕਰਨ ਤੋਂ ਨਹੀਂ, ਸੂਝ ਦੇਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਹੋਣ ਤੋਂ ਆਉਂਦਾ ਹੈ।
+ਦਰਪਣ ਇਸ ਨੂੰ ਜੀਵਾਂ ਦੀ ਬੜਬੋਲੀ ਉੱਤੇ ਵੀ ਸਾਹਿਬ ਦੇ ਰੋਹ ਵਿਚ ਨਾ ਆਉਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਮੁੜ ਮੁੜ ਆਉਂਦੇ ਤੇਰੇ ਅਤੇ ਤੇਰਾ ਇਹ ਪੜ੍ਹਤ ਸੰਭਾਲਦੇ ਹਨ; ਮੰਦੀ ਕਰਣੀ ਦੇ ਕੋਈ ਫਲ ਨਾ ਹੋਣ ਦਾ ਸਿਧਾਂਤ ਨਹੀਂ ਬਣਦਾ। ਭਰੋਸਾ ਆਪਣੀ ਨਿਰਦੋਸ਼ਤਾ ਸਾਬਤ ਕਰਨ ਤੋਂ ਨਹੀਂ, ਸੂਝ ਦੇਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਹੋਣ ਤੋਂ ਆਉਂਦਾ ਹੈ।
 
 Rows: NP5N, 2HNV, V2KG, YP6L. Sources: original, darpan-25.
 
@@ -569,7 +569,7 @@ What understanding do you claim in words but still need to practise? Choose one 
 ਬੇਅੰਤ ਦਰਿਆ ਵਿਚ ਮੱਛੀ
 
 Canonical draft: drafts/sggs/A4F.json
-Canonical SHA-256: e2921ee7db0678339dbe6d37152d918c46590fb01f8bec45be81426713f9ef39
+Canonical SHA-256: 341c01ed47f647ea5e9eb9f023a79a697073f0bfd57445c3b3fbe300c9b6b2a4
 Pinned original unit SHA-256: e6f09b17294135ff2a573eab9a7665b5d76b97b9eb28814015bbd56ce3a3b02f
 
 ### stanza-1 — A life held within the river
@@ -586,11 +586,11 @@ Pinned original unit SHA-256: e6f09b17294135ff2a573eab9a7665b5d76b97b9eb28814015
 
 **English**
 
-In this First Mehl shabad, the Divine is a river and the speaker a little fish. The fish cannot find the river’s limit; everywhere it turns, the river sustains it. Separation would mean the loss of its very life.
+In this First Mehl shabad, the Divine is the knowing, seeing river and the speaker a little fish. The fish cannot find the river’s limit; wherever it looks, the river is there. Separation would mean the loss of its very life.
 
 **ਪੰਜਾਬੀ**
 
-ਮਹਲੇ ਪਹਿਲੇ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿਚ ਪ੍ਰਭੂ ਦਰਿਆ ਹੈ ਅਤੇ ਬੋਲਣ ਵਾਲਾ ਨਿੱਕੀ ਮੱਛੀ। ਮੱਛੀ ਦਰਿਆ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾ ਸਕਦੀ; ਜਿੱਧਰ ਵੇਖੇ, ਉਹੀ ਉਸ ਨੂੰ ਜੀਵਨ ਦਿੰਦਾ ਹੈ। ਉਸ ਤੋਂ ਵਿਛੋੜਾ ਜੀਵਨ ਦਾ ਮੁੱਕਣਾ ਹੈ।
+ਮਹਲੇ ਪਹਿਲੇ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿਚ ਪ੍ਰਭੂ ਜਾਣਨ ਅਤੇ ਵੇਖਣ ਵਾਲਾ ਦਰਿਆ ਹੈ ਅਤੇ ਬੋਲਣ ਵਾਲਾ ਨਿੱਕੀ ਮੱਛੀ। ਮੱਛੀ ਦਰਿਆ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾ ਸਕਦੀ; ਜਿੱਧਰ ਵੇਖੇ, ਉੱਥੇ ਦਰਿਆ ਹੀ ਹੈ। ਉਸ ਤੋਂ ਵਿਛੋੜਾ ਜੀਵਨ ਦਾ ਮੁੱਕਣਾ ਹੈ।
 
 Rows: LGVM, C0AV, SD60. Sources: original, darpan-25.
 
@@ -635,7 +635,7 @@ The fish does not know how to recognise the fisher or the net. When pain strikes
 
 **ਪੰਜਾਬੀ**
 
-ਮੱਛੀ ਮਾਛੀ ਜਾਂ ਜਾਲ ਨੂੰ ਪਛਾਣਨ ਦੀ ਸਮਰੱਥਾ ਨਹੀਂ ਜਤਾਂਦੀ। ਦੁੱਖ ਆਉਂਦਾ ਹੈ ਤਾਂ ਦਰਿਆ-ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਦੀ ਹੈ। ਇਸ ਅਰਦਾਸ ਵਿਚ ਆਪਣੇ ਬਲ ਨਾਲ ਬਚਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ, ਆਪਣੀ ਨਿਰਬਲਤਾ ਦਾ ਇਕਰਾਰ ਹੈ।
+ਮੱਛੀ ਨੂੰ ਨਾ ਮਾਛੀ ਦੀ ਸਮਝ ਹੈ, ਨਾ ਜਾਲ ਦੀ। ਦੁੱਖ ਆਉਂਦਾ ਹੈ ਤਾਂ ਦਰਿਆ-ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਦੀ ਹੈ। ਇਸ ਅਰਦਾਸ ਵਿਚ ਆਪਣੇ ਬਲ ਨਾਲ ਬਚਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ, ਆਪਣੀ ਨਿਰਬਲਤਾ ਦਾ ਇਕਰਾਰ ਹੈ।
 
 Rows: 72LS, GP5G. Sources: original, darpan-25.
 
@@ -749,11 +749,11 @@ Rows: W3N2, 1G1F, T34Y, NT10. Sources: original, darpan-25.
 
 **English**
 
-After the admission of neglect, the prayer does not offer a bargaining payment. It recognises that the person making the prayer is already sustained. This makes the one request a reorientation of relationship. The passage expresses reliance; it supplies no warrant for withholding practical care or provisions from another person.
+After the admission of neglect, the prayer does not offer a bargaining payment. It recognises that the person making the prayer is already sustained. This makes the one request a reorientation of relationship. The absence of another door gathers the prayer into one address; the final ਜੀਉ ਪਿੰਡੁ places both life and body in that same Divine care.
 
 **ਪੰਜਾਬੀ**
 
-ਅਣਗਹਿਲੀ ਮੰਨਣ ਪਿੱਛੋਂ ਅਰਦਾਸ ਕਿਸੇ ਸੌਦੇ ਦੀ ਕੀਮਤ ਨਹੀਂ ਦਿੰਦੀ। ਉਹ ਪਛਾਣਦੀ ਹੈ ਕਿ ਅਰਦਾਸ ਕਰਨ ਵਾਲਾ ਆਪ ਪਹਿਲਾਂ ਹੀ ਦਾਤ ਨਾਲ ਟਿਕਿਆ ਹੈ। ਇਕ ਬੇਨਤੀ ਇਸ ਤਰ੍ਹਾਂ ਸੰਬੰਧ ਦਾ ਰੁਖ ਸਵਾਰਦੀ ਹੈ। ਇਹ ਆਸਰੇ ਦਾ ਬਚਨ ਹੈ; ਕਿਸੇ ਹੋਰ ਦੀ ਸੰਭਾਲ ਜਾਂ ਲੋੜੀਂਦੀ ਵਸਤੂ ਰੋਕਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦਾ।
+ਅਣਗਹਿਲੀ ਮੰਨਣ ਪਿੱਛੋਂ ਅਰਦਾਸ ਕਿਸੇ ਸੌਦੇ ਦੀ ਕੀਮਤ ਨਹੀਂ ਦਿੰਦੀ। ਉਹ ਪਛਾਣਦੀ ਹੈ ਕਿ ਅਰਦਾਸ ਕਰਨ ਵਾਲਾ ਆਪ ਪਹਿਲਾਂ ਹੀ ਦਾਤ ਨਾਲ ਟਿਕਿਆ ਹੈ। ਇਕ ਬੇਨਤੀ ਇਸ ਤਰ੍ਹਾਂ ਸੰਬੰਧ ਦਾ ਰੁਖ ਸਵਾਰਦੀ ਹੈ। ਹੋਰ ਦਰ ਨਾ ਹੋਣ ਨਾਲ ਅਰਦਾਸ ਇਕੋ ਸੰਬੋਧਨ ਵਿਚ ਇਕੱਠੀ ਹੁੰਦੀ ਹੈ; ਅੰਤਲਾ ਜੀਉ ਪਿੰਡੁ ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਦੋਵੇਂ ਉਸੇ ਪ੍ਰਭੂ ਦੇ ਆਸਰੇ ਰੱਖਦਾ ਹੈ।
 
 Rows: W3N2, 1G1F, T34Y, NT10. Sources: original, darpan-25.
 
@@ -771,11 +771,11 @@ Rows: W3N2, 1G1F, T34Y, NT10. Sources: original, darpan-25.
 
 **English**
 
-The Divine is near, far and in between, seeing, hearing and creating the world through Divine power. The closing line accepts the command that pleases the One. The river prayer opens into a vision of the whole world sustained in that presence.
+The Divine is near, far and in between, seeing, hearing and creating the world through Divine power. Every being must accept the command that pleases the One. The river prayer opens into a vision of the whole world sustained in that presence.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਨੇੜੇ, ਦੂਰ ਅਤੇ ਵਿਚਕਾਰ ਹੈ; ਆਪ ਵੇਖਦਾ, ਸੁਣਦਾ ਅਤੇ ਆਪਣੀ ਕੁਦਰਤ ਨਾਲ ਜਗਤ ਬਣਾਉਂਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਉਸੇ ਨੂੰ ਭਾਉਂਦਾ ਹੁਕਮ ਪਰਵਾਨ ਹੁੰਦਾ ਹੈ। ਦਰਿਆ ਵਾਲੀ ਅਰਦਾਸ ਸਾਰੇ ਜਗਤ ਨੂੰ ਸੰਭਾਲਦੀ ਹਾਜ਼ਰੀ ਵੱਲ ਖੁੱਲ੍ਹਦੀ ਹੈ।
+ਪ੍ਰਭੂ ਨੇੜੇ, ਦੂਰ ਅਤੇ ਵਿਚਕਾਰ ਹੈ; ਆਪ ਵੇਖਦਾ, ਸੁਣਦਾ ਅਤੇ ਆਪਣੀ ਕੁਦਰਤ ਨਾਲ ਜਗਤ ਬਣਾਉਂਦਾ ਹੈ। ਉਸੇ ਨੂੰ ਭਾਉਂਦਾ ਹੁਕਮ ਹਰੇਕ ਜੀਵ ਨੂੰ ਕਬੂਲ ਕਰਨਾ ਪੈਂਦਾ ਹੈ। ਦਰਿਆ ਵਾਲੀ ਅਰਦਾਸ ਸਾਰੇ ਜਗਤ ਨੂੰ ਸੰਭਾਲਦੀ ਹਾਜ਼ਰੀ ਵੱਲ ਖੁੱਲ੍ਹਦੀ ਹੈ।
 
 Rows: NZMV, J72N, HJ4E. Sources: original, darpan-25.
 
@@ -1075,7 +1075,7 @@ Consider one habit as a seed and one repeated decision as part of a wall. What f
 ਦੀਵੇ ਨੂੰ ਜਗਦਾ ਰੱਖਣ ਵਾਲਾ ਤੇਲ
 
 Canonical draft: drafts/sggs/63C.json
-Canonical SHA-256: 955a87024a60cfd4c4c5ea08656047f5cdec8cce3871d828cb883583c9d42eca
+Canonical SHA-256: e7350c98447b20e8116bc47d1974a707a7c5d1552e0d47b261eb0d7fa287f784
 Pinned original unit SHA-256: b081f5c4da27d0235f08693b4478980f27b70a2981f2a8eb5fc3a3b39cf5a6a4
 
 ### stanza-1 — The wavering life
@@ -1148,11 +1148,11 @@ Rows: SQ83. Sources: original, darpan-25.
 
 **English**
 
-The question is practical within its image: a lamp needs something to feed its flame. The following stanza will name a bodily lamp, a wick and a means of kindling. This first pause must remain distinct from the second Rahao, which returns with an answer.
+The question is practical within its image: a lamp needs something to feed its flame. The following stanza will name a bodily lamp, a wick and a means of kindling. This first pause must remain distinct from the second Rahao, which returns with an answer. Darpan identifies this oil as remembrance of the Divine, making its absence the image’s spiritual lack.
 
 **ਪੰਜਾਬੀ**
 
-ਆਪਣੀ ਤਸਵੀਰ ਅੰਦਰ ਸਵਾਲ ਸਿੱਧਾ ਹੈ: ਜੋਤ ਨੂੰ ਜਗਦਾ ਰੱਖਣ ਲਈ ਦੀਵੇ ਨੂੰ ਤੇਲ ਚਾਹੀਦਾ ਹੈ। ਅਗਲਾ ਬੰਦ ਤਨ-ਦੀਵਾ, ਵੱਟੀ ਅਤੇ ਜਗਾਉਣ ਦਾ ਢੰਗ ਖੋਲ੍ਹੇਗਾ। ਇਹ ਪਹਿਲਾ ਠਹਿਰਾਉ ਦੂਜੇ ਰਹਾਉ ਤੋਂ ਵੱਖਰਾ ਰਹੇ, ਕਿਉਂਕਿ ਉਹ ਜਵਾਬ ਲੈ ਕੇ ਮੁੜਦਾ ਹੈ।
+ਆਪਣੀ ਤਸਵੀਰ ਅੰਦਰ ਸਵਾਲ ਸਿੱਧਾ ਹੈ: ਜੋਤ ਨੂੰ ਜਗਦਾ ਰੱਖਣ ਲਈ ਦੀਵੇ ਨੂੰ ਤੇਲ ਚਾਹੀਦਾ ਹੈ। ਅਗਲਾ ਬੰਦ ਤਨ-ਦੀਵਾ, ਵੱਟੀ ਅਤੇ ਜਗਾਉਣ ਦਾ ਢੰਗ ਖੋਲ੍ਹੇਗਾ। ਇਹ ਪਹਿਲਾ ਠਹਿਰਾਉ ਦੂਜੇ ਰਹਾਉ ਤੋਂ ਵੱਖਰਾ ਰਹੇ, ਕਿਉਂਕਿ ਉਹ ਜਵਾਬ ਲੈ ਕੇ ਮੁੜਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਤੇਲ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਸਿਮਰਨ ਨਾਲ ਜੋੜਦਾ ਹੈ; ਇਸ ਦੀ ਘਾਟ ਹੀ ਤਸਵੀਰ ਦੀ ਆਤਮਕ ਘਾਟ ਹੈ।
 
 Rows: SQ83. Sources: original, darpan-25.
 
@@ -1206,11 +1206,11 @@ Rows: 2D6R, 1HXR, 3RM5. Sources: original, darpan-25.
 
 **English**
 
-Darpan stresses living according to sacred teaching. The displayed English translations emphasise reading or recitation at ਪੋਥੀ ਪੁਰਾਣ ਕਮਾਈਐ. These emphases should remain named rather than blended into one quotation. This explanation follows the practice emphasis, supported by the active ਕਮਾਈਐ and by the service developed in the final stanzas.
+Darpan stresses living according to sacred teaching. In the inspected English versions, Dr. Sant Singh Khalsa foregrounds reading a prayer book, while Bhai Manmohan Singh names the practice of reciting religious books. Manmohan therefore retains a practice element; the difference is one of emphasis, not a simple divide between practice and words. This explanation follows Darpan’s lived-practice emphasis, supported by ਕਮਾਈਐ and the service developed in the final stanzas.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਧਰਮ-ਸਿੱਖਿਆ ਅਨੁਸਾਰ ਜੀਵਨ ਬਣਾਉਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਵੇਖੀਆਂ ਅੰਗਰੇਜ਼ੀ ਤਰਜਮਿਆਂ ਦੀਆਂ ਪੜ੍ਹਤਾਂ ਪੋਥੀ ਪੁਰਾਣ ਕਮਾਈਐ ਵਿਖੇ ਪੜ੍ਹਨ ਜਾਂ ਪਾਠ ਕਰਨ ਨੂੰ ਅੱਗੇ ਰੱਖਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਜ਼ੋਰਾਂ ਨੂੰ ਇਕ ਹਵਾਲੇ ਵਿਚ ਰਲਾ ਦੇਣ ਦੀ ਥਾਂ ਨਾਂ ਸਮੇਤ ਵੱਖ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਇੱਥੇ ਕਮਾਈ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਹੈ; ਕਮਾਈਐ ਅਤੇ ਅੰਤਲੇ ਬੰਦਾਂ ਦੀ ਸੇਵ ਇਸ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦੇ ਹਨ।
+ਦਰਪਣ ਧਰਮ-ਸਿੱਖਿਆ ਅਨੁਸਾਰ ਜੀਵਨ ਬਣਾਉਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਵੇਖੇ ਅੰਗਰੇਜ਼ੀ ਤਰਜਮਿਆਂ ਵਿਚ ਡਾ. ਸੰਤ ਸਿੰਘ ਖ਼ਾਲਸਾ ਪ੍ਰਾਰਥਨਾ ਦੀ ਪੁਸਤਕ ਪੜ੍ਹਨ ਨੂੰ ਅੱਗੇ ਰੱਖਦੇ ਹਨ, ਜਦਕਿ ਭਾਈ ਮਨਮੋਹਨ ਸਿੰਘ ਧਾਰਮਿਕ ਪੁਸਤਕਾਂ ਦਾ ਪਾਠ ਕਰਨ ਦੇ ਅਭਿਆਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਲਈ ਮਨਮੋਹਨ ਸਿੰਘ ਵਿਚ ਵੀ ਅਭਿਆਸ ਦਾ ਪੱਖ ਹੈ; ਫ਼ਰਕ ਜ਼ੋਰ ਦਾ ਹੈ, ਕਮਾਈ ਅਤੇ ਬੋਲ ਦੀ ਸਿੱਧੀ ਵੰਡ ਨਹੀਂ। ਇੱਥੇ ਦਰਪਣ ਦੀ ਜੀਵਨ-ਕਮਾਈ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਹੈ, ਜਿਸ ਨੂੰ ਕਮਾਈਐ ਅਤੇ ਅੰਤਲੇ ਬੰਦਾਂ ਦੀ ਸੇਵ ਸਹਾਰਾ ਦਿੰਦੇ ਹਨ।
 
 Rows: 2D6R, 1HXR, 3RM5. Sources: original, darpan-25, manmohan-25, sant-singh-khalsa-25.
 
@@ -1239,11 +1239,11 @@ Rows: RDJQ, 6PXV. Sources: original, darpan-25.
 
 **English**
 
-ਇਹੁ and ਇਉ point back to the practice, wick and understanding just described. The command ਕਰਿ ਚਾਨਣੁ asks for their realisation, while ਤਉ connects that illumination with meeting the Lord. The answer therefore depends on the intervening stanza, not on naming a physical substance as spiritually sufficient.
+ਇਹੁ and ਇਉ point back to the practice, wick and understanding just described. The command ਕਰਿ ਚਾਨਣੁ asks for their realisation, while ਤਉ connects that illumination with meeting the Lord. The answer therefore depends on the intervening stanza, not on naming a physical substance as spiritually sufficient. Darpan explicitly calls it Naam-oil: the earlier practice, reverence and understanding feed a life of Divine remembrance.
 
 **ਪੰਜਾਬੀ**
 
-ਇਹੁ ਅਤੇ ਇਉ ਪਿਛਲੇ ਬੰਦ ਦੀ ਕਮਾਈ, ਵੱਟੀ ਅਤੇ ਸਮਝ ਵੱਲ ਮੁੜਦੇ ਹਨ। ਕਰਿ ਚਾਨਣੁ ਉਨ੍ਹਾਂ ਨੂੰ ਅਮਲ ਬਣਾਉਣ ਲਈ ਹੈ; ਤਉ ਉਸ ਚਾਨਣ ਨੂੰ ਸਾਹਿਬ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਜਵਾਬ ਵਿਚਕਾਰਲੇ ਬੰਦ ਉੱਤੇ ਟਿਕਿਆ ਹੈ; ਕਿਸੇ ਭੌਤਿਕ ਤੇਲ ਦਾ ਨਾਂ ਹੀ ਆਤਮਕ ਪੂਰਤੀ ਨਹੀਂ ਬਣਦਾ।
+ਇਹੁ ਅਤੇ ਇਉ ਪਿਛਲੇ ਬੰਦ ਦੀ ਕਮਾਈ, ਵੱਟੀ ਅਤੇ ਸਮਝ ਵੱਲ ਮੁੜਦੇ ਹਨ। ਕਰਿ ਚਾਨਣੁ ਉਨ੍ਹਾਂ ਨੂੰ ਅਮਲ ਬਣਾਉਣ ਲਈ ਹੈ; ਤਉ ਉਸ ਚਾਨਣ ਨੂੰ ਸਾਹਿਬ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਜਵਾਬ ਵਿਚਕਾਰਲੇ ਬੰਦ ਉੱਤੇ ਟਿਕਿਆ ਹੈ; ਕਿਸੇ ਭੌਤਿਕ ਤੇਲ ਦਾ ਨਾਂ ਹੀ ਆਤਮਕ ਪੂਰਤੀ ਨਹੀਂ ਬਣਦਾ। ਦਰਪਣ ਇਸ ਨੂੰ ਸਪਸ਼ਟ ਤੌਰ ਉੱਤੇ ਨਾਮ-ਤੇਲ ਆਖਦਾ ਹੈ: ਪਹਿਲਾਂ ਦੀ ਕਮਾਈ, ਭਉ ਅਤੇ ਸਮਝ ਪ੍ਰਭੂ ਦੇ ਸਿਮਰਨ ਵਾਲੇ ਜੀਵਨ ਨੂੰ ਜਗਦਾ ਰੱਖਦੇ ਹਨ।
 
 Rows: RDJQ, 6PXV. Sources: original, darpan-25.
 
@@ -1373,7 +1373,7 @@ Sources: original, darpan-25.
 
 Which part of the lamp image challenges you most: putting teaching into practice, reverent attention, understanding, or service? Identify one concrete way to bring that part into daily life.
 
-ਦੀਵੇ ਦੀ ਤਸਵੀਰ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਤੁਹਾਨੂੰ ਵੱਧ ਪੁੱਛਦਾ ਹੈ: ਸਿੱਖਿਆ ਦੀ ਕਮਾਈ, ਭਉ-ਭਰੀ ਸੁਰਤ, ਸਮਝ ਜਾਂ ਸੇਵ? ਉਸ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿਚ ਲਿਆਉਣ ਦਾ ਇਕ ਅਮਲੀ ਰਾਹ ਸੋਚੋ।
+ਦੀਵੇ ਦੀ ਤਸਵੀਰ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਤੁਹਾਨੂੰ ਵੱਧ ਪਰਖਦਾ ਹੈ: ਸਿੱਖਿਆ ਦੀ ਕਮਾਈ, ਭਉ-ਭਰੀ ਸੁਰਤ, ਸਮਝ ਜਾਂ ਸੇਵ? ਉਸ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿਚ ਲਿਆਉਣ ਦਾ ਇਕ ਅਮਲੀ ਰਾਹ ਸੋਚੋ।
 
 ### Source declarations
 
@@ -1402,7 +1402,7 @@ Which part of the lamp image challenges you most: putting teaching into practice
 ਨਾਮ ਮੰਗੋ ਅਤੇ ਘਰ ਵਿਚ ਨਿਰਲੇਪ ਰਹੋ
 
 Canonical draft: drafts/sggs/TUL.json
-Canonical SHA-256: 4118d64db8845979feb7bb60a8abbe674662f71e36386a75fa0aa4b45d3f4543
+Canonical SHA-256: 0f9db0c97c24d3dfea387b5074aa7d5e16a400865f19ae07d61b7c61d970eef4
 Pinned original unit SHA-256: 0d17b70c42e92e011b0ea07c497d4ede8a5885f7c4c326021bb1dd9c16a29ef0
 
 ### stanza-1 — What to ask of the Guru
@@ -1422,11 +1422,11 @@ Pinned original unit SHA-256: 0d17b70c42e92e011b0ea07c497d4ede8a5885f7c4c326021b
 
 **English**
 
-The Third Mehl section opens with the One and the Guru’s grace. The speaker turns to the True Guru with undivided love. The Guru is a place of fulfilment, and the stanza directs the request towards the Name, through which the mind rests in steadiness.
+The Third Mehl section opens with the One and the Guru’s grace. The speaker turns to the True Guru with undivided love. The Guru is a place of fulfilment, and the stanza directs the request towards the Name, through which the mind rests in steadiness. This understanding comes to the person whom the Guru enables to understand.
 
 **ਪੰਜਾਬੀ**
 
-ਮਹਲੇ ਤੀਜੇ ਦੀ ਸ਼ੁਰੂਆਤ ਇਕ ਪ੍ਰਭੂ ਅਤੇ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਦੇ ਬਚਨ ਨਾਲ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਇਕਾਗ੍ਰ ਪ੍ਰੇਮ ਨਾਲ ਸਤਿਗੁਰੂ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਗੁਰੂ ਮਨੋਰਥ ਪੂਰੇ ਕਰਨ ਦਾ ਤੀਰਥ ਹੈ ਅਤੇ ਬੰਦ ਮੰਗ ਨੂੰ ਨਾਮ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ, ਜਿਸ ਵਿਚ ਮਨ ਸਹਜ ਪਾਂਦਾ ਹੈ।
+ਮਹਲੇ ਤੀਜੇ ਦੀ ਸ਼ੁਰੂਆਤ ਇਕ ਪ੍ਰਭੂ ਅਤੇ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਦੇ ਬਚਨ ਨਾਲ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਇਕਾਗ੍ਰ ਪ੍ਰੇਮ ਨਾਲ ਸਤਿਗੁਰੂ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਗੁਰੂ ਮਨੋਰਥ ਪੂਰੇ ਕਰਨ ਦਾ ਤੀਰਥ ਹੈ ਅਤੇ ਬੰਦ ਮੰਗ ਨੂੰ ਨਾਮ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ, ਜਿਸ ਵਿਚ ਮਨ ਸਹਜ ਪਾਂਦਾ ਹੈ। ਇਹ ਸਮਝ ਉਸ ਨੂੰ ਆਉਂਦੀ ਹੈ ਜਿਸ ਨੂੰ ਗੁਰੂ ਸਮਝਾਉਂਦਾ ਹੈ।
 
 Rows: W0LV, 7KK6, HHSF, 8NXN, H8FG, ZU14. Sources: original, darpan-26.
 
@@ -1434,11 +1434,11 @@ Rows: W0LV, 7KK6, HHSF, 8NXN, H8FG, ZU14. Sources: original, darpan-26.
 
 **English**
 
-The heading identifies Siree Raag, Mahala 3, Ghar 1. ਇਕ ਮਨਿ and ਇਕ ਚਿਤਿ reinforce undivided attention. The fulfilment language is followed by two clear instructions: contemplate the Name and ask for the Name. That final row guides how the preceding language about desired gifts is understood.
+The heading identifies Siree Raag, Mahala 3, Ghar 1. ਇਕ ਮਨਿ and ਇਕ ਚਿਤਿ reinforce undivided attention. ਜਿਸ ਨੋ ਦੇਇ ਬੁਝਾਇ names the recipient whom the Guru enables to understand this. The fulfilment language is followed by two clear instructions: contemplate the Name and ask for the Name. That final row guides how the preceding language about desired gifts is understood.
 
 **ਪੰਜਾਬੀ**
 
-ਸਿਰਲੇਖ ਸਿਰੀਰਾਗ, ਮਹਲਾ ੩, ਘਰੁ ੧ ਹੈ। ਇਕ ਮਨਿ ਅਤੇ ਇਕ ਚਿਤਿ ਅਵੰਡੇ ਧਿਆਨ ਨੂੰ ਪੱਕਾ ਕਰਦੇ ਹਨ। ਮਨ-ਚਿੰਦੇ ਵਰ ਦੀ ਗੱਲ ਪਿੱਛੋਂ ਦੋ ਸਪਸ਼ਟ ਕਿਰਿਆਵਾਂ ਹਨ: ਨਾਮ ਧਿਆਓ ਅਤੇ ਨਾਮ ਮੰਗੋ। ਇਹ ਅੰਤਲੀ ਪੰਕਤੀ ਪਹਿਲਾਂ ਦੀਆਂ ਮਨੋਰਥਾਂ ਵਾਲੀਆਂ ਪੰਕਤੀਆਂ ਨੂੰ ਪੜ੍ਹਨ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੀ ਹੈ।
+ਸਿਰਲੇਖ ਸਿਰੀਰਾਗ, ਮਹਲਾ ੩, ਘਰੁ ੧ ਹੈ। ਇਕ ਮਨਿ ਅਤੇ ਇਕ ਚਿਤਿ ਅਵੰਡੇ ਧਿਆਨ ਨੂੰ ਪੱਕਾ ਕਰਦੇ ਹਨ। ਜਿਸ ਨੋ ਦੇਇ ਬੁਝਾਇ ਵਿਚ ਉਹ ਮਨੁੱਖ ਹੈ ਜਿਸ ਨੂੰ ਗੁਰੂ ਇਹ ਸਮਝ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਮਨ-ਚਿੰਦੇ ਵਰ ਦੀ ਗੱਲ ਪਿੱਛੋਂ ਦੋ ਸਪਸ਼ਟ ਕਿਰਿਆਵਾਂ ਹਨ: ਨਾਮ ਧਿਆਓ ਅਤੇ ਨਾਮ ਮੰਗੋ। ਇਹ ਅੰਤਲੀ ਪੰਕਤੀ ਪਹਿਲਾਂ ਦੀਆਂ ਮਨੋਰਥਾਂ ਵਾਲੀਆਂ ਪੰਕਤੀਆਂ ਨੂੰ ਪੜ੍ਹਨ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦੀ ਹੈ।
 
 Rows: W0LV, 7KK6, HHSF, 8NXN, H8FG, ZU14. Sources: original, darpan-26.
 
@@ -1446,11 +1446,11 @@ Rows: W0LV, 7KK6, HHSF, 8NXN, H8FG, ZU14. Sources: original, darpan-26.
 
 **English**
 
-The Guru-as-pilgrimage image relocates the centre of seeking into a relationship of instruction and grace. Darpan retains both fulfilment and the turn towards asking for Naam. The stanza should therefore not become a guarantee of every material wish: its own culmination names the gift that establishes ਸਹਜ, spiritual steadiness.
+The Guru-as-pilgrimage image relocates the centre of seeking into a relationship of instruction and grace. Darpan retains fulfilment, the understanding given by the Guru, and the turn towards asking for Naam. The stanza should therefore not become a guarantee of every material wish: its own culmination names the gift that establishes ਸਹਜ, spiritual steadiness.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਨੂੰ ਤੀਰਥ ਕਹਿਣ ਨਾਲ ਖੋਜ ਦਾ ਕੇਂਦਰ ਸਿੱਖਿਆ ਅਤੇ ਕਿਰਪਾ ਦੇ ਸੰਬੰਧ ਵਿਚ ਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਮਨੋਰਥ-ਪੂਰਤੀ ਅਤੇ ਨਾਮ ਮੰਗਣ ਵਾਲਾ ਮੋੜ ਦੋਵੇਂ ਰੱਖਦਾ ਹੈ। ਇਸ ਲਈ ਬੰਦ ਨੂੰ ਹਰ ਦੁਨਿਆਵੀ ਚਾਹ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਬਣਾਉਣਾ; ਇਸ ਦਾ ਆਪਣਾ ਅੰਤ ਉਹ ਦਾਤ ਦੱਸਦਾ ਹੈ ਜੋ ਸਹਜ, ਅਰਥਾਤ ਆਤਮਕ ਟਿਕਾਅ, ਲਿਆਉਂਦੀ ਹੈ।
+ਗੁਰੂ ਨੂੰ ਤੀਰਥ ਕਹਿਣ ਨਾਲ ਖੋਜ ਦਾ ਕੇਂਦਰ ਸਿੱਖਿਆ ਅਤੇ ਕਿਰਪਾ ਦੇ ਸੰਬੰਧ ਵਿਚ ਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਮਨੋਰਥ-ਪੂਰਤੀ, ਗੁਰੂ ਦੀ ਬਖ਼ਸ਼ੀ ਸਮਝ ਅਤੇ ਨਾਮ ਮੰਗਣ ਵਾਲਾ ਮੋੜ ਤਿੰਨੇ ਰੱਖਦਾ ਹੈ। ਇਸ ਲਈ ਬੰਦ ਨੂੰ ਹਰ ਦੁਨਿਆਵੀ ਚਾਹ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਬਣਾਉਣਾ; ਇਸ ਦਾ ਆਪਣਾ ਅੰਤ ਉਹ ਦਾਤ ਦੱਸਦਾ ਹੈ ਜੋ ਸਹਜ, ਅਰਥਾਤ ਆਤਮਕ ਟਿਕਾਅ, ਲਿਆਉਂਦੀ ਹੈ।
 
 Rows: W0LV, 7KK6, HHSF, 8NXN, H8FG, ZU14. Sources: original, darpan-26.
 
@@ -1681,7 +1681,7 @@ What would it mean to ask for the Name before asking for a particular outcome? C
 ਗ੍ਰਿਹਸਤ ਦੇ ਅੰਦਰ ਨਿਰਲੇਪਤਾ
 
 Canonical draft: drafts/sggs/2Z3.json
-Canonical SHA-256: 13dabadd3e1a756634fdc19007586bd5f14e72a8c885b9f39b2d7f1487919a80
+Canonical SHA-256: c56d6aa41c984864d95307f68c05fa03147e5f043103e64217aa438be5706104
 Pinned original unit SHA-256: 74886a047a7a74659d6caaa14849e758b49cb4e116afe444a1f324b96866b1ae
 
 ### stanza-1 — A disguise cannot change the heart
@@ -1743,11 +1743,11 @@ Rows: NWRX, BR18, YFA9. Sources: original, darpan-26.
 
 **English**
 
-O mind, remain unattached while living in the household. The Guru’s orientation brings light, enabling truthful practice and restraint from harmful impulses. This is the conduct the refrain asks the mind to undertake.
+O mind, remain unattached while living in the household. The Guru’s orientation brings light, enabling remembrance of the enduring Divine Naam and restraint from harmful impulses. This is the conduct the refrain asks the mind to undertake.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਮਨ, ਗ੍ਰਿਹਸਤ ਵਿਚ ਹੀ ਨਿਰਲੇਪ ਰਹੁ। ਗੁਰੂ ਵੱਲ ਮੁੜਿਆਂ ਸੂਝ ਦਾ ਚਾਨਣ ਹੁੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਸੱਚ ਦੀ ਕਮਾਈ ਅਤੇ ਵਿਕਾਰਾਂ ਤੋਂ ਸੰਜਮ ਆਉਂਦਾ ਹੈ। ਰਹਾਉ ਮਨ ਨੂੰ ਇਹ ਕਰਣੀ ਕਰਨ ਲਈ ਆਖਦਾ ਹੈ।
+ਹੇ ਮਨ, ਗ੍ਰਿਹਸਤ ਵਿਚ ਹੀ ਨਿਰਲੇਪ ਰਹੁ। ਗੁਰੂ ਵੱਲ ਮੁੜਿਆਂ ਸੂਝ ਦਾ ਚਾਨਣ ਹੁੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਦੀ ਕਮਾਈ ਅਤੇ ਵਿਕਾਰਾਂ ਤੋਂ ਸੰਜਮ ਆਉਂਦਾ ਹੈ। ਰਹਾਉ ਮਨ ਨੂੰ ਇਹ ਕਰਣੀ ਕਰਨ ਲਈ ਆਖਦਾ ਹੈ।
 
 Rows: G7BQ, GTZ4. Sources: original, darpan-26.
 
@@ -1845,11 +1845,11 @@ Rows: N7AA, 5BD6. Sources: original, darpan-26.
 
 **English**
 
-The hypothetical ਜੇ expands desire to a lakh women and rule over nine regions, the whole earth of the image. Its point is the failure of multiplied pleasure and power to settle the seeker. The following ਬਿਨੁ ਸਤਗੁਰ names what those imagined acquisitions still lack.
+The stanza addresses you through a hypothetical ਜੇ: even if you enjoyed a lakh women and ruled the nine regions, the whole earth of the image, you would not find peace without the True Guru and would enter repeated birth. The scale exposes the failure of accumulated pleasure and power to settle the seeker.
 
 **ਪੰਜਾਬੀ**
 
-ਜੇ ਦੀ ਕਲਪਨਾ ਚਾਹ ਨੂੰ ਲੱਖ ਇਸਤਰੀਆਂ ਦੇ ਭੋਗ ਅਤੇ ਨੌਂ ਖੰਡਾਂ ਦੇ ਰਾਜ, ਅਰਥਾਤ ਚਿਤਰੇ ਸਾਰੇ ਜਗਤ, ਤੱਕ ਲੈ ਜਾਂਦੀ ਹੈ। ਗੱਲ ਵਧਦੇ ਭੋਗ ਤੇ ਬਲ ਦੇ ਮਨ ਨੂੰ ਨਾ ਟਿਕਾ ਸਕਣ ਦੀ ਹੈ। ਅਗਲਾ ਬਿਨੁ ਸਤਗੁਰ ਦੱਸਦਾ ਹੈ ਕਿ ਇੰਨੀ ਪ੍ਰਾਪਤੀ ਵਿਚ ਵੀ ਕਿਹੜਾ ਆਸਰਾ ਗੈਰਹਾਜ਼ਰ ਹੈ।
+ਬੰਦ ਜੇ ਦੀ ਕਲਪਨਾ ਨਾਲ ਤੈਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ: ਭਾਵੇਂ ਤੂੰ ਲੱਖ ਇਸਤਰੀਆਂ ਦੇ ਭੋਗ ਮਾਣੇਂ ਅਤੇ ਨੌਂ ਖੰਡਾਂ, ਅਰਥਾਤ ਚਿਤਰੀ ਸਾਰੀ ਧਰਤੀ, ਦਾ ਰਾਜ ਕਰੇਂ, ਸਤਿਗੁਰੂ ਬਿਨਾ ਸੁਖ ਨਹੀਂ ਪਾਏਂਗਾ ਅਤੇ ਮੁੜ ਮੁੜ ਜੂਨਾਂ ਵਿਚ ਪਏਂਗਾ। ਇੰਨੀ ਵੱਡੀ ਕਲਪਨਾ ਭੋਗ ਤੇ ਬਲ ਦੇ ਇਕੱਠ ਨੂੰ ਮਨ ਟਿਕਾਉਣ ਤੋਂ ਅਸਮਰੱਥ ਦੱਸਦੀ ਹੈ।
 
 Rows: N7AA, 5BD6. Sources: original, darpan-26.
 
@@ -1996,7 +1996,7 @@ What part of ordinary home life could become a practice of less possessiveness? 
 ਬਹਿਸ ਤੋਂ ਬਦਲ ਦੇਣ ਵਾਲੀ ਸੇਵਾ ਵੱਲ
 
 Canonical draft: drafts/sggs/NFW.json
-Canonical SHA-256: 86b2056ba48b2cb159c3952b3e09259962b52e39315f7c98b925f2de46abbc14
+Canonical SHA-256: 0f62d31c48b962b47bd2756eabe628bb80bc34ae64e4224b23b5fbdb322ae92e
 Pinned original unit SHA-256: 9efdcf042c9984739d7eeabc69754b2b471ad748b91ac9b712e1f0104177bcfa
 
 ### stanza-1 — A different sovereignty
@@ -2015,11 +2015,11 @@ Pinned original unit SHA-256: 9efdcf042c9984739d7eeabc69754b2b471ad748b91ac9b712
 
 **English**
 
-This Third Mehl shabad begins with belonging under the One’s authority. Acting through the Guru brings the enduring Divine into the heart. Those joined with that Truth gain lasting honour and find a home within themselves rather than remaining scattered.
+This Third Mehl shabad begins with belonging under the One’s authority. Acting through the Guru brings the enduring Divine into the heart. Those joined with that Truth gain lasting honour, never become separated from the True One, and find a home within themselves rather than remaining scattered.
 
 **ਪੰਜਾਬੀ**
 
-ਮਹਲੇ ਤੀਜੇ ਦਾ ਸ਼ਬਦ ਇਕ ਦੀ ਸਿਰਕਾਰ ਅਧੀਨ ਆਪਣਾਪਣ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਰਾਹ ਕਰਣੀ ਨਾਲ ਸੱਚਾ ਪ੍ਰਭੂ ਹਿਰਦੇ ਵਿਚ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਉਸ ਸੱਚ ਨਾਲ ਜੁੜੇ ਜਨ ਟਿਕੀ ਸੋਭਾ ਪਾਂਦੇ ਅਤੇ ਭਟਕਣ ਦੀ ਥਾਂ ਆਪਣੇ ਅੰਦਰ ਨਿਵਾਸ ਕਰਦੇ ਹਨ।
+ਮਹਲੇ ਤੀਜੇ ਦਾ ਸ਼ਬਦ ਇਕ ਦੀ ਸਿਰਕਾਰ ਅਧੀਨ ਆਪਣਾਪਣ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਰਾਹ ਕਰਣੀ ਨਾਲ ਸੱਚਾ ਪ੍ਰਭੂ ਹਿਰਦੇ ਵਿਚ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਉਸ ਸੱਚ ਨਾਲ ਜੁੜੇ ਜਨ ਟਿਕੀ ਸੋਭਾ ਪਾਂਦੇ, ਸੱਚੇ ਤੋਂ ਮੁੜ ਨਹੀਂ ਵਿੱਛੁੜਦੇ ਅਤੇ ਭਟਕਣ ਦੀ ਥਾਂ ਆਪਣੇ ਅੰਦਰ ਨਿਵਾਸ ਕਰਦੇ ਹਨ।
 
 Rows: 0PUJ, A5P9, 7CCQ, 0EQ7, W8L9. Sources: original, darpan-27.
 
@@ -2027,11 +2027,11 @@ Rows: 0PUJ, A5P9, 7CCQ, 0EQ7, W8L9. Sources: original, darpan-27.
 
 **English**
 
-The heading retains Ghar 1. ਸਿਰਕਾਰ introduces authority and ਸਭੁ ਕੋਇ includes everyone within its reach. The stanza then turns to ਗੁਰਮੁਖਿ ਕਾਰ, conduct directed by the Guru. Its sequence runs from inward manifestation to lasting reputation and finally ਨਿਜ ਘਰਿ ਵਾਸਾ, a settled inward home.
+The heading retains Ghar 1. ਸਿਰਕਾਰ introduces authority and ਸਭੁ ਕੋਇ includes everyone within its reach. The stanza then turns to ਗੁਰਮੁਖਿ ਕਾਰ, conduct directed by the Guru. Its sequence runs from inward manifestation to lasting reputation then to non-separation from the True One and ਨਿਜ ਘਰਿ ਵਾਸਾ, a settled inward home.
 
 **ਪੰਜਾਬੀ**
 
-ਸਿਰਲੇਖ ਵਿਚ ਘਰੁ ੧ ਹੈ। ਸਿਰਕਾਰ ਹਕੂਮਤ ਦਾ ਚਿੱਤਰ ਅਤੇ ਸਭੁ ਕੋਇ ਉਸ ਹੇਠ ਸਭ ਦਾ ਹੋਣਾ ਦੱਸਦਾ ਹੈ। ਫਿਰ ਗੱਲ ਗੁਰਮੁਖਿ ਕਾਰ, ਗੁਰੂ ਦੇ ਦੱਸੇ ਕਰਮ, ਵੱਲ ਮੁੜਦੀ ਹੈ। ਤੋਰ ਅੰਦਰਲੇ ਪਰਗਟਾਵੇ ਤੋਂ ਟਿਕੀ ਸੋਭਾ ਅਤੇ ਅੰਤ ਨਿਜ ਘਰਿ ਵਾਸਾ, ਅੰਦਰਲੇ ਟਿਕਾਅ, ਤੱਕ ਹੈ।
+ਸਿਰਲੇਖ ਵਿਚ ਘਰੁ ੧ ਹੈ। ਸਿਰਕਾਰ ਹਕੂਮਤ ਦਾ ਚਿੱਤਰ ਅਤੇ ਸਭੁ ਕੋਇ ਉਸ ਹੇਠ ਸਭ ਦਾ ਹੋਣਾ ਦੱਸਦਾ ਹੈ। ਫਿਰ ਗੱਲ ਗੁਰਮੁਖਿ ਕਾਰ, ਗੁਰੂ ਦੇ ਦੱਸੇ ਕਰਮ, ਵੱਲ ਮੁੜਦੀ ਹੈ। ਤੋਰ ਅੰਦਰਲੇ ਪਰਗਟਾਵੇ ਤੋਂ ਟਿਕੀ ਸੋਭਾ ਫਿਰ ਸੱਚੇ ਤੋਂ ਨਾ ਵਿੱਛੁੜਨ ਅਤੇ ਨਿਜ ਘਰਿ ਵਾਸਾ, ਅੰਦਰਲੇ ਟਿਕਾਅ, ਤੱਕ ਹੈ।
 
 Rows: 0PUJ, A5P9, 7CCQ, 0EQ7, W8L9. Sources: original, darpan-27.
 
@@ -2154,11 +2154,11 @@ Rows: 64JM, WALK, PRS9, CZYF. Sources: original, darpan-27.
 
 **English**
 
-The scholars and astrologers depicted here read and argue while greed distorts their judgement. They wander through the vast cycle named as eighty-four lakh life forms. Earlier actions leave patterns that keep shaping what they do.
+The scholars and astrologers depicted here read and argue while greed distorts their judgement. They suffer distress while wandering through the vast cycle named as eighty-four lakh life forms. Earlier actions leave patterns that keep shaping what they do; in Darpan’s reading, no one can erase these by their own effort alone.
 
 **ਪੰਜਾਬੀ**
 
-ਇੱਥੇ ਚਿਤਰੇ ਪੰਡਿਤ ਤੇ ਜੋਤਸ਼ੀ ਪੜ੍ਹਦੇ ਅਤੇ ਬਹਿਸ ਕਰਦੇ ਹਨ, ਪਰ ਲੋਭ ਉਨ੍ਹਾਂ ਦੀ ਮਤਿ ਮੋੜਦਾ ਹੈ। ਉਹ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਦੇ ਗੇੜ ਵਿਚ ਭਟਕਦੇ ਹਨ। ਪਹਿਲੀ ਕਰਣੀ ਦੇ ਪਏ ਸੰਸਕਾਰ ਅੱਗੇ ਵੀ ਉਨ੍ਹਾਂ ਦੀ ਕਮਾਈ ਬਣਾਉਂਦੇ ਹਨ।
+ਇੱਥੇ ਚਿਤਰੇ ਪੰਡਿਤ ਤੇ ਜੋਤਸ਼ੀ ਪੜ੍ਹਦੇ ਅਤੇ ਬਹਿਸ ਕਰਦੇ ਹਨ, ਪਰ ਲੋਭ ਉਨ੍ਹਾਂ ਦੀ ਮਤਿ ਮੋੜਦਾ ਹੈ। ਉਹ ਚੌਰਾਸੀ ਲੱਖ ਜੂਨਾਂ ਦੇ ਗੇੜ ਵਿਚ ਭਟਕ ਭਟਕ ਕੇ ਖ਼ੁਆਰ ਹੁੰਦੇ ਹਨ। ਪਹਿਲੀ ਕਰਣੀ ਦੇ ਪਏ ਸੰਸਕਾਰ ਅੱਗੇ ਵੀ ਉਨ੍ਹਾਂ ਦੀ ਕਮਾਈ ਬਣਾਉਂਦੇ ਹਨ; ਦਰਪਣ ਅਨੁਸਾਰ ਕੋਈ ਆਪਣੇ ਉੱਦਮ ਨਾਲ ਹੀ ਇਹਨਾਂ ਨੂੰ ਮਿਟਾ ਨਹੀਂ ਸਕਦਾ।
 
 Rows: H1XH, Z8UF, 57QV, 1UPK. Sources: original, darpan-27.
 
@@ -2166,11 +2166,11 @@ Rows: H1XH, Z8UF, 57QV, 1UPK. Sources: original, darpan-27.
 
 **English**
 
-The repeated ਪੜਿ contrasts with ਨ ਬੁਝਈ: much reading has not become understanding. ਅੰਤਰਿ ਲੋਭ ਵਿਕਾਰੁ states the obstruction. Darpan connects ਪੂਰਬਿ ਲਿਖਿਆ to impressions of earlier actions. The next stanza supplies the transition to Guru-directed service, so the difficulty is not left as a celebration of helplessness.
+The repeated ਪੜਿ contrasts with ਨ ਬੁਝਈ: much reading has not become understanding. Inward greed brings bewilderment and the distress of repeated wandering. Darpan connects ਪੂਰਬਿ ਲਿਖਿਆ to impressions of earlier actions and reads ਕੋਇ ਨ ਮੇਟਣਹਾਰੁ as their resistance to one’s unaided effort. Its explanation of stanza 4 explicitly opens by saying that these impressions are erased through the Guru’s refuge, giving the transition its force.
 
 **ਪੰਜਾਬੀ**
 
-ਪੜਿ ਦੀ ਦੁਹਰਾਈ ਦੇ ਸਾਹਮਣੇ ਨ ਬੁਝਈ ਹੈ; ਵੱਧ ਪੜ੍ਹਨਾ ਅਜੇ ਸਮਝ ਨਹੀਂ ਬਣਿਆ। ਅੰਤਰਿ ਲੋਭ ਵਿਕਾਰੁ ਰੁਕਾਵਟ ਦਾ ਨਾਂ ਦਿੰਦਾ ਹੈ। ਦਰਪਣ ਪੂਰਬਿ ਲਿਖਿਆ ਨੂੰ ਪਹਿਲੇ ਕਰਮਾਂ ਦੇ ਸੰਸਕਾਰਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅਗਲਾ ਬੰਦ ਗੁਰੂ ਦੀ ਸੇਵਾ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਔਖ ਨੂੰ ਬੇਬਸੀ ਦੀ ਵਡਿਆਈ ਬਣਾ ਕੇ ਨਹੀਂ ਛੱਡਿਆ।
+ਪੜਿ ਦੀ ਦੁਹਰਾਈ ਦੇ ਸਾਹਮਣੇ ਨ ਬੁਝਈ ਹੈ; ਵੱਧ ਪੜ੍ਹਨਾ ਅਜੇ ਸਮਝ ਨਹੀਂ ਬਣਿਆ। ਅੰਦਰਲਾ ਲੋਭ ਭੁਲੇਖਾ ਅਤੇ ਵਾਰ ਵਾਰ ਭਟਕਣ ਦੀ ਖ਼ੁਆਰੀ ਲਿਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਪੂਰਬਿ ਲਿਖਿਆ ਨੂੰ ਪਹਿਲੀ ਕਰਣੀ ਦੇ ਸੰਸਕਾਰਾਂ ਨਾਲ ਜੋੜਦਾ ਅਤੇ ਕੋਇ ਨ ਮੇਟਣਹਾਰੁ ਨੂੰ ਆਪਣੇ ਉੱਦਮ ਨਾਲ ਉਹਨਾਂ ਦੇ ਨਾ ਮਿਟਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਚੌਥੇ ਬੰਦ ਦੇ ਅਰਥ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਉਹ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ ਕਿ ਗੁਰੂ ਦੀ ਸਰਨ ਨਾਲ ਇਹ ਸੰਸਕਾਰ ਮਿਟਦੇ ਹਨ; ਇਸ ਨਾਲ ਅਗਲੇ ਮੋੜ ਦਾ ਭਾਵ ਪੂਰਾ ਹੁੰਦਾ ਹੈ।
 
 Rows: H1XH, Z8UF, 57QV, 1UPK. Sources: original, darpan-27.
 
@@ -2213,11 +2213,11 @@ Rows: GG1K, ZEW4, DJTX, F5R3. Sources: original, darpan-27.
 
 **English**
 
-ਸਿਰੁ ਦੀਜੈ is immediately explained by ਆਪੁ ਗਵਾਇ, relinquishing self-importance. The metaphor deliberately says ਪਾਰਸੁ ਹੋਇ, not merely that a base metal becomes gold. The final row returns to prior blessing: the Guru comes to those for whom it is inscribed. Effort and received grace remain together.
+ਸਿਰੁ ਦੀਜੈ is immediately explained by ਆਪੁ ਗਵਾਇ, relinquishing self-importance. Darpan identifies the philosopher’s stone as the Guru. The metaphor deliberately says ਪਾਰਸੁ ਹੋਇ, not merely that a base metal becomes gold. The final row returns to prior blessing: the Guru comes to those for whom it is inscribed. Effort and received grace remain together.
 
 **ਪੰਜਾਬੀ**
 
-ਸਿਰੁ ਦੀਜੈ ਦੇ ਨਾਲ ਹੀ ਆਪੁ ਗਵਾਇ ਆਪਣੇ ਮਾਣ ਨੂੰ ਛੱਡਣ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਰੂਪਕ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਪਾਰਸੁ ਹੋਇ ਕਹਿੰਦਾ ਹੈ, ਕੇਵਲ ਧਾਤ ਦਾ ਸੋਨਾ ਹੋਣਾ ਨਹੀਂ। ਅੰਤਲੀ ਪੰਕਤੀ ਮੁੱਢਲੀ ਬਖ਼ਸ਼ਸ਼ ਵੱਲ ਮੁੜਦੀ ਹੈ; ਜਿਨ੍ਹਾਂ ਲਈ ਲੇਖ ਹੈ ਉਨ੍ਹਾਂ ਨੂੰ ਗੁਰੂ ਆ ਮਿਲਦਾ ਹੈ। ਕਮਾਈ ਅਤੇ ਮਿਲੀ ਮਿਹਰ ਇਕੱਠੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ।
+ਸਿਰੁ ਦੀਜੈ ਦੇ ਨਾਲ ਹੀ ਆਪੁ ਗਵਾਇ ਆਪਣੇ ਮਾਣ ਨੂੰ ਛੱਡਣ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਪਾਰਸ ਨੂੰ ਗੁਰੂ ਦੱਸਦਾ ਹੈ। ਰੂਪਕ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਪਾਰਸੁ ਹੋਇ ਕਹਿੰਦਾ ਹੈ, ਕੇਵਲ ਧਾਤ ਦਾ ਸੋਨਾ ਹੋਣਾ ਨਹੀਂ। ਅੰਤਲੀ ਪੰਕਤੀ ਮੁੱਢਲੀ ਬਖ਼ਸ਼ਸ਼ ਵੱਲ ਮੁੜਦੀ ਹੈ; ਜਿਨ੍ਹਾਂ ਲਈ ਲੇਖ ਹੈ ਉਨ੍ਹਾਂ ਨੂੰ ਗੁਰੂ ਆ ਮਿਲਦਾ ਹੈ। ਕਮਾਈ ਅਤੇ ਮਿਲੀ ਮਿਹਰ ਇਕੱਠੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ।
 
 Rows: GG1K, ZEW4, DJTX, F5R3. Sources: original, darpan-27.
 
@@ -2292,9 +2292,9 @@ Sources: original, darpan-27.
 
 - **ਪਾਰਸਿ · DJTX**
 
-By contact with the philosopher’s stone of the image. The row’s result is “becoming ਪਾਰਸ,” a stronger transformation than merely gaining gold.
+By contact with the philosopher’s stone, which Darpan identifies here as the Guru. The result is becoming ਪਾਰਸ, a transformation beyond merely gaining gold.
 
-ਰੂਪਕ ਦੇ ਪਾਰਸ ਦੀ ਛੋਹ ਨਾਲ। ਪੰਕਤੀ ਦਾ ਫਲ ਪਾਰਸ ਹੋਣਾ ਹੈ; ਕੇਵਲ ਸੋਨਾ ਲੈਣ ਨਾਲੋਂ ਡੂੰਘੀ ਤਬਦੀਲੀ ਚਿਤਰੀ ਹੈ।
+ਪਾਰਸ ਦੀ ਛੋਹ ਨਾਲ; ਦਰਪਣ ਇੱਥੇ ਪਾਰਸ ਦਾ ਭਾਵ ਗੁਰੂ ਲੈਂਦਾ ਹੈ। ਫਲ ਪਾਰਸ ਹੋਣਾ ਹੈ, ਕੇਵਲ ਸੋਨਾ ਲੈਣ ਤੋਂ ਅੱਗੇ ਦੀ ਤਬਦੀਲੀ।
 
 Sources: original, darpan-27.
 
@@ -2302,7 +2302,7 @@ Sources: original, darpan-27.
 
 Where has learning become a way to win an argument while leaving a habit unchanged? Consider one form of service that would test the understanding you claim.
 
-ਕਿੱਥੇ ਪੜ੍ਹਾਈ ਬਹਿਸ ਜਿੱਤਣ ਦਾ ਢੰਗ ਬਣੀ ਹੈ ਪਰ ਆਦਤ ਉਹੀ ਰਹੀ? ਸੇਵਾ ਦਾ ਇਕ ਰੂਪ ਸੋਚੋ ਜੋ ਤੁਹਾਡੇ ਸਮਝ ਦੇ ਦਾਅਵੇ ਨੂੰ ਅਮਲ ਵਿਚ ਪਰਖੇ।
+ਕਿੱਥੇ ਪੜ੍ਹਾਈ ਬਹਿਸ ਜਿੱਤਣ ਦਾ ਢੰਗ ਬਣੀ ਹੈ ਪਰ ਆਦਤ ਉਹੀ ਰਹੀ? ਸੇਵਾ ਦਾ ਇਕ ਰੂਪ ਸੋਚੋ ਜੋ ਤੁਹਾਡੀ ਸਮਝ ਦੇ ਦਾਅਵੇ ਨੂੰ ਅਮਲ ਵਿਚ ਪਰਖੇ।
 
 ### Source declarations
 
@@ -2321,7 +2321,7 @@ Where has learning become a way to win an argument while leaving a habit unchang
 ਸੁਣਨਾ ਜੋ ਜੀਵਨ ਦਾ ਟਿਕਾਅ ਬਣੇ
 
 Canonical draft: drafts/sggs/3HE.json
-Canonical SHA-256: 716b39fbae2944f9e4eb775b9578873ee1bb3283e5728917c1022a4fb440f412
+Canonical SHA-256: 7fe72bf2c6409aefa69aa1a47b7aa1eef2f46e97bf731bce347c8ae07865e03d
 Pinned original unit SHA-256: 1aef7561ceb72b26011a3940244c40f4728759d6b697b1c7888bfca376f93bed
 
 ### stanza-1 — Hearing and making it one’s own
@@ -2432,11 +2432,11 @@ Rows: J9VE, R9WH. Sources: original, darpan-27.
 
 **English**
 
-The saints are asked to look closely: the Divine is near and fills all. Those who recognise this through the Guru see that presence with them. Virtue sustains this awareness; self-directed neglect leaves the person lamenting without the Name.
+The saints are asked to look closely: the Divine is near and fills all. Those who recognise this through the Guru see that presence with them. Virtue sustains this awareness; self-directed neglect leaves the person without Naam, lamenting and suffering spiritual death.
 
 **ਪੰਜਾਬੀ**
 
-ਸੰਤ ਜਨਾਂ ਨੂੰ ਧਿਆਨ ਨਾਲ ਵੇਖਣ ਲਈ ਕਿਹਾ ਹੈ: ਪ੍ਰਭੂ ਨੇੜੇ ਅਤੇ ਸਭ ਵਿਚ ਭਰਪੂਰ ਹੈ। ਗੁਰੂ ਦੀ ਮਤਿ ਨਾਲ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਨੂੰ ਅੰਗ-ਸੰਗ ਵੇਖਦੇ ਹਨ। ਗੁਣ ਇਸ ਸੁਰਤ ਨੂੰ ਟਿਕਾਉਂਦੇ ਹਨ; ਮਨਮੁਖੀ ਅਣਗਹਿਲੀ ਵਿਚ ਜੀਵ ਨਾਮ ਬਿਨਾ ਝੁਰਦਾ ਹੈ।
+ਸੰਤ ਜਨਾਂ ਨੂੰ ਧਿਆਨ ਨਾਲ ਵੇਖਣ ਲਈ ਕਿਹਾ ਹੈ: ਪ੍ਰਭੂ ਨੇੜੇ ਅਤੇ ਸਭ ਵਿਚ ਭਰਪੂਰ ਹੈ। ਗੁਰੂ ਦੀ ਮਤਿ ਨਾਲ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਨੂੰ ਅੰਗ-ਸੰਗ ਵੇਖਦੇ ਹਨ। ਗੁਣ ਇਸ ਸੁਰਤ ਨੂੰ ਟਿਕਾਉਂਦੇ ਹਨ; ਮਨਮੁਖੀ ਅਣਗਹਿਲੀ ਵਿਚ ਜੀਵ ਨਾਮ ਬਿਨਾ ਝੁਰਦਾ ਅਤੇ ਆਤਮਕ ਮੌਤ ਸਹੇੜਦਾ ਹੈ।
 
 Rows: DF47, EX7K, LC49, D698. Sources: original, darpan-27.
 
@@ -2444,11 +2444,11 @@ Rows: DF47, EX7K, LC49, D698. Sources: original, darpan-27.
 
 **English**
 
-ਨਦਰਿ ਕਰਿ here asks the addressed people to pay attention; Darpan distinguishes it as focused looking. This differs from the Divine gracious glance in stanza 4. The contrast of near and far is then tied to qualities and faults: the One already described as all-pervading is experienced differently by differently oriented minds.
+ਨਦਰਿ ਕਰਿ here asks the addressed people to pay attention; Darpan distinguishes it as focused looking. This differs from the Divine gracious glance in stanza 4. The contrast of near and far is then tied to qualities and faults: the One already described as all-pervading is experienced differently by differently oriented minds. Darpan reads ਮਰਦੇ as spiritual death, which accompanies the lament of life without Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਇੱਥੇ ਨਦਰਿ ਕਰਿ ਸੰਬੋਧਿਤ ਜਨਾਂ ਨੂੰ ਧਿਆਨ ਲਾਉਣ ਲਈ ਹੈ; ਦਰਪਣ ਇਸ ਨੂੰ ਨੀਝ ਨਾਲ ਵੇਖਣਾ ਕਹਿੰਦਾ ਹੈ। ਇਹ ਚੌਥੇ ਬੰਦ ਦੀ ਪ੍ਰਭੂ-ਮਿਹਰ ਵਾਲੀ ਨਦਰਿ ਤੋਂ ਵੱਖਰਾ ਵਰਤਾਰਾ ਹੈ। ਅੱਗੇ ਨੇੜਤਾ ਅਤੇ ਦੂਰੀ ਗੁਣਾਂ ਤੇ ਔਗਣਾਂ ਨਾਲ ਜੁੜਦੀਆਂ ਹਨ; ਪਹਿਲਾਂ ਹੀ ਭਰਪੂਰ ਕਿਹਾ ਇਕ ਪ੍ਰਭੂ ਵੱਖਰੇ ਰੁਖ ਵਾਲੇ ਮਨਾਂ ਨੂੰ ਵੱਖਰਾ ਦਿੱਸਦਾ ਹੈ।
+ਇੱਥੇ ਨਦਰਿ ਕਰਿ ਸੰਬੋਧਿਤ ਜਨਾਂ ਨੂੰ ਧਿਆਨ ਲਾਉਣ ਲਈ ਹੈ; ਦਰਪਣ ਇਸ ਨੂੰ ਨੀਝ ਨਾਲ ਵੇਖਣਾ ਕਹਿੰਦਾ ਹੈ। ਇਹ ਚੌਥੇ ਬੰਦ ਦੀ ਪ੍ਰਭੂ-ਮਿਹਰ ਵਾਲੀ ਨਦਰਿ ਤੋਂ ਵੱਖਰਾ ਵਰਤਾਰਾ ਹੈ। ਅੱਗੇ ਨੇੜਤਾ ਅਤੇ ਦੂਰੀ ਗੁਣਾਂ ਤੇ ਔਗਣਾਂ ਨਾਲ ਜੁੜਦੀਆਂ ਹਨ; ਪਹਿਲਾਂ ਹੀ ਭਰਪੂਰ ਕਿਹਾ ਇਕ ਪ੍ਰਭੂ ਵੱਖਰੇ ਰੁਖ ਵਾਲੇ ਮਨਾਂ ਨੂੰ ਵੱਖਰਾ ਦਿੱਸਦਾ ਹੈ। ਦਰਪਣ ਮਰਦੇ ਨੂੰ ਆਤਮਕ ਮੌਤ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ, ਜੋ ਨਾਮ ਬਿਨਾ ਜੀਵਨ ਦੇ ਝੋਰੇ ਨਾਲ ਆਉਂਦੀ ਹੈ।
 
 Rows: DF47, EX7K, LC49, D698. Sources: original, darpan-27.
 
@@ -2456,11 +2456,11 @@ Rows: DF47, EX7K, LC49, D698. Sources: original, darpan-27.
 
 **English**
 
-The instruction to look precedes a correction of perception. It does not divide the world into places occupied and unoccupied by God. The stanza’s complaint concerns life without the Name, where regret consumes attention. Its movement makes recognition of Divine nearness inseparable from the ethical qualities through which that recognition is lived.
+The instruction to look precedes a correction of perception. It does not divide the world into places occupied and unoccupied by God. The stanza’s complaint concerns life without the Name, where regret consumes attention and culminates in spiritual death. Its movement makes recognition of Divine nearness inseparable from the ethical qualities through which that recognition is lived.
 
 **ਪੰਜਾਬੀ**
 
-ਵੇਖਣ ਦਾ ਸੱਦਾ ਸਮਝ ਦੀ ਸੋਧ ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। ਜਗਤ ਨੂੰ ਰੱਬ ਵਾਲੀਆਂ ਅਤੇ ਰੱਬ ਤੋਂ ਖਾਲੀ ਥਾਂਵਾਂ ਵਿਚ ਨਹੀਂ ਵੰਡਿਆ। ਗੱਲ ਨਾਮ ਬਿਨਾ ਜੀਵਨ ਦੀ ਹੈ, ਜਿੱਥੇ ਝੋਰੇ ਸੁਰਤ ਨੂੰ ਖਾ ਜਾਂਦੇ ਹਨ। ਤੋਰ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਪਛਾਣਨ ਨੂੰ ਉਨ੍ਹਾਂ ਗੁਣਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ ਜਿਨ੍ਹਾਂ ਰਾਹੀਂ ਉਹ ਪਛਾਣ ਜੀਊਂਦੀ ਹੈ।
+ਵੇਖਣ ਦਾ ਸੱਦਾ ਸਮਝ ਦੀ ਸੋਧ ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ। ਜਗਤ ਨੂੰ ਰੱਬ ਵਾਲੀਆਂ ਅਤੇ ਰੱਬ ਤੋਂ ਖਾਲੀ ਥਾਂਵਾਂ ਵਿਚ ਨਹੀਂ ਵੰਡਿਆ। ਗੱਲ ਨਾਮ ਬਿਨਾ ਜੀਵਨ ਦੀ ਹੈ, ਜਿੱਥੇ ਝੋਰੇ ਸੁਰਤ ਨੂੰ ਖਾ ਜਾਂਦੇ ਹਨ ਅਤੇ ਆਤਮਕ ਮੌਤ ਆਉਂਦੀ ਹੈ। ਤੋਰ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਪਛਾਣਨ ਨੂੰ ਉਨ੍ਹਾਂ ਗੁਣਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ ਜਿਨ੍ਹਾਂ ਰਾਹੀਂ ਉਹ ਪਛਾਣ ਜੀਊਂਦੀ ਹੈ।
 
 Rows: DF47, EX7K, LC49, D698. Sources: original, darpan-27.
 
@@ -2550,11 +2550,11 @@ Rows: 5Y9G, KBBG, QT07, Z68G. Sources: original, darpan-27.
 
 **English**
 
-The final line keeps the warning from ending in sealed despair. The same ਲਿਵ named in the Rahao is possible through grace. “Ahead” retains the passage’s horizon of Divine judgement; reducing it solely to a present feeling would lose that horizon, while pretending to assess an individual’s final destiny would exceed the text.
+The slipping foot brings bodily life’s ending into view. Darpan reads ਆਗੈ ਠਉਰੁ as a place or refuge in the Divine court beyond this life, lost when the opportunity for remembrance has been neglected. The final line turns from this warning to the person upon whom the Divine bestows grace: loving attention is established and that person is rescued. The Rahao’s ਲਿਵ thus returns as the living response to a moment that cannot be recovered.
 
 **ਪੰਜਾਬੀ**
 
-ਅੰਤਲੀ ਪੰਕਤੀ ਚੇਤਾਵਨੀ ਨੂੰ ਬੰਦ ਨਿਰਾਸ਼ਾ ਵਿਚ ਨਹੀਂ ਮੁਕਾਉਂਦੀ। ਰਹਾਉ ਵਾਲੀ ਲਿਵ ਮਿਹਰ ਨਾਲ ਸੰਭਵ ਰਹਿੰਦੀ ਹੈ। ਆਗੈ ਵਿਚ ਦਰਗਾਹ ਦਾ ਅੱਗੇਲਾ ਖੇਤਰ ਕਾਇਮ ਹੈ; ਇਸ ਨੂੰ ਕੇਵਲ ਹੁਣ ਦੀ ਭਾਵਨਾ ਬਣਾਉਣਾ ਉਹ ਪਾਸਾ ਗੁਆ ਦੇਵੇਗਾ, ਪਰ ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਅੰਤਲੀ ਗਤੀ ਤੋਲਣ ਦਾ ਦਾਅਵਾ ਪਾਠ ਤੋਂ ਅੱਗੇ ਹੋਵੇਗਾ।
+ਪੈਰ ਤਿਲਕਣ ਦਾ ਬਿੰਬ ਸਰੀਰਕ ਜੀਵਨ ਦਾ ਅੰਤ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਆਗੈ ਠਉਰੁ ਨੂੰ ਇਸ ਜੀਵਨ ਤੋਂ ਅੱਗੇ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਵਿਚ ਥਾਂ ਜਾਂ ਆਸਰਾ ਲੈਂਦਾ ਹੈ, ਜੋ ਸਿਮਰਨ ਦਾ ਮੌਕਾ ਗੁਆਉਣ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ। ਅੰਤਲੀ ਤੁਕ ਚੇਤਾਵਨੀ ਤੋਂ ਉਸ ਮਨੁੱਖ ਵੱਲ ਮੁੜਦੀ ਹੈ ਜਿਸ ਉੱਤੇ ਪ੍ਰਭੂ ਮਿਹਰ ਕਰਦਾ ਹੈ: ਲਿਵ ਜੁੜਦੀ ਹੈ ਅਤੇ ਉਹ ਉਬਰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਰਹਾਉ ਦੀ ਲਿਵ ਮੁੜ ਨਾ ਮਿਲਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਜੀਊਂਦਾ ਜਵਾਬ ਬਣ ਕੇ ਆਉਂਦੀ ਹੈ।
 
 Rows: 5Y9G, KBBG, QT07, Z68G. Sources: original, darpan-27.
 
@@ -2573,11 +2573,11 @@ Rows: 5Y9G, KBBG, QT07, Z68G. Sources: original, darpan-27.
 
 **English**
 
-Imitation for display does not bring understanding. Those whose hearts are purified through the Guru find their service accepted; they sing and read Divine qualities. Nanak describes their continuing speech as praise of the True One, arising from sustained attachment to Naam.
+Imitation for display does not bring understanding. Those whose hearts are purified through the Guru find their service accepted; they sing and read Divine qualities, becoming absorbed in the Divine as they sing. Nanak describes their continuing speech as praise of the True One, arising from sustained attachment to Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਵਿਖਾਵੇ ਲਈ ਦੇਖਾ-ਦੇਖੀ ਕਰਨ ਨਾਲ ਸਮਝ ਨਹੀਂ ਆਉਂਦੀ। ਗੁਰੂ ਰਾਹੀਂ ਹਿਰਦਾ ਸੁੱਚਾ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਸੇਵ ਪਰਵਾਨ ਹੁੰਦੀ ਹੈ; ਉਹ ਹਰਿ ਦੇ ਗੁਣ ਗਾਂਦੇ ਤੇ ਪੜ੍ਹਦੇ ਹਨ। ਨਾਨਕ ਉਨ੍ਹਾਂ ਦੀ ਟਿਕੀ ਬਾਣੀ ਨੂੰ ਸੱਚੇ ਦੀ ਸਿਫ਼ਤ ਕਹਿੰਦੇ ਹਨ, ਜੋ ਨਾਮ ਦੀ ਲਿਵ ਤੋਂ ਉੱਠਦੀ ਹੈ।
+ਵਿਖਾਵੇ ਲਈ ਦੇਖਾ-ਦੇਖੀ ਕਰਨ ਨਾਲ ਸਮਝ ਨਹੀਂ ਆਉਂਦੀ। ਗੁਰੂ ਰਾਹੀਂ ਹਿਰਦਾ ਸੁੱਚਾ ਹੋਣ ਵਾਲਿਆਂ ਦੀ ਸੇਵ ਪਰਵਾਨ ਹੁੰਦੀ ਹੈ; ਉਹ ਹਰਿ ਦੇ ਗੁਣ ਗਾਂਦੇ ਤੇ ਪੜ੍ਹਦੇ ਅਤੇ ਗੁਣ ਗਾਉਂਦਿਆਂ ਪ੍ਰਭੂ ਵਿਚ ਲੀਨ ਹੁੰਦੇ ਹਨ। ਨਾਨਕ ਉਨ੍ਹਾਂ ਦੀ ਟਿਕੀ ਬਾਣੀ ਨੂੰ ਸੱਚੇ ਦੀ ਸਿਫ਼ਤ ਕਹਿੰਦੇ ਹਨ, ਜੋ ਨਾਮ ਦੀ ਲਿਵ ਤੋਂ ਉੱਠਦੀ ਹੈ।
 
 Rows: XB6V, P5EM, BQ50, 0DBB. Sources: original, darpan-27.
 
@@ -2585,11 +2585,11 @@ Rows: XB6V, P5EM, BQ50, 0DBB. Sources: original, darpan-27.
 
 **English**
 
-ਦੇਖਾ ਦੇਖੀ contrasts imitation with ਬੂਝ. The accepted service belongs to a purified heart, and the following repeated ਹਰਿ ਗੁਣ explains what that heart’s speech expresses. Darpan reads ਬਾਣੀ ਸਦਾ ਸਚੁ through continuing remembrance and praise, rather than treating every casual utterance as infallible.
+ਦੇਖਾ ਦੇਖੀ contrasts imitation with ਬੂਝ. The accepted service belongs to a purified heart, and the following repeated ਹਰਿ ਗੁਣ explains what that heart’s speech expresses. Darpan reads ਬਾਣੀ ਸਦਾ ਸਚੁ through continuing remembrance and praise, rather than treating every casual utterance as infallible. ਸਮਾਇ adds absorption at the Divine’s feet to the acts of singing and reading.
 
 **ਪੰਜਾਬੀ**
 
-ਦੇਖਾ ਦੇਖੀ ਦੇ ਸਾਹਮਣੇ ਬੂਝ ਹੈ। ਪਰਵਾਨ ਸੇਵਾ ਸੁੱਚੇ ਹਿਰਦੇ ਦੀ ਹੈ ਅਤੇ ਅੱਗੇ ਮੁੜਦੇ ਹਰਿ ਗੁਣ ਉਸ ਹਿਰਦੇ ਦੇ ਬੋਲ ਦਾ ਵਿਸ਼ਾ ਦੱਸਦੇ ਹਨ। ਦਰਪਣ ਬਾਣੀ ਸਦਾ ਸਚੁ ਨੂੰ ਲਗਾਤਾਰ ਸਿਮਰਨ ਤੇ ਸਿਫ਼ਤ ਰਾਹੀਂ ਪੜ੍ਹਦਾ ਹੈ, ਹਰ ਆਮ ਬੋਲ ਨੂੰ ਭੁੱਲ-ਰਹਿਤ ਕਰਾਰ ਦੇ ਕੇ ਨਹੀਂ।
+ਦੇਖਾ ਦੇਖੀ ਦੇ ਸਾਹਮਣੇ ਬੂਝ ਹੈ। ਪਰਵਾਨ ਸੇਵਾ ਸੁੱਚੇ ਹਿਰਦੇ ਦੀ ਹੈ ਅਤੇ ਅੱਗੇ ਮੁੜਦੇ ਹਰਿ ਗੁਣ ਉਸ ਹਿਰਦੇ ਦੇ ਬੋਲ ਦਾ ਵਿਸ਼ਾ ਦੱਸਦੇ ਹਨ। ਦਰਪਣ ਬਾਣੀ ਸਦਾ ਸਚੁ ਨੂੰ ਲਗਾਤਾਰ ਸਿਮਰਨ ਤੇ ਸਿਫ਼ਤ ਰਾਹੀਂ ਪੜ੍ਹਦਾ ਹੈ, ਹਰ ਆਮ ਬੋਲ ਨੂੰ ਭੁੱਲ-ਰਹਿਤ ਕਰਾਰ ਦੇ ਕੇ ਨਹੀਂ। ਸਮਾਇ ਗਾਉਣ ਅਤੇ ਪੜ੍ਹਨ ਦੇ ਨਾਲ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਵਿਚ ਲੀਨ ਹੋਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।
 
 Rows: XB6V, P5EM, BQ50, 0DBB. Sources: original, darpan-27.
 
@@ -2920,7 +2920,7 @@ Where do inward devotion and outward behaviour fail to agree? Choose one relatio
 ਸਿਮਰਨ ਦਾ ਅਮੁੱਕ ਵਣਜ
 
 Canonical draft: drafts/sggs/32L.json
-Canonical SHA-256: 7b57488cee1a152949c474af8c1c2532270e0284b8bdbc18dc3ae4dabe2480c5
+Canonical SHA-256: e82b2dbf21ee25d8cb26881c21331e0f2061e1f13d7bd22fcea21572c5ecc017
 Pinned original unit SHA-256: d610451dc18f2c631676c0a60dad9f65357258a5a04dc07dd8c06e1242335eea
 
 ### stanza-1 — Capital, merchandise and treasure
@@ -3033,7 +3033,7 @@ Devotion is love for the Divine, developed through Guru-guided reflection. Prete
 
 **ਪੰਜਾਬੀ**
 
-ਭਗਤੀ ਹਰਿ ਦਾ ਪਿਆਰ ਹੈ ਜੋ ਗੁਰਮੁਖੀ ਵਿਚਾਰ ਨਾਲ ਟਿਕਦਾ ਹੈ। ਪਖੰਡ ਨਾਲ ਇਹ ਨਹੀਂ ਬਣਦੀ; ਦੋਹਰਾ ਬੋਲ ਖੁਆਰ ਕਰਦਾ ਹੈ। ਅੰਦਰ ਪਰਖ ਦੀ ਸੂਝ ਵਾਲਾ ਮਨੁੱਖ ਉਸ ਖੋਟ ਨਾਲ ਰਲਾਇਆ ਵੀ ਇਕਮਿਕ ਨਹੀਂ ਹੁੰਦਾ।
+ਭਗਤੀ ਹਰਿ ਦਾ ਪਿਆਰ ਹੈ ਜੋ ਗੁਰੂ ਦੀ ਮਤਿ ਨਾਲ ਕੀਤੀ ਵਿਚਾਰ ਨਾਲ ਟਿਕਦਾ ਹੈ। ਪਖੰਡ ਨਾਲ ਇਹ ਨਹੀਂ ਬਣਦੀ; ਦੋਹਰਾ ਬੋਲ ਖੁਆਰ ਕਰਦਾ ਹੈ। ਅੰਦਰ ਪਰਖ ਦੀ ਸੂਝ ਵਾਲਾ ਮਨੁੱਖ ਉਸ ਖੋਟ ਨਾਲ ਰਲਾਇਆ ਵੀ ਇਕਮਿਕ ਨਹੀਂ ਹੁੰਦਾ।
 
 Rows: C3CE, H3Q9, 5APL. Sources: original, darpan-28.
 
@@ -3087,11 +3087,11 @@ Rows: 9J7K, P2TS, KTCK. Sources: original, darpan-28.
 
 **English**
 
-ਉਰਿ ਧਾਰਿ gives service its inward place, and ਮਨੁ ਤਨੁ ਸਉਪੇ gives it the whole person’s participation. ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ identifies what must be relinquished. ਧਨੁ here means blessed, distinct from the wealth image of stanza 1; ਜਿ introduces the person who does not return defeated.
+ਉਰਿ ਧਾਰਿ gives service its inward place, and ਮਨੁ ਤਨੁ ਸਉਪੇ gives it the whole person’s participation. ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ identifies what must be relinquished. ਧਨੁ here means blessed, distinct from the wealth image of stanza 1; ਜਿ introduces the person who does not return defeated. Darpan explicitly cautions the reader to distinguish this relative ਜਿ from the conditional ਜੇ.
 
 **ਪੰਜਾਬੀ**
 
-ਉਰਿ ਧਾਰਿ ਸੇਵਾ ਦੀ ਅੰਦਰਲੀ ਥਾਂ ਅਤੇ ਮਨੁ ਤਨੁ ਸਉਪੇ ਪੂਰੇ ਮਨੁੱਖ ਦੀ ਸ਼ਮੂਲੀਅਤ ਦਿੰਦੇ ਹਨ। ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਛੱਡਣਾ ਹੈ। ਧਨੁ ਇੱਥੇ ਭਾਗਾਂ ਵਾਲਾ ਹੈ, ਪਹਿਲੇ ਬੰਦ ਦੇ ਧਨ-ਰੂਪਕ ਤੋਂ ਵੱਖਰਾ; ਜਿ ਉਸ ਜਨ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਹਾਰ ਕੇ ਨਹੀਂ ਆਉਂਦਾ।
+ਉਰਿ ਧਾਰਿ ਸੇਵਾ ਦੀ ਅੰਦਰਲੀ ਥਾਂ ਅਤੇ ਮਨੁ ਤਨੁ ਸਉਪੇ ਪੂਰੇ ਮਨੁੱਖ ਦੀ ਸ਼ਮੂਲੀਅਤ ਦਿੰਦੇ ਹਨ। ਹਉਮੈ ਵਿਚਹੁ ਮਾਰਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੀ ਛੱਡਣਾ ਹੈ। ਧਨੁ ਇੱਥੇ ਭਾਗਾਂ ਵਾਲਾ ਹੈ, ਪਹਿਲੇ ਬੰਦ ਦੇ ਧਨ-ਰੂਪਕ ਤੋਂ ਵੱਖਰਾ; ਜਿ ਉਸ ਜਨ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਹਾਰ ਕੇ ਨਹੀਂ ਆਉਂਦਾ। ਦਰਪਣ ਇੱਥੇ ਸੰਬੰਧ ਦੱਸਣ ਵਾਲੇ ਜਿ ਅਤੇ ਸ਼ਰਤ ਦੱਸਣ ਵਾਲੇ ਜੇ ਦਾ ਫ਼ਰਕ ਚੇਤੇ ਰੱਖਣ ਦੀ ਸਪਸ਼ਟ ਟਿੱਪਣੀ ਕਰਦਾ ਹੈ।
 
 Rows: 9J7K, P2TS, KTCK. Sources: original, darpan-28.
 
@@ -3125,7 +3125,7 @@ The Divine is attained through grace; without grace, attainment is not secured. 
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਮਿਹਰ ਨਾਲ ਮਿਲਦਾ ਹੈ; ਮਿਹਰ ਬਿਨਾ ਮਿਲਾਪ ਆਪਣੇ ਵੱਸ ਨਹੀਂ ਹੁੰਦਾ। ਅਨੇਕ ਜੂਨਾਂ ਤਰਸਦੀਆਂ ਹਨ, ਪਰ ਜਿਸ ਨੂੰ ਆਪ ਮਿਲਾਂਦਾ ਹੈ ਉਹੀ ਮਿਲਦਾ ਹੈ। ਨਾਨਕ ਇਸ ਗੁਰਮੁਖੀ ਮਿਲਾਪ ਨੂੰ ਨਾਮ ਵਿਚ ਲਗਾਤਾਰ ਸਮਾਉਣ ਨਾਲ ਜੋੜਦੇ ਹਨ।
+ਪ੍ਰਭੂ ਮਿਹਰ ਨਾਲ ਮਿਲਦਾ ਹੈ; ਮਿਹਰ ਬਿਨਾ ਮਿਲਾਪ ਆਪਣੇ ਵੱਸ ਨਹੀਂ ਹੁੰਦਾ। ਅਨੇਕ ਜੂਨਾਂ ਤਰਸਦੀਆਂ ਹਨ, ਪਰ ਜਿਸ ਨੂੰ ਆਪ ਮਿਲਾਂਦਾ ਹੈ ਉਹੀ ਮਿਲਦਾ ਹੈ। ਨਾਨਕ ਗੁਰੂ ਰਾਹੀਂ ਹੋਏ ਇਸ ਮਿਲਾਪ ਨੂੰ ਨਾਮ ਵਿਚ ਲਗਾਤਾਰ ਸਮਾਉਣ ਨਾਲ ਜੋੜਦੇ ਹਨ।
 
 Rows: S2R1, 5EKW, YAGD. Sources: original, darpan-28.
 
@@ -3194,7 +3194,7 @@ What do you treat as the capital of your life: reputation, possessions, clever s
 ਸੁਖ ਦਾ ਸਾਗਰ ਅਤੇ ਗਿਆਨ ਦਾ ਚਾਨਣ
 
 Canonical draft: drafts/sggs/1V7.json
-Canonical SHA-256: ab6d900b463591fcfeefc441a0fbd400844e50a140ce1d80d01ecabada2bfb78
+Canonical SHA-256: 44398b6f1468e89944dd04fceb7d8a9adbc365f1b38cc4c2cec91943a09f3178
 Pinned original unit SHA-256: 54f42c94a1decbbe00834342f98b102ffbb932ceaee8fdaf65d0638b7ace3b6c
 
 ### stanza-1 — An ocean received through the Guru
@@ -3349,11 +3349,11 @@ Rows: WF19, 212Y, GHGE. Sources: original, darpan-29.
 
 **English**
 
-Those led only by their own impulses remain stained by ego and craving. Without the Shabad, that condition does not clear, and they wander through repeated birth. They are caught in the passing world-play, unable to find either shore.
+Those led only by their own impulses remain stained by ego and craving. Without the Shabad, that condition does not clear, and they suffer spiritual death and distress through repeated birth. They are caught in the passing world-play, unable to find either shore.
 
 **ਪੰਜਾਬੀ**
 
-ਆਪਣੇ ਮਨ ਦੇ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਹਉਮੈ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਮੈਲ ਵਿਚ ਰਹਿੰਦੇ ਹਨ। ਸ਼ਬਦ ਬਿਨਾ ਉਹ ਹਾਲਤ ਨਹੀਂ ਧੁਲਦੀ ਅਤੇ ਜੀਵ ਮੁੜ ਮੁੜ ਜਨਮ ਦੇ ਗੇੜ ਵਿਚ ਭਟਕਦਾ ਹੈ। ਨਾਸਵੰਤ ਜਗਤ-ਖੇਡ ਵਿਚ ਫਸੇ ਨੂੰ ਨਾ ਉਰਲਾ ਬੰਨਾ ਲੱਭਦਾ ਹੈ, ਨਾ ਪਾਰਲਾ।
+ਆਪਣੇ ਮਨ ਦੇ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਹਉਮੈ ਅਤੇ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਮੈਲ ਵਿਚ ਰਹਿੰਦੇ ਹਨ। ਸ਼ਬਦ ਬਿਨਾ ਉਹ ਹਾਲਤ ਨਹੀਂ ਧੁਲਦੀ ਅਤੇ ਜੀਵ ਆਤਮਕ ਮੌਤ ਸਹੇੜ ਕੇ ਖ਼ੁਆਰ ਹੁੰਦਾ ਮੁੜ ਮੁੜ ਜਨਮ ਦੇ ਗੇੜ ਵਿਚ ਪੈਂਦਾ ਹੈ। ਨਾਸਵੰਤ ਜਗਤ-ਖੇਡ ਵਿਚ ਫਸੇ ਨੂੰ ਨਾ ਉਰਲਾ ਬੰਨਾ ਲੱਭਦਾ ਹੈ, ਨਾ ਪਾਰਲਾ।
 
 Rows: UV05, D5UK, FHJ7. Sources: original, darpan-29.
 
@@ -3361,11 +3361,11 @@ Rows: UV05, D5UK, FHJ7. Sources: original, darpan-29.
 
 **English**
 
-ਹਉਮੈ ਤ੍ਰਿਸਨਾ identifies the stain rather than leaving it an undefined accusation. Darpan glosses ਧਾਤੁਰ as perishable. The final shoreless image gives the entanglement a spatial form: the person cannot locate a way through the game that continually occupies attention.
+ਹਉਮੈ ਤ੍ਰਿਸਨਾ identifies the stain rather than leaving it an undefined accusation. Darpan glosses ਧਾਤੁਰ as perishable. The final shoreless image gives the entanglement a spatial form: the person cannot locate a way through the game that continually occupies attention. Its reading of ਮਰਿ ਜੰਮਹਿ ਹੋਇ ਖੁਆਰੁ retains spiritual death, repeated birth and the resulting distress as distinct parts of the warning.
 
 **ਪੰਜਾਬੀ**
 
-ਹਉਮੈ ਤ੍ਰਿਸਨਾ ਮੈਲ ਦਾ ਨਾਂ ਦੇਂਦਾ ਹੈ; ਖਾਲੀ ਦੋਸ਼ ਨਹੀਂ ਛੱਡਦਾ। ਦਰਪਣ ਧਾਤੁਰ ਲਈ ਨਾਸਵੰਤ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਅੰਤ ਦਾ ਬੰਨਾ ਨਾ ਮਿਲਣਾ ਉਲਝਣ ਨੂੰ ਥਾਂ ਦੀ ਤਸਵੀਰ ਦਿੰਦਾ ਹੈ; ਸੁਰਤ ਨੂੰ ਲਾਈ ਰੱਖਣ ਵਾਲੀ ਖੇਡ ਵਿਚ ਜੀਵ ਰਾਹ ਨਹੀਂ ਪਛਾਣ ਸਕਦਾ।
+ਹਉਮੈ ਤ੍ਰਿਸਨਾ ਮੈਲ ਦਾ ਨਾਂ ਦੇਂਦਾ ਹੈ; ਖਾਲੀ ਦੋਸ਼ ਨਹੀਂ ਛੱਡਦਾ। ਦਰਪਣ ਧਾਤੁਰ ਲਈ ਨਾਸਵੰਤ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਅੰਤ ਦਾ ਬੰਨਾ ਨਾ ਮਿਲਣਾ ਉਲਝਣ ਨੂੰ ਥਾਂ ਦੀ ਤਸਵੀਰ ਦਿੰਦਾ ਹੈ; ਸੁਰਤ ਨੂੰ ਲਾਈ ਰੱਖਣ ਵਾਲੀ ਖੇਡ ਵਿਚ ਜੀਵ ਰਾਹ ਨਹੀਂ ਪਛਾਣ ਸਕਦਾ। ਮਰਿ ਜੰਮਹਿ ਹੋਇ ਖੁਆਰੁ ਦੇ ਅਰਥ ਵਿਚ ਦਰਪਣ ਆਤਮਕ ਮੌਤ, ਮੁੜ ਜਨਮ ਅਤੇ ਖ਼ੁਆਰੀ ਤਿੰਨੇ ਚੇਤਾਵਨੀ ਦੇ ਵੱਖਰੇ ਪੱਖ ਰੱਖਦਾ ਹੈ।
 
 Rows: UV05, D5UK, FHJ7. Sources: original, darpan-29.
 

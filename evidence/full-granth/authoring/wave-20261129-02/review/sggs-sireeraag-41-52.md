@@ -50,7 +50,7 @@ Commentary: [Professor Sahib Singh, Darpan webpage 29](https://www.gurugranthdar
 Under the Siree Raag, Mahala 3 heading, Guru Amar Das describes a mind caught in attachment. It neither turns lovingly toward the Divine nor becomes free of clinging. Ignoring the Shabad brings distress and loss of honour before God; receiving the Guru’s direction weakens ego and opens the peace of Naam.
 
 **ਪੰਜਾਬੀ**
-ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੩ ਦੇ ਸਿਰਲੇਖ ਹੇਠ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਮੋਹ ਵਿਚ ਫਸੇ ਮਨ ਦੀ ਹਾਲਤ ਦੱਸਦੇ ਹਨ। ਉਸ ਵਿਚ ਨਾ ਪ੍ਰਭੂ ਲਈ ਲਗਨ ਉੱਠਦੀ ਹੈ, ਨਾ ਚੰਬੜੇ ਰਹਿਣ ਤੋਂ ਉਪਰਾਮਤਾ। ਸ਼ਬਦ ਨੂੰ ਨਾ ਪਛਾਣਨ ਨਾਲ ਦੁੱਖ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ ਪਤਿ ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ; ਗੁਰੂ ਦੀ ਸੇਧ ਲੈ ਕੇ ਹਉਮੈ ਘਟਦੀ ਅਤੇ ਨਾਮ ਦਾ ਸੁਖ ਮਿਲਦਾ ਹੈ।
+ਸ੍ਰੀਰਾਗੁ ਮਹਲਾ ੩ ਦੇ ਸਿਰਲੇਖ ਹੇਠ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਮੋਹ ਵਿਚ ਫਸੇ ਮਨ ਦੀ ਹਾਲਤ ਦੱਸਦੇ ਹਨ। ਉਸ ਵਿਚ ਨਾ ਪ੍ਰਭੂ ਲਈ ਲਗਨ ਉੱਠਦੀ ਹੈ, ਨਾ ਚੰਬੜੇ ਰਹਿਣ ਤੋਂ ਉਪਰਾਮਤਾ। ਸ਼ਬਦ ਨੂੰ ਨਾ ਪਛਾਣਨ ਨਾਲ ਦੁੱਖ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿਚ ਪਤਿ ਦੀ ਹਾਨੀ ਹੁੰਦੀ ਹੈ; ਗੁਰੂ ਦੀ ਸੇਧ ਲੈ ਕੇ ਹਉਮੈ ਘਟਦੀ ਅਤੇ ਨਾਮ ਦਾ ਸੁਖ ਮਿਲਦਾ ਹੈ।
 
 *Rows: GG60, LT35, CVKS, UB76 · Sources: original, darpan*
 
@@ -94,7 +94,7 @@ Read the paired words bairag and udasi beside the later positive expression ਹ�
 The speaker addresses the mind whose wants keep filling it day and night. Following the True Guru burns away attachment. One can remain at home and become inwardly free; changing one’s address is not the remedy offered here.
 
 **ਪੰਜਾਬੀ**
-ਬੁਲਾਰਾ ਉਸ ਮਨ ਨੂੰ ਸੰਬੋਧਦਾ ਹੈ ਜਿਸ ਵਿਚ ਦਿਨ ਰਾਤ ਚਾਹਾਂ ਭਰਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਸਤਿਗੁਰੂ ਦੀ ਦੱਸੀ ਸੇਵਾ ਨਾਲ ਮੋਹ ਸੜਦਾ ਹੈ। ਘਰ ਵਿਚ ਰਹਿ ਕੇ ਅੰਦਰੋਂ ਉਪਰਾਮ ਹੋ ਸਕੀਦਾ ਹੈ; ਇੱਥੇ ਇਲਾਜ ਥਾਂ ਬਦਲਣਾ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।
+ਬੋਲਣ ਵਾਲਾ ਉਸ ਮਨ ਨੂੰ ਸੰਬੋਧਦਾ ਹੈ ਜਿਸ ਵਿਚ ਦਿਨ ਰਾਤ ਚਾਹਾਂ ਭਰਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਸਤਿਗੁਰੂ ਦੀ ਦੱਸੀ ਸੇਵਾ ਨਾਲ ਮੋਹ ਸੜਦਾ ਹੈ। ਘਰ ਵਿਚ ਰਹਿ ਕੇ ਅੰਦਰੋਂ ਉਪਰਾਮ ਹੋ ਸਕੀਦਾ ਹੈ; ਇੱਥੇ ਇਲਾਜ ਥਾਂ ਬਦਲਣਾ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ।
 
 *Rows: 2YJ3, G20N · Sources: original, darpan*
 
@@ -142,7 +142,7 @@ Darpan identifies the home here with household life. This local reading prevents
 The person guided by the Guru acts, worships and blossoms in love for God. Ego loses its hold, and anxious self-concern eases. Finding the company of truth through good fortune, the seeker meets the Divine and rests in sahaj, an inward steadiness.
 
 **ਪੰਜਾਬੀ**
-ਗੁਰੂ ਦੀ ਸੇਧ ਵਾਲਾ ਮਨੁੱਖ ਕਰਮ ਅਤੇ ਭਗਤੀ ਕਰਦਿਆਂ ਪ੍ਰਭੂ ਦੇ ਪਿਆਰ ਵਿਚ ਖਿੜਦਾ ਹੈ। ਹਉਮੈ ਦੀ ਪਕੜ ਘਟਦੀ ਅਤੇ ਆਪਣੇ ਹੀ ਭਾਰ ਦੀ ਚਿੰਤਾ ਹੌਲੀ ਹੁੰਦੀ ਹੈ। ਵੱਡੇ ਭਾਗਾਂ ਨਾਲ ਸਤਸੰਗਤ ਮਿਲਦੀ ਹੈ; ਉੱਥੇ ਪ੍ਰਭੂ ਦਾ ਮਿਲਾਪ ਅਤੇ ਸਹਜ ਦੀ ਟਿਕਾਉ ਅਵਸਥਾ ਪ੍ਰਾਪਤ ਹੁੰਦੀ ਹੈ।
+ਗੁਰੂ ਦੀ ਸੇਧ ਵਾਲਾ ਮਨੁੱਖ ਕਰਮ ਅਤੇ ਭਗਤੀ ਕਰਦਿਆਂ ਪ੍ਰਭੂ ਦੇ ਪਿਆਰ ਵਿਚ ਖਿੜਦਾ ਹੈ। ਹਉਮੈ ਦੀ ਪਕੜ ਘਟਦੀ ਅਤੇ ਆਪਣੇ ਹੀ ਭਾਰ ਦੀ ਚਿੰਤਾ ਹੌਲੀ ਹੁੰਦੀ ਹੈ। ਵੱਡੇ ਭਾਗਾਂ ਨਾਲ ਸਤਸੰਗਤ ਮਿਲਦੀ ਹੈ; ਉੱਥੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ ਅਤੇ ਸਹਜ ਦਾ ਆਤਮਕ ਟਿਕਾਉ ਮਿਲਦਾ ਹੈ।
 
 *Rows: LY9K, HTKR, CUCY · Sources: original, darpan*
 
@@ -152,7 +152,7 @@ The person guided by the Guru acts, worships and blossoms in love for God. Ego l
 This stanza gives positive content to the refrain’s detachment. The gurmukh still performs actions; those actions are joined to flourishing rather than display. Day-and-night devotion is accompanied by the ending of ego and the freedom named ਨਿਚੰਦੁ. The last line adds both relationship and gift: satsangat is received as good fortune, and meeting Hari brings joy in sahaj. Solitary self-sufficiency is not the pattern of this freedom.
 
 **ਪੰਜਾਬੀ**
-ਇਹ ਪਦਾ ਰਹਾਉ ਦੀ ਉਪਰਾਮਤਾ ਦਾ ਸਕਾਰਾਤਮਕ ਰੂਪ ਦੱਸਦਾ ਹੈ। ਗੁਰਮੁਖ ਕਰਮ ਕਰਦਾ ਹੈ, ਪਰ ਉਹ ਵਿਖਾਵੇ ਦੀ ਥਾਂ ਖਿੜਨ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਦਿਨ ਰਾਤ ਦੀ ਭਗਤੀ ਦੇ ਨਾਲ ਹਉਮੈ ਦਾ ਅੰਤ ਅਤੇ ਨਿਚੰਦੁ ਵਾਲੀ ਨਿਸਚਿੰਤਤਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਤੁਕ ਸੰਗਤ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਦੋਵੇਂ ਰੱਖਦੀ ਹੈ: ਸਤਸੰਗਤ ਵੱਡੇ ਭਾਗ ਨਾਲ ਮਿਲਦੀ ਹੈ ਅਤੇ ਹਰੀ ਦਾ ਮਿਲਾਪ ਸਹਜ ਵਿਚ ਆਨੰਦ ਦਿੰਦਾ ਹੈ। ਇਹ ਖੁੱਲ੍ਹ ਇਕੱਲੇ ਆਪਣੇ ਉੱਤੇ ਹੀ ਟੇਕਣ ਦਾ ਰੂਪ ਨਹੀਂ।
+ਇਹ ਪਦਾ ਰਹਾਉ ਦੀ ਉਪਰਾਮਤਾ ਦਾ ਸਕਾਰਾਤਮਕ ਰੂਪ ਦੱਸਦਾ ਹੈ। ਗੁਰਮੁਖ ਦੇ ਕਰਮ ਵਿਖਾਵੇ ਦੀ ਥਾਂ ਅੰਦਰਲੇ ਖਿੜਾਉ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਦਿਨ ਰਾਤ ਦੀ ਭਗਤੀ ਦੇ ਨਾਲ ਹਉਮੈ ਦਾ ਅੰਤ ਅਤੇ ਨਿਚੰਦੁ ਵਾਲੀ ਨਿਸਚਿੰਤਤਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਤੁਕ ਸੰਗਤ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਦੋਵੇਂ ਰੱਖਦੀ ਹੈ: ਸਤਸੰਗਤ ਵੱਡੇ ਭਾਗ ਨਾਲ ਮਿਲਦੀ ਹੈ ਅਤੇ ਹਰੀ ਦਾ ਮਿਲਾਪ ਸਹਜ ਵਿਚ ਆਨੰਦ ਦਿੰਦਾ ਹੈ। ਇਹ ਖੁੱਲ੍ਹ ਇਕੱਲੇ ਆਪਣੇ ਉੱਤੇ ਹੀ ਟੇਕਣ ਦਾ ਰੂਪ ਨਹੀਂ।
 
 *Rows: LY9K, HTKR, CUCY · Sources: original, darpan*
 
@@ -187,10 +187,10 @@ Sahib Singh reads ਹਰਿ ਬੈਰਾਗੁ as Divine love. That attribution 
 #### Simple
 
 **English**
-The true sadhu or detached seeker makes a home for Naam in the heart. Removing self-importance keeps corrupting darkness from taking hold. The Guru reveals the treasure of Naam, and its flavour brings a satisfaction that restless wanting could not give.
+The true sadhu or detached seeker makes a home for Naam in the heart. Corrupting darkness does not take hold within, and the seeker keeps self-importance cast out. The Guru reveals the treasure of Naam, and its flavour brings a satisfaction that restless wanting could not give.
 
 **ਪੰਜਾਬੀ**
-ਅਸਲ ਸਾਧੂ ਜਾਂ ਵਿਰਕਤ ਆਪਣੇ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਵਸਾਂਦਾ ਹੈ। ਆਪਾ-ਭਾਵ ਹਟਾਉਣ ਨਾਲ ਵਿਕਾਰਾਂ ਦੀ ਕਾਲਖ ਪਕੜ ਨਹੀਂ ਪਾਉਂਦੀ। ਗੁਰੂ ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਵਿਖਾਉਂਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਰਸ ਉਹ ਰੱਜ ਦਿੰਦਾ ਹੈ ਜੋ ਲਗਾਤਾਰ ਚਾਹਾਂ ਨਹੀਂ ਦੇ ਸਕੀਆਂ।
+ਅਸਲ ਸਾਧੂ ਜਾਂ ਵਿਰਕਤ ਆਪਣੇ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਵਸਾਂਦਾ ਹੈ। ਅੰਦਰ ਵਿਕਾਰਾਂ ਦੀ ਕਾਲਖ ਪਕੜ ਨਹੀਂ ਪਾਉਂਦੀ ਅਤੇ ਉਹ ਆਪਾ-ਭਾਵ ਦੂਰ ਕਰੀ ਰੱਖਦਾ ਹੈ। ਗੁਰੂ ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਵਿਖਾਉਂਦਾ ਹੈ ਅਤੇ ਉਸ ਦਾ ਰਸ ਉਹ ਰੱਜ ਦਿੰਦਾ ਹੈ ਜੋ ਲਗਾਤਾਰ ਚਾਹਾਂ ਨਹੀਂ ਦੇ ਸਕੀਆਂ।
 
 *Rows: 9F7E, PKT0, ANVA · Sources: original, darpan*
 
@@ -235,10 +235,10 @@ Darpan’s contextual gloss treats ਤਾਮਸੁ as the stain of vices. It nee
 #### Simple
 
 **English**
-Divine love is found in the company of the holy, through good fortune. Wandering while ego clings within does not bring that understanding. The ending compares Naam to a colour: reverent awe helps it take hold, as a preparatory mordant allows dye to stay.
+Whoever has found the Divine has found the One in holy company, through full good fortune, abiding in Divine love. Wandering while ego clings within does not bring that understanding. The ending compares Naam to a colour: reverent awe helps it take hold, as a preparatory mordant allows dye to stay.
 
 **ਪੰਜਾਬੀ**
-ਵੱਡੇ ਭਾਗ ਨਾਲ ਸਾਧਸੰਗਤ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਪ੍ਰੇਮ ਮਿਲਦਾ ਹੈ। ਅੰਦਰ ਹਉਮੈ ਲੱਗੀ ਰਹੇ ਤਾਂ ਬਾਹਰ ਫਿਰਨ ਨਾਲ ਉਹ ਸੂਝ ਨਹੀਂ ਬਣਦੀ। ਅੰਤ ਵਿਚ ਨਾਮ ਰੰਗ ਵਾਂਗ ਹੈ: ਪ੍ਰਭੂ ਦਾ ਡਰ-ਅਦਬ ਉਸ ਨੂੰ ਪੱਕਾ ਕਰਦਾ ਹੈ, ਜਿਵੇਂ ਪਾਹ ਕੱਪੜੇ ਨੂੰ ਰੰਗ ਫੜਾਉਂਦੀ ਹੈ।
+ਜਿਸ ਕਿਸੇ ਨੇ ਪ੍ਰਭੂ ਨੂੰ ਲੱਭਾ ਹੈ, ਉਸ ਨੇ ਪੂਰੇ ਭਾਗਾਂ ਨਾਲ ਪ੍ਰਭੂ-ਪ੍ਰੇਮ ਵਿਚ ਟਿਕ ਕੇ ਸਾਧਸੰਗਤ ਵਿਚ ਹੀ ਲੱਭਾ ਹੈ। ਅੰਦਰ ਹਉਮੈ ਲੱਗੀ ਰਹੇ ਤਾਂ ਬਾਹਰ ਫਿਰਨ ਨਾਲ ਉਹ ਸੂਝ ਨਹੀਂ ਬਣਦੀ। ਅੰਤ ਵਿਚ ਨਾਮ ਰੰਗ ਵਾਂਗ ਹੈ: ਪ੍ਰਭੂ ਦਾ ਡਰ-ਅਦਬ ਉਸ ਨੂੰ ਪੱਕਾ ਕਰਦਾ ਹੈ, ਜਿਵੇਂ ਪਾਹ ਕੱਪੜੇ ਨੂੰ ਰੰਗ ਫੜਾਉਂਦੀ ਹੈ।
 
 *Rows: W30W, YQKD, CKJS · Sources: original, darpan*
 
@@ -345,10 +345,10 @@ This Mahala 3 shabad in Siree Raag turns the search inward. The valuable goods a
 #### Detailed
 
 **English**
-The opening’s commercial vocabulary places ਸਉਦਾ, ਵਥੁ and ਨਿਧਾਨੁ together, but the location is ਅੰਤਰਿ, within. Moment-by-moment remembrance is the activity that accompanies receiving it through the Guru. The word ਅਖੁਟੁ distinguishes this treasury from possessions depleted by use. ਵਡਭਾਗਿ keeps discovery from becoming a claim that the seeker independently manufactured or purchased the gift.
+The opening’s commercial vocabulary places ਸਉਦਾ, ਵਥੁ and ਨਿਧਾਨੁ together, but the location is ਅੰਤਰਿ, within. Moment-by-moment remembrance is the activity that accompanies receiving it through the Guru. The word ਅਖੁਟੁ distinguishes this treasury from possessions depleted by use. ਵਡਭਾਗਿ keeps discovery from becoming a claim that the seeker independently manufactured or purchased the gift. In ਗੁਰਮੁਖਿ ਪਾਵੈ ਕੋਇ, whoever obtains Naam does so through the Guru.
 
 **ਪੰਜਾਬੀ**
-ਆਰੰਭ ਦੀ ਵਪਾਰਕ ਬੋਲੀ ਵਿਚ ਸਉਦਾ, ਵਥੁ ਅਤੇ ਨਿਧਾਨੁ ਇਕੱਠੇ ਹਨ, ਪਰ ਥਾਂ ਅੰਤਰਿ, ਅੰਦਰ, ਹੈ। ਖਿਨ ਖਿਨ ਸਿਮਰਨ ਉਸ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੁੜੀ ਕਿਰਿਆ ਹੈ ਜੋ ਗੁਰੂ ਰਾਹੀਂ ਹੁੰਦੀ ਹੈ। ਅਖੁਟੁ ਇਸ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਵਰਤਣ ਨਾਲ ਘਟਣ ਵਾਲੇ ਧਨ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਵਡਭਾਗਿ ਨਾਲ ਇਹ ਦਾਅਵਾ ਨਹੀਂ ਬਣਦਾ ਕਿ ਖੋਜੀ ਨੇ ਬਖ਼ਸ਼ਿਸ਼ ਆਪ ਬਣਾਈ ਜਾਂ ਖ਼ਰੀਦੀ ਹੈ।
+ਆਰੰਭ ਦੀ ਵਪਾਰਕ ਬੋਲੀ ਵਿਚ ਸਉਦਾ, ਵਥੁ ਅਤੇ ਨਿਧਾਨੁ ਇਕੱਠੇ ਹਨ, ਪਰ ਥਾਂ ਅੰਤਰਿ, ਅੰਦਰ, ਹੈ। ਖਿਨ ਖਿਨ ਸਿਮਰਨ ਉਸ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੁੜੀ ਕਿਰਿਆ ਹੈ ਜੋ ਗੁਰੂ ਰਾਹੀਂ ਹੁੰਦੀ ਹੈ। ਅਖੁਟੁ ਇਸ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਵਰਤਣ ਨਾਲ ਘਟਣ ਵਾਲੇ ਧਨ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਵਡਭਾਗਿ ਨਾਲ ਇਹ ਦਾਅਵਾ ਨਹੀਂ ਬਣਦਾ ਕਿ ਖੋਜੀ ਨੇ ਬਖ਼ਸ਼ਿਸ਼ ਆਪ ਬਣਾਈ ਜਾਂ ਖ਼ਰੀਦੀ ਹੈ। ਗੁਰਮੁਖਿ ਪਾਵੈ ਕੋਇ ਵਿਚ ਜੋ ਕੋਈ ਨਾਮ ਪਾਉਂਦਾ ਹੈ, ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਹੀ ਪਾਉਂਦਾ ਹੈ।
 
 *Rows: 8QG6, GDTQ, W5TZ, 5AB5 · Sources: original, darpan*
 
@@ -437,10 +437,10 @@ Those who consider the Guru’s Shabad become honourable in their way of living.
 #### Detailed
 
 **English**
-The first and last lines both join the result to ਗੁਰ ਸਬਦੀ ਬੀਚਾਰਿ. Honourable faces and the discovered dwelling are therefore connected by reflection on the Shabad. The middle line explicitly includes ਹਲਤਿ ਪਲਤਿ, this world and the hereafter; it should not be reduced to present comfort alone. Repetition in ਜਪਿ ਜਪਿ makes remembrance sustained, and ਰਿਦੈ locates it inwardly rather than in public performance.
+The first line ends with ਗੁਰਸਬਦੀ ਬੀਚਾਰਿ and the last with ਗੁਰਸਬਦੀ ਵੀਚਾਰਿ, both joining their result to reflection on the Shabad. Honourable faces and the discovered dwelling are connected through that reflection. The middle line explicitly includes ਹਲਤਿ ਪਲਤਿ, this world and the hereafter; it should not be reduced to present comfort alone. Repetition in ਜਪਿ ਜਪਿ makes remembrance sustained, and ਰਿਦੈ locates it inwardly rather than in public performance.
 
 **ਪੰਜਾਬੀ**
-ਪਹਿਲੀ ਅਤੇ ਅਖ਼ੀਰਲੀ ਤੁਕ ਫਲ ਨੂੰ ਗੁਰ ਸਬਦੀ ਬੀਚਾਰਿ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਉਜਲੇ ਮੁਖ ਅਤੇ ਲੱਭਿਆ ਨਿਵਾਸ ਸ਼ਬਦ ਦੀ ਵਿਚਾਰ ਰਾਹੀਂ ਜੁੜਦੇ ਹਨ। ਵਿਚਕਾਰ ਹਲਤਿ ਪਲਤਿ, ਲੋਕ ਅਤੇ ਪਰਲੋਕ, ਸਪਸ਼ਟ ਹਨ; ਇਨ੍ਹਾਂ ਨੂੰ ਕੇਵਲ ਹੁਣ ਦੇ ਆਰਾਮ ਤੱਕ ਘਟਾਉਣਾ ਠੀਕ ਨਹੀਂ। ਜਪਿ ਜਪਿ ਦੀ ਦੁਹਰਾਈ ਲਗਾਤਾਰ ਸਿਮਰਨ ਹੈ ਅਤੇ ਰਿਦੈ ਉਸ ਨੂੰ ਜਨਤਕ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਥਾਂ ਅੰਦਰ ਰੱਖਦਾ ਹੈ।
+ਪਹਿਲੀ ਤੁਕ ਦੇ ਅੰਤ ਗੁਰਸਬਦੀ ਬੀਚਾਰਿ ਅਤੇ ਅਖ਼ੀਰਲੀ ਦੇ ਅੰਤ ਗੁਰਸਬਦੀ ਵੀਚਾਰਿ ਹਨ; ਦੋਵੇਂ ਫਲ ਨੂੰ ਸ਼ਬਦ ਦੀ ਵਿਚਾਰ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਸ ਵਿਚਾਰ ਰਾਹੀਂ ਉਜਲੇ ਮੁਖ ਅਤੇ ਲੱਭਿਆ ਨਿਵਾਸ ਜੁੜਦੇ ਹਨ। ਵਿਚਕਾਰ ਹਲਤਿ ਪਲਤਿ, ਲੋਕ ਅਤੇ ਪਰਲੋਕ, ਸਪਸ਼ਟ ਹਨ; ਇਨ੍ਹਾਂ ਨੂੰ ਕੇਵਲ ਹੁਣ ਦੇ ਆਰਾਮ ਤੱਕ ਘਟਾਉਣਾ ਠੀਕ ਨਹੀਂ। ਜਪਿ ਜਪਿ ਦੀ ਦੁਹਰਾਈ ਲਗਾਤਾਰ ਸਿਮਰਨ ਹੈ ਅਤੇ ਰਿਦੈ ਉਸ ਨੂੰ ਜਨਤਕ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਥਾਂ ਅੰਦਰ ਰੱਖਦਾ ਹੈ।
 
 *Rows: VSR4, 1E8L, XHE7 · Sources: original, darpan*
 
@@ -523,10 +523,10 @@ The original moves from face to actions to sleep, showing how a direction of lif
 #### Simple
 
 **English**
-The One gives to everyone and grants grace freely. The speaker does not claim to explain or control whom the Giver blesses. The Divine knows; through the Guru one receives. The treasure image ends in gratitude rather than ownership.
+The One gives to everyone and grants grace freely. The speaker does not claim to explain or control whom the Giver blesses. The Divine knows; through the Guru one receives union with the Lord. The treasure image ends in gratitude rather than ownership.
 
 **ਪੰਜਾਬੀ**
-ਇਕ ਪ੍ਰਭੂ ਸਭਨਾਂ ਦਾ ਦਾਤਾ ਹੈ ਅਤੇ ਆਪ ਬਖ਼ਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ। ਬੁਲਾਰਾ ਇਹ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ ਕਿ ਕੌਣ ਦਾਤ ਪਾਏ, ਇਸ ਦਾ ਪੂਰਾ ਕਾਰਨ ਉਹ ਦੱਸ ਜਾਂ ਨਿਯੰਤਰਿਤ ਕਰ ਸਕਦਾ ਹੈ। ਪ੍ਰਭੂ ਆਪ ਜਾਣਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਪ੍ਰਾਪਤੀ ਹੁੰਦੀ ਹੈ। ਖ਼ਜ਼ਾਨੇ ਦਾ ਚਿੱਤਰ ਮਾਲਕੀ ਦੀ ਥਾਂ ਸ਼ੁਕਰ ਵਿਚ ਮੁੱਕਦਾ ਹੈ।
+ਇਕ ਪ੍ਰਭੂ ਸਭਨਾਂ ਦਾ ਦਾਤਾ ਹੈ ਅਤੇ ਆਪ ਬਖ਼ਸ਼ਿਸ਼ ਕਰਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਇਹ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ ਕਿ ਕੌਣ ਦਾਤ ਪਾਏ, ਇਸ ਦਾ ਪੂਰਾ ਕਾਰਨ ਉਹ ਦੱਸ ਜਾਂ ਨਿਯੰਤਰਿਤ ਕਰ ਸਕਦਾ ਹੈ। ਪ੍ਰਭੂ ਆਪ ਜਾਣਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ ਹੈ। ਖ਼ਜ਼ਾਨੇ ਦਾ ਚਿੱਤਰ ਮਾਲਕੀ ਦੀ ਥਾਂ ਸ਼ੁਕਰ ਵਿਚ ਮੁੱਕਦਾ ਹੈ।
 
 *Rows: NJN2, RFMZ, GB8K · Sources: original, darpan*
 
@@ -617,10 +617,10 @@ Commentary: [Professor Sahib Singh, Darpan webpage 30](https://www.gurugranthdar
 #### Simple
 
 **English**
-Guru Amar Das’s Siree Raag shabad calls for serving the enduring Lord. Divine presence in the mind, received through the Guru’s grace, removes ego. The mind that keeps running after things comes to rest when the Lord looks on it with favour.
+Guru Amar Das’s Siree Raag shabad calls for serving the enduring Lord, who gives honour to the one who remembers Him. The person in whose mind the Lord dwells through the Guru’s grace casts ego out from within. The mind that keeps running after things comes to rest when the Lord looks on it with favour.
 
 **ਪੰਜਾਬੀ**
-ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਸਦਾ ਕਾਇਮ ਮਾਲਕ ਦੀ ਸੇਵਾ ਵੱਲ ਬੁਲਾਉਂਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਵਾਸਾ ਹਉਮੈ ਹਟਾਉਂਦਾ ਹੈ। ਵਸਤਾਂ ਪਿੱਛੇ ਦੌੜਦਾ ਮਨ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਟਿਕਦਾ ਹੈ।
+ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਸਦਾ ਕਾਇਮ ਮਾਲਕ ਦੀ ਸੇਵਾ ਵੱਲ ਬੁਲਾਉਂਦਾ ਹੈ; ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਸਿਮਰਨ ਕਰਨ ਵਾਲੇ ਮਨੁੱਖ ਨੂੰ ਇੱਜ਼ਤ ਦਿੰਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਜਿਸ ਦੇ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ, ਉਹ ਆਪਣੇ ਅੰਦਰੋਂ ਹਉਮੈ ਦੂਰ ਕਰਦਾ ਹੈ। ਵਸਤਾਂ ਪਿੱਛੇ ਦੌੜਦਾ ਮਨ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਟਿਕਦਾ ਹੈ।
 
 *Rows: PDXH, 36ND, CQLB, HEMA · Sources: original, darpan*
 
@@ -757,10 +757,10 @@ Sahib Singh extends ਮਨੁ ਤਨੁ to the mind and the body’s knowing fac
 #### Simple
 
 **English**
-Maya’s three qualities and attachment can darken understanding. A greedy person may loudly proclaim the Vedas while actually serving another master, possession and desire. Caught in this poisoned attachment, people waste away without finding either shore.
+Maya’s three qualities and attachment can darken understanding. A greedy person may loudly proclaim the Vedas while actually serving another master, possession and desire. Caught in this poisoned attachment, people waste away in spiritual death without finding either shore.
 
 **ਪੰਜਾਬੀ**
-ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਅਤੇ ਮੋਹ ਦਾ ਅਸਰ ਸਮਝ ਨੂੰ ਹਨੇਰਾ ਕਰ ਸਕਦਾ ਹੈ। ਲੋਭੀ ਮਨੁੱਖ ਵੇਦਾਂ ਦੀ ਉੱਚੀ ਬੋਲੀ ਬੋਲਦਾ ਹੋਇਆ ਵੀ ਅਸਲ ਵਿਚ ਧਨ ਅਤੇ ਲਾਲਸਾ ਦੀ ਸੇਵਾ ਕਰ ਸਕਦਾ ਹੈ। ਇਸ ਜ਼ਹਰੀਲੇ ਮੋਹ ਵਿਚ ਖ਼ੁਆਰ ਹੋ ਕੇ ਨਾ ਉਰਲਾ ਕਿਨਾਰਾ ਲੱਭਦਾ ਹੈ, ਨਾ ਪਾਰਲਾ।
+ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਅਤੇ ਮੋਹ ਦਾ ਅਸਰ ਸਮਝ ਨੂੰ ਹਨੇਰਾ ਕਰ ਸਕਦਾ ਹੈ। ਲੋਭੀ ਮਨੁੱਖ ਵੇਦਾਂ ਦੀ ਉੱਚੀ ਬੋਲੀ ਬੋਲਦਾ ਹੋਇਆ ਵੀ ਅਸਲ ਵਿਚ ਧਨ ਅਤੇ ਲਾਲਸਾ ਦੀ ਸੇਵਾ ਕਰ ਸਕਦਾ ਹੈ। ਇਸ ਜ਼ਹਰੀਲੇ ਮੋਹ ਵਿਚ ਖ਼ੁਆਰ ਹੋ ਕੇ ਜੀਵ ਆਤਮਕ ਮੌਤ ਸਹੇੜਦੇ ਹਨ; ਨਾ ਉਰਲਾ ਕਿਨਾਰਾ ਲੱਭਦਾ ਹੈ, ਨਾ ਪਾਰਲਾ।
 
 *Rows: YV75, UD3Q, UYPT · Sources: original, darpan*
 
@@ -784,7 +784,7 @@ Darpan reads ਅਨ ਕਉ contextually as service to maya. This is a precise at
 
 *Rows: YV75, UD3Q, UYPT · Sources: original, darpan*
 
-### Stanza 4 — Remembering the sustaining Parent
+### Stanza 4 — Remembering the sustaining Father
 
 ਪਦਾ ੪ — ਪਾਲਣਹਾਰ ਪਿਤਾ ਨੂੰ ਚੇਤੇ ਰੱਖਣਾ
 
@@ -805,7 +805,7 @@ Darpan reads ਅਨ ਕਉ contextually as service to maya. This is a precise at
 #### Simple
 
 **English**
-Attachment makes people forget the sustaining Parent of the world. Without the Guru’s awakening guidance, they remain unaware and bound under death. The closing offers release through the Guru’s teaching and the careful remembrance of the enduring Naam.
+Attachment makes people forget the sustaining Father of the world. Without the Guru’s awakening guidance, they remain unaware and bound under death. The closing offers release through the Guru’s teaching and the careful remembrance of the enduring Naam.
 
 **ਪੰਜਾਬੀ**
 ਮੋਹ ਜੀਵਾਂ ਤੋਂ ਜਗਤ ਦੇ ਪਾਲਣਹਾਰ ਪਿਤਾ ਨੂੰ ਭੁਲਾ ਦਿੰਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਜਗਾਉਣ ਵਾਲੀ ਸੇਧ ਬਿਨਾ ਗ਼ਫ਼ਲਤ ਅਤੇ ਜਮਕਾਲ ਦਾ ਬੰਧਨ ਰਹਿੰਦਾ ਹੈ। ਅੰਤ ਗੁਰੂ ਦੀ ਮਤਿ ਅਤੇ ਸਦਾ-ਥਿਰ ਨਾਮ ਨੂੰ ਸੰਭਾਲਣ ਰਾਹੀਂ ਉਬਰਨ ਦਾ ਰਾਹ ਦਿੰਦਾ ਹੈ।
@@ -909,10 +909,10 @@ The Mahala 3 heading places this Siree Raag shabad in Guru Amar Das’s bani. Ma
 #### Detailed
 
 **English**
-Darpan explains ਚਉਥਾ ਪਦੁ as the spiritual condition in which maya’s three qualities no longer dominate. The next two lines specify how this is received: the Lord brings people together in kindness, Naam dwells within, and satsangat becomes their company. ਪੋਤੈ uses the image of a treasury of merit or goodness. The sequence presents both cultivation and gift without offering a numerical ledger for calculating grace.
+Darpan explains ਚਉਥਾ ਪਦੁ as the spiritual condition in which maya’s three qualities no longer dominate. The Lord mercifully joins people to Himself, and Naam comes to dwell in their minds. The Lord also brings into satsangat those whose store contains goodness. ਪੋਤੈ supplies the image of that treasury. The sequence presents both cultivation and gift without offering a numerical ledger for calculating grace.
 
 **ਪੰਜਾਬੀ**
-ਦਰਪਨ ਚਉਥਾ ਪਦੁ ਉਹ ਆਤਮਕ ਅਵਸਥਾ ਦੱਸਦਾ ਹੈ ਜਿੱਥੇ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ ਜ਼ੋਰ ਨਹੀਂ ਪਾ ਸਕਦੇ। ਅਗਲੀਆਂ ਦੋ ਤੁਕਾਂ ਪ੍ਰਾਪਤੀ ਖੋਲ੍ਹਦੀਆਂ ਹਨ: ਪ੍ਰਭੂ ਕਿਰਪਾ ਨਾਲ ਮੇਲਦਾ ਹੈ, ਨਾਮ ਅੰਦਰ ਟਿਕਦਾ ਹੈ ਅਤੇ ਸਤਸੰਗਤ ਮਿਲਦੀ ਹੈ। ਪੋਤੈ ਵਿਚ ਨੇਕੀ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦਾ ਚਿੱਤਰ ਹੈ। ਇਹ ਲੜੀ ਕਮਾਈ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਦੋਵੇਂ ਰੱਖਦੀ ਹੈ, ਪਰ ਮਿਹਰ ਗਿਣਨ ਲਈ ਕੋਈ ਅੰਕਾਂ ਵਾਲਾ ਖਾਤਾ ਨਹੀਂ ਦਿੰਦੀ।
+ਦਰਪਨ ਚਉਥਾ ਪਦੁ ਉਹ ਆਤਮਕ ਅਵਸਥਾ ਦੱਸਦਾ ਹੈ ਜਿੱਥੇ ਮਾਇਆ ਦੇ ਤਿੰਨ ਗੁਣ ਜ਼ੋਰ ਨਹੀਂ ਪਾ ਸਕਦੇ। ਪ੍ਰਭੂ ਮਿਹਰ ਕਰ ਕੇ ਮਨੁੱਖਾਂ ਨੂੰ ਆਪਣੇ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ ਅਤੇ ਨਾਮ ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿਚ ਆ ਵੱਸਦਾ ਹੈ। ਜਿਨ੍ਹਾਂ ਦੇ ਭਾਗਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਵਿਚ ਨੇਕੀ ਹੈ, ਪ੍ਰਭੂ ਉਨ੍ਹਾਂ ਨੂੰ ਸਤਸੰਗਤ ਵਿਚ ਵੀ ਮਿਲਾਉਂਦਾ ਹੈ। ਪੋਤੈ ਉਸ ਖ਼ਜ਼ਾਨੇ ਦਾ ਚਿੱਤਰ ਦਿੰਦਾ ਹੈ। ਲੜੀ ਕਮਾਈ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਦੋਵੇਂ ਰੱਖਦੀ ਹੈ, ਪਰ ਮਿਹਰ ਗਿਣਨ ਲਈ ਅੰਕਾਂ ਵਾਲਾ ਖਾਤਾ ਨਹੀਂ ਦਿੰਦੀ।
 
 *Rows: ECV4, R027, GZ2D, 6YHP · Sources: original, darpan*
 
@@ -994,7 +994,7 @@ Darpan explicitly distinguishes the verbal ਰਹਾਉ here by glossing it as r
 The speaker honours those who have recognised Naam’s worth. Giving up self-importance, the speaker learns at their feet and walks in their loving direction. The gain is Hari’s Naam and the steadiness of being absorbed in it.
 
 **ਪੰਜਾਬੀ**
-ਬੁਲਾਰਾ ਨਾਮ ਦੀ ਕਦਰ ਪਛਾਣਨ ਵਾਲਿਆਂ ਦਾ ਸਤਿਕਾਰ ਕਰਦਾ ਹੈ। ਆਪਾ-ਭਾਵ ਛੱਡ ਕੇ ਉਨ੍ਹਾਂ ਦੀ ਚਰਨੀਂ ਸਿੱਖਦਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪ੍ਰੇਮ ਅਨੁਸਾਰ ਤੁਰਦਾ ਹੈ। ਲਾਹਾ ਹਰੀ ਦਾ ਨਾਮ ਅਤੇ ਉਸ ਵਿਚ ਲੀਨ ਹੋਣ ਦਾ ਸਹਜ ਹੈ।
+ਬੋਲਣ ਵਾਲਾ ਨਾਮ ਦੀ ਕਦਰ ਪਛਾਣਨ ਵਾਲਿਆਂ ਦਾ ਸਤਿਕਾਰ ਕਰਦਾ ਹੈ। ਆਪਾ-ਭਾਵ ਛੱਡ ਕੇ ਉਨ੍ਹਾਂ ਦੀ ਚਰਨੀਂ ਸਿੱਖਦਾ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪ੍ਰੇਮ ਅਨੁਸਾਰ ਤੁਰਦਾ ਹੈ। ਲਾਹਾ ਹਰੀ ਦਾ ਨਾਮ ਅਤੇ ਉਸ ਵਿਚ ਲੀਨ ਹੋਣ ਦਾ ਸਹਜ ਹੈ।
 
 *Rows: 7UC8, F2UB, J323 · Sources: original, darpan*
 
@@ -1087,10 +1087,10 @@ The local definition of the Guru is functional within the stanza: through this g
 #### Simple
 
 **English**
-The depth with which the seeker recognises the True Guru shapes the peace received. The speaker invites loving trust and removes doubt about the union made by the Shabad. In Sahib Singh’s reading, Guru and Sikh retain two bodily forms while sharing one light through that union.
+The way a seeker recognises the True Guru corresponds to the peace received; the speaker invites loving trust and says there is no doubt about this correspondence. The closing gives union through the Shabad as its ground. In Sahib Singh’s reading, Guru and Sikh retain two bodily forms while sharing one light through that union.
 
 **ਪੰਜਾਬੀ**
-ਸਤਿਗੁਰੂ ਦੀ ਜਿਸ ਡੂੰਘਾਈ ਨਾਲ ਪਛਾਣ ਬਣਦੀ ਹੈ, ਉਸ ਨਾਲ ਮਿਲਦਾ ਸੁਖ ਜੁੜਦਾ ਹੈ। ਬੁਲਾਰਾ ਪ੍ਰੇਮ ਨਾਲ ਜੁੜਨ ਲਈ ਕਹਿੰਦਾ ਅਤੇ ਸ਼ਬਦ ਦੇ ਮੇਲ ਬਾਰੇ ਸੰਦੇਹ ਹਟਾਉਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਗੁਰੂ ਅਤੇ ਸਿੱਖ ਦੇ ਸਰੀਰਕ ਸਰੂਪ ਦੋ ਹਨ, ਪਰ ਸ਼ਬਦ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੋਤਿ ਇਕ ਹੈ।
+ਸਤਿਗੁਰੂ ਨੂੰ ਜਿਹੋ ਜਿਹਾ ਪਛਾਣਿਆ ਜਾਂਦਾ ਹੈ, ਉਹੋ ਜਿਹਾ ਸੁਖ ਮਿਲਦਾ ਹੈ; ਬੋਲਣ ਵਾਲਾ ਪ੍ਰੇਮ ਨਾਲ ਜੁੜਨ ਲਈ ਆਖਦਾ ਹੈ ਅਤੇ ਇਸ ਸੰਬੰਧ ਵਿਚ ਰਤਾ ਸ਼ੱਕ ਨਹੀਂ ਰੱਖਦਾ। ਅੰਤਲੀ ਤੁਕ ਇਸ ਦਾ ਆਧਾਰ ਸ਼ਬਦ ਰਾਹੀਂ ਹੋਇਆ ਮੇਲ ਦੱਸਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਗੁਰੂ ਅਤੇ ਸਿੱਖ ਦੇ ਸਰੀਰਕ ਸਰੂਪ ਦੋ ਹਨ, ਪਰ ਸ਼ਬਦ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੋਤਿ ਇਕ ਹੈ।
 
 *Rows: BHD6, C9EG, 5YWK · Sources: original, darpan*
 
@@ -1187,10 +1187,10 @@ Commentary: [Professor Sahib Singh, Darpan webpage 31](https://www.gurugranthdar
 #### Simple
 
 **English**
-In this Mahala 3 shabad, Guru Amar Das describes leaving the life-giving Naam for alluring but harmful attachment. Serving its demands, people forget their human responsibility and spend their days in distress. They fail to remember God and drown spiritually even without water.
+In this Mahala 3 shabad, Guru Amar Das describes leaving the life-giving Naam for alluring but harmful attachment. For maya’s sake, people serve and flatter others, forget their human responsibility and spend their days in distress. They fail to remember God and drown spiritually even without water.
 
 **ਪੰਜਾਬੀ**
-ਇਸ ਮਹਲਾ ੩ ਸ਼ਬਦ ਵਿਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਛੱਡ ਕੇ ਖਿੱਚ ਵਾਲੇ ਪਰ ਹਾਨੀਕਾਰਕ ਮੋਹ ਵਿਚ ਫਸਣਾ ਦੱਸਦੇ ਹਨ। ਉਸ ਦੀ ਖ਼ਾਤਰ ਸੇਵਾ ਕਰਦਿਆਂ ਮਨੁੱਖ ਆਪਣੇ ਜੀਵਨ ਦਾ ਫ਼ਰਜ਼ ਭੁੱਲਦਾ ਅਤੇ ਦੁੱਖ ਵਿਚ ਦਿਨ ਕੱਟਦਾ ਹੈ। ਪ੍ਰਭੂ ਨੂੰ ਨਾ ਚੇਤ ਕੇ ਉਹ ਪਾਣੀ ਬਿਨਾ ਵੀ ਆਤਮਕ ਤੌਰ ਤੇ ਡੁੱਬਦਾ ਹੈ।
+ਇਸ ਮਹਲਾ ੩ ਸ਼ਬਦ ਵਿਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਛੱਡ ਕੇ ਖਿੱਚ ਵਾਲੇ ਪਰ ਹਾਨੀਕਾਰਕ ਮੋਹ ਵਿਚ ਫਸਣਾ ਦੱਸਦੇ ਹਨ। ਮਾਇਆ ਦੀ ਖ਼ਾਤਰ ਹੋਰ ਹੋਰ ਦੀ ਸੇਵਾ ਖ਼ੁਸ਼ਾਮਦ ਕਰਦਿਆਂ ਮਨੁੱਖ ਆਪਣੇ ਜੀਵਨ ਦਾ ਫ਼ਰਜ਼ ਭੁੱਲਦਾ ਅਤੇ ਦੁੱਖ ਵਿਚ ਦਿਨ ਕੱਟਦਾ ਹੈ। ਪ੍ਰਭੂ ਨੂੰ ਨਾ ਚੇਤ ਕੇ ਉਹ ਪਾਣੀ ਬਿਨਾ ਵੀ ਆਤਮਕ ਤੌਰ ਤੇ ਡੁੱਬਦਾ ਹੈ।
 
 *Rows: TBVF, 1ZMF, 1Q6L, DM4K · Sources: original, darpan*
 
@@ -1327,20 +1327,20 @@ The puppet image gives agency a distorted form: the person appears active but is
 #### Simple
 
 **English**
-The True Guru’s service is a source of fulfilment. It bears fruit in restraint, truthful conduct, a purified life and Hari dwelling in the mind. Day and night, meeting the Beloved brings joy and peace.
+The True Guru’s prescribed service gives profound peace, and the one who serves receives the desired fruit. That service is itself restraint, upright conduct and devoted practice. The body becomes pure, Hari’s Name dwells in the mind, and meeting the Beloved brings joy and peace day and night.
 
 **ਪੰਜਾਬੀ**
-ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ ਪੂਰਨਤਾ ਅਤੇ ਸੁਖ ਦਾ ਆਸਰਾ ਹੈ। ਇਸ ਦਾ ਫਲ ਵਿਕਾਰਾਂ ਤੋਂ ਰੋਕ, ਉੱਚਾ ਆਚਰਨ, ਪਵਿਤ੍ਰ ਜੀਵਨ ਅਤੇ ਮਨ ਵਿਚ ਹਰੀ ਦਾ ਵਾਸਾ ਹੈ। ਪ੍ਰੀਤਮ ਨਾਲ ਮਿਲ ਕੇ ਦਿਨ ਰਾਤ ਆਨੰਦ ਅਤੇ ਸੁਖ ਬਣਦਾ ਹੈ।
+ਸਤਿਗੁਰੂ ਦੀ ਦੱਸੀ ਸੇਵਾ ਬਹੁਤ ਸੁਖ ਦਿੰਦੀ ਹੈ ਅਤੇ ਸੇਵਾ ਕਰਨ ਵਾਲਾ ਇੱਛਤ ਫਲ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਸੇਵਾ ਹੀ ਜਤ, ਸਤ ਅਤੇ ਤਪ ਹੈ। ਸਰੀਰ ਪਵਿਤ੍ਰ ਹੁੰਦਾ ਹੈ, ਮਨ ਵਿਚ ਹਰੀ ਦਾ ਨਾਮ ਵੱਸਦਾ ਹੈ ਅਤੇ ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲ ਕੇ ਦਿਨ ਰਾਤ ਆਨੰਦ ਤੇ ਸੁਖ ਮਿਲਦਾ ਹੈ।
 
 *Rows: WAB8, RJKQ, GYAH · Sources: original, darpan*
 
 #### Detailed
 
 **English**
-The strong promise ਜੋ ਇਛੇ ਸੋ ਫਲੁ ਪਾਏ must be read with the fruits the stanza itself names next: ਜਤੁ, ਸਤੁ, ਤਪੁ, bodily purity, Naam in the mind, and meeting the Beloved. Darpan gives ethical glosses of restraint, elevated conduct and service. The fulfilment belongs to this devotional transformation. Reading it as a guarantee of any requested possession would leave the following lines out of the explanation.
+ਜੋ ਇਛੇ ਸੋ ਫਲੁ ਪਾਏ expresses the desired fruition of the Guru’s prescribed service. The next line identifies that service with ਜਤੁ, ਸਤੁ and ਤਪੁ; Darpan also calls it their basis and glosses them as restraint from vice, upright conduct and service. Bodily purity, Naam held within and meeting the Beloved follow in the stanza. These named effects give the promise its devotional setting rather than making it a guarantee of every worldly possession.
 
 **ਪੰਜਾਬੀ**
-ਜੋ ਇਛੇ ਸੋ ਫਲੁ ਪਾਏ ਦਾ ਤਾਕਤਵਰ ਵਾਕ ਉਸੇ ਪਦੇ ਦੇ ਅਗਲੇ ਫਲਾਂ ਨਾਲ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ: ਜਤੁ, ਸਤੁ, ਤਪੁ, ਪਵਿਤ੍ਰ ਸਰੀਰ, ਮਨ ਵਿਚ ਨਾਮ ਅਤੇ ਪ੍ਰੀਤਮ ਦਾ ਮਿਲਾਪ। ਦਰਪਨ ਵਿਕਾਰਾਂ ਤੋਂ ਰੋਕ, ਉੱਚਾ ਆਚਰਨ ਅਤੇ ਸੇਵਾ ਦੇ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਪੂਰਨਤਾ ਇਸ ਭਗਤੀ ਵਾਲੇ ਬਦਲਾਅ ਵਿਚ ਹੈ। ਇਸ ਨੂੰ ਮੰਗੀ ਹੋਈ ਹਰ ਵਸਤੂ ਦੀ ਗਰੰਟੀ ਬਣਾਉਣ ਨਾਲ ਅਗਲੀਆਂ ਤੁਕਾਂ ਵਿਆਖਿਆ ਤੋਂ ਛੁੱਟ ਜਾਣਗੀਆਂ।
+ਜੋ ਇਛੇ ਸੋ ਫਲੁ ਪਾਏ ਗੁਰੂ ਦੀ ਦੱਸੀ ਸੇਵਾ ਦਾ ਇੱਛਤ ਫਲ ਦੱਸਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਉਸ ਸੇਵਾ ਨੂੰ ਜਤੁ, ਸਤੁ ਅਤੇ ਤਪੁ ਨਾਲ ਇਕ ਕਰਦੀ ਹੈ; ਦਰਪਨ ਉਸ ਨੂੰ ਇਨ੍ਹਾਂ ਦਾ ਮੂਲ ਵੀ ਕਹਿੰਦਾ ਅਤੇ ਇਨ੍ਹਾਂ ਦੇ ਅਰਥ ਵਿਕਾਰਾਂ ਤੋਂ ਰੋਕ, ਉੱਚਾ ਆਚਰਨ ਅਤੇ ਸੇਵਾ ਕਰਦਾ ਹੈ। ਪਦੇ ਵਿਚ ਅੱਗੇ ਸਰੀਰ ਦੀ ਪਵਿਤ੍ਰਤਾ, ਅੰਦਰ ਨਾਮ ਅਤੇ ਪ੍ਰੀਤਮ ਦਾ ਮਿਲਾਪ ਹਨ। ਇਹ ਦੱਸੇ ਫਲ ਬਚਨ ਨੂੰ ਭਗਤੀ ਦੇ ਪ੍ਰਸੰਗ ਵਿਚ ਰੱਖਦੇ ਹਨ, ਹਰ ਦੁਨਿਆਵੀ ਵਸਤੂ ਦੀ ਗਰੰਟੀ ਨਹੀਂ ਬਣਾਉਂਦੇ।
 
 *Rows: WAB8, RJKQ, GYAH · Sources: original, darpan*
 
@@ -1378,7 +1378,7 @@ The stanza brings the body back as ਪਵਿਤੁ ਸਰੀਰਾ after the pre
 The speaker honours those who take the True Guru’s refuge. Their honour endures in the True Court, and they rest in the enduring One through sahaj. By Divine favour one meets the company of such Guru-oriented people.
 
 **ਪੰਜਾਬੀ**
-ਬੁਲਾਰਾ ਸਤਿਗੁਰੂ ਦੀ ਸਰਨ ਆਉਣ ਵਾਲਿਆਂ ਤੋਂ ਸਦਕੇ ਜਾਂਦਾ ਹੈ। ਸੱਚੇ ਦਰ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੀ ਪਤਿ ਕਾਇਮ ਹੈ ਅਤੇ ਸਹਜ ਰਾਹੀਂ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵਿਚ ਲੀਨਤਾ ਹੈ। ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਅਜਿਹੇ ਗੁਰਮੁਖਾਂ ਦੇ ਮੇਲ ਵਿਚ ਮਿਲਾਪ ਹੁੰਦਾ ਹੈ।
+ਬੋਲਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਦੀ ਸਰਨ ਆਉਣ ਵਾਲਿਆਂ ਤੋਂ ਸਦਕੇ ਜਾਂਦਾ ਹੈ। ਸੱਚੇ ਦਰ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੀ ਪਤਿ ਕਾਇਮ ਹੈ ਅਤੇ ਸਹਜ ਰਾਹੀਂ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵਿਚ ਲੀਨਤਾ ਹੈ। ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਅਜਿਹੇ ਗੁਰਮੁਖਾਂ ਦੇ ਮੇਲ ਵਿਚ ਮਿਲਾਪ ਹੁੰਦਾ ਹੈ।
 
 *Rows: 5AKS, KQSV, RRAP · Sources: original, darpan*
 
@@ -1615,10 +1615,10 @@ Darpan extends the gentle speech to dealings with others and reads the lowered b
 #### Simple
 
 **English**
-Meeting the True Guru is pictured as good fortune coming into dawn. Inner pain and wandering are cut away, and peace becomes available. Walking in the Guru’s will frees the seeker from the suffering rooted in that estrangement.
+Meeting the True Guru is pictured as good fortune coming into dawn. Inner pain and wandering are cut away, and peace is received. Whoever walks in the Guru’s will does not suffer.
 
 **ਪੰਜਾਬੀ**
-ਸਤਿਗੁਰੂ ਮਿਲਣਾ ਭਾਗਾਂ ਦੇ ਚੜ੍ਹਦੇ ਉਜਾਲੇ ਵਾਂਗ ਹੈ। ਅੰਦਰਲਾ ਦੁੱਖ ਅਤੇ ਭਟਕਣ ਕੱਟਦੇ ਹਨ ਅਤੇ ਸੁਖ ਪ੍ਰਾਪਤ ਹੁੰਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਭਾਣੇ ਵਿਚ ਤੁਰਨ ਨਾਲ ਉਸ ਵਿਛੋੜੇ ਵਿਚੋਂ ਉੱਠਦੀ ਪੀੜ ਦੀ ਪਕੜ ਛੁੱਟਦੀ ਹੈ।
+ਸਤਿਗੁਰੂ ਮਿਲਣਾ ਭਾਗਾਂ ਦੇ ਚੜ੍ਹਦੇ ਉਜਾਲੇ ਵਾਂਗ ਹੈ। ਅੰਦਰਲਾ ਦੁੱਖ ਅਤੇ ਭਟਕਣ ਕੱਟਦੇ ਹਨ ਅਤੇ ਸੁਖ ਪ੍ਰਾਪਤ ਹੁੰਦਾ ਹੈ। ਜੋ ਵੀ ਗੁਰੂ ਦੇ ਭਾਣੇ ਵਿਚ ਤੁਰਦਾ ਹੈ, ਉਹ ਦੁੱਖ ਨਹੀਂ ਪਾਉਂਦਾ।
 
 *Rows: SGQ3, 1LDU, 373D · Sources: original, darpan*
 
@@ -1673,10 +1673,10 @@ The Guru’s will holds life-giving nectar. It is received in sahaj and drunk as
 #### Detailed
 
 **English**
-The first line places ਅੰਮ੍ਰਿਤੁ within ਗੁਰ ਕੇ ਭਾਣੇ, making reception a matter of alignment with the Guru. The next joins gift and transformation: those who receive it drink it with ego removed from within. The final line explicitly names the practice and its relation, ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਈਐ and ਸਚਿ ਮਿਲਾਵਾ. The promise of union thus arrives through the same inward reorientation that the opening lacked.
+The first line places ਅੰਮ੍ਰਿਤੁ within ਗੁਰ ਕੇ ਭਾਣੇ, making reception a matter of alignment with the Guru. The next joins gift and transformation: those who receive it drink it with ego removed from within. The final line explicitly names the practice and its relation, ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਈਐ and ਸਚਿ ਮਿਲਾਵਾ. The promise of union thus arrives through the same inward reorientation that the opening lacked. ਕੋਇ leaves the recipient open: whoever receives this nectar does so in sahaj.
 
 **ਪੰਜਾਬੀ**
-ਪਹਿਲੀ ਤੁਕ ਅੰਮ੍ਰਿਤੁ ਨੂੰ ਗੁਰ ਕੇ ਭਾਣੇ ਵਿਚ ਰੱਖਦੀ ਹੈ; ਪ੍ਰਾਪਤੀ ਗੁਰੂ ਦੀ ਦਿਸ਼ਾ ਨਾਲ ਜੁੜਨ ਦੀ ਗੱਲ ਹੈ। ਅਗਲੀ ਦਾਤ ਅਤੇ ਬਦਲਾਅ ਜੋੜਦੀ ਹੈ: ਜਿਨ੍ਹਾਂ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਉਹ ਅੰਦਰੋਂ ਹਉਮੈ ਹਟਾ ਕੇ ਪੀਂਦੇ ਹਨ। ਅੰਤ ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਈਐ ਨਾਲ ਅਮਲ ਅਤੇ ਸਚਿ ਮਿਲਾਵਾ ਨਾਲ ਉਸ ਦਾ ਰਿਸ਼ਤਾ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਮੁੱਢ ਵਿਚ ਗੁੰਮ ਅੰਦਰਲੀ ਦਿਸ਼ਾ ਬਣਨ ਨਾਲ ਮਿਲਾਪ ਦੀ ਗੱਲ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।
+ਪਹਿਲੀ ਤੁਕ ਅੰਮ੍ਰਿਤੁ ਨੂੰ ਗੁਰ ਕੇ ਭਾਣੇ ਵਿਚ ਰੱਖਦੀ ਹੈ; ਪ੍ਰਾਪਤੀ ਗੁਰੂ ਦੀ ਦਿਸ਼ਾ ਨਾਲ ਜੁੜਨ ਦੀ ਗੱਲ ਹੈ। ਅਗਲੀ ਦਾਤ ਅਤੇ ਬਦਲਾਅ ਜੋੜਦੀ ਹੈ: ਜਿਨ੍ਹਾਂ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਉਹ ਅੰਦਰੋਂ ਹਉਮੈ ਹਟਾ ਕੇ ਪੀਂਦੇ ਹਨ। ਅੰਤ ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਈਐ ਨਾਲ ਅਮਲ ਅਤੇ ਸਚਿ ਮਿਲਾਵਾ ਨਾਲ ਉਸ ਦਾ ਰਿਸ਼ਤਾ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਮੁੱਢ ਵਿਚ ਗੁੰਮ ਅੰਦਰਲੀ ਦਿਸ਼ਾ ਬਣਨ ਨਾਲ ਮਿਲਾਪ ਦੀ ਗੱਲ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਕੋਇ ਕਿਸੇ ਇਕ ਨਾਂ ਵਾਲੇ ਜੀਵ ਤੱਕ ਗੱਲ ਨਹੀਂ ਰੱਖਦਾ: ਜੋ ਕੋਈ ਇਹ ਅੰਮ੍ਰਿਤ ਪਾਉਂਦਾ ਹੈ, ਸਹਜ ਵਿਚ ਪਾਉਂਦਾ ਹੈ।
 
 *Rows: RE7H, 0ZEY, 3KVL · Sources: original, darpan*
 
@@ -1907,20 +1907,20 @@ The soul wanders through the world saying “I, I,” yet gathered possessions d
 #### Detailed
 
 **English**
-The doubled ਹਉ ਹਉ gives the searching life an audible self-centre. The verse then tests wealth by accompaniment: ਸੰਪੈ does not go along. Darpan reads the blindness as attachment and ਜਮਕਾਲਿ in the sense of spiritual death. The last line deliberately repeats ਧਨੁ for Naam. What is gained through the Guru is stored by remembering in ਰਿਦੈ, not by accumulating external property.
+Darpan takes the feminine speaking forms here as humanity at large, caught in possessive attachment, and glosses ਹਉ ਹਉ ਕਰਤੀ in that sense. The verse tests wealth by accompaniment: ਸੰਪੈ does not go along. The commentary reads the blindness as attachment and ਜਮਕਾਲਿ as spiritual death. The last line repeats ਧਨੁ for Naam: wealth received through the Guru is held by remembrance in ਰਿਦੈ rather than stored as external property.
 
 **ਪੰਜਾਬੀ**
-ਹਉ ਹਉ ਦੀ ਦੁਹਰਾਈ ਭਾਲਦੇ ਜੀਵਨ ਦਾ ਆਪਾ-ਕੇਂਦਰ ਸੁਣਾਉਂਦੀ ਹੈ। ਫਿਰ ਧਨ ਦੀ ਪਰਖ ਨਾਲ ਜਾਣ ਨਾਲ ਹੁੰਦੀ ਹੈ: ਸੰਪੈ ਨਾਲ ਨਹੀਂ ਜਾਂਦੀ। ਦਰਪਨ ਅੰਧੀ ਨੂੰ ਮੋਹ ਅਤੇ ਜਮਕਾਲਿ ਨੂੰ ਆਤਮਕ ਮੌਤ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਨਾਮ ਲਈ ਧਨੁ ਮੁੜ ਲਿਆਉਂਦੀ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਮਿਲੀ ਕਮਾਈ ਰਿਦੈ ਵਿਚ ਚੇਤੇ ਕਰ ਕੇ ਸੰਭਾਲੀ ਜਾਂਦੀ ਹੈ, ਬਾਹਰਲੀ ਜਾਇਦਾਦ ਜੋੜ ਕੇ ਨਹੀਂ।
+ਦਰਪਨ ਇੱਥੇ ਇਸਤਰੀ ਰੂਪਾਂ ਨੂੰ ਮਮਤਾ ਵਿਚ ਫਸੀ ਆਮ ਲੁਕਾਈ ਲਈ ਲੈਂਦਾ ਅਤੇ ਹਉ ਹਉ ਕਰਤੀ ਨੂੰ ਉਸੇ ਅਰਥ ਵਿਚ ਖੋਲ੍ਹਦਾ ਹੈ। ਤੁਕ ਧਨ ਨੂੰ ਨਾਲ ਨਿਭਣ ਦੀ ਕਸੌਟੀ ਉੱਤੇ ਪਰਖਦੀ ਹੈ: ਸੰਪੈ ਨਾਲ ਨਹੀਂ ਜਾਂਦੀ। ਟੀਕਾ ਅੰਧੀ ਨੂੰ ਮੋਹ ਅਤੇ ਜਮਕਾਲਿ ਨੂੰ ਆਤਮਕ ਮੌਤ ਦੱਸਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਨਾਮ ਲਈ ਧਨੁ ਦੁਹਰਾਉਂਦੀ ਹੈ: ਗੁਰੂ ਰਾਹੀਂ ਮਿਲਿਆ ਧਨ ਰਿਦੈ ਵਿਚ ਸਿਮਰਨ ਨਾਲ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਬਾਹਰਲੀ ਜਾਇਦਾਦ ਵਾਂਗ ਨਹੀਂ।
 
 *Rows: F96R, VMGG, 3T8V · Sources: original, darpan*
 
 #### Deep Study
 
 **English**
-The boundary from Ang 31 to Ang 32 occurs before this stanza, but the argument has not begun again. It continues the same soul-bride’s search and answers the previous wasted life with a different treasure. The inspected commentary preserves the whole shabad on webpage 31. Page location is therefore a source locator, not a new composition boundary.
+The boundary from Ang 31 to Ang 32 occurs before this stanza, but the argument has not begun again. As a reading of the poem’s imagery, one can hear continuity with the earlier soul-bride’s search; Darpan gives this stanza the wider subject of humanity caught in attachment. Both preserve the contrast between wasted life and lasting treasure. The inspected commentary keeps the whole shabad on webpage 31, so the page change is a source locator, not a new composition.
 
 **ਪੰਜਾਬੀ**
-ਇਸ ਪਦੇ ਤੋਂ ਪਹਿਲਾਂ ਅੰਗ ੩੧ ਤੋਂ ੩੨ ਦਾ ਮੋੜ ਆਉਂਦਾ ਹੈ, ਪਰ ਵਿਚਾਰ ਨਵਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦਾ। ਉਹੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਭਾਲ ਜਾਰੀ ਹੈ ਅਤੇ ਪਿਛਲੇ ਗੁਆਏ ਜੀਵਨ ਦੇ ਸਾਹਮਣੇ ਹੋਰ ਖ਼ਜ਼ਾਨਾ ਆਉਂਦਾ ਹੈ। ਪੜ੍ਹਿਆ ਟੀਕਾ ਪੂਰਾ ਸ਼ਬਦ ਵੈੱਬਪੰਨਾ ੩੧ ਉੱਤੇ ਰੱਖਦਾ ਹੈ। ਇਸ ਲਈ ਪੰਨੇ ਦੀ ਥਾਂ ਸਰੋਤ ਦਾ ਪਤਾ ਹੈ, ਨਵੀਂ ਰਚਨਾ ਦੀ ਹੱਦ ਨਹੀਂ।
+ਇਸ ਪਦੇ ਤੋਂ ਪਹਿਲਾਂ ਅੰਗ ੩੧ ਤੋਂ ੩੨ ਦਾ ਮੋੜ ਆਉਂਦਾ ਹੈ, ਪਰ ਵਿਚਾਰ ਨਵਾਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦਾ। ਕਾਵਿ ਦੇ ਚਿੱਤਰਾਂ ਦੀ ਪੜ੍ਹਤ ਵਜੋਂ ਪਹਿਲੀ ਜੀਵ-ਇਸਤਰੀ ਦੀ ਭਾਲ ਨਾਲ ਲੜੀ ਸੁਣੀ ਜਾ ਸਕਦੀ ਹੈ; ਦਰਪਨ ਇਸ ਪਦੇ ਦਾ ਵਿਸ਼ਾ ਮੋਹ ਵਿਚ ਫਸੀ ਲੁਕਾਈ ਨੂੰ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਬਣਾਉਂਦਾ ਹੈ। ਦੋਵਾਂ ਵਿਚ ਗੁਆਏ ਜੀਵਨ ਅਤੇ ਨਿਭਣ ਵਾਲੇ ਖ਼ਜ਼ਾਨੇ ਦਾ ਫ਼ਰਕ ਰਹਿੰਦਾ ਹੈ। ਪੜ੍ਹਿਆ ਟੀਕਾ ਪੂਰਾ ਸ਼ਬਦ ਵੈੱਬਪੰਨਾ ੩੧ ਉੱਤੇ ਰੱਖਦਾ ਹੈ; ਪੰਨੇ ਦਾ ਮੋੜ ਸਰੋਤ ਦਾ ਪਤਾ ਹੈ, ਨਵੀਂ ਰਚਨਾ ਨਹੀਂ।
 
 *Rows: F96R, VMGG, 3T8V · Sources: original, darpan*
 
@@ -2515,20 +2515,20 @@ The local frame is reconciliation through the Guru. Extending these lines into a
 #### Simple
 
 **English**
-Leaving ego and vice, mind and body receive the colour of love. The Name of the Formless, fearless One remains in the heart day and night. The boundless, complete Lord joins beings through the Shabad.
+Leaving ego and vice, mind and body receive the colour of love. The fear-dispelling Name of the Formless One remains in the heart day and night. The boundless, complete Lord joins beings through the Shabad.
 
 **ਪੰਜਾਬੀ**
-ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡ ਕੇ ਮਨ ਤਨ ਪ੍ਰੇਮ ਦਾ ਰੰਗ ਲੈਂਦੇ ਹਨ। ਨਿਰਭਉ ਨਿਰੰਕਾਰ ਦਾ ਨਾਮ ਦਿਨ ਰਾਤ ਹਿਰਦੇ ਵਿਚ ਟਿਕਦਾ ਹੈ। ਬੇਅੰਤ ਪੂਰਨ ਪ੍ਰਭੂ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਵਾਂ ਨੂੰ ਆਪ ਮਿਲਾਉਂਦਾ ਹੈ।
+ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡ ਕੇ ਮਨ ਤਨ ਪ੍ਰੇਮ ਦਾ ਰੰਗ ਲੈਂਦੇ ਹਨ। ਨਿਰੰਕਾਰ ਦਾ ਭਉ ਦੂਰ ਕਰਨ ਵਾਲਾ ਨਾਮ ਦਿਨ ਰਾਤ ਹਿਰਦੇ ਵਿਚ ਟਿਕਦਾ ਹੈ। ਬੇਅੰਤ ਪੂਰਨ ਪ੍ਰਭੂ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਵਾਂ ਨੂੰ ਆਪ ਮਿਲਾਉਂਦਾ ਹੈ।
 
 *Rows: 44AJ, LHRS, NDZ8 · Sources: original, darpan*
 
 #### Detailed
 
 **English**
-The first line connects being coloured with the leaving expressed by ਤਜਿ; the change is not only an added feeling. ਅਹਿਨਿਸਿ supplies continuity, while ਨਿਰਭਉ and ਨਿਰੰਕਾਰ identify the One whose Name dwells within. Darpan draws out the fear-dispelling force of that Name. The last line returns the joining to the full, boundless Lord acting through Shabad, completing the earlier ਮੇਲਿਅਨੁ language.
+The first line connects being coloured with the leaving expressed by ਤਜਿ; the change is not only an added feeling. ਅਹਿਨਿਸਿ supplies continuity. In Darpan’s reading, ਨਿਰਭਉ describes ਨਾਮੁ as fear-dispelling, while ਨਿਰੰਕਾਰ names the Formless One whose Name dwells within. The last line returns the joining to the full, boundless Lord acting through Shabad, completing the earlier ਮੇਲਿਅਨੁ language.
 
 **ਪੰਜਾਬੀ**
-ਪਹਿਲੀ ਤੁਕ ਰੰਗੇ ਜਾਣ ਨੂੰ ਤਜਿ ਵਾਲੇ ਛੱਡਣ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਬਦਲਾਅ ਕੇਵਲ ਵਧਿਆ ਅਹਿਸਾਸ ਨਹੀਂ। ਅਹਿਨਿਸਿ ਲਗਾਤਾਰਤਾ ਦਿੰਦਾ ਅਤੇ ਨਿਰਭਉ ਤੇ ਨਿਰੰਕਾਰ ਉਸ ਹਸਤੀ ਨੂੰ ਪਛਾਣਾਉਂਦੇ ਹਨ ਜਿਸ ਦਾ ਨਾਮ ਅੰਦਰ ਹੈ। ਦਰਪਨ ਨਾਮ ਦਾ ਭਉ ਦੂਰ ਕਰਨ ਵਾਲਾ ਅਸਰ ਖੋਲ੍ਹਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਸ਼ਬਦ ਰਾਹੀਂ ਮੇਲਣ ਨੂੰ ਪੂਰਨ ਬੇਅੰਤ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਪਹਿਲੇ ਮੇਲਿਅਨੁ ਦੀ ਬੋਲੀ ਪੂਰੀ ਕਰਦੀ ਹੈ।
+ਪਹਿਲੀ ਤੁਕ ਰੰਗੇ ਜਾਣ ਨੂੰ ਤਜਿ ਵਾਲੇ ਛੱਡਣ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਬਦਲਾਅ ਕੇਵਲ ਵਧਿਆ ਅਹਿਸਾਸ ਨਹੀਂ। ਅਹਿਨਿਸਿ ਲਗਾਤਾਰਤਾ ਦਿੰਦਾ ਹੈ। ਦਰਪਨ ਦੀ ਪੜ੍ਹਤ ਵਿਚ ਨਿਰਭਉ ਨਾਮੁ ਦਾ ਭਉ ਦੂਰ ਕਰਨ ਵਾਲਾ ਗੁਣ ਦੱਸਦਾ ਹੈ ਅਤੇ ਨਿਰੰਕਾਰ ਉਸ ਆਕਾਰ-ਰਹਿਤ ਪ੍ਰਭੂ ਨੂੰ ਕਹਿੰਦਾ ਹੈ ਜਿਸ ਦਾ ਨਾਮ ਅੰਦਰ ਵੱਸਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਸ਼ਬਦ ਰਾਹੀਂ ਮੇਲਣ ਨੂੰ ਪੂਰਨ ਬੇਅੰਤ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਪਹਿਲੇ ਮੇਲਿਅਨੁ ਦੀ ਬੋਲੀ ਪੂਰੀ ਕਰਦੀ ਹੈ।
 
 *Rows: 44AJ, LHRS, NDZ8 · Sources: original, darpan*
 
@@ -2803,10 +2803,10 @@ This stanza follows tasting with a warning against claiming ownership of the tas
 #### Simple
 
 **English**
-Naam is the heart of restraint, truthful conduct and self-discipline; without it, the inner life is not purified. Through great good fortune it dwells in the mind and the Shabad brings union. Living in steady love, the seeker receives Divine qualities.
+Naam itself is restraint, upright conduct and self-discipline; without it, the inner life is not purified. Through great good fortune it dwells in the mind and the Shabad brings union. Living in steady love, the seeker receives Divine qualities.
 
 **ਪੰਜਾਬੀ**
-ਨਾਮ ਜਤ, ਸਤ ਅਤੇ ਸੰਜਮ ਦਾ ਮੂਲ ਹੈ; ਉਸ ਬਿਨਾ ਅੰਦਰਲੀ ਜੀਵਨ-ਦਿਸ਼ਾ ਨਿਰਮਲ ਨਹੀਂ ਹੁੰਦੀ। ਵੱਡੇ ਭਾਗ ਨਾਲ ਉਹ ਮਨ ਵਿਚ ਵੱਸਦਾ ਅਤੇ ਸ਼ਬਦ ਮੇਲ ਕਰਾਉਂਦਾ ਹੈ। ਸਹਜ ਤੇ ਪ੍ਰੇਮ ਵਿਚ ਜੀਵਨ ਬਿਤਾਉਂਦਾ ਮਨੁੱਖ ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਪਾਉਂਦਾ ਹੈ।
+ਨਾਮ ਆਪ ਹੀ ਜਤ, ਸਤ ਅਤੇ ਸੰਜਮ ਹੈ; ਉਸ ਬਿਨਾ ਅੰਦਰਲੀ ਜੀਵਨ-ਦਿਸ਼ਾ ਨਿਰਮਲ ਨਹੀਂ ਹੁੰਦੀ। ਵੱਡੇ ਭਾਗ ਨਾਲ ਉਹ ਮਨ ਵਿਚ ਵੱਸਦਾ ਅਤੇ ਸ਼ਬਦ ਮੇਲ ਕਰਾਉਂਦਾ ਹੈ। ਸਹਜ ਤੇ ਪ੍ਰੇਮ ਵਿਚ ਜੀਵਨ ਬਿਤਾਉਂਦਾ ਮਨੁੱਖ ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਪਾਉਂਦਾ ਹੈ।
 
 *Rows: FULQ, ER8J, 4VSS · Sources: original, darpan*
 
@@ -2903,10 +2903,10 @@ Commentary: [Professor Sahib Singh, Darpan webpage 33](https://www.gurugranthdar
 #### Simple
 
 **English**
-Guru Amar Das’s Siree Raag shabad questions bodily disciplines that leave ego untouched. Even practices called spiritual do not secure Naam by themselves. Through the Guru’s Shabad, the seeker dies to harmful attachment while continuing to live, and Hari’s Name enters the mind.
+Guru Amar Das’s Siree Raag shabad questions bodily disciplines that leave ego untouched. By continuing such prescribed exercises claimed to advance the spirit, one never obtains Naam. Through the Guru’s Shabad, the seeker dies to harmful attachment while continuing to live, and Hari’s Name enters the mind.
 
 **ਪੰਜਾਬੀ**
-ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਉਹ ਸਰੀਰਕ ਸਾਧਨ ਪਰਖਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨਾਲ ਹਉਮੈ ਨਹੀਂ ਜਾਂਦੀ। ਆਤਮਕ ਕਹੇ ਜਾਣ ਵਾਲੇ ਕਰਮ ਵੀ ਆਪਣੇ ਆਪ ਨਾਮ ਨਹੀਂ ਦਿਵਾਉਂਦੇ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਊਂਦਾ ਮਨੁੱਖ ਵਿਕਾਰਾਂ ਵੱਲੋਂ ਮਰਦਾ ਹੈ ਅਤੇ ਹਰੀ ਦਾ ਨਾਮ ਮਨ ਵਿਚ ਆ ਵੱਸਦਾ ਹੈ।
+ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦਾ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਉਹ ਸਰੀਰਕ ਸਾਧਨ ਪਰਖਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨਾਲ ਹਉਮੈ ਨਹੀਂ ਜਾਂਦੀ। ਆਤਮਕ ਉੱਨਤੀ ਲਈ ਮਿੱਥੇ ਅਜਿਹੇ ਧਾਰਮਿਕ ਕਰਮ ਕਰਦੇ ਰਹਿਣ ਨਾਲ ਨਾਮ ਕਦੇ ਵੀ ਨਹੀਂ ਮਿਲਦਾ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਊਂਦਾ ਮਨੁੱਖ ਵਿਕਾਰਾਂ ਵੱਲੋਂ ਮਰਦਾ ਹੈ ਅਤੇ ਹਰੀ ਦਾ ਨਾਮ ਮਨ ਵਿਚ ਆ ਵੱਸਦਾ ਹੈ।
 
 *Rows: 9K4L, 4CW5, WFZ8, 5NSP · Sources: original, darpan*
 
@@ -3191,10 +3191,10 @@ Commentary: [Professor Sahib Singh, Darpan webpage 33](https://www.gurugranthdar
 #### Simple
 
 **English**
-In this Siree Raag shabad, Guru Amar Das links meeting the Guru with Divine kindness. The Guru makes Hari’s Naam firm in the heart. Without this guidance, a life can be wasted; self-directed religious acts still face accountability in the Divine court.
+In this Siree Raag shabad, Guru Amar Das links meeting the Guru with Divine kindness. The Guru makes Hari’s Naam firm in the heart. Without the Guru no one has obtained the Divine; refusing this guidance wastes human life. Self-directed religious acts bring punishment in the Divine court.
 
 **ਪੰਜਾਬੀ**
-ਇਸ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਵਿਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਗੁਰੂ ਮਿਲਣ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਗੁਰੂ ਹਿਰਦੇ ਵਿਚ ਹਰੀ ਦਾ ਨਾਮ ਪੱਕਾ ਕਰਦਾ ਹੈ। ਇਸ ਸੇਧ ਬਿਨਾ ਜੀਵਨ ਗੁਆਇਆ ਜਾ ਸਕਦਾ ਹੈ; ਮਨਮੁਖ ਦੇ ਧਾਰਮਿਕ ਕਰਮ ਵੀ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਦੇ ਲੇਖੇ ਤੋਂ ਬਾਹਰ ਨਹੀਂ।
+ਇਸ ਸਿਰੀਰਾਗੁ ਸ਼ਬਦ ਵਿਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਗੁਰੂ ਮਿਲਣ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਗੁਰੂ ਹਿਰਦੇ ਵਿਚ ਹਰੀ ਦਾ ਨਾਮ ਪੱਕਾ ਕਰਦਾ ਹੈ। ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਕਿਸੇ ਨੇ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਪਾਇਆ; ਇਸ ਸੇਧ ਤੋਂ ਵਾਂਝਾ ਮਨੁੱਖ ਜੀਵਨ ਵਿਅਰਥ ਗੁਆਉਂਦਾ ਹੈ। ਆਪਣੀ ਮਤਿ ਅਨੁਸਾਰ ਧਾਰਮਿਕ ਕਰਮ ਕਰਨ ਨਾਲ ਪ੍ਰਭੂ ਦੀ ਦਰਗਾਹ ਵਿਚ ਸਜ਼ਾ ਮਿਲਦੀ ਹੈ।
 
 *Rows: 9U54, 6QHD, F48D, 6A1G · Sources: original, darpan*
 
