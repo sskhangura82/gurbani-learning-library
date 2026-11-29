@@ -219,6 +219,7 @@ def rows(lang,items):
 
 def build_home(lang,lessons,pathways):
     out=hero(lang,tr(lang,'Psychology · recovery · reflection','ਮਨੋਵਿਗਿਆਨ · ਰਿਕਵਰੀ · ਵਿਚਾਰ'),tr(lang,'ਮਨ · The Mind','ਮਨ · The Mind'),tr(lang,'Begin with recovery. Explore how the mind protects itself, how patterns change, and what different traditions can teach us.','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਜਾਣੋ ਕਿ ਮਨ ਆਪਣਾ ਬਚਾਅ ਕਿਵੇਂ ਕਰਦਾ ਹੈ, ਢੰਗ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ ਅਤੇ ਵੱਖਰੀਆਂ ਪਰੰਪਰਾਵਾਂ ਸਾਨੂੰ ਕੀ ਸਿਖਾ ਸਕਦੀਆਂ ਹਨ।'),'<div class="action-row">'+link('path-aa',lang,tr(lang,'Start with AA','AA ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ'),' class="button-link"')+link('path-body-keeps-score',lang,tr(lang,'Study The Body Keeps the Score','The Body Keeps the Score ਪੜ੍ਹੋ'),' class="button-link secondary"')+'</div>')
+    out+='<p class="quiet-note">'+tr(lang,'Intended for adults and older teens. Read at your own pace.','ਇਹ ਪਾਠ ਵੱਡਿਆਂ ਅਤੇ ਵੱਡੀ ਉਮਰ ਦੇ ਕਿਸ਼ੋਰਾਂ ਲਈ ਲਿਖੇ ਗਏ ਹਨ। ਆਪਣੀ ਰਫ਼ਤਾਰ ਨਾਲ ਪੜ੍ਹੋ।')+'</p>'
     out+='<nav class="room-entrances" aria-label="'+tr(lang,'Three ways to begin','ਸ਼ੁਰੂ ਕਰਨ ਦੇ ਤਿੰਨ ਰਾਹ')+'">'
     entries=[('paths','Follow a learning path','ਅਧਿਐਨ ਦਾ ਰਾਹ ਚੁਣੋ','AA, trauma, personality and the major books.','AA, ਸਦਮਾ, ਸ਼ਖ਼ਸੀਅਤ ਅਤੇ ਮੁੱਖ ਕਿਤਾਬਾਂ।'),('connections','Explore a life question','ਜੀਵਨ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ','Ego, shame, fear, anger, suffering and repair.','ਈਗੋ, ਸ਼ਰਮ, ਡਰ, ਗੁੱਸਾ, ਦੁੱਖ ਅਤੇ ਸੁਧਾਰ।'),('library','Read an author','ਲੇਖਕ ਨੂੰ ਪੜ੍ਹੋ','Companions, historical ideas and original editions.','ਸਾਥੀ ਪਾਠ, ਇਤਿਹਾਸਕ ਵਿਚਾਰ ਅਤੇ ਮੂਲ ਸੰਸਕਰਣ।')]
     for key,en,pa,en_s,pa_s in entries:

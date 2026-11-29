@@ -118,6 +118,7 @@ class MindPages:
         out='<section class="gurbani-context" aria-labelledby="gurbani-heading" data-source-edition="'+EDITION+'">'
         out+='<p class="eyebrow">'+tr(lang,'Gurbani · original text','ਗੁਰਬਾਣੀ · ਮੂਲ ਪਾਠ')+'</p><h2 id="gurbani-heading">'+e(binding['locator'][lang])+'</h2>'
         for focus in binding['focusGroups']:
+            out+='<p class="gurbani-focus-label quiet-note">'+e(focus['label'][lang])+'</p>'
             out+='<blockquote lang="pa" class="gurbani-lines">'
             for line in units[focus['unitId']]['lines']:
                 if line['id'] in focus['lineIds']:
@@ -185,6 +186,6 @@ class MindPages:
         for page in text['pages']:
             label=page.get('printedPage')
             label='Page '+str(label) if label is not None else 'Scan leaf '+str(page['leaf'])
-            out+='<section class="source-book-page" id="'+e(page['id'])+'" data-source-leaf="'+str(page['leaf'])+'"><h2>'+e(label)+'</h2><div class="source-transcript">'+e(page['text'])+'</div><a class="book-back" href="#book-contents">Contents</a> · <a class="book-back" rel="noreferrer" href="'+e(book['sourceUrl'].rstrip('/')+'/page/n'+str(page['leaf'])+'/mode/1up')+'">Source scan</a></section>'
+            out+='<section class="source-book-page" id="'+e(page['id'])+'" data-source-leaf="'+str(page['leaf'])+'"><h2>'+e(label)+'</h2><div class="source-transcript">'+e(page['text'])+'</div><a class="book-back" href="#book-contents">Contents</a> · <a class="book-back" rel="noreferrer" href="'+e(book['sourceUrl'].rstrip('/')+'/page/leaf'+str(page['leaf'])+'/mode/1up')+'">Source scan</a></section>'
         out+='</div><p>'+link('library',lang,tr(lang,'Return to the reading shelf','ਕਿਤਾਬਾਂ ਦੇ ਭਾਗ ਵਿੱਚ ਮੁੜੋ'))+'</p></div>'
         return out

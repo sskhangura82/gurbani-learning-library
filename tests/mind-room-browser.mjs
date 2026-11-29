@@ -73,6 +73,7 @@ try{
    for(const suffix of ['', '-pa']){
     await page.goto(base+'psychology/'+lesson.id+suffix+'.html');
     assert.deepEqual(await page.locator('[data-original-line]').allTextContents(),expectedFocus,lesson.id+suffix+' original focus');
+    assert.deepEqual(await page.locator('.gurbani-focus-label').allTextContents(),lesson.gurbani.focusGroups.map(group=>group.label[suffix?'pa':'en']),lesson.id+suffix+' selected passage labels');
     await page.locator('.source-context summary').click();
     assert.deepEqual(await page.locator('[data-context-line]').allTextContents(),expectedContext,lesson.id+suffix+' complete context');
     assert.equal(await page.locator('.gurbani-context a').getAttribute('href'),lesson.gurbani.readerHref);
@@ -105,6 +106,7 @@ try{
   await page.goto(base+'psychology/library-james.html');
   assert.equal(await page.locator('.source-book-page').count(),text.pages.length);
   assert.deepEqual(await page.locator('.source-transcript').allTextContents(),text.pages.map(item=>item.text));
+  assert.deepEqual(await page.locator('.source-book-page a[rel="noreferrer"]').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href'))),text.pages.map(item=>james.sourceUrl+'/page/leaf'+item.leaf+'/mode/1up'),'every scan link uses the archive source leaf, not its display index');
   assert.equal(await page.locator('#book-contents li').count(),text.toc.length);
   await page.locator('#book-contents a').nth(3).click();
   assert.equal(new URL(page.url()).hash,'#'+text.toc[3].pageId);await audit();

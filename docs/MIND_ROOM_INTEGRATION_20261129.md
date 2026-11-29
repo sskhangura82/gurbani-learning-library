@@ -59,7 +59,7 @@ The suffering page uses the approved shared-suffering passage at Ang 954, with i
 
 **William James, The Varieties of Religious Experience (1902):** the actual title page and edition were inspected. The local reader includes all 542 nonblank text-bearing source leaves, with 19 contents entries covering the preface, contents, all twenty lectures, postscript and index. Text comes from archival OCR, with whitespace normalization only. Each page links to the corresponding scan. OCR can include mistakes and handwritten marginalia; it is not a proofread critical edition. The original is English; Punjabi navigation and companion material do not claim to translate the whole book.
 
-**Jung, Psychological Types (1923, H. Godwyn Baynes):** a complete external scan is linked. The actual title page was verified. This is not the commonly linked Chapter X excerpt. No full Jung text is hosted in the room.
+**Jung, Psychological Types (1923, H. Godwin Baynes):** a complete external scan is linked. The actual title page was verified. This is not the commonly linked Chapter X excerpt. No full Jung text is hosted in the room.
 
 **Freud, The Ego and the Id (1927, Joan Riviere):** the exact Project Gutenberg edition catalog was verified. The provider's full-text files were not fetched during this check. The button therefore says “Open the 1927 edition catalog”; no local full-text import is claimed.
 
