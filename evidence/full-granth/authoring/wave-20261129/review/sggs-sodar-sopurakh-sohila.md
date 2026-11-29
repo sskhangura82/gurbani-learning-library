@@ -122,9 +122,9 @@ Guru Nanak Sahib asks about the wondrous Divine dwelling from which all life is 
 
 #### Detailed
 
-The heading identifies So Dar in Raag Aasa, Mahala 1; the invocation places the reading under the One and the Guru’s grace. The question about a door and dwelling leads immediately into innumerable sounds, musicians, raags and singers. The focus is the One who sustains everyone.
+The heading identifies So Dar in Raag Aasa, Mahala 1; the invocation places the reading under the One and the Guru’s grace. The question about a door and dwelling leads immediately into innumerable sounds, musicians, raags with their raginis, and singers. The focus is the One who sustains everyone.
 
-ਸਿਰਲੇਖ ਸੋ ਦਰੁ ਨੂੰ ਰਾਗ ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਵਿੱਚ ਰੱਖਦਾ ਹੈ; ਮੰਗਲ ਇੱਕ ਅਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਆਰੰਭ ਕਰਦਾ ਹੈ। ਦਰ ਅਤੇ ਘਰ ਦਾ ਸਵਾਲ ਤੁਰੰਤ ਬੇਅੰਤ ਨਾਦਾਂ, ਵਾਜੇ ਵਜਾਉਣ ਵਾਲਿਆਂ, ਰਾਗਾਂ ਅਤੇ ਗਾਇਕਾਂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਕੇਂਦਰ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਨ ਵਾਲਾ ਇੱਕ ਹੈ।
+ਸਿਰਲੇਖ ਸੋ ਦਰੁ ਨੂੰ ਰਾਗ ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਵਿੱਚ ਰੱਖਦਾ ਹੈ; ਮੰਗਲ ਇੱਕ ਅਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਆਰੰਭ ਕਰਦਾ ਹੈ। ਦਰ ਅਤੇ ਘਰ ਦਾ ਸਵਾਲ ਤੁਰੰਤ ਬੇਅੰਤ ਨਾਦਾਂ, ਵਾਜੇ ਵਜਾਉਣ ਵਾਲਿਆਂ, ਰਾਗ-ਰਾਗਣੀਆਂ ਅਤੇ ਗਾਇਕਾਂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਕੇਂਦਰ ਸਭ ਦੀ ਸੰਭਾਲ ਕਰਨ ਵਾਲਾ ਇੱਕ ਹੈ।
 
 *Source rows: 9ANB, GFAU, LH7J, 3HXF, GBW3. References: original, darpan-8, darpan-9.*
 
@@ -134,9 +134,9 @@ Wind, water and fire begin the roll call. Dharam Raj and the figures associated 
 
 *Source rows: J190, 012K, NWQV, BV0B, 0458, 7AGV. References: original, darpan-8, darpan-9.*
 
-The list widens to learned readers of the Vedas, enchanting forms of beauty, created jewels and pilgrimage places. Warriors and the four traditional categories of living beings are followed by regions, systems and whole worlds. These different kinds of greatness all appear within the Creator’s sustaining presence.
+The list widens to learned readers of the Vedas and the rishis, then to enchanting forms of beauty associated with the heavens, this world and the nether regions. Created jewels, pilgrimage places, warriors and the four traditional categories of living beings follow, then regions, systems and whole worlds. These different kinds of greatness all appear within the Creator’s sustaining presence.
 
-ਸੂਚੀ ਵੇਦ ਪੜ੍ਹਨ ਵਾਲੇ ਪੰਡਿਤਾਂ, ਮਨ ਮੋਹਣ ਵਾਲੀ ਸੁੰਦਰਤਾ, ਪੈਦਾ ਕੀਤੇ ਰਤਨਾਂ ਅਤੇ ਤੀਰਥਾਂ ਤੱਕ ਫੈਲਦੀ ਹੈ। ਜੋਧਿਆਂ ਅਤੇ ਜੀਵਾਂ ਦੀਆਂ ਚਾਰ ਪਰੰਪਰਾਗਤ ਖਾਣੀਆਂ ਤੋਂ ਬਾਅਦ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਮੰਡ ਆਉਂਦੇ ਹਨ। ਵੱਖ-ਵੱਖ ਕਿਸਮ ਦੀ ਵਡਿਆਈ ਕਰਤਾਰ ਦੀ ਸੰਭਾਲ ਦੇ ਅੰਦਰ ਦਿਖਾਈ ਗਈ ਹੈ।
+ਸੂਚੀ ਵੇਦ ਪੜ੍ਹਨ ਵਾਲੇ ਪੰਡਿਤਾਂ ਅਤੇ ਰਿਖੀਆਂ ਤੋਂ ਮਨ ਮੋਹਣ ਵਾਲੀ ਸੁੰਦਰਤਾ ਵੱਲ ਫੈਲਦੀ ਹੈ, ਜਿਸ ਦਾ ਜ਼ਿਕਰ ਸੁਰਗ, ਮਾਤ-ਲੋਕ ਅਤੇ ਪਾਤਾਲ ਵਿੱਚ ਹੈ। ਫਿਰ ਪੈਦਾ ਕੀਤੇ ਰਤਨ, ਤੀਰਥ, ਜੋਧੇ ਅਤੇ ਜੀਵਾਂ ਦੀਆਂ ਚਾਰ ਪਰੰਪਰਾਗਤ ਖਾਣੀਆਂ ਆਉਂਦੀਆਂ ਹਨ; ਅੱਗੇ ਖੰਡ, ਮੰਡਲ ਅਤੇ ਬ੍ਰਹਮੰਡ ਹਨ। ਵੱਖ-ਵੱਖ ਕਿਸਮ ਦੀ ਵਡਿਆਈ ਕਰਤਾਰ ਦੀ ਸੰਭਾਲ ਦੇ ਅੰਦਰ ਦਿਖਾਈ ਗਈ ਹੈ।
 
 *Source rows: 8JZZ, M1J8, J64E, WSFG, AEML. References: original, darpan-8, darpan-9.*
 
@@ -160,9 +160,9 @@ The repeated ਗਾਵਨਿ ਤੁਧਨੋ gives many different beings the sam
 
 *Source rows: 9ANB, GFAU, LH7J, 3HXF, GBW3, J190, 012K, NWQV, BV0B, 0458, 7AGV, 8JZZ, M1J8, J64E, WSFG, AEML. References: original, darpan-8, darpan-9.*
 
-Two turns prevent the catalogue from becoming a claim to possess complete knowledge: the admission that more singers remain unnamed, and the movement from description to ਰਹਣੁ ਰਜਾਈ. In the consulted Ang 8 commentary, Sahib Singh connects the elements’ praise with their movement in Divine will. That named reading helps connect the opening cosmic scene with the closing counsel, while the learner should still follow this occurrence’s exact wording.
+Two turns prevent the catalogue from becoming a claim to possess complete knowledge: the admission that more singers remain unnamed, and the movement from description to ਰਹਣੁ ਰਜਾਈ. Sahib Singh connects the elements’ praise with their movement in Divine will in the Ang 8 explanation of wind, water and fire, and again in the concluding note on webpage 0009. That named reading connects the opening cosmic scene with the closing counsel, while this occurrence’s exact wording remains the basis of study.
 
-ਦੋ ਮੋੜ ਇਸ ਸੂਚੀ ਨੂੰ ਪੂਰਾ ਗਿਆਨ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਹੋਣ ਦਾ ਦਾਅਵਾ ਬਣਨ ਤੋਂ ਰੋਕਦੇ ਹਨ: ਅਨੇਕ ਗਾਇਕਾਂ ਦਾ ਨਾਂ ਨਾ ਗਿਣ ਸਕਣ ਦੀ ਮੰਨਤਾ, ਅਤੇ ਵਰਣਨ ਤੋਂ ਰਹਣੁ ਰਜਾਈ ਵੱਲ ਜਾਣਾ। ਅੰਗ 8 ਦੀ ਵੇਖੀ ਵਿਆਖਿਆ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਤੱਤਾਂ ਦੇ ਗਾਉਣ ਨੂੰ ਰਜ਼ਾ ਵਿੱਚ ਤੁਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਹ ਨਾਂ ਸਮੇਤ ਦਿੱਤਾ ਪਾਠ ਸ਼ੁਰੂ ਦੀ ਕੁਦਰਤੀ ਤਸਵੀਰ ਨੂੰ ਅੰਤਲੀ ਸੇਧ ਨਾਲ ਜੋੜਦਾ ਹੈ; ਨਾਲ ਇਸ ਸ਼ਬਦ ਦੇ ਆਪਣੇ ਅੱਖਰਾਂ ਉੱਤੇ ਧਿਆਨ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।
+ਦੋ ਮੋੜ ਇਸ ਸੂਚੀ ਨੂੰ ਪੂਰਾ ਗਿਆਨ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਹੋਣ ਦਾ ਦਾਅਵਾ ਬਣਨ ਤੋਂ ਰੋਕਦੇ ਹਨ: ਅਨੇਕ ਗਾਇਕਾਂ ਦਾ ਨਾਂ ਨਾ ਗਿਣ ਸਕਣ ਦੀ ਮੰਨਤਾ, ਅਤੇ ਵਰਣਨ ਤੋਂ ਰਹਣੁ ਰਜਾਈ ਵੱਲ ਜਾਣਾ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਗ 8 ਉੱਤੇ ਪਵਣ, ਪਾਣੀ ਅਤੇ ਅੱਗ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਅਤੇ ਵੈੱਬ-ਸਫ਼ੇ 0009 ਦੇ ਅੰਤਲੇ ਨੋਟ ਵਿੱਚ ਤੱਤਾਂ ਦੇ ਗਾਉਣ ਨੂੰ ਰਜ਼ਾ ਵਿੱਚ ਤੁਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਹ ਨਾਂ ਸਮੇਤ ਦਿੱਤੀ ਪੜ੍ਹਤ ਸ਼ੁਰੂ ਦੀ ਕੁਦਰਤੀ ਤਸਵੀਰ ਨੂੰ ਅੰਤਲੀ ਸੇਧ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਅਧਿਐਨ ਦਾ ਆਧਾਰ ਇਸ ਸ਼ਬਦ ਦੇ ਆਪਣੇ ਅੱਖਰ ਹੀ ਰਹਿੰਦੇ ਹਨ।
 
 *Source rows: S13U, 3407, 3MUK, DG4Z, 52A7, F8PK, RMED, K69L. References: original, darpan-8, darpan-9.*
 
@@ -297,9 +297,9 @@ The rahao addresses the Sovereign as deep, profound and rich in qualities. The q
 
 *Source rows: WL9H, AX53. References: original, darpan-9.*
 
-All the efforts of concentrated attention and valuation are imagined together. Renowned thinkers and meditators still cannot tell even a small part of Divine greatness. The accumulation of expertise does not remove the distinction between the finite knower and the One being praised.
+All the efforts of concentrated attention and valuation are imagined together. Learned people, meditators and teachers of teachers still cannot tell even a small part of Divine greatness. The accumulation of expertise does not remove the distinction between the finite knower and the One being praised.
 
-ਧਿਆਨ ਜੋੜਨ ਅਤੇ ਮੋਲ ਪਾਉਣ ਦੇ ਸਾਰੇ ਜਤਨ ਇਕੱਠੇ ਸੋਚੇ ਗਏ ਹਨ। ਪ੍ਰਸਿੱਧ ਗਿਆਨੀ ਅਤੇ ਧਿਆਨੀ ਵੀ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦਾ ਰਤਾ ਹਿੱਸਾ ਪੂਰਾ ਨਹੀਂ ਕਹਿ ਸਕਦੇ। ਸੂਝਾਂ ਇਕੱਠੀਆਂ ਹੋ ਜਾਣ ਨਾਲ ਸੀਮਤ ਜਾਣਨ ਵਾਲੇ ਅਤੇ ਉਸਤਤ ਦੇ ਪਾਤਰ ਇੱਕ ਵਿਚਕਾਰਲਾ ਫ਼ਰਕ ਮੁੱਕਦਾ ਨਹੀਂ।
+ਧਿਆਨ ਜੋੜਨ ਅਤੇ ਮੋਲ ਪਾਉਣ ਦੇ ਸਾਰੇ ਜਤਨ ਇਕੱਠੇ ਸੋਚੇ ਗਏ ਹਨ। ਗਿਆਨੀ, ਧਿਆਨੀ ਅਤੇ ਗੁਰੂਆਂ ਦੇ ਗੁਰੂ ਵੀ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦਾ ਰਤਾ ਹਿੱਸਾ ਪੂਰਾ ਨਹੀਂ ਕਹਿ ਸਕਦੇ। ਸੂਝਾਂ ਇਕੱਠੀਆਂ ਹੋ ਜਾਣ ਨਾਲ ਸੀਮਤ ਜਾਣਨ ਵਾਲੇ ਅਤੇ ਉਸਤਤ ਦੇ ਪਾਤਰ ਉਸ ਇੱਕ ਦੇ ਵਿਚਕਾਰਲਾ ਫ਼ਰਕ ਮੁੱਕਦਾ ਨਹੀਂ।
 
 *Source rows: WC54, TXLX, YVTH, M65L. References: original, darpan-9.*
 
@@ -450,31 +450,31 @@ In this Mahala 1 hymn, ਆਖਾ ਜੀਵਾ places utterance and life together
 
 ਮਹਲਾ ਪਹਿਲਾ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿੱਚ ਆਖਾ ਜੀਵਾ ਉਚਾਰਨ ਅਤੇ ਜੀਵਨ ਨੂੰ ਜੋੜਦਾ ਹੈ। ਸਦਾ ਕਾਇਮ ਨਾਮ ਨੂੰ ਯਾਦ ਰੱਖਣ ਦੀ ਔਖਿਆਈ ਮੰਨੀ ਗਈ ਹੈ। ਨਾਮ ਦੀ ਭੁੱਖ ਉਹ ਤਸਵੀਰ ਦਿੰਦੀ ਹੈ ਜਿਸ ਰਾਹੀਂ ਦੁੱਖ ਉੱਤੇ ਜਿੱਤ ਅਤੇ ਅੰਦਰਲੇ ਜੀਵਨ ਦਾ ਆਹਾਰ ਸਮਝਾਇਆ ਜਾਂਦਾ ਹੈ।
 
-*Source rows: 5ZH5, W829, J2BJ, 15PS, S8J4. References: original, darpan-9, darpan-10.*
+*Source rows: 5ZH5, W829, J2BJ, 15PS, S8J4. References: original, darpan-9.*
 
 The refrain speaks to mother with the question of how the True Sovereign could be forgotten. The tender address gives the teaching a personal voice. The One remembered and the enduring Naam remain at its centre.
 
 ਰਹਾਉ ਵਿੱਚ ਮਾਂ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਸੱਚੇ ਸਾਹਿਬ ਨੂੰ ਕਦੇ ਨਾ ਭੁੱਲਣ ਦੀ ਪੁਕਾਰ ਹੈ। ਇਹ ਕੋਮਲ ਸੰਬੋਧਨ ਸੇਧ ਨੂੰ ਨਿੱਜੀ ਬੋਲ ਦਿੰਦਾ ਹੈ। ਯਾਦ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਇੱਕ ਅਤੇ ਸਦਾ ਕਾਇਮ ਨਾਮ ਇਸ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਹਨ।
 
-*Source rows: 2SET, 9T2G. References: original, darpan-9, darpan-10.*
+*Source rows: 2SET, 9T2G. References: original, darpan-9.*
 
 Attempts to describe even a little of the Name’s greatness become exhausted. If all beings praised together, the Divine would not become greater; without their description, that reality would not shrink. Praise transforms the relationship of the one who praises rather than supplying something the Divine lacks.
 
 ਨਾਮ ਦੀ ਥੋੜ੍ਹੀ ਜਿਹੀ ਵਡਿਆਈ ਕਹਿਣ ਦੇ ਜਤਨ ਵੀ ਥੱਕ ਜਾਂਦੇ ਹਨ। ਸਾਰੇ ਜੀਵ ਮਿਲ ਕੇ ਸਿਫ਼ਤ ਕਰਨ ਤਾਂ ਪ੍ਰਭੂ ਵੱਡਾ ਨਹੀਂ ਹੋ ਜਾਂਦਾ, ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਰਣਨ ਤੋਂ ਬਿਨਾ ਉਹ ਘੱਟ ਨਹੀਂ ਹੁੰਦਾ। ਸਿਫ਼ਤ ਉਸਤਤ ਕਰਨ ਵਾਲੇ ਦੇ ਰਿਸ਼ਤੇ ਨੂੰ ਬਦਲਦੀ ਹੈ; ਪ੍ਰਭੂ ਦੀ ਕੋਈ ਘਾਟ ਪੂਰੀ ਨਹੀਂ ਕਰਦੀ।
 
-*Source rows: ZMHE, 3PAD, TM30, 6VZM. References: original, darpan-9, darpan-10.*
+*Source rows: ZMHE, 3PAD, TM30, 6VZM. References: original, darpan-9.*
 
 The Divine does not die, and the stream of giving is never exhausted. The shabad singles out this incomparable, continuing generosity. Its lasting support differs from gifts that disappear when an ordinary giver is gone.
 
 ਪ੍ਰਭੂ ਮਰਦਾ ਨਹੀਂ ਅਤੇ ਉਸ ਦਾ ਦੇਣਾ ਮੁੱਕਦਾ ਨਹੀਂ। ਸ਼ਬਦ ਇਸ ਬੇਮਿਸਾਲ, ਜਾਰੀ ਰਹਿਣ ਵਾਲੀ ਦਾਤ ਦਾ ਗੁਣ ਉਭਾਰਦਾ ਹੈ। ਉਸ ਦਾ ਸਦਾ ਰਹਿਣ ਵਾਲਾ ਆਸਰਾ ਆਮ ਦਾਤਾਰ ਦੇ ਚਲੇ ਜਾਣ ਨਾਲ ਮੁੱਕ ਜਾਂਦੀਆਂ ਦਾਤਾਂ ਤੋਂ ਵੱਖਰਾ ਹੈ।
 
-*Source rows: D3SF, JCB0, KSKR, DEKT. References: original, darpan-9, darpan-10.*
+*Source rows: D3SF, JCB0, KSKR, DEKT. References: original, darpan-9.*
 
-The measureless Giver’s gifts are recalled through day and night. The final sharp vocabulary condemns forgetfulness of the sustaining Master and life without Naam. Its rebuke is attached to that spiritual forgetfulness in the passage; it must not be used to assign worth by birth community.
+The measureless Giver’s gifts are recalled through day and night. The closing lines use socially charged vocabulary of low birth: those who forget the Master are called ਕਮਜਾਤਿ, and life without Naam is called ਸਨਾਤਿ. Here the terms are attached to forgetfulness and the direction of one’s life. Reading that connection explicitly keeps the rebuke directed toward spiritual neglect; it gives no basis for assigning a person’s worth by community of birth.
 
-ਬੇਅੰਤ ਦਾਤਾਰ ਦੀਆਂ ਦਾਤਾਂ ਦਿਨ ਅਤੇ ਰਾਤ ਰਾਹੀਂ ਯਾਦ ਆਉਂਦੀਆਂ ਹਨ। ਅੰਤ ਦੀ ਤਿੱਖੀ ਬੋਲੀ ਖਸਮ ਨੂੰ ਵਿਸਾਰਨ ਅਤੇ ਨਾਮ ਤੋਂ ਖਾਲੀ ਜੀਵਨ ਦੀ ਨਿੰਦਾ ਕਰਦੀ ਹੈ। ਪਾਠ ਵਿੱਚ ਫ਼ਿਟਕਾਰ ਦਾ ਸੰਬੰਧ ਇਸ ਵਿਸਾਰਨ ਨਾਲ ਹੈ; ਇਸ ਨੂੰ ਜਨਮ ਦੇ ਭਾਈਚਾਰੇ ਅਨੁਸਾਰ ਕਿਸੇ ਦੀ ਕਦਰ ਘਟਾਉਣ ਲਈ ਨਾ ਵਰਤਿਆ ਜਾਵੇ।
+ਬੇਅੰਤ ਦਾਤਾਰ ਦੀਆਂ ਦਾਤਾਂ ਦਿਨ ਅਤੇ ਰਾਤ ਰਾਹੀਂ ਯਾਦ ਆਉਂਦੀਆਂ ਹਨ। ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਨੀਵੀਂ ਜਾਤ ਨਾਲ ਜੁੜੀ ਤਿੱਖੀ ਸਮਾਜਕ ਬੋਲੀ ਵਰਤਦੀਆਂ ਹਨ: ਖਸਮ ਨੂੰ ਵਿਸਾਰਨ ਵਾਲਿਆਂ ਨੂੰ ਕਮਜਾਤਿ ਅਤੇ ਨਾਮ ਤੋਂ ਸੱਖਣੇ ਜੀਵਨ ਨੂੰ ਸਨਾਤਿ ਕਿਹਾ ਹੈ। ਇੱਥੇ ਲਫ਼ਜ਼ ਵਿਸਾਰਨ ਅਤੇ ਜੀਵਨ ਦੀ ਦਿਸ਼ਾ ਨਾਲ ਜੁੜੇ ਹਨ। ਇਹ ਜੋੜ ਸਪਸ਼ਟ ਪੜ੍ਹਨ ਨਾਲ ਫ਼ਿਟਕਾਰ ਆਤਮਕ ਅਣਗਹਿਲੀ ਵੱਲ ਰਹਿੰਦੀ ਹੈ; ਕਿਸੇ ਦੇ ਜਨਮ ਦੇ ਭਾਈਚਾਰੇ ਅਨੁਸਾਰ ਉਸ ਦੀ ਕਦਰ ਘਟਾਉਣ ਦਾ ਆਧਾਰ ਨਹੀਂ ਬਣਦਾ।
 
-*Source rows: KAQZ, CSBR, PH3Z, ZTUC. References: original, darpan-9, darpan-10.*
+*Source rows: KAQZ, CSBR, PH3Z, ZTUC. References: original, darpan-9.*
 
 #### Deep Study
 
@@ -482,19 +482,21 @@ Sahib Singh reads the paired living and dying expressions in terms of spiritual 
 
 ਸਾਹਿਬ ਸਿੰਘ ਜੀਊਣ ਅਤੇ ਮਰਨ ਦੀ ਜੋੜੀ ਨੂੰ ਆਤਮਕ ਜੀਵਨ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਪੜ੍ਹਦੇ ਹਨ। ਇਹ ਨਿਖੇੜ ਬੋਲੀ ਦੀ ਡੂੰਘੀ ਲੋੜ ਸੁਣਨ ਦਿੰਦਾ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਕੇਵਲ ਸਰੀਰਕ ਜੀਊਣ ਤੱਕ ਸੀਮਤ ਨਹੀਂ ਕਰਦਾ। ਨਿੱਜੀ ਮੰਨਤਾ ਵੀ ਜ਼ਰੂਰੀ ਹੈ: ਬੋਲਣ ਵਾਲਾ ਯਾਦ ਰੱਖਣ ਦੀ ਔਖਿਆਈ ਮੰਨਦਾ ਅਤੇ ਫਿਰ ਉਸ ਯਾਦ ਦੇ ਟਿਕੇ ਰਹਿਣ ਦੀ ਬੇਨਤੀ ਕਰਦਾ ਹੈ।
 
-*Source rows: 5ZH5, W829, J2BJ, 15PS, S8J4, 2SET, 9T2G. References: original, darpan-9, darpan-10.*
+*Source rows: 5ZH5, W829, J2BJ, 15PS, S8J4, 2SET, 9T2G. References: original, darpan-9.*
 
 The central argument limits an instrumental view of worship: collective praise cannot increase the One’s reality. Read that claim beside the continuing gifts and the closing warning against forgetfulness. A close reading can therefore ask what changes in the devotee through praise, while leaving the Divine’s completeness intact. This is an interpretive question arising from these connected stanzas, separate from the original words.
 
 ਵਿਚਕਾਰਲੀ ਦਲੀਲ ਪੂਜਾ ਨੂੰ ਕੇਵਲ ਲੈਣ-ਦੇਣ ਬਣਾਉਣ ਦੀ ਸੀਮਾ ਦੱਸਦੀ ਹੈ: ਸਭ ਦੀ ਸਿਫ਼ਤ ਵੀ ਇੱਕ ਦੀ ਹਸਤੀ ਨੂੰ ਵਧਾ ਨਹੀਂ ਸਕਦੀ। ਇਸ ਨੂੰ ਲਗਾਤਾਰ ਦਾਤਾਂ ਅਤੇ ਅੰਤ ਵਿੱਚ ਵਿਸਾਰਨ ਬਾਰੇ ਚੇਤਾਵਨੀ ਦੇ ਨਾਲ ਪੜ੍ਹੋ। ਨੇੜਿਓਂ ਅਧਿਐਨ ਪੁੱਛ ਸਕਦਾ ਹੈ ਕਿ ਉਸਤਤ ਨਾਲ ਭਗਤ ਅੰਦਰ ਕੀ ਬਦਲਦਾ ਹੈ, ਜਦੋਂ ਕਿ ਪ੍ਰਭੂ ਦੀ ਪੂਰਨਤਾ ਆਪਣੇ ਥਾਂ ਹੈ। ਇਹ ਜੁੜੇ ਬੰਦਾਂ ਤੋਂ ਉੱਠਦਾ ਵਿਆਖਿਆ ਦਾ ਸਵਾਲ ਹੈ, ਮੂਲ ਪੰਕਤੀਆਂ ਤੋਂ ਵੱਖਰਾ।
 
-*Source rows: ZMHE, 3PAD, TM30, 6VZM, D3SF, JCB0, KSKR, DEKT, KAQZ, CSBR, PH3Z, ZTUC. References: original, darpan-9, darpan-10.*
+*Source rows: ZMHE, 3PAD, TM30, 6VZM, D3SF, JCB0, KSKR, DEKT, KAQZ, CSBR, PH3Z, ZTUC. References: original, darpan-9.*
 
 ### Word notes
 
 - **ਭੂਖ** — Hunger, used here for yearning for Naam. ਇੱਥੇ ਨਾਮ ਦੀ ਤਾਂਘ ਲਈ ਭੁੱਖ ਦੀ ਤਸਵੀਰ। (row 15PS)
 - **ਸੋਗੁ** — Grief or mourning. ਸੋਗ ਜਾਂ ਵਿਛੋੜੇ ਦਾ ਦੁੱਖ। (row D3SF)
 - **ਦਾਤਿ** — Gift or bestowal. ਬਖ਼ਸ਼ੀ ਹੋਈ ਦਾਤ। (row KAQZ)
+- **ਕਮਜਾਤਿ** — A socially charged low-birth term; applied here to those who forget the Master. Sahib Singh’s contextual explanation concerns a low way of living. ਨੀਵੀਂ ਜਾਤ ਨਾਲ ਜੁੜਿਆ ਤਿੱਖਾ ਲਫ਼ਜ਼; ਇੱਥੇ ਖਸਮ ਨੂੰ ਵਿਸਾਰਨ ਵਾਲਿਆਂ ਲਈ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪ੍ਰਸੰਗਕ ਵਿਆਖਿਆ ਨੀਵੇਂ ਜੀਵਨ ਵੱਲ ਹੈ। (row PH3Z)
+- **ਸਨਾਤਿ** — Base or low; in this closing line, tied to being without Naam. ਨੀਚ ਜਾਂ ਨੀਵਾਂ; ਇਸ ਅੰਤਲੀ ਪੰਕਤੀ ਵਿੱਚ ਨਾਮ ਤੋਂ ਸੱਖਣੇ ਹੋਣ ਨਾਲ ਜੁੜਿਆ। (row ZTUC)
 
 ### Reflection — separate from scripture
 
@@ -505,8 +507,7 @@ If praise does not make the Divine greater, what does this hymn suggest it chang
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group SPX; Ang 9, 10. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-9**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary consulted for selected lexical and interpretive points](https://www.gurugranthdarpan.net/0009.html). Ang 9; commentary on Naam as the nourishment of spiritual life; specific contextual reading attributed in Deep Study. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:33:47.000Z.
-- **darpan-10**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary consulted for selected lexical and interpretive points](https://www.gurugranthdarpan.net/0010.html). Ang 10; commentary on Naam as the nourishment of spiritual life; specific contextual reading attributed in Deep Study. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:30:25.000Z.
+- **darpan-9**: [Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary consulted for selected lexical and interpretive points](https://www.gurugranthdarpan.net/0009.html). Darpan webpage 0009; complete Aakhan Jeeva shabad, including its closing terms ਕਮਜਾਤਿ and ਸਨਾਤਿ; the pinned original spans Ang 9–10. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:33:47.000Z.
 
 ## DYZ — Asking the Guru for the light of Naam
 
@@ -600,9 +601,9 @@ The next stanza warns sharply about a life estranged from the taste of Naam and 
 
 *Source rows: J5YR, 3B06. References: original, darpan-10.*
 
-The conclusion returns to gratitude for receiving the True Guru’s company. ਸਤਸੰਗਤਿ is blessed because within it the experience of Naam becomes living and present. The repeated ਪਰਗਾਸਿ links the final request with the opening request for light.
+The conclusion returns to gratitude for receiving the True Guru’s company, describing this meeting through what was written from the beginning on the forehead. ਸਤਸੰਗਤਿ is blessed because within it the experience of Naam becomes living and present. The repeated ਪਰਗਾਸਿ links the final request with the opening request for light.
 
-ਅੰਤ ਸਤਿਗੁਰੂ ਦੀ ਸੰਗਤ ਮਿਲਣ ਦੇ ਧੰਨਵਾਦ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਸਤਸੰਗਤਿ ਧੰਨ ਹੈ ਕਿਉਂਕਿ ਉਸ ਵਿੱਚ ਨਾਮ ਦਾ ਰਸ ਜੀਵਨ ਵਿੱਚ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਮੁੜ ਆਉਂਦਾ ਪਰਗਾਸਿ ਅੰਤਲੀ ਬੇਨਤੀ ਨੂੰ ਆਰੰਭ ਦੇ ਚਾਨਣ ਦੀ ਮੰਗ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+ਅੰਤ ਸਤਿਗੁਰੂ ਦੀ ਸੰਗਤ ਮਿਲਣ ਦੇ ਧੰਨਵਾਦ ਵੱਲ ਮੁੜਦਾ ਹੈ ਅਤੇ ਇਸ ਮਿਲਾਪ ਨੂੰ ਧੁਰੋਂ ਮੱਥੇ ਉੱਤੇ ਲਿਖੇ ਲੇਖ ਦੀ ਤਸਵੀਰ ਨਾਲ ਦੱਸਦਾ ਹੈ। ਸਤਸੰਗਤਿ ਧੰਨ ਹੈ ਕਿਉਂਕਿ ਉਸ ਵਿੱਚ ਨਾਮ ਦਾ ਰਸ ਜੀਵਨ ਵਿੱਚ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਮੁੜ ਆਉਂਦਾ ਪਰਗਾਸਿ ਅੰਤਲੀ ਬੇਨਤੀ ਨੂੰ ਆਰੰਭ ਦੇ ਚਾਨਣ ਦੀ ਮੰਗ ਨਾਲ ਜੋੜਦਾ ਹੈ।
 
 *Source rows: 4174, H5GP. References: original, darpan-10.*
 
@@ -898,9 +899,9 @@ Guru Ram Das Sahib addresses the boundless One who creates, sustains and is pres
 
 #### Detailed
 
-The Aasa, Mahala 4 heading begins the So Purakh collection, followed by the invocation. ਨਿਰੰਜਨੁ and ਅਗਮਾ ਅਗਮ describe the One as untouched by worldly stain and beyond our grasp. Yet all beings belong to this sustaining presence. The stanza invites remembrance and locates both master and servant within the One.
+The Aasa, Mahala 4 heading begins the So Purakh collection, followed by the invocation. ਨਿਰੰਜਨੁ and ਅਗਮਾ ਅਗਮ describe the One as untouched by worldly stain and beyond our grasp. Yet all beings belong to this sustaining presence. The stanza invites remembrance of the dispeller of all sorrows and locates both master and servant within the One.
 
-ਆਸਾ, ਮਹਲਾ ਚੌਥਾ ਦਾ ਸਿਰਲੇਖ ਸੋ ਪੁਰਖੁ ਸੰਗ੍ਰਹਿ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ; ਅੱਗੇ ਮੰਗਲ ਹੈ। ਨਿਰੰਜਨੁ ਅਤੇ ਅਗਮਾ ਅਗਮ ਉਸ ਇੱਕ ਨੂੰ ਮਾਇਆ ਦੇ ਪ੍ਰਭਾਵ ਤੋਂ ਉਤਾਂਹ ਅਤੇ ਸਾਡੀ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਕਹਿੰਦੇ ਹਨ। ਫਿਰ ਵੀ ਸਾਰੇ ਜੀਵ ਇਸ ਪਾਲਣਹਾਰ ਦੇ ਹਨ। ਬੰਦ ਸਿਮਰਨ ਲਈ ਪ੍ਰੇਰਦਾ ਅਤੇ ਮਾਲਕ ਤੇ ਸੇਵਕ ਦੋਹਾਂ ਵਿੱਚ ਉਸੇ ਦੀ ਵਿਆਪਕਤਾ ਵੇਖਦਾ ਹੈ।
+ਆਸਾ, ਮਹਲਾ ਚੌਥਾ ਦਾ ਸਿਰਲੇਖ ਸੋ ਪੁਰਖੁ ਸੰਗ੍ਰਹਿ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ; ਅੱਗੇ ਮੰਗਲ ਹੈ। ਨਿਰੰਜਨੁ ਅਤੇ ਅਗਮਾ ਅਗਮ ਉਸ ਇੱਕ ਨੂੰ ਮਾਇਆ ਦੇ ਪ੍ਰਭਾਵ ਤੋਂ ਉਤਾਂਹ ਅਤੇ ਸਾਡੀ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਕਹਿੰਦੇ ਹਨ। ਫਿਰ ਵੀ ਸਾਰੇ ਜੀਵ ਇਸ ਪਾਲਣਹਾਰ ਦੇ ਹਨ। ਬੰਦ ਸਭ ਦੁੱਖ ਦੂਰ ਕਰਨ ਵਾਲੇ ਦਾ ਸਿਮਰਨ ਕਰਨ ਲਈ ਪ੍ਰੇਰਦਾ ਅਤੇ ਮਾਲਕ ਤੇ ਸੇਵਕ ਦੋਹਾਂ ਵਿੱਚ ਉਸੇ ਦੀ ਵਿਆਪਕਤਾ ਵੇਖਦਾ ਹੈ।
 
 *Source rows: 5Z1H, XLBA, 546S, 7A3W, R0RP, Y4GD, RSG2. References: original, darpan-10, darpan-11.*
 
@@ -954,6 +955,7 @@ The conclusion holds vast time and personal knowledge together. ਜੁਗੁ ਜ
 - **ਘਟ ਘਟ ਅੰਤਰਿ** — Within every heart or embodied being. ਹਰੇਕ ਘਟ ਜਾਂ ਜੀਵ ਦੇ ਅੰਦਰ। (row 19B9)
 - **ਨਿਰਭਉ** — Fearless; here a name of the Divine being remembered. ਡਰ ਤੋਂ ਰਹਿਤ; ਇੱਥੇ ਧਿਆਏ ਜਾਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਗੁਣ। (row E68A)
 - **ਭਗਤਿ** — Devotion; distinguish this from ਭਗਤ, a devotee. ਭਗਤੀ; ਇਸ ਨੂੰ ਭਗਤ, ਭਗਤੀ ਕਰਨ ਵਾਲਾ, ਤੋਂ ਵੱਖ ਪਛਾਣੋ। (row BWH4)
+- **ਖਟੁ ਕਰਮ** — Six prescribed duties in the commentary’s historical ritual context: studying and teaching, performing and commissioning sacrifice, giving and receiving gifts. These differ from the six philosophical schools named elsewhere. ਵਿਆਖਿਆ ਦੇ ਪੁਰਾਣੇ ਰਸਮਕ ਪ੍ਰਸੰਗ ਵਿੱਚ ਛੇ ਕਰਮ: ਪੜ੍ਹਨਾ ਤੇ ਪੜ੍ਹਾਉਣਾ, ਯੱਗ ਕਰਨਾ ਤੇ ਕਰਾਉਣਾ, ਦਾਨ ਦੇਣਾ ਤੇ ਲੈਣਾ। ਇਹ ਹੋਰ ਥਾਂ ਕਹੇ ਛੇ ਫ਼ਲਸਫ਼ਿਆਂ ਤੋਂ ਵੱਖਰੇ ਹਨ। (row VPRV)
 
 ### Reflection — separate from scripture
 
@@ -1071,31 +1073,31 @@ Under Aasa, Mahala 4, the refrain addresses the Creator as ਸਚਿਆਰੁ an
 
 ਆਸਾ, ਮਹਲਾ ਚੌਥਾ ਵਿੱਚ ਰਹਾਉ ਕਰਤਾਰ ਨੂੰ ਸਚਿਆਰੁ ਅਤੇ ਮੈਡਾ ਸਾਂਈ ਕਹਿੰਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਉਸ ਦੀ ਦਿੱਤੀ ਦਾਤ ਲੈਂਦਾ ਅਤੇ ਉਸ ਦੀ ਰਜ਼ਾ ਮੰਨਦਾ ਹੈ। ਇਸ ਨਾਲ ਸ਼ਬਦ ਦਾ ਸੁਰ ਆਸਰੇ ਅਤੇ ਭਰੋਸੇ ਦੇ ਨਿੱਜੀ ਸੰਬੋਧਨ ਵਜੋਂ ਬਣਦਾ ਹੈ।
 
-*Source rows: PU4S, GWN2, J4VD. References: original, darpan-11, darpan-12.*
+*Source rows: PU4S, GWN2, J4VD. References: original, darpan-11.*
 
 The first stanza calls the whole creation Yours. Naam is a jewel received through grace. The contrast between ਗੁਰਮੁਖਿ and ਮਨਮੁਖਿ describes finding that jewel through orientation toward the Guru or losing it through self-directedness; meeting and separation remain within the Divine address.
 
 ਪਹਿਲਾ ਬੰਦ ਸਾਰੀ ਰਚਨਾ ਨੂੰ ਤੇਰੀ ਆਖਦਾ ਹੈ। ਨਾਮ ਕਿਰਪਾ ਨਾਲ ਮਿਲਿਆ ਰਤਨ ਹੈ। ਗੁਰਮੁਖਿ ਅਤੇ ਮਨਮੁਖਿ ਦਾ ਨਿਖੇੜ ਗੁਰੂ ਵੱਲ ਮੁੜ ਕੇ ਰਤਨ ਲੱਭਣ ਜਾਂ ਆਪਣੀ ਮਨਮਤਿ ਨਾਲ ਗੁਆਉਣ ਨੂੰ ਦੱਸਦਾ ਹੈ; ਮਿਲਾਪ ਅਤੇ ਵਿਛੋੜੇ ਦੀ ਗੱਲ ਵੀ ਪ੍ਰਭੂ ਦੇ ਸੰਬੋਧਨ ਅੰਦਰ ਹੈ।
 
-*Source rows: 2Q5J, QNAM, 118H, WPW0. References: original, darpan-11, darpan-12.*
+*Source rows: 2Q5J, QNAM, 118H, WPW0. References: original, darpan-11.*
 
 The river image gives belonging a visible form: all are within You. Living beings constitute the Divine play. The stanza then sets separation beside reunion, asking the listener to read individual life within a relationship larger than isolated selfhood.
 
 ਦਰਿਆ ਦੀ ਤਸਵੀਰ ਸਾਂਝ ਨੂੰ ਰੂਪ ਦਿੰਦੀ ਹੈ: ਸਾਰੇ ਤੇਰੇ ਵਿੱਚ ਹਨ। ਜੀਅ-ਜੰਤ ਪ੍ਰਭੂ ਦੀ ਰਚੀ ਖੇਡ ਹਨ। ਫਿਰ ਬੰਦ ਵਿਛੋੜੇ ਦੇ ਨਾਲ ਮਿਲਾਪ ਰੱਖਦਾ ਹੈ ਅਤੇ ਇਕੱਲੇ ਆਪ ਤੋਂ ਵੱਡੇ ਰਿਸ਼ਤੇ ਵਿੱਚ ਜੀਵਨ ਨੂੰ ਪੜ੍ਹਨ ਲਈ ਸੇਧ ਦਿੰਦਾ ਹੈ।
 
-*Source rows: VSZM, ZRNB, X4LD, R647. References: original, darpan-11, darpan-12.*
+*Source rows: VSZM, ZRNB, X4LD, R647. References: original, darpan-11.*
 
 Understanding is received from the One who makes understanding possible. Its expression is the continual telling of Divine qualities. Service and remembrance bring peace, and ਸਹਜੇ names the steadiness in which the person rests in Naam.
 
 ਸੂਝ ਉਸ ਕੋਲੋਂ ਮਿਲਦੀ ਹੈ ਜੋ ਸਮਝ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਇਸ ਸੂਝ ਦਾ ਪ੍ਰਗਟਾਵਾ ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਸਦਾ ਕਹਿਣ ਵਿੱਚ ਹੈ। ਸੇਵਾ ਅਤੇ ਸਿਮਰਨ ਨਾਲ ਸੁਖ ਮਿਲਦਾ ਹੈ, ਅਤੇ ਸਹਜੇ ਉਸ ਅਡੋਲਤਾ ਨੂੰ ਕਹਿੰਦਾ ਹੈ ਜਿਸ ਵਿੱਚ ਮਨੁੱਖ ਨਾਮ ਨਾਲ ਜੁੜਦਾ ਹੈ।
 
-*Source rows: FPYB, 7906, D9TJ, N8TZ. References: original, darpan-11, darpan-12.*
+*Source rows: FPYB, 7906, D9TJ, N8TZ. References: original, darpan-11.*
 
 The final stanza returns to the Creator as the source of every created life and action. Creating, caring and knowing are joined. Its last line brings the whole address into the person who turns to the Guru, within whom this presence becomes manifest.
 
 ਅੰਤਲਾ ਬੰਦ ਹਰ ਪੈਦਾ ਹੋਏ ਜੀਵਨ ਅਤੇ ਕਾਰਜ ਦੇ ਮੂਲ ਕਰਤਾਰ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਪੈਦਾ ਕਰਨਾ, ਸੰਭਾਲ ਕਰਨੀ ਅਤੇ ਜਾਣਨਾ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਪੂਰੇ ਸੰਬੋਧਨ ਨੂੰ ਗੁਰੂ ਦੀ ਸਰਨ ਆਏ ਮਨੁੱਖ ਅੰਦਰ ਲਿਆਉਂਦੀ ਹੈ, ਜਿੱਥੇ ਇਹ ਹਾਜ਼ਰੀ ਪਰਗਟ ਹੁੰਦੀ ਹੈ।
 
-*Source rows: XXG7, FB8H, C9G1, V9GC. References: original, darpan-11, darpan-12.*
+*Source rows: XXG7, FB8H, C9G1, V9GC. References: original, darpan-11.*
 
 #### Deep Study
 
@@ -1103,13 +1105,13 @@ The repeated ਤੂੰ and ਤੁਧੁ make the teaching relational. The jewel 
 
 ਦੁਹਰਾਏ ਤੂੰ ਅਤੇ ਤੁਧੁ ਸੇਧ ਨੂੰ ਰਿਸ਼ਤੇ ਵਿੱਚ ਰੱਖਦੇ ਹਨ। ਰਤਨ ਲੱਭ ਜਾਂ ਗੁਆ ਸਕਦਾ ਹੈ, ਪਰ ਦਰਿਆ ਸਭ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਰੱਖਦਾ ਹੈ। ਦੋਵੇਂ ਤਸਵੀਰਾਂ ਇਕੱਠੀਆਂ ਪੜ੍ਹ ਕੇ ਜੀਵਨ ਦੇ ਸਦਾ ਹਾਜ਼ਰ ਮੂਲ ਅਤੇ ਉਸ ਬਾਰੇ ਮਨੁੱਖ ਦੀ ਬਦਲਦੀ ਸੂਝ ਦਾ ਫ਼ਰਕ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਇਹ ਸ਼ਬਦ ਦੇ ਜੁੜੇ ਰੂਪਕਾਂ ਦੀ ਪੜ੍ਹਤ ਹੈ; ਇਸ ਦੀ ਬੋਲੀ ਦੀ ਥਾਂ ਕੋਈ ਸੁੱਕਾ ਸੂਤਰ ਰੱਖਣਾ ਨਹੀਂ।
 
-*Source rows: PU4S, GWN2, J4VD, 2Q5J, QNAM, 118H, WPW0, VSZM, ZRNB, X4LD, R647. References: original, darpan-11, darpan-12.*
+*Source rows: PU4S, GWN2, J4VD, 2Q5J, QNAM, 118H, WPW0, VSZM, ZRNB, X4LD, R647. References: original, darpan-11.*
 
 The closing movement does not leave trust as a bare claim that events happen. Understanding produces praise; receiving the Guru’s direction leads to a changed inner recognition. Sahib Singh’s contextual gloss of ਸਹਜੇ as spiritual steadiness supports attention to that lived outcome. Compare the ending ਪਰਗਟੁ ਹੋਇ with the earlier image of finding the jewel.
 
 ਅੰਤਲੀ ਗਤੀ ਭਰੋਸੇ ਨੂੰ ਕੇਵਲ ਘਟਨਾਵਾਂ ਹੋਣ ਦੇ ਬਿਆਨ ਉੱਤੇ ਨਹੀਂ ਛੱਡਦੀ। ਸੂਝ ਸਿਫ਼ਤ ਬਣਦੀ ਹੈ; ਗੁਰੂ ਦੀ ਸੇਧ ਅੰਦਰਲੀ ਪਛਾਣ ਬਦਲਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਵੱਲੋਂ ਸਹਜੇ ਦਾ ਪ੍ਰਸੰਗਕ ਅਰਥ ਆਤਮਕ ਅਡੋਲਤਾ ਇਸ ਜੀਏ ਹੋਏ ਫਲ ਵੱਲ ਧਿਆਨ ਦਿੰਦਾ ਹੈ। ਅੰਤ ਦੇ ਪਰਗਟੁ ਹੋਇ ਨੂੰ ਪਹਿਲਾਂ ਆਏ ਰਤਨ ਲੱਭਣ ਨਾਲ ਮਿਲਾ ਕੇ ਪੜ੍ਹੋ।
 
-*Source rows: FPYB, 7906, D9TJ, N8TZ, XXG7, FB8H, C9G1, V9GC. References: original, darpan-11, darpan-12.*
+*Source rows: FPYB, 7906, D9TJ, N8TZ, XXG7, FB8H, C9G1, V9GC. References: original, darpan-11.*
 
 ### Word notes
 
@@ -1127,8 +1129,7 @@ What different aspects of belonging do the jewel and river images reveal?
 ### Sources and inspection declarations
 
 - **original**: [Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0](https://www.shabados.com/docs/database/sources/). Source group 8GT; Ang 11, 12. Inspection: PINNED_ORIGINAL_VERIFIED.
-- **darpan-11**: [Professor Sahib Singh, Sri Guru Granth Darpan; selected lexical and interpretive points consulted](https://www.gurugranthdarpan.net/0011.html). Ang 11; The Creator and the river of life; named lexical/contextual readings distinguished from original close reading. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:44:04.000Z.
-- **darpan-12**: [Professor Sahib Singh, Sri Guru Granth Darpan; selected lexical and interpretive points consulted](https://www.gurugranthdarpan.net/0012.html). Ang 12; The Creator and the river of life; named lexical/contextual readings distinguished from original close reading. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:32:28.000Z.
+- **darpan-11**: [Professor Sahib Singh, Sri Guru Granth Darpan; selected lexical and interpretive points consulted](https://www.gurugranthdarpan.net/0011.html). Darpan webpage 0011; complete Toon Karta Sachiar shabad and ਸਹਜੇ gloss, although the pinned original spans Ang 11–12. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T17:44:04.000Z.
 
 ## JHX — From the mire of attachment toward remembrance
 
@@ -1182,9 +1183,9 @@ Guru Nanak Sahib describes a life caught in burning desire and the mud of attach
 
 #### Detailed
 
-The Aasa, Mahala 1 hymn begins in a small pool. Its water has become fire, and attachment is mire in which the feet cannot move. The speaker sees drowning there. These connected images describe a condition that promises refreshment but traps and burns.
+The Aasa, Mahala 1 hymn begins in a pool. Its water has become fire, and attachment is mire in which the feet cannot move. The speaker sees drowning there. These connected images describe a condition that promises refreshment but traps and burns.
 
-ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਦਾ ਸ਼ਬਦ ਛੋਟੇ ਸਰੋਵਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਉਸ ਦਾ ਪਾਣੀ ਅੱਗ ਬਣਿਆ ਹੈ ਅਤੇ ਮੋਹ ਐਸਾ ਚਿੱਕੜ ਹੈ ਜਿਸ ਵਿੱਚ ਪੈਰ ਨਹੀਂ ਤੁਰਦਾ। ਉੱਥੇ ਡੁੱਬਣਾ ਦਿਖਦਾ ਹੈ। ਜੁੜੀਆਂ ਤਸਵੀਰਾਂ ਐਸੀ ਹਾਲਤ ਖੋਲ੍ਹਦੀਆਂ ਹਨ ਜੋ ਠੰਢਕ ਦਾ ਭੁਲੇਖਾ ਦੇ ਕੇ ਫਸਾਉਂਦੀ ਅਤੇ ਸਾੜਦੀ ਹੈ।
+ਆਸਾ, ਮਹਲਾ ਪਹਿਲਾ ਦਾ ਸ਼ਬਦ ਸਰੋਵਰ ਦੀ ਤਸਵੀਰ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਉਸ ਦਾ ਪਾਣੀ ਅੱਗ ਬਣਿਆ ਹੈ ਅਤੇ ਮੋਹ ਐਸਾ ਚਿੱਕੜ ਹੈ ਜਿਸ ਵਿੱਚ ਪੈਰ ਨਹੀਂ ਤੁਰਦਾ। ਉੱਥੇ ਡੁੱਬਣਾ ਦਿਖਦਾ ਹੈ। ਜੁੜੀਆਂ ਤਸਵੀਰਾਂ ਐਸੀ ਹਾਲਤ ਖੋਲ੍ਹਦੀਆਂ ਹਨ ਜੋ ਠੰਢਕ ਦਾ ਭੁਲੇਖਾ ਦੇ ਕੇ ਫਸਾਉਂਦੀ ਅਤੇ ਸਾੜਦੀ ਹੈ।
 
 *Source rows: QMNP, C1M8, 3BMK. References: original, darpan-12.*
 
@@ -1311,9 +1312,9 @@ The rahao asks the mind to attend to the preparation for crossing the world-ocea
 
 *Source rows: RZ95, 9108. References: original, darpan-12.*
 
-The final stanza changes from counsel to confession: the speaker has not truly practised remembrance, discipline, restraint or righteous living, and has not understood service. The request then rests on refuge, asking Hari to preserve the honour of the one who has come for shelter.
+The final stanza changes from counsel to confession: the speaker has not truly practised remembrance, discipline, restraint or righteous living, and has not understood service of the Guru. ਹਮ ਨੀਚ ਕਰੰਮਾ admits that our deeds are low; the description concerns the speaker’s own conduct. The request then rests on refuge, asking Hari to preserve the honour of the one who has come for shelter.
 
-ਅੰਤਲਾ ਬੰਦ ਸੇਧ ਤੋਂ ਆਪਣੀ ਘਾਟ ਮੰਨਣ ਵੱਲ ਮੁੜਦਾ ਹੈ: ਬੋਲਣ ਵਾਲੇ ਨੇ ਸਿਮਰਨ, ਘਾਲ, ਸੰਜਮ ਅਤੇ ਧਰਮ ਠੀਕ ਨਹੀਂ ਕਮਾਇਆ ਅਤੇ ਸੇਵਾ ਨਹੀਂ ਸਮਝੀ। ਫਿਰ ਬੇਨਤੀ ਸਰਨ ਉੱਤੇ ਟਿਕਦੀ ਹੈ ਕਿ ਹੇ ਹਰਿ, ਤੇਰੇ ਆਸਰੇ ਆਏ ਦੀ ਲਾਜ ਰੱਖ।
+ਅੰਤਲਾ ਬੰਦ ਸੇਧ ਤੋਂ ਆਪਣੀ ਘਾਟ ਮੰਨਣ ਵੱਲ ਮੁੜਦਾ ਹੈ: ਬੋਲਣ ਵਾਲੇ ਨੇ ਸਿਮਰਨ, ਘਾਲ, ਸੰਜਮ ਅਤੇ ਧਰਮ ਠੀਕ ਨਹੀਂ ਕਮਾਇਆ ਅਤੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਨਹੀਂ ਸਮਝੀ। ਹਮ ਨੀਚ ਕਰੰਮਾ ਨਾਲ ਆਪਣੇ ਕਰਮ ਨੀਵੇਂ ਹੋਣ ਦੀ ਮੰਨਤਾ ਹੈ; ਵਰਣਨ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਪਣੀ ਕਰਣੀ ਬਾਰੇ ਹੈ। ਫਿਰ ਬੇਨਤੀ ਸਰਨ ਉੱਤੇ ਟਿਕਦੀ ਹੈ ਕਿ ਹੇ ਹਰਿ, ਤੇਰੇ ਆਸਰੇ ਆਏ ਦੀ ਲਾਜ ਰੱਖ।
 
 *Source rows: 17FB, FHZR, BMYR, 9B0E. References: original, darpan-12.*
 
@@ -1438,9 +1439,9 @@ Living beings are cared for continually by the Giver. The gift cannot be priced,
 
 *Source rows: QUH2, 1051. References: original, darpan-12.*
 
-The poem turns to a written wedding time, the gathering for anointing with oil, and friends’ blessings. The requested blessing is union with the Sovereign. Marriage preparation provides the language for preparing the life-soul for its meeting.
+The poem turns to a written wedding time, the gathering for anointing with oil, and friends’ blessings. In the departure-and-meeting reading developed here, the appointed time points to leaving this life, and the hoped-for marriage is the life-soul’s meeting with the Sovereign. The requested blessing is that union. Wedding preparation supplies a language in which leaving and meeting can be held together.
 
-ਕਵਿਤਾ ਲਿਖੇ ਵਿਆਹ ਦੇ ਸਮੇਂ, ਤੇਲ ਪਾਉਣ ਲਈ ਇਕੱਠ ਅਤੇ ਮਿੱਤਰਾਂ ਦੀਆਂ ਅਸੀਸਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਮੰਗੀ ਅਸੀਸ ਸਾਹਿਬ ਨਾਲ ਮਿਲਾਪ ਦੀ ਹੈ। ਵਿਆਹ ਦੀ ਤਿਆਰੀ ਜਿੰਦ ਨੂੰ ਉਸ ਦੇ ਮਿਲਾਪ ਲਈ ਤਿਆਰ ਕਰਨ ਦੀ ਬੋਲੀ ਦਿੰਦੀ ਹੈ।
+ਕਵਿਤਾ ਲਿਖੇ ਵਿਆਹ ਦੇ ਸਮੇਂ, ਤੇਲ ਪਾਉਣ ਲਈ ਇਕੱਠ ਅਤੇ ਮਿੱਤਰਾਂ ਦੀਆਂ ਅਸੀਸਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਇੱਥੇ ਖੋਲ੍ਹੀ ਵਿਦਾਇਗੀ ਅਤੇ ਮਿਲਾਪ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਮੁਕੱਰਰ ਵੇਲਾ ਇਸ ਜੀਵਨ ਤੋਂ ਵਿਦਾ ਹੋਣ ਵੱਲ ਹੈ ਅਤੇ ਆਸ ਵਾਲਾ ਵਿਆਹ ਜਿੰਦ ਦਾ ਸਾਹਿਬ ਨਾਲ ਮਿਲਾਪ ਹੈ। ਮੰਗੀ ਅਸੀਸ ਉਹ ਮਿਲਾਪ ਹੈ। ਵਿਆਹ ਦੀ ਤਿਆਰੀ ਐਸੀ ਬੋਲੀ ਦਿੰਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਵਿਛੋੜਾ ਅਤੇ ਮਿਲਾਪ ਇਕੱਠੇ ਰੱਖੇ ਜਾ ਸਕਦੇ ਹਨ।
 
 *Source rows: SW9M, N9S9. References: original, darpan-12.*
 
@@ -1525,11 +1526,11 @@ Pinned source unit SHA-256: `636cf26397bd86b0bd779ba6c15f81af19cae64c6f37c059756
 
 #### Simple
 
-Many schools, teachers and teachings appear, yet the hymn turns the listener toward the one Creator. Many measures of time and seasons are compared with one sun. The central guidance is to remain where the Creator is praised.
+Six schools, with their teachers and teachings, are named, yet the hymn turns the listener toward the one Creator. Many measures of time and seasons are compared with one sun. The central guidance is to remain where the Creator is praised.
 
-ਕਈ ਮਤ, ਅਧਿਆਪਕ ਅਤੇ ਉਪਦੇਸ਼ ਆਉਂਦੇ ਹਨ, ਪਰ ਸ਼ਬਦ ਧਿਆਨ ਇੱਕ ਕਰਤਾਰ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਸਮੇਂ ਦੇ ਕਈ ਮਾਪ ਅਤੇ ਰੁੱਤਾਂ ਦੇ ਨਾਲ ਇੱਕ ਸੂਰਜ ਦੀ ਮਿਸਾਲ ਹੈ। ਮੁੱਖ ਸੇਧ ਉਸ ਘਰ ਟਿਕਣ ਦੀ ਹੈ ਜਿੱਥੇ ਕਰਤਾਰ ਦੀ ਕੀਰਤਿ ਹੁੰਦੀ ਹੈ।
+ਛੇ ਮਤ, ਉਨ੍ਹਾਂ ਦੇ ਅਧਿਆਪਕ ਅਤੇ ਉਪਦੇਸ਼ ਕਹੇ ਜਾਂਦੇ ਹਨ, ਪਰ ਸ਼ਬਦ ਧਿਆਨ ਇੱਕ ਕਰਤਾਰ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਸਮੇਂ ਦੇ ਕਈ ਮਾਪ ਅਤੇ ਰੁੱਤਾਂ ਦੇ ਨਾਲ ਇੱਕ ਸੂਰਜ ਦੀ ਮਿਸਾਲ ਹੈ। ਮੁੱਖ ਸੇਧ ਉਸ ਘਰ ਟਿਕਣ ਦੀ ਹੈ ਜਿੱਥੇ ਕਰਤਾਰ ਦੀ ਕੀਰਤਿ ਹੁੰਦੀ ਹੈ।
 
-*Source rows: 51N3, H9XK, ATCX, JHL9, BG3B, 7JT8, 8GAV. References: original.*
+*Source rows: 51N3, H9XK, ATCX, JHL9, BG3B, 7JT8, 8GAV. References: original, darpan-12.*
 
 #### Detailed
 
@@ -1570,6 +1571,7 @@ The sun-and-seasons image gives a pattern for thinking about diversity, while th
 - **ਛਿਅ ਘਰ** — Six philosophical houses or systems in the consulted reading. ਵੇਖੀ ਵਿਆਖਿਆ ਵਿੱਚ ਫ਼ਲਸਫ਼ੇ ਦੇ ਛੇ ਮਤ। (row H9XK)
 - **ਕੀਰਤਿ** — Praise. ਸਿਫ਼ਤ-ਸਾਲਾਹ। (row JHL9)
 - **ਵੇਸ** — Forms or appearances. ਰੂਪ ਜਾਂ ਭੇਖ। (row ATCX)
+- **ਵਿਸੁਏ ਚਸਿਆ** — Small traditional divisions of time, beginning the sequence that expands toward days and months. ਸਮੇਂ ਦੇ ਨਿੱਕੇ ਪਰੰਪਰਾਗਤ ਮਾਪ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਲੜੀ ਦਿਨਾਂ ਅਤੇ ਮਹੀਨਿਆਂ ਵੱਲ ਵਧਦੀ ਹੈ। (row 7JT8)
 
 ### Reflection — separate from scripture
 
@@ -1714,6 +1716,7 @@ After the expanse of sky and the abundance of forms, the closing voice still ask
 - **ਮਲਆਨਲੋ** — Sandalwood-fragrant wind from Malaya in the traditional poetic image. ਪਰੰਪਰਾਗਤ ਕਾਵਿ-ਤਸਵੀਰ ਵਿੱਚ ਮਲਯ ਵੱਲੋਂ ਚੰਦਨ ਦੀ ਸੁਗੰਧ ਵਾਲੀ ਹਵਾ। (row CWTS)
 - **ਗੁਰ ਸਾਖੀ** — Through the Guru’s teaching or testimony. ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਰਾਹੀਂ। (row Y7QW)
 - **ਸਾਰਿੰਗ** — The rain-thirsting bird of the closing image. ਅੰਤਲੀ ਤਸਵੀਰ ਵਿੱਚ ਮੀਂਹ ਦੀ ਬੂੰਦ ਲਈ ਤਾਂਘਦਾ ਪੰਛੀ। (row GA86)
+- **ਗੰਧ** — In this sequence of bodily organs, nose, following Sahib Singh’s contextual gloss. ਸਰੀਰਕ ਅੰਗਾਂ ਦੀ ਇਸ ਲੜੀ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਪ੍ਰਸੰਗਕ ਅਰਥ ਅਨੁਸਾਰ ਨੱਕ। (row 472J)
 
 ### Reflection — separate from scripture
 
@@ -1794,9 +1797,9 @@ Desire and anger fill the inner city, and haumai is pictured as a painful thorn.
 
 #### Detailed
 
-The Gauri Purbi, Mahala 4 opening presents the body or inner life as a city crowded with desire and anger. Meeting ਸਾਧੂ breaks their hold. Receiving the Guru and establishing loving attention to Hari are linked with prior grace or good fortune expressed through the written destiny image.
+The Gauri Purbi, Mahala 4 opening presents the body or inner life as a city crowded with desire and anger. Meeting ਸਾਧੂ breaks their hold. The line about the prior written record connects finding the Guru with that record, and loving attention to Hari becomes established in the mind.
 
-ਗਉੜੀ ਪੂਰਬੀ, ਮਹਲਾ ਚੌਥਾ ਦਾ ਆਰੰਭ ਸਰੀਰ ਜਾਂ ਅੰਦਰਲੇ ਜੀਵਨ ਨੂੰ ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ ਨਾਲ ਭਰੇ ਨਗਰ ਵਾਂਗ ਰੱਖਦਾ ਹੈ। ਸਾਧੂ ਨੂੰ ਮਿਲ ਕੇ ਉਨ੍ਹਾਂ ਦੀ ਪਕੜ ਟੁੱਟਦੀ ਹੈ। ਗੁਰੂ ਮਿਲਣਾ ਅਤੇ ਮਨ ਵਿੱਚ ਹਰਿ ਦੀ ਲਿਵ ਟਿਕਣਾ ਪਹਿਲਾਂ ਲਿਖੇ ਲੇਖ ਦੀ ਤਸਵੀਰ ਰਾਹੀਂ ਕਿਰਪਾ ਜਾਂ ਭਾਗ ਨਾਲ ਜੁੜਦੇ ਹਨ।
+ਗਉੜੀ ਪੂਰਬੀ, ਮਹਲਾ ਚੌਥਾ ਦਾ ਆਰੰਭ ਸਰੀਰ ਜਾਂ ਅੰਦਰਲੇ ਜੀਵਨ ਨੂੰ ਕਾਮ ਅਤੇ ਕ੍ਰੋਧ ਨਾਲ ਭਰੇ ਨਗਰ ਵਾਂਗ ਰੱਖਦਾ ਹੈ। ਸਾਧੂ ਨੂੰ ਮਿਲ ਕੇ ਉਨ੍ਹਾਂ ਦੀ ਪਕੜ ਟੁੱਟਦੀ ਹੈ। ਪਹਿਲਾਂ ਲਿਖੇ ਲੇਖ ਵਾਲੀ ਪੰਕਤੀ ਗੁਰੂ ਮਿਲਣ ਨੂੰ ਉਸ ਲੇਖ ਨਾਲ ਜੋੜਦੀ ਹੈ ਅਤੇ ਮਨ ਵਿੱਚ ਹਰਿ ਦੀ ਲਿਵ ਟਿਕ ਜਾਂਦੀ ਹੈ।
 
 *Source rows: 1W54, WWAF, 5T2R. References: original, darpan-13.*
 
@@ -1826,9 +1829,9 @@ The speaker ends among the poor and humble belonging to the Divine, asking repea
 
 #### Deep Study
 
-The opening city and the later thorn show both a widespread disorder and its intimate pain. Sahib Singh identifies ਸਾਧੂ here with the Guru. That specific referent connects the meeting in the first stanza with the gestures in the rahao and the explicit ਗੁਰੁ ਪਾਇਆ, keeping the teaching’s direction clear.
+The opening city and the later thorn show both a widespread disorder and its intimate pain. Sahib Singh identifies ਸਾਧੂ here with the Guru. That specific referent connects the meeting in the first stanza with the gestures in the rahao and the explicit ਗੁਰੁ ਪਾਇਆ, keeping the teaching’s direction clear. For ਪੂਰਬਿ ਲਿਖਤ ਲਿਖੇ, his commentary points to impressions of earlier deeds; this reading makes earlier conduct part of the account of meeting the Guru, alongside the hymn’s closing prayer of dependence.
 
-ਆਰੰਭ ਦਾ ਨਗਰ ਅਤੇ ਅੱਗੇ ਦਾ ਕੰਡਾ ਫੈਲੀ ਹੋਈ ਉਲਝਣ ਅਤੇ ਉਸ ਦਾ ਨੇੜਲਾ ਦਰਦ ਦੋਵੇਂ ਦਿਖਾਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਸਾਧੂ ਦਾ ਅਰਥ ਗੁਰੂ ਕਰਦੇ ਹਨ। ਇਹ ਖ਼ਾਸ ਪਛਾਣ ਪਹਿਲੇ ਬੰਦ ਦੇ ਮਿਲਣ, ਰਹਾਉ ਦੇ ਹਾਵ-ਭਾਵ ਅਤੇ ਸਪਸ਼ਟ ਗੁਰੁ ਪਾਇਆ ਨੂੰ ਜੋੜ ਕੇ ਸੇਧ ਦੀ ਦਿਸ਼ਾ ਸਾਫ਼ ਰੱਖਦੀ ਹੈ।
+ਆਰੰਭ ਦਾ ਨਗਰ ਅਤੇ ਅੱਗੇ ਦਾ ਕੰਡਾ ਫੈਲੀ ਹੋਈ ਉਲਝਣ ਅਤੇ ਉਸ ਦਾ ਨੇੜਲਾ ਦਰਦ ਦੋਵੇਂ ਦਿਖਾਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਸਾਧੂ ਦਾ ਅਰਥ ਗੁਰੂ ਕਰਦੇ ਹਨ। ਇਹ ਖ਼ਾਸ ਪਛਾਣ ਪਹਿਲੇ ਬੰਦ ਦੇ ਮਿਲਣ, ਰਹਾਉ ਦੇ ਹਾਵ-ਭਾਵ ਅਤੇ ਸਪਸ਼ਟ ਗੁਰੁ ਪਾਇਆ ਨੂੰ ਜੋੜ ਕੇ ਸੇਧ ਦੀ ਦਿਸ਼ਾ ਸਾਫ਼ ਰੱਖਦੀ ਹੈ। ਪੂਰਬਿ ਲਿਖਤ ਲਿਖੇ ਲਈ ਉਨ੍ਹਾਂ ਦੀ ਵਿਆਖਿਆ ਪਿਛਲੇ ਕੀਤੇ ਕਰਮਾਂ ਦੇ ਸੰਸਕਾਰਾਂ ਵੱਲ ਹੈ; ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਗੁਰੂ ਮਿਲਣ ਦੀ ਗੱਲ ਨਾਲ ਪਿਛਲੀ ਕਰਣੀ ਵੀ ਜੁੜਦੀ ਹੈ ਅਤੇ ਅੰਤਲੀ ਅਰਦਾਸ ਆਸਰੇ ਦੀ ਲੋੜ ਦੱਸਦੀ ਹੈ।
 
 *Source rows: 1W54, WWAF, 5T2R, LEKU, 3WRN. References: original, darpan-13.*
 
@@ -1844,6 +1847,7 @@ The thorn hurts with each step: continued motion alone cannot remove what is lod
 - **ਸਾਧੂ** — The Guru in Sahib Singh’s contextual reading of this hymn. ਇਸ ਸ਼ਬਦ ਦੇ ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਪ੍ਰਸੰਗਕ ਅਰਥ ਵਿੱਚ ਗੁਰੂ। (row WWAF)
 - **ਹਉਮੈ ਕੰਡਾ** — The thorn of self-centred ego. ਆਪਾ-ਕੇਂਦਰਤ ਹਉਮੈ ਦਾ ਕੰਡਾ। (row TCHB)
 - **ਮਸਕੀਨ** — Humble or lowly. ਨਿਮਾਣਾ। (row 6SJW)
+- **ਸਾਕਤ** — Those turned away from the Divine in this hymn’s contrast. ਇਸ ਸ਼ਬਦ ਦੇ ਨਿਖੇੜ ਵਿੱਚ ਪ੍ਰਭੂ ਨਾਲੋਂ ਟੁੱਟੇ ਹੋਏ ਮਨੁੱਖ। (row TCHB)
 
 ### Reflection — separate from scripture
 
@@ -1980,6 +1984,7 @@ The final request tests what the earlier spiritual profit means. The speaker doe
 - **ਬਿਹਾਝਹੁ** — Purchase or trade for, used in the hymn’s spiritual-market image. ਵਣਜ ਕਰੋ; ਸ਼ਬਦ ਦੀ ਆਤਮਕ ਵਣਜ ਵਾਲੀ ਤਸਵੀਰ ਵਿੱਚ। (row V3JU)
 - **ਅੰਤਰਜਾਮੀ** — The Knower within. ਅੰਦਰ ਦੀ ਜਾਣਨ ਵਾਲਾ। (row D1VS)
 - **ਧੂਰੇ** — Dust, expressing the requested humility. ਧੂੜ; ਮੰਗੀ ਹੋਈ ਨਿਮਰਤਾ ਦੀ ਤਸਵੀਰ। (row VTX4)
+- **ਬ੍ਰਹਮ ਗਿਆਨੀ** — One who knows the Divine; the hymn describes such knowing through crossing over and awakening. ਪ੍ਰਭੂ ਨੂੰ ਜਾਣਨ ਵਾਲਾ; ਸ਼ਬਦ ਇਸ ਜਾਣਨ ਨੂੰ ਤਰਨ ਅਤੇ ਜਾਗਣ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। (row NNL6)
 
 ### Reflection — separate from scripture
 
