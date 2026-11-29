@@ -65,9 +65,9 @@ Original rows: YZMJ, 9ZUE
 
 #### Simple
 
-English: Soul-bride who trades in the transient, Maya’s display has robbed you. Your true and beautiful Divine Husband is met only by following the reflection taught by the Guru. This is the direction in which the refrain asks her to turn.
+English: Soul-bride who trades in the transient, Maya’s display has robbed you. Your true and beautiful Divine Husband is met only by following the reflection taught by the Guru. This is the direction in which the refrain asks you to turn.
 
-Punjabi: ਹੇ ਨਾਸਵੰਤ ਦਾ ਵਣਜ ਕਰਨ ਵਾਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ, ਮਾਇਆ ਦੇ ਪਸਾਰੇ ਨੇ ਤੈਨੂੰ ਲੁੱਟ ਲਿਆ ਹੈ। ਸਦਾ-ਥਿਰ ਅਤੇ ਸੋਹਣਾ ਪ੍ਰਭੂ-ਪਤੀ ਗੁਰੂ ਦੀ ਦੱਸੀ ਵਿਚਾਰ ਉੱਤੇ ਤੁਰਿਆਂ ਹੀ ਮਿਲਦਾ ਹੈ। ਰਹਾਉ ਉਸ ਨੂੰ ਇਸੇ ਪਾਸੇ ਮੁੜਨ ਲਈ ਕਹਿੰਦਾ ਹੈ।
+Punjabi: ਹੇ ਨਾਸਵੰਤ ਦਾ ਵਣਜ ਕਰਨ ਵਾਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ, ਮਾਇਆ ਦੇ ਪਸਾਰੇ ਨੇ ਤੈਨੂੰ ਲੁੱਟ ਲਿਆ ਹੈ। ਸਦਾ-ਥਿਰ ਅਤੇ ਸੋਹਣਾ ਪ੍ਰਭੂ-ਪਤੀ ਗੁਰੂ ਦੀ ਦੱਸੀ ਵਿਚਾਰ ਉੱਤੇ ਤੁਰਿਆਂ ਹੀ ਮਿਲਦਾ ਹੈ। ਰਹਾਉ ਤੈਨੂੰ ਇਸੇ ਪਾਸੇ ਮੁੜਨ ਲਈ ਕਹਿੰਦਾ ਹੈ।
 
 Sources: original, darpan-38
 
@@ -133,7 +133,7 @@ Sources: original, darpan-38
 
 English: The soul-bride lacking knowledge of the Divine Husband is described as forsaken and unable to obtain his love. Sahib Singh explains this knowledge as deep relationship, and the darkness as that of attachment. Without seeing the Beloved, hunger for Maya remains. The voice asks the companions of true company to come and bring about a meeting. When the True Guru is met through great good fortune, the Husband is found and the soul-bride is absorbed in the enduring Divine.
 
-Punjabi: ਪ੍ਰਭੂ-ਪਤੀ ਦੇ ਗਿਆਨ ਤੋਂ ਵਾਂਜੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਛੁੱਟੜ ਅਤੇ ਉਸ ਦਾ ਪਿਆਰ ਨਾ ਪਾ ਸਕਣ ਵਾਲੀ ਦੱਸੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਗਿਆਨ ਨੂੰ ਡੂੰਘੀ ਸਾਂਝ ਅਤੇ ਹਨੇਰੇ ਨੂੰ ਮੋਹ ਦੇ ਹਨੇਰੇ ਵਜੋਂ ਸਮਝਾਉਂਦੇ ਹਨ। ਪ੍ਰੀਤਮ ਦੇ ਦਰਸਨ ਤੋਂ ਬਿਨਾ ਮਾਇਆ ਦੀ ਭੁੱਖ ਰਹਿੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਸਤਸੰਗੀ ਸਹੇਲੀਆਂ ਨੂੰ ਆਉਣ ਅਤੇ ਮਿਲਾਪ ਕਰਾਉਣ ਲਈ ਬੇਨਤੀ ਕਰਦਾ ਹੈ। ਵੱਡੇ ਭਾਗ ਨਾਲ ਸਤਿਗੁਰੂ ਮਿਲੇ ਤਾਂ ਪਤੀ ਲੱਭ ਪੈਂਦਾ ਹੈ ਅਤੇ ਜੀਵ-ਇਸਤ੍ਰੀ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨ ਰਹਿੰਦੀ ਹੈ।
+Punjabi: ਪ੍ਰਭੂ-ਪਤੀ ਦੇ ਗਿਆਨ ਤੋਂ ਵਾਂਜੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਛੁੱਟੜ ਅਤੇ ਉਸ ਦਾ ਪਿਆਰ ਨਾ ਪਾ ਸਕਣ ਵਾਲੀ ਦੱਸੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਗਿਆਨ ਦਾ ਭਾਵ ਡੂੰਘੀ ਸਾਂਝ ਦੱਸਦੇ ਹਨ ਅਤੇ ਇਸ ਹਨੇਰੇ ਨੂੰ ਮੋਹ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਪ੍ਰੀਤਮ ਦੇ ਦਰਸਨ ਤੋਂ ਬਿਨਾ ਮਾਇਆ ਦੀ ਭੁੱਖ ਰਹਿੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਸਤਸੰਗੀ ਸਹੇਲੀਆਂ ਨੂੰ ਆਉਣ ਅਤੇ ਮਿਲਾਪ ਕਰਾਉਣ ਲਈ ਬੇਨਤੀ ਕਰਦਾ ਹੈ। ਵੱਡੇ ਭਾਗ ਨਾਲ ਸਤਿਗੁਰੂ ਮਿਲੇ ਤਾਂ ਪਤੀ ਲੱਭ ਪੈਂਦਾ ਹੈ ਅਤੇ ਜੀਵ-ਇਸਤ੍ਰੀ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨ ਰਹਿੰਦੀ ਹੈ।
 
 Sources: original, darpan-38
 
@@ -254,7 +254,7 @@ Original rows: TM58, X52S
 
 English: Soul-bride, walk in love of the Guru. Those who walk in this love remain absorbed in the enduring One with spiritual steadiness and continually enjoy the Beloved’s presence. The refrain makes love the manner of this journey.
 
-Punjabi: ਹੇ ਜੀਵ-ਇਸਤ੍ਰੀ, ਗੁਰੂ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਤੁਰ। ਇਸ ਪ੍ਰੇਮ ਵਿੱਚ ਤੁਰਨ ਵਾਲੀਆਂ ਜੀਵ-ਇਸਤ੍ਰੀਆਂ ਆਤਮਕ ਅਡੋਲਤਾ ਵਿੱਚ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨਾਲ ਲੀਨ ਰਹਿੰਦੀਆਂ ਅਤੇ ਹਰ ਵੇਲੇ ਪ੍ਰੀਤਮ ਦਾ ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਹਨ। ਰਹਾਉ ਇਸ ਯਾਤਰਾ ਦਾ ਢੰਗ ਪ੍ਰੇਮ ਦੱਸਦਾ ਹੈ।
+Punjabi: ਹੇ ਜੀਵ-ਇਸਤ੍ਰੀ, ਗੁਰੂ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਤੁਰ। ਇਸ ਪ੍ਰੇਮ ਵਿੱਚ ਤੁਰਨ ਵਾਲੀਆਂ ਜੀਵ-ਇਸਤ੍ਰੀਆਂ ਆਤਮਕ ਅਡੋਲਤਾ ਵਿੱਚ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨ ਰਹਿੰਦੀਆਂ ਅਤੇ ਹਰ ਵੇਲੇ ਪ੍ਰੀਤਮ ਦਾ ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਹਨ। ਰਹਾਉ ਇਸ ਯਾਤਰਾ ਦਾ ਢੰਗ ਪ੍ਰੇਮ ਦੱਸਦਾ ਹੈ।
 
 Sources: original, darpan-38
 
@@ -297,7 +297,7 @@ Sources: original, darpan-38
 
 #### Deep Study
 
-English: Adorning, home, bed and storehouse develop the image of a life made ready for communion. Sahib Singh locates the home and bed within the heart, while the stored wealth is explicitly devotion. The final line then prevents the portrait from becoming merely private: the intimate Beloved is also the support of everyone. This repeats the opening stanza’s movement between one soul-bride and the whole world.
+English: Adorning, home, bed and storehouse develop the image of a life made ready for communion. Sahib Singh locates the home and bed within the heart, while the stored wealth is explicitly devotion. The final line then prevents the portrait from becoming merely private: the intimate Beloved is also the support of everyone. This repeats the opening stanza’s shift from one soul-bride to the whole world.
 
 Punjabi: ਸਿੰਗਾਰ, ਘਰ, ਸੇਜ ਅਤੇ ਭੰਡਾਰ ਮਿਲਾਪ ਲਈ ਸੰਵਰੇ ਜੀਵਨ ਦਾ ਚਿੱਤਰ ਵਧਾਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਘਰ ਅਤੇ ਸੇਜ ਨੂੰ ਹਿਰਦੇ ਵਿੱਚ ਰੱਖਦੇ ਹਨ, ਜਦਕਿ ਭੰਡਾਰ ਦਾ ਧਨ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਭਗਤੀ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਚਿੱਤਰ ਨੂੰ ਕੇਵਲ ਨਿੱਜੀ ਹੱਦ ਵਿੱਚ ਨਹੀਂ ਰਹਿਣ ਦਿੰਦੀ: ਨੇੜਲਾ ਪ੍ਰੀਤਮ ਸਭ ਦਾ ਆਸਰਾ ਵੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਆਰੰਭ ਵਾਂਗ ਧਿਆਨ ਇੱਕ ਜੀਵ-ਇਸਤ੍ਰੀ ਤੋਂ ਸਾਰੇ ਜਗਤ ਵੱਲ ਫੈਲਦਾ ਹੈ।
 
@@ -443,7 +443,7 @@ Original rows: YEAV, K9DC, 13MZ, B2S5
 
 #### Simple
 
-English: Even Dharam Rai receives the Divine’s command to uphold true judgment: the person governed by vice and attachment lies under his jurisdiction. Spiritually alive people, in whose minds the Divine, the treasure of virtues, dwells, remember the One. Even Dharam Rai serves them; praise belongs to the Divine who has fashioned their lives so beautifully.
+English: Even Dharam Rai receives the Divine’s command to uphold true judgment: the person governed by vice and attachment lies under his jurisdiction. Spiritually alive people, in whose minds the Divine, the treasure of virtues, dwells, remember the One. That judge serves them; praise belongs to the Divine who has fashioned their lives so beautifully.
 
 Punjabi: ਧਰਮਰਾਇ ਨੂੰ ਵੀ ਪ੍ਰਭੂ ਦਾ ਹੁਕਮ ਹੈ ਕਿ ਸੱਚਾ ਨਿਆਂ ਚੇਤੇ ਰੱਖੇ: ਵਿਕਾਰ ਅਤੇ ਮੋਹ ਵਿੱਚ ਫਸਿਆ ਮਨੁੱਖ ਉਸ ਦੀ ਰਈਅਤ ਹੈ। ਆਤਮਕ ਜੀਵਨ ਵਾਲੇ ਮਨੁੱਖ, ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿੱਚ ਗੁਣਾਂ ਦਾ ਖ਼ਜ਼ਾਨਾ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ, ਇੱਕ ਨੂੰ ਸਿਮਰਦੇ ਹਨ। ਧਰਮਰਾਇ ਵੀ ਉਨ੍ਹਾਂ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ; ਉਨ੍ਹਾਂ ਦਾ ਜੀਵਨ ਇੰਨਾ ਸੋਹਣਾ ਬਣਾਉਣ ਵਾਲਾ ਪ੍ਰਭੂ ਧੰਨ ਹੈ।
 
@@ -585,9 +585,9 @@ Sources: original, darpan-39
 
 #### Detailed
 
-English: This Mahalla 3 shabad describes the Maya-attached world as suffering from ego’s impurity. Even bathing at a hundred places of pilgrimage cannot remove it. The many prescribed religious acts described here bring a doubled stain, and study does not cleanse it either; the hearer is invited to ask learned people. In the learning example, Sahib Singh explicitly explains that pride remains despite study. The shabad’s repeated stain image connects the wider sequence to ego.
+English: This Mahalla 3 shabad describes the Maya-attached world as suffering from ego’s impurity. Even bathing at a hundred places of pilgrimage cannot remove it. The many prescribed religious acts described here bring a doubled stain, and study does not cleanse it either; the hearer is invited to ask learned people. In the learning example, Sahib Singh explicitly explains that pride in having studied remains. The shabad’s repeated stain image connects the wider sequence to ego.
 
-Punjabi: ਮਹਲਾ ੩ ਦਾ ਇਹ ਸ਼ਬਦ ਮਾਇਆ-ਮੋਹੇ ਜਗਤ ਨੂੰ ਹਉਮੈ ਦੀ ਮੈਲ ਤੋਂ ਦੁੱਖ ਸਹਿੰਦਾ ਦੱਸਦਾ ਹੈ। ਸੌ ਤੀਰਥਾਂ ਉੱਤੇ ਇਸ਼ਨਾਨ ਵੀ ਇਸ ਨੂੰ ਨਹੀਂ ਉਤਾਰਦਾ। ਇੱਥੇ ਦੱਸੇ ਅਨੇਕ ਮਿਥੇ ਧਾਰਮਿਕ ਕਰਮ ਸਗੋਂ ਦੂਣੀ ਮੈਲ ਲਿਆਉਂਦੇ ਹਨ ਅਤੇ ਪੜ੍ਹਾਈ ਵੀ ਇਸ ਨੂੰ ਨਹੀਂ ਧੋਂਦੀ; ਪੜ੍ਹੇ ਹੋਇਆਂ ਨੂੰ ਜਾ ਕੇ ਪੁੱਛਣ ਲਈ ਕਿਹਾ ਹੈ। ਪੜ੍ਹਾਈ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਸਪਸ਼ਟ ਕਰਦੇ ਹਨ ਕਿ ਪੜ੍ਹਨ ਦੇ ਬਾਵਜੂਦ ਮਾਣ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ। ਸ਼ਬਦ ਵਿੱਚ ਮੈਲ ਦਾ ਦੁਹਰਾਇਆ ਚਿੱਤਰ ਇਸ ਸਾਰੇ ਕ੍ਰਮ ਨੂੰ ਹਉਮੈ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+Punjabi: ਮਹਲਾ ੩ ਦਾ ਇਹ ਸ਼ਬਦ ਮਾਇਆ-ਮੋਹੇ ਜਗਤ ਨੂੰ ਹਉਮੈ ਦੀ ਮੈਲ ਤੋਂ ਦੁੱਖ ਸਹਿੰਦਾ ਦੱਸਦਾ ਹੈ। ਸੌ ਤੀਰਥਾਂ ਉੱਤੇ ਇਸ਼ਨਾਨ ਵੀ ਇਸ ਨੂੰ ਨਹੀਂ ਉਤਾਰਦਾ। ਇੱਥੇ ਦੱਸੇ ਅਨੇਕ ਮਿਥੇ ਧਾਰਮਿਕ ਕਰਮ ਸਗੋਂ ਦੂਣੀ ਮੈਲ ਲਿਆਉਂਦੇ ਹਨ ਅਤੇ ਪੜ੍ਹਾਈ ਵੀ ਇਸ ਨੂੰ ਨਹੀਂ ਧੋਂਦੀ; ਪੜ੍ਹੇ ਹੋਇਆਂ ਨੂੰ ਜਾ ਕੇ ਪੁੱਛਣ ਲਈ ਕਿਹਾ ਹੈ। ਪੜ੍ਹਾਈ ਦੀ ਮਿਸਾਲ ਵਿੱਚ ਸਾਹਿਬ ਸਿੰਘ ਸਪਸ਼ਟ ਕਰਦੇ ਹਨ ਕਿ ਵਿਦਿਆ ਪੜ੍ਹਨ ਦਾ ਮਾਣ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ। ਸ਼ਬਦ ਵਿੱਚ ਮੈਲ ਦਾ ਦੁਹਰਾਇਆ ਚਿੱਤਰ ਇਸ ਸਾਰੇ ਕ੍ਰਮ ਨੂੰ ਹਉਮੈ ਨਾਲ ਜੋੜਦਾ ਹੈ।
 
 Sources: original, darpan-39
 
@@ -637,7 +637,7 @@ Original rows: 64WP, 9854, TXZT, M9SB
 
 English: A mind filled with ego cannot hold true devotion and Naam. Self-directed life remains stained and spiritually dead, losing its honor. When Naam dwells within through the Guru’s grace, ego departs and the person becomes absorbed in the Divine; the Guru’s understanding removes ignorance like a lamp dispelling darkness.
 
-Punjabi: ਹਉਮੈ ਨਾਲ ਭਰੇ ਮਨ ਵਿੱਚ ਭਗਤੀ ਅਤੇ ਨਾਮ ਨਹੀਂ ਟਿਕਦੇ। ਮਨਮੁਖ ਜੀਵਨ ਮੈਲਾ ਅਤੇ ਆਤਮਕ ਮੌਤ ਵਾਲਾ ਰਹਿ ਕੇ ਆਪਣੀ ਪਤਿ ਗਵਾਉਂਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸੇ ਤਾਂ ਹਉਮੈ ਜਾਂਦੀ ਅਤੇ ਪ੍ਰਭੂ ਨਾਲ ਲੀਨਤਾ ਹੁੰਦੀ ਹੈ; ਜਿਵੇਂ ਦੀਵਾ ਹਨੇਰਾ ਦੂਰ ਕਰਦਾ ਹੈ, ਤਿਵੇਂ ਗੁਰੂ ਦੀ ਬਖ਼ਸ਼ੀ ਸਮਝ ਅਗਿਆਨ ਦੂਰ ਕਰਦੀ ਹੈ।
+Punjabi: ਹਉਮੈ ਨਾਲ ਭਰੇ ਮਨ ਵਿੱਚ ਭਗਤੀ ਅਤੇ ਨਾਮ ਨਹੀਂ ਟਿਕਦੇ। ਮਨਮੁਖ ਜੀਵਨ ਮੈਲਾ ਅਤੇ ਆਤਮਕ ਮੌਤ ਵਾਲਾ ਰਹਿ ਕੇ ਆਪਣੀ ਪਤਿ ਗਵਾਉਂਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸੇ ਤਾਂ ਹਉਮੈ ਜਾਂਦੀ ਅਤੇ ਪ੍ਰਭੂ ਵਿੱਚ ਲੀਨਤਾ ਹੁੰਦੀ ਹੈ; ਜਿਵੇਂ ਦੀਵਾ ਹਨੇਰਾ ਦੂਰ ਕਰਦਾ ਹੈ, ਤਿਵੇਂ ਗੁਰੂ ਦੀ ਬਖ਼ਸ਼ੀ ਸਮਝ ਅਗਿਆਨ ਦੂਰ ਕਰਦੀ ਹੈ।
 
 Sources: original, darpan-39
 
@@ -672,9 +672,9 @@ Sources: original, darpan-39
 
 #### Detailed
 
-English: The repeated we-claims expose foolish self-importance: we did it, and we will do it. The One who brings beings into existence has been forgotten while affection is fixed on Maya. The stanza says that no distress matches attachment to Maya, for beings wear themselves out wandering after it through the world. The remedy named in the final line is to follow the Guru’s wisdom and place the True Name within the heart, receiving spiritual joy.
+English: The repeated we-claims expose the speakers’ foolishness and pride: we did it, and we will do it. The One who brings beings into existence has been forgotten while affection is fixed on Maya. The stanza says that no distress matches attachment to Maya, for beings wear themselves out wandering after it through the world. The remedy named in the final line is to follow the Guru’s wisdom and place the True Name within the heart, receiving spiritual joy.
 
-Punjabi: ਅਸੀਂ ਦੇ ਦੁਹਰਾਏ ਦਾਅਵੇ ਮੂਰਖ ਅਹੰਕਾਰ ਖੋਲ੍ਹਦੇ ਹਨ: ਅਸੀਂ ਕੀਤਾ ਅਤੇ ਅਸੀਂ ਕਰਾਂਗੇ। ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਭੁੱਲਿਆ ਹੈ ਅਤੇ ਪਿਆਰ ਮਾਇਆ ਨਾਲ ਲੱਗਿਆ ਹੈ। ਬੰਦ ਮਾਇਆ ਦੇ ਮੋਹ ਵਰਗਾ ਹੋਰ ਦੁੱਖ ਨਹੀਂ ਦੱਸਦਾ, ਕਿਉਂਕਿ ਜੀਵ ਸੰਸਾਰ ਵਿੱਚ ਉਸ ਪਿੱਛੇ ਭਟਕਦੇ ਖਪ ਜਾਂਦੇ ਹਨ। ਅੰਤ ਦੀ ਤੁਕ ਗੁਰੂ ਦੀ ਮਤਿ ਉੱਤੇ ਤੁਰ ਕੇ ਸੱਚਾ ਨਾਮ ਹਿਰਦੇ ਵਿੱਚ ਵਸਾਉਣ ਅਤੇ ਆਤਮਕ ਆਨੰਦ ਪਾਉਣ ਦਾ ਰਾਹ ਦਿੰਦੀ ਹੈ।
+Punjabi: ਅਸੀਂ ਕੀਤਾ ਅਤੇ ਅਸੀਂ ਕਰਾਂਗੇ ਦੇ ਦੁਹਰਾਏ ਦਾਅਵਿਆਂ ਵਿੱਚ ਬੋਲਣ ਵਾਲਿਆਂ ਦੀ ਮੂਰਖਤਾ ਅਤੇ ਹੰਕਾਰ ਪ੍ਰਗਟ ਹੁੰਦੇ ਹਨ। ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਭੁੱਲਿਆ ਹੈ ਅਤੇ ਪਿਆਰ ਮਾਇਆ ਨਾਲ ਲੱਗਿਆ ਹੈ। ਬੰਦ ਮਾਇਆ ਦੇ ਮੋਹ ਵਰਗਾ ਹੋਰ ਦੁੱਖ ਨਹੀਂ ਦੱਸਦਾ, ਕਿਉਂਕਿ ਜੀਵ ਸੰਸਾਰ ਵਿੱਚ ਉਸ ਪਿੱਛੇ ਭਟਕਦੇ ਖਪ ਜਾਂਦੇ ਹਨ। ਅੰਤ ਦੀ ਤੁਕ ਗੁਰੂ ਦੀ ਮਤਿ ਉੱਤੇ ਤੁਰ ਕੇ ਸੱਚਾ ਨਾਮ ਹਿਰਦੇ ਵਿੱਚ ਵਸਾਉਣ ਅਤੇ ਆਤਮਕ ਆਨੰਦ ਪਾਉਣ ਦਾ ਰਾਹ ਦਿੰਦੀ ਹੈ।
 
 Sources: original, darpan-39
 
