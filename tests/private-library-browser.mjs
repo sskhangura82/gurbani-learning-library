@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {sealCollection,LINK_ONLY_NOTICE,LINK_ONLY_PERMISSION} from '../private-library/app.mjs';
 const {chromium}=await import(process.env.GLP_PLAYWRIGHT_MODULE||'playwright');
-const root=fileURLToPath(new URL('../',import.meta.url)),out=path.join(root,'evidence/private-library/browser/pin-20261127');
+const root=fileURLToPath(new URL('../',import.meta.url)),out=path.join(root,'evidence/mind-integration/private-library/browser');
 await fs.mkdir(out,{recursive:true});
 const password='004261'; // Public synthetic fixture PIN, never an owner credential.
 const other='004262';

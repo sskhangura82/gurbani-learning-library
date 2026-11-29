@@ -11,6 +11,7 @@ import {
   MEDITATION_ROOM_BASE, MEDITATION_ROOM_PATHS, MEDITATION_ROOM_ADDITIONS, MEDITATION_ROOM_RECORD
 } from './helpers/meditation-room-scope.mjs';
 import {beforeMeditationReviewR2, MEDITATION_REVIEW_R2_RECORD} from './helpers/meditation-review-r2-scope.mjs';
+import {breathingCompletionParentView} from './helpers/breathing-completion-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -42,9 +43,13 @@ test('The library home adds only the single room link; catalog, bundle and Simra
   const expected = before.replace('<div id="today-tools" class="tools-grid"></div>\n', '<div id="today-tools" class="tools-grid"></div>\n' + link);
   assert.notEqual(expected, before, 'the exact insertion anchor is present');
   assert.equal((await historicalRoom.readFile('index.html')).toString(), expected, 'no unrelated home or loader edits in the verified room parent');
+  // Simran's optional word companion is a later, separately verified completion change;
+  // its exact parent bytes are read through that layer only after the current change passes.
+  const completionParent = await breathingCompletionParentView();
   for (const name of ['library/catalog.mjs', 'library/app.bundle.mjs', 'simran.html', 'js/simran.js', 'css/simran.css']) {
-    assert.deepEqual(await read(name), git('show', MEDITATION_ROOM_BASE + ':' + name), name + ' preserved');
+    assert.deepEqual(await completionParent.readFile(name), git('show', MEDITATION_ROOM_BASE + ':' + name), name + ' preserved');
   }
+  for (const name of ['library/catalog.mjs', 'library/app.bundle.mjs']) assert.deepEqual(await read(name), git('show', MEDITATION_ROOM_BASE + ':' + name), name + ' unchanged now');
 });
 
 test('Historical reads return prior bytes only for the verified explicit paths and worker', async () => {

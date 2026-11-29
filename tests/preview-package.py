@@ -36,7 +36,7 @@ class PreviewPackage(unittest.TestCase):
     def setUpClass(cls):
         cls.temporary = tempfile.TemporaryDirectory(prefix="glp-preview-package-test-")
         cls.addClassCleanup(cls.temporary.cleanup)
-        cls.root = Path(cls.temporary.name)
+        cls.root = Path(cls.temporary.name).resolve()
         cls.source = cls.root / "source"
         cls.source.mkdir()
         names = subprocess.check_output(["git", "-C", str(REPO), "ls-files", "-z"]).decode().split("\0")
@@ -47,6 +47,8 @@ class PreviewPackage(unittest.TestCase):
             shutil.copyfile(REPO / name, target)
         (cls.source / "tools").mkdir()
         shutil.copyfile(REPO / "tools/package-device-preview.py", cls.source / "tools/package-device-preview.py")
+        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs"):
+            shutil.copyfile(REPO / "tools" / filename, cls.source / "tools" / filename)
         shutil.copytree(REPO / "tools/preview", cls.source / "tools/preview",
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
         subprocess.run(["git", "init", "--quiet", str(cls.source)], check=True)

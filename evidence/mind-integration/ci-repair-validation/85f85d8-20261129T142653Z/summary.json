@@ -1,0 +1,125 @@
+{
+  "base": "85f85d8c757ba8dc696ca15a9a128c622ed6afac",
+  "status": "PASS",
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "browser": "isolated headless Chrome"
+  },
+  "runs": [
+    {
+      "name": "preview-appearance",
+      "command": [
+        "node",
+        "tests/preview-appearance.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.798,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/preview-appearance.log"
+    },
+    {
+      "name": "library-script-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-integrity.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.853,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/library-script-integrity.log"
+    },
+    {
+      "name": "private-navigation",
+      "command": [
+        "node",
+        "tests/private-library-navigation-smoke.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 1.587,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/private-navigation.log"
+    },
+    {
+      "name": "hukamnama-foundation",
+      "command": [
+        "node",
+        "tests/hukamnama-foundation-preserved.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 0.149,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/hukamnama-foundation.log"
+    },
+    {
+      "name": "hukamnama-ingest",
+      "command": [
+        "python3",
+        "tests/hukamnama-ingest.py"
+      ],
+      "exitCode": 0,
+      "seconds": 0.15,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/hukamnama-ingest.log"
+    },
+    {
+      "name": "hukamnama-contracts",
+      "command": [
+        "node",
+        "--test",
+        "tests/hukamnama-json.mjs",
+        "tests/hukamnama-stage-contract.mjs",
+        "tests/hukamnama-delivery.mjs",
+        "tests/hukamnama-learning.mjs",
+        "tests/hukamnama-import-idempotence.mjs",
+        "tests/hukamnama-signing.mjs",
+        "tests/hukamnama-preparation.mjs",
+        "tests/hukamnama-install-proposal.mjs",
+        "tests/hukamnama-test-publisher.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 8.625,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/hukamnama-contracts.log"
+    },
+    {
+      "name": "application-bundles",
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.234,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/application-bundles.log"
+    },
+    {
+      "name": "application-sri",
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "seconds": 0.405,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/application-sri.log"
+    },
+    {
+      "name": "hukamnama-downstream-scope",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-catalog.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 33.577,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/hukamnama-downstream-scope.log"
+    },
+    {
+      "name": "mind-preservation",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-integration-preservation.mjs"
+      ],
+      "exitCode": 0,
+      "seconds": 5.247,
+      "log": "evidence/mind-integration/ci-repair-validation/85f85d8-20261129T142653Z/mind-preservation.log"
+    }
+  ]
+}

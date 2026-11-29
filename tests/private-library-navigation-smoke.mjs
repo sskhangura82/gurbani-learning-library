@@ -8,7 +8,7 @@ import {createHash} from 'node:crypto';
 const {chromium}=await import(process.env.GLP_PLAYWRIGHT_MODULE||'playwright');
 const directory=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const root=process.env.GLP_TARGET_DIRECTORY?await fs.realpath(process.env.GLP_TARGET_DIRECTORY):directory;
-const out=process.env.GLP_SMOKE_OUTPUT?path.resolve(process.env.GLP_SMOKE_OUTPUT):path.join(directory,'evidence/continuation-navigation-smoke');
+const out=process.env.GLP_SMOKE_OUTPUT?path.resolve(process.env.GLP_SMOKE_OUTPUT):path.join(directory,'evidence/mind-integration/private-library/navigation');
 await fs.mkdir(out,{recursive:true});
 const prefix='/glp-combined-test/',requests=[],errors=[],checks=[],sourceHashes={};
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2'};
@@ -43,7 +43,7 @@ try{
   await check('Explore exposes Psychology and password-protected reading',async()=>{await go('index.html?view=explore','html[data-library-state="ready"]');assert.equal(await page.locator('[data-explore-id="psychology"]').getAttribute('href'),'psychology/index.html');assert.equal(await page.locator('[data-explore-id="private-reading"]').getAttribute('href'),'private-library/index.html');await overflow();await page.screenshot({path:path.join(out,'explore-320.png'),fullPage:true});});
   await check('Psychology opens directly without a password and preserves the earlier study route',async()=>{
     await page.locator('[data-explore-id="psychology"]').click();
-    assert.equal(await page.locator('h1').innerText(),'The Psychology Room');
+    assert.equal(await page.locator('h1').innerText(),'ਮਨ · The Mind');
     assert.equal(await page.locator('input[type="password"]').count(),0);
     await overflow();await page.screenshot({path:path.join(out,'psychology-320.png'),fullPage:true});
     await page.locator('a[href="intellectual-humility.html"]').click();

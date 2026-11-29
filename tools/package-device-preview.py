@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA9 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA10 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
@@ -33,10 +33,12 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "3c7191649319d727cf6266533ad0b4cf56700a70"
-BRANCH = "preview/qa9-psychology-depth-20261128"
-PACKAGE_MARKER = "glp001-qa9-static-runtime-v1"
+PREDECESSOR = "afd924ae4399b1f11abcf0af33be1669f1f1862c"
+BRANCH = "preview/qa10-mind-breathing-20261129"
+PACKAGE_MARKER = "glp001-qa10-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR88_expanded_psychology_room": "a3d9309997f456d23f9c07df78fa72987294acbe",
+    "PR89_reviewed_breathing_and_simran": "bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729",
     "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
     "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
@@ -129,7 +131,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
         require(replace_generated, "Nonempty local preview requires --replace-generated.")
         receipt = json.loads((output / "qa-verification.json").read_text())
         require(receipt.get("packageMarker") == PACKAGE_MARKER and receipt.get("localPreviewOnly") is True,
-                "Refusing to replace a folder not created by this local QA9 packager.")
+                "Refusing to replace a folder not created by this local QA10 packager.")
         require(receipt["publishedFilesSha256"] == file_map(output),
                 "Local preview was edited after packaging; preserve those edits first.")
         return
@@ -146,7 +148,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA9 packager.")
+            "Refusing to replace files not created by this QA10 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -368,6 +370,12 @@ def main() -> None:
         asset = preview_sources / filename
         require(asset.is_file() and not asset.is_symlink(), "Missing ordinary packaging input: " + filename)
         packaging_inputs["tools/preview/" + filename] = sha(asset.read_bytes())
+    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs"]:
+        packaging_inputs[filename] = sha((source / filename).read_bytes())
+    mind_inventory = json.loads(subprocess.check_output([
+        "node", "--input-type=module", "-e",
+        "import {MIND_OFFLINE_ASSETS} from './tools/mind-integration-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS}));"
+    ], cwd=source, text=True))
     source_head = git_text(source, "rev-parse", "HEAD")
     ancestor_checks = {name: git(source, "merge-base", "--is-ancestor", commit, source_head,
                                 check=False).returncode == 0
@@ -376,9 +384,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa9-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa10-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa9-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa10-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -456,16 +464,19 @@ def main() -> None:
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(len(expected_source) == 492, "Expected the 139 inherited and 353 Psychology Room offline additions.")
+        require(sorted(expected_source) == sorted(mind_inventory["assets"]), "The exact combined Mind and Breathing offline inventory is required.")
         psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
-        require(psychology_catalog["lessonCount"] == 158 and len(psychology_catalog["pages"]) == 352,
-                "The complete bilingual Psychology Room is required.")
+        require(psychology_catalog["lessonCount"] == 171 and psychology_catalog["pages"] == mind_inventory["pages"]
+                and [item["id"] for item in psychology_catalog["lessons"]] == mind_inventory["lessons"],
+                "All 171 bilingual Mind lessons and declared pages are required.")
+        require(psychology_catalog["connectionCount"] == 6 and psychology_catalog["historicalEditionCount"] == 3
+                and psychology_catalog["localOriginalTextCount"] == 1, "Complete comparison and historical-reading sections are required.")
         offline_names = sorted(set(expected_source) | QA_ASSETS)
         for name in offline_names:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa9-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa10-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -481,15 +492,17 @@ def main() -> None:
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
             "meditationAndBreathingIncluded": True, "gurmatBreathStudyIncluded": True,
-            "psychologyRoomIncluded": True, "psychologyNewLessons": 158, "psychologyAddedLessons": 97, "psychologyStudyPaths": 6,
-            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 352,
+            "psychologyRoomIncluded": True, "psychologyNewLessons": 171, "psychologyTotalLessons": 171, "psychologyAddedLessons": 13, "psychologyStudyPaths": 6,
+            "mindRoomName": "ਮਨ · The Mind", "comparisonLessons": 6, "historicalEditions": 3, "localHistoricalOriginals": 1,
+            "breathingPractices": 8, "manualSimranCompanionIncluded": True,
+            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 384,
             "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
             "latestVerifiedHukamnama": latest["latest"],
             "automaticDailyPublisherEnabled": False, "physicalIphoneAcceptance": "NOT_RECORDED",
             "physicalIpadAcceptance": "NOT_RECORDED", "familySiteRelease": False,
-            "previewAuthorization": "Founder requested the complete Psychology Room, preserving the current visible collection entrances, shared appearance and latest verified Hukamnama in the isolated phone/iPad preview, 28 November 2026.",
+            "previewAuthorization": "Founder delegated combining the Mind Room, AA, books, verified comparison lessons, reviewed Breathing and Simran into the existing isolated preview, 29 November 2026. Production and personal data remain preserved.",
         }
         write_json(stage / "qa-build.json", build)
         expected = {}
@@ -516,7 +529,7 @@ def main() -> None:
         require(all(sha((source / name).read_bytes()) == digest for name, digest in packaging_inputs.items()),
                 "Preview tools changed while packaging; rerun against a stable snapshot.")
         (stage / "README.md").write_text(
-            "# GLP-001 — Integrated phone and iPad preview 8\n\n"
+            "# GLP-001 — Integrated phone and iPad preview 10\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
             "Open " + QA_URL + "start.html for the quiet entrance and visible collection cards. "
             "The previous welcome.html and preview.html links remain aliases. If an update is offered, "
@@ -525,7 +538,7 @@ def main() -> None:
             "Runtime file digests, script pins, subpath references and overlay adaptations "
             "are recorded in `qa-verification.json`.\n\n"
             "Previous QA commit: `" + PREDECESSOR + "`. PWA identity, storage keys "
-            "and source worker behavior are preserved. Original source application bytes remain frozen. "
+            "and source worker behavior are preserved. Source application bytes match the recorded integration commit. "
             "The published preview explicitly adapts eight staged scripts for shared appearance, "
             "pins their final bytes and records each source/output digest. HTML receives QA labels, "
             "noindex metadata, appearance controls and a verified dated Hukamnama link. "

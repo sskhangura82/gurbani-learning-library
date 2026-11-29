@@ -1,0 +1,207 @@
+diff --git a/.github/workflows/hukamnama-foundation-qa.yml b/.github/workflows/hukamnama-foundation-qa.yml
+index 26958c0..6cd4600 100644
+--- a/.github/workflows/hukamnama-foundation-qa.yml
++++ b/.github/workflows/hukamnama-foundation-qa.yml
+@@ -4,6 +4,8 @@ on:
+   workflow_dispatch:
+ permissions:
+   contents: read
++env:
++  PYTHONDONTWRITEBYTECODE: '1'
+ jobs:
+   original-source-and-learning-contracts:
+     runs-on: ubuntu-24.04
+diff --git a/.github/workflows/psychology-room-qa.yml b/.github/workflows/psychology-room-qa.yml
+index 3c1e3e8..394ebdc 100644
+--- a/.github/workflows/psychology-room-qa.yml
++++ b/.github/workflows/psychology-room-qa.yml
+@@ -4,6 +4,8 @@ on:
+   workflow_dispatch:
+ permissions:
+   contents: read
++env:
++  PYTHONDONTWRITEBYTECODE: '1'
+ jobs:
+   content-and-browser:
+     runs-on: ubuntu-24.04
+diff --git a/.github/workflows/trusted-library-qa.yml b/.github/workflows/trusted-library-qa.yml
+index cbfedad..636c3ef 100644
+--- a/.github/workflows/trusted-library-qa.yml
++++ b/.github/workflows/trusted-library-qa.yml
+@@ -4,6 +4,8 @@ on:
+   workflow_dispatch:
+ permissions:
+   contents: read
++env:
++  PYTHONDONTWRITEBYTECODE: '1'
+ jobs:
+   source-and-access-boundaries:
+     runs-on: ubuntu-24.04
+diff --git a/docs/MIND_ROOM_INTEGRATION_20261129.md b/docs/MIND_ROOM_INTEGRATION_20261129.md
+index ad8c76e..c7d5f0d 100644
+--- a/docs/MIND_ROOM_INTEGRATION_20261129.md
++++ b/docs/MIND_ROOM_INTEGRATION_20261129.md
+@@ -59,7 +59,7 @@ The suffering page uses the approved shared-suffering passage at Ang 954, with i
+ 
+ **William James, The Varieties of Religious Experience (1902):** the actual title page and edition were inspected. The local reader includes all 542 nonblank text-bearing source leaves, with 19 contents entries covering the preface, contents, all twenty lectures, postscript and index. Text comes from archival OCR, with whitespace normalization only. Each page links to the corresponding scan. OCR can include mistakes and handwritten marginalia; it is not a proofread critical edition. The original is English; Punjabi navigation and companion material do not claim to translate the whole book.
+ 
+-**Jung, Psychological Types (1923, H. Godwyn Baynes):** a complete external scan is linked. The actual title page was verified. This is not the commonly linked Chapter X excerpt. No full Jung text is hosted in the room.
++**Jung, Psychological Types (1923, H. Godwin Baynes):** a complete external scan is linked. The actual title page was verified. This is not the commonly linked Chapter X excerpt. No full Jung text is hosted in the room.
+ 
+ **Freud, The Ego and the Id (1927, Joan Riviere):** the exact Project Gutenberg edition catalog was verified. The provider's full-text files were not fetched during this check. The button therefore says “Open the 1927 edition catalog”; no local full-text import is claimed.
+ 
+diff --git a/tests/hukamnama-ingest.py b/tests/hukamnama-ingest.py
+index 377f7f2..7cf8e60 100755
+--- a/tests/hukamnama-ingest.py
++++ b/tests/hukamnama-ingest.py
+@@ -1,12 +1,14 @@
+ #!/usr/bin/env python3
+ """Original-only synthetic transport fixtures; no real learner data or network."""
++import sys
++sys.dont_write_bytecode = True
++
+ import copy
+ import datetime as dt
+ import html
+ import importlib.util
+ import json
+ from pathlib import Path
+-import sys
+ import tempfile
+ import unittest
+ from unittest.mock import patch
+diff --git a/tests/library-script-integrity.mjs b/tests/library-script-integrity.mjs
+index 383a888..31aff29 100644
+--- a/tests/library-script-integrity.mjs
++++ b/tests/library-script-integrity.mjs
+@@ -51,7 +51,7 @@ const tags=html=>[...html.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)].ma
+ const attr=(tag,name)=>tag.match(new RegExp('\\b'+name+'="([^"]*)"'))?.[1];
+ function walk(node,visit){if(!node||typeof node!=='object')return;visit(node);for(const value of Object.values(node))if(Array.isArray(value))value.forEach(x=>walk(x,visit));else if(value&&typeof value==='object')walk(value,visit);}
+ 
+-test('The 28 prior application pages and 351 added room pages carry exactly 416 script pins',async()=>{
++test('The 28 prior application pages and 383 added room pages carry exactly 448 script pins',async()=>{
+  assert.deepEqual(APP_SCRIPT_POLICY.map(p=>p.page).sort(),Object.keys(expected).sort());
+  let total=0,baselineUnpinned=0;
+  for(const [page,ordered] of Object.entries(expected)){
+@@ -71,7 +71,7 @@ test('The 28 prior application pages and 351 added room pages carry exactly 416
+    total++;
+   }
+  }
+- assert.equal(total,416);
++ assert.equal(total,448);
+  assert.equal(baselineUnpinned,15,'negative baseline confirms this extends the existing 36 reader pins');
+ });
+ 
+diff --git a/tests/mind-room-browser.mjs b/tests/mind-room-browser.mjs
+index d734600..00e9b73 100644
+--- a/tests/mind-room-browser.mjs
++++ b/tests/mind-room-browser.mjs
+@@ -73,6 +73,7 @@ try{
+    for(const suffix of ['', '-pa']){
+     await page.goto(base+'psychology/'+lesson.id+suffix+'.html');
+     assert.deepEqual(await page.locator('[data-original-line]').allTextContents(),expectedFocus,lesson.id+suffix+' original focus');
++    assert.deepEqual(await page.locator('.gurbani-focus-label').allTextContents(),lesson.gurbani.focusGroups.map(group=>group.label[suffix?'pa':'en']),lesson.id+suffix+' selected passage labels');
+     await page.locator('.source-context summary').click();
+     assert.deepEqual(await page.locator('[data-context-line]').allTextContents(),expectedContext,lesson.id+suffix+' complete context');
+     assert.equal(await page.locator('.gurbani-context a').getAttribute('href'),lesson.gurbani.readerHref);
+@@ -105,6 +106,7 @@ try{
+   await page.goto(base+'psychology/library-james.html');
+   assert.equal(await page.locator('.source-book-page').count(),text.pages.length);
+   assert.deepEqual(await page.locator('.source-transcript').allTextContents(),text.pages.map(item=>item.text));
++  assert.deepEqual(await page.locator('.source-book-page a[rel="noreferrer"]').evaluateAll(nodes=>nodes.map(node=>node.getAttribute('href'))),text.pages.map(item=>james.sourceUrl+'/page/leaf'+item.leaf+'/mode/1up'),'every scan link uses the archive source leaf, not its display index');
+   assert.equal(await page.locator('#book-contents li').count(),text.toc.length);
+   await page.locator('#book-contents a').nth(3).click();
+   assert.equal(new URL(page.url()).hash,'#'+text.toc[3].pageId);await audit();
+diff --git a/tests/preview-appearance.mjs b/tests/preview-appearance.mjs
+index 64e6e85..b25b053 100644
+--- a/tests/preview-appearance.mjs
++++ b/tests/preview-appearance.mjs
+@@ -18,7 +18,7 @@ const check = (name, run) => { run(); checks.push(name); };
+ 
+ // The expected inputs come from the immutable commit, not current checksums.
+ // Applying the overlay twice, or to a changed unrelated byte, must refuse.
+-const fixture = JSON.parse(execFileSync('python', ['-c', `
++const fixture = JSON.parse(execFileSync('python', ['-B', '-c', `
+ import base64,hashlib,importlib.util,json,pathlib,re,subprocess,tempfile
+ from html.parser import HTMLParser
+ root=pathlib.Path.cwd()
+@@ -44,7 +44,7 @@ for name in m.TRANSFORMED_FILES:
+     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
+     subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
+     out[name]=after.decode()
+-assert len(m.PAGE_FAMILIES)==382
++assert len(m.PAGE_FAMILIES)==414
+ assert m.appearance_page('simran.html') is None
+ for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
+     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
+@@ -184,8 +184,8 @@ function environment({saved = {}, darkOS = false, family = 'home', blocked = fal
+     reads, writes, data, run, sendStorage, os};
+ }
+ 
+-check('382 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
+-  assert.equal(Object.keys(fixture.families).length, 382);
++check('414 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
++  assert.equal(Object.keys(fixture.families).length, 414);
+   assert.equal(fixture.families['simran.html'], null);
+   assert.equal(Object.keys(fixture.scripts).length, 8);
+   assert.ok(!fixture.native.includes('hukamnama/index.html'));
+@@ -196,7 +196,7 @@ check('382 pages are classified explicitly; Simran and all unrelated bytes pass
+ check('Packaged shared appearance runs after CSP and before native consumers on every supported page', () => {
+   // The Python package-order assertions above use each actual source HTML page
+   // and the current packager, including the four early Nitnem-family scripts.
+-  assert.equal(Object.values(fixture.families).filter(Boolean).length, 381);
++  assert.equal(Object.values(fixture.families).filter(Boolean).length, 413);
+ });
+ 
+ check('Six restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI', () => {
+@@ -437,4 +437,4 @@ check('New palette and small breathing instruction text meet normal-text contras
+ });
+ 
+ console.log(JSON.stringify({status: 'PASS', checks: checks.length, transformedExecutables: 8,
+-  classifiedPages: 382, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));
++  classifiedPages: 414, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));
+diff --git a/tests/private-library-navigation-smoke.mjs b/tests/private-library-navigation-smoke.mjs
+index 328c71e..528bac6 100644
+--- a/tests/private-library-navigation-smoke.mjs
++++ b/tests/private-library-navigation-smoke.mjs
+@@ -43,7 +43,7 @@ try{
+   await check('Explore exposes Psychology and password-protected reading',async()=>{await go('index.html?view=explore','html[data-library-state="ready"]');assert.equal(await page.locator('[data-explore-id="psychology"]').getAttribute('href'),'psychology/index.html');assert.equal(await page.locator('[data-explore-id="private-reading"]').getAttribute('href'),'private-library/index.html');await overflow();await page.screenshot({path:path.join(out,'explore-320.png'),fullPage:true});});
+   await check('Psychology opens directly without a password and preserves the earlier study route',async()=>{
+     await page.locator('[data-explore-id="psychology"]').click();
+-    assert.equal(await page.locator('h1').innerText(),'The Psychology Room');
++    assert.equal(await page.locator('h1').innerText(),'ਮਨ · The Mind');
+     assert.equal(await page.locator('input[type="password"]').count(),0);
+     await overflow();await page.screenshot({path:path.join(out,'psychology-320.png'),fullPage:true});
+     await page.locator('a[href="intellectual-humility.html"]').click();
+diff --git a/tools/build-psychology-room.py b/tools/build-psychology-room.py
+index 1532666..c7f0163 100644
+--- a/tools/build-psychology-room.py
++++ b/tools/build-psychology-room.py
+@@ -219,6 +219,7 @@ def rows(lang,items):
+ 
+ def build_home(lang,lessons,pathways):
+     out=hero(lang,tr(lang,'Psychology · recovery · reflection','ਮਨੋਵਿਗਿਆਨ · ਰਿਕਵਰੀ · ਵਿਚਾਰ'),tr(lang,'ਮਨ · The Mind','ਮਨ · The Mind'),tr(lang,'Begin with recovery. Explore how the mind protects itself, how patterns change, and what different traditions can teach us.','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਜਾਣੋ ਕਿ ਮਨ ਆਪਣਾ ਬਚਾਅ ਕਿਵੇਂ ਕਰਦਾ ਹੈ, ਢੰਗ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ ਅਤੇ ਵੱਖਰੀਆਂ ਪਰੰਪਰਾਵਾਂ ਸਾਨੂੰ ਕੀ ਸਿਖਾ ਸਕਦੀਆਂ ਹਨ।'),'<div class="action-row">'+link('path-aa',lang,tr(lang,'Start with AA','AA ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ'),' class="button-link"')+link('path-body-keeps-score',lang,tr(lang,'Study The Body Keeps the Score','The Body Keeps the Score ਪੜ੍ਹੋ'),' class="button-link secondary"')+'</div>')
++    out+='<p class="quiet-note">'+tr(lang,'Intended for adults and older teens. Read at your own pace.','ਇਹ ਪਾਠ ਵੱਡਿਆਂ ਅਤੇ ਵੱਡੀ ਉਮਰ ਦੇ ਕਿਸ਼ੋਰਾਂ ਲਈ ਲਿਖੇ ਗਏ ਹਨ। ਆਪਣੀ ਰਫ਼ਤਾਰ ਨਾਲ ਪੜ੍ਹੋ।')+'</p>'
+     out+='<nav class="room-entrances" aria-label="'+tr(lang,'Three ways to begin','ਸ਼ੁਰੂ ਕਰਨ ਦੇ ਤਿੰਨ ਰਾਹ')+'">'
+     entries=[('paths','Follow a learning path','ਅਧਿਐਨ ਦਾ ਰਾਹ ਚੁਣੋ','AA, trauma, personality and the major books.','AA, ਸਦਮਾ, ਸ਼ਖ਼ਸੀਅਤ ਅਤੇ ਮੁੱਖ ਕਿਤਾਬਾਂ।'),('connections','Explore a life question','ਜੀਵਨ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ','Ego, shame, fear, anger, suffering and repair.','ਈਗੋ, ਸ਼ਰਮ, ਡਰ, ਗੁੱਸਾ, ਦੁੱਖ ਅਤੇ ਸੁਧਾਰ।'),('library','Read an author','ਲੇਖਕ ਨੂੰ ਪੜ੍ਹੋ','Companions, historical ideas and original editions.','ਸਾਥੀ ਪਾਠ, ਇਤਿਹਾਸਕ ਵਿਚਾਰ ਅਤੇ ਮੂਲ ਸੰਸਕਰਣ।')]
+     for key,en,pa,en_s,pa_s in entries:
+diff --git a/tools/mind_room_pages.py b/tools/mind_room_pages.py
+index 905ca77..4d720c6 100644
+--- a/tools/mind_room_pages.py
++++ b/tools/mind_room_pages.py
+@@ -118,6 +118,7 @@ class MindPages:
+         out='<section class="gurbani-context" aria-labelledby="gurbani-heading" data-source-edition="'+EDITION+'">'
+         out+='<p class="eyebrow">'+tr(lang,'Gurbani · original text','ਗੁਰਬਾਣੀ · ਮੂਲ ਪਾਠ')+'</p><h2 id="gurbani-heading">'+e(binding['locator'][lang])+'</h2>'
+         for focus in binding['focusGroups']:
++            out+='<p class="gurbani-focus-label quiet-note">'+e(focus['label'][lang])+'</p>'
+             out+='<blockquote lang="pa" class="gurbani-lines">'
+             for line in units[focus['unitId']]['lines']:
+                 if line['id'] in focus['lineIds']:
+@@ -185,6 +186,6 @@ class MindPages:
+         for page in text['pages']:
+             label=page.get('printedPage')
+             label='Page '+str(label) if label is not None else 'Scan leaf '+str(page['leaf'])
+-            out+='<section class="source-book-page" id="'+e(page['id'])+'" data-source-leaf="'+str(page['leaf'])+'"><h2>'+e(label)+'</h2><div class="source-transcript">'+e(page['text'])+'</div><a class="book-back" href="#book-contents">Contents</a> · <a class="book-back" rel="noreferrer" href="'+e(book['sourceUrl'].rstrip('/')+'/page/n'+str(page['leaf'])+'/mode/1up')+'">Source scan</a></section>'
++            out+='<section class="source-book-page" id="'+e(page['id'])+'" data-source-leaf="'+str(page['leaf'])+'"><h2>'+e(label)+'</h2><div class="source-transcript">'+e(page['text'])+'</div><a class="book-back" href="#book-contents">Contents</a> · <a class="book-back" rel="noreferrer" href="'+e(book['sourceUrl'].rstrip('/')+'/page/leaf'+str(page['leaf'])+'/mode/1up')+'">Source scan</a></section>'
+         out+='</div><p>'+link('library',lang,tr(lang,'Return to the reading shelf','ਕਿਤਾਬਾਂ ਦੇ ਭਾਗ ਵਿੱਚ ਮੁੜੋ'))+'</p></div>'
+         return out

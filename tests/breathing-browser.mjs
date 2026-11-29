@@ -13,7 +13,7 @@ import {chromium} from 'playwright';
 const require=createRequire(import.meta.url);
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const core=require('../js/breathing-core.js');
-const outRelative='evidence/meditation-review-r3/breathing';
+const outRelative='evidence/mind-integration/breathing';
 const out=path.join(root,outRelative);
 const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeErrors:[],requestFailures:[],externalRequests:[],privacyChecks:[],accessibleDescriptions:[],screenshots:[],limitations:[
  'Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.',
@@ -22,7 +22,7 @@ const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeE
  'Research and traditional-context copy require independent review. Browser tests do not establish clinical efficacy, individual safety or religious authority.',
  'Links are checked for local destinations and named external source addresses. This suite does not establish continuing remote source availability.'
 ]};
-const inputs=['breathing.html','css/breathing.css','js/breathing-practices.js','js/breathing-core.js','js/breathing.js','meditation.html','practice-sources.html','tests/breathing-browser.mjs','tools/build-breathing-practices.mjs',...['even','longer-exhale','box','cyclic-sigh','interface'].map(id=>'practice-data/breathing/'+id+'.json')];
+const inputs=['breathing.html','css/breathing.css','js/breathing-practices.js','js/breathing-core.js','js/breathing.js','meditation.html','practice-sources.html','tests/breathing-browser.mjs','tools/build-breathing-practices.mjs',...['even','longer-exhale','humming','find-your-pace','cyclic-sigh','belly-breathing','box','alternate-nostril','interface'].map(id=>'practice-data/breathing/'+id+'.json')];
 const contexts=new Set();let server,browser,origin;
 const stage=page=>page.locator('#pacer-stage');
 const phase=page=>page.locator('#phase');
@@ -736,6 +736,353 @@ try{
    if(mode==='focus')await screenshot(page,'box-pa-focus-320.png',false);
    await stop(page);
   },{viewport:{width:320,height:568}});
+ }
+
+
+ // ---- Breathing-room completion: new practices, session ending, device options and the check-in. ----
+ async function withDevices(page,{wake=true,vibrate=true}={}){
+  await page.addInitScript(({wake,vibrate})=>{
+   const audit=window.__deviceAudit={wakeRequests:0,wakeReleases:0,contexts:0,closed:0,tones:[],vibrations:[]};
+   Object.defineProperty(Navigator.prototype,'wakeLock',{configurable:true,get(){
+    return wake?{request:()=>{audit.wakeRequests++;return Promise.resolve({release(){audit.wakeReleases++;return Promise.resolve();}});}}:undefined;
+   }});
+   class Context{
+    constructor(){audit.contexts++;this.state='running';this.currentTime=0;this.destination={};}
+    createOscillator(){const oscillator={type:'',frequency:{value:0},connect(){},start(){audit.tones.push(oscillator.frequency.value);},stop(){}};return oscillator;}
+    createGain(){return {gain:{setValueAtTime(){},exponentialRampToValueAtTime(){}},connect(){}};}
+    resume(){return Promise.resolve();}
+    close(){this.state='closed';audit.closed++;return Promise.resolve();}
+   }
+   window.AudioContext=Context;window.webkitAudioContext=undefined;
+   if(vibrate)Navigator.prototype.vibrate=function(pattern){audit.vibrations.push(pattern);return true;};
+   else delete Navigator.prototype.vibrate;
+  },{wake,vibrate});
+  await page.reload();await page.waitForFunction(()=>!document.getElementById('breathing-start').disabled);
+ }
+ const devices=page=>page.evaluate(()=>structuredClone(window.__deviceAudit));
+ async function openSettings(page){if(!await page.locator('#guide-settings').evaluate(element=>element.open))await page.locator('#guide-settings > summary').click();}
+
+ await scenario('Each new practice names its origin, a specific caution and a real evidence section in both languages',async page=>{
+  for(const id of ['humming','find-your-pace','belly-breathing','alternate-nostril']){
+   const record=core.getPractice(id);
+   await selectPattern(page,id);
+   assert.equal(await page.locator('#pattern-title').textContent(),record.name.en);
+   assert.equal(await page.locator('#pattern-caution').textContent(),record.caution.en);
+   assert.equal(await page.locator('#pattern-origin').textContent(),record.origin.en);
+   assert.equal(await page.locator('#pattern-evidence').textContent(),record.evidence.en);
+   assert.equal(await page.locator('#practice-source-link').getAttribute('href'),'practice-sources.html#'+record.sourceIds[0]);
+   assert.match(await page.locator('#breathing-start').getAttribute('aria-describedby'),/pattern-caution/);
+  }
+  await page.locator('#breathing-language').selectOption('pa');
+  for(const id of ['humming','alternate-nostril']){
+   await selectPattern(page,id);
+   assert.equal(await page.locator('#pattern-origin').textContent(),core.getPractice(id).origin.pa);
+   assert.match(await page.locator('#pattern-caution').textContent(),/[਀-੿]/u);
+  }
+  assert.match(await page.locator('#pattern-origin').textContent(),/ਹਠ ਯੋਗ ਪ੍ਰਦੀਪਿਕਾ/);
+  const groups=await page.locator('#breathing-pattern optgroup').evaluateAll(elements=>elements.map(element=>[element.label,[...element.children].map(option=>option.value)]));
+  assert.deepEqual(groups,[[core.ui.coreGroup.pa,['even','longer-exhale','humming','find-your-pace','cyclic-sigh','belly-breathing']],[core.ui.moreGroup.pa,['box','alternate-nostril']]]);
+ });
+
+ await scenario('Find your pace lists six named slow rates, starts at six a minute and paces the chosen rate',async page=>{
+  await useClock(page);await selectPattern(page,'find-your-pace');await openSettings(page);
+  assert.deepEqual(await page.locator('#breathing-pace option').evaluateAll(options=>options.map(option=>[option.value,option.textContent])),
+   core.pacesFor('find-your-pace').map(pace=>[pace,core.getPattern('find-your-pace',pace).breathsPerMinute+' breaths a minute']));
+  assert.equal(await page.locator('#breathing-pace').inputValue(),'bpm-6');
+  assert.equal(await page.locator('#pace-select-label').textContent(),core.ui.bpmLabel.en);
+  assert.match(await page.locator('#pace-adaptation').textContent(),/does not measure you/);
+  await page.locator('#breathing-pace').selectOption('bpm-4-5');
+  assert.match(await page.locator('#pace-label').textContent(),/^4\.5 breaths a minute · 6\.7 seconds in · 6\.7 seconds out · No holds$/);
+  await begin(page);
+  await page.clock.runFor(6667-40);assert.equal(await phase(page).textContent(),'Breathe in');
+  await page.clock.runFor(80);assert.equal(await phase(page).textContent(),'Breathe out');
+  await page.clock.runFor(6667);assert.equal(await phase(page).textContent(),'Breathe in');
+  await stop(page);
+  await selectPattern(page,'even');await openSettings(page);
+  assert.deepEqual(await page.locator('#breathing-pace option').evaluateAll(options=>options.map(option=>option.value)),['standard','shorter']);
+  assert.equal(await page.locator('#pace-select-label').textContent(),core.ui.phaseLengthLabel.en);
+ });
+
+ for(const language of ['en','pa']){
+  await scenario(`Alternate-nostril cues name the side at each change and keep Stop reachable at 320×568 (${language})`,async page=>{
+   await useClock(page);if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await selectPattern(page,'alternate-nostril');
+   assert.equal(await page.locator('#pace-label').textContent(),language==='pa'?'ਹਰ ਪਾਸੇ ੪ ਸਕਿੰਟ · ਸਾਹ ਰੋਕਣਾ ਨਹੀਂ':'4 seconds each side · No holds');
+   await begin(page);
+   const labels=core.getPractice('alternate-nostril').phases.map(part=>part.label[language]);
+   for(const [index,label] of labels.entries()){
+    if(index)await page.clock.runFor(4000);else await page.clock.runFor(64);
+    assert.equal(await phase(page).textContent(),label);
+    assert.equal(await page.locator('#phase-sequence li[aria-current="step"]').evaluate(element=>[...element.parentElement.children].indexOf(element)),index);
+   }
+   await reachableControl(page,'#breathing-stop','Stop');await fits(page);await cueFitsStage(page);
+   await screenshot(page,`alternate-nostril-${language}-320.png`,false);
+   await stop(page);
+  },{viewport:{width:320,height:568}});
+ }
+
+ await scenario('The belly-breathing lesson is read at its own pace, with no timer, tones or session length',async page=>{
+  await useClock(page);await selectPattern(page,'belly-breathing');
+  assert.equal(await page.locator('#session-row').isVisible(),false);assert.equal(await page.locator('#breathing-pace').isDisabled(),true);
+  assert.equal(await page.locator('#breathing-start').textContent(),core.ui.beginLesson.en);
+  assert.equal(await page.locator('#manual-notice').textContent(),core.ui.lessonNotice.en);
+  assert.equal(await page.locator('#phase-sequence li').count(),5);
+  assert.equal(await page.locator('#phase-sequence').getAttribute('aria-label'),core.ui.lessonSequence.en);
+  await page.locator('#breathing-start').click();assert.equal(await stage(page).getAttribute('data-state'),'running');
+  assert.equal(await phase(page).textContent(),'Step 1 of 5');assert.equal(await page.locator('#phase-count').textContent(),'');
+  await page.clock.runFor(1000);await page.clock.runFor(1000);
+  assert.equal(await phase(page).textContent(),'Step 1 of 5','A lesson never advances by itself.');
+  for(let step=2;step<=5;step++){await page.locator('#breathing-next').click();assert.equal(await phase(page).textContent(),`Step ${step} of 5`);}
+  assert.equal(await page.locator('#breathing-next').textContent(),core.ui.firstStep.en);
+  assert.equal(await page.locator('#phase-detail').textContent(),core.getPractice('belly-breathing').phases[4].label.en);
+  await screenshot(page,'lesson-390.png',false);
+  await page.locator('#breathing-next').click();assert.equal(await phase(page).textContent(),'Step 1 of 5');
+  await page.locator('#breathing-pause').click();
+  assert.equal(await page.locator('#breathing-state').textContent(),core.ui.lessonPausedStatus.en);
+  assert.equal(await page.locator('#breathing-start').textContent(),core.ui.restartLesson.en);
+  await page.locator('#breathing-stop').click();await stopped(page);
+ });
+
+ for(const [id,cycle] of [['humming',10000],['alternate-nostril',16000]]){
+  await scenario(`A one-minute ${id} session ends on a whole round, breathes normally, then completes quietly`,async page=>{
+   await useClock(page);await selectPattern(page,id);
+   assert.equal(await page.locator('#session-length').inputValue(),'3');
+   await page.locator('#session-length').selectOption('1');
+   await begin(page);await page.clock.runFor(64);
+   assert.equal(await page.locator('#session-row').isVisible(),false);
+   assert.equal(await page.locator('#session-remaining').textContent(),core.ui.remainingUnderMinute.en);
+   const end=Math.ceil(60000/cycle)*cycle;
+   await page.clock.runFor(60000-64+200);
+   assert.equal(await page.locator('#session-remaining').textContent(),end>60000?core.ui.finishingBreath.en:core.ui.remainingUnderMinute.en);
+   assert.equal(await stage(page).getAttribute('data-state'),end>60000?'running':'closing');
+   await page.clock.runFor(end-60200+200);
+   assert.equal(await stage(page).getAttribute('data-state'),'closing');
+   assert.equal(await phase(page).textContent(),core.ui.closingPhase.en);
+   assert.equal(await page.locator('#breathing-state').textContent(),core.ui.closingStatus.en);
+   assert.equal(await page.locator('#breathing-pause').isVisible(),false);assert.equal(await page.locator('#breathing-stop').isVisible(),true);
+   assert.equal(await page.locator('#phase-sequence li[aria-current]').count(),0);
+   if(id==='humming')await screenshot(page,'closing-390.png',false);
+   await page.clock.runFor(18000);assert.equal(await stage(page).getAttribute('data-state'),'closing');
+   await page.clock.runFor(2500);
+   await stopped(page);assert.equal(await page.locator('#breathing-state').textContent(),core.ui.completeStatus.en);
+   assert.equal(await page.locator('#session-row').isVisible(),true);
+  });
+ }
+
+ await scenario('Until I stop keeps a guide running past the three-minute default, and paced sighs suggest five minutes',async page=>{
+  await useClock(page);await selectPattern(page,'longer-exhale');await page.locator('#session-length').selectOption('0');
+  await begin(page);await page.clock.runFor(200000);
+  assert.equal(await stage(page).getAttribute('data-state'),'running');assert.equal(await page.locator('#session-remaining').isVisible(),false);
+  await stop(page);
+  const fresh=await makePage();
+  try{
+   await selectTimedPattern(fresh,'cyclic-sigh');assert.equal(await fresh.locator('#session-length').inputValue(),'5');
+   await selectPattern(fresh,'even');assert.equal(await fresh.locator('#session-length').inputValue(),'3');
+   await fresh.locator('#session-length').selectOption('10');await selectPattern(fresh,'humming');
+   assert.equal(await fresh.locator('#session-length').inputValue(),'10','A length the person chose is kept.');
+   await audit(fresh,'session length defaults');
+  }finally{await fresh.context().close();}
+ });
+
+ await scenario('Screen wake is requested on Begin and released on every exit; an unsupported browser is told plainly',async page=>{
+  await withDevices(page);await useClock(page);
+  await begin(page);await page.clock.runFor(64);assert.deepEqual([(await devices(page)).wakeRequests,(await devices(page)).wakeReleases],[1,0]);
+  await stop(page);assert.equal((await devices(page)).wakeReleases,1);
+  await begin(page);await page.clock.runFor(64);await page.locator('#breathing-pause').click();assert.equal((await devices(page)).wakeReleases,2);
+  await page.locator('#breathing-stop').click();
+  await openSettings(page);await page.locator('#keep-awake').uncheck();
+  await begin(page);await page.clock.runFor(64);assert.equal((await devices(page)).wakeRequests,2);assert.equal(await page.locator('#device-note').isVisible(),false);
+  await stop(page);
+  const unsupported=await makePage();
+  try{
+   await withDevices(unsupported,{wake:false});await begin(unsupported);
+   assert.equal(await unsupported.locator('#device-note').textContent(),core.ui.wakeUnsupported.en);
+   await unsupported.locator('#breathing-stop').click();assert.equal(await unsupported.locator('#device-note').isVisible(),false);
+   await audit(unsupported,'wake unsupported');
+  }finally{await unsupported.context().close();}
+ });
+
+ await scenario('Tones and vibration stay off until chosen, then mark each change and close with the guide',async page=>{
+  await withDevices(page);await useClock(page);
+  await begin(page);await page.clock.runFor(10500);
+  assert.deepEqual(await devices(page).then(value=>[value.contexts,value.tones.length,value.vibrations.length]),[0,0,0]);
+  await stop(page);
+  await openSettings(page);assert.equal(await page.locator('#vibration-choice').isVisible(),true);
+  await page.locator('#soft-tones').check();await page.locator('#gentle-vibration').check();
+  await begin(page);await page.clock.runFor(10500);
+  const running=await devices(page);
+  assert.equal(running.contexts,1);assert.deepEqual(running.tones,[392,330,392]);assert.deepEqual(running.vibrations,[30,[30,60,30],30]);
+  await stop(page);assert.equal((await devices(page)).closed,1);
+  await selectPattern(page,'cyclic-sigh');await page.locator('#breathing-start').click();await page.clock.runFor(2000);
+  assert.equal((await devices(page)).contexts,1,'Untimed instructions never create a tone context.');
+  await page.locator('#breathing-stop').click();
+  const noVibration=await makePage();
+  try{
+   await withDevices(noVibration,{vibrate:false});await openSettings(noVibration);
+   assert.equal(await noVibration.locator('#vibration-choice').isVisible(),false);
+   await audit(noVibration,'vibration unsupported');
+  }finally{await noVibration.context().close();}
+ });
+
+ await scenario('The optional check-in is off by default, shown before and after, then forgotten',async page=>{
+  await useClock(page);
+  await begin(page);assert.equal(await page.locator('#feeling-panel').isVisible(),false);await stop(page);
+  assert.equal(await page.locator('#feeling-panel').isVisible(),false,'No check-in appears unless chosen.');
+  await openSettings(page);await page.locator('#feeling-check').check();
+  await page.locator('#breathing-start').click();
+  assert.equal(await page.locator('#feeling-panel').isVisible(),true);assert.equal(await stage(page).getAttribute('data-state'),'ready');
+  assert.equal(await page.locator('#feeling-title').textContent(),core.ui.feelingBeforeTitle.en);
+  assert.equal(await page.locator('#breathing-start').isVisible(),false);
+  assert.equal(await page.locator('.feeling-value').count(),11);
+  assert.equal(await page.locator('.feeling-value[data-value="3"]').getAttribute('aria-label'),'3 out of 10');
+  await screenshot(page,'check-in-before-390.png',false);
+  await page.locator('.feeling-value[data-value="3"]').click();
+  assert.equal(await stage(page).getAttribute('data-state'),'running');
+  await page.clock.runFor(2000);await page.locator('#breathing-stop').click();
+  assert.equal(await page.locator('#feeling-title').textContent(),core.ui.feelingAfterTitle.en);
+  await page.locator('.feeling-value[data-value="7"]').click();
+  assert.equal(await page.locator('#feeling-result').textContent(),'Before 3 · After 7. '+core.ui.feelingNotSaved.en);
+  assert.doesNotMatch(await page.locator('#feeling-result').textContent(),/improv|better|worse|calmer|score|progress/i);
+  await page.locator('#breathing-language').selectOption('pa');
+  assert.equal(await page.locator('#feeling-result').textContent(),'ਪਹਿਲਾਂ ੩ · ਮਗਰੋਂ ੭. '+core.ui.feelingNotSaved.pa);
+  await page.locator('#breathing-language').selectOption('en');
+  await page.locator('#breathing-start').click();
+  assert.equal(await page.locator('#feeling-result').isVisible(),false,'A new beginning clears the previous numbers.');
+  await page.locator('#feeling-skip').click();assert.equal(await stage(page).getAttribute('data-state'),'running');
+  await page.keyboard.press('Escape');await stopped(page);assert.equal(await page.locator('#feeling-panel').isVisible(),false);
+  await page.locator('#breathing-start').click();await page.locator('.feeling-value[data-value="5"]').click();
+  await page.locator('#breathing-stop').click();await page.locator('#feeling-skip').click();
+  assert.equal(await page.locator('#feeling-result').textContent(),'Before 5. '+core.ui.feelingNotSaved.en);
+  await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide')));
+  assert.equal(await page.locator('#feeling-result').isVisible(),false,'Leaving the page forgets the numbers.');
+ });
+
+
+
+ for(const language of ['en','pa']){
+  await scenario('Each untimed lesson step announces its title and complete instruction ('+language+')',async page=>{
+   await useClock(page);
+   if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await selectPattern(page,'belly-breathing');
+   await begin(page);
+   assert.equal(await phase(page).getAttribute('aria-live'),'off','There must be one coherent lesson announcement, not competing live regions.');
+   assert.equal(await page.locator('#breathing-announcement').getAttribute('aria-live'),'polite');
+   const steps=core.getPractice('belly-breathing').phases;
+   for(let index=0;index<steps.length;index++){
+    if(index)await page.locator('#breathing-next').click();
+    const announced=await page.locator('#breathing-announcement').textContent();
+    assert.ok(announced.includes(steps[index].label[language]));
+    assert.ok(announced.includes(steps[index].detail[language]));
+    assert.equal(await page.locator('#phase-count').textContent(),'');
+   }
+   await stop(page);
+  });
+ }
+
+ await scenario('The before-and-after result receives accessible focus when it is shown',async page=>{
+  await useClock(page);await openSettings(page);await page.locator('#feeling-check').check();
+  await page.locator('#breathing-start').click();await page.locator('.feeling-value[data-value="4"]').click();
+  await page.locator('#breathing-stop').click();await page.locator('.feeling-value[data-value="6"]').click();
+  assert.equal(await page.locator('#feeling-result').evaluate(element=>element===document.activeElement),true);
+  assert.match(await page.locator('#feeling-result').textContent(),/^Before 4 · After 6\./);
+  await page.locator('#breathing-start').click();await page.locator('#feeling-skip').click();
+  await page.locator('#breathing-stop').click();await page.locator('#feeling-skip').click();
+  assert.equal(await page.locator('#feeling-result').isVisible(),false);
+  assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+ });
+ // Independent review regressions: cancellation, live opt-outs and delayed closing.
+ for(const language of ['en','pa']){
+  await scenario('Cancelling a pending before check restores Begin without starting a session ('+language+')',async page=>{
+   await useClock(page);
+   if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await openSettings(page);await page.locator('#feeling-check').check();
+   await page.locator('#breathing-start').click();
+   assert.equal(await page.locator('#feeling-panel').isVisible(),true);
+   assert.equal(await page.locator('#breathing-start').isVisible(),false);
+   await openSettings(page);await page.locator('#feeling-check').uncheck();
+   assert.equal(await page.locator('#feeling-panel').isVisible(),false);
+   assert.equal(await page.locator('#feeling-result').isVisible(),false);
+   await stopped(page);
+   assert.equal(await page.locator('#breathing-start').evaluate(element=>element===document.activeElement),true);
+   await begin(page);await stop(page);
+  });
+ }
+
+ await scenario('Turning off tones and screen wake during a session takes effect immediately',async page=>{
+  await withDevices(page);await useClock(page);
+  await openSettings(page);await page.locator('#soft-tones').check();
+  await begin(page);await page.clock.runFor(64);
+  assert.deepEqual(await devices(page).then(x=>[x.contexts,x.closed,x.wakeRequests,x.wakeReleases]),[1,0,1,0]);
+  await openSettings(page);
+  assert.equal(await stage(page).getAttribute('data-state'),'running');
+  await page.locator('#soft-tones').uncheck();await page.locator('#keep-awake').uncheck();
+  const quiet=await devices(page);
+  assert.equal(quiet.closed,1,'Opting out closes the existing tone context immediately.');
+  assert.equal(quiet.wakeReleases,1,'Opting out releases the current screen lock immediately.');
+  await page.clock.runFor(6000);
+  assert.equal(await stage(page).getAttribute('data-state'),'running');
+  assert.equal((await devices(page)).tones.length,quiet.tones.length,'No later phase makes a tone after opt-out.');
+  await page.locator('#soft-tones').check();await page.locator('#keep-awake').check();
+  await page.clock.runFor(6000);
+  const resumed=await devices(page);
+  assert.equal(resumed.contexts,2);assert.equal(resumed.wakeRequests,2);
+  assert.ok(resumed.tones.length>quiet.tones.length);
+  await stop(page);
+  assert.equal((await devices(page)).closed,2);assert.equal((await devices(page)).wakeReleases,2);
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('Opting out cancels a pending vibration pulse',async page=>{
+  await withDevices(page);await useClock(page);
+  await openSettings(page);await page.locator('#gentle-vibration').check();
+  await begin(page);await page.clock.runFor(5050);
+  await openSettings(page);await page.locator('#gentle-vibration').uncheck();
+  const optedOut=await devices(page);
+  assert.equal(optedOut.vibrations.at(-1),0);
+  await page.clock.runFor(6000);
+  assert.equal((await devices(page)).vibrations.length,optedOut.vibrations.length);
+  await stop(page);
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('A screen-lock request resolved after opt-out is released without becoming active',async page=>{
+  await page.addInitScript(()=>{
+   window.__pendingWake={requests:0,releases:0,resolve:null};
+   Object.defineProperty(Navigator.prototype,'wakeLock',{configurable:true,get(){return {request(){
+    window.__pendingWake.requests++;
+    return new Promise(resolve=>{window.__pendingWake.resolve=()=>resolve({release(){window.__pendingWake.releases++;return Promise.resolve();}});});
+   }};}});
+  });
+  await page.reload();await useClock(page);
+  await begin(page);await openSettings(page);await page.locator('#keep-awake').uncheck();
+  await page.evaluate(()=>window.__pendingWake.resolve());
+  assert.deepEqual(await page.evaluate(()=>[window.__pendingWake.requests,window.__pendingWake.releases]),[1,1]);
+  await stop(page);
+  assert.equal(await page.evaluate(()=>window.__pendingWake.releases),1,'The stale request is released exactly once.');
+ },{viewport:{width:1440,height:1800}});
+
+ await scenario('A short delayed frame during normal breathing does not shorten the twenty-second ending',async page=>{
+  await useClock(page);await selectPattern(page,'humming');
+  await page.locator('#session-length').selectOption('1');await begin(page);
+  await page.clock.runFor(60200);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing');
+  await page.clock.fastForward(2500);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing','A missed paced cue cannot prematurely complete an untimed closing period.');
+  assert.equal(await phase(page).textContent(),core.ui.closingPhase.en);
+  await page.clock.runFor(16500);
+  assert.equal(await stage(page).getAttribute('data-state'),'closing');
+  await page.clock.runFor(1200);
+  await stopped(page);assert.equal(await page.locator('#breathing-state').textContent(),core.ui.completeStatus.en);
+ });
+
+ for(const [id,language] of [['humming','en'],['find-your-pace','en'],['humming','pa'],['belly-breathing','pa']]){
+  await scenario(`Phone capture: ${id} (${language}) at 390×844 is readable and fits`,async page=>{
+   await useClock(page);if(language==='pa')await page.locator('#breathing-language').selectOption('pa');
+   await selectPattern(page,id);await fits(page);
+   await page.locator('#breathing-start').click();await page.clock.runFor(1500);
+   await reachableControl(page,'#breathing-stop','Stop');
+   if(core.getPractice(id).mode==='paced')await cueFitsStage(page);
+   await screenshot(page,`${id}-${language}-390.png`,false);
+   await page.locator('#breathing-stop').click();await stopped(page);
+  });
  }
 
  await scenario('The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts',async page=>{

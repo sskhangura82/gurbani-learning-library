@@ -1,0 +1,1005 @@
+original-source-and-learning-contracts	Reproduce the complete pinned application	﻿2026-11-29T14:17:00.7382453Z ##[group]Run node tools/build-app-bundles.mjs --check
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7382882Z ^[[36;1mnode tools/build-app-bundles.mjs --check^[[0m
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7383197Z ^[[36;1mnode tools/refresh-app-sri.mjs --check^[[0m
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7383599Z ^[[36;1mnode --test tests/library-script-integrity-inputs.mjs tests/library-catalog.mjs^[[0m
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7384243Z ^[[36;1mnode tools/build-offline.mjs^[[0m
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7384515Z ^[[36;1mgit diff --exit-code -- sw.js^[[0m
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7407987Z shell: /usr/bin/bash -e {0}
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7408345Z env:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7408636Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7409039Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7409438Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7409771Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7410092Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7410548Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:00.7410929Z ##[endgroup]
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:01.1459448Z {"status":"PASS","mode":"check","applications":6,"changedFiles":[],"sourceInputs":41}
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:01.9333425Z {"status":"PASS","mode":"check","pages":411,"scriptOccurrences":448,"moduleOccurrences":9,"changedPages":[],"scope":"Subresource protection under trusted HTML; HTML and worker authenticity remain outside this check."}
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:01.9822560Z TAP version 13
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0546990Z # Subtest: the directory names ten distinct existing readers and does not duplicate Japji
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0555547Z ok 1 - the directory names ten distinct existing readers and does not duplicate Japji
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0565205Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0565866Z   duration_ms: 1.585031
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0566276Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0566660Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0567368Z # Subtest: every reader route exists and Saved entry preserves its exact reading route
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0568290Z ok 2 - every reader route exists and Saved entry preserves its exact reading route
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0568857Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0569196Z   duration_ms: 1.771453
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0569662Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0569999Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0570568Z # Subtest: each source binding matches exact file bytes and declared identity
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0571327Z ok 3 - each source binding matches exact file bytes and declared identity
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0571830Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0572265Z   duration_ms: 29.443337
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0572656Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0573060Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0573628Z # Subtest: source package metadata and existing manifests agree with the directory bindings
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0574670Z ok 4 - source package metadata and existing manifests agree with the directory bindings
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0575302Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0575671Z   duration_ms: 0.459246
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0576099Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0576455Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0578913Z # Subtest: Nitnem preserves its mixed source families instead of relabelling everything SGGS
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0580023Z ok 5 - Nitnem preserves its mixed source families instead of relabelling everything SGGS
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0580718Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0581103Z   duration_ms: 0.196249
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0581514Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0581868Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0582663Z # Subtest: directory records contain navigation metadata, not verse copies or authority claims
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0583568Z ok 6 - directory records contain navigation metadata, not verse copies or authority claims
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0584427Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0584774Z   duration_ms: 0.575772
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0585153Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0585586Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0586188Z # Subtest: all catalog arrays, records and nested aliases/bindings are immutable
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0586943Z ok 7 - all catalog arrays, records and nested aliases/bindings are immutable
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0597316Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0597915Z   duration_ms: 0.203837
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0598292Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0598604Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0599172Z # Subtest: whole-token directory search rejects substring traps and unrelated metadata
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0599943Z ok 8 - whole-token directory search rejects substring traps and unrelated metadata
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0600477Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0600804Z   duration_ms: 4.298298
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0601135Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0601453Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0602235Z # Subtest: explicit Punjabi and transliterated title aliases resolve without searching descriptions
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0603090Z ok 9 - explicit Punjabi and transliterated title aliases resolve without searching descriptions
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0603631Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0604211Z   duration_ms: 0.924896
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0604603Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0604977Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0605487Z # Subtest: empty search shows readers, punctuation-only and invalid input do not
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0607044Z ok 10 - empty search shows readers, punctuation-only and invalid input do not
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0607614Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0608078Z   duration_ms: 0.296231
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0608410Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0609061Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0609692Z # Subtest: only one explicit valid view is accepted; ambiguous and malformed view state defaults to Today
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0610584Z ok 11 - only one explicit valid view is accepted; ambiguous and malformed view state defaults to Today
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0611180Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0611445Z   duration_ms: 0.207021
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0611804Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0612083Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0612585Z # Subtest: Explore only links existing destinations and preserves literal-topic status
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0613322Z ok 12 - Explore only links existing destinations and preserves literal-topic status
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0614054Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0614410Z   duration_ms: 0.820119
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0614697Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0614948Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0615406Z # Subtest: Simran and physiology remain distinct navigation categories
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0616045Z ok 13 - Simran and physiology remain distinct navigation categories
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0616518Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0616782Z   duration_ms: 0.261204
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0617081Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0617366Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0617915Z # Subtest: planned modules are unavailable metadata rather than functioning links or substitutes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0618759Z ok 14 - planned modules are unavailable metadata rather than functioning links or substitutes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0619183Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0619374Z   duration_ms: 0.15436
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0619621Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0619825Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0620209Z # Subtest: lookup helpers only return the declared catalogue entry
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0620618Z ok 15 - lookup helpers only return the declared catalogue entry
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0620891Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0621115Z   duration_ms: 0.126082
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0621332Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.0621546Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4146604Z # Subtest: Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4147817Z ok 16 - Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4148672Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4149059Z   duration_ms: 394.045636
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4149459Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4149788Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4242679Z # Subtest: The current public Knowledge amendment has exactly its declared before/after bytes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4243643Z ok 17 - The current public Knowledge amendment has exactly its declared before/after bytes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4244998Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4245367Z   duration_ms: 9.921138
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4245666Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4245987Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4691893Z # Subtest: Continuation navigation has exact before/after bytes independently of loader pins
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4696627Z not ok 18 - Continuation navigation has exact before/after bytes independently of loader pins
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4697340Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4697699Z   duration_ms: 44.117713
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4698037Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4698742Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:131:1'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4699596Z   failureType: 'testCodeFailure'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4699985Z   error: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4700412Z     exact inherited and explicitly added tooling inventory
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4700892Z     + actual - expected
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4701182Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4701476Z       [
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4701953Z     +   'tools/__pycache__/ingest-hukamnama.cpython-312.pyc',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4702473Z         'tools/assemble-salok-farid-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4703302Z         'tools/assemble-salok-kabir-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4703970Z         'tools/assemble-salok-mahalla9-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4704483Z         'tools/build-app-bundles.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4704929Z         'tools/build-breathing-practices.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4705334Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4705623Z   code: 'ERR_ASSERTION'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4705948Z   name: 'AssertionError'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4706293Z   expected:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4706669Z     0: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4707241Z     1: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4707715Z     2: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4708147Z     3: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4708598Z     4: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4709040Z     5: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4709475Z     6: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4709796Z     7: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4710100Z     8: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4710505Z     9: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4710837Z     10: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4711216Z     11: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4711530Z     12: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4711854Z     13: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4712201Z     14: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4712521Z     15: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4712907Z     16: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4713223Z     17: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4713497Z     18: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4714307Z     19: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4714662Z     20: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4715124Z     21: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4715546Z     22: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4715937Z     23: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4716331Z     24: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4716719Z     25: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4717132Z     26: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4717499Z     27: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4717857Z     28: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4718293Z     29: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4718699Z     30: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4719123Z     31: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4719524Z     32: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4719901Z     33: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4720546Z     34: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4720867Z     35: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4721174Z     36: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4721454Z     37: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4722026Z     38: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4722332Z     39: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4722630Z     40: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4722958Z     41: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4723227Z     42: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4723477Z     43: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4724009Z     44: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4724321Z     45: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4724655Z     46: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4724936Z     47: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4725224Z     48: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4725545Z     49: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4725903Z     50: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4726193Z     51: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4726517Z     52: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4726785Z     53: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4727101Z     54: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4727375Z     55: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4727669Z     56: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4728100Z     57: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4728385Z     58: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4728743Z     59: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4729060Z     60: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4729368Z     61: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4729739Z     62: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4730039Z     63: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4730404Z     64: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4730716Z     65: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4731019Z     66: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4731364Z     67: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4731676Z     68: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4731979Z     69: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4732254Z     70: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4732550Z     71: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4732879Z     72: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4733145Z   actual:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4733450Z     0: 'tools/__pycache__/ingest-hukamnama.cpython-312.pyc'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4734104Z     1: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4734443Z     2: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4735412Z     3: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4735735Z     4: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4736047Z     5: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4736350Z     6: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4736637Z     7: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4736949Z     8: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4737236Z     9: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4737551Z     10: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4737850Z     11: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4738152Z     12: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4738496Z     13: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4738836Z     14: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4739188Z     15: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4739513Z     16: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4740116Z     17: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4740509Z     18: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4740790Z     19: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4741115Z     20: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4741432Z     21: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4741750Z     22: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4742128Z     23: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4742413Z     24: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4742714Z     25: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4742989Z     26: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4743262Z     27: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4743606Z     28: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4744027Z     29: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4744355Z     30: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4744654Z     31: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4745024Z     32: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4745348Z     33: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4745648Z     34: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4745967Z     35: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4746256Z     36: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4746543Z     37: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4746836Z     38: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4747145Z     39: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4747454Z     40: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4747736Z     41: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4748043Z     42: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4748328Z     43: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4748608Z     44: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4748903Z     45: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4749209Z     46: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4749521Z     47: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4749816Z     48: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4750145Z     49: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4750450Z     50: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4750793Z     51: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4751103Z     52: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4751395Z     53: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4751689Z     54: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4752018Z     55: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4752303Z     56: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4752621Z     57: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4752934Z     58: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4753223Z     59: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4753566Z     60: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4754058Z     61: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4754378Z     62: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4754678Z     63: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4754985Z     64: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4755336Z     65: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4755671Z     66: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4755966Z     67: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4756279Z     68: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4756582Z     69: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4756906Z     70: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4757212Z     71: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4757509Z     72: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4757813Z     73: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4758186Z   operator: 'deepStrictEqual'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4758469Z   stack: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4759047Z     mindIntegrationScope (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:181:9)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4759941Z     async projectedView (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:254:16)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4760465Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4818705Z # Subtest: Named-edition reader navigation has exact bytes and preserves earlier review scopes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4823975Z not ok 19 - Named-edition reader navigation has exact bytes and preserves earlier review scopes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4824668Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4825117Z   duration_ms: 13.171239
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4825505Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4826181Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:135:1'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4827007Z   failureType: 'testCodeFailure'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4827396Z   error: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4828042Z     exact inherited and explicitly added tooling inventory
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4828485Z     + actual - expected
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4828804Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4829136Z       [
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4829532Z     +   'tools/__pycache__/ingest-hukamnama.cpython-312.pyc',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4830115Z         'tools/assemble-salok-farid-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4830608Z         'tools/assemble-salok-kabir-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4831035Z         'tools/assemble-salok-mahalla9-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4831490Z         'tools/build-app-bundles.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4831942Z         'tools/build-breathing-practices.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4832345Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4832619Z   code: 'ERR_ASSERTION'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4832928Z   name: 'AssertionError'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4833275Z   expected:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4833921Z     0: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4834326Z     1: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4834721Z     2: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4835098Z     3: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4835463Z     4: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4835826Z     5: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4836154Z     6: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4836484Z     7: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4836845Z     8: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4837270Z     9: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4837726Z     10: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4838157Z     11: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4838522Z     12: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4838926Z     13: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4839345Z     14: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4839756Z     15: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4840160Z     16: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4840572Z     17: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4840984Z     18: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4841431Z     19: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4841818Z     20: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4842232Z     21: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4842655Z     22: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4843033Z     23: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4843386Z     24: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4843991Z     25: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4844353Z     26: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4844778Z     27: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4845337Z     28: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4845748Z     29: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4846196Z     30: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4846590Z     31: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4847011Z     32: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4847424Z     33: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4847964Z     34: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4848411Z     35: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4848802Z     36: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4849217Z     37: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4849726Z     38: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4850139Z     39: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4850596Z     40: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4851029Z     41: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4851436Z     42: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4851907Z     43: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4852304Z     44: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4852958Z     45: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4853381Z     46: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4854112Z     47: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4854706Z     48: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4855133Z     49: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4855563Z     50: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4856004Z     51: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4856437Z     52: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4856898Z     53: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4857323Z     54: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4857747Z     55: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4858197Z     56: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4858674Z     57: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4859098Z     58: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4859599Z     59: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4860034Z     60: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4860458Z     61: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4860853Z     62: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4861311Z     63: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4861835Z     64: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4862321Z     65: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4862788Z     66: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4863258Z     67: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4863905Z     68: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4864396Z     69: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4864821Z     70: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4865279Z     71: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4865717Z     72: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4866084Z   actual:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4866664Z     0: 'tools/__pycache__/ingest-hukamnama.cpython-312.pyc'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4867226Z     1: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4867749Z     2: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4868276Z     3: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4868754Z     4: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4869250Z     5: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4869746Z     6: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4870187Z     7: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4870630Z     8: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4871041Z     9: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4871522Z     10: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4872002Z     11: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4872637Z     12: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4873129Z     13: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4873629Z     14: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4874366Z     15: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4874918Z     16: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4875452Z     17: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4875953Z     18: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4876400Z     19: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4876899Z     20: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4877412Z     21: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4877907Z     22: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4878427Z     23: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4878884Z     24: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4879329Z     25: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4879777Z     26: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4880278Z     27: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4880742Z     28: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4881156Z     29: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4881665Z     30: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4882123Z     31: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4882565Z     32: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4883031Z     33: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4883460Z     34: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4884155Z     35: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4884614Z     36: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4885034Z     37: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4885477Z     38: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4885929Z     39: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4886442Z     40: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4886899Z     41: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4887345Z     42: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4887778Z     43: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4888243Z     44: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4888687Z     45: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4889233Z     46: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4889659Z     47: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4890052Z     48: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4890464Z     49: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4890884Z     50: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4891374Z     51: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4891797Z     52: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4892230Z     53: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4892666Z     54: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4893069Z     55: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4893538Z     56: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4894135Z     57: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4894595Z     58: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4895020Z     59: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4895415Z     60: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4895905Z     61: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4896326Z     62: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4896755Z     63: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4897186Z     64: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4897605Z     65: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4898049Z     66: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4898355Z     67: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4898680Z     68: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4899163Z     69: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4899445Z     70: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4899789Z     71: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4900093Z     72: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4900415Z     73: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4900697Z   operator: 'deepStrictEqual'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4900933Z   stack: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4901629Z     mindIntegrationScope (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:181:9)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4902521Z     async projectedView (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:254:16)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4903069Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4962178Z # Subtest: Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4965433Z not ok 20 - Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4966378Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4966722Z   duration_ms: 14.152367
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4967059Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4967781Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:139:1'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4968609Z   failureType: 'testCodeFailure'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4968933Z   error: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4969375Z     exact inherited and explicitly added tooling inventory
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4969762Z     + actual - expected
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4970064Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4970319Z       [
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4970660Z     +   'tools/__pycache__/ingest-hukamnama.cpython-312.pyc',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4971031Z         'tools/assemble-salok-farid-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4971405Z         'tools/assemble-salok-kabir-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4971760Z         'tools/assemble-salok-mahalla9-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4972089Z         'tools/build-app-bundles.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4972398Z         'tools/build-breathing-practices.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4972685Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4972890Z   code: 'ERR_ASSERTION'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4973157Z   name: 'AssertionError'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4973381Z   expected:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4973630Z     0: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4974241Z     1: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4974631Z     2: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4974992Z     3: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4975285Z     4: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4975585Z     5: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4975900Z     6: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4976174Z     7: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4976478Z     8: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4976769Z     9: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4977069Z     10: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4977408Z     11: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4977713Z     12: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4978074Z     13: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4978401Z     14: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4978718Z     15: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4979084Z     16: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4979402Z     17: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4979729Z     18: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4980025Z     19: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4980332Z     20: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4980679Z     21: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4981046Z     22: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4981500Z     23: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4981777Z     24: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4982108Z     25: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4982440Z     26: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4982727Z     27: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4983085Z     28: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4983459Z     29: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4984042Z     30: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4984446Z     31: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4984827Z     32: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4985216Z     33: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4985653Z     34: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4986047Z     35: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4986418Z     36: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4986808Z     37: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4987259Z     38: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4987889Z     39: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4988294Z     40: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4988721Z     41: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4989111Z     42: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4989483Z     43: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4989918Z     44: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4990332Z     45: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4990713Z     46: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4991130Z     47: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4991551Z     48: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4992013Z     49: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4992387Z     50: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4992800Z     51: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4993129Z     52: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4993428Z     53: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4993962Z     54: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4994266Z     55: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4994579Z     56: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.4994886Z     57: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5105770Z     58: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5106148Z     59: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5106438Z     60: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5106690Z     61: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5106922Z     62: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5107167Z     63: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5107425Z     64: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5107704Z     65: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5107965Z     66: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5108210Z     67: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5108461Z     68: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5108680Z     69: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5108903Z     70: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5109144Z     71: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5109369Z     72: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5109561Z   actual:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5109783Z     0: 'tools/__pycache__/ingest-hukamnama.cpython-312.pyc'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5110077Z     1: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5110334Z     2: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5110612Z     3: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5110855Z     4: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5111081Z     5: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5111309Z     6: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5111698Z     7: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5111923Z     8: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5112132Z     9: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5112363Z     10: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5112596Z     11: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5112832Z     12: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5113077Z     13: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5113350Z     14: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5113614Z     15: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5114084Z     16: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5114453Z     17: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5114787Z     18: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5115098Z     19: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5115429Z     20: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5115781Z     21: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5116239Z     22: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5116585Z     23: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5116885Z     24: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5117233Z     25: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5117514Z     26: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5117791Z     27: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5118094Z     28: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5118402Z     29: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5118727Z     30: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5119039Z     31: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5119334Z     32: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5119630Z     33: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5119931Z     34: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5120290Z     35: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5120656Z     36: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5120967Z     37: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5121292Z     38: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5121618Z     39: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5121948Z     40: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5122285Z     41: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5122611Z     42: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5122889Z     43: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5123147Z     44: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5123447Z     45: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5123964Z     46: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5124312Z     47: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5124632Z     48: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5124966Z     49: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5125296Z     50: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5125626Z     51: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5125965Z     52: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5126277Z     53: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5126582Z     54: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5126875Z     55: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5127180Z     56: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5127502Z     57: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5127835Z     58: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5128231Z     59: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5128565Z     60: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5128934Z     61: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5129277Z     62: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5129604Z     63: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5130096Z     64: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5130482Z     65: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5130879Z     66: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5131244Z     67: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5131613Z     68: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5131974Z     69: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5132347Z     70: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5132658Z     71: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5133004Z     72: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5133340Z     73: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5133638Z   operator: 'deepStrictEqual'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5134131Z   stack: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5134824Z     mindIntegrationScope (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:181:9)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5135985Z     async projectedView (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:254:16)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5136742Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5185031Z # Subtest: Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5187896Z not ok 21 - Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5188551Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5188759Z   duration_ms: 22.186602
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5188947Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5189377Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:143:1'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5189823Z   failureType: 'testCodeFailure'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5190013Z   error: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5190228Z     exact inherited and explicitly added tooling inventory
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5190479Z     + actual - expected
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5190638Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5190784Z       [
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5191000Z     +   'tools/__pycache__/ingest-hukamnama.cpython-312.pyc',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5191285Z         'tools/assemble-salok-farid-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5191544Z         'tools/assemble-salok-kabir-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5191802Z         'tools/assemble-salok-mahalla9-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192041Z         'tools/build-app-bundles.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192277Z         'tools/build-breathing-practices.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192472Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192612Z   code: 'ERR_ASSERTION'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192780Z   name: 'AssertionError'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5192941Z   expected:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5193132Z     0: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5193380Z     1: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5193634Z     2: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5194072Z     3: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5194304Z     4: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5194545Z     5: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5194771Z     6: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5194974Z     7: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5195176Z     8: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5195399Z     9: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5195627Z     10: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5195861Z     11: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5196114Z     12: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5196373Z     13: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5196630Z     14: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5196882Z     15: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5197148Z     16: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5197601Z     17: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5197821Z     18: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5198051Z     19: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5198291Z     20: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5198538Z     21: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5198784Z     22: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5199010Z     23: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5199209Z     24: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5199408Z     25: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5199603Z     26: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5199813Z     27: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5200025Z     28: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5200235Z     29: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5200498Z     30: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5200725Z     31: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5200934Z     32: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5201200Z     33: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5201430Z     34: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5201641Z     35: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5201835Z     36: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5202036Z     37: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5202251Z     38: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5202472Z     39: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5202680Z     40: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5202894Z     41: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5203094Z     42: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5203280Z     43: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5203482Z     44: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5204014Z     45: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5204256Z     46: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5204473Z     47: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5204707Z     48: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5204924Z     49: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5205143Z     50: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5205360Z     51: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5205634Z     52: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5205858Z     53: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5206067Z     54: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5206278Z     55: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5206508Z     56: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5206732Z     57: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5206944Z     58: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5207172Z     59: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5207404Z     60: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5207638Z     61: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5207849Z     62: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5208160Z     63: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5208416Z     64: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5208655Z     65: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5208878Z     66: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5209111Z     67: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5209346Z     68: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5209563Z     69: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5209781Z     70: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5210010Z     71: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5210238Z     72: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5210416Z   actual:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5210626Z     0: 'tools/__pycache__/ingest-hukamnama.cpython-312.pyc'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5211031Z     1: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5211293Z     2: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5211547Z     3: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5211790Z     4: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5212004Z     5: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5212228Z     6: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5212441Z     7: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5212641Z     8: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5212852Z     9: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5213076Z     10: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5213300Z     11: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5213528Z     12: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5213916Z     13: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5214209Z     14: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5214469Z     15: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5214775Z     16: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5215039Z     17: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5215278Z     18: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5215493Z     19: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5215726Z     20: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5215971Z     21: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5216221Z     22: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5216481Z     23: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5216707Z     24: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5216911Z     25: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5217112Z     26: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5217315Z     27: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5217524Z     28: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5217729Z     29: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5217940Z     30: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5218161Z     31: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5218378Z     32: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5218597Z     33: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5218803Z     34: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5219024Z     35: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5219250Z     36: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5219447Z     37: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5219651Z     38: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5219866Z     39: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5220080Z     40: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5220295Z     41: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5220510Z     42: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5220715Z     43: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5220903Z     44: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5221109Z     45: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5221338Z     46: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5221561Z     47: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5221780Z     48: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5222013Z     49: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5222232Z     50: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5222444Z     51: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5222671Z     52: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5222894Z     53: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5223107Z     54: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5223318Z     55: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5223528Z     56: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5223918Z     57: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5224325Z     58: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5224598Z     59: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5224910Z     60: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5225164Z     61: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5225409Z     62: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5225643Z     63: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5225883Z     64: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5226142Z     65: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5226396Z     66: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5226630Z     67: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5226875Z     68: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5227121Z     69: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5227343Z     70: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5227560Z     71: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5227793Z     72: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5228113Z     73: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5228326Z   operator: 'deepStrictEqual'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5228502Z   stack: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5228968Z     mindIntegrationScope (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:181:9)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5229725Z     async projectedView (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:254:16)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5230160Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5305861Z # Subtest: Reader loader contract and reviewed original module closures remain exact
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5308642Z not ok 22 - Reader loader contract and reviewed original module closures remain exact
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5309070Z   ---
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5309279Z   duration_ms: 12.396555
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5309502Z   type: 'test'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5310135Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/library-script-integrity-inputs.mjs:156:1'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5310697Z   failureType: 'testCodeFailure'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5310892Z   error: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5311110Z     exact inherited and explicitly added tooling inventory
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5311350Z     + actual - expected
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5311510Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5311641Z       [
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5311859Z     +   'tools/__pycache__/ingest-hukamnama.cpython-312.pyc',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5312161Z         'tools/assemble-salok-farid-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5312423Z         'tools/assemble-salok-kabir-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5312690Z         'tools/assemble-salok-mahalla9-teaching.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5312937Z         'tools/build-app-bundles.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5313170Z         'tools/build-breathing-practices.mjs',
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5313367Z     
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5313509Z   code: 'ERR_ASSERTION'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5313682Z   name: 'AssertionError'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5314077Z   expected:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5314285Z     0: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5314540Z     1: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5314798Z     2: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5315046Z     3: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5315312Z     4: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5315666Z     5: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5315982Z     6: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5316274Z     7: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5316502Z     8: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5316727Z     9: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5316961Z     10: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5317203Z     11: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5317531Z     12: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5317986Z     13: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5318267Z     14: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5318524Z     15: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5318797Z     16: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5319044Z     17: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5319269Z     18: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5319508Z     19: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5319751Z     20: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5320000Z     21: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5320257Z     22: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5320487Z     23: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5320697Z     24: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5320919Z     25: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5321126Z     26: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5321351Z     27: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5321623Z     28: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5321844Z     29: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5322072Z     30: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5322320Z     31: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5322562Z     32: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5322776Z     33: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5323002Z     34: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5323354Z     35: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5323567Z     36: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5324003Z     37: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5324240Z     38: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5324462Z     39: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5324680Z     40: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5324914Z     41: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5325130Z     42: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5325329Z     43: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5325534Z     44: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5325768Z     45: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5325988Z     46: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5326218Z     47: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5326453Z     48: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5326677Z     49: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5326899Z     50: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5327121Z     51: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5327344Z     52: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5327570Z     53: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5327787Z     54: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5328067Z     55: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5328317Z     56: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5328589Z     57: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5328875Z     58: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5329125Z     59: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5329382Z     60: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5329625Z     61: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5329849Z     62: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5330091Z     63: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5330349Z     64: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5330601Z     65: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5330837Z     66: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5331084Z     67: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5331338Z     68: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5331562Z     69: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5331859Z     70: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5332090Z     71: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5332316Z     72: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5332506Z   actual:
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5332718Z     0: 'tools/__pycache__/ingest-hukamnama.cpython-312.pyc'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5333003Z     1: 'tools/assemble-salok-farid-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5333252Z     2: 'tools/assemble-salok-kabir-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5333510Z     3: 'tools/assemble-salok-mahalla9-teaching.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5333897Z     4: 'tools/build-app-bundles.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5334153Z     5: 'tools/build-breathing-practices.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5334397Z     6: 'tools/build-explore-crosswalk.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5334624Z     7: 'tools/build-gurmat-breath.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5334837Z     8: 'tools/build-offline.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5335049Z     9: 'tools/build-psychology-room.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5335276Z     10: 'tools/build-salok-farid-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5335514Z     11: 'tools/build-salok-kabir-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5335820Z     12: 'tools/build-salok-mahalla9-source.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5336063Z     13: 'tools/build-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5336323Z     14: 'tools/build-shabados-original-collections.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5336581Z     15: 'tools/check-farid-review-inputs.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5336834Z     16: 'tools/check-salok-farid-teaching-drafts.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5337110Z     17: 'tools/check-salok-farid-teaching-overlap.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5337356Z     18: 'tools/fetch-farid-commentary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5337576Z     19: 'tools/fetch-farid-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5337806Z     20: 'tools/fetch-salok-farid-secondary.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5338046Z     21: 'tools/fetch-salok-kabir-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5338305Z     22: 'tools/fetch-salok-mahalla9-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5338604Z     23: 'tools/fetch-sggs-research-witnesses.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5338905Z     24: 'tools/history/check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5339210Z     25: 'tools/history/draft-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5339499Z     26: 'tools/history/draft.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5339740Z     27: 'tools/history/editorial-check.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5339990Z     28: 'tools/history/editorial.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5340200Z     29: 'tools/history/registry.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5340423Z     30: 'tools/hukamnama-stage-contract.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5340636Z     31: 'tools/ingest-hukamnama.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5340859Z     32: 'tools/mind-integration-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5341092Z     33: 'tools/mind_room_pages.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5341303Z     34: 'tools/package-device-preview.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5341535Z     35: 'tools/prepare-daily-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5341752Z     36: 'tools/preview/README.md'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5341956Z     37: 'tools/preview/appearance.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5342166Z     38: 'tools/preview/appearance.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5342394Z     39: 'tools/preview/appearance_overlay.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5342613Z     40: 'tools/preview/banner.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5342826Z     41: 'tools/preview/configure-youtube.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5343051Z     42: 'tools/preview/guide.template'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5343255Z     43: 'tools/preview/home.css'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5343456Z     44: 'tools/preview/home.js'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5343659Z     45: 'tools/preview/latest-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5344068Z     46: 'tools/preview/psychology-pages.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5344300Z     47: 'tools/preview/routes.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5344520Z     48: 'tools/preview/youtube-pages.workflow'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5344755Z     49: 'tools/private-library/pin-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5345008Z     50: 'tools/private-library/seal.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5345227Z     51: 'tools/private-source-import.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5345447Z     52: 'tools/propose-daily-install.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5345796Z     53: 'tools/psychology-inventory.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5346060Z     54: 'tools/publish-daily-test.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5346332Z     55: 'tools/qa-workflow-coverage.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5346548Z     56: 'tools/refresh-app-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5346799Z     57: 'tools/refresh-farid-teaching-scope.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5347054Z     58: 'tools/refresh-reader-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5347272Z     59: 'tools/refresh-salok-kabir-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5347519Z     60: 'tools/refresh-salok-mahalla9-sri.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5347762Z     61: 'tools/script-integrity/app-graphs.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5347999Z     62: 'tools/script-integrity/build.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5348219Z     63: 'tools/script-integrity/html.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5348447Z     64: 'tools/script-integrity/javascript.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5348694Z     65: 'tools/script-integrity/package-lock.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5348948Z     66: 'tools/script-integrity/package.json'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5349184Z     67: 'tools/script-integrity/policy.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5349419Z     68: 'tools/search-sggs-research-index.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5349691Z     69: 'tools/sggs-original-research.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5349910Z     70: 'tools/sign-hukamnama.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5350135Z     71: 'tools/sukhmani/transliteration.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5350364Z     72: 'tools/sukhmani/verify-upstream.py'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5350593Z     73: 'tools/validate-farid-intake.mjs'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5350803Z   operator: 'deepStrictEqual'
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5350983Z   stack: |-
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5351445Z     mindIntegrationScope (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:181:9)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5352221Z     async projectedView (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/helpers/mind-integration-scope.mjs:254:16)
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5352662Z   ...
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5369992Z 1..22
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5370265Z # tests 22
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5370479Z # suites 0
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5370682Z # pass 17
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5370889Z # fail 5
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5371099Z # cancelled 0
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5371314Z # skipped 0
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5371494Z # todo 0
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5371704Z # duration_ms 566.238202
+original-source-and-learning-contracts	Reproduce the complete pinned application	2026-11-29T14:17:02.5418661Z ##[error]Process completed with exit code 1.

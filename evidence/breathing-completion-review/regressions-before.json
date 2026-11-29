@@ -1,0 +1,1419 @@
+{
+  "startedAt": "2026-11-29T13:02:46.399Z",
+  "browser": "151.0.7922.34",
+  "checks": [
+    {
+      "name": "The frozen default remains a two-phase 5:5 physiological guide without holds",
+      "status": "passed"
+    },
+    {
+      "name": "The guide loads idle, defaults to no holds, and states its comfort and medical limits",
+      "status": "passed"
+    },
+    {
+      "name": "The validated catalogue builds all choices even when HTML fallback choices are absent",
+      "status": "passed"
+    },
+    {
+      "name": "Chromium exposes the box hold warning to assistive technology only when box breathing is selected",
+      "status": "passed"
+    },
+    {
+      "name": "The manual sigh uses the whole source-backed sequence without a prescribed clock or holds",
+      "status": "passed"
+    },
+    {
+      "name": "Manual pause, restart and delayed-frame recovery do not advance instructions or create a hold",
+      "status": "passed"
+    },
+    {
+      "name": "Optional sigh pacing requires an explicit choice and a separate Start, with the correct accessible context",
+      "status": "passed"
+    },
+    {
+      "name": "Paced sigh announces the optional second sip with inhalation rather than queuing a one-second spoken instruction",
+      "status": "passed"
+    },
+    {
+      "name": "Shorter sigh timing uses 3–1–6 throughout a full cycle and is explicitly an untested app adaptation",
+      "status": "passed"
+    },
+    {
+      "name": "Returning to self-paced instructions stops the timer, and reselecting cyclic sigh restores its untimed default",
+      "status": "passed"
+    },
+    {
+      "name": "Changing sigh pace or language stops its timer and requires a fresh inhale with localized counts",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi paced-sigh phase labels, counts, timing explanation and accessible context agree",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi changes visible instructions and controls, stops a hold, and never persists the choice",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi manual instructions all remain visible and language changes reset their emphasis",
+      "status": "passed"
+    },
+    {
+      "name": "Actual Punjabi accessible descriptions contain the chosen-language warning only for the relevant practice",
+      "status": "passed"
+    },
+    {
+      "name": "An invalid language cannot start a session and a supported language restores the guide",
+      "status": "passed"
+    },
+    {
+      "name": "Allowlisted language links open Punjabi without storage and preserve the return-language choice",
+      "status": "passed"
+    },
+    {
+      "name": "Standard even: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard longer-exhale: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard humming: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard find-your-pace: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard cyclic-sigh: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard box: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Standard alternate-nostril: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "status": "passed"
+    },
+    {
+      "name": "Shorter even: adapted timings are labelled and used in the pacer",
+      "status": "passed"
+    },
+    {
+      "name": "Shorter box: adapted timings are labelled and used in the pacer",
+      "status": "passed"
+    },
+    {
+      "name": "The box marker follows its sides while the circle stays fixed during a hold",
+      "status": "passed"
+    },
+    {
+      "name": "Pausing during a hold gives a neutral cue; restart begins a fresh inhale",
+      "status": "passed"
+    },
+    {
+      "name": "Switching away from holds selects 4:4, stops, and requires a fresh Start",
+      "status": "passed"
+    },
+    {
+      "name": "Changing a pattern or pace stops a running guide instead of inheriting its clock",
+      "status": "passed"
+    },
+    {
+      "name": "Invalid pattern and pace selections fail closed and can recover through a valid choice",
+      "status": "passed"
+    },
+    {
+      "name": "Escape stops a hold, exits focus view, and restores Start focus",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a running guide stops it; becoming visible does not resume it",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a paused guide stops it; becoming visible does not resume it",
+      "status": "passed"
+    },
+    {
+      "name": "Page exit and a persisted page return leave an active guide stopped",
+      "status": "passed"
+    },
+    {
+      "name": "A delayed animation frame stops instead of jumping into a missed hold",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a running paced sigh cancels its clock and spoken cue without resuming",
+      "status": "passed"
+    },
+    {
+      "name": "Hiding a paused paced sigh cancels its clock and spoken cue without resuming",
+      "status": "passed"
+    },
+    {
+      "name": "Escape and page transitions cancel paced-sigh cues and do not resume a partial breath",
+      "status": "passed"
+    },
+    {
+      "name": "A frame delayed longer than the one-second sigh cue stops instead of skipping into the next phase",
+      "status": "passed"
+    },
+    {
+      "name": "Actual scrolling away from the visual guide stops it and returning does not restart it",
+      "status": "passed"
+    },
+    {
+      "name": "A manual still guide keeps text cues moving without moving the orb or box marker",
+      "status": "passed"
+    },
+    {
+      "name": "Reduced motion starts still, cannot accidentally be overridden, and retains phase guidance",
+      "status": "passed"
+    },
+    {
+      "name": "Reduced-motion paced sigh keeps its three visual cues and exit controls without moving the orb",
+      "status": "passed"
+    },
+    {
+      "name": "A live reduced-motion preference change stops visual motion without stopping text guidance",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 320×568, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 320×568, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 320×568, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 320×568, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 390×844, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "normal view at 390×844, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 390×844, even: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "focus view at 390×844, box: keyboard access and reachable exit controls",
+      "status": "passed"
+    },
+    {
+      "name": "en manual normal view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "en manual focus view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "pa manual normal view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "pa manual focus view at 320×568: Stop and Next remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh normal at 320×568: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh focus at 320×568: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh normal at 320×568: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh focus at 320×568: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh normal at 390×844: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh focus at 390×844: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh normal at 390×844: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh focus at 390×844: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh normal at 667×375: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh focus at 667×375: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh normal at 667×375: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh focus at 667×375: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh normal at 844×390: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "en paced sigh focus at 844×390: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh normal at 844×390: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "pa paced sigh focus at 844×390: complete cues, Stop and self-paced exit fit",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi box normal view at 320×568: Stop and switching away from holds remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "Punjabi box focus view at 320×568: Stop and switching away from holds remain reachable",
+      "status": "passed"
+    },
+    {
+      "name": "Each new practice names its origin, a specific caution and a real evidence section in both languages",
+      "status": "passed"
+    },
+    {
+      "name": "Find your pace lists six named slow rates, starts at six a minute and paces the chosen rate",
+      "status": "passed"
+    },
+    {
+      "name": "Alternate-nostril cues name the side at each change and keep Stop reachable at 320×568 (en)",
+      "status": "passed"
+    },
+    {
+      "name": "Alternate-nostril cues name the side at each change and keep Stop reachable at 320×568 (pa)",
+      "status": "passed"
+    },
+    {
+      "name": "The belly-breathing lesson is read at its own pace, with no timer, tones or session length",
+      "status": "passed"
+    },
+    {
+      "name": "A one-minute humming session ends on a whole round, breathes normally, then completes quietly",
+      "status": "passed"
+    },
+    {
+      "name": "A one-minute alternate-nostril session ends on a whole round, breathes normally, then completes quietly",
+      "status": "passed"
+    },
+    {
+      "name": "Until I stop keeps a guide running past the three-minute default, and paced sighs suggest five minutes",
+      "status": "passed"
+    },
+    {
+      "name": "Screen wake is requested on Begin and released on every exit; an unsupported browser is told plainly",
+      "status": "passed"
+    },
+    {
+      "name": "Tones and vibration stay off until chosen, then mark each change and close with the guide",
+      "status": "passed"
+    },
+    {
+      "name": "The optional check-in is off by default, shown before and after, then forgotten",
+      "status": "passed"
+    },
+    {
+      "name": "Cancelling a pending before check restores Begin without starting a session (en)",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at stopped (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:106:9)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:973:4\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:963:3"
+    },
+    {
+      "name": "Cancelling a pending before check restores Begin without starting a session (pa)",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at stopped (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:106:9)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:973:4\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:963:3"
+    },
+    {
+      "name": "Turning off tones and screen wake during a session takes effect immediately",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Opting out closes the existing tone context immediately.\n\n0 !== 1\n\n    at scenario.viewport.width (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:988:10)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:979:2"
+    },
+    {
+      "name": "Opting out cancels a pending vibration pulse",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ [\n+   30,\n+   60,\n+   30\n+ ]\n- 0\n\n    at scenario.viewport.width (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1008:10)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1002:2"
+    },
+    {
+      "name": "A screen-lock request resolved after opt-out is released without becoming active",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    1,\n+   0\n-   1\n  ]\n\n    at scenario.viewport.width (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1025:10)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1014:2"
+    },
+    {
+      "name": "A short delayed frame during normal breathing does not shorten the twenty-second ending",
+      "status": "failed",
+      "error": "AssertionError [ERR_ASSERTION]: A missed paced cue cannot prematurely complete an untimed closing period.\n\n'ready' !== 'closing'\n\n    at file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1036:10\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:75:7\n    at async check (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:31:6)\n    at async scenario (file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:73:2)\n    at async file:///Users/stevekhangura/Projects/glp001-breathing-handoff-20261129/source/tests/breathing-browser.mjs:1030:2"
+    },
+    {
+      "name": "Phone capture: humming (en) at 390×844 is readable and fits",
+      "status": "passed"
+    },
+    {
+      "name": "Phone capture: find-your-pace (en) at 390×844 is readable and fits",
+      "status": "passed"
+    },
+    {
+      "name": "Phone capture: humming (pa) at 390×844 is readable and fits",
+      "status": "passed"
+    },
+    {
+      "name": "Phone capture: belly-breathing (pa) at 390×844 is readable and fits",
+      "status": "passed"
+    },
+    {
+      "name": "The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts",
+      "status": "passed"
+    },
+    {
+      "name": "The narrow active guide is captured with readable cues and an enabled Stop",
+      "status": "passed"
+    },
+    {
+      "name": "Research copy names its limits and local source links resolve to actual sections",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (wrong-layer) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (wrong-practice) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "An incorrect document boundary (missing-catalogue) cannot activate the controller",
+      "status": "passed"
+    },
+    {
+      "name": "No runtime errors, failed requests, external requests, storage access or cookies occurred",
+      "status": "passed"
+    }
+  ],
+  "runtimeErrors": [],
+  "requestFailures": [],
+  "externalRequests": [],
+  "privacyChecks": [
+    {
+      "name": "The guide loads idle, defaults to no holds, and states its comfort and medical limits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The validated catalogue builds all choices even when HTML fallback choices are absent",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Chromium exposes the box hold warning to assistive technology only when box breathing is selected",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The manual sigh uses the whole source-backed sequence without a prescribed clock or holds",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Manual pause, restart and delayed-frame recovery do not advance instructions or create a hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Optional sigh pacing requires an explicit choice and a separate Start, with the correct accessible context",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Paced sigh announces the optional second sip with inhalation rather than queuing a one-second spoken instruction",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Shorter sigh timing uses 3–1–6 throughout a full cycle and is explicitly an untested app adaptation",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Returning to self-paced instructions stops the timer, and reselecting cyclic sigh restores its untimed default",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Changing sigh pace or language stops its timer and requires a fresh inhale with localized counts",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi paced-sigh phase labels, counts, timing explanation and accessible context agree",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi changes visible instructions and controls, stops a hold, and never persists the choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi manual instructions all remain visible and language changes reset their emphasis",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Actual Punjabi accessible descriptions contain the chosen-language warning only for the relevant practice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An invalid language cannot start a session and a supported language restores the guide",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Allowlisted language links open Punjabi without storage and preserve the return-language choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard even: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard longer-exhale: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard humming: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard find-your-pace: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard cyclic-sigh: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard box: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Standard alternate-nostril: all phase boundaries, labels and current-step indicators follow the actual browser clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Shorter even: adapted timings are labelled and used in the pacer",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Shorter box: adapted timings are labelled and used in the pacer",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The box marker follows its sides while the circle stays fixed during a hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Pausing during a hold gives a neutral cue; restart begins a fresh inhale",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Switching away from holds selects 4:4, stops, and requires a fresh Start",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Changing a pattern or pace stops a running guide instead of inheriting its clock",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Invalid pattern and pace selections fail closed and can recover through a valid choice",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Escape stops a hold, exits focus view, and restores Start focus",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a running guide stops it; becoming visible does not resume it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a paused guide stops it; becoming visible does not resume it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Page exit and a persisted page return leave an active guide stopped",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A delayed animation frame stops instead of jumping into a missed hold",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a running paced sigh cancels its clock and spoken cue without resuming",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Hiding a paused paced sigh cancels its clock and spoken cue without resuming",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Escape and page transitions cancel paced-sigh cues and do not resume a partial breath",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A frame delayed longer than the one-second sigh cue stops instead of skipping into the next phase",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Actual scrolling away from the visual guide stops it and returning does not restart it",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A manual still guide keeps text cues moving without moving the orb or box marker",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Reduced motion starts still, cannot accidentally be overridden, and retains phase guidance",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Reduced-motion paced sigh keeps its three visual cues and exit controls without moving the orb",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A live reduced-motion preference change stops visual motion without stopping text guidance",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 320×568, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 320×568, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 320×568, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 320×568, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 390×844, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "normal view at 390×844, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 390×844, even: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "focus view at 390×844, box: keyboard access and reachable exit controls",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en manual normal view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en manual focus view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa manual normal view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa manual focus view at 320×568: Stop and Next remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh normal at 320×568: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh focus at 320×568: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh normal at 320×568: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh focus at 320×568: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh normal at 390×844: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh focus at 390×844: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh normal at 390×844: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh focus at 390×844: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh normal at 667×375: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh focus at 667×375: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh normal at 667×375: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh focus at 667×375: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh normal at 844×390: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "en paced sigh focus at 844×390: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh normal at 844×390: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "pa paced sigh focus at 844×390: complete cues, Stop and self-paced exit fit",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi box normal view at 320×568: Stop and switching away from holds remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Punjabi box focus view at 320×568: Stop and switching away from holds remain reachable",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Each new practice names its origin, a specific caution and a real evidence section in both languages",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Find your pace lists six named slow rates, starts at six a minute and paces the chosen rate",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Alternate-nostril cues name the side at each change and keep Stop reachable at 320×568 (en)",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Alternate-nostril cues name the side at each change and keep Stop reachable at 320×568 (pa)",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The belly-breathing lesson is read at its own pace, with no timer, tones or session length",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A one-minute humming session ends on a whole round, breathes normally, then completes quietly",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "A one-minute alternate-nostril session ends on a whole round, breathes normally, then completes quietly",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "session length defaults",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Until I stop keeps a guide running past the three-minute default, and paced sighs suggest five minutes",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "wake unsupported",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Screen wake is requested on Begin and released on every exit; an unsupported browser is told plainly",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "vibration unsupported",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Tones and vibration stay off until chosen, then mark each change and close with the guide",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The optional check-in is off by default, shown before and after, then forgotten",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Phone capture: humming (en) at 390×844 is readable and fits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Phone capture: find-your-pace (en) at 390×844 is readable and fits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Phone capture: humming (pa) at 390×844 is readable and fits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Phone capture: belly-breathing (pa) at 390×844 is readable and fits",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The desktop catalogue selects a pattern, mirrors the mobile selector, and fits wide layouts",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "The narrow active guide is captured with readable cues and an enabled Stop",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "Research copy names its limits and local source links resolve to actual sections",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (wrong-layer) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (wrong-practice) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    },
+    {
+      "name": "An incorrect document boundary (missing-catalogue) cannot activate the controller",
+      "storageReads": 0,
+      "storageWrites": 0,
+      "fetches": 0,
+      "indexedDBOpens": 0,
+      "beacons": 0,
+      "cookies": 0
+    }
+  ],
+  "accessibleDescriptions": [
+    {
+      "selection": "default even",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. If the count feels effortful, choose shorter phases or simply breathe naturally."
+    },
+    {
+      "selection": "longer exhale",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. Let the out-breath be easy, never pushed. If six seconds feels long, choose shorter phases."
+    },
+    {
+      "selection": "box",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. Never strain during a hold. Breathe whenever you need to; the screen can wait. Box breathing includes two holds. Do not strain or wait for the cue if you need to breathe. You can switch to no holds below. Skip the holds if pregnant, with a heart or lung condition, or prone to panic or fainting."
+    },
+    {
+      "selection": "even after switching away from holds",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. If the count feels effortful, choose shorter phases or simply breathe naturally."
+    },
+    {
+      "selection": "English optional paced sigh",
+      "description": "Keep the breath gentle, without taking bigger breaths to keep up. You do not need to fill or empty your lungs completely. Stop if you feel dizzy, short of breath or more distressed. Return to your normal breathing. This is not treatment and does not replace medical care. Keep both in-breaths gentle; this is not a maximal breath. Stop if you feel light-headed. The second sip is optional. Breathe out whenever you need to; never hold or force a breath to match the screen. The approximate 4–1–8 timing comes from a 2026 study of university language learners. That study used training and an audio guide. Our gentle visual guide is an adaptation, not a clinically tested programme. Pattern in seconds"
+    },
+    {
+      "selection": "Punjabi optional paced sigh",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਦੋਵੇਂ ਵਾਰ ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ; ਪੂਰਾ ਜ਼ੋਰ ਲਾ ਕੇ ਸਾਹ ਨਹੀਂ ਭਰਨਾ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ। ਦੂਜੀ ਵਾਰ ਥੋੜ੍ਹਾ ਹੋਰ ਸਾਹ ਲੈਣਾ ਆਪਣੀ ਮਰਜ਼ੀ ਹੈ। ਲੋੜ ਪਵੇ ਤਾਂ ਸਾਹ ਬਾਹਰ ਛੱਡ ਦਿਓ; ਸਕਰੀਨ ਨਾਲ ਚੱਲਣ ਲਈ ਸਾਹ ਨਾ ਰੋਕੋ ਅਤੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਲਗਭਗ ੪–੧–੮ ਦਾ ਸਮਾਂ ਭਾਸ਼ਾ ਸਿੱਖਦੇ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ੨੦੨੬ ਦੇ ਅਧਿਐਨ ਤੋਂ ਲਿਆ ਹੈ। ਉੱਥੇ ਸਿਖਲਾਈ ਅਤੇ ਆਵਾਜ਼ ਵਾਲੀ ਸੇਧ ਵਰਤੀ ਗਈ ਸੀ। ਇੱਥੇ ਸਹਿਜ ਦ੍ਰਿਸ਼ ਸੇਧ ਢਾਲਿਆ ਹੋਇਆ ਰੂਪ ਹੈ; ਇਸ ਦੀ ਕਲੀਨਿਕਲ ਜਾਂਚ ਨਹੀਂ ਹੋਈ। ਸਕਿੰਟਾਂ ਵਿੱਚ ਤਰੀਕਾ"
+    },
+    {
+      "selection": "Punjabi even",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਜੇ ਗਿਣਤੀ ਨਾਲ ਚੱਲਣਾ ਔਖਾ ਲੱਗੇ ਤਾਂ ਛੋਟੇ ਪੜਾਅ ਚੁਣੋ ਜਾਂ ਸੁਭਾਵਿਕ ਸਾਹ ਲਓ।"
+    },
+    {
+      "selection": "Punjabi box",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਸਾਹ ਰੋਕਣ ਵੇਲੇ ਕਦੇ ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਜਦੋਂ ਲੋੜ ਹੋਵੇ ਸਾਹ ਲਓ; ਸਕਰੀਨ ਉਡੀਕ ਕਰ ਸਕਦੀ ਹੈ। ਇਸ ਅਭਿਆਸ ਵਿੱਚ ਸਾਹ ਰੋਕਣ ਦੇ ਦੋ ਪੜਾਅ ਹਨ। ਜ਼ੋਰ ਨਾ ਲਗਾਓ। ਜੇ ਸਾਹ ਦੀ ਲੋੜ ਮਹਿਸੂਸ ਹੋਵੇ ਤਾਂ ਸੇਧ ਦੀ ਉਡੀਕ ਨਾ ਕਰੋ। ਹੇਠਾਂ ਬਿਨਾਂ ਰੋਕੇ ਵਾਲਾ ਅਭਿਆਸ ਚੁਣ ਸਕਦੇ ਹੋ। ਜੇ ਤੁਸੀਂ ਗਰਭਵਤੀ ਹੋ, ਤੁਹਾਨੂੰ ਦਿਲ ਜਾਂ ਫੇਫੜਿਆਂ ਦੀ ਬਿਮਾਰੀ ਹੈ, ਜਾਂ ਘਬਰਾਹਟ ਦੇ ਦੌਰੇ ਪੈਂਦੇ ਹਨ ਜਾਂ ਬੇਹੋਸ਼ੀ ਆਉਂਦੀ ਹੈ, ਤਾਂ ਸਾਹ ਰੋਕਣ ਵਾਲੇ ਪੜਾਅ ਛੱਡ ਦਿਓ।"
+    },
+    {
+      "selection": "Punjabi cyclic-sigh",
+      "description": "ਸਾਹ ਸਹਿਜ ਰੱਖੋ। ਸੇਧ ਨਾਲ ਚੱਲਣ ਲਈ ਵੱਡੇ ਸਾਹ ਨਾ ਲਓ। ਫੇਫੜਿਆਂ ਨੂੰ ਪੂਰਾ ਭਰਨ ਜਾਂ ਖਾਲੀ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ। ਚੱਕਰ ਆਉਣ, ਸਾਹ ਚੜ੍ਹਨ ਜਾਂ ਘਬਰਾਹਟ ਵਧਣ ਉੱਤੇ ਰੁਕ ਜਾਓ ਅਤੇ ਆਮ ਸਾਹ ਲਓ। ਇਹ ਇਲਾਜ ਜਾਂ ਡਾਕਟਰੀ ਦੇਖਭਾਲ ਦਾ ਬਦਲ ਨਹੀਂ। ਦੋਵੇਂ ਵਾਰ ਸਾਹ ਹੌਲੀ ਅੰਦਰ ਲਓ; ਪੂਰਾ ਜ਼ੋਰ ਲਾ ਕੇ ਸਾਹ ਨਹੀਂ ਭਰਨਾ। ਸਿਰ ਹਲਕਾ ਲੱਗੇ ਤਾਂ ਰੁਕ ਜਾਓ। ਪੜ੍ਹਦੇ ਸਮੇਂ ਸਾਹ ਸੁਭਾਵਿਕ ਤਰੀਕੇ ਨਾਲ ਲਓ। ਅਗਲੀ ਹਦਾਇਤ ਤੇ ਟੈਪ ਕਰਨ ਦੀ ਉਡੀਕ ਵਿੱਚ ਸਾਹ ਨਾ ਰੋਕੋ। ਇਹ ਪੜ੍ਹਨ ਲਈ ਹਦਾਇਤਾਂ ਹਨ, ਸਮਾਂ ਦੱਸਣ ਵਾਲਾ ਸਾਧਨ ਨਹੀਂ।"
+    }
+  ],
+  "screenshots": [
+    "evidence/breathing-completion-review/browser/ready-390.png",
+    "evidence/breathing-completion-review/browser/reduced-motion-390.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-reduced-motion-390.png",
+    "evidence/breathing-completion-review/browser/box-active-320.png",
+    "evidence/breathing-completion-review/browser/focus-320.png",
+    "evidence/breathing-completion-review/browser/box-focus-390.png",
+    "evidence/breathing-completion-review/browser/manual-en-normal-320.png",
+    "evidence/breathing-completion-review/browser/manual-en-focus-320.png",
+    "evidence/breathing-completion-review/browser/manual-pa-normal-320.png",
+    "evidence/breathing-completion-review/browser/manual-pa-focus-320.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-normal-320.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-focus-320.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-normal-320.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-focus-320.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-normal-390.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-focus-390.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-normal-390.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-focus-390.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-normal-667.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-focus-667.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-normal-667.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-focus-667.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-normal-844.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-en-focus-844.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-normal-844.png",
+    "evidence/breathing-completion-review/browser/paced-sigh-pa-focus-844.png",
+    "evidence/breathing-completion-review/browser/box-pa-focus-320.png",
+    "evidence/breathing-completion-review/browser/alternate-nostril-en-320.png",
+    "evidence/breathing-completion-review/browser/alternate-nostril-pa-320.png",
+    "evidence/breathing-completion-review/browser/lesson-390.png",
+    "evidence/breathing-completion-review/browser/closing-390.png",
+    "evidence/breathing-completion-review/browser/check-in-before-390.png",
+    "evidence/breathing-completion-review/browser/humming-en-390.png",
+    "evidence/breathing-completion-review/browser/find-your-pace-en-390.png",
+    "evidence/breathing-completion-review/browser/humming-pa-390.png",
+    "evidence/breathing-completion-review/browser/belly-breathing-pa-390.png",
+    "evidence/breathing-completion-review/browser/ready-1440.png",
+    "evidence/breathing-completion-review/browser/active-390.png"
+  ],
+  "limitations": [
+    "Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.",
+    "Spoken-cue checks inspect accessibility properties and live-region text changes, not actual speech delivery or queue behavior in a screen reader.",
+    "Lifecycle checks include synthetic visibility/page transition events and an emulated delayed animation frame. Real device suspension still needs acceptance.",
+    "Research and traditional-context copy require independent review. Browser tests do not establish clinical efficacy, individual safety or religious authority.",
+    "Links are checked for local destinations and named external source addresses. This suite does not establish continuing remote source availability."
+  ],
+  "inputSha256": {
+    "breathing.html": "70fe68ab5c986cf2fbf7e03b25a1f6e5c910343da32b61be4a82a7c08ee31385",
+    "css/breathing.css": "d264b315f8801638fac01d8293371ce8e251dc257401cbd482f5e42f46681ef6",
+    "js/breathing-practices.js": "75396727ffae3bf24add4dd6ed94357f835ef76f636359d945c0db14f69f1b27",
+    "js/breathing-core.js": "ff13b2cfc5ea2651666f08afe13c82829bed9cd35e1eb1ad835cfc1a09517a03",
+    "js/breathing.js": "139f75f29ccf5bcb665cb081af0ba118c46e822427f97a95a6cf1c2a1510eb4e",
+    "meditation.html": "f4c62a9626989b9fedb54cc495824cdee8de8cd054cbb2cec8e0b628b74828f6",
+    "practice-sources.html": "e04237b02ef2cf31ef22194d339ec5abc61ec45a06f55670d86cdf17bbb41f43",
+    "tests/breathing-browser.mjs": "83eb726b5eb783202123380e075ece1644f219e25826d318cedfac5524d4b790",
+    "tools/build-breathing-practices.mjs": "d142269d536b91e11e5c17fd558f9665f6b1f8da2af29f9ad503cc5435cfa535",
+    "practice-data/breathing/even.json": "ae4c8a3f0e260e6f5f37e858a807ba8e1af1e6600730e166d6902c8db5fc3bac",
+    "practice-data/breathing/longer-exhale.json": "c6964d700a8cb8513dd51c477f9fd6d515687a78ac67c4ac38f31b9a0073f4d3",
+    "practice-data/breathing/humming.json": "b140c4cc07bf1245b132ceca037f5d9950623727667df20bcf56ee6396bf312a",
+    "practice-data/breathing/find-your-pace.json": "d2a38a828ca552c4d2c2fa7ccb227b27ab0d0bd59767f04253006acacef1d1d0",
+    "practice-data/breathing/cyclic-sigh.json": "0877bdaa9b7192f78db8ca4e4c1454383da91a378e96d115d07fd48e1035747b",
+    "practice-data/breathing/belly-breathing.json": "e383ecfb213eeb11193e734454f9ff98c1b61f1e080886314982f711ba469cb6",
+    "practice-data/breathing/box.json": "8c529245b6d9b5b27dd1cf6110c023016a2044b092dc2cbf10bfc249a540a68e",
+    "practice-data/breathing/alternate-nostril.json": "933bb39de015b30dadd56b8cdb34c40f86f2f9f2227361c37ce28b0de5f7aef8",
+    "practice-data/breathing/interface.json": "c7ac555b097004657d725922c84be6bebea1c4a970f0c6d953ecbea792ff1858"
+  },
+  "finishedAt": "2026-11-29T13:07:19.409Z",
+  "passed": 97,
+  "failed": 6
+}

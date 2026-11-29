@@ -1,0 +1,127 @@
+preview-package	Shared appearance and actual page CSP contracts	﻿2026-11-29T14:16:57.3435351Z ##[group]Run node tests/preview-appearance.mjs
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.3435752Z ^[[36;1mnode tests/preview-appearance.mjs^[[0m
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.3478841Z shell: /usr/bin/bash -e {0}
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.3479093Z env:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.3479297Z   PYTHONDONTWRITEBYTECODE: 1
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.3479549Z ##[endgroup]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7409562Z Traceback (most recent call last):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7410343Z   File "<string>", line 27, in <module>
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7410875Z AssertionError
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7423118Z node:internal/errors:983
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7424185Z   const err = new Error(message);
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7424661Z               ^
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7424798Z 
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7425669Z Error: Command failed: python -c 
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7426650Z import base64,hashlib,importlib.util,json,pathlib,re,subprocess,tempfile
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7427499Z from html.parser import HTMLParser
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7428043Z root=pathlib.Path.cwd()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7429331Z spec=importlib.util.spec_from_file_location('preview_appearance',root/'tools/preview/appearance_overlay.py')
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7430635Z m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7431220Z out={}
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7431476Z for name in m.TRANSFORMED_FILES:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7431855Z     source='tools/preview/home.js' if name=='qa-home.js' else name
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7432238Z     before=(root/source).read_bytes()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7432715Z     frozen=subprocess.check_output(['git','show',m.APPEARANCE_BASELINE+':'+source],cwd=root)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7433408Z     assert before==frozen, source+' changed outside the staging overlay'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7434272Z     assert hashlib.sha256(frozen).hexdigest()==m.BASELINE_SHA256[name]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7434979Z     after=m.apply_theme_overlay(name,before)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7435477Z     assert after!=before
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7435902Z     for bad in [before+b'\n',after]:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7436395Z         try:m.apply_theme_overlay(name,bad)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7436903Z         except ValueError:pass
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7437519Z         else:raise AssertionError('Changed input was accepted: '+name)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7438296Z     restored=after.decode()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7438861Z     for old,new in reversed(m.EXACT_REPLACEMENTS[name]):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7439444Z         assert restored.count(new)==1
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7439945Z         restored=restored.replace(new,old,1)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7440718Z     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7441834Z     subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7442663Z     out[name]=after.decode()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7443137Z assert len(m.PAGE_FAMILIES)==382
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7443696Z assert m.appearance_page('simran.html') is None
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7444734Z for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7446049Z     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7447024Z try:m.appearance_page('unreviewed.html')
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7447507Z except ValueError:pass
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7448478Z else:raise AssertionError('Unreviewed page was accepted')
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7449687Z pack_spec=importlib.util.spec_from_file_location('preview_packager',root/'tools/package-device-preview.py')
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7450987Z pack=importlib.util.module_from_spec(pack_spec);pack_spec.loader.exec_module(pack)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7451945Z appearance_bytes=(root/'tools/preview/appearance.js').read_bytes()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7453013Z appearance_digest='sha384-'+base64.b64encode(hashlib.sha384(appearance_bytes).digest()).decode()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7453871Z class CSPParser(HTMLParser):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7454392Z     def __init__(self):super().__init__();self.policies=[]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7454970Z     def handle_starttag(self,tag,attrs):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7455755Z         values=dict(attrs)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7456465Z         if tag=='meta' and values.get('http-equiv','').lower()=='content-security-policy':
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7457776Z             self.policies.append({parts[0]:parts[1:] for piece in values['content'].split(';') if (parts:=piece.strip().split())})
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7458914Z def csp_policy(text):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7459439Z     p=CSPParser();p.feed(text);assert len(p.policies)==1
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7459977Z     return p.policies[0]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7460334Z restricted=[]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7460773Z for name,family in m.PAGE_FAMILIES.items():
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7461748Z     page=root/('tools/preview/guide.template' if name in {'start.html','welcome.html','preview.html'} else name)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7462838Z     original=page.read_text()
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7463311Z     before_policy=csp_policy(original)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7464188Z     staged=pack.overlay_html(original,name,m,{'latest':None},appearance_digest=appearance_digest)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7465044Z     after_policy=csp_policy(staged)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7465828Z     blocked=before_policy.get('script-src',before_policy.get('default-src'))==["'none'"]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7466616Z     if family is not None and blocked:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7467093Z         restricted.append(name)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7468055Z         assert after_policy.get('script-src')==["'"+appearance_digest+"'"], name+' must allow only the exact shared-script hash'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7469159Z         assert "'self'" not in after_policy['script-src'] and "'unsafe-inline'" not in after_policy['script-src']
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7469753Z         try:pack.overlay_html(original,name,m,{'latest':None})
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7470151Z         except (RuntimeError,ValueError):pass
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7470743Z         else:raise AssertionError(name+' must refuse a blocked CSP without an exact digest')
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7471488Z     else:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7472451Z         assert after_policy.get('script-src')==before_policy.get('script-src'), name+' must not widen an existing script policy'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7473898Z     assert {k:v for k,v in after_policy.items() if k not in {'script-src','frame-ancestors'}}=={k:v for k,v in before_policy.items() if k not in {'script-src','frame-ancestors'}}, name+' changed an unrelated CSP directive'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7474805Z     scripts=list(re.finditer(r'<script\b[^>]*>',staged,re.I))
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7475259Z     shared=[tag for tag in scripts if 'qa-appearance.js' in tag[0]]
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7475614Z     if family is None:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7475942Z         assert not shared and 'qa-appearance.css' not in staged
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7476385Z         assert 'data-preview-appearance-toggle' not in staged
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7476706Z     else:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7477232Z         assert len(shared)==1 and shared[0].start()==scripts[0].start(), name+' must load shared appearance before native consumers'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7477993Z         csp=re.search(r'<meta\b[^>]*http-equiv=[\"\']Content-Security-Policy[\"\'][^>]*>',staged,re.I)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7479194Z         assert csp and csp.end()<shared[0].start(), name+' must enforce CSP before the shared script'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7479949Z         assert staged.count('data-preview-appearance-toggle')==(0 if m.appearance_has_native_control(name) else 1)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7480464Z         if blocked:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7480882Z             with tempfile.TemporaryDirectory(prefix='appearance-csp-test-') as directory:
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7481358Z                 stage=pathlib.Path(directory)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7481764Z                 (stage/'qa-appearance.js').write_bytes(appearance_bytes)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7482219Z                 pinned=pack.pin_local_scripts(shared[0][0],name,stage)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7482637Z                 parser=pack.References();parser.feed(pinned)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7483405Z                 assert len(parser.scripts)==1 and parser.scripts[0]['integrity']==appearance_digest, name+' hash-only CSP must match the final external-script SRI'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7485075Z assert sorted(restricted)==sorted(['practice-sources.html','gurmat-breath.html','psychology/attention.html','psychology/emotion-regulation.html','psychology/intellectual-humility.html','collections/dasam/index.html'])
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7486408Z print(json.dumps({'scripts':out,'families':m.PAGE_FAMILIES,'native':sorted(m.NATIVE_CONTROL_PAGES),'restrictedPages':restricted}))
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7486886Z 
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7487036Z Traceback (most recent call last):
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7487330Z   File "<string>", line 27, in <module>
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7487586Z AssertionError
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7487708Z 
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7487993Z     at genericNodeError (node:internal/errors:983:15)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7488723Z     at wrappedFn (node:internal/errors:537:14)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7489090Z     at checkExecSyncError (node:child_process:916:11)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7489446Z     at execFileSync (node:child_process:952:15)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7490083Z     at file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/preview-appearance.mjs:21:28
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7490747Z     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7491281Z     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7491889Z     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7492299Z   status: 1,
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7492491Z   signal: null,
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7492694Z   output: [
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7492878Z     null,
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7493055Z     '',
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7493288Z     'Traceback (most recent call last):\n' +
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7493628Z       '  File "<string>", line 27, in <module>\n' +
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7493920Z       'AssertionError\n'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7494136Z   ],
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7494323Z   pid: 2996,
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7494506Z   stdout: '',
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7494767Z   stderr: 'Traceback (most recent call last):\n' +
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7495111Z     '  File "<string>", line 27, in <module>\n' +
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7495391Z     'AssertionError\n'
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7495597Z }
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7495697Z 
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7495786Z Node.js v22.23.5
+preview-package	Shared appearance and actual page CSP contracts	2026-11-29T14:16:57.7505961Z ##[error]Process completed with exit code 1.

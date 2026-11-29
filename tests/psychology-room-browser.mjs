@@ -6,7 +6,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/psychology-depth/browser');await fs.mkdir(out,{recursive:true});
+const out=path.join(root,'evidence/mind-integration/psychology/browser');await fs.mkdir(out,{recursive:true});
 const prefix='/psychology-review/';
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
 const server=http.createServer(async(req,res)=>{
@@ -30,7 +30,7 @@ try{
   await page.locator('[data-search]').fill('Jung');assert.ok(await page.locator('[data-search-row]:visible').count()>=1);
   assert.equal(await page.locator('[data-directory]').getAttribute('open'),'');
   await page.locator('[data-search]').fill('zzzz-no-such-topic');assert.equal(await page.locator('[data-search-row]:visible').count(),0);assert.match(await page.locator('[data-search-status]').textContent(),/No matching/);
-  await page.locator('[data-clear-search]').click();assert.equal(await page.locator('[data-search-row]:visible').count(),158);
+  await page.locator('[data-clear-search]').click();assert.equal(await page.locator('[data-search-row]:visible').count(),171);
   assert.equal(await page.locator('[data-search]').evaluate(e=>document.activeElement===e),true);
   await page.locator('[data-search]').fill('ਸ਼ਰਮ');assert.ok(await page.locator('[data-search-row]:visible').count()>0);
   await page.locator('[data-clear-search]').click();await page.locator('[data-directory]').evaluate(e=>{e.open=false;});
@@ -125,9 +125,9 @@ try{
   for(const file of ['aa-01.html','author-carl-jung-pa.html','pd-ocpd.html']){
    await plain.goto(base+'psychology/'+file);assert.equal(await plain.locator('[data-depth-section]:visible').count(),3);assert.ok((await plain.locator('main').innerText()).length>1500);assert.equal(await plain.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
   }
-  await plain.goto(base+'psychology/index.html');await plain.locator('[data-directory] summary').click();assert.equal(await plain.locator('[data-search-row]:visible').count(),158);
+  await plain.goto(base+'psychology/index.html');await plain.locator('[data-directory] summary').click();assert.equal(await plain.locator('[data-search-row]:visible').count(),171);
   await plain.goto(base+'psychology/path-aa.html');assert.equal(await plain.locator('#concepts a[href*="aa-concept-"]:visible').count(),12);
  });await nojs.close();
  report.status='PASS';
 }catch(error){report.status='FAIL';report.error=error.stack;throw error;}
-finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/psychology-depth/browser/report.json'}));}
+finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/mind-integration/psychology/browser/report.json'}));}

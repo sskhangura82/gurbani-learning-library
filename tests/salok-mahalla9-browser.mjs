@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
-const out=path.join(root,'evidence','salok-mahalla9');
+const out=path.join(root,'evidence/mind-integration/salok-mahalla9');
 const PREFIX='/gurbani-learning-library/',BANI='salok-mahalla9';
 const PAGE='salok-mahalla9/index.html?bani='+BANI;
 const SOURCE='salok-mahalla9/data/salok-mahalla9.json';
@@ -47,7 +47,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
 
 async function screenshot(page,name){
  await page.screenshot({path:path.join(out,name+'.png'),fullPage:false});
- report.screenshots.push('evidence/salok-mahalla9/'+name+'.png');
+ report.screenshots.push('evidence/mind-integration/salok-mahalla9/'+name+'.png');
 }
 async function check(name,fn,detail={}){
  try{await fn();report.checks.push({name,status:'passed',...detail});}

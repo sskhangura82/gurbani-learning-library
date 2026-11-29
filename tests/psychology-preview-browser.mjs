@@ -12,8 +12,8 @@ let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,501);assert.equal(receipt.validation.htmlPages,382);
-const out=path.join(source,'evidence/psychology-depth/preview');await fs.mkdir(out,{recursive:true});
+assert.equal(receipt.cacheAssetCount,537);assert.equal(receipt.validation.htmlPages,414);
+const out=path.join(source,'evidence/mind-integration/psychology-preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{try{
@@ -96,5 +96,5 @@ try{
 finally{
  await fs.writeFile(path.join(out,'report.json'),JSON.stringify({schema:'glp.psychology.preview-browser.v1',status:failure?'FAIL':'PASS',checks,failure,sourceCommit:receipt.sourceCommit,limits:['Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed.']},null,2)+'\n');
  await context.close();await browser.close();await new Promise(resolve=>server.close(resolve));if(temporary)await fs.rm(temporary,{recursive:true,force:true});
- console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/psychology-depth/preview/report.json'}));
+ console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/mind-integration/psychology-preview/report.json'}));
 }

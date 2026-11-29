@@ -41,5 +41,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: salok-kabir-evidence
-          path: evidence/salok-kabir/
+          path: |
+            evidence/salok-kabir/
+            evidence/mind-integration/
           if-no-files-found: warn

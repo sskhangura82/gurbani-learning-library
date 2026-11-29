@@ -96,6 +96,6 @@ const report={status:"PASS",denied,allowed,fieldClasses:fields.length,checks,lim
  "Source lines are compared without rewriting the independently sealed source; all 19 source occurrences unchanged.",
  "No claim of qualified or physical-device approval."
 ]};
-const out=new URL("../evidence/knowledge-editorial-boundary/",import.meta.url);await fs.mkdir(out,{recursive:true});
+const out=new URL("../evidence/mind-integration/knowledge/editorial-boundary/",import.meta.url);await fs.mkdir(out,{recursive:true});
 await fs.writeFile(new URL("contracts.json",out),JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify({status:report.status,denied,allowed,fieldClasses:fields.length,checks:checks.length}));

@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
-const out=path.join(root,'evidence','salok-kabir');
+const out=path.join(root,'evidence/mind-integration/salok-kabir');
 const PREFIX='/gurbani-learning-library/',BANI='salok-kabir';
 const PAGE='salok-kabir/index.html?bani='+BANI;
 const SOURCE='salok-kabir/data/salok-kabir.json';
@@ -47,7 +47,7 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
 
 async function screenshot(page,name){
  await page.screenshot({path:path.join(out,name+'.png'),fullPage:false});
- report.screenshots.push('evidence/salok-kabir/'+name+'.png');
+ report.screenshots.push('evidence/mind-integration/salok-kabir/'+name+'.png');
 }
 async function check(name,fn,detail={}){
  try{await fn();report.checks.push({name,status:'passed',...detail});}

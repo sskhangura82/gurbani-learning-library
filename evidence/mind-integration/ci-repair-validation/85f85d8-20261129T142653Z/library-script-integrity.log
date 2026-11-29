@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: The 28 prior application pages and 383 added room pages carry exactly 448 script pins
+ok 1 - The 28 prior application pages and 383 added room pages carry exactly 448 script pins
+  ---
+  duration_ms: 235.173125
+  type: 'test'
+  ...
+# Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+ok 2 - Generated modules reproduce exactly and contain no executable import or export-from edges
+  ---
+  duration_ms: 325.798291
+  type: 'test'
+  ...
+# Subtest: Ordinary check mode writes neither bundles nor HTML
+ok 3 - Ordinary check mode writes neither bundles nor HTML
+  ---
+  duration_ms: 384.533458
+  type: 'test'
+  ...
+# Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+ok 4 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+  ---
+  duration_ms: 15.42325
+  type: 'test'
+  ...
+# Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+ok 5 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+  ---
+  duration_ms: 2.152792
+  type: 'test'
+  ...
+# Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+ok 6 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+  ---
+  duration_ms: 7.009292
+  type: 'test'
+  ...
+# Subtest: Extra HTML and stale source cannot silently pass default checks
+ok 7 - Extra HTML and stale source cannot silently pass default checks
+  ---
+  duration_ms: 770.896625
+  type: 'test'
+  ...
+# Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+ok 8 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+  ---
+  duration_ms: 24.995875
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1820.347417

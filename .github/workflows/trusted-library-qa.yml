@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
 jobs:
   source-and-access-boundaries:
     runs-on: ubuntu-24.04
@@ -61,6 +63,7 @@ jobs:
         with:
           name: trusted-library-synthetic-browser
           path: |
+            evidence/mind-integration/
             evidence/private-library/browser/
             evidence/continuation-navigation-smoke/
             evidence/source-readers/browser/

@@ -72,10 +72,10 @@ jobs:
               ('pagination-stress', 'haumai-source-sheet', 'pagination')]:
               result = subprocess.run([
                   sys.executable, 'tests/article-print-inspect.py',
-                  f'evidence/articles/print/{stem}-a4.pdf',
-                  f'evidence/articles/print/{stem}-letter.pdf',
-                  '--expect-pair', f'evidence/articles/print/{pair}-pairs.json',
-                  '--output-dir', f'evidence/articles/print-inspection/{group}'])
+                  f'evidence/mind-integration/articles/print/{stem}-a4.pdf',
+                  f'evidence/mind-integration/articles/print/{stem}-letter.pdf',
+                  '--expect-pair', f'evidence/mind-integration/articles/print/{pair}-pairs.json',
+                  '--output-dir', f'evidence/mind-integration/articles/print-inspection/{group}'])
               failures.append(result.returncode)
           sys.exit(1 if any(failures) else 0)
           PY
@@ -84,5 +84,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: article-source-print-evidence
-          path: evidence/articles/
+          path: |
+            evidence/articles/
+            evidence/mind-integration/
           if-no-files-found: error

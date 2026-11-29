@@ -11,13 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # Exact room and R2 preservation checks read their frozen Git inputs.
+          # Exact room and preservation checks read their frozen Git inputs.
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Verify frozen review archives before tests generate new reports
-        run: node --test tests/meditation-review-r3-archives.mjs
+        run: node --test tests/meditation-review-r3-archives.mjs tests/integration-preservation.mjs tests/mind-integration-preservation.mjs
       - name: Check reproducible bilingual practice data and script-free Gurmat study
         run: |
           node tools/build-breathing-practices.mjs
@@ -83,6 +83,7 @@ jobs:
         with:
           name: learning-practice-focused-evidence
           path: |
+            evidence/mind-integration/
             evidence/japji-history/
             evidence/storage-quota/
             evidence/simran-session/
@@ -91,6 +92,8 @@ jobs:
             evidence/meditation-breathing-room/
             evidence/meditation-review-r2/
             evidence/meditation-review-r3/
+            evidence/breathing-room-completion/
+            evidence/breathing-completion-review/
             evidence/library-script-integrity/offline/
             evidence/learning-practice/
           if-no-files-found: warn
@@ -119,6 +122,7 @@ jobs:
         with:
           name: learning-practice-shared-reader-evidence
           path: |
+            evidence/mind-integration/
             evidence/nitnem-browser-verification.json
             evidence/screenshots/nitnem/
             evidence/salok-mahalla9/
