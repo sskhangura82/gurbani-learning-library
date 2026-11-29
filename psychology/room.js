@@ -9,6 +9,7 @@
  const shared=window.GLP_APPEARANCE?.previewShared?window.GLP_APPEARANCE:null;
  let theme=shared?(shared.get()==='day'?'day':'night'):(params.get('theme')==='day'?'day':'night');
  const applyTheme=()=>{
+  if(shared){params.set('theme',theme);history.replaceState(null,'',location.pathname+'?'+params+location.hash);}
   document.documentElement.dataset.theme=theme;
   const button=document.querySelector('[data-theme-toggle]');
   if(button){button.textContent=theme==='day'?t('Night view','ਰਾਤ ਦਾ ਰੂਪ'):t('Day view','ਦਿਨ ਦਾ ਰੂਪ');}
