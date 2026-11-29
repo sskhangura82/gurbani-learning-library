@@ -1,6 +1,7 @@
 // Builder checks for the actual bilingual room. No personal data or remote requests.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {FULL_GRANTH_VERSION} from './helpers/full-granth-scope.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -182,7 +183,7 @@ test('The room boundary rejects source drift, undeclared files, loader tampering
  const mutation=(target,change)=>name=>name===target?read(name).then(change).then(x=>Buffer.from(x)):fs.readFile(path.join(root,name));
  await assert.rejects(()=>psychologyRoomScope({readFile:mutation('js/simran.js',x=>x+'\n// synthetic drift')}),/exact current parent application bytes/);
  await assert.rejects(()=>psychologyRoomScope({readFile:mutation('psychology/aa-01.html',x=>x.replace('src="room.js"','src="unapproved.js"'))}),/exact current script pin/);
- await assert.rejects(()=>psychologyRoomScope({readFile:mutation('sw.js',x=>x.replace(PSYCHOLOGY_VERSION,'reused-version'))}),/exact fresh combined worker version/);
+ await assert.rejects(()=>psychologyRoomScope({readFile:mutation('sw.js',x=>x.replace(FULL_GRANTH_VERSION,'reused-version'))}),/exact fresh combined worker version/);
  const changedCss=await read('psychology/room.css')+'\n/* Synthetic stylesheet drift */\n';
  const worker=await read('sw.js'),manifest=JSON.parse(worker.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
  assert.ok(Object.hasOwn(manifest,'./psychology/room.css'));

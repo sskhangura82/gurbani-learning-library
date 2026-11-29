@@ -1,0 +1,56 @@
+{
+  "schema": "glp.full-granth-browser-observations.v1",
+  "observedAt": "2026-11-29T13:52:13.612860+00:00",
+  "method": "Direct CUA interaction with Chromium through the managed Sites local preview",
+  "status": "PASS_OBSERVED_SCOPE",
+  "filesSha256": {
+    "collections/learning/index.html": "db9a5960b32f3d15252335e93ef5bd3576cd00c92248c8028d15b2e7bf41a380",
+    "collections/learning/learning.js": "34bb5c78dc8c0ac675a9103ef353eb5e78e1a4314c9f7a4be2b7c5e08a4141a6",
+    "collections/learning/learning.css": "667a9551d02a3cdf8f4c446c722aeeeb3a2190f76e7b805fd1038fbf4d949b35",
+    "collections/learning/catalog.json": "e23da502bd085488dba111185dcbdd35cc60fc78a830672fec6cc75bf1479307"
+  },
+  "observations": [
+    {
+      "case": "SGGS native teaching availability filter",
+      "result": "2 source groups: DMP and LLL; six English/Punjabi level cells remain drafts"
+    },
+    {
+      "case": "Dasam existing-study filter",
+      "result": "19 source groups; QED shows all six native teaching cells pending and 27 separate companions"
+    },
+    {
+      "case": "Long companion list",
+      "result": "Removed oversized sticky detail panel. With normal page scrolling, the 27-entry Jaap list opens and the Chhand 2 link is reachable."
+    },
+    {
+      "case": "Jaap companion navigation",
+      "result": "Following Chhand 2 link loads nitnem/index.html?bani=jaap&unit=2; reading dock shows Jaap Sahib · Chhand 2, Line 1 of 4."
+    },
+    {
+      "case": "Sukhmani companion navigation",
+      "result": "J9V companion opens sukhmani.html#sukhmani.a01.salok.l01; targeted source row is at viewport top33.77px, reading dock Ashtpadi1/Salok opening."
+    },
+    {
+      "case": "Japji manual navigation guidance",
+      "result": "LLL renders Open Contents in the Japji reader and choose Pauri2; link has no misleading fragment."
+    },
+    {
+      "case": "Phone-width layout",
+      "result": "390px iframe, 375px content viewport; document scrollWidth375px, selected panel335px wide and static. Gurmukhi and three level cards wrap within the viewport. LLL search gives1result and selection renders correct source/statuses."
+    },
+    {
+      "case": "Tablet-width layout",
+      "result": "834px iframe, 819px content viewport; document scrollWidth819px, selected panel367.5px wide and static. Two-column layout visually inspected."
+    },
+    {
+      "case": "Foreign group in route",
+      "result": "Dasam+LLL rejected with visible error, old selected content cleared. Clear filters restores valid SGGS list."
+    }
+  ],
+  "limits": [
+    "Local un-published source preview only; no live QA-site acceptance claimed.",
+    "Phone/tablet widths are real Chromium iframe layouts, not physical iPhone/iPad or Safari tests.",
+    "No saved personal data was inspected. Companion checks use the fresh synthetic browser context.",
+    "Browser observations do not establish theological, translation, rights or qualified Punjabi approval."
+  ]
+}

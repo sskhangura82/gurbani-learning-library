@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-catalog-sha256="e23da502bd085488dba111185dcbdd35cc60fc78a830672fec6cc75bf1479307" data-catalog-bytes="7010333">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c192b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-src 'none'">
+<title>Study the collections · Gurbani Learning Library</title>
+<link rel="stylesheet" href="learning.css">
+<script src="learning.js" defer integrity="sha384-v4Rb4uFX0Kh3DyHAk0GPXFQYqD6CDxhwflaN7KDM5DZMx2iDlCPF5rHQqqvCH4si" crossorigin="anonymous"></script>
+</head>
+<body>
+<a class="skip" href="#browse">Skip to the study library</a>
+<div class="page-shell">
+<header class="site-header">
+  <a class="wordmark" href="../../index.html">Gurbani Learning Library<span lang="pa-Guru">ਗੁਰਬਾਣੀ ਸਿੱਖਣ ਦੀ ਲਾਇਬ੍ਰੇਰੀ</span></a>
+  <button id="appearance" type="button" aria-pressed="true">Day appearance</button>
+</header>
+<main>
+  <section class="hero" aria-labelledby="page-title">
+    <p class="eyebrow">Read · Understand · Study</p>
+    <h1 id="page-title">A lifetime of learning.</h1>
+    <p class="hero-pa" lang="pa-Guru">ਪੜ੍ਹੋ · ਸਮਝੋ · ਵਿਚਾਰੋ</p>
+    <p class="introduction">Read the complete original collections, find the teaching already available, and explore each passage at your own pace.</p>
+    <p class="availability">The original text is available throughout. Simple, Detailed and Deep Study are being developed separately; this page shows their actual availability.</p>
+  </section>
+
+  <section id="browse" class="browse" aria-labelledby="browse-title" aria-busy="true">
+    <h2 id="browse-title" class="section-title">Choose a collection</h2>
+    <div class="collection-choices" role="group" aria-label="Collection">
+      <button type="button" class="collection-choice" id="choose-sggs" data-collection="sggs" aria-pressed="false" disabled>
+        <span class="collection-name">Sri Guru Granth Sahib Ji</span>
+        <span class="collection-pa" lang="pa-Guru">ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ</span>
+        <span class="collection-summary" id="sggs-summary">Checking the collection…</span>
+      </button>
+      <button type="button" class="collection-choice" id="choose-dasam" data-collection="dasam" aria-pressed="false" disabled>
+        <span class="collection-name">Sri Dasam Granth Sahib</span>
+        <span class="collection-pa" lang="pa-Guru">ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ ਸਾਹਿਬ</span>
+        <span class="collection-summary" id="dasam-summary">Checking the collection…</span>
+      </button>
+    </div>
+    <p id="collection-context" class="collection-context"></p>
+
+    <form id="filters" class="filters" aria-label="Find a source group">
+      <div class="field section-field"><label for="section">Section</label><select id="section" name="section" disabled><option value="">All sections</option></select></div>
+      <div class="field search-field"><label for="query">Opening words or source group</label><input id="query" name="q" type="search" placeholder="Search Gurmukhi, section or group" maxlength="160" autocomplete="off" disabled></div>
+      <div class="field page-field"><label for="source-page" id="source-page-label">Ang</label><input id="source-page" name="page" type="number" inputmode="numeric" min="1" step="1" placeholder="Any" disabled></div>
+      <div class="field study-field"><label for="study">Teaching availability</label><select id="study" name="study" disabled><option value="all">All original text</option><option value="available">Existing study</option><option value="native">Three-level draft</option></select></div>
+      <div class="filter-actions"><button class="primary-button" type="submit" id="find" disabled>Find passages</button><button class="quiet-button" id="clear" type="button" disabled>Clear filters</button></div>
+    </form>
+
+    <p id="load-status" class="load-status" role="status" aria-live="polite">Checking the study catalog…</p>
+    <div id="route-error" class="error-message" role="alert" hidden></div>
+    <noscript><div class="error-message"><p>The study finder needs JavaScript. The original collections remain available:</p><p><a href="../sggs/index.html">Read Sri Guru Granth Sahib Ji</a> · <a href="../dasam/read.html">Read Sri Dasam Granth Sahib</a></p></div></noscript>
+
+    <div id="library-content" class="library-content" hidden>
+      <section class="results-panel" aria-labelledby="results-heading">
+        <div class="results-heading"><h2 id="results-heading" tabindex="-1">Find a passage</h2><span id="result-count"></span></div>
+        <div id="results" class="results"></div>
+        <nav class="pagination" aria-label="Source group result pages">
+          <button type="button" id="previous-results" disabled>Previous</button>
+          <span id="result-page"></span>
+          <button type="button" id="next-results" disabled>Next</button>
+        </nav>
+      </section>
+      <section id="selected-reading" class="selected-reading" aria-labelledby="selected-title">
+        <div class="empty-reading"><p class="eyebrow">A place to begin</p><h2 id="selected-title" tabindex="-1">Choose a passage.</h2><p>Open a source group to read its complete original text and find the study associated with it.</p><p class="quiet-note">A source group can span more than one Ang or page. The original reader keeps it together.</p></div>
+      </section>
+    </div>
+  </section>
+
+  <section id="existing-courses" class="existing-courses" aria-labelledby="existing-courses-title" hidden>
+    <details>
+      <summary id="existing-courses-title">Continue in the existing Bani study library</summary>
+      <p class="quiet-note">These readers keep their own source editions, teaching and saved learning. Their English and Punjabi coverage is shown separately. A reader can be useful even when its text has not been matched to this full-collection catalog.</p>
+      <div id="course-list" class="course-list"></div>
+    </details>
+  </section>
+
+  <section class="depth-guide" aria-labelledby="depth-guide-title">
+    <div class="guide-heading"><p class="eyebrow">Three ways to understand</p><h2 id="depth-guide-title">Go as deeply as you wish.</h2></div>
+    <div class="depth-cards">
+      <article><h3>Simple <span lang="pa-Guru">ਸਰਲ</span></h3><p>The main meaning in clear language, with the words needed to follow the passage.</p></article>
+      <article><h3>Detailed <span lang="pa-Guru">ਵਿਸਥਾਰ</span></h3><p>A closer explanation of the lines, their context and how the passage develops.</p></article>
+      <article><h3>Deep Study <span lang="pa-Guru">ਡੂੰਘਾ ਅਧਿਐਨ</span></h3><p>Close reading, named interpretations, sources and connections that invite further study.</p></article>
+    </div>
+    <p class="quiet-note">These are the goals for each level. An available original passage, an existing study link and a completed three-level lesson are recorded separately. Educational drafts retain their review status.</p>
+  </section>
+</main>
+<footer><nav aria-label="Library links"><a href="../../index.html?view=read">All readings</a><a href="../../nitnem/index.html">Nitnem</a><a href="../../sukhmani.html">Sukhmani Sahib</a></nav><p>A family learning library · Read at your own pace.</p></footer>
+</div>
+</body>
+</html>
