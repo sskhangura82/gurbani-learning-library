@@ -77,7 +77,7 @@ try{
   assert.equal(await page.locator('iframe,audio,video,input,textarea,form').count(),0);await audit();
  });
  await check('All course interactions make no tracking, account or external media requests',async()=>{await audit();assert.deepEqual(errors,[]);assert.deepEqual(external,[]);});
- await check('Previously unvisited course lessons and their teaching answers work fully offline',async()=>{
+ await check('Previously unvisited lessons, teaching answers and urgent-help routes work fully offline',async()=>{
   const offline=await browser.newContext(),p=await offline.newPage();
   try{
    await p.goto(base+'index.html');
@@ -87,6 +87,13 @@ try{
    for(const id of ['aa-core-step-12','clinical-risk-referral','bk-jung-symbols']){
     await p.goto(base+'psychology/courses/'+id+'.html');assert.equal(await p.locator('h1').count(),1);assert.ok((await p.locator('.course-reading').innerText()).length>5000);
     const d=p.locator('#teaching-answers details').first();await d.locator('summary').click();assert.notEqual(await d.getAttribute('open'),null);
+   }
+   for(const [suffix,lang] of [['','en'],['-pa','pa']]){
+    await p.goto(base+'psychology/courses/clinical-risk-referral'+suffix+'.html');
+    const help=p.locator('#help-now a[href="../about'+suffix+'.html#urgent-help"]');
+    assert.equal(await help.count(),1);await help.click();
+    assert.equal(await p.locator('html').getAttribute('lang'),lang);
+    assert.ok(await p.locator('#urgent-help').isVisible(),'Offline help route '+lang);
    }
   }finally{await offline.close();}
  });

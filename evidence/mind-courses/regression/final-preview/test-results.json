@@ -1,27 +1,31 @@
 {
   "schema": "glp.mind-courses.canonical-final-preview.v1",
-  "scope": "Final technical preview checks against the corrected canonical source; separate from preliminary frozen-clinical preflight. Does not claim qualified clinical/Punjabi approval or physical Apple-device acceptance.",
+  "scope": "Final technical preview rerun after the AA independent-review corrections were merged and all courses regenerated. This receipt supersedes the preview result archived under b35b14d. No qualified clinical/Punjabi or physical Apple-device approval is claimed.",
   "canonicalRoot": "/Users/stevekhangura/Projects/glp001-mind-courses-20261129/source",
-  "repositoryHead": "51aac12bc667f394d93a22eb3c32dcbd94a8aa94",
+  "repositoryHead": "b35b14d704665412e6e89f79fb7c5688f4131f05",
   "sourceInputSHA256": {
-    "recovery-course": "14636cd9b8ee58ab1c496e74f039c97ec1cf17b049b1a9e880eb042099ba5f75",
+    "recovery-course": "1e3db98ab2a3630417c77fbf2d286218b4529851f8df15dbf333ed61e504a17a",
     "clinical-course": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
     "books-course": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b"
   },
   "inputSHA256": {
     "psychology/courses/content/books-course.json": "1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b",
     "psychology/courses/content/clinical-course.json": "adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230",
-    "psychology/courses/content/recovery-course.json": "14636cd9b8ee58ab1c496e74f039c97ec1cf17b049b1a9e880eb042099ba5f75",
-    "psychology/courses/catalog.json": "0e5c09b7572a456e20044db592d39124f7fe15ef53691824beb37bd059137e58",
-    "tools/build-mind-courses.py": "e58925bd26a5668651cc313abc7904e8d1f1dc52c61cdb06bb79aae2e8986c8f",
+    "psychology/courses/content/recovery-course.json": "1e3db98ab2a3630417c77fbf2d286218b4529851f8df15dbf333ed61e504a17a",
+    "psychology/courses/catalog.json": "0829216689202f4e60c06331621a1af85f3c1293656ce94049d4e5bd1d54bc0c",
+    "tools/build-mind-courses.py": "7b6a8fada47a708f699ac30e73835f32d4f58faa42fdb89ceaddb73f77a40709",
     "tools/build-psychology-room.py": "7a1991ea2312b7ef787a6d4ddaf83024c58dd443f0cee038db297ed66eae5816",
     "tools/build-offline.mjs": "6f39d7d2f5ef6a624649c9c43fba31ca5e44243f30ebc9724092569146815833",
     "tools/package-device-preview.py": "439483c00dcbc793411edbc7489edbdbcc271547e3bcd8b6a9eae1e6b3539e81",
-    "sw.js": "356440c4e6b2c62b3c5d507a36a538a9f3c13b8702f3c5d78b6c08e97d79ab05",
+    "sw.js": "7c8700949c9c31ef1d1eb76f33e8001b8cc22c50526f77acd75c60ecedf6cf1a",
     "tests/preview-package.py": "40733cef28a25a14c2fe0e0d5de9db3d89fa69d2f70a3edd9600bd8e894d1ed8",
     "tests/preview-appearance.mjs": "ad000564b2036e99d51722281a7e2b2fc817c2c4183b02d49657a2bd703aafdc",
-    "tests/psychology-preview-browser.mjs": "4ef1ccf086079fa2d619b7ffcdb0c14bf612a83c33f571877d7c5f39c641acc6"
+    "tests/psychology-preview-browser.mjs": "4ef1ccf086079fa2d619b7ffcdb0c14bf612a83c33f571877d7c5f39c641acc6",
+    "tools/preview/appearance.js": "71734e230f78073b283c0b05170554f3b397cc7908ac8aea6f9ffb093bcada3e",
+    "tools/preview/appearance.css": "0e386d2488f17d99856c6e0fd1cc2889ec7b89c040311d5e7e7fa9f914c3b63e",
+    "tools/preview/appearance_overlay.py": "7fc9d252de34b92f60cb65a1ee303ecb7c75111673f41ae35de0018fd7b34211"
   },
+  "previousEvidenceArchive": "evidence/mind-courses/regression/b35b14d",
   "tests": [
     {
       "name": "preview-package",
@@ -31,8 +35,8 @@
         "tests/preview-package.py"
       ],
       "exitCode": 0,
-      "startedUTC": "2026-11-29T21:13:07.766199+00:00",
-      "durationSeconds": 6.098,
+      "startedUTC": "2026-11-29T21:38:14.018932+00:00",
+      "durationSeconds": 6.536,
       "log": "evidence/mind-courses/regression/final-preview/preview-package.log"
     },
     {
@@ -42,8 +46,8 @@
         "tests/preview-appearance.mjs"
       ],
       "exitCode": 0,
-      "startedUTC": "2026-11-29T21:13:13.865156+00:00",
-      "durationSeconds": 1.034,
+      "startedUTC": "2026-11-29T21:38:20.555335+00:00",
+      "durationSeconds": 1.15,
       "log": "evidence/mind-courses/regression/final-preview/preview-appearance.log"
     },
     {
@@ -53,13 +57,13 @@
         "tests/psychology-preview-browser.mjs"
       ],
       "exitCode": 0,
-      "startedUTC": "2026-11-29T21:13:14.899069+00:00",
-      "durationSeconds": 5.498,
+      "startedUTC": "2026-11-29T21:38:21.705309+00:00",
+      "durationSeconds": 6.175,
       "log": "evidence/mind-courses/regression/final-preview/psychology-preview-browser.log"
     }
   ],
   "status": "PASS",
-  "completedUTC": "2026-11-29T21:15:33.195790+00:00",
+  "completedUTC": "2026-11-29T21:39:35.156934+00:00",
   "inputsUnchangedDuringRun": true,
   "testSummary": {
     "packageTests": 6,
@@ -73,21 +77,27 @@
   "visualInspection": [
     {
       "path": "evidence/mind-courses/regression/psychology-preview/packaged-course-punjabi-day.png",
-      "scope": "Packaged Punjabi AA course question and expanded answer, phone Day appearance",
-      "finding": "Visible Gurmukhi shaping, line spacing and answer borders are readable; no visible horizontal clipping.",
-      "sha256": "41e2cb83e7f51d8dd15903eb99b7b848498c346a948289ef25d411262fb5029f"
+      "scope": "Final packaged Punjabi AA course question and expanded answer at 390px in Day appearance",
+      "finding": "Visible Gurmukhi shaping, spacing, wrapping and disclosure border are readable. No visible horizontal clipping. This is rendering inspection, not fluent-Punjabi or clinical signoff.",
+      "sha256": "d044686d480a9c0eee293279f3894e71842d41f077b0592807ef42e801057372"
     },
     {
       "path": "evidence/mind-courses/regression/psychology-preview/packaged-courses-phone.png",
-      "scope": "Packaged English course index, phone Day appearance",
-      "finding": "Title, introductory copy, AA course card and urgent-help navigation are readable; wrapping stays within the viewport.",
+      "scope": "Final packaged English course index at 390px in Day appearance",
+      "finding": "Title, introduction, AA course card and standing urgent-help navigation are readable; text remains within the viewport.",
       "sha256": "1848ed373dbedddee63d7b1aeec58358acc1f308c2b27fb85eadf3dad38ec5ec"
-    },
-    {
-      "path": "evidence/mind-courses/browser/clinical-reading-mobile-en.png",
-      "scope": "English clinical lesson section crop from the parallel final canonical course suite",
-      "finding": "Heading, sustained teaching paragraph and source-link wrapping are readable. This is an element crop, so surrounding page margins are outside the image.",
-      "sha256": "73df70b8948ae448d5b25a04c08751500252e9c3646207a811801487f3debf16"
     }
+  ],
+  "packagedScreenshotSHA256": {
+    "evidence/mind-courses/regression/psychology-preview/packaged-course-punjabi-day.png": "d044686d480a9c0eee293279f3894e71842d41f077b0592807ef42e801057372",
+    "evidence/mind-courses/regression/psychology-preview/packaged-courses-phone.png": "1848ed373dbedddee63d7b1aeec58358acc1f308c2b27fb85eadf3dad38ec5ec",
+    "evidence/mind-courses/regression/psychology-preview/packaged-entrance-phone.png": "ed022401132b79e3bba8345548a23a3e28a086108ffda494b592088dbc8feef7",
+    "evidence/mind-courses/regression/psychology-preview/packaged-room-phone.png": "554f7ee2adbb4a1ecd059bb5a012a26f5943f049aed024c7dc21ce00cd1eeee1"
+  },
+  "limits": [
+    "Fresh synthetic Chromium context with no user profile or private content.",
+    "Service workers blocked in this packaged-browser suite. Offline/help behavior belongs to the separately assigned source-browser/real-worker gates.",
+    "Working-tree bytes tested after final AA regeneration; sourceCommit in the package report is null. Exact input hashes bind this result.",
+    "No physical Apple-device, screen-reader speech, qualified clinical or fluent-Punjabi acceptance is claimed."
   ]
 }

@@ -44,8 +44,20 @@ The next actual Claude review examined the complete corrected infrastructure and
 | SF3: static course light colors differed from the room | Copied the existing Day palette exactly into the OS-light fallback; explicit QA theme choices still take precedence. The existing source-browser loop now checks computed background colors. |
 | SF4: external reading and internal source-record links had identical names | Internal links now say “Source access record” followed by the title, with language markup for the English title. |
 | SF5: lesson contents omitted major sections | Added stable, reserved anchors and complete in-page navigation for objectives, misunderstandings, the exercise, connections and related learning. |
-| SF6: the script-policy test did not pin its stated page count | Asserted the 563-page inventory as well as exact page sets and all448 existing script pins. |
+| SF6: the script-policy test did not pin its stated page count | Asserted the 563-page inventory as well as exact page sets and all 448 existing script pins. |
 
-The renderer also validates prerequisite cycles during authoring, localizes reference links with fragments, and has a fixed bilingual urgent-help route in every course navigation and the risk lesson's help section. The destination and matching English/Punjabi anchors were inspected. The Preview11 guide labels were made consistent. These are small corrections to the reviewed implementation and are included in the subsequent focused review, not silently attributed to the previous snapshot.
+The renderer also validates prerequisite cycles during authoring, localizes reference links with fragments, and has a fixed bilingual urgent-help route in every course navigation and the risk lesson's help section. The destination and matching English/Punjabi anchors were inspected. The Preview 11 guide labels were made consistent. These are small corrections to the reviewed implementation and are included in the subsequent focused review, not silently attributed to the previous snapshot.
 
 The preliminary core test also caught a stale worker-version mutation that did not change the candidate. It now mutates COURSE_VERSION and asserts changed bytes before expecting rejection. A missing isolated-worktree tool dependency was an environment issue; the existing project toolchain resolved it. Failed and repaired preliminary logs are retained separately from final candidate results.
+
+## Final corrections follow-up
+
+Actual Claude re-examined the bounded technical, clinical and books corrections. It found no definite blocker and accepted the documented source-based decisions where an earlier recommendation was inaccurate. The complete report and metadata are `corrections-followup-review.md` and `.json` in the review evidence directory. Three residual technical items were then resolved:
+
+| Finding | Correction and final verification |
+|---|---|
+| Source-link names still collided outside the reading list | All internal source-record links now append the localized “access record” label; English source titles retain correct language markup. Generated English/Punjabi reading and answer screenshots were inspected. |
+| The risk lesson's in-body help depended on an unvalidated section id | The builder now requires `help-now` in `clinical-risk-referral`. The declared urgent-help target exists in both languages. |
+| The offline browser exercise did not follow the help route | The real-worker offline block now follows the in-body urgent-help link from both language versions, verifies the destination language and visible urgent-help anchor. Both routes passed in the final browser run. |
+
+The existing room Day palette and course fallback were also compared directly and are identical. Both urgent-help pages are declared in the retained offline inventory. The complete final local run passed 64 contract tests, eight new-course browser checks with 26 privacy audits, six package tests, 15 appearance checks and six packaged-browser checks. The actual final input hashes are recorded with those results. The final focused independent follow-up separately checks the AA corrections against primary passages and these three technical remedies.

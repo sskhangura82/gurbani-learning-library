@@ -1,27 +1,29 @@
-# Final canonical preview verification
+# Final canonical preview verification after AA corrections
 
-Status: **PASS**. These checks ran sequentially against the corrected canonical source, separately from the earlier isolated preliminary preflight.
+Status: **PASS**. These three gates ran sequentially against the canonical working tree after the independent AA review corrections were merged and all course pages regenerated. They supersede the earlier preview results, preserved unchanged in `../b35b14d/`.
 
-| Command | Result |
+| Command | Final result |
 | --- | --- |
-| `python3 -B tests/preview-package.py` | PASS: 6 tests |
-| `node tests/preview-appearance.mjs` | PASS: 15 checks |
-| `node tests/psychology-preview-browser.mjs` | PASS: 6 checks |
+| `python3 -B tests/preview-package.py` | PASS: 6 tests; exit 0 |
+| `node tests/preview-appearance.mjs` | PASS: 15 checks; exit 0 |
+| `node tests/psychology-preview-browser.mjs` | PASS: 6 checks; exit 0 |
 
-The package and browser assertions cover 690 packaged cache assets and 566 HTML pages. The appearance audit covers 158 restrictive static pages and eight exact executable transformations. Its Simran-preservation and learning-state checks pass.
+The final gates assert 690 packaged cache assets, 566 HTML pages, 158 restrictive static pages and eight exact executable transformations. Simran preservation and learning-state checks pass. The packaged browser checks phone/tablet widths of 320, 390 and 834 pixels, language/depth continuity, shared appearance, and the absence of runtime page errors.
 
-`test-results.json` records the exact source-content, generator, package-tool, worker and test-script hashes, command exit codes and durations. All recorded input hashes were unchanged at completion. The books JSON remained at SHA-256 `1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b`.
+The tested AA JSON SHA-256 is `1e3db98ab2a3630417c77fbf2d286218b4529851f8df15dbf333ed61e504a17a`. Books remain at `1439ff0e3b7323483ad63a8dc33f955244de104a7b94debbc7dbef1992d27f9b`; clinical remains at `adcda3cbdd724c6af8ce8244e3e04e2c76e05f5beec4c99f20041c5832fcc230`.
 
-The three separate logs are alongside this receipt. The six-check preview-browser report and packaged screenshots are in `../psychology-preview/`.
+`test-results.json` records the exact source-content, generator, worker, package, appearance and test hashes, command times, exit codes and screenshot hashes. Those input bytes remained unchanged through final inspection. The repository HEAD was `b35b14d704665412e6e89f79fb7c5688f4131f05`; this run tested the regenerated uncommitted working bytes, so the package report deliberately has no final source-commit value.
+
+## Preserved prior evidence
+
+Before rerunning, all five files from the old `final-preview` directory and all five files from `psychology-preview` (including four packaged screenshots) were copied byte-for-byte into `../b35b14d/`. Its `archive-manifest.json` records their exact hashes. The archive label associates the prior evidence with that revision; the original receipt's earlier working-tree HEAD and source hashes were retained without alteration.
 
 ## Visual inspection
 
-The packaged Punjabi lesson/expanded-answer image and the packaged English course-index image were visually inspected. Both show readable text and wrapping without visible horizontal clipping; the English index includes the standing urgent-help link. The Punjabi inspection is about visible rendering, not translation approval.
-
-The English clinical lesson section image from the parallel final canonical course suite was also inspected. Its long paragraph and source links remain readable and wrap within the cropped teaching section. The image is at `../../browser/clinical-reading-mobile-en.png`; this reviewer did not rerun that separately assigned suite. Exact paths and image hashes are recorded in the JSON receipt.
+The newly generated packaged Punjabi course/expanded-answer screenshot and English course-index screenshot were inspected at their actual phone width. Gurmukhi shaping and paragraph wrapping are visible and readable; the answer's border and text stay inside the viewport. The English title, introduction, AA course card and urgent-help navigation are readable without horizontal clipping. Paths, scope and exact image hashes are in the JSON receipt. The other two packaged screenshots were preserved and hashed; no additional visual-inspection claim is made for them.
 
 ## Limits and ownership
 
-The preview browser uses a fresh synthetic Chromium context with service workers blocked. Real-worker/offline testing belongs to the separately assigned suite. No physical Apple-device, screen-reader speech, qualified clinical, or fluent-Punjabi acceptance is claimed. The preview was deliberately packaged from corrected uncommitted working bytes, so its browser report has no final source-commit value; the input hashes bind the tested candidate.
+The packaged-browser suite uses a fresh synthetic Chromium context, service workers blocked, and no existing profile or private data. Offline/help and real-worker behavior belong to the separately assigned source-browser/worker gates. No physical Apple-device, screen-reader speech, qualified clinical, or fluent-Punjabi acceptance is claimed.
 
-No source content, generator, application stylesheet, test harness or publication state was changed during this final preview task. No commit or push was made.
+Only evidence files were written. No course content, generator, application stylesheet, test harness, commit, push or publication state was changed by this rerun.

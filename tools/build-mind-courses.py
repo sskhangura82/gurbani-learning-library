@@ -89,6 +89,7 @@ def load():
             require(isinstance(m['minutes'],int) and 10<=m['minutes']<=180,key+' bounded suggested study time')
             require(len(m['sections'])>=5,key+' sustained explanation')
             require(len({s['id'] for s in m['sections']})==len(m['sections']),key+' unique teaching anchors')
+            if key=='clinical-risk-referral':require('help-now' in {s['id'] for s in m['sections']},'Risk lesson retains its explicit help section')
             for s in m['sections']:
                 require(re.fullmatch(r'[a-z0-9-]+',s['id']),key+' safe section id')
                 require(s['id'] not in {'main','worked-case','teaching-answers','readings','course-objectives','course-misunderstandings','course-exercise','course-connections','course-related','course-references'},key+' section avoids reserved page anchors')
@@ -147,7 +148,7 @@ def shell(key,lang,title,body):
 def source_links(c,ids,lang):
     if not ids: return '<p class="source-note">'+tr(lang,'Original teaching and interpretation. Use the assigned readings to examine the comparison.','ਮੌਲਿਕ ਸਿੱਖਿਆ ਅਤੇ ਵਿਆਖਿਆ। ਤੁਲਨਾ ਪਰਖਣ ਲਈ ਦਿੱਤੀ ਪੜ੍ਹਤ ਵਰਤੋ।')+'</p>'
     sources={s['id']:s for s in c['sources']}
-    return '<p class="source-note">'+tr(lang,'Sources: ','ਸਰੋਤ: ')+' · '.join('<a lang="en" href="'+fn('sources',lang)+'#'+esc(c['id']+'-'+i)+'">'+esc(sources[i]['title'])+'</a>' for i in ids)+'</p>'
+    return '<p class="source-note">'+tr(lang,'Sources: ','ਸਰੋਤ: ')+' · '.join('<a href="'+esc(fn('sources',lang)+'#'+c['id']+'-'+i)+'"><span lang="en">'+esc(sources[i]['title'])+'</span>'+tr(lang,' — access record',' — ਪਹੁੰਚ ਰਿਕਾਰਡ')+'</a>' for i in ids)+'</p>'
 def module_list(c,lang):
     return '<ol class="module-list">'+''.join('<li>'+link(m['id'],lang,m['title'][lang])+'<p>'+esc(m['summary'][lang])+'</p></li>' for m in c['modules'])+'</ol>'
 def index_page(courses,lang):
