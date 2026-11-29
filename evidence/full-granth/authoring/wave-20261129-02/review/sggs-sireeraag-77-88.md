@@ -11,7 +11,7 @@ Scope: 12 complete Mahalla 5 / ARJN provider groups; 188 unchanged original rows
 ਭਰੋਸਾ, ਸੇਵਾ ਅਤੇ ਨਾਮ ਦੀ ਦਾਤਿ
 
 Canonical draft: drafts/sggs/KEC.json
-Canonical SHA-256: e94b1626f8e3ab277f315052db011f4cd7d651ef304f040964b167b216cc14bc
+Canonical SHA-256: cf493708d62e6fed34e710195f4fd6217cfbe390d1d9e763a7c3bd86bcc0b6e4
 Pinned original unit SHA-256: d4d1d0394459bdaab26881d0a907fd1843bd3552a1dc8c3b2eee6a3454eba97f
 
 ### stanza-1 — Whom the soul can trust
@@ -57,7 +57,7 @@ The Fifth Guru’s opening moves from a royal image to a disciple’s posture. T
 
 **ਪੰਜਾਬੀ**
 
-ਪੰਜਵੇਂ ਗੁਰੂ ਦੀ ਆਰੰਭਕ ਸਿੱਖਿਆ ਸ਼ਾਹੀ ਬਿੰਬ ਤੋਂ ਸਿੱਖ ਦੀ ਨਿਮਰ ਅਵਸਥਾ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਸ਼ਾਹਾਂ ਤੋਂ ਉੱਚੇ ਪ੍ਰਭੂ ਦੇ ਨੇੜੇ ਆਪਣੀ ਬਰਾਬਰ ਦੀ ਤਾਕਤ ਜਤਾਉਣ ਨਾਲ ਨਹੀਂ, ਚਤੁਰਾਈ ਦਾ ਮਾਣ ਛੱਡਣ ਨਾਲ ਆਈਦਾ ਹੈ। ਦਰਪਣ ਵਿਚ ਵੇਸਾਹੁ ਦਾ ਭਾਵ ਭਰੋਸਾ ਅਤੇ ਸਿਰਿ ਦਾ ਭਾਵ ਸ਼ਾਹਾਂ ਦੇ ਸਿਰ ਉੱਤੇ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਤਿੰਨ ਤੁਕਾਂ ਵਿਚ ਸਰਬੋਚ ਹਸਤੀ, ਪੱਕਾ ਆਸਰਾ ਅਤੇ ਗੁਰੂ ਦੇ ਚਰਨ ਆਪਸ ਵਿਚ ਜੁੜਦੇ ਹਨ। ਸਿਆਣਪਾ ਦੀ ਤਿਆਗ ਇੱਥੇ ਆਪਣੀਆਂ ਜੁਗਤਾਂ ਨਾਲ ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਕਰ ਲੈਣ ਦਾ ਮਾਣ ਛੱਡਣਾ ਹੈ; ਸਮਝ ਨੂੰ ਤਿਆਗਣ ਦੀ ਸਿੱਖਿਆ ਨਹੀਂ।
+ਪੰਜਵੇਂ ਗੁਰੂ ਦੀ ਆਰੰਭਕ ਸਿੱਖਿਆ ਸ਼ਾਹੀ ਬਿੰਬ ਤੋਂ ਸਿੱਖ ਦੀ ਨਿਮਰ ਅਵਸਥਾ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਸ਼ਾਹਾਂ ਤੋਂ ਉੱਚੇ ਪ੍ਰਭੂ ਦੇ ਨੇੜੇ ਆਪਣੀ ਬਰਾਬਰ ਦੀ ਤਾਕਤ ਜਤਾਉਣ ਨਾਲ ਨਹੀਂ, ਚਤੁਰਾਈ ਦਾ ਮਾਣ ਛੱਡਣ ਨਾਲ ਆਈਦਾ ਹੈ। ਦਰਪਣ ਵਿਚ ਵੇਸਾਹੁ ਦਾ ਭਾਵ ਭਰੋਸਾ ਅਤੇ ਸਿਰਿ ਦਾ ਭਾਵ ਸ਼ਾਹਾਂ ਦੇ ਸਿਰ ਉੱਤੇ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਤਿੰਨ ਤੁਕਾਂ ਵਿਚ ਸਰਬੋਚ ਹਸਤੀ, ਪੱਕਾ ਆਸਰਾ ਅਤੇ ਗੁਰੂ ਦੇ ਚਰਨ ਆਪਸ ਵਿਚ ਜੁੜਦੇ ਹਨ। ਸਿਆਣਪਾ ਦਾ ਤਿਆਗ ਇੱਥੇ ਆਪਣੀਆਂ ਜੁਗਤਾਂ ਨਾਲ ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਕਰ ਲੈਣ ਦਾ ਮਾਣ ਛੱਡਣਾ ਹੈ; ਸਮਝ ਨੂੰ ਤਿਆਗਣ ਦੀ ਸਿੱਖਿਆ ਨਹੀਂ।
 
 Rows: ABZP, HL3U, 1HHR, 4RTU. Sources: original, darpan-44.
 
@@ -212,11 +212,11 @@ Rows: 3RJT, XFBK, BNXA. Sources: original, darpan-44.
 
 **English**
 
-The Divine’s greatness and exalted place cannot be exhausted in praise. Beyond particular colours and identifying marks, the Divine cannot be priced. Nanak asks for mercy and the gift of the ever-true Naam.
+Everyone declares the Divine supremely great and the Divine dwelling the highest. Beyond particular colours and identifying marks, the Divine cannot be priced. Nanak asks for mercy and the gift of the ever-true Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਅਤੇ ਉੱਚਾ ਟਿਕਾਣਾ ਬਿਆਨ ਕਰਦਿਆਂ ਮੁੱਕਦੇ ਨਹੀਂ। ਖ਼ਾਸ ਰੰਗਾਂ ਅਤੇ ਨਿਸ਼ਾਨਾਂ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਦੱਸਿਆ ਜਾ ਸਕਦਾ। ਨਾਨਕ ਮਿਹਰ ਅਤੇ ਸਦਾ-ਥਿਰ ਨਾਮ ਦੀ ਦਾਤਿ ਮੰਗਦਾ ਹੈ।
+ਹਰ ਕੋਈ ਪ੍ਰਭੂ ਦੀ ਬੇਹੱਦ ਉੱਚੀ ਹਸਤੀ ਅਤੇ ਸਭ ਤੋਂ ਉੱਚੇ ਟਿਕਾਣੇ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ। ਖ਼ਾਸ ਰੰਗਾਂ ਅਤੇ ਨਿਸ਼ਾਨਾਂ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਦੱਸਿਆ ਜਾ ਸਕਦਾ। ਨਾਨਕ ਮਿਹਰ ਅਤੇ ਸਦਾ-ਥਿਰ ਨਾਮ ਦੀ ਦਾਤਿ ਮੰਗਦਾ ਹੈ।
 
 Rows: 2XV4, 1V3U, 5YNM. Sources: original, darpan-44.
 
@@ -236,11 +236,11 @@ Rows: 2XV4, 1V3U, 5YNM. Sources: original, darpan-44.
 
 **English**
 
-ਵਖਾਣੀਐ acknowledges the work of praise, while ਕਹਿ ਨ ਸਕਾਉ acknowledges that praise cannot calculate Divine worth. These are complementary movements: the speaker continues to praise without claiming to measure the praised One. Darpan takes ਵਰਨਾ ਚਿਹਨਾ as particular colour and form or distinguishing sign; a fixed physical portrait would miss the line’s point. The final request also completes the opening’s surrender of cleverness. What cannot be acquired through an equivalent price is asked for as mercy and Naam.
+Darpan reads ਵਖਾਣੀਐ as it is said: everyone calls the Divine exalted. ਕਹਿ ਨ ਸਕਾਉ then moves into the first person, admitting that I cannot state the Divine’s worth. Shared acclamation leads into the speaker’s acknowledged limit. Darpan takes ਵਰਨਾ ਚਿਹਨਾ as particular colour and form or distinguishing sign; a fixed physical portrait would miss the line’s point. The final request also completes the opening’s surrender of cleverness. What cannot be acquired through an equivalent price is asked for as mercy and Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਵਖਾਣੀਐ ਵਿਚ ਸਿਫ਼ਤਿ ਕਰਨ ਦੀ ਲਗਨ ਹੈ ਅਤੇ ਕਹਿ ਨ ਸਕਾਉ ਵਿਚ ਇਹ ਮੰਨਣਾ ਹੈ ਕਿ ਸਿਫ਼ਤਿ ਪ੍ਰਭੂ ਦਾ ਮੁੱਲ ਨਹੀਂ ਗਿਣ ਸਕਦੀ। ਦੋਵੇਂ ਗੱਲਾਂ ਇਕੱਠੀਆਂ ਹਨ: ਬੋਲਣ ਵਾਲਾ ਗੁਣ ਗਾਉਂਦਾ ਹੈ, ਪਰ ਪ੍ਰਭੂ ਨੂੰ ਮਾਪ ਲੈਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ। ਦਰਪਣ ਵਰਨਾ ਚਿਹਨਾ ਨੂੰ ਖ਼ਾਸ ਰੰਗ, ਰੂਪ ਜਾਂ ਪਛਾਣ ਦੇ ਨਿਸ਼ਾਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ; ਨਿਸ਼ਚਿਤ ਸਰੀਰਕ ਚਿੱਤਰ ਇਸ ਭਾਵ ਨੂੰ ਘਟਾ ਦੇਵੇਗਾ। ਆਖ਼ਰੀ ਬੇਨਤੀ ਆਰੰਭ ਵਿਚ ਚਤੁਰਾਈ ਛੱਡਣ ਦੀ ਗੱਲ ਪੂਰੀ ਕਰਦੀ ਹੈ। ਜੋ ਬਰਾਬਰ ਦੀ ਕੀਮਤ ਦੇ ਕੇ ਨਹੀਂ ਮਿਲਦਾ, ਉਹ ਮਿਹਰ ਅਤੇ ਨਾਮ ਦੀ ਦਾਤਿ ਵਜੋਂ ਮੰਗਿਆ ਜਾਂਦਾ ਹੈ।
+ਦਰਪਣ ਵਖਾਣੀਐ ਨੂੰ ਆਖਿਆ ਜਾਂਦਾ ਹੈ ਦੇ ਭਾਵ ਵਿੱਚ ਲੈਂਦਾ ਹੈ: ਸਾਰੇ ਪ੍ਰਭੂ ਦੀ ਉੱਚੀ ਹਸਤੀ ਮੰਨਦੇ ਹਨ। ਫਿਰ ਕਹਿ ਨ ਸਕਾਉ ਪਹਿਲੇ ਪੁਰਖ ਵਿੱਚ ਆਉਂਦਾ ਹੈ—ਪ੍ਰਭੂ ਦਾ ਮੁੱਲ ਦੱਸਣਾ ਮੇਰੇ ਵੱਸ ਦੀ ਗੱਲ ਨਹੀਂ। ਸਾਂਝੇ ਵਡਿਆਈ ਦੇ ਬੋਲ ਨਿੱਜੀ ਸੀਮਾ ਮੰਨਣ ਵੱਲ ਜਾਂਦੇ ਹਨ। ਦਰਪਣ ਵਰਨਾ ਚਿਹਨਾ ਨੂੰ ਖ਼ਾਸ ਰੰਗ, ਰੂਪ ਜਾਂ ਪਛਾਣ ਦੇ ਨਿਸ਼ਾਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ; ਨਿਸ਼ਚਿਤ ਸਰੀਰਕ ਚਿੱਤਰ ਇਸ ਭਾਵ ਨੂੰ ਘਟਾ ਦੇਵੇਗਾ। ਆਖ਼ਰੀ ਬੇਨਤੀ ਆਰੰਭ ਵਿਚ ਚਤੁਰਾਈ ਛੱਡਣ ਦੀ ਗੱਲ ਪੂਰੀ ਕਰਦੀ ਹੈ। ਜੋ ਬਰਾਬਰ ਦੀ ਕੀਮਤ ਦੇ ਕੇ ਨਹੀਂ ਮਿਲਦਾ, ਉਹ ਮਿਹਰ ਅਤੇ ਨਾਮ ਦੀ ਦਾਤਿ ਵਜੋਂ ਮੰਗਿਆ ਜਾਂਦਾ ਹੈ।
 
 Rows: 2XV4, 1V3U, 5YNM. Sources: original, darpan-44.
 
@@ -285,7 +285,7 @@ Which expectation in your life would change if you treated Naam as a gift sought
 ਸਦਾ ਦਾ ਸਾਥੀ ਅਤੇ ਨਾਮ ਦਾ ਰਤਨ
 
 Canonical draft: drafts/sggs/QNL.json
-Canonical SHA-256: 03ee6e4704f86f5f7f034e20c5be5406444664e32ba8178ae24b850ae8444902
+Canonical SHA-256: 4b30088f07045325a09394d7757961872442207614c3ff9f127ea116dcbbf1af
 Pinned original unit SHA-256: 688bda3fd0a6004fb8909f8d09eaabae159457e2f2c5b82181679660aa9029ea
 
 ### stanza-1 — Radiance through remembrance
@@ -303,11 +303,11 @@ Pinned original unit SHA-256: 688bda3fd0a6004fb8909f8d09eaabae159457e2f2c5b82181
 
 **English**
 
-Guru Arjan Dev Ji’s Siree Raag shabad says that one who remembers Naam finds peace and an honoured, radiant face. Naam is received through the complete Guru; its Divine Giver is manifest throughout all worlds. The One True Lord dwells in the home of the holy congregation.
+Guru Arjan Dev Ji’s Siree Raag shabad says that one who remembers Naam finds peace and an honoured, radiant face in this world and the next, as Darpan explains. Naam is received through the complete Guru; the Divine Master of Naam is manifest throughout all worlds. The One True Lord dwells in the home of the holy congregation.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਵਿਚਲਾ ਸ਼ਬਦ ਦੱਸਦਾ ਹੈ ਕਿ ਨਾਮ ਸਿਮਰਨ ਵਾਲਾ ਸੁਖੀ ਅਤੇ ਉਜਲੇ ਮੁਖ ਵਾਲਾ ਹੁੰਦਾ ਹੈ। ਨਾਮ ਪੂਰੇ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ; ਨਾਮ ਦਾ ਦਾਤਾ ਪ੍ਰਭੂ ਸਾਰੇ ਲੋਕਾਂ ਵਿਚ ਪ੍ਰਗਟ ਹੈ। ਸਾਧ ਸੰਗਤਿ ਦੇ ਘਰ ਵਿਚ ਉਹੀ ਇਕ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ।
+ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਵਿਚਲਾ ਸ਼ਬਦ ਦੱਸਦਾ ਹੈ ਕਿ ਨਾਮ ਸਿਮਰਨ ਵਾਲਾ ਸੁਖੀ ਅਤੇ ਉਜਲੇ ਮੁਖ ਵਾਲਾ ਹੁੰਦਾ ਹੈ; ਦਰਪਣ ਇਸ ਆਦਰ ਨੂੰ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਦੋਹਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਨਾਮ ਪੂਰੇ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ; ਨਾਮ ਦਾ ਮਾਲਕ ਪ੍ਰਭੂ ਸਾਰੇ ਲੋਕਾਂ ਵਿਚ ਪ੍ਰਗਟ ਹੈ। ਸਾਧ ਸੰਗਤਿ ਦੇ ਘਰ ਵਿਚ ਉਹੀ ਇਕ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ।
 
 Rows: UFA3, G1GZ, QM49, A9QH. Sources: original, darpan-45.
 
@@ -315,11 +315,11 @@ Rows: UFA3, G1GZ, QM49, A9QH. Sources: original, darpan-45.
 
 **English**
 
-The Mahalla 5 composition links inward remembrance with the person’s outwardly honoured bearing. The peace and radiance belong to the one who meditates on Naam. Naam is received from the complete Guru, while its Divine Giver is manifest in every world. The congregation is then called a home where that same One dwells, bringing universal presence into the setting of shared devotion.
+The Mahalla 5 composition links inward remembrance with the person’s outwardly honoured bearing. The peace and radiance belong to the one who meditates on Naam; Darpan places the face’s honour in both this world and the hereafter. Naam is received from the complete Guru, while the Divine Master of Naam is manifest in every world. The congregation is then called a home where that same One dwells, bringing universal presence into the setting of shared devotion.
 
 **ਪੰਜਾਬੀ**
 
-ਮਹਲਾ ੫ ਦੀ ਰਚਨਾ ਅੰਦਰਲੇ ਸਿਮਰਨ ਨੂੰ ਮਨੁੱਖ ਦੇ ਉਜਲੇ, ਆਦਰਯੋਗ ਜੀਵਨ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਸੁਖ ਅਤੇ ਮੁਖ ਦੀ ਉਜਲਤਾ ਨਾਮ ਧਿਆਉਣ ਵਾਲੇ ਨੂੰ ਮਿਲਦੇ ਹਨ। ਨਾਮ ਪੂਰੇ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ ਅਤੇ ਨਾਮ ਦਾ ਦਾਤਾ ਪ੍ਰਭੂ ਸਾਰੇ ਲੋਕਾਂ ਵਿਚ ਪ੍ਰਗਟ ਹੈ। ਅੱਗੇ ਸੰਗਤਿ ਉਹ ਘਰ ਹੈ ਜਿੱਥੇ ਇਹੀ ਇਕ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ; ਸਰਬਵਿਆਪਕ ਹਾਜ਼ਰੀ ਸਾਂਝੀ ਭਗਤੀ ਦੇ ਟਿਕਾਣੇ ਨਾਲ ਜੁੜ ਜਾਂਦੀ ਹੈ।
+ਮਹਲਾ ੫ ਦੀ ਰਚਨਾ ਅੰਦਰਲੇ ਸਿਮਰਨ ਨੂੰ ਮਨੁੱਖ ਦੇ ਉਜਲੇ, ਆਦਰਯੋਗ ਜੀਵਨ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਸੁਖ ਅਤੇ ਮੁਖ ਦੀ ਉਜਲਤਾ ਨਾਮ ਧਿਆਉਣ ਵਾਲੇ ਨੂੰ ਮਿਲਦੇ ਹਨ; ਦਰਪਣ ਉਜਲੇ ਮੁਖ ਦਾ ਆਦਰ ਇਸ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਦੋਹਾਂ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਨਾਮ ਪੂਰੇ ਗੁਰੂ ਤੋਂ ਮਿਲਦਾ ਹੈ ਅਤੇ ਨਾਮ ਦਾ ਮਾਲਕ ਪ੍ਰਭੂ ਸਾਰੇ ਲੋਕਾਂ ਵਿਚ ਪ੍ਰਗਟ ਹੈ। ਅੱਗੇ ਸੰਗਤਿ ਉਹ ਘਰ ਹੈ ਜਿੱਥੇ ਇਹੀ ਇਕ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ; ਸਰਬਵਿਆਪਕ ਹਾਜ਼ਰੀ ਸਾਂਝੀ ਭਗਤੀ ਦੇ ਟਿਕਾਣੇ ਨਾਲ ਜੁੜ ਜਾਂਦੀ ਹੈ।
 
 Rows: UFA3, G1GZ, QM49, A9QH. Sources: original, darpan-45.
 
@@ -394,11 +394,11 @@ Rows: 670P, S70J. Sources: original, darpan-45.
 
 **English**
 
-What lasting use are worldly honours? The colour of attachment to wealth fades and finally disappears. The truly fulfilled and distinguished person is the one in whose heart the Divine dwells.
+What lasting use are worldly honours? The brightness that wealth gives the face fades and finally disappears. The truly fulfilled and distinguished person is the one in whose heart the Divine dwells.
 
 **ਪੰਜਾਬੀ**
 
-ਦੁਨਿਆਵੀ ਵਡਿਆਈਆਂ ਅੰਤ ਕਿਹੜੇ ਕੰਮ ਆਉਂਦੀਆਂ ਹਨ? ਮਾਇਆ ਦੇ ਮੋਹ ਦਾ ਰੰਗ ਫਿੱਕਾ ਪੈਂਦਾ ਅਤੇ ਆਖ਼ਰ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਜਿਸ ਦੇ ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ, ਉਹੀ ਪੂਰਾ ਅਤੇ ਆਦਰਯੋਗ ਮਨੁੱਖ ਹੈ।
+ਦੁਨਿਆਵੀ ਵਡਿਆਈਆਂ ਅੰਤ ਕਿਹੜੇ ਕੰਮ ਆਉਂਦੀਆਂ ਹਨ? ਮਾਇਆ ਕਾਰਨ ਚਿਹਰੇ ਦੀ ਜੋ ਰੌਣਕ ਦਿੱਸਦੀ ਹੈ, ਉਹ ਫਿੱਕੀ ਪੈ ਕੇ ਅੰਤ ਮਿਟ ਜਾਂਦੀ ਹੈ। ਜਿਸ ਦੇ ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਵੱਸਦਾ ਹੈ, ਉਹੀ ਪੂਰਾ ਅਤੇ ਆਦਰਯੋਗ ਮਨੁੱਖ ਹੈ।
 
 Rows: 75ZQ, RDGQ, 8RZT. Sources: original, darpan-45.
 
@@ -406,11 +406,11 @@ Rows: 75ZQ, RDGQ, 8RZT. Sources: original, darpan-45.
 
 **English**
 
-The opening question challenges the final usefulness of worldly greatness. Maya’s attraction is compared to a colour already losing its richness, and ਨਿਦਾਨਿ points to its eventual disappearance. The final line gives a different ground for distinction: the Divine’s presence in the heart. ਪੂਰਾ ਪਰਧਾਨ describes that person’s fullness and spiritual standing, rather than a worldly title.
+The opening question challenges the final usefulness of worldly greatness. Darpan locates the colour on the face: the glow associated with Maya fades, and ਨਿਦਾਨਿ points to its eventual disappearance. The final line gives a different ground for distinction: the Divine’s presence in the heart. ਪੂਰਾ ਪਰਧਾਨ describes that person’s fullness and spiritual standing, rather than a worldly title.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭਲਾ ਸਵਾਲ ਦੁਨਿਆਵੀ ਵਡਿਆਈ ਦੀ ਅਖ਼ੀਰਲੀ ਵਰਤੋਂ ਨੂੰ ਪਰਖਦਾ ਹੈ। ਮਾਇਆ ਦੀ ਖਿੱਚ ਦਾ ਰੰਗ ਫਿੱਕਾ ਹੈ ਅਤੇ ਨਿਦਾਨਿ ਉਸ ਦੇ ਆਖ਼ਰ ਮਿਟ ਜਾਣ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਡਿਆਈ ਦਾ ਹੋਰ ਆਧਾਰ ਦਿੰਦੀ ਹੈ: ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਵਾਸਾ। ਪੂਰਾ ਪਰਧਾਨ ਉਸ ਮਨੁੱਖ ਦੀ ਪੂਰਨਤਾ ਅਤੇ ਆਤਮਕ ਇੱਜ਼ਤ ਦੱਸਦਾ ਹੈ, ਕੋਈ ਦੁਨਿਆਵੀ ਅਹੁਦਾ ਨਹੀਂ।
+ਆਰੰਭਲਾ ਸਵਾਲ ਦੁਨਿਆਵੀ ਵਡਿਆਈ ਦੀ ਅਖ਼ੀਰਲੀ ਵਰਤੋਂ ਨੂੰ ਪਰਖਦਾ ਹੈ। ਦਰਪਣ ਰੰਗ ਨੂੰ ਚਿਹਰੇ ਨਾਲ ਜੋੜਦਾ ਹੈ: ਮਾਇਆ ਤੋਂ ਮਿਲੀ ਰੌਣਕ ਢਲਦੀ ਹੈ ਅਤੇ ਨਿਦਾਨਿ ਉਸ ਦੇ ਆਖ਼ਰ ਮਿਟ ਜਾਣ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਡਿਆਈ ਦਾ ਹੋਰ ਆਧਾਰ ਦਿੰਦੀ ਹੈ: ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਵਾਸਾ। ਪੂਰਾ ਪਰਧਾਨ ਉਸ ਮਨੁੱਖ ਦੀ ਪੂਰਨਤਾ ਅਤੇ ਆਤਮਕ ਇੱਜ਼ਤ ਦੱਸਦਾ ਹੈ, ਕੋਈ ਦੁਨਿਆਵੀ ਅਹੁਦਾ ਨਹੀਂ।
 
 Rows: 75ZQ, RDGQ, 8RZT. Sources: original, darpan-45.
 
@@ -418,11 +418,11 @@ Rows: 75ZQ, RDGQ, 8RZT. Sources: original, darpan-45.
 
 **English**
 
-The bearer of the final predicate is precise: ਜਾ ਕੈ ਹਿਰਦੈ ਹਰਿ ਵਸੈ, the person whose heart holds the Divine, is ਸੋ ਪੂਰਾ ਪਰਧਾਨੁ. This does not transfer the promised honour to that person’s wealth or social circle. The stanza also answers the refrain’s concern with lasting help: worldly colour cannot endure the limit named by ਨਿਦਾਨਿ. The heart’s orientation, rather than the scale of possessions or public praise, becomes the basis on which fulfilment is recognised.
+The bearer of the final predicate is precise: ਜਾ ਕੈ ਹਿਰਦੈ ਹਰਿ ਵਸੈ, the person whose heart holds the Divine, is ਸੋ ਪੂਰਾ ਪਰਧਾਨੁ. This does not transfer the promised honour to that person’s wealth or social circle. Darpan’s face-colour reading sets this fading appearance against the opening ਮੁਖੁ ਊਜਲੁ, whose radiance arises through remembrance. The limit named by ਨਿਦਾਨਿ thus brings the refrain’s lasting help into view. The heart’s orientation, rather than the scale of possessions or public praise, becomes the basis on which fulfilment is recognised.
 
 **ਪੰਜਾਬੀ**
 
-ਆਖ਼ਰੀ ਗੁਣ ਕਿਸ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਇਹ ਸਾਫ਼ ਹੈ: ਜਾ ਕੈ ਹਿਰਦੈ ਹਰਿ ਵਸੈ ਵਾਲਾ ਮਨੁੱਖ ਹੀ ਸੋ ਪੂਰਾ ਪਰਧਾਨੁ ਹੈ। ਇਹ ਇੱਜ਼ਤ ਉਸ ਦੇ ਧਨ ਜਾਂ ਰਿਸ਼ਤੇਦਾਰਾਂ ਨੂੰ ਆਪਣੇ ਆਪ ਨਹੀਂ ਸੌਂਪੀ ਜਾਂਦੀ। ਬੰਦ ਰਹਾਉ ਵਿਚਲੇ ਪੱਕੇ ਸਹਾਰੇ ਦੀ ਗੱਲ ਦਾ ਉੱਤਰ ਵੀ ਦਿੰਦਾ ਹੈ: ਦੁਨਿਆਵੀ ਰੰਗ ਨਿਦਾਨਿ ਵਾਲੀ ਅਖ਼ੀਰ ਤਕ ਨਹੀਂ ਨਿਭਦਾ। ਪੂਰਨਤਾ ਦਾ ਆਧਾਰ ਚੀਜ਼ਾਂ ਦੀ ਗਿਣਤੀ ਜਾਂ ਲੋਕਾਂ ਦੀ ਵਾਹ ਵਾਹ ਦੀ ਥਾਂ ਹਿਰਦੇ ਦਾ ਪ੍ਰਭੂ ਨਾਲ ਜੋੜ ਬਣਦਾ ਹੈ।
+ਆਖ਼ਰੀ ਗੁਣ ਕਿਸ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਇਹ ਸਾਫ਼ ਹੈ: ਜਾ ਕੈ ਹਿਰਦੈ ਹਰਿ ਵਸੈ ਵਾਲਾ ਮਨੁੱਖ ਹੀ ਸੋ ਪੂਰਾ ਪਰਧਾਨੁ ਹੈ। ਇਹ ਇੱਜ਼ਤ ਉਸ ਦੇ ਧਨ ਜਾਂ ਰਿਸ਼ਤੇਦਾਰਾਂ ਨੂੰ ਆਪਣੇ ਆਪ ਨਹੀਂ ਸੌਂਪੀ ਜਾਂਦੀ। ਦਰਪਣ ਦੀ ਚਿਹਰੇ ਵਾਲੇ ਰੰਗ ਦੀ ਪੜ੍ਹਤ ਇਸ ਢਲਦੀ ਰੌਣਕ ਨੂੰ ਆਰੰਭ ਦੇ ਮੁਖੁ ਊਜਲੁ ਨਾਲ ਰੱਖਦੀ ਹੈ, ਜਿੱਥੇ ਉਜਲਤਾ ਸਿਮਰਨ ਨਾਲ ਹੈ। ਨਿਦਾਨਿ ਵਾਲੀ ਅਖ਼ੀਰ ਰਹਾਉ ਦੇ ਸਦਾ ਨਿਭਦੇ ਸਹਾਰੇ ਦੀ ਲੋੜ ਖੋਲ੍ਹਦੀ ਹੈ। ਪੂਰਨਤਾ ਦਾ ਆਧਾਰ ਚੀਜ਼ਾਂ ਦੀ ਗਿਣਤੀ ਜਾਂ ਲੋਕਾਂ ਦੀ ਵਾਹ ਵਾਹ ਦੀ ਥਾਂ ਹਿਰਦੇ ਦਾ ਪ੍ਰਭੂ ਨਾਲ ਜੋੜ ਬਣਦਾ ਹੈ।
 
 Rows: 75ZQ, RDGQ, 8RZT. Sources: original, darpan-45.
 
@@ -486,11 +486,11 @@ Rows: 3Y79, WKJR, 8KBG. Sources: original, darpan-45.
 
 **English**
 
-Friends, the one to whom the Divine gives receives Naam. Service of the True Guru belongs to the person whose fever of ego has ended. Nanak says that the Guru has met him, and every torment has disappeared.
+Friends, the one to whom the Divine gives receives Naam. Service of the True Guru belongs to the person whose fever of ego has ended. Darpan reads the ending as an address to Nanak: whoever meets the Guru is freed of every torment.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਭਰਾਵੋ, ਜਿਸ ਨੂੰ ਪ੍ਰਭੂ ਆਪ ਦਿੰਦਾ ਹੈ, ਉਸੇ ਨੂੰ ਨਾਮ ਮਿਲਦਾ ਹੈ। ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ ਉਹ ਕਰਦਾ ਹੈ ਜਿਸ ਦਾ ਹਉਮੈ ਦਾ ਤਾਪ ਮਿਟਦਾ ਹੈ। ਨਾਨਕ ਆਖਦਾ ਹੈ ਕਿ ਗੁਰੂ ਮਿਲਿਆ ਹੈ ਅਤੇ ਸਾਰੇ ਸੰਤਾਪ ਦੂਰ ਹੋ ਗਏ ਹਨ।
+ਹੇ ਭਰਾਵੋ, ਜਿਸ ਨੂੰ ਪ੍ਰਭੂ ਆਪ ਦਿੰਦਾ ਹੈ, ਉਸੇ ਨੂੰ ਨਾਮ ਮਿਲਦਾ ਹੈ। ਸਤਿਗੁਰੂ ਦੀ ਸੇਵਾ ਉਹ ਕਰਦਾ ਹੈ ਜਿਸ ਦਾ ਹਉਮੈ ਦਾ ਤਾਪ ਮਿਟਦਾ ਹੈ। ਦਰਪਣ ਅੰਤ ਨੂੰ ਨਾਨਕ ਵੱਲ ਸੰਬੋਧਨ ਵਜੋਂ ਲੈਂਦਾ ਹੈ: ਗੁਰੂ ਦਾ ਮਿਲਾਪ ਪਾਉਣ ਵਾਲੇ ਮਨੁੱਖ ਦੇ ਸਾਰੇ ਸੰਤਾਪ ਮਿਟ ਜਾਂਦੇ ਹਨ।
 
 Rows: 0WSW, 92WM, F1F7. Sources: original, darpan-45.
 
@@ -498,11 +498,11 @@ Rows: 0WSW, 92WM, F1F7. Sources: original, darpan-45.
 
 **English**
 
-The jewel’s source is now made explicit: the Divine Himself bestows it. The relation between service and the ending of ego’s fever remains part of the claim, rather than service being reduced to outward activity. The closing voice reports an encounter with the Guru and its full result—all afflictions ended. The formulation ਨਾਨਕ ਕਉ ਗੁਰੁ ਭੇਟਿਆ keeps Nanak as the recipient of that meeting.
+The jewel’s source is now made explicit: the Divine Himself bestows it. The relation between service and the ending of ego’s fever remains part of the claim, rather than service being reduced to outward activity. Darpan glosses ਕਉ as to, but its running explanation addresses Nanak and speaks of any person who meets the Guru. In that reading, the full result—the end of all affliction—belongs to that person.
 
 **ਪੰਜਾਬੀ**
 
-ਹੁਣ ਰਤਨ ਦੇਣ ਵਾਲਾ ਸਪਸ਼ਟ ਹੈ: ਪ੍ਰਭੂ ਆਪ ਇਸ ਨੂੰ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਸੇਵਾ ਅਤੇ ਹਉਮੈ ਦਾ ਤਾਪ ਮਿਟਣ ਦਾ ਸੰਬੰਧ ਕਥਨ ਦਾ ਹਿੱਸਾ ਹੈ; ਸੇਵਾ ਕੇਵਲ ਬਾਹਰਲਾ ਕੰਮ ਨਹੀਂ ਰਹਿੰਦੀ। ਅੰਤਲੀ ਆਵਾਜ਼ ਗੁਰੂ ਨਾਲ ਮਿਲਾਪ ਅਤੇ ਉਸ ਦਾ ਪੂਰਾ ਫਲ ਦੱਸਦੀ ਹੈ—ਸਾਰੇ ਸੰਤਾਪ ਮਿਟ ਗਏ। ਨਾਨਕ ਕਉ ਗੁਰੁ ਭੇਟਿਆ ਵਿਚ ਨਾਨਕ ਉਸ ਮਿਲਾਪ ਨੂੰ ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲਾ ਹੈ।
+ਹੁਣ ਰਤਨ ਦੇਣ ਵਾਲਾ ਸਪਸ਼ਟ ਹੈ: ਪ੍ਰਭੂ ਆਪ ਇਸ ਨੂੰ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਸੇਵਾ ਅਤੇ ਹਉਮੈ ਦਾ ਤਾਪ ਮਿਟਣ ਦਾ ਸੰਬੰਧ ਕਥਨ ਦਾ ਹਿੱਸਾ ਹੈ; ਸੇਵਾ ਕੇਵਲ ਬਾਹਰਲਾ ਕੰਮ ਨਹੀਂ ਰਹਿੰਦੀ। ਦਰਪਣ ਕਉ ਦਾ ਪਦ-ਅਰਥ ਨੂੰ ਦਿੰਦਾ ਹੈ, ਪਰ ਪੂਰੇ ਅਰਥ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਗੁਰੂ ਮਿਲਣ ਵਾਲੇ ਕਿਸੇ ਵੀ ਮਨੁੱਖ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ। ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਸਾਰੇ ਸੰਤਾਪ ਮਿਟਣ ਦਾ ਪੂਰਾ ਫਲ ਉਸ ਮਨੁੱਖ ਲਈ ਹੈ।
 
 Rows: 0WSW, 92WM, F1F7. Sources: original, darpan-45.
 
@@ -510,11 +510,11 @@ Rows: 0WSW, 92WM, F1F7. Sources: original, darpan-45.
 
 **English**
 
-The repeated ਤਿਸੈ and ਜਿਸੁ keep the gift personal without making it an achievement of superiority: one receives because the Divine gives. The heat-image ਹਉਮੈ ਤਾਪੁ makes ego an affliction from which genuine service is released. Finally, ਗੁਰੁ ਭੇਟਿਆ presents the Guru as the one encountered by Nanak; the reader should not invert it into Nanak bestowing the Guru on someone else. The closing Nanak-voice is the shabad’s devotional speech, not an independently dated biographical report.
+The repeated ਤਿਸੈ and ਜਿਸੁ keep the gift personal without making it an achievement of superiority: one receives because the Divine gives. The heat-image ਹਉਮੈ ਤਾਪੁ makes ego an affliction from which genuine service is released. In Darpan’s running explanation, Nanak is addressed and the meeting concerns whoever receives the Guru. The ending gathers gift, service and release into a general statement about meeting the Guru, without establishing a dated biographical event.
 
 **ਪੰਜਾਬੀ**
 
-ਤਿਸੈ ਅਤੇ ਜਿਸੁ ਦੇ ਬੋਲ ਦਾਤਿ ਨੂੰ ਮਨੁੱਖ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਪਰ ਇਸ ਨੂੰ ਉਸ ਦੀ ਉੱਤਮਤਾ ਦੀ ਕਮਾਈ ਨਹੀਂ ਬਣਾਉਂਦੇ: ਮਿਲਦਾ ਇਸ ਲਈ ਹੈ ਕਿ ਪ੍ਰਭੂ ਦਿੰਦਾ ਹੈ। ਹਉਮੈ ਤਾਪੁ ਦਾ ਬਿੰਬ ਹੰਕਾਰ ਨੂੰ ਤਕਲੀਫ਼ ਬਣਾਉਂਦਾ ਹੈ, ਜਿਸ ਤੋਂ ਮੁਕਤ ਹੋ ਕੇ ਸੱਚੀ ਸੇਵਾ ਹੁੰਦੀ ਹੈ। ਅੰਤ ਵਿਚ ਗੁਰੁ ਭੇਟਿਆ ਉਸ ਗੁਰੂ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਨਾਨਕ ਨੂੰ ਮਿਲਿਆ ਹੈ; ਇਸ ਨੂੰ ਉਲਟਾ ਕੇ ਨਾਨਕ ਵੱਲੋਂ ਕਿਸੇ ਹੋਰ ਨੂੰ ਗੁਰੂ ਦੇਣਾ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਦਾ। ਨਾਨਕ ਦੀ ਅੰਤਲੀ ਆਵਾਜ਼ ਸ਼ਬਦ ਦਾ ਭਗਤੀ ਭਾਵ ਵਾਲਾ ਬੋਲ ਹੈ, ਕਿਸੇ ਮਿਤੀ ਨਾਲ ਬੱਝੀ ਵੱਖਰੀ ਜੀਵਨੀ-ਘਟਨਾ ਦਾ ਰਿਕਾਰਡ ਨਹੀਂ।
+ਤਿਸੈ ਅਤੇ ਜਿਸੁ ਦੇ ਬੋਲ ਦਾਤਿ ਨੂੰ ਮਨੁੱਖ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਪਰ ਇਸ ਨੂੰ ਉਸ ਦੀ ਉੱਤਮਤਾ ਦੀ ਕਮਾਈ ਨਹੀਂ ਬਣਾਉਂਦੇ: ਮਿਲਦਾ ਇਸ ਲਈ ਹੈ ਕਿ ਪ੍ਰਭੂ ਦਿੰਦਾ ਹੈ। ਹਉਮੈ ਤਾਪੁ ਦਾ ਬਿੰਬ ਹੰਕਾਰ ਨੂੰ ਤਕਲੀਫ਼ ਬਣਾਉਂਦਾ ਹੈ, ਜਿਸ ਤੋਂ ਮੁਕਤ ਹੋ ਕੇ ਸੱਚੀ ਸੇਵਾ ਹੁੰਦੀ ਹੈ। ਦਰਪਣ ਦੇ ਪੂਰੇ ਅਰਥ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਹੈ ਅਤੇ ਗੁਰੂ ਦਾ ਮਿਲਾਪ ਪਾਉਣ ਵਾਲੇ ਹਰ ਮਨੁੱਖ ਵਾਸਤੇ ਗੱਲ ਖੁੱਲ੍ਹਦੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਅੰਤ ਦਾਤਿ, ਸੇਵਾ ਅਤੇ ਖ਼ਲਾਸੀ ਨੂੰ ਗੁਰੂ ਦੇ ਮਿਲਾਪ ਦੇ ਸਾਂਝੇ ਕਥਨ ਵਿੱਚ ਜੋੜਦਾ ਹੈ; ਕਿਸੇ ਮਿਤੀ ਦੀ ਨਿੱਜੀ ਜੀਵਨੀ-ਘਟਨਾ ਸਥਾਪਿਤ ਨਹੀਂ ਕਰਦਾ।
 
 Rows: 0WSW, 92WM, F1F7. Sources: original, darpan-45.
 
@@ -559,7 +559,7 @@ When you seek recognition, which part of this shabad helps you distinguish passi
 ਇਕੋ ਮਿੱਤਰ, ਸਰਨ ਅਤੇ ਪ੍ਰਾਣਾਂ ਦਾ ਆਸਰਾ
 
 Canonical draft: drafts/sggs/2KY.json
-Canonical SHA-256: 5d298a269d6bbe57300c90f1387a9d1cddbb18f2650ab1d943978aeaef7615d3
+Canonical SHA-256: 2d6a172850d89bb32181a5b416a09ba9da4df4abee9e468585cd35f33ed81ea5
 Pinned original unit SHA-256: 156d82cb50473dffb321beecbb5f756a1dda7d5290186b31c50b8619e522f88c
 
 ### stanza-1 — One friend of the soul
@@ -760,11 +760,11 @@ Rows: SWHK, XAGB, 6CBN. Sources: original, darpan-45.
 
 **English**
 
-There is one Supreme Divine, with no second equal. Life and body belong to that One, and what pleases the Divine occurs. Through the complete Guru, the person becomes full in qualities. Nanak calls us to remember the ever-true One.
+There is one Supreme Divine, with no second equal. Life and body belong to that One, and what pleases the Divine occurs. O Nanak, one who remembers the ever-true Divine through the complete Guru becomes complete in qualities.
 
 **ਪੰਜਾਬੀ**
 
-ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭੂ ਇਕ ਹੈ, ਉਸ ਦੇ ਬਰਾਬਰ ਦੂਜਾ ਕੋਈ ਨਹੀਂ। ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਉਸੇ ਦੇ ਹਨ ਅਤੇ ਜੋ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਹੈ ਉਹੀ ਹੁੰਦਾ ਹੈ। ਪੂਰੇ ਗੁਰੂ ਰਾਹੀਂ ਮਨੁੱਖ ਗੁਣਾਂ ਵਾਲਾ ਪੂਰਾ ਬਣਦਾ ਹੈ। ਨਾਨਕ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਸਿਮਰਨ ਲਈ ਆਖਦਾ ਹੈ।
+ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭੂ ਇਕ ਹੈ, ਉਸ ਦੇ ਬਰਾਬਰ ਦੂਜਾ ਕੋਈ ਨਹੀਂ। ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਉਸੇ ਦੇ ਹਨ ਅਤੇ ਜੋ ਉਸ ਨੂੰ ਭਾਉਂਦਾ ਹੈ ਉਹੀ ਹੁੰਦਾ ਹੈ। ਹੇ ਨਾਨਕ, ਪੂਰੇ ਗੁਰੂ ਰਾਹੀਂ ਸਦਾ ਰਹਿਣ ਵਾਲੇ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਨ ਵਾਲੇ ਮਨੁੱਖ ਅੰਦਰ ਗੁਣਾਂ ਦੀ ਪੂਰਨਤਾ ਆਉਂਦੀ ਹੈ।
 
 Rows: XUXY, ME2P, RL7A. Sources: original, darpan-45.
 
@@ -772,11 +772,11 @@ Rows: XUXY, ME2P, RL7A. Sources: original, darpan-45.
 
 **English**
 
-The closing stanza gathers the shabad’s repeated One into a declaration of Divine uniqueness. The gifts of life and body remain the Giver’s, and events belong to Divine pleasure. ਗੁਰਿ ਪੂਰੈ identifies the complete Guru as the means of becoming ਪੂਰਾ. Darpan explains the latter as becoming complete in qualities, keeping the transformed disciple distinct from a claim to possess limitless Divine power.
+The closing stanza gathers the shabad’s repeated One into a declaration of Divine uniqueness. The gifts of life and body remain the Giver’s, and events belong to Divine pleasure. Darpan joins ਜਪਿ with ਗੁਰਿ ਪੂਰੈ: remembering the enduring One through the complete Guru is integral to becoming ਪੂਰਾ, complete in qualities. This keeps the transformed disciple distinct from a claim to possess limitless Divine power.
 
 **ਪੰਜਾਬੀ**
 
-ਆਖ਼ਰੀ ਬੰਦ ਵਾਰ ਵਾਰ ਆਏ ਇਕ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਬੇਮਿਸਾਲ ਹਸਤੀ ਦੇ ਕਥਨ ਵਿਚ ਜੋੜਦਾ ਹੈ। ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਦੀਆਂ ਦਾਤਾਂ ਦਾਤੇ ਦੀਆਂ ਹੀ ਹਨ ਅਤੇ ਜੋ ਹੁੰਦਾ ਹੈ ਉਹ ਪ੍ਰਭੂ ਦੇ ਭਾਣੇ ਵਿਚ ਹੈ। ਗੁਰਿ ਪੂਰੈ ਪੂਰੇ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਪੂਰਾ ਹੋਣ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਦਰਪਣ ਦੂਜੇ ਪੂਰਾ ਦਾ ਭਾਵ ਗੁਣਾਂ ਵਿਚ ਪੂਰਾ ਹੋਣਾ ਲੈਂਦਾ ਹੈ; ਬਦਲਿਆ ਸਿੱਖ ਬੇਅੰਤ ਇਲਾਹੀ ਤਾਕਤ ਦਾ ਆਪਣੇ ਲਈ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ।
+ਆਖ਼ਰੀ ਬੰਦ ਵਾਰ ਵਾਰ ਆਏ ਇਕ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਬੇਮਿਸਾਲ ਹਸਤੀ ਦੇ ਕਥਨ ਵਿਚ ਜੋੜਦਾ ਹੈ। ਜਿੰਦ ਅਤੇ ਸਰੀਰ ਦੀਆਂ ਦਾਤਾਂ ਦਾਤੇ ਦੀਆਂ ਹੀ ਹਨ ਅਤੇ ਜੋ ਹੁੰਦਾ ਹੈ ਉਹ ਪ੍ਰਭੂ ਦੇ ਭਾਣੇ ਵਿਚ ਹੈ। ਦਰਪਣ ਜਪਿ ਨੂੰ ਗੁਰਿ ਪੂਰੈ ਨਾਲ ਜੋੜਦਾ ਹੈ: ਪੂਰੇ ਗੁਰੂ ਰਾਹੀਂ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਸਿਮਰਨ ਕਰਨਾ ਗੁਣਾਂ ਵਿੱਚ ਪੂਰਾ ਬਣਨ ਦਾ ਹਿੱਸਾ ਹੈ। ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਬਦਲਿਆ ਸਿੱਖ ਬੇਅੰਤ ਇਲਾਹੀ ਤਾਕਤ ਦਾ ਆਪਣੇ ਲਈ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦਾ।
 
 Rows: XUXY, ME2P, RL7A. Sources: original, darpan-45.
 
@@ -784,11 +784,11 @@ Rows: XUXY, ME2P, RL7A. Sources: original, darpan-45.
 
 **English**
 
-The two occurrences of ਪੂਰਾ do different work: ਪੂਰੈ qualifies the Guru in the phrase of agency, and ਪੂਰਾ describes the resulting person. Their echo expresses transformation through the Guru, rather than self-completion. The preceding statements about the Divine’s ownership and pleasure preserve the dependence established in the opening. The final imperative to remember also keeps the result active within devotion. A fulfilled life remains one of remembrance of ਸਚਾ ਸੋਇ, the enduring One on whom the entire shabad relies.
+The two occurrences of ਪੂਰਾ do different work: ਪੂਰੈ qualifies the Guru in the phrase of agency, and ਪੂਰਾ describes the resulting person. Their echo expresses transformation through the Guru, rather than self-completion. The preceding statements about the Divine’s ownership and pleasure preserve the dependence established in the opening. On Darpan’s joined reading, ਜਪਿ belongs within the description of becoming complete, keeping remembrance integral to that transformation. A fulfilled life remains one of remembrance of ਸਚਾ ਸੋਇ, the enduring One on whom the entire shabad relies.
 
 **ਪੰਜਾਬੀ**
 
-ਪੂਰਾ ਦੇ ਦੋ ਰੂਪ ਵੱਖਰਾ ਕੰਮ ਕਰਦੇ ਹਨ: ਪੂਰੈ ਗੁਰੂ ਦਾ ਗੁਣ ਹੈ ਅਤੇ ਪੂਰਾ ਉਸ ਦੇ ਰਾਹੀਂ ਬਣੇ ਮਨੁੱਖ ਦੀ ਅਵਸਥਾ ਹੈ। ਇਹ ਦੁਹਰਾਈ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਤਬਦੀਲੀ ਦੱਸਦੀ ਹੈ, ਆਪਣੇ ਬਲ ਨਾਲ ਪੂਰਨ ਹੋਣਾ ਨਹੀਂ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਭੂ ਦੀ ਮਾਲਕੀ ਅਤੇ ਭਾਣੇ ਦੇ ਕਥਨ ਆਰੰਭ ਵਾਲੀ ਟੇਕ ਨੂੰ ਕਾਇਮ ਰੱਖਦੇ ਹਨ। ਅੰਤਲਾ ਸਿਮਰਨ ਦਾ ਹੁਕਮ ਇਸ ਫਲ ਨੂੰ ਭਗਤੀ ਵਿਚ ਜਾਰੀ ਰੱਖਦਾ ਹੈ। ਸਫਲ ਜੀਵਨ ਸਚਾ ਸੋਇ ਦੀ ਯਾਦ ਵਾਲਾ ਜੀਵਨ ਹੀ ਰਹਿੰਦਾ ਹੈ—ਉਸ ਸਦਾ-ਥਿਰ ਇਕ ਦੀ, ਜਿਸ ਉੱਤੇ ਪੂਰਾ ਸ਼ਬਦ ਟਿਕਿਆ ਹੈ।
+ਪੂਰਾ ਦੇ ਦੋ ਰੂਪ ਵੱਖਰਾ ਕੰਮ ਕਰਦੇ ਹਨ: ਪੂਰੈ ਗੁਰੂ ਦਾ ਗੁਣ ਹੈ ਅਤੇ ਪੂਰਾ ਉਸ ਦੇ ਰਾਹੀਂ ਬਣੇ ਮਨੁੱਖ ਦੀ ਅਵਸਥਾ ਹੈ। ਇਹ ਦੁਹਰਾਈ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਤਬਦੀਲੀ ਦੱਸਦੀ ਹੈ, ਆਪਣੇ ਬਲ ਨਾਲ ਪੂਰਨ ਹੋਣਾ ਨਹੀਂ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਭੂ ਦੀ ਮਾਲਕੀ ਅਤੇ ਭਾਣੇ ਦੇ ਕਥਨ ਆਰੰਭ ਵਾਲੀ ਟੇਕ ਨੂੰ ਕਾਇਮ ਰੱਖਦੇ ਹਨ। ਦਰਪਣ ਦੀ ਜੋੜ ਕੇ ਕੀਤੀ ਪੜ੍ਹਤ ਵਿੱਚ ਜਪਿ ਪੂਰਾ ਹੋਣ ਦੇ ਬਿਆਨ ਅੰਦਰ ਆਉਂਦਾ ਹੈ; ਸਿਮਰਨ ਉਸ ਤਬਦੀਲੀ ਦਾ ਅਟੁੱਟ ਹਿੱਸਾ ਰਹਿੰਦਾ ਹੈ। ਸਫਲ ਜੀਵਨ ਸਚਾ ਸੋਇ ਦੀ ਯਾਦ ਵਾਲਾ ਜੀਵਨ ਹੀ ਰਹਿੰਦਾ ਹੈ—ਉਸ ਸਦਾ-ਥਿਰ ਇਕ ਦੀ, ਜਿਸ ਉੱਤੇ ਪੂਰਾ ਸ਼ਬਦ ਟਿਕਿਆ ਹੈ।
 
 Rows: XUXY, ME2P, RL7A. Sources: original, darpan-45.
 
@@ -804,9 +804,9 @@ Sources: original, darpan-45.
 
 - **ਪੂਰਾ ਭਇਆ · RL7A**
 
-Through the complete Guru, the person becomes full in qualities in Darpan’s explanation; the Guru is the means of this transformation.
+Darpan explains becoming complete in qualities through remembering the enduring Divine under the complete Guru’s guidance. Remembrance is part of the transformation itself.
 
-ਦਰਪਣ ਅਨੁਸਾਰ ਪੂਰੇ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਮਨੁੱਖ ਗੁਣਾਂ ਵਿਚ ਪੂਰਾ ਹੁੰਦਾ ਹੈ; ਇਸ ਤਬਦੀਲੀ ਦਾ ਸਾਧਨ ਗੁਰੂ ਹੈ।
+ਦਰਪਣ ਅਨੁਸਾਰ ਪੂਰੇ ਗੁਰੂ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਸਿਮਰਨ ਵਾਲਾ ਮਨੁੱਖ ਗੁਣਾਂ ਵਿੱਚ ਪੂਰਾ ਹੁੰਦਾ ਹੈ। ਸਿਮਰਨ ਇਸ ਤਬਦੀਲੀ ਦੇ ਅੰਦਰ ਹੀ ਹੈ।
 
 Sources: original, darpan-45.
 
@@ -833,7 +833,7 @@ Which image here—friend, parent, protector or support of breath—helps you un
 ਗੁਰੂ ਨਾਲ ਜੁੜੇ ਹਿਰਦੇ ਦਾ ਆਦਰ
 
 Canonical draft: drafts/sggs/K2W.json
-Canonical SHA-256: fcc1cfa364ef10db86f6cb751cdd0e57cffdb677cb6ee6f094dff98a894a85f3
+Canonical SHA-256: 43e573e03fc191bd3fc551cdf722ac48263c1fa24ea313fcb60b91494f3dd850
 Pinned original unit SHA-256: 094f3fd487529c08dcf094004a4129d03f24db806fd75bccd4ba2f752ddc0779
 
 ### stanza-1 — Attention, grace and knowledge
@@ -1034,11 +1034,11 @@ Rows: Z3AL, HWYQ, M03R. Sources: original, darpan-45.
 
 **English**
 
-Those whose minds hold the Supreme Divine are full in qualities and honoured. Their unstained renown becomes known in the world. Nanak offers himself in devotion to those who remember his Lord.
+Those whose minds hold the Supreme Divine are full in qualities and honoured. Their unstained renown becomes known in the world. The closing voice says: I offer myself in reverence to those who remember my Lord.
 
 **ਪੰਜਾਬੀ**
 
-ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿਚ ਪਾਰਬ੍ਰਹਮ ਵੱਸਦਾ ਹੈ, ਉਹ ਗੁਣਾਂ ਵਿਚ ਪੂਰੇ ਅਤੇ ਆਦਰਯੋਗ ਹਨ। ਉਹਨਾਂ ਦੀ ਨਿਰਮਲ ਸੋਭਾ ਜਗਤ ਵਿਚ ਪ੍ਰਗਟ ਹੁੰਦੀ ਹੈ। ਨਾਨਕ ਆਪਣੇ ਪ੍ਰਭੂ ਨੂੰ ਧਿਆਉਣ ਵਾਲਿਆਂ ਤੋਂ ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ।
+ਜਿਨ੍ਹਾਂ ਦੇ ਮਨ ਵਿਚ ਪਾਰਬ੍ਰਹਮ ਵੱਸਦਾ ਹੈ, ਉਹ ਗੁਣਾਂ ਵਿਚ ਪੂਰੇ ਅਤੇ ਆਦਰਯੋਗ ਹਨ। ਉਹਨਾਂ ਦੀ ਨਿਰਮਲ ਸੋਭਾ ਜਗਤ ਵਿਚ ਪ੍ਰਗਟ ਹੁੰਦੀ ਹੈ। ਅੰਤਲੇ ਬੋਲ ਹਨ: ਮੈਂ ਆਪਣੇ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕਰਨ ਵਾਲਿਆਂ ਉੱਤੋਂ ਵਾਰਨੇ ਜਾਂਦਾ ਹਾਂ।
 
 Rows: 5D0K, LP25, 475N. Sources: original, darpan-45.
 
@@ -1046,11 +1046,11 @@ Rows: 5D0K, LP25, 475N. Sources: original, darpan-45.
 
 **English**
 
-The phrase ਪੂਰੇ ਪਰਧਾਨ returns from the opening, now linked to the Divine dwelling in the mind. ਤਿਨ ਕੀ identifies the owners of the renown: these remembered-Naam practitioners, not an unrelated group. Their honour is ਨਿਰਮਲੀ, unstained. The concluding Nanak-voice praises them through the language of loving self-offering, completing the movement from instruction to reverence for lives shaped by remembrance.
+The phrase ਪੂਰੇ ਪਰਧਾਨ returns from the opening, now linked to the Divine dwelling in the mind. ਤਿਨ ਕੀ identifies the owners of the renown: these remembered-Naam practitioners, not an unrelated group. Their honour is ਨਿਰਮਲੀ, unstained. Darpan’s closing address to Nanak introduces a first-person offering to those who have remembered the beloved Divine. This completes the movement from instruction to reverence for lives shaped by remembrance.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭ ਦਾ ਪੂਰੇ ਪਰਧਾਨ ਫਿਰ ਆਉਂਦਾ ਹੈ, ਹੁਣ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਵੱਸਣ ਨਾਲ ਜੁੜ ਕੇ। ਤਿਨ ਕੀ ਸੋਭਾ ਕਿਸ ਦੀ ਹੈ ਇਹ ਦੱਸਦਾ ਹੈ: ਉਹਨਾਂ ਸਿਮਰਨ ਕਰਨ ਵਾਲਿਆਂ ਦੀ, ਕਿਸੇ ਹੋਰ ਸਮੂਹ ਦੀ ਨਹੀਂ। ਉਹਨਾਂ ਦਾ ਆਦਰ ਨਿਰਮਲੀ ਹੈ, ਦਾਗ ਤੋਂ ਰਹਿਤ। ਅੰਤਲੀ ਨਾਨਕ-ਆਵਾਜ਼ ਪ੍ਰੇਮ ਭਰੇ ਵਾਰਨੇ ਦੇ ਬੋਲ ਨਾਲ ਉਹਨਾਂ ਦੀ ਸਲਾਹ ਕਰਦੀ ਹੈ। ਸਿੱਖਿਆ ਤੋਂ ਸਿਮਰਨ ਨਾਲ ਬਣੇ ਜੀਵਨਾਂ ਦੇ ਸਤਿਕਾਰ ਤਕ ਕ੍ਰਮ ਪੂਰਾ ਹੁੰਦਾ ਹੈ।
+ਆਰੰਭ ਦਾ ਪੂਰੇ ਪਰਧਾਨ ਫਿਰ ਆਉਂਦਾ ਹੈ, ਹੁਣ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਵੱਸਣ ਨਾਲ ਜੁੜ ਕੇ। ਤਿਨ ਕੀ ਸੋਭਾ ਕਿਸ ਦੀ ਹੈ ਇਹ ਦੱਸਦਾ ਹੈ: ਉਹਨਾਂ ਸਿਮਰਨ ਕਰਨ ਵਾਲਿਆਂ ਦੀ, ਕਿਸੇ ਹੋਰ ਸਮੂਹ ਦੀ ਨਹੀਂ। ਉਹਨਾਂ ਦਾ ਆਦਰ ਨਿਰਮਲੀ ਹੈ, ਦਾਗ਼ ਤੋਂ ਰਹਿਤ। ਦਰਪਣ ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਪਹਿਲੇ ਪੁਰਖ ਦਾ ਵਾਰਨਾ ਖੋਲ੍ਹਦਾ ਹੈ: ਮੇਰਾ ਅਰਪਣ ਆਪਣੇ ਪਿਆਰੇ ਪ੍ਰਭੂ ਦੇ ਸਿਮਰਨ ਵਾਲਿਆਂ ਲਈ ਹੈ। ਸਿੱਖਿਆ ਤੋਂ ਸਿਮਰਨ ਨਾਲ ਬਣੇ ਜੀਵਨਾਂ ਦੇ ਸਤਿਕਾਰ ਤਕ ਕ੍ਰਮ ਪੂਰਾ ਹੁੰਦਾ ਹੈ।
 
 Rows: 5D0K, LP25, 475N. Sources: original, darpan-45.
 
@@ -1058,11 +1058,11 @@ Rows: 5D0K, LP25, 475N. Sources: original, darpan-45.
 
 **English**
 
-The return of the opening predicate gives the shabad a clear frame: joining attention to the True Guru and having Parbrahm dwell in the mind describe the life whose honour is celebrated. The bearer of ਸੋਭਾ is therefore essential to preserve. Nanak’s ਕੁਰਬਾਨ is an expression of reverence for the Divine-oriented person, and does not replace the One Giver with another ultimate source. The shabad honours the devotees precisely because their lives disclose the remembrance and dependence its earlier stanzas teach.
+The return of the opening predicate gives the shabad a clear frame: joining attention to the True Guru and having Parbrahm dwell in the mind describe the life whose honour is celebrated. The bearer of ਸੋਭਾ is therefore essential to preserve. The first-person ਕੁਰਬਾਨ that Darpan places after its address to Nanak expresses reverence for the Divine-oriented person, and does not replace the One Giver with another ultimate source. The shabad honours the devotees precisely because their lives disclose the remembrance and dependence its earlier stanzas teach.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭਲੇ ਗੁਣ ਦਾ ਮੁੜ ਆਉਣਾ ਸ਼ਬਦ ਨੂੰ ਸਪਸ਼ਟ ਘੇਰਾ ਦਿੰਦਾ ਹੈ: ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜਨਾ ਅਤੇ ਮਨ ਵਿਚ ਪਾਰਬ੍ਰਹਮ ਵੱਸਣਾ ਉਸ ਜੀਵਨ ਦੇ ਪੱਖ ਹਨ ਜਿਸ ਦਾ ਆਦਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਸੋਭਾ ਕਿਸ ਦੀ ਹੈ, ਇਹ ਕਾਇਮ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਨਾਨਕ ਦਾ ਕੁਰਬਾਨ ਪ੍ਰਭੂ ਵੱਲ ਜੁੜੇ ਮਨੁੱਖ ਦਾ ਸਤਿਕਾਰ ਹੈ; ਇਹ ਇਕੋ ਦਾਤੇ ਦੀ ਥਾਂ ਹੋਰ ਅੰਤਲਾ ਦਾਤਾ ਨਹੀਂ ਖੜ੍ਹਾ ਕਰਦਾ। ਭਗਤਾਂ ਦਾ ਆਦਰ ਇਸੇ ਲਈ ਹੈ ਕਿ ਉਹਨਾਂ ਦੇ ਜੀਵਨ ਪਹਿਲੇ ਬੰਦਾਂ ਵਿਚ ਦੱਸੀ ਯਾਦ ਅਤੇ ਟੇਕ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦੇ ਹਨ।
+ਆਰੰਭਲੇ ਗੁਣ ਦਾ ਮੁੜ ਆਉਣਾ ਸ਼ਬਦ ਨੂੰ ਸਪਸ਼ਟ ਘੇਰਾ ਦਿੰਦਾ ਹੈ: ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜਨਾ ਅਤੇ ਮਨ ਵਿਚ ਪਾਰਬ੍ਰਹਮ ਵੱਸਣਾ ਉਸ ਜੀਵਨ ਦੇ ਪੱਖ ਹਨ ਜਿਸ ਦਾ ਆਦਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਸੋਭਾ ਕਿਸ ਦੀ ਹੈ, ਇਹ ਕਾਇਮ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਦਰਪਣ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਕੁਰਬਾਨ ਨੂੰ ਪਹਿਲੇ ਪੁਰਖ ਦੇ ਵਾਰਨੇ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ; ਇਸ ਵਿੱਚ ਪ੍ਰਭੂ ਵੱਲ ਜੁੜੇ ਮਨੁੱਖ ਦਾ ਸਤਿਕਾਰ ਹੈ ਅਤੇ ਇਹ ਇਕੋ ਦਾਤੇ ਦੀ ਥਾਂ ਹੋਰ ਅੰਤਲਾ ਦਾਤਾ ਨਹੀਂ ਖੜ੍ਹਾ ਕਰਦਾ। ਭਗਤਾਂ ਦਾ ਆਦਰ ਇਸੇ ਲਈ ਹੈ ਕਿ ਉਹਨਾਂ ਦੇ ਜੀਵਨ ਪਹਿਲੇ ਬੰਦਾਂ ਵਿਚ ਦੱਸੀ ਯਾਦ ਅਤੇ ਟੇਕ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦੇ ਹਨ।
 
 Rows: 5D0K, LP25, 475N. Sources: original, darpan-45.
 
@@ -1107,7 +1107,7 @@ What would it mean to seek the kind of honour described here through attentive c
 ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਅਤੇ ਭਟਕਦੀ ਦੌੜ ਦਾ ਅੰਤ
 
 Canonical draft: drafts/sggs/UUS.json
-Canonical SHA-256: cd11503529db14409ea4d691ee749c0009b160f12dc02cb7b635d1ad5ece85b6
+Canonical SHA-256: cd6a1df7730154f81a9e942608e10f08f1ed20bbc96d261322aab36ae8f7a506
 Pinned original unit SHA-256: b4bc80a68a0e525fa4cb8597dae4555f208cc855237e49845e9254613afe689a
 
 ### stanza-1 — Meeting the Guru and inward illumination
@@ -1126,11 +1126,11 @@ Pinned original unit SHA-256: b4bc80a68a0e525fa4cb8597dae4555f208cc855237e49845e
 
 **English**
 
-Guru Arjan Dev Ji’s Siree Raag shabad describes meeting the True Guru: suffering departs and Divine joy enters the mind. Loving attention to the One lights the heart. Meeting the Guru makes the face radiant as earlier good fortune unfolds; continual praise and the true Naam bring purity.
+Guru Arjan Dev Ji’s Siree Raag shabad describes meeting the True Guru: suffering departs and Divine joy enters the mind. Loving attention to the One lights the heart. Meeting the Guru makes the face radiant as earlier good fortune unfolds; joined to the pure Naam of the enduring Divine, the person keeps singing Govind’s qualities.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ ਸਤਿਗੁਰੂ ਦੇ ਮਿਲਾਪ ਦਾ ਫਲ ਦੱਸਦਾ ਹੈ: ਦੁੱਖ ਦੂਰ ਹੁੰਦਾ ਅਤੇ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਸੁਖ ਵੱਸਦਾ ਹੈ। ਇਕ ਨਾਲ ਲਿਵ ਅੰਦਰ ਚਾਨਣ ਕਰਦੀ ਹੈ। ਗੁਰੂ ਨੂੰ ਮਿਲਿਆਂ ਪਹਿਲਾਂ ਦਾ ਭਾਗ ਉੱਘੜਦਾ ਅਤੇ ਮੁਖ ਉਜਲਾ ਹੁੰਦਾ ਹੈ; ਨਿਤ ਸਿਫ਼ਤਿ ਅਤੇ ਸੱਚੇ ਨਾਮ ਨਾਲ ਨਿਰਮਲਤਾ ਆਉਂਦੀ ਹੈ।
+ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ ਸਤਿਗੁਰੂ ਦੇ ਮਿਲਾਪ ਦਾ ਫਲ ਦੱਸਦਾ ਹੈ: ਦੁੱਖ ਦੂਰ ਹੁੰਦਾ ਅਤੇ ਮਨ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਸੁਖ ਵੱਸਦਾ ਹੈ। ਇਕ ਨਾਲ ਲਿਵ ਅੰਦਰ ਚਾਨਣ ਕਰਦੀ ਹੈ। ਗੁਰੂ ਨੂੰ ਮਿਲਿਆਂ ਪਹਿਲਾਂ ਦਾ ਭਾਗ ਉੱਘੜਦਾ ਅਤੇ ਮੁਖ ਉਜਲਾ ਹੁੰਦਾ ਹੈ; ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ ਦੇ ਪਵਿੱਤਰ ਨਾਮ ਨਾਲ ਜੁੜ ਕੇ ਮਨੁੱਖ ਗੋਵਿੰਦ ਦੀ ਸਿਫ਼ਤਿ ਨਿਤ ਕਰਦਾ ਰਹਿੰਦਾ ਹੈ।
 
 Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
@@ -1138,11 +1138,11 @@ Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
 **English**
 
-The Mahalla 5 composition begins with a completed transformation: all suffering gone, Divine joy arrived. The next line connects inward illumination to loving attachment to the One. Darpan takes ਸਾਧੂ as the Guru and ਪੂਰਬਿ as the earlier-life setting of beneficial action whose inscription now unfolds. The stanza closes with continuing praise of Govind and purity through the enduring Naam; the encounter becomes an ongoing orientation.
+The Mahalla 5 composition begins with a completed transformation: all suffering gone, Divine joy arrived. The next line connects inward illumination to loving attachment to the One. Darpan takes ਸਾਧੂ as the Guru and ਪੂਰਬਿ as the earlier-life setting of beneficial action whose inscription now unfolds. The final line describes sustained praise while joined to the enduring Divine’s pure Naam; Darpan attaches ਨਿਰਮਲ to the Name here. The encounter becomes an ongoing orientation.
 
 **ਪੰਜਾਬੀ**
 
-ਮਹਲਾ ੫ ਦੀ ਰਚਨਾ ਹੋ ਚੁੱਕੀ ਤਬਦੀਲੀ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ: ਸਾਰਾ ਦੁੱਖ ਗਿਆ ਅਤੇ ਪ੍ਰਭੂ ਦਾ ਸੁਖ ਆਇਆ। ਅਗਲੀ ਤੁਕ ਅੰਦਰਲੇ ਚਾਨਣ ਨੂੰ ਇਕ ਨਾਲ ਪ੍ਰੇਮ ਦੀ ਲਿਵ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਦਰਪਣ ਸਾਧੂ ਨੂੰ ਗੁਰੂ ਅਤੇ ਪੂਰਬਿ ਨੂੰ ਪਿਛਲੇ ਜਨਮ ਵਿਚ ਕੀਤੀ ਨੇਕ ਕਮਾਈ ਦੇ ਲੇਖ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ ਜੋ ਹੁਣ ਉੱਘੜਦਾ ਹੈ। ਬੰਦ ਅੰਤ ਵਿਚ ਗੋਵਿੰਦ ਦੇ ਨਿਤ ਗੁਣ ਅਤੇ ਸਦਾ-ਥਿਰ ਨਾਮ ਰਾਹੀਂ ਨਿਰਮਲਤਾ ਦੱਸਦਾ ਹੈ; ਮਿਲਾਪ ਜੀਵਨ ਦੀ ਲਗਾਤਾਰ ਦਿਸ਼ਾ ਬਣਦਾ ਹੈ।
+ਮਹਲਾ ੫ ਦੀ ਰਚਨਾ ਹੋ ਚੁੱਕੀ ਤਬਦੀਲੀ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ: ਸਾਰਾ ਦੁੱਖ ਗਿਆ ਅਤੇ ਪ੍ਰਭੂ ਦਾ ਸੁਖ ਆਇਆ। ਅਗਲੀ ਤੁਕ ਅੰਦਰਲੇ ਚਾਨਣ ਨੂੰ ਇਕ ਨਾਲ ਪ੍ਰੇਮ ਦੀ ਲਿਵ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਦਰਪਣ ਸਾਧੂ ਨੂੰ ਗੁਰੂ ਅਤੇ ਪੂਰਬਿ ਨੂੰ ਪਿਛਲੇ ਜਨਮ ਵਿਚ ਕੀਤੀ ਨੇਕ ਕਮਾਈ ਦੇ ਲੇਖ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ ਜੋ ਹੁਣ ਉੱਘੜਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਨਿਰਮਲ ਨਾਮ ਨਾਲ ਜੁੜ ਕੇ ਗੋਵਿੰਦ ਦੇ ਗੁਣ ਨਿਤ ਗਾਉਣ ਦੀ ਗੱਲ ਹੈ; ਦਰਪਣ ਨਿਰਮਲ ਨੂੰ ਇੱਥੇ ਨਾਮ ਦਾ ਗੁਣ ਲੈਂਦਾ ਹੈ। ਮਿਲਾਪ ਜੀਵਨ ਦੀ ਲਗਾਤਾਰ ਦਿਸ਼ਾ ਬਣਦਾ ਹੈ।
 
 Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
@@ -1150,11 +1150,11 @@ Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
 **English**
 
-In this Fifth Guru composition, the movement between ਮਨਿ, ਅੰਤਰਿ and ਮੁਖੁ joins inward change to the person’s visible bearing. The light is connected to ਏਕਸੁ ਸਿਉ ਲਿਵ, and the radiant face to meeting the Guru; neither is introduced as a spectacle detached from devotion. The earlier-life inscription is part of Darpan’s reading and should not disappear into a purely present-day account of effort. At the same time, the final line remains active: the person keeps singing qualities within the purifying relation to Naam.
+In this Fifth Guru composition, the movement between ਮਨਿ, ਅੰਤਰਿ and ਮੁਖੁ joins inward change to the person’s visible bearing. The light is connected to ਏਕਸੁ ਸਿਉ ਲਿਵ, and the radiant face to meeting the Guru; neither is introduced as a spectacle detached from devotion. The earlier-life inscription is part of Darpan’s reading and should not disappear into a purely present-day account of effort. At the same time, the final line remains active: the person keeps singing qualities while joined to the pure Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਪੰਜਵੇਂ ਗੁਰੂ ਦੀ ਇਸ ਰਚਨਾ ਵਿਚ ਮਨਿ, ਅੰਤਰਿ ਅਤੇ ਮੁਖੁ ਦਾ ਕ੍ਰਮ ਅੰਦਰਲੀ ਤਬਦੀਲੀ ਨੂੰ ਮਨੁੱਖ ਦੇ ਉਜਲੇ ਜੀਵਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਚਾਨਣ ਏਕਸੁ ਸਿਉ ਲਿਵ ਨਾਲ ਅਤੇ ਮੁਖ ਦੀ ਉਜਲਤਾ ਗੁਰੂ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੁੜੇ ਹਨ; ਉਹ ਭਗਤੀ ਤੋਂ ਵੱਖਰੇ ਕਰਾਮਾਤੀ ਦ੍ਰਿਸ਼ ਨਹੀਂ ਬਣਾਏ ਗਏ। ਪਿਛਲੇ ਜਨਮ ਦੀ ਕਮਾਈ ਦਾ ਲੇਖ ਦਰਪਣ ਦੇ ਅਰਥ ਦਾ ਹਿੱਸਾ ਹੈ; ਕੇਵਲ ਇਸ ਵੇਲੇ ਦੇ ਉੱਦਮ ਦੀ ਵਿਆਖਿਆ ਕਰਦਿਆਂ ਇਸ ਨੂੰ ਮਿਟਾਉਣਾ ਨਹੀਂ ਚਾਹੀਦਾ। ਫਿਰ ਵੀ ਅੰਤਲੀ ਤੁਕ ਸਰਗਰਮ ਹੈ: ਨਾਮ ਦੀ ਪਵਿੱਤਰ ਕਰਨ ਵਾਲੀ ਸਾਂਝ ਵਿਚ ਮਨੁੱਖ ਗੁਣ ਗਾਉਂਦਾ ਰਹਿੰਦਾ ਹੈ।
+ਪੰਜਵੇਂ ਗੁਰੂ ਦੀ ਇਸ ਰਚਨਾ ਵਿਚ ਮਨਿ, ਅੰਤਰਿ ਅਤੇ ਮੁਖੁ ਦਾ ਕ੍ਰਮ ਅੰਦਰਲੀ ਤਬਦੀਲੀ ਨੂੰ ਮਨੁੱਖ ਦੇ ਉਜਲੇ ਜੀਵਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਚਾਨਣ ਏਕਸੁ ਸਿਉ ਲਿਵ ਨਾਲ ਅਤੇ ਮੁਖ ਦੀ ਉਜਲਤਾ ਗੁਰੂ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੁੜੇ ਹਨ; ਉਹ ਭਗਤੀ ਤੋਂ ਵੱਖਰੇ ਕਰਾਮਾਤੀ ਦ੍ਰਿਸ਼ ਨਹੀਂ ਬਣਾਏ ਗਏ। ਪਿਛਲੇ ਜਨਮ ਦੀ ਕਮਾਈ ਦਾ ਲੇਖ ਦਰਪਣ ਦੇ ਅਰਥ ਦਾ ਹਿੱਸਾ ਹੈ; ਕੇਵਲ ਇਸ ਵੇਲੇ ਦੇ ਉੱਦਮ ਦੀ ਵਿਆਖਿਆ ਕਰਦਿਆਂ ਇਸ ਨੂੰ ਮਿਟਾਉਣਾ ਨਹੀਂ ਚਾਹੀਦਾ। ਫਿਰ ਵੀ ਅੰਤਲੀ ਤੁਕ ਸਰਗਰਮ ਹੈ: ਨਿਰਮਲ ਨਾਮ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਮਨੁੱਖ ਗੁਣ ਗਾਉਂਦਾ ਰਹਿੰਦਾ ਹੈ।
 
 Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
@@ -1171,11 +1171,11 @@ Rows: LZ8L, 866E, ZDZ5, 3ZZZ, MJDR. Sources: original, darpan-46.
 
 **English**
 
-My mind, joy comes through the Guru’s Shabad. No one who serves the complete Guru returns empty.
+My mind, spiritual joy comes through the Guru’s Shabad. No one who serves the complete Guru returns empty.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਮੇਰੇ ਮਨ, ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਸੁਖ ਮਿਲਦਾ ਹੈ। ਪੂਰੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਾ ਕੋਈ ਵੀ ਖ਼ਾਲੀ ਨਹੀਂ ਜਾਂਦਾ।
+ਹੇ ਮੇਰੇ ਮਨ, ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਆਤਮਕ ਆਨੰਦ ਮਿਲਦਾ ਹੈ। ਪੂਰੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਾ ਕੋਈ ਵੀ ਖ਼ਾਲੀ ਨਹੀਂ ਜਾਂਦਾ।
 
 Rows: 7100, MEU3. Sources: original, darpan-46.
 
@@ -1218,11 +1218,11 @@ Rows: 7100, MEU3. Sources: original, darpan-46.
 
 **English**
 
-Receiving Naam’s treasure fulfils the mind’s longing. The Knower within is always near, and the Creator becomes a friend. By the Guru’s grace, remembrance, service and clean conduct make the face radiant. Lust, anger, greed and pride fall away.
+Receiving Naam’s treasure fulfils the mind’s longing. The recipient sees the Inner Knower always nearby and recognises the Creator as a friend. By the Guru’s grace, remembrance, service and clean conduct make the face radiant. Lust, anger, greed and pride fall away.
 
 **ਪੰਜਾਬੀ**
 
-ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਮਿਲਣ ਨਾਲ ਮਨ ਦੀ ਇੱਛਾ ਤ੍ਰਿਪਤ ਹੁੰਦੀ ਹੈ। ਅੰਦਰ ਦੀ ਜਾਣਨ ਵਾਲਾ ਸਦਾ ਨੇੜੇ ਹੈ ਅਤੇ ਕਰਤਾਰ ਮਿੱਤਰ ਬਣਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਸਿਮਰਨ, ਸੇਵਾ ਅਤੇ ਪਵਿੱਤਰ ਆਚਰਨ ਮੁਖ ਉਜਲਾ ਕਰਦੇ ਹਨ। ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ ਅਤੇ ਹੰਕਾਰ ਦੂਰ ਹੋ ਜਾਂਦੇ ਹਨ।
+ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਮਿਲਣ ਨਾਲ ਮਨ ਦੀ ਇੱਛਾ ਤ੍ਰਿਪਤ ਹੁੰਦੀ ਹੈ। ਉਹ ਅੰਤਰਜਾਮੀ ਨੂੰ ਸਦਾ ਅੰਗ-ਸੰਗ ਵੇਖਦਾ ਹੈ ਅਤੇ ਕਰਤਾਰ ਨੂੰ ਆਪਣਾ ਮਿੱਤਰ ਜਾਣਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਸਿਮਰਨ, ਸੇਵਾ ਅਤੇ ਪਵਿੱਤਰ ਆਚਰਨ ਮੁਖ ਉਜਲਾ ਕਰਦੇ ਹਨ। ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ ਅਤੇ ਹੰਕਾਰ ਦੂਰ ਹੋ ਜਾਂਦੇ ਹਨ।
 
 Rows: TT5Z, K26B, RW58, CAZK. Sources: original, darpan-46.
 
@@ -1312,11 +1312,11 @@ Rows: N6HG, 1YV6, M2HS, 76VP. Sources: original, darpan-46.
 
 **English**
 
-The Divine protects the devotees by His grace. Cherishing the True One’s qualities, their faces shine in this world and the next. They remember throughout day and night, coloured in boundless love. Nanak is ever devoted to Parbrahm, the ocean of peace.
+The Divine protects the devotees by His grace. Cherishing the True One’s qualities, their faces shine in this world and the next. They remember throughout day and night, coloured in boundless love. In Darpan’s address to Nanak, these devotees continually offer themselves to Parbrahm, the ocean of peace.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਆਪਣੀ ਕਿਰਪਾ ਨਾਲ ਭਗਤਾਂ ਦੀ ਰੱਖਿਆ ਕਰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਦੇ ਗੁਣ ਸੰਭਾਲ ਕੇ ਉਹਨਾਂ ਦੇ ਮੁਖ ਲੋਕ ਪਰਲੋਕ ਵਿਚ ਉਜਲੇ ਹੁੰਦੇ ਹਨ। ਉਹ ਦਿਨ ਰਾਤ ਗੁਣ ਸੰਭਾਲਦੇ ਅਤੇ ਬੇਅੰਤ ਦੇ ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਰਹਿੰਦੇ ਹਨ। ਨਾਨਕ ਸੁਖਾਂ ਦੇ ਸਮੁੰਦਰ ਪਾਰਬ੍ਰਹਮ ਤੋਂ ਸਦਾ ਬਲਿਹਾਰ ਜਾਂਦਾ ਹੈ।
+ਪ੍ਰਭੂ ਆਪਣੀ ਕਿਰਪਾ ਨਾਲ ਭਗਤਾਂ ਦੀ ਰੱਖਿਆ ਕਰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਦੇ ਗੁਣ ਸੰਭਾਲ ਕੇ ਉਹਨਾਂ ਦੇ ਮੁਖ ਲੋਕ ਪਰਲੋਕ ਵਿਚ ਉਜਲੇ ਹੁੰਦੇ ਹਨ। ਉਹ ਦਿਨ ਰਾਤ ਗੁਣ ਸੰਭਾਲਦੇ ਅਤੇ ਬੇਅੰਤ ਦੇ ਪ੍ਰੇਮ ਵਿਚ ਰੰਗੇ ਰਹਿੰਦੇ ਹਨ। ਦਰਪਣ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਿਆਂ ਇਨ੍ਹਾਂ ਭਗਤਾਂ ਦਾ ਨਿਰੰਤਰ ਵਾਰਨਾ ਸੁਖਾਂ ਦੇ ਸਮੁੰਦਰ ਪਾਰਬ੍ਰਹਮ ਲਈ ਦੱਸਦਾ ਹੈ।
 
 Rows: NXFT, ZQT0, CBYQ, CNNC. Sources: original, darpan-46.
 
@@ -1336,11 +1336,11 @@ Rows: NXFT, ZQT0, CBYQ, CNNC. Sources: original, darpan-46.
 
 **English**
 
-The repeated ਸਾਰਿ and ਸਾਰਦੇ describe qualities being held and continually cherished, not merely listed. The recipients’ radiance is tied to that practice and to Divine protection. The shabad thus ends where the opening began—with joy and an illuminated bearing—but now includes ethical purification, grace, the Shabad as companion and honour in both worlds. The ocean image holds these gifts together as coming from Parbrahm; the speaker’s answer is continuing devotion expressed in ਬਲਿਹਾਰ.
+The repeated ਸਾਰਿ and ਸਾਰਦੇ describe qualities being held and continually cherished, not merely listed. The recipients’ radiance is tied to that practice and to Divine protection. The shabad thus ends where the opening began—with joy and an illuminated bearing—but now includes ethical purification, grace, the Shabad as companion and honour in both worlds. The ocean image holds these gifts together as coming from Parbrahm; the devotees’ answer in Darpan’s explanation is continuing devotion expressed in ਬਲਿਹਾਰ.
 
 **ਪੰਜਾਬੀ**
 
-ਸਾਰਿ ਅਤੇ ਸਾਰਦੇ ਦੀ ਦੁਹਰਾਈ ਗੁਣਾਂ ਨੂੰ ਅੰਦਰ ਸੰਭਾਲ ਕੇ ਰੱਖਣ ਦੀ ਹੈ, ਸਿਰਫ਼ ਉਹਨਾਂ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਦੀ ਨਹੀਂ। ਭਗਤਾਂ ਦੀ ਉਜਲਤਾ ਇਸ ਸੰਭਾਲ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਰੱਖਿਆ ਨਾਲ ਜੁੜੀ ਹੈ। ਸ਼ਬਦ ਅੰਤ ਵਿਚ ਆਰੰਭ ਵਾਲੇ ਸੁਖ ਅਤੇ ਉਜਲੇ ਜੀਵਨ ਵੱਲ ਮੁੜਦਾ ਹੈ, ਪਰ ਹੁਣ ਉਸ ਨਾਲ ਆਚਰਨ ਦੀ ਨਿਰਮਲਤਾ, ਕਿਰਪਾ, ਸ਼ਬਦ ਦਾ ਸਾਥ ਅਤੇ ਲੋਕ ਪਰਲੋਕ ਦਾ ਆਦਰ ਵੀ ਹਨ। ਸਮੁੰਦਰ ਦਾ ਬਿੰਬ ਇਹ ਦਾਤਾਂ ਪਾਰਬ੍ਰਹਮ ਤੋਂ ਮਿਲਦੀਆਂ ਇਕੱਠੀਆਂ ਕਰਦਾ ਹੈ; ਜਵਾਬ ਬਲਿਹਾਰ ਦੇ ਬੋਲ ਵਿਚ ਜਾਰੀ ਪ੍ਰੇਮ ਭਗਤੀ ਹੈ।
+ਸਾਰਿ ਅਤੇ ਸਾਰਦੇ ਦੀ ਦੁਹਰਾਈ ਗੁਣਾਂ ਨੂੰ ਅੰਦਰ ਸੰਭਾਲ ਕੇ ਰੱਖਣ ਦੀ ਹੈ, ਸਿਰਫ਼ ਉਹਨਾਂ ਦੀ ਸੂਚੀ ਬਣਾਉਣ ਦੀ ਨਹੀਂ। ਭਗਤਾਂ ਦੀ ਉਜਲਤਾ ਇਸ ਸੰਭਾਲ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਰੱਖਿਆ ਨਾਲ ਜੁੜੀ ਹੈ। ਸ਼ਬਦ ਅੰਤ ਵਿਚ ਆਰੰਭ ਵਾਲੇ ਸੁਖ ਅਤੇ ਉਜਲੇ ਜੀਵਨ ਵੱਲ ਮੁੜਦਾ ਹੈ, ਪਰ ਹੁਣ ਉਸ ਨਾਲ ਆਚਰਨ ਦੀ ਨਿਰਮਲਤਾ, ਕਿਰਪਾ, ਸ਼ਬਦ ਦਾ ਸਾਥ ਅਤੇ ਲੋਕ ਪਰਲੋਕ ਦਾ ਆਦਰ ਵੀ ਹਨ। ਸਮੁੰਦਰ ਦਾ ਬਿੰਬ ਇਹ ਦਾਤਾਂ ਪਾਰਬ੍ਰਹਮ ਤੋਂ ਮਿਲਦੀਆਂ ਇਕੱਠੀਆਂ ਕਰਦਾ ਹੈ; ਦਰਪਣ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਭਗਤਾਂ ਦਾ ਜਵਾਬ ਬਲਿਹਾਰ ਦੇ ਬੋਲ ਵਿਚ ਜਾਰੀ ਪ੍ਰੇਮ ਭਗਤੀ ਹੈ।
 
 Rows: NXFT, ZQT0, CBYQ, CNNC. Sources: original, darpan-46.
 
@@ -1385,7 +1385,7 @@ Which would better show fulfilled longing in your own life: acquiring one more o
 ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਅਤੇ ਆਸਰਾ
 
 Canonical draft: drafts/sggs/YYN.json
-Canonical SHA-256: 6459d9ad24197848e8540f344abe52a14ea2e69d5f02eecf3a7137023a950328
+Canonical SHA-256: bda29c17a6b3fc2c811f77d425ca71633b2ec1e008e82eb53c86411e209f0ed5
 Pinned original unit SHA-256: 8842c153f17728d2900d7ba1d7536ba9d7273bfd60f7ddfc649e54552f9c2a56
 
 ### stanza-1 — The Guru’s treasure and a prayer for grace
@@ -1476,7 +1476,7 @@ The repeated address to one’s own mind keeps the shabad’s argument personal.
 
 **ਪੰਜਾਬੀ**
 
-ਆਪਣੇ ਮਨ ਨੂੰ ਸੰਬੋਧਨ ਸ਼ਬਦ ਦੀ ਗੱਲ ਨੂੰ ਜੀਊਂਦਾ ਅਤੇ ਨਿੱਜੀ ਰੱਖਦਾ ਹੈ। ਇਕੋ ਸਰਨ ਦਾ ਕਥਨ ਅੱਗੇ ਗੁਣਾਂ, ਸੰਭਾਲਣ ਵਾਲੇ ਬਲ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਰਾਹੀਂ ਖੁੱਲ੍ਹਦਾ ਹੈ; ਇਹ ਕੇਵਲ ਗਿਣਤੀ ਦੀ ਗੱਲ ਨਹੀਂ ਰਹਿੰਦੀ। ਮਨ ਨੂੰ ਆਪਣੀ ਟੇਕ ਪਛਾਣਨ ਅਤੇ ਉਸ ਪਛਾਣ ਨੂੰ ਨਾਮ ਵਿਚ ਲਗਾਤਾਰ ਰੂਪ ਦੇਣ ਲਈ ਆਖਿਆ ਹੈ। ਆਰੰਭ ਦੀ ਅਰਦਾਸ ਨਾਲ ਪੜ੍ਹਿਆਂ ਇਹ ਹੁਕਮ ਕਿਰਪਾ ਲਈ ਖੁੱਲ੍ਹੇ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਸੁਰਤਿ ਦਾ ਅਸਲ ਮੋੜ ਵੀ ਮੰਗਦੇ ਹਨ।
+ਆਪਣੇ ਮਨ ਨੂੰ ਸੰਬੋਧਨ ਸ਼ਬਦ ਦੀ ਗੱਲ ਨੂੰ ਜਿਊਂਦਾ ਅਤੇ ਨਿੱਜੀ ਰੱਖਦਾ ਹੈ। ਇਕੋ ਸਰਨ ਦਾ ਕਥਨ ਅੱਗੇ ਗੁਣਾਂ, ਸੰਭਾਲਣ ਵਾਲੇ ਬਲ ਅਤੇ ਬਖ਼ਸ਼ਿਸ਼ ਰਾਹੀਂ ਖੁੱਲ੍ਹਦਾ ਹੈ; ਇਹ ਕੇਵਲ ਗਿਣਤੀ ਦੀ ਗੱਲ ਨਹੀਂ ਰਹਿੰਦੀ। ਮਨ ਨੂੰ ਆਪਣੀ ਟੇਕ ਪਛਾਣਨ ਅਤੇ ਉਸ ਪਛਾਣ ਨੂੰ ਨਾਮ ਵਿਚ ਲਗਾਤਾਰ ਰੂਪ ਦੇਣ ਲਈ ਆਖਿਆ ਹੈ। ਆਰੰਭ ਦੀ ਅਰਦਾਸ ਨਾਲ ਪੜ੍ਹਿਆਂ ਇਹ ਹੁਕਮ ਕਿਰਪਾ ਲਈ ਖੁੱਲ੍ਹੇ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਸੁਰਤਿ ਦਾ ਅਸਲ ਮੋੜ ਵੀ ਮੰਗਦੇ ਹਨ।
 
 Rows: VQ3E, 9KFW. Sources: original, darpan-46.
 
@@ -1544,7 +1544,7 @@ Your lotus-like feet are my refuge; I have no other support. O Supreme Divine, I
 
 **ਪੰਜਾਬੀ**
 
-ਤੇਰੇ ਕੌਲ ਵਰਗੇ ਸੋਹਣੇ ਚਰਨ ਮੇਰਾ ਆਸਰਾ ਹਨ; ਹੋਰ ਕੋਈ ਠਾਂ ਨਹੀਂ। ਹੇ ਪਾਰਬ੍ਰਹਮ, ਮੈਂ ਤੇਰੇ ਬਲ ਨਾਲ ਜੀਊਂਦਾ ਹਾਂ। ਜਿਨ੍ਹਾਂ ਨੂੰ ਜਗਤ ਮਾਣ ਨਹੀਂ ਦਿੰਦਾ, ਤੂੰ ਉਹਨਾਂ ਦਾ ਮਾਣ ਹੈਂ। ਮੈਂ ਤੇਰੇ ਨਾਲ ਲੀਨ ਰਹਾਂ।
+ਤੇਰੇ ਕੌਲ ਵਰਗੇ ਸੋਹਣੇ ਚਰਨ ਮੇਰਾ ਆਸਰਾ ਹਨ; ਹੋਰ ਕੋਈ ਥਾਂ ਨਹੀਂ। ਹੇ ਪਾਰਬ੍ਰਹਮ, ਮੈਂ ਤੇਰੇ ਬਲ ਨਾਲ ਜਿਊਂਦਾ ਹਾਂ। ਜਿਨ੍ਹਾਂ ਨੂੰ ਜਗਤ ਮਾਣ ਨਹੀਂ ਦਿੰਦਾ, ਤੂੰ ਉਹਨਾਂ ਦਾ ਮਾਣ ਹੈਂ। ਮੈਂ ਤੇਰੇ ਨਾਲ ਲੀਨ ਰਹਾਂ।
 
 Rows: 2SXJ, MA41, VMKT. Sources: original, darpan-46.
 
@@ -1556,7 +1556,7 @@ The voice now speaks directly to the Divine. Lotus-feet imagery expresses the be
 
 **ਪੰਜਾਬੀ**
 
-ਹੁਣ ਬੋਲ ਸਿੱਧਾ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਨ ਹੈ। ਕਮਲ-ਚਰਨਾਂ ਦਾ ਬਿੰਬ ਉਸ ਸਾਂਝ ਦੀ ਸੁੰਦਰਤਾ ਅਤੇ ਸਰਨ ਦੱਸਦਾ ਹੈ। ਤੇਰੈ ਤਾਣਿ ਰਹਾਉ ਵਿਚ ਪ੍ਰਭੂ ਦੇ ਦਿੱਤੇ ਬਲ ਨਾਲ ਜੀਊਣ ਦੀ ਗੱਲ ਹੈ; ਇਸ ਤੁਕ ਅੰਦਰ ਰਹਾਉ ਦਾ ਭਾਵ ਮੈਂ ਰਹਿੰਦਾ ਜਾਂ ਜੀਊਂਦਾ ਹਾਂ ਹੈ, ਵੱਖਰੇ ਰਹਾਉ-ਠਹਿਰਾਉ ਦਾ ਸੰਕੇਤ ਨਹੀਂ। ਅਗਲੀ ਬੇਨਤੀ ਪ੍ਰਭੂ ਨੂੰ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਕਹਿ ਕੇ ਲਗਾਤਾਰ ਮਿਲਾਪ ਮੰਗਦੀ ਹੈ।
+ਹੁਣ ਬੋਲ ਸਿੱਧਾ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਨ ਹੈ। ਕਮਲ-ਚਰਨਾਂ ਦਾ ਬਿੰਬ ਉਸ ਸਾਂਝ ਦੀ ਸੁੰਦਰਤਾ ਅਤੇ ਸਰਨ ਦੱਸਦਾ ਹੈ। ਤੇਰੈ ਤਾਣਿ ਰਹਾਉ ਵਿਚ ਪ੍ਰਭੂ ਦੇ ਦਿੱਤੇ ਬਲ ਨਾਲ ਜਿਊਣ ਦੀ ਗੱਲ ਹੈ; ਇਸ ਤੁਕ ਅੰਦਰ ਰਹਾਉ ਦਾ ਭਾਵ ਮੈਂ ਰਹਿੰਦਾ ਜਾਂ ਜਿਊਂਦਾ ਹਾਂ ਹੈ, ਵੱਖਰੇ ਰਹਾਉ-ਠਹਿਰਾਉ ਦਾ ਸੰਕੇਤ ਨਹੀਂ। ਅਗਲੀ ਬੇਨਤੀ ਪ੍ਰਭੂ ਨੂੰ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਕਹਿ ਕੇ ਲਗਾਤਾਰ ਮਿਲਾਪ ਮੰਗਦੀ ਹੈ।
 
 Rows: 2SXJ, MA41, VMKT. Sources: original, darpan-46.
 
@@ -1568,7 +1568,7 @@ The stanza moves from no other place to the place granted to those without socia
 
 **ਪੰਜਾਬੀ**
 
-ਬੰਦ ਹੋਰ ਠਾਂ ਨਾ ਹੋਣ ਤੋਂ ਉਹਨਾਂ ਦੇ ਆਸਰੇ ਤਕ ਜਾਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਦੁਨੀਆਂ ਮਾਣ ਨਹੀਂ ਦਿੰਦੀ। ਇਸ ਲਈ ਟੇਕ ਸਿਰਫ਼ ਵਿਅਕਤੀਗਤ ਧੀਰਜ ਨਹੀਂ; ਬੋਲਣ ਵਾਲਾ ਅਜਿਹੀ ਪ੍ਰਭੂ-ਸਾਂਝ ਪਛਾਣਦਾ ਹੈ ਜਿਸ ਵਿਚ ਅਣਗੌਲੇ ਨੂੰ ਆਦਰ ਮਿਲਦਾ ਹੈ। ਦਰਪਣ ਨਿਮਾਣਿਆ ਨੂੰ ਜਗਤ ਵਿਚ ਆਦਰ ਤੋਂ ਵਿਰਵੇ ਮਨੁੱਖਾਂ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਤੇਰੀ ਅਤੇ ਤੇਰੈ ਦੀ ਦੁਹਰਾਈ ਬਲ ਦਾ ਸੋਮਾ ਵੀ ਸਾਫ਼ ਰੱਖਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦੀ ਟੇਕ ਨਾਲ ਰਹਿੰਦਾ ਅਤੇ ਜੀਊਂਦਾ ਹੈ, ਫਿਰ ਉਸੇ ਸੰਭਾਲਣ ਵਾਲੀ ਸਾਂਝ ਵਿਚ ਸਮਾਉਣ ਦੀ ਬੇਨਤੀ ਕਰਦਾ ਹੈ।
+ਬੰਦ ਹੋਰ ਥਾਂ ਨਾ ਹੋਣ ਤੋਂ ਉਹਨਾਂ ਦੇ ਆਸਰੇ ਤਕ ਜਾਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਦੁਨੀਆ ਮਾਣ ਨਹੀਂ ਦਿੰਦੀ। ਇਸ ਲਈ ਟੇਕ ਸਿਰਫ਼ ਵਿਅਕਤੀਗਤ ਧੀਰਜ ਨਹੀਂ; ਬੋਲਣ ਵਾਲਾ ਅਜਿਹੀ ਪ੍ਰਭੂ-ਸਾਂਝ ਪਛਾਣਦਾ ਹੈ ਜਿਸ ਵਿਚ ਅਣਗੌਲੇ ਨੂੰ ਆਦਰ ਮਿਲਦਾ ਹੈ। ਦਰਪਣ ਨਿਮਾਣਿਆ ਨੂੰ ਜਗਤ ਵਿਚ ਆਦਰ ਤੋਂ ਵਿਰਵੇ ਮਨੁੱਖਾਂ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਤੇਰੀ ਅਤੇ ਤੇਰੈ ਦੀ ਦੁਹਰਾਈ ਬਲ ਦਾ ਸੋਮਾ ਵੀ ਸਾਫ਼ ਰੱਖਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦੀ ਟੇਕ ਨਾਲ ਰਹਿੰਦਾ ਅਤੇ ਜਿਊਂਦਾ ਹੈ, ਫਿਰ ਉਸੇ ਸੰਭਾਲਣ ਵਾਲੀ ਸਾਂਝ ਵਿਚ ਸਮਾਉਣ ਦੀ ਬੇਨਤੀ ਕਰਦਾ ਹੈ।
 
 Rows: 2SXJ, MA41, VMKT. Sources: original, darpan-46.
 
@@ -1586,11 +1586,11 @@ Rows: 2SXJ, MA41, VMKT. Sources: original, darpan-46.
 
 **English**
 
-Remember and worship Govind through day and night. In mercy, the Divine guards life, body and Naam’s wealth from vice. Nanak names Parbrahm as the Forgiver who removes every fault of those taking refuge.
+Remember and worship Govind through day and night. In mercy, the Divine guards life, senses and Naam’s wealth from vice. The closing address to Nanak names Parbrahm as the Forgiver who removes every sin of those taking refuge.
 
 **ਪੰਜਾਬੀ**
 
-ਦਿਨ ਰਾਤ ਗੋਵਿੰਦ ਨੂੰ ਜਪ ਅਤੇ ਆਰਾਧ। ਪ੍ਰਭੂ ਮਿਹਰ ਨਾਲ ਜਿੰਦ, ਸਰੀਰ ਅਤੇ ਨਾਮ-ਧਨ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਨਾਨਕ ਪਾਰਬ੍ਰਹਮ ਨੂੰ ਬਖ਼ਸ਼ਣਹਾਰ ਕਹਿੰਦਾ ਹੈ ਜੋ ਸਰਨ ਆਇਆਂ ਦੇ ਸਾਰੇ ਦੋਖ ਦੂਰ ਕਰਦਾ ਹੈ।
+ਦਿਨ ਰਾਤ ਗੋਵਿੰਦ ਨੂੰ ਜਪ ਅਤੇ ਆਰਾਧ। ਪ੍ਰਭੂ ਮਿਹਰ ਨਾਲ ਜਿੰਦ, ਗਿਆਨ-ਇੰਦ੍ਰੇ ਅਤੇ ਨਾਮ-ਧਨ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਹੈ: ਪਾਰਬ੍ਰਹਮ ਬਖ਼ਸ਼ਣਹਾਰ ਹੈ ਅਤੇ ਸਰਨ ਆਇਆਂ ਦੇ ਸਾਰੇ ਪਾਪ ਲਾਹ ਦਿੰਦਾ ਹੈ।
 
 Rows: LQPV, F7ZY, 27G6. Sources: original, darpan-46.
 
@@ -1598,11 +1598,11 @@ Rows: LQPV, F7ZY, 27G6. Sources: original, darpan-46.
 
 **English**
 
-The eight watches extend remembrance through the whole day and night. The protection of ਜੀਅ ਪ੍ਰਾਣ ਤਨੁ ਧਨੁ receives a specific explanation in Darpan: lives and senses are guarded from vice, and Naam-wealth is preserved. The closing ਉਤਾਰਿਅਨੁ means that He has removed the faults; the Divine, not the individual’s unaided strength, is the forgiving actor.
+The eight watches extend remembrance through the whole day and night. The protection of ਜੀਅ ਪ੍ਰਾਣ ਤਨੁ ਧਨੁ receives a specific explanation in Darpan: lives and senses are guarded from vice, and Naam-wealth is preserved. The closing ਉਤਾਰਿਅਨੁ means that He has removed the sins; the Divine, not the individual’s unaided strength, is the forgiving actor.
 
 **ਪੰਜਾਬੀ**
 
-ਅੱਠੇ ਪਹਰ ਸਿਮਰਨ ਨੂੰ ਪੂਰੇ ਦਿਨ ਰਾਤ ਤਕ ਫੈਲਾਉਂਦੇ ਹਨ। ਜੀਅ ਪ੍ਰਾਣ ਤਨੁ ਧਨੁ ਦੀ ਰੱਖਿਆ ਦਾ ਦਰਪਣ ਵਿਚ ਖ਼ਾਸ ਅਰਥ ਹੈ: ਜਿੰਦਾਂ ਅਤੇ ਇੰਦ੍ਰੇ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚਦੇ ਹਨ ਅਤੇ ਨਾਮ-ਧਨ ਸੰਭਲਦਾ ਹੈ। ਅੰਤਲੇ ਉਤਾਰਿਅਨੁ ਦਾ ਭਾਵ ਉਸ ਨੇ ਦੋਖ ਲਾਹ ਦਿੱਤੇ ਹਨ ਹੈ; ਬਖ਼ਸ਼ਣ ਵਾਲਾ ਕਰਤਾ ਪ੍ਰਭੂ ਹੈ, ਮਨੁੱਖ ਦਾ ਇਕੱਲਾ ਬਲ ਨਹੀਂ।
+ਅੱਠੇ ਪਹਰ ਸਿਮਰਨ ਨੂੰ ਪੂਰੇ ਦਿਨ ਰਾਤ ਤਕ ਫੈਲਾਉਂਦੇ ਹਨ। ਜੀਅ ਪ੍ਰਾਣ ਤਨੁ ਧਨੁ ਦੀ ਰੱਖਿਆ ਦਾ ਦਰਪਣ ਵਿਚ ਖ਼ਾਸ ਅਰਥ ਹੈ: ਜਿੰਦਾਂ ਅਤੇ ਇੰਦ੍ਰੇ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚਦੇ ਹਨ ਅਤੇ ਨਾਮ-ਧਨ ਸੰਭਲਦਾ ਹੈ। ਅੰਤਲੇ ਉਤਾਰਿਅਨੁ ਦਾ ਭਾਵ ਉਸ ਨੇ ਪਾਪ ਲਾਹ ਦਿੱਤੇ ਹਨ ਹੈ; ਬਖ਼ਸ਼ਣ ਵਾਲਾ ਕਰਤਾ ਪ੍ਰਭੂ ਹੈ, ਮਨੁੱਖ ਦਾ ਇਕੱਲਾ ਬਲ ਨਹੀਂ।
 
 Rows: LQPV, F7ZY, 27G6. Sources: original, darpan-46.
 
@@ -1610,11 +1610,11 @@ Rows: LQPV, F7ZY, 27G6. Sources: original, darpan-46.
 
 **English**
 
-The final protective vocabulary should be read alongside the stated forgiveness, not detached into a promise about financial assets. Darpan’s ethical reading keeps the full person within the refuge: life, bodily faculties and the treasure of remembrance are preserved. The named result remains comprehensive—ਸਗਲੇ ਦੋਖ, every fault removed. The shabad that began by requesting grace ends by naming the gracious One as ਬਖਸਿੰਦੁ, so refuge includes both sustaining life and forgiving the failings that threaten it.
+The final protective vocabulary should be read alongside the stated forgiveness, not detached into a promise about financial assets. Darpan’s ethical reading keeps the full person within the refuge: life, bodily faculties and the treasure of remembrance are preserved. The named result remains comprehensive—ਸਗਲੇ ਦੋਖ, all sins removed. The shabad that began by requesting grace ends by naming the gracious One as ਬਖਸਿੰਦੁ, so refuge includes both sustaining life and forgiving the sins that threaten it.
 
 **ਪੰਜਾਬੀ**
 
-ਅੰਤਲੇ ਰੱਖਿਆ ਦੇ ਬੋਲ ਦੱਸੀ ਬਖ਼ਸ਼ਿਸ਼ ਦੇ ਨਾਲ ਪੜ੍ਹਨੇ ਹਨ, ਵੱਖ ਕਰ ਕੇ ਧਨ-ਜਾਇਦਾਦ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਬਣਾਉਣੀ। ਦਰਪਣ ਦਾ ਆਚਰਨ ਨਾਲ ਜੁੜਿਆ ਅਰਥ ਪੂਰੇ ਮਨੁੱਖ ਨੂੰ ਸਰਨ ਵਿਚ ਲੈਂਦਾ ਹੈ: ਜਿੰਦ, ਸਰੀਰਕ ਇੰਦ੍ਰੇ ਅਤੇ ਸਿਮਰਨ ਦਾ ਖ਼ਜ਼ਾਨਾ ਸੰਭਲਦੇ ਹਨ। ਦੱਸਿਆ ਫਲ ਪੂਰਾ ਹੈ—ਸਗਲੇ ਦੋਖ, ਸਾਰੇ ਦੋਖ ਲਹਿੰਦੇ ਹਨ। ਜਿਸ ਸ਼ਬਦ ਨੇ ਕਿਰਪਾ ਮੰਗ ਕੇ ਆਰੰਭ ਕੀਤਾ ਸੀ, ਉਹ ਮਿਹਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਬਖਸਿੰਦੁ ਕਹਿ ਕੇ ਮੁੱਕਦਾ ਹੈ; ਸਰਨ ਵਿਚ ਜੀਵਨ ਦੀ ਸੰਭਾਲ ਅਤੇ ਉਸ ਨੂੰ ਵਿਗਾੜਨ ਵਾਲੀਆਂ ਭੁੱਲਾਂ ਦੀ ਮਾਫ਼ੀ ਦੋਵੇਂ ਹਨ।
+ਅੰਤਲੇ ਰੱਖਿਆ ਦੇ ਬੋਲ ਦੱਸੀ ਬਖ਼ਸ਼ਿਸ਼ ਦੇ ਨਾਲ ਪੜ੍ਹਨੇ ਹਨ, ਵੱਖ ਕਰ ਕੇ ਧਨ-ਜਾਇਦਾਦ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਬਣਾਉਣੀ। ਦਰਪਣ ਦਾ ਆਚਰਨ ਨਾਲ ਜੁੜਿਆ ਅਰਥ ਪੂਰੇ ਮਨੁੱਖ ਨੂੰ ਸਰਨ ਵਿਚ ਲੈਂਦਾ ਹੈ: ਜਿੰਦ, ਸਰੀਰਕ ਇੰਦ੍ਰੇ ਅਤੇ ਸਿਮਰਨ ਦਾ ਖ਼ਜ਼ਾਨਾ ਸੰਭਲਦੇ ਹਨ। ਦੱਸਿਆ ਫਲ ਪੂਰਾ ਹੈ—ਸਗਲੇ ਦੋਖ ਨੂੰ ਦਰਪਣ ਸਾਰੇ ਪਾਪਾਂ ਦੇ ਲਹਿ ਜਾਣ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਜਿਸ ਸ਼ਬਦ ਨੇ ਕਿਰਪਾ ਮੰਗ ਕੇ ਆਰੰਭ ਕੀਤਾ ਸੀ, ਉਹ ਮਿਹਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਬਖਸਿੰਦੁ ਕਹਿ ਕੇ ਮੁੱਕਦਾ ਹੈ; ਸਰਨ ਵਿਚ ਜੀਵਨ ਦੀ ਸੰਭਾਲ ਅਤੇ ਉਸ ਨੂੰ ਵਿਗਾੜਨ ਵਾਲੇ ਪਾਪਾਂ ਦੀ ਮਾਫ਼ੀ ਦੋਵੇਂ ਹਨ।
 
 Rows: LQPV, F7ZY, 27G6. Sources: original, darpan-46.
 
@@ -1659,7 +1659,7 @@ How might recognising the Divine as the honour of the unhonoured change the resp
 ਸਦਾ ਬਖ਼ਸ਼ਣ ਵਾਲੇ ਨਾਲ ਮਿੱਤਰਤਾ
 
 Canonical draft: drafts/sggs/4FH.json
-Canonical SHA-256: 8a59c21db7d4b8052c102cd6528e74442e0e17993a90f29230d5f83707e671b9
+Canonical SHA-256: 21681dd62b26b68332367dbd9dc9797caa3230b433be188c1448202796dfa6b5
 Pinned original unit SHA-256: 1f8b6d5eb53dd91682909edf19feaaa188ae9daf77c6552b049a0e8c77f6a0f0
 
 ### stanza-1 — Love that cannot be separated
@@ -1864,11 +1864,11 @@ Rows: 7TEF, Z7ZW, B2Y3, 6XR3. Sources: original, darpan-46.
 
 **English**
 
-Govind becomes the friend of those whose earlier good fortune unfolds. The speaker offers body, mind, wealth and the whole life in love. The Divine always sees, hears and dwells in every heart. Nanak praises the ever-forgiving Lord who sustains even those who forget His gifts.
+Govind becomes the friend of those whose earlier good fortune unfolds. The speaker offers body, mind, wealth and the whole life in love. The Divine always sees, hears and dwells in every heart. The closing prayer addresses the Lord directly: You sustain even those who forget Your gifts; You are always forgiving.
 
 **ਪੰਜਾਬੀ**
 
-ਜਿਨ੍ਹਾਂ ਦਾ ਪਹਿਲਾਂ ਦਾ ਭਾਗ ਉੱਘੜਦਾ ਹੈ, ਗੋਵਿੰਦ ਉਹਨਾਂ ਦਾ ਮਿੱਤਰ ਬਣਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਤਨ, ਮਨ, ਧਨ ਅਤੇ ਪੂਰੀ ਜਿੰਦ ਪ੍ਰੇਮ ਵਿਚ ਅਰਪਦਾ ਹੈ। ਪ੍ਰਭੂ ਸਦਾ ਵੇਖਦਾ, ਸੁਣਦਾ ਅਤੇ ਹਰੇਕ ਹਿਰਦੇ ਵਿਚ ਵੱਸਦਾ ਹੈ। ਨਾਨਕ ਸਦਾ ਬਖ਼ਸ਼ਣ ਵਾਲੇ ਦੀ ਸਲਾਹ ਕਰਦਾ ਹੈ ਜੋ ਉਸ ਦੇ ਉਪਕਾਰ ਭੁੱਲਣ ਵਾਲਿਆਂ ਨੂੰ ਵੀ ਪਾਲਦਾ ਹੈ।
+ਜਿਨ੍ਹਾਂ ਦਾ ਪਹਿਲਾਂ ਦਾ ਭਾਗ ਉੱਘੜਦਾ ਹੈ, ਗੋਵਿੰਦ ਉਹਨਾਂ ਦਾ ਮਿੱਤਰ ਬਣਦਾ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਤਨ, ਮਨ, ਧਨ ਅਤੇ ਪੂਰੀ ਜਿੰਦ ਪ੍ਰੇਮ ਵਿਚ ਅਰਪਦਾ ਹੈ। ਪ੍ਰਭੂ ਸਦਾ ਵੇਖਦਾ, ਸੁਣਦਾ ਅਤੇ ਹਰੇਕ ਹਿਰਦੇ ਵਿਚ ਵੱਸਦਾ ਹੈ। ਅੰਤਲੀ ਅਰਦਾਸ ਸਿੱਧੀ ਪ੍ਰਭੂ ਨੂੰ ਆਖਦੀ ਹੈ: ਤੇਰੇ ਉਪਕਾਰ ਵਿਸਾਰਨ ਵਾਲਿਆਂ ਦੀ ਪਰਵਰਿਸ਼ ਵੀ ਤੂੰ ਕਰਦਾ ਹੈਂ ਅਤੇ ਬਖ਼ਸ਼ਣ ਵਾਲਾ ਸਦਾ ਤੂੰ ਹੀ ਹੈਂ।
 
 Rows: R1HD, CMGD, LYD6, V2YQ. Sources: original, darpan-46.
 
@@ -1876,11 +1876,11 @@ Rows: R1HD, CMGD, LYD6, V2YQ. Sources: original, darpan-46.
 
 **English**
 
-Darpan relates ਪੂਰਬਿ ਲਿਖਿਆ to the unfolding of earlier-life beneficial action. The speaker’s response is a complete offering of self and resources. The One addressed is present to actions and prayers, seeing and hearing nearby while pervading every being. ਅਕਿਰਤਘਣਾ then extends the description of care to the ungrateful: the Divine continues to nourish those who forget what has been done for them.
+Darpan relates ਪੂਰਬਿ ਲਿਖਿਆ to the unfolding of earlier-life beneficial action. The speaker’s response is a complete offering of self and resources. The One addressed is present to actions and prayers, seeing and hearing nearby while pervading every being. Darpan takes ਪ੍ਰਭ and ਨਾਨਕ as addresses. It directs Nanak into a prayer to the Lord, so ਅਕਿਰਤਘਣਾ extends care in the second person: even those who forget Your gifts are sustained by You, the ever-forgiving One.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਪੂਰਬਿ ਲਿਖਿਆ ਨੂੰ ਪਿਛਲੇ ਜਨਮ ਦੀ ਨੇਕ ਕਮਾਈ ਦੇ ਲੇਖ ਦੇ ਉੱਘੜਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਦਾ ਜਵਾਬ ਆਪਣਾ ਆਪ ਅਤੇ ਸਾਰਾ ਸਮਾਨ ਅਰਪਣ ਦਾ ਹੈ। ਸੰਬੋਧਿਤ ਪ੍ਰਭੂ ਕਰਮਾਂ ਅਤੇ ਅਰਦਾਸਾਂ ਦੇ ਅੰਗ-ਸੰਗ ਹੈ, ਵੇਖਦਾ ਸੁਣਦਾ ਅਤੇ ਹਰ ਜੀਵ ਵਿਚ ਵੱਸਦਾ ਹੈ। ਅਕਿਰਤਘਣਾ ਸੰਭਾਲ ਦਾ ਵਰਣਨ ਉਪਕਾਰ ਭੁੱਲਣ ਵਾਲਿਆਂ ਤਕ ਵੀ ਲੈ ਜਾਂਦਾ ਹੈ: ਉਹ ਆਪਣੇ ਲਈ ਹੋਈ ਮਿਹਰ ਭੁੱਲਣ, ਫਿਰ ਵੀ ਪ੍ਰਭੂ ਉਹਨਾਂ ਨੂੰ ਪਾਲਦਾ ਹੈ।
+ਦਰਪਣ ਪੂਰਬਿ ਲਿਖਿਆ ਨੂੰ ਪਿਛਲੇ ਜਨਮ ਦੀ ਨੇਕ ਕਮਾਈ ਦੇ ਲੇਖ ਦੇ ਉੱਘੜਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਦਾ ਜਵਾਬ ਆਪਣਾ ਆਪ ਅਤੇ ਸਾਰਾ ਸਮਾਨ ਅਰਪਣ ਦਾ ਹੈ। ਸੰਬੋਧਿਤ ਪ੍ਰਭੂ ਕਰਮਾਂ ਅਤੇ ਅਰਦਾਸਾਂ ਦੇ ਅੰਗ-ਸੰਗ ਹੈ, ਵੇਖਦਾ ਸੁਣਦਾ ਅਤੇ ਹਰ ਜੀਵ ਵਿਚ ਵੱਸਦਾ ਹੈ। ਦਰਪਣ ਪ੍ਰਭ ਅਤੇ ਨਾਨਕ ਦੋਵੇਂ ਬੋਲ ਸੰਬੋਧਨ ਵਜੋਂ ਲੈਂਦਾ ਹੈ। ਨਾਨਕ ਨੂੰ ਪ੍ਰਭੂ ਅੱਗੇ ਅਰਦਾਸ ਵੱਲ ਮੋੜਿਆ ਹੈ; ਅਕਿਰਤਘਣਾ ਦੀ ਸੰਭਾਲ ਇਸ ਤਰ੍ਹਾਂ ਸਿੱਧੀ ਤੂੰ ਵਾਲੀ ਬੋਲੀ ਵਿੱਚ ਹੈ: ਤੇਰਾ ਕੀਤਾ ਭੁਲਾ ਦੇਣ ਵਾਲਿਆਂ ਨੂੰ ਵੀ ਤੂੰ ਪਾਲਦਾ ਹੈਂ, ਹੇ ਸਦਾ ਬਖ਼ਸ਼ਣਹਾਰ ਪ੍ਰਭੂ।
 
 Rows: R1HD, CMGD, LYD6, V2YQ. Sources: original, darpan-46.
 
@@ -1937,7 +1937,7 @@ What does the final picture of care for the ungrateful ask you to reconsider abo
 ਨਾਸਵੰਤ ਆਸਰਿਆਂ ਵਿਚ ਦਾਤੇ ਦੀ ਯਾਦ
 
 Canonical draft: drafts/sggs/XNX.json
-Canonical SHA-256: 486280ccfb0bcd16b5d0900c0b71e252091e48da8bb7787c5a79d394817a0ecb
+Canonical SHA-256: 21d0b6e3dc3a13cb07e6bdbbcf750ccbc588a522f65475b5febe1cc5634d53de
 Pinned original unit SHA-256: 60e4d417bafae68d6bb6234c92fb676e688fd8f2cd241709466d7e48bc18cd48
 
 ### stanza-1 — The Giver of life and its powers
@@ -2046,11 +2046,11 @@ Rows: TW5K, 3VWT. Sources: original, darpan-47.
 
 **English**
 
-Jewels, gold and silver are as dust because they remain behind. Parents, children and other relations cannot accompany a person forever. Yet the self-directed person, pictured through animal-like and impure conduct, fails to recognise the Creator who gave life.
+Jewels, pearls, gold and silver are as dust because they remain behind. Parents, children and other relations cannot accompany a person forever. Yet the self-directed person, pictured through animal-like and impure conduct, fails to recognise the Creator who gave life.
 
 **ਪੰਜਾਬੀ**
 
-ਰਤਨ, ਸੋਨਾ ਅਤੇ ਚਾਂਦੀ ਮਿੱਟੀ ਵਾਂਗ ਹਨ ਕਿਉਂਕਿ ਇੱਥੇ ਹੀ ਰਹਿ ਜਾਂਦੇ ਹਨ। ਮਾਪੇ, ਪੁੱਤਰ ਅਤੇ ਹੋਰ ਰਿਸ਼ਤੇ ਸਦਾ ਨਾਲ ਨਹੀਂ ਨਿਭਦੇ। ਫਿਰ ਵੀ ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ, ਪਸ਼ੂ-ਸੁਭਾਉ ਅਤੇ ਮਲੀਨ ਕਰਣੀ ਵਾਲਾ ਮਨੁੱਖ ਜੀਵਨ ਦੇਣ ਵਾਲੇ ਕਰਤਾਰ ਨੂੰ ਨਹੀਂ ਪਛਾਣਦਾ।
+ਰਤਨ, ਮੋਤੀ, ਸੋਨਾ ਅਤੇ ਚਾਂਦੀ ਮਿੱਟੀ ਵਾਂਗ ਹਨ ਕਿਉਂਕਿ ਇੱਥੇ ਹੀ ਰਹਿ ਜਾਂਦੇ ਹਨ। ਮਾਪੇ, ਪੁੱਤਰ ਅਤੇ ਹੋਰ ਰਿਸ਼ਤੇ ਸਦਾ ਨਾਲ ਨਹੀਂ ਨਿਭਦੇ। ਫਿਰ ਵੀ ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ, ਪਸ਼ੂ-ਸੁਭਾਉ ਅਤੇ ਮਲੀਨ ਕਰਣੀ ਵਾਲਾ ਮਨੁੱਖ ਜੀਵਨ ਦੇਣ ਵਾਲੇ ਕਰਤਾਰ ਨੂੰ ਨਹੀਂ ਪਛਾਣਦਾ।
 
 Rows: WEKQ, D18V, URF6. Sources: original, darpan-47.
 
@@ -2138,11 +2138,11 @@ Rows: 79D2, C8M5, 960P. Sources: original, darpan-47.
 
 **English**
 
-Creator, have compassion on living beings and protect them. There is no other protector; the fear of death is deeply troubling. Nanak asks for mercy so that he may never forget the Divine Naam.
+Creator, have compassion on living beings and protect them. There is no other protector; the fear of death is deeply troubling. The final prayer is personal: Hari, have mercy; may I never forget Your Naam.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਕਰਤਾਰ, ਜੀਵ ਜੰਤਾਂ ਉੱਤੇ ਦਇਆ ਕਰ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਬਚਾ। ਹੋਰ ਕੋਈ ਰਾਖਾ ਨਹੀਂ; ਜਮ ਦਾ ਡਰ ਬਹੁਤ ਔਖਾ ਹੈ। ਨਾਨਕ ਮਿਹਰ ਮੰਗਦਾ ਹੈ ਤਾਂ ਜੋ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਕਦੇ ਨਾ ਭੁੱਲੇ।
+ਹੇ ਕਰਤਾਰ, ਜੀਵ ਜੰਤਾਂ ਉੱਤੇ ਦਇਆ ਕਰ ਅਤੇ ਉਹਨਾਂ ਨੂੰ ਬਚਾ। ਹੋਰ ਕੋਈ ਰਾਖਾ ਨਹੀਂ; ਜਮ ਦਾ ਡਰ ਬਹੁਤ ਔਖਾ ਹੈ। ਅੰਤਲੀ ਅਰਦਾਸ ਆਪਣੇ ਲਈ ਹੈ: ਹੇ ਹਰੀ, ਮਿਹਰ ਕਰ ਕਿ ਮੈਂ ਤੇਰੇ ਨਾਮ ਦੀ ਯਾਦ ਕਦੇ ਨਾ ਛੱਡਾਂ।
 
 Rows: F9D6, MLBA, G68H. Sources: original, darpan-47.
 
@@ -2211,7 +2211,7 @@ How can you value a person or possession while also recognising the limit of wha
 ਮੇਰਾ ਮੇਰਾ ਤੋਂ ਪ੍ਰਭੂ ਦੀ ਸਰਨ ਵੱਲ
 
 Canonical draft: drafts/sggs/5BC.json
-Canonical SHA-256: 3c73188f41894249faff5de0680737614fd57b66aca2f7e9219b15daf13524b1
+Canonical SHA-256: 0b9f8c5f399460eb1f859190b571428df6c7ec834efe54c19706abe312f552ad
 Pinned original unit SHA-256: 75c90e3ccd55c9e287780e877a0718ebae7193b03f859023d5a297962e8f8fe5
 
 ### stanza-1 — The voice that calls everything mine
@@ -2233,7 +2233,7 @@ Guru Arjan Dev Ji’s Siree Raag shabad pictures a person boasting of body, weal
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ ਉਸ ਮਨੁੱਖ ਦਾ ਮਾਣ ਚਿਤਰਦਾ ਹੈ ਜੋ ਤਨ, ਧਨ, ਰਾਜ, ਰੂਪ ਅਤੇ ਦੇਸ ਨੂੰ ਆਪਣਾ ਕਹਿੰਦਾ ਹੈ, ਨਾਲ ਪੁੱਤਰ, ਇਸਤਰੀਆਂ, ਮੌਜਾਂ ਤੇ ਪਹਿਰਾਵੇ ਗਿਣਦਾ ਹੈ। ਜੇ ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਨਹੀਂ, ਤਾਂ ਇਹ ਸਭ ਉਸ ਦੇ ਅਸਲ ਕੰਮ ਨਹੀਂ ਆਉਂਦੇ।
+ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ ਉਸ ਮਨੁੱਖ ਦਾ ਮਾਣ ਚਿਤਰਦਾ ਹੈ ਜੋ ਤਨ, ਧਨ, ਰਾਜ, ਰੂਪ ਅਤੇ ਦੇਸ ਨੂੰ ਆਪਣਾ ਕਹਿੰਦਾ ਹੈ, ਨਾਲ ਪੁੱਤਰ, ਇਸਤ੍ਰੀਆਂ, ਮੌਜਾਂ ਤੇ ਪਹਿਰਾਵੇ ਗਿਣਦਾ ਹੈ। ਜੇ ਹਿਰਦੇ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਨਹੀਂ, ਤਾਂ ਇਹ ਸਭ ਉਸ ਦੇ ਅਸਲ ਕੰਮ ਨਹੀਂ ਆਉਂਦੇ।
 
 Rows: KAEG, E44X, KE2N, CQMR. Sources: original, darpan-47.
 
@@ -2366,11 +2366,11 @@ Rows: VX0Q, FXR3, HG26. Sources: original, darpan-47.
 
 **English**
 
-Keep the Guru’s company: this is the bathing of the sixty-eight pilgrimage places. Life, breath, mind and body become spiritually fresh; this is human life’s true purpose. Honour is received here, and a place is gained in the Divine court.
+Keep the Guru’s company: this is the bathing of the sixty-eight pilgrimage places. Life, breath, mind and body become spiritually fresh; this is human life’s true purpose. You will receive honour here and gain a place in the Divine court.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਕਰ; ਇਹੀ ਅਠਾਹਠ ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ ਹੈ। ਜਿੰਦ, ਪ੍ਰਾਣ, ਮਨ ਅਤੇ ਤਨ ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਹਰੇ ਹੁੰਦੇ ਹਨ; ਇਹੀ ਮਨੁੱਖਾ ਜੀਵਨ ਦਾ ਅਸਲ ਮਨੋਰਥ ਹੈ। ਇੱਥੇ ਵਡਿਆਈ ਅਤੇ ਦਰਗਾਹ ਵਿਚ ਥਾਂ ਮਿਲਦੀ ਹੈ।
+ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਕਰ; ਇਹੀ ਅਠਾਹਠ ਤੀਰਥਾਂ ਦਾ ਇਸ਼ਨਾਨ ਹੈ। ਜਿੰਦ, ਪ੍ਰਾਣ, ਮਨ ਅਤੇ ਤਨ ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਹਰੇ ਹੁੰਦੇ ਹਨ; ਇਹੀ ਮਨੁੱਖਾ ਜੀਵਨ ਦਾ ਅਸਲ ਮਨੋਰਥ ਹੈ। ਤੈਨੂੰ ਇੱਥੇ ਵਡਿਆਈ ਮਿਲੇਗੀ ਅਤੇ ਤੂੰ ਦਰਗਾਹ ਵਿੱਚ ਆਦਰ ਪਾਏਂਗਾ।
 
 Rows: YCEL, H6QW, AYEW. Sources: original, darpan-47.
 
@@ -2378,11 +2378,11 @@ Rows: YCEL, H6QW, AYEW. Sources: original, darpan-47.
 
 **English**
 
-The traditional number of pilgrimage places gives a comprehensive bathing image. The shabad identifies that benefit with the Guru’s company, then names the renewal that matters: the whole person becomes ਹਰੇ, spiritually alive and flourishing. The final line explicitly includes two settings of honour, ਐਥੈ and ਦਰਗਹਿ. The effect is not confined to private feeling; the passage speaks of recognition here and acceptance before the Divine.
+The traditional number of pilgrimage places gives a comprehensive bathing image. The shabad identifies that benefit with the Guru’s company, then names the renewal that matters: the whole person becomes ਹਰੇ, spiritually alive and flourishing. The final line explicitly includes two settings of honour, ਐਥੈ and ਦਰਗਹਿ. The assurance is addressed to the listener in the future: you will receive recognition here and acceptance before the Divine. It is not confined to a private feeling.
 
 **ਪੰਜਾਬੀ**
 
-ਤੀਰਥਾਂ ਦੀ ਰਵਾਇਤੀ ਗਿਣਤੀ ਇਸ਼ਨਾਨ ਦਾ ਭਰਪੂਰ ਬਿੰਬ ਦਿੰਦੀ ਹੈ। ਸ਼ਬਦ ਉਸ ਲਾਭ ਨੂੰ ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਨਾਲ ਜੋੜ ਕੇ ਲੋੜੀਂਦੀ ਤਾਜ਼ਗੀ ਦਾ ਨਾਮ ਲੈਂਦਾ ਹੈ: ਪੂਰਾ ਮਨੁੱਖ ਹਰੇ, ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਭਰਪੂਰ, ਹੁੰਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਇੱਜ਼ਤ ਦੇ ਦੋ ਖੇਤਰ ਸਪਸ਼ਟ ਕਰਦੀ ਹੈ, ਐਥੈ ਅਤੇ ਦਰਗਹਿ। ਫਲ ਕੇਵਲ ਅੰਦਰਲੀ ਭਾਵਨਾ ਨਹੀਂ; ਇੱਥੇ ਆਦਰ ਅਤੇ ਪ੍ਰਭੂ ਅੱਗੇ ਕਬੂਲੀਅਤ ਦਾ ਬਚਨ ਹੈ।
+ਤੀਰਥਾਂ ਦੀ ਰਵਾਇਤੀ ਗਿਣਤੀ ਇਸ਼ਨਾਨ ਦਾ ਭਰਪੂਰ ਬਿੰਬ ਦਿੰਦੀ ਹੈ। ਸ਼ਬਦ ਉਸ ਲਾਭ ਨੂੰ ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਨਾਲ ਜੋੜ ਕੇ ਲੋੜੀਂਦੀ ਤਾਜ਼ਗੀ ਦਾ ਨਾਮ ਲੈਂਦਾ ਹੈ: ਪੂਰਾ ਮਨੁੱਖ ਹਰੇ, ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਭਰਪੂਰ, ਹੁੰਦਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਇੱਜ਼ਤ ਦੇ ਦੋ ਖੇਤਰ ਸਪਸ਼ਟ ਕਰਦੀ ਹੈ, ਐਥੈ ਅਤੇ ਦਰਗਹਿ। ਭਰੋਸਾ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਭਵਿੱਖ ਦੇ ਬੋਲ ਵਿੱਚ ਦਿੱਤਾ ਹੈ: ਤੈਨੂੰ ਇੱਥੇ ਆਦਰ ਅਤੇ ਪ੍ਰਭੂ ਅੱਗੇ ਕਬੂਲੀਅਤ ਮਿਲੇਗੀ। ਇਹ ਫਲ ਕੇਵਲ ਅੰਦਰਲੀ ਭਾਵਨਾ ਨਹੀਂ ਹੈ।
 
 Rows: YCEL, H6QW, AYEW. Sources: original, darpan-47.
 
@@ -2412,11 +2412,11 @@ Rows: YCEL, H6QW, AYEW. Sources: original, darpan-47.
 
 **English**
 
-The Divine acts and causes action; everything is in His hands. He Himself brings spiritual death and gives spiritual life, always present within and outside. Nanak takes refuge in the Lord of every heart.
+The Divine acts and causes action; everything is in His hands. He Himself brings spiritual death and gives spiritual life, always present within and outside. The ending is a prayer: Lord of every heart, I have come into Your refuge.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਆਪ ਕਰਦਾ ਅਤੇ ਕਰਾਉਂਦਾ ਹੈ; ਸਭ ਕੁਝ ਉਸ ਦੇ ਹੱਥ ਹੈ। ਉਹ ਆਪ ਆਤਮਕ ਮੌਤ ਲਿਆਉਂਦਾ ਅਤੇ ਆਤਮਕ ਜੀਵਨ ਦਿੰਦਾ ਹੈ, ਅੰਦਰ ਬਾਹਰ ਸਦਾ ਨਾਲ ਹੈ। ਨਾਨਕ ਸਾਰੇ ਹਿਰਦਿਆਂ ਦੇ ਨਾਥ ਦੀ ਸਰਨ ਆਉਂਦਾ ਹੈ।
+ਪ੍ਰਭੂ ਆਪ ਕਰਦਾ ਅਤੇ ਕਰਾਉਂਦਾ ਹੈ; ਸਭ ਕੁਝ ਉਸ ਦੇ ਹੱਥ ਹੈ। ਉਹ ਆਪ ਆਤਮਕ ਮੌਤ ਲਿਆਉਂਦਾ ਅਤੇ ਆਤਮਕ ਜੀਵਨ ਦਿੰਦਾ ਹੈ, ਅੰਦਰ ਬਾਹਰ ਸਦਾ ਨਾਲ ਹੈ। ਅੰਤ ਅਰਦਾਸ ਹੈ: ਸਾਰੇ ਹਿਰਦਿਆਂ ਦੇ ਨਾਥ, ਮੈਂ ਤੇਰੀ ਓਟ ਵਿੱਚ ਆ ਗਿਆ ਹਾਂ।
 
 Rows: JC3D, 1H04, CVYG. Sources: original, darpan-47.
 
@@ -2424,11 +2424,11 @@ Rows: JC3D, 1H04, CVYG. Sources: original, darpan-47.
 
 **English**
 
-ਕਰੇ ਕਰਾਏ names both doing and causing others to act, with the Divine as subject. The image of all things in His hands answers the opening’s claim that they were mine. Darpan reads ਮਾਰਿ ਆਪੇ ਜੀਵਾਲਦਾ through spiritual death and renewed spiritual life. The conclusion addresses the Lord who remains inside and outside, and places the speaker in that universal Master’s refuge.
+ਕਰੇ ਕਰਾਏ names both doing and causing others to act, with the Divine as subject. The image of all things in His hands answers the opening’s claim that they were mine. Darpan reads ਮਾਰਿ ਆਪੇ ਜੀਵਾਲਦਾ through spiritual death and renewed spiritual life. The conclusion addresses the Lord who remains inside and outside: I have come into Your refuge, Master of every heart. Darpan introduces this prayer through its address to Nanak.
 
 **ਪੰਜਾਬੀ**
 
-ਕਰੇ ਕਰਾਏ ਵਿਚ ਆਪ ਕਰਨਾ ਅਤੇ ਦੂਜਿਆਂ ਪਾਸੋਂ ਕਰਾਉਣਾ ਦੋਵੇਂ ਹਨ, ਕਰਤਾ ਪ੍ਰਭੂ ਹੈ। ਸਭ ਕੁਝ ਉਸ ਦੇ ਹੱਥ ਹੋਣ ਦਾ ਬਿੰਬ ਆਰੰਭ ਦੇ ਸਭ ਮੇਰਾ ਹੋਣ ਦੇ ਦਾਅਵੇ ਦਾ ਜਵਾਬ ਹੈ। ਦਰਪਣ ਮਾਰਿ ਆਪੇ ਜੀਵਾਲਦਾ ਨੂੰ ਆਤਮਕ ਮੌਤ ਅਤੇ ਮੁੜ ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਅੰਤ ਅੰਦਰ ਬਾਹਰ ਰਹਿਣ ਵਾਲੇ ਨਾਥ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਅਤੇ ਬੋਲਣ ਵਾਲੇ ਨੂੰ ਉਸ ਸਾਰਿਆਂ ਦੇ ਮਾਲਕ ਦੀ ਸਰਨ ਵਿਚ ਰੱਖਦਾ ਹੈ।
+ਕਰੇ ਕਰਾਏ ਵਿਚ ਆਪ ਕਰਨਾ ਅਤੇ ਦੂਜਿਆਂ ਪਾਸੋਂ ਕਰਾਉਣਾ ਦੋਵੇਂ ਹਨ, ਕਰਤਾ ਪ੍ਰਭੂ ਹੈ। ਸਭ ਕੁਝ ਉਸ ਦੇ ਹੱਥ ਹੋਣ ਦਾ ਬਿੰਬ ਆਰੰਭ ਦੇ ਸਭ ਮੇਰਾ ਹੋਣ ਦੇ ਦਾਅਵੇ ਦਾ ਜਵਾਬ ਹੈ। ਦਰਪਣ ਮਾਰਿ ਆਪੇ ਜੀਵਾਲਦਾ ਨੂੰ ਆਤਮਕ ਮੌਤ ਅਤੇ ਮੁੜ ਆਤਮਕ ਜੀਵਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਅੰਤ ਅੰਦਰ ਬਾਹਰ ਰਹਿਣ ਵਾਲੇ ਨਾਥ ਅੱਗੇ ਪਹਿਲੇ ਪੁਰਖ ਦੀ ਅਰਦਾਸ ਹੈ: ਹਰ ਹਿਰਦੇ ਦੇ ਮਾਲਕ, ਮੈਂ ਤੇਰੀ ਸਰਨ ਵਿੱਚ ਆਇਆ ਹਾਂ। ਦਰਪਣ ਇਹ ਬੇਨਤੀ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਖੋਲ੍ਹਦਾ ਹੈ।
 
 Rows: JC3D, 1H04, CVYG. Sources: original, darpan-47.
 
@@ -2485,7 +2485,7 @@ Notice one sentence in which you say mine. How would that sentence change if you
 ਗੁਰੂ ਦਾ ਉਪਦੇਸ਼ ਅਤੇ ਹਾਜ਼ਰ ਪ੍ਰਭੂ
 
 Canonical draft: drafts/sggs/MLH.json
-Canonical SHA-256: 3ce0be97aa66591c78e08214550b6a67bf9ccb8ffce3b37539ad1e00eed0f2e4
+Canonical SHA-256: 173f876f4399ab1c03b5da140cb8036a68af8458847cc665746fab22ed47c619
 Pinned original unit SHA-256: b708ded63104758f790185c85a5ce0072ef695afc2f2295e07838dc55aff3bf6
 
 ### stanza-1 — Refuge and a flourishing heart
@@ -2576,7 +2576,7 @@ The opening described what grace and instruction have brought about; the Rahao n
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭ ਨੇ ਕਿਰਪਾ ਅਤੇ ਉਪਦੇਸ਼ ਦਾ ਹੋਇਆ ਫਲ ਦੱਸਿਆ ਸੀ; ਰਹਾਉ ਹੁਣ ਉਸ ਮਨ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ ਜਿਸ ਨੇ ਇਸ ਸਾਂਝ ਵਿਚ ਜੀਊਣਾ ਹੈ। ਨਿਮਖ ਦਾ ਨਿੱਕਾ ਸਮੇਂ-ਬਿੰਬ ਸੁਰਤਿ ਨੂੰ ਇਸ ਵੇਲੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਭ ਤੋਂ ਛੋਟੇ ਵਕਫ਼ੇ ਵਿਚ ਵੀ ਯਾਦ ਰੱਖਣ ਦਾ ਸੱਦਾ ਹੈ ਅਤੇ ਸੇਵਾ ਉਸ ਯਾਦ ਨੂੰ ਮੰਨ ਕੇ ਤੁਰਨ ਦਾ ਸਰਗਰਮ ਰੂਪ ਦਿੰਦੀ ਹੈ। ਮਿਹਰ ਦਾ ਭਰੋਸਾ ਇਸ ਜਵਾਬ ਨਾਲ ਜੁੜਿਆ ਹੈ; ਅਗਲੇ ਬੰਦ ਔਗੁਣ ਕੱਟਣ ਅਤੇ ਲੁਕ ਕੇ ਮੰਦੀ ਕਰਣੀ ਦੀ ਪਰਖ ਰਾਹੀਂ ਉਸ ਦਾ ਕੰਮ ਖੋਲ੍ਹਦੇ ਹਨ।
+ਆਰੰਭ ਨੇ ਕਿਰਪਾ ਅਤੇ ਉਪਦੇਸ਼ ਦਾ ਹੋਇਆ ਫਲ ਦੱਸਿਆ ਸੀ; ਰਹਾਉ ਹੁਣ ਉਸ ਮਨ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦਾ ਹੈ ਜਿਸ ਨੇ ਇਸ ਸਾਂਝ ਵਿਚ ਜਿਊਣਾ ਹੈ। ਨਿਮਖ ਦਾ ਨਿੱਕਾ ਸਮੇਂ-ਬਿੰਬ ਸੁਰਤਿ ਨੂੰ ਇਸ ਵੇਲੇ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸਭ ਤੋਂ ਛੋਟੇ ਵਕਫ਼ੇ ਵਿਚ ਵੀ ਯਾਦ ਰੱਖਣ ਦਾ ਸੱਦਾ ਹੈ ਅਤੇ ਸੇਵਾ ਉਸ ਯਾਦ ਨੂੰ ਮੰਨ ਕੇ ਤੁਰਨ ਦਾ ਸਰਗਰਮ ਰੂਪ ਦਿੰਦੀ ਹੈ। ਮਿਹਰ ਦਾ ਭਰੋਸਾ ਇਸ ਜਵਾਬ ਨਾਲ ਜੁੜਿਆ ਹੈ; ਅਗਲੇ ਬੰਦ ਔਗੁਣ ਕੱਟਣ ਅਤੇ ਲੁਕ ਕੇ ਮੰਦੀ ਕਰਣੀ ਦੀ ਪਰਖ ਰਾਹੀਂ ਉਸ ਦਾ ਕੰਮ ਖੋਲ੍ਹਦੇ ਹਨ।
 
 Rows: AEGW, 8ZV2. Sources: original, darpan-48.
 
@@ -2594,11 +2594,11 @@ Rows: AEGW, 8ZV2. Sources: original, darpan-48.
 
 **English**
 
-Keep singing Govind’s qualities, which remove faults. All our worldly arrangements have been tried, yet no true peace comes without Naam. Coloured in praise with spiritual steadiness, one crosses the world-ocean.
+Keep singing Govind’s qualities, which remove faults. All our worldly arrangements have been tried, yet no spiritual joy comes without Naam. Coloured in praise with spiritual steadiness, one crosses the world-ocean.
 
 **ਪੰਜਾਬੀ**
 
-ਗੋਵਿੰਦ ਦੇ ਗੁਣ ਗਾਉਂਦੇ ਰਹੋ, ਜੋ ਔਗੁਣ ਕੱਟਦੇ ਹਨ। ਮਾਇਆ ਦੇ ਖਿਲਾਰੇ ਕਰ ਕੇ ਵੇਖ ਲਏ, ਪਰ ਨਾਮ ਬਿਨਾ ਆਤਮਕ ਸੁਖ ਨਹੀਂ ਮਿਲਦਾ। ਸਹਜ ਵਿਚ ਸਿਫ਼ਤਿ ਨਾਲ ਰੰਗਿਆਂ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤੋਂ ਪਾਰ ਲੰਘੀਦਾ ਹੈ।
+ਗੋਵਿੰਦ ਦੇ ਗੁਣ ਗਾਉਂਦਾ ਰਹੁ, ਜੋ ਔਗੁਣ ਕੱਟਦੇ ਹਨ। ਮਾਇਆ ਦੇ ਖਿਲਾਰੇ ਕਰ ਕੇ ਵੇਖ ਲਏ, ਪਰ ਨਾਮ ਬਿਨਾ ਆਤਮਕ ਸੁਖ ਨਹੀਂ ਮਿਲਦਾ। ਸਹਜ ਵਿਚ ਸਿਫ਼ਤਿ ਨਾਲ ਰੰਗਿਆਂ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤੋਂ ਪਾਰ ਲੰਘੀਦਾ ਹੈ।
 
 Rows: FSV0, 0SEJ, WNTR. Sources: original, darpan-48.
 
@@ -2644,7 +2644,7 @@ Seek the dust of the Guru’s feet: it carries the benefit of pilgrimage, fastin
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਧੂੜ ਲੱਭੋ; ਇਸ ਵਿਚ ਤੀਰਥ, ਵਰਤ ਅਤੇ ਅਨੇਕ ਸੰਜਮਾਂ ਦਾ ਲਾਭ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਸਦਾ ਅੰਗ-ਸੰਗ ਵੇਖਦਾ ਹੈ, ਕਿਸ ਤੋਂ ਲੁਕਾ ਕੇ ਮੰਦੀ ਕਰਣੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ? ਪ੍ਰਭੂ ਹਰ ਥਾਂ ਪੂਰਾ ਵਿਆਪਕ ਹੈ।
+ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਧੂੜ ਲੱਭ; ਇਸ ਵਿਚ ਤੀਰਥ, ਵਰਤ ਅਤੇ ਅਨੇਕ ਸੰਜਮਾਂ ਦਾ ਲਾਭ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਸਦਾ ਅੰਗ-ਸੰਗ ਵੇਖਦਾ ਹੈ, ਕਿਸ ਤੋਂ ਲੁਕਾ ਕੇ ਮੰਦੀ ਕਰਣੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ? ਪ੍ਰਭੂ ਹਰ ਥਾਂ ਪੂਰਾ ਵਿਆਪਕ ਹੈ।
 
 Rows: HU9K, 1PA9, J9AR. Sources: original, darpan-48.
 
@@ -2686,11 +2686,11 @@ Rows: HU9K, 1PA9, J9AR. Sources: original, darpan-48.
 
 **English**
 
-The Divine’s sovereignty, command and dwelling endure. The True One has established His lasting creative power and made the world. Nanak calls for remembrance of the true Naam and offers continuing devotion to that Creator.
+The Divine’s sovereignty, command and dwelling endure. The True One has established His lasting creative power and made the world. The closing call is to remember the true Naam, followed by the personal offering: I give myself continually to that Creator.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਦੀ ਪਾਤਿਸ਼ਾਹੀ, ਹੁਕਮ ਅਤੇ ਟਿਕਾਣਾ ਸਦਾ ਕਾਇਮ ਹਨ। ਸਦਾ-ਥਿਰ ਨੇ ਆਪਣੀ ਅਟੱਲ ਕੁਦਰਤਿ ਟਿਕਾਈ ਅਤੇ ਜਗਤ ਬਣਾਇਆ ਹੈ। ਨਾਨਕ ਸੱਚਾ ਨਾਮ ਜਪਣ ਲਈ ਆਖਦਾ ਅਤੇ ਉਸ ਸਿਰਜਣਹਾਰ ਤੋਂ ਸਦਾ ਕੁਰਬਾਨ ਜਾਂਦਾ ਹੈ।
+ਪ੍ਰਭੂ ਦੀ ਪਾਤਿਸ਼ਾਹੀ, ਹੁਕਮ ਅਤੇ ਟਿਕਾਣਾ ਸਦਾ ਕਾਇਮ ਹਨ। ਸਦਾ-ਥਿਰ ਨੇ ਆਪਣੀ ਅਟੱਲ ਕੁਦਰਤਿ ਟਿਕਾਈ ਅਤੇ ਜਗਤ ਬਣਾਇਆ ਹੈ। ਅੰਤ ਸੱਚੇ ਨਾਮ ਦੇ ਸਿਮਰਨ ਲਈ ਆਖਦਾ ਹੈ ਅਤੇ ਨਿੱਜੀ ਅਰਪਣ ਵਿੱਚ ਮੁੱਕਦਾ ਹੈ: ਮੈਂ ਸਦਾ ਉਸ ਸਿਰਜਣਹਾਰ ਉੱਤੋਂ ਵਾਰਨੇ ਜਾਂਦਾ ਹਾਂ।
 
 Rows: 35T9, 2MYR, VZEP. Sources: original, darpan-48.
 
@@ -2698,11 +2698,11 @@ Rows: 35T9, 2MYR, VZEP. Sources: original, darpan-48.
 
 **English**
 
-Repeated forms of ਸਚੁ give the closing its emphasis on what endures. ਅਮਰੁ means command here; it is paired with sovereignty and the True One’s dwelling. ਧਾਰੀਅਨੁ and ਸਿਰਜਿਓਨੁ both identify the Divine as the one who established and created. The response is to remember that enduring Naam, with the speaker expressing lifelong reverence through the language of self-offering.
+Repeated forms of ਸਚੁ give the closing its emphasis on what endures. ਅਮਰੁ means command here; it is paired with sovereignty and the True One’s dwelling. ਧਾਰੀਅਨੁ and ਸਿਰਜਿਓਨੁ both identify the Divine as the one who established and created. The response is to remember that enduring Naam. The explicit ਹਉ makes the ending first-person self-offering; Darpan introduces it through an address to Nanak.
 
 **ਪੰਜਾਬੀ**
 
-ਸਚੁ ਦੇ ਮੁੜਦੇ ਰੂਪ ਅੰਤ ਨੂੰ ਕਾਇਮੀ ਦਾ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਇੱਥੇ ਅਮਰੁ ਦਾ ਭਾਵ ਹੁਕਮ ਹੈ; ਉਹ ਪਾਤਿਸ਼ਾਹੀ ਅਤੇ ਸੱਚੇ ਦੇ ਟਿਕਾਣੇ ਨਾਲ ਆਉਂਦਾ ਹੈ। ਧਾਰੀਅਨੁ ਅਤੇ ਸਿਰਜਿਓਨੁ ਦੋਵੇਂ ਦੱਸਦੇ ਹਨ ਕਿ ਧਾਰਨ ਅਤੇ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਹੈ। ਜਵਾਬ ਉਸ ਸਦਾ-ਥਿਰ ਨਾਮ ਦਾ ਸਿਮਰਨ ਹੈ ਅਤੇ ਬੋਲਣ ਵਾਲਾ ਕੁਰਬਾਨ ਦੇ ਬੋਲ ਨਾਲ ਨਿਰੰਤਰ ਸਤਿਕਾਰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।
+ਸਚੁ ਦੇ ਮੁੜਦੇ ਰੂਪ ਅੰਤ ਨੂੰ ਕਾਇਮੀ ਦਾ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਇੱਥੇ ਅਮਰੁ ਦਾ ਭਾਵ ਹੁਕਮ ਹੈ; ਉਹ ਪਾਤਿਸ਼ਾਹੀ ਅਤੇ ਸੱਚੇ ਦੇ ਟਿਕਾਣੇ ਨਾਲ ਆਉਂਦਾ ਹੈ। ਧਾਰੀਅਨੁ ਅਤੇ ਸਿਰਜਿਓਨੁ ਦੋਵੇਂ ਦੱਸਦੇ ਹਨ ਕਿ ਧਾਰਨ ਅਤੇ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਪ੍ਰਭੂ ਹੈ। ਜਵਾਬ ਉਸ ਸਦਾ-ਥਿਰ ਨਾਮ ਦਾ ਸਿਮਰਨ ਹੈ। ਸਪਸ਼ਟ ਹਉ ਅੰਤ ਨੂੰ ਪਹਿਲੇ ਪੁਰਖ ਦਾ ਅਰਪਣ ਬਣਾਉਂਦਾ ਹੈ; ਦਰਪਣ ਇਸ ਨੂੰ ਨਾਨਕ ਵੱਲ ਸੰਬੋਧਨ ਰਾਹੀਂ ਖੋਲ੍ਹਦਾ ਹੈ।
 
 Rows: 35T9, 2MYR, VZEP. Sources: original, darpan-48.
 
@@ -2759,7 +2759,7 @@ Where could your private conduct be brought into closer agreement with the quali
 ਇਸ ਜੀਵਨ ਦੀ ਪ੍ਰਾਪਤੀ ਦਾ ਮਨੋਰਥ
 
 Canonical draft: drafts/sggs/MPA.json
-Canonical SHA-256: 1f8fa0525579d865035bf0b30f54af5fd83c1fad87d3755c82e69091b58cc801
+Canonical SHA-256: f24e6724c8ec1330536548f228849ff3b37e7915b5fd9a3116f0d58db3d9a6c8
 Pinned original unit SHA-256: 1a720a0989b28f64afa5d995183f6f6aff493a51a708d75de82a17921933c34c
 
 ### stanza-1 — Make the effort to gather Naam
@@ -2866,11 +2866,11 @@ Rows: Q7VQ, DMFD. Sources: original, darpan-48.
 
 **English**
 
-The Divine for whose recognition this human life was received is seen nearby. Pervading water, earth and the space above, the Lord looks upon living beings with His own gracious glance.
+You received this human life for the purpose of remembrance; whoever fulfils that purpose sees the Divine nearby. Pervading water, earth and the space above, the Lord looks upon living beings with His own gracious glance.
 
 **ਪੰਜਾਬੀ**
 
-ਜਿਸ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਲਈ ਇਹ ਮਨੁੱਖਾ ਜੀਵਨ ਮਿਲਿਆ ਸੀ, ਉਹ ਅੰਗ-ਸੰਗ ਦਿੱਸਦਾ ਹੈ। ਜਲ, ਧਰਤੀ ਅਤੇ ਉੱਪਰਲੇ ਪੁਲਾੜ ਵਿਚ ਵਿਆਪਕ ਪ੍ਰਭੂ ਜੀਵਾਂ ਨੂੰ ਆਪਣੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਵੇਖਦਾ ਹੈ।
+ਤੈਨੂੰ ਇਹ ਮਨੁੱਖਾ ਜੀਵਨ ਸਿਮਰਨ ਦਾ ਮਨੋਰਥ ਪੂਰਾ ਕਰਨ ਲਈ ਮਿਲਿਆ ਹੈ। ਜਿਹੜਾ ਇਹ ਮਨੋਰਥ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਉਸ ਨੂੰ ਪ੍ਰਭੂ ਅੰਗ-ਸੰਗ ਦਿੱਸਦਾ ਹੈ। ਜਲ, ਧਰਤੀ ਅਤੇ ਉੱਪਰਲੇ ਪੁਲਾੜ ਵਿਚ ਵਿਆਪਕ ਪ੍ਰਭੂ ਜੀਵਾਂ ਨੂੰ ਆਪਣੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਵੇਖਦਾ ਹੈ।
 
 Rows: B8BQ, 1KGN. Sources: original, darpan-48.
 
@@ -2956,11 +2956,11 @@ Rows: Z0CH, VRYN. Sources: original, darpan-48.
 
 **English**
 
-The life-giving Divine Naam is the true treasure of jewels and pearls. Servant Nanak calls for singing Divine qualities, through which peace, steadiness, joy and delight are received.
+The life-giving Divine Naam is the true treasure of jewels and pearls. Naam brings peace, steadiness, joy and delight; O servant Nanak, keep singing the Divine’s qualities.
 
 **ਪੰਜਾਬੀ**
 
-ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਅਸਲ ਰਤਨ, ਜਵਾਹਰ ਅਤੇ ਮੋਤੀ ਹੈ। ਦਾਸ ਨਾਨਕ ਹਰਿ ਦੇ ਗੁਣ ਗਾਉਣ ਲਈ ਆਖਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਰਾਹੀਂ ਸੁਖ, ਸਹਜ, ਆਨੰਦ ਅਤੇ ਰਸ ਮਿਲਦੇ ਹਨ।
+ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਅਸਲ ਰਤਨ, ਜਵਾਹਰ ਅਤੇ ਮੋਤੀ ਹੈ। ਨਾਮ ਰਾਹੀਂ ਸੁਖ, ਸਹਜ, ਆਨੰਦ ਅਤੇ ਰਸ ਮਿਲਦੇ ਹਨ; ਹੇ ਦਾਸ ਨਾਨਕ, ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਗਾਉਂਦਾ ਰਹੁ।
 
 Rows: UA0N, EM3U. Sources: original, darpan-48.
 
@@ -2968,11 +2968,11 @@ Rows: UA0N, EM3U. Sources: original, darpan-48.
 
 **English**
 
-The opening’s wealth returns as a richer image of precious stones. Its value is specified by ਅੰਮ੍ਰਿਤੁ, Naam’s power to give enduring spiritual life. The next line names the experienced abundance: peace, stable inwardness, joy and delight. The address ਜਨ ਨਾਨਕ joins this treasure to a continuing act, singing the qualities of the Divine.
+The opening’s wealth returns as a richer image of precious stones. Its value is specified by ਅੰਮ੍ਰਿਤੁ, Naam’s power to give enduring spiritual life. The next line names the experienced abundance: peace, stable inwardness, joy and delight. The address ਜਨ ਨਾਨਕ calls servant Nanak to keep singing Divine qualities, joining this treasure to a continuing act.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭ ਦਾ ਧਨ ਹੁਣ ਰਤਨਾਂ ਦੀ ਭਰਪੂਰ ਤਸਵੀਰ ਬਣ ਕੇ ਮੁੜਦਾ ਹੈ। ਅੰਮ੍ਰਿਤੁ ਉਸ ਦੀ ਕੀਮਤ ਖੋਲ੍ਹਦਾ ਹੈ: ਨਾਮ ਅਟੱਲ ਆਤਮਕ ਜੀਵਨ ਦਿੰਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਅਨੁਭਵ ਦੀ ਭਰਪੂਰਤਾ ਗਿਣਦੀ ਹੈ—ਸੁਖ, ਆਤਮਕ ਅਡੋਲਤਾ, ਆਨੰਦ ਅਤੇ ਰਸ। ਜਨ ਨਾਨਕ ਦਾ ਸੰਬੋਧਨ ਇਸ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਲਗਾਤਾਰ ਕਿਰਿਆ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਗਾਉਣ ਨਾਲ।
+ਆਰੰਭ ਦਾ ਧਨ ਹੁਣ ਰਤਨਾਂ ਦੀ ਭਰਪੂਰ ਤਸਵੀਰ ਬਣ ਕੇ ਮੁੜਦਾ ਹੈ। ਅੰਮ੍ਰਿਤੁ ਉਸ ਦੀ ਕੀਮਤ ਖੋਲ੍ਹਦਾ ਹੈ: ਨਾਮ ਅਟੱਲ ਆਤਮਕ ਜੀਵਨ ਦਿੰਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਅਨੁਭਵ ਦੀ ਭਰਪੂਰਤਾ ਗਿਣਦੀ ਹੈ—ਸੁਖ, ਆਤਮਕ ਅਡੋਲਤਾ, ਆਨੰਦ ਅਤੇ ਰਸ। ਜਨ ਨਾਨਕ ਵਾਲਾ ਸੰਬੋਧਨ ਦਾਸ ਨਾਨਕ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਗੁਣ ਗਾਉਂਦੇ ਰਹਿਣ ਲਈ ਆਖਦਾ ਹੈ ਅਤੇ ਇਸ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਲਗਾਤਾਰ ਕਿਰਿਆ ਨਾਲ ਜੋੜਦਾ ਹੈ।
 
 Rows: UA0N, EM3U. Sources: original, darpan-48.
 
@@ -3029,7 +3029,7 @@ Which small act of remembrance could connect your effort today with the purpose 
 ਗੁਰੂ ਦੀ ਦਾਤਿ ਅਤੇ ਕਰਤਾਰ ਦਾ ਅਟੱਲ ਮਿਲਾਪ
 
 Canonical draft: drafts/sggs/X4T.json
-Canonical SHA-256: 56310148e8fef7f32b9db3f64a2bbc4e4a3bb45524f00000cebe8f62e42c53a4
+Canonical SHA-256: 89edebf518318be472ff6ad4564b257e01dd488e2c712e237e7ea6f15431c309
 Pinned original unit SHA-256: ba7a81deee3f2ecfbb4c9bce541e9d41759c99a4274170759436d42f6bf1d536
 
 ### stanza-1 — Scripture, guidance and the gift of a place
@@ -3048,11 +3048,11 @@ Pinned original unit SHA-256: ba7a81deee3f2ecfbb4c9bce541e9d41759c99a42741707594
 
 **English**
 
-Guru Arjan Dev Ji’s Siree Raag shabad presents the Guru as the scripture and auspicious guidance through whom Naam is remembered. The Guru gives love for the Divine’s feet, granting a place to the placeless. Praise through day and night is lasting wealth and discipline. Divine mercy brings meeting, freedom from spiritual death and the end of repeated birth.
+In this Siree Raag shabad, Guru Arjan Dev Ji presents the Guru as the scripture and ਸਉਣੁ through whom Naam is remembered. Darpan takes ਸਉਣੁ as the astrological treatise associated with Shaunaka. The Guru gives love for the Divine’s feet, granting a place to the placeless. Praise through day and night is lasting wealth and discipline. Divine mercy brings meeting, freedom from spiritual death and the end of repeated birth.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਸਿਰੀਰਾਗ ਦਾ ਸ਼ਬਦ ਗੁਰੂ ਨੂੰ ਉਹ ਸਾਸਤੁ ਅਤੇ ਸ਼ੁਭ ਅਗਵਾਈ ਦੱਸਦਾ ਹੈ ਜਿਸ ਰਾਹੀਂ ਨਾਮ ਜਪਿਆ ਜਾਂਦਾ ਹੈ। ਗੁਰੂ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਦਾ ਪ੍ਰੇਮ ਦੇ ਕੇ ਨਿਥਾਵੇਂ ਨੂੰ ਥਾਂ ਦਿੰਦਾ ਹੈ। ਦਿਨ ਰਾਤ ਦੀ ਸਿਫ਼ਤਿ ਪੱਕਾ ਧਨ ਅਤੇ ਸੰਜਮ ਹੈ। ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ, ਆਤਮਕ ਮੌਤ ਅਤੇ ਜਨਮ ਮਰਨ ਮੁੱਕਦੇ ਹਨ।
+ਇਸ ਸਿਰੀਰਾਗ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਗੁਰੂ ਨੂੰ ਸਾਸਤੁ ਅਤੇ ਸਉਣੁ ਦੇ ਰੂਪ ਵਿੱਚ ਦੱਸਦੇ ਹਨ, ਕਿਉਂਕਿ ਗੁਰੂ ਰਾਹੀਂ ਨਾਮ ਜਪਿਆ ਜਾਂਦਾ ਹੈ। ਦਰਪਣ ਸਉਣੁ ਦਾ ਅਰਥ ਸ਼ੌਣਕ ਨਾਲ ਜੋੜਿਆ ਜੋਤਿਸ਼ ਦਾ ਗ੍ਰੰਥ ਲੈਂਦਾ ਹੈ। ਗੁਰੂ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਦਾ ਪ੍ਰੇਮ ਦੇ ਕੇ ਨਿਥਾਵੇਂ ਨੂੰ ਥਾਂ ਦਿੰਦਾ ਹੈ। ਦਿਨ ਰਾਤ ਦੀ ਸਿਫ਼ਤਿ ਪੱਕਾ ਧਨ ਅਤੇ ਸੰਜਮ ਹੈ। ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ, ਆਤਮਕ ਮੌਤ ਅਤੇ ਜਨਮ ਮਰਨ ਮੁੱਕਦੇ ਹਨ।
 
 Rows: STRX, 5Q9F, VRTQ, HMV5, 07T8. Sources: original, darpan-48.
 
@@ -3072,11 +3072,11 @@ Rows: STRX, 5Q9F, VRTQ, HMV5, 07T8. Sources: original, darpan-48.
 
 **English**
 
-The line’s criterion is ਜਿਤੁ ਜਪੀਐ ਹਰਿ ਨਾਉ: guidance is valued by its capacity to bring Naam-remembrance. Darpan’s supplied Guru referent becomes explicit in the following ਗੁਰਿ ਧਨੁ ਦੀਆ. Scripture, auspicious guidance, capital and discipline therefore converge on a received, practised relation, rather than remaining separate objects to possess. The closing line also contains two consequences that should remain distinct in this reading: no spiritual death, and no coming and going in repeated birth. Mercy is the stated means of meeting the Divine.
+The line’s criterion is ਜਿਤੁ ਜਪੀਐ ਹਰਿ ਨਾਉ: guidance is valued by its capacity to bring Naam-remembrance. Darpan’s supplied Guru referent becomes explicit in the following ਗੁਰਿ ਧਨੁ ਦੀਆ. Scripture, astrological guidance, capital and discipline therefore converge on a received, practised relation, rather than remaining separate objects to possess. The closing line also contains two consequences that should remain distinct in this reading: no spiritual death, and no coming and going in repeated birth. Mercy is the stated means of meeting the Divine.
 
 **ਪੰਜਾਬੀ**
 
-ਤੁਕ ਦੀ ਕਸਵੱਟੀ ਜਿਤੁ ਜਪੀਐ ਹਰਿ ਨਾਉ ਹੈ: ਅਗਵਾਈ ਦਾ ਮੁੱਲ ਨਾਮ ਸਿਮਰਨ ਕਰਾਉਣ ਵਿਚ ਹੈ। ਦਰਪਣ ਵੱਲੋਂ ਲਿਆ ਗੁਰੂ ਦਾ ਭਾਵ ਅਗਲੇ ਗੁਰਿ ਧਨੁ ਦੀਆ ਵਿਚ ਸਪਸ਼ਟ ਹੋ ਜਾਂਦਾ ਹੈ। ਸਾਸਤੁ, ਸ਼ੁਭ ਅਗਵਾਈ, ਪੂੰਜੀ ਅਤੇ ਸੰਜਮ ਇਸ ਤਰ੍ਹਾਂ ਮਿਲੀ ਅਤੇ ਕਮਾਈ ਗਈ ਸਾਂਝ ਵਿਚ ਇਕੱਠੇ ਹਨ, ਆਪਣੇ ਕੋਲ ਰੱਖਣ ਦੀਆਂ ਵੱਖਰੀਆਂ ਚੀਜ਼ਾਂ ਨਹੀਂ ਰਹਿੰਦੇ। ਅੰਤਲੀ ਤੁਕ ਦੇ ਦੋ ਫਲ ਇਸ ਪੜ੍ਹਤ ਵਿਚ ਵੱਖਰੇ ਰਹਿਣੇ ਹਨ: ਆਤਮਕ ਮੌਤ ਦਾ ਨਾ ਆਉਣਾ ਅਤੇ ਜਨਮ ਮਰਨ ਵਿਚ ਆਉਣ ਜਾਣ ਦਾ ਮੁੱਕਣਾ। ਮਿਲਾਪ ਦਾ ਦੱਸਿਆ ਸਾਧਨ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਹੈ।
+ਤੁਕ ਦੀ ਕਸਵੱਟੀ ਜਿਤੁ ਜਪੀਐ ਹਰਿ ਨਾਉ ਹੈ: ਅਗਵਾਈ ਦਾ ਮੁੱਲ ਨਾਮ ਸਿਮਰਨ ਕਰਾਉਣ ਵਿਚ ਹੈ। ਦਰਪਣ ਵੱਲੋਂ ਲਿਆ ਗੁਰੂ ਦਾ ਭਾਵ ਅਗਲੇ ਗੁਰਿ ਧਨੁ ਦੀਆ ਵਿਚ ਸਪਸ਼ਟ ਹੋ ਜਾਂਦਾ ਹੈ। ਸਾਸਤੁ, ਜੋਤਿਸ਼ ਦੀ ਅਗਵਾਈ, ਪੂੰਜੀ ਅਤੇ ਸੰਜਮ ਇਸ ਤਰ੍ਹਾਂ ਮਿਲੀ ਅਤੇ ਕਮਾਈ ਗਈ ਸਾਂਝ ਵਿਚ ਇਕੱਠੇ ਹਨ, ਆਪਣੇ ਕੋਲ ਰੱਖਣ ਦੀਆਂ ਵੱਖਰੀਆਂ ਚੀਜ਼ਾਂ ਨਹੀਂ ਰਹਿੰਦੇ। ਅੰਤਲੀ ਤੁਕ ਦੇ ਦੋ ਫਲ ਇਸ ਪੜ੍ਹਤ ਵਿਚ ਵੱਖਰੇ ਰਹਿਣੇ ਹਨ: ਆਤਮਕ ਮੌਤ ਦਾ ਨਾ ਆਉਣਾ ਅਤੇ ਜਨਮ ਮਰਨ ਵਿਚ ਆਉਣ ਜਾਣ ਦਾ ਮੁੱਕਣਾ। ਮਿਲਾਪ ਦਾ ਦੱਸਿਆ ਸਾਧਨ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਹੈ।
 
 Rows: STRX, 5Q9F, VRTQ, HMV5, 07T8. Sources: original, darpan-48.
 
@@ -3234,11 +3234,11 @@ Rows: H56W, USTG, L5EL, 2QP8. Sources: original, darpan-48.
 
 **English**
 
-The one joined by the Creator never becomes separated again. The True Maker cuts His servants’ bonds. Without weighing their former merits and faults, He restores the wandering person to the path. Nanak seeks refuge in the support of every being.
+The one joined by the Creator never becomes separated again. The True Maker cuts His servants’ bonds. Without weighing their former merits and faults, He restores the wandering person to the path. O Nanak, take refuge in the One on whom all beings depend.
 
 **ਪੰਜਾਬੀ**
 
-ਕਰਤਾਰ ਦਾ ਮਿਲਾਇਆ ਮੁੜ ਨਹੀਂ ਵਿਛੁੜਦਾ। ਸੱਚਾ ਸਿਰਜਣਹਾਰ ਆਪਣੇ ਦਾਸਾਂ ਦੇ ਬੰਧਨ ਕੱਟਦਾ ਹੈ। ਪਿਛਲੇ ਗੁਣ ਔਗੁਣ ਤੋਲਣ ਤੋਂ ਬਿਨਾ ਉਹ ਭੁੱਲੇ ਨੂੰ ਸਹੀ ਰਾਹ ਪਾਉਂਦਾ ਹੈ। ਨਾਨਕ ਹਰ ਜੀਵ ਦੇ ਆਸਰੇ ਦੀ ਸਰਨ ਲੈਂਦਾ ਹੈ।
+ਕਰਤਾਰ ਦਾ ਮਿਲਾਇਆ ਮੁੜ ਨਹੀਂ ਵਿਛੁੜਦਾ। ਸੱਚਾ ਸਿਰਜਣਹਾਰ ਆਪਣੇ ਦਾਸਾਂ ਦੇ ਬੰਧਨ ਕੱਟਦਾ ਹੈ। ਪਿਛਲੇ ਗੁਣ ਔਗੁਣ ਤੋਲਣ ਤੋਂ ਬਿਨਾ ਉਹ ਭੁੱਲੇ ਨੂੰ ਸਹੀ ਰਾਹ ਪਾਉਂਦਾ ਹੈ। ਹੇ ਨਾਨਕ, ਜਿਸ ਪ੍ਰਭੂ ਦੇ ਆਸਰੇ ਸਾਰੇ ਜੀਵ ਹਨ, ਉਸ ਦੀ ਓਟ ਲੈ।
 
 Rows: 57H6, GT85, 6H3G, NULY. Sources: original, darpan-48.
 
@@ -3246,11 +3246,11 @@ Rows: 57H6, GT85, 6H3G, NULY. Sources: original, darpan-48.
 
 **English**
 
-The actor is repeated through ਕਰਤਾਰਿ and ਸਾਚੈ ਸਿਰਜਣਹਾਰਿ: the Creator joins and cuts the bonds. Darpan understands this as lasting freedom from Maya’s captivity. The next line describes restoring someone who had strayed and then came into refuge; earlier merits and faults are not weighed as a barrier to that restoration. The final appeal names the same One as the support of all hearts.
+The actor is repeated through ਕਰਤਾਰਿ and ਸਾਚੈ ਸਿਰਜਣਹਾਰਿ: the Creator joins and cuts the bonds. Darpan understands this as lasting freedom from Maya’s captivity. The next line describes restoring someone who had strayed and then came into refuge; earlier merits and faults are not weighed as a barrier to that restoration. The ending addresses Nanak with the instruction to take refuge in that One, the support of all hearts.
 
 **ਪੰਜਾਬੀ**
 
-ਕਰਤਾਰਿ ਅਤੇ ਸਾਚੈ ਸਿਰਜਣਹਾਰਿ ਰਾਹੀਂ ਕਰਤਾ ਮੁੜ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ: ਕਰਤਾਰ ਮਿਲਾਉਂਦਾ ਅਤੇ ਬੰਧਨ ਕੱਟਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਨੂੰ ਮਾਇਆ ਦੀ ਕੈਦ ਤੋਂ ਪੱਕੀ ਖ਼ਲਾਸੀ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਪਹਿਲਾਂ ਕੁਰਾਹੇ ਪਏ ਅਤੇ ਫਿਰ ਸਰਨ ਆਏ ਨੂੰ ਰਾਹ ਪਾਉਣ ਦੀ ਹੈ; ਪਿਛਲੇ ਗੁਣ ਔਗੁਣ ਤੋਲ ਕੇ ਇਸ ਸੰਭਾਲ ਅੱਗੇ ਰੋਕ ਨਹੀਂ ਬਣਾਈ ਜਾਂਦੀ। ਅੰਤਲਾ ਸੰਬੋਧਨ ਉਸੇ ਨੂੰ ਸਾਰੇ ਹਿਰਦਿਆਂ ਦਾ ਆਸਰਾ ਕਹਿੰਦਾ ਹੈ।
+ਕਰਤਾਰਿ ਅਤੇ ਸਾਚੈ ਸਿਰਜਣਹਾਰਿ ਰਾਹੀਂ ਕਰਤਾ ਮੁੜ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ: ਕਰਤਾਰ ਮਿਲਾਉਂਦਾ ਅਤੇ ਬੰਧਨ ਕੱਟਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਨੂੰ ਮਾਇਆ ਦੀ ਕੈਦ ਤੋਂ ਪੱਕੀ ਖ਼ਲਾਸੀ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਪਹਿਲਾਂ ਕੁਰਾਹੇ ਪਏ ਅਤੇ ਫਿਰ ਸਰਨ ਆਏ ਨੂੰ ਰਾਹ ਪਾਉਣ ਦੀ ਹੈ; ਪਿਛਲੇ ਗੁਣ ਔਗੁਣ ਤੋਲ ਕੇ ਇਸ ਸੰਭਾਲ ਅੱਗੇ ਰੋਕ ਨਹੀਂ ਬਣਾਈ ਜਾਂਦੀ। ਅੰਤ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰਕੇ ਸਾਰੇ ਹਿਰਦਿਆਂ ਦੇ ਆਸਰੇ ਪ੍ਰਭੂ ਦੀ ਸਰਨ ਵਿੱਚ ਆਉਣ ਲਈ ਆਖਦਾ ਹੈ।
 
 Rows: 57H6, GT85, 6H3G, NULY. Sources: original, darpan-48.
 

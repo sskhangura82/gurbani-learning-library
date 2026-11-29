@@ -8,7 +8,7 @@ The three complete provider groups preserve 243 source rows, including three hea
 
 ਅਕਾਲ ਉਸਤਤ 31–50 — ਨਾਮ ਦਾ ਆਧਾਰ
 
-Canonical draft SHA-256: `b0b658ea6e888c9a840b19570319c5699c237b876e024c91d6843839f1a83665`
+Canonical draft SHA-256: `8e0df5594300d4c8cd619ade71efacda40330e8cbf670f5028a50a15f8593433`
 
 Original unit SHA-256: `ef7d5806714ffc61deab2b86cbfb73f4ea8b17dcd47261b075c7d48909436352`
 
@@ -762,9 +762,9 @@ Fish and tortoise forms recall Matsya and Kurma; phanindra is the serpent lord S
 
 *Source rows: 8VMY. References: original, h-39.*
 
-Goddesses and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence. Harbans Singh’s local devi gloss is specifically goddesses; Sardara Singh speaks of gods and goddesses.
+Goddesses and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence. Harbans Singh’s local devi gloss is specifically goddesses.
 
-ਦੇਵੀਆਂ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਗਿਣਤੀ ਨੂੰ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਦੇਵਿ ਅਰਥ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਦੇਵੀਆਂ ਹੈ; ਸਰਦਾਰਾ ਸਿੰਘ ਦੇਵ-ਦੇਵੀਆਂ ਲੈਂਦੇ ਹਨ।
+ਦੇਵੀਆਂ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਗਿਣਤੀ ਨੂੰ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਦੇਵਿ ਅਰਥ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਦੇਵੀਆਂ ਹੈ।
 
 *Source rows: KVXE. References: original, h-39, sardara-16.*
 
@@ -1383,7 +1383,7 @@ Which achievement in this sequence most tempts you to treat its outward success 
 - **h-48**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 48; PDF page(s) 56; printed page(s) 51. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-49**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 49; PDF page(s) 56; printed page(s) 51. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
 - **h-50**: [Giani Harbans Singh — Akal Ustat Darshan](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf). Cumulative Chhand 50; PDF page(s) 56, 57; printed page(s) 51, 52. Full stanza, padarth, arth, continuation and local notes visually inspected. PDF SHA-256 8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:11:53.000Z.
-- **sardara-16**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 16, complete spread, printed pages 28–29; Chhands 37–44 complete, followed by the full Chhand 45 stanza and padarth and the beginning of its arth. Rechecked for 39 goddesses/mountains, 40 chhudr, 41 Koka, 43 difficult tapas and this exact boundary. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:55.000Z.
+- **sardara-16**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 16, complete spread, printed pages 28–29; Chhands 37–44 complete, followed by the full Chhand 45 stanza and padarth and the beginning of its arth. Rechecked for 39 goddesses/mountains, 40 chhudr, 41 Koka, 43 difficult tapas and this exact boundary. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:56:19.000Z.
 - **sardara-17**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 17, complete spread, printed pages 30–31; tail 45 through 55; action/actionlessness at 47, Brahman at 49, and apal/abhed at 55. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
 
 ## PHY — Akal Ustat 51–70 — Hari everywhere, You alone
@@ -2780,7 +2780,7 @@ Choose one ordinary place named here and one Divine attribute that prevents you 
 
 ਅਕਾਲ ਉਸਤਤ 71–90 — ਭਗਤੀ ਦੀ ਪਰਖ ਅਤੇ ਇੱਕ ਮਨੁੱਖਤਾ
 
-Canonical draft SHA-256: `42c8c85a07860ac3495a98c490fedd239a3322d0f5cec23197da330d812054ae`
+Canonical draft SHA-256: `11689309f8b1bd8c1d003e3cc3dba8f424164d857ce75ff43bbdd60e0ef82d01`
 
 Original unit SHA-256: `21b9c4a43ef3f9c38bf303266e1688b319437f43dcc096f1e9f0aae93828b986`
 
@@ -3936,9 +3936,9 @@ Water and sky teem with creatures that are born, fly, eat and are eaten. All dom
 
 #### Detailed
 
-There are many tortoises and fish, and creatures that consume them. Bird young grow wings and fly. Harbans Singh explains achh vachh through Garud or anal-type birds and their young. Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), glosses ਅੰਡ as eggs and ਵੱਛ as young, then explains fledgling birds. The pinned ਅਛ ਵਛ remains unchanged.
+There are many tortoises and fish, and creatures that consume them. Bird young grow wings and fly. Harbans Singh explains achh vachh through Garud or anal-type birds and their young. Sardara Singh’s running explanation describes young birds becoming strong and flying with wings. This visible explanation is recorded without asserting a different printed reading of the pinned ਅਛ ਵਛ.
 
-ਅਨੇਕ ਕੱਛੂ ਅਤੇ ਮੱਛੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵ ਵੀ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭ ਲੈ ਕੇ ਉੱਡਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ ਕਿਸਮ ਦੇ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਅੰਡ ਦਾ ਅਰਥ ਅੰਡੇ ਅਤੇ ਵੱਛ ਦਾ ਬੱਚੇ ਕਰਦੇ ਹਨ, ਫਿਰ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਮੂਲ ਅਛ ਵਛ ਨਹੀਂ ਬਦਲਿਆ।
+ਅਨੇਕ ਕੱਛੂ ਅਤੇ ਮੱਛੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵ ਵੀ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭ ਲੈ ਕੇ ਉੱਡਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ ਕਿਸਮ ਦੇ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਪੰਛੀਆਂ ਦੇ ਬੱਚਿਆਂ ਦਾ ਤਕੜੇ ਹੋ ਕੇ ਖੰਭਾਂ ਨਾਲ ਉੱਡਣਾ ਆਉਂਦਾ ਹੈ। ਇਹ ਅਰਥ ਦਰਜ ਕਰਦਿਆਂ ਮੂਲ ਅਛ ਵਛ ਤੋਂ ਵੱਖਰੇ ਛਪੇ ਪਾਠ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।
 
 *Source rows: QG89. References: original, h-88, sardara-24.*
 
@@ -3962,9 +3962,9 @@ As light merges into darkness and darkness into light, all arise from and return
 
 #### Deep Study
 
-The source-and-return teaching of Chhand 87 now includes predation and death. None of the habitats exempts life from change. Sardara Singh’s ਅੰਡ ਵੱਛ differs from the pinned ਅਛ ਵਛ; the distinct print and bird-young explanation are recorded without emending the scripture. The light/darkness image completes the movement from appearance to disappearance. Kaal as ultimate power locates life’s dependence and finitude; it does not prescribe violence.
+The source-and-return teaching of Chhand 87 now includes predation and death. None of the habitats exempts life from change. The birds’ movement belongs to the wider sequence of birth, feeding and disappearance. The light/darkness image completes the movement from appearance to disappearance. Kaal as ultimate power locates life’s dependence and finitude; it does not prescribe violence.
 
-ਛੰਦ 87 ਦੀ ਮੂਲ ਤੋਂ ਉਪਜਣ ਅਤੇ ਮੁੜਨ ਦੀ ਸਿੱਖਿਆ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਲੈਂਦੀ ਹੈ। ਕੋਈ ਵਾਸ-ਥਾਂ ਜੀਵਨ ਨੂੰ ਬਦਲਾਅ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦੀ। ਸਰਦਾਰਾ ਸਿੰਘ ਦਾ ਅੰਡ ਵੱਛ ਮੂਲ ਅਛ ਵਛ ਤੋਂ ਵੱਖ ਹੈ; ਵੱਖ ਛਪਾਈ ਅਤੇ ਪੰਛੀ-ਬੱਚਿਆਂ ਦਾ ਅਰਥ ਦਰਜ ਹਨ, ਬਾਣੀ ਸੋਧੇ ਬਿਨਾ। ਚਾਨਣ-ਹਨੇਰੇ ਦਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਤੋਂ ਲੀਨ ਹੋਣ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਪਰਮ ਸ਼ਕਤੀ ਵਜੋਂ ਕਾਲ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ, ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ।
+ਛੰਦ 87 ਦੀ ਮੂਲ ਤੋਂ ਉਪਜਣ ਅਤੇ ਮੁੜਨ ਦੀ ਸਿੱਖਿਆ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਲੈਂਦੀ ਹੈ। ਕੋਈ ਵਾਸ-ਥਾਂ ਜੀਵਨ ਨੂੰ ਬਦਲਾਅ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦੀ। ਪੰਛੀਆਂ ਦੀ ਚਾਲ ਜਨਮ, ਖਾਣ ਅਤੇ ਖਪ ਜਾਣ ਦੀ ਵੱਡੀ ਲੜੀ ਦਾ ਹਿੱਸਾ ਹੈ। ਚਾਨਣ-ਹਨੇਰੇ ਦਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਤੋਂ ਲੀਨ ਹੋਣ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਪਰਮ ਸ਼ਕਤੀ ਵਜੋਂ ਕਾਲ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ, ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ।
 
 *Source rows: QG89, QQAZ, HW25, ESF4. References: original, h-88, sardara-24.*
 
@@ -4216,9 +4216,9 @@ Harbans Singh’s local reading is inert and conscious existence, encompassing b
 
 #### ਅਛ ਵਛ — row QG89
 
-Pinned wording preserved. Harbans Singh explains mythic birds and their young; Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), with the explicit padarth ਅੰਡ–ਅੰਡੇ and ਵੱਛ–ਬੱਚੇ. His running arth explains fledgling birds. The alternate print is recorded without changing the original.
+The pinned wording is preserved. Harbans Singh explains mythic birds and their young; Sardara Singh’s running explanation describes young birds becoming strong and flying. The exact headword in the available Sardara scan needs confirmation by a qualified reader; no alternate printed reading is treated as established here.
 
-ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਸਪਸ਼ਟ ਪਦ-ਅਰਥ ਅੰਡ–ਅੰਡੇ ਅਤੇ ਵੱਛ–ਬੱਚੇ ਦਿੰਦੇ ਹਨ। ਚੱਲਦੇ ਅਰਥ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਵੱਖ ਛਪਾਈ ਮੂਲ ਬਦਲੇ ਬਿਨਾ ਦਰਜ ਕੀਤੀ ਹੈ।
+ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਪੰਛੀਆਂ ਦੇ ਬੱਚਿਆਂ ਦਾ ਤਕੜੇ ਹੋ ਕੇ ਉੱਡਣਾ ਆਉਂਦਾ ਹੈ। ਉਪਲਬਧ ਸਰਦਾਰਾ ਸਿੰਘ ਟੀਕੇ ਦੀ ਸਕੈਨ ਵਿੱਚ ਛਪੇ ਮੁੱਖ ਲਫ਼ਜ਼ ਦੀ ਪਛਾਣ ਲਈ ਯੋਗ ਪਾਠਕ ਦੀ ਪੁਸ਼ਟੀ ਲੋੜੀਂਦੀ ਹੈ; ਇੱਥੇ ਵੱਖਰਾ ਛਪਿਆ ਪਾਠ ਸਿੱਧ ਨਹੀਂ ਮੰਨਿਆ ਗਿਆ।
 
 *References: original, h-88, sardara-24.*
 
@@ -4273,7 +4273,7 @@ Consider a spiritual sign you have admired or judged in another person. What can
 - **mahan-madar**: [Bhai Kahn Singh Nabha — Mahan Kosh, online reproduction at Punjabi.com](https://punjabi.com/dictionary/wordmeaning?search=ਮਦਾਰ). Entry ਮਦਾਰ, complete Mahan Kosh numbered senses; sense 7, commander, explicitly illustrated by the Akal phrase. The separately displayed Bhai Maya Singh dictionary saint sense is not substituted. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:49:31.000Z.
 - **mahan-dara**: [Bhai Kahn Singh Nabha — Mahan Kosh, online reproduction at Punjabi.com](https://punjabi.com/dictionary/wordmeaning?search=ਦਾਰਾ). Entry ਦਾਰਾ, full Mahan Kosh section; sense 4 Persian kings includes Akal quotation; sense 5 separately names Dara Shikoh. No historical date claims from this entry are adopted. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:49:31.000Z.
 - **sardara-23**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 23, complete spread, printed pages 42–43; tail 82, full 83–84, and 85 through its continuing arth; seasonal jackal, bird analogies and Shia/Sunni terms. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
-- **sardara-24**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 24, full spread, printed pages 44–45; final 85 arth, full 86–88 and beginning 89. Rechecked: 86 retains ears and four lexical materials, but its running arth says five elements plus ਆਦਿ. At 88 the high-resolution stanza and padarth read ਅੰਡ ਵੱਛ / ਅੰਡ–ਅੰਡੇ, ਵੱਛ–ਬੱਚੇ; the arth explains fledgling birds. This confirms the variant relative to the pinned ਅਛ ਵਛ. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.
+- **sardara-24**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 24, full spread, printed pages 44–45; final85 arth, full86–88 and beginning89. At86 the padarth retains ears and four lexical materials, while the running arth says five elements plus ਆਦਿ. At88 the running arth describes young birds becoming strong and flying. The scan headword has conflicting model readings, ਅੰਡ versus ਅੱਛ; the prior author claim of a confirmed textual variant is withdrawn pending a qualified reader’s inspection. No alternative to pinned ਅਛ ਵਛ is established by this lesson. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:56:19.000Z.
 - **mahan-imamsafi**: [Bhai Kahn Singh Nabha — Mahan Kosh, Punjabi University online reproduction](https://punjabipedia.org/topic.aspx?txt=ਇਮਾਮਸਾਫੀ). Entry ਇਮਾਮਸਾਫੀ, complete Mahan Kosh entry inspected in the earlier source session (web reference turn620952187view0); Imam Shafi and Sunni adherent sense, with Akal example. Subsequent 20:49 UTC refresh returned 502, not new content; original inspection is not revoked or replaced by that error. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T20:19:02.000Z.
 - **sardara-25**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 25, complete spread, printed pages 46–47; completion 89 and full 90, followed by 91–93 beyond this cohort. At 90, ਸੋਧਿ–ਸੁਧਾਈ ਕਰਦੇ and the running arth about deities purifying themselves corroborate the purification sense used in this draft. No teaching beyond90 is admitted by this source record. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.
 - **sardara-22**: [Sardara Singh — Akal Ustat Steek](https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf). PDF page 22, complete spread, printed pages 40–41. Newly inspected for the continuation of Chhand 79: padarth ਉਰਧਮੁਖਿ = ਮੂਧੇ ਮੂੰਹ and running arth likewise places the ill person face-down. Full spread also contains Chhands 80–81 and beginning 82, not newly adopted as other claims. PDF SHA-256 838ba9136d53f47b90f95984e465c015cf791a829097bd8f1f2ee0c556a9edfa. Inspection: AUTHOR_REPORTS_INSPECTED at 2026-11-29T21:25:03.000Z.
