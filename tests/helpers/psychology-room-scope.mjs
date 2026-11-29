@@ -28,7 +28,7 @@ const oldAssets=JSON.parse(prior('sw.js').toString().match(/^const EXPECTED=(\{[
 const behavior=text=>text.replace(/^const VERSION="[^"\n]+";$/m,'VERSION').replace(/^const EXPECTED=\{[^\n]+\};$/m,'EXPECTED');
 const expectedCSP="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const generatorFiles=Object.freeze([
- 'tools/build-psychology-room.py','tools/psychology-inventory.mjs','psychology/room.js',
+ 'tools/build-psychology-room.py','tools/psychology-inventory.mjs','psychology/room.js','psychology/room.css',
  ...['clinical','recovery','authors'].map(lane=>'psychology/content/'+lane+'.json'),
  ...PSYCHOLOGY_HTML,'psychology/catalog.json','tools/preview/psychology-pages.json'
 ]);
@@ -83,7 +83,8 @@ export async function psychologyRoomScope({readFile=read,listFiles=files}={}){
  }
  // Preserve the injected-input checks above and their diagnostic precedence.
  // The generator reads disk, so bind every generator input/output in the supplied
- // view to the same disk bytes; a clean build cannot bless a resealed virtual edit.
+ // view, plus the linked stylesheet, to the same disk bytes; a clean build cannot
+ // bless a resealed virtual edit.
  const generatedView=await Promise.all(generatorFiles.map(async name=>[name,await current(name)]));
  const generated=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8',maxBuffer:8*1024*1024}));
  assert.equal(generated.status,'PASS','Psychology Room generator passed');

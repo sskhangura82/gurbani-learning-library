@@ -1,0 +1,40 @@
+## Psychology Room follow-up review
+
+**Candidate:** `dce65a9d8dc36f4e46ce1d69e43caadaa7048656`
+**Verdict:** **pass with non-blocking findings** (isolated QA preview; no clinical, Punjabi-language or device acceptance given)
+
+### Area-by-area
+
+**1. Shared theme, stale URL, Back/forward — no regression found.**
+`psychology/room.js:9` adopts the shared controller only behind `previewShared`, and `applyTheme` (`room.js:11-21`) rewrites the canonical URL via `replaceState` on every apply in shared mode, so the URL no longer claims a theme that was not applied. The toggle (`room.js:22-26`) delegates to `shared.set()`, and `tools/preview/appearance.js:60-73` renders then dispatches `glp:appearance` synchronously, so the room's listener (`room.js:27-30`) re-applies in the same task. Depth changes are the only `pushState` writer (`room.js:39`), and the `popstate` handler is registered exactly where panels exist (`room.js:48`), rebuilding `params` from the URL rather than trusting the stale object. The push preserves `#reading` because the follow-up `replaceState` reuses `location.hash`.
+
+**2. Reflection metadata, replacement, cancel, Undo, validation, repeat downloads — no regression found.**
+`createdAt`/`language` are created once (`room.js:79`), survive snapshot/Undo (`room.js:80,93`), and survive import (`room.js:118`) — an imported `pa` record keeps `language:'pa'` in the English interface, and later edits only touch `updatedAt`. Replacement is gated by the modal only when the box is non-empty (`room.js:119`); confirm, button-cancel and Esc all clear `pending` (`room.js:123-125`). Import validation is a closed allowlist: prototype check, schema literal, size/length caps, bounded date regex plus `Date.parse`, `language` enum, and rejection of unknown keys (`room.js:116-117`), with `input.value=''` in `finally` so the same file can be re-selected. Repeat downloads are distinguished by ISO timestamp plus a monotonic sequence (`room.js:100`).
+
+**3. Exact CSP/generator binding before historical views — holds.**
+In `tests/helpers/psychology-room-scope.mjs`, every exact check precedes the historical exposure: prior-byte equality (`:49-50`), builder/policy text (`:52-53`), per-page single script, exact SRI pin and `deepEqual(policies,[expectedCSP])` (`:55-63`), catalog/lesson inventory (`:64-72`), worker behavior/version/asset union and per-asset byte hashes (`:73-83`). The generator then runs in `--check` mode and every generator input/output in the injected view is bound to real disk bytes (`:87-96`) before `return` hands back prior bytes for the four substituted paths (`:99`). `PSYCHOLOGY_HTML` is 144 pages and includes `psychology/index.html` (`tools/psychology-inventory.mjs:12-14`), so the one modified prior HTML page is still covered by the CSP, pin and disk binding.
+
+**4. Punjabi completeness guards — meaningful, within stated limits.**
+`tests/psychology-room.mjs:21-45` counts only `\p{L}\p{M}` after NFC, so zero-width and punctuation padding cannot inflate a field; it enforces absolute size, a ratio against the English body, and a Gurmukhi share. The negative examples (`:84-101`) exercise all three failure modes per field, and `:103-117` proves long headings cannot substitute for block bodies, that one full block cannot hide an empty sibling, and that re-headed duplicate teaching fails the distinct-depth check. These are structural guards only; translation quality remains unreviewed.
+
+**5. Urgent-help and depth announcements — proportional.**
+`urgent_help` renders once on the reflection page (`tools/build-psychology-room.py:227`) and once on the guide (`:244`), and only three lessons link to it (`:209`, `pd-borderline`, `safety-grounding`, `understanding-trauma`), so there is no duplicate `id="urgent-help"` per page and the fragment is covered by the existing link/fragment test. The text directs to local emergency services and states plainly that writing here alerts no one (`:158`). The depth status is a visually hidden `role="status" aria-live="polite" aria-atomic="true"` paragraph (`:192`) and does not move focus.
+
+### Non-blocking findings
+
+- **N1 — `psychology/room.css` is the one declared addition never bound to disk inside the gate.** `generatorFiles` (`tests/helpers/psychology-room-scope.mjs:30-34`) omits it (correctly, since the builder only links it, `tools/build-psychology-room.py:137`), and it is not a prior path, so its only check is against the `EXPECTED` hash taken from the same injected view (`:76-83`). A *paired* virtual edit to `room.css` plus its `sw.js` hash would pass, because `behavior()` normalizes `EXPECTED` away (`:28,74`). A lone CSS mutation is caught. One-line fix: add `'psychology/room.css'` to the disk-bound set. Weakens the comment at `:84-86` slightly; not a product defect.
+- **N2 — the depth live region is populated on initial load.** `setDepth` is called without `update` at `psychology/room.js:43` and still writes the status text (`:38`), so some screen readers will announce "Simple reading selected." right after page load. Gating the announcement on `update` would keep the F6 behavior and drop the spurious notice.
+- **N3 — theme-attribute vocabulary differs between the two controllers, and one shared path renders without notifying.** `appearance.js:28` writes `dataset.theme` as `day`/`amrit` (or `dark`/`light` for `previewPage==='source'`), while the room expects `day`/`night` (`room.js:13`). Every `set`/storage/system path notifies, but the initial `render()` and `connect()` (`appearance.js:82-90`) do not. If, in the packaged preview document, `appearance.js` is non-deferred in `<head>` while `room.js` is deferred, `connect()`'s render runs at `DOMContentLoaded` — after the room applied `night` — and would leave the attribute at `amrit` until the first explicit toggle. Conditional on preview markup I did not inspect (see limits).
+- **N4 — claim precision on export metadata.** `docs/PSYCHOLOGY_ROOM_REVIEW_RESPONSE_20261128.md:12` says creation date and language survive "import, export and Undo"; that is true of the JSON export only. The text export is prompt plus body with no metadata (`room.js:98`), which is reasonable for a non-importable reading copy but makes the sentence broader than the code.
+- **N5 — no ordering check between dates on import.** `room.js:116-117` validates both dates independently, so a record with `updatedAt` earlier than `createdAt` imports and re-exports unchanged. Cosmetic.
+
+### Scope inspected
+
+`docs/PSYCHOLOGY_ROOM_REVIEW_RESPONSE_20261128.md`, `psychology/room.js`, `tools/preview/appearance.js`, `tests/helpers/psychology-room-scope.mjs`, `tests/psychology-room.mjs`, plus targeted reads/greps of `tools/build-psychology-room.py` (`urgent_help`, `data-depth-status`, source-label rendering, `room.css` reference) and the `PSYCHOLOGY_HTML`/`PSYCHOLOGY_ASSETS` definitions in `tools/psychology-inventory.mjs`. Read-only; nothing edited, executed, published or fetched.
+
+### Unverified limits
+
+- I ran no tests, builds, browser checks or workflows; the 61/144/124/284/293 figures and the claim that `0e5635b` passed 14 workflows are carried from your statement, not re-measured. The counts I can see asserted in source are `catalog.lessonCount===61`, `htmlPages===144`, `offlineAssets===284` and `applicationCount===564`.
+- `PSYCHOLOGY_LESSONS`, `psychology/room.css`, `psychology/content/*.json`, `tools/preview/psychology-pages.json`, the packaged-preview page markup and the browser tests under `evidence/psychology-room/` were outside this review, so N3 remains a conditional risk rather than a confirmed defect, and the 124 source records and 293 preview assets are unexamined.
+- No qualified clinical, idiomatic-Punjabi, independent-editorial or physical-device/VoiceOver acceptance is implied. Those approvals remain pending qualified human review — a recorded content limit, not a missing software feature.
+- I did not re-review content covered by `evidence/psychology-room/claude-review-e607aec.md`; F2, F7–F9, F11 remain open as documented there.
