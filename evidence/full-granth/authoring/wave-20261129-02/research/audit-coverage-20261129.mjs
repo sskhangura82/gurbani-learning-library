@@ -190,7 +190,7 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
       if (wave === W1) expectedManuscriptSha = config.manuscriptSha256;
       else {
         const m = currentEvidence.manuscript ?? currentEvidence.artifacts?.manuscript;
-        expectedManuscriptSha = m?.afterSha256 ?? m?.sha256 ?? m?.current?.sha256;
+        expectedManuscriptSha = m?.afterSha256 ?? m?.sha256 ?? m?.rawSha256 ?? m?.current?.sha256;
         const initial = evidencePath === initialReceiptPath ? currentEvidence : json(initialReceiptPath);
         const initialSha = initial.manuscript?.sha256 ?? initial.artifacts?.manuscript?.sha256 ?? (Array.isArray(initial.artifacts) ? initial.artifacts.find(a => String(a.path).endsWith(config.manuscript))?.sha256 : undefined);
         if (initialSha && initialSha !== manuscriptSha) historicalManuscriptDifferences.push({cohort: config.key,
@@ -200,7 +200,7 @@ for (const [wave, configs] of [[W1, firstManifest.cohorts], [W2, secondConfig]])
         for (const item of records) {
           const id = item.id ?? item.groupId ?? item.unitId;
           const file = item.path ?? item.file ?? item.current?.path;
-          const expectedSha = item.afterSha256 ?? item.sha256 ?? item.current?.sha256;
+          const expectedSha = item.afterSha256 ?? item.afterRawSha256 ?? item.sha256 ?? item.rawSha256 ?? item.current?.sha256;
           if (id && file && expectedSha) latestExpectedHashes.set(`${wave}/${config.collection}/${id}`,
             {path: resolveEvidenceFile(wave, file), sha256: expectedSha, evidencePath});
         }
@@ -337,7 +337,8 @@ const aggregate = {corpusGroups, corpusRows, firstWave: sumStats(canonical.filte
   draftGroupCoveragePercent: groupOwner.size / corpusGroups * 100,
   draftOriginalRowCoveragePercent: rowOwner.size / corpusRows * 100,
   admittedRuntimeGroups: admitted.length, newlyAdmittedRuntimeGroups: 0,
-  qualifiedApprovedGroups: 0, excludedIncompleteCanonicalTemplates: excluded.length};
+  qualifiedApprovedGroups: 0, excludedIncompleteCanonicalTemplates: excluded.filter(item => item.reason !== 'CANONICAL_DRAFT_MISSING').length,
+  pendingUnwrittenConfiguredGroups: excluded.filter(item => item.reason === 'CANONICAL_DRAFT_MISSING').length};
 const byCollection = corpus.map(c => ({...c, completed: sumStats(allLocated.filter(r => r.key.startsWith(c.collection + '/')))}));
 const bySection = [...new Set(allLocated.map(record => {
   const descriptor = sourceDescriptors.get(record.key); return `${record.key.split('/')[0]}/${descriptor.sectionId}`;

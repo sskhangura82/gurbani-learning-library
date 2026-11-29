@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-29T22:40:14.781Z",
+  "recordedAt": "2026-11-29T22:52:49.081Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "8381299079e45205e284187736cf4da96168c982",
+  "headBeforeManifest": "d2deb7ff7cb0f0ddb1a96905ad9b8210decb44fc",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -137,7 +137,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "b3c88555d6099ff7fa063406aa7cedc3ae785799f434e1de6b6cdb55fa6942a8"
+      "sha256": "96e5ee11a638e3630a0d5f49842b5b296e9fb5ffc90c058361f91e1066e7f8e7"
     }
   },
   "firstWave": {
@@ -1087,6 +1087,11 @@
           "bytes": 18433
         },
         {
+          "path": "review/claude-sireeraag-77-88-precision-request.txt",
+          "sha256": "0598471a6373d90720490528360635b99dea727dc779ce2cd10df1726b835f3b",
+          "bytes": 3207
+        },
+        {
           "path": "review/claude-sireeraag-77-88-r2-author-response.json",
           "sha256": "61d8f63d4880a66410fd5f5862ca98b97199cb990377af41caff3ce7b4f7e60f",
           "bytes": 81606
@@ -1358,6 +1363,7 @@
       ],
       "manuscript": "review/dasam-akal-ustat-91-160.md",
       "initialReceipt": "research/dasam-akal-ustat-91-160-receipt.json",
+      "currentRevisionEvidence": "review/claude-akal-ustat-91-160-r1-author-response.json",
       "counts": {
         "groups": 3,
         "sourceRows": 283,
@@ -1367,8 +1373,8 @@
       },
       "manuscriptEvidence": {
         "path": "review/dasam-akal-ustat-91-160.md",
-        "sha256": "ff936ec04548f47a9057168f988938f31f5a2432c6d748f949047df85ac652aa",
-        "bytes": 306716,
+        "sha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
+        "bytes": 345492,
         "verifiedTeachingNoteReflectionStrings": 684
       },
       "initialReceiptEvidence": {
@@ -1381,6 +1387,16 @@
           "path": "review/claude-akal-ustat-91-160-findings.md",
           "sha256": "1e909be4257eb23d7d3ef92e62c154953f581ea2deaa62cf0dac0c7c87c06154",
           "bytes": 38568
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-r1-author-response.json",
+          "sha256": "5cd4fde4efa42bdfb5ae7758058b70f0c2c1fa3594df6b15bb32866f9a34e7c1",
+          "bytes": 271054
+        },
+        {
+          "path": "review/claude-akal-ustat-91-160-r1-revision-pack.txt",
+          "sha256": "c689e3b33cf14f9bd0c9d45f16ebe112c961d1f1f37dec1789fc43fd3460a708",
+          "bytes": 200065
         },
         {
           "path": "review/claude-akal-ustat-91-160-request.txt",
@@ -1398,19 +1414,44 @@
           "bytes": 435
         },
         {
+          "path": "review/dasam-akal-ustat-91-160-r1-handoff.json",
+          "sha256": "b50b8c76e2e2240fa8a0bdc4b4f24773e04d9a56931763a26b6f463adc53b079",
+          "bytes": 2380
+        },
+        {
+          "path": "review/dasam-akal-ustat-91-160-r1-manuscript-parity.json",
+          "sha256": "2a9db1d7ab72277f777e1d2de66ef0f5d9a2a36d00f71740c7b64038af9f0867",
+          "bytes": 662
+        },
+        {
+          "path": "review/dasam-akal-ustat-91-160-r1-validation.json",
+          "sha256": "ab8ad9b92b434e1d4296e577f917a5a7f632649c3ee33c97a93400a174047a22",
+          "bytes": 4872
+        },
+        {
           "path": "review/dasam-akal-ustat-91-160-validation.json",
           "sha256": "1f4c47fc19e44f1f586b52d3b4b9b06155dd771b5e7d71e7ef397d78f1072085",
           "bytes": 4872
         },
         {
           "path": "review/dasam-akal-ustat-91-160.md",
-          "sha256": "ff936ec04548f47a9057168f988938f31f5a2432c6d748f949047df85ac652aa",
-          "bytes": 306716
+          "sha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
+          "bytes": 345492
+        },
+        {
+          "path": "research/akal-ustat-91-160-root-source-spot-check.json",
+          "sha256": "db4fd8d719e4b2054982e0c3e184f341e984437b35cf149ee80b790ef6937f03",
+          "bytes": 1878
         },
         {
           "path": "research/dasam-akal-ustat-91-160-authoring-checkpoint.json",
           "sha256": "44f209b897678c0935717a3b18b0e6608116c3ce487680335c3ef4398df3240a",
           "bytes": 845
+        },
+        {
+          "path": "research/dasam-akal-ustat-91-160-r1-changes.json",
+          "sha256": "00be07435ce0ee630eaa7b9b974ba65d69067928cc2a6695a6ad474cbf1de7b7",
+          "bytes": 208717
         },
         {
           "path": "research/dasam-akal-ustat-91-160-r1-source-reinspection.json",
@@ -1480,6 +1521,45 @@
         "Y74",
         "ALS",
         "5BH"
+      ],
+      "reason": "Complete initial receipt and manuscript not both present; not counted."
+    },
+    {
+      "key": "sireeraag-101-108",
+      "ids": [
+        "G6Z",
+        "9BG",
+        "3V9",
+        "BFC",
+        "22S",
+        "LA0",
+        "K4B",
+        "3Q1"
+      ],
+      "reason": "Complete initial receipt and manuscript not both present; not counted."
+    },
+    {
+      "key": "akal-ustat-211-271",
+      "ids": [
+        "QJ3",
+        "GT0",
+        "YWE",
+        "SN9",
+        "MJV"
+      ],
+      "reason": "Complete initial receipt and manuscript not both present; not counted."
+    },
+    {
+      "key": "sireeraag-109-116",
+      "ids": [
+        "4CR",
+        "EN1",
+        "W2T",
+        "N2K",
+        "UY9",
+        "8EC",
+        "AGB",
+        "LDR"
       ],
       "reason": "Complete initial receipt and manuscript not both present; not counted."
     }
@@ -5208,8 +5288,8 @@
       "id": "LEZ",
       "cohort": "akal-ustat-91-160",
       "path": "drafts/dasam/LEZ.json",
-      "sha256": "71374b7b381ecc54d52768856b1fa685d168de0e18c3f69d37cf82eea76b7e89",
-      "bytes": 174197,
+      "sha256": "f7971ad0aef921857222cac453f2159b929b8125bc52854992dd96cd2302221b",
+      "bytes": 187509,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -5253,7 +5333,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "813369e3d12b63fdfe2f13b1e699aa1000401102530e6510532011da3ba7725d",
+        "draftSha256": "09daf622a8fd8560f8ed196ca697a14a3394c9ef9bfd3e99c72c6e08c7ed4afd",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
@@ -5267,8 +5347,8 @@
       "id": "GAU",
       "cohort": "akal-ustat-91-160",
       "path": "drafts/dasam/GAU.json",
-      "sha256": "3793d3a63ae26dbcd5796174fc3f38b8602002b0b79c6cd665ec676e52f7b7e4",
-      "bytes": 116409,
+      "sha256": "57e30c337547b613943ae2f20841feb7b7d6c117253b0827171e8c5d380b96af",
+      "bytes": 126558,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -5312,7 +5392,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "6737a83f6e366cdc55aeea5302f3ca53e39004618437a11275e008bc6d43d394",
+        "draftSha256": "466dd8891702470acbaeb53063122b33ad9bdb62b783359aa01d4a2432d42e5a",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
@@ -5326,8 +5406,8 @@
       "id": "TKA",
       "cohort": "akal-ustat-91-160",
       "path": "drafts/dasam/TKA.json",
-      "sha256": "5612827e8250642c49b9140c66e071ce5d109df682fa12e2e23ac40affe5b3c2",
-      "bytes": 129160,
+      "sha256": "7d67d9047d64c001fc5a397692dabeafe3fb670fb0617db0c77af0996a7d004f",
+      "bytes": 144646,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -5371,7 +5451,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "76b83aaa0c4e7f0ca0935efad81a26d21c02c9a67ae52d7d1d5fdb0676b8abe0",
+        "draftSha256": "13fe0d85482d7d4e2161ca955d24911a59fbf55a4cdc013777610a51bb1c5277",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",

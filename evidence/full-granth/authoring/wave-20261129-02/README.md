@@ -2,7 +2,7 @@
 
 **This continuation contains 66 completed source-bound draft groups covering 1,512 original rows, with Simple, Detailed and Deep Study explanations in English and Punjabi. Across the two authoring waves, 169 new drafts cover 3,418 original rows. Both complete Granths still require substantial authoring and qualified review.**
 
-The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T22:40:14.781Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
+The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-29T22:52:49.081Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
 
 ## Current writing
 
@@ -18,10 +18,10 @@ This wave contains 439 teaching sections, 1,567 paired English/Punjabi explanati
 | [Siree Raag, groups 65–76](review/sggs-sireeraag-65-76.md) | 12 | 184 | 180 | [Report 1](review/claude-sireeraag-65-76-findings.md); [Report 2](review/claude-sireeraag-65-76-focused-findings.md) | Focused recheck verified the nine dispositions and found no remaining material finding. |
 | [Siree Raag, groups 77–88](review/sggs-sireeraag-77-88.md) | 12 | 188 | 180 | [Report 1](review/claude-sireeraag-77-88-findings.md); [Report 2](review/claude-sireeraag-77-88-focused-findings.md) | Author R2 corrects the four bounded items and related attribution precision; independent precision recheck pending. |
 | [Akal Ustat, Chhands 31–90](review/dasam-akal-ustat-continuation.md) | 3 | 243 | 369 | [Report 1](review/claude-akal-ustat-31-90-findings.md); [Report 2](review/claude-akal-ustat-31-90-focused-findings.md); [Report 3](review/claude-akal-ustat-31-90-precision-findings.md) | Precision recheck found no remaining material error in the eleven changed fields; scan uncertainty remains held. |
-| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | [Report 1](review/claude-akal-ustat-91-160-findings.md) | First review raised seven material findings and additional source variants and alternatives; author source checks and correction are underway. |
+| [Akal Ustat, Chhands 91–160](review/dasam-akal-ustat-91-160.md) | 3 | 283 | 289 | [Report 1](review/claude-akal-ustat-91-160-findings.md) | Author R1 records 38 dispositions and corrects 156 prose strings after full source reinspection; independent focused recheck pending. |
 | **Current wave total** | **66** | **1512** | **1567** | | |
 
-Unfinished work is excluded: sireeraag-89-100 (KV5, FG3, GP9, 0T7, WJD, AJW, 741, MPH, FYG, 26Z, LN4, 6CH); akal-ustat-161-210 (08E, 07J, FUG, 6FF, 4QB, KMZ, LQ3, 6RM, V9L, Y74, ALS, 5BH). Templates and research checkpoints do not count as completed teaching.
+Unfinished work is excluded: sireeraag-89-100 (KV5, FG3, GP9, 0T7, WJD, AJW, 741, MPH, FYG, 26Z, LN4, 6CH); akal-ustat-161-210 (08E, 07J, FUG, 6FF, 4QB, KMZ, LQ3, 6RM, V9L, Y74, ALS, 5BH); sireeraag-101-108 (G6Z, 9BG, 3V9, BFC, 22S, LA0, K4B, 3Q1); akal-ustat-211-271 (QJ3, GT0, YWE, SN9, MJV); sireeraag-109-116 (4CR, EN1, W2T, N2K, UY9, 8EC, AGB, LDR). Templates and research checkpoints do not count as completed teaching.
 
 The manifest links every initial research receipt and subsequent review, amendment and correction pack. Historical receipts describe the initial version; later source corrections explicitly supersede affected claims without rewriting the historical record.
 
