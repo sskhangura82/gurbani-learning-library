@@ -44,7 +44,7 @@ for name in m.TRANSFORMED_FILES:
     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
     subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
     out[name]=after.decode()
-assert len(m.PAGE_FAMILIES)==174
+assert len(m.PAGE_FAMILIES)==382
 assert m.appearance_page('simran.html') is None
 for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
@@ -184,8 +184,8 @@ function environment({saved = {}, darkOS = false, family = 'home', blocked = fal
     reads, writes, data, run, sendStorage, os};
 }
 
-check('174 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
-  assert.equal(Object.keys(fixture.families).length, 174);
+check('382 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
+  assert.equal(Object.keys(fixture.families).length, 382);
   assert.equal(fixture.families['simran.html'], null);
   assert.equal(Object.keys(fixture.scripts).length, 8);
   assert.ok(!fixture.native.includes('hukamnama/index.html'));
@@ -196,7 +196,7 @@ check('174 pages are classified explicitly; Simran and all unrelated bytes pass 
 check('Packaged shared appearance runs after CSP and before native consumers on every supported page', () => {
   // The Python package-order assertions above use each actual source HTML page
   // and the current packager, including the four early Nitnem-family scripts.
-  assert.equal(Object.values(fixture.families).filter(Boolean).length, 173);
+  assert.equal(Object.values(fixture.families).filter(Boolean).length, 381);
 });
 
 check('Six restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI', () => {
@@ -437,4 +437,4 @@ check('New palette and small breathing instruction text meet normal-text contras
 });
 
 console.log(JSON.stringify({status: 'PASS', checks: checks.length, transformedExecutables: 8,
-  classifiedPages: 174, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));
+  classifiedPages: 382, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));

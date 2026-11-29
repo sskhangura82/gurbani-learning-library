@@ -21,7 +21,7 @@ SECTIONS = {
  'personality': ('Personality & relationships', 'ਸ਼ਖ਼ਸੀਅਤ ਅਤੇ ਰਿਸ਼ਤੇ', 'Patterns, personality disorders, relationships and the possibility of change.', 'ਵਿਹਾਰ ਦੇ ਢੰਗ, ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ, ਰਿਸ਼ਤੇ ਅਤੇ ਬਦਲਾਅ ਦੀ ਸੰਭਾਵਨਾ।'),
  'trauma': ('Trauma & stress', 'ਸਦਮਾ ਅਤੇ ਤਣਾਅ', 'Safety, body responses, memory and evidence-based care.', 'ਸੁਰੱਖਿਆ, ਸਰੀਰਕ ਪ੍ਰਤੀਕਿਰਿਆਵਾਂ, ਯਾਦ ਅਤੇ ਸਬੂਤਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਸੰਭਾਲ।'),
  'recovery': ('Recovery & Alcoholics Anonymous', 'ਰਿਕਵਰੀ ਅਤੇ Alcoholics Anonymous', 'Begin with AA: twelve steps, companionship, repair and daily practice.', 'AA ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ: ਬਾਰਾਂ ਕਦਮ, ਸਾਥ, ਸੁਧਾਰ ਅਤੇ ਰੋਜ਼ਾਨਾ ਅਭਿਆਸ।'),
- 'books': ('Books & thinkers', 'ਕਿਤਾਬਾਂ ਅਤੇ ਵਿਚਾਰਕ', 'Original guides to nine influential books, authors and approaches.', 'ਨੌਂ ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਿਤਾਬਾਂ, ਲੇਖਕਾਂ ਅਤੇ ਪਹੁੰਚਾਂ ਬਾਰੇ ਮੌਲਿਕ ਗਾਈਡਾਂ।'),
+ 'books': ('Books & thinkers', 'ਕਿਤਾਬਾਂ ਅਤੇ ਵਿਚਾਰਕ', 'Book companions, author frameworks and structured study paths.', 'ਕਿਤਾਬਾਂ ਦੇ ਸਾਥੀ ਪਾਠ, ਲੇਖਕਾਂ ਦੀਆਂ ਪਹੁੰਚਾਂ ਅਤੇ ਅਧਿਐਨ ਦੇ ਸੁਚੱਜੇ ਰਾਹ।'),
  'themes': ('Practice & reflection', 'ਅਭਿਆਸ ਅਤੇ ਵਿਚਾਰ', 'Connect perspectives through twelve everyday themes and optional reflection.', 'ਬਾਰਾਂ ਰੋਜ਼ਾਨਾ ਵਿਸ਼ਿਆਂ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਦੇ ਵਿਚਾਰ ਰਾਹੀਂ ਪਹੁੰਚਾਂ ਨੂੰ ਜੋੜੋ।'),
 }
 KIND = {
@@ -80,6 +80,28 @@ GLOSSARY = [
  ('OCD / OCPD','OCD / OCPD','Obsessive-compulsive disorder and obsessive-compulsive personality disorder are different diagnoses. Neatness or perfectionism alone establishes neither.','ਓਬਸੈਸਿਵ-ਕੰਪਲਸਿਵ ਵਿਕਾਰ ਅਤੇ ਓਬਸੈਸਿਵ-ਕੰਪਲਸਿਵ ਸ਼ਖ਼ਸੀਅਤ ਵਿਕਾਰ ਵੱਖਰੇ ਨਿਦਾਨ ਹਨ। ਸਿਰਫ਼ ਸਫ਼ਾਈ ਜਾਂ ਸੰਪੂਰਨਤਾ ਦੀ ਚਾਹ ਕਿਸੇ ਨੂੰ ਵੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ।','pd-ocpd'),
 ]
 
+GLOSSARY += [
+ ('AA Tradition','AA ਦੀ ਪਰੰਪਰਾ','A principle concerning the fellowship and how groups work together. Traditions are distinct from the Steps of personal recovery.','ਸੰਗਤ ਅਤੇ ਸਮੂਹਾਂ ਦੇ ਮਿਲ ਕੇ ਕੰਮ ਕਰਨ ਬਾਰੇ ਅਸੂਲ। ਪਰੰਪਰਾਵਾਂ ਨਿੱਜੀ ਰਿਕਵਰੀ ਦੇ ਕਦਮਾਂ ਤੋਂ ਵੱਖ ਹਨ।','aa-tradition-01'),
+ ('Concept for World Service','ਵਿਸ਼ਵ ਸੇਵਾ ਦਾ ਸੰਕਲਪ','One of AA’s twelve principles for its service structure, including delegated responsibility, participation and accountability.','AA ਦੇ ਸੇਵਾ-ਢਾਂਚੇ ਲਈ ਬਾਰਾਂ ਅਸੂਲਾਂ ਵਿੱਚੋਂ ਇੱਕ; ਇਨ੍ਹਾਂ ਵਿੱਚ ਸੌਂਪੀ ਜ਼ਿੰਮੇਵਾਰੀ, ਸ਼ਮੂਲੀਅਤ ਅਤੇ ਜਵਾਬਦੇਹੀ ਆਉਂਦੀ ਹੈ।','aa-concept-01'),
+ ('Group conscience','ਸਮੂਹ ਦੀ ਸਾਂਝੀ ਸੂਝ','AA’s language for seeking an informed group decision. Listening and participation matter; popularity alone is not a reason to accept a proposal.','ਜਾਣਕਾਰੀ ਨਾਲ ਸਮੂਹਕ ਫ਼ੈਸਲਾ ਕਰਨ ਲਈ AA ਦੀ ਭਾਸ਼ਾ। ਸੁਣਨਾ ਅਤੇ ਸ਼ਮੂਲੀਅਤ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ; ਸਿਰਫ਼ ਕਿਸੇ ਦੀ ਲੋਕਪ੍ਰਿਯਤਾ ਸੁਝਾਅ ਮੰਨਣ ਦਾ ਕਾਰਨ ਨਹੀਂ।','aa-tradition-02'),
+ ('Inventory','ਸਵੈ-ਪੜਤਾਲ','A structured review of patterns, actions and responsibilities in AA practice. It is not a verdict on a person’s worth or an assignment of blame for harm done to them.','AA ਅਭਿਆਸ ਵਿੱਚ ਆਪਣੇ ਢੰਗਾਂ, ਕਰਮਾਂ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਦੀ ਸੁਚੱਜੀ ਪੜਤਾਲ। ਇਹ ਮਨੁੱਖ ਦੀ ਕਦਰ ਦਾ ਫ਼ੈਸਲਾ ਜਾਂ ਉਸ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਲਈ ਉਸ ਨੂੰ ਦੋਸ਼ ਦੇਣਾ ਨਹੀਂ।','aa-resentment-fear-inventory'),
+ ('Emotional sobriety','ਭਾਵਨਾਤਮਕ ਸੰਤੁਲਨ ਨਾਲ ਰਿਕਵਰੀ','A recovery expression about living with feelings, relationships and responsibilities beyond stopping alcohol use. It does not mean never feeling upset.','ਸ਼ਰਾਬ ਛੱਡਣ ਤੋਂ ਅੱਗੇ ਭਾਵਨਾਵਾਂ, ਰਿਸ਼ਤਿਆਂ ਅਤੇ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਨਾਲ ਜੀਣ ਬਾਰੇ ਰਿਕਵਰੀ ਦਾ ਸ਼ਬਦ। ਇਸ ਦਾ ਮਤਲਬ ਕਦੇ ਪਰੇਸ਼ਾਨ ਨਾ ਹੋਣਾ ਨਹੀਂ।','aa-emotional-sobriety'),
+ ('Higher power','ਆਪਣੇ ਆਪ ਤੋਂ ਵੱਡੀ ਸਹਾਇਕ ਤਾਕਤ','AA’s spiritual language for help beyond relying only on oneself. Members interpret this in different ways; the linked lesson explains both the tradition and personal choice.','ਸਿਰਫ਼ ਆਪਣੇ ਉੱਤੇ ਨਿਰਭਰ ਰਹਿਣ ਤੋਂ ਪਰੇ ਮਦਦ ਲਈ AA ਦੀ ਰੂਹਾਨੀ ਭਾਸ਼ਾ। ਮੈਂਬਰ ਇਸ ਨੂੰ ਵੱਖਰੇ ਢੰਗ ਨਾਲ ਸਮਝਦੇ ਹਨ; ਜੁੜਿਆ ਪਾਠ ਪਰੰਪਰਾ ਅਤੇ ਨਿੱਜੀ ਚੋਣ ਦੋਵੇਂ ਸਮਝਾਉਂਦਾ ਹੈ।','aa-spirituality-agnostic'),
+ ('Character defects','ਬਦਲਣ ਵਾਲੇ ਵਿਹਾਰਕ ਢੰਗ','Traditional AA wording for patterns members seek to change. This room focuses on particular actions and responses rather than declaring an entire person defective.','ਉਨ੍ਹਾਂ ਢੰਗਾਂ ਲਈ AA ਦੀ ਰਵਾਇਤੀ ਭਾਸ਼ਾ ਜਿਨ੍ਹਾਂ ਨੂੰ ਮੈਂਬਰ ਬਦਲਣਾ ਚਾਹੁੰਦੇ ਹਨ। ਇਹ ਕਮਰਾ ਪੂਰੇ ਮਨੁੱਖ ਨੂੰ ਖ਼ਰਾਬ ਕਹਿਣ ਦੀ ਥਾਂ ਖ਼ਾਸ ਕਰਮਾਂ ਅਤੇ ਜਵਾਬਾਂ ਉੱਤੇ ਧਿਆਨ ਦਿੰਦਾ ਹੈ।','aa-06'),
+ ('Interoception','ਸਰੀਰ ਦੇ ਅੰਦਰਲੇ ਸੰਕੇਤਾਂ ਦੀ ਸਮਝ','Processes through which the nervous system senses and interprets internal bodily signals. A sensation has context; it does not by itself prove a diagnosis or a past event.','ਉਹ ਪ੍ਰਕਿਰਿਆਵਾਂ ਜਿਨ੍ਹਾਂ ਰਾਹੀਂ ਤੰਤਰਿਕ ਪ੍ਰਣਾਲੀ ਸਰੀਰ ਦੇ ਅੰਦਰਲੇ ਸੰਕੇਤ ਮਹਿਸੂਸ ਅਤੇ ਸਮਝਦੀ ਹੈ। ਅਹਿਸਾਸ ਦਾ ਸੰਦਰਭ ਹੁੰਦਾ ਹੈ; ਇਹ ਇਕੱਲਾ ਨਿਦਾਨ ਜਾਂ ਪੁਰਾਣੀ ਘਟਨਾ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।','tbks-05'),
+ ('Dissociation','ਅਨੁਭਵ ਵਿੱਚ ਵੱਖਰੇਪਣ ਜਾਂ ਟੁੱਟਣ ਦਾ ਅਹਿਸਾਸ','A term for disruptions in how aspects of experience, awareness or identity connect. Experiences differ, and persistent or impairing symptoms need assessment in context.','ਅਨੁਭਵ, ਚੇਤਨਾ ਜਾਂ ਪਛਾਣ ਦੇ ਵੱਖਰੇ ਹਿੱਸਿਆਂ ਦੇ ਜੁੜਨ ਵਿੱਚ ਰੁਕਾਵਟ ਲਈ ਵਰਤਿਆ ਸ਼ਬਦ। ਤਜਰਬੇ ਵੱਖਰੇ ਹੁੰਦੇ ਹਨ; ਲਗਾਤਾਰ ਜਾਂ ਕੰਮਕਾਜ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਨ ਵਾਲੇ ਲੱਛਣ ਸੰਦਰਭ ਨਾਲ ਜਾਂਚ ਮੰਗਦੇ ਹਨ।','tbks-06'),
+ ('Depersonalization / derealization','ਆਪਣੇ ਆਪ ਜਾਂ ਮਾਹੌਲ ਤੋਂ ਦੂਰ ਮਹਿਸੂਸ ਹੋਣਾ','Depersonalization concerns detachment from oneself; derealization concerns the surroundings feeling unreal. Naming either experience does not determine its cause.','ਡਿਪਰਸਨਲਾਈਜ਼ੇਸ਼ਨ ਆਪਣੇ ਆਪ ਤੋਂ ਵੱਖਰਾ ਮਹਿਸੂਸ ਹੋਣ ਨਾਲ ਜੁੜੀ ਹੈ; ਡੀਰੀਅਲਾਈਜ਼ੇਸ਼ਨ ਵਿੱਚ ਮਾਹੌਲ ਅਸਲੀ ਨਹੀਂ ਲੱਗਦਾ। ਕਿਸੇ ਅਹਿਸਾਸ ਨੂੰ ਨਾਂ ਦੇਣ ਨਾਲ ਉਸ ਦਾ ਕਾਰਨ ਤੈਅ ਨਹੀਂ ਹੁੰਦਾ।','tbks-06'),
+ ('EMDR','EMDR','Eye movement desensitization and reprocessing: a structured trauma-focused psychotherapy delivered by a trained provider. A brief eye-movement exercise is not the full treatment.','ਅੱਖਾਂ ਦੀ ਚਾਲ ਰਾਹੀਂ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਘਟਾਉਣ ਅਤੇ ਮੁੜ ਪ੍ਰਕਿਰਿਆ ਦੀ ਢਾਂਚੇਬੱਧ ਸਦਮਾ-ਕੇਂਦਰਿਤ ਥੈਰੇਪੀ, ਜੋ ਸਿਖਲਾਈ ਪ੍ਰਾਪਤ ਪੇਸ਼ੇਵਰ ਕਰਦਾ ਹੈ। ਅੱਖਾਂ ਦਾ ਛੋਟਾ ਅਭਿਆਸ ਪੂਰਾ ਇਲਾਜ ਨਹੀਂ।','tbks-15'),
+ ('Neurofeedback','ਦਿਮਾਗੀ ਸਰਗਰਮੀ ਦੀ ਫੀਡਬੈਕ','Feedback from recorded brain activity, often EEG, used in attempts to train aspects of regulation. Evidence must be judged for the particular condition and protocol.','ਦਰਜ ਕੀਤੀ ਦਿਮਾਗੀ ਸਰਗਰਮੀ, ਅਕਸਰ EEG, ਤੋਂ ਮਿਲਦੀ ਜਾਣਕਾਰੀ ਜਿਸ ਨਾਲ ਨਿਯੰਤਰਣ ਦੇ ਕੁਝ ਪੱਖ ਸਿਖਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੁੰਦੀ ਹੈ। ਸਬੂਤ ਖ਼ਾਸ ਹਾਲਤ ਅਤੇ ਢੰਗ ਲਈ ਪਰਖਣੇ ਪੈਂਦੇ ਹਨ।','tbks-19'),
+ ('Mentalizing','ਆਪਣੇ ਅਤੇ ਦੂਜਿਆਂ ਦੇ ਮਨ ਬਾਰੇ ਸੋਚਣਾ','Trying to understand actions in relation to feelings, thoughts and intentions while recognizing that another person’s mind is not directly observable.','ਕਰਮਾਂ ਨੂੰ ਭਾਵਨਾਵਾਂ, ਵਿਚਾਰਾਂ ਅਤੇ ਨੀਅਤਾਂ ਨਾਲ ਜੋੜ ਕੇ ਸਮਝਣ ਦੀ ਕੋਸ਼ਿਸ਼, ਨਾਲ ਇਹ ਮੰਨਣਾ ਕਿ ਦੂਜੇ ਦਾ ਮਨ ਸਿੱਧਾ ਨਹੀਂ ਵੇਖਿਆ ਜਾ ਸਕਦਾ।','personality-mentalizing'),
+ ('Schema / mode','ਸਕੀਮਾ / ਮੋਡ','In schema therapy, schemas describe enduring patterns of meaning; modes describe states involving feelings and coping responses. These are therapeutic models, not fixed identities.','ਸਕੀਮਾ ਥੈਰੇਪੀ ਵਿੱਚ ਸਕੀਮਾ ਅਰਥ ਦੇ ਲੰਮੇ ਸਮੇਂ ਵਾਲੇ ਢੰਗ ਦੱਸਦੇ ਹਨ; ਮੋਡ ਭਾਵਨਾਵਾਂ ਅਤੇ ਨਜਿੱਠਣ ਦੇ ਜਵਾਬਾਂ ਵਾਲੀਆਂ ਹਾਲਤਾਂ ਹਨ। ਇਹ ਥੈਰੇਪੀ ਦੇ ਮਾਡਲ ਹਨ, ਪੱਕੀਆਂ ਪਛਾਣਾਂ ਨਹੀਂ।','personality-schemas-modes'),
+ ('Personality-disorder severity','ਸ਼ਖ਼ਸੀਅਤ ਦੇ ਵਿਕਾਰ ਦੀ ਗੰਭੀਰਤਾ','A professional judgment about the extent of difficulties and their impact on functioning. It is separate from deciding which traits are most prominent.','ਮੁਸ਼ਕਲਾਂ ਦੇ ਪੱਧਰ ਅਤੇ ਕੰਮਕਾਜ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੇ ਅਸਰ ਬਾਰੇ ਪੇਸ਼ੇਵਰ ਫ਼ੈਸਲਾ। ਇਹ ਉਸ ਗੱਲ ਤੋਂ ਵੱਖ ਹੈ ਕਿ ਕਿਹੜੇ ਗੁਣ ਸਭ ਤੋਂ ਵੱਧ ਦਿਸਦੇ ਹਨ।','personality-traits-severity'),
+ ('Remission / recovery','ਲੱਛਣ ਘਟਣਾ / ਜੀਵਨ ਵਿੱਚ ਰਿਕਵਰੀ','No longer meeting a diagnostic threshold and rebuilding a satisfying life are related but different outcomes. Functioning and support deserve attention alongside symptoms.','ਨਿਦਾਨ ਦੀ ਹੱਦ ਪੂਰੀ ਨਾ ਰਹਿਣਾ ਅਤੇ ਸੰਤੁਸ਼ਟੀ ਵਾਲਾ ਜੀਵਨ ਮੁੜ ਬਣਾਉਣਾ ਜੁੜੇ ਪਰ ਵੱਖਰੇ ਨਤੀਜੇ ਹਨ। ਲੱਛਣਾਂ ਦੇ ਨਾਲ ਕੰਮਕਾਜ ਅਤੇ ਸਹਿਯੋਗ ਵੱਲ ਵੀ ਧਿਆਨ ਚਾਹੀਦਾ ਹੈ।','personality-change-recovery'),
+ ('Individuation','ਵਿਅਕਤੀਗਤ ਇਕਸਾਰਤਾ ਵੱਲ ਵਿਕਾਸ','Jung’s interpretive idea of developing a fuller relationship with different aspects of oneself. It is not a clinical milestone or a ranking of spiritual development.','ਆਪਣੇ ਵੱਖਰੇ ਪੱਖਾਂ ਨਾਲ ਹੋਰ ਪੂਰਾ ਰਿਸ਼ਤਾ ਬਣਾਉਣ ਬਾਰੇ ਯੁੰਗ ਦਾ ਵਿਆਖਿਆਤਮਕ ਵਿਚਾਰ। ਇਹ ਕਲੀਨਿਕਲ ਮੀਲ-ਪੱਥਰ ਜਾਂ ਰੂਹਾਨੀ ਵਿਕਾਸ ਦੀ ਦਰਜਾਬੰਦੀ ਨਹੀਂ।','jung-individuation'),
+ ('Projection','ਆਪਣੇ ਅੰਦਰਲੇ ਅਰਥ ਨੂੰ ਦੂਜੇ ਉੱਤੇ ਰੱਖਣਾ','An interpretive concept about attributing aspects of one’s own inner experience to others. Calling something projection does not prove that a concern is false.','ਆਪਣੇ ਅੰਦਰੂਨੀ ਅਨੁਭਵ ਦੇ ਪੱਖ ਦੂਜਿਆਂ ਨਾਲ ਜੋੜ ਦੇਣ ਬਾਰੇ ਵਿਆਖਿਆਤਮਕ ਧਾਰਨਾ। ਕਿਸੇ ਚਿੰਤਾ ਨੂੰ ਪ੍ਰੋਜੈਕਸ਼ਨ ਕਹਿਣ ਨਾਲ ਉਹ ਗਲਤ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ।','jung-complexes-projection'),
+ ('Vulnerability','ਭਾਵਨਾਤਮਕ ਖੁੱਲ੍ਹਾਪਣ','Allowing honest expression when the outcome is uncertain. In this learning room, openness is a choice that can coexist with privacy, boundaries and discretion.','ਨਤੀਜਾ ਅਣਜਾਣ ਹੋਣ ਉੱਤੇ ਵੀ ਇਮਾਨਦਾਰੀ ਨਾਲ ਆਪਣੀ ਗੱਲ ਰੱਖਣਾ। ਇਸ ਕਮਰੇ ਵਿੱਚ ਖੁੱਲ੍ਹਾਪਣ ਆਪਣੀ ਚੋਣ ਹੈ ਜੋ ਨਿੱਜਤਾ, ਹੱਦਾਂ ਅਤੇ ਸਮਝਦਾਰੀ ਨਾਲ ਇਕੱਠਾ ਰਹਿ ਸਕਦਾ ਹੈ।','book-brown-daring-greatly'),
+]
+
 def tr(lang, en, pa): return pa if lang == 'pa' else en
 def e(value): return html.escape(str(value), quote=True)
 def file_for(key, lang): return key + ('-pa' if lang == 'pa' else '') + '.html'
@@ -91,15 +113,16 @@ def require(condition, message):
 
 def load_content():
     inv=json.loads(subprocess.check_output(['node','--input-type=module','-e',
-        "import {PSYCHOLOGY_LESSONS,PSYCHOLOGY_HTML} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({ids:PSYCHOLOGY_LESSONS,pages:PSYCHOLOGY_HTML}));"],cwd=ROOT))
+        "import {PSYCHOLOGY_LESSONS,PSYCHOLOGY_HTML,PSYCHOLOGY_CONTENT_LANES,PSYCHOLOGY_PATHWAYS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({ids:PSYCHOLOGY_LESSONS,pages:PSYCHOLOGY_HTML,lanes:PSYCHOLOGY_CONTENT_LANES,pathways:PSYCHOLOGY_PATHWAYS}));"],cwd=ROOT))
     lessons, sources = {}, {}
-    for lane in ('clinical','recovery','authors'):
+    for lane in inv['lanes']:
         data=json.loads((ROOM/'content'/f'{lane}.json').read_text())
         require(data['schema']=='glp.psychology.content.v1' and data['lane']==lane, 'Bad lane: '+lane)
         for source in data['sources']:
             require(source['id'] not in sources,'Duplicate source '+source['id'])
             require(source['url'].startswith('https://'),'Non-HTTPS source '+source['id'])
             for key in ('title','kind','checked','note'): require(isinstance(source.get(key),str) and source[key].strip(),'Missing source '+key)
+            require(source['kind'] in SOURCE_KIND,'Unknown source kind '+source['kind'])
             sources[source['id']]=source
         for lesson in data['lessons']:
             key=lesson['id'];require(key not in lessons,'Duplicate lesson '+key)
@@ -117,6 +140,31 @@ def load_content():
         require(all(x in sources for x in lesson['sources']),'Missing source reference '+lesson['id'])
         require(all(x in lessons and x != lesson['id'] for x in lesson['related']),'Invalid related lesson '+lesson['id'])
     return {key:lessons[key] for key in inv['ids']}, sources, inv
+
+def load_pathways(lessons,inv):
+    data=json.loads((ROOM/'content'/'pathways.json').read_text())
+    require(data['schema']=='glp.psychology.paths.v1','Bad study-path schema')
+    require([p['id'] for p in data['paths']]==inv['pathways'],'Closed study-path inventory')
+    seen=[]
+    for path in data['paths']:
+        for field in ('title','summary','scope'):
+            for lang in LANGS: require(isinstance(path[field][lang],str) and path[field][lang].strip(),'Missing path '+field)
+        require(path['groups'],'Empty study path '+path['id'])
+        require(len({g['id'] for g in path['groups']})==len(path['groups']),'Duplicate path group')
+        for group in path['groups']:
+            require(group['id'].replace('-','').isalnum(),'Invalid group anchor')
+            for lang in LANGS: require(group['title'][lang].strip(),'Missing group title')
+            require(group['lessons'] and all(key in lessons for key in group['lessons']),'Missing path lesson')
+        keys=path_lessons(path)
+        require(len(set(keys))==len(keys),'Duplicate lesson in path '+path['id'])
+        seen.extend(keys)
+    require(len(seen)==len(set(seen)),'Each guided lesson has one primary study path')
+    return data['paths']
+
+def path_lessons(path): return [key for group in path['groups'] for key in group['lessons']]
+def pathway_link(path,lang,label=None,group=None):
+    href=file_for('path-'+path['id'],lang)+('#'+group if group else '')
+    return '<a data-room-link href="'+e(href)+'">'+e(label or path['title'][lang])+'</a>'
 
 def shell(key,lang,title,body,sri,breadcrumb=None):
     other='en' if lang=='pa' else 'pa'
@@ -145,7 +193,7 @@ def shell(key,lang,title,body,sri,breadcrumb=None):
 </div></header>
 <main class="shell" id="main">{crumb}{body}</main>
 <footer class="footer"><div class="shell"><nav aria-label="{tr(lang,'Room information','ਕਮਰੇ ਬਾਰੇ ਜਾਣਕਾਰੀ')}">
-{link('index',lang,tr(lang,'Room home','ਕਮਰੇ ਦਾ ਮੁੱਖ ਪੰਨਾ'))}{link('sources',lang,tr(lang,'Sources','ਸਰੋਤ'))}{link('glossary',lang,tr(lang,'Glossary','ਸ਼ਬਦਾਵਲੀ'))}{link('about',lang,tr(lang,'How to use this room','ਇਸ ਕਮਰੇ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ'))}
+{link('index',lang,tr(lang,'Room home','ਕਮਰੇ ਦਾ ਮੁੱਖ ਪੰਨਾ'))}{link('paths',lang,tr(lang,'Study paths','ਅਧਿਐਨ ਦੇ ਰਾਹ'))}{link('sources',lang,tr(lang,'Sources','ਸਰੋਤ'))}{link('glossary',lang,tr(lang,'Glossary','ਸ਼ਬਦਾਵਲੀ'))}{link('about',lang,tr(lang,'How to use this room','ਇਸ ਕਮਰੇ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ'))}
 </nav><p>{tr(lang,'No account, ads, streaks or scoring. Original educational summaries · AI-assisted editorial draft.','ਕੋਈ ਖਾਤਾ, ਇਸ਼ਤਿਹਾਰ, ਲਗਾਤਾਰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਜਾਂ ਅੰਕ ਨਹੀਂ। ਮੌਲਿਕ ਸਿੱਖਿਆਤਮਕ ਸਾਰ · AI ਦੀ ਮਦਦ ਨਾਲ ਸੰਪਾਦਕੀ ਖਰੜਾ।')}</p></div></footer>
 </body></html>
 '''
@@ -165,20 +213,24 @@ def rows(lang,items):
         rendered.append('<li data-search-row="'+e(hay)+'">'+link(lesson['id'],lang,lesson['title'][lang])+'<p>'+e(lesson['summary'][lang])+'</p><span class="tag">'+e(KIND[lesson['kind']][lang=='pa'])+'</span></li>')
     return '<ul class="lesson-list">'+''.join(rendered)+'</ul>'
 
-def build_home(lang,lessons):
-    out=hero(lang,tr(lang,'Understand · connect · practise','ਸਮਝੋ · ਜੋੜੋ · ਅਭਿਆਸ ਕਰੋ'),tr(lang,'The Psychology Room','ਮਨੋਵਿਗਿਆਨ ਕਮਰਾ'),tr(lang,'Begin with recovery. Explore how the mind protects itself, how patterns change, and what different traditions can teach us.','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਜਾਣੋ ਕਿ ਮਨ ਆਪਣਾ ਬਚਾਅ ਕਿਵੇਂ ਕਰਦਾ ਹੈ, ਢੰਗ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ ਅਤੇ ਵੱਖਰੀਆਂ ਪਰੰਪਰਾਵਾਂ ਸਾਨੂੰ ਕੀ ਸਿਖਾ ਸਕਦੀਆਂ ਹਨ।'),'<div class="action-row">'+link('aa-overview',lang,tr(lang,'Start with AA','AA ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ'),' class="button-link"')+link('theme-defensiveness',lang,tr(lang,'Explore a connected lesson','ਜੁੜਿਆ ਪਾਠ ਵੇਖੋ'),' class="button-link secondary"')+'</div>')
-    out+='<section aria-labelledby="areas"><div class="section-heading"><h2 id="areas">'+tr(lang,'Six ways into the room','ਕਮਰੇ ਵਿੱਚ ਸਿੱਖਣ ਦੇ ਛੇ ਰਾਹ')+'</h2><p>'+tr(lang,'61 bilingual lessons · three reading depths','61 ਦੋਭਾਸ਼ੀ ਪਾਠ · ਪੜ੍ਹਨ ਦੇ ਤਿੰਨ ਪੱਧਰ')+'</p></div><div class="cards">'
+def build_home(lang,lessons,pathways):
+    out=hero(lang,tr(lang,'Understand · connect · practise','ਸਮਝੋ · ਜੋੜੋ · ਅਭਿਆਸ ਕਰੋ'),tr(lang,'The Psychology Room','ਮਨੋਵਿਗਿਆਨ ਕਮਰਾ'),tr(lang,'Begin with recovery. Explore how the mind protects itself, how patterns change, and what different traditions can teach us.','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਜਾਣੋ ਕਿ ਮਨ ਆਪਣਾ ਬਚਾਅ ਕਿਵੇਂ ਕਰਦਾ ਹੈ, ਢੰਗ ਕਿਵੇਂ ਬਦਲਦੇ ਹਨ ਅਤੇ ਵੱਖਰੀਆਂ ਪਰੰਪਰਾਵਾਂ ਸਾਨੂੰ ਕੀ ਸਿਖਾ ਸਕਦੀਆਂ ਹਨ।'),'<div class="action-row">'+link('path-aa',lang,tr(lang,'Start with AA','AA ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ'),' class="button-link"')+link('path-body-keeps-score',lang,tr(lang,'Study The Body Keeps the Score','The Body Keeps the Score ਪੜ੍ਹੋ'),' class="button-link secondary"')+'</div>')
+    out+='<p class="pathway-entry">'+link('paths',lang,tr(lang,'Browse all six guided study paths','ਅਧਿਐਨ ਦੇ ਸਾਰੇ ਛੇ ਸੁਚੱਜੇ ਰਾਹ ਵੇਖੋ'))+'</p>'
+    out+='<section aria-labelledby="areas"><div class="section-heading"><h2 id="areas">'+tr(lang,'Six ways into the room','ਕਮਰੇ ਵਿੱਚ ਸਿੱਖਣ ਦੇ ਛੇ ਰਾਹ')+'</h2><p>'+str(len(lessons))+' '+tr(lang,'bilingual lessons · three reading depths','ਦੋਭਾਸ਼ੀ ਪਾਠ · ਪੜ੍ਹਨ ਦੇ ਤਿੰਨ ਪੱਧਰ')+'</p></div><div class="cards">'
     for section in ('recovery','mind','personality','trauma','books','themes'):
         values=SECTIONS[section];count=sum(x['section']==section for x in lessons.values())
         out+='<article class="card"><p class="count">'+str(count)+' '+tr(lang,'LESSONS','ਪਾਠ')+'</p><h2>'+link('section-'+section,lang,values[lang=='pa'],' class="stretched"')+'</h2><p>'+e(values[2+(lang=='pa')])+'</p></article>'
     out+='</div></section><section class="pathway"><div><h2>'+tr(lang,'Bring the ideas into daily life','ਵਿਚਾਰਾਂ ਨੂੰ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਨਾਲ ਜੋੜੋ')+'</h2><p>'+tr(lang,'Choose an ordinary situation, compare perspectives, then try one small response. The reflection space keeps writing in this tab until you choose to download it.','ਇੱਕ ਆਮ ਹਾਲਤ ਚੁਣੋ, ਪਹੁੰਚਾਂ ਦੀ ਤੁਲਨਾ ਕਰੋ ਅਤੇ ਫਿਰ ਇੱਕ ਛੋਟਾ ਜਵਾਬ ਅਜ਼ਮਾਓ। ਵਿਚਾਰ-ਲਿਖਤ ਇਸ ਟੈਬ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸ ਨੂੰ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕਰਦੇ।')+'</p></div>'+link('practice',lang,tr(lang,'Open reflection space','ਵਿਚਾਰ-ਲਿਖਤ ਖੋਲ੍ਹੋ'),' class="button-link secondary"')+'</section>'
-    out+=search(lang,len(lessons))+'<details class="directory" data-directory><summary>'+tr(lang,'Browse all 61 lessons','ਸਾਰੇ 61 ਪਾਠ ਵੇਖੋ')+'</summary>'+rows(lang,lessons.values())+'</details>'
+    out+=search(lang,len(lessons))+'<details class="directory" data-directory><summary>'+tr(lang,'Browse all '+str(len(lessons))+' lessons','ਸਾਰੇ '+str(len(lessons))+' ਪਾਠ ਵੇਖੋ')+'</summary>'+rows(lang,lessons.values())+'</details>'
     out+='<section class="two-col"><div class="related"><h2>'+tr(lang,'Earlier studies','ਪਹਿਲੇ ਅਧਿਐਨ')+'</h2><p class="quiet-note">'+tr(lang,'These three existing studies remain available in their original English editions.','ਇਹ ਤਿੰਨ ਪੁਰਾਣੇ ਅਧਿਐਨ ਆਪਣੇ ਮੂਲ ਅੰਗਰੇਜ਼ੀ ਰੂਪ ਵਿੱਚ ਉਪਲਬਧ ਹਨ।')+'</p><ul><li><a href="intellectual-humility.html">Intellectual humility</a></li><li><a href="attention.html">Attention</a></li><li><a href="emotion-regulation.html">Emotion regulation</a></li></ul></div><div class="related"><h2>'+tr(lang,'Keep the perspectives clear','ਪਹੁੰਚਾਂ ਨੂੰ ਸਪਸ਼ਟ ਰੱਖੋ')+'</h2><p>'+tr(lang,'Clinical evidence, AA, Jung, modern authors and Gurbani ask different questions. Connections are invitations to compare; they are not claims that every approach says the same thing.','ਕਲੀਨਿਕਲ ਸਬੂਤ, AA, ਯੁੰਗ, ਆਧੁਨਿਕ ਲੇਖਕ ਅਤੇ ਗੁਰਬਾਣੀ ਵੱਖਰੇ ਸਵਾਲ ਪੁੱਛਦੇ ਹਨ। ਸੰਬੰਧ ਤੁਲਨਾ ਲਈ ਸੱਦੇ ਹਨ; ਇਹ ਦਾਅਵਾ ਨਹੀਂ ਕਿ ਹਰ ਪਹੁੰਚ ਇੱਕੋ ਗੱਲ ਕਹਿੰਦੀ ਹੈ।')+'</p>'+link('about',lang,tr(lang,'How the room connects ideas','ਕਮਰਾ ਵਿਚਾਰਾਂ ਨੂੰ ਕਿਵੇਂ ਜੋੜਦਾ ਹੈ'))+'</div></section>'+editorial(lang)
     return out
 
-def section_page(lang,section,lessons):
+def section_page(lang,section,lessons,pathways):
     values=SECTIONS[section];items=[x for x in lessons.values() if x['section']==section]
     out=hero(lang,tr(lang,'Explore a pathway','ਇੱਕ ਰਾਹ ਵੇਖੋ'),values[lang=='pa'],values[2+(lang=='pa')])
+    path_ids={'recovery':['aa'],'books':['body-keeps-score','brene-brown','jung','therapy-books'],'personality':['personality']}.get(section,[])
+    if path_ids:
+        out+='<nav class="path-links" aria-label="'+tr(lang,'Guided study paths','ਅਧਿਐਨ ਦੇ ਸੁਚੱਜੇ ਰਾਹ')+'">'+''.join(pathway_link(p,lang) for p in pathways if p['id'] in path_ids)+'</nav>'
     if section=='recovery':
         out+='<div class="editorial">'+tr(lang,'AA is the opening pathway of this room. Its twelve steps are presented as original educational explanations with official reading links. Spiritual language remains identified as AA’s tradition, with room for secular interpretation and other recovery routes.','AA ਇਸ ਕਮਰੇ ਦਾ ਸ਼ੁਰੂਆਤੀ ਰਾਹ ਹੈ। ਇਸ ਦੇ ਬਾਰਾਂ ਕਦਮ ਮੌਲਿਕ ਸਿੱਖਿਆਤਮਕ ਵਿਆਖਿਆਵਾਂ ਅਤੇ ਅਧਿਕਾਰਤ ਪੜ੍ਹਨ-ਲਿੰਕਾਂ ਨਾਲ ਦਿੱਤੇ ਹਨ। ਅਧਿਆਤਮਿਕ ਭਾਸ਼ਾ ਨੂੰ AA ਦੀ ਪਰੰਪਰਾ ਵਜੋਂ ਪਛਾਣਿਆ ਗਿਆ ਹੈ; ਧਰਮ-ਰਹਿਤ ਵਿਆਖਿਆ ਅਤੇ ਹੋਰ ਰਿਕਵਰੀ ਰਾਹਾਂ ਲਈ ਵੀ ਥਾਂ ਹੈ।')+'</div><nav class="chapter-links" aria-label="'+tr(lang,'AA steps','AA ਦੇ ਕਦਮ')+'">'+''.join(link('aa-'+str(i).zfill(2),lang,str(i),' aria-label="'+tr(lang,'Step ','ਕਦਮ ')+str(i)+'"') for i in range(1,13))+'</nav>'
     if section=='personality': out+='<div class="editorial">'+tr(lang,'Start with the foundations lesson. The ten familiar diagnostic categories are introductions to professional concepts, not checklists for labelling yourself or another person. The foundations also explain the ICD-11 emphasis on severity and traits.','ਬੁਨਿਆਦੀ ਪਾਠ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਦਸ ਜਾਣੀਆਂ ਨਿਦਾਨੀ ਸ਼੍ਰੇਣੀਆਂ ਪੇਸ਼ੇਵਰ ਧਾਰਨਾਵਾਂ ਦੀ ਜਾਣ-ਪਛਾਣ ਹਨ; ਆਪਣੇ ਜਾਂ ਕਿਸੇ ਹੋਰ ਉੱਤੇ ਲੇਬਲ ਲਾਉਣ ਦੀਆਂ ਸੂਚੀਆਂ ਨਹੀਂ। ਬੁਨਿਆਦਾਂ ਵਿੱਚ ICD-11 ਦਾ ਗੰਭੀਰਤਾ ਅਤੇ ਗੁਣਾਂ ਉੱਤੇ ਜ਼ੋਰ ਵੀ ਸਮਝਾਇਆ ਹੈ।')+'</div>'
@@ -186,7 +238,7 @@ def section_page(lang,section,lessons):
     out+=search(lang,len(items))+rows(lang,items)
     return out
 
-def lesson_page(lang,lesson,lessons,sources):
+def lesson_page(lang,lesson,lessons,sources,pathways):
     key=lesson['id']
     out='<div class="reading-layout">'+hero(lang,KIND[lesson['kind']][lang=='pa'],lesson['title'][lang],lesson['summary'][lang])
     out+='<nav class="depth-nav" aria-label="'+tr(lang,'Reading depth','ਪੜ੍ਹਨ ਦਾ ਪੱਧਰ')+'">'+''.join('<a href="#'+depth+'" data-depth="'+depth+'">'+label+'</a>' for depth,label in [('simple',tr(lang,'Simple','ਸੌਖਾ')),('detail',tr(lang,'More detail','ਹੋਰ ਵੇਰਵਾ')),('study',tr(lang,'Deeper study','ਡੂੰਘਾ ਅਧਿਐਨ'))])+'</nav><p class="sr-only" data-depth-status role="status" aria-live="polite" aria-atomic="true"></p><div id="reading">'
@@ -202,12 +254,39 @@ def lesson_page(lang,lesson,lessons,sources):
     for sourceid in lesson['sources']:
         s=sources[sourceid];out+='<li><a href="'+e(s['url'])+'" lang="en" rel="noreferrer">'+e(s['title'])+'</a><small>'+link('sources',lang,tr(lang,'Source scope','ਸਰੋਤ ਦਾ ਦਾਇਰਾ'),' data-source-ref="'+e(sourceid)+'"')+'</small></li>'
     out+='</ol></section><section class="related"><h2>'+tr(lang,'Connect this lesson','ਇਸ ਪਾਠ ਨਾਲ ਜੋੜੋ')+'</h2><ul>'+''.join('<li>'+link(i,lang,lessons[i]['title'][lang])+'</li>' for i in lesson['related'])+'</ul></section>'
-    if key.startswith('aa-') and key[3:].isdigit():
-        step=int(key[3:]);out+='<nav class="step-nav" aria-label="'+tr(lang,'Step pathway','ਕਦਮਾਂ ਦਾ ਰਾਹ')+'">'
-        prev='aa-'+str(step-1).zfill(2) if step>1 else 'aa-overview';nxt='aa-'+str(step+1).zfill(2) if step<12 else 'returning-to-support'
-        out+=link(prev,lang,'← '+lessons[prev]['title'][lang])+link(nxt,lang,lessons[nxt]['title'][lang]+' →')+'</nav>'
+    out+=lesson_path_navigation(lang,key,lessons,pathways)
     if key in ('pd-borderline','safety-grounding','understanding-trauma'): out+='<p class="quiet-note"><a data-room-link href="'+file_for('about',lang)+'#urgent-help">'+tr(lang,'Finding urgent help','ਤੁਰੰਤ ਮਦਦ ਲੈਣ ਬਾਰੇ')+'</a></p>'
     return out+editorial(lang)+'</div>'
+
+def pathways_index(lang,pathways):
+    out=hero(lang,tr(lang,'Read in sequence or follow a question','ਕ੍ਰਮ ਵਿੱਚ ਪੜ੍ਹੋ ਜਾਂ ਕਿਸੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ'),tr(lang,'Guided study paths','ਅਧਿਐਨ ਦੇ ਸੁਚੱਜੇ ਰਾਹ'),tr(lang,'A clear route through AA, major books and personality. Every lesson has three reading depths, source links and an optional reflection.','AA, ਮੁੱਖ ਕਿਤਾਬਾਂ ਅਤੇ ਸ਼ਖ਼ਸੀਅਤ ਬਾਰੇ ਪੜ੍ਹਨ ਦਾ ਸਪਸ਼ਟ ਰਾਹ। ਹਰ ਪਾਠ ਵਿੱਚ ਪੜ੍ਹਨ ਦੇ ਤਿੰਨ ਪੱਧਰ, ਸਰੋਤਾਂ ਦੇ ਲਿੰਕ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਦਾ ਵਿਚਾਰ ਹੈ।'))
+    out+='<div class="cards study-path-cards">'
+    for path in pathways:
+        out+='<article class="card"><p class="count">'+str(len(path_lessons(path)))+' '+tr(lang,'LESSONS','ਪਾਠ')+'</p><h2>'+pathway_link(path,lang)+'</h2><p>'+e(path['summary'][lang])+'</p></article>'
+    return out+'</div>'+editorial(lang)
+
+def pathway_page(lang,path,lessons):
+    keys=path_lessons(path)
+    out='<div class="reading-layout"><p class="pathway-entry">'+link('paths',lang,tr(lang,'← All study paths','← ਅਧਿਐਨ ਦੇ ਸਾਰੇ ਰਾਹ'))+'</p>'
+    out+=hero(lang,str(len(keys))+' '+tr(lang,'lessons · English and Punjabi','ਪਾਠ · ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਪੰਜਾਬੀ'),path['title'][lang],path['summary'][lang],'<div class="action-row">'+link(keys[0],lang,tr(lang,'Begin this path','ਇਹ ਰਾਹ ਸ਼ੁਰੂ ਕਰੋ'),' class="button-link"')+'</div>')
+    out+='<aside class="editorial path-scope"><h2>'+tr(lang,'What this path covers','ਇਸ ਰਾਹ ਵਿੱਚ ਕੀ ਸ਼ਾਮਲ ਹੈ')+'</h2><p>'+e(path['scope'][lang])+'</p></aside>'
+    out+='<nav class="path-contents" aria-label="'+tr(lang,'Study path contents','ਅਧਿਐਨ ਰਾਹ ਦੀ ਸੂਚੀ')+'"><h2>'+tr(lang,'Choose a section','ਭਾਗ ਚੁਣੋ')+'</h2><ol>'
+    for group in path['groups']:
+        out+='<li><a href="#'+e(group['id'])+'">'+e(group['title'][lang])+'</a><span>'+str(len(group['lessons']))+' '+tr(lang,'lessons','ਪਾਠ')+'</span></li>'
+    out+='</ol></nav>'
+    for group in path['groups']:
+        out+='<section class="path-group" id="'+e(group['id'])+'" aria-labelledby="title-'+e(group['id'])+'"><h2 id="title-'+e(group['id'])+'">'+e(group['title'][lang])+'</h2>'+rows(lang,[lessons[key] for key in group['lessons']])+'</section>'
+    return out+editorial(lang)+'</div>'
+
+def lesson_path_navigation(lang,key,lessons,pathways):
+    for path in pathways:
+        keys=path_lessons(path)
+        if key not in keys: continue
+        position=keys.index(key)
+        back=link(keys[position-1],lang,'← '+lessons[keys[position-1]]['title'][lang]) if position else pathway_link(path,lang,tr(lang,'← Study contents','← ਅਧਿਐਨ ਦੀ ਸੂਚੀ'))
+        forward=link(keys[position+1],lang,lessons[keys[position+1]]['title'][lang]+' →') if position+1<len(keys) else pathway_link(path,lang,tr(lang,'Study contents →','ਅਧਿਐਨ ਦੀ ਸੂਚੀ →'))
+        return '<section class="path-navigation" data-study-path="'+e(path['id'])+'"><p class="eyebrow">'+tr(lang,'Continue this study path','ਇਸ ਅਧਿਐਨ ਰਾਹ ਵਿੱਚ ਅੱਗੇ ਪੜ੍ਹੋ')+'</p><h2>'+pathway_link(path,lang)+'</h2><nav class="step-nav" aria-label="'+tr(lang,'Previous and next lesson','ਪਿਛਲਾ ਅਤੇ ਅਗਲਾ ਪਾਠ')+'">'+back+forward+'</nav></section>'
+    return ''
 
 def sources_page(lang,lessons,sources):
     out=hero(lang,tr(lang,'Attribution & evidence','ਹਵਾਲੇ ਅਤੇ ਸਬੂਤ'),tr(lang,'Sources for the room','ਕਮਰੇ ਦੇ ਸਰੋਤ'),tr(lang,'Each lesson links to its sources. Read what was actually inspected and distinguish guidance, research, tradition and interpretation.','ਹਰ ਪਾਠ ਆਪਣੇ ਸਰੋਤਾਂ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਵੇਖੋ ਅਸਲ ਵਿੱਚ ਕੀ ਜਾਂਚਿਆ ਗਿਆ ਹੈ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ, ਖੋਜ, ਪਰੰਪਰਾ ਅਤੇ ਵਿਆਖਿਆ ਵਿਚਕਾਰ ਫ਼ਰਕ ਰੱਖੋ।'))
@@ -231,7 +310,8 @@ def practice_page(lang):
 def about_page(lang):
     out='<div class="reading-layout">'+hero(lang,tr(lang,'Purpose & boundaries','ਮਕਸਦ ਅਤੇ ਹੱਦਾਂ'),tr(lang,'How to use this room','ਇਸ ਕਮਰੇ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ'),tr(lang,'A broad place to learn, with clear distinctions between kinds of knowledge.','ਸਿੱਖਣ ਲਈ ਵਿਸ਼ਾਲ ਥਾਂ, ਜਿਸ ਵਿੱਚ ਗਿਆਨ ਦੇ ਵੱਖਰੇ ਰੂਪ ਸਪਸ਼ਟ ਹਨ।'))
     blocks=[
-      ('Begin with recovery','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ','AA is the opening pathway because the room’s concept began there: honesty, support, reflection, repair and service. Its twelve steps are explained in original language and linked to official AA material. This room is not affiliated with or endorsed by AA. AA is one recovery route; professional care and other forms of mutual aid can matter as well.','ਕਮਰੇ ਦੀ ਧਾਰਨਾ AA ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ, ਇਸ ਲਈ ਇਹ ਪਹਿਲਾ ਰਾਹ ਹੈ: ਇਮਾਨਦਾਰੀ, ਸਹਿਯੋਗ, ਵਿਚਾਰ, ਸੁਧਾਰ ਅਤੇ ਸੇਵਾ। ਬਾਰਾਂ ਕਦਮ ਮੌਲਿਕ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਏ ਅਤੇ ਅਧਿਕਾਰਤ AA ਸਮੱਗਰੀ ਨਾਲ ਜੋੜੇ ਹਨ। ਇਹ ਕਮਰਾ AA ਨਾਲ ਸੰਬੰਧਤ ਜਾਂ ਉਸ ਵੱਲੋਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਨਹੀਂ ਹੈ। AA ਰਿਕਵਰੀ ਦਾ ਇੱਕ ਰਾਹ ਹੈ; ਪੇਸ਼ੇਵਰ ਸੰਭਾਲ ਅਤੇ ਆਪਸੀ ਮਦਦ ਦੇ ਹੋਰ ਰੂਪ ਵੀ ਮਹੱਤਵ ਰੱਖ ਸਕਦੇ ਹਨ।'),
+      ('Begin with recovery','ਰਿਕਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ','AA is the opening pathway because the room’s concept began there: honesty, support, reflection, repair and service. The full sets of twelve Steps, twelve Traditions and twelve Concepts for World Service are explained in original language and linked to official AA material. The AA path also includes Big Book topic companions and everyday recovery questions. This room is not affiliated with or endorsed by AA. AA is one recovery route; professional care and other forms of mutual aid can matter as well.','ਕਮਰੇ ਦੀ ਧਾਰਨਾ AA ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ, ਇਸ ਲਈ ਇਹ ਪਹਿਲਾ ਰਾਹ ਹੈ: ਇਮਾਨਦਾਰੀ, ਸਹਿਯੋਗ, ਵਿਚਾਰ, ਸੁਧਾਰ ਅਤੇ ਸੇਵਾ। ਬਾਰਾਂ ਕਦਮਾਂ, ਬਾਰਾਂ ਪਰੰਪਰਾਵਾਂ ਅਤੇ ਵਿਸ਼ਵ ਸੇਵਾ ਦੀਆਂ ਬਾਰਾਂ ਧਾਰਨਾਵਾਂ ਦੇ ਪੂਰੇ ਸਮੂਹ ਮੌਲਿਕ ਭਾਸ਼ਾ ਵਿੱਚ ਸਮਝਾਏ ਅਤੇ ਅਧਿਕਾਰਤ AA ਸਮੱਗਰੀ ਨਾਲ ਜੋੜੇ ਹਨ। AA ਦੇ ਰਾਹ ਵਿੱਚ ਬਿਗ ਬੁੱਕ ਦੇ ਵਿਸ਼ਾ-ਸਾਥੀ ਪਾਠ ਅਤੇ ਰੋਜ਼ਾਨਾ ਰਿਕਵਰੀ ਦੇ ਸਵਾਲ ਵੀ ਹਨ। ਇਹ ਕਮਰਾ AA ਨਾਲ ਸੰਬੰਧਤ ਜਾਂ ਉਸ ਵੱਲੋਂ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਨਹੀਂ ਹੈ। AA ਰਿਕਵਰੀ ਦਾ ਇੱਕ ਰਾਹ ਹੈ; ਪੇਸ਼ੇਵਰ ਸੰਭਾਲ ਅਤੇ ਆਪਸੀ ਮਦਦ ਦੇ ਹੋਰ ਰੂਪ ਵੀ ਮਹੱਤਵ ਰੱਖ ਸਕਦੇ ਹਨ।'),
+      ('Follow a study path','ਅਧਿਐਨ ਦਾ ਰਾਹ ਚੁਣੋ','Six paths organize longer reading: AA; The Body Keeps the Score; personality, relationships and care; Brené Brown; Jung; and therapy, relationships and meaning. Their contents show the full sequence and let you start with any topic. A lesson’s previous and next links keep you in that path. With JavaScript, your chosen language, reading depth and appearance follow the links. Search and the six subject areas remain available when you want to explore across paths.','ਛੇ ਰਾਹ ਲੰਮੇ ਪਾਠ ਨੂੰ ਸੁਚੱਜਾ ਬਣਾਉਂਦੇ ਹਨ: AA; The Body Keeps the Score; ਸ਼ਖ਼ਸੀਅਤ, ਰਿਸ਼ਤੇ ਅਤੇ ਸੰਭਾਲ; ਬ੍ਰੇਨੇ ਬ੍ਰਾਊਨ; ਯੁੰਗ; ਅਤੇ ਥੈਰੇਪੀ, ਰਿਸ਼ਤੇ ਤੇ ਅਰਥ। ਉਨ੍ਹਾਂ ਦੀ ਸੂਚੀ ਪੂਰਾ ਕ੍ਰਮ ਦਿਖਾਉਂਦੀ ਹੈ ਅਤੇ ਕਿਸੇ ਵੀ ਵਿਸ਼ੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਦਿੰਦੀ ਹੈ। ਪਾਠ ਦੇ ਪਿਛਲੇ ਅਤੇ ਅਗਲੇ ਲਿੰਕ ਉਸੇ ਰਾਹ ਵਿੱਚ ਰੱਖਦੇ ਹਨ। JavaScript ਨਾਲ ਚੁਣੀ ਭਾਸ਼ਾ, ਪੜ੍ਹਨ ਦਾ ਪੱਧਰ ਅਤੇ ਰੂਪ ਲਿੰਕਾਂ ਰਾਹੀਂ ਅੱਗੇ ਜਾਂਦੇ ਹਨ। ਰਾਹਾਂ ਤੋਂ ਪਾਰ ਖੋਜ ਕਰਨ ਲਈ ਖੋਜ ਅਤੇ ਛੇ ਵਿਸ਼ਾ-ਖੇਤਰ ਵੀ ਉਪਲਬਧ ਹਨ।'),
       ('Choose a reading depth','ਪੜ੍ਹਨ ਦਾ ਪੱਧਰ ਚੁਣੋ','Simple gives the central idea. More detail explains distinctions and applications. Deeper study adds questions, limitations and directions into primary sources. These are real different sections, not timers or completion scores. A full study can take as long as you choose, including reading the linked original material.','ਸੌਖਾ ਪੱਧਰ ਮੁੱਖ ਵਿਚਾਰ ਦਿੰਦਾ ਹੈ। ਹੋਰ ਵੇਰਵਾ ਫ਼ਰਕ ਅਤੇ ਵਰਤੋਂ ਸਮਝਾਉਂਦਾ ਹੈ। ਡੂੰਘਾ ਅਧਿਐਨ ਸਵਾਲ, ਹੱਦਾਂ ਅਤੇ ਮੁੱਢਲੇ ਸਰੋਤਾਂ ਵੱਲ ਰਾਹ ਦਿੰਦਾ ਹੈ। ਇਹ ਸੱਚਮੁੱਚ ਵੱਖਰੇ ਭਾਗ ਹਨ, ਸਮਾਂ-ਮਾਪ ਜਾਂ ਪੂਰਾ ਕਰਨ ਦੇ ਅੰਕ ਨਹੀਂ। ਅਧਿਐਨ ਲਈ ਤੁਸੀਂ ਜਿੰਨਾ ਚਾਹੋ ਸਮਾਂ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਜੁੜੀ ਮੂਲ ਸਮੱਗਰੀ ਪੜ੍ਹ ਸਕਦੇ ਹੋ।'),
       ('Read the perspective label','ਪਹੁੰਚ ਦਾ ਲੇਬਲ ਪੜ੍ਹੋ','Clinical education describes professional concepts and guidance. Research describes a particular body of evidence. Recovery tradition explains AA practice in its own context. Author perspective identifies a writer’s framework. Original reflection is an editorial exercise. An idea’s usefulness for reflection does not establish it as a diagnosis or a proven treatment.','ਕਲੀਨਿਕਲ ਸਿੱਖਿਆ ਪੇਸ਼ੇਵਰ ਧਾਰਨਾਵਾਂ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਸਮਝਾਉਂਦੀ ਹੈ। ਖੋਜ ਖ਼ਾਸ ਸਬੂਤਾਂ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ। ਰਿਕਵਰੀ ਪਰੰਪਰਾ AA ਅਭਿਆਸ ਨੂੰ ਆਪਣੇ ਸੰਦਰਭ ਵਿੱਚ ਸਮਝਾਉਂਦੀ ਹੈ। ਲੇਖਕ ਦੀ ਪਹੁੰਚ ਉਸ ਦੀ ਵਿਚਾਰ-ਪ੍ਰਣਾਲੀ ਦੱਸਦੀ ਹੈ। ਮੌਲਿਕ ਵਿਚਾਰ ਸੰਪਾਦਕੀ ਅਭਿਆਸ ਹੈ। ਵਿਚਾਰ ਲਈ ਲਾਭਦਾਇਕ ਹੋਣਾ ਕਿਸੇ ਗੱਲ ਨੂੰ ਨਿਦਾਨ ਜਾਂ ਸਾਬਤ ਇਲਾਜ ਨਹੀਂ ਬਣਾ ਦਿੰਦਾ।'),
       ('Connect without collapsing differences','ਫ਼ਰਕ ਕਾਇਮ ਰੱਖ ਕੇ ਜੋੜੋ','Start with a concrete situation. Ask what each perspective illuminates, what it cannot establish and what action follows. AA’s inventory, Brown’s discussion of shame, Jung’s interpretive shadow and a clinical formulation can be compared without treating them as one theory. Psychology is broader than ego and defenses: learning, cognition, development, relationships, biology and social conditions also matter.','ਕਿਸੇ ਖ਼ਾਸ ਹਾਲਤ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਪੁੱਛੋ ਕਿ ਹਰ ਪਹੁੰਚ ਕੀ ਸਪਸ਼ਟ ਕਰਦੀ ਹੈ, ਕੀ ਸਾਬਤ ਨਹੀਂ ਕਰ ਸਕਦੀ ਅਤੇ ਕਿਹੜਾ ਕਰਮ ਬਣਦਾ ਹੈ। AA ਦੀ ਸਵੈ-ਪੜਤਾਲ, ਬ੍ਰਾਊਨ ਦੀ ਸ਼ਰਮ ਬਾਰੇ ਗੱਲ, ਯੁੰਗ ਦਾ ਵਿਆਖਿਆਤਮਕ ਸ਼ੈਡੋ ਅਤੇ ਕਲੀਨਿਕਲ ਖ਼ਾਕਾ ਇੱਕੋ ਸਿਧਾਂਤ ਮੰਨੇ ਬਿਨਾਂ ਤੁਲਨਾ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਮਨੋਵਿਗਿਆਨ ਈਗੋ ਅਤੇ ਬਚਾਅ ਤੋਂ ਵੱਡਾ ਹੈ: ਸਿੱਖਣਾ, ਸੋਚ, ਵਿਕਾਸ, ਰਿਸ਼ਤੇ, ਜੀਵ-ਵਿਗਿਆਨ ਅਤੇ ਸਮਾਜਿਕ ਹਾਲਾਤ ਵੀ ਮਹੱਤਵ ਰੱਖਦੇ ਹਨ।'),
@@ -247,18 +327,21 @@ def about_page(lang):
 
 def build():
     lessons,sources,inv=load_content()
+    pathways=load_pathways(lessons,inv)
     sri=base64.b64encode(hashlib.sha384((ROOM/'room.js').read_bytes()).digest()).decode()
     result={}
     for lang in LANGS:
-        pages={'index':(tr(lang,'The Psychology Room','ਮਨੋਵਿਗਿਆਨ ਕਮਰਾ'),build_home(lang,lessons)),
+        pages={'index':(tr(lang,'The Psychology Room','ਮਨੋਵਿਗਿਆਨ ਕਮਰਾ'),build_home(lang,lessons,pathways)),
                'sources':(tr(lang,'Sources','ਸਰੋਤ'),sources_page(lang,lessons,sources)),
                'practice':(tr(lang,'Reflection space','ਵਿਚਾਰ-ਲਿਖਤ'),practice_page(lang)),
-               'about':(tr(lang,'How to use this room','ਇਸ ਕਮਰੇ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ'),about_page(lang))}
-        glossary=hero(lang,tr(lang,'A companion to the lessons','ਪਾਠਾਂ ਦਾ ਸਾਥੀ'),tr(lang,'A small glossary','ਛੋਟੀ ਸ਼ਬਦਾਵਲੀ'),tr(lang,'Plain meanings, with links to the lessons that explain context and sources.','ਸੌਖੇ ਅਰਥ, ਸੰਦਰਭ ਅਤੇ ਸਰੋਤ ਸਮਝਾਉਣ ਵਾਲੇ ਪਾਠਾਂ ਦੇ ਲਿੰਕਾਂ ਨਾਲ।'))+'<dl class="glossary">'
+               'about':(tr(lang,'How to use this room','ਇਸ ਕਮਰੇ ਨੂੰ ਕਿਵੇਂ ਵਰਤਣਾ ਹੈ'),about_page(lang)),
+               'paths':(tr(lang,'Guided study paths','ਅਧਿਐਨ ਦੇ ਸੁਚੱਜੇ ਰਾਹ'),pathways_index(lang,pathways))}
+        for pathway in pathways: pages['path-'+pathway['id']]=(pathway['title'][lang],pathway_page(lang,pathway,lessons))
+        glossary=hero(lang,tr(lang,'A companion to the lessons','ਪਾਠਾਂ ਦਾ ਸਾਥੀ'),tr(lang,'A glossary for the room','ਕਮਰੇ ਦੀ ਸ਼ਬਦਾਵਲੀ'),tr(lang,'Plain meanings, with links to the lessons that explain context and sources.','ਸੌਖੇ ਅਰਥ, ਸੰਦਰਭ ਅਤੇ ਸਰੋਤ ਸਮਝਾਉਣ ਵਾਲੇ ਪਾਠਾਂ ਦੇ ਲਿੰਕਾਂ ਨਾਲ।'))+'<dl class="glossary">'
         for en_t,pa_t,en_d,pa_d,key in GLOSSARY: glossary+='<dt>'+tr(lang,en_t,pa_t)+'</dt><dd>'+tr(lang,en_d,pa_d)+' '+link(key,lang,tr(lang,'Read more','ਹੋਰ ਪੜ੍ਹੋ'))+'</dd>'
         pages['glossary']=(tr(lang,'Glossary','ਸ਼ਬਦਾਵਲੀ'),glossary+'</dl>')
-        for section in SECTIONS: pages['section-'+section]=(SECTIONS[section][lang=='pa'],section_page(lang,section,lessons))
-        for key,lesson in lessons.items(): pages[key]=(lesson['title'][lang],lesson_page(lang,lesson,lessons,sources))
+        for section in SECTIONS: pages['section-'+section]=(SECTIONS[section][lang=='pa'],section_page(lang,section,lessons,pathways))
+        for key,lesson in lessons.items(): pages[key]=(lesson['title'][lang],lesson_page(lang,lesson,lessons,sources,pathways))
         for key,(title,body) in pages.items():
             text=shell(key,lang,title,body,sri,lessons[key]['section'] if key in lessons else None)
             # Source scope links resolve to their exact source entry without script.
@@ -266,7 +349,7 @@ def build():
             text=re.sub(r'href="(sources(?:-pa)?\.html)" data-source-ref="([^"]+)"',r'href="\1#\2"',text)
             result['psychology/'+file_for(key,lang)]=text.encode()
     require(set(result)==set(inv['pages']),'Generated HTML inventory mismatch')
-    catalog={'schema':'glp.psychology.catalog.v1','buildDate':'2026-11-28','editorialStatus':'AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING','languages':['en','pa'],'lessonCount':len(lessons),'sourceCount':len(sources),'pages':inv['pages'],'lessons':[{'id':l['id'],'section':l['section'],'title':l['title'],'kind':l['kind'],'sources':l['sources']} for l in lessons.values()]}
+    catalog={'schema':'glp.psychology.catalog.v1','buildDate':'2026-11-28','editorialStatus':'AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING','languages':['en','pa'],'lessonCount':len(lessons),'sourceCount':len(sources),'pathways':[{'id':p['id'],'title':p['title'],'lessonCount':len(path_lessons(p)),'groups':p['groups']} for p in pathways],'pages':inv['pages'],'lessons':[{'id':l['id'],'section':l['section'],'title':l['title'],'kind':l['kind'],'sources':l['sources']} for l in lessons.values()]}
     result['psychology/catalog.json']=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()
     result['tools/preview/psychology-pages.json']=(json.dumps(inv['pages'],indent=2)+'\n').encode()
     return result,len(lessons),len(sources)

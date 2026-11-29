@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA8 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA9 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
@@ -33,10 +33,11 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "2b487acee138b6e19634dac7f3924f58f67fc4ec"
-BRANCH = "preview/qa8-psychology-room-20261128"
-PACKAGE_MARKER = "glp001-qa8-static-runtime-v1"
+PREDECESSOR = "3c7191649319d727cf6266533ad0b4cf56700a70"
+BRANCH = "preview/qa9-psychology-depth-20261128"
+PACKAGE_MARKER = "glp001-qa9-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
     "PR85_quiet_preview_home": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
     "PR86_visible_collections_shared_appearance": "2a0304b01a569ebd4a0200a1617dc5958fcc7108",
     "PR75_collections_PIN_and_integrated_library": "68f47ffba4782271651716c71a97bc1825f96f48",
@@ -128,7 +129,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
         require(replace_generated, "Nonempty local preview requires --replace-generated.")
         receipt = json.loads((output / "qa-verification.json").read_text())
         require(receipt.get("packageMarker") == PACKAGE_MARKER and receipt.get("localPreviewOnly") is True,
-                "Refusing to replace a folder not created by this local QA8 packager.")
+                "Refusing to replace a folder not created by this local QA9 packager.")
         require(receipt["publishedFilesSha256"] == file_map(output),
                 "Local preview was edited after packaging; preserve those edits first.")
         return
@@ -145,7 +146,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA8 packager.")
+            "Refusing to replace files not created by this QA9 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -375,9 +376,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa8-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa9-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa8-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa9-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -455,16 +456,16 @@ def main() -> None:
         worker_match = EXPECTED_RE.search(source_worker)
         require(worker_match is not None and VERSION_RE.search(source_worker), "Unrecognized source worker format.")
         expected_source = json.loads(worker_match[1])
-        require(len(expected_source) == 284, "Expected the 139 inherited and 145 new Psychology Room offline assets.")
+        require(len(expected_source) == 492, "Expected the 139 inherited and 353 Psychology Room offline additions.")
         psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
-        require(psychology_catalog["lessonCount"] == 61 and len(psychology_catalog["pages"]) == 144,
+        require(psychology_catalog["lessonCount"] == 158 and len(psychology_catalog["pages"]) == 352,
                 "The complete bilingual Psychology Room is required.")
         offline_names = sorted(set(expected_source) | QA_ASSETS)
         for name in offline_names:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa8-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa9-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -480,8 +481,8 @@ def main() -> None:
             "fullOriginalCollectionsIncluded": True, "privateEncryptedCollectionIncluded": True,
             "privatePinIncluded": False, "faridTeachingSaloks": [1, 64],
             "meditationAndBreathingIncluded": True, "gurmatBreathStudyIncluded": True,
-            "psychologyRoomIncluded": True, "psychologyNewLessons": 61,
-            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 144,
+            "psychologyRoomIncluded": True, "psychologyNewLessons": 158, "psychologyAddedLessons": 97, "psychologyStudyPaths": 6,
+            "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 352,
             "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
