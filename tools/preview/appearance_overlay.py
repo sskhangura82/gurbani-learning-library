@@ -12,6 +12,7 @@ from pathlib import Path
 
 
 APPEARANCE_BASELINE = "086c3177d0a448fdb33adab615cfd94f6ff36f57"
+APPEARANCE_INPUT_BASELINES = {"css/yoga-library.css": "1728da5219fd587384ca22e0842572cfc6d3f2c8"}
 PAGE_FAMILIES = {
     "index.html": "home",
     "start.html": "home",
@@ -39,6 +40,7 @@ PAGE_FAMILIES = {
     "articles/article.html": "articles",
     "meditation.html": "meditation",
     "breathing.html": "breathing",
+    "yoga-library.html": "yoga-library",
     "practice-sources.html": "practice-sources",
     "gurmat-breath.html": "gurmat-breath",
     "gurdwara.html": "arrival",
@@ -67,6 +69,7 @@ def appearance_has_native_control(relative: str) -> bool:
 
 
 BASELINE_SHA256 = {
+    "css/yoga-library.css": "b943823f1cf0cd62f984c66f7769bd54d05b355864fe138a6f350600c404c3a7",
     "js/home.js": "30e2072bbefa48b407c14582d82a21dec1281a375275ad4d0b9796dd97125cc4",
     "qa-home.js": "5bb155ff50d683f0508558b42ec2297f8980288d36719455b62b4c9e2f699b05",
     "nitnem/appearance.js": "38cbe64a0f2e2302ea48f74085ac437d01096d4fa89729415fb501b6f8ceb5cc",
@@ -126,9 +129,21 @@ SUKHMANI_APPEARANCE_OLD = """function appearance(){document.documentElement.data
 SUKHMANI_APPEARANCE_NEW = """function appearance(){const theme=window.GLP_APPEARANCE.get();document.documentElement.dataset.theme=theme;document.documentElement.style.setProperty('--gurmukhi-size',state.size+'px');document.body.dataset.depth=state.mode;document.body.dataset.pronunciation=String(state.pronunciation);$('teaching-note').hidden=state.mode==='read';document.querySelector('meta[name="theme-color"]').content=theme==='amrit'?'#111929':'#faf6ec';for(const b of document.querySelectorAll('.modes button'))b.setAttribute('aria-pressed',String(b.dataset.depth===state.mode));}
  window.addEventListener('glp:appearance',()=>{appearance();const select=$('sk-theme');if(select)select.value=window.GLP_APPEARANCE.get();});"""
 
+# The new public page keeps its exact native palette. Only the preview
+# switches the frozen dark block from the OS query to the saved shared choice.
+YOGA_DARK_PALETTE = ":root{color-scheme:dark;--page:#182725;--paper:#213330;--ink:#e4e9de;--muted:#b4c4b8;--line:#42564a;--jade:#d2e1cd;--sage:#2a4034;--gold:#d3b96d;--caution:#3a3425;--caution-line:#77633c}h1 em{color:#b5c7a3}.starting-points{border-color:#485d43}.starting-link{border-color:#4b6247}.boundary-note{background:#25372c}.quiet-shape{opacity:.5}.tab[aria-pressed=\"true\"]{background:#bccfad;color:#203126}.practice-card[open]>summary{background:#2b3f2e}.badge{background:#324535;border-color:#4c6247}.badge.level-gentle{background:#304a31;border-color:#486743;color:#c7ddbe}.badge.level-vigorous,.badge.level-retention{background:#493e26;border-color:#786035;color:#e5cda0}.badge.level-read-only{background:#3a4540;border-color:#5e6a60;color:#d0d9ce}.caution h3,.caution p,.caution-list a{color:#e2cfaa}.research-details{background:#24372b}.related-link,.jump-link{background:#304831;border-color:#4b6246}.read-only-notice{background:#354339}.routine-steps li{border-color:#40533f}.coverage-notice{background:#34372a;border-color:#626348}.coverage-row.pending{background:#33382a}.tab{background:#293d30}.primary-link{background:#b6cda7;color:#21362a}"
+YOGA_PREVIEW_DARK = "".join(
+    ",".join('html[data-preview-theme="amrit"]' + ("" if selector == ":root" else " " + selector)
+             for selector in rule.split("{", 1)[0].split(","))
+    + "{" + rule.split("{", 1)[1] + "}"
+    for rule in YOGA_DARK_PALETTE.split("}") if rule
+)
+
 # These substitutions change only appearance ownership, never scripture,
 # teaching, network, learning persistence, timing, keyboard or disclosure code.
 EXACT_REPLACEMENTS = {
+    "css/yoga-library.css": (("@media(prefers-color-scheme:dark){" + YOGA_DARK_PALETTE + "}",
+                              "@media screen{" + YOGA_PREVIEW_DARK + "}"),),
     "js/home.js": (
         ("""let theme=null;
 try{const saved=localStorage.getItem(KEY);if(saved==='day'||saved==='amrit')theme=saved;

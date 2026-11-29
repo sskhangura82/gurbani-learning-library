@@ -15,6 +15,8 @@ import {
  MIND_ADDITIONS,MIND_OFFLINE_ASSETS,MIND_GENERATED_APPLICATION
 } from '../tools/mind-integration-inventory.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../tools/psychology-inventory.mjs';
+import {yogaParentView} from './helpers/yoga-integration-scope.mjs';
+import {YOGA_VERSION} from '../tools/yoga-integration-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name));
@@ -56,7 +58,9 @@ test('The actual Mind candidate is the declared union with complete deterministi
  assert.equal(PSYCHOLOGY_LESSONS.length,171);
  assert.equal(PSYCHOLOGY_HTML.length,384);
  for(const name of MIND_ADDITIONS)assert.ok(result.applicationFiles.includes(name),name+' is present');
- assert.deepEqual(await read('tools/build-offline.mjs'),expectedMindBuilder());
+ // The actual Yoga extension passes its current-byte gate before Mind's
+ // historical builder is exposed. Yoga has its own exact transform tests.
+ assert.deepEqual(await (await yogaParentView()).readFile('tools/build-offline.mjs'),expectedMindBuilder());
  assert.equal(new Set(MIND_GENERATED_APPLICATION).size,MIND_GENERATED_APPLICATION.length);
 });
 
@@ -70,7 +74,7 @@ test('Historical common-base and Breathing views are exact and are exposed only 
   await assert.rejects(()=>view.readFile('psychology/library/catalog.json'),error=>error.code==='ENOENT');
  }
  await assert.rejects(()=>mindCommonBaseView({readFile:mutation('js/breathing.js')}),/exact current parent application bytes/);
- await assert.rejects(()=>mindBreathingParentView({readFile:mutation('psychology/room.js')}),/exact current parent application bytes/);
+ await assert.rejects(()=>mindBreathingParentView({readFile:mutation('psychology/room.js')}),/exact current parent application bytes|exact current offline bytes/);
 });
 
 test('Frozen application, source, private and original editorial bytes cannot disappear behind projections',async()=>{
@@ -79,9 +83,9 @@ test('Frozen application, source, private and original editorial bytes cannot di
   'psychology/room.js','psychology/content/clinical.json','psychology/content/recovery-expanded.json',
   'psychology/content/pathways.json','collections/source-data/sggs/chunks/c0042.json',
   'knowledge/scripture.json','private-library/collection.enc.json'
- ])await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name)}),/exact current parent application bytes/,name);
+ ])await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name)}),/exact current parent application bytes|exact current offline bytes/,name);
  await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-breathing-practices.mjs')}),/exact inherited tooling bytes/);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact appearance inventory count update/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact appearance inventory count update|tools\/preview\/appearance_overlay\.py exact current parent application bytes/);
 });
 
 test('The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling',async()=>{
@@ -102,7 +106,7 @@ test('Freshly resealed workers still reject changed behavior, reused versions, o
  const parentVersions=[MIND_BASE,...Object.values(MIND_PARENTS)].map(ref=>git('show',ref+':sw.js').toString().match(/^const VERSION="([^"\n]+)";$/m)[1]);
  const cases=[
   [worker+'\n// changed worker behavior\n',/worker behavior and private exclusions/],
-  ...[...parentVersions,'unreviewed-version'].map(version=>[worker.replace(MIND_VERSION,version),/exact fresh combined worker version/]),
+  ...[...parentVersions,MIND_VERSION,'unreviewed-version'].map(version=>[worker.replace(YOGA_VERSION,version),/exact fresh combined worker version/]),
   [manifest(missing),/exact Mind offline inventory/],
   [manifest(extra),/exact Mind offline inventory/],
   [manifest(wrong),/exact current offline bytes/]
@@ -115,7 +119,9 @@ test('Disk generation cannot bless a different injected stylesheet, output, edit
  for(const name of ['psychology/room.css','psychology/aa-01.html']){
   const suffix=name.endsWith('.css')?'\n/* synthetic resealed view */\n':'\n<!-- synthetic resealed view -->\n';
   const bytes=Buffer.concat([await read(name),Buffer.from(suffix)]);
-  await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,bytes)}),/exact generator-checked current bytes/,name);
+  // Yoga's exact historical manifest can reject a resealed parent mutation
+  // earlier than Mind's disk-only generator snapshot. Either gate must reject.
+  await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,bytes)}),/exact generator-checked current bytes|exact current offline bytes/,name);
  }
  for(const name of ['psychology/content/connections.json','psychology/library/texts/james-1902.json','tools/build-psychology-room.py','tools/mind-integration-inventory.mjs']){
   await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name,bytes=>Buffer.concat([bytes,Buffer.from('\n')]))}),/exact generator-checked current bytes/,name);
@@ -125,7 +131,9 @@ test('Disk generation cannot bless a different injected stylesheet, output, edit
 test('A resealed page still needs the current script pin and one exact closed CSP',async()=>{
  const name='psychology/aa-01.html',html=(await read(name)).toString();
  const loader=Buffer.from(html.replace('src="room.js"','src="unapproved.js"'));
- await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,loader)}),/exact current script pin/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:target=>target===name?Promise.resolve(loader):read(target)}),/exact current script pin/);
+ await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,loader)}),/exact current offline bytes/);
  const policy=Buffer.from(html.replace("connect-src 'none'","connect-src https:"));
- await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,policy)}),/exact closed Content-Security-Policy/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:target=>target===name?Promise.resolve(policy):read(target)}),/exact closed Content-Security-Policy/);
+ await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,policy)}),/exact current offline bytes/);
 });

@@ -1,0 +1,95 @@
+{
+  "schema": "glp.yoga.ci-preview-repair.v1",
+  "observedAtUtc": "2026-11-29T23:10:00.000879+00:00",
+  "sourceCommit": "1728da5219fd587384ca22e0842572cfc6d3f2c8",
+  "hostedFailure": {
+    "workflow": "Psychology Room",
+    "runId": 46320416764,
+    "jobId": 141526988452,
+    "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46320416764",
+    "classification": "Introduced preview adapter omission: the closed manifest, root-page inventory, and appearance-page map had not been extended for the approved Yoga addition. The reading browser suites passed before the packaging failure.",
+    "precedingBrowserPasses": {
+      "psychologyRoom": 8,
+      "mindConnections": 9,
+      "privacyAudits": 24
+    },
+    "error": "RuntimeError: The exact combined Mind and Breathing offline inventory is required.",
+    "log": "ci-psychology-preview-failure.log"
+  },
+  "scope": "Tool/test/workflow/evidence only. Application, data, private content, source reader, shared appearance runtime, and source worker bytes unchanged from the observed hosted head.",
+  "counts": {
+    "parentSourceOfflineAssets": 528,
+    "yogaOfflineAdditions": 11,
+    "yogaHtmlAdditions": 1,
+    "previewQaAssets": 9,
+    "parentSourceHtmlPages": 411,
+    "previewEntranceHtmlPages": 3,
+    "sourceOfflineAssets": 539,
+    "previewOfflineAssets": 548,
+    "previewHtmlPages": 415,
+    "offlineDerivation": "528 reviewed Mind source assets + 11 explicitly named Yoga assets + 9 preview QA assets = 548 cached preview assets",
+    "htmlDerivation": "411 reviewed source HTML pages + 1 Yoga HTML page + 3 preview entrances = 415 preview HTML pages"
+  },
+  "inputHashes": {
+    ".github/workflows/psychology-room-qa.yml": "46b2681e2d736a2adac344153b687cc22d0467875e6ef599582cb60fa41e2124",
+    "evidence/yoga-library-integration/change-scope.json": "4d34576308f31d41c6d529851fcedf6be7fde865a14ad11b4af4bb140dc36ccf",
+    "tests/mind-integration-preservation.mjs": "136658d388624f3e7c6a9c3f9f43170e1c125e0d7e6f080c49a2bff2d6d2880c",
+    "tests/preview-appearance.mjs": "39b6f6b820d26df78eee8d172b100f3a9b2cff64b6c1f601ff7199b88f663b56",
+    "tests/preview-package.py": "983e4764a155762a7fa669bab82dcf5e862cce129bd1e36b259e879338cdb9fd",
+    "tests/psychology-preview-browser.mjs": "524bb0529fc86ac8282873f47842a4cfc9a36736e3e3c1a557159bb059d17dbd",
+    "tests/yoga-integration-preservation.mjs": "eca8f09a9a0580df30cd7244fc999b9b8aa0ea337c25e242cecc87ef46131f1e",
+    "tools/package-device-preview.py": "218f3987577a4aeb03b4d160d94c240d0da2164d373daa9e731d88cd2267e0f8",
+    "tools/preview/appearance_overlay.py": "5eca16e05f94dc6864ea3f91e716ac547d9296d5101e232543a3b1375ad7cae1",
+    "tools/yoga-integration-inventory.mjs": "edb77908fb561290eb416424cd55e623b9a3b981ca4261a768722c8c7c665a1b",
+    "css/yoga-library.css": "b943823f1cf0cd62f984c66f7769bd54d05b355864fe138a6f350600c404c3a7",
+    "sw.js": "cc5840a0eec2f95bd91e8cfa217a606f62cbb0df0402af229cbfeaa34c88d7e0"
+  },
+  "applicationChangesSinceHostedHead": [],
+  "localRuntime": {
+    "node": "v24.22.3",
+    "python": "3.12.14",
+    "platform": "Linux",
+    "machine": "x86_64"
+  },
+  "localCommands": [
+    {
+      "command": "python3 -B tests/preview-package.py",
+      "exitCode": 0,
+      "passed": 7,
+      "failed": 0,
+      "log": "ci-preview-package.log",
+      "negativeControls": [
+        "Missing ./yoga-library.html refuses",
+        "Extra ./unapproved-yoga.html refuses",
+        "Private ./private-library/index.html refuses",
+        "Every failed manifest leaves an empty output tree and preserves source worker bytes"
+      ]
+    },
+    {
+      "command": "node --test tests/yoga-integration-preservation.mjs tests/mind-integration-preservation.mjs",
+      "exitCode": 0,
+      "passed": 14,
+      "failed": 0,
+      "log": "ci-preview-scope.log"
+    },
+    {
+      "command": "node tests/preview-appearance.mjs",
+      "exitCode": 0,
+      "passed": 15,
+      "failed": 0,
+      "log": "ci-preview-appearance.log",
+      "checksInclude": "Immutable stylesheet digest, one exact reversible dark-palette anchor, rejection of altered/reapplied inputs, 415 explicitly named page families, unchanged original script guards and private/Simran pass-through"
+    },
+    {
+      "command": "node --check tests/psychology-preview-browser.mjs",
+      "exitCode": 0
+    }
+  ],
+  "diagnosticFindingsDuringRepair": [
+    "After adding the root page, the existing appearance-page guard correctly refused unreviewed yoga-library.html; repaired with an exact named preview-only family and immutable palette transform.",
+    "Scope mutation test rejected overlay drift in the Yoga gate before reaching the older Mind gate; its assertion now accepts either exact named rejection.",
+    "Appearance inventory counters were updated from 414 classified/413 styled pages to 415 classified/414 styled pages. Eight inherited script transforms remain; one frozen Yoga stylesheet transform is separately asserted."
+  ],
+  "browserExecution": "Not performed in this local Linux result. Separate isolated Mac packaged-preview run and hash-bound browser report are produced independently.",
+  "hostedRerun": "Pending; this record does not claim the hosted workflow is green."
+}

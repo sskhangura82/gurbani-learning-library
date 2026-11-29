@@ -1,0 +1,83 @@
+✔ Combined preview is the complete fixed three-parent union with unchanged originals and exact offline inventory (3336.818816ms)
+✔ All 1,307 historical evidence artifacts retain their exact parent bytes (396.663651ms)
+✔ Each historical branch view is exact and available only after checking the actual combined application (4644.826891ms)
+✔ Current changes in any feature, original source or encrypted pack cannot disappear behind historical projections (1743.942425ms)
+✔ Inventories reject a removed old asset and an undeclared new application file (349.289843ms)
+✔ Homepage, offline builder and script policy admit only their exact mechanical merges (99.062578ms)
+✔ Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release (125.933366ms)
+✔ Historical records and provider configuration are preserved rather than silently resealed or enabled (3937.232875ms)
+✔ Historical negative-test fixtures cannot suppress verification of actual combined bytes (465.227226ms)
+✔ The prior application pages, room pages and Yoga library carry exactly 450 script pins (414.113011ms)
+✔ Generated modules reproduce exactly and contain no executable import or export-from edges (1044.174105ms)
+✔ Ordinary check mode writes neither bundles nor HTML (1414.919149ms)
+✔ Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts (61.420162ms)
+✔ The practice sources and Gurmat study pages remain script-free under attempted loader injection (5.319345ms)
+✔ Bundling rejects unexpected dependencies and unresolved dynamic executable loading (17.576009ms)
+✔ Extra HTML and stale source cannot silently pass default checks (2001.228621ms)
+✔ A pinned bundle cannot retain secondary imports or recover an inline execution path (55.306789ms)
+✔ Mind archives: both reviewed parents retain every inherited report and image (1659.160056ms)
+✔ The actual Mind candidate is the declared union with complete deterministic bilingual output (1980.149404ms)
+✔ Historical common-base and Breathing views are exact and are exposed only after current validation (3161.59557ms)
+✔ Frozen application, source, private and original editorial bytes cannot disappear behind projections (2828.336753ms)
+✔ The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling (24.798708ms)
+✔ Freshly resealed workers still reject changed behavior, reused versions, omissions, private additions and wrong bytes (251.405974ms)
+✔ Disk generation cannot bless a different injected stylesheet, output, editorial input or generator (1816.861448ms)
+✖ A resealed page still needs the current script pin and one exact closed CSP (37.754766ms)
+✔ Six complete study paths cover every expansion lesson and the named AA and book sequences (5.808793ms)
+✔ Every promised topic has meaningful English and Punjabi content at all three depths (139.157552ms)
+✔ Punjabi field guards reject token translations, padding, English substitution and untranslated expansion (6.586987ms)
+✔ Punjabi depth guards require substantial bodies in every block and distinct teaching levels (2.019777ms)
+✔ All generated pages reproduce byte-for-byte and all local links and fragments resolve (1602.489053ms)
+✔ Every public room page pins one closed local script and restricts remote capabilities (171.130029ms)
+✔ Existing sources, learning code, encrypted collection and the three earlier studies stay exact (1953.848164ms)
+✔ The room boundary rejects source drift, undeclared files, loader tampering and cache drift (652.170871ms)
+✔ Yoga candidate binds a closed file inventory and reproduces its bundle (510.198737ms)
+✔ Navigation and deep-link extensions reject any other inherited executable edits (545.183017ms)
+✔ All original app paths survive and neither new app nor tool paths can be smuggled in (17.899715ms)
+✔ Worker version, exact public additions, private exclusions and behavior remain bounded (115.777742ms)
+✔ A resealed new stylesheet still needs its frozen review record and cannot borrow disk generation (63.573246ms)
+✔ Yoga historical projection never hides changed scripture, private data or first-room content (1233.499972ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 38
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15267.455122
+
+✖ failing tests:
+
+test at tests/mind-integration-preservation.mjs:131:1
+✖ A resealed page still needs the current script pin and one exact closed CSP (37.754766ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /exact current script pin/. Input:
+  
+  'AssertionError [ERR_ASSERTION]: ./psychology/aa-01.html exact current offline bytes; exact current parent application bytes cannot drift\n' +
+    '+ actual - expected\n' +
+    '\n' +
+    "+ 'cc3a6d2187404a657e9932aaf10b93adff591fe8353e8957ceb9f4dbc623afaa'\n" +
+    "- '75ad6cc13c82fbde8533dea9ce9d4812d340d522c12ac931e172db0b2b2d0925'\n"
+  
+      at async TestContext.<anonymous> (file:///workspace/scratch/bc141d3f4565/gurbani-yoga/tests/mind-integration-preservation.mjs:134:2)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: AssertionError [ERR_ASSERTION]: ./psychology/aa-01.html exact current offline bytes; exact current parent application bytes cannot drift
+    + actual - expected
+    
+    + 'cc3a6d2187404a657e9932aaf10b93adff591fe8353e8957ceb9f4dbc623afaa'
+    - '75ad6cc13c82fbde8533dea9ce9d4812d340d522c12ac931e172db0b2b2d0925'
+    
+        at yogaIntegrationScope (file:///workspace/scratch/bc141d3f4565/gurbani-yoga/tests/helpers/yoga-integration-scope.mjs:58:10)
+        at async yogaParentView (file:///workspace/scratch/bc141d3f4565/gurbani-yoga/tests/helpers/yoga-integration-scope.mjs:82:17)
+        at async mindIntegrationScope (file:///workspace/scratch/bc141d3f4565/gurbani-yoga/tests/helpers/mind-integration-scope.mjs:175:13)
+        at async waitForActual (node:assert:646:5)
+        at async strict.rejects (node:assert:769:25)
+        at async TestContext.<anonymous> (file:///workspace/scratch/bc141d3f4565/gurbani-yoga/tests/mind-integration-preservation.mjs:134:2)
+        at async Test.run (node:internal/test_runner/test:1409:7)
+        at async Test.processPendingSubtests (node:internal/test_runner/test:974:7),
+    expected: /exact current script pin/,
+    operator: 'rejects',
+    diff: 'simple'
+  }

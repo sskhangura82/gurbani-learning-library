@@ -1,0 +1,80 @@
+{
+  "schema": "glp.yoga-final-verification.v1",
+  "sourceCheckpoint": "5a8b50c2c43ce9e474848075527fdd4f09429fa6",
+  "parent": "ab0a0d0ff56dee9a34b38d55da6fc414b2153406",
+  "verifiedAtUTC": "2026-11-29T22:54:26.446172+00:00",
+  "status": "PASS",
+  "contentContractTests": 15,
+  "inheritedAndIntegrationNodeTests": 130,
+  "workerSimulationAssertions": 9,
+  "browserScenarios": 149,
+  "browserReports": [
+    {
+      "report": "evidence/yoga-library-integration/browser/results.json",
+      "sha256": "ac787ec91225361210302bfd3c406335ac246160b71042c997b6326d7300cae9",
+      "passed": 10,
+      "failed": 0,
+      "boundInputFiles": 5
+    },
+    {
+      "report": "evidence/yoga-library-integration/browser-links/report.json",
+      "sha256": "706748200025b59f3f0b7cc5c1a619feb2f194590e43784929397d1a5a80100a",
+      "passed": 25,
+      "failed": 0,
+      "boundInputFiles": 9
+    },
+    {
+      "report": "evidence/yoga-library-integration/breathing/report.json",
+      "sha256": "38e03de681a7358bdac8d6d3da990b5daa6d53899a95cdb7f3587b262cbb0d89",
+      "passed": 106,
+      "failed": 0,
+      "boundInputFiles": 18
+    },
+    {
+      "report": "evidence/yoga-library-integration/library-offline/2026-11-29T22-48-36-993Z/report.json",
+      "sha256": "a29c794496b3d27281fa60c77551cb172199e06be0d298e6e981063fa05b8aca",
+      "passed": 8,
+      "failed": 0,
+      "boundInputFiles": 0
+    }
+  ],
+  "scopeSha256": "4d34576308f31d41c6d529851fcedf6be7fde865a14ad11b4af4bb140dc36ccf",
+  "limitations": [
+    "Builder verification, not independent approval.",
+    "Desktop Chromium 151.0.7922.34 on macOS with synthetic state; physical iPhone, Safari, VoiceOver and physical airplane-mode acceptance not performed.",
+    "Targeted evidence corrections; not independent verification of every research reference or clinical clearance.",
+    "Full 37-exercise book coverage remains unverified."
+  ],
+  "notes": [
+    "The initial guide-link test had an incorrect unchecked-screen-awake preference assumption; the corrected test preserves the baseline preference and verifies actual wake-lock requests. Its initial report is preserved.",
+    "Application bytes did not change during browser verification; final evidence commit changes only the guide-link test, documentation and evidence.",
+    "The scope hash was refreshed for bounded preview-tool compatibility repairs. Application and original browser input bytes remain unchanged; the original scope hash is retained separately."
+  ],
+  "originalScopeSha256": "7cf16ecddaab3f26b69f291e924b2eea8084a1d498a4a3df94b3e45a9545e914",
+  "hostedVerification": "See PR #95 checks for the exact current head; first-run failures and repair evidence are retained under contracts/.",
+  "verificationScope": "Local content/regression checks and isolated macOS browser verification. Hosted results are separate and attached to the exact PR head.",
+  "ciFollowup": {
+    "dedicatedWorkflowContractTests": 30,
+    "privateCatalogAndBoundaryTests": 17,
+    "previewPackageAssertions": 7,
+    "yogaAndMindScopeTests": 14,
+    "previewAppearanceAssertions": 15,
+    "packagedPreviewBrowser": {
+      "passed": 9,
+      "failed": 0,
+      "report": "evidence/yoga-library-integration/psychology-preview/report.json",
+      "sha256": "a0446cfc99d7f731f12b99bddfe62dbc859ae4f5ffb7989dae3a3075ea6edf63"
+    },
+    "meditationNavigationBrowser": {
+      "passed": 16,
+      "failed": 0
+    },
+    "unchangedCandidateSalokMahalla9Browser": {
+      "passed": 38,
+      "failed": 0,
+      "note": "A hosted timeout did not reproduce locally; hosted recheck still required."
+    },
+    "diagnosis": "evidence/yoga-library-integration/contracts/ci-learning-practice-diagnosis.json",
+    "diagnosisSha256": "b1335b4843497254eed7d61d729fdf628bf5ae2fd36bec3f8ee7dea383c1b119"
+  }
+}

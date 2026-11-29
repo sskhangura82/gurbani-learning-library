@@ -1,0 +1,67 @@
+2026-11-29T22:55:20.7029099Z # Subtest: Offline regeneration refuses private entries inherited from any earlier inventory
+2026-11-29T22:55:20.7034750Z not ok 17 - Offline regeneration refuses private entries inherited from any earlier inventory
+2026-11-29T22:55:20.7035370Z   ---
+2026-11-29T22:55:20.7035629Z   duration_ms: 37.377088
+2026-11-29T22:55:20.7035915Z   type: 'test'
+2026-11-29T22:55:20.7036615Z   location: '/home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/private-offline-boundary.mjs:19:1'
+2026-11-29T22:55:20.7037872Z   failureType: 'testCodeFailure'
+2026-11-29T22:55:20.7038196Z   error: |-
+2026-11-29T22:55:20.7038826Z     The input did not match the regular expression /Private-library assets must not enter the public offline manifest/. Input:
+2026-11-29T22:55:20.7039476Z     
+2026-11-29T22:55:20.7039756Z     'node:internal/modules/esm/resolve:275\n' +
+2026-11-29T22:55:20.7040155Z       '    throw new ERR_MODULE_NOT_FOUND(\n' +
+2026-11-29T22:55:20.7040506Z       '          ^\n' +
+2026-11-29T22:55:20.7040754Z       '\n' +
+2026-11-29T22:55:20.7042090Z       "Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/glp-offline-boundary-THS8Vk/tools/yoga-integration-inventory.mjs' imported from /tmp/glp-offline-boundary-THS8Vk/tools/build-offline.mjs\n" +
+2026-11-29T22:55:20.7043346Z       '    at finalizeResolution (node:internal/modules/esm/resolve:275:11)\n' +
+2026-11-29T22:55:20.7044007Z       '    at moduleResolve (node:internal/modules/esm/resolve:865:10)\n' +
+2026-11-29T22:55:20.7044420Z       '    at defaultResolve (node:internal/modules/esm/resolve:989:11)\n' +
+2026-11-29T22:55:20.7044837Z       '    at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)\n' +
+2026-11-29T22:55:20.7045256Z       '    at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)\n' +
+2026-11-29T22:55:20.7045714Z       '    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)\n' +
+2026-11-29T22:55:20.7046180Z       '    at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {\n' +
+2026-11-29T22:55:20.7046505Z       "  code: 'ERR_MODULE_NOT_FOUND',\n" +
+2026-11-29T22:55:20.7046925Z       "  url: 'file:///tmp/glp-offline-boundary-THS8Vk/tools/yoga-integration-inventory.mjs'\n" +
+2026-11-29T22:55:20.7047427Z       '}\n' +
+2026-11-29T22:55:20.7047596Z       '\n' +
+2026-11-29T22:55:20.7047764Z       'Node.js v22.23.5\n'
+2026-11-29T22:55:20.7047941Z     
+2026-11-29T22:55:20.7048101Z   code: 'ERR_ASSERTION'
+2026-11-29T22:55:20.7048285Z   name: 'AssertionError'
+2026-11-29T22:55:20.7048475Z   expected:
+2026-11-29T22:55:20.7048632Z   actual: |-
+2026-11-29T22:55:20.7048845Z     node:internal/modules/esm/resolve:275
+2026-11-29T22:55:20.7049095Z         throw new ERR_MODULE_NOT_FOUND(
+2026-11-29T22:55:20.7049301Z               ^
+2026-11-29T22:55:20.7049458Z     
+2026-11-29T22:55:20.7050120Z     Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/tmp/glp-offline-boundary-THS8Vk/tools/yoga-integration-inventory.mjs' imported from /tmp/glp-offline-boundary-THS8Vk/tools/build-offline.mjs
+2026-11-29T22:55:20.7050822Z         at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+2026-11-29T22:55:20.7051457Z         at moduleResolve (node:internal/modules/esm/resolve:865:10)
+2026-11-29T22:55:20.7052038Z         at defaultResolve (node:internal/modules/esm/resolve:989:11)
+2026-11-29T22:55:20.7052641Z         at #cachedDefaultResolve (node:internal/modules/esm/loader:747:20)
+2026-11-29T22:55:20.7053270Z         at ModuleLoader.resolve (node:internal/modules/esm/loader:724:38)
+2026-11-29T22:55:20.7054042Z         at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:320:38)
+2026-11-29T22:55:20.7054781Z         at ModuleJob._link (node:internal/modules/esm/module_job:182:49) {
+2026-11-29T22:55:20.7055311Z       code: 'ERR_MODULE_NOT_FOUND',
+2026-11-29T22:55:20.7055946Z       url: 'file:///tmp/glp-offline-boundary-THS8Vk/tools/yoga-integration-inventory.mjs'
+2026-11-29T22:55:20.7056510Z     }
+2026-11-29T22:55:20.7056735Z     
+2026-11-29T22:55:20.7056984Z     Node.js v22.23.5
+2026-11-29T22:55:20.7057246Z     
+2026-11-29T22:55:20.7057486Z   operator: 'match'
+2026-11-29T22:55:20.7057764Z   stack: |-
+2026-11-29T22:55:20.7058734Z     TestContext.<anonymous> (file:///home/runner/work/gurbani-learning-library/gurbani-learning-library/tests/private-offline-boundary.mjs:31:14)
+2026-11-29T22:55:20.7059765Z     async Test.run (node:internal/test_runner/test:1054:7)
+2026-11-29T22:55:20.7060427Z     async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+2026-11-29T22:55:20.7061514Z   ...
+2026-11-29T22:55:20.7236687Z 1..17
+2026-11-29T22:55:20.7236995Z # tests 17
+2026-11-29T22:55:20.7237240Z # suites 0
+2026-11-29T22:55:20.7237463Z # pass 16
+2026-11-29T22:55:20.7237682Z # fail 1
+2026-11-29T22:55:20.7237910Z # cancelled 0
+2026-11-29T22:55:20.7238177Z # skipped 0
+2026-11-29T22:55:20.7238668Z # todo 0
+2026-11-29T22:55:20.7239239Z # duration_ms 778.350598
+2026-11-29T22:55:20.7307139Z ##[error]Process completed with exit code 1.
+

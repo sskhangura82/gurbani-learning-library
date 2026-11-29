@@ -13,7 +13,7 @@ import {chromium} from 'playwright';
 const require=createRequire(import.meta.url);
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const core=require('../js/breathing-core.js');
-const outRelative='evidence/mind-integration/breathing';
+const outRelative='evidence/yoga-library-integration/breathing';
 const out=path.join(root,outRelative);
 const report={startedAt:new Date().toISOString(),browser:null,checks:[],runtimeErrors:[],requestFailures:[],externalRequests:[],privacyChecks:[],accessibleDescriptions:[],screenshots:[],limitations:[
  'Desktop Chromium, including narrow viewport emulation. No physical iPhone, Safari, VoiceOver or human usability acceptance.',

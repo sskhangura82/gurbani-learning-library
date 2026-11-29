@@ -94,7 +94,7 @@
     start.textContent=text('start');back.textContent=text('back');next.textContent=text('next');end.textContent=text('end');
     status.textContent=text(wasActive?'language':'ready');
     document.querySelector('.entrances').setAttribute('aria-label',language==='pa'?'ਥਾਂ ਚੁਣੋ':'Choose a space');
-    for(const a of document.querySelectorAll('a[href="breathing.html"],a[href="breathing.html?lang=pa"]'))a.setAttribute('href',language==='pa'?'breathing.html?lang=pa':'breathing.html');
+    for(const page of ['breathing.html','yoga-library.html'])for(const a of document.querySelectorAll('a[href="'+page+'"],a[href="'+page+'?lang=pa"]'))a.setAttribute('href',language==='pa'?page+'?lang=pa':page);
   }
 
   start.addEventListener('click', () => {

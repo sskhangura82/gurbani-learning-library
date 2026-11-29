@@ -47,7 +47,7 @@ class PreviewPackage(unittest.TestCase):
             shutil.copyfile(REPO / name, target)
         (cls.source / "tools").mkdir()
         shutil.copyfile(REPO / "tools/package-device-preview.py", cls.source / "tools/package-device-preview.py")
-        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs"):
+        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "yoga-integration-inventory.mjs"):
             shutil.copyfile(REPO / "tools" / filename, cls.source / "tools" / filename)
         shutil.copytree(REPO / "tools/preview", cls.source / "tools/preview",
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
@@ -151,6 +151,35 @@ class PreviewPackage(unittest.TestCase):
         manifest = json.loads((self.output / "manifest.webmanifest").read_text())
         for key in original_manifest.keys() - {"name", "short_name"}:
             self.assertEqual(manifest[key], original_manifest[key], key)
+
+    def test_yoga_extension_is_exact_and_missing_or_extra_assets_refuse(self):
+        # The declared 528-asset Mind parent gains 11 public Yoga assets.
+        # QA contributes 9 assets; one Yoga page joins 411 source HTML pages
+        # and the 3 QA entrances. Counts are fixed independently of sw.js.
+        self.assertEqual(self.receipt["sourceOfflineAssets"], 539)
+        self.assertEqual(self.receipt["cacheAssetCount"], 548)
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 415)
+        self.assertIn("tools/yoga-integration-inventory.mjs", self.receipt["packagingInputsSha256"])
+        self.assertTrue((self.output / "yoga-library.html").is_file())
+        worker_path = self.source / "sw.js"
+        original = worker_path.read_text()
+        expected = json.loads(package.EXPECTED_RE.search(original)[1])
+        missing = dict(expected)
+        del missing["./yoga-library.html"]
+        extra = dict(expected, **{"./unapproved-yoga.html": "0" * 64})
+        private = dict(expected, **{"./private-library/index.html": "0" * 64})
+        try:
+            for label, inventory in [("missing-yoga", missing), ("extra-yoga", extra), ("private-yoga", private)]:
+                changed = package.EXPECTED_RE.sub(lambda _: "const EXPECTED=" + json.dumps(inventory, separators=(",", ":")) + ";", original)
+                worker_path.write_text(changed)
+                destination = self.root / label
+                result = self.run_package(destination)
+                self.assertNotEqual(result.returncode, 0, label)
+                self.assertIn("The exact combined Mind, Breathing and Yoga offline inventory is required.", result.stderr)
+                self.assertEqual(list(destination.iterdir()), [], "Refusal leaves no partial preview tree.")
+                self.assertEqual(worker_path.read_text(), changed, "Refusal must not rewrite its source.")
+        finally:
+            worker_path.write_text(original)
 
     def test_untracked_valid_date_cannot_be_advertised_without_being_packaged(self):
         # Keep an authentic signed record on disk but remove it from this throwaway

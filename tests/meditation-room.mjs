@@ -238,7 +238,9 @@ try {
     assert.equal(await page.getByRole('button',{name:'ਧਿਆਨ ਦੀ ਸੇਧ ਸ਼ੁਰੂ ਕਰੋ',exact:true}).count(),1);
     assert.match(await page.locator('.gurmat-foundation').innerText(),/ਗੁਰਬਾਣੀ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ/);
     assert.doesNotMatch(await page.locator('.gurmat-foundation').innerText(),/Begin with Gurbani/);
-    assert.equal(await page.locator('.entrance-breathing a').getAttribute('href'),'breathing.html?lang=pa');
+    const breathingGuide = page.locator('.entrance-breathing .entrance-link');
+    assert.equal(await breathingGuide.count(),1);
+    assert.equal(await breathingGuide.getAttribute('href'),'breathing.html?lang=pa');
     for(const anchor of ['breath','surroundings']){
       await page.locator('input[value="'+anchor+'"]').check();
       await page.locator('#attention-start').click();

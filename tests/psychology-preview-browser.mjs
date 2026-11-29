@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import http from 'node:http';
+import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
@@ -12,8 +13,14 @@ let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,537);assert.equal(receipt.validation.htmlPages,414);
-const out=path.join(source,'evidence/mind-integration/psychology-preview');await fs.mkdir(out,{recursive:true});
+const inputNames=['tests/psychology-preview-browser.mjs','tools/package-device-preview.py','tools/yoga-integration-inventory.mjs','tools/preview/appearance_overlay.py','tools/preview/appearance.js','tools/preview/appearance.css','evidence/yoga-library-integration/change-scope.json','yoga-library.html','css/yoga-library.css','js/yoga-library.js','js/yoga-library-data.js','sw.js'];
+const inputHashes=Object.fromEntries(await Promise.all(inputNames.map(async name=>[name,createHash('sha256').update(await fs.readFile(path.join(source,name))).digest('hex')])));
+const packagedNames=['yoga-library.html','css/yoga-library.css','js/yoga-library.js','js/yoga-library-data.js','qa-appearance.js','qa-appearance.css','sw.js'];
+const packagedHashes=Object.fromEntries(await Promise.all(packagedNames.map(async name=>[name,createHash('sha256').update(await fs.readFile(path.join(root,name))).digest('hex')])));
+// Frozen Mind preview (528 source assets + 9 QA assets; 411 source pages + 3
+// entrances) plus 11 declared Yoga assets, including exactly one HTML page.
+assert.equal(receipt.sourceOfflineAssets,539);assert.equal(receipt.cacheAssetCount,548);assert.equal(receipt.validation.htmlPages,415);
+const out=path.join(source,'evidence/yoga-library-integration/psychology-preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{try{
@@ -24,7 +31,7 @@ const server=http.createServer(async(req,res)=>{try{
 }catch{res.writeHead(404);res.end('Missing');}});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base='http://127.0.0.1:'+server.address().port+prefix;
-const browser=await chromium.launch({headless:true});
+const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_EXECUTABLE_PATH}:{})});
 const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
 const page=await context.newPage(),errors=[],checks=[];
 page.on('pageerror',e=>errors.push(e.message));
@@ -92,9 +99,32 @@ try{
   await page.goto(base+'start.html');await page.screenshot({path:path.join(out,'packaged-entrance-phone.png'),fullPage:true});
   assert.deepEqual(errors,[]);
  });
+ for(const width of [320,390])for(const language of ['en','pa'])await check('Packaged Yoga '+language+' preserves both appearance choices at '+width+'px',async()=>{
+  await page.setViewportSize({width,height:844});
+  // Force an opposing OS preference to prove the packaged page follows the
+  // shared saved choice while preserving the exact native Yoga palette.
+  await page.emulateMedia({colorScheme:'dark'});
+  await page.goto(base+'yoga-library.html?lang='+language);
+  assert.equal(await page.locator('html').getAttribute('lang'),language);
+  assert.equal(await page.locator('html').getAttribute('data-preview-page'),'yoga-library');
+  assert.equal(await page.locator('.glp-qa-banner').count(),1);
+  assert.equal(await page.locator('[data-preview-appearance-toggle]').count(),1);
+  assert.equal(await page.locator('.practice-card').count(),31);
+  await page.locator('.practice-card > summary').first().click();
+  for(const theme of ['day','amrit']){
+   if(await page.locator('html').getAttribute('data-preview-theme')!==theme)await page.locator('[data-preview-appearance-toggle]').click();
+   assert.equal(await page.locator('html').getAttribute('data-preview-theme'),theme);
+   assert.equal(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),theme==='day'?'rgb(245, 243, 238)':'rgb(24, 39, 37)');
+   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,width+' '+language+' '+theme);
+   assert.equal(await page.locator('.practice-card[open]').count(),1);
+   await page.screenshot({path:path.join(out,'packaged-yoga-'+language+'-'+width+'-'+theme+'.png'),fullPage:true});
+  }
+  assert.equal(await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved')),'Synthetic learning remains unchanged');
+  assert.deepEqual(errors,[]);
+ });
 }catch(error){failure=error.stack;throw error;}
 finally{
- await fs.writeFile(path.join(out,'report.json'),JSON.stringify({schema:'glp.psychology.preview-browser.v1',status:failure?'FAIL':'PASS',checks,failure,sourceCommit:receipt.sourceCommit,limits:['Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed.']},null,2)+'\n');
+ await fs.writeFile(path.join(out,'report.json'),JSON.stringify({schema:'glp.psychology.preview-browser.v1',status:failure?'FAIL':'PASS',checks,failure,sourceCommit:receipt.sourceCommit,inputHashes,packagedHashes,runtime:{node:process.version,platform:process.platform,arch:process.arch,browser:browser.version()},counts:{sourceOfflineAssets:receipt.sourceOfflineAssets,cacheAssets:receipt.cacheAssetCount,htmlPages:receipt.validation.htmlPages},limits:['Fresh synthetic desktop Chromium context. Service workers blocked here; separate real-worker suite verifies offline updates. Physical Apple-device and qualified content acceptance are not claimed.']},null,2)+'\n');
  await context.close();await browser.close();await new Promise(resolve=>server.close(resolve));if(temporary)await fs.rm(temporary,{recursive:true,force:true});
- console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/mind-integration/psychology-preview/report.json'}));
+ console.log(JSON.stringify({status:failure?'FAIL':'PASS',checks:checks.length,report:'evidence/yoga-library-integration/psychology-preview/report.json'}));
 }
