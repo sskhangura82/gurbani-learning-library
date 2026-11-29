@@ -1,0 +1,346 @@
+{
+  "schema": "glp.model-review-author-response.v1",
+  "createdAt": "2026-11-29T21:20:02.769Z",
+  "status": "MATERIAL_FINDINGS_RECHECKED_RESOLVED_BOUNDED_PRECISION_RECHECK_PENDING",
+  "publicationAllowed": false,
+  "inputCommit": "bc13656dfc383b344dec7d9f79557878511ca3b9",
+  "reviewInput": "review/claude-sireeraag-53-56-focused-result.json",
+  "scope": {
+    "ids": [
+      "BQ8",
+      "ES9",
+      "YW5",
+      "P3F"
+    ],
+    "sourceRows": 80,
+    "changedStringFields": 7
+  },
+  "sourceReinspection": {
+    "completedAt": "2026-11-29T21:15:18.000Z",
+    "method": "Complete pages34/35 were read at20:57:31. Root rechecked page34 lines6,14,33 directly in an untruncated output for the bounded phrase/command/capacity changes. N3/N5 are purely prose clarifications, not new source readings.",
+    "commentary": "Sahib Singh only"
+  },
+  "findings": [
+    {
+      "id": "N1",
+      "disposition": "AMENDED",
+      "reason": "Aligned command/transgress with the selected commentary and the current Punjabi.",
+      "edits": [
+        {
+          "groupId": "BQ8",
+          "pointer": "/sections/2/detailed/0/text/en"
+        }
+      ]
+    },
+    {
+      "id": "N2",
+      "disposition": "ACCEPTED",
+      "reason": "Named the original phrase ਫਿਟਕਿਆ explicitly while retaining the corrected human agent.",
+      "edits": [
+        {
+          "groupId": "BQ8",
+          "pointer": "/sections/0/deep/0/text/en"
+        },
+        {
+          "groupId": "BQ8",
+          "pointer": "/sections/0/deep/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "N3",
+      "disposition": "ACCEPTED",
+      "reason": "Removed the doubled Punjabi ਨਾਲ as a bounded readability improvement.",
+      "edits": [
+        {
+          "groupId": "BQ8",
+          "pointer": "/sections/4/simple/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "N4",
+      "disposition": "NOT_ADOPTED",
+      "reason": "The added local reading is followed by distinct structural analysis; removing it would weaken the explanation of the material correction. No new semantic defect was identified.",
+      "edits": []
+    },
+    {
+      "id": "N5",
+      "disposition": "AMENDED",
+      "reason": "Made the noun explicit for clarity. The previous sentence already contained devotion, so this is not recorded as a source error.",
+      "edits": [
+        {
+          "groupId": "YW5",
+          "pointer": "/sections/0/simple/0/text/en"
+        }
+      ]
+    },
+    {
+      "id": "N6",
+      "disposition": "AMENDED",
+      "reason": "Aligned the Detailed capacity wording with the Simple source gloss without adopting a doctrinal diagnosis of the prior wording.",
+      "edits": [
+        {
+          "groupId": "ES9",
+          "pointer": "/sections/4/detailed/0/text/en"
+        },
+        {
+          "groupId": "ES9",
+          "pointer": "/sections/4/detailed/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "N7",
+      "disposition": "NOT_ADOPTED",
+      "reason": "The source-faithful passage needs no additional unsourced scheduling caveat.",
+      "edits": []
+    },
+    {
+      "id": "N8",
+      "disposition": "DEFERRED_OPTIONAL",
+      "reason": "The correctly attributed enduring renown remains clear. Further surface-grammar and worldwide-scope enrichment is optional and is not required to resolve M1.",
+      "edits": []
+    },
+    {
+      "id": "N9",
+      "disposition": "DEFERRED_QUALIFIED",
+      "reason": "The Punjabi genitive ਗੁਰੂ ਦੇ ਅਤੁੱਟ ਪ੍ਰੇਮ and the English love of the Guru retain a possible relational ambiguity. The reviewer’s assertion about sole direction of love is not established by the inspected genitive alone. Preserve the wording for qualified review rather than settle it by model assertion.",
+      "edits": []
+    },
+    {
+      "id": "N10",
+      "disposition": "NOT_ADOPTED",
+      "reason": "The selected interpretation is explicitly attributed in Detailed and Deep with source links at every level. The suggestion was optional; not every Simple paraphrase needs the commentator’s name repeated.",
+      "edits": []
+    }
+  ],
+  "changes": [
+    {
+      "id": "BQ8",
+      "pointer": "/sections/2/detailed/0/text/en",
+      "findingIds": [
+        "N1"
+      ],
+      "before": "Those who praise the True One take on the likeness of the enduring Divine, with Naam as their support. Their enduring work is remembrance, through which love of that One is established. The shabad then calls the Divine the sovereign whose rule cannot be overturned. Self-directed people do not find the Divine dwelling: trading in transient things and caught in false attachment, they are cheated of the capital of spiritual life.",
+      "after": "Those who praise the True One take on the likeness of the enduring Divine, with Naam as their support. Their enduring work is remembrance, through which love of that One is established. The shabad then calls the Divine the sovereign whose command no being can transgress. Self-directed people do not find the Divine dwelling: trading in transient things and caught in false attachment, they are cheated of the capital of spiritual life."
+    },
+    {
+      "id": "BQ8",
+      "pointer": "/sections/0/deep/0/text/en",
+      "findingIds": [
+        "N2"
+      ],
+      "before": "The first four lines juxtapose the inner home and outward begging. That contrast makes misrecognition, rather than Divine distance, the organizing problem. Sahib Singh explains this estrangement through people’s arrogant turning away from the Guru. The final line answers the preceding failures with attention to the Shabad. The broad phrase about setting affairs right belongs to this devotional argument; the stanza does not list guaranteed worldly outcomes.",
+      "after": "The first four lines juxtapose the inner home and outward begging. That contrast makes misrecognition, rather than Divine distance, the organizing problem. Sahib Singh explains ਫਿਟਕਿਆ as people’s arrogant turning away from the Guru. The final line answers the preceding failures with attention to the Shabad. The broad phrase about setting affairs right belongs to this devotional argument; the stanza does not list guaranteed worldly outcomes."
+    },
+    {
+      "id": "BQ8",
+      "pointer": "/sections/0/deep/0/text/pa",
+      "findingIds": [
+        "N2"
+      ],
+      "before": "ਪਹਿਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਹਿਰਦੇ-ਘਰ ਅਤੇ ਬਾਹਰ ਮੰਗਦੇ ਫਿਰਨ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਮੁੱਖ ਸਮੱਸਿਆ ਪ੍ਰਭੂ ਦੀ ਦੂਰੀ ਨਹੀਂ, ਉਸ ਦੀ ਪਛਾਣ ਤੋਂ ਵਾਂਜੇ ਰਹਿਣਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਵਾਕ ਨੂੰ ਮਨੁੱਖਾਂ ਦੇ ਅਹੰਕਾਰ ਵਿੱਚ ਗੁਰੂ ਵੱਲੋਂ ਬੇਮੁਖ ਹੋਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਤੁਕ ਪਹਿਲੀਆਂ ਅਸਫਲਤਾਵਾਂ ਦਾ ਉੱਤਰ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਵਿੱਚ ਦਿੰਦੀ ਹੈ। ਸਾਰੇ ਕਾਰਜ ਸਵਾਰਨ ਦਾ ਵਿਸ਼ਾਲ ਵਾਕ ਇਸ ਭਗਤੀ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ; ਤੁਕ ਸੰਸਾਰਕ ਨਤੀਜਿਆਂ ਦੀ ਕੋਈ ਨਿਸ਼ਚਿਤ ਸੂਚੀ ਨਹੀਂ ਦਿੰਦੀ।",
+      "after": "ਪਹਿਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਹਿਰਦੇ-ਘਰ ਅਤੇ ਬਾਹਰ ਮੰਗਦੇ ਫਿਰਨ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਮੁੱਖ ਸਮੱਸਿਆ ਪ੍ਰਭੂ ਦੀ ਦੂਰੀ ਨਹੀਂ, ਉਸ ਦੀ ਪਛਾਣ ਤੋਂ ਵਾਂਜੇ ਰਹਿਣਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਫਿਟਕਿਆ ਵਾਲੇ ਵਾਕ ਨੂੰ ਮਨੁੱਖਾਂ ਦੇ ਅਹੰਕਾਰ ਵਿੱਚ ਗੁਰੂ ਵੱਲੋਂ ਬੇਮੁਖ ਹੋਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਤੁਕ ਪਹਿਲੀਆਂ ਅਸਫਲਤਾਵਾਂ ਦਾ ਉੱਤਰ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਵਿੱਚ ਦਿੰਦੀ ਹੈ। ਸਾਰੇ ਕਾਰਜ ਸਵਾਰਨ ਦਾ ਵਿਸ਼ਾਲ ਵਾਕ ਇਸ ਭਗਤੀ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ; ਤੁਕ ਸੰਸਾਰਕ ਨਤੀਜਿਆਂ ਦੀ ਕੋਈ ਨਿਸ਼ਚਿਤ ਸੂਚੀ ਨਹੀਂ ਦਿੰਦੀ।"
+    },
+    {
+      "id": "ES9",
+      "pointer": "/sections/4/detailed/0/text/en",
+      "findingIds": [
+        "N6"
+      ],
+      "before": "The stanza declares the Divine’s all-encompassing agency, then says that this cannot be genuinely expressed from within ego. Recognition comes through the Guru’s Shabad as the inward pain of self-importance is relinquished. The speaker takes the feet of those who serve their Guru and offers himself in gratitude to the people who stand vindicated at the True One’s door. Understanding culminates in reverence for their way of life.",
+      "after": "The stanza declares the Divine’s ability to do everything, then says that this cannot be genuinely expressed from within ego. Recognition comes through the Guru’s Shabad as the inward pain of self-importance is relinquished. The speaker takes the feet of those who serve their Guru and offers himself in gratitude to the people who stand vindicated at the True One’s door. Understanding culminates in reverence for their way of life."
+    },
+    {
+      "id": "ES9",
+      "pointer": "/sections/4/detailed/0/text/pa",
+      "findingIds": [
+        "N6"
+      ],
+      "before": "ਬੰਦ ਪ੍ਰਭੂ ਦੇ ਆਪ ਹੀ ਸਭ ਕੁਝ ਕਰਨ ਦਾ ਬੋਧ ਦਿੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਹਉਮੈ ਵਿੱਚ ਰਹਿ ਕੇ ਇਹ ਸੱਚ ਅਸਲ ਵਿੱਚ ਆਖਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਅੰਦਰੋਂ ਹਉਮੈ ਦਾ ਦੁੱਖ ਦੂਰ ਕਰ ਕੇ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਚਰਨੀਂ ਲੱਗਦਾ ਅਤੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਸੁਰਖ਼ਰੂ ਹੋਣ ਵਾਲਿਆਂ ਤੋਂ ਬਲਿਹਾਰ ਜਾਂਦਾ ਹੈ। ਸਮਝ ਉਨ੍ਹਾਂ ਦੀ ਕਰਣੀ ਪ੍ਰਤੀ ਆਦਰ ਵਿੱਚ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।",
+      "after": "ਬੰਦ ਪ੍ਰਭੂ ਦੇ ਆਪ ਹੀ ਸਭ ਕੁਝ ਕਰਨ ਦੇ ਸਮਰੱਥ ਹੋਣ ਦਾ ਬੋਧ ਦਿੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਹਉਮੈ ਵਿੱਚ ਰਹਿ ਕੇ ਇਹ ਸੱਚ ਅਸਲ ਵਿੱਚ ਆਖਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਅੰਦਰੋਂ ਹਉਮੈ ਦਾ ਦੁੱਖ ਦੂਰ ਕਰ ਕੇ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਚਰਨੀਂ ਲੱਗਦਾ ਅਤੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਸੁਰਖ਼ਰੂ ਹੋਣ ਵਾਲਿਆਂ ਤੋਂ ਬਲਿਹਾਰ ਜਾਂਦਾ ਹੈ। ਸਮਝ ਉਨ੍ਹਾਂ ਦੀ ਕਰਣੀ ਪ੍ਰਤੀ ਆਦਰ ਵਿੱਚ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।"
+    },
+    {
+      "id": "BQ8",
+      "pointer": "/sections/4/simple/0/text/pa",
+      "findingIds": [
+        "N3"
+      ],
+      "before": "ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਨਾਲ ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡਣ ਨਾਲ ਮਨ ਨਿਰਮਲ ਹੁੰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਮੋਹ ਦੇ ਝਮੇਲਿਆਂ ਦੀ ਭਟਕਣਾ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਅਜਿਹਾ ਜੀਵਨ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਸੁਰਖ਼ਰੂ ਹੁੰਦਾ ਹੈ।",
+      "after": "ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਰਾਹੀਂ ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡਣ ਨਾਲ ਮਨ ਨਿਰਮਲ ਹੁੰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਮੋਹ ਦੇ ਝਮੇਲਿਆਂ ਦੀ ਭਟਕਣਾ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਅਜਿਹਾ ਜੀਵਨ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਸੁਰਖ਼ਰੂ ਹੁੰਦਾ ਹੈ।"
+    },
+    {
+      "id": "YW5",
+      "pointer": "/sections/0/simple/0/text/en",
+      "findingIds": [
+        "N5"
+      ],
+      "before": "If we keep waiting to fix a special time for devotion, it happens at no time. Constant remembrance makes devotees like the enduring One and brings lasting honor. If not even one breath passes without remembrance, mind and body become peaceful in union with the True One.",
+      "after": "If we keep waiting to fix a special time for devotion, devotion happens at no time. Constant remembrance makes devotees like the enduring One and brings lasting honor. If not even one breath passes without remembrance, mind and body become peaceful in union with the True One."
+    }
+  ],
+  "files": [
+    {
+      "groupId": "BQ8",
+      "path": "drafts/sggs/BQ8.json",
+      "beforeSha256": "4017a816e3af1c339549d57be2d2793332dfccf7659210e53483e1eab86e7bf0",
+      "afterSha256": "20197bc71a8f560d32615c2cb54b78aba75684a9a359f006c15feb9b7bf7e9a6",
+      "bytes": 35360,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "BQ8",
+          "unitSha256": "373d9bfe22deaa1e40185a70456a929335250fb6823de423101dbd8037882b52"
+        },
+        "sections": 6,
+        "sourceRows": 23,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "55c941b5d2db0bc1d5f210895ceadc643cbce2956d46cfa9947ee7f635ce1cec",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "groupId": "ES9",
+      "path": "drafts/sggs/ES9.json",
+      "beforeSha256": "6e79c167045beedbe47e881a352c30f5867bd47314af5b8300dc2097703f9e7c",
+      "afterSha256": "b7ee3a87bf288f5a4f6eee8345e04752d9cdc8cb55613b306464440ae0d9d872",
+      "bytes": 29853,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "ES9",
+          "unitSha256": "65df6c9a3a902c1f18f6be30ffa528008f823b442b64a2971e1d06150b42d6ba"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "390b8ff948a6f60276ad9c429a15ad81386ac268d70b233161ba12e8c08b0f5e",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "groupId": "YW5",
+      "path": "drafts/sggs/YW5.json",
+      "beforeSha256": "5c82fc7193e3b87d180d25612f040cdcbdfe9d5ba259451adbd9b598805cea27",
+      "afterSha256": "e3bbbc11864d32fcb3c0a7da1b8e1f6decf2e831d1f48a73c7bfb8253f057625",
+      "bytes": 29927,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "YW5",
+          "unitSha256": "afb22063183a618cdcc8e958dba51e74889b3b7ad21a91a30c0f9cbadfbfa621"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "765b998c0247c87eae155ddc1fc1fb1a9b6c3e7d82412036a408550088f08721",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "groupId": "P3F",
+      "path": "drafts/sggs/P3F.json",
+      "beforeSha256": "4a913b6da04a86ad43fbd0bdcc1f444079dc4513f82bb39c096f51a2d8cb7f06",
+      "afterSha256": "4a913b6da04a86ad43fbd0bdcc1f444079dc4513f82bb39c096f51a2d8cb7f06",
+      "bytes": 30655,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "P3F",
+          "unitSha256": "c34531caa6f6d3a954584e24cf47d2acf0aa21f4d36856c4a026cea3bb49f1b0"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "5fcb175a42d8d6cbe1e44d5b8c9b9d9333c61c667d1cbc4a87c464451b547124",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "manuscript": {
+    "path": "review/sggs-sireeraag-53-56.md",
+    "beforeSha256": "e20552364168d1cbfcecfcc41feb9a14e39391d962e2124c11a228c2e32670da",
+    "afterSha256": "3a432e5ead7b29a67ae10fea87e39a91fb1c3429685aaa294ef42470d1626396",
+    "bytes": 94411,
+    "verifiedTeachingNoteReflectionStrings": 150
+  },
+  "integrity": {
+    "unchangedOriginalsIdentitySourcesAndRights": true,
+    "allFormalGates": "PENDING",
+    "previousReceiptsResponsesAndReportsUnchanged": true
+  },
+  "limits": [
+    "No new material issue was found by the second model review.",
+    "Current seven-field precision changes are queued for bounded recheck; this response is not approval.",
+    "Optional N8 and relational ambiguity N9 are recorded for later qualified/editorial assessment."
+  ]
+}

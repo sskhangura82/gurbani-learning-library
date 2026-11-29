@@ -56,9 +56,9 @@ Sources: original, darpan-34
 
 #### Deep Study
 
-English: The first four lines juxtapose the inner home and outward begging. That contrast makes misrecognition, rather than Divine distance, the organizing problem. Sahib Singh explains this estrangement through people’s arrogant turning away from the Guru. The final line answers the preceding failures with attention to the Shabad. The broad phrase about setting affairs right belongs to this devotional argument; the stanza does not list guaranteed worldly outcomes.
+English: The first four lines juxtapose the inner home and outward begging. That contrast makes misrecognition, rather than Divine distance, the organizing problem. Sahib Singh explains ਫਿਟਕਿਆ as people’s arrogant turning away from the Guru. The final line answers the preceding failures with attention to the Shabad. The broad phrase about setting affairs right belongs to this devotional argument; the stanza does not list guaranteed worldly outcomes.
 
-Punjabi: ਪਹਿਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਹਿਰਦੇ-ਘਰ ਅਤੇ ਬਾਹਰ ਮੰਗਦੇ ਫਿਰਨ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਮੁੱਖ ਸਮੱਸਿਆ ਪ੍ਰਭੂ ਦੀ ਦੂਰੀ ਨਹੀਂ, ਉਸ ਦੀ ਪਛਾਣ ਤੋਂ ਵਾਂਜੇ ਰਹਿਣਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਵਾਕ ਨੂੰ ਮਨੁੱਖਾਂ ਦੇ ਅਹੰਕਾਰ ਵਿੱਚ ਗੁਰੂ ਵੱਲੋਂ ਬੇਮੁਖ ਹੋਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਤੁਕ ਪਹਿਲੀਆਂ ਅਸਫਲਤਾਵਾਂ ਦਾ ਉੱਤਰ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਵਿੱਚ ਦਿੰਦੀ ਹੈ। ਸਾਰੇ ਕਾਰਜ ਸਵਾਰਨ ਦਾ ਵਿਸ਼ਾਲ ਵਾਕ ਇਸ ਭਗਤੀ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ; ਤੁਕ ਸੰਸਾਰਕ ਨਤੀਜਿਆਂ ਦੀ ਕੋਈ ਨਿਸ਼ਚਿਤ ਸੂਚੀ ਨਹੀਂ ਦਿੰਦੀ।
+Punjabi: ਪਹਿਲੀਆਂ ਚਾਰ ਤੁਕਾਂ ਹਿਰਦੇ-ਘਰ ਅਤੇ ਬਾਹਰ ਮੰਗਦੇ ਫਿਰਨ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਮੁੱਖ ਸਮੱਸਿਆ ਪ੍ਰਭੂ ਦੀ ਦੂਰੀ ਨਹੀਂ, ਉਸ ਦੀ ਪਛਾਣ ਤੋਂ ਵਾਂਜੇ ਰਹਿਣਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਫਿਟਕਿਆ ਵਾਲੇ ਵਾਕ ਨੂੰ ਮਨੁੱਖਾਂ ਦੇ ਅਹੰਕਾਰ ਵਿੱਚ ਗੁਰੂ ਵੱਲੋਂ ਬੇਮੁਖ ਹੋਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਤੁਕ ਪਹਿਲੀਆਂ ਅਸਫਲਤਾਵਾਂ ਦਾ ਉੱਤਰ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਵਿੱਚ ਦਿੰਦੀ ਹੈ। ਸਾਰੇ ਕਾਰਜ ਸਵਾਰਨ ਦਾ ਵਿਸ਼ਾਲ ਵਾਕ ਇਸ ਭਗਤੀ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ; ਤੁਕ ਸੰਸਾਰਕ ਨਤੀਜਿਆਂ ਦੀ ਕੋਈ ਨਿਸ਼ਚਿਤ ਸੂਚੀ ਨਹੀਂ ਦਿੰਦੀ।
 
 Sources: original, darpan-34
 
@@ -106,7 +106,7 @@ Sources: original, darpan-34
 
 #### Detailed
 
-English: Those who praise the True One take on the likeness of the enduring Divine, with Naam as their support. Their enduring work is remembrance, through which love of that One is established. The shabad then calls the Divine the sovereign whose rule cannot be overturned. Self-directed people do not find the Divine dwelling: trading in transient things and caught in false attachment, they are cheated of the capital of spiritual life.
+English: Those who praise the True One take on the likeness of the enduring Divine, with Naam as their support. Their enduring work is remembrance, through which love of that One is established. The shabad then calls the Divine the sovereign whose command no being can transgress. Self-directed people do not find the Divine dwelling: trading in transient things and caught in false attachment, they are cheated of the capital of spiritual life.
 
 Punjabi: ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਸਲਾਹੁਣ ਵਾਲੇ ਉਸ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਨਾਮ ਉਨ੍ਹਾਂ ਦਾ ਆਸਰਾ ਬਣਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਟਿਕਾਊ ਕਾਰ ਸਿਮਰਨ ਹੈ, ਜਿਸ ਨਾਲ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਬਣਦਾ ਹੈ। ਫਿਰ ਸ਼ਬਦ ਪ੍ਰਭੂ ਨੂੰ ਅਜਿਹਾ ਸ਼ਾਹ ਦੱਸਦਾ ਹੈ ਜਿਸ ਦਾ ਹੁਕਮ ਕੋਈ ਉਲੰਘ ਨਹੀਂ ਸਕਦਾ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਦਰ-ਘਰ ਨਹੀਂ ਲੱਭਦੇ; ਨਾਸਵੰਤ ਪਦਾਰਥਾਂ ਦੇ ਵਪਾਰੀ ਕੂੜੇ ਮੋਹ ਵਿੱਚ ਆਤਮਕ ਜੀਵਨ ਦੀ ਰਾਸ-ਪੂੰਜੀ ਲੁਟਾ ਬੈਠਦੇ ਹਨ।
 
@@ -158,7 +158,7 @@ Original rows: 9C0R, 5VJE, SYPF, D40Z
 
 English: Through the Guru’s teaching, the mind is purified as ego and vice are relinquished. Love of the True One frees people from wandering in the entanglements of attachment. Such a life can stand openly before the Divine.
 
-Punjabi: ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਨਾਲ ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡਣ ਨਾਲ ਮਨ ਨਿਰਮਲ ਹੁੰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਮੋਹ ਦੇ ਝਮੇਲਿਆਂ ਦੀ ਭਟਕਣਾ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਅਜਿਹਾ ਜੀਵਨ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਸੁਰਖ਼ਰੂ ਹੁੰਦਾ ਹੈ।
+Punjabi: ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਰਾਹੀਂ ਹਉਮੈ ਅਤੇ ਵਿਕਾਰ ਛੱਡਣ ਨਾਲ ਮਨ ਨਿਰਮਲ ਹੁੰਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਪਿਆਰ ਮੋਹ ਦੇ ਝਮੇਲਿਆਂ ਦੀ ਭਟਕਣਾ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ। ਅਜਿਹਾ ਜੀਵਨ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਸੁਰਖ਼ਰੂ ਹੁੰਦਾ ਹੈ।
 
 Sources: original, darpan-34
 
@@ -383,9 +383,9 @@ Sources: original, darpan-34
 
 #### Detailed
 
-English: The stanza declares the Divine’s all-encompassing agency, then says that this cannot be genuinely expressed from within ego. Recognition comes through the Guru’s Shabad as the inward pain of self-importance is relinquished. The speaker takes the feet of those who serve their Guru and offers himself in gratitude to the people who stand vindicated at the True One’s door. Understanding culminates in reverence for their way of life.
+English: The stanza declares the Divine’s ability to do everything, then says that this cannot be genuinely expressed from within ego. Recognition comes through the Guru’s Shabad as the inward pain of self-importance is relinquished. The speaker takes the feet of those who serve their Guru and offers himself in gratitude to the people who stand vindicated at the True One’s door. Understanding culminates in reverence for their way of life.
 
-Punjabi: ਬੰਦ ਪ੍ਰਭੂ ਦੇ ਆਪ ਹੀ ਸਭ ਕੁਝ ਕਰਨ ਦਾ ਬੋਧ ਦਿੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਹਉਮੈ ਵਿੱਚ ਰਹਿ ਕੇ ਇਹ ਸੱਚ ਅਸਲ ਵਿੱਚ ਆਖਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਅੰਦਰੋਂ ਹਉਮੈ ਦਾ ਦੁੱਖ ਦੂਰ ਕਰ ਕੇ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਚਰਨੀਂ ਲੱਗਦਾ ਅਤੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਸੁਰਖ਼ਰੂ ਹੋਣ ਵਾਲਿਆਂ ਤੋਂ ਬਲਿਹਾਰ ਜਾਂਦਾ ਹੈ। ਸਮਝ ਉਨ੍ਹਾਂ ਦੀ ਕਰਣੀ ਪ੍ਰਤੀ ਆਦਰ ਵਿੱਚ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।
+Punjabi: ਬੰਦ ਪ੍ਰਭੂ ਦੇ ਆਪ ਹੀ ਸਭ ਕੁਝ ਕਰਨ ਦੇ ਸਮਰੱਥ ਹੋਣ ਦਾ ਬੋਧ ਦਿੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਕਹਿੰਦਾ ਹੈ ਕਿ ਹਉਮੈ ਵਿੱਚ ਰਹਿ ਕੇ ਇਹ ਸੱਚ ਅਸਲ ਵਿੱਚ ਆਖਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਅੰਦਰੋਂ ਹਉਮੈ ਦਾ ਦੁੱਖ ਦੂਰ ਕਰ ਕੇ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਗੁਰੂ ਦੀ ਸੇਵਾ ਕਰਨ ਵਾਲਿਆਂ ਦੀ ਚਰਨੀਂ ਲੱਗਦਾ ਅਤੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੇ ਸੁਰਖ਼ਰੂ ਹੋਣ ਵਾਲਿਆਂ ਤੋਂ ਬਲਿਹਾਰ ਜਾਂਦਾ ਹੈ। ਸਮਝ ਉਨ੍ਹਾਂ ਦੀ ਕਰਣੀ ਪ੍ਰਤੀ ਆਦਰ ਵਿੱਚ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।
 
 Sources: original, darpan-34
 
@@ -449,7 +449,7 @@ Original rows: 3NXE, SAKY, BQ73, 5CUS, DHHG
 
 #### Simple
 
-English: If we keep waiting to fix a special time for devotion, it happens at no time. Constant remembrance makes devotees like the enduring One and brings lasting honor. If not even one breath passes without remembrance, mind and body become peaceful in union with the True One.
+English: If we keep waiting to fix a special time for devotion, devotion happens at no time. Constant remembrance makes devotees like the enduring One and brings lasting honor. If not even one breath passes without remembrance, mind and body become peaceful in union with the True One.
 
 Punjabi: ਜੇ ਭਗਤੀ ਲਈ ਖ਼ਾਸ ਵੇਲਾ ਮਿਥਣ ਦਾ ਹੀ ਵਿਚਾਰ ਕਰਦੇ ਰਹੀਏ, ਤਾਂ ਭਗਤੀ ਕਿਸੇ ਵੇਲੇ ਨਹੀਂ ਹੁੰਦੀ। ਹਰ ਵੇਲੇ ਨਾਮ ਵਿੱਚ ਰੰਗੇ ਰਹਿਣ ਨਾਲ ਮਨੁੱਖ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਟਿਕਾਊ ਸੋਭਾ ਮਿਲਦੀ ਹੈ। ਜੇ ਇੱਕ ਸਾਹ ਵੀ ਯਾਦ ਤੋਂ ਖ਼ਾਲੀ ਨਾ ਲੰਘੇ, ਤਾਂ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨਾਲ ਜੁੜਿਆਂ ਮਨ ਅਤੇ ਤਨ ਸ਼ਾਂਤ ਹੁੰਦੇ ਹਨ।
 

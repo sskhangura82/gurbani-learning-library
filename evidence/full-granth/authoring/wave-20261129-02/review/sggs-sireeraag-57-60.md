@@ -32,9 +32,9 @@ Original rows: G9H3, 4RPZ, 9XHK, QZYK
 
 #### Simple
 
-English: The pain of ego and the affliction of coming and going do not end without the Guru. Through the Guru’s grace, Naam settles within. The Shabad leads toward the Divine; without it, the mind keeps losing its way.
+English: In Sahib Singh’s reading, the pain of ego and the affliction of coming and going do not end without the Guru. Through the Guru’s grace, Naam settles within. The Shabad leads toward the Divine; without it, the mind keeps losing its way.
 
-Punjabi: ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਹਉਮੈ ਦੀ ਪੀੜ ਅਤੇ ਆਵਾਗਵਣ ਦਾ ਰੋਗ ਨਹੀਂ ਮਿਟਦਾ। ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸਦਾ ਹੈ। ਸ਼ਬਦ ਪ੍ਰਭੂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ; ਉਸ ਤੋਂ ਬਿਨਾ ਮਨ ਭਟਕ ਕੇ ਰਾਹ ਖੁੰਝਦਾ ਰਹਿੰਦਾ ਹੈ।
+Punjabi: ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਹਉਮੈ ਦੀ ਪੀੜ ਅਤੇ ਆਵਾਗਵਣ ਦਾ ਰੋਗ ਨਹੀਂ ਮਿਟਦਾ। ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸਦਾ ਹੈ। ਸ਼ਬਦ ਪ੍ਰਭੂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ; ਉਸ ਤੋਂ ਬਿਨਾ ਮਨ ਭਟਕ ਕੇ ਰਾਹ ਖੁੰਝਦਾ ਰਹਿੰਦਾ ਹੈ।
 
 Sources: original, darpan-36
 
@@ -90,9 +90,9 @@ Original rows: TC4W, GT32, NSGP
 
 #### Simple
 
-English: One Divine Giver acts throughout all. Praising through the Shabad brings that presence into the mind and lets peace arise readily. The gift remains within the Giver’s gracious freedom.
+English: The Divine alone is the Giver of every gift and holds all power; there is no other like that One. Praise through the Shabad brings the Divine into the mind and spiritual joy arises readily. The Giver looks upon all creation with grace and bestows that joy according to his will.
 
-Punjabi: ਇੱਕੋ ਦਾਤਾਰ ਪ੍ਰਭੂ ਸਭ ਵਿੱਚ ਕਾਰਜ ਕਰਦਾ ਹੈ। ਸ਼ਬਦ ਰਾਹੀਂ ਸਲਾਹਣ ਨਾਲ ਉਸ ਦੀ ਹਾਜ਼ਰੀ ਮਨ ਵਿੱਚ ਵੱਸਦੀ ਅਤੇ ਸੁਖ ਸੁਖਾਲਾ ਬਣਦਾ ਹੈ। ਇਹ ਦਾਤ ਦਾਤਾਰ ਦੀ ਮਿਹਰ ਅਤੇ ਮਰਜ਼ੀ ਵਿੱਚ ਹੈ।
+Punjabi: ਸਭ ਦਾਤਾਂ ਦੇਣ ਵਾਲਾ ਅਤੇ ਸਾਰੀ ਸਮਰੱਥਾ ਰੱਖਣ ਵਾਲਾ ਪ੍ਰਭੂ ਇਕੱਲਾ ਹੀ ਹੈ; ਉਸ ਵਰਗਾ ਹੋਰ ਕੋਈ ਨਹੀਂ। ਸ਼ਬਦ ਰਾਹੀਂ ਸਲਾਹਿਆਂ ਪ੍ਰਭੂ ਮਨ ਵਿੱਚ ਵੱਸਦਾ ਅਤੇ ਸੁਖੈਨ ਆਤਮਕ ਆਨੰਦ ਹੁੰਦਾ ਹੈ। ਦਾਤਾਰ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਵੇਖਦਾ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਇਹ ਆਨੰਦ ਦੇਂਦਾ ਹੈ।
 
 Sources: original, darpan-36
 
@@ -148,7 +148,7 @@ Original rows: BYUP, KR8T, 367R
 
 #### Simple
 
-English: Life and body belong to the Divine and depend on that One for support. The Guru’s grace makes this understood and opens the way to freedom. The closing address to Nanak calls for praise of the limitless Name.
+English: Life and body belong to the Divine and depend on that One for support. The Guru’s grace makes this understood and opens the way to freedom. The closing address to Nanak calls for praise of the Name of the limitless Divine.
 
 Punjabi: ਜਿੰਦ ਅਤੇ ਦੇਹ ਪ੍ਰਭੂ ਦੀਆਂ ਹਨ ਅਤੇ ਉਸੇ ਦੇ ਆਸਰੇ ਹਨ। ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ ਇਹ ਸਮਝ ਆਉਂਦੀ ਅਤੇ ਛੁਟਕਾਰੇ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਬੇਅੰਤ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਨੂੰ ਸਲਾਹਣ ਲਈ ਸੰਬੋਧਨ ਹੈ।
 
@@ -172,7 +172,7 @@ Sources: original, darpan-36
 
 ### Word notes
 
-- NX3Q · ਗਣਤ — Restless reckoning or worry in this ego-centered context, following Sahib Singh’s gloss. / ਹਉਮੈ ਦੇ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਚਿੰਤਾ ਵਾਲੀ ਗਿਣਤੀ; ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਅਰਥ ਚਿੰਤਾ ਹੈ।
+- NX3Q · ਗਣਤ — Sahib Singh glosses this as worry. Reckoning expresses the explanatory connection with ego’s restless calculations; it is not an additional gloss attributed to him. / ਹਉਮੈ ਦੇ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਚਿੰਤਾ ਵਾਲੀ ਗਿਣਤੀ; ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਅਰਥ ਚਿੰਤਾ ਹੈ।
 - KR8T · ਮੋਖ ਦੁਆਰੁ — The door of liberation; Sahib Singh explains its local sense as release from vice. / ਮੁਕਤੀ ਦਾ ਦਰ; ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਇਸ ਨੂੰ ਵਿਕਾਰਾਂ ਤੋਂ ਖ਼ਲਾਸੀ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ।
 
 ### Separate reflection
@@ -240,7 +240,7 @@ Sources: original, darpan-36
 
 English: The sequence matters: support, meeting, continuing praise, and then the disclosure that devotion itself was given. Sahib Singh unpacks ਦਿਤੋਨੁ as the Divine having given. This final verb qualifies how the preceding activity is understood. Devotion can be lived vigorously without being treated as a possession by which the devotee establishes personal supremacy.
 
-Punjabi: ਕ੍ਰਮ ਅਹਿਮ ਹੈ: ਆਸਰਾ, ਮਿਲਾਪ, ਲਗਾਤਾਰ ਸਿਫ਼ਤਿ ਅਤੇ ਫਿਰ ਇਹ ਖੁਲਾਸਾ ਕਿ ਭਗਤੀ ਆਪ ਦਾਤ ਸੀ। ਸਾਹਿਬ ਸਿੰਘ ਦਿਤੋਨੁ ਨੂੰ ਪ੍ਰਭੂ ਨੇ ਦਿੱਤਾ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਅੰਤ ਦੀ ਕਿਰਿਆ ਪਹਿਲੀ ਕਰਣੀ ਨੂੰ ਸਮਝਣ ਦਾ ਢੰਗ ਨਿਰਧਾਰਤ ਕਰਦੀ ਹੈ। ਭਗਤੀ ਪੂਰੇ ਮਨ ਨਾਲ ਜੀਤੀ ਜਾ ਸਕਦੀ ਹੈ ਬਿਨਾ ਉਸ ਨੂੰ ਆਪਣੀ ਸ੍ਰੇਸ਼ਠਤਾ ਜਤਾਉਣ ਵਾਲੀ ਮਲਕੀਅਤ ਬਣਾਏ।
+Punjabi: ਕ੍ਰਮ ਅਹਿਮ ਹੈ: ਆਸਰਾ, ਮਿਲਾਪ, ਲਗਾਤਾਰ ਸਿਫ਼ਤਿ ਅਤੇ ਫਿਰ ਇਹ ਖੁਲਾਸਾ ਕਿ ਭਗਤੀ ਆਪ ਦਾਤ ਸੀ। ਸਾਹਿਬ ਸਿੰਘ ਦਿਤੋਨੁ ਨੂੰ ਪ੍ਰਭੂ ਨੇ ਦਿੱਤਾ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਅੰਤ ਦੀ ਕਿਰਿਆ ਪਹਿਲੀ ਕਰਣੀ ਨੂੰ ਸਮਝਣ ਦਾ ਢੰਗ ਨਿਰਧਾਰਤ ਕਰਦੀ ਹੈ। ਭਗਤੀ ਪੂਰੇ ਮਨ ਨਾਲ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ ਬਿਨਾ ਉਸ ਨੂੰ ਆਪਣੀ ਸ੍ਰੇਸ਼ਠਤਾ ਜਤਾਉਣ ਵਾਲੀ ਮਲਕੀਅਤ ਬਣਾਏ।
 
 Sources: original, darpan-36
 
@@ -288,7 +288,7 @@ Sources: original, darpan-36
 
 #### Detailed
 
-English: The mind becomes crimson in true devotion, steeped in sehaj and love. Its captivation by the Guru’s Shabad exceeds what can readily be expressed. The tongue is colored in the True Shabad and drinks amrit by lovingly singing Divine qualities. The stanza then states how this color is obtained: as gurmukh, through the Guru, by the grace bestowed according to Divine will.
+English: The mind becomes crimson in true devotion, steeped in sehaj and love. Its captivation by the Guru’s Shabad cannot be described. The tongue is colored in the True Shabad and drinks amrit by lovingly singing Divine qualities. The stanza then states how this color is obtained: as gurmukh, through the Guru, by the grace bestowed according to Divine will.
 
 Punjabi: ਸੱਚੀ ਭਗਤੀ ਵਿੱਚ ਮਨ ਲਾਲ, ਅਰਥਾਤ ਗੂੜਾ ਰੰਗਿਆ, ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਹਜ ਤੇ ਪ੍ਰੇਮ ਵਿੱਚ ਟਿਕਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਉਸ ਦੀ ਮਸਤੀ ਦਾ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਜੀਭ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੀ ਹੈ ਅਤੇ ਪ੍ਰੇਮ ਨਾਲ ਗੁਣ ਗਾ ਕੇ ਅੰਮ੍ਰਿਤ ਪੀਂਦੀ ਹੈ। ਫਿਰ ਬੰਦ ਇਸ ਰੰਗ ਦੀ ਪ੍ਰਾਪਤੀ ਦੱਸਦਾ ਹੈ: ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ, ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਹੋਈ ਮਿਹਰ ਨਾਲ।
 
@@ -325,9 +325,9 @@ Sources: original, darpan-36
 
 #### Deep Study
 
-English: The repeated ਆਪਿ and the pronoun-bearing verbs keep rescue, union, inward dwelling and honor under the same agency. The sequence counters any reading in which the praised person simply manufactures spiritual distinction. Its night-and-sleep image also places the urgency within a passing lifetime, while the Guru gives the rescued person understanding of that change.
+English: The repeated ਆਪਿ and the pronoun-bearing verbs keep rescue, union, inward dwelling and honor under the same agency. The sequence counters any reading in which the praised person simply manufactures spiritual distinction. Its night-and-sleep image also places the urgency within a passing lifetime, while the Divine gives the rescued person understanding through the Guru.
 
-Punjabi: ਦੁਹਰਾਇਆ ਆਪਿ ਅਤੇ ਪੜਨਾਂਵ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ ਬਚਾਉ, ਮਿਲਾਪ, ਅੰਦਰ ਵੱਸਣ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਇੱਕੋ ਕਰਤਾ ਨਾਲ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਸਲਾਹਿਆ ਮਨੁੱਖ ਆਪਣੀ ਆਤਮਕ ਵਡਿਆਈ ਆਪ ਘੜਨ ਵਾਲਾ ਨਹੀਂ ਬਣਦਾ। ਰਾਤ ਅਤੇ ਨੀਂਦ ਦਾ ਚਿੱਤਰ ਲੰਘਦੇ ਜੀਵਨ ਵਿੱਚ ਗੱਲ ਦੀ ਲੋੜ ਉਭਾਰਦਾ ਹੈ, ਜਦਕਿ ਗੁਰੂ ਰਾਹੀਂ ਬਚੇ ਮਨੁੱਖ ਨੂੰ ਉਸ ਬਦਲਾਅ ਦੀ ਸਮਝ ਮਿਲਦੀ ਹੈ।
+Punjabi: ਦੁਹਰਾਇਆ ਆਪਿ ਅਤੇ ਪੜਨਾਂਵ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ ਬਚਾਉ, ਮਿਲਾਪ, ਅੰਦਰ ਵੱਸਣ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਇੱਕੋ ਕਰਤਾ ਨਾਲ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਸਲਾਹਿਆ ਮਨੁੱਖ ਆਪਣੀ ਆਤਮਕ ਵਡਿਆਈ ਆਪ ਘੜਨ ਵਾਲਾ ਨਹੀਂ ਬਣਦਾ। ਰਾਤ ਅਤੇ ਨੀਂਦ ਦਾ ਚਿੱਤਰ ਲੰਘਦੇ ਜੀਵਨ ਵਿੱਚ ਗੱਲ ਦੀ ਲੋੜ ਉਭਾਰਦਾ ਹੈ, ਜਦਕਿ ਪ੍ਰਭੂ ਗੁਰੂ ਰਾਹੀਂ ਬਚੇ ਮਨੁੱਖ ਨੂੰ ਉਸ ਬਦਲਾਅ ਦੀ ਸਮਝ ਦਿੰਦਾ ਹੈ।
 
 Sources: original, darpan-36
 
@@ -412,9 +412,9 @@ Original rows: 5AQX, Z6K3, 5XVR, L8MM, URBV
 
 #### Simple
 
-English: The human seeker is pictured as a bride who gains virtue by relinquishing craving and vice. Her mind takes the Guru’s Shabad as its color, and her speech grows loving. The stanza directs every seeker toward the True Guru and love of the Shabad.
+English: The virtuous soul-bride has found the enduring One after leaving craving and vice. Her mind is colored by the Guru’s Shabad and her tongue by love. None has found the Divine without the True Guru; the self-directed mind’s stain remains until love for the Shabad develops.
 
-Punjabi: ਜੀਵ ਨੂੰ ਉਸ ਗੁਣਵੰਤੀ ਇਸਤ੍ਰੀ ਦੇ ਚਿੱਤਰ ਵਿੱਚ ਰੱਖਿਆ ਹੈ ਜੋ ਤ੍ਰਿਸ਼ਨਾ ਅਤੇ ਵਿਕਾਰ ਛੱਡਦੀ ਹੈ। ਉਸ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਦੇ ਰੰਗ ਅਤੇ ਜੀਭ ਪ੍ਰੇਮ ਵਿੱਚ ਆਉਂਦੀ ਹੈ। ਬੰਦ ਹਰ ਸਿੱਖਣ ਵਾਲੇ ਨੂੰ ਸਤਿਗੁਰੂ ਅਤੇ ਸ਼ਬਦ ਦੇ ਪਿਆਰ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ।
+Punjabi: ਗੁਣਵੰਤੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੇ ਤ੍ਰਿਸ਼ਨਾ ਅਤੇ ਵਿਕਾਰ ਛੱਡ ਕੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਪਾਇਆ ਹੈ। ਉਸ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗਿਆ ਹੈ ਅਤੇ ਉਸ ਦੀ ਜੀਭ ਪ੍ਰੇਮ ਵਿੱਚ ਰੰਗੀ ਹੈ। ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਕਿਸੇ ਨੇ ਪ੍ਰਭੂ ਨਹੀਂ ਪਾਇਆ; ਸ਼ਬਦ ਦਾ ਪਿਆਰ ਬਣਨ ਤੱਕ ਮਨਮੁਖ ਦੀ ਮੈਲ ਰਹਿੰਦੀ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -422,7 +422,7 @@ Sources: original, darpan-37
 
 English: The Siree Raag, Mahalla 3 shabad opens in the soul-bride idiom. The virtuous bride has found the True One after relinquishing craving and vice. Her mind is colored by the Guru’s Shabad and her tongue by love. The listener is then asked to reflect: none has found the Divine without the True Guru, and the self-directed mind’s impurity persists until it loves the Guru’s word.
 
-Punjabi: ਸਿਰੀ ਰਾਗ ਮਹਲਾ ੩ ਦਾ ਸ਼ਬਦ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਬੋਲੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਗੁਣਵੰਤੀ ਨੇ ਤ੍ਰਿਸ਼ਨਾ ਅਤੇ ਵਿਕਾਰ ਛੱਡ ਕੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਪਾਇਆ ਹੈ। ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਜੀਭ ਪਿਆਰ ਵਿੱਚ ਰੰਗੀ ਹੈ। ਫਿਰ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਵਿਚਾਰ ਲਈ ਕਿਹਾ ਹੈ: ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਕਿਸੇ ਨੇ ਪ੍ਰਭੂ ਨਹੀਂ ਪਾਇਆ ਅਤੇ ਮਨਮੁਖ ਦੀ ਮੈਲ ਉਦੋਂ ਤੱਕ ਰਹਿੰਦੀ ਹੈ ਜਦੋਂ ਤੱਕ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਪਿਆਰ ਨਹੀਂ ਬਣਦਾ।
+Punjabi: ਸਿਰੀ ਰਾਗ ਮਹਲਾ ੩ ਦਾ ਸ਼ਬਦ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਬੋਲੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਗੁਣਵੰਤੀ ਨੇ ਤ੍ਰਿਸ਼ਨਾ ਅਤੇ ਵਿਕਾਰ ਛੱਡ ਕੇ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਪਾਇਆ ਹੈ। ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗਿਆ ਹੈ ਅਤੇ ਜੀਭ ਪਿਆਰ ਵਿੱਚ ਰੰਗੀ ਹੈ। ਫਿਰ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਵਿਚਾਰ ਲਈ ਕਿਹਾ ਹੈ: ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਕਿਸੇ ਨੇ ਪ੍ਰਭੂ ਨਹੀਂ ਪਾਇਆ ਅਤੇ ਮਨਮੁਖ ਦੀ ਮੈਲ ਉਦੋਂ ਤੱਕ ਰਹਿੰਦੀ ਹੈ ਜਦੋਂ ਤੱਕ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਪਿਆਰ ਨਹੀਂ ਬਣਦਾ।
 
 Sources: original, darpan-37
 
@@ -441,7 +441,7 @@ Original rows: SGBR, 7VT8
 
 #### Simple
 
-English: Mind, walk in the True Guru’s will. You can settle in the inner home, drink life-giving Naam and find a dwelling of peace.
+English: Mind, walk in the True Guru’s will. By doing so you dwell in the inner home and drink life-giving Naam; through this you find the abode of peace.
 
 Punjabi: ਹੇ ਮਨ, ਸਤਿਗੁਰੂ ਦੇ ਭਾਣੇ ਵਿੱਚ ਤੁਰ। ਇਸ ਤਰ੍ਹਾਂ ਅੰਦਰਲੇ ਘਰ ਵਿੱਚ ਟਿਕ ਕੇ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ-ਅੰਮ੍ਰਿਤ ਪੀਵੇਂਗਾ ਅਤੇ ਸੁਖ ਦਾ ਟਿਕਾਣਾ ਲੱਭੇਂਗਾ।
 
@@ -449,17 +449,17 @@ Sources: original, darpan-37
 
 #### Detailed
 
-English: The refrain makes the Guru’s will the direction of the learner’s walk. Dwelling in one’s own inward home follows, together with drinking amrit and gaining the abode of peace. In the commentary, this amrit is the life-giving Naam. The instruction therefore joins conduct, inward stability and spiritual nourishment.
+English: The refrain makes the Guru’s will the direction of the learner’s walk. Following that will, one dwells in the inward home and drinks amrit; through this, the abode of peace is gained. In the commentary, this amrit is the life-giving Naam. The instruction therefore joins conduct, inward stability and spiritual nourishment.
 
-Punjabi: ਰਹਾਉ ਗੁਰੂ ਦੇ ਭਾਣੇ ਨੂੰ ਮਨੁੱਖ ਦੇ ਤੁਰਨ ਦੀ ਦਿਸ਼ਾ ਬਣਾਉਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਆਪਣੇ ਅੰਦਰਲੇ ਘਰ ਵਿੱਚ ਟਿਕਣਾ, ਅੰਮ੍ਰਿਤ ਪੀਣਾ ਅਤੇ ਸੁਖ ਦਾ ਮਹਲ ਮਿਲਣਾ ਆਉਂਦੇ ਹਨ। ਟੀਕੇ ਵਿੱਚ ਇਹ ਅੰਮ੍ਰਿਤ ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਹੈ। ਹੁਕਮ ਇਸ ਤਰ੍ਹਾਂ ਕਰਣੀ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਤਮਕ ਪੋਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।
+Punjabi: ਰਹਾਉ ਗੁਰੂ ਦੇ ਭਾਣੇ ਨੂੰ ਮਨੁੱਖ ਦੇ ਤੁਰਨ ਦੀ ਦਿਸ਼ਾ ਬਣਾਉਂਦਾ ਹੈ। ਭਾਣੇ ਵਿੱਚ ਤੁਰ ਕੇ ਆਪਣੇ ਅੰਦਰਲੇ ਘਰ ਵਿੱਚ ਟਿਕਣਾ ਅਤੇ ਅੰਮ੍ਰਿਤ ਪੀਣਾ ਹੁੰਦਾ ਹੈ; ਇਸ ਦੀ ਬਰਕਤਿ ਨਾਲ ਸੁਖ ਦਾ ਮਹਲ ਮਿਲਦਾ ਹੈ। ਟੀਕੇ ਵਿੱਚ ਇਹ ਅੰਮ੍ਰਿਤ ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਹੈ। ਹੁਕਮ ਇਸ ਤਰ੍ਹਾਂ ਕਰਣੀ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਤਮਕ ਪੋਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
 #### Deep Study
 
-English: Walking and dwelling are complementary here. Following the Guru gives life its direction; inward dwelling names its freedom from dispersal. The drink image adds sustenance to the shelter image, and the peace-abode gathers their result. Reading all three together avoids reducing the refrain to a single inward feeling detached from the opening instruction.
+English: Walking and dwelling are complementary here. Following the Guru gives life its direction; inward dwelling names its freedom from dispersal. The drink image adds sustenance to the shelter image, and the conditional ਤਾ marks the abode of peace as the resulting gift. Reading all three together avoids reducing the refrain to a single inward feeling detached from the opening instruction.
 
-Punjabi: ਇੱਥੇ ਤੁਰਨਾ ਅਤੇ ਵੱਸਣਾ ਇੱਕ ਦੂਜੇ ਨੂੰ ਪੂਰਾ ਕਰਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਪਿੱਛੇ ਤੁਰਨਾ ਜੀਵਨ ਨੂੰ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ ਅਤੇ ਅੰਦਰ ਵੱਸਣਾ ਖਿਲਰਾਅ ਤੋਂ ਬਚਣ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਪੀਣ ਦਾ ਚਿੱਤਰ ਆਸਰੇ ਵਿੱਚ ਪੋਸ਼ਣ ਜੋੜਦਾ ਹੈ ਅਤੇ ਸੁਖ ਦਾ ਮਹਲ ਦੋਹਾਂ ਦਾ ਫਲ ਸੰਭਾਲਦਾ ਹੈ। ਤਿੰਨੇ ਇਕੱਠੇ ਪੜ੍ਹਿਆਂ ਰਹਾਉ ਦਾ ਭਾਵ ਪਹਿਲੇ ਹੁਕਮ ਤੋਂ ਟੁੱਟੀ ਕਿਸੇ ਇੱਕ ਭਾਵਨਾ ਤੱਕ ਨਹੀਂ ਘਟਦਾ।
+Punjabi: ਇੱਥੇ ਤੁਰਨਾ ਅਤੇ ਵੱਸਣਾ ਇੱਕ ਦੂਜੇ ਨੂੰ ਪੂਰਾ ਕਰਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਪਿੱਛੇ ਤੁਰਨਾ ਜੀਵਨ ਨੂੰ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ ਅਤੇ ਅੰਦਰ ਵੱਸਣਾ ਖਿਲਰਾਅ ਤੋਂ ਬਚਣ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਪੀਣ ਦਾ ਚਿੱਤਰ ਆਸਰੇ ਵਿੱਚ ਪੋਸ਼ਣ ਜੋੜਦਾ ਹੈ ਅਤੇ ਤਾ ਵਾਲੀ ਸ਼ਰਤ ਸੁਖ ਦੇ ਮਹਲ ਨੂੰ ਇਸ ਦਾ ਫਲ ਦੱਸਦੀ ਹੈ। ਤਿੰਨੇ ਇਕੱਠੇ ਪੜ੍ਹਿਆਂ ਰਹਾਉ ਦਾ ਭਾਵ ਪਹਿਲੇ ਹੁਕਮ ਤੋਂ ਟੁੱਟੀ ਕਿਸੇ ਇੱਕ ਭਾਵਨਾ ਤੱਕ ਨਹੀਂ ਘਟਦਾ।
 
 Sources: original, darpan-37
 
@@ -470,17 +470,17 @@ Original rows: XEDN, V4M4, UFB4, R63N
 
 #### Simple
 
-English: Faults obstruct intimacy with the Divine, leaving the self-directed seeker unable to value the Shabad. Those who recognize the True One become fully colored by that love. Their minds are pierced by the Guru’s word, and the Divine is found close at hand.
+English: Faults obstruct intimacy with the Divine, leaving the self-directed seeker unable to value the Shabad. Those who recognize the True One as present everywhere remain colored in that love. Their minds are pierced by the Guru’s word, and the Divine is found close at hand.
 
-Punjabi: ਔਗੁਣ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਰੋਕਦੇ ਹਨ ਅਤੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ ਜੀਵ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦਾ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਪਿਆਰ ਵਿੱਚ ਭਰਪੂਰ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।
+Punjabi: ਔਗੁਣ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਰੋਕਦੇ ਹਨ ਅਤੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ ਜੀਵ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦਾ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਹਰ ਥਾਂ ਵੱਸਦਾ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
 #### Detailed
 
-English: The bride filled with faults and lacking virtue is not granted a seat in the Divine presence. Following her own mind, she does not recognize the Shabad’s worth, and because of her faults the Lord seems distant. Those who recognize the True One are fully immersed in Truth. Their minds are penetrated by the Guru’s Shabad, and the Lord himself is encountered as present and near.
+English: The bride filled with faults and lacking virtue is not granted a seat in the Divine presence. Following her own mind, she does not recognize the Shabad’s worth, and because of her faults the Lord seems distant. Those who recognize the True One as pervading everywhere remain immersed in that One’s love. Their minds are penetrated by the Guru’s Shabad, and the Lord himself is encountered as present and near.
 
-Punjabi: ਔਗੁਣਾਂ ਭਰੀ ਅਤੇ ਗੁਣ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਬੈਠਣਾ ਨਹੀਂ ਮਿਲਦਾ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰ ਕੇ ਉਹ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦੀ ਅਤੇ ਔਗੁਣ ਕਾਰਨ ਪ੍ਰਭੂ ਦੂਰ ਜਾਪਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਪਛਾਣਨ ਵਾਲੇ ਸੱਚ ਵਿੱਚ ਭਰਪੂਰ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹਿਆ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਆਪ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।
+Punjabi: ਔਗੁਣਾਂ ਭਰੀ ਅਤੇ ਗੁਣ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਬੈਠਣਾ ਨਹੀਂ ਮਿਲਦਾ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰ ਕੇ ਉਹ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦੀ ਅਤੇ ਔਗੁਣ ਕਾਰਨ ਪ੍ਰਭੂ ਦੂਰ ਜਾਪਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਹਰ ਥਾਂ ਵੱਸਦਾ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹਿਆ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਆਪ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -528,25 +528,25 @@ Original rows: 41YL, G1VG, YQU8, TGB2
 
 #### Simple
 
-English: The speaker has made many friends hoping someone would remove her pain, but finds relief in meeting the Divine Beloved through the Shabad. The True One becomes both lasting capital and lasting gain. Those joined through the Guru do not again fall into separation.
+English: The speaker has made many friends hoping someone would remove her pain, but finds relief in meeting the Divine Beloved through the Shabad. For those who become like the enduring Divine, Naam is lasting capital and gain, and their honor endures. Those joined through the Guru do not again fall into separation.
 
-Punjabi: ਬੋਲਣ ਵਾਲੀ ਦੁੱਖ ਹਟਾਉਣ ਦੀ ਆਸ ਨਾਲ ਬਹੁਤ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕੀ ਹੈ, ਪਰ ਸ਼ਬਦ ਰਾਹੀਂ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲ ਕੇ ਰਾਹਤ ਪਾਂਦੀ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਹੀ ਪੂੰਜੀ ਅਤੇ ਟਿਕਾਊ ਖੱਟੀ ਬਣਦਾ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਮਿਲੇ ਫਿਰ ਵਿਛੋੜੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੇ।
+Punjabi: ਬੋਲਣ ਵਾਲੀ ਦੁੱਖ ਹਟਾਉਣ ਦੀ ਆਸ ਨਾਲ ਬਹੁਤ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕੀ ਹੈ, ਪਰ ਸ਼ਬਦ ਰਾਹੀਂ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲ ਕੇ ਰਾਹਤ ਪਾਂਦੀ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਣ ਵਾਲਿਆਂ ਲਈ ਨਾਮ ਹੀ ਪੂੰਜੀ ਅਤੇ ਟਿਕਾਊ ਖੱਟੀ ਬਣਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸੋਭਾ ਸਦਾ ਰਹਿੰਦੀ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਮਿਲੇ ਫਿਰ ਵਿਛੋੜੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੇ।
 
 Sources: original, darpan-37
 
 #### Detailed
 
-English: The first-person feminine voice describes exhaustion after multiplying friendships in the hope that someone could cut away her pain. Meeting the Beloved removes that pain, and the Shabad is the means of meeting. The language then changes to trade: Truth is the earning and the capital, with enduring honor for the person joined to it. The closing address to Nanak describes those who, as gurmukh, meet the True One and are not separated again.
+English: The first-person feminine voice describes exhaustion after multiplying friendships in the hope that someone could cut away her pain. Meeting the Beloved removes that pain, and the Shabad is the means of meeting. The language then changes to trade: for the person who becomes like the enduring Divine, Naam is the earning and the capital, and that person receives lasting honor. The closing address to Nanak describes those who, as gurmukh, meet the True One and are not separated again.
 
-Punjabi: ਉੱਤਮ ਪੁਰਖ ਦੀ ਇਸਤ੍ਰੀ-ਆਵਾਜ਼ ਦੱਸਦੀ ਹੈ ਕਿ ਕੋਈ ਦੁੱਖ ਕੱਟੇਗਾ, ਇਸ ਆਸ ਨਾਲ ਕਈ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕ ਗਈ ਹੈ। ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲਿਆਂ ਦੁੱਖ ਕੱਟਦਾ ਹੈ ਅਤੇ ਮਿਲਾਪ ਸ਼ਬਦ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ। ਫਿਰ ਬੋਲੀ ਵਪਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ: ਸੱਚ ਹੀ ਕਮਾਈ ਅਤੇ ਸਰਮਾਇਆ ਹੈ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜੇ ਦੀ ਸੋਭਾ ਟਿਕਾਊ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰ ਕੇ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ ਸੱਚ ਨਾਲ ਮਿਲਿਆਂ ਨੂੰ ਮੁੜ ਨਾ ਵਿਛੁੜਨ ਵਾਲੇ ਦੱਸਿਆ ਹੈ।
+Punjabi: ਉੱਤਮ ਪੁਰਖ ਦੀ ਇਸਤ੍ਰੀ-ਆਵਾਜ਼ ਦੱਸਦੀ ਹੈ ਕਿ ਕੋਈ ਦੁੱਖ ਕੱਟੇਗਾ, ਇਸ ਆਸ ਨਾਲ ਕਈ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕ ਗਈ ਹੈ। ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲਿਆਂ ਦੁੱਖ ਕੱਟਦਾ ਹੈ ਅਤੇ ਮਿਲਾਪ ਸ਼ਬਦ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ। ਫਿਰ ਬੋਲੀ ਵਪਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ: ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਣ ਵਾਲੇ ਲਈ ਨਾਮ ਹੀ ਕਮਾਈ ਅਤੇ ਸਰਮਾਇਆ ਹੈ ਅਤੇ ਉਸ ਮਨੁੱਖ ਦੀ ਸੋਭਾ ਟਿਕਾਊ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰ ਕੇ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ ਸੱਚ ਨਾਲ ਮਿਲਿਆਂ ਨੂੰ ਮੁੜ ਨਾ ਵਿਛੁੜਨ ਵਾਲੇ ਦੱਸਿਆ ਹੈ।
 
 Sources: original, darpan-37
 
 #### Deep Study
 
-English: The complaint concerns where the speaker sought relief for the devotional pain developed throughout the shabad. Her turn to the Beloved completes the soul-bride voice of the opening. Capital and earnings then share the same referent, Truth, so the gain is continuous with the foundation. The concluding freedom from separation also gives relational meaning to the dye that does not fade.
+English: The complaint concerns where the speaker sought relief for the pain she names here, before turning to the Divine Beloved. Her turn to the Beloved completes the soul-bride voice of the opening. Capital and earnings then share the same referent, Naam, so the gain is continuous with the foundation. The concluding freedom from separation also gives relational meaning to the dye that does not fade.
 
-Punjabi: ਗਿਲਾ ਇਸ ਗੱਲ ਦਾ ਹੈ ਕਿ ਸਾਰੇ ਸ਼ਬਦ ਵਿੱਚ ਆਏ ਪ੍ਰੀਤਮ ਤੋਂ ਵਿਛੋੜੇ ਦੇ ਦੁੱਖ ਦਾ ਹੱਲ ਬੋਲਣ ਵਾਲੀ ਕਿੱਥੇ ਲੱਭਦੀ ਰਹੀ। ਪ੍ਰੀਤਮ ਵੱਲ ਉਸ ਦਾ ਮੁੜਨਾ ਪਹਿਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਆਵਾਜ਼ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ। ਫਿਰ ਪੂੰਜੀ ਅਤੇ ਕਮਾਈ ਦੋਹਾਂ ਦਾ ਸੰਕੇਤ ਸੱਚ ਵੱਲ ਹੈ; ਖੱਟੀ ਦਾ ਆਧਾਰ ਨਾਲ ਇੱਕੋ ਸੰਬੰਧ ਹੈ। ਅੰਤ ਵਿੱਚ ਵਿਛੋੜਾ ਨਾ ਹੋਣਾ ਨਾ ਉਤਰਦੇ ਰੰਗ ਨੂੰ ਵੀ ਸੰਬੰਧ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ।
+Punjabi: ਗਿਲਾ ਇਸ ਗੱਲ ਦਾ ਹੈ ਕਿ ਬੋਲਣ ਵਾਲੀ ਇੱਥੇ ਦੱਸੇ ਦੁੱਖ ਦਾ ਹੱਲ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਵੱਲ ਮੁੜਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਲੱਭਦੀ ਰਹੀ। ਪ੍ਰੀਤਮ ਵੱਲ ਉਸ ਦਾ ਮੁੜਨਾ ਪਹਿਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਆਵਾਜ਼ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ। ਫਿਰ ਪੂੰਜੀ ਅਤੇ ਕਮਾਈ ਦੋਹਾਂ ਦਾ ਸੰਕੇਤ ਨਾਮ ਵੱਲ ਹੈ; ਖੱਟੀ ਦਾ ਆਧਾਰ ਨਾਲ ਇੱਕੋ ਸੰਬੰਧ ਹੈ। ਅੰਤ ਵਿੱਚ ਵਿਛੋੜਾ ਨਾ ਹੋਣਾ ਨਾ ਉਤਰਦੇ ਰੰਗ ਨੂੰ ਵੀ ਸੰਬੰਧ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -610,9 +610,9 @@ Sources: original, darpan-37
 
 #### Detailed
 
-English: The Mahalla 3 shabad begins with the Creator himself establishing the world’s source, bringing creation forth and tending it. The One alone acts throughout it, although the Divine remains ungraspable. The merciful Lord himself grants understanding. Through the Guru’s instruction, the Divine dwells continually in the mind, and the learner remains lovingly attentive to the True One.
+English: The Mahalla 3 shabad begins with the Creator himself establishing the world’s source, bringing creation forth and tending it. The One alone acts throughout it, although the Divine remains ungraspable. When the Lord himself becomes merciful, he himself grants understanding. Through the Guru’s instruction, the Divine dwells continually in the mind, and the learner remains lovingly attentive to the True One.
 
-Punjabi: ਮਹਲਾ ੩ ਦਾ ਸ਼ਬਦ ਕਰਤਾਰ ਦੇ ਆਪ ਜਗਤ ਦਾ ਮੂਲ ਰਚਣ, ਸ੍ਰਿਸ਼ਟੀ ਪੈਦਾ ਕਰਨ ਅਤੇ ਉਸ ਨੂੰ ਸੰਭਾਲਣ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਹਰ ਥਾਂ ਇੱਕੋ ਪ੍ਰਭੂ ਵਰਤਦਾ ਹੈ, ਪਰ ਉਹ ਪੂਰੀ ਸਮਝ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਦਿਆਲੂ ਪ੍ਰਭੂ ਆਪ ਬੋਧ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਮਤਿ ਰਾਹੀਂ ਪ੍ਰਭੂ ਸਦਾ ਮਨ ਵਿੱਚ ਵੱਸਦਾ ਹੈ ਅਤੇ ਮਨੁੱਖ ਸੱਚ ਵਿੱਚ ਪ੍ਰੇਮ ਦੀ ਲਿਵ ਲਾਈ ਰੱਖਦਾ ਹੈ।
+Punjabi: ਮਹਲਾ ੩ ਦਾ ਸ਼ਬਦ ਕਰਤਾਰ ਦੇ ਆਪ ਜਗਤ ਦਾ ਮੂਲ ਰਚਣ, ਸ੍ਰਿਸ਼ਟੀ ਪੈਦਾ ਕਰਨ ਅਤੇ ਉਸ ਨੂੰ ਸੰਭਾਲਣ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਹਰ ਥਾਂ ਇੱਕੋ ਪ੍ਰਭੂ ਵਰਤਦਾ ਹੈ, ਪਰ ਉਹ ਪੂਰੀ ਸਮਝ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ। ਜਦੋਂ ਪ੍ਰਭੂ ਆਪ ਦਿਆਲ ਹੁੰਦਾ ਹੈ, ਤਦੋਂ ਆਪ ਹੀ ਬੋਧ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਗੁਰੂ ਦੀ ਮਤਿ ਰਾਹੀਂ ਪ੍ਰਭੂ ਸਦਾ ਮਨ ਵਿੱਚ ਵੱਸਦਾ ਹੈ ਅਤੇ ਮਨੁੱਖ ਸੱਚ ਵਿੱਚ ਪ੍ਰੇਮ ਦੀ ਲਿਵ ਲਾਈ ਰੱਖਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -631,9 +631,9 @@ Original rows: B4H1, FWTA
 
 #### Simple
 
-English: Mind, accept the Guru’s will. The whole person becomes peaceful as Naam comes to dwell within.
+English: Mind, accept the Guru’s will. Through that acceptance, mind and body become peaceful, and Naam comes to dwell within.
 
-Punjabi: ਹੇ ਮਨ, ਗੁਰੂ ਦੀ ਰਜ਼ਾ ਮੰਨ। ਨਾਮ ਅੰਦਰ ਆ ਵੱਸਦਾ ਹੈ ਤਾਂ ਮਨ ਅਤੇ ਤਨ ਦੋਵੇਂ ਸ਼ਾਂਤ ਹੁੰਦੇ ਹਨ।
+Punjabi: ਹੇ ਮਨ, ਗੁਰੂ ਦੀ ਰਜ਼ਾ ਮੰਨ। ਰਜ਼ਾ ਮੰਨਣ ਨਾਲ ਮਨ ਅਤੇ ਤਨ ਸ਼ਾਂਤ ਹੁੰਦੇ ਹਨ ਅਤੇ ਨਾਮ ਮਨ ਵਿੱਚ ਆ ਵੱਸਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -649,7 +649,7 @@ Sources: original, darpan-37
 
 English: The grammar moves from an imperative addressed to the mind to a change affecting mind and body together. Naam’s inward dwelling connects this change to a particular Divine relation. Thus coolness is not an isolated technique or a detached sensation; it belongs to the life shaped by the Guru’s will described in the first line.
 
-Punjabi: ਵਿਆਕਰਨ ਮਨ ਨੂੰ ਦਿੱਤੇ ਹੁਕਮ ਤੋਂ ਉਸ ਬਦਲਾਅ ਵੱਲ ਜਾਂਦੀ ਹੈ ਜੋ ਮਨ ਅਤੇ ਤਨ ਦੋਹਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ। ਨਾਮ ਦਾ ਅੰਦਰ ਵੱਸਣਾ ਇਸ ਬਦਲਾਅ ਨੂੰ ਪ੍ਰਭੂ ਨਾਲ ਖ਼ਾਸ ਸੰਬੰਧ ਦਿੰਦਾ ਹੈ। ਸੀਤਲਤਾ ਕੋਈ ਵੱਖਰੀ ਤਕਨੀਕ ਜਾਂ ਟੁੱਟੀ ਭਾਵਨਾ ਨਹੀਂ ਬਣਦੀ; ਇਹ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ ਦੱਸੇ ਗੁਰੂ ਦੇ ਭਾਣੇ ਅਨੁਸਾਰ ਜੀਵਨ ਦਾ ਅੰਗ ਹੈ।
+Punjabi: ਵਾਕ ਦੀ ਬਣਤਰ ਮਨ ਨੂੰ ਦਿੱਤੇ ਹੁਕਮ ਤੋਂ ਉਸ ਬਦਲਾਅ ਵੱਲ ਜਾਂਦੀ ਹੈ ਜੋ ਮਨ ਅਤੇ ਤਨ ਦੋਹਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ। ਨਾਮ ਦਾ ਅੰਦਰ ਵੱਸਣਾ ਇਸ ਬਦਲਾਅ ਨੂੰ ਪ੍ਰਭੂ ਨਾਲ ਖ਼ਾਸ ਸੰਬੰਧ ਦਿੰਦਾ ਹੈ। ਸੀਤਲਤਾ ਕੋਈ ਵੱਖਰੀ ਤਕਨੀਕ ਜਾਂ ਟੁੱਟੀ ਭਾਵਨਾ ਨਹੀਂ ਬਣਦੀ; ਇਹ ਪਹਿਲੀ ਤੁਕ ਵਿੱਚ ਦੱਸੇ ਗੁਰੂ ਦੇ ਭਾਣੇ ਅਨੁਸਾਰ ਜੀਵਨ ਦਾ ਅੰਗ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -660,25 +660,25 @@ Original rows: 5G5U, 0YU6, F7PG, A3G8
 
 #### Simple
 
-English: The One who establishes creation also attends to it. Through the Guru’s Shabad and the Divine’s gracious gaze, that care is recognized. The Creator himself brings the Guru-oriented people into the beauty of the True Shabad.
+English: The One who establishes creation also attends to it. Through the Guru’s Shabad and the Divine’s gracious gaze, the Creator’s worth is recognized. The Creator himself brings the Guru-oriented people into the beauty of the True Shabad.
 
-Punjabi: ਸ੍ਰਿਸ਼ਟੀ ਰਚਣ ਵਾਲਾ ਹੀ ਉਸ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਇਹ ਸੰਭਾਲ ਪਛਾਣੀ ਜਾਂਦੀ ਹੈ। ਕਰਤਾਰ ਆਪ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਲੋਕਾਂ ਨੂੰ ਸੱਚੇ ਸ਼ਬਦ ਦੀ ਸੋਭਾ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।
+Punjabi: ਸ੍ਰਿਸ਼ਟੀ ਰਚਣ ਵਾਲਾ ਹੀ ਉਸ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਕਰਤਾਰ ਦੀ ਕਦਰ ਪੈਂਦੀ ਹੈ। ਕਰਤਾਰ ਆਪ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਲੋਕਾਂ ਨੂੰ ਸੱਚੇ ਸ਼ਬਦ ਦੀ ਸੋਭਾ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
 #### Detailed
 
-English: The same Creator who established the world’s foundation takes care of it. Recognition comes through the Guru’s word when the Divine casts his gracious gaze. Such people are beautiful through the Shabad in the enduring Divine court. Facing the Guru, they remain colored in the True Shabad, and their joining is attributed to the Creator himself.
+English: The same Creator who established the world’s foundation takes care of it. The Creator’s worth is recognized through the Guru’s word when the Divine casts his gracious gaze. Such people receive honor through the Shabad in the enduring Divine court. Facing the Guru, they remain colored in the True Shabad, and their joining is attributed to the Creator himself.
 
-Punjabi: ਜਿਸ ਕਰਤਾਰ ਨੇ ਜਗਤ ਦਾ ਮੂਲ ਰਚ ਕੇ ਉਸ ਨੂੰ ਧਾਰਿਆ ਹੈ, ਉਹੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਕਰੇ, ਤਾਂ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਪਛਾਣ ਹੁੰਦੀ ਹੈ। ਅਜਿਹੇ ਮਨੁੱਖ ਸਦਾ-ਥਿਰ ਦਰਬਾਰ ਵਿੱਚ ਸ਼ਬਦ ਰਾਹੀਂ ਸੋਭਾ ਪਾਂਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਰਹਿ ਕੇ ਉਹ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲਾ ਕਰਤਾਰ ਆਪ ਦੱਸਿਆ ਹੈ।
+Punjabi: ਜਿਸ ਕਰਤਾਰ ਨੇ ਜਗਤ ਦਾ ਮੂਲ ਰਚ ਕੇ ਉਸ ਨੂੰ ਧਾਰਿਆ ਹੈ, ਉਹੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਕਰੇ, ਤਾਂ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਕਰਤਾਰ ਦੀ ਕਦਰ ਪੈਂਦੀ ਹੈ। ਅਜਿਹੇ ਮਨੁੱਖ ਸਦਾ-ਥਿਰ ਦਰਬਾਰ ਵਿੱਚ ਸ਼ਬਦ ਰਾਹੀਂ ਸੋਭਾ ਪਾਂਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਰਹਿ ਕੇ ਉਹ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲਾ ਕਰਤਾਰ ਆਪ ਦੱਸਿਆ ਹੈ।
 
 Sources: original, darpan-37
 
 #### Deep Study
 
-English: The stanza distinguishes the care already exercised from the moment it becomes recognized. Its ਜਾ clause explicitly ties recognition to grace. The court image then places beauty in a relationship formed through the Shabad. Sahib Singh reads the final joining in connection with the Guru, while the agent-marked ਕਰਤਾਰਿ keeps the Creator as the one who joins.
+English: The stanza distinguishes the care already exercised from the moment the Creator’s worth is recognized. Its ਜਾ clause explicitly ties recognition to grace. The court image then places beauty in a relationship formed through the Shabad. Sahib Singh explains ਕਰਤਾਰਿ as the Creator being the agent who joins people to the Guru’s feet. His explanation thus preserves both the Creator’s action and the Guru as the locus of this joining.
 
-Punjabi: ਬੰਦ ਪਹਿਲਾਂ ਤੋਂ ਹੋ ਰਹੀ ਸੰਭਾਲ ਅਤੇ ਉਸ ਦੀ ਪਛਾਣ ਹੋਣ ਦੇ ਪਲ ਨੂੰ ਵੱਖਰਾ ਰੱਖਦਾ ਹੈ। ਜਾ ਵਾਲਾ ਵਾਕ ਪਛਾਣ ਨੂੰ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਫਿਰ ਦਰਬਾਰ ਦਾ ਚਿੱਤਰ ਸੋਭਾ ਨੂੰ ਸ਼ਬਦ ਰਾਹੀਂ ਬਣੇ ਸੰਬੰਧ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਤ ਦੇ ਮਿਲਾਉਣ ਨੂੰ ਗੁਰੂ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਜਦਕਿ ਕਰਤਾਰਿ ਵਿੱਚ ਕਰਤਾ ਕਰਤਾਰ ਆਪ ਰਹਿੰਦਾ ਹੈ।
+Punjabi: ਬੰਦ ਪਹਿਲਾਂ ਤੋਂ ਹੋ ਰਹੀ ਸੰਭਾਲ ਅਤੇ ਕਰਤਾਰ ਦੀ ਕਦਰ ਪੈਣ ਦੇ ਪਲ ਨੂੰ ਵੱਖਰਾ ਰੱਖਦਾ ਹੈ। ਜਾ ਵਾਲਾ ਵਾਕ ਪਛਾਣ ਨੂੰ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਫਿਰ ਦਰਬਾਰ ਦਾ ਚਿੱਤਰ ਸੋਭਾ ਨੂੰ ਸ਼ਬਦ ਰਾਹੀਂ ਬਣੇ ਸੰਬੰਧ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਕਰਤਾਰਿ ਨੂੰ ਕਰਤਾਰ ਨੇ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ: ਕਰਤਾਰ ਆਪ ਮਨੁੱਖਾਂ ਨੂੰ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਵਿੱਚ ਜੋੜਦਾ ਹੈ। ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਕਰਤਾਰ ਦਾ ਕੰਮ ਅਤੇ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਵਿੱਚ ਜੋੜ ਦੋਵੇਂ ਕਾਇਮ ਹਨ।
 
 Sources: original, darpan-37
 
@@ -689,9 +689,9 @@ Original rows: MK86, H7LP, TYVT, N6DF
 
 #### Simple
 
-English: Through the Guru’s wisdom, praise the boundless True One. The Divine dwells in every heart and cares within Hukam, the Divine order. The soul-bride who remains without Naam suffers amid her faults.
+English: Through the Guru’s wisdom, praise the boundless True One. The Divine dwells in every heart and deliberates within Hukam, the Divine order. The soul-bride who remains without Naam suffers amid her faults.
 
-Punjabi: ਗੁਰੂ ਦੀ ਮਤਿ ਰਾਹੀਂ ਬੇਅੰਤ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਸਲਾਹ। ਪ੍ਰਭੂ ਹਰ ਹਿਰਦੇ ਵਿੱਚ ਆਪਣੇ ਹੁਕਮ ਅਨੁਸਾਰ ਵੱਸਦਾ ਅਤੇ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਨਾਮ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਔਗੁਣਾਂ ਵਿੱਚ ਦੁੱਖੀ ਰਹਿੰਦੀ ਹੈ।
+Punjabi: ਗੁਰੂ ਦੀ ਮਤਿ ਰਾਹੀਂ ਬੇਅੰਤ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਸਲਾਹ। ਪ੍ਰਭੂ ਹਰ ਹਿਰਦੇ ਵਿੱਚ ਆਪਣੇ ਹੁਕਮ ਅਨੁਸਾਰ ਵੱਸਦਾ ਅਤੇ ਆਪਣੇ ਹੁਕਮ ਵਿੱਚ ਵਿਚਾਰ ਕਰਦਾ ਹੈ। ਨਾਮ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਔਗੁਣਾਂ ਵਿੱਚ ਦੁੱਖੀ ਰਹਿੰਦੀ ਹੈ।
 
 Sources: original, darpan-37
 
@@ -718,9 +718,9 @@ Original rows: CJF4, 2ZLS, F2J9, XLVE
 
 #### Simple
 
-English: The closing voice prays to praise the True One, remain joined to Truth and find contentment in Naam. It asks to contemplate and gather virtues while washing away faults. The Divine grants enduring union, and the Guru is praised as the one through whom the Divine is found.
+English: The closing voice prays to praise the True One, remain joined to Truth and find contentment in Naam. It asks to contemplate and gather virtues while washing away faults. The Divine grants enduring union, and the speaker asks to keep praising the Guru through whom the Divine is found.
 
-Punjabi: ਅੰਤਲੀ ਆਵਾਜ਼ ਸੱਚੇ ਨੂੰ ਸਲਾਹਣ, ਸੱਚ ਨਾਲ ਜੁੜਨ ਅਤੇ ਨਾਮ ਵਿੱਚ ਰੱਜਣ ਦੀ ਅਰਦਾਸ ਕਰਦੀ ਹੈ। ਗੁਣ ਵਿਚਾਰਨ ਤੇ ਸੰਭਾਲਣ ਅਤੇ ਔਗੁਣ ਧੋਣ ਦੀ ਮੰਗ ਹੈ। ਪ੍ਰਭੂ ਟਿਕਾਊ ਮਿਲਾਪ ਬਖ਼ਸ਼ਦਾ ਹੈ ਅਤੇ ਉਸ ਗੁਰੂ ਨੂੰ ਸਲਾਹਿਆ ਹੈ ਜਿਸ ਰਾਹੀਂ ਪ੍ਰਭੂ ਮਿਲਦਾ ਹੈ।
+Punjabi: ਅੰਤਲੀ ਆਵਾਜ਼ ਸੱਚੇ ਨੂੰ ਸਲਾਹਣ, ਸੱਚ ਨਾਲ ਜੁੜਨ ਅਤੇ ਨਾਮ ਵਿੱਚ ਰੱਜਣ ਦੀ ਅਰਦਾਸ ਕਰਦੀ ਹੈ। ਗੁਣ ਵਿਚਾਰਨ ਤੇ ਸੰਭਾਲਣ ਅਤੇ ਔਗੁਣ ਧੋਣ ਦੀ ਮੰਗ ਹੈ। ਪ੍ਰਭੂ ਟਿਕਾਊ ਮਿਲਾਪ ਬਖ਼ਸ਼ਦਾ ਹੈ ਅਤੇ ਬੋਲਣ ਵਾਲਾ ਉਸ ਗੁਰੂ ਨੂੰ ਸਲਾਹੁੰਦਾ ਰਹਿਣ ਦੀ ਅਰਦਾਸ ਕਰਦਾ ਹੈ ਜਿਸ ਰਾਹੀਂ ਪ੍ਰਭੂ ਮਿਲਦਾ ਹੈ।
 
 Sources: original, darpan-37
 
