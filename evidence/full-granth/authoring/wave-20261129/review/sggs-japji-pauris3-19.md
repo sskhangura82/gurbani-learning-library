@@ -569,7 +569,7 @@ The conditional ਜੇ asks whether bathing accomplishes its intended purpose. T
 
 ਜੇ ਦੀ ਸ਼ਰਤ ਪੁੱਛਦੀ ਹੈ ਕਿ ਇਸ਼ਨਾਨ ਨਾਲ ਚਾਹਿਆ ਮਕਸਦ ਪੂਰਾ ਹੁੰਦਾ ਹੈ ਜਾਂ ਨਹੀਂ। ਅਗਲੀ ਪੰਕਤੀ ਸਾਰੀ ਰਚਨਾ ਅਤੇ ਉਸ ਨੂੰ ਮਿਲਦੀ ਦਾਤ ਤੱਕ ਗੱਲ ਵਧਾਉਂਦੀ ਹੈ। ਤੀਜੀ ਪੰਕਤੀ ਰਤਨ ਜਵਾਹਰ ਮਾਣਿਕ ਨੂੰ ਮਤਿ ਵਿੱਚ ਰੱਖਦੀ ਹੈ ਅਤੇ ਫਿਰ ਜੇ ਨਾਲ ਗੁਰੂ ਦੀ ਸਿੱਖਿਆ ਸੁਣਨ ਦੀ ਸ਼ਰਤ ਆਉਂਦੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਗਤੀ ਬਾਹਰਲੇ ਕੰਮ ਤੋਂ ਗ੍ਰਹਿਣ ਕਰਨ ਵਾਲੀ ਸਮਝ ਵੱਲ ਹੈ।
 
-*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji, srigranth-2.*
+*Source rows: 7NRN, 8HGP, J6KZ. References: original, darpan-2, prior-japji.*
 
 #### Deep Study
 
@@ -597,7 +597,7 @@ The two rows repeat the ending of Pauri 5. Here they follow the question about b
 
 ਇਹ ਦੋ ਪੰਕਤੀਆਂ ਪੰਜਵੀਂ ਪਉੜੀ ਦਾ ਅੰਤ ਦੁਹਰਾਉਂਦੀਆਂ ਹਨ। ਇੱਥੇ ਇਹ ਇਸ਼ਨਾਨ ਦੇ ਸਵਾਲ ਅਤੇ ਅੰਦਰਲੇ ਰਤਨਾਂ ਦੇ ਰੂਪਕ ਮਗਰੋਂ ਆਉਂਦੀਆਂ ਹਨ। ਦੁਹਰਾਈ ਦੋਵਾਂ ਪਉੜੀਆਂ ਨੂੰ ਇੱਕੋ ਮਕਸਦ ਵੱਲ ਲਿਆਉਂਦੀ ਹੈ: ਸਾਰੇ ਜੀਵਾਂ ਦੇ ਇੱਕ ਸਰੋਤ ਨੂੰ ਯਾਦ ਰੱਖਣਾ, ਤਾਂ ਜੋ ਬਾਹਰਲਾ ਕੰਮ ਹੀ ਸਾਰਾ ਮਕਸਦ ਨਾ ਬਣ ਜਾਵੇ।
 
-*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji, srigranth-2.*
+*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji.*
 
 #### Deep Study
 
@@ -605,7 +605,7 @@ Read the repetition as a deliberate return within the preserved sequence. The fi
 
 ਸੰਭਾਲੇ ਹੋਏ ਕ੍ਰਮ ਵਿੱਚ ਇਸ ਦੁਹਰਾਈ ਨੂੰ ਮੁੜ ਕੇ ਆਉਣ ਵਜੋਂ ਪੜ੍ਹੋ। ਮੈ ਵਿਸਰਿ ਨ ਜਾਈ ਵਿੱਚ ਨਿੱਜੀ ਮੰਗ ਲਗਾਤਾਰ ਸੰਬੰਧ ਦੀ ਹੈ; ਸਭਨਾ ਜੀਆ ਉਸ ਸੰਬੰਧ ਨੂੰ ਕੇਵਲ ਬੋਲਣ ਵਾਲੇ ਦਾ ਖ਼ਾਸ ਹੱਕ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਨਿੱਜੀ ਯਾਦ ਅਤੇ ਸਭ ਜੀਵਾਂ ਦਾ ਸਾਂਝਾ ਸਰੋਤ ਇੱਕੋ ਪੰਕਤੀ ਵਿੱਚ ਹਨ।
 
-*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji, srigranth-2.*
+*Source rows: NVVQ, AGUV. References: original, darpan-2, prior-japji.*
 
 ### Word notes
 
@@ -1135,9 +1135,9 @@ Listening deepens knowledge of virtues and gives direction where understanding w
 
 #### Detailed
 
-The opening joins pools of virtues, ਸਰਾ ਗੁਣਾ, with ਗਾਹ, understanding or familiarity with their depths. The second names ਸੇਖ, ਪੀਰ and ਪਾਤਿਸਾਹ. The next pair speaks of finding a path and gaining a sounding in the ਅਸਗਾਹੁ. The movement is from status toward orientation and depth of understanding.
+The opening joins pools of virtues, ਸਰਾ ਗੁਣਾ, with ਗਾਹ: in Darpan’s gloss, those who fathom them, people with understanding and familiarity. The second names ਸੇਖ, ਪੀਰ and ਪਾਤਿਸਾਹ. The next pair speaks of finding a path and gaining a sounding in the ਅਸਗਾਹੁ. The movement is from status toward orientation and depth of understanding.
 
-ਆਰੰਭ ਵਿੱਚ ਗੁਣਾਂ ਦੇ ਸਰੋਵਰ, ਸਰਾ ਗੁਣਾ, ਦੇ ਨਾਲ ਗਾਹ ਆਉਂਦਾ ਹੈ, ਜੋ ਉਨ੍ਹਾਂ ਦੀ ਸੂਝ ਜਾਂ ਵਾਕਫ਼ੀ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਦੂਜੀ ਪੰਕਤੀ ਸੇਖ, ਪੀਰ ਅਤੇ ਪਾਤਿਸਾਹ ਕਹਿੰਦੀ ਹੈ। ਅਗਲੀ ਜੋੜੀ ਰਾਹ ਲੱਭਣ ਅਤੇ ਅਸਗਾਹੁ ਦੀ ਥਾਹ ਪੈਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਲੜੀ ਦਰਜੇ ਤੋਂ ਦਿਸ਼ਾ ਅਤੇ ਸਮਝ ਦੀ ਡੂੰਘਾਈ ਵੱਲ ਜਾਂਦੀ ਹੈ।
+ਆਰੰਭ ਵਿੱਚ ਗੁਣਾਂ ਦੇ ਸਰੋਵਰ, ਸਰਾ ਗੁਣਾ, ਦੇ ਨਾਲ ਗਾਹ ਆਉਂਦਾ ਹੈ: ਦਰਪਨ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਨੂੰ ਗਾਹੁਣ ਵਾਲੇ, ਸੂਝ ਅਤੇ ਵਾਕਫ਼ੀ ਵਾਲੇ ਜਨ। ਦੂਜੀ ਪੰਕਤੀ ਸੇਖ, ਪੀਰ ਅਤੇ ਪਾਤਿਸਾਹ ਕਹਿੰਦੀ ਹੈ। ਅਗਲੀ ਜੋੜੀ ਰਾਹ ਲੱਭਣ ਅਤੇ ਅਸਗਾਹੁ ਦੀ ਥਾਹ ਪੈਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਲੜੀ ਦਰਜੇ ਤੋਂ ਦਿਸ਼ਾ ਅਤੇ ਸਮਝ ਦੀ ਡੂੰਘਾਈ ਵੱਲ ਜਾਂਦੀ ਹੈ।
 
 *Source rows: YAQ2, HCMF, PSFG, 7J2W. References: original, darpan-3, prior-japji.*
 
@@ -1181,7 +1181,7 @@ The sequence’s shape supports a useful distinction between receiving the teach
 
 - **ਅਸਗਾਹੁ** — That whose depth is difficult to fathom; the image of a vast sea. ਜਿਸ ਦੀ ਥਾਹ ਲੱਭਣੀ ਔਖੀ ਹੈ; ਵਿਸ਼ਾਲ ਸਮੁੰਦਰ ਦਾ ਰੂਪਕ। (row 7J2W)
 - **ਰਾਹੁ** — A way or direction to follow. ਤੁਰਨ ਲਈ ਰਸਤਾ ਜਾਂ ਸੇਧ। (row PSFG)
-- **ਸਰਾ** — Pools or reservoirs in the phrase describing the abundance of virtues. ਗੁਣਾਂ ਦੀ ਭਰਪੂਰਤਾ ਵਾਲੇ ਬਚਨ ਵਿੱਚ ਸਰੋਵਰ। (row YAQ2)
+- **ਸਰਾ** — Pools or reservoirs; with ਗਾਹ, the phrase describes those who fathom the abundance of virtues. ਸਰੋਵਰ; ਗਾਹ ਨਾਲ ਮਿਲ ਕੇ ਗੁਣਾਂ ਦੀ ਭਰਪੂਰਤਾ ਨੂੰ ਗਾਹੁਣ ਵਾਲੇ ਜਨਾਂ ਦਾ ਭਾਵ। (row YAQ2)
 
 ### Reflection — separate from scripture
 
@@ -1771,9 +1771,9 @@ The bull said to support the world is identified with dharam, born of compassion
 
 #### Detailed
 
-The row identifies the supporting bull with dharam and calls dharam compassion’s child. Darpan takes ਜਿਨਿ to refer to dharam: it establishes contentment within order. The next condition, ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ, connects understanding with becoming receptive to truth. Only then come the questions about the weight on a supposed bull and the support needed beneath successive supports. The sequence reconsiders the physical picture rather than simply repeating it.
+The row identifies the supporting bull with dharam and calls dharam compassion’s child. Darpan takes ਜਿਨਿ to refer to dharam: it establishes contentment within order. Sahib Singh interprets the next condition, ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ, as becoming fit for the Divine to be manifest within. Only then come the questions about the weight on a supposed bull and the support needed beneath successive supports. The sequence reconsiders the physical picture rather than simply repeating it.
 
-ਪੰਕਤੀ ਸਹਾਰਾ ਦੇਣ ਵਾਲੇ ਬਲਦ ਨੂੰ ਧਰਮ ਆਖਦੀ ਹੈ ਅਤੇ ਧਰਮ ਨੂੰ ਦਇਆ ਦਾ ਪੁੱਤਰ। ਦਰਪਨ ਜਿਨਿ ਦਾ ਸੰਬੰਧ ਧਰਮ ਨਾਲ ਕਰਦਾ ਹੈ: ਉਸ ਨੇ ਮਰਯਾਦਾ ਵਿੱਚ ਸੰਤੋਖ ਟਿਕਾਇਆ ਹੈ। ਅਗਲੀ ਸ਼ਰਤ ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ ਸਮਝ ਨੂੰ ਸੱਚ ਦੇ ਪਰਕਾਸ਼ ਲਈ ਯੋਗ ਹੋਣ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਫਿਰ ਮੰਨੇ ਬਲਦ ਉੱਤੇ ਭਾਰ ਅਤੇ ਇੱਕ ਪਿੱਛੋਂ ਹੋਰ ਸਹਾਰੇ ਹੇਠ ਚਾਹੀਦੇ ਆਧਾਰ ਦੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ। ਕ੍ਰਮ ਸਰੀਰਕ ਚਿੱਤਰ ਨੂੰ ਮੁੜ ਪਰਖਦਾ ਹੈ, ਕੇਵਲ ਦੁਹਰਾਉਂਦਾ ਨਹੀਂ।
+ਪੰਕਤੀ ਸਹਾਰਾ ਦੇਣ ਵਾਲੇ ਬਲਦ ਨੂੰ ਧਰਮ ਆਖਦੀ ਹੈ ਅਤੇ ਧਰਮ ਨੂੰ ਦਇਆ ਦਾ ਪੁੱਤਰ। ਦਰਪਨ ਜਿਨਿ ਦਾ ਸੰਬੰਧ ਧਰਮ ਨਾਲ ਕਰਦਾ ਹੈ: ਉਸ ਨੇ ਮਰਯਾਦਾ ਵਿੱਚ ਸੰਤੋਖ ਟਿਕਾਇਆ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਗਲੀ ਸ਼ਰਤ ਜੇ ਕੋ ਬੁਝੈ ਹੋਵੈ ਸਚਿਆਰੁ ਨੂੰ ਅੰਦਰ ਅਕਾਲ ਪੁਰਖ ਦਾ ਪਰਕਾਸ਼ ਹੋਣ ਲਈ ਯੋਗ ਬਣਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਫਿਰ ਮੰਨੇ ਬਲਦ ਉੱਤੇ ਭਾਰ ਅਤੇ ਇੱਕ ਪਿੱਛੋਂ ਹੋਰ ਸਹਾਰੇ ਹੇਠ ਚਾਹੀਦੇ ਆਧਾਰ ਦੇ ਸਵਾਲ ਆਉਂਦੇ ਹਨ। ਕ੍ਰਮ ਸਰੀਰਕ ਚਿੱਤਰ ਨੂੰ ਮੁੜ ਪਰਖਦਾ ਹੈ, ਕੇਵਲ ਦੁਹਰਾਉਂਦਾ ਨਹੀਂ।
 
 *Source rows: JUGS, BRQJ, M2D6, TH49, F3DS, DLGR. References: original, darpan-3, prior-japji.*
 
