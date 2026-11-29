@@ -103,7 +103,10 @@ const reviewR2Assets=['./js/breathing-practices.js',
  './practice-data/breathing/box.json','./practice-data/breathing/cyclic-sigh.json','./practice-data/breathing/interface.json',
  './gurmat-breath.html','./css/gurmat-breath.css','./practice-data/gurmat-breath.json'];
 const readAlongShell=['./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs'];
-const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell];
+// The breathing-room completion adds four inspectable practice records; the room still runs from its compiled catalogue.
+const breathingCompletionAssets=['./practice-data/breathing/humming.json','./practice-data/breathing/find-your-pace.json',
+ './practice-data/breathing/belly-breathing.json','./practice-data/breathing/alternate-nostril.json'];
+const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell,...breathingCompletionAssets];
 const expected=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]),version=source.match(/const VERSION="([^"]+)";/)[1];
 await meditationReviewR2Scope();
 assert.equal(new Set(requiredAssets).size,requiredAssets.length,'Release inventory contains no duplicate URLs');

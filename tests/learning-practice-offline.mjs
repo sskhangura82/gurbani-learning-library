@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url)),prefix='/glp-review/';
-const out=path.join(root,'evidence/meditation-review-r3/offline');
+const out=path.join(root,'evidence/breathing-completion-review/offline');
 const mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8',
  '.mjs':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webmanifest':'application/manifest+json'};
 const report={checkedAt:new Date().toISOString(),engine:'Desktop Chromium',checks:[],runtimeErrors:[],

@@ -7,6 +7,7 @@ import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {breathingCompletionParentView} from './breathing-completion-scope.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 export const INTEGRATION_BASE = '68f47ffba4782271651716c71a97bc1825f96f48';
@@ -149,6 +150,10 @@ const historicalRecord = name => name.startsWith('evidence/')
   && /(?:scope\.json|source-verification\.json)$/.test(name);
 
 export async function integrationScope({readFile = read, listFiles = files} = {}) {
+  // The newer breathing-room completion verifies its own declared delta first. Only its
+  // exact completion-base bytes and inventory reach the combined-preview check below.
+  const completion = await breathingCompletionParentView({readFile, listFiles});
+  readFile = completion.readFile; listFiles = () => completion.files;
   const expected = unionPlan(), reads = new Map();
   const current = name => {
     if (!reads.has(name)) reads.set(name, Promise.resolve().then(() => readFile(name)).then(value => Buffer.from(value)));

@@ -1,0 +1,110 @@
+{
+  "schema": "glp.breathing-completion-review.v1",
+  "recordedAt": "2026-11-29T13:20:09.482769+00:00",
+  "userFacingDate": "2026-11-29",
+  "userFacingTimeZone": "America/Los_Angeles",
+  "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/89",
+  "baseBranch": "feature/quiet-preview-home-20261128",
+  "baseCommit": "086c3177d0a448fdb33adab615cfd94f6ff36f57",
+  "suppliedPatch": {
+    "sha256": "733ef0ab59e96902a2073ca725ec5768c7cf16af5bb263e6d4b65e59ac2bb398",
+    "bytes": 1947642,
+    "authoredCommit": "cec1d4b3fb6121ff14ebce3a40bccea36f29d566",
+    "appliedCommit": "856390ce56858a3c29ff88663fe2e87df9959482"
+  },
+  "runtimeSource": "916a06dee4ca412e4e921d000435281a54700007",
+  "ciCandidate": "a819d55313bf0d1287597d2f6b2b9b80012697e4",
+  "ciCandidateDifference": "Workflow ordering only; all 18 browser input hashes match the runtime tested locally.",
+  "localResults": {
+    "contracts": {
+      "passed": 114,
+      "failed": 0,
+      "skipped": 0
+    },
+    "breathingBrowser": {
+      "passed": 106,
+      "failed": 0,
+      "browser": "151.0.7922.34",
+      "privacyAudits": 107,
+      "runtimeErrors": 0,
+      "externalRequests": 0,
+      "report": "browser/report.json"
+    },
+    "simranBrowser": {
+      "passed": 10,
+      "failed": 0,
+      "report": "simran/report.json"
+    },
+    "offline": {
+      "passed": 12,
+      "failed": 0,
+      "report": "offline/offline.json"
+    },
+    "serviceWorker": {
+      "passed": 9
+    },
+    "scriptIntegrity": {
+      "pages": 28,
+      "scriptOccurrences": 64
+    },
+    "sharedBundles": {
+      "applications": 6,
+      "sourceInputs": 41
+    },
+    "regressionsBeforeRepair": {
+      "passed": 97,
+      "failed": 6,
+      "report": "regressions-before.json"
+    }
+  },
+  "review": {
+    "technical": "Read-only peer review of the original patch, then a targeted review of the repairs; no remaining concrete finding in the repaired branches.",
+    "sourceWording": "Focused primary-source review and targeted readback of the three corrected passages.",
+    "humanPunjabi": "pending",
+    "sikhSpecialist": "pending",
+    "physicalDevices": "pending",
+    "actualScreenReaderSpeech": "not tested",
+    "iphoneSilentSwitch": "not tested",
+    "deviceAPIs": "Browser stand-ins for screen wake, tones and vibration."
+  },
+  "publication": {
+    "productionMerged": false,
+    "qaPublished": false,
+    "sourceMainAtVerification": "a3476ac4b9be90dde350fb35dd13ce0b672c120d",
+    "qaMainAtVerification": "afd924ae4399b1f11abcf0af33be1669f1f1862c",
+    "psychologyHeadAtVerification": "a3d9309997f456d23f9c07df78fa72987294acbe",
+    "integrationRequired": "Preserve the Psychology Room and Breathing Room asset unions, both preservation layers, current integrity pins and combined offline/package tests."
+  },
+  "ciOrderingRepair": {
+    "priorJob": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46266416333/job/141357280233",
+    "failure": "An earlier test regenerated evidence/nitnem-ui-lifecycle-verification.json before the archived-evidence assertion.",
+    "repair": "Run integration-preservation.mjs before report-writing tests; unchanged preservation assertions and archive hashes."
+  },
+  "inputSha256": {
+    "breathing.html": "f7fd2cd1e489b06beb77fa6f2269f4e5325f4937f9680f176804ed3f9a74371b",
+    "css/breathing.css": "d264b315f8801638fac01d8293371ce8e251dc257401cbd482f5e42f46681ef6",
+    "js/breathing-practices.js": "f94f53cc271b56328077e222f14d81bb0fcbf5ceb523075c4e4a491fa4d0e901",
+    "js/breathing-core.js": "ff13b2cfc5ea2651666f08afe13c82829bed9cd35e1eb1ad835cfc1a09517a03",
+    "js/breathing.js": "094baaf6b02e460ace0947991c55b3aca4db25ab47e46c2b033ba2c0ff747010",
+    "meditation.html": "f4c62a9626989b9fedb54cc495824cdee8de8cd054cbb2cec8e0b628b74828f6",
+    "practice-sources.html": "81059ec934d313367c64d285203c186de4d713d5aa1e7f60b12f6077192f6251",
+    "tests/breathing-browser.mjs": "b8893ab1dd1e335142ed7691efcf300a341067006b128dd744b42b9fc6a777bd",
+    "tools/build-breathing-practices.mjs": "d142269d536b91e11e5c17fd558f9665f6b1f8da2af29f9ad503cc5435cfa535",
+    "practice-data/breathing/even.json": "ae4c8a3f0e260e6f5f37e858a807ba8e1af1e6600730e166d6902c8db5fc3bac",
+    "practice-data/breathing/longer-exhale.json": "c6964d700a8cb8513dd51c477f9fd6d515687a78ac67c4ac38f31b9a0073f4d3",
+    "practice-data/breathing/humming.json": "b140c4cc07bf1245b132ceca037f5d9950623727667df20bcf56ee6396bf312a",
+    "practice-data/breathing/find-your-pace.json": "9f8e6bdcc90a7a42df1b907c515bead0b5c5500c6f062b3cd1a6e95c5cf52ed8",
+    "practice-data/breathing/cyclic-sigh.json": "0877bdaa9b7192f78db8ca4e4c1454383da91a378e96d115d07fd48e1035747b",
+    "practice-data/breathing/belly-breathing.json": "e383ecfb213eeb11193e734454f9ff98c1b61f1e080886314982f711ba469cb6",
+    "practice-data/breathing/box.json": "8c529245b6d9b5b27dd1cf6110c023016a2044b092dc2cbf10bfc249a540a68e",
+    "practice-data/breathing/alternate-nostril.json": "933bb39de015b30dadd56b8cdb34c40f86f2f9f2227361c37ce28b0de5f7aef8",
+    "practice-data/breathing/interface.json": "c7ac555b097004657d725922c84be6bebea1c4a970f0c6d953ecbea792ff1858"
+  },
+  "repositoryCI": {
+    "headSha": "a819d55313bf0d1287597d2f6b2b9b80012697e4",
+    "passed": 12,
+    "failed": 0,
+    "verifiedAt": "2026-11-29T13:26:29.861584+00:00",
+    "receipt": "ci-a819d55.json"
+  }
+}

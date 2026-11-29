@@ -10,6 +10,7 @@ import {integrationScope, integratedParentView, integrationArchivedEvidence,
   INTEGRATION_MERGED_APPLICATION} from './helpers/integration-scope.mjs';
 import {meditationReviewR3Scope} from './helpers/meditation-review-r3-scope.mjs';
 import {readAlongScope} from './helpers/youtube-read-along-scope.mjs';
+import {BREATHING_COMPLETION_VERSION} from './helpers/breathing-completion-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -75,6 +76,8 @@ test('Homepage, offline builder and script policy admit only their exact mechani
   }
 });
 
+// The generated worker now belongs to the breathing-room completion layer, which checks it before
+// projecting the combined-preview worker; the same five repinning attempts must still be refused.
 test('Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release', async () => {
   const original = (await read('sw.js')).toString();
   const assets = JSON.parse(original.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
@@ -84,8 +87,9 @@ test('Worker behavior, version, assets and current-byte bindings cannot be repin
   const manifest = values => original.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(values) + ';');
   for (const [worker, reason] of [
     [original + '\n// changed worker behavior\n', /worker behavior and private exclusions/],
-    [original.replace(INTEGRATION_VERSION, 'old-version'), /exact fresh combined worker version/],
-    [manifest(missing), /exact 139-asset union/], [manifest(extra), /exact 139-asset union/],
+    [original.replace(BREATHING_COMPLETION_VERSION, INTEGRATION_VERSION), /exact fresh combined worker version/],
+    [original.replace(BREATHING_COMPLETION_VERSION, 'old-version'), /exact fresh combined worker version/],
+    [manifest(missing), /exact 143-asset completion inventory/], [manifest(extra), /exact 143-asset completion inventory/],
     [manifest(wrongHash), /exact current offline bytes/]
   ]) await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);
 });
