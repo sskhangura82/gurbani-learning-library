@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Original-only synthetic transport fixtures; no real learner data or network."""
+import sys
+sys.dont_write_bytecode = True
+
 import copy
 import datetime as dt
 import html
 import importlib.util
 import json
 from pathlib import Path
-import sys
 import tempfile
 import unittest
 from unittest.mock import patch

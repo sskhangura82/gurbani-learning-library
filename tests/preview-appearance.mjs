@@ -18,7 +18,7 @@ const check = (name, run) => { run(); checks.push(name); };
 
 // The expected inputs come from the immutable commit, not current checksums.
 // Applying the overlay twice, or to a changed unrelated byte, must refuse.
-const fixture = JSON.parse(execFileSync('python', ['-c', `
+const fixture = JSON.parse(execFileSync('python', ['-B', '-c', `
 import base64,hashlib,importlib.util,json,pathlib,re,subprocess,tempfile
 from html.parser import HTMLParser
 root=pathlib.Path.cwd()
