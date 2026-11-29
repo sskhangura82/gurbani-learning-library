@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Preserve reviewed Mind parent archives and the complete current union
+        run: node --test tests/mind-integration-preservation.mjs
       - name: Verify complete content, deterministic pages and preserved sources
         run: |
           python3 tools/build-psychology-room.py --check
@@ -31,11 +33,14 @@ jobs:
       - name: Verify reading, mobile layouts and local reflection controls
         run: |
           node tests/psychology-room-browser.mjs
+          node tests/mind-room-browser.mjs
           node tests/psychology-preview-browser.mjs
       - name: Keep synthetic browser evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: psychology-depth-browser
-          path: evidence/psychology-depth/
+          path: |
+            evidence/psychology-depth/
+            evidence/mind-integration/
           if-no-files-found: error

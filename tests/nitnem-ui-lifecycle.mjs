@@ -218,5 +218,5 @@ await test('Synthetic events, text-field arrows and unrelated keys do not cancel
 const report={checkedAt:new Date().toISOString(),environment:'Node VM running actual nitnem/reader.js and actual local-learning.js; synthetic DOM, records, and controlled write/editor locks',
  browserAcceptance:false,readerSHA256:createHash('sha256').update(readerSource).digest('hex'),storageSHA256:createHash('sha256').update(fs.readFileSync(new URL('../nitnem/local-learning.js',import.meta.url))).digest('hex'),
  scope:'Async dialog lifetimes, captured-bani persistence, draft preservation, editor leases, import/export/update, and real-versus-programmatic scroll intent',dataPolicy:'Only invented SYNTHETIC learning data; no user browser or saved learning accessed',checks};
-fs.writeFileSync(new URL('../evidence/nitnem-ui-lifecycle-verification.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+fs.mkdirSync(new URL('../evidence/mind-integration/contracts/',import.meta.url),{recursive:true});fs.writeFileSync(new URL('../evidence/mind-integration/contracts/nitnem-ui-lifecycle-verification.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({total:checks.length,status:'PASS',readerSHA256:report.readerSHA256}));

@@ -40,5 +40,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: salok-mahalla9-evidence
-          path: evidence/salok-mahalla9/
+          path: |
+            evidence/salok-mahalla9/
+            evidence/mind-integration/
           if-no-files-found: warn

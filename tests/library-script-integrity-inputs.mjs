@@ -11,6 +11,7 @@ import {continuationNavigationScope,readBeforeContinuationNavigation} from './he
 import {sourceReaderNavigationScope} from './helpers/source-reader-navigation-scope.mjs';
 import {FARID_TEACHING_PATHS,faridTeachingScope,readBeforeFaridTeaching} from './helpers/farid-teaching-scope.mjs';
 import {readBeforeMeditationRoom} from './helpers/meditation-room-scope.mjs';
+import {readBeforeBreathingCompletion} from './helpers/breathing-completion-scope.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 export const INPUT_BASE='bf744d1ac5b845d63c3324ed1f231c3fec31e40e';
@@ -19,7 +20,8 @@ const KNOWLEDGE_BASE='a3476ac4b9be90dde350fb35dd13ce0b672c120d';
 const KNOWLEDGE_TIP='b68e080043bb0b4e5cb3d17977e65c8cd62c15b3';
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:64*1024*1024});
 const read=name=>fs.readFile(path.join(root,name));
-const readBeforeEarlierNavigation=name=>readBeforeContinuationNavigation(name,next=>readBeforeMeditationRoom(next,readBeforePublicKnowledge));
+// The breathing-room completion is the newest layer, so it replaces the innermost current-byte read.
+const readBeforeEarlierNavigation=name=>readBeforeContinuationNavigation(name,next=>readBeforeMeditationRoom(next,inner=>readBeforeBreathingCompletion(inner,readBeforePublicKnowledge)));
 const readBeforeContinuation=name=>readBeforeFaridTeaching(name,readBeforeEarlierNavigation);
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const NAVIGATION_BASE='44401e35690322fb3dbc29c443bff86d73279fcb';

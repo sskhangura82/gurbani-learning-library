@@ -29,11 +29,17 @@ export const PSYCHOLOGY_PERSONALITY_EXPANSION = Object.freeze([
  'book-cognitive-therapy-personality','book-schema-therapy','book-reinventing-your-life','book-dbt-skills-training',
  'book-mentalization-treatment','book-loving-someone-bpd'
 ]);
-export const PSYCHOLOGY_LESSONS = Object.freeze([...PSYCHOLOGY_INITIAL_LESSONS,...PSYCHOLOGY_AA_EXPANSION,...PSYCHOLOGY_BOOK_EXPANSION,...PSYCHOLOGY_PERSONALITY_EXPANSION]);
-export const PSYCHOLOGY_CONTENT_LANES = Object.freeze(['clinical','recovery','authors','recovery-expanded','books-expanded','personality-expanded']);
+export const PSYCHOLOGY_CONNECTION_LESSONS = Object.freeze([
+ 'connection-ego-defenses','connection-shame','connection-fear-worry','connection-anger','connection-suffering-trauma','connection-responsibility-repair'
+]);
+export const PSYCHOLOGY_EVIDENCE_HISTORY_LESSONS = Object.freeze([
+ 'tbks-reading-evidence','polyvagal-evidence','diagnosis-now-next','history-freud','history-william-james','history-carl-rogers','history-attachment'
+]);
+export const PSYCHOLOGY_LESSONS = Object.freeze([...PSYCHOLOGY_INITIAL_LESSONS,...PSYCHOLOGY_AA_EXPANSION,...PSYCHOLOGY_BOOK_EXPANSION,...PSYCHOLOGY_PERSONALITY_EXPANSION,...PSYCHOLOGY_CONNECTION_LESSONS,...PSYCHOLOGY_EVIDENCE_HISTORY_LESSONS]);
+export const PSYCHOLOGY_CONTENT_LANES = Object.freeze(['clinical','recovery','authors','recovery-expanded','books-expanded','personality-expanded','connections','evidence-history']);
 export const PSYCHOLOGY_PATHWAYS = Object.freeze(['aa','body-keeps-score','personality','brene-brown','jung','therapy-books']);
 export const PSYCHOLOGY_SECTIONS = Object.freeze(['mind','personality','trauma','recovery','books','themes']);
 export const PSYCHOLOGY_HTML = Object.freeze([
- 'index','sources','practice','glossary','about','paths',...PSYCHOLOGY_PATHWAYS.map(x=>'path-'+x),...PSYCHOLOGY_SECTIONS.map(x=>'section-'+x),...PSYCHOLOGY_LESSONS
+ 'index','sources','practice','glossary','about','paths','connections','library','library-james',...PSYCHOLOGY_PATHWAYS.map(x=>'path-'+x),...PSYCHOLOGY_SECTIONS.map(x=>'section-'+x),...PSYCHOLOGY_LESSONS
 ].flatMap(id=>['psychology/'+id+'.html','psychology/'+id+'-pa.html']).sort());
 export const PSYCHOLOGY_ASSETS = Object.freeze([...PSYCHOLOGY_HTML,'psychology/room.css','psychology/room.js']);

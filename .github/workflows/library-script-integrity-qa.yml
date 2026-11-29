@@ -41,7 +41,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: library-script-integrity-contracts
-          path: evidence/library-script-integrity/
+          path: |
+            evidence/library-script-integrity/
+            evidence/mind-integration/
           if-no-files-found: error
   browser-enforcement-and-update-preservation:
     needs: frozen-inputs-and-delivery-contracts
@@ -76,6 +78,7 @@ jobs:
         with:
           name: library-script-integrity-browser
           path: |
+            evidence/mind-integration/
             evidence/library-script-integrity/
             evidence/articles/
             evidence/learning-practice/

@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root = path.resolve(fileURLToPath(new URL('../', import.meta.url)));
-const out = path.join(root, 'evidence/meditation-review-r3/meditation');
+const out = path.join(root, 'evidence/mind-integration/meditation');
 const inputs = ['meditation.html', 'css/meditation.css', 'js/meditation.js', 'tests/meditation-room.mjs'];
 const report = {
   startedAt: new Date().toISOString(), browser: null, checks: [], runtimeErrors: [], externalRequests: [], screenshots: [],
@@ -52,7 +52,7 @@ async function makePage(options = {}) {
 }
 async function screenshot(page, filename) {
   await page.screenshot({path: path.join(out, filename), fullPage: true});
-  report.screenshots.push('evidence/meditation-review-r3/meditation/' + filename);
+  report.screenshots.push('evidence/mind-integration/meditation/' + filename);
 }
 async function assertIdle(page) {
   assert.equal(await page.locator('#natural-attention').getAttribute('data-state'), 'idle');
@@ -297,6 +297,6 @@ try {
   report.failed = report.checks.filter(item => item.status === 'failed').length;
   await fs.mkdir(out, {recursive: true});
   await fs.writeFile(path.join(out, 'report.json'), JSON.stringify(report, null, 2) + '\n');
-  console.log(JSON.stringify({passed: report.passed, failed: report.failed, failures: report.checks.filter(item => item.status === 'failed'), report: 'evidence/meditation-review-r3/meditation/report.json'}));
+  console.log(JSON.stringify({passed: report.passed, failed: report.failed, failures: report.checks.filter(item => item.status === 'failed'), report: 'evidence/mind-integration/meditation/report.json'}));
   if (report.failed) process.exitCode = 1;
 }

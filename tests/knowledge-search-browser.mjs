@@ -4,7 +4,7 @@ import path from "node:path";
 import http from "node:http";
 import {fileURLToPath} from "node:url";
 import {chromium} from "playwright";
-const root=fileURLToPath(new URL("../",import.meta.url)),out=path.join(root,"evidence","knowledge-search");
+const root=fileURLToPath(new URL("../",import.meta.url)),out=path.join(root,"evidence","mind-integration","knowledge","search");
 const source=JSON.parse(await fs.readFile(path.join(root,"knowledge/scripture.json"),"utf8"));
 const mime={".mjs":"text/javascript; charset=utf-8",".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".json":"application/json; charset=utf-8"};
 const server=http.createServer(async(req,res)=>{try{

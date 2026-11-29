@@ -95,7 +95,7 @@ function assertLessonContent(lesson){
 }
 
 test('Every promised topic has meaningful English and Punjabi content at all three depths',()=>{
- assert.equal(lessons.length,158);assert.equal(new Set(lessons.map(l=>l.id)).size,158);
+ assert.equal(lessons.length,171);assert.equal(new Set(lessons.map(l=>l.id)).size,171);
  assert.deepEqual(lessons.map(l=>l.id).sort(),[...PSYCHOLOGY_LESSONS].sort());
  assert.equal(lessons.filter(l=>/^pd-/.test(l.id)).length,10);
  assert.deepEqual(lessons.filter(l=>/^aa-\d\d$/.test(l.id)).map(l=>l.id).sort(),Array.from({length:12},(_,i)=>'aa-'+String(i+1).padStart(2,'0')));
@@ -142,7 +142,7 @@ test('Punjabi depth guards require substantial bodies in every block and distinc
 });
 
 test('All generated pages reproduce byte-for-byte and all local links and fragments resolve',async()=>{
- const result=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,352);
+ const result=JSON.parse(execFileSync('python3',['tools/build-psychology-room.py','--check'],{cwd:root,encoding:'utf8'}));assert.equal(result.htmlPages,384);
  const targets=new Map();
  for(const page of PSYCHOLOGY_HTML)targets.set(page,await read(page));
  for(const [page,text] of targets){
@@ -172,7 +172,7 @@ test('Every public room page pins one closed local script and restricts remote c
 });
 
 test('Existing sources, learning code, encrypted collection and the three earlier studies stay exact',async()=>{
- const checked=await psychologyRoomScope();assert.equal(checked.offlineAssets,492);assert.equal(checked.applicationCount,776);
+ const checked=await psychologyRoomScope();assert.equal(checked.offlineAssets,528);assert.equal(checked.applicationCount,816);
  for(const file of ['psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','psychology/study.css','knowledge/scripture.json','private-library/collection.enc.json']){
   assert.deepEqual(await fs.readFile(path.join(root,file)),git('show',PSYCHOLOGY_BASE+':'+file),file);
  }
