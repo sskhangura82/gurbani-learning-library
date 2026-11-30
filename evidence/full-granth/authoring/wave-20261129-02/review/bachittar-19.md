@@ -6,13 +6,13 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਸੰਬੋਧਨ ਦੀਆਂ ਚਾਰ ਛੋਟੀਆਂ ਪੰਕਤੀਆਂ
 
-Canonical SHA-256: 43d58cadd4f59474661f92019acbb3ad2699faeefb036cef4a315912fc917d6e
+Canonical SHA-256: 6f36d84b217107a20707278b18fa1b449845836e5f7a5b1e88c2f4a9ab498c8f
 
 Pinned group SHA-256: a9f3b9629f0e6f7899bd499d3ee57f13cb991d0ce76b515432e731e06a7d1a56
 
-### Bowing to the fearless One
+### Three salutations and a closing address
 
-ਨਿਰਭਉ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ
+ਤਿੰਨ ਨਮਸਕਾਰਾਂ ਤੇ ਅਖ਼ੀਰਲਾ ਸੰਬੋਧਨ
 
 5VRY · 45 · ਰਸਾਵਲ ਛੰਦ ॥
 
@@ -40,23 +40,23 @@ The heading identifies Rasaval. Its first brief salutation gives a concrete imag
 
 Rows: 5VRY, G2CA · Sources: original, narain-183-184
 
-The second salutation calls the one addressed fearless. Fearlessness belongs here to the recipient of the praise.
+In the verse a second ਨਮੋ bows to the fearless One. Fearlessness describes the recipient of praise. In his prose Narain Singh groups the first two descriptions, arrow-holder and fearless Lord, under a single salutation.
 
-ਦੂਜੀ ਨਮਸਕਾਰ ਵਿਚ ਨਿਰਭੈ ਹੋਣਾ ਉਸ ਦਾ ਗੁਣ ਹੈ ਜਿਸ ਅੱਗੇ ਵਕਤਾ ਸਿਰ ਨਿਵਾਉਂਦਾ ਹੈ।
+ਮੂਲ ਤੁਕ ਵਿਚ ਦੂਜੇ ਨਮੋ ਨਾਲ ਨਿਰਭੈ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਨਿਰਭੈ ਹੋਣਾ ਉਸ ਦਾ ਗੁਣ ਹੈ ਜਿਸ ਦੀ ਉਸਤਤਿ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਆਪਣੀ ਵਾਰਤਕ ਵਿਚ ਪਹਿਲੇ ਦੋਵੇਂ ਵਰਣਨਾਂ, ਤੀਰ ਧਾਰਨ ਵਾਲਾ ਤੇ ਨਿਰਭੈ ਪ੍ਰਭੂ, ਨੂੰ ਇਕੋ ਨਮਸਕਾਰ ਨਾਲ ਜੋੜਦੇ ਹਨ।
 
 Rows: RC2P · Sources: original, narain-183-184
 
-The third ਨਮੋ bows to the God of gods. Narain Singh completes that salutation across the page turn. On p. 184 he then addresses the same Lord afresh. He reads the closing pair of words as saying that, in the present and the future and thus at all times, the Lord remains one in form. The final verse line contains no further ਨਮੋ.
+The third ਨਮੋ bows to the God of gods. Narain Singh’s prose explanation of this salutation starts on p. 183 and ends on p. 184. A fresh address to the same Lord follows there. It speaks of present and future, then says that the Lord is one in form at all times. Its position at the end of the running paraphrase connects it with the verse’s closing pair, which has no further ਨਮੋ.
 
-ਤੀਜੇ ਨਮੋ ਨਾਲ ਦੇਵਤਿਆਂ ਦੇ ਦੇਵ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਦੀ ਇਹ ਨਮਸਕਾਰ ਪੰਨਾ ਪਲਟਣ ਪਿੱਛੋਂ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਫਿਰ ਪੰਨਾ ੧੮੪ ਉੱਤੇ ਉਹ ਉਸੇ ਪ੍ਰਭੂ ਨੂੰ ਨਵੇਂ ਸਿਰਿਓਂ ਸੰਬੋਧਨ ਕਰਦੇ ਹਨ। ਅਖ਼ੀਰਲੇ ਸ਼ਬਦ-ਜੋੜ ਦਾ ਉਨ੍ਹਾਂ ਅਨੁਸਾਰ ਭਾਵ ਹੈ ਕਿ ਹੁਣ ਤੇ ਅੱਗੇ, ਅਰਥਾਤ ਹਰ ਸਮੇਂ, ਪ੍ਰਭੂ ਇਕੋ ਰੂਪ ਰਹਿੰਦਾ ਹੈ। ਅਖ਼ੀਰਲੀ ਮੂਲ ਤੁਕ ਵਿਚ ਨਮੋ ਮੁੜ ਨਹੀਂ ਆਉਂਦਾ।
+ਤੀਜੇ ਨਮੋ ਨਾਲ ਦੇਵਤਿਆਂ ਦੇ ਦੇਵ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਇਸ ਨਮਸਕਾਰ ਦੀ ਨਰੈਣ ਸਿੰਘ ਵੱਲੋਂ ਲਿਖੀ ਵਿਆਖਿਆ ਪੰਨਾ ੧੮੩ ਉੱਤੇ ਸ਼ੁਰੂ ਹੋ ਕੇ ੧੮੪ ਉੱਤੇ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਉੱਥੇ ਫਿਰ ਉਸੇ ਪ੍ਰਭੂ ਨੂੰ ਨਵੇਂ ਸਿਰਿਓਂ ਸੰਬੋਧਨ ਹੈ। ਹੁਣ ਤੇ ਅੱਗੇ ਦਾ ਜ਼ਿਕਰ ਕਰ ਕੇ ਉਸ ਵਿਚ ਕਿਹਾ ਹੈ ਕਿ ਪ੍ਰਭੂ ਹਰ ਸਮੇਂ ਇਕੋ ਰੂਪ ਹੈ। ਚਲਦੇ ਅਰਥ ਦੇ ਅਖ਼ੀਰ ਵਿਚ ਹੋਣ ਕਰਕੇ ਇਹ ਵਾਕ ਮੂਲ ਤੁਕ ਦੇ ਅੰਤਲੇ ਸ਼ਬਦ-ਜੋੜ ਨਾਲ ਜੁੜਦਾ ਹੈ ਜਿੱਥੇ ਨਮੋ ਮੁੜ ਨਹੀਂ ਆਉਂਦਾ।
 
 Rows: 5TBV, 2CSD · Sources: original, narain-183-184
 
 #### Deep Study
 
-Read the three salutations aloud. First the listener can picture the arrow in the hand, then hear a quality of its bearer, then hear the bearer called God of gods. The fourth line changes the pattern. In the steek the prose for the third salutation starts on p. 183 and ends on p. 184. Within that same first line on p. 184 Narain Singh begins a fresh address and explains the ending as the Lord’s constancy at all times. This is his reading of the pair taken together. He supplies no separate meanings for the two words.
+Count the three occurrences of ਨਮੋ in the verse and listen for what follows the third. The commentator’s prose handles the rhythm differently. He joins the first two qualities in one bow. His wording for the third bow crosses from p. 183 onto p. 184. On that first line of 184, he begins a new address to the Lord. He names present and future and extends these to all times, saying that the Lord is one in form. The order of his prose suggests how he reads the final pair; these pages offer no separate entries defining its two words.
 
-ਤਿੰਨੇ ਨਮਸਕਾਰਾਂ ਉਚਾਰ ਕੇ ਸੁਣੋ। ਪਹਿਲਾਂ ਹੱਥ ਵਿਚ ਤੀਰ ਦਾ ਚਿੱਤਰ ਬਣਦਾ ਹੈ, ਫਿਰ ਧਾਰਨ ਵਾਲੇ ਦਾ ਗੁਣ ਤੇ ਫਿਰ ਉਸੇ ਲਈ ਦੇਵਤਿਆਂ ਦੇ ਦੇਵ ਦਾ ਸੰਬੋਧਨ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ। ਚੌਥੀ ਤੁਕ ਵਿਚ ਇਹ ਬਣਤਰ ਬਦਲਦੀ ਹੈ। ਸਟੀਕ ਵਿਚ ਤੀਜੀ ਨਮਸਕਾਰ ਦੇ ਅਰਥ ਪੰਨਾ ੧੮੩ ਉੱਤੇ ਸ਼ੁਰੂ ਹੋ ਕੇ ੧੮੪ ਉੱਤੇ ਪੂਰੇ ਹੁੰਦੇ ਹਨ। ਉੱਥੇ ਹੀ ਪਹਿਲੀ ਲਾਈਨ ਵਿਚ ਨਰੈਣ ਸਿੰਘ ਮੁੜ ਸੰਬੋਧਨ ਕਰ ਕੇ ਅੰਤ ਦਾ ਭਾਵ ਪ੍ਰਭੂ ਦਾ ਹਰ ਸਮੇਂ ਇਕੋ ਰੂਪ ਰਹਿਣਾ ਦੱਸਦੇ ਹਨ। ਇਹ ਸਾਰੇ ਸ਼ਬਦ-ਜੋੜ ਦਾ ਉਨ੍ਹਾਂ ਦਾ ਅਰਥ ਹੈ। ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦਾ ਵੱਖੋ-ਵੱਖ ਅਰਥ ਉਹ ਨਹੀਂ ਦਿੰਦੇ।
+ਮੂਲ ਵਿਚ ਨਮੋ ਤਿੰਨ ਵਾਰ ਗਿਣੋ ਤੇ ਸੁਣੋ ਕਿ ਤੀਜੀ ਵਾਰ ਤੋਂ ਪਿੱਛੋਂ ਕੀ ਆਉਂਦਾ ਹੈ। ਟੀਕਾਕਾਰ ਦੀ ਵਾਰਤਕ ਦਾ ਵਹਾਅ ਵੱਖ ਹੈ। ਪਹਿਲੇ ਦੋ ਗੁਣਾਂ ਨੂੰ ਉਹ ਇਕੋ ਨਮਸਕਾਰ ਵਿਚ ਜੋੜਦੇ ਹਨ। ਤੀਜੀ ਨਮਸਕਾਰ ਦੀ ਵਿਆਖਿਆ ਪੰਨਾ ੧੮੩ ਤੋਂ ੧੮੪ ਤੱਕ ਜਾਂਦੀ ਹੈ। ਪੰਨਾ ੧੮੪ ਦੀ ਪਹਿਲੀ ਲਾਈਨ ਵਿਚ ਹੀ ਉਹ ਪ੍ਰਭੂ ਨੂੰ ਨਵੇਂ ਸਿਰਿਓਂ ਸੰਬੋਧਨ ਕਰਦੇ ਹਨ। ਹੁਣ ਤੇ ਅੱਗੇ ਦੀ ਗੱਲ ਤੋਂ ਹਰ ਸਮੇਂ ਤੱਕ ਭਾਵ ਵਧਾ ਕੇ ਪ੍ਰਭੂ ਨੂੰ ਇਕੋ ਰੂਪ ਆਖਦੇ ਹਨ। ਚਲਦੇ ਅਰਥ ਦਾ ਕ੍ਰਮ ਅੰਤਲੇ ਸ਼ਬਦ-ਜੋੜ ਬਾਰੇ ਉਨ੍ਹਾਂ ਦੀ ਸਮਝ ਦਾ ਸੰਕੇਤ ਦਿੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਪੰਨਿਆਂ ਉੱਤੇ ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦੇ ਵੱਖਰੇ ਇੰਦਰਾਜ ਨਹੀਂ ਹਨ।
 
 Rows: 5VRY, G2CA, RC2P, 5TBV, 2CSD · Sources: original, narain-183-184
 
@@ -64,25 +64,25 @@ Rows: 5VRY, G2CA, RC2P, 5TBV, 2CSD · Sources: original, narain-183-184
 
 **ਬਾਣ ਪਾਣੰ** · G2CA
 
-Arrow in hand. The two words together describe the one saluted.
+In the verse, an arrow in hand describes the one saluted. The steek paraphrases this as the one holding an arrow.
 
-ਹੱਥ ਵਿਚ ਤੀਰ। ਦੋਵੇਂ ਸ਼ਬਦ ਇਕੱਠੇ ਉਸ ਦਾ ਸਰੂਪ ਦੱਸਦੇ ਹਨ ਜਿਸ ਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+ਮੂਲ ਦੇ ਬਾਣ ਤੇ ਪਾਣੰ ਮਿਲ ਕੇ ਹੱਥ ਵਿਚ ਤੀਰ ਵਾਲੇ ਦਾ ਚਿੱਤਰ ਦਿੰਦੇ ਹਨ। ਸਟੀਕ ਇਸ ਨੂੰ ਤੀਰ ਫੜਨ ਵਾਲਾ ਆਖਦਾ ਹੈ।
 
 Sources: original, narain-183-184
 
 **ਦੇਵ ਦੇਵੰ** · 5TBV
 
-God of gods. Repeating the noun establishes a relation of supremacy.
+The repeated word in the verse gives the sense ‘God of gods’. The steek expresses the relation as greatness above the gods.
 
-ਦੇਵਤਿਆਂ ਦਾ ਦੇਵ। ਨਾਂਵ ਦੀ ਦੁਹਰਾਈ ਰਾਹੀਂ ਸਭ ਤੋਂ ਉੱਚਾ ਹੋਣ ਦਾ ਸੰਬੰਧ ਆਉਂਦਾ ਹੈ।
+ਮੂਲ ਵਿਚ ਦੇਵ ਦੀ ਦੁਹਰਾਈ ਦਾ ਭਾਵ ਦੇਵਤਿਆਂ ਦਾ ਦੇਵ ਹੈ। ਸਟੀਕ ਇਸ ਸੰਬੰਧ ਨੂੰ ਦੇਵਤਿਆਂ ਤੋਂ ਵੱਡਾ ਹੋਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ।
 
 Sources: original, narain-183-184
 
 **ਭਵਾਣੰ ਭਵੇਅੰ** · 2CSD
 
-Narain Singh reads the pair together as a statement that the Lord remains one in form at all times, present and future. He gives no separate gloss for either word.
+At the matching position in Narain Singh’s prose, the Lord is one in form in the present and future, indeed at all times. On these pages he gives no separate dictionary meanings for the two verse words.
 
-ਨਰੈਣ ਸਿੰਘ ਦੋਵੇਂ ਸ਼ਬਦ ਇਕੱਠੇ ਲੈ ਕੇ ਅਰਥ ਕਰਦੇ ਹਨ ਕਿ ਪ੍ਰਭੂ ਹੁਣ ਤੇ ਅੱਗੇ, ਹਰ ਸਮੇਂ ਇਕੋ ਰੂਪ ਹੈ। ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦੇ ਵੱਖਰੇ ਅਰਥ ਸਟੀਕ ਵਿਚ ਨਹੀਂ ਦਿੱਤੇ।
+ਨਰੈਣ ਸਿੰਘ ਦੇ ਚਲਦੇ ਅਰਥਾਂ ਵਿਚ ਇਸ ਥਾਂ ਪ੍ਰਭੂ ਨੂੰ ਹੁਣ ਤੇ ਅੱਗੇ, ਸਗੋਂ ਹਰ ਸਮੇਂ ਇਕੋ ਰੂਪ ਆਖਿਆ ਹੈ। ਇਨ੍ਹਾਂ ਪੰਨਿਆਂ ਉੱਤੇ ਦੋਹਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਦੇ ਵੱਖਰੇ ਕੋਸ਼ੀ ਅਰਥ ਨਹੀਂ ਦਿੱਤੇ।
 
 Sources: original, narain-183-184
 
@@ -108,4 +108,4 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 
 Locator: Volume 1, printed pp. 183–184 (one-based PDF pp. 178–179), Rasaval chhand 86 at the foot of 183; the prose salutation to the God of gods crosses the turn, and the new address explaining the closing pair occurs entirely on the first line of 184.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:46:45.269Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:52:57.268Z

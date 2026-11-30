@@ -1,12 +1,12 @@
 # Full Granth authoring — continuation wave
 
-**This continuation contains 310 completed source-bound draft groups covering 5,304 original rows, with Simple, Detailed and Deep Study explanations in English and Punjabi. Across the two authoring waves, 413 new drafts cover 7,210 original rows. Both complete Granths still require substantial authoring and qualified review.**
+**This continuation contains 320 completed source-bound draft groups covering 5,447 original rows, with Simple, Detailed and Deep Study explanations in English and Punjabi. Across the two authoring waves, 423 new drafts cover 7,353 original rows. Both complete Granths still require substantial authoring and qualified review.**
 
-The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-30T21:52:10.852Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
+The reviewable work is on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). This snapshot was generated at 2026-11-30T21:54:28.468Z. The [current manifest](manifest.json) records exact hashes, source identities, strict validation, manuscript parity and evidence links. The [first-wave report](../wave-20261129/README.md) and its 103 drafts remain frozen.
 
 ## Current writing
 
-This wave contains 1,177 teaching sections, 4,282 paired English/Punjabi explanation records, 1,043 bilingual word notes, and one bilingual reflection per group. A paragraph record contains both languages; it is not a scripture-verse count.
+This wave contains 1,199 teaching sections, 4,366 paired English/Punjabi explanation records, 1,068 bilingual word notes, and one bilingual reflection per group. A paragraph record contains both languages; it is not a scripture-verse count.
 
 | Manuscript | Groups | Original rows | Bilingual paragraphs | Actual Claude reports | Model review status |
 | --- | ---: | ---: | ---: | --- | --- |
@@ -58,11 +58,11 @@ This wave contains 1,177 teaching sections, 4,282 paired English/Punjabi explana
 | [Bachittar Natak, group 16 (49L)](review/bachittar-16.md) | 1 | 5 | 3 | Pending | Written; first independent Claude review not yet performed. |
 | [Bachittar Natak, group 17 (EBL)](review/bachittar-17.md) | 1 | 5 | 3 | Pending | Written; first independent Claude review not yet performed. |
 | [Bachittar Natak, group 18 (AFH)](review/bachittar-18.md) | 1 | 5 | 3 | Pending | Written; first independent Claude review not yet performed. |
-| [Siree Raag, group 135 (983)](review/sireeraag-135.md) | 1 | 32 | 23 | [Report 1](review/claude-sireeraag-135-findings.md) | Eleven first-review findings have author dispositions. The initial Claude report covers the older manuscript and partial Faridkot readings. An independent read of the revised material is pending. |
+| [Siree Raag, group 135 (983)](review/sireeraag-135.md) | 1 | 32 | 23 | [Report 1](review/claude-sireeraag-135-findings.md); [Report 2](review/claude-sireeraag-135-focused-findings.md) | Focused review verified the R1 source attributions after reading the full Faridkot passages. It requests changes to the title, Punjabi agreement and attribution of the repeated line endings. Other precision observations remain. |
 | [Siree Raag, group 139 (YHD)](review/sireeraag-139.md) | 1 | 7 | 7 | Pending | Written; first independent Claude review not yet performed. |
 | [Siree Raag, group 140 (7BZ)](review/sireeraag-140.md) | 1 | 3 | 4 | Pending | Written; first independent Claude review not yet performed. |
 | [Siree Raag, group 145 (H29)](review/sireeraag-145.md) | 1 | 7 | 6 | Pending | Written; first independent Claude review not yet performed. |
-| [Bachittar Natak, group 19 (0NA)](review/bachittar-19.md) | 1 | 5 | 5 | [Report 1](review/claude-bachittar-19-findings.md); [Report 2](review/claude-bachittar-19-focused-findings.md) | The R1 recheck confirmed the temporal predicate and the page-turn correction. Five further precision observations about attribution, headings and phrasing are open. No approval. |
+| [Bachittar Natak, group 19 (0NA)](review/bachittar-19.md) | 1 | 5 | 5 | [Report 1](review/claude-bachittar-19-findings.md); [Report 2](review/claude-bachittar-19-focused-findings.md) | Focused Claude report covers R1. The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding. R2 follow-up requested. |
 | [Bachittar Natak, group 27 (GSS)](review/bachittar-27.md) | 1 | 33 | 14 | Pending | Written; first independent Claude review not yet performed. |
 | [Bachittar Natak, group 33 (23Z)](review/bachittar-33.md) | 1 | 13 | 5 | Pending | Written; first independent Claude review not yet performed. |
 | [Bachittar Natak, group 20 (A0R)](review/bachittar-20.md) | 1 | 9 | 9 | Pending | Written; first independent Claude review not yet performed. |
@@ -221,18 +221,28 @@ This wave contains 1,177 teaching sections, 4,282 paired English/Punjabi explana
 | [Raag Maajh, group 34 (CDX)](review/maajh-34.md) | 1 | 13 | 8 | Pending | Written; first independent Claude review not yet performed. |
 | [Raag Maajh, group 35 (LSP)](review/maajh-35.md) | 1 | 13 | 8 | Pending | Written; first independent Claude review not yet performed. |
 | [Raag Maajh, group 36 (4LS)](review/maajh-36.md) | 1 | 13 | 8 | Pending | Written; first independent Claude review not yet performed. |
-| **Current wave total** | **310** | **5304** | **4282** | | |
+| [Bachittar Natak, group 74 (NMM)](review/bachittar-74.md) | 1 | 17 | 6 | Pending | Written; first independent Claude review not yet performed. |
+| [Bachittar Natak, group 92 (KHJ)](review/bachittar-92.md) | 1 | 9 | 4 | Pending | Written; first independent Claude review not yet performed. |
+| [Bachittar Natak, group 93 (XPY)](review/bachittar-93.md) | 1 | 9 | 4 | Pending | Written; first independent Claude review not yet performed. |
+| [Siree Raag, group 212 (Q0W)](review/sireeraag-212.md) | 1 | 16 | 8 | Pending | Written; first independent Claude review not yet performed. |
+| [Siree Raag, group 213 (Q9L)](review/sireeraag-213.md) | 1 | 11 | 8 | Pending | Written; first independent Claude review not yet performed. |
+| [Bachittar Natak, group 100 (TNR)](review/bachittar-100.md) | 1 | 37 | 13 | Pending | Written; first independent Claude review not yet performed. |
+| [Bachittar Natak, group 101 (8KA)](review/bachittar-101.md) | 1 | 5 | 5 | Pending | Written; first independent Claude review not yet performed. |
+| [Raag Maajh, group 21 (W9Z)](review/maajh-21.md) | 1 | 13 | 12 | Pending | Written; first independent Claude review not yet performed. |
+| [Raag Maajh, group 22 (8Q6)](review/maajh-22.md) | 1 | 13 | 12 | Pending | Written; first independent Claude review not yet performed. |
+| [Raag Maajh, group 23 (AF5)](review/maajh-23.md) | 1 | 13 | 12 | Pending | Written; first independent Claude review not yet performed. |
+| **Current wave total** | **320** | **5447** | **4366** | | |
 
 The manifest links every initial research receipt and subsequent review, amendment and correction pack. Historical receipts describe the initial version; later source corrections explicitly supersede affected claims without rewriting the historical record.
 
 ## Whole-corpus progress
 
-Including the two previously admitted SGGS drafts and the separately held KKH candidate, draft teaching is located for **416 of 11,019 provider groups (3.78%)**, spanning **7,236 of 128,313 original rows (5.64%)**. **10,603 source groups still lack a located full three-level bilingual draft.** These percentages measure coverage, not equivalent effort or approval.
+Including the two previously admitted SGGS drafts and the separately held KKH candidate, draft teaching is located for **426 of 11,019 provider groups (3.87%)**, spanning **7,379 of 128,313 original rows (5.75%)**. **10,593 source groups still lack a located full three-level bilingual draft.** These percentages measure coverage, not equivalent effort or approval.
 
 | Collection | Located draft groups | Original rows covered | Group coverage | Groups remaining |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 284 / 5,549 | 3,948 / 60,555 | 5.12% | 5,265 |
-| Sri Dasam Granth Sahib | 132 / 5,470 | 3,288 / 67,758 | 2.41% | 5,338 |
+| Sri Guru Granth Sahib Ji | 289 / 5,549 | 4,014 / 60,555 | 5.21% | 5,260 |
+| Sri Dasam Granth Sahib | 137 / 5,470 | 3,365 / 67,758 | 2.50% | 5,333 |
 
 | Collection | Provider section | Located draft groups | Coverage status |
 | --- | --- | ---: | --- |
@@ -240,19 +250,19 @@ Including the two previously admitted SGGS drafts and the separately held KKH ca
 | sggs | So Dar | 5 / 5 | Complete draft coverage |
 | sggs | So Purakh | 4 / 4 | Complete draft coverage |
 | sggs | Sohila | 5 / 5 | Complete draft coverage |
-| sggs | Siree Raag | 211 / 215 | Partial draft coverage |
-| sggs | Raag Maajh | 20 / 194 | Partial draft coverage |
+| sggs | Siree Raag | 213 / 215 | Partial draft coverage |
+| sggs | Raag Maajh | 23 / 194 | Partial draft coverage |
 | dasam | Jaap | 22 / 22 | Complete draft coverage |
 | dasam | Akal Ustat | 26 / 26 | Complete draft coverage |
-| dasam | Bachittar Natak | 84 / 123 | Partial draft coverage |
+| dasam | Bachittar Natak | 89 / 123 | Partial draft coverage |
 
-Opening Jap, So Dar, So Purakh and Sohila have complete draft coverage in their provider sections. The Jaap section, including the separately held KKH opening, has drafts across all 199 numbered chhands. Siree Raag continues through group 211. Akal Ustat extends through cumulative Chhand 271; Bachittar Natak has opening provider groups 1–73. These are writing milestones; they are not qualified approval or publication. The separate 950 standalone Bani studies and 4,514 line-meaning pairs are not added to this source-bound coverage.
+Opening Jap, So Dar, So Purakh and Sohila have complete draft coverage in their provider sections. The Jaap section, including the separately held KKH opening, has drafts across all 199 numbered chhands. Siree Raag continues through group 213. Akal Ustat extends through cumulative Chhand 271; Bachittar Natak has opening provider groups 1–74. These are writing milestones; they are not qualified approval or publication. The separate 950 standalone Bani studies and 4,514 line-meaning pairs are not added to this source-bound coverage.
 
 ## Claude review and source corrections
 
-The new cohorts without an independent model report are **sireeraag-117-118, bachittar-1-2, sireeraag-119, bachittar-3, sireeraag-120, bachittar-4, sireeraag-121, bachittar-5, sireeraag-122, bachittar-6, sireeraag-123, bachittar-7, sireeraag-124, sireeraag-125, sireeraag-126, sireeraag-127, sireeraag-128, sireeraag-129, sireeraag-130, sireeraag-131, sireeraag-132, sireeraag-133, sireeraag-134, bachittar-8, bachittar-9, bachittar-10, bachittar-11, bachittar-12, bachittar-13, bachittar-14, bachittar-15, bachittar-16, bachittar-17, bachittar-18, sireeraag-139, sireeraag-140, sireeraag-145, bachittar-27, bachittar-33, bachittar-20, sireeraag-136, bachittar-21, sireeraag-137, sireeraag-138, sireeraag-141, sireeraag-142, sireeraag-143, bachittar-28, sireeraag-144, bachittar-29, sireeraag-146, bachittar-34, bachittar-35, bachittar-22, bachittar-23, bachittar-24, bachittar-25, bachittar-30, bachittar-31, sireeraag-147, bachittar-32, sireeraag-148, sireeraag-149, sireeraag-150, sireeraag-151, bachittar-36, sireeraag-152, sireeraag-153, sireeraag-154, sireeraag-155, sireeraag-159, bachittar-26, bachittar-37, sireeraag-160, sireeraag-161, sireeraag-162, sireeraag-163, sireeraag-164, sireeraag-165, sireeraag-166, bachittar-51, sireeraag-175, sireeraag-176, sireeraag-177, sireeraag-178, sireeraag-179, sireeraag-191, sireeraag-192, sireeraag-193, bachittar-38, bachittar-39, bachittar-40, sireeraag-156, bachittar-41, sireeraag-157, sireeraag-158, sireeraag-167, bachittar-52, sireeraag-168, bachittar-53, sireeraag-169, bachittar-54, sireeraag-170, bachittar-63, bachittar-64, sireeraag-180, sireeraag-181, sireeraag-182, sireeraag-194, sireeraag-195, sireeraag-196, sireeraag-197, sireeraag-198, bachittar-42, bachittar-43, bachittar-55, bachittar-65, bachittar-66, sireeraag-183, sireeraag-184, sireeraag-185, sireeraag-199, sireeraag-200, sireeraag-201, bachittar-44, bachittar-45, bachittar-46, bachittar-56, bachittar-57, bachittar-67, bachittar-68, bachittar-69, sireeraag-186, sireeraag-187, sireeraag-202, sireeraag-203, bachittar-47, bachittar-48, bachittar-49, sireeraag-171, sireeraag-172, sireeraag-173, bachittar-58, sireeraag-174, bachittar-59, bachittar-70, sireeraag-188, sireeraag-189, sireeraag-190, sireeraag-204, bachittar-50, bachittar-60, bachittar-61, bachittar-62, bachittar-71, bachittar-84, bachittar-85, bachittar-86, bachittar-87, sireeraag-205, sireeraag-206, sireeraag-207, sireeraag-208, sireeraag-209, maajh-13, maajh-14, maajh-15, maajh-16, maajh-25, maajh-26, bachittar-72, bachittar-88, bachittar-89, sireeraag-210, sireeraag-211, bachittar-97, bachittar-98, maajh-17, maajh-18, maajh-19, maajh-27, maajh-28, maajh-29, maajh-30, maajh-31, maajh-32, bachittar-73, bachittar-90, bachittar-91, bachittar-99, maajh-20, maajh-33, maajh-34, maajh-35, maajh-36**. Their first-review requests remain pending. The review register records model calls completed for other manuscripts.
+The new cohorts without an independent model report are **sireeraag-117-118, bachittar-1-2, sireeraag-119, bachittar-3, sireeraag-120, bachittar-4, sireeraag-121, bachittar-5, sireeraag-122, bachittar-6, sireeraag-123, bachittar-7, sireeraag-124, sireeraag-125, sireeraag-126, sireeraag-127, sireeraag-128, sireeraag-129, sireeraag-130, sireeraag-131, sireeraag-132, sireeraag-133, sireeraag-134, bachittar-8, bachittar-9, bachittar-10, bachittar-11, bachittar-12, bachittar-13, bachittar-14, bachittar-15, bachittar-16, bachittar-17, bachittar-18, sireeraag-139, sireeraag-140, sireeraag-145, bachittar-27, bachittar-33, bachittar-20, sireeraag-136, bachittar-21, sireeraag-137, sireeraag-138, sireeraag-141, sireeraag-142, sireeraag-143, bachittar-28, sireeraag-144, bachittar-29, sireeraag-146, bachittar-34, bachittar-35, bachittar-22, bachittar-23, bachittar-24, bachittar-25, bachittar-30, bachittar-31, sireeraag-147, bachittar-32, sireeraag-148, sireeraag-149, sireeraag-150, sireeraag-151, bachittar-36, sireeraag-152, sireeraag-153, sireeraag-154, sireeraag-155, sireeraag-159, bachittar-26, bachittar-37, sireeraag-160, sireeraag-161, sireeraag-162, sireeraag-163, sireeraag-164, sireeraag-165, sireeraag-166, bachittar-51, sireeraag-175, sireeraag-176, sireeraag-177, sireeraag-178, sireeraag-179, sireeraag-191, sireeraag-192, sireeraag-193, bachittar-38, bachittar-39, bachittar-40, sireeraag-156, bachittar-41, sireeraag-157, sireeraag-158, sireeraag-167, bachittar-52, sireeraag-168, bachittar-53, sireeraag-169, bachittar-54, sireeraag-170, bachittar-63, bachittar-64, sireeraag-180, sireeraag-181, sireeraag-182, sireeraag-194, sireeraag-195, sireeraag-196, sireeraag-197, sireeraag-198, bachittar-42, bachittar-43, bachittar-55, bachittar-65, bachittar-66, sireeraag-183, sireeraag-184, sireeraag-185, sireeraag-199, sireeraag-200, sireeraag-201, bachittar-44, bachittar-45, bachittar-46, bachittar-56, bachittar-57, bachittar-67, bachittar-68, bachittar-69, sireeraag-186, sireeraag-187, sireeraag-202, sireeraag-203, bachittar-47, bachittar-48, bachittar-49, sireeraag-171, sireeraag-172, sireeraag-173, bachittar-58, sireeraag-174, bachittar-59, bachittar-70, sireeraag-188, sireeraag-189, sireeraag-190, sireeraag-204, bachittar-50, bachittar-60, bachittar-61, bachittar-62, bachittar-71, bachittar-84, bachittar-85, bachittar-86, bachittar-87, sireeraag-205, sireeraag-206, sireeraag-207, sireeraag-208, sireeraag-209, maajh-13, maajh-14, maajh-15, maajh-16, maajh-25, maajh-26, bachittar-72, bachittar-88, bachittar-89, sireeraag-210, sireeraag-211, bachittar-97, bachittar-98, maajh-17, maajh-18, maajh-19, maajh-27, maajh-28, maajh-29, maajh-30, maajh-31, maajh-32, bachittar-73, bachittar-90, bachittar-91, bachittar-99, maajh-20, maajh-33, maajh-34, maajh-35, maajh-36, bachittar-74, bachittar-92, bachittar-93, sireeraag-212, sireeraag-213, bachittar-100, bachittar-101, maajh-21, maajh-22, maajh-23**. Their first-review requests remain pending. The review register records model calls completed for other manuscripts.
 
-The current wave has 36 successful saved Claude CLI reports, including first-pass report artifacts for 16 cohorts containing 113 draft groups; these counts do not assert complete reading of every group. 11 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The [review status register](review/review-status.json) links the current manuscript hashes to their report and response chains.
+The current wave has 37 successful saved Claude CLI reports, including first-pass report artifacts for 16 cohorts containing 113 draft groups; these counts do not assert complete reading of every group. 12 cohorts also have saved follow-up reports. The frozen first wave has 25 successful saved reports. A successful process result does not mean all findings are resolved: each report states what was read, what changed, what remains uncertain and what requires a qualified reader. The [review status register](review/review-status.json) links the current manuscript hashes to their report and response chains.
 
 **Incomplete model reading:** akal-ustat-211-271, sireeraag-135. The report preserves the exact unread manuscript or commentary ranges. Each report states what was read.
 
@@ -266,7 +276,7 @@ Author responses record accepted, amended and declined findings with exact befor
 
 ## Application and integrity
 
-All 310 completed drafts in this continuation pass strict intake checks, including source identity, original character/order integrity, paragraph references and bilingual coverage at all three levels. Every original row and all 11,270 English/Punjabi teaching, note and reflection strings are present in the corresponding current manuscript. Structural checks support review; they do not establish that every meaning is correct.
+All 320 completed drafts in this continuation pass strict intake checks, including source identity, original character/order integrity, paragraph references and bilingual coverage at all three levels. Every original row and all 11,508 English/Punjabi teaching, note and reflection strings are present in the corresponding current manuscript. Structural checks support review; they do not establish that every meaning is correct.
 
 **New application admissions: 0. New publications: 0. Qualified approvals: 0.** The full-reader catalog therefore still exposes its two earlier admitted SGGS drafts and no admitted Dasam draft. The catalog and held KKH hashes are unchanged. This authoring change is restricted to documentation and evidence; the prior readers, source layers, learning state and runtime behavior are preserved.
 
@@ -274,6 +284,6 @@ The [legacy Jaap 165 correction proposal](../wave-20261129/review/legacy-jaap165
 
 ## Remaining work
 
-Continue Siree Raag from group 212 and Bachittar Natak (9HTU) from provider group 74, in pinned source order. Akal Ustat now has complete draft coverage; its outstanding model and qualified reviews remain separate work. The 682 recorded writing batches are an inventory, not running workers or a scheduled service. Of those batches, 34 have complete located draft coverage and 5 have partial coverage. A batch’s writing coverage does not clear its review gates.
+Continue Siree Raag from group 214 and Bachittar Natak (9HTU) from provider group 75, in pinned source order. Akal Ustat now has complete draft coverage; its outstanding model and qualified reviews remain separate work. The 682 recorded writing batches are an inventory, not running workers or a scheduled service. Of those batches, 34 have complete located draft coverage and 6 have partial coverage. A batch’s writing coverage does not clear its review gates.
 
 The next deliverable remains source-grounded bilingual teaching and its actual independent review. Full completion requires the remaining writing, source verification, correction and qualified review; this report does not label the whole corpus complete.

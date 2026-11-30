@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T21:52:06.689Z",
+  "recordedAt": "2026-11-30T21:54:24.533Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 36,
+  "reportCount": 37,
   "quotaBlockedRecheckCohorts": [
     "akal-ustat-161-210",
     "sireeraag-101-108",
@@ -2428,11 +2428,11 @@
       "currentManuscript": "review/sireeraag-135.md",
       "currentManuscriptSha256": "9953476469ca4b3e7474beacf3f657cf9454f66a066390e41a90c1eae2009991",
       "currentManuscriptBytes": 33812,
-      "modelStatus": "Eleven first-review findings have author dispositions. The initial Claude report covers the older manuscript and partial Faridkot readings. An independent read of the revised material is pending.",
-      "reviewedManuscriptSha256": "d67278461ae81f2c866ee0a0ea859fd1f5424e3e4c361f3ee2f72956e79cd852",
-      "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "The original 32 rows are unchanged. The author revised both languages, source bindings, terms and grammatical notes after the first model report.",
-      "latestReportReadingScope": "Read all 32 original rows and both languages at all three depths. Read both Darpan pages. Faridkot verses 3164–3184, part of 3192 and all of 3193 were unread. The model did not verify hashes.",
+      "modelStatus": "Focused review verified the R1 source attributions after reading the full Faridkot passages. It requests changes to the title, Punjabi agreement and attribution of the repeated line endings. Other precision observations remain.",
+      "reviewedManuscriptSha256": "9953476469ca4b3e7474beacf3f657cf9454f66a066390e41a90c1eae2009991",
+      "currentManuscriptMatchesLatestReviewedBytes": true,
+      "postReviewChange": null,
+      "latestReportReadingScope": "The whole R1 manuscript, author response, Darpan pages 79–80 and complete scoped Faridkot verse IDs 3164–3193 were read. The first report’s unread source ranges are explicitly preserved as historical.",
       "firstPassReadingIncomplete": true,
       "pendingRecheck": null,
       "latestAmendment": {
@@ -2452,6 +2452,19 @@
             "claude-opus-5[1m]"
           ],
           "findings": "review/claude-sireeraag-135-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-sireeraag-135-focused-result.json",
+          "sha256": "67eb5170712c6d6f64581c86b0281fb7b48929b1c2dc10aa45baa14d8a0b0dc1",
+          "bytes": 16622,
+          "phase": "focused",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5[1m]"
+          ],
+          "findings": "review/claude-sireeraag-135-focused-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
@@ -2592,19 +2605,36 @@
       "title": "Bachittar Natak, group 19 (0NA)",
       "groups": 1,
       "currentManuscript": "review/bachittar-19.md",
-      "currentManuscriptSha256": "c9b692b8d40abcf1617e16fc8b1e37efeb7c996d3cafc0530f7f533fa2abf2c7",
-      "currentManuscriptBytes": 7965,
-      "modelStatus": "The R1 recheck confirmed the temporal predicate and the page-turn correction. Five further precision observations about attribution, headings and phrasing are open. No approval.",
+      "currentManuscriptSha256": "082fc141f237ebd906fda1d24d66c22e4bdbb46aceda2799bae69e00aab3cd95",
+      "currentManuscriptBytes": 9108,
+      "modelStatus": "Focused Claude report covers R1. The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding. R2 follow-up requested.",
       "reviewedManuscriptSha256": "c9b692b8d40abcf1617e16fc8b1e37efeb7c996d3cafc0530f7f533fa2abf2c7",
-      "currentManuscriptMatchesLatestReviewedBytes": true,
-      "postReviewChange": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": "The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding.",
       "latestReportReadingScope": "Read the full R1 manuscript, the author response, and both complete scan pages. Did not hash any file, inspect the volume title page or independently verify Shabad OS.",
       "firstPassReadingIncomplete": false,
-      "pendingRecheck": null,
+      "pendingRecheck": {
+        "status": "REQUEST_PREPARED",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-bachittar-19-r2-request.txt"
+        ],
+        "blockedEvidencePaths": [],
+        "automaticRetryScheduled": false,
+        "reason": "The focused report preceded the current author revisions.",
+        "requests": [
+          {
+            "path": "review/claude-bachittar-19-r2-request.txt",
+            "sha256": "aa787bf067659702d29b7fdb6552a438c8ab4da6dd6d45dffde9d103abcbba37",
+            "bytes": 359
+          }
+        ],
+        "blockedEvidence": []
+      },
       "latestAmendment": {
-        "path": "review/bachittar-19-r1-binding.json",
-        "sha256": "5e31a9f0e292e4660a74f75bb993f2f72a45e1fbb5fbb92b6dc98904dd03b0c6",
-        "bytes": 2527
+        "path": "review/bachittar-19-r2-binding.json",
+        "sha256": "24230e4c10c223bf03539d55c01e8b3e11f38873b5d479117683152a85ecb4ea",
+        "bytes": 2716
       },
       "reportChain": [
         {
@@ -8954,6 +8984,406 @@
           "path": "review/claude-maajh-36-request.txt",
           "sha256": "08efc2b83ca7f07628c9a1a8f4cc09a23f24460dbb0014971f3f2ae2f96a2307",
           "bytes": 731
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-74",
+      "title": "Bachittar Natak, group 74 (NMM)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-74.md",
+      "currentManuscriptSha256": "eb1ab507c8f49e529105130f48e36694ad22412dc4213dad52444071ee03a12e",
+      "currentManuscriptBytes": 8778,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-74-receipt.json",
+        "sha256": "c4b7df3e9290a32eadf4e784de63f7590a7859155dcc59ad5de02831e1bb2c46",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the generic subject in 16, the meaning of ਸਮੁਹ ਬਾਜ ਡਾਰੇ and the continued life of Hari Chand later in the narrative."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-74-request.txt",
+          "sha256": "a0c9c9c57dd7e2cdc52d46f3b5455cc47f08c349261082adcc6b0aebe85e9e55",
+          "bytes": 793
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-92",
+      "title": "Bachittar Natak, group 92 (KHJ)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-92.md",
+      "currentManuscriptSha256": "63626570d6d807044578fed4db52cafbff2eab45a76d32f289ce16fc78fbc5d4",
+      "currentManuscriptBytes": 8317,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-92-receipt.json",
+        "sha256": "6acd24cdb77e02451a68566b02f6a915666e1d116d4773d989e19259620df728",
+        "bytes": 2708
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the attachment of ਕ੍ਰਿਪਾ ਸਿੰਧ, the force of ਮਰਾਲੰ, and the syntax of ਸੀਤ ਪਿੰਗੰ in 6."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-92-request.txt",
+          "sha256": "7159bf69974bdac30b915fade27be291d486e26523cb1e62dcfcc6c07ac6a9b0",
+          "bytes": 785
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-93",
+      "title": "Bachittar Natak, group 93 (XPY)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-93.md",
+      "currentManuscriptSha256": "17aa5cadd47c218b5becb55fbbc13cc93ce11a1ec3c0372111c76ceb57fbc240",
+      "currentManuscriptBytes": 8270,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-93-receipt.json",
+        "sha256": "669f1888861e622868becdd329316f9a54e5632cd5a7118126a7e6ca15ca21fc",
+        "bytes": 2708
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the gender and agency of ਨਿਹਾਰ ਨਾਰਿ ਲੱਜਹੀਂ and the absence of the printed stanza numeral 7 in the pinned edition."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-93-request.txt",
+          "sha256": "125ad8ac1ea2278634096e7e59afe0ed1cc9c7ca8c3cdcf29f4214c6ce86d99d",
+          "bytes": 797
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-212",
+      "title": "Siree Raag, group 212 (Q0W)",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-212.md",
+      "currentManuscriptSha256": "3a65ea035b1a1168f84c5b97c09ba64b1be6e4d4833aa7268917d1e4b15c77ea",
+      "currentManuscriptBytes": 13350,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-212-receipt.json",
+        "sha256": "2769047841edb3b5d35b067aed53d8ea3277038bf68fc5f1dd214f6b425d2d38",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the identity of the speaker in the pause, Bithula, and the distinction between the present dark road and the eventual journey."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-212-request.txt",
+          "sha256": "a86d068aaf03e48d2d9ba519ef7ad3f1a495df215d9596ede7792ac347628444",
+          "bytes": 777
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-213",
+      "title": "Siree Raag, group 213 (Q9L)",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-213.md",
+      "currentManuscriptSha256": "0bfa867e9a0ff07ce55808a1bce1e3d0b7674ea363c731ea28ef62f304364ad5",
+      "currentManuscriptBytes": 12178,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-213-receipt.json",
+        "sha256": "095fc8fa4b4aae857e3554f09af1ecb428621a918fe9a2172036afbedf539d8e",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check both Faridkot approaches, the One Jogi’s referent, and the distinction between interpreting yogic language and teaching a practice."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-213-request.txt",
+          "sha256": "020d72fa3a770268e1164f86ba27074d8b9e98000a22419f4f59b521374bc48e",
+          "bytes": 784
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-100",
+      "title": "Bachittar Natak, group 100 (TNR)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-100.md",
+      "currentManuscriptSha256": "1531480599aae68944a439a7afd21c58ba359b9ac2bf23d309dcd56d4c8a5770",
+      "currentManuscriptBytes": 14361,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-100-receipt.json",
+        "sha256": "5ad33af4acbef39777b5f26605fcd8dc08c4a186b8a77a3f36a0f082e157bed0",
+        "bytes": 2716
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the compressed syntax of stanza 16 and whether stanza 24 distributes the roaring between elephants and riders as the gloss suggests."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-100-request.txt",
+          "sha256": "ee4e16779371f07bdf15d51721ef120235ee67fbbd8a3b5edf6868c06c357b22",
+          "bytes": 790
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-101",
+      "title": "Bachittar Natak, group 101 (8KA)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-101.md",
+      "currentManuscriptSha256": "ae9a0416abfd5dc2fc5d1c0553fe01b9c338015903bb40299383088a7b2845a6",
+      "currentManuscriptBytes": 6518,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-101-receipt.json",
+        "sha256": "bec216a32c38bcb4d945aaf6fa1b40bb5f731d6e0060e8f305a97fa5da6b396d",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check Narain Singh’s contextual gloss of ਮਰਾਲੰ and the image of elephants in must in the closing comparison."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-101-request.txt",
+          "sha256": "b0ceffdbcd8429ea0d3c3c755897bc1695d0c822eb70dc6a51f60118ca0a7d86",
+          "bytes": 771
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-21",
+      "title": "Raag Maajh, group 21 (W9Z)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-21.md",
+      "currentManuscriptSha256": "928048918571fd348e56e9d46f5014ea42fb74e35b74aed31e5f660f7dcd277d",
+      "currentManuscriptBytes": 12083,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-21-receipt.json",
+        "sha256": "7ba89f93627d157048b8c9fc86c9491cbb8d2070abd93f57830abb8ea7e80d0c",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the wish versus accomplished experience of ਭੀਨਾ and the verb ਗਿਝਾਇਆ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-21-request.txt",
+          "sha256": "b70b2f488b06afc974eb1ec119cbb2f01b0ade24e45fba28fae5268c95eda458",
+          "bytes": 729
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-22",
+      "title": "Raag Maajh, group 22 (8Q6)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-22.md",
+      "currentManuscriptSha256": "c4028cc250ab0912559b3c0e50ecd786f8254bc84292c0683b0734cc5fb31365",
+      "currentManuscriptBytes": 11955,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-22-receipt.json",
+        "sha256": "7b72a59c7fd0324d61d823eaf240460d891f9a2286f202136205a32f0d14f1f8",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review ਅਮਰੁ and the referent of the rare sight at the close."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-22-request.txt",
+          "sha256": "572ae3b91518d55c3ddcca58cedb052df37f94721dbb2b48216eb921fb17d143",
+          "bytes": 702
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-23",
+      "title": "Raag Maajh, group 23 (AF5)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-23.md",
+      "currentManuscriptSha256": "81af646520c05226739b60ed3c573e7de8a1be2c54b7052c46bf28521463c3b8",
+      "currentManuscriptBytes": 12465,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-23-receipt.json",
+        "sha256": "73b297ccdc755b87ec2d8de2cb122a0c578c6a35ccac2965337ed3d831afb423",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review both readings of brothers and friends, the implicit object of darshan, and ਉਪਾਏ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-23-request.txt",
+          "sha256": "cc502a47dfa6ca95ad9ef684d93bb757c5e563598f70c5a64f068d3a73f016fb",
+          "bytes": 729
         },
         "automaticRetryScheduled": false
       },
