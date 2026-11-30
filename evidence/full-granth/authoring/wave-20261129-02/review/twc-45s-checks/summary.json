@@ -1,0 +1,157 @@
+{
+  "schema": "glp.existing-local-checks.v1",
+  "startedAt": "2026-11-30T04:29:56.074Z",
+  "completedAt": "2026-11-30T04:30:55.001Z",
+  "headBeforeCommit": "69df55ea6f6efd9d85cba130993993f7bd6016c4",
+  "node": "v22.15.0",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/build-full-granth-curriculum.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.365,
+      "logPath": "review/twc-45s-checks/01.log",
+      "logSha256": "a91d7bd4e053250333d65db2320b1035179d8ebed3f4a2d49c8aaa6546f745bb",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/full-granth-curriculum.mjs",
+        "tests/full-granth-intake.mjs",
+        "tests/full-granth-ui.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.612,
+      "logPath": "review/twc-45s-checks/02.log",
+      "logSha256": "278433e210f4aa94f3fbfb7c22012972ca347cb33adb205a5f35e249afd67f91",
+      "testCount": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/full-granth-lesson-intake.mjs",
+        "validate",
+        "evidence/full-granth/authoring/KKH/candidate.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.062,
+      "logPath": "review/twc-45s-checks/03.log",
+      "logSha256": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/integration-preservation.mjs",
+        "tests/psychology-room.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 20.049,
+      "logPath": "review/twc-45s-checks/04.log",
+      "logSha256": "34c7fbea38bdd892e17aed9f453a79813853c3f022e36223afd1d3c7f4c5d2c2",
+      "testCount": 17,
+      "passedTests": 17,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.mjs",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs",
+        "tests/library-script-toolchain-lock.mjs",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 58.921,
+      "logPath": "review/twc-45s-checks/05.log",
+      "logSha256": "b7810857ee39158c7bca452135523d4a0fdea2076e2cd2d9eccf89f8f5e15b00",
+      "testCount": 77,
+      "passedTests": 77,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.401,
+      "logPath": "review/twc-45s-checks/06.log",
+      "logSha256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.764,
+      "logPath": "review/twc-45s-checks/07.log",
+      "logSha256": "d37637ac95e22d7540941fbe630f2132d18219dc3e2d701d2ece8f3b5e8d0c09",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.043,
+      "logPath": "review/twc-45s-checks/08.log",
+      "logSha256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.171,
+      "logPath": "review/twc-45s-checks/09.log",
+      "logSha256": "d59db2b616ac36f4a28e70101771c7aa98b2202f84a607dabf02a881d056eb7c",
+      "testCount": 5,
+      "passedTests": 5,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  ],
+  "scope": "Existing commands on the TWC/45S draft checkout after writing both canonical files. Strict validation of the two new units is recorded in their receipts.",
+  "newTestCodeAdded": false,
+  "testCount": 123,
+  "passedTests": 123,
+  "failedTests": 0,
+  "skippedTests": 0
+}

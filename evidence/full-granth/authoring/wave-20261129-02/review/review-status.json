@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T03:55:08.024Z",
+  "recordedAt": "2026-11-30T04:29:07.484Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 33,
   "quotaBlockedRecheckCohorts": [
@@ -1362,6 +1362,90 @@
           "path": "review/claude-bachittar-5-request.txt",
           "sha256": "a73ee45f6d159bed01da0791311f3a783372e6b25453d78f494519f0e31ccf81",
           "bytes": 1274
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-122",
+      "title": "Siree Raag, group 122",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-122.md",
+      "currentManuscriptSha256": "303b68a48afe4a76bbaf0aab043c857d735373d2519c725f3233215578532b05",
+      "currentManuscriptBytes": 40951,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-122-receipt.json",
+        "sha256": "96da6ed2776518c1a6a9de13326bfdf831e5e519a8b5c2c7d2c3b57d02f7b917",
+        "bytes": 2712
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Assess Divine agency in stanza 1, especially the relation of ਕਰਮ ਕਰਹਿ to ਕਰਮਿ and the place given to the Guru in the refrain.",
+        "Check Sahib Singh’s past-tense sense for ਪਛਾਣਹਿ and his reading of ਹਉਮੈ ਜਾਤਿ in the stanza naming Namdev and Kabir. Assess the identification he supplies for ਦੈਤ ਪੁਤੁ in stanza 4.",
+        "Across Angs 67–68 verify the first-person offering in stanza 7. In stanza 8 assess how both languages convey ਬਿੰਦੇ, the Divine presence in every heart and the closing recognition through the Shabad."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-122-request.txt",
+          "sha256": "1536324828cee3b7db20cbfc5a95c2f849e99720ba87aa84b974a6d4dc719128",
+          "bytes": 1225
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-6",
+      "title": "Bachittar Natak, group 6 (chhands 31–34)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-6.md",
+      "currentManuscriptSha256": "7171422acc253421a944af1a7787689e862c4de5eaea75262f44827292bdd181",
+      "currentManuscriptBytes": 19632,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-6-receipt.json",
+        "sha256": "c347cb8a35a2e6f99b886ebcb18a928e2f672c833000401e5a69c6335491351f",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Chhand 31: check the grace formula, the identification of the bearer in the commentary and the step that sets the ornaments sounding in the explanation continued on printed page 174.",
+        "Chhand 32: check ਪਾਸ in the pinned verse beside Narain Singh’s gloss ਬਰਛੀ, and the sense he assigns to the undoing of Jam’s pride.",
+        "Chhands 33–34: assess the battle setting and sea comparison in the running explanation, and the distinction between the verse’s description of the form and the commentator’s facial detail and forehead tilak."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-6-request.txt",
+          "sha256": "2595da721026c41545d7e4cda8b9a322b5fa387aad117b74a1b58aee26943381",
+          "bytes": 1206
         },
         "automaticRetryScheduled": false
       },
