@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T03:35:25.353Z",
+  "recordedAt": "2026-11-30T03:55:08.024Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 33,
   "quotaBlockedRecheckCohorts": [
@@ -1278,6 +1278,90 @@
           "path": "review/claude-bachittar-4-request.txt",
           "sha256": "1f7ebc642575f70698588f35605ad1e24164b7b075240051b4b28546b7edb600",
           "bytes": 1192
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-121",
+      "title": "Siree Raag, group 121",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-121.md",
+      "currentManuscriptSha256": "3ceed184da5a59ffdd3805a3e52cf219757cf45945b7e9d6aac65a11cd3b8771",
+      "currentManuscriptBytes": 38940,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-121-receipt.json",
+        "sha256": "9a0389bf27e23fe9b5279185306b3831d52b3426a99a9349a9c2d4f545707419",
+        "bytes": 2712
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "In the refrain, assess the scope of ਦਾਸਨਿ ਦਾਸਾ and the rare gift. In stanza 2, check how the conditional opening governs the soul-bride and enduring companionship in both languages.",
+        "At the Ang break within stanza 4, verify the object marked by ਨੋ and the role of craving supplied in Darpan. In stanza 5, check the sense of ਸੁਭਾਇ and the scope of ਦੁਬਿਧਾ.",
+        "Stanzas 7–8: assess the implied subject of ਥਾਇ ਨ ਪਾਇ, the referent of ਭਗਤਿ ਵਛਲੁ, and what is received through ਕਰਮਿ in the closing line."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-121-request.txt",
+          "sha256": "96b70036a0c1635a70ce61580efb391c61ef4e136cf09c65eb9502f3df038dd4",
+          "bytes": 1216
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-5",
+      "title": "Bachittar Natak, group 5 (chhands 24–30)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-5.md",
+      "currentManuscriptSha256": "9db52a45e66287cec7663a19e2985e58d3caae6188a28b326f9db70f50fc341c",
+      "currentManuscriptBytes": 33344,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-5-receipt.json",
+        "sha256": "3cf45f9f3f0080b669b83d69bc4d4fc14851f3f86862b3e7da089f2587aa15ed",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Chhands 24–26: verify the four traditional birth terms, the vocabulary parallel on Ang 596, and the distinction between Kaal in the verse and Akal Purakh in the explanation continued on printed page 173.",
+        "Chhand 27: review ਕੀਟ in the pinned and printed verse alongside ਦਾਸ in the running prose, and the commentator’s identification of ਮਹਾਦੀਨ with Muhammad. The source rows preserve their pinned wording.",
+        "Chhands 28–30: assess the reversed agency of ਨ ਤੇ ਕਾਲ ਜੀਤੇ, the future forms and titles in chhand 29, and the devotional scope of ਸਾਮ and ਉਬਾਰੇ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-5-request.txt",
+          "sha256": "a73ee45f6d159bed01da0791311f3a783372e6b25453d78f494519f0e31ccf81",
+          "bytes": 1274
         },
         "automaticRetryScheduled": false
       },
