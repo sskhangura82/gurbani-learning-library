@@ -435,6 +435,19 @@ const resultRecords = resultFilesAtStart.map(file => {
 const firstResults = resultRecords.filter(item => item.wave === 'wave-20261129');
 const secondResults = resultRecords.filter(item => item.wave === 'wave-20261129-02');
 const secondCompleteCohorts = cohortResults.filter(item => item.wave === 'wave-20261129-02' && item.counts.groups > 0);
+// Verify ownership of each report. A short numeric cohort can be a prefix of another.
+const reportOwners = new Map();
+for (const cohort of progress.completedCohorts) {
+  const names = [cohort.key, ...(cohort.evidenceAliases ?? [])];
+  for (const report of cohort.modelReports ?? []) {
+    const basename = path.basename(report.path);
+    const owns = names.some(name => basename.startsWith('claude-' + name + '-'));
+    check(owns, 'MODEL_REPORT_OWNER_MISMATCH', {key: cohort.key, path: report.path});
+    const owner = reportOwners.get(report.path);
+    check(owner === undefined || owner === cohort.key, 'MODEL_REPORT_CLAIMED_BY_MULTIPLE_COHORTS', {key: cohort.key, previous: owner, path: report.path});
+    reportOwners.set(report.path, cohort.key);
+  }
+}
 const firstPassCohorts = secondCompleteCohorts.filter(cohort => secondResults.some(result => result.successful &&
   result.path === `${W2}/review/claude-${cohort.key}-result.json`));
 const cohortsWithFollowups = secondCompleteCohorts.filter(cohort => secondResults.some(result => result.successful &&
