@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਸੰਬੋਧਨ ਦੀਆਂ ਚਾਰ ਛੋਟੀਆਂ ਪੰਕਤੀਆਂ
 
-Canonical SHA-256: 99a02c641a67cc5c2dcd838f2652e7d68113fed0d270dc5adbbb1068361e89df
+Canonical SHA-256: 4ffc5b901c1fb6ffd6cf7e3058d0096d2fce1a9a22e5b78c5322691b8c6dd8db
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns f4a750086cf6b5e5147d07fffa910d057d82e3a114e6e92739f356b8c103d69f.
 
 Pinned group SHA-256: a9f3b9629f0e6f7899bd499d3ee57f13cb991d0ce76b515432e731e06a7d1a56
 
@@ -51,6 +53,12 @@ The third ਨਮੋ bows to the God of gods. Narain Singh’s prose explanation 
 ਤੀਜੇ ਨਮੋ ਨਾਲ ਦੇਵਤਿਆਂ ਦੇ ਦੇਵ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਇਸ ਨਮਸਕਾਰ ਦੀ ਨਰੈਣ ਸਿੰਘ ਵੱਲੋਂ ਲਿਖੀ ਵਿਆਖਿਆ ਪੰਨਾ ੧੮੩ ਉੱਤੇ ਸ਼ੁਰੂ ਹੋ ਕੇ ੧੮੪ ਉੱਤੇ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਉੱਥੇ ਫਿਰ ਉਸੇ ਪ੍ਰਭੂ ਨੂੰ ਨਵੇਂ ਸਿਰਿਓਂ ਸੰਬੋਧਨ ਹੈ। ਹੁਣ ਤੇ ਅੱਗੇ ਦਾ ਜ਼ਿਕਰ ਕਰ ਕੇ ਉਸ ਵਿਚ ਕਿਹਾ ਹੈ ਕਿ ਪ੍ਰਭੂ ਹਰ ਸਮੇਂ ਇਕੋ ਰੂਪ ਹੈ। ਚਲਦੇ ਅਰਥ ਦੇ ਅਖ਼ੀਰ ਵਿਚ ਹੋਣ ਕਰਕੇ ਇਹ ਵਾਕ ਮੂਲ ਤੁਕ ਦੇ ਅਖ਼ੀਰਲੇ ਦੋ ਸ਼ਬਦਾਂ ਨਾਲ ਜੁੜਦਾ ਹੈ ਜਿੱਥੇ ਨਮੋ ਮੁੜ ਨਹੀਂ ਆਉਂਦਾ।
 
 Rows: 5TBV, 2CSD · Sources: original, narain-183-184
+
+The SGPC annotated edition marks both words of the closing pair. Its first gloss places the action in the world. Its second identifies the addressee as the One who dwells there. Read together, its notes address the One present in the world. Narain Singh’s running prose instead names present and future and then the Lord’s unchanging form across time. The temporal reading comes from the order of his paraphrase. He does not split the closing pair into two numbered definitions as the SGPC edition does.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਟਿੱਪਣੀਆਂ ਵਾਲੀ ਛਾਪ ਅਖ਼ੀਰਲੇ ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਉੱਤੇ ਅੰਕ ਲਾਉਂਦੀ ਹੈ। ਪਹਿਲੀ ਟਿੱਪਣੀ ਥਾਂ ਜਗਤ ਦੱਸਦੀ ਹੈ ਤੇ ਦੂਜੀ ਉੱਥੇ ਰਹਿਣ ਵਾਲੇ ਨੂੰ ਸੰਬੋਧਨ ਕਰਦੀ ਹੈ। ਇਕੱਠੀਆਂ ਪੜ੍ਹਿਆਂ ਇਨ੍ਹਾਂ ਦਾ ਭਾਵ ਜਗਤ ਵਿਚ ਵੱਸਣ ਵਾਲੇ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਦੀ ਲਗਾਤਾਰ ਵਿਆਖਿਆ ਇੱਥੇ ਵਰਤਮਾਨ ਤੇ ਭਵਿੱਖ ਦੀ ਗੱਲ ਕਰ ਕੇ ਪ੍ਰਭੂ ਨੂੰ ਸਾਰੇ ਸਮਿਆਂ ਵਿਚ ਇਕ ਰੂਪ ਦੱਸਦੀ ਹੈ। ਇਹ ਸਮੇਂ ਵਾਲਾ ਅਰਥ ਉਨ੍ਹਾਂ ਦੀ ਵਾਰਤਕ ਦੇ ਕ੍ਰਮ ਤੋਂ ਮਿਲਦਾ ਹੈ। ਉਹ ਕਮੇਟੀ ਦੀ ਛਾਪ ਵਾਂਗ ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦੇ ਵੱਖਰੇ ਅੰਕ ਲਾ ਕੇ ਅਰਥ ਨਹੀਂ ਦਿੰਦੇ।
+
+Rows: 2CSD · Sources: original, narain-183-184, sgpc-23
 
 #### Deep Study
 
@@ -109,3 +117,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Part 1, one-based PDF p. 2 (title, named commentator, publisher and place) and p. 3 (Part 1, translator credit, fifth edition July 2006, publisher and Amritsar address). Chhand 86, lower printed p. 183 and first line of p. 184 (PDF pp. 178–179). The salutation corresponding to the third ਨਮੋ crosses the turn. The ensuing closing address is wholly on p. 184.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:23:21.470Z
+
+sgpc-23 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed page 23, PDF page 28 of 133. Chhand 86, closing line, numbered glosses 1 and 2. The printed words in the line end in ਭਵੇਅੰ; both numerals point to the footnotes on the same page.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:19:18.986Z

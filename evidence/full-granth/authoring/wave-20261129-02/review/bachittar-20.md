@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਚੌਦਾਂ ਲੋਕਾਂ ਵਿਚ ਪਸਰੀ ਇਕ ਜੋਤ
 
-Canonical SHA-256: 1551b4c284abd157956e71a065214ae7dd627b622bd3d52263bf7a0d4a8f96f2
+Canonical SHA-256: da2ce0ee15b08f41936da679e1121b24106d12d213969f459cd679816bd0a375
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 7bc22ade76e3cb45564eb7d9cfbbed89aa6845b46bd2820de7d2e6ab6cb47b38.
 
 Pinned group SHA-256: 50b5e223f769827a6d7154c7461b13d2d45448a374dcd224cd84a24c52c92ae8
 
@@ -94,6 +96,12 @@ The praise moves to a great mace and the ਸੈਹਥੀ, which the steek calls 
 
 Rows: Y3JC, R2FP · Sources: original, narain-184
 
+Narain Singh’s prose describes the sword gleaming and undamaged. The SGPC notes separate its sheen, its resistance to piercing and its resistance to breaking into successive word glosses. In the next line they identify the mace, gloss its weight and name the final object as a spear. Both readings preserve a change from the sword’s qualities to distinct objects of praise. The printed notes make the change of adjective particularly easy to follow.
+
+ਨਰੈਣ ਸਿੰਘ ਦੀ ਵਾਰਤਕ ਚਮਕਦੀ ਤਲਵਾਰ ਅਤੇ ਉਸ ਦੇ ਅਭੇਦ ਤੇ ਅਭੰਗ ਹੋਣ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਛਾਪ ਵਿਚ ਚਮਕ, ਵਿੰਨ੍ਹੇ ਨਾ ਜਾਣ ਤੇ ਨਾ ਟੁੱਟਣ ਲਈ ਇਕ ਤੋਂ ਬਾਅਦ ਇਕ ਸ਼ਬਦ ਦੇ ਵੱਖਰੇ ਅਰਥ ਹਨ। ਅਗਲੀ ਤੁਕ ਵਿਚ ਟਿੱਪਣੀਆਂ ਗੁਰਜ ਦੀ ਪਛਾਣ ਕਰਾਉਂਦੀਆਂ, ਉਸ ਦਾ ਭਾਰ ਦੱਸਦੀਆਂ ਤੇ ਅੰਤਲੀ ਵਸਤ ਨੂੰ ਬਰਛੀ ਆਖਦੀਆਂ ਹਨ। ਦੋਹਾਂ ਅਰਥਾਂ ਵਿਚ ਤਲਵਾਰ ਦੇ ਗੁਣਾਂ ਤੋਂ ਵੱਖ ਵੱਖ ਵਸਤਾਂ ਦੇ ਨਮਸਕਾਰ ਵੱਲ ਚਾਲ ਹੈ। ਛਪੇ ਸ਼ਬਦ ਅਰਥਾਂ ਤੋਂ ਇਹ ਵੀ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ ਕਿ ਕਿਹੜਾ ਵਿਸ਼ੇਸ਼ਣ ਕਿਸ ਵਸਤ ਨਾਲ ਹੈ।
+
+Rows: FU38, Y3JC · Sources: original, narain-184, sgpc-23
+
 #### Deep Study
 
 The verse puts the salutation close to the named objects themselves. Narain Singh likewise speaks directly of bowing to the arrow and gun in 88, although in 87 he foregrounds the One who bears the objects. The two stanzas allow a reader to hear both grammatical emphases before the final ਬੀਰ draws the praise together.
@@ -151,3 +159,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, printed p. 184 (one-based PDF p. 179), Bhujang Prayat chhands 87–88, with running exposition immediately below each.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:53.000Z
+
+sgpc-23 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed page 23, PDF page 28 of 133. Chhand 88, sword line and succeeding mace and spear line. Printed footnotes 4–9. The first line of the stanza carries note 3. The comparison here is with pp. 184 of Narain Singh.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:19:18.986Z

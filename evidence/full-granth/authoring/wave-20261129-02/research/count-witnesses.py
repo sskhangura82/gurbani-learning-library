@@ -14,6 +14,7 @@ read = lambda path: json.loads(path.read_text())
 
 # Different page URLs, transcriptions and inspection labels can name one work.
 names = [
+    ('sgpc, bachittar natak', 'SGPC, annotated Bachittar Natak (2000 printing)', 'commentary'),
     ('faridkot', 'Faridkot Teeka', 'commentary'),
     ('sri guru granth darpan', 'Professor Sahib Singh, Sri Guru Granth Darpan', 'commentary'),
     ('sri jaap sahib steek', 'Professor Sahib Singh, Sri Jaap Sahib Steek', 'commentary'),

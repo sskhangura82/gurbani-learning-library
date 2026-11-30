@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਇਕ ਭਿਆਨਕ ਰੂਪ ਤੋਂ ਸਾਰੇ ਨਾਵਾਂ ਤੱਕ
 
-Canonical SHA-256: 489f33f38c7583513c3ecee16277f3b7bc9d3f8dcb921d8d6b5cffeb3ba78581
+Canonical SHA-256: 61756051f095267092eacf1e90e995aa30f07e5fe879c802db0b835acacf3278
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 82e7c23c3b3f2178994fd9291cd99caace71e2c8d46cc66ac911fb3fdb0952fe.
 
 Pinned group SHA-256: 15e5030e6a2fdf1c2590c238aea8cfff213c7d1d852e89022f5addbcc8c9fe7d
 
@@ -108,6 +110,12 @@ The matching couplet extends the bow to all the distinctions or kinds of astar. 
 
 Rows: 0ZN6, KHJ4 · Sources: original, narain-184
 
+For the second salutation in chhand 90 Narain Singh gives a combined description of a slender straight sword. In the SGPC notes two small numerals bind different descriptions to the two terms. The note for dhop calls it a straight sword and the one for patt adds that it is slender. The preceding verb has its own gloss of piercing or striking down. These notes help a reader distinguish the action in one salutation from the objects named in the next.
+
+ਛੰਦ ੯੦ ਦੇ ਦੂਜੇ ਨਮਸਕਾਰ ਵਿਚ ਨਰੈਣ ਸਿੰਘ ਸਿੱਧੀ ਤੇ ਪਤਲੀ ਤਲਵਾਰ ਦਾ ਇਕੱਠਾ ਵੇਰਵਾ ਦਿੰਦੇ ਹਨ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਛਾਪ ਦੋ ਨਿੱਕੇ ਅੰਕਾਂ ਨਾਲ ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਵੱਖਰੇ ਅਰਥਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ। ‘ਧੋਪ’ ਹੇਠ ਸਿੱਧੀ ਤਲਵਾਰ ਦਾ ਤੇ ‘ਪੱਟੰ’ ਹੇਠ ਸਿੱਧੀ ਤੇ ਪਤਲੀ ਤਲਵਾਰ ਦਾ ਭਾਵ ਹੈ। ਪਹਿਲੇ ਨਮਸਕਾਰ ਵਿਚ ‘ਘੋਪੰ’ ਦੀ ਵੱਖਰੀ ਟਿੱਪਣੀ ਵਿੰਨ੍ਹਣ ਜਾਂ ਮਾਰਨ ਦਾ ਭਾਵ ਦਿੰਦੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਪਹਿਲੇ ਨਮਸਕਾਰ ਦੀ ਕਿਰਿਆ ਤੇ ਅਗਲੇ ਵਿਚ ਲਈਆਂ ਵਸਤਾਂ ਵੱਖਰੀਆਂ ਸਮਝ ਆਉਂਦੀਆਂ ਹਨ।
+
+Rows: HG0Q, VT46, 50GB · Sources: original, narain-184, sgpc-24
+
 #### Deep Study
 
 On p. 184 Narain Singh’s exposition of 90 directs the reader to the Lord in the forms named. His exposition of 91 voices the bow to all the weapons. The verse itself makes the move by switching from paired ਜਿਨੈ clauses about deeds to paired ਜਿਤੇ clauses about how widely the salutation reaches. The open list is the point of the closing stanza.
@@ -165,3 +173,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, printed p. 184 (one-based PDF p. 179), Rasaval heading, chhands 89, 90 and 91 and Narain Singh’s prose under each.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:53.000Z
+
+sgpc-24 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed page 24, PDF page 29 of 133. Chhand 90, printed notes 1–3 beside ਘੋਪੰ, ਧੋਪ and ਪੱਟੰ. Note 1 glosses the verb and notes 2–3 distinguish the two blade terms. Chhand 91 follows without a footnote. No separate SGPC exposition of that stanza is claimed.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:19:18.986Z

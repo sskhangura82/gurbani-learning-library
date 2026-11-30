@@ -264,16 +264,25 @@
     {
       "key": "bachittar-19",
       "latestReport": "review/claude-bachittar-19-grammar-result.json",
-      "latestAmendment": "review/bachittar-19-r3-binding.json",
+      "latestAmendment": "review/bachittar-19-sgpc-edition-binding.json",
       "reviewedManuscriptSha256": "8f7fdda9c6743a843dd3de0b964cd4e77e85ede9fecaf32b080c17a7b1d57fff",
       "latestReportReadingScope": "Read all nine supplied items: R3 bilingual manuscript, author response, checklist, recorded source observations, earlier precision findings and four full image pages. Did not open the master PDF, compute any hashes, inspect Shabad OS or a second commentary.",
-      "modelStatus": "Independent read confirmed the six R3 bilingual changes and six front-matter elements against the four supplied facsimile pages. No consequential manuscript defect was reported within scope. All qualified and editorial gates remain pending.",
-      "postReviewChange": "No manuscript change after this report.",
+      "modelStatus": "An independent model reviewed an earlier manuscript. The current author response is recorded. Independent reread of this revision and all qualified gates remain pending.",
+      "postReviewChange": "Current bilingual draft and evidence postdate the independent report. See the hash-bound author response for each source correction.",
       "openQuestions": [
-        "Qualified lexical review of ਭਵਾਣੰ ਭਵੇਅੰ and the small unresolved ਯ/ਜ glyph; confirm pinned scripture, PDF-to-image binding and hashes independently.",
-        "The fifth edition credits reviser Dr. Ajit Singh Aulakh. Earlier editions have not been compared. See the full report for the two other chhands with overlapping vocabulary."
+        "Qualified Punjabi and Gurbani readers should check the exact correspondence of the SGPC footnotes and Narain Singh’s running prose against the pinned original. For this material the publisher supplies a second annotated edition; individual editorial authorship is unestablished.",
+        "Assess the spatial and temporal readings of the closing pair independently. The SGPC two-word footnote and the Narain reading were not present together in the preceding model-reviewed edition."
       ],
-      "pendingRecheck": null
+      "pendingRecheck": {
+        "status": "REQUEST_PREPARED",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-bachittar-19-sgpc-edition-request.txt"
+        ],
+        "blockedEvidencePaths": [],
+        "automaticRetryScheduled": false,
+        "reason": "The source-enriched draft postdates the last independent model read."
+      }
     },
     {
       "key": "gauree-446",
@@ -324,5 +333,5 @@
       }
     }
   ],
-  "recordedAt": "2026-11-30T23:17:03.541Z"
+  "recordedAt": "2026-11-30T23:19:51.449Z"
 }
