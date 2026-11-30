@@ -1,0 +1,60 @@
+{
+  "schema": "glp.prior-review-preservation.v1",
+  "baselineCommit": "8abfd15e025640df17e752a09313bab51db9c0d8",
+  "checkedAt": "2026-11-30T03:35:55.736Z",
+  "method": "Enumerated review and draft blobs in the baseline Git tree for both waves. Compared the Git blob hash of each current file with its baseline object ID. Per-prefix digest includes path, NUL, hex SHA-256 of content and LF in Git tree order. Compared all 18 complete prior cohort objects with the regenerated register and verified all prior pending request hashes.",
+  "exceptRegenerated": "evidence/full-granth/authoring/wave-20261129-02/review/review-status.json",
+  "checkedFileSets": [
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/review",
+      "fileCount": 149,
+      "pathAndSha256Digest": "dd87b7703c7a06d6d6b8a79b10c12f6ac2e7413aca4d3589b46caa9318633683"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/review",
+      "fileCount": 270,
+      "pathAndSha256Digest": "cf51733baa85c5266e955bd11c578e1c50ddba4e3ae0857177a46404438f8a1d"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/drafts",
+      "fileCount": 103,
+      "pathAndSha256Digest": "6fc5340397d66b98fcac29ace6b14ca9cdbf03df34987cc13f385da5d457d99d"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/drafts",
+      "fileCount": 117,
+      "pathAndSha256Digest": "816b14d882319402162df0a77c9a30df07c4ea861410f23ad0535558aa103e82"
+    }
+  ],
+  "priorReviewFiles": 419,
+  "priorCanonicalDrafts": 220,
+  "priorRegisterCohorts": 18,
+  "currentRegisterCohorts": 20,
+  "baselineMismatches": 0,
+  "quotaBlocked": [
+    "akal-ustat-161-210",
+    "sireeraag-101-108",
+    "akal-ustat-211-271",
+    "sireeraag-109-116"
+  ],
+  "incompleteFirstPass": [
+    "akal-ustat-211-271"
+  ],
+  "firstReviews": [
+    "sireeraag-117-118",
+    "bachittar-1-2",
+    "sireeraag-119",
+    "bachittar-3",
+    "sireeraag-120",
+    "bachittar-4"
+  ],
+  "priorQuotaEvidence": {
+    "path": "review/claude-continuation-20261130-quota-block.json",
+    "sha256": "c735169dcebe916e1cc3c3cc9110c8e23b595b553190f81a37bdfaef90e2426c",
+    "bytes": 2551
+  },
+  "newClaudeCalls": 0,
+  "newClaudeReports": 0,
+  "automaticRetryScheduled": false,
+  "publicationAllowed": false
+}
