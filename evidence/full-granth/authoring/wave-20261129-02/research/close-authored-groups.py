@@ -34,7 +34,8 @@ def write_new(rel, value):
 
 def manuscript(d, digest):
     unit=d['identity']['unitId'];rows={r['id']:r for r in d['original']['lines']}
-    parts=['# '+d['title']['en'],'English and Punjabi teaching draft. All three formal reviews are pending. Publication is disabled.',
+    parts=['# '+d['title']['en'],f"AI-assisted English and Punjabi draft by {d['author']['name']}. All three formal reviews are pending. Publication is disabled.",
+        "The sources beside a paragraph support its wording or a comparison it reports. A cited absence or variant describes the named witness. The separate reflection is an educational prompt.",
         f"## {unit} — {d['title']['en']}",d['title']['pa'],f'Canonical SHA-256: {digest}',f"Pinned group SHA-256: {d['identity']['unitSha256']}"]
     for s in d['sections']:
         parts.extend(['### '+s['title']['en'],s['title']['pa']])
