@@ -277,26 +277,52 @@
     },
     {
       "key": "gauree-446",
-      "modelStatus": "Read-only model review returned findings. Author response and all qualified or formal reviews pending.",
+      "modelStatus": "An independent model reviewed an earlier manuscript. The current author response is recorded. Independent reread of this revision and all qualified gates remain pending.",
       "latestReport": "review/claude-gauree-446-result.json",
       "reviewedManuscriptSha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
       "latestReportReadingScope": "Read the ten pinned rows, canonical draft, full manuscript, Darpan and Faridkot extracts, project lesson and scope metadata. The project-owned individual line meanings and shell hashing were unavailable to the reviewer.",
       "firstPassReadingIncomplete": true,
       "openQuestions": [
-        "Amend the two grammatical readings of ਜੀਅ, ritual sense of ਕ੍ਰਿਆ, close-line attribution, bilingual wording and project teaching provenance. Supply exact companion row mappings and texts for reread."
-      ]
+        "Qualified review of the competing construals of ਜੀਅ and ਨਿਰਮਲ ਕਰਮੁ, closing attribution and the reach of the comparison of places.",
+        "Independently recheck R2 source and companion alignment, the separate raw and serialized hashes, and English/Punjabi parity."
+      ],
+      "latestAmendment": "review/gauree-446-review-r2-binding.json",
+      "postReviewChange": "Current bilingual draft and evidence postdate the independent report. See the hash-bound author response for each source correction.",
+      "pendingRecheck": {
+        "status": "REQUEST_PREPARED",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-gauree-446-review-r2-request.txt"
+        ],
+        "blockedEvidencePaths": [],
+        "automaticRetryScheduled": false,
+        "reason": "The source-enriched draft postdates the last independent model read."
+      }
     },
     {
       "key": "bhagautivaar-1",
-      "modelStatus": "Read-only model review returned findings. Author response and all qualified or formal reviews pending.",
+      "modelStatus": "An independent model reviewed an earlier manuscript. The current author response is recorded. Independent reread of this revision and all qualified gates remain pending.",
       "latestReport": "review/claude-bhagautivaar-1-result.json",
       "reviewedManuscriptSha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81",
       "latestReportReadingScope": "Read the full opening pauri and manuscript, Jaggi and Kohli database extracts, the supplied Narain scan and SGPC liturgical comparison. The reviewer did not independently hash the files.",
       "firstPassReadingIncomplete": false,
       "openQuestions": [
-        "Check the attribution about the nine treasures, word-note evidence, print variants and shared readings of the closing plea."
-      ]
+        "Qualified readers to assess Bhagauti language in both invocations separately, the author’s grammar observations and the educational handling of Ardas.",
+        "The origin of the Angad substitution and unbalanced punctuation in the printed Kohli translation has not been established. Only the named digital asset was checked."
+      ],
+      "latestAmendment": "review/bhagautivaar-1-review-r2-binding.json",
+      "postReviewChange": "Current bilingual draft and evidence postdate the independent report. See the hash-bound author response for each source correction.",
+      "pendingRecheck": {
+        "status": "REQUEST_PREPARED",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-bhagautivaar-1-review-r2-request.txt"
+        ],
+        "blockedEvidencePaths": [],
+        "automaticRetryScheduled": false,
+        "reason": "The source-enriched draft postdates the last independent model read."
+      }
     }
   ],
-  "recordedAt": "2026-11-30T23:14:30.677Z"
+  "recordedAt": "2026-11-30T23:17:03.541Z"
 }

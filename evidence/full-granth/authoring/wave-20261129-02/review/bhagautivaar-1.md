@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਵਾਰ ਦਾ ਆਰੰਭ ਸਿਮਰਨ ਨਾਲ
 
-Canonical SHA-256: 6a61c184027ed8602f9b2a68fa3d5e327855e251eaa9f01ebc5da4790cd0cdfb
+Canonical SHA-256: 1977187e7f5e8bedd368a0accb2779204a82cce6e422ed4ad86cacef9871df12
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 84a7a8dc4cae20abe2fcb5df5bbd9b0a96b6bc975b1ddf860cb07672c12af6ab.
 
 Pinned group SHA-256: ae91880c6692d1eddb6b213fd559aa70f282a583ec053074755a74fb3a950077
 
@@ -40,41 +42,59 @@ Before the story begins, victory is ascribed to Waheguru and help is sought from
 
 ਕਥਾ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਫ਼ਤਹ ਵਾਹਿਗੁਰੂ ਦੀ ਆਖੀ ਜਾਂਦੀ ਹੈ ਤੇ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਦੀ ਸਹਾਇਤਾ ਮੰਗੀ ਜਾਂਦੀ ਹੈ। ਬੇਨਤੀ ਕਰਨ ਵਾਲਾ ਗੁਰੂ ਨਾਨਕ ਤੋਂ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਤੱਕ ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੂੰ ਯਾਦ ਕਰਦਾ ਤੇ ਹਰ ਥਾਂ ਸਹਾਇਤਾ ਲੋੜਦਾ ਹੈ।
 
-Rows: S2AC, F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE · Sources: original, narain-415, jaggi-punjabi, kohli-english
+Rows: S2AC, F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE · Sources: original
 
 #### Detailed
 
-The opening sign affirms the One. The victory formula belongs to Waheguru. The next invocation seeks the help of Sri Bhagauti Ji. Kohli glosses Bhagauti here as the sword. Jaggi preserves the invocation in row 2. His asset has no entry for row 1.
+The opening sign affirms the One, and the victory formula ascribes victory to Waheguru. The Shabad OS English asset credited to Kohli uses “True Guru” in the place where the original names Waheguru. Jaggi’s Punjabi asset has no entry for this row.
 
-ੴ ਨਾਲ ਇੱਕ ਦੀ ਗੱਲ ਹੁੰਦੀ ਹੈ। ਫ਼ਤਹ ਵਾਹਿਗੁਰੂ ਦੀ ਆਖੀ ਹੈ। ਅਗਲੇ ਮੰਗਲ ਵਿਚ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਦੀ ਸਹਾਇਤਾ ਮੰਗੀ ਹੈ। ਕੋਹਲੀ ਇੱਥੇ ਭਗਉਤੀ ਦਾ ਅਰਥ ਤਲਵਾਰ ਦਿੰਦੇ ਹਨ। ਜੱਗੀ ਦੂਜੀ ਤੁਕ ਦਾ ਮੰਗਲ ਕਾਇਮ ਰੱਖਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਡਾਟੇ ਵਿਚ ਪਹਿਲੀ ਤੁਕ ਦਾ ਅਰਥ ਦਰਜ ਨਹੀਂ।
+ੴ ਇੱਕ ਦੀ ਗਵਾਹੀ ਦਿੰਦਾ ਹੈ ਤੇ ਫ਼ਤਹ ਵਾਹਿਗੁਰੂ ਦੀ ਆਖੀ ਹੈ। ਸ਼ਬਦ ਓਐੱਸ ਵਿਚ ਕੋਹਲੀ ਦੇ ਨਾਂ ਨਾਲ ਦਰਜ ਅੰਗਰੇਜ਼ੀ ਅਰਥ ਮੂਲ ਦੇ ਵਾਹਿਗੁਰੂ ਦੀ ਥਾਂ ਸੱਚੇ ਗੁਰੂ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਜੱਗੀ ਦੇ ਪੰਜਾਬੀ ਡਾਟੇ ਵਿਚ ਇਸ ਤੁਕ ਦੀ ਐਂਟਰੀ ਨਹੀਂ।
 
-Rows: S2AC, F5WM · Sources: original, narain-415, jaggi-punjabi, kohli-english
+Rows: S2AC · Sources: original, narain-415, kohli-english
 
-The title identifies a Vaar of Sri Bhagauti Ji, and the superscription names the Tenth Sovereign. The first verse first remembers Bhagauti and then brings Guru Nanak to mind. For this verse Narain reads Bhagauti as shakti. Kohli understands the Lord whose emblem is the sword. Jaggi retains the name Bhagauti.
+The invocation asks for the help of Sri Bhagauti Ji. Kohli’s English asset glosses Bhagauti here as the sword. Jaggi restates the invocation with the name intact. Narain Singh prints this heading before the pauri.
 
-ਸਿਰਲੇਖ ਇਸ ਰਚਨਾ ਨੂੰ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਦੀ ਵਾਰ ਆਖਦਾ ਹੈ ਤੇ ਅਗਲਾ ਲੇਖ ਦਸਵੀਂ ਪਾਤਿਸ਼ਾਹੀ ਦਰਸਾਉਂਦਾ ਹੈ। ਪਹਿਲੀ ਕਾਵਿ-ਤੁਕ ਵਿਚ ਪਹਿਲਾਂ ਭਗੌਤੀ ਦਾ ਸਿਮਰਨ ਤੇ ਫਿਰ ਗੁਰੂ ਨਾਨਕ ਦਾ ਧਿਆਨ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਇਸ ਥਾਂ ਭਗੌਤੀ ਨੂੰ ਸ਼ਕਤੀ ਆਖਦੇ ਹਨ। ਕੋਹਲੀ ਇਸ ਨੂੰ ਉਸ ਪ੍ਰਭੂ ਵਜੋਂ ਸਮਝਾਉਂਦੇ ਹਨ ਜਿਸ ਦਾ ਚਿੰਨ੍ਹ ਤਲਵਾਰ ਹੈ। ਜੱਗੀ ਭਗੌਤੀ ਨਾਂ ਹੀ ਰੱਖਦੇ ਹਨ।
+ਮੰਗਲ ਵਿਚ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਦੀ ਸਹਾਇਤਾ ਮੰਗੀ ਹੈ। ਕੋਹਲੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਅਰਥ ਇੱਥੇ ਭਗਉਤੀ ਲਈ ਤਲਵਾਰ ਦਾ ਸ਼ਬਦ ਦਿੰਦੇ ਹਨ। ਜੱਗੀ ਨਾਂ ਕਾਇਮ ਰੱਖ ਕੇ ਮੰਗਲ ਦੁਹਰਾਉਂਦੇ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਇਸ ਮੰਗਲ ਨੂੰ ਪਉੜੀ ਤੋਂ ਪਹਿਲਾਂ ਛਾਪਦੇ ਹਨ।
+
+Rows: F5WM · Sources: original, narain-415, jaggi-punjabi, kohli-english
+
+The title identifies the Vaar of Sri Bhagauti Ji, and its superscription names the Tenth Sovereign. The opening verse first remembers Bhagauti and then Guru Nanak. In explaining this verse, Narain Singh places shakti, power, beside the name Bhagauti. Kohli’s English asset understands the Lord whose emblem is the sword. Jaggi retains the name Bhagauti.
+
+ਸਿਰਲੇਖ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਦੀ ਵਾਰ ਦੱਸਦਾ ਹੈ ਤੇ ਅਗਲਾ ਲੇਖ ਦਸਵੀਂ ਪਾਤਿਸ਼ਾਹੀ ਦਰਸਾਉਂਦਾ ਹੈ। ਪਹਿਲੀ ਕਾਵਿ-ਤੁਕ ਵਿਚ ਪਹਿਲਾਂ ਭਗੌਤੀ ਦਾ ਸਿਮਰਨ ਤੇ ਫਿਰ ਗੁਰੂ ਨਾਨਕ ਦਾ ਧਿਆਨ ਹੈ। ਇਸ ਤੁਕ ਦੇ ਅਰਥ ਵਿਚ ਨਰੈਣ ਸਿੰਘ ਭਗਉਤੀ ਨਾਂ ਦੇ ਨਾਲ ਸ਼ਕਤੀ ਸ਼ਬਦ ਰੱਖਦੇ ਹਨ। ਕੋਹਲੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਅਰਥਾਂ ਵਿਚ ਉਹ ਪ੍ਰਭੂ ਹੈ ਜਿਸ ਦਾ ਚਿੰਨ੍ਹ ਤਲਵਾਰ ਹੈ। ਜੱਗੀ ਭਗੌਤੀ ਨਾਂ ਹੀ ਰੱਖਦੇ ਹਨ।
 
 Rows: D82Q, N0NV, PSRF · Sources: original, narain-415, jaggi-punjabi, kohli-english
 
-Guru Angad, Guru Amar Das and Guru Ram Das are remembered with a request for help. The pinned row clearly names Guru Angad. Kohli’s English asset gives Guru Arjan in that place. Guru Arjan belongs in the following line, alongside Guru Hargobind and Guru Har Rai, all called to mind.
+Guru Angad, Guru Amar Das and Guru Ram Das are remembered with a prayer for help. The following line remembers Guru Arjan, Guru Hargobind and Guru Har Rai. Narain Singh’s printed verse and Jaggi agree with the original sequence. The English asset credited to Kohli puts Arjan in Angad’s place and names Arjan again on the following line. Across the stanza this leaves out Angad.
 
-ਗੁਰੂ ਅੰਗਦ, ਗੁਰੂ ਅਮਰਦਾਸ ਤੇ ਗੁਰੂ ਰਾਮਦਾਸ ਨੂੰ ਯਾਦ ਕਰ ਕੇ ਸਹਾਈ ਹੋਣ ਦੀ ਬੇਨਤੀ ਹੈ। ਮੂਲ ਤੁਕ ਵਿਚ ਸਪਸ਼ਟ ਅੰਗਦ ਹੈ। ਕੋਹਲੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਡਾਟੇ ਵਿਚ ਇਸ ਥਾਂ ਗੁਰੂ ਅਰਜਨ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ। ਗੁਰੂ ਅਰਜਨ ਦਾ ਨਾਂ ਅਗਲੀ ਤੁਕ ਵਿਚ ਹੈ, ਜਿੱਥੇ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਤੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਦੇ ਨਾਲ ਉਨ੍ਹਾਂ ਦਾ ਸਿਮਰਨ ਹੈ।
+ਗੁਰੂ ਅੰਗਦ, ਗੁਰੂ ਅਮਰਦਾਸ ਤੇ ਗੁਰੂ ਰਾਮਦਾਸ ਨੂੰ ਯਾਦ ਕਰ ਕੇ ਸਹਾਈ ਹੋਣ ਦੀ ਬੇਨਤੀ ਹੈ। ਅਗਲੀ ਤੁਕ ਵਿਚ ਗੁਰੂ ਅਰਜਨ, ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਤੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਦਾ ਸਿਮਰਨ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਦਾ ਛਪਿਆ ਪਾਠ ਤੇ ਜੱਗੀ ਦੇ ਅਰਥ ਮੂਲ ਦੇ ਕ੍ਰਮ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਹਨ। ਕੋਹਲੀ ਦੇ ਨਾਂ ਨਾਲ ਦਰਜ ਅੰਗਰੇਜ਼ੀ ਅਰਥ ਵਿਚ ਅੰਗਦ ਦੀ ਥਾਂ ਅਰਜਨ ਹੈ ਤੇ ਅਗਲੀ ਤੁਕ ਵਿਚ ਅਰਜਨ ਫਿਰ ਆਉਂਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਉਸ ਪੜ੍ਹਤ ਵਿਚ ਗੁਰੂ ਅੰਗਦ ਦਾ ਨਾਂ ਨਹੀਂ ਆਉਂਦਾ।
 
 Rows: KL7X, KGYS · Sources: original, narain-415, jaggi-punjabi, kohli-english
 
-Guru Har Krishan is contemplated, with the assurance that sorrow goes at his sight. In remembering Guru Tegh Bahadar the nine treasures are pictured running home. Narain takes those treasures to encompass worldly and spiritual well-being. The stanza ends by asking for help in every place. Jaggi relates that plea to all the Gurus recalled.
+Guru Har Krishan is contemplated. In the language of the prayer all sorrow goes at his sight. On remembering Guru Tegh Bahadar, the nine treasures are pictured running home. Narain Singh explains those treasures as worldly comfort and material wealth.
 
-ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਦਾ ਧਿਆਨ ਹੈ, ਜਿਨ੍ਹਾਂ ਦੇ ਦਰਸ਼ਨ ਨਾਲ ਦੁੱਖ ਦੂਰ ਹੋਣ ਦੀ ਗੱਲ ਹੈ। ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਦੇ ਸਿਮਰਨ ਨਾਲ ਨੌਂ ਨਿਧੀਆਂ ਨੂੰ ਘਰ ਵੱਲ ਦੌੜਦੀਆਂ ਦੱਸਿਆ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਇਨ੍ਹਾਂ ਵਿਚ ਸੰਸਾਰਕ ਤੇ ਆਤਮਕ ਸੁਖ ਦੋਵੇਂ ਲੈਂਦੇ ਹਨ। ਅੰਤ ਵਿਚ ਹਰ ਥਾਂ ਸਹਾਈ ਹੋਣ ਦੀ ਬੇਨਤੀ ਹੈ। ਜੱਗੀ ਇਸ ਨੂੰ ਯਾਦ ਕੀਤੇ ਸਾਰੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਨਾਲ ਜੋੜਦੇ ਹਨ।
+ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਦਾ ਧਿਆਨ ਹੈ। ਬੇਨਤੀ ਦੇ ਬੋਲਾਂ ਵਿਚ ਉਨ੍ਹਾਂ ਦੇ ਦਰਸ਼ਨ ਨਾਲ ਸਾਰੇ ਦੁੱਖ ਦੂਰ ਹੁੰਦੇ ਹਨ। ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਦੇ ਸਿਮਰਨ ਨਾਲ ਨੌਂ ਨਿਧੀਆਂ ਘਰ ਵੱਲ ਦੌੜਦੀਆਂ ਚਿਤਰੀਆਂ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਇਨ੍ਹਾਂ ਨਿਧੀਆਂ ਦਾ ਅਰਥ ਸੰਸਾਰਕ ਸੁਖ ਤੇ ਧਨ-ਦੌਲਤ ਦਿੰਦੇ ਹਨ।
 
-Rows: B36J, BT4L, 5RGE · Sources: original, narain-415, jaggi-punjabi, kohli-english
+Rows: B36J, BT4L · Sources: original, narain-415, jaggi-punjabi, kohli-english
+
+The stanza closes by asking for help everywhere. Jaggi supplies all the Gurus as those addressed, and Kohli’s English uses a plural pronoun for the helpers. Narain Singh describes a petition to Akal Purakh and all the Satgurus for help in bringing this Vaar to completion without hindrance.
+
+ਅੰਤ ਵਿਚ ਹਰ ਥਾਂ ਸਹਾਈ ਹੋਣ ਦੀ ਬੇਨਤੀ ਹੈ। ਜੱਗੀ ਇੱਥੇ ਸਾਰੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਸੰਕੇਤ ਖੋਲ੍ਹਦੇ ਹਨ ਅਤੇ ਕੋਹਲੀ ਦੇ ਅੰਗਰੇਜ਼ੀ ਅਰਥ ਵਿਚ ਸਹਾਇਕਾਂ ਲਈ ਬਹੁਵਚਨ ਪੜਨਾਂਵ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਅਕਾਲ ਪੁਰਖ ਤੇ ਸਾਰੇ ਸਤਿਗੁਰੂ ਸਾਹਿਬਾਨ ਅੱਗੇ ਇਸ ਵਾਰ ਨੂੰ ਨਿਰਵਿਘਨ ਪੂਰਾ ਕਰਨ ਦੀ ਬੇਨਤੀ ਦੱਸਦੇ ਹਨ।
+
+Rows: 5RGE · Sources: original, narain-415, jaggi-punjabi, kohli-english
 
 #### Deep Study
 
-The opening asks for help, and the ending widens that request to every place. The names in between give the prayer a succession of particular relationships. The SGPC’s model Ardas uses this opening and continues with the Tenth Guru and Guru Granth Sahib. The pauri before us reaches its own numbered close after remembering the Ninth Guru. Narain understands the help requested here to include completing the composition of this Vaar.
+Help is sought at the opening and, after nine Gurus are remembered by name, in every place. The SGPC’s English translator renders the first invocation of Bhagauti through the might of the Almighty and the verse’s opening remembrance through divine prowess. This gives a liturgical reading of the two expressions alongside the verse-level readings above. The SGPC sequence on printed page 22 also names Angad between Nanak and Amar Das.
 
-ਮੁੱਢ ਵਿਚ ਸਹਾਇਤਾ ਦੀ ਬੇਨਤੀ ਹੈ ਤੇ ਅੰਤ ਵਿਚ ਇਹ ਹਰ ਥਾਂ ਤੱਕ ਫੈਲਦੀ ਹੈ। ਵਿਚਲੇ ਨਾਂ ਇਸ ਬੇਨਤੀ ਨੂੰ ਗੁਰੂ-ਪਰੰਪਰਾ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਮਿਸਾਲੀ ਅਰਦਾਸ ਇਹ ਆਰੰਭ ਲੈ ਕੇ ਦਸਵੇਂ ਗੁਰੂ ਅਤੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੇ ਧਿਆਨ ਵੱਲ ਵਧਦੀ ਹੈ। ਇੱਥੇ ਵਾਰ ਦੀ ਪਹਿਲੀ ਪਉੜੀ ਨੌਵੇਂ ਗੁਰੂ ਦੇ ਸਿਮਰਨ ਪਿੱਛੋਂ ਆਪਣੇ ਅੰਕ ਨਾਲ ਮੁੱਕਦੀ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਇਸ ਸਹਾਇਤਾ ਦੀ ਬੇਨਤੀ ਨੂੰ ਵਾਰ ਦੀ ਰਚਨਾ ਪੂਰੀ ਕਰਨ ਨਾਲ ਵੀ ਜੋੜਦੇ ਹਨ।
+ਮੁੱਢ ਵਿਚ ਸਹਾਇਤਾ ਮੰਗੀ ਹੈ ਤੇ ਨੌਂ ਗੁਰੂ ਸਾਹਿਬਾਨ ਨੂੰ ਨਾਂ ਲੈ ਕੇ ਯਾਦ ਕਰਨ ਪਿੱਛੋਂ ਹਰ ਥਾਂ ਸਹਾਇਤਾ ਦੀ ਬੇਨਤੀ ਹੈ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਅੰਗਰੇਜ਼ੀ ਮਰਯਾਦਾ ਦਾ ਅਨੁਵਾਦਕ ਭਗਉਤੀ ਵਾਲੇ ਪਹਿਲੇ ਮੰਗਲ ਵਿਚ ਸਰਬ-ਸ਼ਕਤੀਮਾਨ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਪਉੜੀ ਦੇ ਮੁੱਢਲੇ ਸਿਮਰਨ ਵਿਚ ਉਸ ਦੇ ਪਰਾਕ੍ਰਮ ਦਾ ਭਾਵ ਲੈਂਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਅਰਦਾਸ ਵਿਚ ਵਰਤੇ ਦੋਹਾਂ ਬੋਲਾਂ ਦੀ ਇਕ ਹੋਰ ਪੜ੍ਹਤ ਮਿਲਦੀ ਹੈ। ਮਰਯਾਦਾ ਦੇ ਛਪੇ ਪੰਨੇ ੨੨ ਉੱਤੇ ਵੀ ਨਾਨਕ ਤੇ ਅਮਰਦਾਸ ਦੇ ਵਿਚਕਾਰ ਅੰਗਦ ਦਾ ਨਾਂ ਹੈ।
 
 Rows: S2AC, F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE · Sources: original, narain-415, jaggi-punjabi, kohli-english, sgpc-ardas
+
+The pauri closes at its own numeral after the plea following Guru Tegh Bahadar. The Rehat Maryada’s model Ardas uses this opening in a prescribed congregational prayer. Its immediate continuation remembers the Tenth Guru and Guru Granth Sahib, then its remembrance extends through Sikh history and communal supplication. Note 4 on printed page 21 describes that wider litany. Note 3 allows adaptation to the occasion while requiring the opening from Pritham Bhagauti and the concluding Nanak Nam phrases to be preserved. These directions belong to the use of the Ardas.
+
+ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਦੇ ਸਿਮਰਨ ਪਿੱਛੋਂ ਬੇਨਤੀ ਤੇ ਅੰਕ ਨਾਲ ਵਾਰ ਦੀ ਇਹ ਪਉੜੀ ਮੁੱਕਦੀ ਹੈ। ਰਹਿਤ ਮਰਯਾਦਾ ਵਿਚਲੀ ਅਰਦਾਸ ਇਸ ਆਰੰਭ ਨੂੰ ਸੰਗਤੀ ਬੇਨਤੀ ਦੇ ਨਿਰਧਾਰਤ ਰੂਪ ਵਿਚ ਲੈਂਦੀ ਹੈ। ਤੁਰੰਤ ਅੱਗੇ ਦਸਵੇਂ ਗੁਰੂ ਤੇ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਾ ਧਿਆਨ ਆਉਂਦਾ ਹੈ। ਫਿਰ ਸਿੱਖ ਇਤਿਹਾਸ ਦਾ ਸਿਮਰਨ ਤੇ ਪੰਥ ਦੀ ਬੇਨਤੀ ਚੱਲਦੀ ਹੈ। ਛਪੇ ਪੰਨੇ ੨੧ ਦੀ ਚੌਥੀ ਟਿੱਪਣੀ ਇਸ ਵੱਡੇ ਪਸਾਰ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ। ਤੀਜੀ ਟਿੱਪਣੀ ਅਨੁਸਾਰ ਮੌਕੇ ਮੁਤਾਬਕ ਅਰਦਾਸ ਢਾਲੀ ਜਾ ਸਕਦੀ ਹੈ, ਪਰ ਪ੍ਰਿਥਮ ਭਗੌਤੀ ਤੋਂ ਆਰੰਭ ਤੇ ਅੰਤ ਦੇ ਨਾਨਕ ਨਾਮ ਵਾਲੇ ਬੋਲ ਕਾਇਮ ਰੱਖਣੇ ਹਨ। ਇਹ ਹਦਾਇਤਾਂ ਅਰਦਾਸ ਦੀ ਵਰਤੋਂ ਨਾਲ ਜੁੜੀਆਂ ਹਨ।
+
+Rows: PSRF, KL7X, KGYS, B36J, BT4L, 5RGE · Sources: original, sgpc-ardas
 
 ### Word notes
 
@@ -84,23 +104,23 @@ The linked verbal form means “having remembered” and orders the acts of reme
 
 ਜੋੜਵਾਂ ਕਿਰਿਆ-ਰੂਪ, ਸਿਮਰਨ ਕਰ ਕੇ। ਇਸ ਨਾਲ ਸਿਮਰਨ ਤੇ ਧਿਆਨ ਦਾ ਕ੍ਰਮ ਬਣਦਾ ਹੈ।
 
-Sources: original, narain-415, jaggi-punjabi, kohli-english
+Sources: original
 
 **ਜਿਸ ਡਿਠੇ** · B36J
 
-A relative expression linking Guru Har Krishan’s sight to the easing of sorrow.
+A relative expression, “at the sight of whom,” linking the sight of Guru Har Krishan to the easing of sorrow.
 
-ਸੰਬੰਧਵਾਚਕ ਬਣਤਰ ਜੋ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਦੇ ਦਰਸ਼ਨ ਨਾਲ ਦੁੱਖ ਦੂਰ ਹੋਣ ਨੂੰ ਜੋੜਦੀ ਹੈ।
+ਸੰਬੰਧਵਾਚਕ ਬਣਤਰ, ਜਿਸ ਦੇ ਦਰਸ਼ਨ ਨਾਲ। ਇਹ ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਦੇ ਦਰਸ਼ਨ ਨੂੰ ਦੁੱਖ ਦੂਰ ਹੋਣ ਨਾਲ ਜੋੜਦੀ ਹੈ।
 
-Sources: original, narain-415, jaggi-punjabi, kohli-english
+Sources: original
 
 **ਧਾਇ** · BT4L
 
-At a run. The treasures are pictured as coming of their own accord.
+At a run. The verse pictures the treasures coming swiftly in connection with remembrance of Guru Tegh Bahadar.
 
-ਦੌੜ ਕੇ। ਨਿਧੀਆਂ ਨੂੰ ਆਪ ਘਰ ਵੱਲ ਆਉਂਦੀਆਂ ਚਿਤਰਿਆ ਹੈ।
+ਦੌੜ ਕੇ। ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਦੇ ਸਿਮਰਨ ਨਾਲ ਨਿਧੀਆਂ ਦੇ ਛੇਤੀ ਘਰ ਆਉਣ ਦਾ ਚਿੱਤਰ ਹੈ।
 
-Sources: original, narain-415, jaggi-punjabi, kohli-english
+Sources: original
 
 ### Separate reflection
 
@@ -122,9 +142,9 @@ narain-415 · Pandit Giani Narain Singh, Sri Dasam Granth Sahib Ji Steek, volume
 
 https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Teekas/Pandit_Giani_Narain_Singh_Lahore_Walae/Sri.Dasam.Granth.Steek.01.by.Pandit.Giani.Narain.Singh.Lahore.Walae.(GurmatVeechar.com).pdf
 
-Locator: Volume 1, Vaar Sri Bhagauti Ji Ki, pauri 1, printed pp. 415 (one-based PDF pp. 409).
+Locator: Volume 1, Vaar Sri Bhagauti Ji Ki, pauri 1, printed p. 415 (one-based PDF p. 409). Printed headings and stanza, followed by continuous Punjabi explanation.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:55:05.173Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:16:02.326Z
 
 jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
 
@@ -132,7 +152,7 @@ https://registry.npmjs.org/@shabados/database/-/database-5.0.0-next.0.tgz
 
 Locator: Vaar Sri Bhagauti Ji Ki, VJB5 pauri 1, Shabad OS 5.0.0-next.0 master.sqlite, RSJD line IDs F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:55:05.173Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:16:02.326Z
 
 kohli-english · Surinder S. Kohli, Sri Dasam Granth Sahib Translation (Sikh National Heritage Trust, 2003), Shabad OS asset DSKO
 
@@ -140,12 +160,12 @@ https://registry.npmjs.org/@shabados/database/-/database-5.0.0-next.0.tgz
 
 Locator: Vaar Sri Bhagauti Ji Ki, VJB5 pauri 1, Shabad OS 5.0.0-next.0 master.sqlite, DSKO line IDs S2AC, F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:55:05.173Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:16:02.326Z
 
 sgpc-ardas · Shiromani Gurdwara Parbandhak Committee, Sikh Rehat Maryada, English edition
 
 https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf
 
-Locator: Article IV(3)(a), model Ardas, printed pp. 21–22, including note 3 and the continuation after Guru Tegh Bahadar.
+Locator: Article IV(3)(a), English model Ardas, printed pp. 21–22, including notes 3–4 on p. 21, the completion of the Guru sequence and examples of the widening communal remembrance on p. 22.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:55:05.173Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:16:02.326Z

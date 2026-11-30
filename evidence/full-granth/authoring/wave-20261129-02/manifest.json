@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-30T23:15:40.845Z",
+  "recordedAt": "2026-11-30T23:17:15.291Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "d22707893b3dde22d1d5e5117180ce64a6f4fd01",
+  "headBeforeManifest": "ecd71e535d318019d4b7cbd38c6e38497b6feebe",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 963,
-    "sourceRows": 13666,
-    "sections": 2190,
-    "bilingualParagraphs": 9319,
-    "wordNotes": 2638
+    "groups": 977,
+    "sourceRows": 13896,
+    "sections": 2210,
+    "bilingualParagraphs": 9431,
+    "wordNotes": 2674
   },
   "combinedNewCounts": {
-    "groups": 1066,
-    "sourceRows": 15572,
-    "sections": 2667,
-    "bilingualParagraphs": 11502,
-    "wordNotes": 3048
+    "groups": 1080,
+    "sourceRows": 15802,
+    "sections": 2687,
+    "bilingualParagraphs": 11614,
+    "wordNotes": 3084
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 1066,
-    "allLocatedDraftGroups": 1069,
-    "allLocatedDraftSourceRows": 15598,
-    "groupsWithoutLocatedFullThreeLevelDraft": 9950,
-    "sourceRowsWithoutLocatedDraft": 112715,
-    "groupCoveragePercent": 9.7014248116889,
-    "rowCoveragePercent": 12.156211763422256,
+    "newDraftGroups": 1080,
+    "allLocatedDraftGroups": 1083,
+    "allLocatedDraftSourceRows": 15828,
+    "groupsWithoutLocatedFullThreeLevelDraft": 9936,
+    "sourceRowsWithoutLocatedDraft": 112485,
+    "groupCoveragePercent": 9.828478083310644,
+    "rowCoveragePercent": 12.335460943162422,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -48,23 +48,23 @@
       "collection": "sggs",
       "totalGroups": 5549,
       "totalRows": 60555,
-      "newDraftGroups": 637,
-      "locatedDraftGroups": 639,
-      "locatedDraftRows": 8629,
-      "remainingGroups": 4910,
-      "groupCoveragePercent": 11.515588394305281,
-      "rowCoveragePercent": 14.249855503261497
+      "newDraftGroups": 647,
+      "locatedDraftGroups": 649,
+      "locatedDraftRows": 8740,
+      "remainingGroups": 4900,
+      "groupCoveragePercent": 11.695801045233376,
+      "rowCoveragePercent": 14.433159937247131
     },
     {
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 429,
-      "locatedDraftGroups": 430,
-      "locatedDraftRows": 6969,
-      "remainingGroups": 5040,
-      "groupCoveragePercent": 7.861060329067642,
-      "rowCoveragePercent": 10.285132382892057
+      "newDraftGroups": 433,
+      "locatedDraftGroups": 434,
+      "locatedDraftRows": 7088,
+      "remainingGroups": 5036,
+      "groupCoveragePercent": 7.93418647166362,
+      "rowCoveragePercent": 10.460757401340064
     }
   ],
   "sectionCoverage": [
@@ -121,7 +121,7 @@
       "sectionId": "F6EB",
       "title": "Raag Gauree",
       "sourceGroups": 916,
-      "locatedDraftGroups": 177,
+      "locatedDraftGroups": 187,
       "completeDraftCoverage": false
     },
     {
@@ -177,7 +177,7 @@
       "sectionId": "5FEA",
       "title": "Gyan Prabodh",
       "sourceGroups": 43,
-      "locatedDraftGroups": 28,
+      "locatedDraftGroups": 29,
       "completeDraftCoverage": false
     },
     {
@@ -185,7 +185,7 @@
       "sectionId": "QUTV",
       "title": "Chaubees Avtaar",
       "sourceGroups": 1498,
-      "locatedDraftGroups": 3,
+      "locatedDraftGroups": 6,
       "completeDraftCoverage": false
     }
   ],
@@ -1036,7 +1036,21 @@
       "gauree-226",
       "gauree-227",
       "gauree-228",
-      "gauree-229"
+      "gauree-229",
+      "gauree-115",
+      "gauree-116",
+      "gauree-117",
+      "gauree-118",
+      "gauree-153",
+      "gauree-154",
+      "gauree-155",
+      "gauree-156",
+      "gyanprabodh-40",
+      "chaubees-40",
+      "chaubees-41",
+      "chaubees-42",
+      "gauree-230",
+      "gauree-231"
     ],
     "currentWaveFirstPassCohorts": 18,
     "currentWaveFirstPassGroups": 115,
@@ -1061,7 +1075,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "186e62756ef6dafb960d2336c00582ce641d613f56610a5a5138fa0e0a7aae91"
+      "sha256": "c77b2328cd1902f4f3dc70179ea4e40c4b816161ad04089652f2fa67411bd8a2"
     }
   },
   "firstWave": {
@@ -38278,6 +38292,26 @@
           "bytes": 649
         },
         {
+          "path": "review/claude-gauree-115-request.txt",
+          "sha256": "bbe41cd0c3544eb8b88c64271fd8fdf4dbee396c1c769c85183fa16e97db64ff",
+          "bytes": 713
+        },
+        {
+          "path": "review/claude-gauree-116-request.txt",
+          "sha256": "e093d648c2f106c362545a0c450b5f67981cbfa8ec44a6911cc985665d1442ec",
+          "bytes": 650
+        },
+        {
+          "path": "review/claude-gauree-117-request.txt",
+          "sha256": "08772ea30d440fec681b54d3f97f5c705f039cad454ef5dfb8537b45cb1b3415",
+          "bytes": 702
+        },
+        {
+          "path": "review/claude-gauree-118-request.txt",
+          "sha256": "7bc347577f053cc66b719232d97f85ca7e7ae3823178c6578c201a87a0d36ce3",
+          "bytes": 700
+        },
+        {
           "path": "review/claude-gauree-12-request.txt",
           "sha256": "cd840873a3b1f549877eb9089f4f0a3f1dfea03cfeb7eb5e39c46c654633889c",
           "bytes": 700
@@ -38356,6 +38390,26 @@
           "path": "review/claude-gauree-152-request.txt",
           "sha256": "3bc05823ee544c123bc31d6c47877ed684b09976b80356ee19c4b0df1234d86a",
           "bytes": 662
+        },
+        {
+          "path": "review/claude-gauree-153-request.txt",
+          "sha256": "130ff2f57077891c7cd61b001adb743ae82acbf48d010ca6d419cc73ead41b56",
+          "bytes": 683
+        },
+        {
+          "path": "review/claude-gauree-154-request.txt",
+          "sha256": "8b5d4aad6aa2d106ac538bc74d7460451a547e05995debef1ab47147402e2b38",
+          "bytes": 654
+        },
+        {
+          "path": "review/claude-gauree-155-request.txt",
+          "sha256": "0933eb4c197b4d1a4a003bca0bfea586ffddf17f090dc1879228598ca54b0450",
+          "bytes": 673
+        },
+        {
+          "path": "review/claude-gauree-156-request.txt",
+          "sha256": "b018c264f6ed73e7f47cbd213cb4704e627566837ddd9fb2d70c7962e1811865",
+          "bytes": 669
         },
         {
           "path": "review/claude-gauree-16-request.txt",
@@ -38468,6 +38522,26 @@
           "bytes": 9464
         },
         {
+          "path": "review/gauree-115.md",
+          "sha256": "264575dfb154ae10bd4f9c4da4be355b10677499ed275f3a2d7728c00871cc6c",
+          "bytes": 10262
+        },
+        {
+          "path": "review/gauree-116.md",
+          "sha256": "923b026a4f8d9f9714516dad41e7ac6ffa2db66dbc42c6ce9f1ccd45d69e37d5",
+          "bytes": 10138
+        },
+        {
+          "path": "review/gauree-117.md",
+          "sha256": "d84f767417c4aab9bd3c50ba26d024b73d05cfa27711118d0000732c8cf94b3d",
+          "bytes": 9538
+        },
+        {
+          "path": "review/gauree-118.md",
+          "sha256": "159e0df6740f6faddd77ed92579183bc7f876bb3cca097e4994df69ecf6c54bc",
+          "bytes": 10157
+        },
+        {
           "path": "review/gauree-12.md",
           "sha256": "915145afba987e723aeb3734a87aad99c0e65cf8346a01f0886538e6b5986768",
           "bytes": 13567
@@ -38546,6 +38620,26 @@
           "path": "review/gauree-152.md",
           "sha256": "7e725d7fb836267aa5a7bf8dc0a4eb5bc7e386333d0ca27dd0db525416dda922",
           "bytes": 7894
+        },
+        {
+          "path": "review/gauree-153.md",
+          "sha256": "a45d218c9a43e57151884d1e07a7db36dfddcd1a88b14ea000b3e5586a5669f1",
+          "bytes": 7510
+        },
+        {
+          "path": "review/gauree-154.md",
+          "sha256": "dc9561cfda08d993ea930dd0471a8cb640ef79b07114a70c13718ba041ad070c",
+          "bytes": 7523
+        },
+        {
+          "path": "review/gauree-155.md",
+          "sha256": "b2a1969a18f4d60503f7235e84c199c3907601c9b7c648265c8074cf0977560a",
+          "bytes": 7574
+        },
+        {
+          "path": "review/gauree-156.md",
+          "sha256": "a5bfe85d7b21c06b3f8ee1b352ba7889cd4ff9ff6c388be0c3b011216b9f781e",
+          "bytes": 7646
         },
         {
           "path": "review/gauree-16.md",
@@ -38748,6 +38842,46 @@
           "bytes": 1748
         },
         {
+          "path": "research/gauree-115-receipt.json",
+          "sha256": "ffd455f8284c8e1aecdc5428376215143417f60bbb178b5b1ee84b89f8a126ec",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-115-sources.json",
+          "sha256": "a892e4128d6664b572ee90e4d9aac5d2b0018c804735bfa20dd846038bc7870c",
+          "bytes": 1834
+        },
+        {
+          "path": "research/gauree-116-receipt.json",
+          "sha256": "5b4404b8fd0e7cd366ace2efa91780bf7c93ab5aabb3f2f5038a8a09bb6683d9",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-116-sources.json",
+          "sha256": "97ab58b241313f66226ae7220f7ef5994646a064c51d05b1c57ec983bf896bb0",
+          "bytes": 2301
+        },
+        {
+          "path": "research/gauree-117-receipt.json",
+          "sha256": "bba678b4ef52f528a04e44d6398c07355171f106d867bcd2e78cb2c9e27b973d",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-117-sources.json",
+          "sha256": "4e23324918dcf1c8ff5db278378d18dfe8cc77fbe4a51362b998947a99beb178",
+          "bytes": 1805
+        },
+        {
+          "path": "research/gauree-118-receipt.json",
+          "sha256": "1b87f81bf5f3efbf7b86b0947328422ddcbf481f0233231c9068fd51c693aa76",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-118-sources.json",
+          "sha256": "a81b5998529888e312c60fd2a1627094a8cf90cf8d68cfdcd72bf95cd11b9570",
+          "bytes": 1800
+        },
+        {
           "path": "research/gauree-12-receipt.json",
           "sha256": "3ddb707322e20c2983d57a8b83b5f75edc33607087a421d672681522b51fc020",
           "bytes": 2732
@@ -38908,6 +39042,46 @@
           "bytes": 1371
         },
         {
+          "path": "research/gauree-153-receipt.json",
+          "sha256": "0fa8180fc9442be0a80860391fa3744743fc456f5f0206025cb6f86c70a7e1ce",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-153-sources.json",
+          "sha256": "0c687e7bee07affdc29081a40bd0f0a6063863163c4928f4e423629632370c4f",
+          "bytes": 1411
+        },
+        {
+          "path": "research/gauree-154-receipt.json",
+          "sha256": "855e6d886bd9d7ccc40862ccbf944a01514ae978f1bb47e5bb1ec4c456f4a53a",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-154-sources.json",
+          "sha256": "2ce34d9d78b9f15e668a20c1faa975253eb4446c3ad8515bef49251ca26cda7e",
+          "bytes": 1356
+        },
+        {
+          "path": "research/gauree-155-receipt.json",
+          "sha256": "6fda51f206fce3cdafdd9713946fe7d12e18cd3e5dde8223d1bfc6db33b2b31e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-155-sources.json",
+          "sha256": "869d4a94e81e4d90c5c581370dfdb1e57412c560eb009604b4f75910bc0cf0aa",
+          "bytes": 1833
+        },
+        {
+          "path": "research/gauree-156-receipt.json",
+          "sha256": "f076d38969c36b54150671e7a8618948f24daf84bf72af4c717f32340e806b43",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-156-sources.json",
+          "sha256": "7a34fa45681dd379f8703a930dd663c8957fb5e2d2414f547e1dde741ae38259",
+          "bytes": 1417
+        },
+        {
           "path": "research/gauree-16-receipt.json",
           "sha256": "8f6a682e840a991ae10da7bc816a3e30469d2619bf0b88f9000736c33b31462d",
           "bytes": 2731
@@ -39055,6 +39229,16 @@
           "bytes": 652
         },
         {
+          "path": "review/claude-gauree-230-request.txt",
+          "sha256": "5dfb05b61b27949d692ae640f9f378b707d3ee02a3f86017192bb9d4e44590f1",
+          "bytes": 650
+        },
+        {
+          "path": "review/claude-gauree-231-request.txt",
+          "sha256": "c11193ccbd335be458e343aaf1806fbbcdeba3389098db3f79ab7f3c89bc7763",
+          "bytes": 636
+        },
+        {
           "path": "review/claude-gauree-24-request.txt",
           "sha256": "b4fb7dd380943895d55499eb299fbe5bd665e10e4f0ce85013c46ae8b4145840",
           "bytes": 663
@@ -39158,6 +39342,16 @@
           "path": "review/gauree-23.md",
           "sha256": "05747190f3df273cf74a52367382b77b2896c8401f06523a06b2dd0261a679a0",
           "bytes": 11508
+        },
+        {
+          "path": "review/gauree-230.md",
+          "sha256": "7d1754957a637cc7b1984a33999190153ff53584e7060ba64ddd2c2e245a7eb0",
+          "bytes": 9742
+        },
+        {
+          "path": "review/gauree-231.md",
+          "sha256": "95e376ed43fe3841447b0454b1f1cef79b92ebf34a2399bf057aa78d99702aa1",
+          "bytes": 8727
         },
         {
           "path": "review/gauree-24.md",
@@ -39328,6 +39522,26 @@
           "path": "research/gauree-23-sources.json",
           "sha256": "3ebe5f1026be872be4bc9bf8ae41f828e64167b17e67cb7236f6db7575c88027",
           "bytes": 1374
+        },
+        {
+          "path": "research/gauree-230-receipt.json",
+          "sha256": "e348f3456180f17a82b697658d4cc756bb1f956fa7f58e34f938bd3506add2eb",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-230-sources.json",
+          "sha256": "ac222512860f1bbb2fe5439ec3a196d3e14d60b091c627d68f41ac76025e17dc",
+          "bytes": 2682
+        },
+        {
+          "path": "research/gauree-231-receipt.json",
+          "sha256": "eb6761e8e5c3b1534837133c8d7df17dfca47ed829029e51f6f6e15e8649ea8e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-231-sources.json",
+          "sha256": "5f10ce8ee06d9432d74798863bf4a167603e826cdaeb0627983353db776068ba",
+          "bytes": 1963
         },
         {
           "path": "research/gauree-24-receipt.json",
@@ -46364,6 +46578,11 @@
           "bytes": 13414
         },
         {
+          "path": "review/claude-gauree-446-review-r2-request.txt",
+          "sha256": "dff45d6d12bec760941e7b4b487aff91c447f33d950d71d7e0ff50e355923304",
+          "bytes": 514
+        },
+        {
           "path": "review/claude-gauree-446-run-input.txt",
           "sha256": "53566b11ff7e92233e50f28d699828338d9fc97f2a0a78b4fdea0f7b1fb969eb",
           "bytes": 1621
@@ -46629,9 +46848,19 @@
           "bytes": 9689
         },
         {
+          "path": "review/gauree-446-review-r2-binding.json",
+          "sha256": "e362938158cd97f095d5a2631aa1372719ba7b38653f98693db4eaa4ad2279db",
+          "bytes": 2711
+        },
+        {
+          "path": "review/gauree-446-review-r2-response.md",
+          "sha256": "c3b48ab0e239a6d3fe3af25312a26165db3aa38a6cad80c97704244cced93e1a",
+          "bytes": 1161
+        },
+        {
           "path": "review/gauree-446.md",
-          "sha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
-          "bytes": 9934
+          "sha256": "1beca7034b7fb26faf48debabb6af4b5a5c3afd1dd16e9cc8198ca30d501fce1",
+          "bytes": 13638
         },
         {
           "path": "review/gauree-447.md",
@@ -47057,6 +47286,11 @@
           "path": "research/gauree-446-receipt.json",
           "sha256": "ee2471de05c74f11fcfd736851d4c23d755d61d68caf7744840388112125e2ef",
           "bytes": 2769
+        },
+        {
+          "path": "research/gauree-446-review-r2-sources.json",
+          "sha256": "3e5481e83ab4b30f1fc61eea7f05e25e15b15df930d286d0a3659c44455a8703",
+          "bytes": 6885
         },
         {
           "path": "research/gauree-446-sources.json",
@@ -51107,6 +51341,11 @@
           "bytes": 13414
         },
         {
+          "path": "review/claude-gauree-446-review-r2-request.txt",
+          "sha256": "dff45d6d12bec760941e7b4b487aff91c447f33d950d71d7e0ff50e355923304",
+          "bytes": 514
+        },
+        {
           "path": "review/claude-gauree-446-run-input.txt",
           "sha256": "53566b11ff7e92233e50f28d699828338d9fc97f2a0a78b4fdea0f7b1fb969eb",
           "bytes": 1621
@@ -51162,9 +51401,19 @@
           "bytes": 9689
         },
         {
+          "path": "review/gauree-446-review-r2-binding.json",
+          "sha256": "e362938158cd97f095d5a2631aa1372719ba7b38653f98693db4eaa4ad2279db",
+          "bytes": 2711
+        },
+        {
+          "path": "review/gauree-446-review-r2-response.md",
+          "sha256": "c3b48ab0e239a6d3fe3af25312a26165db3aa38a6cad80c97704244cced93e1a",
+          "bytes": 1161
+        },
+        {
           "path": "review/gauree-446.md",
-          "sha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
-          "bytes": 9934
+          "sha256": "1beca7034b7fb26faf48debabb6af4b5a5c3afd1dd16e9cc8198ca30d501fce1",
+          "bytes": 13638
         },
         {
           "path": "review/gauree-447.md",
@@ -51255,6 +51504,11 @@
           "path": "research/gauree-446-receipt.json",
           "sha256": "ee2471de05c74f11fcfd736851d4c23d755d61d68caf7744840388112125e2ef",
           "bytes": 2769
+        },
+        {
+          "path": "research/gauree-446-review-r2-sources.json",
+          "sha256": "3e5481e83ab4b30f1fc61eea7f05e25e15b15df930d286d0a3659c44455a8703",
+          "bytes": 6885
         },
         {
           "path": "research/gauree-446-sources.json",
@@ -53332,6 +53586,26 @@
           "bytes": 649
         },
         {
+          "path": "review/claude-gauree-115-request.txt",
+          "sha256": "bbe41cd0c3544eb8b88c64271fd8fdf4dbee396c1c769c85183fa16e97db64ff",
+          "bytes": 713
+        },
+        {
+          "path": "review/claude-gauree-116-request.txt",
+          "sha256": "e093d648c2f106c362545a0c450b5f67981cbfa8ec44a6911cc985665d1442ec",
+          "bytes": 650
+        },
+        {
+          "path": "review/claude-gauree-117-request.txt",
+          "sha256": "08772ea30d440fec681b54d3f97f5c705f039cad454ef5dfb8537b45cb1b3415",
+          "bytes": 702
+        },
+        {
+          "path": "review/claude-gauree-118-request.txt",
+          "sha256": "7bc347577f053cc66b719232d97f85ca7e7ae3823178c6578c201a87a0d36ce3",
+          "bytes": 700
+        },
+        {
           "path": "review/gauree-11.md",
           "sha256": "0dea4a83d2a0917d68c90786fbbef3b490b2da2c539298d9553fd3f2f921a20d",
           "bytes": 10034
@@ -53360,6 +53634,26 @@
           "path": "review/gauree-114.md",
           "sha256": "57521057f68d3552756e6955ee08e9ff31f38329ce756b53748b3fbedac50ef7",
           "bytes": 9464
+        },
+        {
+          "path": "review/gauree-115.md",
+          "sha256": "264575dfb154ae10bd4f9c4da4be355b10677499ed275f3a2d7728c00871cc6c",
+          "bytes": 10262
+        },
+        {
+          "path": "review/gauree-116.md",
+          "sha256": "923b026a4f8d9f9714516dad41e7ac6ffa2db66dbc42c6ce9f1ccd45d69e37d5",
+          "bytes": 10138
+        },
+        {
+          "path": "review/gauree-117.md",
+          "sha256": "d84f767417c4aab9bd3c50ba26d024b73d05cfa27711118d0000732c8cf94b3d",
+          "bytes": 9538
+        },
+        {
+          "path": "review/gauree-118.md",
+          "sha256": "159e0df6740f6faddd77ed92579183bc7f876bb3cca097e4994df69ecf6c54bc",
+          "bytes": 10157
         },
         {
           "path": "research/gauree-11-receipt.json",
@@ -53420,6 +53714,46 @@
           "path": "research/gauree-114-sources.json",
           "sha256": "b3b89834188ca4cc37834f6dcf4f5bf2c53b490da43c58364456e6ee0d366b58",
           "bytes": 1748
+        },
+        {
+          "path": "research/gauree-115-receipt.json",
+          "sha256": "ffd455f8284c8e1aecdc5428376215143417f60bbb178b5b1ee84b89f8a126ec",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-115-sources.json",
+          "sha256": "a892e4128d6664b572ee90e4d9aac5d2b0018c804735bfa20dd846038bc7870c",
+          "bytes": 1834
+        },
+        {
+          "path": "research/gauree-116-receipt.json",
+          "sha256": "5b4404b8fd0e7cd366ace2efa91780bf7c93ab5aabb3f2f5038a8a09bb6683d9",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-116-sources.json",
+          "sha256": "97ab58b241313f66226ae7220f7ef5994646a064c51d05b1c57ec983bf896bb0",
+          "bytes": 2301
+        },
+        {
+          "path": "research/gauree-117-receipt.json",
+          "sha256": "bba678b4ef52f528a04e44d6398c07355171f106d867bcd2e78cb2c9e27b973d",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-117-sources.json",
+          "sha256": "4e23324918dcf1c8ff5db278378d18dfe8cc77fbe4a51362b998947a99beb178",
+          "bytes": 1805
+        },
+        {
+          "path": "research/gauree-118-receipt.json",
+          "sha256": "1b87f81bf5f3efbf7b86b0947328422ddcbf481f0233231c9068fd51c693aa76",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-118-sources.json",
+          "sha256": "a81b5998529888e312c60fd2a1627094a8cf90cf8d68cfdcd72bf95cd11b9570",
+          "bytes": 1800
         }
       ],
       "modelReports": [],
@@ -53521,9 +53855,29 @@
           "bytes": 652
         },
         {
+          "path": "review/claude-gauree-230-request.txt",
+          "sha256": "5dfb05b61b27949d692ae640f9f378b707d3ee02a3f86017192bb9d4e44590f1",
+          "bytes": 650
+        },
+        {
+          "path": "review/claude-gauree-231-request.txt",
+          "sha256": "c11193ccbd335be458e343aaf1806fbbcdeba3389098db3f79ab7f3c89bc7763",
+          "bytes": 636
+        },
+        {
           "path": "review/gauree-23.md",
           "sha256": "05747190f3df273cf74a52367382b77b2896c8401f06523a06b2dd0261a679a0",
           "bytes": 11508
+        },
+        {
+          "path": "review/gauree-230.md",
+          "sha256": "7d1754957a637cc7b1984a33999190153ff53584e7060ba64ddd2c2e245a7eb0",
+          "bytes": 9742
+        },
+        {
+          "path": "review/gauree-231.md",
+          "sha256": "95e376ed43fe3841447b0454b1f1cef79b92ebf34a2399bf057aa78d99702aa1",
+          "bytes": 8727
         },
         {
           "path": "research/gauree-23-receipt.json",
@@ -53534,6 +53888,26 @@
           "path": "research/gauree-23-sources.json",
           "sha256": "3ebe5f1026be872be4bc9bf8ae41f828e64167b17e67cb7236f6db7575c88027",
           "bytes": 1374
+        },
+        {
+          "path": "research/gauree-230-receipt.json",
+          "sha256": "e348f3456180f17a82b697658d4cc756bb1f956fa7f58e34f938bd3506add2eb",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-230-sources.json",
+          "sha256": "ac222512860f1bbb2fe5439ec3a196d3e14d60b091c627d68f41ac76025e17dc",
+          "bytes": 2682
+        },
+        {
+          "path": "research/gauree-231-receipt.json",
+          "sha256": "eb6761e8e5c3b1534837133c8d7df17dfca47ed829029e51f6f6e15e8649ea8e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-231-sources.json",
+          "sha256": "5f10ce8ee06d9432d74798863bf4a167603e826cdaeb0627983353db776068ba",
+          "bytes": 1963
         }
       ],
       "modelReports": [],
@@ -55779,6 +56153,26 @@
           "bytes": 662
         },
         {
+          "path": "review/claude-gauree-153-request.txt",
+          "sha256": "130ff2f57077891c7cd61b001adb743ae82acbf48d010ca6d419cc73ead41b56",
+          "bytes": 683
+        },
+        {
+          "path": "review/claude-gauree-154-request.txt",
+          "sha256": "8b5d4aad6aa2d106ac538bc74d7460451a547e05995debef1ab47147402e2b38",
+          "bytes": 654
+        },
+        {
+          "path": "review/claude-gauree-155-request.txt",
+          "sha256": "0933eb4c197b4d1a4a003bca0bfea586ffddf17f090dc1879228598ca54b0450",
+          "bytes": 673
+        },
+        {
+          "path": "review/claude-gauree-156-request.txt",
+          "sha256": "b018c264f6ed73e7f47cbd213cb4704e627566837ddd9fb2d70c7962e1811865",
+          "bytes": 669
+        },
+        {
           "path": "review/gauree-15.md",
           "sha256": "a71bfed11de5906ced529a9b2a4ee7d1722a39a042dc320d64dd7f13c0ec01d0",
           "bytes": 12587
@@ -55797,6 +56191,26 @@
           "path": "review/gauree-152.md",
           "sha256": "7e725d7fb836267aa5a7bf8dc0a4eb5bc7e386333d0ca27dd0db525416dda922",
           "bytes": 7894
+        },
+        {
+          "path": "review/gauree-153.md",
+          "sha256": "a45d218c9a43e57151884d1e07a7db36dfddcd1a88b14ea000b3e5586a5669f1",
+          "bytes": 7510
+        },
+        {
+          "path": "review/gauree-154.md",
+          "sha256": "dc9561cfda08d993ea930dd0471a8cb640ef79b07114a70c13718ba041ad070c",
+          "bytes": 7523
+        },
+        {
+          "path": "review/gauree-155.md",
+          "sha256": "b2a1969a18f4d60503f7235e84c199c3907601c9b7c648265c8074cf0977560a",
+          "bytes": 7574
+        },
+        {
+          "path": "review/gauree-156.md",
+          "sha256": "a5bfe85d7b21c06b3f8ee1b352ba7889cd4ff9ff6c388be0c3b011216b9f781e",
+          "bytes": 7646
         },
         {
           "path": "research/gauree-15-receipt.json",
@@ -55837,6 +56251,46 @@
           "path": "research/gauree-152-sources.json",
           "sha256": "91a2838f4a413b4a390a5054ed1e8d68341eb8e79549f7b5f5effef49257e388",
           "bytes": 1371
+        },
+        {
+          "path": "research/gauree-153-receipt.json",
+          "sha256": "0fa8180fc9442be0a80860391fa3744743fc456f5f0206025cb6f86c70a7e1ce",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-153-sources.json",
+          "sha256": "0c687e7bee07affdc29081a40bd0f0a6063863163c4928f4e423629632370c4f",
+          "bytes": 1411
+        },
+        {
+          "path": "research/gauree-154-receipt.json",
+          "sha256": "855e6d886bd9d7ccc40862ccbf944a01514ae978f1bb47e5bb1ec4c456f4a53a",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-154-sources.json",
+          "sha256": "2ce34d9d78b9f15e668a20c1faa975253eb4446c3ad8515bef49251ca26cda7e",
+          "bytes": 1356
+        },
+        {
+          "path": "research/gauree-155-receipt.json",
+          "sha256": "6fda51f206fce3cdafdd9713946fe7d12e18cd3e5dde8223d1bfc6db33b2b31e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-155-sources.json",
+          "sha256": "869d4a94e81e4d90c5c581370dfdb1e57412c560eb009604b4f75910bc0cf0aa",
+          "bytes": 1833
+        },
+        {
+          "path": "research/gauree-156-receipt.json",
+          "sha256": "f076d38969c36b54150671e7a8618948f24daf84bf72af4c717f32340e806b43",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-156-sources.json",
+          "sha256": "7a34fa45681dd379f8703a930dd663c8957fb5e2d2414f547e1dde741ae38259",
+          "bytes": 1417
         }
       ],
       "modelReports": [],
@@ -56993,21 +57447,23 @@
       "manuscript": "review/bhagautivaar-1.md",
       "initialReceipt": "research/bhagautivaar-1-receipt.json",
       "openQuestions": [
-        "Check Bhagauti’s attributed senses in rows 2 and 5 separately, the missing Jaggi invocation row, Kohli’s Angad substitution and the boundary with the SGPC model Ardas."
+        "Qualified readers to assess Bhagauti language in both invocations separately, the author’s grammar observations and the educational handling of Ardas.",
+        "The origin of the Angad substitution and unbalanced punctuation in the printed Kohli translation has not been established. Only the named digital asset was checked."
       ],
       "executedFirstReviewRequest": "review/claude-bhagautivaar-1-request.txt",
+      "currentRevisionEvidence": "review/bhagautivaar-1-review-r2-binding.json",
       "counts": {
         "groups": 1,
         "sourceRows": 10,
         "sections": 1,
-        "bilingualParagraphs": 6,
+        "bilingualParagraphs": 9,
         "wordNotes": 3
       },
       "manuscriptEvidence": {
         "path": "review/bhagautivaar-1.md",
-        "sha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81",
-        "bytes": 11506,
-        "verifiedTeachingNoteReflectionStrings": 20
+        "sha256": "326173d2451f1fb7e1b5943edb6cf0a059aa8c9c9ab8ba67e983843720285ec5",
+        "bytes": 15680,
+        "verifiedTeachingNoteReflectionStrings": 26
       },
       "initialReceiptEvidence": {
         "path": "research/bhagautivaar-1-receipt.json",
@@ -57016,9 +57472,19 @@
       },
       "relatedEvidence": [
         {
+          "path": "review/bhagautivaar-1-review-r2-binding.json",
+          "sha256": "2312a8f101603a84804d790343207f88ee94e530edaab29b0b63499cc37624d9",
+          "bytes": 2737
+        },
+        {
+          "path": "review/bhagautivaar-1-review-r2-response.md",
+          "sha256": "eb169b6058cefbc434925183f2fbb91f9e50f7342a8f4013a6d0a020a2f23a07",
+          "bytes": 3629
+        },
+        {
           "path": "review/bhagautivaar-1.md",
-          "sha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81",
-          "bytes": 11506
+          "sha256": "326173d2451f1fb7e1b5943edb6cf0a059aa8c9c9ab8ba67e983843720285ec5",
+          "bytes": 15680
         },
         {
           "path": "review/bhagautivaar-10.md",
@@ -57086,6 +57552,11 @@
           "bytes": 19125
         },
         {
+          "path": "review/claude-bhagautivaar-1-review-r2-request.txt",
+          "sha256": "8a7667c6953f5868e804ba552896e1a1d91309e69e9335519f09256a77554bb0",
+          "bytes": 526
+        },
+        {
           "path": "review/claude-bhagautivaar-1-run-input.txt",
           "sha256": "21f732ab32ce88f91c45a94431755d3238e96ddc91aaff0c0af2d0b3b28f9adc",
           "bytes": 1806
@@ -57144,6 +57615,11 @@
           "path": "research/bhagautivaar-1-receipt.json",
           "sha256": "06c3d80c73a3c55988a8e9fae3c5d7a13f1ad4c08c74e9e0a08396211126c662",
           "bytes": 2750
+        },
+        {
+          "path": "research/bhagautivaar-1-review-r2-sources.json",
+          "sha256": "f96e6a0fb07ad6e02aae28e923f82d4b0659cf7d6533130e22f48af71d2c88f0",
+          "bytes": 6422
         },
         {
           "path": "research/bhagautivaar-1-sources.json",
@@ -59531,21 +60007,23 @@
       "manuscript": "review/gauree-446.md",
       "initialReceipt": "research/gauree-446-receipt.json",
       "openQuestions": [
-        "Check the two constructions of ਨਿਰਮਲ ਕਰਮੁ and Faridkot's alternative identification of the finest place."
+        "Qualified review of the competing construals of ਜੀਅ and ਨਿਰਮਲ ਕਰਮੁ, closing attribution and the reach of the comparison of places.",
+        "Independently recheck R2 source and companion alignment, the separate raw and serialized hashes, and English/Punjabi parity."
       ],
       "executedFirstReviewRequest": "review/claude-gauree-446-request.txt",
+      "currentRevisionEvidence": "review/gauree-446-review-r2-binding.json",
       "counts": {
         "groups": 1,
         "sourceRows": 10,
         "sections": 1,
         "bilingualParagraphs": 13,
-        "wordNotes": 2
+        "wordNotes": 4
       },
       "manuscriptEvidence": {
         "path": "review/gauree-446.md",
-        "sha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
-        "bytes": 9934,
-        "verifiedTeachingNoteReflectionStrings": 32
+        "sha256": "1beca7034b7fb26faf48debabb6af4b5a5c3afd1dd16e9cc8198ca30d501fce1",
+        "bytes": 13638,
+        "verifiedTeachingNoteReflectionStrings": 36
       },
       "initialReceiptEvidence": {
         "path": "research/gauree-446-receipt.json",
@@ -59569,19 +60047,39 @@
           "bytes": 13414
         },
         {
+          "path": "review/claude-gauree-446-review-r2-request.txt",
+          "sha256": "dff45d6d12bec760941e7b4b487aff91c447f33d950d71d7e0ff50e355923304",
+          "bytes": 514
+        },
+        {
           "path": "review/claude-gauree-446-run-input.txt",
           "sha256": "53566b11ff7e92233e50f28d699828338d9fc97f2a0a78b4fdea0f7b1fb969eb",
           "bytes": 1621
         },
         {
+          "path": "review/gauree-446-review-r2-binding.json",
+          "sha256": "e362938158cd97f095d5a2631aa1372719ba7b38653f98693db4eaa4ad2279db",
+          "bytes": 2711
+        },
+        {
+          "path": "review/gauree-446-review-r2-response.md",
+          "sha256": "c3b48ab0e239a6d3fe3af25312a26165db3aa38a6cad80c97704244cced93e1a",
+          "bytes": 1161
+        },
+        {
           "path": "review/gauree-446.md",
-          "sha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
-          "bytes": 9934
+          "sha256": "1beca7034b7fb26faf48debabb6af4b5a5c3afd1dd16e9cc8198ca30d501fce1",
+          "bytes": 13638
         },
         {
           "path": "research/gauree-446-receipt.json",
           "sha256": "ee2471de05c74f11fcfd736851d4c23d755d61d68caf7744840388112125e2ef",
           "bytes": 2769
+        },
+        {
+          "path": "research/gauree-446-review-r2-sources.json",
+          "sha256": "3e5481e83ab4b30f1fc61eea7f05e25e15b15df930d286d0a3659c44455a8703",
+          "bytes": 6885
         },
         {
           "path": "research/gauree-446-sources.json",
@@ -66072,9 +66570,19 @@
           "bytes": 667
         },
         {
+          "path": "review/claude-gyanprabodh-40-request.txt",
+          "sha256": "d58c6c8c39f1b6a6b8a7db765a62841f02c5473425765abc0ecd768af74e4b9d",
+          "bytes": 717
+        },
+        {
           "path": "review/gyanprabodh-4.md",
           "sha256": "9be13e368f119f9e59abaead0d2859669ff06f2a3508eb9e5c5e63e5a33bb424",
           "bytes": 5968
+        },
+        {
+          "path": "review/gyanprabodh-40.md",
+          "sha256": "b2e15218ae1c01fb9306451c0bb48db70b6bb9a1850b0d7978c8ed4346b87434",
+          "bytes": 26367
         },
         {
           "path": "research/gyanprabodh-4-receipt.json",
@@ -66085,6 +66593,16 @@
           "path": "research/gyanprabodh-4-sources.json",
           "sha256": "c735d7298e62d32810d6b091a4b647491039a4fd5998d32ed429574d43751c90",
           "bytes": 2293
+        },
+        {
+          "path": "research/gyanprabodh-40-receipt.json",
+          "sha256": "2404b00ea903f7731ec6db95ad823627ae0f7d80b9de0ec61ece80c794514bf3",
+          "bytes": 2751
+        },
+        {
+          "path": "research/gyanprabodh-40-sources.json",
+          "sha256": "7b0a255008733487d537cb99d38a07b54542c7e15c202f1d1841d586c62e1d35",
+          "bytes": 4569
         }
       ],
       "modelReports": [],
@@ -69505,6 +70023,804 @@
           "path": "research/gauree-229-sources.json",
           "sha256": "771c685d6424bc50249027ea5d14106a2e03f4cbe23757ee4879e6802413b593",
           "bytes": 2032
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-115",
+      "title": "Raag Gauree, group 115 (2G5)",
+      "collection": "sggs",
+      "ids": [
+        "2G5"
+      ],
+      "manuscript": "review/gauree-115.md",
+      "initialReceipt": "research/gauree-115-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-115-request.txt",
+      "openQuestions": [
+        "Compare the readings of ਪੂਰਨ ਰਾਜੁ ਜੋਗੁ and ਪੂਰਾ ਲੋਕੀਕ without making a single expansion govern the whole hymn."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-115.md",
+        "sha256": "264575dfb154ae10bd4f9c4da4be355b10677499ed275f3a2d7728c00871cc6c",
+        "bytes": 10262,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-115-receipt.json",
+        "sha256": "ffd455f8284c8e1aecdc5428376215143417f60bbb178b5b1ee84b89f8a126ec",
+        "bytes": 2734
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-115-request.txt",
+          "sha256": "bbe41cd0c3544eb8b88c64271fd8fdf4dbee396c1c769c85183fa16e97db64ff",
+          "bytes": 713
+        },
+        {
+          "path": "review/gauree-115.md",
+          "sha256": "264575dfb154ae10bd4f9c4da4be355b10677499ed275f3a2d7728c00871cc6c",
+          "bytes": 10262
+        },
+        {
+          "path": "research/gauree-115-receipt.json",
+          "sha256": "ffd455f8284c8e1aecdc5428376215143417f60bbb178b5b1ee84b89f8a126ec",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-115-sources.json",
+          "sha256": "a892e4128d6664b572ee90e4d9aac5d2b0018c804735bfa20dd846038bc7870c",
+          "bytes": 1834
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-116",
+      "title": "Raag Gauree, group 116 (LUE)",
+      "collection": "sggs",
+      "ids": [
+        "LUE"
+      ],
+      "manuscript": "review/gauree-116.md",
+      "initialReceipt": "research/gauree-116-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-116-request.txt",
+      "openQuestions": [
+        "Track the singular and plural expressions for sant in the verse and the two commentaries."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-116.md",
+        "sha256": "923b026a4f8d9f9714516dad41e7ac6ffa2db66dbc42c6ce9f1ccd45d69e37d5",
+        "bytes": 10138,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-116-receipt.json",
+        "sha256": "5b4404b8fd0e7cd366ace2efa91780bf7c93ab5aabb3f2f5038a8a09bb6683d9",
+        "bytes": 2734
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-116-request.txt",
+          "sha256": "e093d648c2f106c362545a0c450b5f67981cbfa8ec44a6911cc985665d1442ec",
+          "bytes": 650
+        },
+        {
+          "path": "review/gauree-116.md",
+          "sha256": "923b026a4f8d9f9714516dad41e7ac6ffa2db66dbc42c6ce9f1ccd45d69e37d5",
+          "bytes": 10138
+        },
+        {
+          "path": "research/gauree-116-receipt.json",
+          "sha256": "5b4404b8fd0e7cd366ace2efa91780bf7c93ab5aabb3f2f5038a8a09bb6683d9",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-116-sources.json",
+          "sha256": "97ab58b241313f66226ae7220f7ef5994646a064c51d05b1c57ec983bf896bb0",
+          "bytes": 2301
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-117",
+      "title": "Raag Gauree, group 117 (JBP)",
+      "collection": "sggs",
+      "ids": [
+        "JBP"
+      ],
+      "manuscript": "review/gauree-117.md",
+      "initialReceipt": "research/gauree-117-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-117-request.txt",
+      "openQuestions": [
+        "Compare the lotus becoming radiant with the radiance of one's essential nature within it and the two expansions of ਨਿਧਿ ਨਾਮਾ."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-117.md",
+        "sha256": "d84f767417c4aab9bd3c50ba26d024b73d05cfa27711118d0000732c8cf94b3d",
+        "bytes": 9538,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-117-receipt.json",
+        "sha256": "bba678b4ef52f528a04e44d6398c07355171f106d867bcd2e78cb2c9e27b973d",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-117-request.txt",
+          "sha256": "08772ea30d440fec681b54d3f97f5c705f039cad454ef5dfb8537b45cb1b3415",
+          "bytes": 702
+        },
+        {
+          "path": "review/gauree-117.md",
+          "sha256": "d84f767417c4aab9bd3c50ba26d024b73d05cfa27711118d0000732c8cf94b3d",
+          "bytes": 9538
+        },
+        {
+          "path": "research/gauree-117-receipt.json",
+          "sha256": "bba678b4ef52f528a04e44d6398c07355171f106d867bcd2e78cb2c9e27b973d",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-117-sources.json",
+          "sha256": "4e23324918dcf1c8ff5db278378d18dfe8cc77fbe4a51362b998947a99beb178",
+          "bytes": 1805
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-118",
+      "title": "Raag Gauree, group 118 (D7H)",
+      "collection": "sggs",
+      "ids": [
+        "D7H"
+      ],
+      "manuscript": "review/gauree-118.md",
+      "initialReceipt": "research/gauree-118-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-118-request.txt",
+      "openQuestions": [
+        "Distinguish envy, coveting and slander in the readings of ਪਰਾਈ ਤਾਤਾ and the precise scope of the Guru's ਵਿਸਾਹੁ."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 9,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-118.md",
+        "sha256": "159e0df6740f6faddd77ed92579183bc7f876bb3cca097e4994df69ecf6c54bc",
+        "bytes": 10157,
+        "verifiedTeachingNoteReflectionStrings": 24
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-118-receipt.json",
+        "sha256": "1b87f81bf5f3efbf7b86b0947328422ddcbf481f0233231c9068fd51c693aa76",
+        "bytes": 2734
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-118-request.txt",
+          "sha256": "7bc347577f053cc66b719232d97f85ca7e7ae3823178c6578c201a87a0d36ce3",
+          "bytes": 700
+        },
+        {
+          "path": "review/gauree-118.md",
+          "sha256": "159e0df6740f6faddd77ed92579183bc7f876bb3cca097e4994df69ecf6c54bc",
+          "bytes": 10157
+        },
+        {
+          "path": "research/gauree-118-receipt.json",
+          "sha256": "1b87f81bf5f3efbf7b86b0947328422ddcbf481f0233231c9068fd51c693aa76",
+          "bytes": 2734
+        },
+        {
+          "path": "research/gauree-118-sources.json",
+          "sha256": "a81b5998529888e312c60fd2a1627094a8cf90cf8d68cfdcd72bf95cd11b9570",
+          "bytes": 1800
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-153",
+      "title": "Raag Gauree, group 153 (M0P)",
+      "collection": "sggs",
+      "ids": [
+        "M0P"
+      ],
+      "manuscript": "review/gauree-153.md",
+      "initialReceipt": "research/gauree-153-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-153-request.txt",
+      "openQuestions": [
+        "Verify the five-robber interpretation and distinguish the closing plea from a claim that dialectic itself secures release."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-153.md",
+        "sha256": "a45d218c9a43e57151884d1e07a7db36dfddcd1a88b14ea000b3e5586a5669f1",
+        "bytes": 7510,
+        "verifiedTeachingNoteReflectionStrings": 16
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-153-receipt.json",
+        "sha256": "0fa8180fc9442be0a80860391fa3744743fc456f5f0206025cb6f86c70a7e1ce",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-153-request.txt",
+          "sha256": "130ff2f57077891c7cd61b001adb743ae82acbf48d010ca6d419cc73ead41b56",
+          "bytes": 683
+        },
+        {
+          "path": "review/gauree-153.md",
+          "sha256": "a45d218c9a43e57151884d1e07a7db36dfddcd1a88b14ea000b3e5586a5669f1",
+          "bytes": 7510
+        },
+        {
+          "path": "research/gauree-153-receipt.json",
+          "sha256": "0fa8180fc9442be0a80860391fa3744743fc456f5f0206025cb6f86c70a7e1ce",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-153-sources.json",
+          "sha256": "0c687e7bee07affdc29081a40bd0f0a6063863163c4928f4e423629632370c4f",
+          "bytes": 1411
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-154",
+      "title": "Raag Gauree, group 154 (MPX)",
+      "collection": "sggs",
+      "ids": [
+        "MPX"
+      ],
+      "manuscript": "review/gauree-154.md",
+      "initialReceipt": "research/gauree-154-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-154-request.txt",
+      "openQuestions": [
+        "Check the two readings of fulfilled undertakings and the supplied boat in the crossing image."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-154.md",
+        "sha256": "dc9561cfda08d993ea930dd0471a8cb640ef79b07114a70c13718ba041ad070c",
+        "bytes": 7523,
+        "verifiedTeachingNoteReflectionStrings": 16
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-154-receipt.json",
+        "sha256": "855e6d886bd9d7ccc40862ccbf944a01514ae978f1bb47e5bb1ec4c456f4a53a",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-154-request.txt",
+          "sha256": "8b5d4aad6aa2d106ac538bc74d7460451a547e05995debef1ab47147402e2b38",
+          "bytes": 654
+        },
+        {
+          "path": "review/gauree-154.md",
+          "sha256": "dc9561cfda08d993ea930dd0471a8cb640ef79b07114a70c13718ba041ad070c",
+          "bytes": 7523
+        },
+        {
+          "path": "research/gauree-154-receipt.json",
+          "sha256": "855e6d886bd9d7ccc40862ccbf944a01514ae978f1bb47e5bb1ec4c456f4a53a",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-154-sources.json",
+          "sha256": "2ce34d9d78b9f15e668a20c1faa975253eb4446c3ad8515bef49251ca26cda7e",
+          "bytes": 1356
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-155",
+      "title": "Raag Gauree, group 155 (2F6)",
+      "collection": "sggs",
+      "ids": [
+        "2F6"
+      ],
+      "manuscript": "review/gauree-155.md",
+      "initialReceipt": "research/gauree-155-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-155-request.txt",
+      "openQuestions": [
+        "Review the syntax of ਮਹਾ ਗਰੀਬ ਜਨ ਸਾਧ ਅਨਾਥ and keep both interpretations visible."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-155.md",
+        "sha256": "b2a1969a18f4d60503f7235e84c199c3907601c9b7c648265c8074cf0977560a",
+        "bytes": 7574,
+        "verifiedTeachingNoteReflectionStrings": 16
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-155-receipt.json",
+        "sha256": "6fda51f206fce3cdafdd9713946fe7d12e18cd3e5dde8223d1bfc6db33b2b31e",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-155-request.txt",
+          "sha256": "0933eb4c197b4d1a4a003bca0bfea586ffddf17f090dc1879228598ca54b0450",
+          "bytes": 673
+        },
+        {
+          "path": "review/gauree-155.md",
+          "sha256": "b2a1969a18f4d60503f7235e84c199c3907601c9b7c648265c8074cf0977560a",
+          "bytes": 7574
+        },
+        {
+          "path": "research/gauree-155-receipt.json",
+          "sha256": "6fda51f206fce3cdafdd9713946fe7d12e18cd3e5dde8223d1bfc6db33b2b31e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-155-sources.json",
+          "sha256": "869d4a94e81e4d90c5c581370dfdb1e57412c560eb009604b4f75910bc0cf0aa",
+          "bytes": 1833
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-156",
+      "title": "Raag Gauree, group 156 (09Q)",
+      "collection": "sggs",
+      "ids": [
+        "09Q"
+      ],
+      "manuscript": "review/gauree-156.md",
+      "initialReceipt": "research/gauree-156-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-156-request.txt",
+      "openQuestions": [
+        "Review the initial refrain, the locative ਨਾਮਿ and the differing emphases in interpreting Jam's road."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-156.md",
+        "sha256": "a5bfe85d7b21c06b3f8ee1b352ba7889cd4ff9ff6c388be0c3b011216b9f781e",
+        "bytes": 7646,
+        "verifiedTeachingNoteReflectionStrings": 16
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-156-receipt.json",
+        "sha256": "f076d38969c36b54150671e7a8618948f24daf84bf72af4c717f32340e806b43",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-156-request.txt",
+          "sha256": "b018c264f6ed73e7f47cbd213cb4704e627566837ddd9fb2d70c7962e1811865",
+          "bytes": 669
+        },
+        {
+          "path": "review/gauree-156.md",
+          "sha256": "a5bfe85d7b21c06b3f8ee1b352ba7889cd4ff9ff6c388be0c3b011216b9f781e",
+          "bytes": 7646
+        },
+        {
+          "path": "research/gauree-156-receipt.json",
+          "sha256": "f076d38969c36b54150671e7a8618948f24daf84bf72af4c717f32340e806b43",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-156-sources.json",
+          "sha256": "7a34fa45681dd379f8703a930dd663c8957fb5e2d2414f547e1dde741ae38259",
+          "bytes": 1417
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gyanprabodh-40",
+      "title": "Gyan Prabodh, group 40 (481)",
+      "collection": "dasam",
+      "ids": [
+        "481"
+      ],
+      "manuscript": "review/gyanprabodh-40.md",
+      "initialReceipt": "research/gyanprabodh-40-receipt.json",
+      "firstReviewRequest": "review/claude-gyanprabodh-40-request.txt",
+      "openQuestions": [
+        "Compare the two readings of the proposed marriage in 305 with the daughter's fate in 307 and distinguish narrative genealogy from historical proof."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 62,
+        "sections": 3,
+        "bilingualParagraphs": 21,
+        "wordNotes": 4
+      },
+      "manuscriptEvidence": {
+        "path": "review/gyanprabodh-40.md",
+        "sha256": "b2e15218ae1c01fb9306451c0bb48db70b6bb9a1850b0d7978c8ed4346b87434",
+        "bytes": 26367,
+        "verifiedTeachingNoteReflectionStrings": 52
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gyanprabodh-40-receipt.json",
+        "sha256": "2404b00ea903f7731ec6db95ad823627ae0f7d80b9de0ec61ece80c794514bf3",
+        "bytes": 2751
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gyanprabodh-40-request.txt",
+          "sha256": "d58c6c8c39f1b6a6b8a7db765a62841f02c5473425765abc0ecd768af74e4b9d",
+          "bytes": 717
+        },
+        {
+          "path": "review/gyanprabodh-40.md",
+          "sha256": "b2e15218ae1c01fb9306451c0bb48db70b6bb9a1850b0d7978c8ed4346b87434",
+          "bytes": 26367
+        },
+        {
+          "path": "research/gyanprabodh-40-receipt.json",
+          "sha256": "2404b00ea903f7731ec6db95ad823627ae0f7d80b9de0ec61ece80c794514bf3",
+          "bytes": 2751
+        },
+        {
+          "path": "research/gyanprabodh-40-sources.json",
+          "sha256": "7b0a255008733487d537cb99d38a07b54542c7e15c202f1d1841d586c62e1d35",
+          "bytes": 4569
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-40",
+      "title": "Chaubees Avtaar, group 40 (55D)",
+      "collection": "dasam",
+      "ids": [
+        "55D"
+      ],
+      "manuscript": "review/chaubees-40.md",
+      "initialReceipt": "research/chaubees-40-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-40-request.txt",
+      "openQuestions": [
+        "Verify the invocatory order in the pinned version against the separate printed invocations and title on p. 59."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-40.md",
+        "sha256": "4313e0847a92d93aa26c89ee99bfcf23a62e997bee479272cedb59beeb21f32a",
+        "bytes": 10460,
+        "verifiedTeachingNoteReflectionStrings": 20
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-40-receipt.json",
+        "sha256": "1c558205e582bded8f958df65ddbd0dbb9dfffbd8c1fda620570ebf69acb6b44",
+        "bytes": 2741
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-40.md",
+          "sha256": "4313e0847a92d93aa26c89ee99bfcf23a62e997bee479272cedb59beeb21f32a",
+          "bytes": 10460
+        },
+        {
+          "path": "review/claude-chaubees-40-request.txt",
+          "sha256": "3ded3fc3407ca7a24658d9e8452a441d09f7d0bd73fb918806e15eb82485e54f",
+          "bytes": 677
+        },
+        {
+          "path": "research/chaubees-40-receipt.json",
+          "sha256": "1c558205e582bded8f958df65ddbd0dbb9dfffbd8c1fda620570ebf69acb6b44",
+          "bytes": 2741
+        },
+        {
+          "path": "research/chaubees-40-sources.json",
+          "sha256": "667e92206e9075ce13cad251360656a6d4a8ffb89111bd96e265de1eeb861185",
+          "bytes": 2521
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-41",
+      "title": "Chaubees Avtaar, group 41 (PJF)",
+      "collection": "dasam",
+      "ids": [
+        "PJF"
+      ],
+      "manuscript": "review/chaubees-41.md",
+      "initialReceipt": "research/chaubees-41-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-41-request.txt",
+      "openQuestions": [
+        "Review the compound ਸਿੰਧ ਜਾ and the conflicting syntax of ਤਿਸੈ ਮਾਗ ਹਾਰਿਯੋ in the two Punjabi readings."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 29,
+        "sections": 1,
+        "bilingualParagraphs": 9,
+        "wordNotes": 3
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-41.md",
+        "sha256": "52d231987dc4d8103820d2f39767d48227ed6a5065e81f25efba47530d0993a1",
+        "bytes": 14145,
+        "verifiedTeachingNoteReflectionStrings": 26
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-41-receipt.json",
+        "sha256": "e61d912fc1b05ab8c58fb707c420d225167e5fcb454f4558ff77812df440caf7",
+        "bytes": 2741
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-41.md",
+          "sha256": "52d231987dc4d8103820d2f39767d48227ed6a5065e81f25efba47530d0993a1",
+          "bytes": 14145
+        },
+        {
+          "path": "review/claude-chaubees-41-request.txt",
+          "sha256": "d9f08dd44d5f11572b76a2651218698e8b2834c98075451ebe500db7432dffc2",
+          "bytes": 707
+        },
+        {
+          "path": "research/chaubees-41-receipt.json",
+          "sha256": "e61d912fc1b05ab8c58fb707c420d225167e5fcb454f4558ff77812df440caf7",
+          "bytes": 2741
+        },
+        {
+          "path": "research/chaubees-41-sources.json",
+          "sha256": "4aa386222b1cf83e25eaa370149480941fd1b7a55d4b2e6de95d19a32456982a",
+          "bytes": 2818
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-42",
+      "title": "Chaubees Avtaar, group 42 (W2C)",
+      "collection": "dasam",
+      "ids": [
+        "W2C"
+      ],
+      "manuscript": "review/chaubees-42.md",
+      "initialReceipt": "research/chaubees-42-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-42-request.txt",
+      "openQuestions": [
+        "Check whether ਚਾਬਕੰ supports both a whip and a quick-moving person in this metre."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 9,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 3
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-42.md",
+        "sha256": "4a56ffeddd8f13a9379c20764e7edbb8b0392f73773c61fa35e70b2f13fceae3",
+        "bytes": 7375,
+        "verifiedTeachingNoteReflectionStrings": 18
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-42-receipt.json",
+        "sha256": "42bf3d8aecf936a9ed0ee689422ce6ee1bc298ba619110eb26a9a7e56debc3bc",
+        "bytes": 2737
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-42.md",
+          "sha256": "4a56ffeddd8f13a9379c20764e7edbb8b0392f73773c61fa35e70b2f13fceae3",
+          "bytes": 7375
+        },
+        {
+          "path": "review/claude-chaubees-42-request.txt",
+          "sha256": "f7b39e16d749080fad296e7fab15b4544a3a59bbd4140bc4696a22e518a6fe86",
+          "bytes": 658
+        },
+        {
+          "path": "research/chaubees-42-receipt.json",
+          "sha256": "42bf3d8aecf936a9ed0ee689422ce6ee1bc298ba619110eb26a9a7e56debc3bc",
+          "bytes": 2737
+        },
+        {
+          "path": "research/chaubees-42-sources.json",
+          "sha256": "fc7888f7dce6bbeca5712710ab5e4f06ffb59fc79dd96e90d8368921afeb9f02",
+          "bytes": 2396
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-230",
+      "title": "Raag Gauree, group 230 (EUC)",
+      "collection": "sggs",
+      "ids": [
+        "EUC"
+      ],
+      "manuscript": "review/gauree-230.md",
+      "initialReceipt": "research/gauree-230-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-230-request.txt",
+      "openQuestions": [
+        "Do the readings of bhaavan and abhimaan stay tied to the two witnesses’ own treatments?"
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 12,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 3
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-230.md",
+        "sha256": "7d1754957a637cc7b1984a33999190153ff53584e7060ba64ddd2c2e245a7eb0",
+        "bytes": 9742,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-230-receipt.json",
+        "sha256": "e348f3456180f17a82b697658d4cc756bb1f956fa7f58e34f938bd3506add2eb",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-230-request.txt",
+          "sha256": "5dfb05b61b27949d692ae640f9f378b707d3ee02a3f86017192bb9d4e44590f1",
+          "bytes": 650
+        },
+        {
+          "path": "review/gauree-230.md",
+          "sha256": "7d1754957a637cc7b1984a33999190153ff53584e7060ba64ddd2c2e245a7eb0",
+          "bytes": 9742
+        },
+        {
+          "path": "research/gauree-230-receipt.json",
+          "sha256": "e348f3456180f17a82b697658d4cc756bb1f956fa7f58e34f938bd3506add2eb",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-230-sources.json",
+          "sha256": "ac222512860f1bbb2fe5439ec3a196d3e14d60b091c627d68f41ac76025e17dc",
+          "bytes": 2682
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-231",
+      "title": "Raag Gauree, group 231 (AHY)",
+      "collection": "sggs",
+      "ids": [
+        "AHY"
+      ],
+      "manuscript": "review/gauree-231.md",
+      "initialReceipt": "research/gauree-231-receipt.json",
+      "firstReviewRequest": "review/claude-gauree-231-request.txt",
+      "openQuestions": [
+        "Does the final row distinguish who places the treasure in the two readings?"
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 3
+      },
+      "manuscriptEvidence": {
+        "path": "review/gauree-231.md",
+        "sha256": "95e376ed43fe3841447b0454b1f1cef79b92ebf34a2399bf057aa78d99702aa1",
+        "bytes": 8727,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/gauree-231-receipt.json",
+        "sha256": "eb6761e8e5c3b1534837133c8d7df17dfca47ed829029e51f6f6e15e8649ea8e",
+        "bytes": 2733
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-gauree-231-request.txt",
+          "sha256": "c11193ccbd335be458e343aaf1806fbbcdeba3389098db3f79ab7f3c89bc7763",
+          "bytes": 636
+        },
+        {
+          "path": "review/gauree-231.md",
+          "sha256": "95e376ed43fe3841447b0454b1f1cef79b92ebf34a2399bf057aa78d99702aa1",
+          "bytes": 8727
+        },
+        {
+          "path": "research/gauree-231-receipt.json",
+          "sha256": "eb6761e8e5c3b1534837133c8d7df17dfca47ed829029e51f6f6e15e8649ea8e",
+          "bytes": 2733
+        },
+        {
+          "path": "research/gauree-231-sources.json",
+          "sha256": "5f10ce8ee06d9432d74798863bf4a167603e826cdaeb0627983353db776068ba",
+          "bytes": 1963
         }
       ],
       "modelReports": [],
@@ -114773,8 +116089,8 @@
       "id": "5YD",
       "cohort": "bhagautivaar-1",
       "path": "drafts/dasam/5YD.json",
-      "sha256": "6a61c184027ed8602f9b2a68fa3d5e327855e251eaa9f01ebc5da4790cd0cdfb",
-      "bytes": 16340,
+      "sha256": "1977187e7f5e8bedd368a0accb2779204a82cce6e422ed4ad86cacef9871df12",
+      "bytes": 20838,
       "identity": {
         "collectionId": "dasam",
         "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
@@ -114788,7 +116104,7 @@
         "groups": 1,
         "sourceRows": 10,
         "sections": 1,
-        "bilingualParagraphs": 6,
+        "bilingualParagraphs": 9,
         "wordNotes": 3
       },
       "review": {
@@ -114818,7 +116134,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "2f6bce4f5bdebf937055e453f9053dacca4bf3b9f590f7b89c122cdda0874f81",
+        "draftSha256": "84a7a8dc4cae20abe2fcb5df5bbd9b0a96b6bc975b1ddf860cb07672c12af6ab",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
@@ -116543,8 +117859,8 @@
       "id": "N03",
       "cohort": "gauree-446",
       "path": "drafts/sggs/N03.json",
-      "sha256": "44832cf162fd383703089e89850d28c5cc1e846b6df8d94a864f8babefb4ea0d",
-      "bytes": 15649,
+      "sha256": "19d4fc93e7216a3fc31a6fb8181dfea5d1a1600348c3f1d1ebcc4c3bfd31fb18",
+      "bytes": 19540,
       "identity": {
         "collectionId": "sggs",
         "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
@@ -116559,7 +117875,7 @@
         "sourceRows": 10,
         "sections": 1,
         "bilingualParagraphs": 13,
-        "wordNotes": 2
+        "wordNotes": 4
       },
       "review": {
         "independentEditorial": "PENDING",
@@ -116588,7 +117904,7 @@
           "en",
           "pa"
         ],
-        "draftSha256": "eb85099af3d7ee5ea1f75316417a31e10175a433996e800d13409053b0111d42",
+        "draftSha256": "c5a9d7c33bfe0d6a7555e47dbb416c23d541539452f340c9abc6d2e724ed4286",
         "review": {
           "independentEditorial": "PENDING",
           "qualifiedGurbani": "PENDING",
@@ -126331,6 +127647,832 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "sggs",
+      "id": "2G5",
+      "cohort": "gauree-115",
+      "path": "drafts/sggs/2G5.json",
+      "sha256": "3d3b936915b1697f22e753c9ee7985ee4653e24eb17a7dcad93c5b7f59ad8a92",
+      "bytes": 15182,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "2G5",
+        "unitSha256": "e391bf55d5b803ff1b24a7e99aa4d548b4bca682eb0b07183cbc55d664919a91"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 115,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "2G5",
+          "unitSha256": "e391bf55d5b803ff1b24a7e99aa4d548b4bca682eb0b07183cbc55d664919a91"
+        },
+        "sections": 2,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "75065c204893a91352d0a77e9e1b51ba5b0babcc37b46308be7c7ccd4af823fa",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "LUE",
+      "cohort": "gauree-116",
+      "path": "drafts/sggs/LUE.json",
+      "sha256": "48b7cdede61fff41cace7c718fe5c9b947c6605ca4d88ba102fb99a89fd011d7",
+      "bytes": 15298,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "LUE",
+        "unitSha256": "b34a07530d1f472a273ce3ed700d932a8744db2d47c338d4b1d935b5272e27cc"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 116,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "LUE",
+          "unitSha256": "b34a07530d1f472a273ce3ed700d932a8744db2d47c338d4b1d935b5272e27cc"
+        },
+        "sections": 2,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "ef5c771957bd000e01d3d26cebcb055bf5d02f9e28a6d35347bf3e8e82136a45",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "JBP",
+      "cohort": "gauree-117",
+      "path": "drafts/sggs/JBP.json",
+      "sha256": "06dfd372ee4fd97dd434eaf8ab1b966559a0aaeb0685e3c945e94adda6b22ba8",
+      "bytes": 14456,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "JBP",
+        "unitSha256": "a365f147e9fb1829316a015249caf595817d7092cf6139ee7a6321eab1a8ef39"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 117,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "JBP",
+          "unitSha256": "a365f147e9fb1829316a015249caf595817d7092cf6139ee7a6321eab1a8ef39"
+        },
+        "sections": 2,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "a011f69e241cf7140a09921df8df4e4a53760a2841f27eaf0880d9a66cced4f7",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "D7H",
+      "cohort": "gauree-118",
+      "path": "drafts/sggs/D7H.json",
+      "sha256": "fd6d5c2fa66f31ec398fb8332570ee9bb79435084b10e306844478e1753ada07",
+      "bytes": 15270,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "D7H",
+        "unitSha256": "09b305e7e4c5ebf91ff15d7827804251a8e1b24e8f50a5e34f6643e0c733090c"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 118,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 2,
+        "bilingualParagraphs": 9,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "D7H",
+          "unitSha256": "09b305e7e4c5ebf91ff15d7827804251a8e1b24e8f50a5e34f6643e0c733090c"
+        },
+        "sections": 2,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "9542f73d60301979b70c2d279fb20363fae3f983d14ca20876f4c79ca7a90287",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "M0P",
+      "cohort": "gauree-153",
+      "path": "drafts/sggs/M0P.json",
+      "sha256": "68d4a41fa5a615017b2501287947e4b85947aa4b09c4e622e087c83afc47c525",
+      "bytes": 11665,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "M0P",
+        "unitSha256": "fa55ab7e5bfccc79bdd9414ceacc83fcad72fe5914766fa2df0a8ef2cbea70fd"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 153,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "M0P",
+          "unitSha256": "fa55ab7e5bfccc79bdd9414ceacc83fcad72fe5914766fa2df0a8ef2cbea70fd"
+        },
+        "sections": 1,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "08bd62b101427185e89035fda86a8f54bce7a99ff5850be657ffb6b01059be17",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "MPX",
+      "cohort": "gauree-154",
+      "path": "drafts/sggs/MPX.json",
+      "sha256": "9519c4e2bea21d8febd719bc3da68a9eb46b06052cf8c9e09ad6d5aaba74e5e0",
+      "bytes": 11671,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "MPX",
+        "unitSha256": "a38b72c6c29a160a902da646d0a8e04675b1ad3301350c8b38dec7f199d94db3"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 154,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "MPX",
+          "unitSha256": "a38b72c6c29a160a902da646d0a8e04675b1ad3301350c8b38dec7f199d94db3"
+        },
+        "sections": 1,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "8b50a39ebce0363120f04c3bad31c60b069882b8b5002bab69dc62b4b10dad9f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "2F6",
+      "cohort": "gauree-155",
+      "path": "drafts/sggs/2F6.json",
+      "sha256": "1bd4ad8f1d63a52d8332ba0135c391b06182c8162cdde242a11cc64a1caec614",
+      "bytes": 11881,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "2F6",
+        "unitSha256": "dc5b294f35af8fd340fcee855f8788d9a7235bfbe5c5f559c827d9f87cd812c3"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 155,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "2F6",
+          "unitSha256": "dc5b294f35af8fd340fcee855f8788d9a7235bfbe5c5f559c827d9f87cd812c3"
+        },
+        "sections": 1,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "265577e773b2a89b4dc71183c0aedfe016997df606f5d01eec67144758859482",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "09Q",
+      "cohort": "gauree-156",
+      "path": "drafts/sggs/09Q.json",
+      "sha256": "a50a30e66a86dbc3eabdeff05903eb86eeda0aed9985b129b93b4c7df43be951",
+      "bytes": 11786,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "09Q",
+        "unitSha256": "8d30a77f4317222f13c89189d39963597c76b99624636e0b5a4a07a6efbabfd6"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 156,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "09Q",
+          "unitSha256": "8d30a77f4317222f13c89189d39963597c76b99624636e0b5a4a07a6efbabfd6"
+        },
+        "sections": 1,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "7296d1451f0b84ea4b476e7f81a759d8d9ac8fa222af202ec10fc1c75df75bef",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "481",
+      "cohort": "gyanprabodh-40",
+      "path": "drafts/dasam/481.json",
+      "sha256": "74e1d121d2cf9038861bfc11233cd5a1013ad9ad9223af50bfb1d32e0d3c8f21",
+      "bytes": 42874,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "481",
+        "unitSha256": "139f0e679aa5b7213755f3cdf5b61c75798b9f18e22223678dcaf52ffe7dcbf8"
+      },
+      "sectionId": "5FEA",
+      "providerSectionOrder": 40,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 62,
+        "sections": 3,
+        "bilingualParagraphs": 21,
+        "wordNotes": 4
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "481",
+          "unitSha256": "139f0e679aa5b7213755f3cdf5b61c75798b9f18e22223678dcaf52ffe7dcbf8"
+        },
+        "sections": 3,
+        "sourceRows": 62,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "c8e4209cce5ff6e192aa01bb506c89c46b262a120968a45cf603c7fe6856a434",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "55D",
+      "cohort": "chaubees-40",
+      "path": "drafts/dasam/55D.json",
+      "sha256": "e3a795c0d98700b02ecd16f7897fb7cb61d8b2bfa51a156c78386354df6f790c",
+      "bytes": 16347,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "55D",
+        "unitSha256": "763f0f4c1dd4be69f590f15c84d2dd3734a9f06f4884d49d0bf681898b1efd1f"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 40,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "55D",
+          "unitSha256": "763f0f4c1dd4be69f590f15c84d2dd3734a9f06f4884d49d0bf681898b1efd1f"
+        },
+        "sections": 1,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "22874589589ce1b2c7c38a1d0e57416abd4bf4c26733563f86e379d36e42d6ce",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "PJF",
+      "cohort": "chaubees-41",
+      "path": "drafts/dasam/PJF.json",
+      "sha256": "f6722d830ffb449621517e3fa5a50e98aa401ba42acb3926bf45cfb5adaf2c4b",
+      "bytes": 22226,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "PJF",
+        "unitSha256": "1c0e1bca3ce057533d35c699cc70aa31b5d447b186bd81595ece9c44fdcd986c"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 41,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 29,
+        "sections": 1,
+        "bilingualParagraphs": 9,
+        "wordNotes": 3
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "PJF",
+          "unitSha256": "1c0e1bca3ce057533d35c699cc70aa31b5d447b186bd81595ece9c44fdcd986c"
+        },
+        "sections": 1,
+        "sourceRows": 29,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "ddb2ced2713c85ebc64bfe2d7e1cb946e381d76101b7d57fb051daa49d022aad",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "W2C",
+      "cohort": "chaubees-42",
+      "path": "drafts/dasam/W2C.json",
+      "sha256": "deef6a14c877caecfd87b10a2095c908feb04c3207951d0ad17496fb96eab400",
+      "bytes": 11354,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "W2C",
+        "unitSha256": "0b41d4c10c3cb317c2c815dd136acb9eb933485aafd47a28760a9dd4ab6951cb"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 42,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 9,
+        "sections": 1,
+        "bilingualParagraphs": 5,
+        "wordNotes": 3
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "W2C",
+          "unitSha256": "0b41d4c10c3cb317c2c815dd136acb9eb933485aafd47a28760a9dd4ab6951cb"
+        },
+        "sections": 1,
+        "sourceRows": 9,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "85093f1c64aa1f7ce313c39168d9b80ce6063a1e817953c5b100fe0693c72d57",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "EUC",
+      "cohort": "gauree-230",
+      "path": "drafts/sggs/EUC.json",
+      "sha256": "79bc1afb5f30042f004157106c56bb17f1c1a38a678061eb0c0ddfcde66b3833",
+      "bytes": 14930,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "EUC",
+        "unitSha256": "1bdd70270b72f95ad58a525774178031838b3bae6975cae4a1381f02f8236b2f"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 230,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 12,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 3
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "EUC",
+          "unitSha256": "1bdd70270b72f95ad58a525774178031838b3bae6975cae4a1381f02f8236b2f"
+        },
+        "sections": 1,
+        "sourceRows": 12,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "19bc58a67c53ce33ed31c07f728c251ea5367c6b3eb50a9e327119cc721e6b68",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "AHY",
+      "cohort": "gauree-231",
+      "path": "drafts/sggs/AHY.json",
+      "sha256": "64f4d1293e0f441cfebfe665dbb54f57a55d55fb3f618ba7990a863f5225c3f0",
+      "bytes": 13472,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "AHY",
+        "unitSha256": "b9848bfaa4b6bf1588b5506838aa3bfc49a26f1e14ae9a8b6b28b3b4f44200d5"
+      },
+      "sectionId": "F6EB",
+      "providerSectionOrder": 231,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 11,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 3
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "AHY",
+          "unitSha256": "b9848bfaa4b6bf1588b5506838aa3bfc49a26f1e14ae9a8b6b28b3b4f44200d5"
+        },
+        "sections": 1,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "7408174d75104088db332e8d7aa9929f02bd0bf25641c81408f537aec519ece7",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -127264,13 +129406,13 @@
         "HEQ",
         "LQY",
         "2Y4",
-        "25F"
-      ],
-      "missingDrafts": [
+        "25F",
         "2G5",
         "LUE",
         "JBP",
-        "D7H",
+        "D7H"
+      ],
+      "missingDrafts": [
         "6EK",
         "UKE",
         "K17",
@@ -127322,13 +129464,13 @@
         "5YS",
         "H3F",
         "B4S",
-        "4KX"
-      ],
-      "missingDrafts": [
+        "4KX",
         "M0P",
         "MPX",
         "2F6",
-        "09Q",
+        "09Q"
+      ],
+      "missingDrafts": [
         "FB4",
         "MH9",
         "4L7",
@@ -127356,7 +129498,9 @@
         "LRA",
         "6GP",
         "DL1",
-        "D8S"
+        "D8S",
+        "EUC",
+        "AHY"
       ],
       "missingDrafts": [
         "4LU",
@@ -127368,8 +129512,6 @@
         "6V7",
         "EGS",
         "K6T",
-        "EUC",
-        "AHY",
         "MB1",
         "B3G",
         "3G9",
@@ -128226,10 +130368,10 @@
         "8Y0",
         "A3X",
         "894",
-        "3SW"
+        "3SW",
+        "481"
       ],
       "missingDrafts": [
-        "481",
         "L47"
       ]
     },
@@ -128241,14 +130383,14 @@
       "draftsPresent": [
         "10V",
         "6PH",
-        "GSD"
+        "GSD",
+        "55D",
+        "PJF",
+        "W2C"
       ],
       "missingDrafts": [
         "JM6",
         "TM9",
-        "55D",
-        "PJF",
-        "W2C",
         "6KF",
         "F17",
         "U35",
@@ -128260,8 +130402,8 @@
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 13666,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 25840,
+    "currentManuscriptOriginalRowsChecked": 13896,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 26164,
     "uniqueGroupsAndRows": true
   },
   "protected": {
