@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:38:27.229Z",
+  "recordedAt": "2026-11-30T22:38:48.737Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -22383,6 +22383,86 @@
           "path": "review/claude-gauree-420-request.txt",
           "sha256": "643aec76b7a695870ddd557bb1ab88710388da27f41192fb381144dd8b5085ce",
           "bytes": 728
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-421",
+      "title": "Raag Gauree, group 421 (45C)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-421.md",
+      "currentManuscriptSha256": "5dc73631345f7148a073a7bc3bc59f3ab094fb13acd3b2b8ddea94f68725b186",
+      "currentManuscriptBytes": 10179,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-421-receipt.json",
+        "sha256": "f52501c598d9a3b67d585c4b49102719bd1feeb7078af4f7bf9ef874d709a4f8",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Verify the variants of the countless names/people reading at 11505 and the commentators’ two treatments of the scriptural “letters.” Do not insert unnamed third-party translation claims."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-421-request.txt",
+          "sha256": "eb1436e0d0f882be325bca8eee63f7cb9fc98f594355f4bf8028a75da882b14d",
+          "bytes": 753
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-422",
+      "title": "Raag Gauree, group 422 (ULS)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-422.md",
+      "currentManuscriptSha256": "d1b98255d3ec2b26c9d2ea84d8be47efd235b3d54b9fbcaacc65c6fa09318cef",
+      "currentManuscriptBytes": 12504,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-422-receipt.json",
+        "sha256": "85a623b1c6e59e71f2f54183a587d480057e03ebfcff55663f58120ae8f14e1f",
+        "bytes": 2804
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Verify the separately aligned rahau and pauri, and the scope of the literal enemy versus the vice reading. Preserve exactly one pinned scripture group."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-422-request.txt",
+          "sha256": "85f97319b6fdb85ab730309be30369c0be2457c33815f3d1af083cde855c970c",
+          "bytes": 712
         },
         "automaticRetryScheduled": false
       },
