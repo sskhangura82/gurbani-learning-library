@@ -1,0 +1,355 @@
+# A friend speaks to the mind about what will stay with it
+
+English and Punjabi teaching draft. All three formal reviews are pending. Publication is disabled.
+
+## 983 — A friend speaks to the mind about what will stay with it
+
+ਮਨ ਨੂੰ ਮਿੱਤਰ ਜਾਣ ਕੇ ਪੁੱਛਣਾ ਕਿ ਅੰਤ ਤਕ ਸਾਥ ਕੌਣ ਦੇਵੇਗਾ
+
+Canonical SHA-256: 69233de2dd13dcb26ad194a5349e1b9c400f871b3b09c46f31485276742c29be
+
+Pinned group SHA-256: fd692a90c831239f2ea7715fb9158e02c885b083fe391ddb925f06a35da75268
+
+### Counsel offered to a friend
+
+ਮਿੱਤਰ ਨੂੰ ਦਿੱਤੀ ਸਿੱਖਿਆ
+
+WEE4 · 79 · ਸਿਰੀਰਾਗੁ ਮਹਲਾ ੫ ਛੰਤ ॥
+
+C18H · 79 · ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥
+
+4YBR · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਗੋਬਿੰਦ ਨਾਮੁ ਸਮਾਲੇ ॥
+
+8WEC · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀ ਮਿਤ੍ਰਾ; ਹਰਿ ਨਿਬਹੈ. ਤੇਰੈ ਨਾਲੇ ॥
+
+17ER · 79 · ਸੰਗਿ ਸਹਾਈ. ਹਰਿ ਨਾਮੁ ਧਿਆਈ; ਬਿਰਥਾ ਕੋਇ ਨ ਜਾਏ ॥
+
+TY4D · 79 · ਮਨ ਚਿੰਦੇ ਸੇਈ ਫਲ ਪਾਵਹਿ; ਚਰਣ ਕਮਲ ਚਿਤੁ ਲਾਏ ॥
+
+JRA3 · 79 · ਜਲਿ ਥਲਿ ਪੂਰਿ ਰਹਿਆ ਬਨਵਾਰੀ; ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ ॥
+
+WLBH · 79 · ਨਾਨਕੁ. ਸਿਖ ਦੇਇ ਮਨ ਪ੍ਰੀਤਮ; ਸਾਧਸੰਗਿ. ਭ੍ਰਮੁ ਜਾਲੇ ॥੧॥
+
+#### Simple
+
+Guru Arjan Sahib addresses his own mind with affection. Keep Gobind’s Name close, he urges. The One who looks upon every heart is already near. Among people who remember the One, the mind can let go of its wandering.
+
+ਗੁਰੂ ਅਰਜਨ ਸਾਹਿਬ ਮਨ ਨੂੰ ਪਿਆਰ ਨਾਲ ਮਿੱਤਰ ਕਹਿ ਕੇ ਸਮਝਾਉਂਦੇ ਹਨ। ਗੋਬਿੰਦ ਦਾ ਨਾਮ ਚੇਤੇ ਰੱਖ। ਜਿਸ ਦੀ ਨਿਗਾਹ ਹਰ ਹਿਰਦੇ ਉੱਤੇ ਹੈ, ਉਹ ਤੇਰੇ ਵੀ ਅੰਗ-ਸੰਗ ਹੈ। ਸਾਧ ਸੰਗਤ ਵਿਚ ਰਹਿ ਕੇ ਮਨ ਦੀ ਭਟਕਣਾ ਦੂਰ ਕਰ।
+
+Rows: WEE4, C18H, 4YBR, 8WEC, 17ER, TY4D, JRA3, WLBH · Sources: original, d79
+
+#### Detailed
+
+The heading identifies a chhant of the Fifth Guru in Siree Raag. The opening invocation affirms the One and places the gift of knowing the One in the True Guru’s grace.
+
+ਸਿਰਲੇਖ ਸਿਰੀਰਾਗ ਵਿਚ ਪੰਜਵੇਂ ਪਾਤਸ਼ਾਹ ਦੇ ਛੰਤ ਦੀ ਪਛਾਣ ਦਿੰਦਾ ਹੈ। ਆਰੰਭ ਵਿਚ ਇੱਕ ਓਅੰਕਾਰ ਦਾ ਉਚਾਰਨ ਹੈ ਅਤੇ ਉਸ ਦੀ ਪਛਾਣ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਮਿਲਣ ਵੱਲ ਸੰਕੇਤ ਹੈ।
+
+Rows: WEE4, C18H · Sources: original, d79
+
+The speaker calls the mind both dear and friend. He asks it to treasure the Name of Gobind, the sustainer of the world. Hari will see this companionship through to its end.
+
+ਮਨ ਨੂੰ ਪਿਆਰਾ ਵੀ ਕਿਹਾ ਹੈ ਤੇ ਮਿੱਤਰ ਵੀ। ਉਸ ਨੂੰ ਜਗਤ ਦੇ ਪਾਲਣਹਾਰ ਗੋਬਿੰਦ ਦਾ ਨਾਮ ਹਿਰਦੇ ਵਿਚ ਸਾਂਭਣ ਲਈ ਆਖਿਆ ਹੈ। ਹਰੀ ਅੰਤ ਤਕ ਉਸ ਦਾ ਸਾਥ ਨਿਭਾਉਂਦਾ ਹੈ।
+
+Rows: 4YBR, 8WEC · Sources: original, d79
+
+Remember the Name of the helper who stays beside you. Whoever lives in that remembrance does not depart empty-handed. What the heart longs for is received as attention rests at the divine lotus feet, a tender image of turning to Hari in devotion.
+
+ਉਸ ਸਹਾਈ ਦਾ ਨਾਮ ਧਿਆ ਜਿਸ ਦਾ ਸਾਥ ਬਣਿਆ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਯਾਦ ਨਾਲ ਜੀਊਣ ਵਾਲਾ ਖ਼ਾਲੀ ਹੱਥ ਨਹੀਂ ਜਾਂਦਾ। ਮਨ ਦੀ ਮੁਰਾਦ ਪਾਉਣ ਦੀ ਗੱਲ ਨਾਲ ਹੀ ਕਿਹਾ ਹੈ ਕਿ ਚਿੱਤ ਪ੍ਰਭੂ ਦੇ ਕੋਮਲ ਚਰਨਾਂ ਵਿਚ ਜੋੜ, ਅਰਥਾਤ ਪਿਆਰ ਨਾਲ ਉਸ ਦੀ ਓਟ ਲੈ।
+
+Rows: 17ER, TY4D · Sources: original, d79, f79
+
+Water and land alike are filled by the Lord of the world. In Sahib Singh’s reading, the Lord looks graciously on each living being from within. Nanak closes by asking the beloved mind to burn away its delusion in holy company.
+
+ਪਾਣੀ ਤੇ ਧਰਤੀ ਸਭ ਅੰਦਰ ਜਗਤ ਦਾ ਮਾਲਕ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਪ੍ਰਭੂ ਹਰ ਜੀਵ ਦੇ ਅੰਦਰ ਵੱਸਦਿਆਂ ਉਸ ਵੱਲ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਨਾਨਕ ਪਿਆਰੇ ਮਨ ਨੂੰ ਸਾਧ ਸੰਗਤ ਵਿਚ ਆਪਣਾ ਭਰਮ ਸਾੜਨ ਲਈ ਆਖਦੇ ਹਨ।
+
+Rows: JRA3, WLBH · Sources: original, d79, f79
+
+#### Deep Study
+
+The invocation gives the address to the mind its setting in grace. Listen for who does the seeing in ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ. Sahib Singh takes the subject to be the Lord who sees all. The Faridkot Teeka gives that reading and a second possibility, an invitation to the mind to discern the One in every heart. Both connect the counsel to remember with the preceding image of divine presence on water and land.
+
+ਆਰੰਭ ਵਿਚ ਕਿਰਪਾ ਦਾ ਜ਼ਿਕਰ ਮਨ ਨੂੰ ਦਿੱਤੀ ਸਿੱਖਿਆ ਦਾ ਪਿਛੋਕੜ ਬਣਦਾ ਹੈ। ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ ਵਿਚ ਵੇਖਣ ਵਾਲਾ ਕੌਣ ਹੈ? ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਸਭ ਨੂੰ ਵੇਖਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਇਹ ਅਰਥ ਦੇ ਕੇ ਇਕ ਹੋਰ ਸੰਭਾਵਨਾ ਵੀ ਰੱਖਦਾ ਹੈ ਕਿ ਮਨ ਗਿਆਨ ਦੀ ਨਜ਼ਰ ਨਾਲ ਹਰੇਕ ਹਿਰਦੇ ਵਿਚ ਇੱਕ ਨੂੰ ਵੇਖੇ। ਦੋਹਾਂ ਪਾਠਾਂ ਦਾ ਸੰਬੰਧ ਪਹਿਲਾਂ ਆਏ ਜਲ ਅਤੇ ਥਲ ਵਿਚ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਦੇ ਚਿੱਤਰ ਨਾਲ ਹੈ।
+
+Rows: WEE4, C18H, 4YBR, 8WEC, 17ER, TY4D, JRA3, WLBH · Sources: original, d79, f79
+
+### A boat for a poisonous ocean
+
+ਵਿਹੁ ਦੇ ਸਾਗਰ ਲਈ ਬੇੜਾ
+
+43NL · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀ ਮਿਤ੍ਰਾ; ਹਰਿ ਬਿਨੁ. ਝੂਠੁ ਪਸਾਰੇ ॥
+
+RK93 · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਬਿਖੁ ਸਾਗਰੁ ਸੰਸਾਰੇ ॥
+
+JE77 · 79 · ਚਰਣ ਕਮਲ ਕਰਿ ਬੋਹਿਥੁ ਕਰਤੇ; ਸਹਸਾ ਦੂਖੁ. ਨ ਬਿਆਪੈ ॥
+
+HBMR · 79 · ਗੁਰੁ ਪੂਰਾ ਭੇਟੈ ਵਡਭਾਗੀ; ਆਠ ਪਹਰ ਪ੍ਰਭੁ ਜਾਪੈ ॥
+
+GS95 · 79 · ਆਦਿ ਜੁਗਾਦੀ ਸੇਵਕ ਸੁਆਮੀ; ਭਗਤਾ ਨਾਮੁ ਅਧਾਰੇ ॥
+
+052W · 79 · ਨਾਨਕੁ. ਸਿਖ ਦੇਇ ਮਨ ਪ੍ਰੀਤਮ; ਬਿਨੁ ਹਰਿ. ਝੂਠ ਪਸਾਰੇ ॥੨॥
+
+#### Simple
+
+The world’s attractions cannot keep the mind company forever. The Guru offers a way to cross what feels like a sea of poison. Take shelter with the Creator whose Name has sustained devotees through the ages.
+
+ਸੰਸਾਰ ਦੇ ਪਸਾਰੇ ਸਦਾ ਮਨ ਦਾ ਸਾਥ ਨਹੀਂ ਦੇ ਸਕਦੇ। ਵਿਹੁ ਵਰਗੇ ਇਸ ਸਮੁੰਦਰ ਨੂੰ ਪਾਰ ਕਰਨ ਦਾ ਰਾਹ ਗੁਰੂ ਦੱਸਦਾ ਹੈ। ਕਰਤਾਰ ਦਾ ਆਸਰਾ ਲੈ ਜਿਸ ਦੇ ਨਾਮ ਨੇ ਮੁੱਢ ਤੋਂ ਭਗਤਾਂ ਨੂੰ ਸਹਾਰਾ ਦਿੱਤਾ ਹੈ।
+
+Rows: 43NL, RK93, JE77, HBMR, GS95, 052W · Sources: original, d79
+
+#### Detailed
+
+The dear mind hears that apart from Hari the whole spread of things proves unreliable. The next line pictures life amid these attractions as an ocean of poison. Make the Creator’s lotus feet the ship, says the third line, so that dread and suffering lose their hold.
+
+ਪਹਿਲਾਂ ਪਿਆਰੇ ਮਨ ਨੂੰ ਦੱਸਿਆ ਹੈ ਕਿ ਹਰੀ ਤੋਂ ਬਿਨਾਂ ਜਗਤ ਦਾ ਕੋਈ ਖਿਲਾਰਾ ਤੋੜ ਤਕ ਨਹੀਂ ਨਿਭਦਾ। ਅਗਲੀ ਤੁਕ ਇਸ ਵਿਚ ਜੀਊਣ ਨੂੰ ਜ਼ਹਿਰ ਨਾਲ ਭਰੇ ਸਮੁੰਦਰ ਦਾ ਚਿੱਤਰ ਦਿੰਦੀ ਹੈ। ਫਿਰ ਕਰਤਾਰ ਦੇ ਚਰਨਾਂ ਨੂੰ ਬੇੜਾ ਬਣਾਉਣ ਲਈ ਕਿਹਾ ਹੈ ਤਾਂ ਕਿ ਸਹਿਮ ਤੇ ਦੁੱਖ ਹਾਵੀ ਨਾ ਹੋਣ।
+
+Rows: 43NL, RK93, JE77 · Sources: original, d79
+
+One who has the good fortune to meet the complete Guru remembers the Lord through all eight watches of day and night. From the beginning, across the ages, the Master has cared for those who serve. Devotees find their support in Naam. Nanak’s closing counsel repeats why the mind needs such a support even when other things surround it.
+
+ਜਿਸ ਨੂੰ ਵੱਡੇ ਭਾਗਾਂ ਨਾਲ ਪੂਰਾ ਗੁਰੂ ਮਿਲਦਾ ਹੈ, ਉਹ ਦਿਨ ਰਾਤ ਦੇ ਅੱਠੇ ਪਹਿਰ ਪ੍ਰਭੂ ਨੂੰ ਚੇਤੇ ਰੱਖਦਾ ਹੈ। ਮੁੱਢ ਤੋਂ, ਜੁਗਾਂ ਦੇ ਆਰੰਭ ਤੋਂ, ਮਾਲਕ ਆਪਣੇ ਸੇਵਕਾਂ ਦਾ ਰਾਖਾ ਹੈ। ਭਗਤਾਂ ਨੂੰ ਨਾਮ ਦਾ ਆਸਰਾ ਹੈ। ਨਾਨਕ ਮੁੜ ਮਨ ਨੂੰ ਚੇਤਾ ਦਿਵਾਉਂਦੇ ਹਨ ਕਿ ਹੋਰ ਸਾਰਾ ਪਸਾਰਾ ਅੰਤ ਤਕ ਸਾਥ ਦੇਣ ਵਾਲਾ ਨਹੀਂ।
+
+Rows: HBMR, GS95, 052W · Sources: original, d79
+
+#### Deep Study
+
+The same lotus feet that drew the mind’s attention become a ship. Sahib Singh reads ਝੂਠ here in terms of duration. The world cannot accompany the mind to the end. That reading ties the stanza back to the promise of lasting companionship. The eight watches and the succession of ages extend the question of trust from one person’s day to the long experience of devotees.
+
+ਜਿਨ੍ਹਾਂ ਚਰਨਾਂ ਵਿਚ ਪਹਿਲਾਂ ਚਿੱਤ ਜੋੜਿਆ ਸੀ, ਹੁਣ ਉਨ੍ਹਾਂ ਦਾ ਬੇੜਾ ਬਣਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਝੂਠ ਦਾ ਅਰਥ ਸਮੇਂ ਦੀ ਕਸਵੱਟੀ ਉੱਤੇ ਖੋਲ੍ਹਦੇ ਹਨ ਕਿ ਜਗਤ ਦਾ ਸਾਥ ਅੰਤ ਤਕ ਨਹੀਂ ਪੁੱਗਦਾ। ਇਸ ਨਾਲ ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਆਏ ਸਾਥ ਨਿਭਾਉਣ ਦੇ ਬਚਨ ਦੀ ਡੋਰ ਜੁੜਦੀ ਹੈ। ਅੱਠ ਪਹਿਰ ਇੱਕ ਮਨੁੱਖ ਦੇ ਦਿਨ ਰਾਤ ਨੂੰ ਘੇਰਦੇ ਹਨ ਅਤੇ ਜੁਗਾਂ ਦਾ ਜ਼ਿਕਰ ਭਗਤਾਂ ਦੇ ਚਿਰਾਂ ਤੋਂ ਬਣੇ ਭਰੋਸੇ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ।
+
+Rows: 43NL, RK93, JE77, HBMR, GS95, 052W · Sources: original, d79, f79
+
+### The cargo and the torn account
+
+ਖੇਪ ਅਤੇ ਪਾਟਿਆ ਲੇਖਾ
+
+UCVS · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਹਰਿ ਲਦੇ ਖੇਪ ਸਵਲੀ ॥
+
+5U13 · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਹਰਿ ਦਰੁ ਨਿਹਚਲੁ ਮਲੀ ॥
+
+KWZH · 79 · ਹਰਿ ਦਰੁ ਸੇਵੇ. ਅਲਖ ਅਭੇਵੇ; ਨਿਹਚਲੁ ਆਸਣੁ ਪਾਇਆ ॥
+
+HHQC · 79 · ਤਹ ਜਨਮ ਨ ਮਰਣੁ, ਨ ਆਵਣ ਜਾਣਾ; ਸੰਸਾ ਦੂਖੁ ਮਿਟਾਇਆ ॥
+
+SL50 · 79 · ਚਿਤ੍ਰ ਗੁਪਤ ਕਾ ਕਾਗਦੁ ਫਾਰਿਆ; ਜਮਦੂਤਾ ਕਛੂ ਨ ਚਲੀ ॥
+
+DBS2 · 79 · ਨਾਨਕੁ. ਸਿਖ ਦੇਇ ਮਨ ਪ੍ਰੀਤਮ; ਹਰਿ ਲਦੇ ਖੇਪ ਸਵਲੀ ॥੩॥
+
+#### Simple
+
+Imagine setting out with goods that will still have worth when you arrive. For the mind, this cargo is Hari’s Name. A place at Hari’s door gives such steadiness that even the account kept by death loses its power to frighten.
+
+ਸਫ਼ਰ ਵਾਸਤੇ ਉਹ ਸੌਦਾ ਲੱਦ ਜਿਸ ਦੀ ਅੰਤ ਵਿਚ ਵੀ ਕਦਰ ਹੈ। ਮਨ ਲਈ ਇਹ ਸੌਦਾ ਹਰੀ ਦਾ ਨਾਮ ਹੈ। ਹਰੀ ਦੇ ਦਰ ਦੀ ਓਟ ਐਸੀ ਅਡੋਲਤਾ ਬਖ਼ਸ਼ਦੀ ਹੈ ਕਿ ਮੌਤ ਦੇ ਲੇਖੇ ਦਾ ਡਰ ਵੀ ਨਹੀਂ ਰਹਿੰਦਾ।
+
+Rows: UCVS, 5U13, KWZH, HHQC, SL50, DBS2 · Sources: original, d79
+
+#### Detailed
+
+Load the worthwhile cargo of Naam, the friend is told, and hold fast to Hari’s enduring door. Serving there gives a firm resting place even though the One served cannot be seen with ordinary sight or fathomed.
+
+ਮਿੱਤਰ ਮਨ ਨੂੰ ਪਹਿਲਾਂ ਨਾਮ ਦੀ ਲਾਹੇਵੰਦੀ ਖੇਪ ਲੱਦਣ ਤੇ ਫਿਰ ਹਰੀ ਦਾ ਅਟੱਲ ਦਰ ਮੱਲਣ ਲਈ ਆਖਿਆ ਹੈ। ਜਿਸ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ ਉਹ ਆਮ ਨਜ਼ਰ ਤੋਂ ਪਰੇ ਹੈ, ਉਸ ਦਾ ਭੇਤ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ। ਉਸੇ ਦਰ ਦੀ ਸੇਵਾ ਨਾਲ ਟਿਕਾਊ ਆਸਣ ਮਿਲਦਾ ਹੈ।
+
+Rows: UCVS, 5U13, KWZH · Sources: original, d79, f79
+
+Within that abiding state, birth and death, coming and going, cease. Anxiety and pain subside. The paper of Chitr Gupat, the recorder of deeds, is torn. Death’s messengers have no power there. Nanak returns to the merchant’s task of loading a cargo whose value survives this reckoning.
+
+ਉਸ ਅਡੋਲ ਟਿਕਾਣੇ ਜਨਮ ਮਰਨ ਦਾ ਆਉਣਾ ਜਾਣਾ ਮੁੱਕਦਾ ਹੈ ਤੇ ਸਹਿਮ ਅਤੇ ਦੁੱਖ ਮਿਟਦੇ ਹਨ। ਕਰਮਾਂ ਦਾ ਹਿਸਾਬ ਲਿਖਣ ਵਾਲੇ ਚਿਤ੍ਰ ਗੁਪਤ ਦਾ ਕਾਗਦ ਪਾਟ ਜਾਂਦਾ ਹੈ, ਉਥੇ ਜਮਦੂਤਾਂ ਦੀ ਪੇਸ਼ ਨਹੀਂ ਜਾਂਦੀ। ਨਾਨਕ ਫੇਰ ਮਨ ਨੂੰ ਉਸ ਨਾਮ ਦੀ ਖੇਪ ਲੱਦਣ ਲਈ ਕਹਿੰਦੇ ਹਨ ਜੋ ਇਸ ਲੇਖੇ ਵੇਲੇ ਵੀ ਕੰਮ ਆਉਂਦੀ ਹੈ।
+
+Rows: HHQC, SL50, DBS2 · Sources: original, d79, f79
+
+#### Deep Study
+
+Two forms of accounting meet here. A merchant chooses what to carry, then a court’s account itself is torn. For ਸਵਲੀ Sahib Singh stresses the gain the cargo yields. The Faridkot Teeka also entertains its low cost. The torn sheet ends the reckoning without any payment being named. Sahib Singh reads the recorders’ hidden pictures as impressions left by acts and relates the torn sheet to a life no longer supplying harmful deeds for the ledger.
+
+ਇਥੇ ਲੇਖੇ ਦੇ ਦੋ ਚਿੱਤਰ ਮਿਲਦੇ ਹਨ। ਵਪਾਰੀ ਪਹਿਲਾਂ ਚੁਣਦਾ ਹੈ ਕਿ ਕੀ ਲੱਦਣਾ ਹੈ, ਫਿਰ ਦਰਬਾਰ ਦਾ ਲੇਖਾ ਹੀ ਪਾਟ ਜਾਂਦਾ ਹੈ। ਸਵਲੀ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਲਾਭ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਖੇਪ ਦਾ ਸਸਤਾ ਹੋਣਾ ਵੀ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਲੇਖਾ ਪਾਟਣ ਸਮੇਂ ਕੋਈ ਰਕਮ ਤਾਰਨ ਦਾ ਜ਼ਿਕਰ ਨਹੀਂ। ਸਾਹਿਬ ਸਿੰਘ ਚਿਤ੍ਰ ਗੁਪਤ ਦੇ ਲੁਕਵੇਂ ਚਿੱਤਰਾਂ ਨੂੰ ਕਰਮਾਂ ਦੇ ਸੰਸਕਾਰਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਅਨੁਸਾਰ ਜੀਵਨ ਅਜਿਹਾ ਹੋ ਜਾਂਦਾ ਹੈ ਕਿ ਮੰਦੇ ਕਰਮ ਲੇਖੇ ਵਿਚ ਲਿਖਣ ਨੂੰ ਨਹੀਂ ਰਹਿੰਦੇ।
+
+Rows: UCVS, 5U13, KWZH, HHQC, SL50, DBS2 · Sources: original, d79, f79
+
+### A dwelling among the saints
+
+ਸੰਤਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਵਸੇਬਾ
+
+HBKG · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਕਰਿ ਸੰਤਾ ਸੰਗਿ ਨਿਵਾਸੋ ॥
+
+FCE6 · 79 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਹਰਿ ਨਾਮੁ ਜਪਤ ਪਰਗਾਸੋ ॥
+
+6347 · 79 · ਸਿਮਰਿ ਸੁਆਮੀ. ਸੁਖਹ ਗਾਮੀ; ਇਛ ਸਗਲੀ ਪੁੰਨੀਆ ॥
+
+S4LJ · 80 · ਪੁਰਬੇ ਕਮਾਏ. ਸ੍ਰੀਰੰਗ ਪਾਏ; ਹਰਿ ਮਿਲੇ ਚਿਰੀ ਵਿਛੁੰਨਿਆ ॥
+
+LK8N · 80 · ਅੰਤਰਿ ਬਾਹਰਿ ਸਰਬਤਿ ਰਵਿਆ; ਮਨਿ ਉਪਜਿਆ ਬਿਸੁਆਸੋ ॥
+
+HP3B · 80 · ਨਾਨਕੁ. ਸਿਖ ਦੇਇ ਮਨ ਪ੍ਰੀਤਮ; ਕਰਿ ਸੰਤਾ ਸੰਗਿ ਨਿਵਾਸੋ ॥੪॥
+
+#### Simple
+
+In the company of the saints, remembrance brings light. After long separation the mind discovers the Lord within and everywhere outside it. This is where Nanak asks the dear friend to make a home.
+
+ਸੰਤਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਨਾਮ ਜਪਣ ਨਾਲ ਅੰਦਰ ਚਾਨਣ ਹੁੰਦਾ ਹੈ। ਚਿਰ ਦੇ ਵਿਛੋੜੇ ਪਿੱਛੋਂ ਮਨ ਨੂੰ ਪ੍ਰਭੂ ਆਪਣੇ ਅੰਦਰ ਤੇ ਬਾਹਰ ਹਰ ਥਾਂ ਦਿੱਸਦਾ ਹੈ। ਨਾਨਕ ਮਿੱਤਰ ਮਨ ਨੂੰ ਅਜਿਹੀ ਸੰਗਤ ਵਿਚ ਵੱਸਣ ਦਾ ਉਪਦੇਸ਼ ਦਿੰਦੇ ਹਨ।
+
+Rows: HBKG, FCE6, 6347, S4LJ, LK8N, HP3B · Sources: original, d79, d80
+
+#### Detailed
+
+Make your dwelling with the saints, the mind is urged. Chanting Hari’s Name brings light. Remember the Master who leads to peace, and the desires of the heart find fulfillment.
+
+ਮਨ ਨੂੰ ਸੰਤਾਂ ਦੇ ਨਾਲ ਵਸੇਬਾ ਕਰਨ ਲਈ ਆਖਿਆ ਹੈ। ਹਰੀ ਦਾ ਨਾਮ ਜਪਣ ਨਾਲ ਅੰਦਰ ਆਤਮਕ ਚਾਨਣ ਹੁੰਦਾ ਹੈ। ਸੁਖ ਦੇਣ ਵਾਲੇ ਮਾਲਕ ਦੇ ਸਿਮਰਨ ਵਿਚ ਚਿੱਤ ਦੀਆਂ ਇੱਛਾਵਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।
+
+Rows: HBKG, FCE6, 6347 · Sources: original, d79, f79
+
+Earlier good deeds bear fruit in meeting Sri Rang, the divine Beloved, after long estrangement. Faith in the One permeating inward life and the whole world has now arisen in the mind. Nanak repeats the counsel to dwell in the company that nurtures this recognition.
+
+ਪਹਿਲਾਂ ਦੀ ਨੇਕ ਕਮਾਈ ਫਲਦੀ ਹੈ ਤੇ ਚਿਰ ਤੋਂ ਵਿਛੁੜੇ ਨੂੰ ਸ੍ਰੀਰੰਗ ਪ੍ਰਭੂ ਦਾ ਮੇਲ ਮਿਲਦਾ ਹੈ। ਮਨ ਵਿਚ ਹੁਣ ਇਹ ਨਿਸ਼ਚਾ ਉੱਠਿਆ ਹੈ ਕਿ ਅੰਦਰ, ਬਾਹਰ, ਹਰੇਕ ਥਾਂ ਉਹੋ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਨਾਨਕ ਮੁੜ ਮਨ ਨੂੰ ਉਸ ਸੰਤ ਸੰਗਤ ਵਿਚ ਵੱਸਣ ਲਈ ਆਖਦੇ ਹਨ ਜਿਥੇ ਇਹ ਪਛਾਣ ਜਾਗਦੀ ਹੈ।
+
+Rows: S4LJ, LK8N, HP3B · Sources: original, d79, f80
+
+#### Deep Study
+
+The passage begins and ends with an address about where to live. Between them, its scale widens from company with particular people to recognizing presence everywhere. The Faridkot Teeka names the light of discernment and reads this settled recognition as the meeting itself. Both commentaries connect ਪੁਰਬੇ ਕਮਾਏ with good actions in a previous birth. The speaker is accounting for a long separation ending, rather than assessing another person’s worth.
+
+ਬੰਦ ਦੇ ਦੋਵੇਂ ਸਿਰਿਆਂ ਉੱਤੇ ਸਵਾਲ ਵਸੇਬੇ ਦਾ ਹੈ। ਵਿਚਕਾਰ ਨਜ਼ਰ ਦਾ ਘੇਰਾ ਸੰਤ ਜਨਾਂ ਦੀ ਸੰਗਤ ਤੋਂ ਵਧ ਕੇ ਹਰੇਕ ਥਾਂ ਤਕ ਫੈਲਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਚਾਨਣ ਨੂੰ ਬਿਬੇਕ ਦਾ ਪ੍ਰਕਾਸ਼ ਕਹਿੰਦਾ ਹੈ ਤੇ ਸਰਬ ਵਿਆਪਕਤਾ ਦੇ ਇਸ ਪੱਕੇ ਨਿਸ਼ਚੇ ਵਿਚ ਹੀ ਮਿਲਾਪ ਵੇਖਦਾ ਹੈ। ਦੋਵੇਂ ਟੀਕੇ ਪੁਰਬੇ ਕਮਾਏ ਨੂੰ ਪਹਿਲੇ ਜਨਮ ਦੀ ਚੰਗੀ ਕਰਨੀ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇਥੇ ਚਿਰਾਂ ਦਾ ਵਿਛੋੜਾ ਮੁੱਕਣ ਦੀ ਗੱਲ ਉਸ ਜੀਵ ਦੇ ਅਨੁਭਵ ਵਿਚ ਹੋ ਰਹੀ ਹੈ।
+
+Rows: HBKG, FCE6, 6347, S4LJ, LK8N, HP3B · Sources: original, d79, f79, f80
+
+### Water for the fish, wealth for the heart
+
+ਮੱਛੀ ਦਾ ਜਲ ਤੇ ਹਿਰਦੇ ਦਾ ਧਨ
+
+D761 · 80 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਹਰਿ ਪ੍ਰੇਮ ਭਗਤਿ. ਮਨੁ ਲੀਨਾ ॥
+
+5HE0 · 80 · ਮਨ ਪਿਆਰਿਆ ਜੀਉ ਮਿਤ੍ਰਾ; ਹਰਿ ਜਲ ਮਿਲਿ. ਜੀਵੇ ਮੀਨਾ ॥
+
+1KM1 · 80 · ਹਰਿ ਪੀ ਆਘਾਨੇ. ਅੰਮ੍ਰਿਤ ਬਾਨੇ; ਸ੍ਰਬ ਸੁਖਾ ਮਨ ਵੁਠੇ ॥
+
+JWVD · 80 · ਸ੍ਰੀਧਰ ਪਾਏ. ਮੰਗਲ ਗਾਏ; ਇਛ ਪੁੰਨੀ. ਸਤਿਗੁਰ ਤੁਠੇ ॥
+
+G68D · 80 · ਲੜਿ ਲੀਨੇ ਲਾਏ, ਨਉ ਨਿਧਿ ਪਾਏ; ਨਾਉ ਸਰਬਸੁ ਠਾਕੁਰਿ ਦੀਨਾ ॥
+
+G0LP · 80 · ਨਾਨਕ. ਸਿਖ ਸੰਤ ਸਮਝਾਈ; ਹਰਿ ਪ੍ਰੇਮ ਭਗਤਿ. ਮਨੁ ਲੀਨਾ ॥੫॥੧॥੨॥
+
+#### Simple
+
+A fish lives in water. The mind lives in loving devotion to Hari. Praise quenches its thirst and gives it a song. Held close by the Giver, it treasures the Name as everything it possesses.
+
+ਜਿਵੇਂ ਮੱਛੀ ਜਲ ਵਿਚ ਜੀਊਂਦੀ ਹੈ, ਮਨ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਜੀਊਂਦਾ ਹੈ। ਸਿਫ਼ਤਿ ਦੀ ਬਾਣੀ ਉਸ ਦੀ ਤ੍ਰੇਹ ਬੁਝਾਉਂਦੀ ਹੈ ਤੇ ਉਸ ਨੂੰ ਖ਼ੁਸ਼ੀ ਦਾ ਗੀਤ ਦਿੰਦੀ ਹੈ। ਦਾਤਾਰ ਦੇ ਲੜ ਲੱਗ ਕੇ ਉਸ ਲਈ ਨਾਮ ਹੀ ਸਾਰਾ ਧਨ ਬਣ ਜਾਂਦਾ ਹੈ।
+
+Rows: D761, 5HE0, 1KM1, JWVD, G68D, G0LP · Sources: original, d80
+
+#### Detailed
+
+Addressing the dear mind again, the stanza describes a mind immersed in love of Hari. Meeting Hari sustains it as water sustains a fish. In Sahib Singh’s reading, drinking the life-giving Bani of praise satisfies thirst and all kinds of peace come to dwell within.
+
+ਪਿਆਰੇ ਮਨ ਦੇ ਸੰਬੋਧਨ ਪਿੱਛੋਂ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਡੁੱਬੇ ਮਨ ਦਾ ਹਾਲ ਆਉਂਦਾ ਹੈ। ਹਰੀ ਦਾ ਮੇਲ ਉਸ ਲਈ ਇਉਂ ਜੀਵਨ ਹੈ ਜਿਵੇਂ ਮੱਛੀ ਲਈ ਪਾਣੀ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਸਿਫ਼ਤਿ ਦੀ ਅੰਮ੍ਰਿਤ ਬਾਣੀ ਪੀ ਕੇ ਤ੍ਰੇਹ ਮੁੱਕਦੀ ਹੈ ਅਤੇ ਸਾਰੇ ਸੁਖ ਅੰਦਰ ਆ ਵੱਸਦੇ ਹਨ।
+
+Rows: D761, 5HE0, 1KM1 · Sources: original, d80, f80
+
+Meeting Sridhar, the Lord, brings songs of joy. The wish is fulfilled through the True Guru’s favour. Taken by the hem into divine protection, the devotee receives the nine treasures in the Name bestowed as all wealth by the Master. The final line returns to a mind absorbed in loving devotion after the saints have made the teaching understood.
+
+ਸ੍ਰੀਧਰ ਪ੍ਰਭੂ ਦਾ ਮੇਲ ਹੋਣ ਤੇ ਖ਼ੁਸ਼ੀ ਦੇ ਗੀਤ ਗਾਏ ਜਾਂਦੇ ਹਨ। ਸਤਿਗੁਰੂ ਦੇ ਤ੍ਰੁੱਠਣ ਨਾਲ ਮੁਰਾਦ ਪੂਰੀ ਹੋਈ। ਜਿਸ ਨੂੰ ਆਪਣੇ ਲੜ ਲਾ ਲਿਆ, ਉਸ ਨੂੰ ਨੌਂ ਖ਼ਜ਼ਾਨੇ ਮਿਲ ਗਏ, ਕਿਉਂਕਿ ਠਾਕੁਰ ਨੇ ਨਾਮ ਹੀ ਸਾਰਾ ਧਨ ਕਰ ਕੇ ਬਖ਼ਸ਼ਿਆ। ਅਖੀਰ ਵਿਚ ਸੰਤ ਜਨਾਂ ਦੀ ਸਿੱਖਿਆ ਸਮਝ ਕੇ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਲੀਨ ਹੋਏ ਮਨ ਵੱਲ ਮੁੜਦੇ ਹਾਂ।
+
+Rows: JWVD, G68D, G0LP · Sources: original, d80, f80
+
+#### Deep Study
+
+The fish image gives way to drinking and singing. Sahib Singh hears ਅੰਮ੍ਰਿਤ ਬਾਨੇ as the life-giving Bani that one drinks. The Faridkot Teeka instead hears a change in the drinkers themselves: their own words become nectar-like. The distinction helps us hear two movements, receiving praise as nourishment and speaking differently after receiving it. The final gift, named by the agent form ਠਾਕੁਰਿ, brings the poem back to the Name with which the friend was first entrusted.
+
+ਮੱਛੀ ਤੇ ਪਾਣੀ ਦੇ ਚਿੱਤਰ ਤੋਂ ਅੱਗੇ ਪੀਣਾ ਤੇ ਗਾਉਣਾ ਆਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਮ੍ਰਿਤ ਬਾਨੇ ਨੂੰ ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲੀ ਬਾਣੀ ਸਮਝਦੇ ਹਨ ਜੋ ਪੀਤੀ ਜਾਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਧਿਆਨ ਪੀਣ ਵਾਲਿਆਂ ਦੇ ਆਪਣੇ ਬਚਨਾਂ ਵੱਲ ਜਾਂਦਾ ਹੈ ਜੋ ਅੰਮ੍ਰਿਤ ਵਰਗੇ ਹੋ ਜਾਂਦੇ ਹਨ। ਇਕ ਪੜ੍ਹਤ ਵਿਚ ਸਿਫ਼ਤਿ ਖ਼ੁਰਾਕ ਹੈ, ਦੂਜੀ ਵਿਚ ਉਸ ਨਾਲ ਰੱਜੇ ਮਨੁੱਖ ਦਾ ਬੋਲ ਵੀ ਬਦਲਦਾ ਹੈ। ਅਖੀਰ ਤੇ ਠਾਕੁਰਿ ਦੱਸਦਾ ਹੈ ਕਿ ਦਾਤ ਦੇਣ ਵਾਲਾ ਮਾਲਕ ਹੈ। ਉਹੀ ਨਾਮ ਫਿਰ ਸਾਹਮਣੇ ਹੈ ਜਿਸ ਨੂੰ ਸ਼ੁਰੂ ਵਿਚ ਮਿੱਤਰ ਮਨ ਨੂੰ ਸਾਂਭਣ ਲਈ ਕਿਹਾ ਸੀ।
+
+Rows: D761, 5HE0, 1KM1, JWVD, G68D, G0LP · Sources: original, d80, f80
+
+### Word notes
+
+**ਸਮਾਲੇ** · 4YBR
+
+Sahib Singh reads the form as an instruction addressed to the mind, to hold the Name in its keeping.
+
+ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਰੂਪ ਦਾ ਅਰਥ ਮਨ ਨੂੰ ਕੀਤੀ ਤਾਕੀਦ ਵਜੋਂ ਕਰਦੇ ਹਨ ਕਿ ਨਾਮ ਆਪਣੇ ਅੰਦਰ ਸਾਂਭ ਰੱਖ।
+
+Sources: original, d79
+
+**ਬੋਹਿਥੁ** · JE77
+
+A ship. The instruction ਕਰਿ makes the Creator’s feet the vessel for the crossing.
+
+ਵੱਡਾ ਬੇੜਾ। ਕਰਿ ਆਖ ਕੇ ਮਨ ਨੂੰ ਕਰਤਾਰ ਦੇ ਚਰਨਾਂ ਦਾ ਆਸਰਾ ਪਾਰ ਲੰਘਣ ਲਈ ਬੇੜਾ ਬਣਾਉਣ ਨੂੰ ਕਿਹਾ ਹੈ।
+
+Sources: original, d79
+
+**ਸਵਲੀ** · UCVS
+
+An adjective qualifying the load. The Darpan stresses its yield, while the Faridkot Teeka also allows inexpensive.
+
+ਖੇਪ ਦਾ ਗੁਣ ਦੱਸਦਾ ਸ਼ਬਦ। ਦਰਪਣ ਲਾਹੇਵੰਦੀ ਖੇਪ ਦਾ ਅਰਥ ਕਰਦਾ ਹੈ, ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਸਸਤੀ ਖੇਪ ਦਾ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ।
+
+Sources: original, d79, f79
+
+**ਤਹ** · HHQC
+
+There, pointing back to the unshakable seat just named.
+
+ਉਥੇ। ਇਸ਼ਾਰਾ ਪਿਛਲੀ ਤੁਕ ਦੇ ਨਿਹਚਲ ਆਸਣ ਵੱਲ ਹੈ।
+
+Sources: original, d79
+
+**ਮਨਿ** · LK8N
+
+In the mind, the place where conviction arises.
+
+ਮਨ ਵਿਚ। ਇਹ ਉਸ ਥਾਂ ਦਾ ਬੋਧ ਕਰਾਉਂਦਾ ਹੈ ਜਿਥੇ ਭਰੋਸਾ ਜਾਗਦਾ ਹੈ।
+
+Sources: original, d79
+
+**ਠਾਕੁਰਿ** · G68D
+
+The Lord as the one who gave. The gift in this clause is the Name.
+
+ਠਾਕੁਰ ਨੇ। ਇਹ ਰੂਪ ਦੇਣ ਵਾਲੇ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ ਤੇ ਇਸ ਵਾਕ ਵਿਚ ਦਿੱਤੀ ਦਾਤ ਨਾਮ ਹੈ।
+
+Sources: original, d80
+
+### Separate reflection
+
+If you addressed your mind as a friend at the close of the day, what could you thank it for holding close? Which of the chhant’s images would help you speak to it with tenderness?
+
+ਦਿਨ ਦੇ ਅਖੀਰ ਉੱਤੇ ਆਪਣੇ ਮਨ ਨੂੰ ਮਿੱਤਰ ਜਾਣ ਕੇ ਗੱਲ ਕਰੋ। ਅੱਜ ਉਸ ਨੇ ਕਿਹੜੀ ਯਾਦ ਸਾਂਭੀ ਜਿਸ ਲਈ ਤੁਸੀਂ ਉਸ ਦਾ ਧੰਨਵਾਦ ਕਰ ਸਕਦੇ ਹੋ? ਛੰਤ ਦਾ ਕਿਹੜਾ ਚਿੱਤਰ ਤੁਹਾਡੇ ਬੋਲਾਂ ਵਿਚ ਨਰਮੀ ਲਿਆਉਂਦਾ ਹੈ?
+
+### Sources and inspection declarations
+
+original · Sri Guru Granth Sahib Ji · Shabad OS 5.0.0-next.0
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group 983; Ang 79, 80
+
+PINNED_ORIGINAL_VERIFIED · Pinned original
+
+d79 · Professor Sahib Singh, Sri Guru Granth Darpan, Punjabi web edition
+
+https://www.gurugranthdarpan.net/0079.html
+
+Locator: Stanzas 1–4 of Mahalla 5 Chhant on this commentary webpage (stanza 4 straddles Angs 79–80).
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:10.631Z
+
+f79 · Faridkot Teeka (Giani Badan Singh), Punjabi commentary as transcribed by BaniDB
+
+https://api.banidb.com/v2/angs/79
+
+Locator: Ang 79, BaniDB verse IDs 3164–3184, translation.pu.ft.unicode.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:10.631Z
+
+d80 · Professor Sahib Singh, Sri Guru Granth Darpan, Punjabi web edition
+
+https://www.gurugranthdarpan.net/0080.html
+
+Locator: Closing stanza 5 of Mahalla 5 Chhant, ending 5/1/2.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:10.631Z
+
+f80 · Faridkot Teeka (Giani Badan Singh), Punjabi commentary as transcribed by BaniDB
+
+https://api.banidb.com/v2/angs/80
+
+Locator: Ang 80, BaniDB verse IDs 3185–3193, translation.pu.ft.unicode.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:28:10.631Z
