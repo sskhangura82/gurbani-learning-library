@@ -1,0 +1,1177 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "note": "Each picture is a label file. The builder draws it. Types: process, loop, curve, map, chart, anatomy, comparison, timeline, classification, layers.",
+ "diagrams": [
+  {
+   "id": "d-stress-process",
+   "type": "process",
+   "title": "The stress response, step by step",
+   "caption": "Two arms, one fast and one slow, followed by brakes.",
+   "steps": [
+    {
+     "label": "The brain reads the demand",
+     "note": "What does this mean? Can I control it?"
+    },
+    {
+     "label": "Fast arm: nerves and adrenaline",
+     "chip": "seconds",
+     "note": "Heart quickens, airways open"
+    },
+    {
+     "label": "Slow arm: the cortisol chain",
+     "chip": "minutes",
+     "note": "Fuel released, immune activity adjusted"
+    },
+    {
+     "label": "The brakes come on",
+     "note": "Cortisol turns down its own release"
+    },
+    {
+     "label": "Back to rest, with a lesson kept",
+     "note": "Memory shapes the next response"
+    }
+   ],
+   "twin": [
+    "Step one: the brain reads the demand and asks what it means and whether it can be controlled.",
+    "Step two, within seconds: the fast arm. Nerves and adrenaline quicken the heart and open the airways.",
+    "Step three, within minutes: the slow arm. The cortisol chain releases fuel and adjusts immune activity.",
+    "Step four: the brakes come on. Cortisol turns down its own release.",
+    "Step five: the body returns to rest, and memory of the event shapes the next response."
+   ]
+  },
+  {
+   "id": "d-hpa-loop",
+   "type": "loop",
+   "title": "The cortisol chain and its brake",
+   "caption": "Three messengers pass the signal down. The last one switches the first two down.",
+   "nodes": [
+    {
+     "label": "Hypothalamus",
+     "note": "Small region at the base of the brain"
+    },
+    {
+     "label": "Pituitary gland",
+     "note": "Just beneath the brain"
+    },
+    {
+     "label": "Adrenal cortex",
+     "note": "Outer layer of the glands above the kidneys"
+    },
+    {
+     "label": "Body and brain",
+     "note": "Fuel released, immune activity adjusted"
+    }
+   ],
+   "signals": [
+    "CRH",
+    "ACTH",
+    "Cortisol"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     1,
+     0
+    ],
+    "label": "Cortisol turns the signal down"
+   },
+   "twin": [
+    "The hypothalamus releases CRH, which acts on the pituitary gland.",
+    "The pituitary gland releases ACTH, which acts on the adrenal cortex.",
+    "The adrenal cortex releases cortisol, which acts on the body and the brain.",
+    "A dashed line runs from cortisol back up to the pituitary gland and the hypothalamus, each marked with a minus sign: cortisol turns its own signal down."
+   ]
+  },
+  {
+   "id": "d-ans-compare",
+   "type": "comparison",
+   "title": "Two branches, organ by organ",
+   "caption": "Typical effects. Both branches are active all day, and they can rise together.",
+   "rowHead": "Organ",
+   "columns": [
+    "Sympathetic",
+    "Parasympathetic"
+   ],
+   "rows": [
+    {
+     "label": "Main job",
+     "cells": [
+      "Mobilise",
+      "Conserve and restore"
+     ]
+    },
+    {
+     "label": "Heart",
+     "cells": [
+      "Beats faster and harder",
+      "Beats slower"
+     ]
+    },
+    {
+     "label": "Airways",
+     "cells": [
+      "Widen",
+      "Narrow slightly"
+     ]
+    },
+    {
+     "label": "Stomach and gut",
+     "cells": [
+      "Digestion slows",
+      "Digestion active"
+     ]
+    },
+    {
+     "label": "Pupils",
+     "cells": [
+      "Widen",
+      "Narrow"
+     ]
+    },
+    {
+     "label": "Sweat glands",
+     "cells": [
+      "Switch on",
+      "No direct supply"
+     ]
+    },
+    {
+     "label": "Adrenal glands",
+     "cells": [
+      "Release adrenaline",
+      "No direct supply"
+     ]
+    },
+    {
+     "label": "Chemical messenger",
+     "cells": [
+      "Mostly noradrenaline",
+      "Acetylcholine"
+     ]
+    }
+   ],
+   "twin": [
+    "A table of eight rows comparing the two branches: their main job, what each does to the heart, airways, gut, pupils, sweat glands and adrenal glands, and which chemical messenger each uses."
+   ],
+   "honesty": "Original table of standard physiology. Effects are typical, not fixed: the two branches are adjusted organ by organ."
+  },
+  {
+   "id": "d-pfc-curve",
+   "type": "curve",
+   "title": "Prefrontal networks work best in the middle",
+   "caption": "Too little signal and too much signal both weaken them.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       10
+      ],
+      [
+       12,
+       28
+      ],
+      [
+       25,
+       60
+      ],
+      [
+       38,
+       88
+      ],
+      [
+       50,
+       98
+      ],
+      [
+       62,
+       88
+      ],
+      [
+       75,
+       60
+      ],
+      [
+       88,
+       28
+      ],
+      [
+       100,
+       10
+      ]
+     ],
+     "yLabel": "Strength of prefrontal networks",
+     "xLabel": "Noradrenaline and dopamine reaching the prefrontal cortex",
+     "zones": [
+      {
+       "from": 0,
+       "to": 33,
+       "tone": "low",
+       "label": "Too little",
+       "note": "Drowsy, bored, drifting"
+      },
+      {
+       "from": 33,
+       "to": 67,
+       "tone": "ok",
+       "label": "Moderate",
+       "note": "Alert, interested, focused"
+      },
+      {
+       "from": 67,
+       "to": 100,
+       "tone": "high",
+       "label": "Too much",
+       "note": "Uncontrollable stress: scattered, reactive"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve shaped like a hill. The horizontal direction is the amount of noradrenaline and dopamine reaching the prefrontal cortex. The height is the strength of prefrontal networks.",
+    "On the left, too little signal: drowsy, bored and drifting, with weak networks.",
+    "In the middle, a moderate signal: alert, interested and focused, with the networks at their strongest.",
+    "On the right, too much signal, as in uncontrollable stress: scattered and reactive, with weak networks again."
+   ],
+   "honesty": "Original schematic of a model built mostly on animal studies. The curve has no scale: nobody can read off their own position."
+  },
+  {
+   "id": "d-allostatic-patterns",
+   "type": "curve",
+   "layout": "multiples",
+   "title": "One healthy pattern and four costly ones",
+   "caption": "How a helpful response turns into wear.",
+   "legend": "A triangle marks a demand. Each curve is the size of the body’s response over time.",
+   "panels": [
+    {
+     "title": "Healthy: rise, fall, pause",
+     "ok": true,
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       30,
+       86
+      ],
+      [
+       46,
+       86
+      ],
+      [
+       62,
+       8
+      ],
+      [
+       100,
+       8
+      ]
+     ],
+     "events": [
+      16
+     ],
+     "note": "The demand passes and the response switches off."
+    },
+    {
+     "title": "Too many hits",
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       14,
+       82
+      ],
+      [
+       22,
+       34
+      ],
+      [
+       30,
+       84
+      ],
+      [
+       38,
+       34
+      ],
+      [
+       46,
+       86
+      ],
+      [
+       54,
+       34
+      ],
+      [
+       62,
+       84
+      ],
+      [
+       70,
+       34
+      ],
+      [
+       78,
+       86
+      ],
+      [
+       88,
+       46
+      ],
+      [
+       100,
+       36
+      ]
+     ],
+     "events": [
+      6,
+      24,
+      40,
+      56,
+      72
+     ],
+     "note": "Demand follows demand with no real pause."
+    },
+    {
+     "title": "No getting used to it",
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       8,
+       8
+      ],
+      [
+       17,
+       82
+      ],
+      [
+       28,
+       9
+      ],
+      [
+       38,
+       9
+      ],
+      [
+       47,
+       82
+      ],
+      [
+       58,
+       9
+      ],
+      [
+       68,
+       9
+      ],
+      [
+       77,
+       82
+      ],
+      [
+       88,
+       9
+      ],
+      [
+       100,
+       8
+      ]
+     ],
+     "events": [
+      8,
+      38,
+      68
+     ],
+     "note": "The same demand, repeated. The response stays just as large each time."
+    },
+    {
+     "title": "Slow to switch off",
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       30,
+       86
+      ],
+      [
+       50,
+       82
+      ],
+      [
+       70,
+       70
+      ],
+      [
+       86,
+       58
+      ],
+      [
+       100,
+       50
+      ]
+     ],
+     "events": [
+      16
+     ],
+     "note": "The demand has passed. The response stays raised."
+    },
+    {
+     "title": "Too weak a response",
+     "points": [
+      [
+       0,
+       8
+      ],
+      [
+       16,
+       8
+      ],
+      [
+       30,
+       26
+      ],
+      [
+       46,
+       26
+      ],
+      [
+       62,
+       9
+      ],
+      [
+       100,
+       8
+      ]
+     ],
+     "events": [
+      16
+     ],
+     "note": "One system under-responds, so other systems overwork to make up for it."
+    }
+   ],
+   "twin": [
+    "Five small graphs, each showing the body’s response over time. A triangle marks each demand.",
+    "Healthy: one demand, the response rises, holds briefly and falls back to baseline, followed by a pause.",
+    "Too many hits: five demands close together. The response never returns to baseline between them.",
+    "No getting used to it: the same demand three times. The response is just as large each time.",
+    "Slow to switch off: one demand. The response rises and then comes down only slowly, still raised at the end.",
+    "Too weak a response: one demand. The response barely rises, so other systems have to overwork."
+   ],
+   "honesty": "Original schematic of the four situations Bruce McEwen described in 1998. The curves are drawn to explain; they are not measurements."
+  },
+  {
+   "id": "d-stress-layers",
+   "type": "layers",
+   "title": "From molecule to workplace",
+   "caption": "Long stress can be described at every level. No level is the real one.",
+   "layers": [
+    {
+     "label": "Molecules",
+     "examples": "Cortisol, adrenaline, noradrenaline, immune messengers"
+    },
+    {
+     "label": "Cells",
+     "examples": "Receptors on nerve, immune, fat and blood-vessel cells"
+    },
+    {
+     "label": "Circuits and organs",
+     "examples": "Prefrontal cortex, amygdala, hippocampus; heart, vessels, gut"
+    },
+    {
+     "label": "Body systems",
+     "examples": "The cortisol chain, autonomic nerves, immune and metabolic systems"
+    },
+    {
+     "label": "The person",
+     "examples": "Sleep, mood, attention, habits, sense of control"
+    },
+    {
+     "label": "Work and society",
+     "examples": "Workload, say over the work, support, fairness, security"
+    }
+   ],
+   "twin": [
+    "Six levels listed from smallest to largest: molecules, cells, circuits and organs, body systems, the person, and work and society."
+   ],
+   "honesty": "A way of sorting levels of explanation, drawn for this page."
+  },
+  {
+   "id": "d-burnout-parts",
+   "type": "map",
+   "title": "Burnout: where it comes from and its three parts",
+   "caption": "A work-related syndrome. It overlaps with depression, which is a medical condition and reaches beyond work.",
+   "nodes": [
+    {
+     "id": "stress",
+     "x": 6,
+     "y": 10,
+     "w": 170,
+     "h": 52,
+     "label": "Long work stress, not successfully managed"
+    },
+    {
+     "id": "depression",
+     "x": 200,
+     "y": 10,
+     "w": 154,
+     "h": 52,
+     "label": "Depression: reaches beyond work",
+     "external": true
+    },
+    {
+     "id": "burnout",
+     "x": 85,
+     "y": 124,
+     "w": 190,
+     "h": 46,
+     "label": "Burnout",
+     "strong": true
+    },
+    {
+     "id": "part-exhaustion",
+     "x": 6,
+     "y": 236,
+     "w": 108,
+     "h": 58,
+     "label": "Exhaustion"
+    },
+    {
+     "id": "part-distance",
+     "x": 126,
+     "y": 236,
+     "w": 108,
+     "h": 58,
+     "label": "Distance or cynicism"
+    },
+    {
+     "id": "part-effective",
+     "x": 246,
+     "y": 236,
+     "w": 108,
+     "h": 58,
+     "label": "Feeling less effective"
+    }
+   ],
+   "edges": [
+    {
+     "from": "stress",
+     "to": "burnout",
+     "label": "results in",
+     "wrap": 90
+    },
+    {
+     "from": "depression",
+     "to": "burnout",
+     "label": "overlaps with",
+     "plain": true,
+     "wrap": 90
+    },
+    {
+     "from": "burnout",
+     "to": "part-exhaustion",
+     "label": ""
+    },
+    {
+     "from": "burnout",
+     "to": "part-distance",
+     "label": "three parts"
+    },
+    {
+     "from": "burnout",
+     "to": "part-effective",
+     "label": ""
+    }
+   ],
+   "twin": [
+    "Long work stress that has not been successfully managed results in burnout.",
+    "Burnout has three parts: exhaustion, distance from the job or cynicism about it, and feeling less effective.",
+    "Depression, drawn with a dashed outline, overlaps with burnout. It is a medical condition and reaches beyond work."
+   ],
+   "honesty": "Original schematic of the WHO definition. The dashed box marks a separate condition with its own lesson."
+  },
+  {
+   "id": "d-burnout-compare",
+   "type": "comparison",
+   "title": "Tiredness, burnout and depression",
+   "caption": "Three typical pictures. They can overlap, and only an assessment can tell them apart in one person.",
+   "rowHead": "",
+   "columns": [
+    "Ordinary tiredness",
+    "Burnout",
+    "Depression"
+   ],
+   "rows": [
+    {
+     "label": "What it is",
+     "cells": [
+      "The normal result of effort",
+      "A work-related syndrome. WHO: an occupational phenomenon",
+      "A medical condition"
+     ]
+    },
+    {
+     "label": "Where it reaches",
+     "cells": [
+      "The hours after hard work",
+      "Work. Feelings about the job change",
+      "Most areas of life, not only work"
+     ]
+    },
+    {
+     "label": "Core features",
+     "cells": [
+      "Tired, but still interested",
+      "Exhaustion; distance or cynicism; feeling less effective",
+      "Low mood or loss of interest and pleasure, with changes in sleep, appetite, energy and self-worth"
+     ]
+    },
+    {
+     "label": "How it is identified",
+     "cells": [
+      "No test needed",
+      "Questionnaires such as the Maslach Burnout Inventory. No agreed diagnostic criteria",
+      "A clinical interview against diagnostic criteria"
+     ]
+    },
+    {
+     "label": "First response",
+     "cells": [
+      "Rest and sleep",
+      "Change the work as well as support the person",
+      "Assessment and treatment by a clinician"
+     ]
+    }
+   ],
+   "twin": [
+    "A table comparing ordinary tiredness, burnout and depression across five rows: what each is, where it reaches, its core features, how it is identified and the first response."
+   ],
+   "honesty": "Original table. Burnout entries follow WHO and Maslach and Leiter. The depression column is a plain summary: the linked lesson gives the full picture."
+  },
+  {
+   "id": "d-creative-networks",
+   "type": "map",
+   "title": "Networks that cooperate in creative thinking",
+   "caption": "Networks that usually take turns work together.",
+   "nodes": [
+    {
+     "id": "default",
+     "x": 8,
+     "y": 10,
+     "w": 132,
+     "h": 62,
+     "label": "Default network: generate"
+    },
+    {
+     "id": "executive",
+     "x": 220,
+     "y": 10,
+     "w": 132,
+     "h": 62,
+     "label": "Executive control network: direct and judge"
+    },
+    {
+     "id": "creative",
+     "x": 105,
+     "y": 142,
+     "w": 150,
+     "h": 50,
+     "label": "Creative thinking",
+     "strong": true
+    },
+    {
+     "id": "salience",
+     "x": 105,
+     "y": 262,
+     "w": 150,
+     "h": 62,
+     "label": "Salience network: notice and switch"
+    }
+   ],
+   "edges": [
+    {
+     "from": "default",
+     "to": "executive",
+     "label": "cooperate",
+     "plain": true
+    },
+    {
+     "from": "default",
+     "to": "creative",
+     "label": "raw ideas"
+    },
+    {
+     "from": "executive",
+     "to": "creative",
+     "label": "goal, selection"
+    },
+    {
+     "from": "salience",
+     "to": "creative",
+     "label": "switching"
+    }
+   ],
+   "twin": [
+    "Creative thinking sits in the centre.",
+    "The default network, which generates, feeds it raw ideas.",
+    "The executive control network, which directs and judges, supplies the goal and selection.",
+    "The salience network, which notices and switches, shifts control between the two.",
+    "A line joins the default and executive control networks, labelled cooperate."
+   ],
+   "honesty": "Original schematic. Network names simplify patterns seen in brain scans. Positions are not anatomy."
+  },
+  {
+   "id": "d-recovery-chart",
+   "type": "chart",
+   "title": "Changing the organisation helped more",
+   "caption": "Each dot is the average effect on burnout scores. The bar is the 95% confidence interval. Further left is better.",
+   "axis": {
+    "min": -1,
+    "max": 0.2,
+    "zero": 0,
+    "ticks": [
+     -1,
+     -0.75,
+     -0.5,
+     -0.25,
+     0
+    ],
+    "lowLabel": "← larger drop in burnout",
+    "zeroLabel": "no difference"
+   },
+   "groups": [
+    {
+     "label": "Physicians: pooled controlled studies (Panagioti, 2017)",
+     "rows": [
+      {
+       "label": "Changing the organisation",
+       "fact": "panagioti-organisation"
+      },
+      {
+       "label": "Programmes aimed at the physician",
+       "fact": "panagioti-individual"
+      },
+      {
+       "label": "All programmes together",
+       "fact": "panagioti-overall"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three results from one meta-analysis of physicians. Values further below zero mean a larger drop in burnout scores.",
+    "Changing the organisation: {{fact:panagioti-organisation}}.",
+    "Programmes aimed at the physician: {{fact:panagioti-individual}}.",
+    "All programmes together: {{fact:panagioti-overall}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. SMD is the standardised mean difference: the change measured in standard deviations."
+  },
+  {
+   "id": "d-cochrane-chart",
+   "type": "chart",
+   "title": "Programmes for the individual",
+   "caption": "Effect on stress symptoms up to three months. The review rates the certainty as low.",
+   "axis": {
+    "min": -1,
+    "max": 0.2,
+    "zero": 0,
+    "ticks": [
+     -1,
+     -0.75,
+     -0.5,
+     -0.25,
+     0
+    ],
+    "lowLabel": "← larger drop in stress symptoms",
+    "zeroLabel": "no difference"
+   },
+   "groups": [
+    {
+     "label": "Healthcare workers: randomised trials (Cochrane, 2023)",
+     "rows": [
+      {
+       "label": "Working on the experience of stress",
+       "fact": "tamminga-on"
+      },
+      {
+       "label": "Turning attention away from stress",
+       "fact": "tamminga-away"
+      },
+      {
+       "label": "Both combined",
+       "fact": "tamminga-combined"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three results from one Cochrane review of healthcare workers. Values further below zero mean a larger drop in stress symptoms.",
+    "Working on the experience of stress: {{fact:tamminga-on}}.",
+    "Turning attention away from stress: {{fact:tamminga-away}}.",
+    "Both combined: {{fact:tamminga-combined}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. This chart and the physician chart come from different reviews and cannot be ranked against each other."
+  },
+  {
+   "id": "d-help-tree",
+   "type": "classification",
+   "title": "Kinds of help for burnout",
+   "caption": "Sorted the way the reviews sort them.",
+   "root": {
+    "label": "Ways to reduce burnout",
+    "children": [
+     {
+      "label": "Change the work",
+      "note": "organisation-directed",
+      "children": [
+       {
+        "label": "Workload and schedules",
+        "note": "tested most often"
+       },
+       {
+        "label": "Teamwork and how the organisation runs",
+        "note": "tested least"
+       }
+      ]
+     },
+     {
+      "label": "Support the person",
+      "note": "individual-directed",
+      "children": [
+       {
+        "label": "Work on the experience of stress",
+        "note": "thoughts, feelings, behaviour"
+       },
+       {
+        "label": "Turn attention away from stress",
+        "note": "relaxation, exercise"
+       },
+       {
+        "label": "Combine the two"
+       }
+      ]
+     },
+     {
+      "label": "Restore outside work",
+      "children": [
+       {
+        "label": "Switching off mentally"
+       },
+       {
+        "label": "Sleep"
+       }
+      ]
+     },
+     {
+      "label": "Treat what is treatable",
+      "children": [
+       {
+        "label": "Depression and anxiety"
+       },
+       {
+        "label": "Sleep disorders"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree with four branches: change the work, support the person, restore outside work, and treat what is treatable."
+   ],
+   "honesty": "Original grouping. The first two branches follow the categories used in the physician meta-analysis and the Cochrane review."
+  },
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "stress-response",
+     "x": 6,
+     "y": 12,
+     "w": 348,
+     "h": 48,
+     "label": "The normal stress response",
+     "strong": true,
+     "link": "stress-response"
+    },
+    {
+     "id": "stress-pfc",
+     "x": 6,
+     "y": 112,
+     "w": 108,
+     "h": 66,
+     "label": "Stress and the prefrontal cortex",
+     "link": "stress-pfc"
+    },
+    {
+     "id": "hpa-axis",
+     "x": 126,
+     "y": 112,
+     "w": 108,
+     "h": 66,
+     "label": "HPA axis and cortisol",
+     "link": "hpa-axis"
+    },
+    {
+     "id": "autonomic-ns",
+     "x": 246,
+     "y": 112,
+     "w": 108,
+     "h": 66,
+     "label": "Autonomic nervous system",
+     "link": "autonomic-ns"
+    },
+    {
+     "id": "allostatic-load",
+     "x": 246,
+     "y": 244,
+     "w": 108,
+     "h": 66,
+     "label": "Chronic stress and allostatic load",
+     "link": "allostatic-load"
+    },
+    {
+     "id": "burnout",
+     "x": 6,
+     "y": 376,
+     "w": 108,
+     "h": 66,
+     "label": "Burnout",
+     "strong": true,
+     "link": "burnout"
+    },
+    {
+     "id": "depression",
+     "x": 246,
+     "y": 376,
+     "w": 108,
+     "h": 66,
+     "label": "Depression (separate lesson)",
+     "external": true,
+     "link": "learn-depression"
+    },
+    {
+     "id": "creativity-art",
+     "x": 6,
+     "y": 516,
+     "w": 108,
+     "h": 66,
+     "label": "Creativity, art and brain networks",
+     "link": "creativity-art"
+    },
+    {
+     "id": "recovery",
+     "x": 246,
+     "y": 516,
+     "w": 108,
+     "h": 66,
+     "label": "Recovery and workplace change",
+     "link": "recovery"
+    }
+   ],
+   "edges": [
+    {
+     "from": "stress-response",
+     "to": "stress-pfc",
+     "label": "can weaken",
+     "link": [
+      "stress-response",
+      "contributes-to",
+      "stress-pfc"
+     ]
+    },
+    {
+     "from": "hpa-axis",
+     "to": "stress-response",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "hpa-axis",
+      "is-part-of",
+      "stress-response"
+     ]
+    },
+    {
+     "from": "autonomic-ns",
+     "to": "stress-response",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "autonomic-ns",
+      "is-part-of",
+      "stress-response"
+     ]
+    },
+    {
+     "from": "hpa-axis",
+     "to": "allostatic-load",
+     "label": "overuse adds to",
+     "wrap": 70,
+     "at": 0.3,
+     "dx": -34,
+     "dy": 8,
+     "link": [
+      "hpa-axis",
+      "contributes-to",
+      "allostatic-load"
+     ]
+    },
+    {
+     "from": "autonomic-ns",
+     "to": "allostatic-load",
+     "label": "overuse adds to",
+     "wrap": 70,
+     "link": [
+      "autonomic-ns",
+      "contributes-to",
+      "allostatic-load"
+     ]
+    },
+    {
+     "from": "stress-pfc",
+     "to": "burnout",
+     "label": "goes with",
+     "plain": true,
+     "link": [
+      "burnout",
+      "goes-with",
+      "stress-pfc"
+     ]
+    },
+    {
+     "from": "allostatic-load",
+     "to": "burnout",
+     "label": "contributes to",
+     "wrap": 70,
+     "link": [
+      "allostatic-load",
+      "contributes-to",
+      "burnout"
+     ]
+    },
+    {
+     "from": "burnout",
+     "to": "depression",
+     "label": "often confused with",
+     "plain": true,
+     "wrap": 70,
+     "link": [
+      "burnout",
+      "often-confused-with",
+      "learn-depression"
+     ]
+    },
+    {
+     "from": "burnout",
+     "to": "creativity-art",
+     "label": "eased by (early trials)",
+     "wrap": 80,
+     "link": [
+      "burnout",
+      "eased-by",
+      "creativity-art"
+     ]
+    },
+    {
+     "from": "burnout",
+     "to": "recovery",
+     "label": "eased by",
+     "link": [
+      "burnout",
+      "eased-by",
+      "recovery"
+     ]
+    }
+   ],
+   "twin": [
+    "The normal stress response is at the top. The HPA axis and the autonomic nervous system are parts of it.",
+    "The stress response can weaken prefrontal function.",
+    "Overuse of the HPA axis and of the autonomic nervous system adds to allostatic load.",
+    "Long stress and allostatic load contribute to burnout.",
+    "Burnout goes with changes in prefrontal function, and is often confused with depression, which has its own lesson.",
+    "Burnout is eased by recovery and workplace change and, in early trials, by creative arts therapy."
+   ],
+   "honesty": "Original map. Each labelled link that makes a claim carries its evidence on the two pages it joins."
+  },
+  {
+   "id": "d-stress-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "A century from emergency reaction to occupational phenomenon.",
+   "events": [
+    {
+     "year": "1915",
+     "sourceId": "h-cannon-1915",
+     "title": "Fight or flight",
+     "text": "Walter Cannon describes the body’s emergency reaction."
+    },
+    {
+     "year": "1936",
+     "sourceId": "h-selye-1936",
+     "title": "Stress enters medicine",
+     "text": "Hans Selye reports one general bodily reaction to many kinds of harm."
+    },
+    {
+     "year": "1974",
+     "sourceId": "h-freudenberger-1974",
+     "title": "Burn-out is named",
+     "text": "Herbert Freudenberger describes exhaustion among clinic volunteers."
+    },
+    {
+     "year": "1981",
+     "sourceId": "h-maslach-1981",
+     "title": "Burnout is measured",
+     "text": "Christina Maslach and Susan Jackson publish a questionnaire with three dimensions."
+    },
+    {
+     "year": "1984",
+     "sourceId": "h-lazarus-1984",
+     "title": "Appraisal",
+     "text": "Richard Lazarus and Susan Folkman: stress depends on how a person reads the demand."
+    },
+    {
+     "year": "1988",
+     "sourceId": "h-sterling-1988",
+     "title": "Allostasis",
+     "text": "Peter Sterling and Joseph Eyer: stability through change."
+    },
+    {
+     "year": "1993",
+     "sourceId": "h-mcewen-1993",
+     "title": "Allostatic load",
+     "text": "Bruce McEwen and Eliot Stellar name the long-run cost of adapting."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-who-burnout",
+     "title": "Burn-out in ICD-11",
+     "text": "WHO defines it as an occupational phenomenon, not a medical condition."
+    }
+   ],
+   "twin": [
+    "Eight dated landmarks from 1915 to 2019."
+   ],
+   "honesty": "Dates are publication years. The historical works are cited as landmarks and were not re-read for this page."
+  }
+ ]
+}

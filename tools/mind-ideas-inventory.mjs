@@ -1,0 +1,20 @@
+// Mind Library idea pages: what this lane adds, and what it must not touch.
+//
+// IDEAS_PARENT is the commit this lane was built on. When the lane is moved
+// onto another base (for example the book-study checkpoint), change it here
+// and nowhere else.
+export const IDEAS_PARENT = '7c3b64aeb5f9e3519fed5c1d76d1d3347fb9ea59';
+export const IDEAS_ROOT = 'psychology/ideas/';
+export const IDEAS_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps']
+  .map(name => IDEAS_ROOT + 'content/' + name + '.json');
+export const IDEAS_ORDER = ['stress-response', 'hpa-axis', 'autonomic-ns', 'stress-pfc', 'allostatic-load', 'burnout', 'creativity-art', 'recovery'];
+export const IDEAS_DOORS = ['index', 'questions', 'map', 'book-body-keeps-the-score', 'evidence', 'sources'];
+export const IDEAS_HTML = [...IDEAS_ORDER, ...IDEAS_DOORS].map(key => IDEAS_ROOT + key + '.html').sort();
+export const IDEAS_STYLES = [IDEAS_ROOT + 'ideas.css', IDEAS_ROOT + 'preview.css'];
+export const IDEAS_APPLICATION = [...IDEAS_HTML, ...IDEAS_STYLES, ...IDEAS_CONTENT, IDEAS_ROOT + 'catalog.json'].sort();
+// Everything this lane may add. It may change or delete nothing that exists.
+export const IDEAS_ALLOWED_ADDITIONS = [
+  /^psychology\/ideas\//, /^tools\/build-mind-ideas\.py$/, /^tools\/mind_diagrams\.py$/, /^tools\/mind-ideas-inventory\.mjs$/,
+  /^tests\/mind-ideas(?:-browser)?\.mjs$/, /^docs\/mind-ideas\//, /^evidence\/mind-ideas\//,
+];
+export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";

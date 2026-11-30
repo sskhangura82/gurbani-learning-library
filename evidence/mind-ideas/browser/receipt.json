@@ -1,0 +1,107 @@
+{
+  "schema": "glp.mind.ideas.browser.v1",
+  "emulation": "Chromium, phone-sized viewport. Not a physical iPhone.",
+  "pages": {
+    "allostatic-load": {
+      "heightInScreens": 2.6,
+      "glanceScreens": 2.6,
+      "understandScreens": 7.2,
+      "studyScreens": 10.4
+    },
+    "autonomic-ns": {
+      "heightInScreens": 2.3,
+      "glanceScreens": 2.3,
+      "understandScreens": 6.6,
+      "studyScreens": 8.8
+    },
+    "book-body-keeps-the-score": {
+      "heightInScreens": 5.5
+    },
+    "burnout": {
+      "heightInScreens": 2.2,
+      "glanceScreens": 2.2,
+      "understandScreens": 9.3,
+      "studyScreens": 12.6
+    },
+    "creativity-art": {
+      "heightInScreens": 2.3,
+      "glanceScreens": 2.3,
+      "understandScreens": 5.9,
+      "studyScreens": 8.8
+    },
+    "evidence": {
+      "heightInScreens": 31.9
+    },
+    "hpa-axis": {
+      "heightInScreens": 2.2,
+      "glanceScreens": 2.2,
+      "understandScreens": 6.2,
+      "studyScreens": 8.8
+    },
+    "index": {
+      "heightInScreens": 4.8
+    },
+    "map": {
+      "heightInScreens": 6.4
+    },
+    "questions": {
+      "heightInScreens": 4
+    },
+    "recovery": {
+      "heightInScreens": 2.2,
+      "glanceScreens": 2.2,
+      "understandScreens": 7.5,
+      "studyScreens": 11.1
+    },
+    "sources": {
+      "heightInScreens": 9.9
+    },
+    "stress-pfc": {
+      "heightInScreens": 2.1,
+      "glanceScreens": 2.1,
+      "understandScreens": 6.1,
+      "studyScreens": 8.5
+    },
+    "stress-response": {
+      "heightInScreens": 2.4,
+      "glanceScreens": 2.4,
+      "understandScreens": 6.7,
+      "studyScreens": 9.3
+    }
+  },
+  "checks": [
+    {
+      "name": "14 pages load at 390px with no errors, no sideways scroll, no script, no storage, no outside request",
+      "detail": true
+    },
+    {
+      "name": "8 ideas: Glance by default; Understand and Study each land at their start; back steps out one depth",
+      "detail": true
+    },
+    {
+      "name": "A number opens its source record; map boxes, doors and questions all lead to idea pages",
+      "detail": true
+    },
+    {
+      "name": "Evidence labels differ by word and by shape, not by colour alone",
+      "detail": true
+    },
+    {
+      "name": "14 pages fit small phone 320px at full depth",
+      "detail": true
+    },
+    {
+      "name": "14 pages fit tablet 820px at full depth",
+      "detail": true
+    },
+    {
+      "name": "Print layout shows all three depths and hides navigation",
+      "detail": true
+    },
+    {
+      "name": "Where :has() is unsupported, all depths are visible",
+      "detail": true
+    }
+  ],
+  "status": "PASS"
+}
