@@ -260,26 +260,26 @@
     },
     {
       "key": "bachittar-19",
-      "latestReport": "review/claude-bachittar-19-focused-result.json",
-      "latestAmendment": "review/bachittar-19-r2-binding.json",
-      "reviewedManuscriptSha256": "c9b692b8d40abcf1617e16fc8b1e37efeb7c996d3cafc0530f7f533fa2abf2c7",
-      "latestReportReadingScope": "Read the full R1 manuscript, the author response, and both complete scan pages. Did not hash any file, inspect the volume title page or independently verify Shabad OS.",
-      "modelStatus": "Focused Claude report covers R1. The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding. R2 follow-up requested.",
-      "postReviewChange": "The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding.",
+      "latestReport": "review/claude-bachittar-19-precision-result.json",
+      "latestAmendment": "review/bachittar-19-r3-binding.json",
+      "reviewedManuscriptSha256": "082fc141f237ebd906fda1d24d66c22e4bdbb46aceda2799bae69e00aab3cd95",
+      "latestReportReadingScope": "Read entire R2 bilingual manuscript and response, earlier focused findings, and printed pages 183–184. The independent reviewer did not read the title or imprint, full source report or pinned original, and did not hash files.",
+      "modelStatus": "Independent model found all five principal R1 concerns addressed in R2. The publisher, edition and authorship were not independently established from the two folios; minor bilingual points remained. All formal gates pending.",
+      "postReviewChange": "R3 revised the six bilingual precision points and attached a separately checked title and imprint with the page and file digests.",
       "openQuestions": [
-        "Recheck the amended title and attribution and the distinction between the sentence crossing the page turn and the next sentence on page 184."
+        "Independent inspection of the original title and imprint pages, and verification of R3 minor bilingual edits."
       ],
       "pendingRecheck": {
         "status": "REQUEST_PREPARED",
         "attemptedForCurrentCorrectedManuscript": false,
         "requestPaths": [
-          "review/claude-bachittar-19-r2-request.txt"
+          "review/claude-bachittar-19-r3-request.txt"
         ],
         "blockedEvidencePaths": [],
         "automaticRetryScheduled": false,
-        "reason": "The focused report preceded the current author revisions."
+        "reason": "R3 and its edition evidence postdate the R2 model report."
       }
     }
   ],
-  "recordedAt": "2026-11-30T21:57:52.059Z"
+  "recordedAt": "2026-11-30T22:24:22.721Z"
 }

@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:21:43.560Z",
+  "recordedAt": "2026-11-30T22:24:24.017Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 37,
+  "reportCount": 38,
   "quotaBlockedRecheckCohorts": [
     "akal-ustat-161-210",
     "sireeraag-101-108",
@@ -2622,36 +2622,36 @@
       "title": "Bachittar Natak, group 19 (0NA)",
       "groups": 1,
       "currentManuscript": "review/bachittar-19.md",
-      "currentManuscriptSha256": "082fc141f237ebd906fda1d24d66c22e4bdbb46aceda2799bae69e00aab3cd95",
-      "currentManuscriptBytes": 9108,
-      "modelStatus": "Focused Claude report covers R1. The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding. R2 follow-up requested.",
-      "reviewedManuscriptSha256": "c9b692b8d40abcf1617e16fc8b1e37efeb7c996d3cafc0530f7f533fa2abf2c7",
+      "currentManuscriptSha256": "8f7fdda9c6743a843dd3de0b964cd4e77e85ede9fecaf32b080c17a7b1d57fff",
+      "currentManuscriptBytes": 9470,
+      "modelStatus": "Independent model found all five principal R1 concerns addressed in R2. The publisher, edition and authorship were not independently established from the two folios; minor bilingual points remained. All formal gates pending.",
+      "reviewedManuscriptSha256": "082fc141f237ebd906fda1d24d66c22e4bdbb46aceda2799bae69e00aab3cd95",
       "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "The R2 author revision separates the three verse salutations from their arrangement in Narain Singh’s prose, states the basis of the temporal inference and clarifies the word notes. An independent comparison with the original R2 book edition remains outstanding.",
-      "latestReportReadingScope": "Read the full R1 manuscript, the author response, and both complete scan pages. Did not hash any file, inspect the volume title page or independently verify Shabad OS.",
+      "postReviewChange": "R3 revised the six bilingual precision points and attached a separately checked title and imprint with the page and file digests.",
+      "latestReportReadingScope": "Read entire R2 bilingual manuscript and response, earlier focused findings, and printed pages 183–184. The independent reviewer did not read the title or imprint, full source report or pinned original, and did not hash files.",
       "firstPassReadingIncomplete": false,
       "pendingRecheck": {
         "status": "REQUEST_PREPARED",
         "attemptedForCurrentCorrectedManuscript": false,
         "requestPaths": [
-          "review/claude-bachittar-19-r2-request.txt"
+          "review/claude-bachittar-19-r3-request.txt"
         ],
         "blockedEvidencePaths": [],
         "automaticRetryScheduled": false,
-        "reason": "The focused report preceded the current author revisions.",
+        "reason": "R3 and its edition evidence postdate the R2 model report.",
         "requests": [
           {
-            "path": "review/claude-bachittar-19-r2-request.txt",
-            "sha256": "aa787bf067659702d29b7fdb6552a438c8ab4da6dd6d45dffde9d103abcbba37",
-            "bytes": 359
+            "path": "review/claude-bachittar-19-r3-request.txt",
+            "sha256": "0a5415de43057401d35a13caeff9b66a04406c7a8d48ba6159b7c93a86b6ce65",
+            "bytes": 495
           }
         ],
         "blockedEvidence": []
       },
       "latestAmendment": {
-        "path": "review/bachittar-19-r2-binding.json",
-        "sha256": "24230e4c10c223bf03539d55c01e8b3e11f38873b5d479117683152a85ecb4ea",
-        "bytes": 2716
+        "path": "review/bachittar-19-r3-binding.json",
+        "sha256": "5e46e9464b28d0e9804336a89fec62d53c0f13fcacb61e182f1727088da3bad4",
+        "bytes": 2908
       },
       "reportChain": [
         {
@@ -2679,10 +2679,23 @@
           ],
           "findings": "review/claude-bachittar-19-focused-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-bachittar-19-precision-result.json",
+          "sha256": "aee13cd48b227d15ff1eb32977ce36f71137b098680481316dbe7042e7e6ad7f",
+          "bytes": 15335,
+          "phase": "precision",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5[1m]"
+          ],
+          "findings": "review/claude-bachittar-19-precision-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
       "openQuestions": [
-        "Recheck the amended title and attribution and the distinction between the sentence crossing the page turn and the next sentence on page 184."
+        "Independent inspection of the original title and imprint pages, and verification of R3 minor bilingual edits."
       ],
       "formalReview": "PENDING",
       "gates": {
@@ -16681,6 +16694,886 @@
           "path": "review/claude-maajh-109-request.txt",
           "sha256": "c2cf00cbd2e98fc7051b02bd1cf0a825a4b56820222454822900bdc9c6cc0506",
           "bytes": 738
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-47",
+      "title": "Chandi Charittar Ukat Bilas, group 47 (C2M)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-47.md",
+      "currentManuscriptSha256": "867a01d417ae46beb65274dd52daaf2c0f7a0cea4124e7e5139c2967dca09bc8",
+      "currentManuscriptBytes": 9304,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-47-receipt.json",
+        "sha256": "fa48117055fab65bd286669236ab90751e0ee823d5ddf912d07540cda6d1db89",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the lexical value of ਬਰੁਨੀ beside the commentators’ respective attention to the gaze and whether another edition glosses eyelashes directly."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-47-request.txt",
+          "sha256": "f848805f4dead23efc9ae99d7c470d900a69de0e747301c61ad0f0f0dc2b6a91",
+          "bytes": 820
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-48",
+      "title": "Chandi Charittar Ukat Bilas, group 48 (764)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-48.md",
+      "currentManuscriptSha256": "5be2b2813642a233446941e8b2d18dd912578a6febd7f6e4b7d7d6c7c034deef",
+      "currentManuscriptBytes": 9584,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-48-receipt.json",
+        "sha256": "7431d63571ff9a5057f4359065ad9597234b63cc2f95a855f6f2c160e99d8476",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Compare the gloss ਕਲਾਪੀ in Narain Singh with Jaggi’s peacock and the scope of the clause about the eyes in the first line."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-48-request.txt",
+          "sha256": "5d9ca81ec820945903cc77b5bdd0f64d71a9c416a5d09d36592444526b3f32ae",
+          "bytes": 796
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-61",
+      "title": "Chandi Charittar Ukat Bilas, group 61 (86B)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-61.md",
+      "currentManuscriptSha256": "0b3f02b4be4ba465d10db18282bb2500609669f70e4d5a335d054aba1afc00a9",
+      "currentManuscriptBytes": 5642,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-61-receipt.json",
+        "sha256": "cdfce28100690599bd2350186c07503f9c9953d1156eaa40e3d0baca48b00326",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Confirm the carry-over of Raktabij as referent and the identification of ਪੁਰਹੂਤ as Indra in the two witnesses."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-61-request.txt",
+          "sha256": "bd3ba4c4a69f0696e2d1f8ac1bce72bc71913938f3f35bacbfb5484a8a776697",
+          "bytes": 784
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-62",
+      "title": "Chandi Charittar Ukat Bilas, group 62 (C8K)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-62.md",
+      "currentManuscriptSha256": "d4e5f241440f8fdd9711e75acd9cdafe754a2e9180f4e9a9011466f8fea07d6a",
+      "currentManuscriptBytes": 6309,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-62-receipt.json",
+        "sha256": "c05d96f47b7b9860ba71ec5f7cb47c3683e851ee42723e6ae0397ccf4430fe2d",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review speaker changes and compare ਭਾਉ as respectful honour and affection in the two readings."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-62-request.txt",
+          "sha256": "da212eb5c4d7a461f3250043eb1a6af5b76c6d9371bf97bd1f8919d1b5173e44",
+          "bytes": 762
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-63",
+      "title": "Chandi Charittar Ukat Bilas, group 63 (6XS)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-63.md",
+      "currentManuscriptSha256": "e7f263c07300afd510e87110a3348379da9fe7362bdfb16af3f14b171316daa7",
+      "currentManuscriptBytes": 10038,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-63-receipt.json",
+        "sha256": "f63b85c88e65b34817816436c09ec46257a9220f961926a69dc57bcc1cdde3e2",
+        "bytes": 2715
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the glossary alternatives for ਮੇਘ ਅਡੰਬਰ and the difference in the elephant/Death comparison in stanza 126."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-63-request.txt",
+          "sha256": "31b0625b325964cecd88e455246c8190c60ac217f43a38a51eb1dfcf45f930be",
+          "bytes": 791
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-64",
+      "title": "Chandi Charittar Ukat Bilas, group 64 (P0R)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-64.md",
+      "currentManuscriptSha256": "fd7ef803cddf02b58152c89fdb0e9ee0cf4472cc91cac42fbbb4c244c9538549",
+      "currentManuscriptBytes": 5507,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-64-receipt.json",
+        "sha256": "b6de4ab37aa6a4f55b25eb0c287e53437d6b6f092de16e07b1b73e6cc153714e",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Confirm the contextual feminine referent of ਸਿਵਾ and both witnesses' interpretation of the unnamed mountain as Sumer in stanza 128."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-64-request.txt",
+          "sha256": "234c277136e8599a2c41580ca2a18c4e2da329383246a9f8d114d1c6f60b27bb",
+          "bytes": 801
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-65",
+      "title": "Chandi Charittar Ukat Bilas, group 65 (8C7)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-65.md",
+      "currentManuscriptSha256": "b4fe5f9022a1a081b52ee1c946dee8728ae186857db0c6997b610c73be03db63",
+      "currentManuscriptBytes": 5931,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-65-receipt.json",
+        "sha256": "5e7cb84a9063900a432a69a1ab95b16541ff4d75155cd5f7a32451bf4d97e91d",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the double gloss of ਗਾਜ and the purpose marker distinguishing the goddess's departure from the eventual outcome."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-65-request.txt",
+          "sha256": "84dae733fccb76b1c14108a3da1313afef1c8c91eae1ed9215f251515e0a578e",
+          "bytes": 786
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-87",
+      "title": "Raag Maajh, group 87 (PR1)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-87.md",
+      "currentManuscriptSha256": "0a3aa9d7086e60ddd68921ab460dc6068e4e5d37d22e9f6bf56cdee827ee4134",
+      "currentManuscriptBytes": 17300,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-87-receipt.json",
+        "sha256": "1bf2d9430567c87c345bddd7f80365fc65f44aa76cd61a8343808773eb60005d",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the rendering of the hot wind preserve the devotional assurance in its immediate context?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-87-request.txt",
+          "sha256": "e9c690de282ef80a9ee2c5f2ad4e8ea7ec8b4a4d3922a5dc04f871d3fe432b2f",
+          "bytes": 728
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-88",
+      "title": "Raag Maajh, group 88 (AUS)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-88.md",
+      "currentManuscriptSha256": "4d4526b04947e726b6d81c77ea600480e6b4882d183ab907e9227e48bbab553a",
+      "currentManuscriptBytes": 16182,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-88-receipt.json",
+        "sha256": "4cbc00481013e5b88f9dc14e31557c187009a746ba2e2e99048d395d277ac001",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the explanation retain the connections among travel provisions, immersion and the protecting garment?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-88-request.txt",
+          "sha256": "c53f0c13f13436f454fd62145570fb49fb493ada67b015dddb8522bcfb64157d",
+          "bytes": 740
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-89",
+      "title": "Raag Maajh, group 89 (J8M)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-89.md",
+      "currentManuscriptSha256": "47234eefc2b7ce95c154e89fc0c989175c445723f5ca45fc0e01c63f23710cb9",
+      "currentManuscriptBytes": 11147,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-89-receipt.json",
+        "sha256": "ef2d36b42f875e6ee04424ae14348e60f652c78d6c6c1bfc4fa4ceeb4240ef54",
+        "bytes": 2696
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the treatment of the stuffed-calf image retain both its concrete referent and its spiritual application?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-89-request.txt",
+          "sha256": "ee4732bbe3878f5039e73693b2fc7a231083b934c486bb2fa07a526a9be56e44",
+          "bytes": 743
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-70",
+      "title": "Chandi Charittar Ukat Bilas, group 70 (3QM)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-70.md",
+      "currentManuscriptSha256": "7048023611801896a71cf6fdfb87d0e829625ae718cff87ad8682b3df8999ec7",
+      "currentManuscriptBytes": 10739,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-70-receipt.json",
+        "sha256": "13ef7b7374c943e89bc08dab9b2759f06af0ba6e881e538b33d0b728c284409b",
+        "bytes": 2715
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Compare ਕਰਿ in verse 142 and the attributed actors in the elephant comparison of verse 143."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-70-request.txt",
+          "sha256": "ac0609029cbfebc6fe07393aede0cdbfb317a2f798127453413046903d6e4d29",
+          "bytes": 759
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-71",
+      "title": "Chandi Charittar Ukat Bilas, group 71 (4CG)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-71.md",
+      "currentManuscriptSha256": "2a4f5146cb0f48c69f9730d7c2dc8f2aef48a71a261a400c78a2463637d4d2ce",
+      "currentManuscriptBytes": 5341,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-71-receipt.json",
+        "sha256": "1f8b451c0a0c594e9166141f415274b74a6efc620eb58951772998535a217f66",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the causative ਭਜਾਇ beside the intransitive departure ਜਾਤ ਪਰਾਇ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-71-request.txt",
+          "sha256": "e021999900a51373724fa4e4c42698de2fcb78db408b04cd23239ef92146bfbd",
+          "bytes": 752
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-72",
+      "title": "Chandi Charittar Ukat Bilas, group 72 (L78)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-72.md",
+      "currentManuscriptSha256": "791bdf95fc18012c780bbad9a0e399ece9d2afee167c9d4fb7200a23202d1584",
+      "currentManuscriptBytes": 18368,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-72-receipt.json",
+        "sha256": "7eda2e761b4ae1336f64bcaaa6b717375eefbc8daf9e8ba6674e03c239d5de24",
+        "bytes": 2716
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the changing subject of the paired comparisons in 146, the six/eight conceit in 147, and the range of ਪੁੰਨ in 149."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-72-request.txt",
+          "sha256": "6b04754e1597b3000318cee0a0ef2e81230d8c8b3a70aa70bd6a0214e07d2aeb",
+          "bytes": 790
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-110",
+      "title": "Raag Maajh, group 110 (E20)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-110.md",
+      "currentManuscriptSha256": "6c046f633cadf59b164e83d899821bca4dfefc6805357c5671ed43b7c9d61062",
+      "currentManuscriptBytes": 10623,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-110-receipt.json",
+        "sha256": "9c5bc2a0e3b5da0c0f231e16a279446991306f37b314675251c6d12dc6aea2e3",
+        "bytes": 2696
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the rhetorical challenge in ਦਿਖਾ ਸਿਆਣੀਐ and how the two renderings locate wisdom."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-110-request.txt",
+          "sha256": "b7012012c1172a3ceae7346a72c21a972fa1d58e926c3533ca7302acaec91475",
+          "bytes": 744
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-111",
+      "title": "Raag Maajh, group 111 (7VV)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-111.md",
+      "currentManuscriptSha256": "f088ac62ebf91cb62f448c631d51b158f3ccdb254b2c2cc60cfa0a6f83fb92b4",
+      "currentManuscriptBytes": 10741,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-111-receipt.json",
+        "sha256": "cf1898e98ccdd6232f454b6e8b07665e57a47cd518ca9d65d10bd1b9d29569a5",
+        "bytes": 2696
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check ਸਹਸਾ as anxiety or illusion and the scope of the family's deliverance."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-111-request.txt",
+          "sha256": "dc5874e2ca6f576573179f8c1f6b8d703e52be55074740867aa4d3194e253aec",
+          "bytes": 721
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-112",
+      "title": "Raag Maajh, group 112 (P5M)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-112.md",
+      "currentManuscriptSha256": "89d5c5c89e62d8cff38b4c4c6985839486710fe40750c55e023571fe9f53b688",
+      "currentManuscriptBytes": 7811,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-112-receipt.json",
+        "sha256": "1b500b0641de18312c27ea083fa5de73bee84de4cbcc4591c4ee89a4b42525a7",
+        "bytes": 2695
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check where the translation preserves the sensory paradoxes and where Sahib Singh supplies applications to the use of each organ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-112-request.txt",
+          "sha256": "846d5c205a31911338dadac630376f780286989151404f1457aa02eaed1241a7",
+          "bytes": 766
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-113",
+      "title": "Raag Maajh, group 113 (G4S)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-113.md",
+      "currentManuscriptSha256": "f2c36288f0cc2a037f0305e8c4b8256f7d97fd2898ce1e3187fc9fea248dc8fc",
+      "currentManuscriptBytes": 8081,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-113-receipt.json",
+        "sha256": "d7fa9c36a9a34bbc33e670acc28ff6b2565f42a2ba8e12d7f154da78de56590d",
+        "bytes": 2695
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the meanings of ਸਾਉ and ਸੁਰਤਿ, and preserve the ethical inner sense of the bodily imagery."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-113-request.txt",
+          "sha256": "710fc47f8ab316af4589a6727fdb84fb2e7990951119464215aeb8f4394cad0f",
+          "bytes": 749
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-121",
+      "title": "Raag Maajh, group 121 (MXA)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-121.md",
+      "currentManuscriptSha256": "81abbfa661c2c475c7c2dd38cc175d04e6c2c410c6fbc877e70d5e1bf8fc9934",
+      "currentManuscriptBytes": 6211,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-121-receipt.json",
+        "sha256": "c9d12ae260ad5e7260fca4e952d1d2876895a88250b108cc90c80b0926be5ddb",
+        "bytes": 2694
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Distinguish the salok's address from Faridkot's framing as a conversation with a qazi and its particular application to bribery."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-121-request.txt",
+          "sha256": "5d8362f0c27d917c31d9bfe6917cb4f5e18f16c483ee10407edaa07c70c0c81c",
+          "bytes": 765
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-122",
+      "title": "Raag Maajh, group 122 (TZC)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-122.md",
+      "currentManuscriptSha256": "ed4d2a0199dfbc5cea0554196d5ad4402c0f9622a7bbefd4baf58f41a0510681",
+      "currentManuscriptBytes": 6445,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-122-receipt.json",
+        "sha256": "06428b5006b4afe18c0ffde22597d86dd5d0259c9079ac1c66ccb33e3bdd0d46",
+        "bytes": 2694
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the very different grammatical and dramatic readings of ਕੀਤਾ ਕਰਣਾ ਕਹਿਆ ਕਥਨਾ and the person criticised by the closing guide image."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-122-request.txt",
+          "sha256": "300f0c05fc081017bb58656077dad7f4f5c796934aa9359f5585b2e4ec59c5a2",
+          "bytes": 804
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-123",
+      "title": "Raag Maajh, group 123 (VWF)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-123.md",
+      "currentManuscriptSha256": "887433c9a7c8d6875bc95b8029a713e1453257a700c2478931498a5458a3273b",
+      "currentManuscriptBytes": 9003,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-123-receipt.json",
+        "sha256": "6b7742149c9d4533d47df73da8f011b7109b6040409a08e805289493623a6153",
+        "bytes": 2695
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the alternative constructions of ਤੂੰ and ਗਣਤੈ and the referent of the stored wealth."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-123-request.txt",
+          "sha256": "86f6f9f439d4b4e5862d5b4e62d1ce8908602b159cfaae77cac8bcac853cbb10",
+          "bytes": 741
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-124",
+      "title": "Raag Maajh, group 124 (QCY)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-124.md",
+      "currentManuscriptSha256": "9236ec67db989e6606d46be9c1f2e6a0da981b0abc3263f7b5125be2b653b394",
+      "currentManuscriptBytes": 6084,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-124-receipt.json",
+        "sha256": "a562765958a8ceec7d888c661cb74c114a3bd7b9001ea8fae6a84e5522e00a18",
+        "bytes": 2694
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Faridkot's BaniDB field 5736 is empty. Its Mecca setting belongs to its prior prose transition and is not stated as an event by the pinned salok."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-124-request.txt",
+          "sha256": "c5af4a37c91c319b7bcef495c84b4d3703482fcf0dbe5362dfb7781ab6d350b1",
+          "bytes": 782
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-189",
+      "title": "Raag Maajh, group 189 (MS7)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-189.md",
+      "currentManuscriptSha256": "3484cd5ad0ddaa9a981506e715e4b5831517fd2ef5621dd246a531b73a190b17",
+      "currentManuscriptBytes": 27818,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-189-receipt.json",
+        "sha256": "7440938db135bd32bcec2ffd8aeee5ed99e9dd12346d659f4dbdd85684f43993",
+        "bytes": 2700
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the attributed sarevra context and the strong historical polemic without generalising to contemporary Jains. Check the two source arguments at ਕਿਰਤੁ, ਬਾਣੀ and ਸਿਖੀ and the cross-Ang boundary. Keep the mountain narrative attributed."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-189-request.txt",
+          "sha256": "e7402af989f86ed693fa554376e5f0458067c32d5a2805a029a1d9183e209dae",
+          "bytes": 901
         },
         "automaticRetryScheduled": false
       },
