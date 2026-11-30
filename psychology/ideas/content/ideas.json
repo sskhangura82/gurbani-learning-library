@@ -1,0 +1,480 @@
+{
+  "schema": "glp.mind.ideas.v1",
+  "language": "en",
+  "editorialStatus": "AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+  "hub": {
+    "id": "stress-burnout-recovery",
+    "title": "Stress, burnout & recovery",
+    "lede": "How a healthy stress response works, what happens when it never gets to switch off, and what the evidence says about recovery.",
+    "promise": "Eight ideas. Each has one home page, one picture and named links to its neighbours. Each begins with how the body works when it works well, then what goes wrong, then what helps.",
+    "howToRead": [
+      "Glance gives the picture and the idea in a minute.",
+      "Understand adds how it works, a made-up example and three questions to test yourself.",
+      "Study adds the evidence, the disagreements and the limits."
+    ]
+  },
+  "ideas": [
+    {
+      "id": "stress-response", "order": 1, "title": "The normal stress response", "short": "The normal stress response",
+      "aliases": ["fight or flight", "acute stress response", "stress reaction"],
+      "glance": "Stress is the body’s short plan for meeting a demand: a fast nerve signal within seconds, a slower hormone signal within minutes, then a return to rest.",
+      "minute": [
+        "The stress response is normal and useful. It moves energy, attention and blood to where a demand needs them.",
+        "It has two arms. Nerves act within seconds and release adrenaline. A hormone chain acts within minutes and releases cortisol.",
+        "The brain starts both, according to what a situation means: above all, whether it feels controllable.",
+        "Built-in brakes then bring the body back to rest. Trouble comes when the response is called too often or cannot switch off, not from the response itself."
+      ],
+      "anchor": "d-stress-process",
+      "stepsTitle": "How it works",
+      "steps": [
+        {"title": "The brain reads the demand", "text": "Circuits in the forebrain, hypothalamus and brainstem judge what is happening, using memory of similar moments."},
+        {"title": "Fast arm: nerves and adrenaline", "text": "Sympathetic nerves speed the heart and open the airways. The adrenal glands release adrenaline, also called epinephrine."},
+        {"title": "Slow arm: the cortisol chain", "text": "The hypothalamus, pituitary and adrenal glands release cortisol, which frees fuel and adjusts immune activity."},
+        {"title": "The brakes come on", "text": "Cortisol turns down its own release. Parasympathetic nerves slow the heart."},
+        {"title": "Back to rest, with a lesson kept", "text": "The body returns to baseline. The brain stores what happened, which shapes the next response."}
+      ],
+      "life": {
+        "title": "A presentation at nine",
+        "scenario": "Fictional example: Meera is about to present to her department. Her heart is quick, her mouth is dry and her thoughts are sharp. Twenty minutes after she sits down she feels ordinary again, and a little tired.",
+        "reading": [
+          "The quick heart and dry mouth are the fast arm.",
+          "Her sharp focus is the response doing its job.",
+          "Feeling ordinary again is the brake working. Nothing here is a disorder."
+        ]
+      },
+      "showsUp": [
+        "Before an exam, a hard conversation or a procedure.",
+        "During exercise, which uses the same machinery with no threat at all.",
+        "Every day: cortisol follows a daily rhythm whether or not anything stressful happens."
+      ],
+      "mixups": [
+        {"claim": "Stress is bad for you.", "correction": "Short stress followed by recovery is how the body adapts. The costs come from load without recovery."},
+        {"claim": "Cortisol is the stress hormone.", "correction": "Cortisol also runs a daily rhythm, and it does not rise for every stress. In the laboratory it rises most when a task is uncontrollable and judged by others."},
+        {"claim": "Fight or flight is the only response.", "correction": "Freezing and appeasing are also recognised responses to threat. The linked lesson covers them."}
+      ],
+      "checks": [
+        {"q": "Which arm acts first, and what does it release?", "a": "The nerve arm, within seconds. It releases adrenaline and noradrenaline."},
+        {"q": "Which two features of a task raise cortisol most in the laboratory?", "a": "Being uncontrollable, and being judged by other people."},
+        {"q": "Is a strong stress response a sign that something is wrong?", "a": "No. It is a normal answer to a demand. The warning sign is a response that keeps firing or does not settle."}
+      ],
+      "study": {
+        "evidence": ["ev-two-arms", "ev-cortisol-selective", "ev-short-helps-long-costs"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "Walter Cannon, physiology", "kind": "theory", "view": "Named the emergency reaction “fight or flight” in 1915 and described how the body keeps its inner state steady.", "limit": "He studied sudden physical emergencies in animals. Everyday human stress is mostly social and slow.", "sourceIds": ["h-cannon-1915"]},
+          {"name": "Hans Selye, endocrinology", "kind": "theory", "view": "In 1936 described one general bodily reaction to many kinds of harm, and made “stress” a medical word.", "limit": "Later work shows the response is not one-size-fits-all: cortisol depends on the kind of demand.", "sourceIds": ["h-selye-1936", "s-dickerson-2004"]},
+          {"name": "Richard Lazarus and Susan Folkman, psychology", "kind": "theory", "view": "In 1984 argued that stress depends on appraisal: how a person reads the demand and their own resources.", "limit": "Appraisal is hard to measure directly, and much of it is fast and not deliberate.", "sourceIds": ["h-lazarus-1984"]},
+          {"name": "Modern neuroscience", "kind": "science", "view": "Maps the circuits that join appraisal to nerves and hormones, and shows that memory tunes them.", "limit": "The circuit maps come largely from animals.", "sourceIds": ["s-ulrichlai-2009"]}
+        ],
+        "limits": [
+          "This page describes the usual pattern in healthy adults. Medicines, illness, pregnancy and age all change it.",
+          "Circuit-level detail comes largely from animal studies."
+        ]
+      }
+    },
+    {
+      "id": "hpa-axis", "order": 2, "title": "The HPA axis and cortisol", "short": "HPA axis and cortisol",
+      "aliases": ["hypothalamic-pituitary-adrenal axis", "stress-hormone system", "cortisol"],
+      "glance": "Three glands pass a signal down a chain to release cortisol, and cortisol itself turns the chain back down.",
+      "minute": [
+        "HPA stands for hypothalamus, pituitary and adrenal: a small brain region, the gland beneath it, and the glands above the kidneys.",
+        "Each releases a chemical messenger that tells the next to act. The last messenger is cortisol.",
+        "Cortisol frees fuel, adjusts immune activity and acts on the brain. It also feeds back on the first two glands and turns the signal down.",
+        "Cortisol is released in pulses on a daily rhythm, stress or no stress. One reading says little without the time of day."
+      ],
+      "anchor": "d-hpa-loop",
+      "stepsTitle": "How it works",
+      "steps": [
+        {"title": "The hypothalamus releases CRH", "text": "CRH is corticotropin-releasing hormone. It travels a very short distance to the pituitary gland."},
+        {"title": "The pituitary releases ACTH", "text": "ACTH is adrenocorticotropic hormone. It travels in the blood to the adrenal glands."},
+        {"title": "The adrenal cortex releases cortisol", "text": "The cortex is the outer layer of each adrenal gland. The inner layer makes adrenaline, which belongs to the fast arm."},
+        {"title": "Cortisol acts across the body", "text": "It frees glucose for fuel, adjusts immune activity and reaches the brain."},
+        {"title": "Cortisol turns the chain down", "text": "The pituitary and brain detect cortisol and release less CRH and ACTH. This is negative feedback, the design of a thermostat."}
+      ],
+      "life": {
+        "title": "A cortisol test with no clock",
+        "scenario": "Fictional example: Arjun has been tired for months and orders a private cortisol test. The result is lower than a figure he found online for a different time of day. He concludes that his adrenal glands are worn out.",
+        "reading": [
+          "Cortisol follows a daily rhythm, so a value means little without the time it was taken.",
+          "Adrenal glands worn out by stress is not a recognised diagnosis.",
+          "Months of tiredness deserve a proper assessment by a clinician, who can look for treatable causes."
+        ]
+      },
+      "showsUp": [
+        "In the daily rhythm that runs whether or not anything stressful happens.",
+        "During illness, surgery and hard exercise, when the body calls for more cortisol.",
+        "In medicine: steroid medicines act like cortisol and so press on the same feedback loop."
+      ],
+      "mixups": [
+        {"claim": "High cortisol means I am stressed.", "correction": "Not by itself. Cortisol moves with the time of day, sleep, exercise, illness and medicines."},
+        {"claim": "Long stress wears out the adrenal glands.", "correction": "“Adrenal fatigue” is not a recognised diagnosis. In long stress the findings vary, and no cortisol test identifies burnout."},
+        {"claim": "Cortisol is harmful.", "correction": "A person without cortisol becomes seriously ill. The problem is too much for too long, or a disturbed rhythm."}
+      ],
+      "checks": [
+        {"q": "What does cortisol do to the chain that released it?", "a": "It turns it down. Cortisol acts on the pituitary and brain to reduce CRH and ACTH. This is negative feedback."},
+        {"q": "Why does one cortisol reading mean little?", "a": "Cortisol is released in pulses on a daily rhythm, so the value depends on when it was taken."},
+        {"q": "Can a cortisol test diagnose burnout?", "a": "No. A systematic review found no reliable body marker for burnout."}
+      ],
+      "study": {
+        "evidence": ["ev-hpa-chain", "ev-cortisol-rhythm", "ev-short-helps-long-costs", "ev-chronic-hpa-varies", "ev-adrenal-fatigue", "ev-no-burnout-marker"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "Endocrinology", "kind": "guidance", "view": "Treats true disorders of cortisol: too much, as in Cushing’s syndrome, and too little, as in adrenal insufficiency. Each has specific tests.", "limit": "These are specific diseases. They are not the same thing as feeling stressed.", "sourceIds": ["s-endocrine-adrenal-fatigue"]},
+          {"name": "Stress research", "kind": "science", "view": "Uses cortisol as one window on the stress response across the day.", "limit": "Results differ with the kind and timing of stress, so cortisol is a research measure, not a personal stress score.", "sourceIds": ["s-miller-2007"]},
+          {"name": "Wellness marketing", "kind": "interpretation", "view": "Sells “adrenal fatigue” tests and supplements.", "limit": "Hormone specialists do not accept the diagnosis.", "sourceIds": ["s-endocrine-adrenal-fatigue"]}
+        ],
+        "limits": [
+          "Feedback is drawn as one arrow. In the body it works at several sites and at several speeds.",
+          "This page leaves out other hormones that join the response."
+        ]
+      }
+    },
+    {
+      "id": "autonomic-ns", "order": 3, "title": "The autonomic nervous system", "short": "Autonomic nervous system",
+      "aliases": ["sympathetic nervous system", "parasympathetic nervous system", "vagus nerve", "ANS"],
+      "glance": "Two sets of automatic nerves adjust the heart, breath and gut from moment to moment, usually as partners and not as an on–off switch.",
+      "minute": [
+        "Autonomic means self-governing. These nerves run the organs without a conscious command.",
+        "The sympathetic branch mobilises: a faster heart, wider airways, digestion on hold.",
+        "The parasympathetic branch, much of it in the vagus nerve, conserves and restores: a slower heart, active digestion.",
+        "They are not a see-saw. Both are active all the time, organ by organ, and they can rise together."
+      ],
+      "anchor": "d-ans-compare",
+      "stepsTitle": "How it works",
+      "steps": [
+        {"title": "Sensors report in", "text": "Nerves carry news from the heart, lungs, gut and blood vessels to the brainstem and hypothalamus."},
+        {"title": "The brain sets the mix", "text": "It adjusts each branch for each organ. There is no single dial for the whole body."},
+        {"title": "Sympathetic nerves mobilise", "text": "They use noradrenaline at most organs and trigger adrenaline from the adrenal glands."},
+        {"title": "Parasympathetic nerves restore", "text": "They use acetylcholine. The vagus nerve carries much of this traffic to the chest and abdomen, and also carries sensory news from the organs up to the brain."},
+        {"title": "The mix keeps changing", "text": "Standing up, eating, exercising and talking each shift it within seconds."}
+      ],
+      "life": {
+        "title": "The drive home after nights",
+        "scenario": "Fictional example: Kiran finishes a night shift. On the drive home her heart is still quick, and she is hungry and wide awake at the same time.",
+        "reading": [
+          "A quick heart with hunger shows the branches are not opposites. One organ can be mobilised while another is restoring.",
+          "Settling after effort uses both branches together, as laboratory recordings of recovery show.",
+          "Her watch may show a low variability number. On its own that is not a measure of her stress."
+        ]
+      },
+      "showsUp": [
+        "Blushing, a dry mouth, sweaty palms, a fluttering stomach.",
+        "The slowing of the heart on a long breath out.",
+        "Feeling faint on standing, when the adjustment lags."
+      ],
+      "mixups": [
+        {"claim": "Sympathetic is bad and parasympathetic is good.", "correction": "Both are needed all day. Standing up without fainting depends on the sympathetic branch."},
+        {"claim": "My watch’s variability number is my stress score.", "correction": "One reading does not measure stress, and it does not separate the two branches."},
+        {"claim": "Polyvagal theory is settled science.", "correction": "Its physiological claims are disputed by specialists. The linked page sets out both sides."}
+      ],
+      "checks": [
+        {"q": "Name one organ effect of each branch.", "a": "Sympathetic: faster heart, wider airways, slower digestion. Parasympathetic: slower heart, active digestion."},
+        {"q": "What did the two branches do during recovery in the laboratory study?", "a": "Both were active together. Recovery was not one branch simply switching off."},
+        {"q": "Why is one variability reading not a stress measure?", "a": "Breathing, posture and the way it is recorded all change it, and it does not separate the two branches."}
+      ],
+      "study": {
+        "evidence": ["ev-not-a-seesaw", "ev-coupling-lab", "ev-hrv-one-number", "ev-polyvagal"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "Classical physiology", "kind": "science", "view": "Two branches with different wiring and chemical messengers, both active at rest.", "limit": "Textbook tables hide how much the pattern differs between organs.", "sourceIds": ["s-openstax-ans"]},
+          {"name": "Autonomic space: Berntson and colleagues", "kind": "theory", "view": "Treats the two branches as separate dials that can move together or apart.", "limit": "Developed mainly from measures of the heart.", "sourceIds": ["s-berntson-1991"]},
+          {"name": "Polyvagal theory: Stephen Porges", "kind": "theory", "view": "Links two vagal pathways with safety, social connection and shutdown. It is widely used in trauma therapy.", "limit": "Physiologists dispute its anatomy and its evolutionary story.", "sourceIds": ["s-grossman-2026", "s-porges-2026"]}
+        ],
+        "limits": [
+          "The table shows typical effects. Real responses are patterned organ by organ.",
+          "The gut has a nerve network of its own, which this page leaves out."
+        ]
+      }
+    },
+    {
+      "id": "stress-pfc", "order": 4, "title": "Stress and the prefrontal cortex", "short": "Stress and the prefrontal cortex",
+      "aliases": ["stress and thinking", "executive function under stress", "PFC"],
+      "glance": "A little arousal sharpens the brain’s planning networks. Stress that feels uncontrollable floods them, and faster, more automatic systems take the lead.",
+      "minute": [
+        "The prefrontal cortex, behind the forehead, holds a goal in mind, shifts attention on purpose and stops an impulse.",
+        "It is tuned by two chemical signals, noradrenaline and dopamine. Moderate levels strengthen it. High levels weaken it.",
+        "Under uncontrollable stress the levels run high. The amygdala and habit circuits grow stronger, so reactions become quicker and less flexible.",
+        "In healthy adults these changes reversed after a calmer month."
+      ],
+      "anchor": "d-pfc-curve",
+      "stepsTitle": "Along the curve",
+      "steps": [
+        {"title": "Too little signal", "text": "Drowsy or bored, the networks fire weakly and attention drifts."},
+        {"title": "A moderate signal", "text": "Alert and interested, the networks hold information well. This is the top of the curve."},
+        {"title": "Too much signal", "text": "Under stress that feels uncontrollable, the same chemicals act on different receptors and the networks’ firing drops."},
+        {"title": "Other systems step forward", "text": "The amygdala, which tags threat, and the striatum, which runs habits, are strengthened. Attention is pulled by whatever is loudest."},
+        {"title": "If it goes on", "text": "In rats, long stress shrinks the branches of prefrontal nerve cells. They regrow when the stress ends."}
+      ],
+      "life": {
+        "title": "The fourth interruption",
+        "scenario": "Fictional example: Dr Sandhu is writing a complicated discharge plan. After the fourth interruption in ten minutes, with a full waiting room, she rereads the same line three times and snaps at a colleague.",
+        "reading": [
+          "Holding a plan of several steps in mind is working memory, a prefrontal skill, and it is the kind that dips under load.",
+          "The demand feels uncontrollable, which is the condition that matters most in the research.",
+          "A useful response is to make the task simpler: write the steps down, finish one thing, ask for cover. That is support, not an excuse."
+        ]
+      },
+      "showsUp": [
+        "Going blank in an exam or an argument.",
+        "Falling back on habit when tired and pressed.",
+        "Finding simple, well-practised tasks easy while complex ones fall apart."
+      ],
+      "mixups": [
+        {"claim": "Stress switches off the thinking brain.", "correction": "It shifts the balance. Some skills dip, others hold, and practised routines can even improve."},
+        {"claim": "The damage is permanent.", "correction": "In healthy adults the changes reversed after a month of lower stress. In rats the nerve-cell changes reversed too."},
+        {"claim": "It is all about how much stress.", "correction": "Control matters. The same demand does less harm when a person has some say over it."}
+      ],
+      "checks": [
+        {"q": "Where on the curve do prefrontal networks work best?", "a": "In the middle, at moderate levels of noradrenaline and dopamine."},
+        {"q": "Which feature of stress matters most for prefrontal function?", "a": "Whether it feels controllable."},
+        {"q": "What happened after a month of lower stress in the study of healthy adults?", "a": "Attention control and the network measure returned to the level of the comparison group."}
+      ],
+      "study": {
+        "evidence": ["ev-inverted-u", "ev-acute-human", "ev-reversible", "ev-control-matters", "ev-thinking-brain-off"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "Amy Arnsten, neurobiology", "kind": "science", "view": "Explains the effect at the level of receptors and nerve-cell firing, and connects it to medicines that act on those receptors.", "limit": "The cell-level work is in monkeys and rats.", "sourceIds": ["s-arnsten-2009", "s-arnsten-2015"]},
+          {"name": "Human laboratory studies", "kind": "science", "view": "Find specific dips in working memory and flexible switching under short stress.", "limit": "The tasks are brief and artificial, and results are not uniform across skills.", "sourceIds": ["s-shields-2016", "s-qin-2009"]},
+          {"name": "Popular psychology", "kind": "interpretation", "view": "Speaks of an “amygdala hijack” and a brain that goes “offline”.", "limit": "A vivid shorthand that overstates what the studies show.", "sourceIds": ["s-shields-2016"]}
+        ],
+        "limits": [
+          "The curve is a model. Nobody can read off their own position on it.",
+          "Brain regions work in networks. “The prefrontal cortex does this” is shorthand."
+        ]
+      }
+    },
+    {
+      "id": "allostatic-load", "order": 5, "title": "Chronic stress and allostatic load", "short": "Chronic stress and allostatic load",
+      "aliases": ["allostasis", "wear and tear", "long-term stress"],
+      "glance": "Adapting to demands is healthy. Allostatic load is the wear that builds up when the stress systems are called too often or are slow to switch off.",
+      "minute": [
+        "Allostasis means staying stable by changing. The body raises blood pressure, heart rate and hormones to meet a demand, then lowers them.",
+        "Each adjustment has a small cost. When demands pile up, or the response does not settle, the cost accumulates. That accumulated cost is allostatic load.",
+        "In large studies, higher load goes with poorer health and earlier death. These are associations, and load is measured in many different ways.",
+        "The brain is part of this. It decides what counts as a threat, and long stress changes it in turn."
+      ],
+      "anchor": "d-allostatic-patterns",
+      "stepsTitle": "One healthy pattern and four costly ones",
+      "steps": [
+        {"title": "The healthy pattern", "text": "A demand arrives, the response rises, the demand passes, the response falls. Then comes a real pause."},
+        {"title": "Too many hits", "text": "Demand follows demand with no pause between."},
+        {"title": "No getting used to it", "text": "Most people respond less after giving the same talk a few times. Some do not, and are fully activated every time."},
+        {"title": "Slow to switch off", "text": "The demand has passed but the response stays raised."},
+        {"title": "Too weak a response", "text": "One system under-responds, so others overwork to make up for it."}
+      ],
+      "life": {
+        "title": "Three years on the rota",
+        "scenario": "Fictional example: Navdeep has covered extra shifts for three years. No single week is unbearable. His blood pressure has crept up, he sleeps lightly and he takes longer to shake off a cold.",
+        "reading": [
+          "No single event explains it. The picture fits many hits with too little pause.",
+          "Blood pressure, sleep and infections are the kinds of measure researchers combine into a load score.",
+          "A score describes risk across a group. It would not predict what happens to him, and each change has other possible causes worth checking."
+        ]
+      },
+      "showsUp": [
+        "In research, as a combined score of measures such as blood pressure, waist size, blood sugar, cholesterol and stress hormones.",
+        "In everyday speech, as feeling run down after a long stretch without a break. That is a description, not a measurement."
+      ],
+      "mixups": [
+        {"claim": "Allostatic load is a diagnosis.", "correction": "It is a research concept. There is no single agreed test."},
+        {"claim": "Stress causes disease.", "correction": "Higher load goes with more disease. Showing cause is harder, because illness, poverty, poor sleep and stress travel together."},
+        {"claim": "Allostasis is the problem.", "correction": "Allostasis is the healthy part. Load is its long-run cost."}
+      ],
+      "checks": [
+        {"q": "What is the difference between allostasis and allostatic load?", "a": "Allostasis is adapting to a demand by changing. Allostatic load is the wear that accumulates when that adapting is overused or does not switch off."},
+        {"q": "Name two of the four situations that build load.", "a": "Frequent stress; no adaptation to a repeated stress; a response slow to shut off; too weak a response in one system."},
+        {"q": "Does the link between high load and earlier death prove cause?", "a": "No. It is an association from cohort studies, and the studies disagreed widely."}
+      ],
+      "study": {
+        "evidence": ["ev-allostatic-model", "ev-allostatic-health", "ev-allostatic-mortality", "ev-work-stress-brain"],
+        "diagrams": ["d-stress-layers"],
+        "lenses": [
+          {"name": "Peter Sterling and Joseph Eyer", "kind": "theory", "view": "Coined allostasis in 1988: the body predicts demand and changes its settings in advance, instead of defending one fixed value.", "limit": "A new way of seeing regulation, not a measurement.", "sourceIds": ["h-sterling-1988"]},
+          {"name": "Bruce McEwen", "kind": "theory", "view": "Added allostatic load in 1993 with Eliot Stellar, and put the brain at the centre as the organ that both judges threat and is changed by it.", "limit": "The four patterns organise findings well but are hard to tell apart in one person.", "sourceIds": ["h-mcewen-1993", "s-mcewen-1998"]},
+          {"name": "Epidemiology", "kind": "science", "view": "Tests the idea in large groups by combining body measures into a score and following health over years.", "limit": "Scores are built differently from study to study, so results are hard to compare.", "sourceIds": ["s-parker-2022", "s-guidi-2021"]}
+        ],
+        "limits": [
+          "The curves are drawn to explain the four patterns. They are not data from any person.",
+          "This page is about long stress in general. Trauma has its own lessons."
+        ]
+      }
+    },
+    {
+      "id": "burnout", "order": 6, "title": "Burnout, depression and exhaustion", "short": "Burnout",
+      "aliases": ["burn-out", "occupational burnout", "exhaustion disorder", "compassion fatigue"],
+      "glance": "Burnout is the WHO’s term for what unmanaged long-term work stress does: exhaustion, distance from the job and feeling less effective. It overlaps with depression and is not the same thing.",
+      "minute": [
+        "Burnout has three parts: exhaustion, growing distance from the job or cynicism about it, and a sense of being less effective.",
+        "WHO classes it as an occupational phenomenon. It is about work, and it is not listed as a medical condition.",
+        "It overlaps with depression, which is a medical condition, reaches into every part of life and is treatable. Researchers disagree on where the line falls.",
+        "Burnout goes with measurable dips in memory and attention. No blood test detects it."
+      ],
+      "anchor": "d-burnout-parts",
+      "extra": ["d-burnout-compare"],
+      "stepsTitle": "The parts of burnout",
+      "steps": [
+        {"title": "A long mismatch between the job and the person", "text": "Maslach and Leiter name six areas where the two can come apart: workload, control, reward, community, fairness and values."},
+        {"title": "Exhaustion", "text": "Feeling emptied of energy. Every definition of burnout includes this part."},
+        {"title": "Distance or cynicism", "text": "Pulling back from the work, the people served or the team. This part separates burnout from ordinary tiredness."},
+        {"title": "Feeling less effective", "text": "A sense of achieving less. On testing, memory and attention are a little lower on average."},
+        {"title": "Overlap with depression", "text": "A long-term Finnish study found that each raised the risk of the other. Low mood that spreads beyond work needs assessment."}
+      ],
+      "life": {
+        "title": "Good at the job, done with the job",
+        "scenario": "Fictional example: Harleen has been a nurse for twelve years. On holiday she sleeps well and enjoys her garden. Within a week of returning she dreads each shift, refers to patients by their bed numbers and feels she is no longer good at her work.",
+        "reading": [
+          "Exhaustion, distance and feeling less effective are all present, and all are tied to work.",
+          "Enjoying her garden and sleeping well away from work point away from depression, though only an assessment can say.",
+          "Asking what in the job has become unworkable matters as much as asking how she can cope."
+        ]
+      },
+      "showsUp": [
+        "In healthcare, teaching, social work and other work built on caring for people, where it was first described and is most studied.",
+        "In work performance, patient care and decisions to leave a job, which is why organisations study it."
+      ],
+      "mixups": [
+        {"claim": "Burnout is just depression.", "correction": "They overlap, with a pooled correlation of {{fact:koutsimani-depression}}, and researchers dispute whether they can be separated. Depression is the one with established treatments, so it must not be missed."},
+        {"claim": "Burnout is a medical diagnosis.", "correction": "WHO lists it as an occupational phenomenon, not a medical condition."},
+        {"claim": "Burnout means you are not resilient enough.", "correction": "The evidence points at the fit between the job and the person. Changing the organisation helped more than training the individual."}
+      ],
+      "checks": [
+        {"q": "What are the three parts of burnout in the WHO definition?", "a": "Exhaustion; mental distance from the job, or cynicism about it; and reduced effectiveness at work."},
+        {"q": "Does WHO class burnout as a medical condition?", "a": "No. It is an occupational phenomenon, and the term applies to work only."},
+        {"q": "Why does the overlap with depression matter in practice?", "a": "Depression is a treatable medical condition that reaches beyond work. Low mood, hopelessness or loss of interest everywhere should be assessed, not labelled as burnout."}
+      ],
+      "care": "This page cannot tell anyone whether they have burnout or depression. If low mood, hopelessness or thoughts of not wanting to be alive are present, that is a reason to speak with a clinician today, not to keep reading.",
+      "study": {
+        "evidence": ["ev-who-burnout", "ev-burnout-depression", "ev-burnout-thinking", "ev-burnout-emotion", "ev-no-burnout-marker", "ev-burnout-not-diagnosis"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "World Health Organization", "kind": "classification", "view": "Defines burn-out for the international classification and limits the word to work.", "limit": "A definition for coding and communication, not a theory of cause.", "sourceIds": ["s-who-burnout"]},
+          {"name": "Christina Maslach and Michael Leiter", "kind": "theory", "view": "Three dimensions, measured with the Maslach Burnout Inventory, arising from mismatch between a person and six areas of working life.", "limit": "They hold that burnout and depression are distinct, which others dispute.", "sourceIds": ["s-maslach-2016"]},
+          {"name": "Renzo Bianchi and colleagues", "kind": "science", "view": "Argue that burnout, above all when severe, is hard to tell apart from depression.", "limit": "Critics answer that the questionnaires being compared share items about fatigue.", "sourceIds": ["s-bianchi-2015", "s-maslach-2016"]},
+          {"name": "Clinical practice in northern Europe", "kind": "guidance", "view": "Some countries use a clinical diagnosis centred on exhaustion from long stress.", "limit": "Narrowing burnout to exhaustion risks losing cynicism and reduced effectiveness, the parts tied to meaning and values.", "sourceIds": ["s-maslach-2016", "s-savic-2018"]},
+          {"name": "Herbert Freudenberger", "kind": "experience", "view": "Named “burn-out” in 1974 from what he saw among volunteers at a free clinic.", "limit": "An observation from one setting, made before any measurement existed.", "sourceIds": ["h-freudenberger-1974"]}
+        ],
+        "limits": [
+          "Most burnout research is in healthcare workers and uses questionnaires.",
+          "The comparison table sorts typical pictures. Real people do not always fit one column."
+        ]
+      }
+    },
+    {
+      "id": "creativity-art", "order": 7, "title": "Creativity, art and brain networks", "short": "Creativity, art and brain networks",
+      "aliases": ["creative arts therapy", "art therapy", "default mode network", "divergent thinking"],
+      "glance": "Creative thinking is brain networks cooperating: one that generates ideas and one that directs and judges them. In early trials, structured group arts therapy lowered burnout scores in health workers.",
+      "minute": [
+        "The default network is active when the mind wanders, remembers and imagines. The executive control network holds goals and evaluates.",
+        "They usually take turns. During creative work they cooperate.",
+        "Long work stress goes with weaker executive function and with altered links between emotion and control regions.",
+        "Two randomised trials found that group creative arts therapy lowered burnout scores in healthcare staff. Why it helped is not yet known."
+      ],
+      "anchor": "d-creative-networks",
+      "stepsTitle": "How it works",
+      "steps": [
+        {"title": "Generate", "text": "The default network supplies raw material: memories, images and loose associations."},
+        {"title": "Switch", "text": "In one influential model, the salience network notices what deserves attention and shifts control between the other two."},
+        {"title": "Direct and judge", "text": "The executive control network holds the goal, selects and refines."},
+        {"title": "Cooperate", "text": "In more creative people, hubs of these networks are more strongly linked while they generate ideas."},
+        {"title": "What making art may add", "text": "Absorbing, hands-on work with others brings a change of mental mode, a group and protected time. Trials cannot yet say which of these matters."}
+      ],
+      "life": {
+        "title": "Six people and a table of clay",
+        "scenario": "Fictional example: Six staff from different wards meet for ninety minutes each Thursday with an art therapist. Nobody is good at clay. For the first time that week, Gurpreet notices she has not thought about her patient list for an hour.",
+        "reading": [
+          "This is the kind of structured group the trials tested: regular, facilitated and shared.",
+          "An hour of not thinking about work is mental detachment, which goes with less exhaustion in survey research.",
+          "It does not change her rota. The trials tested arts therapy as support, not as a substitute for a workable job."
+        ]
+      },
+      "showsUp": [
+        "In daydreaming that turns into a plan.",
+        "In improvising music, writing a poem or solving a design problem.",
+        "In trials of arts therapy programmes for healthcare staff, one of them in four London hospitals."
+      ],
+      "mixups": [
+        {"claim": "Creativity lives in the right brain.", "correction": "Imaging studies point to cooperation between large networks that span both sides."},
+        {"claim": "Any hobby treats burnout.", "correction": "The trials tested structured, facilitated groups over weeks. Casual hobbies were not tested."},
+        {"claim": "Art repairs the burnt-out brain.", "correction": "The burnout trials measured questionnaires, not brains."}
+      ],
+      "checks": [
+        {"q": "Which two networks cooperate during creative thinking?", "a": "The default network and the executive control network."},
+        {"q": "What did the London trial compare art therapy with?", "a": "A waiting list, which means expectation and attention could explain part of the effect."},
+        {"q": "Can creative activity make up for an unworkable job?", "a": "No study shows that. The trials tested arts therapy as support alongside work."}
+      ],
+      "study": {
+        "evidence": ["ev-creative-networks", "ev-arts-therapy-us", "ev-arts-therapy-uk", "ev-art-cortisol", "ev-art-connectivity", "ev-burnout-emotion", "ev-hobby-reverses"],
+        "diagrams": [],
+        "lenses": [
+          {"name": "Network neuroscience", "kind": "science", "view": "Describes creativity as cooperation between networks, and can predict creative ability from patterns of connection.", "limit": "Prediction is not cause, and scanner tasks are a narrow slice of creativity.", "sourceIds": ["s-beaty-2016", "s-beaty-2018"]},
+          {"name": "Creative arts therapy", "kind": "science", "view": "A facilitated, structured programme, now tested in randomised trials with healthcare staff.", "limit": "Unblinded trials with volunteers. The active ingredient is unknown.", "sourceIds": ["s-moss-2022", "s-tjasink-2025"]},
+          {"name": "The organisational view", "kind": "interpretation", "view": "Warns that offering art classes can become a way to avoid fixing the work.", "limit": "A caution drawn from the wider evidence that organisational change helps most. It is not a finding about arts programmes.", "sourceIds": ["s-panagioti-2017"]}
+        ],
+        "limits": [
+          "Network names are simplifications of patterns seen in scans.",
+          "The brain studies and the burnout trials involved different people. This page found no study that scanned people with burnout before and after arts therapy."
+        ]
+      }
+    },
+    {
+      "id": "recovery", "order": 8, "title": "Recovery and workplace change", "short": "Recovery and workplace change",
+      "aliases": ["burnout interventions", "workplace interventions", "psychological detachment", "recovery from work"],
+      "glance": "Recovery needs change on both sides: a more workable job, and real time to switch off. In physicians, changing the organisation helped more than programmes aimed at the individual.",
+      "minute": [
+        "Burnout comes from long work stress, so recovery starts with the work: load, schedule, control and how the team runs.",
+        "Programmes for the individual, such as stress-management training, relaxation and exercise, also help. The effects are small to moderate and the certainty is low.",
+        "Outside work, switching off mentally and sleeping well go with less exhaustion.",
+        "If depression or anxiety is present, it needs its own assessment and treatment."
+      ],
+      "anchor": "d-recovery-chart",
+      "stepsTitle": "Five places to act",
+      "steps": [
+        {"title": "Change the work", "text": "Examples from the trials: lighter or rescheduled workloads, and deeper changes to teamwork and to how the organisation runs."},
+        {"title": "Support the person at work", "text": "Examples from the trials: cognitive behavioural approaches, mindfulness-based stress reduction and communication-skills training."},
+        {"title": "Protect time away from work", "text": "Switching off mentally in free time goes with less exhaustion and better sleep."},
+        {"title": "Restore the basics", "text": "Sleep and physical activity each have their own evidence for mood and mental health."},
+        {"title": "Treat what is treatable", "text": "Depression, anxiety and sleep disorders are medical conditions with effective treatments."}
+      ],
+      "extra": ["d-help-tree"],
+      "life": {
+        "title": "The clinic that changed its template",
+        "scenario": "Fictional example: A clinic that keeps losing staff does two things. It offers a mindfulness course, which a third of the staff attend. It also shortens each booked list by two patients and gives every clinician a say in their rota.",
+        "reading": [
+          "The course is an individual programme: helpful on average for those who take it.",
+          "The shorter list and the say over the rota change workload and control, two of the six areas where jobs and people come apart.",
+          "The pooled physician trials would lead us to expect more from the second change. Whether combining the two adds more has not been well tested."
+        ]
+      },
+      "showsUp": [
+        "In hospital and clinic decisions on rotas, staffing and workload.",
+        "In occupational health and staff-support programmes.",
+        "At home, in whether thoughts of work follow a person into the evening."
+      ],
+      "mixups": [
+        {"claim": "Recovery is the worker’s responsibility.", "correction": "In the physician trials the larger effect came from changing the organisation."},
+        {"claim": "Wellness programmes do nothing.", "correction": "Individual programmes do reduce stress symptoms on average. The certainty is low, and they work on the person, not on the cause."},
+        {"claim": "Switching off is laziness.", "correction": "Mentally detaching from work in free time goes with less exhaustion and better sleep in survey research."}
+      ],
+      "checks": [
+        {"q": "In the physician meta-analysis, which kind of programme had the larger effect?", "a": "Changes to the organisation, compared with programmes aimed at the individual physician."},
+        {"q": "How certain is the evidence for individual stress programmes in healthcare workers?", "a": "Low, according to the Cochrane review. Almost all the trials were unblinded and many were small."},
+        {"q": "Why can the link between switching off and less exhaustion not be read as cause?", "a": "It comes from correlations. Exhausted people may simply find it harder to switch off."}
+      ],
+      "study": {
+        "evidence": ["ev-fix-the-work", "ev-both-help", "ev-individual-programmes", "ev-detachment", "ev-sleep-helps", "ev-arts-therapy-uk", "ev-resilience-alone"],
+        "diagrams": ["d-cochrane-chart"],
+        "lenses": [
+          {"name": "Organisational psychology", "kind": "theory", "view": "Burnout is a signal about the job. Repair the mismatch in workload, control, reward, community, fairness or values.", "limit": "Organisational change is hard to test in randomised trials, so the evidence is thinner than the argument.", "sourceIds": ["s-maslach-2016", "s-panagioti-2017"]},
+          {"name": "Stress-management research", "kind": "science", "view": "Tests programmes that teach individuals to handle stress or to step away from it.", "limit": "Low-certainty evidence, and these programmes leave the work itself unchanged.", "sourceIds": ["s-tamminga-2023"]},
+          {"name": "Recovery research", "kind": "science", "view": "Studies what people do after work: detaching, relaxing and sleeping.", "limit": "Mostly correlations from questionnaires.", "sourceIds": ["s-wendsche-2017"]},
+          {"name": "Clinical care", "kind": "guidance", "view": "Looks for depression and anxiety, which often travel with burnout and are treatable.", "limit": "Treating the person does not change an unworkable job.", "sourceIds": ["s-koutsimani-2019"]}
+        ],
+        "limits": [
+          "Most trials are in physicians and other healthcare workers. Other jobs may differ.",
+          "The two charts come from different reviews, with different people and comparisons. Read each on its own and do not rank across them.",
+          "Nothing here is personal medical advice."
+        ]
+      }
+    }
+  ]
+}
