@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-30T22:13:53.859Z",
+  "recordedAt": "2026-11-30T22:14:09.814Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "299712604cd56383cf7f74223ec41fe5b906f7e8",
+  "headBeforeManifest": "d8d328a132a706a3a7efa9b1242bfdde5140efd7",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 442,
-    "sourceRows": 7123,
-    "sections": 1425,
-    "bilingualParagraphs": 5375,
-    "wordNotes": 1390
+    "groups": 443,
+    "sourceRows": 7169,
+    "sections": 1428,
+    "bilingualParagraphs": 5393,
+    "wordNotes": 1395
   },
   "combinedNewCounts": {
-    "groups": 545,
-    "sourceRows": 9029,
-    "sections": 1902,
-    "bilingualParagraphs": 7558,
-    "wordNotes": 1800
+    "groups": 546,
+    "sourceRows": 9075,
+    "sections": 1905,
+    "bilingualParagraphs": 7576,
+    "wordNotes": 1805
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 545,
-    "allLocatedDraftGroups": 548,
-    "allLocatedDraftSourceRows": 9055,
-    "groupsWithoutLocatedFullThreeLevelDraft": 10471,
-    "sourceRowsWithoutLocatedDraft": 119258,
-    "groupCoveragePercent": 4.973228060622561,
-    "rowCoveragePercent": 7.0569622719443865,
+    "newDraftGroups": 546,
+    "allLocatedDraftGroups": 549,
+    "allLocatedDraftSourceRows": 9101,
+    "groupsWithoutLocatedFullThreeLevelDraft": 10470,
+    "sourceRowsWithoutLocatedDraft": 119212,
+    "groupCoveragePercent": 4.982303294309828,
+    "rowCoveragePercent": 7.09281210789242,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -59,12 +59,12 @@
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 197,
-      "locatedDraftGroups": 198,
-      "locatedDraftRows": 3984,
-      "remainingGroups": 5272,
-      "groupCoveragePercent": 3.619744058500914,
-      "rowCoveragePercent": 5.879748516780307
+      "newDraftGroups": 198,
+      "locatedDraftGroups": 199,
+      "locatedDraftRows": 4030,
+      "remainingGroups": 5271,
+      "groupCoveragePercent": 3.6380255941499087,
+      "rowCoveragePercent": 5.947637179373653
     }
   ],
   "sectionCoverage": [
@@ -137,8 +137,8 @@
       "sectionId": "9HTU",
       "title": "Bachittar Natak",
       "sourceGroups": 123,
-      "locatedDraftGroups": 122,
-      "completeDraftCoverage": false
+      "locatedDraftGroups": 123,
+      "completeDraftCoverage": true
     },
     {
       "collection": "dasam",
@@ -477,7 +477,8 @@
       "maajh-79",
       "maajh-101",
       "maajh-102",
-      "maajh-103"
+      "maajh-103",
+      "bachittar-123"
     ],
     "currentWaveFirstPassCohorts": 16,
     "currentWaveFirstPassGroups": 113,
@@ -501,7 +502,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "72d4440953d61b76b00609c30fa6d90771581e7a97526882c0e58071c1c63e96"
+      "sha256": "fa5a4de6df4e94a2a5eb9e10de9db35fb977daec72bc0e1386726bcbaa6ee032"
     }
   },
   "firstWave": {
@@ -6292,6 +6293,11 @@
           "bytes": 8535
         },
         {
+          "path": "review/bachittar-123.md",
+          "sha256": "cc4a03ff5f14bc9f08c7dc82affb84ca6bf5ad6b26abd29592ba3eb5994e7c32",
+          "bytes": 25173
+        },
+        {
           "path": "review/claude-bachittar-12-request.txt",
           "sha256": "a2fd4e9da870287fbdc31835b23ff443af633c6638f81f46bd79ff4fe985b8fc",
           "bytes": 742
@@ -6310,6 +6316,11 @@
           "path": "review/claude-bachittar-122-request.txt",
           "sha256": "e1eb7068db65e7973ef2dd74496f49028a888dfb9fd1dd12b3f9e693c2c7cf07",
           "bytes": 790
+        },
+        {
+          "path": "review/claude-bachittar-123-request.txt",
+          "sha256": "667fa85192265874bca24c36296d5a97b259cae9c7839971fa874f95673ad655",
+          "bytes": 832
         },
         {
           "path": "research/bachittar-12-receipt.json",
@@ -6350,6 +6361,16 @@
           "path": "research/bachittar-122-sources.json",
           "sha256": "d90cb5efac891bc803e26a754765a308d2f807d1de29db90a2d3cba8a9118fff",
           "bytes": 3355
+        },
+        {
+          "path": "research/bachittar-123-receipt.json",
+          "sha256": "0a3ba1109ad5a9aec4814681d5ceff6e23b3754aaeb2d762f7ddc584664a8493",
+          "bytes": 2716
+        },
+        {
+          "path": "research/bachittar-123-sources.json",
+          "sha256": "6580bba705fd1bbf3b607d60327592d240627fcd1a68219c17599b52e5aea3c9",
+          "bytes": 4181
         }
       ],
       "modelReports": [],
@@ -25738,6 +25759,63 @@
           "path": "research/maajh-103-sources.json",
           "sha256": "426767b6316fd0894709eed52e1c608c425bed686df31fecee13f92306157563",
           "bytes": 1516
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-123",
+      "title": "Bachittar Natak, group 123 (690)",
+      "collection": "dasam",
+      "ids": [
+        "690"
+      ],
+      "manuscript": "review/bachittar-123.md",
+      "initialReceipt": "research/bachittar-123-receipt.json",
+      "firstReviewRequest": "review/claude-bachittar-123-request.txt",
+      "openQuestions": [
+        "Check the named divergences on ਕੰਟਕ, ਮਨਸਾ, ਸੁਭ ਕ੍ਰਿਆ and ਲੋਹ and examine ਛੋਰ ਕਥਾ and the closing formula against the two witnesses."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 46,
+        "sections": 3,
+        "bilingualParagraphs": 18,
+        "wordNotes": 5
+      },
+      "manuscriptEvidence": {
+        "path": "review/bachittar-123.md",
+        "sha256": "cc4a03ff5f14bc9f08c7dc82affb84ca6bf5ad6b26abd29592ba3eb5994e7c32",
+        "bytes": 25173,
+        "verifiedTeachingNoteReflectionStrings": 48
+      },
+      "initialReceiptEvidence": {
+        "path": "research/bachittar-123-receipt.json",
+        "sha256": "0a3ba1109ad5a9aec4814681d5ceff6e23b3754aaeb2d762f7ddc584664a8493",
+        "bytes": 2716
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/bachittar-123.md",
+          "sha256": "cc4a03ff5f14bc9f08c7dc82affb84ca6bf5ad6b26abd29592ba3eb5994e7c32",
+          "bytes": 25173
+        },
+        {
+          "path": "review/claude-bachittar-123-request.txt",
+          "sha256": "667fa85192265874bca24c36296d5a97b259cae9c7839971fa874f95673ad655",
+          "bytes": 832
+        },
+        {
+          "path": "research/bachittar-123-receipt.json",
+          "sha256": "0a3ba1109ad5a9aec4814681d5ceff6e23b3754aaeb2d762f7ddc584664a8493",
+          "bytes": 2716
+        },
+        {
+          "path": "research/bachittar-123-sources.json",
+          "sha256": "6580bba705fd1bbf3b607d60327592d240627fcd1a68219c17599b52e5aea3c9",
+          "bytes": 4181
         }
       ],
       "modelReports": [],
@@ -51825,6 +51903,65 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "dasam",
+      "id": "690",
+      "cohort": "bachittar-123",
+      "path": "drafts/dasam/690.json",
+      "sha256": "bed88127fc5137dcbd5bf24773bcbdcb2b6faa5781428065a5ac4beda60abca6",
+      "bytes": 38567,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "690",
+        "unitSha256": "73d4f28ff8076d744ad92bf7a8a4cf936583ca2aa142fb76fc21fe5f071331b6"
+      },
+      "sectionId": "9HTU",
+      "providerSectionOrder": 123,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 46,
+        "sections": 3,
+        "bilingualParagraphs": 18,
+        "wordNotes": 5
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "690",
+          "unitSha256": "73d4f28ff8076d744ad92bf7a8a4cf936583ca2aa142fb76fc21fe5f071331b6"
+        },
+        "sections": 3,
+        "sourceRows": 46,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "64430a0b3fdbf1835ccbe23176b9cef5aedf7832fc1cacebb57768e76387a09d",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -52822,11 +52959,10 @@
         "D7J",
         "L92",
         "2DY",
-        "BS2"
-      ],
-      "missingDrafts": [
+        "BS2",
         "690"
-      ]
+      ],
+      "missingDrafts": []
     },
     {
       "id": "dasam-batch-0020",
@@ -52898,8 +53034,8 @@
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 7123,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 14414,
+    "currentManuscriptOriginalRowsChecked": 7169,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 14462,
     "uniqueGroupsAndRows": true
   },
   "protected": {

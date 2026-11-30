@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:13:48.517Z",
+  "recordedAt": "2026-11-30T22:14:04.854Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 37,
   "quotaBlockedRecheckCohorts": [
@@ -14281,6 +14281,46 @@
           "path": "review/claude-maajh-103-request.txt",
           "sha256": "4e557e6512d6296b107a37eba78136ffeaa66628bdcc097d03537ec3254e4960",
           "bytes": 764
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-123",
+      "title": "Bachittar Natak, group 123 (690)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-123.md",
+      "currentManuscriptSha256": "cc4a03ff5f14bc9f08c7dc82affb84ca6bf5ad6b26abd29592ba3eb5994e7c32",
+      "currentManuscriptBytes": 25173,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-123-receipt.json",
+        "sha256": "0a3ba1109ad5a9aec4814681d5ceff6e23b3754aaeb2d762f7ddc584664a8493",
+        "bytes": 2716
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the named divergences on ਕੰਟਕ, ਮਨਸਾ, ਸੁਭ ਕ੍ਰਿਆ and ਲੋਹ and examine ਛੋਰ ਕਥਾ and the closing formula against the two witnesses."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-123-request.txt",
+          "sha256": "667fa85192265874bca24c36296d5a97b259cae9c7839971fa874f95673ad655",
+          "bytes": 832
         },
         "automaticRetryScheduled": false
       },
