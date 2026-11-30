@@ -1,12 +1,12 @@
 # Full Granth authoring continuation
 
-Checkpoint 20261130T214857Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
+Checkpoint 20261130T214926Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
 
 | Collection | First unwritten provider group | Contiguous teaching through | Further orders already drafted |
 | --- | --- | ---: | --- |
-| Siree Raag | 209 (S5Q), 5 rows | 208 | None |
+| Siree Raag | 210 (F22), 6 rows | 209 | None |
 | Bachittar Natak | 72 (PZE), 14 rows | 71 | 84, 85, 86, 87 |
-| Raag Maajh | 1 (HXD), 14 rows | 0 | None |
+| Raag Maajh | 1 (HXD), 14 rows | 0 | 13, 14, 15, 16, 25, 26 |
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
 
@@ -14,6 +14,12 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 
 | Collection | Order | Unit | Original rows | Manuscript |
 | --- | ---: | --- | ---: | --- |
+| 2QFW (sggs) | 13 | 8T6 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-13.md) |
+| 2QFW (sggs) | 14 | NA5 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-14.md) |
+| 2QFW (sggs) | 15 | H0N | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-15.md) |
+| 2QFW (sggs) | 16 | PM9 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-16.md) |
+| 2QFW (sggs) | 25 | N5V | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-25.md) |
+| 2QFW (sggs) | 26 | ZBQ | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-26.md) |
 | Y3BC (sggs) | 135 | 983 | 32 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-135.md) |
 | Y3BC (sggs) | 136 | 5VL | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-136.md) |
 | Y3BC (sggs) | 137 | WY5 | 7 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-137.md) |
@@ -88,6 +94,7 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | Y3BC (sggs) | 206 | 5LK | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-206.md) |
 | Y3BC (sggs) | 207 | 8LR | 6 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-207.md) |
 | Y3BC (sggs) | 208 | BWG | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-208.md) |
+| Y3BC (sggs) | 209 | S5Q | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-209.md) |
 | 9HTU (dasam) | 19 | 0NA | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-19.md) |
 | 9HTU (dasam) | 20 | A0R | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-20.md) |
 | 9HTU (dasam) | 21 | XBB | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-21.md) |
@@ -146,8 +153,8 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | 9HTU (dasam) | 86 | 2S4 | 17 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-86.md) |
 | 9HTU (dasam) | 87 | Q34 | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-87.md) |
 
-The two authoring waves contain 381 draft groups, 6,778 original rows, 1,581 teaching sections, 6,181 paired English and Punjabi paragraphs and 1,373 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 384/11,019 groups and 6,804/128,313 rows.
+The two authoring waves contain 388 draft groups, 6,861 original rows, 1,602 teaching sections, 6,249 paired English and Punjabi paragraphs and 1,389 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 391/11,019 groups and 6,887/128,313 rows.
 
-All 131 new manuscripts have a source locator for commentary, a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
+All 138 new manuscripts have a source locator for commentary, a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
 
-[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T214857Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T214857Z.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)
+[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T214926Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T214926Z.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)
