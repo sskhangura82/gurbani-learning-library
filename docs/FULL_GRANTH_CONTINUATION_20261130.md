@@ -1,60 +1,46 @@
 # Full Granth continuation checkpoint
 
-Recorded November 29, 2026 in America/Los_Angeles (UTC snapshot November 30).
+Siree Raag now has bilingual draft teaching through group **119 (KF2)**. Bachittar Natak, provider section **9HTU**, has draft teaching through group **3 (E8N)**. The next complete groups are **120 (HEK)** and **4 (BX2)**.
 
-## Resume here
+## Resume the build
 
-Working repository: /Users/stevekhangura/Projects/glp001-full-granth-20261129/source
+The Mac checkout is `/Users/stevekhangura/Projects/glp001-full-granth-20261129/source`. Its branch is `feature/full-granth-authoring-20261129` on [draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). The clean checkout and remote branch matched `324795e366e0d3bebe78c2338f2b70be0aa5413e` before this increment. Verify the current local and remote heads before continuing. The [machine handoff](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-kf2-e8n.json) records the next group identities and hashes. Use the [authoring contract](FULL_GRANTH_AUTHORING_CONTRACT_20261129.md) and the [review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json).
 
-Branch: feature/full-granth-authoring-20261129
+| Next group | Source boundary | Original rows |
+| --- | --- | ---: |
+| Siree Raag 120 (HEK) | Ang 66, Mahalla 3, ending 8/3/20 | 27 |
+| Bachittar Natak 4 (BX2) | Provider page 41, Rasaval heading and chhands 20–23 | 17 |
 
-Draft PR: https://github.com/sskhangura82/gurbani-learning-library/pull/92
+## New writing since 324795e
 
-This bounded continuation starts from verified clean local and remote commit **41a0ce08aa38882b207b5cca34abd15609cbbb6a**. Verify the current working tree and remote head again before resuming.
-
-The current machine-readable handoff is [continuation-20261130-bounded-117-118-bachittar-1-2.json](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-20261130-bounded-117-118-bachittar-1-2.json). Read it, the [current review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json), and [authoring contract](FULL_GRANTH_AUTHORING_CONTRACT_20261129.md). The [prior checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-20261130-checkpoint.json) and its review evidence remain unchanged.
-
-## New writing in this pass
-
-| Scope | Complete provider groups | Original rows | Teaching sections | EN/PA paragraph pairs | Bilingual word notes |
+| Complete group | Original rows | Teaching sections | EN/PA paragraph pairs | Bilingual word notes | Separate bilingual reflections |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Siree Raag 117–118: P6Q, 70Q | 2 | 48 | 18 | 54 | 9 |
-| Bachittar Natak 1–2: X8A, F3W | 2 | 13 | 5 | 15 | 8 |
-| **Added this pass** | **4** | **61** | **23** | **69** | **17** |
+| [Siree Raag 119 (KF2)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-119.md) | 19 | 9 | 27 | 7 | 1 |
+| [Bachittar Natak 3 (E8N)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-3.md) | 69 | 17 | 51 | 13 | 1 |
+| **Added** | **88** | **26** | **78** | **20** | **2** |
 
-Each new group has one separate bilingual reflection. All 61 original rows and their identities were copied only through the verified intake template and preserved exactly. The 180 new English/Punjabi teaching, note and reflection strings have exact canonical/manuscript parity. No existing private reflection was accessed or changed.
+KF2 covers the refrain and eight stanzas on Ang 65. Its three depths draw on Professor Sahib Singh’s word explanations and running commentary for the complete shabad on Darpan webpage 0065. For example, the closing explanation distinguishes deeds in stanza 1 from mercy in stanza 8. [KF2 source inspection](../evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-119-sources.json)
 
-ChatGPT wrote original prose after reading Professor Sahib Singh’s complete Darpan webpage0064 commentary for both Siree shabads, and visually reading Pandit Giani Narain Singh’s volume1 opening Bachittar commentary at PDF162, printed167, including the entire dohra1 and Tribhangi2 explanations. The source-inspection receipt records hashes, actual inspection times, edition information and precise limits. Modern commentary and scan bytes stay in the local research cache; they are not committed or reproduced as lessons.
+E8N covers the Bhujang Prayat heading and chhands 3–19 on provider pages 39–41. The teaching follows Pandit Giani Narain Singh’s verse and running commentary in volume 1, printed pages 168–171 (PDF pages 163–166). The explanations for chhands 11 and 16 continue across printed page breaks. Magnification confirmed the local gloss ਅਰੋਗ in chhand 9. The draft conveys freedom from illness in both languages. The teaching for chhand 18 also identifies the right hand as a detail supplied by the commentator. [E8N source inspection](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-3-sources.json)
 
-## Current totals
+ChatGPT authored the explanations, word notes and separate reflection for each group. The receipts identify the edition, exact inspection scope and source hashes. Both groups have zero companion matches. KF2 completes the nine-group inventory batch `sggs-batch-0014`. E8N brings `dasam-batch-0011` to three of nine complete draft groups.
 
-Across both waves: **218 new source-bound drafts, 4,526 original rows, 1,275 teaching sections, 4,939 EN/PA paragraph pairs, 851 bilingual word notes and 218 separate bilingual reflections**. The first 103 drafts remain frozen. This continuation wave contains 115 drafts and 2,620 original rows.
+## Current totals and validation
 
-Siree Raag now has **118/215 groups and 2,050 rows**. Akal Ustat remains complete in draft at 26 groups and 1,101 rows. Bachittar Natak now has **2/123 groups and 13 rows**. Including DMP, LLL and held KKH, located teaching covers 221/11,019 groups and 4,552/128,313 rows. **10,798 groups and 123,761 rows remain without a located complete draft.** These are writing counts, not approved or published lessons.
+Across both waves, **220 drafts cover 4,614 original rows**, up from 218 and 4,526 at the [preceding checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-20261130-bounded-117-118-bachittar-1-2.json). The 220 contain 1,301 sections, 5,017 EN/PA paragraph pairs, 871 bilingual word notes and 220 bilingual reflections. The current wave accounts for 117 groups and 2,708 rows. Siree Raag stands at **119/215 groups and 2,069 rows**, Bachittar Natak at **3/123 groups and 82 rows**, and Akal Ustat at **26/26 groups and 1,101 rows**.
 
-## Review status and blockers
+Including the two previously admitted SGGS groups and the held KKH draft gives 223 of 11,019 groups and 4,640 of 128,313 original rows. There are 10,796 groups and 123,673 rows without a located complete draft. [Progress manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json)
 
-The 14 prior cohort records and 236 prior review files were verified unchanged against 41a0ce0, including the actual quota failures, earlier findings, author corrections and four pending requests. Successful continuation Claude report count remains 33; there are **zero new Claude calls, reports or completed reviews**. No retry or reset date is scheduled or inferred.
+Both new drafts passed strict intake, including the pinned original text, row identities and order. Each depth covers every row in its section. The separate recount verified 155 pinned chunks, all 117 current-wave drafts, and all 12,216 English and Punjabi teaching, note and reflection strings against the manuscripts across both waves. This increment contributed 200 of those strings. There were zero findings or exclusions. The progress builder now skips subdirectories when collecting individual evidence files, so earlier check-log directories can coexist with new receipts. [Coverage audit](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T031255Z.md)
 
-The earlier pending work remains:
+All nine local check commands passed, with 123 tests and zero failures or skips. They cover curriculum, intake and UI, integration preservation, source and script integrity, bundles and integrity hashes. GitHub CI belongs to the exact pushed commit. [Local checks and log hashes](../evidence/full-granth/authoring/wave-20261129-02/review/kf2-e8n-checks/summary.json)
 
-- Akal Ustat 161–210: corrected draft, focused recheck unperformed.
-- Siree Raag 101–108: author corrections saved, focused recheck unperformed.
-- Akal Ustat 211–271: incomplete first reading, including unread SN9 teaching and GT0/YWE tails; correction review also outstanding. M13’s optional mediated 272-numbering linkage stays deferred.
-- Siree Raag 109–116: author dispositions saved, recheck unperformed and C1–C10 qualified questions open.
+## Reviews and unresolved readings
 
-The two new cohorts have prepared first-review requests with exact input hashes. Both are **unperformed**, distinct from the four previously attempted or prepared rechecks. All independentEditorial, qualifiedGurbani and qualifiedPunjabi gates remain **PENDING**, with **publicationAllowed=false**. Rights verification is also outstanding.
+All 218 prior canonical drafts, 403 prior review files and 16 prior cohort records match the baseline. The current register has 18 cohorts and 33 successful continuation-wave Claude reports. This pass made zero Claude calls. There are four quota-blocked follow-ups and four unperformed first reviews. The first reviews cover Siree Raag 117–118, Bachittar Natak 1–2, KF2 and E8N. The register binds each request to its inputs. No automatic retry is scheduled. [Preservation record](../evidence/full-granth/authoring/wave-20261129-02/review/kf2-e8n-prior-preservation.json)
 
-New qualified questions include P6Q’s local word senses and ਬਗੋਇ/ਬੁਗੋਇ relation; 70Q’s agents, stanza 3 relational clause and stanza 7 recipient; and the relationship between the Bachittar Sri Kaal heading, sword imagery and Narain Singh’s Bhagauti/creative-power interpretation. The teaching identifies source interpretation and author inference in both languages. No manuscript collation, independent historical authorship finding or metrical scansion is claimed.
+- The four quota-blocked cohorts are Akal Ustat 161–210, Siree Raag 101–108, Akal Ustat 211–271 and Siree Raag 109–116. The first reading of Akal Ustat 211–271 left SN9 teaching and portions of GT0 and YWE unread. The M13 numbering question and the Siree Raag 109–116 C1–C10 questions remain open.
+- KF2 needs qualified review of the implied speakers in stanza 3, the Guru as the implied gift in stanza 4, and the referent of ਜਿਸੁ and the giver of Naam in stanzas 7–8.
+- E8N needs qualified review of the terms ਨ੍ਰਿਬਾਣੰ and ਮਹਾ ਦੀਨ ਦੀਨੰ, the varying senses of ਕਾਮ and ਭੋਗ, and the commentary’s readings of ਅਨੂਪੰ, Rati, the hands and the closing conch/fire image. The two new requests list the specific passages and lexical questions. [KF2 request](../evidence/full-granth/authoring/wave-20261129-02/review/claude-sireeraag-119-request.txt) · [E8N request](../evidence/full-granth/authoring/wave-20261129-02/review/claude-bachittar-3-request.txt)
 
-## Verification
-
-All 115 current-wave drafts pass strict source-bound validation. The separate [coverage recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T024010Z.md) cryptographically checked all 155 pinned chunks and returned **STRUCTURAL_COVERAGE_VERIFIED with zero findings and exclusions**. Across both waves, 12,016 EN/PA teaching, note and reflection strings match current manuscripts.
-
-Existing local checks passed **123 tests across nine commands**, with zero failures. Full logs and command scope are saved in [the new check ledger](../evidence/full-granth/authoring/wave-20261129-02/review/bounded-117-118-bachittar-1-2-checks/summary.json). These checks verify structure, intake, source/script integrity, integration preservation, bundles and SRI; they do not establish semantic or qualified approval. GitHub CI conclusions must be checked against the exact pushed commit.
-
-## Next work and authority
-
-Continue **Siree Raag group 119** and **Bachittar Natak section 9HTU group 3**, with exact IDs, row counts and pinned hashes in the current handoff JSON. Review outstanding work only when the actual review service is available; preserve actual output and exact read/unread scope. Do not repeatedly probe quota or infer success from a prepared request.
-
-**New runtime admissions: 0. New publications: 0. Qualified approvals: 0.** No merge, deployment, runtime admission, live-reader change or private-reflection change is authorized by this checkpoint. The legacy Jaap 165 proposal remains held and unapplied. Steve retains merge and release authority.
+Independent editorial, qualified Gurbani and qualified Punjabi gates are **PENDING**. Rights verification is outstanding. Both drafts retain **publicationAllowed=false**. New runtime admissions, publications and qualified approvals are all zero. Changes are confined to documentation and authoring evidence. The legacy Jaap 165 proposal stays held. Steve retains merge and release authority.

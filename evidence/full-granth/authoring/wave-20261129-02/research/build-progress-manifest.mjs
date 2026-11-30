@@ -27,8 +27,12 @@ for(const u of priorManifest.units){
  const sk=u.collection+'/'+d.original.sectionId;sectionCounts.set(sk,(sectionCounts.get(sk)??0)+1);
 }
 const completed=[],incomplete=[],units=[],currentKeys=new Set(),currentRows=new Set();
-const reviewNames=await fs.readdir(path.join(wave,'review'));
-const researchNames=await fs.readdir(path.join(wave,'research'));
+const evidenceFiles = async folder => {
+ const entries = await fs.readdir(path.join(wave,folder),{withFileTypes:true});
+ return entries.filter(entry=>entry.isFile()).map(entry=>entry.name);
+};
+const reviewNames=await evidenceFiles('review');
+const researchNames=await evidenceFiles('research');
 let verifiedStrings=0;
 const zero=()=>({groups:0,sourceRows:0,sections:0,bilingualParagraphs:0,wordNotes:0});
 const add=(target,source)=>{for(const key of Object.keys(target))target[key]+=source[key]??0;};

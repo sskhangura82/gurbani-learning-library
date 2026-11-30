@@ -1,0 +1,157 @@
+{
+  "schema": "glp.existing-local-checks.v1",
+  "startedAt": "2026-11-30T03:11:27.233Z",
+  "completedAt": "2026-11-30T03:12:27.231Z",
+  "headBeforeCommit": "324795e366e0d3bebe78c2338f2b70be0aa5413e",
+  "node": "v22.15.0",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/build-full-granth-curriculum.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:28.600Z",
+      "logPath": "review/kf2-e8n-checks/01.log",
+      "logSha256": "a91d7bd4e053250333d65db2320b1035179d8ebed3f4a2d49c8aaa6546f745bb",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/full-granth-curriculum.mjs",
+        "tests/full-granth-intake.mjs",
+        "tests/full-granth-ui.mjs"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:28.863Z",
+      "logPath": "review/kf2-e8n-checks/02.log",
+      "logSha256": "06157ad01e0b805621b79fd6af26da19b45af703ba1c4cfb9e3cd6811645c39f",
+      "testCount": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/full-granth-lesson-intake.mjs",
+        "validate",
+        "evidence/full-granth/authoring/KKH/candidate.json"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:27.324Z",
+      "logPath": "review/kf2-e8n-checks/03.log",
+      "logSha256": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/integration-preservation.mjs",
+        "tests/psychology-room.mjs"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:47.311Z",
+      "logPath": "review/kf2-e8n-checks/04.log",
+      "logSha256": "2efe8434352981d6af5e3dc17b501eb256429925091ddebfbce78922ffc361cd",
+      "testCount": 17,
+      "passedTests": 17,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.mjs",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs",
+        "tests/library-script-toolchain-lock.mjs",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:12:27.231Z",
+      "logPath": "review/kf2-e8n-checks/05.log",
+      "logSha256": "7ef3bc3136b8793f2791c72f81c59d6a00e99b7e8e146a36ad5c660d8dcedd11",
+      "testCount": 77,
+      "passedTests": 77,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:28.150Z",
+      "logPath": "review/kf2-e8n-checks/06.log",
+      "logSha256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:28.655Z",
+      "logPath": "review/kf2-e8n-checks/07.log",
+      "logSha256": "d37637ac95e22d7540941fbe630f2132d18219dc3e2d701d2ece8f3b5e8d0c09",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:27.360Z",
+      "logPath": "review/kf2-e8n-checks/08.log",
+      "logSha256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "exitCode": 0,
+      "completedAt": "2026-11-30T03:11:27.562Z",
+      "logPath": "review/kf2-e8n-checks/09.log",
+      "logSha256": "7bc56010b82abd5b56afd2f9c48176b954fe7fde154002bd6b278384738f7369",
+      "testCount": 5,
+      "passedTests": 5,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  ],
+  "scope": "Nine existing check commands ran in parallel on the detached authoring checkout. Start time is the creation of this run\u2019s log directory. Command completion times are log write times. The first ledger wrapper failed after all nine checks exited 0 because a linked worktree stores its HEAD in an external Git metadata directory. This summary records the observed check exit codes, parses the original logs, and resolves the worktree pointer. Verification of the new drafts is recorded separately.",
+  "newTestCodeAdded": false,
+  "testCount": 123,
+  "passedTests": 123,
+  "failedTests": 0,
+  "skippedTests": 0
+}

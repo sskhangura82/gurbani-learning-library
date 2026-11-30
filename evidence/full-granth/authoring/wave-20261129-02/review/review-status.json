@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T02:39:52.760Z",
+  "recordedAt": "2026-11-30T03:12:29.404Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 33,
   "quotaBlockedRecheckCohorts": [
@@ -1107,6 +1107,93 @@
           "path": "review/claude-bachittar-1-2-request.txt",
           "sha256": "aae85696d9b5dc0e2d32b5f951ae97537cc00fbf68eef3648b8f8dad75863645",
           "bytes": 1581
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-119",
+      "title": "Siree Raag, group 119",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-119.md",
+      "currentManuscriptSha256": "93b4054d3c18e743f889209dc50547f31c19a9700eb1eb8a83daf0ae824abfc5",
+      "currentManuscriptBytes": 39147,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-119-receipt.json",
+        "sha256": "aa6c448f4d3188e7bdccd34b025780c6b87216c061db5f82363b448b385c347d",
+        "bytes": 2712
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Stanza 3 has an impersonal condition. Sahib Singh supplies a person being encouraged and an intercessor who longs for their remembrance. Review the balance between this supplied setting and the original wording.",
+        "Stanza 4: inspect the Guru as the understood object received by grace in ਲਇਆ, and the tree as an image for the person turned away from the Guru, both supplied in Darpan’s running arth.",
+        "Stanzas 7–8: check the referent of ਜਿਸੁ and Sahib Singh’s identification of the one giver as Guru alongside the closing Divine mercy in ਕਰਮਿ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-119-request.txt",
+          "sha256": "bb77b0e4d7fcaba47154f77077a535b411db019bd9c145ef6d6be06a8a1a9752",
+          "bytes": 1209
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-3",
+      "title": "Bachittar Natak, group 3 (chhands 3–19)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-3.md",
+      "currentManuscriptSha256": "d50da5dfc1e4ec39b97562d9a19e2d0b0ad3c808ceb9d91e59c9cc46012eed5f",
+      "currentManuscriptBytes": 87963,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-3-receipt.json",
+        "sha256": "7ac91d4d7ab8cc04b0d150232e860aebf2a205a1c7452d3aa8621812475dd5dd",
+        "bytes": 2716
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Chhand 3: assess the precise sense of ਬਾਣ in Narain Singh’s running explanation alongside pinned ਨ੍ਰਿਬਾਣੰ.",
+        "Chhands 6, 7 and 10: assess how best to convey the distinct local readings of ਕਾਮ and ਭੋਗ in each stanza.",
+        "Chhands 7–9: check the local mappings of ਸੋਖੰ, ਅਜੋਹੰ, the expressions for time, and ਨ੍ਰਿਜੁਰੇਅੰ against the print and pinned spellings.",
+        "Chhand 11, assess the force of ਅਨੂਪੰ against Narain Singh’s inclusion of freedom from form. Chhand 13, review the Rati attribution to the printed explanation.",
+        "Chhand 16, assess the semantic range of ਮਹਾ ਦੀਨ ਦੀਨੰ alongside Narain Singh’s ਧਰਮੀ reading.",
+        "Chhands 18–19, review implied right hand in the commentary and the referent of the conch/fire comparison in both languages."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-3-request.txt",
+          "sha256": "ddd76cd33c1ce766f4748af6b95ec689731f60350d32af6ce3b42136cdb53a2a",
+          "bytes": 1508
         },
         "automaticRetryScheduled": false
       },
