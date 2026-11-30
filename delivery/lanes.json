@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "about": "Which branches get an always-current preview link. Read by delivery/plan.py, delivery/build.py and the 'Deliver previews' workflow. To add, move or retire a preview, edit this file. See delivery/README.md.",
+  "limits": {
+    "maxFiles": 20000,
+    "maxFileBytes": 26214400
+  },
+  "lanes": [
+    {
+      "alias": "gurbani",
+      "worker": "glp-gurbani",
+      "title": "Gurbani lane",
+      "ref": "feature/full-granth-authoring-20261129",
+      "follow": ["feature/full-granth-*", "feature/gurbani-*"],
+      "smoke": {
+        "entry": "start.html",
+        "offline": ["index.html", "nitnem/index.html", "full-japji.html", "sukhmani.html", "hukamnama/index.html"]
+      }
+    },
+    {
+      "alias": "mind-body",
+      "worker": "glp-mind-body",
+      "title": "Mind & Body lane",
+      "ref": "feature/mind-science-connected-20261129",
+      "follow": ["feature/mind-*", "feature/book-study-*"],
+      "overlays": [
+        {
+          "title": "Yoga & breathing library",
+          "ref": "feature/yoga-library-integration-20261129",
+          "open": "yoga-library.html",
+          "paths": ["yoga-library.html", "css/yoga-library.css", "js/yoga-library.js", "js/yoga-library-data.js", "practice-data/yoga-library/"]
+        },
+        {
+          "title": "Stress, burnout & recovery",
+          "ref": "claude/psychology-library-showpiece-20261130",
+          "open": "psychology/ideas/index.html",
+          "paths": ["psychology/ideas/"]
+        }
+      ],
+      "smoke": {
+        "entry": "start.html",
+        "offline": ["index.html", "psychology/index.html", "psychology/learn/index.html", "psychology/aa-01.html", "meditation.html", "breathing.html", "listen/"]
+      }
+    }
+  ]
+}

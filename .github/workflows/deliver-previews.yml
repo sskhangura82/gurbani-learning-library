@@ -1,0 +1,133 @@
+name: Deliver previews
+
+# Builds each lane's phone preview on GitHub's machines, tests that it installs
+# and reads offline, and delivers it to Cloudflare. No Mac is involved.
+#
+#   On the clock      every half hour; a lane is rebuilt only if its branch moved.
+#                     Does nothing until the two Cloudflare secrets exist.
+#   By hand           "Run workflow" builds and tests; it delivers if connected.
+#   On a pull request that changes delivery/ : builds and tests, never delivers.
+#
+# Scheduled workflows run only from the default branch, so this file has to be
+# on main to run on the clock. See delivery/README.md.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: 'Lane alias from delivery/lanes.json (blank = every lane)'
+        required: false
+        type: string
+      force:
+        description: 'Rebuild even if this exact state is already live'
+        required: false
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - 'delivery/**'
+      - '.github/workflows/deliver-previews.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deliver-previews-${{ github.event_name }}-${{ github.event.pull_request.number || 'main' }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  plan:
+    name: Decide what needs building
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      lanes: ${{ steps.plan.outputs.lanes }}
+      connected: ${{ steps.plan.outputs.connected }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: plan
+        name: Compare each lane's branch with what is live
+        env:
+          INPUT_LANE: ${{ inputs.lane }}
+          INPUT_FORCE: ${{ inputs.force }}
+          # Only this trusted planning step and the final delivery step see the Cloudflare token.
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 delivery/plan.py
+
+  deliver:
+    name: ${{ matrix.lane.title }}
+    needs: plan
+    if: needs.plan.outputs.lanes != '[]' && needs.plan.outputs.lanes != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ${{ fromJson(needs.plan.outputs.lanes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build the preview from the lane's exact commit
+        env:
+          PLAN_ENTRY: ${{ toJson(matrix.lane) }}
+        run: python3 delivery/build.py --plan-entry "$PLAN_ENTRY" --out _site
+      - name: Install the browser test tool and the Cloudflare tool
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1 wrangler@4.169.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Test that it installs and reads offline, served the way Cloudflare serves it
+        run: node delivery/smoke.mjs --site _site
+      - name: Deliver to Cloudflare
+        if: matrix.lane.deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+          LANE_ALIAS: ${{ matrix.lane.alias }}
+          LANE_WORKER: ${{ matrix.lane.worker }}
+          LANE_TITLE: ${{ matrix.lane.title }}
+          LANE_SHA: ${{ matrix.lane.sha }}
+          LANE_URL: ${{ matrix.lane.url }}
+        run: |
+          npx --no-install wrangler deploy --config delivery/wrangler.jsonc --name "$LANE_WORKER" --assets _site \
+            --message "$LANE_ALIAS $LANE_SHA"
+          open_first="$(python3 -c "import json;print(json.load(open('_site/delivery-receipt.json'))['openFirst'])")"
+          {
+            echo "### $LANE_TITLE is live"
+            echo ""
+            echo "Open on a phone: ${LANE_URL}${open_first}"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Say plainly when nothing was delivered
+        if: ${{ !matrix.lane.deploy }}
+        env:
+          LANE_TITLE: ${{ matrix.lane.title }}
+        run: |
+          {
+            echo "### $LANE_TITLE: built and tested, not delivered"
+            echo ""
+            echo "Reason: this run is for a pull request, or Cloudflare is not connected yet (see delivery/README.md). The receipt and the test report are attached to this run."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the receipt and the test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ matrix.lane.alias }}-report
+          path: |
+            _site/delivery-receipt.json
+            delivery-smoke.json
+          if-no-files-found: warn
+          retention-days: 14
