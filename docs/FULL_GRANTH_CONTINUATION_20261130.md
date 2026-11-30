@@ -1,12 +1,12 @@
 # Full Granth authoring continuation
 
-Checkpoint 20261130T215802Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
+Checkpoint 20261130T215815Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
 
 | Collection | First unwritten provider group | Contiguous teaching through | Further orders already drafted |
 | --- | --- | ---: | --- |
 | Siree Raag | Section drafted in full | 215 | None |
-| Bachittar Natak | 80 (TKR), 21 rows | 79 | 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104 |
-| Raag Maajh | 2 (TDH), 13 rows | 1 | 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36 |
+| Bachittar Natak | 81 (A1M), 5 rows | 80 | 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106 |
+| Raag Maajh | 3 (2X3), 13 rows | 2 | 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 45, 46, 47, 93, 94, 95, 96 |
 | Chandi Charittar Ukat Bilas | 1 (824), 9 rows | 0 | None |
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
@@ -16,6 +16,7 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | Collection | Order | Unit | Original rows | Manuscript |
 | --- | ---: | --- | ---: | --- |
 | 2QFW (sggs) | 1 | HXD | 14 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-1.md) |
+| 2QFW (sggs) | 2 | TDH | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-2.md) |
 | 2QFW (sggs) | 13 | 8T6 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-13.md) |
 | 2QFW (sggs) | 14 | NA5 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-14.md) |
 | 2QFW (sggs) | 15 | H0N | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-15.md) |
@@ -27,6 +28,7 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | 2QFW (sggs) | 21 | W9Z | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-21.md) |
 | 2QFW (sggs) | 22 | 8Q6 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-22.md) |
 | 2QFW (sggs) | 23 | AF5 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-23.md) |
+| 2QFW (sggs) | 24 | Q5A | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-24.md) |
 | 2QFW (sggs) | 25 | N5V | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-25.md) |
 | 2QFW (sggs) | 26 | ZBQ | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-26.md) |
 | 2QFW (sggs) | 27 | WEL | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-27.md) |
@@ -39,6 +41,17 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | 2QFW (sggs) | 34 | CDX | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-34.md) |
 | 2QFW (sggs) | 35 | LSP | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-35.md) |
 | 2QFW (sggs) | 36 | 4LS | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-36.md) |
+| 2QFW (sggs) | 37 | EZ7 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-37.md) |
+| 2QFW (sggs) | 38 | HHZ | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-38.md) |
+| 2QFW (sggs) | 39 | 9AU | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-39.md) |
+| 2QFW (sggs) | 40 | 530 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-40.md) |
+| 2QFW (sggs) | 45 | AUC | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-45.md) |
+| 2QFW (sggs) | 46 | 2TZ | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-46.md) |
+| 2QFW (sggs) | 47 | 2VR | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-47.md) |
+| 2QFW (sggs) | 93 | HSB | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-93.md) |
+| 2QFW (sggs) | 94 | 6JN | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-94.md) |
+| 2QFW (sggs) | 95 | NJ0 | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-95.md) |
+| 2QFW (sggs) | 96 | KP6 | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/maajh-96.md) |
 | Y3BC (sggs) | 135 | 983 | 32 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-135.md) |
 | Y3BC (sggs) | 136 | 5VL | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-136.md) |
 | Y3BC (sggs) | 137 | WY5 | 7 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-137.md) |
@@ -181,6 +194,7 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | 9HTU (dasam) | 77 | 5LA | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-77.md) |
 | 9HTU (dasam) | 78 | BEC | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-78.md) |
 | 9HTU (dasam) | 79 | GLW | 29 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-79.md) |
+| 9HTU (dasam) | 80 | TKR | 21 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-80.md) |
 | 9HTU (dasam) | 84 | W9V | 21 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-84.md) |
 | 9HTU (dasam) | 85 | 5T8 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-85.md) |
 | 9HTU (dasam) | 86 | 2S4 | 17 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-86.md) |
@@ -202,9 +216,11 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 | 9HTU (dasam) | 102 | 5TT | 29 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-102.md) |
 | 9HTU (dasam) | 103 | 80G | 41 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-103.md) |
 | 9HTU (dasam) | 104 | 6G1 | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-104.md) |
+| 9HTU (dasam) | 105 | B84 | 33 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-105.md) |
+| 9HTU (dasam) | 106 | 7CG | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-106.md) |
 
-The two authoring waves contain 437 draft groups, 7,561 original rows, 1,697 teaching sections, 6,660 paired English and Punjabi paragraphs and 1,519 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 440/11,019 groups and 7,587/128,313 rows.
+The two authoring waves contain 453 draft groups, 7,771 original rows, 1,731 teaching sections, 6,791 paired English and Punjabi paragraphs and 1,555 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 456/11,019 groups and 7,797/128,313 rows.
 
-All 187 new manuscripts have a source locator for commentary, a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
+All 203 new manuscripts have a source locator for commentary, a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
 
-[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T215802Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T215802Z.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)
+[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T215815Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T215815Z.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)
