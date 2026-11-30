@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:08:18.854Z",
+  "recordedAt": "2026-11-30T22:08:33.709Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 37,
   "quotaBlockedRecheckCohorts": [
@@ -13121,6 +13121,46 @@
           "path": "review/claude-maajh-66-request.txt",
           "sha256": "96fe0a5781ad840627eb1b2798b0fd647551fccce14ef2491ac62a6b66f4a84a",
           "bytes": 886
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-21",
+      "title": "Chandi Charittar Ukat Bilas, group 21 (CM4)",
+      "groups": 1,
+      "currentManuscript": "review/chandiukat-21.md",
+      "currentManuscriptSha256": "475252debb95d0c13f892b55f2dc0eeb36343b35e273fd7e218d58e513d3bc9e",
+      "currentManuscriptBytes": 5320,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandiukat-21-receipt.json",
+        "sha256": "874de5d203db719d6b83217ddc9ae71371be0455838b227d440208f580580db2",
+        "bytes": 2710
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Verify the agent of the conch in both narratives."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandiukat-21-request.txt",
+          "sha256": "810058d4e96e81d47eec6c991118200be17059821854a76fad802a0ab7509dae",
+          "bytes": 711
         },
         "automaticRetryScheduled": false
       },
