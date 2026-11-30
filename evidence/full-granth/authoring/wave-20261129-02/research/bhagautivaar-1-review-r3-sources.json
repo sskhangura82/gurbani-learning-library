@@ -1,0 +1,151 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "5YD",
+  "sectionId": "VJB5",
+  "sectionOrder": 1,
+  "inspectedAt": "2026-11-30T23:16:02.326Z",
+  "commentary": [
+    {
+      "id": "narain-415",
+      "kind": "COMMENTARY",
+      "label": "Pandit Giani Narain Singh, Sri Dasam Granth Sahib Ji Steek, volume 1, fifth edition (2006), Bhai Chattar Singh Jiwan Singh, Amritsar",
+      "url": "https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Teekas/Pandit_Giani_Narain_Singh_Lahore_Walae/Sri.Dasam.Granth.Steek.01.by.Pandit.Giani.Narain.Singh.Lahore.Walae.(GurmatVeechar.com).pdf",
+      "locator": "Volume 1, Vaar Sri Bhagauti Ji Ki, pauri 1, printed p. 415 (one-based PDF p. 409). Printed headings and stanza, followed by continuous Punjabi explanation.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-11-30T23:16:02.326Z"
+    },
+    {
+      "id": "jaggi-punjabi",
+      "kind": "COMMENTARY",
+      "label": "Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD",
+      "url": "https://registry.npmjs.org/@shabados/database/-/database-5.0.0-next.0.tgz",
+      "locator": "Vaar Sri Bhagauti Ji Ki, VJB5 pauri 1, Shabad OS 5.0.0-next.0 master.sqlite, RSJD line IDs F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-11-30T23:16:02.326Z"
+    },
+    {
+      "id": "kohli-english",
+      "kind": "COMMENTARY",
+      "label": "Surinder S. Kohli, Sri Dasam Granth Sahib Translation (Sikh National Heritage Trust, 2003), Shabad OS asset DSKO",
+      "url": "https://registry.npmjs.org/@shabados/database/-/database-5.0.0-next.0.tgz",
+      "locator": "Vaar Sri Bhagauti Ji Ki, VJB5 pauri 1, Shabad OS 5.0.0-next.0 master.sqlite, DSKO line IDs S2AC, F5WM, D82Q, N0NV, PSRF, KL7X, KGYS, B36J, BT4L, 5RGE.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-11-30T23:16:02.326Z"
+    }
+  ],
+  "openQuestions": [
+    "Qualified readers to assess Bhagauti language in both invocations separately, the author’s grammar observations and the educational handling of Ardas.",
+    "The origin of the Angad substitution and unbalanced punctuation in the printed Kohli translation has not been established. Only the named digital asset was checked."
+  ],
+  "pdf": {
+    "file": "narain-volume1.pdf",
+    "bytes": 127179704,
+    "sha256": "60a9b71ef0cef68008cc05781e12b356b9f0a355b2e8aa76611ff0cf62388c88"
+  },
+  "pages": [
+    {
+      "printedPage": 415,
+      "pdfPage": 409,
+      "image": {
+        "file": "pdf-409.jpg",
+        "bytes": 120049,
+        "sha256": "cfd5a41501a2f732cce216aee99deacd6ef69035f93355b0e522d3c3f080cded"
+      }
+    }
+  ],
+  "method": "After the independent first pass, the author read printed 415 again from the complete Narain volume at higher resolution, directly queried all ten line IDs in both assets and reconciled the complete review extract, and inspected the English SGPC source, printed pp. 21–22. Grammar notes are author observations on the pinned text.",
+  "comparativeSource": {
+    "id": "sgpc-ardas",
+    "kind": "HISTORICAL_RESEARCH",
+    "label": "Shiromani Gurdwara Parbandhak Committee, Sikh Rehat Maryada, English edition",
+    "url": "https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf",
+    "locator": "Article IV(3)(a), English model Ardas, printed pp. 21–22, including notes 3–4 on p. 21, the completion of the Guru sequence and examples of the widening communal remembrance on p. 22.",
+    "inspection": "AUTHOR_REPORTS_INSPECTED",
+    "inspectedAt": "2026-11-30T23:16:02.326Z"
+  },
+  "witnessLimitations": [
+    "RSJD has no asset_lines row for S2AC in the pinned master.sqlite. Nine other RSJD rows are present.",
+    "DSKO S2AC renders the named Waheguru using True Guru. DSKO KL7X names Arjan in Angad’s place and KGYS names Arjan again. Across these ten DSKO rows Angad is absent. These are properties of the digital asset; their origin in the printed translation was not established.",
+    "DSKO PSRF has an unbalanced opening parenthesis in the digital English asset.",
+    "Narain Singh’s print includes ਸ੍ਰੀ before ਵਾਹਿਗੁਰੂ in the S2AC-equivalent invocation, spells ਭਗਉਤੀ in the PSRF-equivalent verse where the pin has ਭਗੌਤੀ, and adds a ਪਉੜੀ label. His running prose explains the pauri continuously. These are selected visible print differences, not an exhaustive collation.",
+    "SGPC pp. 21–22 are an English liturgical translation with editorial notes. Only that local opening and immediate continuation support this comparison. Note 1 on p. 21 concerns location aids for other hymns, and supplies no basis for attributing these Bhagauti readings to an interpolation."
+  ],
+  "initialInspectionAt": "2026-11-30T22:55:05.173Z",
+  "authorRecheck": {
+    "checkedAt": "2026-11-30T23:16:02.326Z",
+    "extractMatchesDatabase": true,
+    "checkedReviewRowCount": 10,
+    "presentAssetRows": {
+      "RSJD": 9,
+      "DSKO": 10
+    },
+    "files": {
+      "reviewedManuscript": {
+        "bytes": 11506,
+        "sha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81"
+      },
+      "reviewedDraft": {
+        "bytes": 16340,
+        "sha256": "6a61c184027ed8602f9b2a68fa3d5e327855e251eaa9f01ebc5da4790cd0cdfb"
+      },
+      "reviewedResearch": {
+        "bytes": 3462,
+        "sha256": "d1a1ec77c5165d9c03ce8b8d986bcd654690be16170f5a5258b1580fbc28a56e"
+      },
+      "reviewExtract": {
+        "bytes": 4670,
+        "sha256": "a858ae61e51494994c1ac080b83b369722a8f1c7099038a16bd225f7276342eb"
+      },
+      "independentFindings": {
+        "bytes": 16809,
+        "sha256": "53b9acfe9816b13b812ce4722ef13f3414523670bd6cc4a24139d8d4a0054bd8"
+      },
+      "narainVolume": {
+        "bytes": 127179704,
+        "sha256": "60a9b71ef0cef68008cc05781e12b356b9f0a355b2e8aa76611ff0cf62388c88"
+      },
+      "narainPageImage": {
+        "bytes": 120049,
+        "sha256": "cfd5a41501a2f732cce216aee99deacd6ef69035f93355b0e522d3c3f080cded"
+      },
+      "database": {
+        "bytes": 151965696,
+        "sha256": "517890c7e7c2f3dcef7f21b51d074a581b8eded4ebe14c504b84ea075ff16aeb"
+      },
+      "sgpcEnglishPdf": {
+        "bytes": 16774159,
+        "sha256": "aa9645db5b828549bd31eebe33dd84e9af3221d2327b4c36b2a08dbe63b618fc"
+      }
+    }
+  },
+  "secondIndependentRereadResponse": {
+    "scope": "Author response to the second independent reading. Final editorial, Gurbani and Punjabi review decisions remain pending.",
+    "sourceBinding": "In this unit a Detailed paragraph binds the original and the witnesses from which it teaches an identified reading or checked absence. Merely concordant witnesses stay in the source inventory. The S2AC Jaggi reference documents a checked absence only.",
+    "explicitAbsenceReferences": [
+      {
+        "lineId": "S2AC",
+        "sourceId": "jaggi-punjabi",
+        "meaning": "Absence of an RSJD asset_lines record for this row. This link supplies no positive Jaggi interpretation of the invocation."
+      }
+    ],
+    "additionalConcordance": [
+      {
+        "lineIds": [
+          "B36J",
+          "BT4L"
+        ],
+        "sourceIds": [
+          "jaggi-punjabi",
+          "kohli-english"
+        ],
+        "scope": "Both include the sight of Har Krishan and the coming of the nine treasures. Jaggi links the latter to remembrance and the Kohli asset introduces grace. Neither is the source for Narain’s identification of the treasures with worldly comfort and wealth."
+      }
+    ],
+    "sourceReinspection": "The author rechecked the local page image for Narain p. 415, the SGPC p. 21 image and the relevant Shabad OS records. The independent reviewer was supplied derived data and selected page images. Nothing here represents independent verification of the full files.",
+    "r2InputSha256": {
+      "authorDraft": "1977187e7f5e8bedd368a0accb2779204a82cce6e422ed4ad86cacef9871df12",
+      "authorSourceRecord": "f96e6a0fb07ad6e02aae28e923f82d4b0659cf7d6533130e22f48af71d2c88f0",
+      "secondIndependentFindings": "8edafd6264bdff59f6ae986fecf16c575dae3c505ea794761693914c96c6a3c4"
+    }
+  }
+}

@@ -1,14 +1,16 @@
 # Remembrance joined to conduct
 
-English and Punjabi teaching draft. All three formal reviews are pending. Publication is disabled.
+AI-assisted English and Punjabi draft by ChatGPT. All three formal reviews are pending. Publication is disabled.
+
+The paragraph sources support the teaching or document the comparison it reports. The separate reflection is an educational prompt.
 
 ## N03 — Remembrance joined to conduct
 
 ਯਾਦ ਅਤੇ ਕਰਣੀ ਦਾ ਜੋੜ
 
-Canonical SHA-256: 19d4fc93e7216a3fc31a6fb8181dfea5d1a1600348c3f1d1ebcc4c3bfd31fb18
+Canonical SHA-256: 701dbb31635ddfcd948d5bbc2a6dcda234e9eb36fc3fb28a89e38b2da75ea261
 
-This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns c5a9d7c33bfe0d6a7555e47dbb416c23d541539452f340c9abc6d2e724ed4286.
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 36eb06953de32fc3d55aeb88ec56602990f9c26b0a6034fecfbe046acc667740.
 
 Pinned group SHA-256: ed8b7485d27c6eb2fa1799179ac86012ff060cbb031bdf744f7b126d8c0610d0
 
@@ -38,67 +40,67 @@ BSXC · 266 · ਨਾਨਕ ਜਿਹ ਘਟਿ; ਵਸੈ ਹਰਿ ਨਾਮ�
 
 #### Simple
 
-The pauri asks what is finest in religious life, religious rite, effort, speech and place. Its answers bring remembering Naam together with conduct, listening and speaking praise aloud. The final place is close at hand, the heart where Naam dwells.
+The pauri asks what is finest in religious life, religious rite, effort, speech and place. Its answers bring remembering Naam together with conduct, listening and speaking praise aloud. The finest place is the heart where Naam dwells.
 
-ਪਉੜੀ ਪੁੱਛਦੀ ਹੈ ਕਿ ਧਰਮ, ਧਾਰਮਿਕ ਰਸਮ, ਉੱਦਮ, ਬਾਣੀ ਤੇ ਥਾਂ ਵਿਚ ਸਭ ਤੋਂ ਉੱਤਮ ਕੀ ਹੈ। ਉੱਤਰ ਵਿਚ ਨਾਮ ਦਾ ਸਿਮਰਨ, ਆਚਰਣ, ਸਿਫ਼ਤਿ ਸੁਣਨੀ ਤੇ ਰਸਨਾ ਨਾਲ ਉਚਾਰਨੀ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ। ਅੰਤਲਾ ਥਾਂ ਨੇੜੇ ਹੀ ਹੈ, ਉਹ ਹਿਰਦਾ ਜਿੱਥੇ ਨਾਮ ਵੱਸਦਾ ਹੈ।
+ਪਉੜੀ ਪੁੱਛਦੀ ਹੈ ਕਿ ਧਰਮ, ਧਾਰਮਿਕ ਰਸਮ, ਉੱਦਮ, ਬਾਣੀ ਤੇ ਥਾਂ ਵਿਚ ਸਭ ਤੋਂ ਉੱਤਮ ਕੀ ਹੈ। ਉੱਤਰ ਵਿਚ ਨਾਮ ਦਾ ਸਿਮਰਨ, ਆਚਰਣ, ਸਿਫ਼ਤਿ ਸੁਣਨੀ ਤੇ ਰਸਨਾ ਨਾਲ ਉਚਾਰਨੀ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ। ਸਭ ਤੋਂ ਉੱਤਮ ਥਾਂ ਉਹ ਹਿਰਦਾ ਹੈ ਜਿੱਥੇ ਨਾਮ ਵੱਸਦਾ ਹੈ।
 
 Rows: 6KTW, Z2V0, 471J, M0EY, WS2E, 57CE, 6DZZ, N7ZT, VJS9, BSXC · Sources: original, darpan, faridkot-266
 
 #### Detailed
 
-Of all the ways people live out their dharam, which has first place?
+Among the ways of living one’s dharam, which is highest?
 
-ਲੋਕ ਧਰਮ ਦੀ ਪਾਲਣਾ ਕਈ ਢੰਗਾਂ ਨਾਲ ਕਰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿਚੋਂ ਸਭ ਤੋਂ ਉੱਤਮ ਧਰਮ ਕਿਹੜਾ ਹੈ?
+ਧਰਮ ਅਨੁਸਾਰ ਜੀਉਣ ਦੇ ਰਾਹਾਂ ਵਿਚ ਸਭ ਤੋਂ ਉੱਤਮ ਧਰਮ ਕਿਹੜਾ ਹੈ?
 
 Rows: 6KTW · Sources: original, darpan, faridkot-266
 
-remembering God's Naam and living through clean, truthful action.
+Remember Har’s Naam and let that remembrance shape how you live. Sahib Singh hears both remembrance and right conduct. Faridkot understands remembering Naam itself as the pure act.
 
-ਹਰੀ ਦਾ ਨਾਮ ਜਪਣਾ ਅਤੇ ਸੁੱਧ, ਸੱਚੇ ਕਰਮ ਕਰਨੇ।
+ਹਰੀ ਦਾ ਨਾਮ ਜਪੋ ਤੇ ਇਸ ਯਾਦ ਅਨੁਸਾਰ ਆਪਣੀ ਰਹਿਣੀ ਘੜੋ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਜਾਪ ਦੇ ਨਾਲ ਕਰਨੀ ਸੁਧਾਰਨ ਦੀ ਹਦਾਇਤ ਵੀ ਲੈਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਜਾਪ ਨੂੰ ਹੀ ਨਿਰਮਲ ਕਰਮ ਕਹਿੰਦਾ ਹੈ।
 
-Rows: Z2V0 · Sources: original, companion
+Rows: Z2V0 · Sources: original, darpan, faridkot-266
 
-Of all religious rites, which observance is highest? Sahib Singh reads a religious ceremony here. Faridkot gives recitation and austerities as examples. The answer follows in the next line.
+Among religious rites, which observance ranks highest? Sahib Singh takes the word in its ritual sense. Faridkot gives recitation and austerities as examples.
 
-ਸਾਰੀਆਂ ਧਾਰਮਿਕ ਰਸਮਾਂ ਵਿਚ ਕਿਹੜੀ ਕਿਰਿਆ ਉੱਤਮ ਹੈ? ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਧਾਰਮਿਕ ਰਸਮ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਜਪ ਤੇ ਤਪ ਦੀਆਂ ਮਿਸਾਲਾਂ ਦਿੰਦਾ ਹੈ। ਉੱਤਰ ਅਗਲੀ ਤੁਕ ਵਿਚ ਆਉਂਦਾ ਹੈ।
+ਧਾਰਮਿਕ ਰਸਮਾਂ ਵਿਚੋਂ ਕਿਹੜੀ ਕਿਰਿਆ ਸਭ ਤੋਂ ਉੱਤਮ ਹੈ? ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਰਸਮ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਜਪ ਤੇ ਤਪ ਦੀਆਂ ਮਿਸਾਲਾਂ ਦਿੰਦਾ ਹੈ।
 
 Rows: 471J · Sources: original, darpan, faridkot-266
 
-removing the grime of harmful understanding in holy company.
+In the company of the saadh, let the grime of misguided understanding be cleared away. This answers the question about the finest rite.
 
-ਸਾਧ-ਸੰਗਤ ਵਿੱਚ ਖੋਟੀ ਮੱਤ ਦੀ ਮੈਲ ਦੂਰ ਕਰਨੀ।
+ਸਾਧ ਜਨਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਖੋਟੀ ਮਤ ਦੀ ਮੈਲ ਲਾਹੀਏ। ਉੱਤਮ ਰਸਮ ਵਾਲੇ ਸਵਾਲ ਦਾ ਉੱਤਰ ਇੱਥੇ ਮਿਲਦਾ ਹੈ।
 
-Rows: M0EY · Sources: original, companion
+Rows: M0EY · Sources: original, darpan, faridkot-266
 
-The most worthwhile of all efforts is—
+Among all our efforts, which endeavour is best?
 
-ਸਾਰੇ ਉੱਦਮਾਂ ਵਿੱਚ ਚੰਗਾ ਉੱਦਮ ਇਹ ਹੈ—
+ਸਾਰੇ ਉੱਦਮਾਂ ਵਿਚੋਂ ਕਿਹੜਾ ਜਤਨ ਸਭ ਤੋਂ ਭਲਾ ਹੈ?
 
-Rows: WS2E · Sources: original, companion
+Rows: WS2E · Sources: original, darpan, faridkot-266
 
-Sahib Singh hears an address to the mind, urging it to remember Har’s Naam always. Faridkot takes jīa as the place of remembrance, within the heart. The instruction to remember continually is shared.
+Keep remembering Har’s Naam. Sahib Singh hears the line calling directly to the mind. Faridkot reads it as an instruction to remember within the heart. Both make the remembrance continual.
 
-ਸਾਹਿਬ ਸਿੰਘ ‘ਜੀਅ’ ਨੂੰ ਮਨ ਲਈ ਸੰਬੋਧਨ ਸਮਝਦੇ ਹਨ। ਹੇ ਮਨ, ਸਦਾ ਹਰੀ ਦਾ ਨਾਮ ਜਪ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਇੱਥੇ ਜਾਪ ਦੀ ਥਾਂ ਦੱਸਦਾ ਹੈ, ਆਪਣੇ ਹਿਰਦੇ ਵਿਚ। ਦੋਹਾਂ ਅਰਥਾਂ ਵਿਚ ਸਦਾ ਨਾਮ ਜਪਣ ਦੀ ਹਦਾਇਤ ਹੈ।
+ਹਰੀ ਦਾ ਨਾਮ ਸਦਾ ਜਪੋ। ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਤੁਕ ਵਿਚ ਮਨ ਨੂੰ ਸਿੱਧਾ ਸੱਦਾ ਸੁਣਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਹਿਰਦੇ ਅੰਦਰ ਜਪਣ ਦੀ ਹਦਾਇਤ ਲੈਂਦਾ ਹੈ। ਦੋਹਾਂ ਵਿਚ ਜਾਪ ਸਦਾ ਕਰਨ ਦੀ ਗੱਲ ਹੈ।
 
 Rows: 57CE · Sources: original, darpan, faridkot-266
 
-What speech gives spiritual life amid all the many kinds of speech? The next line identifies it by what one listens to and voices.
+Among all forms of speech, which gives spiritual life?
 
-ਸਭ ਤਰ੍ਹਾਂ ਦੀ ਬਾਣੀ ਵਿਚੋਂ ਕਿਹੜੀ ਬਾਣੀ ਅੰਦਰ ਆਤਮਕ ਜੀਵਨ ਜਗਾਉਂਦੀ ਹੈ? ਅਗਲੀ ਤੁਕ ਸੁਣੇ ਤੇ ਉਚਾਰੇ ਜਾਂਦੇ ਜਸ ਰਾਹੀਂ ਉਸ ਦੀ ਪਛਾਣ ਕਰਾਉਂਦੀ ਹੈ।
+ਸਭ ਤਰ੍ਹਾਂ ਦੀ ਬਾਣੀ ਵਿਚੋਂ ਕਿਹੜੀ ਬਾਣੀ ਆਤਮਕ ਜੀਵਨ ਬਖ਼ਸ਼ਦੀ ਹੈ?
 
 Rows: 6DZZ · Sources: original, darpan, faridkot-266
 
-It is hearing the praise of Har and giving that praise voice with one’s own tongue. Listening and speaking belong to the same answer.
+Hear the praise of Har and give it voice yourself. The ear that receives and the tongue that speaks belong in the same answer.
 
-ਉਹ ਬਾਣੀ ਹਰੀ ਦਾ ਜਸ ਸੁਣਨਾ ਤੇ ਆਪਣੀ ਜੀਭ ਨਾਲ ਉਹੀ ਜਸ ਉਚਾਰਨਾ ਹੈ। ਸੁਣਨਾ ਤੇ ਬੋਲਣਾ ਇਕੋ ਉੱਤਰ ਦੇ ਦੋ ਅੰਗ ਹਨ।
+ਹਰੀ ਦਾ ਜਸ ਸੁਣੋ ਤੇ ਆਪਣੀ ਰਸਨਾ ਨਾਲ ਉਸ ਨੂੰ ਆਵਾਜ਼ ਦਿਓ। ਇਸ ਉੱਤਰ ਵਿਚ ਸੁਣਨ ਵਾਲੇ ਕੰਨ ਤੇ ਬੋਲਣ ਵਾਲੀ ਜੀਭ ਦਾ ਕੰਮ ਇਕੱਠਾ ਆਉਂਦਾ ਹੈ।
 
 Rows: N7ZT · Sources: original, darpan, faridkot-266
 
-Higher than all places is that dwelling—
+Among all places, which place ranks highest?
 
-ਸਾਰੇ ਥਾਵਾਂ ਤੋਂ ਉੱਚਾ ਉਹ ਟਿਕਾਣਾ ਹੈ—
+ਸਾਰੀਆਂ ਥਾਵਾਂ ਵਿਚੋਂ ਸਭ ਤੋਂ ਉੱਤਮ ਥਾਂ ਕਿਹੜੀ ਹੈ?
 
-Rows: VJS9 · Sources: original, companion
+Rows: VJS9 · Sources: original, darpan, faridkot-266
 
 The heart in which Har’s Naam dwells is that place. Sahib Singh hears an address to Nanak. Faridkot introduces the Guru as the speaker and also gives holy company as an alternative understanding of the finest place.
 
@@ -108,7 +110,7 @@ Rows: BSXC · Sources: original, darpan, faridkot-266
 
 Sahib Singh reads two connected injunctions in the opening pair, remember Naam and form a pure way of life. Faridkot presents remembering Naam itself as the pure action. The final place for both is the heart that holds Naam. Faridkot additionally gives the place of holy company as an alternative. Each supplies a precise link between the opening practice and the closing image of dwelling.
 
-ਸਾਹਿਬ ਸਿੰਘ ਮੁੱਢਲੀ ਜੋੜੀ ਵਿਚ ਜੁੜੇ ਹੋਏ ਦੋ ਉਪਦੇਸ਼ ਪੜ੍ਹਦੇ ਹਨ, ਨਾਮ ਜਪਣਾ ਤੇ ਪਵਿੱਤਰ ਆਚਰਣ ਬਣਾਉਣਾ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਨਾਮ ਜਪਣ ਨੂੰ ਹੀ ਨਿਰਮਲ ਕਰਮ ਦੱਸਦਾ ਹੈ। ਅੰਤਲਾ ਥਾਂ ਦੋਹਾਂ ਲਈ ਨਾਮ ਵਾਲਾ ਹਿਰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਸਤਸੰਗ ਦੇ ਅਸਥਾਨ ਦਾ ਬਦਲਵਾਂ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਪਾਠਾਂ ਰਾਹੀਂ ਮੁੱਢ ਦੇ ਕਰਮ ਤੇ ਅੰਤ ਦੇ ਵਾਸ ਵਿਚਲਾ ਸੰਬੰਧ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ।
+ਮੁੱਢ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਜਾਪ ਦੇ ਨਾਲ ਜੀਵਨ ਦੀ ਰਹਿਣੀ ਘੜਨ ਦੀ ਹਦਾਇਤ ਵੀ ਸੁਣਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਜਾਪ ਨੂੰ ਆਪ ਹੀ ਨਿਰਮਲ ਕਰਮ ਆਖਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਦੋਹਾਂ ਦੀ ਪਹਿਲੀ ਪੜ੍ਹਤ ਨਾਮ ਦੇ ਵਾਸ ਵਾਲਾ ਹਿਰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਸਤਸੰਗ ਲਈ ਵੀ ਇਕ ਹੋਰ ਸੰਭਵ ਅਰਥ ਰੱਖਦਾ ਹੈ। ਮੁੱਢ ਦੇ ਕਰਮ ਤੋਂ ਅੰਤ ਦੇ ਵਾਸ ਤੱਕ ਦਾ ਸੰਬੰਧ ਇਨ੍ਹਾਂ ਅਰਥਾਂ ਨਾਲ ਵੱਖ ਵੱਖ ਢੰਗਾਂ ਨਾਲ ਉੱਘੜਦਾ ਹੈ।
 
 Rows: 6KTW, Z2V0, 471J, M0EY, WS2E, 57CE, 6DZZ, N7ZT, VJS9, BSXC · Sources: original, darpan, faridkot-266
 
@@ -142,7 +144,7 @@ Sources: original, darpan, faridkot-266
 
 A rite or religious observance. The line sets up the comparison answered by the cleansing of understanding in company.
 
-ਧਰਮ ਦੀ ਰਸਮ ਜਾਂ ਕਰਨੀ। ਇਸ ਤੁਲਨਾ ਦਾ ਉੱਤਰ ਅਗਲੀ ਤੁਕ ਸੰਗਤ ਵਿਚ ਮਤ ਦੀ ਮੈਲ ਲਹਿਣ ਨਾਲ ਦਿੰਦੀ ਹੈ।
+ਧਾਰਮਿਕ ਰਸਮ ਜਾਂ ਧਾਰਮਿਕ ਅਨੁਸ਼ਠਾਨ। ਅਗਲੀ ਤੁਕ ਉੱਤਮ ਰਸਮ ਦਾ ਜਵਾਬ ਸੰਗਤ ਵਿਚ ਮਤ ਦੀ ਮੈਲ ਲਹਿਣ ਨਾਲ ਦਿੰਦੀ ਹੈ।
 
 Sources: original, darpan, faridkot-266
 
@@ -190,6 +192,6 @@ companion · GLP-001 Sukhmani Sahib companion teaching, original bilingual proje
 
 https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/js/sukhmani-teaching.js
 
-Locator: Exact project-owned learning units sukhmani.a03.p08. Existing explanations and line meanings consulted as an editorial input; full-reader scripture always comes from its own pinned edition.
+Locator: Unit sukhmani.a03.p08. The teaching file contains the project-owned bilingual meanings and study lesson. The title and separate reflection are verbatim from that lesson. R3 supplies new language for the ten row explanations and the Deep Study. Original metadata and Gurmukhi belong to the separate data asset. Shared source inspection times identify one authoring session. Pinned verification is provided by intake.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:56:54.836Z

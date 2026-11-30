@@ -53,8 +53,11 @@ for(const c of configs){
   add(counts,n);units.push({collection:c.collection,id,cohort:c.key,path:rel,sha256:sha(raw),bytes:raw.length,identity:d.identity,sectionId:d.original.sectionId,providerSectionOrder:d.original.sectionOrder,counts:n,review:d.review,publicationAllowed:false,validation:v});
   const sk=c.collection+'/'+d.original.sectionId;sectionCounts.set(sk,(sectionCounts.get(sk)??0)+1);
  }
- const aliases=[c.key,...(c.evidenceAliases??[])];const related=[];
- for(const [folder,names] of [['review',reviewNames],['research',researchNames]])for(const name of names)if(aliases.some(a=>name.includes(a))&&!name.endsWith('.mjs')&&!name.endsWith('.py'))related.push(await artifact(folder+'/'+name));
+ const aliases=[c.key,...(c.evidenceAliases??[])];
+ if(aliases.some(alias=>!/^[a-z0-9-]+$/.test(alias)))throw Error('Unexpected cohort alias '+c.key);
+ const cohortNamePatterns=aliases.map(alias=>new RegExp('(?:^|[-_])'+alias+'(?=[-_.]|$)'));
+ const related=[];
+ for(const [folder,names] of [['review',reviewNames],['research',researchNames]])for(const name of names)if(cohortNamePatterns.some(pattern=>pattern.test(name))&&!name.endsWith('.mjs')&&!name.endsWith('.py'))related.push(await artifact(folder+'/'+name));
  const reports=[];
  for(const a of related.filter(a=>/\/claude-.*-result\.json$/.test(a.path))){const result=await readJson(path.join(wave,a.path));reports.push({...a,successful:result.subtype==='success'&&result.is_error===false,subtype:result.subtype,modelUsage:Object.keys(result.modelUsage??{}),isApproval:false});}
  if(!manuscript.endsWith('\n')||manuscript.endsWith('\n\n'))throw Error('Manuscript final newline '+c.key);
