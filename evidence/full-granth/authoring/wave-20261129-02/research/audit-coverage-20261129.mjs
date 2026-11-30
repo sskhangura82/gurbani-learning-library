@@ -521,9 +521,21 @@ const report = {schema: 'glp.independent-draft-coverage-audit.v1', startedAt, en
     'All original corpus rows were checked structurally against their pinned chunk hashes. External commentary and semantic interpretation were not reread for this audit.'
   ], inputs: [...inputs.values()].sort((a, b) => a.path.localeCompare(b.path))};
 const stamp = endedAt.replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
-const outputBase = `${W2}/research/coverage-audit-${stamp}`;
+// An immutable Git commit preserves each rolling report; the default remains a dated archive.
+const currentReport = process.argv.includes('--current');
+const outputBase = `${W2}/research/coverage-audit-${currentReport ? 'current' : stamp}`;
+function writeReport(extension, bytes) {
+  const dest = path.join(ROOT, outputBase + extension);
+  if (!currentReport) {
+    fs.writeFileSync(dest, bytes, {flag: 'wx'});
+    return;
+  }
+  const temp = dest + '.' + process.pid + '.tmp';
+  fs.writeFileSync(temp, bytes, {flag: 'wx'});
+  fs.renameSync(temp, dest);
+}
 const jsonBytes = JSON.stringify(report, null, 2) + '\n';
-fs.writeFileSync(path.join(ROOT, outputBase + '.json'), jsonBytes, {flag: 'wx'});
+writeReport('.json', jsonBytes);
 const row = (label, count) => `| ${label} | ${count.groups} | ${count.sourceRows} | ${count.sections} | ${count.bilingualParagraphs} | ${count.wordNotes} |`;
 const markdown = [
   '# Independent coverage recount', '',
@@ -557,7 +569,7 @@ const markdown = [
   '## Scope limits', '', ...report.limits.map(limit => '- ' + limit), '',
   `The JSON report contains every included group, exact row IDs, current hashes, cohort and section totals, exclusions, batch membership, baseline comparisons and ${inputs.size} input-file hashes.`, ''
 ].join('\n').trimEnd() + '\n';
-fs.writeFileSync(path.join(ROOT, outputBase + '.md'), markdown, {flag: 'wx'});
+writeReport('.md', markdown);
 console.log(JSON.stringify({path: outputBase + '.json', sha256: sha(jsonBytes), markdownPath: outputBase + '.md',
   markdownSha256: sha(markdown), status: report.status, aggregate, findings, exclusions: excluded,
   concurrency: report.concurrency}, null, 2));
