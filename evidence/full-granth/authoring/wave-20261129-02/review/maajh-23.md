@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਜੀਵਨ ਦੀ ਕਦਰ ਬਦਲਣ ਵਾਲਾ ਧਨ
 
-Canonical SHA-256: 8e67adf685f1359ca40c219afa7a6bbb187faee82b1f6289c3b23e233213a0dc
+Canonical SHA-256: 9a428b97a885c55749c900456c6986367f3585dadbae334353f3dd5ca9bb7854
 
 Pinned group SHA-256: ea1418355ea352a1c22dfbbcae17d18377f19ebb724ff1f9f1df8f0f0207ce15
 
@@ -156,7 +156,7 @@ Created beings in Darpan’s analysis or efforts and means in Manmohan Singh’s
 
 ਦਰਪਣ ਦੇ ਅਰਥ ਵਿਚ ਪੈਦਾ ਕੀਤੇ ਜੀਵ, ਮਨਮੋਹਨ ਸਿੰਘ ਦੇ ਅਨੁਵਾਦ ਵਿਚ ਜਤਨ ਤੇ ਸਾਧਨ।
 
-Sources: original, darpan-101
+Sources: original, darpan-101, manmohan-101
 
 **ਗੁਰਿ** · GSDJ
 

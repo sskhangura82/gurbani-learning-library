@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਦਾਤਾਰ ਨੂੰ ਚੇਤੇ ਰੱਖਣ ਦੀ ਦਾਤ
 
-Canonical SHA-256: bf5cc5a64d3b0be09b48a55e9b52e8e4967a36d7b1d49ee10f9b78527f5c279e
+Canonical SHA-256: 44cf244bf3d8605fc20a8efc3f948d384a30c904154ab9fe8e66dd53bfedee05
 
 Pinned group SHA-256: 7e2e0db05bf156b1e6d22c5ac0cb9b358e5f5b6810f6c7df1275f62815888d9e
 
@@ -156,7 +156,7 @@ Darpan reads an address to the One steeped in love for the devotees. Manmohan Si
 
 ਦਰਪਣ ਇਸ ਨੂੰ ਭਗਤਾਂ ਦੇ ਪਿਆਰ ਵਿਚ ਰੱਤੇ ਪ੍ਰਭੂ ਦਾ ਸੰਬੋਧਨ ਲੈਂਦਾ ਹੈ। ਮਨਮੋਹਨ ਸਿੰਘ ਰੰਗੇ ਜਾਣ ਨੂੰ ਬੇਨਤੀ ਕਰਨ ਵਾਲੇ ਨਾਲ ਜੋੜਦੇ ਹਨ।
 
-Sources: original, darpan-100
+Sources: original, darpan-100, manmohan-100
 
 **ਜਿਤੁ** · 068W
 
