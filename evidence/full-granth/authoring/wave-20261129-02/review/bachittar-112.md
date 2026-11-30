@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਹਿੰਮਤ ਦੀ ਮੌਤ ਅਤੇ ਲੋਹੇ ਦੀ ਘਟਾ
 
-Canonical SHA-256: faaeb8e8e92d0701a6dcfb4fe2da687032436f7407630bb1e4d2e0ed9697e0ed
+Canonical SHA-256: 6a479123d599de2fb1c653b76924059e05d188099bf0a734c82f35ba45feb438
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns a327a98316611465b8612abf74ee4473839788668fe3321ec1a7ab8f3a74b098.
 
 Pinned group SHA-256: 288f160368e8b8ea7fbaafaf273d3faa71313852e07add4e98c4340ae27b3407
 
@@ -62,6 +64,12 @@ The verse sets two actions toward fallen people side by side. The victors care f
 
 Rows: FWD2, CFX4, YSNV, RNJY, 4276, LM6R, 4YBB, ZE4U, 0S9J · Sources: original, narain-257-259
 
+The SGPC notes give ordinary senses for finding or seeing Himmat and for the quarrel. Its next page makes the refusal to let him rise alive explicit. Narain Singh similarly follows the wounded Himmat from discovery to death, and Jaggi assigns the charge of aggravating the quarrel to Ram Singh’s speech.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਹਿੰਮਤ ਨੂੰ ਲੱਭ ਲੈਣ ਲਈ ਵੇਖਣ ਦਾ ਅਤੇ ‘ਕਲਹ’ ਲਈ ਝਗੜੇ ਦਾ ਸਧਾਰਨ ਅਰਥ ਦਿੰਦੀਆਂ ਹਨ। ਅਗਲੇ ਪੰਨੇ ਉੱਤੇ ਉਸ ਨੂੰ ਜਿਉਂਦਾ ਨਾ ਉੱਠਣ ਦੇਣ ਦੀ ਗੱਲ ਸਪਸ਼ਟ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਵੀ ਘਾਇਲ ਹਿੰਮਤ ਦੇ ਮਿਲਣ ਤੋਂ ਮੌਤ ਤਕ ਦਾ ਕ੍ਰਮ ਰੱਖਦੇ ਹਨ। ਜੱਗੀ ਝਗੜਾ ਵਧਾਉਣ ਦਾ ਦੋਸ਼ ਰਾਮ ਸਿੰਘ ਦੇ ਬੋਲਾਂ ਵਿਚ ਰੱਖਦੇ ਹਨ।
+
+Rows: RNJY, 4276, LM6R, 4YBB, ZE4U, 0S9J · Sources: original, narain-257-259, sgpc-bn-112, jaggi-t92
+
 ### Victory and a first-person thanksgiving
 
 ਜਿੱਤ ਅਤੇ ਪਹਿਲੇ ਪੁਰਖ ਵਿੱਚ ਸ਼ੁਕਰਾਨਾ
@@ -105,6 +113,12 @@ A deserted field follows the noise of battle. The final cloud image lets the nar
 ਜੰਗ ਦੇ ਰੌਲੇ ਪਿੱਛੋਂ ਖਾਲੀ ਮੈਦਾਨ ਆਉਂਦਾ ਹੈ। ਅੰਤਲਾ ਘਟਾ ਦਾ ਬਿੰਬ ਬਚੇ ਹੋਏ ਸਮੂਹ ਵੱਲੋਂ ਬੋਲਣ ਦੀ ਥਾਂ ਦਿੰਦਾ ਹੈ, ਜਦਕਿ ਅਧਿਆਇ ਦਾ ਨਾਂ ਮਾਰੇ ਗਿਆਂ ਦੇ ਨਾਂ ਸਾਂਭਦਾ ਹੈ। ਦੋਹਾਂ ਤਰ੍ਹਾਂ ਦੇ ਚੇਤੇ ਦੇ ਪਾਤਰ ਵੱਖਰੇ ਹਨ।
 
 Rows: NQP9, 1QG4, WCWN, XTB4, FRY3 · Sources: original, narain-257-259
+
+SGPC note 2 identifies the cloud with weapons. It explains that Husaini set out against ‘our’ settlement but died fighting others. Narain Singh identifies the threatened place as Anandpur. Jaggi's aligned translation keeps the cloud falling elsewhere and does not name the settlement in this line.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਟਿੱਪਣੀ ੨ ਵਿਚ ਘਟਾ ਸ਼ਸਤ੍ਰਾਂ ਦੀ ਹੈ। ਵਿਆਖਿਆ ਦੱਸਦੀ ਹੈ ਕਿ ਹੁਸੈਨੀ ‘ਸਾਡੇ’ ਪੁਰ ਵੱਲ ਚੜ੍ਹਿਆ ਸੀ ਪਰ ਹੋਰਨਾਂ ਨਾਲ ਲੜ ਕੇ ਮਰਿਆ। ਨਰੈਣ ਸਿੰਘ ਖ਼ਤਰੇ ਹੇਠਲੀ ਥਾਂ ਆਨੰਦਪੁਰ ਦੱਸਦੇ ਹਨ। ਜੱਗੀ ਦੀ ਤੁਕ-ਵਾਰ ਵਿਆਖਿਆ ਘਟਾ ਦਾ ਹੋਰ ਥਾਂ ਵਰ੍ਹਨਾ ਰੱਖਦੀ ਹੈ ਤੇ ਇਸ ਤੁਕ ਵਿਚ ਨਗਰ ਦਾ ਨਾਂ ਨਹੀਂ ਦਿੰਦੀ।
+
+Rows: WCWN, XTB4 · Sources: original, narain-257-259, sgpc-bn-112, jaggi-t92
 
 ### Word notes
 
@@ -155,3 +169,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed p. 257 (one-based PDF p. 252), chapter XI, Chaupai 67–69 and colophon; chapter summary continues through printed pp. 258–259 (PDF pp. 253–254).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-112 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed pp. 114–115 (PDF 119–120), chapter XI, Chaupai 67–69 and colophon. P. 114 notes 3–4 explain ਲਹਾ and ਕਲਹ, p. 115 notes 1–2 explain the death and displaced cloud of arms.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:46.419Z
+
+jaggi-t92 · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, T92, pinned lines FWD2 through FRY3, 14 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:46.419Z

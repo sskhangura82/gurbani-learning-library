@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਕਿਰਪਾ ਰਾਮ ਅਤੇ ਮੈਦਾਨ ਵਿੱਚ ਡਟੇ ਜੋਧੇ
 
-Canonical SHA-256: 00229c12e6d3a71474e3170265196dd1fc4be1ee6b56381446df8b4de94923d9
+Canonical SHA-256: f3439edb8c0c1baea405be750a7aaa553514d954349a35622cc016d2b12f270c
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns a74b840ff60a7584b9b1ce687539ede738322e6684be1acadf28b8daf2561dc3.
 
 Pinned group SHA-256: c558ec3f59410800d1a0400d4cd75f3b6621b6a43060e0ed9b6630ebe68678af
 
@@ -104,6 +106,12 @@ A short sequence turns Kripa Ram's actions into a person's remembered reputation
 
 Rows: PQJH, ZTZR, YS2K, G6WQ, 6R93, VW8Q, WSMY, Y7P1, 4K6G, X4GZ, BDD5, H8NA, VQPG, HSBL, ENSE, C25M, H1RD, 698C, 0F6Z, 18YQ, EVKF · Sources: original, narain-256
 
+The SGPC note numbered 4 reads the first expression as the destruction of many. It does not itself describe Kripa Ram's fate. Narain Singh and Jaggi go on to read his own death in the following departure with renown. Note 5 hears an even musical tone. Jaggi emphasizes its continuity, while Narain Singh names the instruments he hears together.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਟਿੱਪਣੀ-ਅੰਕ ੪ ਵਿਚ ਪਹਿਲੇ ਪ੍ਰਗਟਾਵੇ ਤੋਂ ਬਹੁਤਿਆਂ ਦੇ ਨਾਸ ਦਾ ਭਾਵ ਲਿਆ ਹੈ। ਇਸ ਟਿੱਪਣੀ ਵਿਚ ਕਿਰਪਾ ਰਾਮ ਦੇ ਆਪਣੇ ਅੰਤ ਬਾਰੇ ਕੁਝ ਨਹੀਂ ਕਿਹਾ। ਨਰੈਣ ਸਿੰਘ ਤੇ ਜੱਗੀ ਅਗਲੀ ਤੁਕ ਵਿਚ ਜਸ ਲੈ ਕੇ ਚੱਲਣ ਦਾ ਭਾਵ ਉਸ ਦਾ ਆਪ ਵੀ ਮਰ ਜਾਣਾ ਲੈਂਦੇ ਹਨ। ਟਿੱਪਣੀ ੫ ਵਿਚ ਇਕਰਸ ਸੁਰ ਹੈ। ਜੱਗੀ ਉਸ ਦੇ ਲਗਾਤਾਰ ਹੋਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ ਤੇ ਨਰੈਣ ਸਿੰਘ ਇਕੱਠੇ ਸੁਣਦੇ ਸਾਜਾਂ ਦਾ ਨਾਂ ਲੈਂਦੇ ਹਨ।
+
+Rows: VW8Q, WSMY, Y7P1, 4K6G, X4GZ, BDD5, H8NA, VQPG · Sources: original, narain-256, sgpc-bn-110, jaggi-wst
+
 ### Word notes
 
 **ਸਾਰ** · YS2K
@@ -153,3 +161,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed p. 256 (one-based PDF p. 251), chapter XI, Rasaval 60–64 and glosses.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-110 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed p. 113 (PDF 118), chapter XI, Rasaval 60–64. Notes 4 and 5 correspond to ਘਨਿਯੋ ਕਾਲ and ਸੁਰੰ respectively. Notes 1–3 belong to the preceding unit.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:42.152Z
+
+jaggi-wst · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, WST, pinned lines PQJH through EVKF, 21 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:42.152Z

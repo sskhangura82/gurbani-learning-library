@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਜੁਝਾਰ ਸਿੰਘ ਦਾ ਮੈਦਾਨ ਵਿੱਚ ਡਟਣਾ
 
-Canonical SHA-256: fa9d78af18054476048dd9fb4b8b1a3a5a9af4e7094797c572bd29d9d7565849
+Canonical SHA-256: e9af9aa40dbbb30da23b7775a32a3517ebf5eab475bda11f61f50b2d879dc46d
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns b2840af49e26db908e70ac8e1a428fc9c4a009fe2a35e14c8cebe1bf884e5d84.
 
 Pinned group SHA-256: 401ce64a32a267338dda946b841430e38a585de8f0a00cb6f406bd8a79058806
 
@@ -104,6 +106,12 @@ The repeated here and there lets the ear move from one body of men to another. A
 
 Rows: 589N, 2D01, AXQD, TCUF, SPLH, X6AA, YTU1, AHNM, GSM8, 5PPY, H99E, J6FA, D9PK, UVAZ, L9M9, 7CGU, LCM6, GCQT, AWX5, 8N4V, WGTP · Sources: original, narain-259-260
 
+SGPC note 2 on printed p. 116 treats Bhalan as a place, in agreement with Jaggi. Note 5 joins Narain Singh in identifying Hada as a Rajput designation and pictures even a planted post moving before this warrior would. Note 6 takes ਬਾਟ as division. Jaggi likewise divides the forces, where an ordinary reading of ਬਾਟ as a road would instead send them on their way.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਪੰਨਾ ੧੧੬ ਦੀ ਟਿੱਪਣੀ ੨ ਭਲਾਨ ਨੂੰ ਥਾਂ ਮੰਨਦੀ ਹੈ। ਜੱਗੀ ਵੀ ਇਸ ਨੂੰ ਕਸਬਾ ਦੱਸਦੇ ਹਨ। ਟਿੱਪਣੀ ੫ ਨਰੈਣ ਸਿੰਘ ਵਾਂਗ ਹਾਡਾ ਨੂੰ ਰਾਜਪੂਤਾਂ ਦੀ ਪਛਾਣ ਮੰਨਦੀ ਹੈ ਤੇ ਕਹਿੰਦੀ ਹੈ ਕਿ ਗੱਡਿਆ ਖੰਭਾ ਭਾਵੇਂ ਹਿੱਲੇ, ਇਹ ਜੋਧਾ ਨਹੀਂ ਹਿੱਲਦਾ। ਟਿੱਪਣੀ ੬ ‘ਬਾਟ’ ਤੋਂ ਵੰਡਣ ਦਾ ਭਾਵ ਲੈਂਦੀ ਹੈ। ਜੱਗੀ ਵੀ ਦੋਵੇਂ ਦਲ ਵੰਡੇ ਹੋਏ ਦੱਸਦੇ ਹਨ। ‘ਬਾਟ’ ਦਾ ਰਾਹ ਵਾਲਾ ਅਰਥ ਲੈਣ ਨਾਲ ਦਲਾਂ ਦੇ ਤੁਰਨ ਦਾ ਵੱਖਰਾ ਦ੍ਰਿਸ਼ ਬਣਦਾ ਹੈ।
+
+Rows: X6AA, YTU1, AHNM, GSM8, 5PPY, H99E, J6FA, D9PK, UVAZ, L9M9 · Sources: original, narain-259-260, sgpc-bn-113, jaggi-7pn
+
 ### Word notes
 
 **ਭੋਰਾ** · GSM8
@@ -153,3 +161,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed pp. 259–260 (one-based PDF pp. 254–255), chapter XII opening, Chaupai 1–5 with commentary.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-113 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed pp. 115–117 (PDF 120–122), chapter XII Chaupai 1–5. P. 115 notes 3–4, p. 116 notes 1–6. P. 117 completes verse 5 without another note for this group.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:48.565Z
+
+jaggi-7pn · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, 7PN, pinned lines 589N through WGTP, 21 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:48.565Z

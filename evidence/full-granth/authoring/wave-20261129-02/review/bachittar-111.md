@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਗੋਪਾਲ ਨੱਚਦਾ ਹੈ ਅਤੇ ਸੈਨਾ ਖਿੰਡਦੀ ਹੈ
 
-Canonical SHA-256: 63c62bd6868f3dedbd7167541f2922f2a31c5af33b10477d18d4f170c3219c40
+Canonical SHA-256: 15d5203053ebc87a856228e880b97d74404b8f4de8a924843d93a4bdbe428c98
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 21eb6cd86e0f6e55d2a05bf7f75a4f2ef1c2f6d5aea75fa2de7e092c173b165b.
 
 Pinned group SHA-256: ac8b507be36bbc6d2c2f60cdc3bc51c0e34b0af6595b7835230e109d42d668e7
 
@@ -54,6 +56,12 @@ The gift comparison turns commanders left on the field into a costly offering. I
 
 Rows: 0SDG, WZ5T, 4ZU7, M2PL, 23R3 · Sources: original, narain-256-257
 
+The SGPC notes interpret the fleeing army as having sacrificed its commanders and the crown as the conferral of a mahant’s office. Narain Singh describes a robe of honour. Jaggi keeps the object as a crown given to a mahant. Thus the same departure can evoke an installation, an honorary presentation, or the literal gift named by the verse.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਭੱਜਦੀ ਫ਼ੌਜ ਨੂੰ ਆਪਣੇ ਸਰਦਾਰਾਂ ਦੀ ਬਲੀ ਦੇ ਚੁੱਕੀ ਆਖਦੀਆਂ ਹਨ ਅਤੇ ਮੁਕਟ ਨੂੰ ਮਹੰਤੀ ਦੀ ਪਗੜੀ ਦੇਣ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਸਿਰੋਪੇ ਦਾ ਜ਼ਿਕਰ ਕਰਦੇ ਹਨ। ਜੱਗੀ ਮਹੰਤ ਨੂੰ ਮੁਕਟ ਦੇ ਕੇ ਜਾਣ ਦਾ ਸਿੱਧਾ ਚਿੱਤਰ ਰੱਖਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਇਕੋ ਵਿਦਾਇਗੀ ਵਿਚ ਮਹੰਤੀ ਸੌਂਪਣ, ਸਨਮਾਨ ਦੇਣ ਜਾਂ ਤੁਕ ਵਿਚਲੀ ਵਸਤ ਭੇਟ ਕਰਨ ਦੇ ਭਾਵ ਖੁੱਲ੍ਹਦੇ ਹਨ।
+
+Rows: WZ5T, 4ZU7, M2PL, 23R3 · Sources: original, narain-256-257, sgpc-bn-111, jaggi-dap
+
 ### Word notes
 
 **ਜੁਝਤ** · WZ5T
@@ -95,3 +103,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed pp. 256–257 (one-based PDF pp. 251–252), chapter XI, Dohra 65–66 and their commentary.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-111 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed p. 114 (PDF 119), chapter XI, Dohra 65–66. Notes 1–2 keyed to ਸੈਨ and ਜਿਮ ਦੇ ਮੁਕਟ ਮਹੰਤ.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:44.592Z
+
+jaggi-dap · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, DAP, pinned lines 0SDG through 23R3, 5 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:44.592Z

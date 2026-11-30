@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਜੋਧਿਆਂ ਦੀਆਂ ਲਲਕਾਰਾਂ ਤੇ ਇੱਛਾਵਾਂ
 
-Canonical SHA-256: fc93b1cd373abb46882536b1757eb654d5faf7635597eff74daca2b4131bed93
+Canonical SHA-256: 01b03f61ce9ff0582bbcd2301653564470fc01bcfd38ed280b66dc8d0bb5924a
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 9e025484a915ae92cd6c9973b2c71ecc27bcc99583ec3a642fc7f28350953568.
 
 Pinned group SHA-256: 78c7a039c342fd3ed1ce6b386a3fe5d2df3965cc0701d04701495d2271f3df55
 
@@ -76,6 +78,12 @@ The near-refrain about eagerness leads into a different final wish. The body can
 
 Rows: GKBZ, JNX3, 033J, 6DAZ, TFN4, QRGK, 63WQ, UR0D, 0F70, RCQA, J3XZ, X8CB, ATFM · Sources: original, narain-260
 
+In verse 7 the SGPC footnote identifies ਪਰੱਘੈ as an axe. Narain Singh likewise pictures axes, while Jaggi gives maces in the aligned translation. The competing identifications change the object in the battlefield image. The shared return to eagerness in the next line does not depend on that choice.
+
+ਛੰਦ ੭ ਵਿਚ ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਟਿੱਪਣੀ ‘ਪਰੱਘੈ’ ਤੋਂ ਕੁਹਾੜੇ ਦਾ ਭਾਵ ਲੈਂਦੀ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਵੀ ਕੁਹਾੜਿਆਂ ਦਾ ਦ੍ਰਿਸ਼ ਦਿੰਦੇ ਹਨ ਪਰ ਜੱਗੀ ਤੁਕ-ਵਾਰ ਅਨੁਵਾਦ ਵਿਚ ਗੁਰਜ ਲਿਖਦੇ ਹਨ। ਇਸ ਭੇਦ ਨਾਲ ਰਣ ਦੇ ਦ੍ਰਿਸ਼ ਦੀ ਵਸਤ ਬਦਲਦੀ ਹੈ। ਅਗਲੀ ਤੁਕ ਵਿਚ ਮਨ ਦਾ ਚਾਅ ਵਾਪਸ ਆਉਂਦਾ ਹੈ ਜੋ ਇਸ ਚੋਣ ਤੋਂ ਸੁਤੰਤਰ ਹੈ।
+
+Rows: QRGK, 63WQ, UR0D, 0F70 · Sources: original, narain-260, sgpc-bn-114, jaggi-hdf
+
 ### Word notes
 
 **ਚਾਵੰ** · TFN4
@@ -125,3 +133,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed p. 260 (one-based PDF p. 255), chapter XII, Rasaval 6–8 and prose.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-114 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed p. 117 (PDF 122), chapter XII, Rasaval 6–8. The only lexical note attached to this group is note 1 on ਪਰੱਘੈ. Notes 2 and 3 belong to the following Doha.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:51.009Z
+
+jaggi-hdf · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, HDF, pinned lines GKBZ through ATFM, 13 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:21:51.009Z
