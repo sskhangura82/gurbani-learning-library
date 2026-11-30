@@ -1,49 +1,63 @@
 # Full Granth continuation checkpoint
 
-Siree Raag has English and Punjabi drafts through **group 123 (4R6)**. Bachittar Natak, provider section **9HTU**, has drafts through **group 7 (L9Y)**. The next complete groups are **Siree Raag 124 (59D)** and **Bachittar Natak 8 (MZX)**.
+Siree Raag has bilingual teaching drafts through **group 134 (8AB)**. Bachittar Natak, provider section **9HTU**, has drafts through **group 18 (AFH)**, ending at chhand 85. Resume at **Siree Raag 135 (983)** and **Bachittar Natak 19 (0NA)**.
 
-## Writing added since cb1cee8
+## Writing added since e4d83a4
 
-| Complete group | Original rows | Sections | English/Punjabi teaching pairs | Bilingual word notes | Separate bilingual reflections |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| [Siree Raag 123 (4R6)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-123.md) | 33 | 11 | 33 | 11 | 1 |
-| [Bachittar Natak 7 (L9Y)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-7.md) | 9 | 2 | 6 | 5 | 1 |
-| **This batch** | **42** | **13** | **39** | **16** | **2** |
+The requested starting pair covers 52 original rows. The ten following pairs cover 553 more. Each manuscript below includes the full original, Simple, Detailed and Deep Study teaching in English and Punjabi, row-linked word notes and a separate bilingual reflection.
 
-4R6 covers the Mahalla 3 heading, ten stanzas and the rahao on Ang 68, ending at 10/6/23. The manuscript follows sehaj from the opening longing for steadiness to the closing image of trading in Naam. Professor Sahib Singh’s word notes and running commentary inform the distinctions between the possible senses of ਕਾਲੁ, the fourth state and the three qualities, and the people who gain Naam and the Giver who fills their stores. [Source inspection](../evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-123-sources.json) · [Validation receipt](../evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-123-receipt.json)
+| Siree Raag manuscript | Original rows | Bachittar Natak manuscript | Original rows |
+| --- | ---: | --- | ---: |
+| [124 (59D)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-124.md) | 19 | [8 (MZX)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-8.md) | 33 |
+| [125 (2N4)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-125.md) | 27 | [9 (N56)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-9.md) | 33 |
+| [126 (DDS)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-126.md) | 39 | [10 (BHL)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-10.md) | 25 |
+| [127 (E7F)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-127.md) | 27 | [11 (THJ)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-11.md) | 45 |
+| [128 (8SY)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-128.md) | 75 | [12 (E3Y)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-12.md) | 25 |
+| [129 (70K)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-129.md) | 66 | [13 (PKR)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-13.md) | 9 |
+| [130 (GY8)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-130.md) | 26 | [14 (CVC)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-14.md) | 17 |
+| [131 (LZR)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-131.md) | 31 | [15 (85K)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-15.md) | 5 |
+| [132 (Z64)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-132.md) | 25 | [16 (49L)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-16.md) | 5 |
+| [133 (NPD)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-133.md) | 31 | [17 (EBL)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-17.md) | 5 |
+| [134 (8AB)](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag-134.md) | 32 | [18 (AFH)](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-18.md) | 5 |
+| **11 groups** | **398** | **11 groups** | **207** |
 
-L9Y covers the Bhujang Prayat heading and chhands 35–36 on provider page 42. Both verses and their full running explanations appear on Pandit Giani Narain Singh’s printed page 174 (PDF page 169). The manuscript follows the shift from the white canopy to the eyes and the suns in chhand 35. The four occurrences of ਕਹੂੰ organize the changing scenes in 36. The teaching attributes the single Divine subject and the royal drum sounded at the king’s direction to the commentator’s reading. [Source inspection](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-7-sources.json) · [Validation receipt](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-7-receipt.json)
+| New writing | Groups | Original rows | Teaching sections | English/Punjabi paragraph pairs | Bilingual word notes | Separate bilingual reflections |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Siree Raag | 11 | 398 | 32 | 96 | 54 | 11 |
+| Bachittar Natak | 11 | 207 | 19 | 57 | 34 | 11 |
+| **This batch** | **22** | **605** | **51** | **153** | **88** | **22** |
 
-ChatGPT authored both languages at Simple, Detailed and Deep Study levels. Each group also has bilingual word notes and one separate bilingual reflection. The inventory found zero companion matches. The drafted groups now cover four of eight in `sggs-batch-0015` and seven of nine in `dasam-batch-0011`.
+The Siree Raag manuscripts draw on Professor Sahib Singh’s *Sri Guru Granth Darpan*, pages 0069–0079 of the Punjabi web edition. They include the 24-stanza and 21-stanza compositions, the four Pahare groups and the Mahalla 4 Chhant. In group 129 (70K), the five rivals figure as vices and the five tenant farmers as the senses in Sahib Singh’s reading. Group 134 (8AB) follows the bride’s movement between the two homes and attributes the interpretation of the growing vine to the commentary. [Group 129 source record](../evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-129-sources.json) · [Group 134 source record](../evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-134-sources.json)
 
-## Draft coverage and verification
+The Dasam manuscripts cover chhands 37–85 against Pandit Giani Narain Singh’s volume 1, printed pages 174–183 (one-based PDF pages 169–178). Four running explanations continue on the next printed page. Chhand 45 spans pages 175–176, chhand 60 spans 178–179, chhand 65 spans 179–180 and chhand 77 spans 181–182. Group 11 (THJ) preserves ਜੱਗ in chhand 66 and attributes ਜੰਗ to the running explanation. [Chhand 45 source record](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-9-sources.json) · [Chhands 60, 65 and 66 source record](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-11-sources.json) · [Chhand 77 source record](../evidence/full-granth/authoring/wave-20261129-02/research/bachittar-13-sources.json)
+
+## Draft coverage and validation
 
 | Scope | Draft groups | Original rows |
 | --- | ---: | ---: |
-| Both authoring waves before this batch | 226 | 4,758 |
-| Both authoring waves after this batch | 228 | 4,800 |
-| Continuation wave alone | 125 | 2,894 |
-| Siree Raag | 123 of 215 | 2,183 |
-| Bachittar Natak | 7 of 123 | 154 |
+| Both waves before this batch | 228 | 4,800 |
+| Both waves after this batch | 250 | 5,405 |
+| Continuation wave alone | 147 | 3,499 |
+| Siree Raag | 134 of 215 | 2,581 |
+| Bachittar Natak | 18 of 123 | 361 |
 | Akal Ustat | 26 of 26 | 1,101 |
 
-The two waves contain 1,356 sections, 5,182 bilingual teaching pairs, 931 bilingual word notes and 228 separate bilingual reflections. Including the two previously admitted SGGS groups and the separately held KKH candidate gives 231 of 11,019 groups and 4,826 of 128,313 original rows. Another 10,788 groups and 123,487 rows lack a located complete draft. [Progress manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json)
+The two waves contain 1,407 teaching sections, 5,335 bilingual paragraph pairs, 1,019 bilingual word notes and 250 separate bilingual reflections. Including the two previously admitted groups and the held KKH candidate brings the located total to 253 of 11,019 groups and 5,431 of 128,313 original rows. Another 10,766 groups and 122,882 rows lack a located complete draft. [Progress manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json)
 
-Both new groups passed strict intake. All 42 original rows match the pinned text and order, and every row has teaching at each depth. All 114 new English and Punjabi teaching, word-note and reflection strings match their manuscript copies. The coverage audit checked 155 pinned chunks and 12,682 manuscript strings across the two waves, with zero findings or exclusions. All nine local checks passed, including 123 tests with zero failures or skips. GitHub records workflow results against the pushed commit. [Coverage audit](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T045410Z.md) · [Local checks](../evidence/full-granth/authoring/wave-20261129-02/review/4r6-l9y-checks/summary.json)
+All 22 new drafts passed strict intake. The checks matched the text and order of all 605 original rows to the pinned corpus, verified row coverage at every depth and matched all 526 new teaching, word-note and reflection strings to their manuscript copies. The independent structural recount checked 155 pinned chunks and 13,208 strings across both waves, with zero findings or exclusions. The inventory returned zero companion matches for these groups. Nine local checks passed, including 123 tests with zero failures or skips. GitHub records workflow results against the pushed commit. [Coverage audit](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-20261130T155504Z.md) · [Local checks](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag124-134-bachittar8-18-checks/summary.json)
 
-## Reviews and open questions
+## Pending reviews and readings
 
-All 226 prior canonical drafts, 467 prior review files and 24 prior register entries matched the starting commit. The register now has 26 cohorts. The continuation retains 33 successful Claude reports and the evidence for two failed attempts. This batch made zero Claude calls. [Preservation record](../evidence/full-granth/authoring/wave-20261129-02/review/4r6-l9y-prior-preservation.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json)
+All 228 prior canonical drafts, 483 prior review files and 26 prior register entries matched the starting commit. The register now contains 48 cohorts. There are 34 unperformed first-review requests, including one for each of the 22 new groups. The continuation retains 33 successful Claude reports and the evidence from two failed attempts. This batch made zero Claude calls. [Preservation record](../evidence/full-granth/authoring/wave-20261129-02/review/sireeraag124-134-bachittar8-18-prior-preservation.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json)
 
-- Four quota-blocked follow-ups remain pending. They cover Akal Ustat 161–210, Siree Raag 101–108, Akal Ustat 211–271 and Siree Raag 109–116. The prior reading of Akal Ustat 211–271 left SN9 teaching and portions of GT0 and YWE unread. The earlier M13 numbering and Siree Raag C1–C10 questions remain open.
-- Twelve first-review requests are unperformed. They cover Siree Raag 117–118, 119, 120, 121, 122 and 123, and Bachittar Natak 1–2, 3, 4, 5, 6 and 7. The two new requests record hashes of their drafts, manuscripts and source inspections. Automatic retries are disabled.
-- For 4R6, check the addressee of ਸਾਲਾਹੀ, the sense of ਕਾਲੁ, the fourth state and ਨਿਰਗੁਣ, and who acts in the closing lines of stanzas 8 and 10. [4R6 review request](../evidence/full-granth/authoring/wave-20261129-02/review/claude-sireeraag-123-request.txt)
-- For L9Y, assess what the brilliance and the suns see in 35, the subject carried across the four lines of 36, whose pride is affected, and the commentator’s reading of ਬਜਾਏ ਨਿਸਾਨੰ. [L9Y review request](../evidence/full-granth/authoring/wave-20261129-02/review/claude-bachittar-7-request.txt)
+- Four quota-blocked follow-up requests remain pending with automatic retries disabled. They cover Akal Ustat 161–210 and 211–271, and Siree Raag 101–108 and 109–116. The prior reading left SN9 teaching and portions of GT0 and YWE unread. The earlier M13 numbering and Siree Raag C1–C10 findings remain open.
+- Siree Raag review questions include who removes ego in group 128, who the five rivals and tenant farmers represent in group 129, and the two homes and lineage imagery in group 134.
+- Bachittar Natak review questions include the verse and prose readings in chhand 66, the tenses in 70–71, Narain Singh’s identification of ਭਗਵਾਨ as Vishnu in 84, and the relation between ਨਿਰਜੁਰੇਅੰ and his gloss ਨਿਰਲੇਪ in 85. The machine handoff records a question for every new group and links its review request.
 
-Independent editorial, qualified Gurbani and qualified Punjabi review are **PENDING**. Rights verification remains pending. Both drafts retain **publicationAllowed=false**. New admissions, publications and qualified approvals are zero. The Jaap 165 proposal stays held. Steve retains merge and release authority.
+Independent editorial, qualified Gurbani and qualified Punjabi review are **PENDING**. Rights verification is **PENDING**. Every new draft has **publicationAllowed=false**. New admissions, publications and qualified approvals are zero. The Jaap 165 proposal stays held. Steve retains merge and release authority.
 
 ## Resume from the Mac checkout
 
-Before this batch the clean local checkout at `/Users/stevekhangura/Projects/glp001-full-granth-20261129/source` and the remote branch `feature/full-granth-authoring-20261129` both pointed to `cb1cee8c4061d7f43b3817cd2d6db4d5f2e861d4`. Verify both heads before beginning another batch.
+Before this batch the clean local checkout at `/Users/stevekhangura/Projects/glp001-full-granth-20261129/source` and remote branch `feature/full-granth-authoring-20261129` both pointed to `e4d83a4db8dc1133fd01aa43b08298ec94c7bdcd`. Verify both heads before continuing.
 
-Siree Raag 124 (59D) has 19 original rows on Ang 69 and ends at 8/7/24. Bachittar Natak 8 (MZX) has 33 rows on provider page 42 and covers the Rasaval heading and chhands 37–44. The machine handoff records both pinned group hashes and the outstanding review requests. [Machine handoff](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-4r6-l9y.json) · [Previous checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-twc-45s.json) · [Authoring contract](FULL_GRANTH_AUTHORING_CONTRACT_20261129.md) · [Draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92)
+Siree Raag 135 (983) contains 32 rows on Angs 79–80, the Mahalla 5 Chhant ending at 5/1/2. Bachittar Natak 19 (0NA, starting with zero) contains five rows on provider pages 45–46, the Rasaval heading and chhand 86. The handoff records both pinned group hashes. [Machine handoff](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-sireeraag124-134-bachittar8-18.json) · [Previous checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuation-4r6-l9y.json) · [Authoring contract](FULL_GRANTH_AUTHORING_CONTRACT_20261129.md) · [Draft PR #92](https://github.com/sskhangura82/gurbani-learning-library/pull/92)
