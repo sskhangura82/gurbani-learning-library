@@ -72,6 +72,8 @@ The source worker contains exactly **996 public assets**. The local preview pack
 
 Initial failures and their resolution receipts are retained. They involved stale historical negative-fixture diagnostics, the changed home destination, test-server path normalization, a complete Punjabi sentence being shorter than an English-oriented character threshold, an incomplete expected worker inventory, a case-insensitive Mac filename fixture, and absent local locked tooling dependencies. The fixes retain rejection tests and exact runtime inventory checks. No reviewed teaching was padded or changed to satisfy a superficial length check.
 
+The first GitHub run found one additional isolated-test fixture missing the new inventory dependency. Its original catalog/offline command now passes 17 tests, and the unchanged private-library contract passes 24 checks. The exact correction and unchanged protected-file hashes are in [the CI boundary receipt](../evidence/mind-science/reviews/ci-private-boundary-resolution.json).
+
 ## Review and publication status
 
 The source is ready for a **draft code/content review**, not a claim of professional qualification or exhaustive coverage of every psychological school and book. Independent ChatGPT content and code reviews are recorded with exact file hashes. Actual Claude performed an earlier engine-only preflight; its final release/code review is **blocked by the observed weekly account limit**. That preflight is not a final content or release approval.
