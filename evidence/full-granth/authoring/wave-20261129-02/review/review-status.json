@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T04:29:07.484Z",
+  "recordedAt": "2026-11-30T04:54:05.326Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 33,
   "quotaBlockedRecheckCohorts": [
@@ -1446,6 +1446,89 @@
           "path": "review/claude-bachittar-6-request.txt",
           "sha256": "2595da721026c41545d7e4cda8b9a322b5fa387aad117b74a1b58aee26943381",
           "bytes": 1206
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-123",
+      "title": "Siree Raag, group 123",
+      "groups": 1,
+      "currentManuscript": "review/sireeraag-123.md",
+      "currentManuscriptSha256": "f7fc2072b0f670d8096d3c50ab1267184e3d2e25c4adb71f8842b1f41e9154d5",
+      "currentManuscriptBytes": 44871,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sireeraag-123-receipt.json",
+        "sha256": "d6f7076623c94aba530413c03362ffa15570cb3280952dc8b5498f1379c7c63c",
+        "bytes": 2715
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check who grants grace in stanza 1, the address in ਸਾਲਾਹੀ in stanza 3 and the choice of spiritual death for ਕਾਲੁ in stanza 4.",
+        "Assess the fourth state, the relation of ਨਿਰਗੁਣ to the three qualities and of ਗੁਣਵੰਤੀ to the praisers, and the referent of lasting ਸੋਇ in stanza 7.",
+        "Check the agency and completed action in ਮਿਲਾਇਅਨੁ and ਕਰਤਾਰਿ in stanza 8, the interpretation of the creature’s light in stanza 9, and the change of subject at ਦੇਵਣਹਾਰਿ in stanza 10."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-123-request.txt",
+          "sha256": "2fc46adbab53b237bc516e08591d5c1d5c6b5ff7e459307673d11331080d1011",
+          "bytes": 1196
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-7",
+      "title": "Bachittar Natak, group 7 (chhands 35–36)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-7.md",
+      "currentManuscriptSha256": "09a140ceb937b80926b605186dea71b5bb453473845790906e9c18198d3b82c0",
+      "currentManuscriptBytes": 11556,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-7-receipt.json",
+        "sha256": "0b4e7f0349400ccc544db54ee7eb2d4c94d5e4920c07e87ef9539b0d88e9bcb5",
+        "bytes": 2706
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Chhand 35: check the relation of the canopy to the shy brilliance and the eyes to the rejoicing suns. Assess the reading of the compact final line against Narain Singh’s running explanation on printed page 174.",
+        "Chhand 36: assess the single Divine subject across ਕਹੂੰ, the pride of the celestial daughters in the second line, and Narain Singh’s interpretation of ਬਜਾਏ ਨਿਸਾਨੰ as having a drum sounded."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-7-request.txt",
+          "sha256": "bd2e5029a12b3a93bdf8263b73e819965d55e248b330fb6874f06ecc7f3a7659",
+          "bytes": 1090
         },
         "automaticRetryScheduled": false
       },
