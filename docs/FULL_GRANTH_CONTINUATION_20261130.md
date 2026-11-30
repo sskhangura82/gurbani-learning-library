@@ -1,6 +1,6 @@
 # Full Granth authoring continuation
 
-Checkpoint 20261130T231419Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
+Checkpoint 20261130T231524Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
 
 | Collection | First unwritten provider group | Contiguous teaching through | Further orders already drafted |
 | --- | --- | ---: | --- |
@@ -8,10 +8,10 @@ Checkpoint 20261130T231419Z. Work continues on draft PR [#92](https://github.com
 | Bachittar Natak | Section drafted in full | 123 | None |
 | Raag Maajh | Section drafted in full | 194 | None |
 | Chandi Charittar Ukat Bilas | Section drafted in full | 108 | None |
-| Raag Gauree | 111 (HEQ), 11 rows | 110 | 141, 142, 143, 144, 145, 146, 147, 148, 221, 222, 223, 224, 225, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461 |
+| Raag Gauree | 115 (2G5), 11 rows | 114 | 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 221, 222, 223, 224, 225, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461 |
 | Chandi Charittar | Section drafted in full | 65 | None |
 | Vaar Sri Bhagauti Ji Ki | Section drafted in full | 55 | None |
-| Gyan Prabodh | 18 (ZMD), 101 rows | 17 | 30, 31, 32, 33, 34, 35, 36 |
+| Gyan Prabodh | 19 (VH0), 21 rows | 18 | 30, 31, 32, 33, 34, 35, 36, 37, 38, 39 |
 | Chaubees Avtaar | 1 (9QK), 193 rows | 0 | None |
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
@@ -20,16 +20,16 @@ Before resuming, fetch the authoring branch and compare PR #92’s actual head. 
 
 | Collection | Written groups / pinned groups | Written rows / pinned rows |
 | --- | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 625 / 5,549 | 8,494 / 60,555 |
-| Sri Dasam Granth Sahib Ji | 422 / 5,470 | 6,781 / 67,758 |
+| Sri Guru Granth Sahib Ji | 633 / 5,549 | 8,580 / 60,555 |
+| Sri Dasam Granth Sahib Ji | 426 / 5,470 | 6,925 / 67,758 |
 
-Across both authoring waves, 1,047 groups contain 15,275 pinned rows, 2,641 teaching sections, 2,641 Simple, 6,045 Detailed and 2,671 Deep Study English/Punjabi paragraph pairs, 3,004 word notes and 1,047 separate reflections.
+Across both authoring waves, 1,059 groups contain 15,505 pinned rows, 2,660 teaching sections, 2,660 Simple, 6,109 Detailed and 2,690 Deep Study English/Punjabi paragraph pairs, 3,030 word notes and 1,059 separate reflections.
 
-The 25% thresholds are 2,755 groups and 32,079 rows. The two draft waves need 1,708 further groups and 16,804 further rows respectively. Two earlier admissions and one held candidate are recorded separately.
+The 25% thresholds are 2,755 groups and 32,079 rows. The two draft waves need 1,696 further groups and 16,574 further rows respectively. Two earlier admissions and one held candidate are recorded separately.
 
-Of the 1,047 written groups, 1,047 cite at least one classified external teaching witness and 739 cite two or more. In 354 groups there are at least two named commentaries. Individual locators may cover only some lines. Translation, mediated study, historical comparison and commentary have distinct source roles in the [source coverage register](../evidence/full-granth/authoring/wave-20261129-02/research/source-coverage.json).
+Of the 1,059 written groups, 1,059 cite at least one classified external teaching witness and 751 cite two or more. In 362 groups there are at least two named commentaries. Individual locators may cover only some lines. Translation, mediated study, historical comparison and commentary have distinct source roles in the [source coverage register](../evidence/full-granth/authoring/wave-20261129-02/research/source-coverage.json).
 
-The current wave has 829 first-review requests pending. Qualified Gurbani, qualified Punjabi and formal editorial approvals remain at zero.
+The current wave has 839 first-review requests pending. Qualified Gurbani, qualified Punjabi and formal editorial approvals remain at zero.
 
 ## Resume the authoring batch
 
@@ -356,6 +356,10 @@ Before closing an authored group, place the complete canonical JSON in the wave�
 | F6EB (sggs) | 108 | C4G | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-108.md) |
 | F6EB (sggs) | 109 | NK7 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-109.md) |
 | F6EB (sggs) | 110 | MFD | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-110.md) |
+| F6EB (sggs) | 111 | HEQ | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-111.md) |
+| F6EB (sggs) | 112 | LQY | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-112.md) |
+| F6EB (sggs) | 113 | 2Y4 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-113.md) |
+| F6EB (sggs) | 114 | 25F | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-114.md) |
 | F6EB (sggs) | 141 | AF0 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-141.md) |
 | F6EB (sggs) | 142 | 7CY | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-142.md) |
 | F6EB (sggs) | 143 | 8DN | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-143.md) |
@@ -364,6 +368,10 @@ Before closing an authored group, place the complete canonical JSON in the wave�
 | F6EB (sggs) | 146 | DL0 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-146.md) |
 | F6EB (sggs) | 147 | LX4 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-147.md) |
 | F6EB (sggs) | 148 | HH8 | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-148.md) |
+| F6EB (sggs) | 149 | 5YS | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-149.md) |
+| F6EB (sggs) | 150 | H3F | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-150.md) |
+| F6EB (sggs) | 151 | B4S | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-151.md) |
+| F6EB (sggs) | 152 | 4KX | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-152.md) |
 | F6EB (sggs) | 221 | GL0 | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-221.md) |
 | F6EB (sggs) | 222 | 8K4 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-222.md) |
 | F6EB (sggs) | 223 | 5S9 | 11 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gauree-223.md) |
@@ -509,6 +517,7 @@ Before closing an authored group, place the complete canonical JSON in the wave�
 | 5FEA (dasam) | 15 | 4ZJ | 33 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-15.md) |
 | 5FEA (dasam) | 16 | QP4 | 77 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-16.md) |
 | 5FEA (dasam) | 17 | 2WS | 49 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-17.md) |
+| 5FEA (dasam) | 18 | ZMD | 101 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-18.md) |
 | 5FEA (dasam) | 30 | L9X | 6 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-30.md) |
 | 5FEA (dasam) | 31 | AX1 | 49 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-31.md) |
 | 5FEA (dasam) | 32 | EMB | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-32.md) |
@@ -516,6 +525,9 @@ Before closing an authored group, place the complete canonical JSON in the wave�
 | 5FEA (dasam) | 34 | YYZ | 3 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-34.md) |
 | 5FEA (dasam) | 35 | PC6 | 73 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-35.md) |
 | 5FEA (dasam) | 36 | 8Y0 | 61 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-36.md) |
+| 5FEA (dasam) | 37 | A3X | 17 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-37.md) |
+| 5FEA (dasam) | 38 | 894 | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-38.md) |
+| 5FEA (dasam) | 39 | 3SW | 17 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/gyanprabodh-39.md) |
 | 9HTU (dasam) | 19 | 0NA | 5 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-19.md) |
 | 9HTU (dasam) | 20 | A0R | 9 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-20.md) |
 | 9HTU (dasam) | 21 | XBB | 13 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bachittar-21.md) |
@@ -850,8 +862,8 @@ Before closing an authored group, place the complete canonical JSON in the wave�
 | VJB5 (dasam) | 54 | 8AL | 7 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bhagautivaar-54.md) |
 | VJB5 (dasam) | 55 | WZC | 7 | [Read](../evidence/full-granth/authoring/wave-20261129-02/review/bhagautivaar-55.md) |
 
-The two authoring waves contain 1,047 draft groups, 15,275 original rows, 2,641 teaching sections, 11,357 paired English and Punjabi paragraphs and 3,004 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 1,050/11,019 groups and 15,301/128,313 rows.
+The two authoring waves contain 1,059 draft groups, 15,505 original rows, 2,660 teaching sections, 11,459 paired English and Punjabi paragraphs and 3,030 bilingual word notes. The repository’s located total adds two older admissions and the held KKH candidate, giving 1,062/11,019 groups and 15,531/128,313 rows.
 
-All 797 new manuscripts cite at least one external teaching source and include a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
+All 809 new manuscripts cite at least one external teaching source and include a separate bilingual reflection, and all three depths. The independent structural recount verified 155 source chunks with zero findings. Qualified Gurbani, qualified Punjabi, editorial and rights decisions remain pending. See the review register for the actual scope of any model reading.
 
-[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T231419Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-current.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)
+[Machine checkpoint](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-checkpoint-20261130T231524Z.json) · [Recount](../evidence/full-granth/authoring/wave-20261129-02/research/coverage-audit-current.md) · [Current manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) · [Review register](../evidence/full-granth/authoring/wave-20261129-02/review/review-status.json) · [Prior handoff](https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fccbfaf577f3730ee38028f33/docs/FULL_GRANTH_CONTINUATION_20261130.md)

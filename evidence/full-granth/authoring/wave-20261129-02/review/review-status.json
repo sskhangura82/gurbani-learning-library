@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T23:13:54.422Z",
+  "recordedAt": "2026-11-30T23:15:01.612Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 41,
+  "reportCount": 43,
   "quotaBlockedRecheckCohorts": [
     "akal-ustat-161-210",
     "sireeraag-101-108",
@@ -11,7 +11,8 @@
   ],
   "knownIncompleteFirstPassCohorts": [
     "akal-ustat-211-271",
-    "sireeraag-135"
+    "sireeraag-135",
+    "gauree-446"
   ],
   "qualifiedApprovals": 0,
   "newAdmissions": 0,
@@ -27338,11 +27339,11 @@
       "currentManuscript": "review/bhagautivaar-1.md",
       "currentManuscriptSha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81",
       "currentManuscriptBytes": 11506,
-      "modelStatus": "Written; first independent Claude review not yet performed.",
-      "reviewedManuscriptSha256": null,
-      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "modelStatus": "Read-only model review returned findings. Author response and all qualified or formal reviews pending.",
+      "reviewedManuscriptSha256": "4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81",
+      "currentManuscriptMatchesLatestReviewedBytes": true,
       "postReviewChange": null,
-      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "latestReportReadingScope": "Read the full opening pauri and manuscript, Jaggi and Kohli database extracts, the supplied Narain scan and SGPC liturgical comparison. The reviewer did not independently hash the files.",
       "firstPassReadingIncomplete": false,
       "pendingRecheck": null,
       "latestAmendment": {
@@ -27350,19 +27351,24 @@
         "sha256": "06c3d80c73a3c55988a8e9fae3c5d7a13f1ad4c08c74e9e0a08396211126c662",
         "bytes": 2750
       },
-      "reportChain": [],
-      "openQuestions": [
-        "Check Bhagauti’s attributed senses in rows 2 and 5 separately, the missing Jaggi invocation row, Kohli’s Angad substitution and the boundary with the SGPC model Ardas."
+      "reportChain": [
+        {
+          "path": "review/claude-bhagautivaar-1-result.json",
+          "sha256": "1c5c7e8e2f18a241b41025e369ecc88ede4aff7cff02933096135b4ce3fb9a4f",
+          "bytes": 19125,
+          "phase": "first",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5[1m]"
+          ],
+          "findings": "review/claude-bhagautivaar-1-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        }
       ],
-      "pendingFirstReview": {
-        "status": "UNPERFORMED_NO_CLAUDE_CALL",
-        "request": {
-          "path": "review/claude-bhagautivaar-1-request.txt",
-          "sha256": "d483f81e580f4934481d89433074628fc4230086e0d47594e493b7907aa7daa3",
-          "bytes": 751
-        },
-        "automaticRetryScheduled": false
-      },
+      "openQuestions": [
+        "Check the attribution about the nine treasures, word-note evidence, print variants and shared readings of the closing plea."
+      ],
       "formalReview": "PENDING",
       "gates": {
         "independentEditorial": "PENDING",
@@ -28538,31 +28544,36 @@
       "currentManuscript": "review/gauree-446.md",
       "currentManuscriptSha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
       "currentManuscriptBytes": 9934,
-      "modelStatus": "Written; first independent Claude review not yet performed.",
-      "reviewedManuscriptSha256": null,
-      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "modelStatus": "Read-only model review returned findings. Author response and all qualified or formal reviews pending.",
+      "reviewedManuscriptSha256": "63e7d7a4906fa106e5bc77b789b89a321bb728a282ef76adb539860f5b98322d",
+      "currentManuscriptMatchesLatestReviewedBytes": true,
       "postReviewChange": null,
-      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
-      "firstPassReadingIncomplete": false,
+      "latestReportReadingScope": "Read the ten pinned rows, canonical draft, full manuscript, Darpan and Faridkot extracts, project lesson and scope metadata. The project-owned individual line meanings and shell hashing were unavailable to the reviewer.",
+      "firstPassReadingIncomplete": true,
       "pendingRecheck": null,
       "latestAmendment": {
         "path": "research/gauree-446-receipt.json",
         "sha256": "ee2471de05c74f11fcfd736851d4c23d755d61d68caf7744840388112125e2ef",
         "bytes": 2769
       },
-      "reportChain": [],
-      "openQuestions": [
-        "Check the two constructions of ਨਿਰਮਲ ਕਰਮੁ and Faridkot's alternative identification of the finest place."
+      "reportChain": [
+        {
+          "path": "review/claude-gauree-446-result.json",
+          "sha256": "eadb6a9b10eb4e82bbaa80f24c32c1f217467202bd99375561e451956fe2372e",
+          "bytes": 13414,
+          "phase": "first",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5[1m]"
+          ],
+          "findings": "review/claude-gauree-446-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        }
       ],
-      "pendingFirstReview": {
-        "status": "UNPERFORMED_NO_CLAUDE_CALL",
-        "request": {
-          "path": "review/claude-gauree-446-request.txt",
-          "sha256": "3299412c8bb4251765f0cb9fec816e563761616b899c931b54aceae0f9261148",
-          "bytes": 683
-        },
-        "automaticRetryScheduled": false
-      },
+      "openQuestions": [
+        "Amend the two grammatical readings of ਜੀਅ, ritual sense of ਕ੍ਰਿਆ, close-line attribution, bilingual wording and project teaching provenance. Supply exact companion row mappings and texts for reread."
+      ],
       "formalReview": "PENDING",
       "gates": {
         "independentEditorial": "PENDING",
@@ -34400,6 +34411,486 @@
           "path": "review/claude-gauree-461-request.txt",
           "sha256": "78439c6011dab072cc52f972456b474c08b07c3c5f8633cc8669a7fe29753dee",
           "bytes": 648
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-111",
+      "title": "Raag Gauree, group 111 (HEQ)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-111.md",
+      "currentManuscriptSha256": "e4ec27d7003fdea2e92e674acf65da82dce9d93db04ef6e650946213a1acf853",
+      "currentManuscriptBytes": 9921,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-111-receipt.json",
+        "sha256": "7bb5296bb3ab26ac420a0f21bf63244af5bfa15736a69b242fe73005540ace9d",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Compare the supplied complements for ਸੰਸਾਰੀ and the scope of ਪੀਰ in the two readings."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-111-request.txt",
+          "sha256": "643abeddaf0187967e01b1466c884acdbbc9b6ed891862c28943dae60df7fea5",
+          "bytes": 664
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-112",
+      "title": "Raag Gauree, group 112 (LQY)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-112.md",
+      "currentManuscriptSha256": "3eba89717a2bb6df83db541b6f666de2d5e585468724a601b50278ef1ef731fe",
+      "currentManuscriptBytes": 10633,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-112-receipt.json",
+        "sha256": "31d8ff782516343907fc626717c3c362ee8cd863fc4ed39764b58b4d24302567",
+        "bytes": 2734
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the rhetorical construction of ਮਰਿ ਨ ਜਾਹੀ and the traditions' accounts of the human responsibility implied by the comparison with other lives."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-112-request.txt",
+          "sha256": "4331dc73fab258fbcc4ec30300cc70a08c4d73433a502a4b799e7d5ff340bcf2",
+          "bytes": 726
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-113",
+      "title": "Raag Gauree, group 113 (2Y4)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-113.md",
+      "currentManuscriptSha256": "1462e17ea0def07a64dc259d37ee9f42b69595ee7981c4d2926dfb1a0451f6d7",
+      "currentManuscriptBytes": 10359,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-113-receipt.json",
+        "sha256": "3a1804003be1aa3f036a669fd110aeddb123ebe784f75c8f98c2a631badaff74",
+        "bytes": 2734
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Preserve the dream and distress readings of ਭਖਲਾਇਆ and the distinct Punjabi explanations of ਕਪਾਟ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-113-request.txt",
+          "sha256": "c84e8ae0bb96a6c1440e76ef6f3402a81f0b9bf078b84838cb8136135fab11aa",
+          "bytes": 678
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-114",
+      "title": "Raag Gauree, group 114 (25F)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-114.md",
+      "currentManuscriptSha256": "57521057f68d3552756e6955ee08e9ff31f38329ce756b53748b3fbedac50ef7",
+      "currentManuscriptBytes": 9464,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-114-receipt.json",
+        "sha256": "d373ec18f9712dbf574972d3558d70f3ef027d36c42cd66aaa4a97a99e1d5364",
+        "bytes": 2730
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Assess the specific bondage named and the force of ਲਿਵ in the question and answer."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-114-request.txt",
+          "sha256": "b4b91a8caf5731b3e22d0891bb2e3791c375a3182805b8b34f5c8c77b27973d9",
+          "bytes": 649
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gyanprabodh-18",
+      "title": "Gyan Prabodh, group 18 (ZMD)",
+      "groups": 1,
+      "currentManuscript": "review/gyanprabodh-18.md",
+      "currentManuscriptSha256": "dca1c8f88f6a52e3b1b2d2a845b66b73cc680fb98ecf89df420d7b1133eaa4a8",
+      "currentManuscriptBytes": 40108,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gyanprabodh-18-receipt.json",
+        "sha256": "6ea74083e3f7cdeed830cf870d11599a0e13b5a4d82846c1e123f31079bceb2c",
+        "bytes": 2754
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the difficult cosmological images in 2/80 and 4/82, DSKO’s merged charity row, the readings of ਨਕੰ, and ਅਨੰਤ as a name versus an attribute."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gyanprabodh-18-request.txt",
+          "sha256": "d029252be080214a83ea44ea42a9c28655e04bbc552381501911e66046600958",
+          "bytes": 732
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-149",
+      "title": "Raag Gauree, group 149 (5YS)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-149.md",
+      "currentManuscriptSha256": "1a043abf19b08e3737402ff0536bc9e4ee56bd7c0c5dfa9ae4408f03a979c23b",
+      "currentManuscriptBytes": 7573,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-149-receipt.json",
+        "sha256": "b82c188a04c9a61f108fb223ecc770f9944242314731b2bd3442e7bdbdc909ee",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the identification of the friend in the refrain and the use of disease language for ignorance."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-149-request.txt",
+          "sha256": "f2f0d65ec415b779b7800677da2eb7fd133d9306d5c7893a5689a86c857f59a5",
+          "bytes": 662
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-150",
+      "title": "Raag Gauree, group 150 (H3F)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-150.md",
+      "currentManuscriptSha256": "261831654580ca2bc4079d387ea9625c79e7191aed82559bf1e7f175a6e9560f",
+      "currentManuscriptBytes": 8204,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-150-receipt.json",
+        "sha256": "ce1cd42c4ff24789c39fb0709be53bc388e1fabecc14bba8d290e5be6cedbcf5",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the simile of remedies as ash within the spiritual argument and the senses of ਸਹਜ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-150-request.txt",
+          "sha256": "a22e706e3ed4319bd8a00393f09ac4690c54495fd24b75f2192ab68a5c4029a4",
+          "bytes": 656
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-151",
+      "title": "Raag Gauree, group 151 (B4S)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-151.md",
+      "currentManuscriptSha256": "666f5322f633ddaaa02ebf9f80f28688b971e1405f7ae9b58a414c762d906e5d",
+      "currentManuscriptBytes": 7364,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-151-receipt.json",
+        "sha256": "d972f38a048e7595181d0007191296270dccd2fa20e5177212a7db71409d36d1",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Verify the spiritual-disease imagery and the two commentaries' speakers for ਪੇਖੁ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-151-request.txt",
+          "sha256": "55119ef4ffee218530a938de2a06a1e3edb0661a86a40bf7fb922f2238f2cb66",
+          "bytes": 650
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-152",
+      "title": "Raag Gauree, group 152 (4KX)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-152.md",
+      "currentManuscriptSha256": "7e725d7fb836267aa5a7bf8dc0a4eb5bc7e386333d0ca27dd0db525416dda922",
+      "currentManuscriptBytes": 7894,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-152-receipt.json",
+        "sha256": "24760b3ba1116b9d5e9bc5c55186c9da99b202c0047ca5b35bb4d9c7956e6618",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the alternative opening simile without reducing physical disability to the spiritual metaphor."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-152-request.txt",
+          "sha256": "3bc05823ee544c123bc31d6c47877ed684b09976b80356ee19c4b0df1234d86a",
+          "bytes": 662
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gyanprabodh-37",
+      "title": "Gyan Prabodh, group 37 (A3X)",
+      "groups": 1,
+      "currentManuscript": "review/gyanprabodh-37.md",
+      "currentManuscriptSha256": "4e34a8baf03bf83fb625ab9415a46bb080b589cacad3b1d52008dca06228c9c4",
+      "currentManuscriptBytes": 9193,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gyanprabodh-37-receipt.json",
+        "sha256": "c38d74947ff3e54d1413e0711e0b934a48e195cb163e1166fbc899796af26b99",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the construction ਨਾਤਰ ਧਰੋ ਦੁਜਨਵਾ ਤੋਹੂ and the extent of the threat in each witness."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gyanprabodh-37-request.txt",
+          "sha256": "57f4529f05c572dcf99c55e333efdda8ca3fa7d1a73af9738fdddb80c8978c7b",
+          "bytes": 694
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gyanprabodh-38",
+      "title": "Gyan Prabodh, group 38 (894)",
+      "groups": 1,
+      "currentManuscript": "review/gyanprabodh-38.md",
+      "currentManuscriptSha256": "bd122afe6eaa44c80625d04755f2cf71de91f9110002083fb136ebb58c7a3d8a",
+      "currentManuscriptBytes": 6558,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gyanprabodh-38-receipt.json",
+        "sha256": "3bc8e2930b0c6d12daff23285ffa9a8c2c857209a8e9c7989d2488d1a32b259f",
+        "bytes": 2746
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the speaker's denial alongside the previous narrative while distinguishing speech, narrative report and moral inference."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gyanprabodh-38-request.txt",
+          "sha256": "eba91268cf6ab23c37593a326df0044fbf30c43944b2ddc6f62280c88e89dab9",
+          "bytes": 697
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gyanprabodh-39",
+      "title": "Gyan Prabodh, group 39 (3SW)",
+      "groups": 1,
+      "currentManuscript": "review/gyanprabodh-39.md",
+      "currentManuscriptSha256": "bd3082aa705eac70486b97efebaa27f34ddfbcd86c1b6fe18171f5f3996f8f6e",
+      "currentManuscriptBytes": 9573,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gyanprabodh-39-receipt.json",
+        "sha256": "850e65e86dba3536e34fd24537e30a2e8442a5d711ee3a3c2a7a945a560d5655",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the unexpanded pronoun ਵੈ in 294 and the significance of the Steek's ਕੱਚਾ ਭੋਜਨ for the threatened ritual breach in 295."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gyanprabodh-39-request.txt",
+          "sha256": "5830051a13ad9a201093e44b218c196a5f126dc8d0a510f9dd0f13010d13ca5b",
+          "bytes": 716
         },
         "automaticRetryScheduled": false
       },
