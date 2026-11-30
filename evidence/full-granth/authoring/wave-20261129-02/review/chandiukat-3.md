@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਜਿੱਧਰ ਕਵੀ ਵੇਖਦਾ ਹੈ
 
-Canonical SHA-256: ef9fab6390a4f9f5d3877a88a2a67afe102844f89d78d699254e34bb61b51e7a
+Canonical SHA-256: bd9069980cb0fbeb22fabeb0a146c00f45878c36a5e18aa5963958677dfcc9ec
 
 Pinned group SHA-256: 924b8e1f7a8304e13edd2242a8317c7c428ff1bb87a712efc77b536287d3cb09
 
@@ -48,11 +48,11 @@ Rows: BXUA, UVJS · Sources: original, narain-274
 
 #### Deep Study
 
-The refrain-like identification ‘You alone’ in the first line opens a series of changing scales. World-deliverance and divine names lead to the inner making of a poem and finally to the point where two surfaces touch. The touchstone gives a physical image for the reach of praise within a life. Narain Singh’s gloss reads the quality-words together, so a pupil should distinguish the words actually named from the commentator’s interpretive grouping.
+The refrain-like identification ‘You alone’ in the first line opens a series of changing scales. World-deliverance and divine names lead to the inner making of a poem and finally to the point where two surfaces touch. The touchstone gives a physical image for the reach of praise within a life. Narain Singh’s gloss reads the quality-words together, so a pupil should distinguish the words actually named from the commentator’s interpretive grouping. Jaggi pictures poetry woven into the poet’s mind, taking its character from the three qualities. Narain Singh also groups the terms under the three qualities, and understands the addressed One as the one who places that poetry within the poet. This is a shared gloss with a difference in emphasis about the action.
 
-ਪਹਿਲੀ ਤੁਕ ਦਾ ਤੁਹੀ ਹੈ ਵੱਖ-ਵੱਖ ਪੈਮਾਨਿਆਂ ਦੀ ਲੜੀ ਖੋਲ੍ਹਦਾ ਹੈ। ਲੋਕਾਂ ਨੂੰ ਤਾਰਨ ਤੇ ਦੈਵੀ ਨਾਵਾਂ ਤੋਂ ਗੱਲ ਮਨ ਵਿਚ ਬਣਦੀ ਕਵਿਤਾ ਕੋਲ ਜਾਂਦੀ ਹੈ ਤੇ ਅਖੀਰ ਉੱਥੇ ਟਿਕਦੀ ਹੈ ਜਿੱਥੇ ਦੋ ਸਤਹਾਂ ਛੂੰਹਦੀਆਂ ਹਨ। ਪਾਰਸ ਦੀ ਛੋਹ ਜੀਵਨ ਵਿਚ ਸਿਫ਼ਤ ਦੇ ਅਸਰ ਲਈ ਸਰੀਰਕ ਬਿੰਬ ਦਿੰਦੀ ਹੈ। ਨਰਾਇਣ ਸਿੰਘ ਗੁਣਾਂ ਵਾਲੇ ਸ਼ਬਦ ਇਕੱਠੇ ਪੜ੍ਹਦੇ ਹਨ। ਸਿੱਖਣ ਵਾਲਾ ਤੁਕ ਵਿਚ ਦਰਜ ਨਾਂ ਅਤੇ ਟੀਕਾਕਾਰ ਵੱਲੋਂ ਉਨ੍ਹਾਂ ਦਾ ਬਣਾਇਆ ਸਮੂਹ ਵੱਖਰੇ ਪਛਾਣ ਸਕਦਾ ਹੈ।
+ਪਹਿਲੀ ਤੁਕ ਦਾ ਤੁਹੀ ਹੈ ਵੱਖ-ਵੱਖ ਪੈਮਾਨਿਆਂ ਦੀ ਲੜੀ ਖੋਲ੍ਹਦਾ ਹੈ। ਲੋਕਾਂ ਨੂੰ ਤਾਰਨ ਤੇ ਦੈਵੀ ਨਾਵਾਂ ਤੋਂ ਗੱਲ ਮਨ ਵਿਚ ਬਣਦੀ ਕਵਿਤਾ ਕੋਲ ਜਾਂਦੀ ਹੈ ਤੇ ਅਖੀਰ ਉੱਥੇ ਟਿਕਦੀ ਹੈ ਜਿੱਥੇ ਦੋ ਸਤਹਾਂ ਛੂੰਹਦੀਆਂ ਹਨ। ਪਾਰਸ ਦੀ ਛੋਹ ਜੀਵਨ ਵਿਚ ਸਿਫ਼ਤ ਦੇ ਅਸਰ ਲਈ ਸਰੀਰਕ ਬਿੰਬ ਦਿੰਦੀ ਹੈ। ਨਰਾਇਣ ਸਿੰਘ ਗੁਣਾਂ ਵਾਲੇ ਸ਼ਬਦ ਇਕੱਠੇ ਪੜ੍ਹਦੇ ਹਨ। ਸਿੱਖਣ ਵਾਲਾ ਤੁਕ ਵਿਚ ਦਰਜ ਨਾਂ ਅਤੇ ਟੀਕਾਕਾਰ ਵੱਲੋਂ ਉਨ੍ਹਾਂ ਦਾ ਬਣਾਇਆ ਸਮੂਹ ਵੱਖਰੇ ਪਛਾਣ ਸਕਦਾ ਹੈ। ਜੱਗੀ ਕਵਿਤਾ ਨੂੰ ਤਿੰਨਾਂ ਗੁਣਾਂ ਦਾ ਸਾਰ ਲੈ ਕੇ ਕਵੀ ਦੇ ਮਨ ਵਿਚ ਗੁੰਦੀ ਹੋਈ ਵੇਖਦੇ ਹਨ। ਨਰਾਇਣ ਸਿੰਘ ਵੀ ਇਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਨੂੰ ਤਿੰਨਾਂ ਗੁਣਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ ਤੇ ਕਵੀ ਦੇ ਮਨ ਵਿਚ ਕਵਿਤਾ ਧਰਨ ਵਾਲਾ ਉਸ ਪ੍ਰਭੂ ਨੂੰ ਦੱਸਦੇ ਹਨ ਜਿਸ ਅੱਗੇ ਬੋਲ ਕਹੇ ਹਨ। ਸਾਂਝੀ ਵਿਆਖਿਆ ਵਿਚ ਜ਼ੋਰ ਕਰਨੀ ਦੇ ਵੱਖ ਪਾਸੇ ਉੱਤੇ ਪੈਂਦਾ ਹੈ।
 
-Rows: 2VSL, AJ7F, KF7T, BXUA, UVJS · Sources: original, narain-274
+Rows: 2VSL, AJ7F, KF7T, BXUA, UVJS · Sources: original, narain-274, jaggi-punjabi
 
 ### Word notes
 
@@ -103,3 +103,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, Chandi Charittar Ukat Bilas, first chapter, Savaiya 4, local word gloss and running interpretation, printed pp. 274 (one-based PDF pp. 268).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:56:30.336Z
+
+jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation, Gobind Sadan (2007), Shabad OS asset RSJD
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group K3J, RSJD Punjabi translation at exact pinned line IDs 2VSL, AJ7F, KF7T, BXUA, UVJS; comparison centres on BXUA.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:10:21.922Z

@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਚੰਡੀ ਦੀ ਕਥਾ ਤੋਂ ਪਹਿਲਾਂ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਚਿੱਤਰ
 
-Canonical SHA-256: 82129310b21e4697a0321fab97c0337073ef7161cb48e0a1fe1d816f225b4960
+Canonical SHA-256: b7b14ee5b57416432be49f2ad8ae5f31eb2914fa1c713b643f79470bbedc234f
 
 Pinned group SHA-256: 907ca6fdc6ec1b3678a4891947ba49701102059d37a12f8b114f88f4a037e443
 
@@ -62,11 +62,11 @@ Rows: Y1K8, ZDVZ · Sources: original, narain-273
 
 #### Deep Study
 
-The opening line of the Savaiya removes every limit by a run of closely sounding words. The next lines describe activity in increasing visual detail, from the three worlds to lamps and elements and finally a watched scene. In Narain Singh’s reading this is a praise of Akal Purakh at the threshold of a Chandi narrative. The invocation to Bhagauti and the naming of characters in the drama should each be heard in its own place in that sequence.
+The opening line of the Savaiya removes every limit by a run of closely sounding words. The next lines describe activity in increasing visual detail, from the three worlds to lamps and elements and finally a watched scene. In Narain Singh’s reading this is a praise of Akal Purakh at the threshold of a Chandi narrative. The invocation to Bhagauti and the naming of characters in the drama should each be heard in its own place in that sequence. In the line on Shiv and Shakti, Ratan Singh Jaggi puts them among the gifts of the One, alongside the Vedas and the three qualities. Narain Singh instead reads Siv in an auspicious sense and takes power as the means by which the One makes the Vedas. Both locate the divine presence in the three worlds.
 
-ਸਵੈਯੇ ਦੀ ਪਹਿਲੀ ਤੁਕ ਮਿਲਦੀਆਂ ਧੁਨਾਂ ਦੀ ਲੜੀ ਨਾਲ ਇਕ-ਇਕ ਹੱਦ ਹਟਾਉਂਦੀ ਜਾਂਦੀ ਹੈ। ਅਗਲੀਆਂ ਤੁਕਾਂ ਵਿਚ ਕਰਨੀ ਹੌਲੀ-ਹੌਲੀ ਵਧੇਰੇ ਦਿਸਣ ਵਾਲੀ ਬਣਦੀ ਹੈ, ਤਿੰਨ ਲੋਕਾਂ ਤੋਂ ਦੀਵਿਆਂ ਤੇ ਤੱਤਾਂ ਤਕ ਅਤੇ ਫਿਰ ਵੇਖੇ ਜਾ ਰਹੇ ਦ੍ਰਿਸ਼ ਤਕ। ਨਰਾਇਣ ਸਿੰਘ ਅਨੁਸਾਰ ਚੰਡੀ-ਕਥਾ ਦੇ ਦਰ ਉੱਤੇ ਇਹ ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਿਫ਼ਤ ਹੈ। ਭਗਉਤੀ ਦੀ ਸਹਾਇਤਾ ਵਾਲੀ ਅਰਦਾਸ ਅਤੇ ਕਥਾ ਦੇ ਪਾਤਰਾਂ ਦੀ ਆਮਦ ਨੂੰ ਇਸ ਤਰਤੀਬ ਵਿਚ ਆਪੋ-ਆਪਣੀ ਥਾਂ ਉੱਤੇ ਸੁਣਨਾ ਚਾਹੀਦਾ ਹੈ।
+ਸਵੈਯੇ ਦੀ ਪਹਿਲੀ ਤੁਕ ਮਿਲਦੀਆਂ ਧੁਨਾਂ ਦੀ ਲੜੀ ਨਾਲ ਇਕ-ਇਕ ਹੱਦ ਹਟਾਉਂਦੀ ਜਾਂਦੀ ਹੈ। ਅਗਲੀਆਂ ਤੁਕਾਂ ਵਿਚ ਕਰਨੀ ਹੌਲੀ-ਹੌਲੀ ਵਧੇਰੇ ਦਿਸਣ ਵਾਲੀ ਬਣਦੀ ਹੈ, ਤਿੰਨ ਲੋਕਾਂ ਤੋਂ ਦੀਵਿਆਂ ਤੇ ਤੱਤਾਂ ਤਕ ਅਤੇ ਫਿਰ ਵੇਖੇ ਜਾ ਰਹੇ ਦ੍ਰਿਸ਼ ਤਕ। ਨਰਾਇਣ ਸਿੰਘ ਅਨੁਸਾਰ ਚੰਡੀ-ਕਥਾ ਦੇ ਦਰ ਉੱਤੇ ਇਹ ਅਕਾਲ ਪੁਰਖ ਦੀ ਸਿਫ਼ਤ ਹੈ। ਭਗਉਤੀ ਦੀ ਸਹਾਇਤਾ ਵਾਲੀ ਅਰਦਾਸ ਅਤੇ ਕਥਾ ਦੇ ਪਾਤਰਾਂ ਦੀ ਆਮਦ ਨੂੰ ਇਸ ਤਰਤੀਬ ਵਿਚ ਆਪੋ-ਆਪਣੀ ਥਾਂ ਉੱਤੇ ਸੁਣਨਾ ਚਾਹੀਦਾ ਹੈ। ਸ਼ਿਵ ਤੇ ਸ਼ਕਤੀ ਵਾਲੀ ਤੁਕ ਵਿਚ ਰਤਨ ਸਿੰਘ ਜੱਗੀ ਸ਼ਿਵ-ਸ਼ਕਤੀ ਨੂੰ ਵੀ ਉਸ ਇੱਕ ਦੀਆਂ ਦਾਤਾਂ ਵਿਚ ਰੱਖਦੇ ਹਨ, ਜਿਵੇਂ ਚਾਰ ਵੇਦ ਤੇ ਤਿੰਨੇ ਗੁਣ। ਨਰਾਇਣ ਸਿੰਘ ਸ਼ਿਵ ਦਾ ਭਾਵ ਕਲਿਆਣ-ਸਰੂਪ ਲੈਂਦੇ ਹਨ ਤੇ ਸ਼ਕਤੀ ਨੂੰ ਪ੍ਰਭੂ ਵੱਲੋਂ ਵੇਦ ਰਚਣ ਦਾ ਸਾਧਨ ਦੱਸਦੇ ਹਨ। ਤਿੰਨਾਂ ਲੋਕਾਂ ਵਿਚ ਪ੍ਰਭੂ ਦਾ ਵਾਸਾ ਦੋਹਾਂ ਵਿਆਖਿਆਵਾਂ ਵਿਚ ਹੈ।
 
-Rows: N4NW, CWS0, WEQJ, KWV7, EKTF, 670H, 8NMS, Y1K8, ZDVZ · Sources: original, narain-273
+Rows: N4NW, CWS0, WEQJ, KWV7, EKTF, 670H, 8NMS, Y1K8, ZDVZ · Sources: original, narain-273, jaggi-punjabi
 
 ### Word notes
 
@@ -125,3 +125,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, Chandi Charittar Ukat Bilas, first chapter, invocations, title and Savaiya 1 with running explanation, printed pp. 273 (one-based PDF pp. 267).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:56:30.336Z
+
+jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation, Gobind Sadan (2007), Shabad OS asset RSJD
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group 824, RSJD Punjabi translation at exact pinned line IDs CWS0, WEQJ, KWV7, EKTF, 670H, 8NMS, Y1K8, ZDVZ; comparison centres on 8NMS. The opening invocation N4NW has no translation record here.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:10:21.922Z

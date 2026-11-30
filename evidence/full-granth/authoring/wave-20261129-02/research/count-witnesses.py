@@ -4,7 +4,6 @@ Run with Python 3 from any directory. Writes source-coverage.json beside this fi
 Witness counts use attributed works, not URLs or pages consulted. Two recorded
 witnesses do not prove agreement, disagreement, or complete scholarly review.
 """
-from collections import Counter
 import json
 from pathlib import Path
 
@@ -27,6 +26,7 @@ names = [
     ('aaeenaa', 'Aaeenaa, Sikh Translations, Jaap Sahib series', 'mediated'),
     ('sant sewa singh', 'Sant Sewa Singh, Nitnem Saral Steek', 'commentary'),
     ('talib', 'Gurbachan Singh Talib, translation', 'translation'),
+    ('jaggi', 'Ratan S. Jaggi, Punjabi translation', 'translation'),
     ('jodh singh', 'Jodh Singh, translation', 'translation'),
     ('sikh translations', 'Aaeenaa, Sikh Translations, Jaap Sahib series', 'mediated'),
 ]

@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਸੁਚੱਜੀ ਬੁੱਧੀ ਲਈ ਬੇਨਤੀ
 
-Canonical SHA-256: e6ff7383d222c664ab1536a8a03cf86ed4cd25ad26340b71f369d44b6fc290c0
+Canonical SHA-256: abc222eeb25a9573167fa80f5d2c8ebf42a8e6e00efbd9a5c514cb5324357d39
 
 Pinned group SHA-256: c9cc9dfae18b6cb5c58967ad65c06f1f0f93c284208ad5043c02cd9664e14cfb
 
@@ -38,11 +38,11 @@ Rows: 30GS, DNM6, JWZT · Sources: original, narain-274
 
 #### Deep Study
 
-The word ਜਾਸੁ describes the bearer of a name at some distance, whereas ਤੁਅ brings the voice into direct address. A reader can hear this shift before deciding how to understand the prayer. The pairing of ਕਰਣ and ਹਰਨ in the first line gives two actions to the praised figure. In the second the poet too seeks a capacity to act, through the light of judgement that the task requires.
+The word ਜਾਸੁ describes the bearer of a name at some distance, whereas ਤੁਅ brings the voice into direct address. A reader can hear this shift before deciding how to understand the prayer. The pairing of ਕਰਣ and ਹਰਨ in the first line gives two actions to the praised figure. In the second the poet too seeks a capacity to act, through the light of judgement that the task requires. Jaggi expands the final request as a condition. The poet can tell her extraordinary deeds if the addressed “you” gives illuminating understanding. He leaves that “you” unnamed in this rendering. Narain Singh makes the address to Prabh explicit and identifies Chandika as the one whose deeds will be told.
 
-ਜਾਸੁ ਨਾਲ ਨਾਂ ਵਾਲੀ ਹਸਤੀ ਬਾਰੇ ਗੱਲ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਤੁਅ ਨਾਲ ਆਵਾਜ਼ ਸਿੱਧੇ ਸੰਬੋਧਨ ਵਿਚ ਆਉਂਦੀ ਹੈ। ਅਰਦਾਸ ਦੀ ਵਿਆਖਿਆ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਵਿਆਕਰਨਕ ਮੋੜ ਸੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਕਰਨ ਤੇ ਹਰਨ ਦੀ ਜੋੜੀ ਉਸਤਤਿ ਵਾਲੀ ਹਸਤੀ ਦੇ ਦੋ ਕੰਮ ਦੱਸਦੀ ਹੈ। ਦੂਜੀ ਵਿਚ ਕਵੀ ਵੀ ਇਕ ਕੰਮ ਕਰਨ ਦੀ ਸਮਰੱਥਾ ਮੰਗਦਾ ਹੈ, ਅਰਥਾਤ ਇਸ ਕਥਾ ਲਈ ਲੋੜੀਂਦਾ ਬੁੱਧੀ ਦਾ ਚਾਨਣ।
+ਜਾਸੁ ਨਾਲ ਨਾਂ ਵਾਲੀ ਹਸਤੀ ਬਾਰੇ ਗੱਲ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਤੁਅ ਨਾਲ ਆਵਾਜ਼ ਸਿੱਧੇ ਸੰਬੋਧਨ ਵਿਚ ਆਉਂਦੀ ਹੈ। ਅਰਦਾਸ ਦੀ ਵਿਆਖਿਆ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਵਿਆਕਰਨਕ ਮੋੜ ਸੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਕਰਨ ਤੇ ਹਰਨ ਦੀ ਜੋੜੀ ਉਸਤਤਿ ਵਾਲੀ ਹਸਤੀ ਦੇ ਦੋ ਕੰਮ ਦੱਸਦੀ ਹੈ। ਦੂਜੀ ਵਿਚ ਕਵੀ ਵੀ ਇਕ ਕੰਮ ਕਰਨ ਦੀ ਸਮਰੱਥਾ ਮੰਗਦਾ ਹੈ, ਅਰਥਾਤ ਇਸ ਕਥਾ ਲਈ ਲੋੜੀਂਦਾ ਬੁੱਧੀ ਦਾ ਚਾਨਣ। ਜੱਗੀ ਅੰਤਲੀ ਬੇਨਤੀ ਨੂੰ ਸ਼ਰਤ ਵਾਂਗ ਖੋਲ੍ਹਦੇ ਹਨ। ਜੇ ਸੰਬੋਧਿਤ “ਤੂੰ” ਉੱਤਮ ਬੁੱਧੀ ਦਾ ਚਾਨਣ ਦੇਵੇ ਤਾਂ ਕਵੀ ਉਸ ਦੇਵੀ ਦੇ ਅਲੌਕਿਕ ਚਰਿਤ੍ਰ ਵਰਣ ਸਕੇ। ਇਸ ਅਨੁਵਾਦ ਵਿਚ ਉਸ “ਤੂੰ” ਦਾ ਨਾਂ ਨਹੀਂ ਦੱਸਿਆ। ਨਰਾਇਣ ਸਿੰਘ ਸੰਬੋਧਨ ਪ੍ਰਭੂ ਨੂੰ ਕਰਦੇ ਹਨ ਤੇ ਜਿਨ੍ਹਾਂ ਚਰਿਤ੍ਰਾਂ ਦਾ ਵਰਣਨ ਹੋਵੇਗਾ ਉਹ ਚੰਡਿਕਾ ਦੇ ਦੱਸਦੇ ਹਨ।
 
-Rows: 30GS, DNM6, JWZT · Sources: original, narain-274
+Rows: 30GS, DNM6, JWZT · Sources: original, narain-274, jaggi-punjabi
 
 ### Word notes
 
@@ -93,3 +93,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, Chandi Charittar Ukat Bilas, first chapter, Dohra 5 with its running explanation, printed pp. 274 (one-based PDF pp. 268).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:56:30.336Z
+
+jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation, Gobind Sadan (2007), Shabad OS asset RSJD
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group 12S, RSJD Punjabi translation at exact pinned line IDs 30GS, DNM6, JWZT; comparison centres on JWZT.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:10:21.922Z

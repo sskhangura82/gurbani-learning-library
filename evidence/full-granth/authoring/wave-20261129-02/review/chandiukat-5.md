@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਕਵੀ ਬੋਲ ਕਿਵੇਂ ਚੁਣੇਗਾ
 
-Canonical SHA-256: 31a8dd92baa1528c0b8179f29429fb77c647d7edcc91a4489213cfbdcbad57fb
+Canonical SHA-256: 151f11fd10cf50fc55e3bc629dd0cf3b40089af79fa515b977b5fa0f810289f0
 
 Pinned group SHA-256: 333b481fa8bc9528c6aaeff2e0c1d8d048455a1803bee2590636be2877590c38
 
@@ -42,11 +42,11 @@ Rows: P3QW, GPF7, 0G8R, W284, QSC1 · Sources: original, narain-274-275
 
 #### Deep Study
 
-The metaphor involves judgement before decoration. The verb ਚੀਨਿ precedes placing the words, just as understanding the story in the last line precedes its satisfactory expression. The first-person forms bind that work to the speaker. Narain Singh’s closing remarks about a Puranic narrative in an accessible idiom help explain why a poet would speak about diction and permission at this particular point, just before the frame-story begins.
+The metaphor involves judgement before decoration. The verb ਚੀਨਿ precedes placing the words, just as understanding the story in the last line precedes its satisfactory expression. The first-person forms bind that work to the speaker. Narain Singh’s closing remarks about a Puranic narrative in an accessible idiom help explain why a poet would speak about diction and permission at this particular point, just before the frame-story begins. At the line about language Jaggi follows the image of placing well-chosen speech within the composition. Narain Singh goes on to identify the source narrative and the aim of making it accessible to ordinary readers. The name of that earlier work and the intended readership come from the commentary.
 
-ਉਪਮਾ ਵਿਚ ਸਜਾਵਟ ਤੋਂ ਪਹਿਲਾਂ ਪਰਖ ਹੈ। ਬਚਨ ਗੁੰਦਣ ਤੋਂ ਪਹਿਲਾਂ ਚੀਨਿ ਅਰਥਾਤ ਪਛਾਣਨ ਦੀ ਕਿਰਿਆ ਹੈ, ਜਿਵੇਂ ਆਖ਼ਰੀ ਤੁਕ ਵਿਚ ਢੰਗ ਨਾਲ ਬਿਆਨ ਕਰਨ ਨਾਲ ਕਥਾ ਨੂੰ ਚਿੱਤ ਵਿਚ ਸਮਝਣਾ ਜੁੜਿਆ ਹੈ। ਪਹਿਲੇ ਪੁਰਖ ਵਾਲੇ ਰੂਪ ਇਹ ਕੰਮ ਬੋਲਣ ਵਾਲੇ ਨਾਲ ਬੰਨ੍ਹਦੇ ਹਨ। ਸਟੀਕ ਵਿਚ ਪੁਰਾਣਕ ਕਥਾ ਨੂੰ ਸਰਲ ਭਾਖਾ ਵਿਚ ਕਹਿਣ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਇਸ ਨਾਲ ਸਮਝ ਆਉਂਦੀ ਹੈ ਕਿ ਕਥਾ ਦਾ ਚੌਖਟਾ ਖੁੱਲ੍ਹਣ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਆਗਿਆ ਤੇ ਸ਼ਬਦ-ਚੋਣ ਦੀ ਗੱਲ ਕਿਉਂ ਆਈ ਹੈ।
+ਉਪਮਾ ਵਿਚ ਸਜਾਵਟ ਤੋਂ ਪਹਿਲਾਂ ਪਰਖ ਹੈ। ਬਚਨ ਗੁੰਦਣ ਤੋਂ ਪਹਿਲਾਂ ਚੀਨਿ ਅਰਥਾਤ ਪਛਾਣਨ ਦੀ ਕਿਰਿਆ ਹੈ, ਜਿਵੇਂ ਆਖ਼ਰੀ ਤੁਕ ਵਿਚ ਢੰਗ ਨਾਲ ਬਿਆਨ ਕਰਨ ਨਾਲ ਕਥਾ ਨੂੰ ਚਿੱਤ ਵਿਚ ਸਮਝਣਾ ਜੁੜਿਆ ਹੈ। ਪਹਿਲੇ ਪੁਰਖ ਵਾਲੇ ਰੂਪ ਇਹ ਕੰਮ ਬੋਲਣ ਵਾਲੇ ਨਾਲ ਬੰਨ੍ਹਦੇ ਹਨ। ਸਟੀਕ ਵਿਚ ਪੁਰਾਣਕ ਕਥਾ ਨੂੰ ਸਰਲ ਭਾਖਾ ਵਿਚ ਕਹਿਣ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਇਸ ਨਾਲ ਸਮਝ ਆਉਂਦੀ ਹੈ ਕਿ ਕਥਾ ਦਾ ਚੌਖਟਾ ਖੁੱਲ੍ਹਣ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਆਗਿਆ ਤੇ ਸ਼ਬਦ-ਚੋਣ ਦੀ ਗੱਲ ਕਿਉਂ ਆਈ ਹੈ। ਭਾਸ਼ਾ ਵਾਲੀ ਤੁਕ ਵਿਚ ਜੱਗੀ ਚੁਣੀ ਹੋਈ ਸੁੰਦਰ ਬੋਲੀ ਨੂੰ ਰਚਨਾ ਵਿਚ ਟਿਕਾਉਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਨਰਾਇਣ ਸਿੰਘ ਅੱਗੇ ਪਿਛਲੀ ਕਥਾ-ਪੁਸਤਕ ਦਾ ਨਾਂ ਦੱਸ ਕੇ ਆਮ ਲੋਕਾਂ ਲਈ ਸੌਖੀ ਭਾਸ਼ਾ ਵਰਤਣ ਦਾ ਮਨੋਰਥ ਖੋਲ੍ਹਦੇ ਹਨ। ਪਿਛਲੀ ਪੁਸਤਕ ਦਾ ਨਾਂ ਤੇ ਕਿਸ ਲਈ ਲਿਖਣਾ ਹੈ, ਇਹ ਗੱਲਾਂ ਟੀਕੇ ਤੋਂ ਮਿਲਦੀਆਂ ਹਨ।
 
-Rows: P3QW, GPF7, 0G8R, W284, QSC1 · Sources: original, narain-274-275
+Rows: P3QW, GPF7, 0G8R, W284, QSC1 · Sources: original, narain-274-275, jaggi-punjabi
 
 ### Word notes
 
@@ -97,3 +97,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, Chandi Charittar Ukat Bilas, first chapter, Punahā heading and chhand 6; commentary continues on p. 275 and mentions the Markandeya Purana, printed pp. 274–275 (one-based PDF pp. 268–269).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:56:30.336Z
+
+jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation, Gobind Sadan (2007), Shabad OS asset RSJD
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group 70S, RSJD Punjabi translation at exact pinned line IDs P3QW, GPF7, 0G8R, W284, QSC1; comparison centres on W284.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:10:21.922Z

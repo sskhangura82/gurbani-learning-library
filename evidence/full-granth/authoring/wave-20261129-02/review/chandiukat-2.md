@@ -6,7 +6,7 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਕਥਾ ਦੇ ਯੋਗ ਬੋਲਾਂ ਲਈ ਬੇਨਤੀ
 
-Canonical SHA-256: eb7a26e89c9a21f26bb5a0171a7b59e2a6fd9079c3711c88ff5d95d743899329
+Canonical SHA-256: f3d0cf50af92ba9d6bf42a40d82c831ef7b3927766d2dc29d39a89fdd838ec10
 
 Pinned group SHA-256: 809ff9ddb4129c7a3e7a1858240bb50433794792323db9b0915d997f5bdb8aaf
 
@@ -48,11 +48,11 @@ Rows: AGYV, JW0C · Sources: original, narain-273-274
 
 #### Deep Study
 
-In chhand 2 the condition ‘if grace comes’ makes the poet’s ability dependent on a gift. In chhand 3 power is heard in the linked sounds ਦੰਡਨ, ਦੰਡਨਿ and ਮੰਡਨ. They bring the image of arms, the punishment of asuras and the ordering or adornment of earth into close proximity. The commentator’s creative reading of the last phrase is an interpretation worth setting beside its sound and its immediately visible image.
+In chhand 2 the condition ‘if grace comes’ makes the poet’s ability dependent on a gift. In chhand 3 power is heard in the linked sounds ਦੰਡਨ, ਦੰਡਨਿ and ਮੰਡਨ. They bring the image of arms, the punishment of asuras and the ordering or adornment of earth into close proximity. The commentator’s creative reading of the last phrase is an interpretation worth setting beside its sound and its immediately visible image. Jaggi hears the goddess adorning the earth’s nine regions. Narain Singh gives the line a creative force, with her power bringing the regions into existence. The difference concerns what ਮੰਡਨ does in the sentence. Both witnesses hear punishment in the preceding play on ਦੰਡ.
 
-ਛੰਦ ੨ ਦੀ ਸ਼ਰਤ, ਜੇ ਕਿਰਪਾ ਹੋਵੇ, ਕਵੀ ਦੀ ਸਮਰੱਥਾ ਨੂੰ ਬਖ਼ਸ਼ਿਸ਼ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਛੰਦ ੩ ਵਿਚ ਦੰਡਨ, ਦੰਡਨਿ ਤੇ ਮੰਡਨ ਦੀਆਂ ਮਿਲਦੀਆਂ ਧੁਨਾਂ ਵਿਚ ਬਲ ਸੁਣਦਾ ਹੈ। ਬਾਹਾਂ ਦਾ ਬਿੰਬ, ਅਸੁਰਾਂ ਦਾ ਦੰਡ ਤੇ ਧਰਤੀ ਦਾ ਮੰਡਨ ਇਕ ਦੂਜੇ ਕੋਲ ਆ ਜਾਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਬੋਲਾਂ ਦਾ ਸਿਰਜਣਾ ਵਾਲਾ ਅਰਥ ਟੀਕਾਕਾਰ ਨੇ ਦਿੱਤਾ ਹੈ। ਉਸ ਨੂੰ ਤੁਕ ਦੀ ਧੁਨ ਤੇ ਸਾਹਮਣੇ ਆਉਂਦੀ ਸੋਭਾ ਦੇ ਚਿੱਤਰ ਨਾਲ ਇਕੱਠਿਆਂ ਵੇਖਣਾ ਲਾਹੇਵੰਦ ਹੈ।
+ਛੰਦ ੨ ਦੀ ਸ਼ਰਤ, ਜੇ ਕਿਰਪਾ ਹੋਵੇ, ਕਵੀ ਦੀ ਸਮਰੱਥਾ ਨੂੰ ਬਖ਼ਸ਼ਿਸ਼ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਛੰਦ ੩ ਵਿਚ ਦੰਡਨ, ਦੰਡਨਿ ਤੇ ਮੰਡਨ ਦੀਆਂ ਮਿਲਦੀਆਂ ਧੁਨਾਂ ਵਿਚ ਬਲ ਸੁਣਦਾ ਹੈ। ਬਾਹਾਂ ਦਾ ਬਿੰਬ, ਅਸੁਰਾਂ ਦਾ ਦੰਡ ਤੇ ਧਰਤੀ ਦਾ ਮੰਡਨ ਇਕ ਦੂਜੇ ਕੋਲ ਆ ਜਾਂਦੇ ਹਨ। ਆਖ਼ਰੀ ਬੋਲਾਂ ਦਾ ਸਿਰਜਣਾ ਵਾਲਾ ਅਰਥ ਟੀਕਾਕਾਰ ਨੇ ਦਿੱਤਾ ਹੈ। ਉਸ ਨੂੰ ਤੁਕ ਦੀ ਧੁਨ ਤੇ ਸਾਹਮਣੇ ਆਉਂਦੀ ਸੋਭਾ ਦੇ ਚਿੱਤਰ ਨਾਲ ਇਕੱਠਿਆਂ ਵੇਖਣਾ ਲਾਹੇਵੰਦ ਹੈ। ਜੱਗੀ ਅਨੁਸਾਰ ਦੇਵੀ ਧਰਤੀ ਦੇ ਨੌਂ ਖੰਡਾਂ ਨੂੰ ਸਜਾਉਂਦੀ ਹੈ। ਨਰਾਇਣ ਸਿੰਘ ਤੁਕ ਵਿਚ ਸਿਰਜਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ, ਭਾਵ ਉਸ ਦੀ ਸ਼ਕਤੀ ਨੌਂ ਖੰਡਾਂ ਨੂੰ ਰਚਦੀ ਹੈ। ਫ਼ਰਕ ਵਾਕ ਵਿਚ ਮੰਡਨ ਦੀ ਕਰਨੀ ਬਾਰੇ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਦੰਡ ਵਾਲੀ ਸ਼ਬਦ-ਖੇਡ ਵਿਚ ਦੋਵੇਂ ਸਜ਼ਾ ਦੇਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ।
 
-Rows: 8K9N, HQL8, 68ZE, AGYV, JW0C · Sources: original, narain-273-274
+Rows: 8K9N, HQL8, 68ZE, AGYV, JW0C · Sources: original, narain-273-274, jaggi-punjabi
 
 ### Word notes
 
@@ -103,3 +103,11 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Volume 1, Chandi Charittar Ukat Bilas, first chapter, Dohra chhands 2–3 and running commentary across the page turn, printed pp. 273–274 (one-based PDF pp. 267–268).
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:56:30.336Z
+
+jaggi-punjabi · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation, Gobind Sadan (2007), Shabad OS asset RSJD
+
+https://www.shabados.com/docs/database/sources/
+
+Locator: Source group 2F8, RSJD Punjabi translation at exact pinned line IDs 8K9N, HQL8, 68ZE, AGYV, JW0C; comparison centres on JW0C.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:10:21.922Z
