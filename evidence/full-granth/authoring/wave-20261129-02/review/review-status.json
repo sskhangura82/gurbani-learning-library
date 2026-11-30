@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:55:45.067Z",
+  "recordedAt": "2026-11-30T22:56:08.866Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -27663,6 +27663,46 @@
           "path": "review/claude-gauree-441-request.txt",
           "sha256": "921fa1eee3b740ca215a0ef10382c695b6a151bd621ba4b56f1d26b7a84e18bb",
           "bytes": 677
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-65",
+      "title": "Chandi Charittar, group 65 (DXV)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-65.md",
+      "currentManuscriptSha256": "a1fbe88988779b50bc23bf240847a92ec5be35a1113abdeab835a28df48ba04a",
+      "currentManuscriptBytes": 6915,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-65-receipt.json",
+        "sha256": "5bfa96ea3ee38ef1d76150b5a22a626ab438f6859a1fc18f3d35c9ab7ecccdcf",
+        "bytes": 2751
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check Narain Singh's specific amrit-vela and rebirth interpretation against the more concise pinned terms and Jaggi translation."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-65-request.txt",
+          "sha256": "4429fc11c22a6d37220a64ecf238d4d315266c9a86e51bfbe00a9f669fb0f705",
+          "bytes": 706
         },
         "automaticRetryScheduled": false
       },
