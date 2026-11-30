@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:42:29.981Z",
+  "recordedAt": "2026-11-30T22:42:51.918Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -23783,6 +23783,86 @@
           "path": "review/claude-gauree-428-request.txt",
           "sha256": "0eeaa3ccb4215624c4cb457590ba1299a1189ea0c8382d3ac680fb4634016f4a",
           "bytes": 667
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-11",
+      "title": "Chandi Charittar, group 11 (ZL4)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-11.md",
+      "currentManuscriptSha256": "53c11a01b97e2321d6abeab60e1e81faf1d668d4fa3f6842331d14835cc20285",
+      "currentManuscriptBytes": 6706,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-11-receipt.json",
+        "sha256": "30e7b7260076f06a4b9b52ae4bb822334cee3342583906b011c505bf441010e7",
+        "bytes": 2751
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the narrative, descriptive force of the buffalo-offering line and the placement of the colophon outside the numbered Dohra."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-11-request.txt",
+          "sha256": "66be5ad032d30abd7cfe757cbb197d602c1025029b52351463c5aad4f393d9f8",
+          "bytes": 708
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-43",
+      "title": "Raag Gauree, group 43 (YXD)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-43.md",
+      "currentManuscriptSha256": "90ee99ae788d957cbcc71aae15f4fc9cf8d3e9e5fb7074f663ef5f91edf7b019",
+      "currentManuscriptBytes": 11980,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-43-receipt.json",
+        "sha256": "2a1af253f5323a111b0acf835261c5aff4315568c5986fb87e582bf88d1590ce",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the competing identifications of the five and the explicit attribution of the Krishna and Balbhadar example to the hymn."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-43-request.txt",
+          "sha256": "38338c3c2503cda30a4e95587359396da4f195cbf1e9a5708691a9642f2337d0",
+          "bytes": 684
         },
         "automaticRetryScheduled": false
       },
