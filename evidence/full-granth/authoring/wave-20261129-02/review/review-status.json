@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:53:50.120Z",
+  "recordedAt": "2026-11-30T22:54:13.824Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -26903,6 +26903,46 @@
           "path": "review/claude-gauree-437-request.txt",
           "sha256": "413ec4e7531237a0fa1857ed75dcf84912cfc957cf02ff24d6fe6e5ac6d7bdd7",
           "bytes": 669
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-63",
+      "title": "Chandi Charittar, group 63 (KQ1)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-63.md",
+      "currentManuscriptSha256": "e5345c65b96091c1a4f447ef12b8bd0fbc5c172b86733ff610b212b06065c387",
+      "currentManuscriptBytes": 55762,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-63-receipt.json",
+        "sha256": "1f02a6357a5c1ce0b42ca7a99cc4a9275f027bd57a17d06d86be4662d6f51958",
+        "bytes": 2761
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the distinct glosses for ਬਾਰਣੀ, ਅਲਾਸੀ and ਪਿਲੰਗੀ ਪਵੰਗੀ, the abstract epithets in 251–252, and Narain Singh's interpretation of the three final salutations."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-63-request.txt",
+          "sha256": "ebcfcd34d992b0157f9e501fe3f60bf9f167ce476322062f84ac18014e26dff9",
+          "bytes": 784
         },
         "automaticRetryScheduled": false
       },
