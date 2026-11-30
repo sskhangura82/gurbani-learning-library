@@ -25,7 +25,7 @@ for (const config of configs) {
       scope:'Only the actual reading coverage stated inside this report. Process success is not approval.'});
   }
   if(disposition&&!reportChain.some(r=>r.path===disposition.latestReport&&r.successful))throw Error('Missing latest successful report '+config.key);
-  const amendment=disposition?.latestAmendment?await artifact(disposition.latestAmendment):await artifact(config.initialReceipt);
+  const amendment=await artifact(disposition?.latestAmendment??config.currentRevisionEvidence??config.initialReceipt);
   const pendingRecheck=disposition?.pendingRecheck?{...disposition.pendingRecheck,
     requests:await Promise.all((disposition.pendingRecheck.requestPaths??[]).map(artifact)),
     blockedEvidence:await Promise.all((disposition.pendingRecheck.blockedEvidencePaths??[]).map(artifact))}:null;
