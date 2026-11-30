@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਤਨ ਦੀ ਸਫ਼ਾਈ ਅਤੇ ਮਨ ਦੀ ਸੁੱਧਤਾ
 
-Canonical SHA-256: 367b390e19b27413c043d64650a39dd90cde5e776e08fcf79326ef4e73efbb45
+Canonical SHA-256: ffca8a3a3cbb60efe0f48b7fcd6798cb29b0e59b274b10050bcee1f4919a85ad
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns d66c33f780092cbc5371ad6a6cdd09627c708c0133c7b395612c32776d797aa1.
 
 Pinned group SHA-256: a356ffbbcf9bc3d9df8f3d5294c060492be477cf2e98b097b833459160495c5e
 
@@ -118,6 +120,12 @@ Here soch belongs to the vocabulary of washing and bodily purity. The distinctio
 
 Rows: HJF4, SY93, MMKP, XFJU, KZ0J, 6PR9, C9R2, 1FL0, HELD, XXH6 · Sources: original, companion
 
+The last two lines reverse the earlier search for purity. Sahib Singh reads the close as an address to the mind, pointing to the greatness of Naam and to countless wrongdoers rescued from vice through it. Faridkot too gives Naam the saving role and explains the doubled expression for number as very many. The unfinished washing of the fragile wall gives way to something that actually brings people through.
+
+ਅੰਤ ਦੀਆਂ ਦੋ ਤੁਕਾਂ ਵਿਚ ਸੁੱਚ ਦੀ ਪਹਿਲੀ ਭਾਲ ਦਾ ਰੁਖ ਬਦਲਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਮਨ ਨੂੰ ਸੱਦਾ ਸਮਝਦੇ ਹਨ। ਨਾਮ ਦੀ ਵਡਿਆਈ ਉੱਚੀ ਹੈ ਤੇ ਨਾਮ ਦੀ ਬਰਕਤ ਨਾਲ ਅਣਗਿਣਤ ਮੰਦੇ ਕਰਮ ਕਰਨ ਵਾਲੇ ਵਿਕਾਰਾਂ ਤੋਂ ਬਚ ਜਾਂਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਵੀ ਉਧਾਰ ਨਾਮ ਰਾਹੀਂ ਦੱਸਦਾ ਹੈ ਤੇ ਗਿਣਤੀ ਦੇ ਦੁਹਰੇ ਸ਼ਬਦਾਂ ਦਾ ਭਾਵ ਬਹੁਤ ਸਾਰੇ ਲੈਂਦਾ ਹੈ। ਕੱਚੀ ਕੰਧ ਨੂੰ ਮੁੜ ਮੁੜ ਧੋਣ ਦੀ ਅਧੂਰੀ ਕੋਸ਼ਿਸ਼ ਪਿੱਛੋਂ ਹੁਣ ਅਸਲ ਵਿਚ ਪਾਰ ਲਾਉਣ ਵਾਲੀ ਗੱਲ ਸਾਹਮਣੇ ਆਉਂਦੀ ਹੈ।
+
+Rows: HELD, XXH6 · Sources: original, darpan-266-continuation, faridkot-265
+
 ### Word notes
 
 **ਸੋਚ** · MMKP
@@ -175,3 +183,11 @@ https://github.com/sskhangura82/gurbani-learning-library/blob/3096b3b8af35a93fcc
 Locator: Exact project-owned learning units sukhmani.a03.p03. Existing explanations and line meanings consulted as an editorial input; full-reader scripture always comes from its own pinned edition.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:55:13.698Z
+
+darpan-266-continuation · Professor Sahib Singh, Sri Guru Granth Darpan, Punjabi web edition
+
+https://gurugranthdarpan.net/0266.html
+
+Locator: Opening paragraph immediately before the first verse block of web page 266. This is the running explanation of the last two lines of Sukhmani Ashtpadi 3, pauri 3, whose complete Gurmukhi was printed on web page 265.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:27:26.438Z
