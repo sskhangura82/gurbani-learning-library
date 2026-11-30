@@ -1,0 +1,75 @@
+{
+  "id": "mh-medicines-evidence",
+  "reviewer": "ChatGPT science_evidence — separate authoring lane peer review",
+  "reviewDate": "2026-11-30T02:14:46.138775+00:00",
+  "originalLocalPath": "/workspace/scratch/a0f40e6e1086/mind-clinical-evidence/direct-authored/mh-medicines-evidence.json",
+  "originalSha256": "3ac6f87ee40e7d3c20b76585b0ed8e31d64a8b2b75c1dc98c8be790f3de1006e",
+  "reviewedSha256": "2586765612d6745818f5520fdb1859e38643119f6cb1217eb3047f7ba991a2a2",
+  "originalAuthor": "ChatGPT clinical_expansion original",
+  "reviewScope": [
+    "Complete English teaching read",
+    "Paired Punjabi checked for substantive fidelity and safety; not fluent human approval",
+    "Selected primary study or official source anchors independently retrieved",
+    "Study-design, outcome scope and causal-inference checks",
+    "Case, exercise, cross-talk and knowledge-check coherence"
+  ],
+  "changes": [
+    "Specified the receptor in the aripiprazole partial-agonist example without claiming a complete therapeutic mechanism.",
+    "Translated acute mania as ਤੀਬਰ ਮੇਨੀਆ rather than sudden mania."
+  ],
+  "independentlyRetrievedSources": [
+    {
+      "id": "mcs-fda-clozapine",
+      "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-removes-risk-evaluation-and-mitigation-strategy-rems-program-antipsychotic-drug-clozapine",
+      "ref": "turn672404340search0",
+      "access": "Official current announcement and prescriber-monitoring sections."
+    },
+    {
+      "id": "mcs-nice-withdrawal",
+      "url": "https://www.nice.org.uk/guidance/ng215/chapter/Recommendations",
+      "ref": "turn672404340search1",
+      "access": "Selected withdrawal, shared-decision and symptom-differentiation recommendations."
+    },
+    {
+      "id": "mcs-stone-depression-ipd",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35918097/",
+      "ref": "turn672404340search2",
+      "access": "Original indexed abstract including finite-mixture modeling; individual response prediction not established."
+    },
+    {
+      "id": "mcs-yano-lithium-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43046292/",
+      "ref": "turn672404340search3",
+      "access": "Original indexed abstract: low/very-low certainty, estimator sensitivity and outcome-specific uncertainty."
+    },
+    {
+      "id": "mcs-aripiprazole-mechanism",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fc72896a-0cce-4292-b374-62b539276d06",
+      "ref": "turn864742371search0",
+      "access": "Current submitted label, mechanism section only; not a dosing recommendation."
+    },
+    {
+      "id": "aac-medications",
+      "url": "https://www.aa.org/sites/default/files/literature/p-11_0522.pdf",
+      "ref": "turn864742371search4",
+      "access": "Official introduction and medication-role guidance, not full personal accounts."
+    }
+  ],
+  "notes": [
+    "No empirical numeric outcomes used; receptor D2 is a named target.",
+    "Kept current clozapine monitoring distinction and lithium outcome-specific uncertainty.",
+    "Dose, taper and medication-start/stop instructions remain absent."
+  ],
+  "substantiveEnglishWords": 1746,
+  "limitations": [
+    "Not clinician approval",
+    "Not human Punjabi review",
+    "No actual Claude review of ChatGPT originals claimed",
+    "Full texts and supplements not claimed read beyond the stated access scopes"
+  ],
+  "caseAnalysisParagraphs": {
+    "en": 2,
+    "pa": 2
+  },
+  "finalizedOn": "2026-11-30"
+}
