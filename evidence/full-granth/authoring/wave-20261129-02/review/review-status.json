@@ -1,8 +1,8 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T23:00:06.188Z",
+  "recordedAt": "2026-11-30T23:03:27.743Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
-  "reportCount": 40,
+  "reportCount": 41,
   "quotaBlockedRecheckCohorts": [
     "akal-ustat-161-210",
     "sireeraag-101-108",
@@ -2426,36 +2426,36 @@
       "title": "Siree Raag, group 135 (983)",
       "groups": 1,
       "currentManuscript": "review/sireeraag-135.md",
-      "currentManuscriptSha256": "ef5ff5b03858ff8c558d2c23c686b8890e9f9edec1a69319126822e52498a70b",
-      "currentManuscriptBytes": 39187,
-      "modelStatus": "Independent Claude precision report covers R2. R3 adds the Faridkot reading of a single recorder and the competing reading at GS95, revises the title, and aligns the two languages in the qualifications and reflection. R3 follow-up requested.",
-      "reviewedManuscriptSha256": "338f759cae4911ade50351ccdb51e4f03e7ef2d91eff19404d0b580b63762592",
+      "currentManuscriptSha256": "c2b02d08a0f5bbed162a0f81fb626e72608548c35e757fa985c5046928eb636d",
+      "currentManuscriptBytes": 39637,
+      "modelStatus": "R3 independent reread confirmed the differing one-recorder and two-scribe accounts, and found English meaning and Punjabi grammar items. R4 addresses the findings; independent reread of R4 remains pending.",
+      "reviewedManuscriptSha256": "ef5ff5b03858ff8c558d2c23c686b8890e9f9edec1a69319126822e52498a70b",
       "currentManuscriptMatchesLatestReviewedBytes": false,
-      "postReviewChange": "R3 adds the Faridkot reading of a single recorder and the competing reading at GS95, revises the title, and aligns the two languages in the qualifications and reflection.",
-      "latestReportReadingScope": "Read the entire current 32-row manuscript in both languages, R2 response, focused report, complete Faridkot extracts for 3164–3193, Darpan Ang 79 and the commentary body on Ang 80. The model did not independently open the pinned Shabad OS record or verify digests.",
+      "postReviewChange": "R4 includes a passage-specific recheck of five stanzas and both scholia, bilingual corrections, and separate labels for the file-byte and validator digests.",
+      "latestReportReadingScope": "Read the full R3 manuscript, canonical JSON, author response, preceding precision findings, revised source evidence, both Faridkot extracts covering 3164–3193, complete Darpan page 79 and the full commentary body of page 80. Did not independently hash the files or read the two raw BaniDB JSON caches.",
       "firstPassReadingIncomplete": true,
       "pendingRecheck": {
         "status": "REQUEST_PREPARED",
         "attemptedForCurrentCorrectedManuscript": false,
         "requestPaths": [
-          "review/claude-sireeraag-135-r3-request.txt"
+          "review/claude-sireeraag-135-r4-request.txt"
         ],
         "blockedEvidencePaths": [],
         "automaticRetryScheduled": false,
-        "reason": "The precision report preceded the current author revisions.",
+        "reason": "R4 postdates the latest independent R3 report.",
         "requests": [
           {
-            "path": "review/claude-sireeraag-135-r3-request.txt",
-            "sha256": "a0c141b0f033ee9d07aab817f8b811fa63dc66ff940c7e35ecb7ecbd33906a25",
-            "bytes": 369
+            "path": "review/claude-sireeraag-135-r4-request.txt",
+            "sha256": "52cf65354f645c6dd097b690184c3409ee7250a8d2be806aaf6c760c29d69c7a",
+            "bytes": 396
           }
         ],
         "blockedEvidence": []
       },
       "latestAmendment": {
-        "path": "review/sireeraag-135-r3-binding.json",
-        "sha256": "9ab0f735c0e77c6143f044a2aed6344f6b04afcefbcdd5a22b9ef1f8f628dbcc",
-        "bytes": 2727
+        "path": "review/sireeraag-135-r4-binding.json",
+        "sha256": "4144ad63b53af1205849d3b70da1d7f5051b2145c454c456df83b9b75d0e6dcc",
+        "bytes": 2723
       },
       "reportChain": [
         {
@@ -2496,10 +2496,27 @@
           ],
           "findings": "review/claude-sireeraag-135-precision-findings.md",
           "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
+        },
+        {
+          "path": "review/claude-sireeraag-135-grammar-result.json",
+          "sha256": "8bf3b82e6bc9671ed0efc4aba2d0f657abf3b82d74bd5e74891e128e1df6e87b",
+          "bytes": 18543,
+          "phase": "grammar",
+          "successful": true,
+          "modelUsage": [
+            "claude-haiku-4-5-20251001",
+            "claude-opus-5[1m]"
+          ],
+          "findings": "review/claude-sireeraag-135-grammar-findings.md",
+          "scope": "Only the actual reading coverage stated inside this report. Process success is not approval."
         }
       ],
       "openQuestions": [
-        "Add or remove the unsupported Faridkot tag in the stanza 3 Detailed account of the recorders. Recheck the two readings of GS95, subject of hidden pictures and language parity in the reflection and word notes."
+        "How should qualified readers teach the two accounts of Chitr Gupat and Sahib Singh’s additional interpretation of the name, especially in relation to actions and their impressions?",
+        "How should GS95 be taught across the two commentaries, especially the attachment of duration to the Master’s protection or to those who are the Master’s servants for ever?",
+        "How should the agents of the four recurring endings and the different address in the final stanza be taught?",
+        "How should the Darpan’s and Faridkot’s identifications of Sri Rang at S4LJ and Sridhar at JWVD be presented in their own theological contexts?",
+        "How should the profitable and inexpensive readings of ਸਵਲੀ be presented in the merchant image?"
       ],
       "formalReview": "PENDING",
       "gates": {
@@ -29383,6 +29400,926 @@
           "path": "review/claude-gauree-449-request.txt",
           "sha256": "f3e4b96a1175f131b1f91ef4ee80a09700d07be8a17ffbc97d76543bd5ab1ac5",
           "bytes": 682
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-61",
+      "title": "Raag Gauree, group 61 (35C)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-61.md",
+      "currentManuscriptSha256": "95e3b931adb0d5d46f77c42b6ba3133396a0fd088ba137518c0f4d47f8ce1c89",
+      "currentManuscriptBytes": 11140,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-61-receipt.json",
+        "sha256": "3d8c78dda1d16fee5dd0aa968784f355ff04b0b8722a32ba43956a67b5b97edb",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Faridkot has no separate exposition at verse 7128. Keep Sahib Singh's herb and Faridkot's mantra distinct in the antidote figure."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-61-request.txt",
+          "sha256": "708a83f90a14d4b7f3f6d6514d38117b4c453b7fd634557682c12dcb784cbfbc",
+          "bytes": 687
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-62",
+      "title": "Raag Gauree, group 62 (291)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-62.md",
+      "currentManuscriptSha256": "5bb9eac78a640965b2dd2a3912ff9adccd5708f7e13736e6607b2382b579faaa",
+      "currentManuscriptBytes": 12109,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-62-receipt.json",
+        "sha256": "279c559eb8e98d17c004410150ba002ba4eba85caa24399eae27f1b4149e76c8",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Examine the two readings of ਬਧਿਕ and the implied object of ਮਾਗੇ with the speaker's opening purpose in view."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-62-request.txt",
+          "sha256": "bd522133a3f380a0d40a838ef046c79fdff01abdd9c948658209988402b779d2",
+          "bytes": 681
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-9",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 9 (8ZQ)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-9.md",
+      "currentManuscriptSha256": "6d6df3aa45aa65a557b7c51f5e2c1f215b7038e083927775ad16f0177382a163",
+      "currentManuscriptBytes": 8067,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-9-receipt.json",
+        "sha256": "b995ef0406eba07e2fef2db47c608cdc269e434861d6566643b86f28d5d5c946",
+        "bytes": 2746
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Keep Jaggi’s ਦਲ alternative separate from pinned ਦਿਲ and compare Kohli’s “ranks.”"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-9-request.txt",
+          "sha256": "0196ef7acd92cf0b8d11e871c229da422fbb882f0b5a60fc8c4e249b0d9f83f1",
+          "bytes": 679
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-10",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 10 (BME)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-10.md",
+      "currentManuscriptSha256": "6b2e3589c091e79e48e8829d5e2627dcd572e600ea15a359cbfdb79ca1aae08b",
+      "currentManuscriptBytes": 8044,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-10-receipt.json",
+        "sha256": "935dd5675d26545e746868e237962109dbd7a12e5210548ddbebaa6f2a28abf2",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the three interpretations of ਮਲੰਦੇ and the shift to the poet’s personal comparison in lines 6–7."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-10-request.txt",
+          "sha256": "f249b9fb4af663a0246e204660cd9a05778baa99629fad74a2929c967c91db1a",
+          "bytes": 700
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-11",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 11 (3PR)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-11.md",
+      "currentManuscriptSha256": "2c9eaeb2a6a205b50ae01c24f50b82a82e4148b4c6a6acc336bea0de10939862",
+      "currentManuscriptBytes": 7603,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-11-receipt.json",
+        "sha256": "df918bfd0518a0f8be4d7702b3e8432aa3563aa9af6358732adecd3d9812529a",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Preserve the two assignments of agency in the last line and the distinct ochre images."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-11-request.txt",
+          "sha256": "e8ae134fd450169ac37bfed7bb402f6ecb237dd269daaca4a781cbeb879363f7",
+          "bytes": 669
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-12",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 12 (CJM)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-12.md",
+      "currentManuscriptSha256": "53fa0551727e0fda7e0a1d0f03c2ce5b109190b1dda8cafea476894745e2786d",
+      "currentManuscriptBytes": 6894,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-12-receipt.json",
+        "sha256": "71b66c3b6ccbd7996f2f6b275e6000e6f34cfb3c242a9d150ca7e21a20c7345e",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the scope of ਸਭੇ and whether ਸਾਮਣੇ emphasizes direction or the location of the attackers."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-12-request.txt",
+          "sha256": "db1b84354a5b61396bc52fc1d7a3d02d473588dd8160630706bc888d0edfc062",
+          "bytes": 694
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-13",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 13 (H6D)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-13.md",
+      "currentManuscriptSha256": "1441f771e4b80663ec2943d43b9bf0a3850e2842e56f812222940ece27d093ff",
+      "currentManuscriptBytes": 8345,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-13-receipt.json",
+        "sha256": "f4a525e987ef745d987f8a586a830741eb0ddfad390999a193e9e85bb18bd872",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check how explicitly ਲੜ ਹਟੇ conveys defeat, fatigue or withdrawal in the three named witnesses."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-13-request.txt",
+          "sha256": "7e924085dc6e5e78f9618c8a18b1ad1db819cdf674615ff54424e8a7ed235e26",
+          "bytes": 688
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-78",
+      "title": "Raag Gauree, group 78 (5KW)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-78.md",
+      "currentManuscriptSha256": "0ed343a4cd1cc297d75bfe2221f0e19f3527fd926cc884f3ac581f38d6c5a156",
+      "currentManuscriptBytes": 11090,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-78-receipt.json",
+        "sha256": "5d9bf4f2ae2aa9a81743a58e4416a6fba82161f7e7350d5e49d1c799dcae17c4",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Are the two ways of understanding sukh sail identifiable and correctly attributed?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-78-request.txt",
+          "sha256": "cdd7e35fce6f4ea96652f53ff8caa2ff0149dc32fa2b777003bcd659a7a934d6",
+          "bytes": 640
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-79",
+      "title": "Raag Gauree, group 79 (SY9)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-79.md",
+      "currentManuscriptSha256": "db2b38f1b224da35514bbf72db76152e24e6bdf8cda05487ebcdb4d70cb55e0d",
+      "currentManuscriptBytes": 12395,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-79-receipt.json",
+        "sha256": "f2577d0521260f14ec9308f6c99fe32476ba78ab6dd6b356c4971dbc31eda51b",
+        "bytes": 2732
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the change of speaker in the boasts remain distinct from the closing prayer?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-79-request.txt",
+          "sha256": "ce74698443160930ee50a22e609376d17667140d1c863b71601fe83fe40d900a",
+          "bytes": 639
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-80",
+      "title": "Raag Gauree, group 80 (F2U)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-80.md",
+      "currentManuscriptSha256": "46994a0963a3a07585845348e871abb48e90496f8692d970229c13dd97b8a702",
+      "currentManuscriptBytes": 11531,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-80-receipt.json",
+        "sha256": "fcadd39ac64d28eeeb4bcd7ebadd352763cff2a4525329f2f6b61cc18c0a8810",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the discussion keep the medicine image within the hymn’s account of the mind and its thirst?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-80-request.txt",
+          "sha256": "136660a4b497a4da812d7e6bf411c22fb1ddce762ad47a414f5c00bbff5cf109",
+          "bytes": 657
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-25",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 25 (V3T)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-25.md",
+      "currentManuscriptSha256": "4f62b1af0b85f30f700bbfc113e5d972f35713dfa28a28661b5036bfceb48e82",
+      "currentManuscriptBytes": 6305,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-25-receipt.json",
+        "sha256": "eb4eadbf02412b20fa47a75ef9a363255d34a80b93983fc27a56efb608e2e097",
+        "bytes": 2748
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the subject of ਆਂਦੀ and the jurisdiction implied by ਦੋਹੀ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-25-request.txt",
+          "sha256": "162ffeec800178247f1078ec29ac3ffcd72b08ddced1ee23da20ee0239969b47",
+          "bytes": 662
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-26",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 26 (KMQ)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-26.md",
+      "currentManuscriptSha256": "70c426f0a08fbe782e0a01d8a0967dc29946b657c185f0d5a586b65f7ec6437a",
+      "currentManuscriptBytes": 6015,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-26-receipt.json",
+        "sha256": "ada2811dbd02a3732cb5b1a131bfbe879b27fdc54f7d58a35a697e07522f066f",
+        "bytes": 2748
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review how far the final line warrants direct speech and the identification of ਖਰਚਾਮੀ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-26-request.txt",
+          "sha256": "3700662994333a59e590ffc7e596c801ca0f9e4909846be96f8421ddea876462",
+          "bytes": 681
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-27",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 27 (GMB)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-27.md",
+      "currentManuscriptSha256": "ff4149f2c04ac78a0c06423be7519d9414e01d4af096e3e1617f9578d0fb208f",
+      "currentManuscriptBytes": 5928,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-27-receipt.json",
+        "sha256": "007abc8742ab54e1b481ac3b26a4bcb2f870f6bb400baed64fe91ae6ab0919a7",
+        "bytes": 2748
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the scope of ਬਾਢੀਆਂ in the simile and the distinction between Chandi's thunderous response and Narain Singh's lightning gloss."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-27-request.txt",
+          "sha256": "fbaae1b5da75312843223d04e5be9c4e4d525164ca5663f12a2c0729d6b9ecf7",
+          "bytes": 727
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-28",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 28 (86U)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-28.md",
+      "currentManuscriptSha256": "df795d176ced14300229b7003fb93331c09929448bc2e6d16271c605473df0b2",
+      "currentManuscriptBytes": 7128,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-28-receipt.json",
+        "sha256": "118321a6c7f3d200dd6ec3cb9c15a8184adfd70aa191adccabbe141f9330dbb3",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review who is meant by ਰਾਕਸਿ ਰਾਇ in this immediate scene and the idiomatic force of ਸਾਈ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-28-request.txt",
+          "sha256": "bdad539afa28202c7431ad3dd00695e75a71afd598a11d9345df12ae5ba1068a",
+          "bytes": 693
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-29",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 29 (3U7)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-29.md",
+      "currentManuscriptSha256": "6455f03914ea99f25757c0ba9dbb76a56e83a40d63053e9b5c9609a8fa9dbb39",
+      "currentManuscriptBytes": 6625,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-29-receipt.json",
+        "sha256": "b368487596353045ba4bb0fb779ee820001e6b7c15cc3a0c034247cc86ebaf0b",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review ਮਾਰੇ ਮਾਰੇ in light of both witnesses' reading of weaker survivors and the different positions they give them."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-29-request.txt",
+          "sha256": "3f54b40f0220b9d729ac31dcb1a9a74cacf10148456db30bf6bbd6bf71dfc2fe",
+          "bytes": 715
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-30",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 30 (PB1)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-30.md",
+      "currentManuscriptSha256": "97b99a40a5e2fcc7cae8bc239f5133c233b2da9d8cefe7f94d4d58c23b401a81",
+      "currentManuscriptBytes": 6780,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-30-receipt.json",
+        "sha256": "219e467ac3eeacd2a647f7b844bb382155caabfa4e9cae49137060248213e1f9",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check ਕੇਜਮਾ and the difference between the council's stated purpose and the narrator's Yama comparison."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-30-request.txt",
+          "sha256": "33db89cef78c1f7e6ebfa2c65c9fdbe2a208de3abe087ebf67112de2680de9b3",
+          "bytes": 696
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-93",
+      "title": "Raag Gauree, group 93 (MJQ)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-93.md",
+      "currentManuscriptSha256": "d871b362ec940ef27ee6b410c1def482c8fe64f43a2f06c59cdef3130617e6f2",
+      "currentManuscriptBytes": 11338,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-93-receipt.json",
+        "sha256": "1b8d285bfb3856ea691dfee598c28d69874f1a86633b4c788a4135ea48fff0fe",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the reading of ਪੂਜਹੁ and distinguish the written count 92 from corpus group order 93."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-93-request.txt",
+          "sha256": "26b0107615cd7beff420f37c998d668c8afe0d9c4c207b3a49e596b31844367a",
+          "bytes": 659
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-94",
+      "title": "Raag Gauree, group 94 (68K)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-94.md",
+      "currentManuscriptSha256": "920d99a91db925422749e4ee81e5144161705a53f04e8487e6c7cdca10a7b2c9",
+      "currentManuscriptBytes": 11394,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-94-receipt.json",
+        "sha256": "1753b0a54bc19661106d186ec2faa37e2625c3d9c4066d8b7ae54f47e19be797",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check which agent brings whom to the Guru or to God, and compare the specific readings of ਰੀਤਿ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-94-request.txt",
+          "sha256": "30868708f58d1b6c86b416c48c4be455d0c8ade440d9bacd6530d7eb0b40c3ea",
+          "bytes": 661
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-50",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 50 (MAG)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-50.md",
+      "currentManuscriptSha256": "01455d5cd1ba86bf7a0cce6fa9a9f0ed60ef5b1f2223864a891dd9d6913d5d4a",
+      "currentManuscriptBytes": 9227,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-50-receipt.json",
+        "sha256": "cb77749dfbc927d8a91180b23b49d4574cded4c3ea27460a4da60e494d0e6d91",
+        "bytes": 2752
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the names and grammar at ਬਢ ਸੁੰਭਨ, and ਸਲੋਣੇ ਖਾਣ as praise and possible wordplay."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-50-request.txt",
+          "sha256": "9abaceca31ca21ba549b4f2811081e3206d3dc7e064e4fc238de9fedfadbffda",
+          "bytes": 701
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-51",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 51 (BK8)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-51.md",
+      "currentManuscriptSha256": "eb0e4f7448f62159828026bc97e99d1325a3b4167732ae4cf32d281c2c179899",
+      "currentManuscriptBytes": 6116,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-51-receipt.json",
+        "sha256": "9c4ad7a7f98a1bdbd173c33996a0ecc0007f35f40b0ce38d2648188934eb0334",
+        "bytes": 2748
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check ਗਹ ਸੰਘਰਿ ਕਥੇ as a narration formula or evaluation of the combat."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-51-request.txt",
+          "sha256": "958bc1f63e9830496cb7d739b3ba720325ee469c81770fb07f6af9d14d5df67a",
+          "bytes": 673
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-52",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 52 (3FB)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-52.md",
+      "currentManuscriptSha256": "9f243636fb4ff3e6cb36ead771d083e93f0f310617b9b0aaebac4b01eb11dd9a",
+      "currentManuscriptBytes": 7630,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-52-receipt.json",
+        "sha256": "3111bcc9bff5a5ffc168b154dc13c72f577c28f4c1e567db218f8756cc74f9c2",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the distribution of the armour terms in line 5 and the precise action expressed by ਉਤਾਰੇ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-52-request.txt",
+          "sha256": "80a36f4d3f6f9881efd386c70a4d68bf9d45ca9384e337b3e6ea1703990fcef3",
+          "bytes": 688
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-53",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 53 (X22)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-53.md",
+      "currentManuscriptSha256": "44ae0c7c02b5a4a2cfaceb04369682762d281c8ec9caa126e0efb33e0594fe0c",
+      "currentManuscriptBytes": 7022,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-53-receipt.json",
+        "sha256": "24a669de4640f651572facd0829649fdd97acd91120ce2d671f1c7a918aecd35",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Compare the sense of ਭਗਉਤੀ with the explicit ਬਰਛੀ at the end, and distinguish supplied points of descent."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-53-request.txt",
+          "sha256": "071d6f272b1d782850a2c8d3bd0e4cd03433d034d955362ee8f94eafd1ec28f9",
+          "bytes": 706
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bhagautivaar-54",
+      "title": "Vaar Sri Bhagauti Ji Ki, group 54 (8AL)",
+      "groups": 1,
+      "currentManuscript": "review/bhagautivaar-54.md",
+      "currentManuscriptSha256": "0be37a7eb330f687c7c11f4aaec028866e6f22b18dacc6ed79ee6eaf624d090f",
+      "currentManuscriptBytes": 6686,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bhagautivaar-54-receipt.json",
+        "sha256": "a6601ec1b85479cb68f85f0e1e68fb38fd5b98d6b2fabe66d36cbdd9f33ee8de",
+        "bytes": 2749
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review ਵਥ ਜੇਹੇ ਸਾਹੀਂ and the scope of the grass-in-mouth gesture."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bhagautivaar-54-request.txt",
+          "sha256": "775c895d17b156baac5d7903e01bfe35b2f2013e4aaefb6312de4dccd804db7d",
+          "bytes": 670
         },
         "automaticRetryScheduled": false
       },
