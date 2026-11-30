@@ -1,12 +1,12 @@
-# A friend speaks to the mind about what will stay with it
+# Dear mind, my friend: keep the Name that will stay with you
 
 English and Punjabi teaching draft. All three formal reviews are pending. Publication is disabled.
 
-## 983 — A friend speaks to the mind about what will stay with it
+## 983 — Dear mind, my friend: keep the Name that will stay with you
 
-ਮਨ ਨੂੰ ਮਿੱਤਰ ਜਾਣ ਕੇ ਪੁੱਛਣਾ ਕਿ ਅੰਤ ਤਕ ਸਾਥ ਕੌਣ ਦੇਵੇਗਾ
+ਮਨਾ ਮੇਰੇ ਮਿੱਤਰਾ, ਸਾਥ ਨਿਭਾਉਣ ਵਾਲਾ ਨਾਮ ਸਾਂਭ
 
-Canonical SHA-256: 3d25b6658556101240d8d708af251ec0dd52a0ca471d83d4da23aed789604e75
+Canonical SHA-256: c64783f42fe807cf1be51489d9d02ce79a2113d97c289f9fc4b77a7d59a7b5c5
 
 Pinned group SHA-256: fd692a90c831239f2ea7715fb9158e02c885b083fe391ddb925f06a35da75268
 
@@ -58,11 +58,11 @@ In Sahib Singh’s reading the Name stays beside the person as helper. The one w
 
 Rows: 17ER, TY4D · Sources: original, d79, f79
 
-Water and land alike are filled by the Lord of the world. In Sahib Singh’s reading, the Lord looks graciously on each living being from within. Nanak closes by asking the beloved mind to burn away its delusion in holy company.
+Water and land alike are filled by the Lord of the world. In Sahib Singh’s reading, the Lord looks graciously on each living being from within. In that reading Nanak closes by asking the beloved mind to burn away its delusion in holy company.
 
-ਪਾਣੀ ਤੇ ਧਰਤੀ ਸਭ ਅੰਦਰ ਜਗਤ ਦਾ ਮਾਲਕ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਪ੍ਰਭੂ ਹਰ ਜੀਵ ਦੇ ਅੰਦਰ ਵੱਸਦਿਆਂ ਉਸ ਵੱਲ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਨਾਨਕ ਪਿਆਰੇ ਮਨ ਨੂੰ ਸਾਧ ਸੰਗਤ ਵਿਚ ਆਪਣਾ ਭਰਮ ਸਾੜਨ ਲਈ ਆਖਦੇ ਹਨ।
+ਪਾਣੀ ਤੇ ਧਰਤੀ ਸਭ ਅੰਦਰ ਜਗਤ ਦਾ ਮਾਲਕ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਪ੍ਰਭੂ ਹਰ ਜੀਵ ਦੇ ਅੰਦਰ ਵੱਸਦਿਆਂ ਉਸ ਵੱਲ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਕਰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਅਰਥਾਂ ਵਿਚ ਅੰਤ ਤੇ ਨਾਨਕ ਪਿਆਰੇ ਮਨ ਨੂੰ ਸਾਧ ਸੰਗਤ ਵਿਚ ਆਪਣਾ ਭਰਮ ਸਾੜਨ ਲਈ ਆਖਦੇ ਹਨ।
 
-Rows: JRA3, WLBH · Sources: original, d79, f79
+Rows: JRA3, WLBH · Sources: original, d79
 
 #### Deep Study
 
@@ -72,9 +72,9 @@ Read the opening aloud before addressing the mind. The invocation brings the lan
 
 Rows: WEE4, C18H · Sources: original
 
-Listen for who does the seeing in ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ. Sahib Singh takes the subject to be the Lord who sees all. The Faridkot Teeka gives that reading and a second possibility, an invitation to the mind to discern the One in every heart. Both connect the counsel to remember with the preceding image of divine presence on water and land.
+Listen for who does the seeing in ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ. Sahib Singh takes the subject to be the Lord who sees all. The Faridkot Teeka too takes the Lord as the seer in its first reading, emphasizing the breadth of divine knowledge from Brahma to the ant. It also offers a second possibility, an invitation to the mind to discern the One in every heart. Both connect the counsel to remember with the preceding image of divine presence on water and land.
 
-ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ ਵਿਚ ਵੇਖਣ ਵਾਲਾ ਕੌਣ ਹੈ? ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਸਭ ਨੂੰ ਵੇਖਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਇਹ ਅਰਥ ਦੇ ਕੇ ਇਕ ਹੋਰ ਸੰਭਾਵਨਾ ਵੀ ਰੱਖਦਾ ਹੈ ਕਿ ਮਨ ਗਿਆਨ ਦੀ ਨਜ਼ਰ ਨਾਲ ਹਰੇਕ ਹਿਰਦੇ ਵਿਚ ਇੱਕ ਨੂੰ ਵੇਖੇ। ਦੋਹਾਂ ਪਾਠਾਂ ਦਾ ਸੰਬੰਧ ਪਹਿਲਾਂ ਆਏ ਜਲ ਅਤੇ ਥਲ ਵਿਚ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਦੇ ਚਿੱਤਰ ਨਾਲ ਹੈ।
+ਘਟਿ ਘਟਿ ਨਦਰਿ ਨਿਹਾਲੇ ਵਿਚ ਵੇਖਣ ਵਾਲਾ ਕੌਣ ਹੈ? ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਸਭ ਨੂੰ ਵੇਖਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਦੇ ਪਹਿਲੇ ਅਰਥ ਵਿਚ ਵੀ ਵੇਖਣ ਵਾਲਾ ਪ੍ਰਭੂ ਹੈ, ਪਰ ਜ਼ੋਰ ਬ੍ਰਹਮਾ ਤੋਂ ਕੀੜੀ ਤਕ ਸਭ ਨੂੰ ਜਾਣਨ ਵਾਲੀ ਨਜ਼ਰ ਉੱਤੇ ਹੈ। ਇਹ ਟੀਕਾ ਇਕ ਹੋਰ ਸੰਭਾਵਨਾ ਵੀ ਰੱਖਦਾ ਹੈ ਕਿ ਮਨ ਗਿਆਨ ਦੀ ਨਜ਼ਰ ਨਾਲ ਹਰੇਕ ਹਿਰਦੇ ਵਿਚ ਇੱਕ ਨੂੰ ਵੇਖੇ। ਦੋਹਾਂ ਅਰਥਾਂ ਦਾ ਸੰਬੰਧ ਪਹਿਲਾਂ ਆਏ ਜਲ ਅਤੇ ਥਲ ਵਿਚ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਦੇ ਚਿੱਤਰ ਨਾਲ ਹੈ।
 
 Rows: 4YBR, 8WEC, 17ER, TY4D, JRA3, WLBH · Sources: original, d79, f79
 
@@ -110,17 +110,17 @@ The dear mind hears that apart from Hari the whole spread of things proves unrel
 
 Rows: 43NL, RK93, JE77 · Sources: original, d79
 
-One who has the good fortune to meet the complete Guru remembers the Lord through all eight watches of day and night. From the beginning, across the ages, the Master has cared for those who serve. Devotees find their support in Naam. Nanak’s closing counsel repeats why the mind needs such a support even when other things surround it.
+One who has the good fortune to meet the complete Guru remembers the Lord through all eight watches of day and night. From the beginning, across the ages, the Master has cared for those who serve. Devotees find their support in Naam. In Sahib Singh’s reading Nanak closes by warning the mind that all this worldly display cannot accompany it to the end.
 
-ਜਿਸ ਨੂੰ ਵੱਡੇ ਭਾਗਾਂ ਨਾਲ ਪੂਰਾ ਗੁਰੂ ਮਿਲਦਾ ਹੈ, ਉਹ ਦਿਨ ਰਾਤ ਦੇ ਅੱਠੇ ਪਹਿਰ ਪ੍ਰਭੂ ਨੂੰ ਚੇਤੇ ਰੱਖਦਾ ਹੈ। ਮੁੱਢ ਤੋਂ, ਜੁਗਾਂ ਦੇ ਆਰੰਭ ਤੋਂ, ਮਾਲਕ ਆਪਣੇ ਸੇਵਕਾਂ ਦਾ ਰਾਖਾ ਹੈ। ਭਗਤਾਂ ਨੂੰ ਨਾਮ ਦਾ ਆਸਰਾ ਹੈ। ਨਾਨਕ ਮੁੜ ਮਨ ਨੂੰ ਚੇਤਾ ਦਿਵਾਉਂਦੇ ਹਨ ਕਿ ਹੋਰ ਸਾਰਾ ਪਸਾਰਾ ਅੰਤ ਤਕ ਸਾਥ ਦੇਣ ਵਾਲਾ ਨਹੀਂ।
+ਜਿਸ ਨੂੰ ਵੱਡੇ ਭਾਗਾਂ ਨਾਲ ਪੂਰਾ ਗੁਰੂ ਮਿਲਦਾ ਹੈ, ਉਹ ਦਿਨ ਰਾਤ ਦੇ ਅੱਠੇ ਪਹਿਰ ਪ੍ਰਭੂ ਨੂੰ ਚੇਤੇ ਰੱਖਦਾ ਹੈ। ਮੁੱਢ ਤੋਂ, ਜੁਗਾਂ ਦੇ ਆਰੰਭ ਤੋਂ, ਮਾਲਕ ਆਪਣੇ ਸੇਵਕਾਂ ਦਾ ਰਾਖਾ ਹੈ। ਭਗਤਾਂ ਨੂੰ ਨਾਮ ਦਾ ਆਸਰਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਨਾਨਕ ਮੁੜ ਮਨ ਨੂੰ ਚੇਤਾ ਦਿਵਾਉਂਦੇ ਹਨ ਕਿ ਹੋਰ ਸਾਰਾ ਪਸਾਰਾ ਅੰਤ ਤਕ ਸਾਥ ਦੇਣ ਵਾਲਾ ਨਹੀਂ।
 
 Rows: HBMR, GS95, 052W · Sources: original, d79
 
 #### Deep Study
 
-The same lotus feet that drew the mind’s attention become a ship. Sahib Singh reads ਝੂਠ here in terms of duration. The world cannot accompany the mind to the end. That reading ties the stanza back to the promise of lasting companionship. The eight watches and the succession of ages extend the question of trust from one person’s day to the long experience of devotees.
+The same lotus feet that drew the mind’s attention become a ship. Sahib Singh reads ਝੂਠ here in terms of duration. The world cannot accompany the mind to the end. That reading ties the stanza back to the promise of lasting companionship. The eight watches and the succession of ages extend the question of trust from one person’s day to the long experience of devotees. The Faridkot Teeka calls these outward displays false, while the Darpan explains their falseness by their failure to last.
 
-ਜਿਨ੍ਹਾਂ ਚਰਨਾਂ ਵਿਚ ਪਹਿਲਾਂ ਚਿੱਤ ਜੋੜਿਆ ਸੀ, ਹੁਣ ਉਨ੍ਹਾਂ ਦਾ ਬੇੜਾ ਬਣਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਝੂਠ ਦਾ ਅਰਥ ਸਮੇਂ ਦੀ ਕਸਵੱਟੀ ਉੱਤੇ ਖੋਲ੍ਹਦੇ ਹਨ ਕਿ ਜਗਤ ਦਾ ਸਾਥ ਅੰਤ ਤਕ ਨਹੀਂ ਪੁੱਗਦਾ। ਇਸ ਨਾਲ ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਆਏ ਸਾਥ ਨਿਭਾਉਣ ਦੇ ਬਚਨ ਦੀ ਡੋਰ ਜੁੜਦੀ ਹੈ। ਅੱਠ ਪਹਿਰ ਇੱਕ ਮਨੁੱਖ ਦੇ ਦਿਨ ਰਾਤ ਨੂੰ ਘੇਰਦੇ ਹਨ ਅਤੇ ਜੁਗਾਂ ਦਾ ਜ਼ਿਕਰ ਭਗਤਾਂ ਦੇ ਚਿਰਾਂ ਤੋਂ ਬਣੇ ਭਰੋਸੇ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ।
+ਜਿਨ੍ਹਾਂ ਚਰਨਾਂ ਵਿਚ ਪਹਿਲਾਂ ਚਿੱਤ ਜੋੜਿਆ ਸੀ, ਹੁਣ ਉਨ੍ਹਾਂ ਦਾ ਬੇੜਾ ਬਣਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਝੂਠ ਦਾ ਅਰਥ ਸਮੇਂ ਦੀ ਕਸਵੱਟੀ ਉੱਤੇ ਖੋਲ੍ਹਦੇ ਹਨ ਕਿ ਜਗਤ ਦਾ ਸਾਥ ਅੰਤ ਤਕ ਨਹੀਂ ਪੁੱਗਦਾ। ਇਸ ਨਾਲ ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਆਏ ਸਾਥ ਨਿਭਾਉਣ ਦੇ ਬਚਨ ਦੀ ਡੋਰ ਜੁੜਦੀ ਹੈ। ਅੱਠ ਪਹਿਰ ਇੱਕ ਮਨੁੱਖ ਦੇ ਦਿਨ ਰਾਤ ਨੂੰ ਘੇਰਦੇ ਹਨ ਅਤੇ ਜੁਗਾਂ ਦਾ ਜ਼ਿਕਰ ਭਗਤਾਂ ਦੇ ਚਿਰਾਂ ਤੋਂ ਬਣੇ ਭਰੋਸੇ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆਉਂਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਇਨ੍ਹਾਂ ਅਡੰਬਰਾਂ ਨੂੰ ਝੂਠੇ ਕਹਿੰਦਾ ਹੈ, ਜਦਕਿ ਦਰਪਣ ਉਨ੍ਹਾਂ ਦੇ ਸਦਾ ਨਾ ਨਿਭ ਸਕਣ ਨਾਲ ਝੂਠ ਦਾ ਭਾਵ ਖੋਲ੍ਹਦਾ ਹੈ।
 
 Rows: 43NL, RK93, JE77, HBMR, GS95, 052W · Sources: original, d79, f79
 
@@ -142,23 +142,23 @@ DBS2 · 79 · ਨਾਨਕੁ. ਸਿਖ ਦੇਇ ਮਨ ਪ੍ਰੀਤਮ; �
 
 #### Simple
 
-Imagine setting out with goods that will still have worth when you arrive. For the mind, this cargo is Hari’s Name. A place at Hari’s door gives such steadiness that even the account kept by death loses its power to frighten.
+Imagine setting out with goods that will still have worth when you arrive. For the mind, this cargo is Hari’s Name. A place at Hari’s door gives such steadiness that even the ledger of deeds loses its power to frighten.
 
-ਸਫ਼ਰ ਵਾਸਤੇ ਉਹ ਸੌਦਾ ਲੱਦ ਜਿਸ ਦੀ ਅੰਤ ਵਿਚ ਵੀ ਕਦਰ ਹੈ। ਮਨ ਲਈ ਇਹ ਸੌਦਾ ਹਰੀ ਦਾ ਨਾਮ ਹੈ। ਹਰੀ ਦੇ ਦਰ ਦੀ ਓਟ ਐਸੀ ਅਡੋਲਤਾ ਬਖ਼ਸ਼ਦੀ ਹੈ ਕਿ ਮੌਤ ਦੇ ਲੇਖੇ ਦਾ ਡਰ ਵੀ ਨਹੀਂ ਰਹਿੰਦਾ।
+ਸਫ਼ਰ ਵਾਸਤੇ ਉਹ ਸੌਦਾ ਲੱਦ ਜਿਸ ਦੀ ਅੰਤ ਵਿਚ ਵੀ ਕਦਰ ਹੈ। ਮਨ ਲਈ ਇਹ ਸੌਦਾ ਹਰੀ ਦਾ ਨਾਮ ਹੈ। ਹਰੀ ਦੇ ਦਰ ਦੀ ਓਟ ਐਸੀ ਅਡੋਲਤਾ ਬਖ਼ਸ਼ਦੀ ਹੈ ਕਿ ਕਰਮਾਂ ਦੇ ਲੇਖੇ ਦਾ ਡਰ ਵੀ ਨਹੀਂ ਰਹਿੰਦਾ।
 
 Rows: UCVS, 5U13, KWZH, HHQC, SL50, DBS2 · Sources: original, d79
 
 #### Detailed
 
-Load the worthwhile cargo of Naam, the friend is told, and hold fast to Hari’s enduring door. Holding to that door in service gives a firm resting place even though the One served cannot be seen with ordinary sight or fathomed.
+Load the worthwhile cargo of Naam, the friend is told, and hold fast to Hari’s enduring door. Holding to that door in service gives a firm resting place even though the One served cannot be seen with ordinary sight or fathomed. In the Faridkot Teeka the enduring door is the holy congregation. To hold the door is to stay in that company, and the unmoving seat is rest in one’s own true nature.
 
-ਮਿੱਤਰ ਮਨ ਨੂੰ ਪਹਿਲਾਂ ਨਾਮ ਦੀ ਲਾਹੇਵੰਦੀ ਖੇਪ ਲੱਦਣ ਤੇ ਫਿਰ ਹਰੀ ਦਾ ਅਟੱਲ ਦਰ ਮੱਲਣ ਲਈ ਆਖਿਆ ਹੈ। ਜਿਸ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ ਉਹ ਆਮ ਨਜ਼ਰ ਤੋਂ ਪਰੇ ਹੈ, ਉਸ ਦਾ ਭੇਤ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ। ਉਸੇ ਦਰ ਨੂੰ ਮੱਲੀ ਰੱਖਣ ਤੇ ਉਸ ਦੀ ਸੇਵਾ ਕਰਨ ਨਾਲ ਟਿਕਾਊ ਆਸਣ ਮਿਲਦਾ ਹੈ।
+ਮਿੱਤਰ ਮਨ ਨੂੰ ਪਹਿਲਾਂ ਨਾਮ ਦੀ ਲਾਹੇਵੰਦੀ ਖੇਪ ਲੱਦਣ ਤੇ ਫਿਰ ਹਰੀ ਦਾ ਅਟੱਲ ਦਰ ਮੱਲਣ ਲਈ ਆਖਿਆ ਹੈ। ਮਨੁੱਖ ਜਿਸ ਮਾਲਕ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ ਉਹ ਆਮ ਨਜ਼ਰ ਤੋਂ ਪਰੇ ਹੈ, ਉਸ ਦਾ ਭੇਤ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ। ਉਸੇ ਦਰ ਨੂੰ ਮੱਲੀ ਰੱਖਣ ਤੇ ਉਸ ਦੀ ਸੇਵਾ ਕਰਨ ਨਾਲ ਟਿਕਾਊ ਆਸਣ ਮਿਲਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਅਟੱਲ ਦਰ ਸਤਸੰਗ ਹੈ। ਦਰ ਮੱਲੀ ਰੱਖਣ ਦਾ ਭਾਵ ਹੈ ਸੰਗਤ ਨਾ ਛੱਡਣੀ, ਅਤੇ ਅਚੱਲ ਆਸਣ ਹੈ ਆਪਣੇ ਨਿਜ ਸਰੂਪ ਵਿਚ ਟਿਕਣਾ।
 
 Rows: UCVS, 5U13, KWZH · Sources: original, d79, f79
 
-Within that abiding state, birth and death, coming and going, cease. Anxiety and pain subside. The account of Chitr Gupat is torn. Sahib Singh describes the traditional pair of scribes who record deeds. Death’s messengers have no power there. Nanak returns to the merchant’s task of loading a cargo whose value survives this reckoning.
+Within that abiding state, birth and death, coming and going, cease. Anxiety and pain subside. The account of Chitr Gupat is torn. Sahib Singh describes the traditional pair of scribes who record deeds. Death’s messengers have no power there. In Sahib Singh’s account Nanak returns to the merchant’s task of loading a cargo whose value survives this reckoning.
 
-ਉਸ ਅਡੋਲ ਟਿਕਾਣੇ ਜਨਮ ਮਰਨ ਦਾ ਆਉਣਾ ਜਾਣਾ ਮੁੱਕਦਾ ਹੈ ਤੇ ਸਹਿਮ ਅਤੇ ਦੁੱਖ ਮਿਟਦੇ ਹਨ। ਚਿਤ੍ਰ ਗੁਪਤ ਦਾ ਲੇਖਾ ਪਾਟ ਜਾਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਕਰਮਾਂ ਦਾ ਲੇਖਾ ਰੱਖਣ ਵਾਲੇ ਰਵਾਇਤੀ ਦੋ ਮੁਨਸ਼ੀਆਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦੇ ਹਨ। ਉਥੇ ਜਮਦੂਤਾਂ ਦੀ ਪੇਸ਼ ਨਹੀਂ ਜਾਂਦੀ। ਨਾਨਕ ਫੇਰ ਮਨ ਨੂੰ ਉਸ ਨਾਮ ਦੀ ਖੇਪ ਲੱਦਣ ਲਈ ਕਹਿੰਦੇ ਹਨ ਜੋ ਇਸ ਲੇਖੇ ਵੇਲੇ ਵੀ ਕੰਮ ਆਉਂਦੀ ਹੈ।
+ਉਸ ਅਡੋਲ ਟਿਕਾਣੇ ਜਨਮ ਮਰਨ ਦਾ ਆਉਣਾ ਜਾਣਾ ਮੁੱਕਦਾ ਹੈ ਤੇ ਸਹਿਮ ਅਤੇ ਦੁੱਖ ਮਿਟਦੇ ਹਨ। ਚਿਤ੍ਰ ਗੁਪਤ ਦਾ ਲੇਖਾ ਪਾਟ ਜਾਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਕਰਮਾਂ ਦਾ ਲੇਖਾ ਰੱਖਣ ਵਾਲੇ ਰਵਾਇਤੀ ਦੋ ਮੁਨਸ਼ੀਆਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦੇ ਹਨ। ਉਥੇ ਜਮਦੂਤਾਂ ਦੀ ਪੇਸ਼ ਨਹੀਂ ਜਾਂਦੀ। ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਨਾਨਕ ਫੇਰ ਮਨ ਨੂੰ ਉਸ ਨਾਮ ਦੀ ਖੇਪ ਲੱਦਣ ਲਈ ਕਹਿੰਦੇ ਹਨ ਜੋ ਇਸ ਲੇਖੇ ਵੇਲੇ ਵੀ ਕੰਮ ਆਉਂਦੀ ਹੈ।
 
 Rows: HHQC, SL50, DBS2 · Sources: original, d79, f79
 
@@ -166,7 +166,7 @@ Rows: HHQC, SL50, DBS2 · Sources: original, d79, f79
 
 Two forms of accounting meet here. A merchant chooses what to carry, then a court’s account itself is torn. For ਸਵਲੀ Sahib Singh stresses the gain the cargo yields. The Faridkot Teeka also entertains its low cost. The torn sheet ends the reckoning without any payment being named. Sahib Singh reads the recorders’ hidden pictures as impressions left by acts and relates the torn sheet to a life no longer supplying harmful deeds for the ledger.
 
-ਇਥੇ ਲੇਖੇ ਦੇ ਦੋ ਚਿੱਤਰ ਮਿਲਦੇ ਹਨ। ਵਪਾਰੀ ਪਹਿਲਾਂ ਚੁਣਦਾ ਹੈ ਕਿ ਕੀ ਲੱਦਣਾ ਹੈ, ਫਿਰ ਦਰਬਾਰ ਦਾ ਲੇਖਾ ਹੀ ਪਾਟ ਜਾਂਦਾ ਹੈ। ਸਵਲੀ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਲਾਭ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਖੇਪ ਦਾ ਸਸਤਾ ਹੋਣਾ ਵੀ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਲੇਖਾ ਪਾਟਣ ਸਮੇਂ ਕੋਈ ਰਕਮ ਤਾਰਨ ਦਾ ਜ਼ਿਕਰ ਨਹੀਂ। ਸਾਹਿਬ ਸਿੰਘ ਚਿਤ੍ਰ ਗੁਪਤ ਦੇ ਲੁਕਵੇਂ ਚਿੱਤਰਾਂ ਨੂੰ ਕਰਮਾਂ ਦੇ ਸੰਸਕਾਰਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਅਨੁਸਾਰ ਜੀਵਨ ਅਜਿਹਾ ਹੋ ਜਾਂਦਾ ਹੈ ਕਿ ਮੰਦੇ ਕਰਮ ਲੇਖੇ ਵਿਚ ਲਿਖਣ ਨੂੰ ਨਹੀਂ ਰਹਿੰਦੇ।
+ਇਥੇ ਲੇਖੇ ਦੇ ਦੋ ਚਿੱਤਰ ਮਿਲਦੇ ਹਨ। ਵਪਾਰੀ ਪਹਿਲਾਂ ਚੁਣਦਾ ਹੈ ਕਿ ਕੀ ਲੱਦਣਾ ਹੈ, ਫਿਰ ਦਰਬਾਰ ਦਾ ਲੇਖਾ ਹੀ ਪਾਟ ਜਾਂਦਾ ਹੈ। ਸਵਲੀ ਦੇ ਅਰਥ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਲਾਭ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਖੇਪ ਦੇ ਸਸਤੀ ਹੋਣ ਦਾ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ। ਲੇਖਾ ਪਾਟਣ ਸਮੇਂ ਕੋਈ ਰਕਮ ਤਾਰਨ ਦਾ ਜ਼ਿਕਰ ਨਹੀਂ। ਸਾਹਿਬ ਸਿੰਘ ਚਿਤ੍ਰ ਗੁਪਤ ਦੇ ਲੁਕਵੇਂ ਚਿੱਤਰਾਂ ਨੂੰ ਕਰਮਾਂ ਦੇ ਸੰਸਕਾਰਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਅਨੁਸਾਰ ਜੀਵਨ ਅਜਿਹਾ ਹੋ ਜਾਂਦਾ ਹੈ ਕਿ ਮੰਦੇ ਕਰਮ ਲੇਖੇ ਵਿਚ ਲਿਖਣ ਨੂੰ ਨਹੀਂ ਰਹਿੰਦੇ।
 
 Rows: UCVS, 5U13, KWZH, HHQC, SL50, DBS2 · Sources: original, d79, f79
 
@@ -200,19 +200,19 @@ Make your dwelling with the saints, the mind is urged. Chanting Hari’s Name br
 
 ਮਨ ਨੂੰ ਸੰਤਾਂ ਦੇ ਨਾਲ ਵਸੇਬਾ ਕਰਨ ਲਈ ਆਖਿਆ ਹੈ। ਹਰੀ ਦਾ ਨਾਮ ਜਪਣ ਨਾਲ ਅੰਦਰ ਆਤਮਕ ਚਾਨਣ ਹੁੰਦਾ ਹੈ। ਸੁਖ ਦੇਣ ਵਾਲੇ ਮਾਲਕ ਦੇ ਸਿਮਰਨ ਵਿਚ ਚਿੱਤ ਦੀਆਂ ਇੱਛਾਵਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।
 
-Rows: HBKG, FCE6, 6347 · Sources: original, d79, f79
+Rows: HBKG, FCE6, 6347 · Sources: original, d79
 
-Sahib Singh explains Sri Rang as the Lord called Lakshmi’s spouse. The good deeds of a previous birth bear fruit in reunion after long estrangement. The Faridkot Teeka describes Hari as the giver of joy to Lakshmi: earlier meritorious deeds lead to receiving Hari’s Name and to union with the One from whom the person had long been parted. A conviction now takes root that the One pervades inward life and the whole world. Nanak asks the mind again to dwell with the saints.
+Sahib Singh explains Sri Rang as the Lord called Lakshmi’s spouse. The good deeds of a previous birth bear fruit in reunion after long estrangement. The Faridkot Teeka describes Hari as the giver of joy to Lakshmi: earlier meritorious deeds lead to receiving Hari’s Name and to union with the One from whom the person had long been parted. A conviction now takes root that the One pervades inward life and the whole world. Sahib Singh hears Nanak asking the mind again to dwell with the saints.
 
-ਸਾਹਿਬ ਸਿੰਘ ਸ੍ਰੀਰੰਗ ਨੂੰ ਲੱਛਮੀ-ਪਤੀ ਪ੍ਰਭੂ ਕਹਿੰਦੇ ਹਨ। ਪਿਛਲੇ ਜਨਮ ਦੀ ਨੇਕ ਕਮਾਈ ਫਲਦੀ ਹੈ ਤੇ ਚਿਰ ਦੇ ਵਿਛੋੜੇ ਪਿੱਛੋਂ ਪ੍ਰਭੂ ਨਾਲ ਮੇਲ ਹੁੰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਸ੍ਰੀਰੰਗ ਨੂੰ ਲੱਛਮੀ ਨੂੰ ਆਨੰਦ ਦੇਣ ਵਾਲਾ ਹਰੀ ਦੱਸਦਾ ਹੈ। ਪਿਛਲੇ ਜਨਮਾਂ ਦੀ ਨੇਕ ਕਰਨੀ ਨਾਲ ਹਰੀ ਦਾ ਨਾਮ ਮਿਲਦਾ ਹੈ ਤੇ ਚਿਰ ਤੋਂ ਵਿਛੁੜੇ ਜੀਵ ਦਾ ਹਰੀ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ ਹੈ। ਹੁਣ ਮਨ ਵਿਚ ਨਿਸ਼ਚਾ ਹੈ ਕਿ ਅੰਦਰ ਬਾਹਰ ਸਭ ਥਾਂ ਉਹ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਨਾਨਕ ਫੇਰ ਮਨ ਨੂੰ ਸੰਤਾਂ ਨਾਲ ਵੱਸਣ ਲਈ ਆਖਦੇ ਹਨ।
+ਸਾਹਿਬ ਸਿੰਘ ਸ੍ਰੀਰੰਗ ਨੂੰ ਲੱਛਮੀ-ਪਤੀ ਪ੍ਰਭੂ ਕਹਿੰਦੇ ਹਨ। ਪਿਛਲੇ ਜਨਮ ਦੀ ਨੇਕ ਕਮਾਈ ਫਲਦੀ ਹੈ ਤੇ ਚਿਰ ਦੇ ਵਿਛੋੜੇ ਪਿੱਛੋਂ ਪ੍ਰਭੂ ਨਾਲ ਮੇਲ ਹੁੰਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਸ੍ਰੀਰੰਗ ਨੂੰ ਲੱਛਮੀ ਨੂੰ ਆਨੰਦ ਦੇਣ ਵਾਲਾ ਹਰੀ ਦੱਸਦਾ ਹੈ। ਪਿਛਲੇ ਜਨਮਾਂ ਦੀ ਨੇਕ ਕਰਨੀ ਨਾਲ ਹਰੀ ਦਾ ਨਾਮ ਮਿਲਦਾ ਹੈ ਤੇ ਚਿਰ ਤੋਂ ਵਿਛੁੜੇ ਜੀਵ ਦਾ ਹਰੀ ਨਾਲ ਮਿਲਾਪ ਹੁੰਦਾ ਹੈ। ਹੁਣ ਮਨ ਵਿਚ ਨਿਸ਼ਚਾ ਹੈ ਕਿ ਅੰਦਰ ਬਾਹਰ ਸਭ ਥਾਂ ਉਹ ਵਿਆਪ ਰਿਹਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਨਾਨਕ ਫੇਰ ਮਨ ਨੂੰ ਸੰਤਾਂ ਨਾਲ ਵੱਸਣ ਲਈ ਆਖਦੇ ਹਨ।
 
 Rows: S4LJ, LK8N, HP3B · Sources: original, d79, f80
 
 #### Deep Study
 
-The passage begins and ends with an address about where to live. Between them, its scale widens from company with particular people to recognizing presence everywhere. The Faridkot Teeka names the light of discernment and reads this settled recognition as the meeting itself. Sahib Singh refers to a previous birth and the Faridkot Teeka to earlier births. Both accounts describe the end of separation as the experience of the person who comes to this recognition.
+The passage begins and ends with an address about where to live. Between them, its scale widens from company with particular people to recognizing presence everywhere. The Faridkot Teeka names the light of discernment and reads this settled recognition as the meeting itself. Sahib Singh refers to a previous birth and the Faridkot Teeka to earlier births. In Sahib Singh’s phrasing it is the long-parted Lord who is met again. In the Faridkot Teeka it is the long-parted devotees who are reunited with Hari.
 
-ਬੰਦ ਦੇ ਦੋਵੇਂ ਸਿਰਿਆਂ ਉੱਤੇ ਸਵਾਲ ਵਸੇਬੇ ਦਾ ਹੈ। ਵਿਚਕਾਰ ਨਜ਼ਰ ਦਾ ਘੇਰਾ ਸੰਤ ਜਨਾਂ ਦੀ ਸੰਗਤ ਤੋਂ ਵਧ ਕੇ ਹਰੇਕ ਥਾਂ ਤਕ ਫੈਲਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਚਾਨਣ ਨੂੰ ਬਿਬੇਕ ਦਾ ਪ੍ਰਕਾਸ਼ ਕਹਿੰਦਾ ਹੈ ਤੇ ਸਰਬ ਵਿਆਪਕਤਾ ਦੇ ਇਸ ਪੱਕੇ ਨਿਸ਼ਚੇ ਵਿਚ ਹੀ ਮਿਲਾਪ ਵੇਖਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਪੁਰਬੇ ਕਮਾਏ ਨੂੰ ਪਹਿਲੇ ਜਨਮ ਦੀ ਚੰਗੀ ਕਰਨੀ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਪਿਛਲੇ ਜਨਮਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦਾ ਹੈ। ਇਥੇ ਚਿਰਾਂ ਦਾ ਵਿਛੋੜਾ ਮੁੱਕਣ ਦੀ ਗੱਲ ਉਸ ਜੀਵ ਦੇ ਅਨੁਭਵ ਵਿਚ ਹੋ ਰਹੀ ਹੈ।
+ਬੰਦ ਦੇ ਦੋਵੇਂ ਸਿਰਿਆਂ ਉੱਤੇ ਸਵਾਲ ਵਸੇਬੇ ਦਾ ਹੈ। ਵਿਚਕਾਰ ਨਜ਼ਰ ਦਾ ਘੇਰਾ ਸੰਤ ਜਨਾਂ ਦੀ ਸੰਗਤ ਤੋਂ ਵਧ ਕੇ ਹਰੇਕ ਥਾਂ ਤਕ ਫੈਲਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਚਾਨਣ ਨੂੰ ਬਿਬੇਕ ਦਾ ਪ੍ਰਕਾਸ਼ ਕਹਿੰਦਾ ਹੈ ਤੇ ਸਰਬ ਵਿਆਪਕਤਾ ਦੇ ਇਸ ਪੱਕੇ ਨਿਸ਼ਚੇ ਵਿਚ ਹੀ ਮਿਲਾਪ ਵੇਖਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਪੁਰਬੇ ਕਮਾਏ ਨੂੰ ਪਹਿਲੇ ਜਨਮ ਦੀ ਚੰਗੀ ਕਰਨੀ ਨਾਲ ਜੋੜਦੇ ਹਨ, ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਪਿਛਲੇ ਜਨਮਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਚਿਰ ਦਾ ਵਿਛੁੜਿਆ ਪ੍ਰਭੂ ਮੁੜ ਮਿਲਦਾ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਚਿਰ ਦੇ ਵਿਛੁੜੇ ਭਗਤ ਹਰੀ ਨਾਲ ਇਕਮਿਕ ਹੁੰਦੇ ਹਨ।
 
 Rows: HBKG, FCE6, 6347, S4LJ, LK8N, HP3B · Sources: original, d79, f79, f80
 
@@ -242,15 +242,15 @@ Rows: D761, 5HE0, 1KM1, JWVD, G68D, G0LP · Sources: original, d80
 
 #### Detailed
 
-Addressing the dear mind again, the stanza describes a mind immersed in love of Hari. Meeting Hari sustains it as water sustains a fish. In Sahib Singh’s reading, drinking the life-giving Bani of praise satisfies thirst and all kinds of peace come to dwell within.
+Addressing the dear mind again, the stanza describes a mind immersed in love of Hari. Meeting Hari sustains it as water sustains a fish. In Sahib Singh’s reading, drinking the life-giving Bani of praise satisfies the thirst for maya and all kinds of peace come to dwell within.
 
-ਪਿਆਰੇ ਮਨ ਦੇ ਸੰਬੋਧਨ ਪਿੱਛੋਂ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਡੁੱਬੇ ਮਨ ਦਾ ਹਾਲ ਆਉਂਦਾ ਹੈ। ਹਰੀ ਦਾ ਮੇਲ ਉਸ ਲਈ ਇਉਂ ਜੀਵਨ ਹੈ ਜਿਵੇਂ ਮੱਛੀ ਲਈ ਪਾਣੀ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਸਿਫ਼ਤਿ ਦੀ ਅੰਮ੍ਰਿਤ ਬਾਣੀ ਪੀ ਕੇ ਤ੍ਰੇਹ ਮੁੱਕਦੀ ਹੈ ਅਤੇ ਸਾਰੇ ਸੁਖ ਅੰਦਰ ਆ ਵੱਸਦੇ ਹਨ।
+ਪਿਆਰੇ ਮਨ ਦੇ ਸੰਬੋਧਨ ਪਿੱਛੋਂ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਡੁੱਬੇ ਮਨ ਦਾ ਹਾਲ ਆਉਂਦਾ ਹੈ। ਹਰੀ ਦਾ ਮੇਲ ਉਸ ਲਈ ਇਉਂ ਜੀਵਨ ਹੈ ਜਿਵੇਂ ਮੱਛੀ ਲਈ ਪਾਣੀ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਸਿਫ਼ਤਿ ਦੀ ਅੰਮ੍ਰਿਤ ਬਾਣੀ ਪੀ ਕੇ ਮਾਇਆ ਦੀ ਤ੍ਰੇਹ ਮੁੱਕਦੀ ਹੈ ਅਤੇ ਸਾਰੇ ਸੁਖ ਅੰਦਰ ਆ ਵੱਸਦੇ ਹਨ।
 
-Rows: D761, 5HE0, 1KM1 · Sources: original, d80, f80
+Rows: D761, 5HE0, 1KM1 · Sources: original, d80
 
 Meeting Sridhar, the Lord, brings songs of joy. The wish is fulfilled through the True Guru’s favour. Sahib Singh says the Master draws the devotee to his hem and gives Naam as the whole wealth represented by nine treasures. The Faridkot Teeka assigns the taking by the hem to the True Guru and the gift of Naam to the Master through the Guru’s grace. The last line describes the saints imparting the teaching and the mind becoming absorbed in Hari’s loving devotion.
 
-ਸ੍ਰੀਧਰ ਪ੍ਰਭੂ ਦਾ ਮੇਲ ਹੋਣ ਤੇ ਖ਼ੁਸ਼ੀ ਦੇ ਗੀਤ ਗਾਏ ਜਾਂਦੇ ਹਨ। ਸਤਿਗੁਰੂ ਦੇ ਤ੍ਰੁੱਠਣ ਨਾਲ ਮੁਰਾਦ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਠਾਕੁਰ ਆਪਣੇ ਲੜ ਲਾਉਂਦਾ ਹੈ ਤੇ ਨਾਮ ਹੀ ਸਾਰਾ ਧਨ ਬਖ਼ਸ਼ਦਾ ਹੈ ਜਿਸ ਲਈ ਨੌਂ ਖ਼ਜ਼ਾਨਿਆਂ ਦਾ ਚਿੱਤਰ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਲੜ ਲਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ ਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਨਾਮ ਦੇਣ ਵਾਲਾ ਠਾਕੁਰ ਹੈ। ਅਖੀਰਲੀ ਤੁਕ ਸੰਤਾਂ ਦੀ ਸਮਝਾਈ ਸਿੱਖਿਆ ਤੇ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਲੀਨ ਹੋਏ ਮਨ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ।
+ਸ੍ਰੀਧਰ ਪ੍ਰਭੂ ਦਾ ਮੇਲ ਹੋਣ ਤੇ ਖ਼ੁਸ਼ੀ ਦੇ ਗੀਤ ਗਾਏ ਜਾਂਦੇ ਹਨ। ਸਤਿਗੁਰੂ ਦੇ ਤੁੱਠਣ ਨਾਲ ਮੁਰਾਦ ਪੂਰੀ ਹੁੰਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਠਾਕੁਰ ਆਪਣੇ ਲੜ ਲਾਉਂਦਾ ਹੈ ਤੇ ਨਾਮ ਹੀ ਸਾਰਾ ਧਨ ਬਖ਼ਸ਼ਦਾ ਹੈ ਜਿਸ ਲਈ ਨੌਂ ਖ਼ਜ਼ਾਨਿਆਂ ਦਾ ਚਿੱਤਰ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਲੜ ਲਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ ਤੇ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਰਾਹੀਂ ਨਾਮ ਦੇਣ ਵਾਲਾ ਠਾਕੁਰ ਹੈ। ਅਖੀਰਲੀ ਤੁਕ ਸੰਤਾਂ ਦੀ ਸਮਝਾਈ ਸਿੱਖਿਆ ਤੇ ਹਰੀ ਦੀ ਪ੍ਰੇਮਾ ਭਗਤੀ ਵਿਚ ਲੀਨ ਹੋਏ ਮਨ ਦੀ ਗੱਲ ਕਰਦੀ ਹੈ।
 
 Rows: JWVD, G68D, G0LP · Sources: original, d80, f80
 
@@ -258,7 +258,7 @@ Rows: JWVD, G68D, G0LP · Sources: original, d80, f80
 
 The fish image gives way to drinking and singing. Sahib Singh understands ਅੰਮ੍ਰਿਤ ਬਾਨੇ as the life-giving Bani drunk in praise. In the Faridkot Teeka the devotees drink of Hari and are satisfied, and their own words too become nectar-like. Later the Faridkot Teeka offers ninefold devotion among the gifts suggested by the nine treasures. Sahib Singh understands these treasures as all wealth contained in Naam. In both readings ਠਾਕੁਰਿ identifies the giver of the Name, returning the hearer to the gift the mind was asked to cherish at the outset.
 
-ਮੱਛੀ ਦੇ ਚਿੱਤਰ ਤੋਂ ਅੱਗੇ ਪੀਣਾ ਤੇ ਗਾਉਣਾ ਆਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਮ੍ਰਿਤ ਬਾਨੇ ਨੂੰ ਸਿਫ਼ਤਿ ਦੀ ਜੀਵਨਦਾਇਕ ਬਾਣੀ ਸਮਝਦੇ ਹਨ ਜੋ ਪੀਤੀ ਜਾਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਭਗਤ ਹਰੀ ਨੂੰ ਪੀ ਕੇ ਰੱਜਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਪਣੇ ਬਚਨ ਵੀ ਅੰਮ੍ਰਿਤ ਵਰਗੇ ਹੋ ਜਾਂਦੇ ਹਨ। ਅੱਗੇ ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਨੌਂ ਖ਼ਜ਼ਾਨਿਆਂ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਨੌਂ ਕਿਸਮਾਂ ਦੀ ਭਗਤੀ ਆਦਿਕ ਦਾਤਾਂ ਦਾ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਨਾਮ ਵਿਚ ਹੀ ਸਾਰਾ ਧਨ ਆ ਜਾਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਵਿਚ ਠਾਕੁਰਿ ਨਾਮ ਦੇਣ ਵਾਲੇ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ। ਉਹੀ ਨਾਮ ਫੇਰ ਸਾਹਮਣੇ ਹੈ ਜਿਸ ਨੂੰ ਆਰੰਭ ਵਿਚ ਮਨ ਨੂੰ ਸਾਂਭਣ ਲਈ ਕਿਹਾ ਸੀ।
+ਮੱਛੀ ਦੇ ਚਿੱਤਰ ਤੋਂ ਅੱਗੇ ਪੀਣਾ ਤੇ ਗਾਉਣਾ ਆਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਮ੍ਰਿਤ ਬਾਨੇ ਨੂੰ ਸਿਫ਼ਤਿ ਦੀ ਜੀਵਨਦਾਇਕ ਬਾਣੀ ਸਮਝਦੇ ਹਨ ਜੋ ਪੀਤੀ ਜਾਂਦੀ ਹੈ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਭਗਤ ਹਰੀ ਨੂੰ ਪੀ ਕੇ ਰੱਜਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਆਪਣੇ ਬਚਨ ਵੀ ਅੰਮ੍ਰਿਤ ਵਰਗੇ ਹੋ ਜਾਂਦੇ ਹਨ। ਅੱਗੇ ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਨੌਂ ਖ਼ਜ਼ਾਨਿਆਂ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਨੌਂ ਕਿਸਮਾਂ ਦੀ ਭਗਤੀ ਆਦਿਕ ਦਾਤਾਂ ਦਾ ਅਰਥ ਵੀ ਦਿੰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਨਾਮ ਵਿਚ ਹੀ ਸਾਰਾ ਧਨ ਆ ਜਾਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਦੋਹਾਂ ਅਰਥਾਂ ਵਿਚ ਠਾਕੁਰਿ ਨਾਮ ਦੇਣ ਵਾਲੇ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ। ਉਹੀ ਨਾਮ ਫੇਰ ਸਾਹਮਣੇ ਹੈ ਜਿਸ ਨੂੰ ਆਰੰਭ ਵਿਚ ਮਨ ਨੂੰ ਸਾਂਭਣ ਲਈ ਕਿਹਾ ਸੀ।
 
 Rows: D761, 5HE0, 1KM1, JWVD, G68D, G0LP · Sources: original, d80, f80
 
@@ -274,11 +274,11 @@ Sources: original, d79
 
 **ਨਾਨਕੁ** · WLBH
 
-In the recurring stanza endings Nanak gives the counsel. Sahib Singh explicitly identifies Nanak as the doer of ਦੇਇ.
+In the Darpan, Nanak gives the counsel at the four recurring endings. Faridkot instead has a seeker counsel their own mind in stanzas 1, 3 and 4. For stanza 1 it also offers an address to the mind’s beloved. In stanza 2 it identifies the loved ones as the saints who give the counsel.
 
-ਮੁੜ ਆਉਂਦੀਆਂ ਬੰਦਾਂ ਦੀਆਂ ਅੰਤਲੀਆਂ ਤੁਕਾਂ ਵਿਚ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲੇ ਨਾਨਕ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਦੇਇ ਦਾ ਕਰਤਾ ਨਾਨਕ ਨੂੰ ਦੱਸਦੇ ਹਨ।
+ਦਰਪਣ ਅਨੁਸਾਰ ਬੰਦਾਂ ਦੀਆਂ ਮੁੜ ਆਉਂਦੀਆਂ ਚਾਰ ਅੰਤਲੀਆਂ ਤੁਕਾਂ ਵਿਚ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲੇ ਨਾਨਕ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਪਹਿਲੇ, ਤੀਜੇ ਤੇ ਚੌਥੇ ਬੰਦ ਦਾ ਜਗਿਆਸੂ ਆਪਣੇ ਮਨ ਨੂੰ ਸਮਝਾਉਂਦਾ ਹੈ। ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਮਨ ਦੇ ਪ੍ਰੀਤਮ ਨੂੰ ਸੰਬੋਧਨ ਕਰਨ ਦਾ ਅਰਥ ਵੀ ਹੈ। ਦੂਜੇ ਬੰਦ ਵਿਚ ਪ੍ਰੀਤਮ ਨੂੰ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲੇ ਸੰਤ ਕਿਹਾ ਹੈ।
 
-Sources: original, d79
+Sources: original, d79, f79, f80
 
 **ਬੋਹਿਥੁ** · JE77
 
@@ -322,9 +322,9 @@ Sources: original, d80
 
 **ਨਾਨਕ** · G0LP
 
-In the final stanza Sahib Singh reads an address to Nanak, where the earlier endings name Nanak as the giver of counsel. The Faridkot Teeka introduces the closing as speech by the Guru.
+In stanza 5 Sahib Singh reads an address to Nanak, unlike his reading of Nanak as the giver of counsel in the earlier endings. Faridkot presents the Guru speaking to dear companions and the saints imparting the teaching. It does not separately assign Nanak either role in this final gloss.
 
-ਅਖੀਰਲੇ ਬੰਦ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਰੂਪ ਨੂੰ ਨਾਨਕ ਵੱਲ ਸੰਬੋਧਨ ਵਜੋਂ ਪੜ੍ਹਦੇ ਹਨ। ਪਹਿਲੇ ਬੰਦਾਂ ਦੇ ਅੰਤ ਵਿਚ ਨਾਨਕੁ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਅਖੀਰਲੇ ਬੋਲ ਗੁਰੂ ਜੀ ਦੇ ਕਹੇ ਵਜੋਂ ਸਮਝਾਉਂਦਾ ਹੈ।
+ਪੰਜਵੇਂ ਬੰਦ ਵਿਚ ਸਾਹਿਬ ਸਿੰਘ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਸੁਣਦੇ ਹਨ, ਜਦਕਿ ਪਹਿਲੇ ਬੰਦਾਂ ਦੇ ਅੰਤ ਵਿਚ ਉਨ੍ਹਾਂ ਅਨੁਸਾਰ ਨਾਨਕੁ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲੇ ਹਨ। ਫ਼ਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਗੁਰੂ ਜੀ ਪਿਆਰੇ ਸਾਥੀਆਂ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ ਤੇ ਸਿੱਖਿਆ ਸੰਤ ਜਨਾਂ ਨੇ ਸਮਝਾਈ ਹੈ। ਇਸ ਅੰਤਲੀ ਵਿਆਖਿਆ ਵਿਚ ਨਾਨਕ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਤੇ ਨਾ ਸੁਣਨ ਵਾਲਾ ਤੇ ਨਾ ਸਿੱਖਿਆ ਦੇਣ ਵਾਲਾ ਦੱਸਿਆ ਹੈ।
 
 Sources: original, d80, f80
 
@@ -332,7 +332,7 @@ Sources: original, d80, f80
 
 If you addressed your mind as a friend at the close of the day, what could you thank it for holding close? Which of the chhant’s images would help you speak to it with tenderness?
 
-ਦਿਨ ਦੇ ਅਖੀਰ ਉੱਤੇ ਆਪਣੇ ਮਨ ਨੂੰ ਮਿੱਤਰ ਜਾਣ ਕੇ ਗੱਲ ਕਰੋ। ਅੱਜ ਉਸ ਨੇ ਕਿਹੜੀ ਯਾਦ ਸਾਂਭੀ ਜਿਸ ਲਈ ਤੁਸੀਂ ਉਸ ਦਾ ਧੰਨਵਾਦ ਕਰ ਸਕਦੇ ਹੋ? ਛੰਤ ਦਾ ਕਿਹੜਾ ਚਿੱਤਰ ਤੁਹਾਡੇ ਬੋਲਾਂ ਵਿਚ ਨਰਮੀ ਲਿਆਉਂਦਾ ਹੈ?
+ਦਿਨ ਦੇ ਅਖੀਰਲੇ ਵੇਲੇ ਆਪਣੇ ਮਨ ਨੂੰ ਮਿੱਤਰ ਜਾਣ ਕੇ ਗੱਲ ਕਰੋ। ਅੱਜ ਉਸ ਨੇ ਕਿਹੜੀ ਯਾਦ ਸਾਂਭੀ ਜਿਸ ਲਈ ਤੁਸੀਂ ਉਸ ਦਾ ਧੰਨਵਾਦ ਕਰ ਸਕਦੇ ਹੋ? ਛੰਤ ਦਾ ਕਿਹੜਾ ਚਿੱਤਰ ਤੁਹਾਡੇ ਬੋਲਾਂ ਵਿਚ ਨਰਮੀ ਲਿਆਉਂਦਾ ਹੈ?
 
 ### Sources and inspection declarations
 
@@ -350,7 +350,7 @@ https://www.gurugranthdarpan.net/0079.html
 
 Locator: Stanzas 1–4 of Mahalla 5 Chhant on this commentary webpage (stanza 4 straddles Angs 79–80).
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:40:47.209Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:55:04.228Z
 
 f79 · Faridkot Teeka (Giani Badan Singh), Punjabi commentary as transcribed by BaniDB
 
@@ -358,7 +358,7 @@ https://api.banidb.com/v2/angs/79
 
 Locator: Ang 79, BaniDB verse IDs 3164–3184, translation.pu.ft.unicode.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:40:47.209Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:55:04.228Z
 
 d80 · Professor Sahib Singh, Sri Guru Granth Darpan, Punjabi web edition
 
@@ -366,7 +366,7 @@ https://www.gurugranthdarpan.net/0080.html
 
 Locator: Closing stanza 5 of Mahalla 5 Chhant, ending 5/1/2.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:40:47.209Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:55:04.228Z
 
 f80 · Faridkot Teeka (Giani Badan Singh), Punjabi commentary as transcribed by BaniDB
 
@@ -374,4 +374,4 @@ https://api.banidb.com/v2/angs/80
 
 Locator: Ang 80, BaniDB verse IDs 3185–3193, translation.pu.ft.unicode.
 
-AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:40:47.209Z
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T21:55:04.228Z

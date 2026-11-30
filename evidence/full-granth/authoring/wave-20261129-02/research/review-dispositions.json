@@ -236,7 +236,7 @@
     },
     {
       "key": "sireeraag-135",
-      "modelStatus": "Focused review verified the R1 source attributions after reading the full Faridkot passages. It requests changes to the title, Punjabi agreement and attribution of the repeated line endings. Other precision observations remain.",
+      "modelStatus": "Focused Claude report covers R1. The R2 author revision addresses the title, the addressee, the gender of the cargo noun and attribution of the stanza endings, with further source and Punjabi clarifications. R2 follow-up requested.",
       "latestReport": "review/claude-sireeraag-135-focused-result.json",
       "reviewedManuscriptSha256": "9953476469ca4b3e7474beacf3f657cf9454f66a066390e41a90c1eae2009991",
       "latestReportReadingScope": "The whole R1 manuscript, author response, Darpan pages 79–80 and complete scoped Faridkot verse IDs 3164–3193 were read. The first report’s unread source ranges are explicitly preserved as historical.",
@@ -245,8 +245,18 @@
         "Check the Naam subject at 8WEC/17ER, the recorders at SL50, stanza 4 source attribution, G68D and the unread Faridkot verses against the full source extracts.",
         "Qualified Gurbani, Punjabi and rights review remain pending."
       ],
-      "latestAmendment": "review/sireeraag-135-r1-binding.json",
-      "postReviewChange": null
+      "latestAmendment": "review/sireeraag-135-r2-binding.json",
+      "postReviewChange": "The R2 author revision addresses the title, the addressee, the gender of the cargo noun and attribution of the stanza endings, with further source and Punjabi clarifications.",
+      "pendingRecheck": {
+        "status": "REQUEST_PREPARED",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-sireeraag-135-r2-request.txt"
+        ],
+        "blockedEvidencePaths": [],
+        "automaticRetryScheduled": false,
+        "reason": "The focused report preceded the current author revisions."
+      }
     },
     {
       "key": "bachittar-19",
@@ -271,5 +281,5 @@
       }
     }
   ],
-  "recordedAt": "2026-11-30T21:54:23.873Z"
+  "recordedAt": "2026-11-30T21:57:52.059Z"
 }
