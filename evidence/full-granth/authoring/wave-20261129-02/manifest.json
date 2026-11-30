@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-11-30T22:21:32.457Z",
+  "recordedAt": "2026-11-30T22:21:49.200Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "ec75818d538bcdc7eba2b8b8a29a504a675e5c63",
+  "headBeforeManifest": "5b293bc4e97137b581822062c247f0df058b7454",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 499,
-    "sourceRows": 7949,
-    "sections": 1528,
-    "bilingualParagraphs": 5872,
-    "wordNotes": 1548
+    "groups": 502,
+    "sourceRows": 7968,
+    "sections": 1532,
+    "bilingualParagraphs": 5889,
+    "wordNotes": 1555
   },
   "combinedNewCounts": {
-    "groups": 602,
-    "sourceRows": 9855,
-    "sections": 2005,
-    "bilingualParagraphs": 8055,
-    "wordNotes": 1958
+    "groups": 605,
+    "sourceRows": 9874,
+    "sections": 2009,
+    "bilingualParagraphs": 8072,
+    "wordNotes": 1965
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 602,
-    "allLocatedDraftGroups": 605,
-    "allLocatedDraftSourceRows": 9881,
-    "groupsWithoutLocatedFullThreeLevelDraft": 10414,
-    "sourceRowsWithoutLocatedDraft": 118432,
-    "groupCoveragePercent": 5.490516380796805,
-    "rowCoveragePercent": 7.700700630489505,
+    "newDraftGroups": 605,
+    "allLocatedDraftGroups": 608,
+    "allLocatedDraftSourceRows": 9900,
+    "groupsWithoutLocatedFullThreeLevelDraft": 10411,
+    "sourceRowsWithoutLocatedDraft": 118413,
+    "groupCoveragePercent": 5.517742081858608,
+    "rowCoveragePercent": 7.715508171424563,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -48,23 +48,23 @@
       "collection": "sggs",
       "totalGroups": 5549,
       "totalRows": 60555,
-      "newDraftGroups": 375,
-      "locatedDraftGroups": 377,
-      "locatedDraftRows": 5601,
-      "remainingGroups": 5172,
-      "groupCoveragePercent": 6.794016939989188,
-      "rowCoveragePercent": 9.249442655437205
+      "newDraftGroups": 376,
+      "locatedDraftGroups": 378,
+      "locatedDraftRows": 5608,
+      "remainingGroups": 5171,
+      "groupCoveragePercent": 6.812038205081997,
+      "rowCoveragePercent": 9.261002394517382
     },
     {
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 227,
-      "locatedDraftGroups": 228,
-      "locatedDraftRows": 4280,
-      "remainingGroups": 5242,
-      "groupCoveragePercent": 4.16819012797075,
-      "rowCoveragePercent": 6.316597302163582
+      "newDraftGroups": 229,
+      "locatedDraftGroups": 230,
+      "locatedDraftRows": 4292,
+      "remainingGroups": 5240,
+      "groupCoveragePercent": 4.204753199268739,
+      "rowCoveragePercent": 6.334307388057499
     }
   ],
   "sectionCoverage": [
@@ -113,7 +113,7 @@
       "sectionId": "2QFW",
       "title": "Raag Maajh",
       "sourceGroups": 194,
-      "locatedDraftGroups": 109,
+      "locatedDraftGroups": 110,
       "completeDraftCoverage": false
     },
     {
@@ -145,7 +145,7 @@
       "sectionId": "OVYN",
       "title": "Chandi Charittar Ukat Bilas",
       "sourceGroups": 108,
-      "locatedDraftGroups": 57,
+      "locatedDraftGroups": 59,
       "completeDraftCoverage": false
     }
   ],
@@ -534,7 +534,10 @@
       "maajh-191",
       "maajh-192",
       "maajh-193",
-      "maajh-194"
+      "maajh-194",
+      "chandiukat-60",
+      "chandiukat-69",
+      "maajh-109"
     ],
     "currentWaveFirstPassCohorts": 16,
     "currentWaveFirstPassGroups": 113,
@@ -558,7 +561,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "67edb271ecfc5c7c02e14399709c90cad87af61588f03cf02c0145de3e529fd4"
+      "sha256": "836503edbd5961e9fc3a86f0c2865be3cc55f62358a5bcc3a084252c3374c1e9"
     }
   },
   "firstWave": {
@@ -17697,6 +17700,11 @@
           "bytes": 734
         },
         {
+          "path": "review/claude-maajh-109-request.txt",
+          "sha256": "c2cf00cbd2e98fc7051b02bd1cf0a825a4b56820222454822900bdc9c6cc0506",
+          "bytes": 738
+        },
+        {
           "path": "review/claude-maajh-11-request.txt",
           "sha256": "b7080e8c1b0ce3ca88e92505bf469527cc8a38e8af2d8bfdb2d37fe93b912e36",
           "bytes": 733
@@ -17835,6 +17843,11 @@
           "path": "review/maajh-108.md",
           "sha256": "03a8507f712197a57978e80f244bbfe3f3eb9df13122ddce7d7dee3dd2c03e96",
           "bytes": 10434
+        },
+        {
+          "path": "review/maajh-109.md",
+          "sha256": "8853c92f5b6e9c2c3a74a7b78b1cbc284a0c7c55b25cb55acdcb95147ce8ecc0",
+          "bytes": 10088
         },
         {
           "path": "review/maajh-11.md",
@@ -18025,6 +18038,16 @@
           "path": "research/maajh-108-sources.json",
           "sha256": "829cb7b879cf4eda3c3552430b53b7bbc440882fac87875eb2c45430b4c46ccf",
           "bytes": 1954
+        },
+        {
+          "path": "research/maajh-109-receipt.json",
+          "sha256": "2dd435ce95b019cb2f0ed894ee985cf6a5cd9e4acddd929eca4537898ac9e243",
+          "bytes": 2696
+        },
+        {
+          "path": "research/maajh-109-sources.json",
+          "sha256": "2ce339cae1b095c4e8fc3cc1d8fa1c811a6c799e8c3b64b72561aa4c20d73264",
+          "bytes": 2025
         },
         {
           "path": "research/maajh-11-receipt.json",
@@ -22586,6 +22609,11 @@
           "bytes": 9052
         },
         {
+          "path": "review/chandiukat-60.md",
+          "sha256": "4d53d738499ac88e7ab4dda70c75c6a0d519166cc45c02b8220beb7aa069227d",
+          "bytes": 9218
+        },
+        {
           "path": "review/chandiukat-67.md",
           "sha256": "7a3b2453452255a929cb92db54d92ec477236173c9c707dafc09a5924509204b",
           "bytes": 5341
@@ -22596,9 +22624,19 @@
           "bytes": 12185
         },
         {
+          "path": "review/chandiukat-69.md",
+          "sha256": "796949fb640cdc528039ea4b74df1448672ff1803640a5fd4bd43d3e633a3c8f",
+          "bytes": 5602
+        },
+        {
           "path": "review/claude-chandiukat-6-request.txt",
           "sha256": "c7d90a1fd6f837568d413d187370ee657c82e27ace242c35726e75ea1f96bfb4",
           "bytes": 838
+        },
+        {
+          "path": "review/claude-chandiukat-60-request.txt",
+          "sha256": "4bba08479d9f76117db7378f090df7b5043e964ad3c6350de66027df91831279",
+          "bytes": 837
         },
         {
           "path": "review/claude-chandiukat-67-request.txt",
@@ -22611,6 +22649,11 @@
           "bytes": 753
         },
         {
+          "path": "review/claude-chandiukat-69-request.txt",
+          "sha256": "e6780ca5864c09c0887ef30723a8f13ceca4f33b192286bf1944d28b698298c3",
+          "bytes": 729
+        },
+        {
           "path": "research/chandiukat-6-receipt.json",
           "sha256": "c9cbcb09b0d38043438b826fa36765f2f53dce648c1aaa1a27facf030c934a43",
           "bytes": 2708
@@ -22619,6 +22662,16 @@
           "path": "research/chandiukat-6-sources.json",
           "sha256": "f09e7b315c5b7e4e49889ccb71fad803fb5b69766104f210d0ebf49c5db056ff",
           "bytes": 2432
+        },
+        {
+          "path": "research/chandiukat-60-receipt.json",
+          "sha256": "9e766849053f14201b86b0104e81a94acce2cc261a9e50fa528dd288616ac513",
+          "bytes": 2711
+        },
+        {
+          "path": "research/chandiukat-60-sources.json",
+          "sha256": "b0c9478b1c9e3bde284e13c898507029b9425190532fe9d6fa5bc3ef90ad7d97",
+          "bytes": 3444
         },
         {
           "path": "research/chandiukat-67-receipt.json",
@@ -22639,6 +22692,16 @@
           "path": "research/chandiukat-68-sources.json",
           "sha256": "e9c88041ecf93fa77725aa7e0a894d2b0bae8fcf83a0c0dfb061da741d1bb4ff",
           "bytes": 2486
+        },
+        {
+          "path": "research/chandiukat-69-receipt.json",
+          "sha256": "30f32851a23a5715d4f4e5918800c082d39555be6dc6315d9724d7dc3a844495",
+          "bytes": 2710
+        },
+        {
+          "path": "research/chandiukat-69-sources.json",
+          "sha256": "be07384984865e9e9ddfd9a04aed11d2b39ca74487df2c9997b26b1a53163744",
+          "bytes": 2370
         }
       ],
       "modelReports": [],
@@ -24918,6 +24981,11 @@
           "bytes": 734
         },
         {
+          "path": "review/claude-maajh-109-request.txt",
+          "sha256": "c2cf00cbd2e98fc7051b02bd1cf0a825a4b56820222454822900bdc9c6cc0506",
+          "bytes": 738
+        },
+        {
           "path": "review/maajh-10.md",
           "sha256": "d2fa7e33064b66422d8a0b6ba750a95007e79ea691aca8443c4ec72183e55fd9",
           "bytes": 10490
@@ -24966,6 +25034,11 @@
           "path": "review/maajh-108.md",
           "sha256": "03a8507f712197a57978e80f244bbfe3f3eb9df13122ddce7d7dee3dd2c03e96",
           "bytes": 10434
+        },
+        {
+          "path": "review/maajh-109.md",
+          "sha256": "8853c92f5b6e9c2c3a74a7b78b1cbc284a0c7c55b25cb55acdcb95147ce8ecc0",
+          "bytes": 10088
         },
         {
           "path": "research/maajh-10-receipt.json",
@@ -25066,6 +25139,16 @@
           "path": "research/maajh-108-sources.json",
           "sha256": "829cb7b879cf4eda3c3552430b53b7bbc440882fac87875eb2c45430b4c46ccf",
           "bytes": 1954
+        },
+        {
+          "path": "research/maajh-109-receipt.json",
+          "sha256": "2dd435ce95b019cb2f0ed894ee985cf6a5cd9e4acddd929eca4537898ac9e243",
+          "bytes": 2696
+        },
+        {
+          "path": "research/maajh-109-sources.json",
+          "sha256": "2ce339cae1b095c4e8fc3cc1d8fa1c811a6c799e8c3b64b72561aa4c20d73264",
+          "bytes": 2025
         }
       ],
       "modelReports": [],
@@ -30424,6 +30507,177 @@
           "path": "research/maajh-194-sources.json",
           "sha256": "fa365eabbe2a9d600ab6c2a20f84eb96c1ac6efcfa0b34eb35c34e9f30a93302",
           "bytes": 1538
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-60",
+      "title": "Chandi Charittar Ukat Bilas, group 60 (ANF)",
+      "collection": "dasam",
+      "ids": [
+        "ANF"
+      ],
+      "manuscript": "review/chandiukat-60.md",
+      "initialReceipt": "research/chandiukat-60-receipt.json",
+      "firstReviewRequest": "review/claude-chandiukat-60-request.txt",
+      "openQuestions": [
+        "Review ਮਰਿਹੋ and the separate printed explanatory tradition of Shiva's boon versus Jaggi's transitive threat, with attention to what the pinned line actually states."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 9,
+        "sections": 1,
+        "bilingualParagraphs": 6,
+        "wordNotes": 3
+      },
+      "manuscriptEvidence": {
+        "path": "review/chandiukat-60.md",
+        "sha256": "4d53d738499ac88e7ab4dda70c75c6a0d519166cc45c02b8220beb7aa069227d",
+        "bytes": 9218,
+        "verifiedTeachingNoteReflectionStrings": 20
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chandiukat-60-receipt.json",
+        "sha256": "9e766849053f14201b86b0104e81a94acce2cc261a9e50fa528dd288616ac513",
+        "bytes": 2711
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chandiukat-60.md",
+          "sha256": "4d53d738499ac88e7ab4dda70c75c6a0d519166cc45c02b8220beb7aa069227d",
+          "bytes": 9218
+        },
+        {
+          "path": "review/claude-chandiukat-60-request.txt",
+          "sha256": "4bba08479d9f76117db7378f090df7b5043e964ad3c6350de66027df91831279",
+          "bytes": 837
+        },
+        {
+          "path": "research/chandiukat-60-receipt.json",
+          "sha256": "9e766849053f14201b86b0104e81a94acce2cc261a9e50fa528dd288616ac513",
+          "bytes": 2711
+        },
+        {
+          "path": "research/chandiukat-60-sources.json",
+          "sha256": "b0c9478b1c9e3bde284e13c898507029b9425190532fe9d6fa5bc3ef90ad7d97",
+          "bytes": 3444
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandiukat-69",
+      "title": "Chandi Charittar Ukat Bilas, group 69 (4D9)",
+      "collection": "dasam",
+      "ids": [
+        "4D9"
+      ],
+      "manuscript": "review/chandiukat-69.md",
+      "initialReceipt": "research/chandiukat-69-receipt.json",
+      "firstReviewRequest": "review/claude-chandiukat-69-request.txt",
+      "openQuestions": [
+        "Check the function of ਐਸੇ and ਜਿਉ across the two lines."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 1,
+        "bilingualParagraphs": 3,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chandiukat-69.md",
+        "sha256": "796949fb640cdc528039ea4b74df1448672ff1803640a5fd4bd43d3e633a3c8f",
+        "bytes": 5602,
+        "verifiedTeachingNoteReflectionStrings": 12
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chandiukat-69-receipt.json",
+        "sha256": "30f32851a23a5715d4f4e5918800c082d39555be6dc6315d9724d7dc3a844495",
+        "bytes": 2710
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chandiukat-69.md",
+          "sha256": "796949fb640cdc528039ea4b74df1448672ff1803640a5fd4bd43d3e633a3c8f",
+          "bytes": 5602
+        },
+        {
+          "path": "review/claude-chandiukat-69-request.txt",
+          "sha256": "e6780ca5864c09c0887ef30723a8f13ceca4f33b192286bf1944d28b698298c3",
+          "bytes": 729
+        },
+        {
+          "path": "research/chandiukat-69-receipt.json",
+          "sha256": "30f32851a23a5715d4f4e5918800c082d39555be6dc6315d9724d7dc3a844495",
+          "bytes": 2710
+        },
+        {
+          "path": "research/chandiukat-69-sources.json",
+          "sha256": "be07384984865e9e9ddfd9a04aed11d2b39ca74487df2c9997b26b1a53163744",
+          "bytes": 2370
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-109",
+      "title": "Raag Maajh, group 109 (QHL)",
+      "collection": "sggs",
+      "ids": [
+        "QHL"
+      ],
+      "manuscript": "review/maajh-109.md",
+      "initialReceipt": "research/maajh-109-receipt.json",
+      "firstReviewRequest": "review/claude-maajh-109-request.txt",
+      "openQuestions": [
+        "Check ਪਤਿ as honour and grace, and the differing senses of ਰਖਿਆ ਬਣਤ ਬਣਾਇ."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 7,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/maajh-109.md",
+        "sha256": "8853c92f5b6e9c2c3a74a7b78b1cbc284a0c7c55b25cb55acdcb95147ce8ecc0",
+        "bytes": 10088,
+        "verifiedTeachingNoteReflectionStrings": 22
+      },
+      "initialReceiptEvidence": {
+        "path": "research/maajh-109-receipt.json",
+        "sha256": "2dd435ce95b019cb2f0ed894ee985cf6a5cd9e4acddd929eca4537898ac9e243",
+        "bytes": 2696
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/claude-maajh-109-request.txt",
+          "sha256": "c2cf00cbd2e98fc7051b02bd1cf0a825a4b56820222454822900bdc9c6cc0506",
+          "bytes": 738
+        },
+        {
+          "path": "review/maajh-109.md",
+          "sha256": "8853c92f5b6e9c2c3a74a7b78b1cbc284a0c7c55b25cb55acdcb95147ce8ecc0",
+          "bytes": 10088
+        },
+        {
+          "path": "research/maajh-109-receipt.json",
+          "sha256": "2dd435ce95b019cb2f0ed894ee985cf6a5cd9e4acddd929eca4537898ac9e243",
+          "bytes": 2696
+        },
+        {
+          "path": "research/maajh-109-sources.json",
+          "sha256": "2ce339cae1b095c4e8fc3cc1d8fa1c811a6c799e8c3b64b72561aa4c20d73264",
+          "bytes": 2025
         }
       ],
       "modelReports": [],
@@ -59874,6 +60128,183 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "dasam",
+      "id": "ANF",
+      "cohort": "chandiukat-60",
+      "path": "drafts/dasam/ANF.json",
+      "sha256": "055e4c1f1a29c6f82e5329fe9e68f417924cbb4cb17067bca990769235f788b4",
+      "bytes": 13469,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "ANF",
+        "unitSha256": "fdc73561d29c9fdefab59c5280f8b6e64150fdadd3027f4ee7bcb40326cb6c94"
+      },
+      "sectionId": "OVYN",
+      "providerSectionOrder": 60,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 9,
+        "sections": 1,
+        "bilingualParagraphs": 6,
+        "wordNotes": 3
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "ANF",
+          "unitSha256": "fdc73561d29c9fdefab59c5280f8b6e64150fdadd3027f4ee7bcb40326cb6c94"
+        },
+        "sections": 1,
+        "sourceRows": 9,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "2e103ec84cd1f000d7ea5055cc21e634f7cb76280473e9ff98f959e4a299be29",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "4D9",
+      "cohort": "chandiukat-69",
+      "path": "drafts/dasam/4D9.json",
+      "sha256": "b8ace44780ef8ad676300f8d62a6335fc11be651b3cf8c3ee9125675f0bb82e2",
+      "bytes": 8136,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "4D9",
+        "unitSha256": "c47534e438de1426733c1c20539ff4d54949e946472d9382cad77472964a01bd"
+      },
+      "sectionId": "OVYN",
+      "providerSectionOrder": 69,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 3,
+        "sections": 1,
+        "bilingualParagraphs": 3,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "4D9",
+          "unitSha256": "c47534e438de1426733c1c20539ff4d54949e946472d9382cad77472964a01bd"
+        },
+        "sections": 1,
+        "sourceRows": 3,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "6b9a3cc2ae3d1367c5b71c810b85c5c47733e6c6ba7ee15b4297826f1f22add6",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "sggs",
+      "id": "QHL",
+      "cohort": "maajh-109",
+      "path": "drafts/sggs/QHL.json",
+      "sha256": "246b76820719dbcf349d31e6516f5f1f28b43b8cb480e744b295d59322cce6fe",
+      "bytes": 14360,
+      "identity": {
+        "collectionId": "sggs",
+        "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+        "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+        "unitId": "QHL",
+        "unitSha256": "a3eabbf62c82e6f18bd44ba6f655b98252d2925c7fc7f54020dd4fa7c07bde11"
+      },
+      "sectionId": "2QFW",
+      "providerSectionOrder": 109,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 7,
+        "sections": 2,
+        "bilingualParagraphs": 8,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "QHL",
+          "unitSha256": "a3eabbf62c82e6f18bd44ba6f655b98252d2925c7fc7f54020dd4fa7c07bde11"
+        },
+        "sections": 2,
+        "sourceRows": 7,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "09d32a6d308196b621a1f4fc44c01c5ceeae167117095e620cd9b959d06bec8c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -60509,10 +60940,10 @@
         "JD2",
         "0FH",
         "CZ2",
-        "Y3G"
+        "Y3G",
+        "QHL"
       ],
       "missingDrafts": [
-        "QHL",
         "E20",
         "7VV",
         "P5M",
@@ -60986,20 +61417,20 @@
         "GQN",
         "BHW",
         "GN6",
+        "ANF",
         "4HX",
-        "BE9"
+        "BE9",
+        "4D9"
       ],
       "missingDrafts": [
         "9FA",
         "E36",
-        "ANF",
         "86B",
         "C8K",
         "6XS",
         "P0R",
         "8C7",
         "U41",
-        "4D9",
         "3QM",
         "4CG",
         "L78"
@@ -61008,8 +61439,8 @@
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 7949,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 15838,
+    "currentManuscriptOriginalRowsChecked": 7968,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 15892,
     "uniqueGroupsAndRows": true
   },
   "protected": {
