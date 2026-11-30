@@ -1,5 +1,6 @@
 // Validate the actual expanded course release before exposing historical snapshots.
 // Every inherited application/tool/evidence path is preserved unless named below.
+import {verifiedScienceCourseParentScope} from './mind-science-scope.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -37,7 +38,12 @@ const CSP="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'sel
 const oldCSP=CSP.replace("script-src 'none'","script-src 'self'");
 function policies(html){return [...html.matchAll(/<meta\b[^>]*>/gi)].map(m=>m[0]).filter(t=>/\shttp-equiv\s*=\s*(["'])Content-Security-Policy\1(?=\s|\/?>)/i.test(t)).map(t=>t.match(/\scontent\s*=\s*(["'])(.*?)\1/i)?.[2]);}
 
-export async function mindCourseScope({readFile=read,listFiles=files}={}){
+export async function mindCourseScope(options={}){
+ return verifiedScienceCourseParentScope(options);
+}
+
+// The prior release validator remains available for its frozen historical tree.
+export async function archivedMindCourseScope({readFile=read,listFiles=files}={}){
  const actual=[...new Set(await listFiles())],cache=new Map();
  const current=async name=>{if(!cache.has(name))cache.set(name,Promise.resolve(readFile(name)).then(Buffer.from));return cache.get(name);};
  assert.equal(COURSE_HTML.length,152,'Closed bilingual course pages');assert.equal(COURSE_IDS.length,3,'Three courses');
@@ -108,5 +114,5 @@ export async function mindCourseScope({readFile=read,listFiles=files}={}){
 
 export async function verifiedMindParentScope(options={}){
  const checked=await mindCourseScope(options);
- return Object.freeze({base:'086c3177d0a448fdb33adab615cfd94f6ff36f57',parents:Object.freeze({psychology:'a3d9309997f456d23f9c07df78fa72987294acbe',breathing:'bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729'}),version:baseWorker.version,applicationCount:parentApplication.length,applicationFiles:Object.freeze(parentApplication),offlineAssets:Object.keys(baseWorker.assets).length,archivedEvidence:checked.archivedEvidence,files:Object.freeze([...parentTree.keys()]),readFile:async name=>courseParentBytes(name),currentRelease:Object.freeze({version:checked.version,moduleCount:70,offlineAssets:checked.offlineAssets})});
+ return Object.freeze({base:'086c3177d0a448fdb33adab615cfd94f6ff36f57',parents:Object.freeze({psychology:'a3d9309997f456d23f9c07df78fa72987294acbe',breathing:'bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729'}),version:baseWorker.version,applicationCount:parentApplication.length,applicationFiles:Object.freeze(parentApplication),offlineAssets:Object.keys(baseWorker.assets).length,archivedEvidence:checked.archivedEvidence,files:Object.freeze([...parentTree.keys()]),readFile:async name=>courseParentBytes(name),currentRelease:checked.currentRelease});
 }

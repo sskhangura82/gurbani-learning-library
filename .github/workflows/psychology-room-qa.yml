@@ -27,6 +27,8 @@ jobs:
         run: |
           python3 tools/build-psychology-room.py --check
           python3 tools/build-mind-courses.py --check
+          python3 tools/build-mind-science.py --check
+          node --test tests/mind-science.mjs
           node --test tests/mind-courses.mjs
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs
       - name: Install the browser test tool
@@ -39,6 +41,7 @@ jobs:
           node tests/psychology-room-browser.mjs
           node tests/mind-room-browser.mjs
           node tests/mind-courses-browser.mjs
+          node tests/mind-science-browser.mjs
           node tests/psychology-preview-browser.mjs
       - name: Keep synthetic browser evidence
         if: always()
@@ -48,4 +51,5 @@ jobs:
           path: |
             evidence/psychology-depth/
             evidence/mind-courses/
+            evidence/mind-science/
           if-no-files-found: error

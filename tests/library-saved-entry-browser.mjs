@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
-const out=path.join(root,'evidence/mind-courses/regression/library-saved-entry');
+const out=path.join(root,'evidence/mind-science/regression/library-saved-entry');
 const prefix='/gurbani-learning-library/';
 const note='SYNTHETIC library Saved entry — ਪੰਜਾਬੀ — preserve this exact reflection.';
 const otherKey='glp001.synthetic.other-reader',otherValue='SYNTHETIC other reader record — unchanged.';

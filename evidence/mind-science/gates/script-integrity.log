@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+ok 1 - Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+  ---
+  duration_ms: 2451.532042
+  type: 'test'
+  ...
+# Subtest: The current public Knowledge amendment has exactly its declared before/after bytes
+ok 2 - The current public Knowledge amendment has exactly its declared before/after bytes
+  ---
+  duration_ms: 61.17075
+  type: 'test'
+  ...
+# Subtest: Continuation navigation has exact before/after bytes independently of loader pins
+ok 3 - Continuation navigation has exact before/after bytes independently of loader pins
+  ---
+  duration_ms: 13509.964542
+  type: 'test'
+  ...
+# Subtest: Named-edition reader navigation has exact bytes and preserves earlier review scopes
+ok 4 - Named-edition reader navigation has exact bytes and preserves earlier review scopes
+  ---
+  duration_ms: 3588.239167
+  type: 'test'
+  ...
+# Subtest: Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+ok 5 - Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+  ---
+  duration_ms: 4371.252083
+  type: 'test'
+  ...
+# Subtest: Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+ok 6 - Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+  ---
+  duration_ms: 73535.91275
+  type: 'test'
+  ...
+# Subtest: Reader loader contract and reviewed original module closures remain exact
+ok 7 - Reader loader contract and reviewed original module closures remain exact
+  ---
+  duration_ms: 39730.838792
+  type: 'test'
+  ...
+# Subtest: 827 application pages retain448 script pins; all416 learning pages are script-free
+ok 8 - 827 application pages retain448 script pins; all416 learning pages are script-free
+  ---
+  duration_ms: 318.800417
+  type: 'test'
+  ...
+# Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+ok 9 - Generated modules reproduce exactly and contain no executable import or export-from edges
+  ---
+  duration_ms: 337.461417
+  type: 'test'
+  ...
+# Subtest: Ordinary check mode writes neither bundles nor HTML
+ok 10 - Ordinary check mode writes neither bundles nor HTML
+  ---
+  duration_ms: 721.431833
+  type: 'test'
+  ...
+# Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+ok 11 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+  ---
+  duration_ms: 20.270416
+  type: 'test'
+  ...
+# Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+ok 12 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+  ---
+  duration_ms: 2.581334
+  type: 'test'
+  ...
+# Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+ok 13 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+  ---
+  duration_ms: 8.571458
+  type: 'test'
+  ...
+# Subtest: Extra HTML and stale source cannot silently pass default checks
+ok 14 - Extra HTML and stale source cannot silently pass default checks
+  ---
+  duration_ms: 1266.219083
+  type: 'test'
+  ...
+# Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+ok 15 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+  ---
+  duration_ms: 31.743834
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 137382.193833

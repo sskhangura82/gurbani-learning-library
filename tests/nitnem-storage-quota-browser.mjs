@@ -7,7 +7,7 @@ import http from 'node:http';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
-const root=fileURLToPath(new URL('../',import.meta.url)),out=path.join(root,'evidence/mind-courses/regression/storage-quota');
+const root=fileURLToPath(new URL('../',import.meta.url)),out=path.join(root,'evidence/mind-science/regression/storage-quota');
 const pack=JSON.parse(await fs.readFile(path.join(root,'salok-kabir/data/salok-kabir.json'),'utf8'));
 const ids=pack.units.flatMap(unit=>unit.lines.map(line=>line.id));
 const storageKey='glp001.nitnem.PRIVATE-SOURCE-REVIEW.v1.'+pack.compositionId+'.'+pack.editionId;

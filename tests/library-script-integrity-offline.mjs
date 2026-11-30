@@ -20,7 +20,7 @@ const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const priorRef='e0a6cff22771d42ce3a2fe91ad96863daae214ed';
 const prefix='/library-offline-review/';
 const stamp=new Date().toISOString().replace(/[:.]/g,'-');
-const out=path.join(root,'evidence/mind-courses/regression/library-offline',stamp);
+const out=path.join(root,'evidence/mind-science/regression/library-offline',stamp);
 const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const additions=[
  ...COURSE_ASSETS.map(name=>'./'+name),

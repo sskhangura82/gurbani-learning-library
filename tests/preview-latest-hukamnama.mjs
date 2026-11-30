@@ -102,8 +102,15 @@ await check("missing source and orphan source are refused",async()=>{
 });
 
 await check("invalid calendar dates and ambiguous alternate filenames are refused",async()=>{
+  // A different valid sibling prevents .JSON from aliasing an existing .json
+  // entry on case-insensitive filesystems. Every malformed name must actually
+  // exist as written; none of the rejection cases is skipped.
   for(const name of ["2026-02-30.json","2026-11-27-copy.json","2026-11-27.JSON","2026-11-27.payload.json"]){
-    await fixture(["2026-11-27"],async({events,read})=>{await fs.copyFile(path.join(events,"2026-11-27.json"),path.join(events,name));await assert.rejects(read,/calendar date|ambiguous/);});
+    await fixture(["2026-11-26"],async({events,read})=>{
+      await fs.writeFile(path.join(events,name),await signed(event("2026-11-27")));
+      assert.deepEqual((await fs.readdir(events)).sort(),["2026-11-26.json",name].sort(),name+" fixture has its exact malformed entry");
+      await assert.rejects(read,/calendar date|ambiguous/,name);
+    });
   }
 });
 

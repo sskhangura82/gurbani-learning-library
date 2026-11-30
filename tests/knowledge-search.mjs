@@ -85,6 +85,6 @@ check("All source text and metadata remain byte-equivalent in memory after retri
 check("Invalid modes and excessive input return no results",()=>{
  assert.deepEqual(ids("humility",{mode:"unknown"}),[]);assert.deepEqual(ids("ਹ".repeat(241)),[]);
 });
-const out=new URL("evidence/mind-courses/regression/knowledge/search/",root);fs.mkdirSync(out,{recursive:true});
+const out=new URL("evidence/mind-science/regression/knowledge/search/",root);fs.mkdirSync(out,{recursive:true});
 fs.writeFileSync(new URL("contracts.json",out),JSON.stringify({status:"PASS",checks:cases.length,cases,verseInitialFixtures:17,headingFixtures:2,negativeQueries:negatives.length,limits:"Builder retrieval checks, not qualified Gurbani review or physical-device acceptance."},null,2));
 console.log(JSON.stringify({status:"PASS",checks:cases.length,verseInitialFixtures:17,headingFixtures:2}));

@@ -43,6 +43,6 @@ try{
   await test('No PIN or password command-line value is admitted or echoed',async()=>{for(const flag of ['--pin','--password','--passphrase']){const run=spawnSync(process.execPath,[path.join(root,'tools/private-library/seal.mjs'),flag,password],{encoding:'utf8'});assert.notEqual(run.status,0);assert.ok(!(run.stdout+run.stderr).includes(password));}});
   await test('HTML pins the sole closed runtime executable',async()=>{execFileSync(process.execPath,[path.join(root,'tools/private-library/pin-sri.mjs')]);const html=await fs.readFile(path.join(root,'private-library/index.html'),'utf8');assert.equal((html.match(/<script\b/g)||[]).length,1);const script=await fs.readFile(path.join(root,'private-library/app.mjs'),'utf8');assert.ok(!/^\s*import\b/m.test(script));assert.ok(!/\bimport\s*\(/.test(script));});
   const report={status:'PASS',checks,limits:['Synthetic builder tests; not Claude review or real-device acceptance.','No real user data or real password is exercised.']};
-  const dir=path.join(root,'evidence/mind-courses/regression/private-library/contracts');await fs.mkdir(dir,{recursive:true});await fs.writeFile(path.join(dir,'contract-results.json'),JSON.stringify(report,null,2)+'\n');
+  const dir=path.join(root,'evidence/mind-science/regression/private-library/contracts');await fs.mkdir(dir,{recursive:true});await fs.writeFile(path.join(dir,'contract-results.json'),JSON.stringify(report,null,2)+'\n');
   console.log(`Private library contract: ${checks.length} checks passed.`);
 }finally{await fs.rm(tmp,{recursive:true,force:true});}

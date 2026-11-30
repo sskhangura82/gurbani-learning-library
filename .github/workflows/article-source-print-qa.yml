@@ -72,10 +72,10 @@ jobs:
               ('pagination-stress', 'haumai-source-sheet', 'pagination')]:
               result = subprocess.run([
                   sys.executable, 'tests/article-print-inspect.py',
-                  f'evidence/mind-courses/regression/articles/print/{stem}-a4.pdf',
-                  f'evidence/mind-courses/regression/articles/print/{stem}-letter.pdf',
-                  '--expect-pair', f'evidence/mind-courses/regression/articles/print/{pair}-pairs.json',
-                  '--output-dir', f'evidence/mind-courses/regression/articles/print-inspection/{group}'])
+                  f'evidence/mind-science/regression/articles/print/{stem}-a4.pdf',
+                  f'evidence/mind-science/regression/articles/print/{stem}-letter.pdf',
+                  '--expect-pair', f'evidence/mind-science/regression/articles/print/{pair}-pairs.json',
+                  '--output-dir', f'evidence/mind-science/regression/articles/print-inspection/{group}'])
               failures.append(result.returncode)
           sys.exit(1 if any(failures) else 0)
           PY
@@ -86,5 +86,5 @@ jobs:
           name: article-source-print-evidence
           path: |
             evidence/articles/
-            evidence/mind-courses/regression/
+            evidence/mind-science/regression/
           if-no-files-found: error

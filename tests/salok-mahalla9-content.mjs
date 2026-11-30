@@ -110,5 +110,5 @@ await test('The reused saved-learning manager keeps Salok learning separate and 
 const report={status:'PASS',checks,numberedSaloks:57,originalVerses:114,allSourceOccurrences:117,bilingualMeaningDrafts:114,bilingualStudyDrafts:57,qualifiedHumanReviewed:0,
  inputSha256:Object.fromEntries(['salok-mahalla9/data/library.json','salok-mahalla9/data/salok-mahalla9.json','salok-mahalla9/learning/course.complete.json','nitnem/reader.js','sw.js'].map(p=>[p,sha(read(p))])),
  scope:'Node source, binding, preservation and local-learning checks; not physical-device, visual, or scholarly approval'};
-fs.mkdirSync(new URL('evidence/mind-courses/regression/salok-mahalla9/',root),{recursive:true});fs.writeFileSync(new URL('evidence/mind-courses/regression/salok-mahalla9/content.json',root),JSON.stringify(report,null,2)+'\n');
+fs.mkdirSync(new URL('evidence/mind-science/regression/salok-mahalla9/',root),{recursive:true});fs.writeFileSync(new URL('evidence/mind-science/regression/salok-mahalla9/content.json',root),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({status:'PASS',checks:checks.length,numberedSaloks:57,sourceOccurrences:117,meaningDrafts:114,studyDrafts:57}));

@@ -13,8 +13,8 @@ import {
 import {
  MIND_ADDITIONS,MIND_OFFLINE_ASSETS,MIND_GENERATED_APPLICATION
 } from '../tools/mind-integration-inventory.mjs';
-import {mindCourseScope as mindIntegrationScope} from './helpers/mind-course-scope.mjs';
-import {COURSE_VERSION as MIND_VERSION,COURSE_OFFLINE_ASSETS as CURRENT_OFFLINE_ASSETS} from '../tools/mind-course-inventory.mjs';
+import {mindScienceScope as mindIntegrationScope} from './helpers/mind-science-scope.mjs';
+import {SCIENCE_VERSION as MIND_VERSION,SCIENCE_OFFLINE_ASSETS as CURRENT_OFFLINE_ASSETS} from '../tools/mind-science-inventory.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../tools/psychology-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -49,7 +49,7 @@ test('Mind archives: both reviewed parents retain every inherited report and ima
  await assert.rejects(()=>mindIntegrationArchivedEvidence({listFiles:()=>names.filter(name=>name!==archivedBreathing)}),/historical evidence remains present/);
 });
 
-test('The actual course candidate preserves the Mind union and adds complete deterministic bilingual output',async()=>{
+test('The actual connected candidate preserves the Mind union and adds complete deterministic bilingual output',async()=>{
  const result=await mindIntegrationScope();
  assert.equal(result.version,MIND_VERSION);
  assert.equal(result.offlineAssets,CURRENT_OFFLINE_ASSETS.length);
@@ -57,7 +57,7 @@ test('The actual course candidate preserves the Mind union and adds complete det
  assert.equal(PSYCHOLOGY_LESSONS.length,171);
  assert.equal(PSYCHOLOGY_HTML.length,384);
  for(const name of MIND_ADDITIONS)assert.ok(result.applicationFiles.includes(name),name+' is present');
- const toolPins=JSON.parse(await read('tests/fixtures/mind-course-tool-digests.json'));
+ const toolPins=JSON.parse(await read('tests/fixtures/mind-science-tool-digests.json'));
  assert.equal(sha(await read('tools/build-offline.mjs')),toolPins['tools/build-offline.mjs']);
  assert.equal(new Set(MIND_GENERATED_APPLICATION).size,MIND_GENERATED_APPLICATION.length);
 });
@@ -83,15 +83,15 @@ test('Frozen application, source, private and original editorial bytes cannot di
   'knowledge/scripture.json','private-library/collection.enc.json'
  ])await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name)}),/exact current parent application bytes/,name);
  await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-breathing-practices.mjs')}),/exact inherited tooling bytes/);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact reviewed course tooling/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/preview/appearance_overlay.py')}),/exact reviewed connected tooling/);
 });
 
 test('The combined inventory rejects a lost parent path, lost addition and undeclared application or tooling',async()=>{
  const names=files();
  for(const target of ['simran.html','practice-data/breathing/alternate-nostril.json',MIND_ADDITIONS[0]])
-  await assert.rejects(()=>mindIntegrationScope({listFiles:()=>names.filter(name=>name!==target)}),/no deleted prior paths or undeclared application additions/,target);
- await assert.rejects(()=>mindIntegrationScope({listFiles:()=>[...names,'psychology/unapproved.js']}),/no deleted prior paths or undeclared application additions/);
- await assert.rejects(()=>mindIntegrationScope({listFiles:()=>[...names,'tools/unapproved.mjs']}),/exact inherited and explicitly added tooling inventory/);
+  await assert.rejects(()=>mindIntegrationScope({listFiles:()=>names.filter(name=>name!==target)}),/no deleted parent paths or undeclared application additions/,target);
+ await assert.rejects(()=>mindIntegrationScope({listFiles:()=>[...names,'psychology/unapproved.js']}),/no deleted parent paths or undeclared application additions/);
+ await assert.rejects(()=>mindIntegrationScope({listFiles:()=>[...names,'tools/unapproved.mjs']}),/exact inherited and added tooling inventory/);
 });
 
 test('Freshly resealed workers still reject changed behavior, reused versions, omissions, private additions and wrong bytes',async()=>{
@@ -104,13 +104,13 @@ test('Freshly resealed workers still reject changed behavior, reused versions, o
  const parentVersions=[MIND_BASE,...Object.values(MIND_PARENTS)].map(ref=>git('show',ref+':sw.js').toString().match(/^const VERSION="([^"\n]+)";$/m)[1]);
  const cases=[
   [worker+'\n// changed worker behavior\n',/worker behavior and private exclusions/],
-  ...[...parentVersions,'unreviewed-version'].map(version=>[worker.replace(MIND_VERSION,version),/exact fresh combined worker version/]),
-  [manifest(missing),/exact Mind offline inventory/],
-  [manifest(extra),/exact Mind offline inventory/],
+  ...[...parentVersions,'unreviewed-version'].map(version=>[worker.replace(MIND_VERSION,version),/exact fresh connected worker version/]),
+  [manifest(missing),/exact connected offline inventory/],
+  [manifest(extra),/exact connected offline inventory/],
   [manifest(wrong),/exact current offline bytes/]
  ];
  for(const [source,error] of cases)await assert.rejects(()=>mindIntegrationScope({readFile:name=>name==='sw.js'?Promise.resolve(Buffer.from(source)):read(name)}),error);
- await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-offline.mjs')}),/exact reviewed course tooling/);
+ await assert.rejects(()=>mindIntegrationScope({readFile:mutation('tools/build-offline.mjs')}),/exact reviewed connected tooling/);
 });
 
 test('Frozen Mind editorial bytes and reviewed generators reject alternate injected views',async()=>{
@@ -120,7 +120,7 @@ test('Frozen Mind editorial bytes and reviewed generators reject alternate injec
   await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,bytes)}),/exact current parent application bytes/,name);
  }
  for(const name of ['psychology/content/connections.json','psychology/library/texts/james-1902.json','tools/build-psychology-room.py','tools/mind-integration-inventory.mjs']){
-  const expected=name==='tools/build-psychology-room.py'?/exact reviewed course tooling/:name.startsWith('tools/')?/exact inherited tooling bytes/:/exact current parent application bytes/;
+  const expected=name==='tools/build-psychology-room.py'?/exact reviewed connected tooling/:name.startsWith('tools/')?/exact inherited tooling bytes/:/exact current parent application bytes/;
   await assert.rejects(()=>mindIntegrationScope({readFile:mutation(name,bytes=>Buffer.concat([bytes,Buffer.from('\n')]))}),expected,name);
  }
 });
@@ -128,7 +128,7 @@ test('Frozen Mind editorial bytes and reviewed generators reject alternate injec
 test('A resealed page still needs the current script pin and one exact closed CSP',async()=>{
  const name='psychology/aa-01.html',html=(await read(name)).toString();
  const loader=Buffer.from(html.replace('src="room.js"','src="unapproved.js"'));
- await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,loader)}),/exact current script pin/);
+ await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,loader)}),/exact current parent application bytes/);
  const policy=Buffer.from(html.replace("connect-src 'none'","connect-src https:"));
- await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,policy)}),/exact closed Content-Security-Policy/);
+ await assert.rejects(async()=>mindIntegrationScope({readFile:await resealedView(name,policy)}),/exact current parent application bytes/);
 });

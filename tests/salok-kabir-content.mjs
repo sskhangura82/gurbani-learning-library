@@ -112,5 +112,5 @@ await test('Storage uses separate collection identity and rejects foreign learni
 });
 const report={status:'PASS',checks,numberedSaloks:243,originalVerses:486,sourceOccurrences:494,bilingualMeaningDrafts:486,bilingualStudyDrafts:243,qualifiedHumanReviewed:0,
  inputSha256:Object.fromEntries(['salok-kabir/data/library.json','salok-kabir/data/salok-kabir.json','salok-kabir/learning/course.complete.json','nitnem/reader.js','sw.js'].map(p=>[p,sha(read(p))])),limitations:['Technical contracts and AI editorial checks are not qualified Gurbani/Punjabi review.','No physical iPhone, Safari or VoiceOver claim.']};
-fs.mkdirSync(new URL('evidence/mind-courses/regression/salok-kabir/',root),{recursive:true});fs.writeFileSync(new URL('evidence/mind-courses/regression/salok-kabir/content.json',root),JSON.stringify(report,null,2)+'\n');
+fs.mkdirSync(new URL('evidence/mind-science/regression/salok-kabir/',root),{recursive:true});fs.writeFileSync(new URL('evidence/mind-science/regression/salok-kabir/content.json',root),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({status:'PASS',checks:checks.length,Saloks:243,sourceOccurrences:494,meanings:486,studies:243}));

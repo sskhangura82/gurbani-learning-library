@@ -7,7 +7,8 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS,PSYCHOLOGY_CONTENT_LANES,PSYCHOLOGY_PATHWAYS,PSYCHOLOGY_INITIAL_LESSONS,PSYCHOLOGY_AA_EXPANSION,PSYCHOLOGY_BOOK_EXPANSION,PSYCHOLOGY_PERSONALITY_EXPANSION} from '../tools/psychology-inventory.mjs';
-import {psychologyRoomScope,PSYCHOLOGY_BASE,PSYCHOLOGY_VERSION} from './helpers/psychology-room-scope.mjs';
+import {psychologyRoomScope,PSYCHOLOGY_BASE} from './helpers/psychology-room-scope.mjs';
+import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name),'utf8');
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:128*1024*1024});
@@ -179,10 +180,15 @@ test('Existing sources, learning code, encrypted collection and the three earlie
 });
 
 test('The room boundary rejects source drift, undeclared files, loader tampering and cache drift',async()=>{
- const mutation=(target,change)=>name=>name===target?read(name).then(change).then(x=>Buffer.from(x)):fs.readFile(path.join(root,name));
+ const mutation=(target,change)=>async name=>{
+  if(name!==target)return fs.readFile(path.join(root,name));
+  const original=await read(name),changed=change(original);
+  assert.notEqual(changed,original,target+' mutation changes the current candidate bytes');
+  return Buffer.from(changed);
+ };
  await assert.rejects(()=>psychologyRoomScope({readFile:mutation('js/simran.js',x=>x+'\n// synthetic drift')}),/exact current parent application bytes/);
- await assert.rejects(()=>psychologyRoomScope({readFile:mutation('psychology/aa-01.html',x=>x.replace('src="room.js"','src="unapproved.js"'))}),/exact current script pin/);
- await assert.rejects(()=>psychologyRoomScope({readFile:mutation('sw.js',x=>x.replace(PSYCHOLOGY_VERSION,'reused-version'))}),/exact fresh combined worker version/);
+ await assert.rejects(()=>psychologyRoomScope({readFile:mutation('psychology/aa-01.html',x=>x.replace('src="room.js"','src="unapproved.js"'))}),/psychology\/aa-01\.html exact current parent application bytes after removing only its bridge/);
+ await assert.rejects(()=>psychologyRoomScope({readFile:mutation('sw.js',x=>x.replace('const VERSION='+JSON.stringify(SCIENCE_VERSION)+';','const VERSION="reused-version";'))}),/exact fresh connected worker version/);
  const changedCss=await read('psychology/room.css')+'\n/* Synthetic stylesheet drift */\n';
  const worker=await read('sw.js'),manifest=JSON.parse(worker.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
  assert.ok(Object.hasOwn(manifest,'./psychology/room.css'));
@@ -190,5 +196,5 @@ test('The room boundary rejects source drift, undeclared files, loader tampering
  const resealedWorker=worker.replace(/^const EXPECTED=\{[^\n]+\};$/m,'const EXPECTED='+JSON.stringify(manifest)+';');
  await assert.rejects(()=>psychologyRoomScope({readFile:name=>name==='psychology/room.css'?Promise.resolve(Buffer.from(changedCss)):name==='sw.js'?Promise.resolve(Buffer.from(resealedWorker)):fs.readFile(path.join(root,name))}),/psychology\/room\.css exact current parent application bytes/);
  const files=git('ls-files','--cached','--others','--exclude-standard','-z').toString().split('\0').filter(Boolean);
- await assert.rejects(()=>psychologyRoomScope({listFiles:()=>[...files,'psychology/unapproved.js']}),/no deleted prior paths or undeclared application additions/);
+ await assert.rejects(()=>psychologyRoomScope({listFiles:()=>[...files,'psychology/unapproved.js']}),/no deleted parent paths or undeclared application additions/);
 });

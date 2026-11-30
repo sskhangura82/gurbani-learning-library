@@ -1,0 +1,36 @@
+{
+  "reviewKind": "independent-chatgpt-code-review",
+  "claudeReleaseApproval": false,
+  "sourceEdited": false,
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "P1",
+      "status": "confirmed",
+      "path": "tools/build-offline.mjs",
+      "lines": [
+        65,
+        66,
+        67
+      ],
+      "summary": "Double-escaped regex literals match no ordinary version or manifest; generator always fails after asset loading.",
+      "suggestedFix": "Use newline/braces escaped once in regex literals; retain exact unique-match guard and callback replacements."
+    },
+    {
+      "id": "F2",
+      "severity": "P2",
+      "status": "confirmed",
+      "paths": [
+        "tests/mind-integration-preservation.mjs",
+        "tests/preview-package.py"
+      ],
+      "summary": "Negative fixtures retain older scope messages and version; preview tests retain old totals.",
+      "suggestedFix": "Mutate current SCIENCE_VERSION exactly; target current invariant diagnostics; derive counts from current closed inventory."
+    }
+  ],
+  "requestedChange": {
+    "name": "bilingual-reading-locators",
+    "proposal": "bilingual-locators.patch",
+    "testsPassed": 4
+  }
+}

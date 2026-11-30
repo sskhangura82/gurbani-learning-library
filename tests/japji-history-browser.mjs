@@ -70,6 +70,6 @@ try{
  if(api)try{await api.close();}catch(e){report.cleanupError=e.message;}
  if(driver){driver.kill('SIGTERM');await delay(100);}await new Promise(r=>server.close(r));
  report.completedAtUtc=new Date().toISOString();report.status=report.setupError||report.checks.some(c=>c.status==='FAIL')?'FAIL':'PASS';
- const dir=path.join(root,'evidence/mind-courses/regression/japji-history');await fs.mkdir(dir,{recursive:true});const filename=path.join(dir,engine+'-'+variant+'.json');await fs.writeFile(filename,JSON.stringify(report,null,2)+'\n');
+ const dir=path.join(root,'evidence/mind-science/regression/japji-history');await fs.mkdir(dir,{recursive:true});const filename=path.join(dir,engine+'-'+variant+'.json');await fs.writeFile(filename,JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify({status:report.status,engine,variant,checks:report.checks.map(x=>({name:x.name,status:x.status})),setupError:report.setupError||null,report:filename,driverLog},null,2));if(report.status!=='PASS')process.exitCode=1;
 }

@@ -1,0 +1,239 @@
+{
+  "reviewer": "Claude CLI",
+  "reviewType": "independent editorial and source-bounded review",
+  "clinicalApproval": false,
+  "fluentPunjabiApproval": false,
+  "units": [
+    {
+      "id": "bkx-defenses-function",
+      "overall": "ready-with-minor-edits",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "sections[connected-repair].paragraphs.en[0] and conversations[2].evidence (\"Shame and reflection × observable repair\")",
+          "issue": "Brown's shame framework is used to explain why disclosure feels costly in the fictional case, and the supporting empirical source is cited, but the basis of that source is never surfaced to the reader. The packet records bkc-brown-grounded as grounded-theory interviews with women participants and warns explicitly that the work does not establish a universal theory of women. The unit's limit field covers motive attribution but not sample and method generalisation. The teaching point itself is sound and should be kept; it needs one qualifying clause.",
+          "evidenceBasis": "sources.json record for bkc-brown-grounded: \"Grounded-theory interviews with women developed categories about shame and resilience. This is qualitative theory-building, not a randomized treatment trial or prevalence survey.\" Also bkc-brown-shame: \"Does not establish a universal theory of women or efficacy of an exercise.\"",
+          "sourceIds": [
+            "bkc-brown-grounded",
+            "bkc-brown-shame"
+          ],
+          "suggestedCorrection": {
+            "en": "Brown's qualitative work developed its categories from interviews with women participants, so it offers a lens on shame, exposure and connection rather than a prevalence estimate or a general mechanism.",
+            "pa": "ਬ੍ਰਾਊਨ ਦੀ ਗੁਣਾਤਮਕ ਖੋਜ ਨੇ ਆਪਣੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਔਰਤਾਂ ਨਾਲ ਕੀਤੀਆਂ ਇੰਟਰਵਿਊਆਂ ਤੋਂ ਬਣਾਈਆਂ ਸਨ, ਸੋ ਇਹ ਸ਼ਰਮ, ਖੁੱਲ੍ਹਣ ਅਤੇ ਜੁੜਾਅ ਵੇਖਣ ਦਾ ਨਜ਼ਰੀਆ ਦਿੰਦੀ ਹੈ, ਕਿਸੇ ਪ੍ਰਸਾਰ ਦਾ ਅੰਦਾਜ਼ਾ ਜਾਂ ਆਮ ਪ੍ਰਕਿਰਿਆ ਦਾ ਦਾਅਵਾ ਨਹੀਂ।"
+          }
+        }
+      ],
+      "strengths": [
+        "The observation/inference boundary is taught as a working method, not asserted as a slogan: the detailed account is named as the observation and the protective function as the inference, with an explicit request for information that would change the inference.",
+        "Falsifiability is built into the clinical-formulation section (\"If every possible response is interpreted as confirmation, the explanation has become impossible to test\") and reinforced by the first misunderstanding entry.",
+        "Reliability, validity and causation are kept apart in the measurement section and in checks[0], which is the distinction most often collapsed in popular writing about defences.",
+        "The Miller study is handled precisely: the randomised style contrast, the null overall drinking contrast and the separate confrontation–drinking association are stated as three different results, matching the packet record.",
+        "AA voluntariness and role boundaries are preserved throughout: inventory \"can invite\", a sponsor and fellowship \"do not become a clinician or a substitute for medical assessment\", and the reader is told they need not diagnose a colleague or force a confession.",
+        "Psychodynamic personality organisation is explicitly separated from DSM/ICD diagnosis and from any ranking of a person's worth, and alternatives to \"resistance\" (sleep, substances, medication, missing information, a poor explanation by the helper) are named.",
+        "The unit teaches ego vocabulary without citing the Freud edition whose full text the packet records as unavailable, which is the correct response to that access gap.",
+        "No empirical numerical claim appears anywhere in the unit, so the contract's fact-record requirement is not triggered; depth is carried by mechanism, design and limitation instead."
+      ],
+      "remainingLimits": [
+        "Cramer and McWilliams were available only as publisher descriptions and contents. Definitions used in sections[recognizing-patterns] for splitting and intellectualization are standard conceptual vocabulary and are not individually documented in the packet records, which list denial, projection, identification and primary/secondary defences.",
+        "conversations[2].links references bkx-brown-shamecontext, which is not listed in this unit's relatedModules; module existence could not be verified from this folder.",
+        "Punjabi was assessed only for meaning correspondence, paragraph cardinality and terminology; the paragraphs track the English closely and ਦਿਮਾਗ਼ is spelled consistently, but register and idiom need fluent human review."
+      ]
+    },
+    {
+      "id": "bkx-lembke-reward",
+      "overall": "ready-with-minor-edits",
+      "findings": [
+        {
+          "severity": "minor",
+          "location": "claims[0].text (\"Motivational attraction and hedonic impact can be distinguished experimentally; dopamine is not a simple pleasure score.\")",
+          "issue": "The second clause is a general negative statement about dopamine, but the claim lists only bkc-dopamine-wanting, a single abstract covering rat dopamine-depletion experiments. The body text is more careful than the claim record. The generalisation is in fact supported by a second source already in the packet and already cited in the unit's own first section, so the fix is to cite it rather than to delete the clause.",
+          "evidenceBasis": "sources.json: bkc-dopamine-wanting supports a distinction \"in specific experimental paradigms\" and states that \"Animal findings do not measure a human reader's dopamine\"; bkc-neuro-addiction supports an account that \"Integrates multiple systems and risk contexts rather than a one-chemical explanation.\"",
+          "sourceIds": [
+            "bkc-dopamine-wanting",
+            "bkc-neuro-addiction"
+          ],
+          "suggestedCorrection": {
+            "en": "Add bkc-neuro-addiction to this claim's sourceIds, or narrow the clause: \"Motivational attraction and hedonic impact can be distinguished experimentally; in the cited preparation, dopamine activity did not behave as a simple pleasure score.\"",
+            "pa": "ਇਸ ਦਾਅਵੇ ਦੇ sourceIds ਵਿੱਚ bkc-neuro-addiction ਜੋੜੋ, ਜਾਂ ਵਾਕ ਸੀਮਿਤ ਕਰੋ: “ਪ੍ਰੇਰਕ ਖਿੱਚ ਅਤੇ ਸੁਖਦਾਈ ਅਸਰ ਪ੍ਰਯੋਗ ਵਿੱਚ ਵੱਖ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ; ਦਿੱਤੀ ਪ੍ਰਯੋਗਕ ਬਣਤਰ ਵਿੱਚ ਡੋਪਾਮੀਨ ਦੀ ਸਰਗਰਮੀ ਸੌਖੇ ਆਨੰਦ-ਸਕੋਰ ਵਾਂਗ ਕੰਮ ਨਹੀਂ ਕਰਦੀ ਸੀ।”"
+          }
+        }
+      ],
+      "strengths": [
+        "The metaphor/measurement boundary is maintained at every level: the publisher's own description of simplified neuroscience metaphors is cited as such, and the unit repeatedly refuses to convert a balance image into a personal dopamine reading.",
+        "Species, preparation and measure are stated where the evidence is used: rat taste reactions are named as responses associated with liking and explicitly contrasted with verbal reports of human enjoyment.",
+        "Prediction error is taught as relative information rather than as pleasantness, and sections[different-measurements] teaches the harder point that two cited papers are different tests rather than two proofs of one book.",
+        "Negative reinforcement is defined correctly and the moral misreading of \"negative\" is pre-empted, which is unusually careful for an educational text.",
+        "Safety is handled without flinching or over-reaching: withdrawal danger after sustained heavy drinking is stated, the reader is directed to individualised assessment, and no cessation, taper or detox schedule appears. The fictional \"extreme reset\" plan is introduced and then redirected, which addresses the dopamine-fast misconception head-on.",
+        "AA is described socially and behaviourally and is explicitly not reduced to a dopamine mechanism, with participation and the chosen form of support left to the person.",
+        "Patient agency is preserved in the clinical section: selection depends on needs, preferences, availability and assessment, and recovery is named as possible.",
+        "No empirical numerical claim appears, including no depletion percentage, so no fact records are required."
+      ],
+      "remainingLimits": [
+        "coverage[] records only Dopamine Nation. The Maté, Lewis and Szalavitz characterisations in sections[aa-and-context] are accurate to their packet records and are traceable through sourceIds, but their publisher-description-only basis is not visible at coverage level and they have no readings entry.",
+        "conversations[2].links references aa-core-working-with-others, which is not listed in this unit's relatedModules; module existence could not be verified from this folder.",
+        "The claim that the theoretical accounts disagree about dopamine's role in learning and motivation is consistent with the recorded \"review argument\" framing of bkc-dopamine-wanting, but no source record documents that debate directly; it was accepted as a modest, non-quantified statement.",
+        "Punjabi was assessed only for meaning correspondence, cardinality and terminology; ਦਿਮਾਗ਼ is consistent and the paragraphs track the English, but fluent review is still needed."
+      ]
+    },
+    {
+      "id": "bkx-clear-habits",
+      "overall": "material-edits-needed",
+      "findings": [
+        {
+          "severity": "material",
+          "location": "sections[lally-modelling].paragraphs.en[1] (\"It also reported that occasional missed days did not necessarily derail the rising trend\"), supported by paragraphs.en[0] (curve shape and design detail) and echoed in misunderstandings[1].response",
+          "issue": "A specific result is attributed to the Lally study that the source packet does not record as checked. The bkc-habit-formation record supports only rising self-reported automaticity with repeated behaviour in a stable context, plus substantial individual variation; it says nothing about missed opportunities. The same paragraph also attributes a curve shape (steeper gains earlier, flattening later) and design particulars (self-chosen eating, drinking or activity behaviours) that are plausible for that abstract but are not documented in the access or supports notes. Because the missed-days result is load-bearing for the unit's anti-streak teaching, it should not rest on an undocumented reading. Two acceptable repairs exist and the teaching point survives either: extend the bkc-habit-formation access and supports notes to state exactly which design and result details were visible in the inspected abstract, or reframe the point as a consequence of the design rather than a reported finding. Do not resolve this by adding a number; any figure would require a verified fact record under the contract.",
+          "evidenceBasis": "sources.json bkc-habit-formation: access \"Publisher abstract inspected on 2026-11-29; full article and raw data not accessed\"; supports \"Repeated behavior in a stable context was associated with increasing self-reported automaticity, with substantial individual variation. Observational modeling does not establish a fixed deadline or efficacy for treating addiction.\" The missed-opportunity result, the asymptotic shape and the behaviour categories are absent from that record. Note that misunderstandings[1] already uses the safer negative form (\"did not support the idea that a missed opportunity necessarily resets habit formation\"), which is the phrasing to generalise.",
+          "sourceIds": [
+            "bkc-habit-formation"
+          ],
+          "suggestedCorrection": {
+            "en": "Because the trend was modelled across repeated reports rather than scored against a streak, a gap in the record is not in itself evidence that accumulated learning was lost. What this design can show is how automaticity ratings moved as repetitions accumulated, and how much people differed from one another.",
+            "pa": "ਕਿਉਂਕਿ ਰੁਝਾਨ ਲਗਾਤਾਰ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਦੀ ਥਾਂ ਵਾਰ-ਵਾਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਉੱਤੇ ਮਾਡਲ ਕੀਤਾ ਗਿਆ ਸੀ, ਵਿਚਾਲੇ ਛੁੱਟਿਆ ਦਿਨ ਆਪਣੇ ਆਪ ਇਸ ਦਾ ਸਬੂਤ ਨਹੀਂ ਕਿ ਇਕੱਠੀ ਹੋਈ ਸਿੱਖਿਆ ਮੁੱਕ ਗਈ। ਇਹ ਡਿਜ਼ਾਈਨ ਇਹ ਦਿਖਾ ਸਕਦਾ ਹੈ ਕਿ ਦੁਹਰਾਈਆਂ ਇਕੱਠੀਆਂ ਹੋਣ ਨਾਲ ਸਵੈ-ਚਾਲਕਤਾ ਦੇ ਬਿਆਨ ਕਿਵੇਂ ਬਦਲੇ ਅਤੇ ਲੋਕਾਂ ਵਿਚਾਲੇ ਕਿੰਨਾ ਫ਼ਰਕ ਸੀ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "objectives.en[1] / objectives.pa[1]",
+          "issue": "Category imprecision. \"The parts of the Atomic Habits framing that public author material actually supports\" reads as though an author summary could establish empirical validity for some parts. An author summary supports attribution, not validity. The unit's own readings[0].purpose states the intended distinction correctly, and sections[clear-framing-bounded] teaches it correctly, so this is an objective-level wording fix.",
+          "evidenceBasis": "sources.json bkc-clear is kind \"author-framework\" and supports \"Systems, identity and environmental habit design as author proposals\"; readings[0].purpose in this unit already uses the attribution-versus-independent-evidence framing.",
+          "sourceIds": [
+            "bkc-clear"
+          ],
+          "suggestedCorrection": {
+            "en": "State which parts of the Atomic Habits framing can be attributed to the author's public material, and which would need independent evidence.",
+            "pa": "ਦੱਸੋ ਕਿ Atomic Habits ਦੀ ਪੇਸ਼ਕਾਰੀ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਲੇਖਕ ਦੀ ਜਨਤਕ ਸਮੱਗਰੀ ਦੇ ਆਧਾਰ ’ਤੇ ਲੇਖਕ ਦੇ ਨਾਮ ਲਾਏ ਜਾ ਸਕਦੇ ਹਨ, ਅਤੇ ਕਿਹੜਿਆਂ ਲਈ ਵੱਖਰਾ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "caseStudy.analysis.en[0] (\"the account of habits predicts this collapse\"; \"the discipline story explains nothing that the design does not explain better\")",
+          "issue": "Causal and predictive language stronger than an abstract-level habit review supports, and stronger than the unit's own reasoning. The third analysis paragraph correctly keeps rival explanations live (weekend cycling, disliking the new route), so the first paragraph should not foreclose them. The honest and more useful contrast is testability, not explanatory superiority.",
+          "evidenceBasis": "sources.json bkc-habit-review supports how processes are understood in habit psychology, read at abstract level, and \"does not validate a commercial book as treatment\"; the unit's own claims[1].limitation concedes it does not predict what will happen in a particular person's routine.",
+          "sourceIds": [
+            "bkc-habit-review"
+          ],
+          "suggestedCorrection": {
+            "en": "Start by describing what actually changed, because the habit account can already explain this collapse without reference to character. … A routine held in place by context can be expected to fall over when the context is replaced, so the design explanation can be tested while the discipline story cannot.",
+            "pa": "ਪਹਿਲਾਂ ਇਹ ਦੱਸੋ ਕਿ ਅਸਲ ਵਿੱਚ ਕੀ ਬਦਲਿਆ, ਕਿਉਂਕਿ ਆਦਤਾਂ ਵਾਲੀ ਵਿਆਖਿਆ ਇਸ ਟੁੱਟ ਨੂੰ ਕਿਰਦਾਰ ਦਾ ਹਵਾਲਾ ਦਿੱਤੇ ਬਿਨਾਂ ਵੀ ਸਮਝਾ ਸਕਦੀ ਹੈ। … ਸੰਦਰਭ ਦੇ ਸਹਾਰੇ ਖੜ੍ਹੀ ਰੁਟੀਨ ਤੋਂ ਇਹੀ ਆਸ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ ਕਿ ਸੰਦਰਭ ਬਦਲਣ ਉੱਤੇ ਉਹ ਡਿੱਗ ਪਵੇ, ਸੋ ਬਣਤਰ ਵਾਲੀ ਵਿਆਖਿਆ ਪਰਖੀ ਜਾ ਸਕਦੀ ਹੈ, ਅਨੁਸ਼ਾਸਨ ਵਾਲੀ ਕਹਾਣੀ ਨਹੀਂ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "sections[systems-and-people].paragraphs.en[0] (\"Most habit advice imagines one person arranging their own kitchen\")",
+          "issue": "An unsupported quantified generalisation about a literature. No source in the packet characterises the distribution of popular habit advice. The observation is a good one and only needs hedging.",
+          "evidenceBasis": "No source record in sources.json surveys popular habit advice; bkc-clear and bkc-duhigg are individual author frameworks.",
+          "sourceIds": [],
+          "suggestedCorrection": {
+            "en": "Much popular habit advice imagines one person arranging their own kitchen, and a great deal of repeated behaviour is actually arranged by other people.",
+            "pa": "ਆਦਤ ਬਾਰੇ ਬਹੁਤ ਸਾਰੀ ਮਸ਼ਹੂਰ ਸਲਾਹ ਇੱਕ ਬੰਦੇ ਨੂੰ ਆਪਣੀ ਰਸੋਈ ਸਜਾਉਂਦਾ ਕਲਪਦੀ ਹੈ, ਜਦਕਿ ਦੁਹਰਾਏ ਵਿਹਾਰ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਅਸਲ ਵਿੱਚ ਹੋਰ ਲੋਕ ਤਰਤੀਬ ਦਿੰਦੇ ਹਨ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "objectives.pa[4] (\"ਨਸ਼ੇ ਦੀ ਬਿਮਾਰੀ ਦਾ ਇਲਾਜ\")",
+          "issue": "English/Punjabi meaning drift with a substantive consequence. The English says \"a substance use condition\"; the Punjabi says \"the disease of addiction\". ਬਿਮਾਰੀ commits the objective to a disease framing that this book extension deliberately leaves open, and it is inconsistent with the unit's own later Punjabi (\"ਨਸ਼ੇ ਦੀ ਹਾਲਤ\", \"ਪਦਾਰਥ-ਸੰਬੰਧੀ ਹਾਲਤ\").",
+          "evidenceBasis": "sources.json bkc-lewis: \"Publisher endorsement does not settle the disease-model debate\"; this unit's conversations[2].lens.pa and sections[where-design-stops].paragraphs.pa use ਹਾਲਤ rather than ਬਿਮਾਰੀ.",
+          "sourceIds": [
+            "bkc-lewis",
+            "bkc-aud-care"
+          ],
+          "suggestedCorrection": {
+            "en": "Explain why an everyday habit plan is not treatment for a substance use condition.",
+            "pa": "ਸਮਝਾਓ ਕਿ ਰੋਜ�਼ਮਰ੍ਹਾ ਦੀ ਆਦਤ-ਯੋਜਨਾ ਪਦਾਰਥ-ਵਰਤੋਂ ਵਾਲੀ ਹਾਲਤ ਦਾ ਇਲਾਜ ਕਿਉਂ ਨਹੀਂ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "claims[2].limitation.pa (\"ਸਿਰਫ਼ ਸਰਕਾਰੀ ਲੇਖਕ-ਸਾਰ ਵੇਖਿਆ ਗਿਆ\")",
+          "issue": "Mistranslation in a source-access statement, which is the worst place for one. ਸਰਕਾਰੀ means governmental; the English is \"official author summary\", meaning authorised or author-published. The correct term is ਅਧਿਕਾਰਤ.",
+          "evidenceBasis": "claims[2].limitation.en reads \"Only the official author summary was inspected\"; sources.json bkc-clear is titled \"official author summary\" and is the author's own page.",
+          "sourceIds": [
+            "bkc-clear"
+          ],
+          "suggestedCorrection": {
+            "en": "Only the official author summary was inspected; the complete book, worksheets and app were not accessed.",
+            "pa": "ਸਿਰਫ਼ ਅਧਿਕਾਰਤ ਲੇਖਕ-ਸਾਰ ਵੇਖਿਆ ਗਿਆ; ਪੂਰੀ ਕਿਤਾਬ, ਵਰਕਸ਼ੀਟਾਂ ਅਤੇ ਐਪ ਨਹੀਂ ਵੇਖੇ ਗਏ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "sections[lally-modelling].paragraphs.pa[1] (the word rendered \"ਕਮਜ�਼ੋਰ\")",
+          "issue": "Character-encoding corruption: a replacement character sits inside the word for \"weak\", so it will render as a broken glyph for every Punjabi reader of this paragraph.",
+          "evidenceBasis": "Direct inspection of the file; the same word is spelled correctly as ਕਮਜ਼ੋਰ in sections[systems-and-people].paragraphs.pa[0].",
+          "sourceIds": [],
+          "suggestedCorrection": {
+            "en": "Repair the Gurmukhi word so the nukta attaches correctly: ਕਮਜ਼ੋਰ.",
+            "pa": "…ਜਿਸ ਨਾਲ ਇਹ ਖ਼ਿਆਲ ਕਮਜ�਼ੋਰ ਪੈਂਦਾ ਹੈ ਕਿ ਲੜੀ ਟੁੱਟਣ ਨਾਲ ਜਮ੍ਹਾਂ ਕੀਤੀ ਸਿੱਖਿਆ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "conversations[0] (\"Individual environment design and organisational routine analysis\")",
+          "issue": "The second perspective is not held by anyone identifiable. Perspective one is Clear's named framework; perspective two is generic organisational reasoning backed only by bkc-habit-review and a forward reference to the companion Duhigg unit. The contract asks each conversation to identify at least two actual perspectives. Two legitimate fixes: anchor the organisational side in the Duhigg records already in the packet, which explicitly cover individual and organisational routines, or state plainly that the organisational analysis is this unit's own comparison. Do not attribute any case narrative to Duhigg.",
+          "evidenceBasis": "sources.json bkc-duhigg supports \"A popular habit framework and attention to individual and organizational routines\" with full book and case narratives not read; bkc-duhigg-guide \"Identifies assigned topics including cues, craving and organizational routines.\" The contract also warns against forcing a book attribution where only an original comparison is known, so the second option is equally acceptable.",
+          "sourceIds": [
+            "bkc-duhigg",
+            "bkc-duhigg-guide"
+          ],
+          "suggestedCorrection": {
+            "en": "Public overview material for The Power of Habit identifies attention to both individual and organisational routines, and that is the perspective compared here; no case narrative from that book is reconstructed.",
+            "pa": "The Power of Habit ਦੀ ਜਨਤਕ ਪੇਸ਼ਕਾਰੀ ਵਿਅਕਤੀਗਤ ਅਤੇ ਸੰਸਥਾਈ ਰੁਟੀਨਾਂ ਦੋਹਾਂ ਵੱਲ ਧਿਆਨ ਦੱਸਦੀ ਹੈ, ਅਤੇ ਇੱਥੇ ਇਹੀ ਨਜ਼ਰੀਆ ਤੁਲਨਾ ਵਿੱਚ ਹੈ; ਉਸ ਕਿਤਾਬ ਦੀ ਕੋਈ ਕਹਾਣੀ ਮੁੜ ਨਹੀਂ ਬਣਾਈ ਗਈ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "Punjabi terminology across the unit: ਕਲੀਨਿਕਲ (readings[3], integration, caseStudy) versus ਕਲੀਨੀਕੀ (sections[where-design-stops], conversations[2]); ਨਿਊਰੋਸਾਇੰਸ (sections[clear-framing-bounded], claims[2]) versus the anchors' ਨਿਊਰੋਵਿਗਿਆਨ",
+          "issue": "Two Punjabi renderings of \"clinical\" appear inside this one unit, and \"neuroscience\" is rendered differently here than in both anchor units. This is a consistency preference rather than a meaning error, but a learner moving between units in the same room meets two words for one concept. ਦਿਮਾਗ਼ is spelled correctly and consistently in all three units, so the contract's one explicit spelling rule is met.",
+          "evidenceBasis": "Direct comparison of the three unit files; authoring contract requires consistent ਦਿਮਾਗ਼ and faithful translation of substantive teaching.",
+          "sourceIds": [],
+          "suggestedCorrection": {
+            "en": "Use one Punjabi term per concept across the book extension, matching the anchors: ਕਲੀਨੀਕੀ for clinical and ਨਿਊਰੋਵਿਗਿਆਨ for neuroscience.",
+            "pa": "ਪੂਰੇ ਕਿਤਾਬ-ਵਿਸਥਾਰ ਵਿੱਚ ਹਰ ਧਾਰਨਾ ਲਈ ਇੱਕੋ ਪੰਜਾਬੀ ਸ਼ਬਦ ਵਰਤੋ, ਐਂਕਰ ਇਕਾਈਆਂ ਵਾਂਗ: clinical ਲਈ ਕਲੀਨੀਕੀ ਅਤੇ neuroscience ਲਈ ਨਿਊਰੋਵਿਗਿਆਨ।"
+          }
+        },
+        {
+          "severity": "minor",
+          "location": "sections[reviewing-without-moralism] (field \"kind\": \"original-teaching\")",
+          "issue": "Schema drift: one section of nine carries a field the contract's section shape does not define, and the other eight do not carry it. Harmless to a reader but it will trip a strict validator and is inconsistent within the file. The section's empty sourceIds array is correct and should stay, since the content is original teaching.",
+          "evidenceBasis": "Authoring contract section shape: {id, title bilingual, paragraphs bilingual arrays, sourceIds[], level}.",
+          "sourceIds": [],
+          "suggestedCorrection": {
+            "en": "Remove the \"kind\": \"original-teaching\" field, or add it consistently to every section if the schema is being extended deliberately.",
+            "pa": "“kind”: “original-teaching” ਖੇਤਰ ਹਟਾਓ, ਜਾਂ ਜੇ ਸਕੀਮਾ ਜਾਣ-ਬੁੱਝ ਕੇ ਵਧਾਈ ਜਾ ਰਹੀ ਹੈ ਤਾਂ ਇਹ ਹਰ ਸੈਕਸ਼ਨ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ ਜੋੜੋ।"
+          }
+        }
+      ],
+      "strengths": [
+        "Real teaching depth, not headings with advice. The four pre-chosen review observations and the four branching repairs in sections[reviewing-without-moralism] give a learner something to actually do, and each branch maps to a different diagnosis of the plan.",
+        "The house-move case is the strongest piece of reasoning in the three units: it isolates cue reliability and friction as the things that changed, then names two further observations that would overturn the explanation.",
+        "Worked examples are explicitly denied evidential status (\"None of this invented example is evidence about people in general; it is a structure for thinking\"), which is exactly the distinction the brief asks to be preserved.",
+        "Absence of evidence is phrased correctly: \"No direct trial of reading this book has been verified for this lesson\" claims a verification limit rather than the non-existence of a trial.",
+        "The compounding arithmetic is demoted to an illustration rather than a rate of human improvement, and the four laws and identity claim are explicitly not adopted as neuroscience, matching the bkc-clear record.",
+        "No habit-formation day count appears anywhere, including in the misunderstanding entry that rebuts deadline claims, so the contract's fact-record requirement is not triggered.",
+        "Identity language is taught with its failure mode: worth riding on the identity turns a plan into a moral examination, and abandoning a well-designed plan for something you do not value is named as a reasonable outcome rather than a failure.",
+        "AA voluntariness is stated directly, and the unit draws a careful distinction between a chosen service commitment and a general debt created by attending a meeting. The integration section compares a habit review, an AA daily review and clinical care on who holds the standard and what happens when the answer is bad, which keeps them genuinely non-substitutable.",
+        "The clinical boundary is clean: withdrawal risk is flagged, no cessation, tapering or detox guidance appears, no way to self-judge whether a condition is present is offered, and the person's preferences stay inside the care discussion.",
+        "checks[] explain reasoning rather than scoring the reader, and the exercise can be done mentally with nothing written, shared or stored."
+      ],
+      "remainingLimits": [
+        "The Lally study was available to the authors only as a publisher abstract, and I could not open it. My finding on the missed-days attribution is bounded by what sources.json records as checked; it is a documentation and attribution problem, not a judgement that the underlying statement is false.",
+        "Atomic Habits was available only as the author's public summary page, so no part of the four-law or identity framing in this unit could be checked against the book itself.",
+        "conversations[1].evidence describes the course's own daily-review and sponsorship units, which are outside this folder and could not be checked for consistency with the characterisation given here.",
+        "topicIds are habits-addiction and meaning-values. Both are defensible, though objective 4 and two of three checks teach study-design reading, which is what knowledge-evidence covers in the two anchors. Flagged as an optional tagging preference only, not a correction.",
+        "Punjabi was assessed for meaning correspondence, paragraph cardinality and terminology consistency only. Cardinality matches English throughout and no extra instruction appears in either language; register, idiom and the overall readability of the longer Punjabi paragraphs need fluent human review."
+      ]
+    }
+  ],
+  "globalLimits": [
+    "This is an independent editorial and source-bounded review. It is not clinical approval, not fluent-Punjabi approval, and not an authorship or publication sign-off.",
+    "Every assessment is bounded by the access notes in sources.json. I opened no URL and read no full paper, chapter or book, and I verified no source independently. Where a unit's statement exceeds what the packet records as checked, I report that gap rather than asserting the statement is wrong.",
+    "The packet contains no AA source record. The AA material in all three units, including inventory, daily review, sponsorship, service commitments and the voluntariness statements, could therefore not be source-checked here. On the educational and agency criteria it reads well: participation is voluntary, sponsors are never equated with clinicians, and no confession or disclosure is required. It still needs checking against the course's own AA modules.",
+    "Module identifiers in relatedModules and conversations[].links could not be verified from this folder. Two conversation links are not listed in their own unit's relatedModules: bkx-brown-shamecontext in bkx-defenses-function and aa-core-working-with-others in bkx-lembke-reward.",
+    "None of the three units contains an empirical numerical claim, so the contract's {{fact:id}} token and facts.json requirements are not triggered for this set and no facts.json is expected. Fictional example counts (pages, weeks, mornings) are correctly treated as non-empirical. Any later insertion of a figure, such as a habit-formation day count or a dopamine-depletion percentage, would require a verified fact record.",
+    "Punjabi was reviewed within a non-fluent reviewer's ability: meaning correspondence against the English, paragraph and list cardinality, absence of extra or dangerous instruction in either language, and terminology consistency including the contract's ਦਿਮਾਗ਼ rule, which all three units satisfy. Nuance, register, idiom and natural phrasing require a fluent human reviewer.",
+    "The Punjabi terminology divergence is cross-unit rather than local to one file, so a single glossary pass across the book extension would resolve it more cheaply than per-unit edits.",
+    "Across all three units the educational-safety boundaries hold: scenarios are explicitly fictional, no diagnostic quiz or score appears, exercises are mental and request no reader data, no medication, dose, cessation, taper or detox instruction appears, and no trauma-reliving or self-directed memory work is proposed.",
+    "I did not modify any unit file, sources.json or the authoring contract, and I used only Read and Write inside this folder."
+  ]
+}

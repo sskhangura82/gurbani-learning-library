@@ -1,0 +1,164 @@
+{
+  "group": "contracts",
+  "status": "FAIL",
+  "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+  "gates": [
+    {
+      "gate": "science-contracts",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-science.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 7.37,
+      "log": "logs/final-gates/science-contracts.log"
+    },
+    {
+      "gate": "course-contracts",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-courses.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 5.97,
+      "log": "logs/final-gates/course-contracts.log"
+    },
+    {
+      "gate": "room-and-preservation",
+      "command": [
+        "node",
+        "--test",
+        "tests/psychology-room.mjs",
+        "tests/psychology-room-shared-theme.mjs",
+        "tests/integration-preservation.mjs",
+        "tests/mind-integration-preservation.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 27.58,
+      "log": "logs/final-gates/room-and-preservation.log"
+    },
+    {
+      "gate": "workflow-coverage",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "logs/final-gates/workflow-coverage.log"
+    },
+    {
+      "gate": "toolchain-lock",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-toolchain-lock.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "logs/final-gates/toolchain-lock.log"
+    },
+    {
+      "gate": "app-bundles",
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 0.02,
+      "log": "logs/final-gates/app-bundles.log"
+    },
+    {
+      "gate": "app-sri",
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 0.02,
+      "log": "logs/final-gates/app-sri.log"
+    },
+    {
+      "gate": "reader-sri-build",
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/reader-sri-build.log"
+    },
+    {
+      "gate": "script-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 137.89,
+      "log": "logs/final-gates/script-integrity.log"
+    },
+    {
+      "gate": "reader-sri",
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.18,
+      "log": "logs/final-gates/reader-sri.log"
+    },
+    {
+      "gate": "service-worker",
+      "command": [
+        "node",
+        "tests/service-worker.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 10.33,
+      "log": "logs/final-gates/service-worker.log"
+    },
+    {
+      "gate": "core-verification",
+      "command": [
+        "node",
+        "tests/verify.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/core-verification.log"
+    },
+    {
+      "gate": "shared-learning",
+      "command": [
+        "node",
+        "tests/shared-learning.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/shared-learning.log"
+    }
+  ],
+  "scope": "Local integrated working-tree checks; no physical-device or professional content approval."
+}

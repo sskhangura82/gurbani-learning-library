@@ -4,7 +4,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {PSYCHOLOGY_ASSETS} from './psychology-inventory.mjs';
-import {COURSE_ASSETS,COURSE_VERSION} from './mind-course-inventory.mjs';
+import {COURSE_ASSETS} from './mind-course-inventory.mjs';
+import {SCIENCE_ASSETS,SCIENCE_VERSION} from './mind-science-inventory.mjs';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const file=path.join(root,'sw.js'),source=fs.readFileSync(file,'utf8');
 const previous=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]);
@@ -43,6 +44,7 @@ additions.push('./psychology/intellectual-humility.html','./psychology/attention
 // Original public bilingual lessons; reflection writing is never a cache asset.
 additions.push(...PSYCHOLOGY_ASSETS.map(name=>'./'+name));
 additions.push(...COURSE_ASSETS.map(name=>'./'+name));
+additions.push(...SCIENCE_ASSETS.map(name=>'./'+name));
 // The optional YouTube companion shell contains no video, provider scripts or
 // provider metadata. Playback and the full-source corpus require a connection.
 additions.push('./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs');
@@ -52,12 +54,15 @@ const expected={};
 const inventory=new Set([...Object.keys(previous),...additions]);
 for(const name of inventory){
  const pathname=decodeURIComponent(new URL(name,'https://offline.invalid/').pathname);
- if(pathname==='/private-library'||pathname.startsWith('/private-library/'))
-  throw Error('Private-library assets must not enter the public offline manifest.');
+ if(!name.startsWith('./')||/^\/(?:private-library(?:\/|$)|collections\/source-data(?:\/|$)|hukamnama\/(?:events|sources|receipts)(?:\/|$))/i.test(pathname))
+  throw Error('Private or on-demand source assets must not enter the public offline manifest.');
 }
 for(const name of inventory){
- const filename=path.join(root,name.endsWith('/')?name+'index.html':name);
+ const filename=path.resolve(root,name.endsWith('/')?name+'index.html':name);
+ if(!filename.startsWith(root+path.sep)||fs.lstatSync(filename).isSymbolicLink())throw Error('Offline asset must be an ordinary file inside the application: '+name);
  expected[name]=crypto.createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
 }
-const next=source.replace(/const VERSION="[^"]+";/,'const VERSION='+JSON.stringify(COURSE_VERSION)+';').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
+const versionPattern=/^const VERSION="[^"\n]+";$/gm,manifestPattern=/^const EXPECTED=\{[^\n]+\};$/gm;
+if([...source.matchAll(versionPattern)].length!==1||[...source.matchAll(manifestPattern)].length!==1)throw Error('Exactly one worker version and manifest must be rewritten.');
+const next=source.replace(versionPattern,()=>'const VERSION='+JSON.stringify(SCIENCE_VERSION)+';').replace(manifestPattern,()=>'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

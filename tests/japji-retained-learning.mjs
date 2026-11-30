@@ -153,5 +153,5 @@ await test('The actual published normalizer and shared writer cannot erase the n
  assert.equal(norm(JSON.parse(reopened.getItem(L.CONT))).notes['pauri02.line01'],'SYNTHETIC ordinary');
 });
 const report={status:'PASS',total:checks.length,scope:'Japji retained-learning preservation, published old-writer fixture, backup and failure behavior; synthetic records only',checks};
-fs.mkdirSync(new URL('../evidence/mind-courses/regression/contracts/',import.meta.url),{recursive:true});fs.writeFileSync(new URL('../evidence/mind-courses/regression/contracts/japji-retained-learning-verification.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
+fs.mkdirSync(new URL('../evidence/mind-science/regression/contracts/',import.meta.url),{recursive:true});fs.writeFileSync(new URL('../evidence/mind-science/regression/contracts/japji-retained-learning-verification.json',import.meta.url),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify({status:'PASS',total:checks.length}));

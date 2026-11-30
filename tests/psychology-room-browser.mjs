@@ -6,7 +6,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/mind-courses/regression/psychology/browser');await fs.mkdir(out,{recursive:true});
+const out=path.join(root,'evidence/mind-science/regression/psychology/browser');await fs.mkdir(out,{recursive:true});
 const prefix='/psychology-review/';
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
 const server=http.createServer(async(req,res)=>{
@@ -132,4 +132,4 @@ try{
  });await nojs.close();
  report.status='PASS';
 }catch(error){report.status='FAIL';report.error=error.stack;throw error;}
-finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/mind-courses/regression/psychology/browser/report.json'}));}
+finally{await fs.writeFile(path.join(out,'report.json'),JSON.stringify(report,null,2)+'\n');await context?.close();await browser.close();await new Promise(resolve=>server.close(resolve));console.log(JSON.stringify({status:report.status,checks:report.checks.length,report:'evidence/mind-science/regression/psychology/browser/report.json'}));}

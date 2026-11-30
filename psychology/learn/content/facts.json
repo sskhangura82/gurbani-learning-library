@@ -1,0 +1,1447 @@
+[
+  {
+    "id": "aud-h2",
+    "value": 0.49,
+    "display": {
+      "en": "49% (95% CI 43–53%)",
+      "pa": "49% (95% ਭਰੋਸੇ ਦਾ ਅੰਤਰਾਲ 43–53%)"
+    },
+    "estimand": "Proportion of underlying population liability variance attributed to genetic differences",
+    "population": "Twin/adoption samples with varied AUD definitions",
+    "method": "Reconstructed ordinal-data liability meta-analysis",
+    "sourceId": "aud-heritability-verhulst-2015",
+    "locator": "Abstract Results",
+    "certainty": "Moderate; consistent genetically informative designs",
+    "limitations": "Abstract/discussion CI and study-count discrepancy; this uses abstract. Not individual risk or a personal causal share.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 49% (95% CI 43–53%). Proportion of underlying population liability variance attributed to genetic differences.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "autonomic-coupling-sample",
+    "value": 325,
+    "display": {
+      "en": "325 people aged 15 to 55",
+      "pa": "15 ਤੋਂ 55 ਸਾਲ ਦੀ ਉਮਰ ਦੇ 325 ਲੋਕ"
+    },
+    "estimand": "Combined sample across four laboratory studies examining how sympathetic and parasympathetic measures move together at rest, during an acute stress task and during recovery.",
+    "population": "325 participants, 63% female, aged 15 to 55, in four laboratory studies.",
+    "method": "Respiratory sinus arrhythmia as a parasympathetic index and pre-ejection period as a sympathetic index, measured at baseline, during the Trier Social Stress Test and during recovery.",
+    "sourceId": "s-weissman-2021",
+    "locator": "Abstract, methods and results",
+    "certainty": "well supported for the question asked: the two indices moved reciprocally at baseline and during the stress task, but showed coactivation during recovery, with differences by sex, age and baseline level.",
+    "limitations": "Laboratory social-stress task, not daily life. Each index is an indirect proxy for one branch's influence on the heart only, and tells you nothing about the branches' activity at other organs.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted combined sample, not a quotation: N=325, ages 15–55; four prior laboratory studies.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bbd-crp-depression-or",
+    "value": {
+      "OR": 1.46,
+      "CI95": [
+        1.22,
+        1.75
+      ],
+      "studies": 17
+    },
+    "display": {
+      "en": "1.46 (95% confidence interval 1.22–1.75)",
+      "pa": "1.46 (95% ਭਰੋਸਾ ਅੰਤਰਾਲ 1.22–1.75)"
+    },
+    "estimand": "Odds ratio for CRP above 3 mg/L in depression compared with matched healthy controls.",
+    "population": "Depressed and matched healthy participants in 17 case-control studies.",
+    "method": "Random-effects meta-analysis of observational comparisons.",
+    "sourceId": "bbd-osimo-2019",
+    "locator": "PubMed abstract, results.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "An odds ratio is not a risk ratio or probability; adjustment cannot establish causality.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "OR 1.46, 95% CI 1.22–1.75; 17 studies"
+  },
+  {
+    "id": "bbd-crp-depression-prevalence",
+    "value": {
+      "percent": 27,
+      "CI95": [
+        21,
+        34
+      ],
+      "thresholdMgL": 3,
+      "studies": 30
+    },
+    "display": {
+      "en": "27% (95% confidence interval 21–34), using CRP above 3 mg/L",
+      "pa": "27% (95% ਭਰੋਸਾ ਅੰਤਰਾਲ 21–34), CRP 3 mg/L ਤੋਂ ਵੱਧ ਦੀ ਹੱਦ ਨਾਲ"
+    },
+    "estimand": "Pooled prevalence of CRP above 3 mg/L among participants with depression.",
+    "population": "Participants with depression in 30 contributing prevalence studies; this is a subset of the complete review.",
+    "method": "Random-effects meta-analysis of observational studies.",
+    "sourceId": "bbd-osimo-2019",
+    "locator": "PubMed abstract, results.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Threshold-specific, heterogeneous observational estimate; does not show inflammation caused the depression.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "The prevalence of low-grade inflammation in depressed patients was 27% (95% CI 21–34%; 30 studies)."
+  },
+  {
+    "id": "bbd-infliximab-high-crp-response",
+    "value": {
+      "activeResponders": 8,
+      "activeN": 13,
+      "placeboResponders": 3,
+      "placeboN": 9,
+      "activePercent": 62,
+      "placeboPercent": 33,
+      "p": 0.19
+    },
+    "display": {
+      "en": "62% (8 of 13) versus 33% (3 of 9), a statistically nonsignificant difference (P=.19)",
+      "pa": "62% (13 ਵਿੱਚੋਂ 8) ਦੇ ਮੁਕਾਬਲੇ 33% (9 ਵਿੱਚੋਂ 3), ਜੋ ਅੰਕੜਿਆਂ ਮੁਤਾਬਕ ਨਿਰਣਾਇਕ ਫ਼ਰਕ ਨਹੀਂ ਸੀ (P=.19)"
+    },
+    "estimand": "Exploratory response rates in the baseline hs-CRP above 5 mg/L subgroup; response was a reduction of at least half on HAM-D at any study point.",
+    "population": "Small subgroup within a randomized trial of treatment-resistant depression; not the whole randomized sample.",
+    "method": "Exploratory subgroup analysis of a placebo-controlled trial whose overall treatment comparison was negative.",
+    "sourceId": "bbd-raison-2013",
+    "locator": "PubMed abstract, results.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "The subgroup difference was not statistically significant; an interaction signal is not the same test. Not a validated selection rule or treatment recommendation.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "62% (8 of 13 patients) vs 33% (3 of 9 patients) (P = .19)"
+  },
+  {
+    "id": "bbd-leucht-meta-analyses-count",
+    "value": 94,
+    "display": {
+      "en": "94 meta-analyses",
+      "pa": "94 ਮੈਟਾ-ਵਿਸ਼ਲੇਸ਼ਣ"
+    },
+    "estimand": "Number of meta-analyses assembled for a qualitative comparison across psychiatric and general medical medication effects.",
+    "population": "Selected meta-analyses covering medicines used for psychiatric and general medical disorders.",
+    "method": "Review of meta-analyses across heterogeneous diseases and outcomes.",
+    "sourceId": "bbd-leucht-2012",
+    "locator": "PubMed abstract, results and conclusions.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Not a comprehensive current ranking; clinical meaning, comparators, harms and time horizons differ.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "We included 94 meta-analyses."
+  },
+  {
+    "id": "bbd-perinatal-depression-share",
+    "value": {
+      "lowerBoundPercent": 10
+    },
+    "display": {
+      "en": "more than 10% of women who are pregnant or have recently given birth worldwide",
+      "pa": "ਦੁਨੀਆ ਭਰ ਵਿੱਚ ਗਰਭਵਤੀ ਜਾਂ ਹਾਲ ਹੀ ਵਿੱਚ ਬੱਚੇ ਨੂੰ ਜਨਮ ਦੇਣ ਵਾਲੀਆਂ 10% ਤੋਂ ਵੱਧ ਔਰਤਾਂ"
+    },
+    "estimand": "WHO public-health estimate of depression around pregnancy and recent childbirth.",
+    "population": "Women worldwide who are pregnant or have recently given birth, as described by the fact sheet.",
+    "method": "Official public summary; detailed pooling and timeframe definitions are not specified on the page.",
+    "sourceId": "bbd-who-depression",
+    "locator": "Current fact sheet, scope of depression.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Not an individual probability, not a causal hormonal estimate, and not proof of a common rate in every setting.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "More than 10% of pregnant women and women who have just given birth worldwide experience depression."
+  },
+  {
+    "id": "bbd-probiotics-mdd-trials",
+    "value": {
+      "trials": 42,
+      "interventions": 22
+    },
+    "display": {
+      "en": "42 eligible trials covering 22 interventions",
+      "pa": "22 ਦਖ਼ਲਾਂ ਨੂੰ ਸਮੇਟਣ ਵਾਲੇ 42 ਯੋਗ ਟ੍ਰਾਇਲ"
+    },
+    "estimand": "Number of eligible trials and intervention nodes in the network.",
+    "population": "Adults with major depressive disorder in eligible randomized trials.",
+    "method": "Systematic review and network meta-analysis; searches included trials through 2022.",
+    "sourceId": "bbd-zhao-2025",
+    "locator": "PubMed abstract, results and limitations.",
+    "certainty": "Authors rated certainty from moderate to very low, varying by comparison.",
+    "limitations": "No direct probiotic-versus-antidepressant trial; indirect ranking does not establish formal noninferiority or equivalent safety.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Forty-two trials covering 22 interventions were included."
+  },
+  {
+    "id": "bbd-sert-gene-no-association",
+    "value": {
+      "associationStudyN": 115257,
+      "collaborativeMetaN": 43165
+    },
+    "display": {
+      "en": "115,257 participants in one association study and 43,165 in a collaborative meta-analysis",
+      "pa": "ਇੱਕ ਸੰਬੰਧ ਅਧਿਐਨ ਵਿੱਚ 115,257 ਅਤੇ ਇੱਕ ਸਾਂਝੇ ਮੈਟਾ-ਵਿਸ਼ਲੇਸ਼ਣ ਵਿੱਚ 43,165 ਭਾਗੀਦਾਰ"
+    },
+    "estimand": "Sample sizes of the two largest and highest-quality transporter-gene studies described by the umbrella review.",
+    "population": "Participants in two distinct genetic evidence sources; do not add their samples as if deduplication were established.",
+    "method": "Umbrella-review report of large genetic association and gene-by-stress evidence.",
+    "sourceId": "bbd-moncrieff-2023",
+    "locator": "PubMed abstract, genetic results.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "A negative association for these candidate-gene questions does not rule out all genetic or serotonin-related contributions; this review did not test medication efficacy.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "n = 115,257 and n = 43,165"
+  },
+  {
+    "id": "bbd-sleep-cycle-minutes",
+    "value": {
+      "low": 80,
+      "high": 100
+    },
+    "display": {
+      "en": "about 80–100 minutes",
+      "pa": "ਲਗਭਗ 80–100 ਮਿੰਟ"
+    },
+    "estimand": "Approximate usual duration of a repeating sleep cycle in the NHLBI public description.",
+    "population": "General sleep physiology, with variation across people, ages and nights.",
+    "method": "Official educational summary, not a new measured sample or an individual target.",
+    "sourceId": "bbd-nhlbi-sleep-stages",
+    "locator": "Sleep cycles section.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Approximate ranges do not establish an individual sleep requirement or diagnosis.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "The cycle starts over every 80 to 100 minutes."
+  },
+  {
+    "id": "bbd-sleep-cycles-per-night",
+    "value": {
+      "low": 4,
+      "high": 6
+    },
+    "display": {
+      "en": "four to six cycles per night",
+      "pa": "ਇੱਕ ਰਾਤ ਵਿੱਚ ਚਾਰ ਤੋਂ ਛੇ ਚੱਕਰ"
+    },
+    "estimand": "Typical number of nightly sleep cycles in the NHLBI public description.",
+    "population": "General sleep physiology, varying with age, duration and circumstances.",
+    "method": "Official educational summary, not an individual clinical cutoff.",
+    "sourceId": "bbd-nhlbi-sleep-stages",
+    "locator": "Sleep cycles section.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Do not infer a failed night, disease or optimal tracker score from this descriptive range.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Usually there are four to six cycles per night."
+  },
+  {
+    "id": "bbd-social-jetlag-sample",
+    "value": 501,
+    "display": {
+      "en": "501 volunteers",
+      "pa": "501 ਸਵੈਇੱਛੁਕ ਭਾਗੀਦਾਰਾਂ"
+    },
+    "estimand": "Size of the questionnaire sample, not prevalence or an effect estimate.",
+    "population": "Volunteer participants completing chronotype and related questionnaires.",
+    "method": "Cross-sectional questionnaire study.",
+    "sourceId": "bbd-wittmann-2006",
+    "locator": "PubMed abstract, methods.",
+    "certainty": "See design and limitations; no editorial label is a formal GRADE rating.",
+    "limitations": "Not a random population census; correlations do not establish direction or causation.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary/public-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "501 volunteers were asked to fill out the Munich ChronoType Questionnaire"
+  },
+  {
+    "id": "bpd-followup-years",
+    "value": 16,
+    "display": {
+      "en": "16",
+      "pa": "16"
+    },
+    "estimand": "Length in years of the prospective cohort observation period",
+    "population": "Initially hospitalized McLean BPD cohort",
+    "method": "Kaplan–Meier prospective follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Methods: follow-up assessments and Results",
+    "certainty": "Verified study-design definition; not an estimate of individual prognosis.",
+    "limitations": "Specific to the McLean initially hospitalized cohort and the study definitions. Sustained attainment is not permanent cure or current status.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original factual extraction from the inspected cohort methods/results: Length in years of the prospective cohort observation period = 16.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-h2",
+    "value": 46,
+    "display": {
+      "en": "46% (95% CI 39–53%)",
+      "pa": "46% (95% ਭਰੋਸੇ ਦਾ ਅੰਤਰਾਲ 39–53%)"
+    },
+    "estimand": "Heritability of clinically diagnosed BPD liability",
+    "population": "Swedish registers; births 1973–1993; ascertainment 1997–2013",
+    "method": "Family-relatedness structural-equation model",
+    "sourceId": "bpd-heritability-skoglund-2021",
+    "locator": "Abstract Results",
+    "certainty": "Moderate observational estimate",
+    "limitations": "Ascertainment, model assumptions and error matter; remaining variance is not a measured trauma fraction.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 46% (95% CI 39–53%). Heritability of clinically diagnosed BPD liability.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-pgs-allofus",
+    "value": 2.6,
+    "display": {
+      "en": "2.6% in the independent All of Us replication sample",
+      "pa": "ਵੱਖਰੇ All of Us ਦੁਹਰਾਈ ਨਮੂਨੇ ਵਿੱਚ 2.6%"
+    },
+    "estimand": "PGS liability-scale R²",
+    "population": "All of Us replication; European ancestry",
+    "method": "Independent replication",
+    "sourceId": "bpd-gwas-streit-2026",
+    "locator": "PGS section",
+    "certainty": "Early for clinical prediction",
+    "limitations": "Do not assume equivalent performance across ancestries.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 2.6% in the independent All of Us replication sample. PGS liability-scale R².",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-pgs-discovery",
+    "value": 4.6,
+    "display": {
+      "en": "4.6% of liability variance in leave-one-dataset-out analyses",
+      "pa": "ਹਰ ਵਾਰ ਇੱਕ ਡਾਟਾਸੈੱਟ ਵੱਖ ਰੱਖਣ ਵਾਲੀਆਂ ਜਾਂਚਾਂ ਵਿੱਚ ਅੰਦਰੂਨੀ ਝੁਕਾਅ ਦੇ ਫ਼ਰਕ ਦਾ 4.6%"
+    },
+    "estimand": "Weighted average PGS liability-scale R²",
+    "population": "Five discovery datasets, European ancestry; assumed lifetime prevalence 1.5%",
+    "method": "PRS-CS leave-one-dataset-out prediction; liability conversion",
+    "sourceId": "bpd-gwas-streit-2026",
+    "locator": "PGS section/Figure 3",
+    "certainty": "Early for clinical prediction",
+    "limitations": "Not external replication, individual diagnosis, or family-study heritability.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 4.6% of liability variance in leave-one-dataset-out analyses. Weighted average PGS liability-scale R².",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-pgs-spain",
+    "value": 3.1,
+    "display": {
+      "en": "3.1% in the independent Spanish replication sample",
+      "pa": "ਸਪੇਨ ਦੇ ਵੱਖਰੇ ਦੁਹਰਾਈ ਨਮੂਨੇ ਵਿੱਚ 3.1%"
+    },
+    "estimand": "PGS liability-scale R²",
+    "population": "Spain 2 replication; European ancestry",
+    "method": "Independent replication",
+    "sourceId": "bpd-gwas-streit-2026",
+    "locator": "PGS section",
+    "certainty": "Early for clinical prediction",
+    "limitations": "Sample specific; not a diagnostic success rate.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 3.1% in the independent Spanish replication sample. PGS liability-scale R².",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-recovery-eight",
+    "value": 40,
+    "display": {
+      "en": "40% cumulatively attained an eight-year recovery",
+      "pa": "ਕੁੱਲ ਅੰਦਾਜ਼ੇ ਅਨੁਸਾਰ 40% ਨੇ ਅੱਠ ਸਾਲ ਚੱਲਣ ਵਾਲੀ ਰਿਕਵਰੀ ਹਾਸਲ ਕੀਤੀ"
+    },
+    "estimand": "Cumulative remission-plus-functioning attainment over sixteen years",
+    "population": "McLean initial inpatient cohort",
+    "method": "Kaplan–Meier follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Abstract/Results",
+    "certainty": "Moderate",
+    "limitations": "Distinct from symptom remission; selected cohort.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 40% cumulatively attained an eight-year recovery. Cumulative remission-plus-functioning attainment over sixteen years.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-recovery-two",
+    "value": 60,
+    "display": {
+      "en": "60% cumulatively attained recovery lasting at least two years during the same follow-up",
+      "pa": "ਉਸੇ ਫਾਲੋ-ਅੱਪ ਦੌਰਾਨ ਕੁੱਲ ਅੰਦਾਜ਼ੇ ਅਨੁਸਾਰ 60% ਨੇ ਘੱਟੋ-ਘੱਟ ਦੋ ਸਾਲ ਚੱਲਣ ਵਾਲੀ ਰਿਕਵਰੀ ਹਾਸਲ ਕੀਤੀ"
+    },
+    "estimand": "Cumulative attainment of remission plus social/vocational functioning",
+    "population": "Initially hospitalized McLean BPD cohort",
+    "method": "Prospective Kaplan–Meier estimate",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Abstract/Results",
+    "certainty": "Moderate, selected observational cohort",
+    "limitations": "Recovery definition includes a sustaining relationship and competent consistent full-time work/study/homemaking; not a moral standard.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 60% cumulatively attained recovery lasting at least two years during the same follow-up. Cumulative attainment of remission plus social/vocational functioning.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-remission-eight",
+    "value": 78,
+    "display": {
+      "en": "78% cumulatively attained an eight-year symptom remission",
+      "pa": "ਕੁੱਲ ਅੰਦਾਜ਼ੇ ਅਨੁਸਾਰ 78% ਨੇ ਅੱਠ ਸਾਲ ਚੱਲਣ ਵਾਲੀ ਲੱਛਣਾਂ ਦੀ ਰਿਮਿਸ਼ਨ ਹਾਸਲ ਕੀਤੀ"
+    },
+    "estimand": "Cumulative attainment over sixteen-year follow-up",
+    "population": "McLean initial inpatient cohort",
+    "method": "Kaplan–Meier follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Results",
+    "certainty": "Moderate",
+    "limitations": "Not proportion continuously remitted from baseline; selected cohort.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 78% cumulatively attained an eight-year symptom remission. Cumulative attainment over sixteen-year follow-up.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-remission-two",
+    "value": 99,
+    "display": {
+      "en": "99% cumulatively attained a symptom remission lasting at least two years during sixteen years of follow-up",
+      "pa": "ਸੋਲਾਂ ਸਾਲਾਂ ਦੇ ਫਾਲੋ-ਅੱਪ ਦੌਰਾਨ ਕੁੱਲ ਅੰਦਾਜ਼ੇ ਅਨੁਸਾਰ 99% ਨੇ ਘੱਟੋ-ਘੱਟ ਦੋ ਸਾਲ ਚੱਲਣ ਵਾਲੀ ਲੱਛਣਾਂ ਦੀ ਰਿਮਿਸ਼ਨ ਹਾਸਲ ਕੀਤੀ"
+    },
+    "estimand": "Cumulative attainment, not endpoint prevalence or cure",
+    "population": "Initially hospitalized McLean BPD cohort",
+    "method": "Kaplan–Meier prospective follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Results/Table 1 description",
+    "certainty": "Moderate, selected observational cohort",
+    "limitations": "Remission is below study diagnostic criteria, not complete absence of distress; mortality/attrition/generalizability matter.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 99% cumulatively attained a symptom remission lasting at least two years during sixteen years of follow-up. Cumulative attainment, not endpoint prevalence or cure.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-sustain-long-years",
+    "value": 8,
+    "display": {
+      "en": "8",
+      "pa": "8"
+    },
+    "estimand": "Longer sustained remission/recovery interval in years",
+    "population": "Initially hospitalized McLean BPD cohort",
+    "method": "Kaplan–Meier prospective follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Methods: sustained intervals and Results",
+    "certainty": "Verified study-design definition; not an estimate of individual prognosis.",
+    "limitations": "Specific to the McLean initially hospitalized cohort and the study definitions. Sustained attainment is not permanent cure or current status.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original factual extraction from the inspected cohort methods/results: Longer sustained remission/recovery interval in years = 8.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bpd-sustain-short-years",
+    "value": 2,
+    "display": {
+      "en": "2",
+      "pa": "2"
+    },
+    "estimand": "Shorter sustained remission/recovery interval in years",
+    "population": "Initially hospitalized McLean BPD cohort",
+    "method": "Kaplan–Meier prospective follow-up",
+    "sourceId": "bpd-remission-zanarini-2012",
+    "locator": "Methods: definitions of remission and recovery",
+    "certainty": "Verified study-design definition; not an estimate of individual prognosis.",
+    "limitations": "Specific to the McLean initially hospitalized cohort and the study definitions. Sustained attainment is not permanent cure or current status.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original factual extraction from the inspected cohort methods/results: Shorter sustained remission/recovery interval in years = 2.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "bwas-total-sample",
+    "value": 50000,
+    "display": {
+      "en": "around 50,000 people",
+      "pa": "ਲਗਭਗ 50,000 ਲੋਕ"
+    },
+    "estimand": "Combined sample size of the three large datasets used to estimate how brain-wide association effect sizes and replication rates vary with sample size.",
+    "population": "Participants across three of the largest available neuroimaging datasets.",
+    "method": "Resampling analysis of existing large datasets at many simulated sample sizes.",
+    "sourceId": "s-marek-2022",
+    "locator": "Abstract, methods",
+    "certainty": "well supported as reported.",
+    "limitations": "The studied brain-wide associations with complex traits were often small. These findings do not establish a universal sample threshold. Lesion, intervention and within-person designs may capture larger effects, but need their own power and precision planning; they are not automatically exempt from sample-size requirements.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted sample description, not a quotation: approximately 50,000 participants across the large datasets used to examine BWAS reproducibility.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "chronic-pain-adults-2023",
+    "value": {
+      "percent": 24.3,
+      "CI95": [
+        23.7,
+        24.9
+      ]
+    },
+    "display": {
+      "en": "24.3% of adults reported chronic pain",
+      "pa": "24.3% ਬਾਲਗਾਂ ਨੇ ਲੰਮੇ ਦਰਦ ਦੀ ਰਿਪੋਰਟ ਕੀਤੀ"
+    },
+    "estimand": "Weighted prevalence of chronic pain under the NHIS operational definition.",
+    "population": "US civilian noninstitutionalized adults aged 18 and older, NHIS 2023.",
+    "method": "Cross-sectional national household survey; self-reported pain on most days or every day during the reference period.",
+    "sourceId": "s-nchs-db518",
+    "locator": "Key findings; Table 1; definitions and methods",
+    "certainty": "Moderate",
+    "limitations": "Self-report population estimate, not a causal mechanism, diagnostic confirmation, or worldwide prevalence. Institutionalized populations were outside the sampling frame; nonresponse can affect estimates.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Reported estimate24.3%; 95%CI23.7–24.9.",
+    "retrievalRefs": [
+      "turn107505282search5",
+      "turn107505282search7"
+    ]
+  },
+  {
+    "id": "cortex-mass-share",
+    "value": 82,
+    "display": {
+      "en": "82% of brain mass",
+      "pa": "ਦਿਮਾਗ਼ ਦੇ ਭਾਰ ਦਾ 82%"
+    },
+    "estimand": "Share of total brain mass made up by the cerebral cortex in the brains counted.",
+    "population": "The same post-mortem adult male human brains.",
+    "method": "Weighing of dissected brain divisions alongside isotropic fractionator counting.",
+    "sourceId": "s-azevedo-2009",
+    "locator": "Abstract, cortical comparison sentence",
+    "certainty": "Verified reported share for the sampled brains; not a clinical threshold.",
+    "limitations": "A small post-mortem sample; the exact share depends on where the dissection boundary between cortex and underlying structures is drawn.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted estimate, not a quotation: cerebral-cortex mass share 82% in the sampled brains.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "cortex-neuron-share",
+    "value": 19,
+    "display": {
+      "en": "19% of the brain's neurons",
+      "pa": "ਦਿਮਾਗ਼ ਦੇ ਨਿਊਰੋਨਾਂ ਵਿੱਚੋਂ 19%"
+    },
+    "estimand": "Share of all brain neurons located in the cerebral cortex.",
+    "population": "The same post-mortem adult male human brains.",
+    "method": "Isotropic fractionator counting of separately dissected brain divisions.",
+    "sourceId": "s-azevedo-2009",
+    "locator": "Abstract, cortical comparison sentence",
+    "certainty": "Verified reported share for the sampled brains. Neuron number alone does not rank the functional importance of brain divisions.",
+    "limitations": "Small post-mortem sample; dissection-boundary dependent. The figure says nothing about how important any division is, only where cells are.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted estimate, not a quotation: cerebral-cortex share of counted brain neurons 19%.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "high-impact-pain-2023",
+    "value": {
+      "percent": 8.5,
+      "CI95": [
+        8.1,
+        8.9
+      ]
+    },
+    "display": {
+      "en": "8.5% reported high-impact chronic pain",
+      "pa": "8.5% ਨੇ ਵੱਡੀ ਰੁਕਾਵਟ ਵਾਲੇ ਲੰਮੇ ਦਰਦ ਦੀ ਰਿਪੋਰਟ ਕੀਤੀ"
+    },
+    "estimand": "Weighted prevalence of high-impact chronic pain under the NHIS definition.",
+    "population": "US civilian noninstitutionalized adults aged 18 and older, NHIS 2023.",
+    "method": "Survey definition: chronic pain plus activity limitation on most days or every day.",
+    "sourceId": "s-nchs-db518",
+    "locator": "Key findings; Table 1; definitions",
+    "certainty": "Moderate",
+    "limitations": "Denominator is all surveyed target-population adults, not only adults with pain. It describes frequency and activity impact, not a particular diagnosis or mechanism.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Reported estimate8.5%; 95%CI8.1–8.9.",
+    "retrievalRefs": [
+      "turn107505282search5",
+      "turn107505282search7"
+    ]
+  },
+  {
+    "id": "insomnia-depression-odds",
+    "value": {
+      "randomEffects": {
+        "OR": 2.6,
+        "CI95": [
+          1.98,
+          3.42
+        ]
+      },
+      "outlierAdjustedFixedEffects": {
+        "OR": 2.1,
+        "CI95": [
+          1.86,
+          2.38
+        ]
+      }
+    },
+    "display": {
+      "en": "OR 2.60 (95% CI 1.98–3.42), with an outlier-adjusted estimate of 2.10 (1.86–2.38)",
+      "pa": "OR 2.60 (95% CI 1.98–3.42), ਬਾਹਰੀ ਨਤੀਜਾ ਹਟਾਉਣ ਮਗਰੋਂ 2.10 (1.86–2.38)"
+    },
+    "estimand": "Pooled odds of later depression associated with baseline insomnia.",
+    "population": "Longitudinal epidemiological samples meeting review criteria; participants without depression at baseline.",
+    "method": "Meta-analysis; primary random-effects estimate, with an outlier-adjusted fixed-effects sensitivity result.",
+    "sourceId": "s-baglioni-2011",
+    "locator": "Abstract: Results and limitations",
+    "certainty": "Moderate",
+    "limitations": "Observational association, potentially confounded. Follow-up, samples and definitions vary. Odds ratios are not risk ratios; absolute risks require an appropriate baseline and time period.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Random-effects OR 2.60 [1.98,3.42]; adjusted fixed-effects OR 2.10 [1.86,2.38].",
+    "retrievalRefs": [
+      "turn936473445search4",
+      "turn936473445search5"
+    ]
+  },
+  {
+    "id": "interstitial-space-increase",
+    "value": {
+      "relativeIncreasePercent": 60
+    },
+    "display": {
+      "en": "an approximately 60% relative increase in interstitial-space volume",
+      "pa": "ਇੰਟਰਸਟੀਸ਼ਲ ਥਾਂ ਦੇ ਆਇਤਨ ਵਿੱਚ ਲਗਭਗ 60% ਸਾਪੇਖ ਵਾਧਾ"
+    },
+    "estimand": "Reported relative difference in interstitial/extracellular-space volume fraction between wake and sleep/anesthesia states.",
+    "population": "Mouse experiments in the original Xie study.",
+    "method": "In vivo experimental estimates using tetramethylammonium measurements alongside separate tracer experiments.",
+    "sourceId": "s-xie-2013",
+    "locator": "Abstract and selected extracellular-space results",
+    "certainty": "Moderate",
+    "limitations": "Not a 60% expansion of the whole brain, not a percentage of waste removed, and not a human estimate. State, tracer and measurement differences are part of the active clearance debate.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Abstract approximation: 60% interstitial-space increase.",
+    "retrievalRefs": [
+      "turn756742498search0",
+      "turn756742498search1"
+    ]
+  },
+  {
+    "id": "lifespan-analysis-sample",
+    "value": 3802,
+    "display": {
+      "en": "3,802 people in the main topology analysis",
+      "pa": "ਮੁੱਖ ਨੈੱਟਵਰਕ ਬਣਤਰ ਵਿਸ਼ਲੇਸ਼ਣ ਵਿੱਚ 3,802 ਲੋਕ"
+    },
+    "estimand": "Number in the cross-sectional neurotypical subset used for graph-metric topology analysis.",
+    "population": "Neurotypical subset drawn from pooled diffusion-imaging datasets spanning the lifespan.",
+    "method": "Graph metrics calculated on normalized weighted networks after image tracking/harmonization; subset explicitly distinguished from the 4,216-image preparation total.",
+    "sourceId": "s-mousley-2025",
+    "locator": "Results, first paragraph.",
+    "certainty": "Verified directly in the indexed original Results passage.",
+    "limitations": "Subset selection and uneven age coverage limit generalization; this remains cross-sectional, not a within-person developmental clock.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: main neurotypical cross-sectional topology subset n=3,802; pooled preparation sample N=4,216.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "lifespan-turning-points",
+    "value": "9, 32, 66, 83",
+    "display": {
+      "en": "around ages nine, 32, 66 and 83",
+      "pa": "ਲਗਭਗ 9, 32, 66 ਅਤੇ 83 ਸਾਲ ਦੀ ਉਮਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ"
+    },
+    "estimand": "Ages at which the direction of age-related change in diffusion-imaging network organisation shifted, identified as turning points in a low-dimensional projection of twelve graph-theory measures.",
+    "population": "Main topology analysis used a cross-sectional neurotypical subset of the pooled lifespan imaging data.",
+    "method": "Graph metrics from harmonized structural networks; age-predicted metrics projected through multiple UMAP parameterizations, then turning points identified across projections.",
+    "sourceId": "s-mousley-2025",
+    "locator": "Abstract and Results: Construction of lifespan epochs.",
+    "certainty": "mixed or developing. A single recent study using one analysis pipeline on pooled cross-sectional data; these ages are not an established developmental boundary and have not been replicated independently in this course's reading.",
+    "limitations": "Cross-sectional data cannot show change within a person. Pooled datasets differ in scanners, protocols and populations. The turning points describe white-matter network organisation only, not maturity, judgement or legal capacity, and they do not make any age an 'adulthood cutoff'.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted result, not a quotation: population-level topology turning points near ages 9, 32, 66 and 83.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "median-neuroimaging-sample",
+    "value": 25,
+    "display": {
+      "en": "about 25 people",
+      "pa": "ਲਗਭਗ 25 ਲੋਕ"
+    },
+    "estimand": "Median sample size of neuroimaging studies, cited as the typical size inherited from classical brain-mapping work.",
+    "population": "The published human neuroimaging literature as characterised by the authors.",
+    "method": "Stated by the authors as background to their analysis of how effect size and reproducibility change with sample size.",
+    "sourceId": "s-marek-2022",
+    "locator": "Abstract, background sentence",
+    "certainty": "Verified as a background statistic cited in the 2022 paper; not an independently updated estimate of the current literature.",
+    "limitations": "Medians shift over time and differ by subfield and design. A small sample is appropriate for some questions, such as mapping a sensory response, and inadequate for others, such as linking brain measures to mental-health traits.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted background statistic, not a quotation: authors cited a historical median neuroimaging sample near 25, not a current census of the field.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "mh-insomnia-duration",
+    "value": {
+      "nightsPerWeekAtLeast": 3,
+      "monthsAtLeast": 3
+    },
+    "display": {
+      "en": "sleep difficulty on at least three nights each week over a period of three months or longer",
+      "pa": "ਤਿੰਨ ਮਹੀਨੇ ਜਾਂ ਵੱਧ ਸਮੇਂ ਲਈ ਹਰ ਹਫ਼ਤੇ ਘੱਟੋ-ਘੱਟ ਤਿੰਨ ਰਾਤਾਂ ਸੌਣ ਦੀ ਮੁਸ਼ਕਲ"
+    },
+    "estimand": "Frequency and duration description for chronic insomnia in the NHLBI public diagnostic page; not prevalence or a treatment effect.",
+    "population": "People assessed for insomnia; clinical opportunity, daytime impairment and differential assessment are also required.",
+    "method": "Official clinical education summary of diagnostic frequency and duration.",
+    "sourceId": "mcs-nhlbi-insomnia-diagnosis",
+    "locator": "Opening diagnostic section.",
+    "certainty": "Diagnostic convention, not an empirical effect-size certainty rating.",
+    "limitations": "This threshold alone cannot diagnose insomnia and is not a requirement to wait before seeking help.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT clinical_expansion — independent official-source verification",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "occurs 3 or more nights a week and lasts for 3 months or longer"
+  },
+  {
+    "id": "mh-lifetime-risk-75",
+    "value": {
+      "male": 46.4,
+      "maleCI95": [
+        44.9,
+        47.8
+      ],
+      "female": 53.1,
+      "femaleCI95": [
+        51.9,
+        54.3
+      ],
+      "ageEndpoint": 75
+    },
+    "display": {
+      "en": "Estimated cumulative risk by age 75 was 46.4% (95% confidence interval 44.9–47.8) for male respondents and 53.1% (95% confidence interval 51.9–54.3) for female respondents.",
+      "pa": "75 ਸਾਲ ਦੀ ਉਮਰ ਤੱਕ ਅੰਦਾਜ਼ੀ ਇਕੱਠਾ ਜੋਖ਼ਮ ਪੁਰਸ਼ ਉੱਤਰਦਾਤਿਆਂ ਲਈ 46.4% (95% ਭਰੋਸਾ ਅੰਤਰਾਲ 44.9–47.8) ਅਤੇ ਔਰਤ ਉੱਤਰਦਾਤਿਆਂ ਲਈ 53.1% (95% ਭਰੋਸਾ ਅੰਤਰਾਲ 51.9–54.3) ਸੀ।"
+    },
+    "estimand": "Estimated morbid risk of at least one of 13 assessed DSM-IV disorders by age 75, stratified by sex as recorded in the surveys.",
+    "population": "156,331 adult respondents in 32 World Mental Health surveys from 29 countries, administered 2001–2022; not all countries or all diagnoses.",
+    "method": "Cross-sectional face-to-face surveys with structured diagnostic interview, retrospective onset reports and projected cumulative risk, with survey weighting and clustering.",
+    "sourceId": "mcs-mcgrath-lifetime",
+    "locator": "Author manuscript abstract, Outcomes; final article DOI10.1016/S2215-0366(23)00193-1.",
+    "certainty": "Observational population estimate; uncertainty includes sampling and retrospective/coverage limitations. This is not a GRADE treatment rating.",
+    "limitations": "Not current prevalence, not the proportion currently unwell, not a person's prognosis, and not a census of every possible disorder. Confidence intervals do not remove recall or measurement bias.",
+    "checked": "2026-11-29",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Morbid risk by age 75 was substantially higher – 46·4% (44·9-47·8%) for males and 53·1% (51·9-54·3%) for females.",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary-source verification"
+  },
+  {
+    "id": "mh-onset-before-18",
+    "value": {
+      "percent": 48.4,
+      "beforeAge": 18,
+      "anyDisorderStudies": 14
+    },
+    "display": {
+      "en": "In the pooled any-disorder analysis, 48.4% of cases had begun before age 18.",
+      "pa": "ਕਿਸੇ ਵੀ ਮਾਨਸਿਕ ਹਾਲਤ ਵਾਲੇ ਇਕੱਠੇ ਵਿਸ਼ਲੇਸ਼ਣ ਵਿੱਚ 48.4% ਮਾਮਲਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ 18 ਸਾਲ ਦੀ ਉਮਰ ਤੋਂ ਪਹਿਲਾਂ ਹੋਈ ਸੀ।"
+    },
+    "estimand": "Proportion of people with a mental disorder whose onset preceded age 18 in the pooled any-disorder analysis.",
+    "population": "Any-disorder analysis drew on 14 studies within a broader review of 192 epidemiological studies with 708,561 participants; the whole review's participant total must not be attached to this single estimate.",
+    "method": "Meta-analysis of population epidemiological studies, with variation in diagnoses, samples and definitions of onset.",
+    "sourceId": "mcs-solmi-onset",
+    "locator": "Abstract and Global age at onset/Table1 discussion; DOI10.1038/s41380-021-01161-7; online2021, journal issue2022.",
+    "certainty": "Meta-analytic descriptive estimate with heterogeneous onset definitions and diagnosis-specific patterns; not a GRADE treatment rating.",
+    "limitations": "Not a claim that half of all children have a disorder. Onset differs from diagnosis and service contact; pooled values conceal major differences among conditions.",
+    "checked": "2026-11-29",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "before age 14, 18, and 25 years, a disorder had already emerged in 34.6%, 48.4%, and 62.5% of individuals",
+    "checkedBy": "ChatGPT clinical_expansion — independent primary-source verification"
+  },
+  {
+    "id": "neurons-adult-brain",
+    "value": 86.1,
+    "display": {
+      "en": "about 86 billion neurons",
+      "pa": "ਲਗਭਗ 86 ਅਰਬ ਨਿਊਰੋਨ"
+    },
+    "estimand": "Mean number of NeuN-positive cells (neurons) in the whole adult human brain, counted after dissolving tissue into a suspension and sampling it.",
+    "population": "Adult male post-mortem human brains. The independently inspected abstract does not report the donor count or full sampling details.",
+    "method": "Isotropic fractionator cell counting with NeuN immunolabelling; reported as a mean with a standard deviation of 8.1 billion.",
+    "sourceId": "s-azevedo-2009",
+    "locator": "Abstract, results sentence",
+    "certainty": "The reported study mean is verified. It is an estimate from sampled brains, not an exact universal neuron count or an individual intelligence measure.",
+    "limitations": "Male post-mortem donor sample; representativeness and donor-level methods cannot be assessed from the abstract alone. Counting method and sampling matter; avoid comparing individual worth or cognitive ability from this figure.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted estimate, not a quotation: mean whole-brain neuronal count 86.1 billion; reported variability 8.1 billion.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "nonneuronal-adult-brain",
+    "value": 84.6,
+    "display": {
+      "en": "about 85 billion non-neuronal cells",
+      "pa": "ਲਗਭਗ 85 ਅਰਬ ਗ਼ੈਰ-ਨਿਊਰੋਨ ਸੈੱਲ"
+    },
+    "estimand": "Mean number of NeuN-negative cells (glia and other non-neuronal cells) in the whole adult human brain.",
+    "population": "The same post-mortem adult male human brains as the neuron estimate.",
+    "method": "Isotropic fractionator cell counting; reported as a mean with a standard deviation of 9.8 billion.",
+    "sourceId": "s-azevedo-2009",
+    "locator": "Abstract, results sentence",
+    "certainty": "The reported study mean is verified; it contradicts a simple universal ten-glia-per-neuron claim.",
+    "limitations": "The same adult male donor sample and access limits apply. NeuN-negative cells include non-glial cell types, so this is not a pure glial count.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted estimate, not a quotation: mean whole-brain non-neuronal count 84.6 billion; reported variability 9.8 billion.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "oasis-insomnia-effect",
+    "value": {
+      "d": 1.11,
+      "endpointWeeks": 10
+    },
+    "display": {
+      "en": "Cohen’s d = 1.11 at 10 weeks",
+      "pa": "10 ਹਫ਼ਤਿਆਂ ਉੱਤੇ Cohen’s d = 1.11"
+    },
+    "estimand": "Standardized between-group effect on insomnia symptoms at the primary endpoint.",
+    "population": "OASIS UK university students with insomnia.",
+    "method": "Randomized digital CBT-I versus usual practice, intention-to-treat model.",
+    "sourceId": "s-freeman-2017",
+    "locator": "Abstract: Findings and primary endpoint",
+    "certainty": "Moderate",
+    "limitations": "Standardized symptom difference, not percentage cured or probability of personal benefit; unblinded participants and online self-report. The source does not provide a confidence interval for this d in the abstract, so none is invented.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Reported insomnia Cohen d 1.11 at week10.",
+    "retrievalRefs": [
+      "turn701720584search0",
+      "turn701720584search1",
+      "turn701720584search3"
+    ]
+  },
+  {
+    "id": "oasis-psychotic-effects",
+    "value": {
+      "paranoiaD": 0.19,
+      "hallucinatoryExperiencesD": 0.24,
+      "endpointWeeks": 10
+    },
+    "display": {
+      "en": "d = 0.19 and 0.24, respectively, at 10 weeks",
+      "pa": "10 ਹਫ਼ਤਿਆਂ ਉੱਤੇ ਕ੍ਰਮਵਾਰ d = 0.19 ਅਤੇ 0.24"
+    },
+    "estimand": "Standardized between-group effects on paranoia and hallucinatory experiences.",
+    "population": "OASIS students with insomnia; symptom scales rather than treatment of diagnosed psychotic disorders.",
+    "method": "Randomized digital CBT-I versus usual practice; secondary statistical mediation not randomized.",
+    "sourceId": "s-freeman-2017",
+    "locator": "Abstract: Findings; primary outcomes",
+    "certainty": "Moderate",
+    "limitations": "Small symptom effects in this population, not evidence that insomnia explains every psychosis. Mediation estimates rely on additional assumptions and do not establish a uniquely causal sleep pathway.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Paranoia d0.19; hallucinatory experiences d0.24; week10.",
+    "retrievalRefs": [
+      "turn701720584search0",
+      "turn701720584search1",
+      "turn701720584search3"
+    ]
+  },
+  {
+    "id": "oasis-sample",
+    "value": 3755,
+    "display": {
+      "en": "3,755 UK university students with insomnia",
+      "pa": "ਇਨਸੌਮਨੀਆ ਵਾਲੇ 3,755 ਯੂਕੇ ਯੂਨੀਵਰਸਿਟੀ ਵਿਦਿਆਰਥੀ"
+    },
+    "estimand": "Randomized participant count in OASIS.",
+    "population": "UK university students with insomnia recruited into the digital intervention trial.",
+    "method": "Randomized digital CBT for insomnia versus usual practice; online symptom outcomes.",
+    "sourceId": "s-freeman-2017",
+    "locator": "Abstract: Findings, trial allocation",
+    "certainty": "Moderate",
+    "limitations": "Student and insomnia-selected sample; not all patients with psychosis or all populations with sleep problems. Research-team masking does not imply participant masking.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Total randomized 3755.",
+    "retrievalRefs": [
+      "turn701720584search0",
+      "turn701720584search1",
+      "turn701720584search3"
+    ]
+  },
+  {
+    "id": "pain-survey-response-rate",
+    "value": 47,
+    "display": {
+      "en": "47%",
+      "pa": "47%"
+    },
+    "estimand": "NHIS 2023 Sample Adult response rate.",
+    "population": "Sample Adult component of the 2023 US National Health Interview Survey.",
+    "method": "Reported survey response statistic.",
+    "sourceId": "s-nchs-db518",
+    "locator": "Data source and methods",
+    "certainty": "Strong",
+    "limitations": "Not the percentage of adults with pain or a nonresponse-adjusted uncertainty bound. Survey weighting addresses selected biases but cannot guarantee absence of residual nonresponse bias.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Sample Adult response rate47%.",
+    "retrievalRefs": [
+      "turn107505282search5",
+      "turn107505282search7"
+    ]
+  },
+  {
+    "id": "pain-survey-window",
+    "value": {
+      "months": 3
+    },
+    "display": {
+      "en": "the previous three months",
+      "pa": "ਪਿਛਲੇ ਤਿੰਨ ਮਹੀਨੇ"
+    },
+    "estimand": "Reference window used in NHIS chronic-pain questions.",
+    "population": "NHIS 2023 Sample Adult pain questions.",
+    "method": "Survey operational definition.",
+    "sourceId": "s-nchs-db518",
+    "locator": "Definitions",
+    "certainty": "Strong",
+    "limitations": "This is a measurement reference period, not proof that every clinical pain definition or every condition uses the same rule.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Pain question reference period: previous3months.",
+    "retrievalRefs": [
+      "turn107505282search5",
+      "turn107505282search7"
+    ]
+  },
+  {
+    "id": "personality-change-effect",
+    "value": 0.37,
+    "display": {
+      "en": "d ≈ 0.37 in personality measures during interventions",
+      "pa": "ਦਖ਼ਲਾਂ ਦੌਰਾਨ ਸ਼ਖ਼ਸੀਅਤ ਮਾਪਾਂ ਵਿੱਚ d ਲਗਭਗ 0.37"
+    },
+    "estimand": "Reported standardized change across intervention studies",
+    "population": "Mixed clinical/nonclinical, controlled and pre/post studies",
+    "method": "Systematic review/meta-analysis",
+    "sourceId": "personality-intervention-roberts-2017",
+    "locator": "Abstract",
+    "certainty": "Moderate for change; causal interpretation varies",
+    "limitations": "Not 37% changed or a guarantee; state-trait overlap and mixed designs matter.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: d ≈ 0.37 in personality measures during interventions. Reported standardized change across intervention studies.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "personality-h2-mean",
+    "value": 40,
+    "display": {
+      "en": "40% average heritability",
+      "pa": "ਔਸਤ ਵਿਰਾਸਤੀ ਹਿੱਸਾ 40%"
+    },
+    "estimand": "Meta-analytic mean genetic component of personality-score variation",
+    "population": "Self-report behavioral-genetic samples, all ages",
+    "method": "Random-effects meta-analysis",
+    "sourceId": "personality-heritability-vukasovic-2015",
+    "locator": "Abstract",
+    "certainty": "Moderate; study-design dependent",
+    "limitations": "Twin estimate differs from family/adoption estimate; not a fixed proportion of a person's personality.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 40% average heritability. Meta-analytic mean genetic component of personality-score variation.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ps-bpd-therapy-severity",
+    "value": -0.52,
+    "display": {
+      "en": "SMD −0.52 (95% CI −0.70 to −0.33) for BPD severity versus usual care",
+      "pa": "ਆਮ ਦੇਖਭਾਲ ਨਾਲ ਤੁਲਨਾ ਵਿੱਚ BPD ਦੀ ਤੀਬਰਤਾ ਲਈ SMD −0.52 (95% ਭਰੋਸੇ ਦਾ ਅੰਤਰਾਲ −0.70 ਤੋਂ −0.33)"
+    },
+    "estimand": "Standardized between-group BPD-severity difference at treatment end",
+    "population": "22 RCTs, 1,244 participants in this comparison",
+    "method": "Cochrane random-effects meta-analysis",
+    "sourceId": "ps-bpd-therapy-storebo",
+    "locator": "Main results: psychotherapy versus TAU",
+    "certainty": "Moderate GRADE for this outcome",
+    "limitations": "Lower values favor therapy; other outcomes have different certainty; not 52% cure.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: SMD −0.52 (95% CI −0.70 to −0.33) for BPD severity versus usual care. Standardized between-group BPD-severity difference at treatment end.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ps-pd-prevalence",
+    "value": 7.8,
+    "display": {
+      "en": "7.8% pooled prevalence (95% CI 6.1–9.5%)",
+      "pa": "ਸਾਂਝਾ ਪ੍ਰਚਲਨ ਅੰਦਾਜ਼ਾ 7.8% (95% ਭਰੋਸੇ ਦਾ ਅੰਤਰਾਲ 6.1–9.5%)"
+    },
+    "estimand": "Pooled community prevalence of any personality disorder",
+    "population": "46 community studies from 21 countries",
+    "method": "Systematic review/random-effects meta-analysis",
+    "sourceId": "ps-prevalence-winsper",
+    "locator": "Abstract Results",
+    "certainty": "Moderate with high heterogeneity",
+    "limitations": "Not uniform across countries or methods; not an individual's probability.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 7.8% pooled prevalence (95% CI 6.1–9.5%). Pooled community prevalence of any personality disorder.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ps-stability-childhood",
+    "value": 0.31,
+    "display": {
+      "en": "r ≈ 0.31 in childhood",
+      "pa": "ਬਚਪਨ ਵਿੱਚ r ਲਗਭਗ 0.31"
+    },
+    "estimand": "Age-related mean rank-order test–retest correlation",
+    "population": "Longitudinal personality studies; interval statistically held at 6.7 years",
+    "method": "Meta-analysis",
+    "sourceId": "ps-stability-roberts",
+    "locator": "Abstract",
+    "certainty": "Moderate observational synthesis",
+    "limitations": "Not 31% unchanged; not a personal trajectory.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: r ≈ 0.31 in childhood. Age-related mean rank-order test–retest correlation.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ps-stability-interval",
+    "value": 6.7,
+    "display": {
+      "en": "6.7 years",
+      "pa": "6.7 ਸਾਲ"
+    },
+    "estimand": "Assessment interval held statistically constant for the abstracted age comparison of rank-order consistency",
+    "population": "Longitudinal personality studies synthesized by Roberts and DelVecchio; age comparisons conditional on the modeled common interval",
+    "method": "Longitudinal meta-analysis with interval-adjusted age comparisons",
+    "sourceId": "ps-stability-roberts",
+    "locator": "Original abstract, sentence reporting age comparisons with interval held constant",
+    "certainty": "Verified study-analysis setting, not a general recommended measurement interval",
+    "limitations": "The studies did not all follow every participant for this exact interval; this is the common interval used for the modeled comparison. Not an individual stability forecast.",
+    "checked": "2026-11-30",
+    "evidenceExcerpt": "Original extraction: the abstract holds the time interval constant at 6.7 years when comparing average consistency across age groups.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ps-stability-later",
+    "value": 0.74,
+    "display": {
+      "en": "r ≈ 0.74 around ages fifty to seventy",
+      "pa": "ਪੰਜਾਹ ਤੋਂ ਸੱਤਰ ਸਾਲ ਦੇ ਨੇੜੇ r ਲਗਭਗ 0.74"
+    },
+    "estimand": "Age-related mean rank-order correlation at a standardized interval",
+    "population": "Longitudinal personality studies; interval held at 6.7 years",
+    "method": "Meta-analysis",
+    "sourceId": "ps-stability-roberts",
+    "locator": "Abstract",
+    "certainty": "Moderate observational synthesis",
+    "limitations": "Relative ranking can be stable while group means change.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: r ≈ 0.74 around ages fifty to seventy. Age-related mean rank-order correlation at a standardized interval.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ptsd-enigma-sample",
+    "value": 1868,
+    "display": {
+      "en": "1,868 people, of whom 794 had current PTSD",
+      "pa": "1,868 ਲੋਕ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ 794 ਨੂੰ ਮੌਜੂਦਾ PTSD ਸੀ"
+    },
+    "estimand": "Total participants and the number with current PTSD in the coordinated multi-site subcortical volume analysis.",
+    "population": "Adults across 16 contributing cohorts, mostly trauma-exposed.",
+    "method": "Multi-site mega- and meta-analysis of structural MRI.",
+    "sourceId": "s-logue-2018",
+    "locator": "Abstract, methods",
+    "certainty": "well supported as reported; described by its authors as the largest PTSD neuroimaging study of its time.",
+    "limitations": "Cohorts differ in exposure, measurement and clinical characteristics; residual confounding and unavailable clinical information limit causal interpretation and generalizability. Those differences are not demonstrated to be the reason the pooled effect is small. Comparison participants were mostly trauma-exposed, so the comparison is not simply PTSD versus no trauma.",
+    "checked": "2026-11-30",
+    "evidenceExcerpt": "Extracted sample description, not a quotation: 1,868 participants, including 794 with current PTSD, across 16 cohorts.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check; subsequent independent ChatGPT books peer correction recorded"
+  },
+  {
+    "id": "ptsd-hippocampus-effect",
+    "value": -0.17,
+    "display": {
+      "en": "a standardised difference of −0.17",
+      "pa": "−0.17 ਦਾ ਮਿਆਰੀ ਫ਼ਰਕ"
+    },
+    "estimand": "Standardised mean difference (Cohen's d) in hippocampal volume between people with current PTSD and trauma-exposed comparison participants.",
+    "population": "Pooled participants from 16 cohorts contributing to a coordinated multi-site analysis.",
+    "method": "Harmonised structural MRI segmentation of eight subcortical structures, meta-analysed across sites.",
+    "sourceId": "s-logue-2018",
+    "locator": "Abstract, results",
+    "certainty": "well supported as a group average, and small. A smaller amygdala difference in the same analysis did not survive correction for multiple comparisons.",
+    "limitations": "The reported group-average effect does not establish validated individual classification or a diagnostic test. The design is cross-sectional, so it cannot show whether smaller volume is a consequence of PTSD, a pre-existing difference, or related to other exposures or conditions.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted group comparison, not a quotation: hippocampal-volume Cohen d −0.17 for current PTSD versus trauma-exposed comparisons.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "ptsd-provocation-sample",
+    "value": 8,
+    "display": {
+      "en": "eight patients",
+      "pa": "ਅੱਠ ਮਰੀਜ਼"
+    },
+    "estimand": "Number of participants in the positron emission tomography symptom-provocation study whose findings were later popularised as speech areas 'going offline'.",
+    "population": "Eight patients with PTSD, selected as physiologically responsive to script-driven imagery; no separate non-PTSD comparison group.",
+    "method": "Script-driven imagery with traumatic and neutral audiotaped scripts during PET measurement of regional cerebral blood flow, with heart rate and subjective ratings.",
+    "sourceId": "s-rauch-1996",
+    "locator": "Abstract, subjects and methods",
+    "certainty": "well supported as a historical description of the study's size and design.",
+    "limitations": "Traumatic and neutral scripts supplied a within-person comparison, but there was no separate group without PTSD to establish PTSD specificity. Later controlled work included trauma-exposed participants with and without PTSD. Relative regional blood-flow changes do not show literal shutdown or permanent injury. The abstract reports decreases in left inferior frontal and middle temporal cortex and does not use the term 'Broca's area'.",
+    "checked": "2026-11-30",
+    "evidenceExcerpt": "Eight patients with PTSD, screened as physiologically responsive to a script-driven imagery symptom provocation paradigm",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check; subsequent independent ChatGPT books peer correction recorded"
+  },
+  {
+    "id": "scn9a-families",
+    "value": 3,
+    "display": {
+      "en": "three consanguineous families",
+      "pa": "ਤਿੰਨ ਖ਼ੂਨੀ ਰਿਸ਼ਤੇਦਾਰੀ ਵਿੱਚ ਵਿਆਹ ਵਾਲੇ ਪਰਿਵਾਰ"
+    },
+    "estimand": "Pedigree/family count in the original rare SCN9A phenotype report.",
+    "population": "Northern Pakistani families with inherited inability to experience pain.",
+    "method": "Family genetic investigation plus functional characterization of mutant Nav1.7 channels.",
+    "sourceId": "s-cox-2006",
+    "locator": "Publisher abstract",
+    "certainty": "Moderate",
+    "limitations": "Rare genetic mechanism, not population prevalence, all pain mechanisms, or evidence that every person’s pain reflects the same channel. Later anosmia work prevents an overbroad otherwise-normal-sensation claim.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Original report investigated 3 consanguineous families.",
+    "retrievalRefs": [
+      "turn107505282search6"
+    ]
+  },
+  {
+    "id": "sleep-trials-composite",
+    "value": {
+      "g": -0.53,
+      "CI95": [
+        -0.68,
+        -0.38
+      ]
+    },
+    "display": {
+      "en": "Hedges’ g = −0.53 (95% CI −0.68 to −0.38)",
+      "pa": "Hedges’ g = −0.53 (95% CI −0.68 ਤੋਂ −0.38)"
+    },
+    "estimand": "Pooled standardized difference in composite mental-health outcomes after interventions that improved sleep.",
+    "population": "Selected eligible sleep-improvement randomized trials and their mental-health outcomes.",
+    "method": "Random-effects meta-analysis of controlled trials.",
+    "sourceId": "s-scott-2021",
+    "locator": "Abstract and selected composite-outcome results",
+    "certainty": "Moderate",
+    "limitations": "Substantial heterogeneity and selected eligible interventions; direction depends on outcome coding. Trial-level meta-regression is not random assignment to a sleep dose or proof of a unique mediator. No percentage-of-personal-improvement interpretation.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Composite g -0.53, interval -0.68 to -0.38.",
+    "retrievalRefs": [
+      "turn936473445search1",
+      "turn879768331search0",
+      "turn879768331search6"
+    ]
+  },
+  {
+    "id": "sleep-trials-scope",
+    "value": {
+      "trials": 65,
+      "interventions": 72,
+      "participants": 8608
+    },
+    "display": {
+      "en": "65 trials, 72 interventions and 8,608 participants",
+      "pa": "65 ਪ੍ਰਯੋਗ, 72 ਦਖ਼ਲ ਅਤੇ 8,608 ਭਾਗੀਦਾਰ"
+    },
+    "estimand": "Numbers included in selected sleep-improvement trial meta-analysis.",
+    "population": "Trials in varied populations that reported a statistically significant improvement in sleep and mental-health outcomes.",
+    "method": "Systematic review and meta-analysis with a sleep-improvement inclusion criterion.",
+    "sourceId": "s-scott-2021",
+    "locator": "Abstract methods and findings; selected eligibility criteria",
+    "certainty": "Moderate",
+    "limitations": "This selection does not describe the success rate of every sleep intervention or every insomnia trial. Mental-health measures and populations differed.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Included counts: 65 trials; 72 interventions; 8608 participants.",
+    "retrievalRefs": [
+      "turn936473445search1",
+      "turn879768331search0",
+      "turn879768331search6"
+    ]
+  },
+  {
+    "id": "sleeploss-anxiety",
+    "value": {
+      "SMDMin": 0.57,
+      "SMDMax": 0.63
+    },
+    "display": {
+      "en": "SMDs of 0.57–0.63",
+      "pa": "SMD 0.57–0.63"
+    },
+    "estimand": "Range of pooled standardized effects on anxiety symptoms for deprivation/restriction.",
+    "population": "Experimental sleep deprivation or restriction samples with anxiety outcomes; no fragmentation study reported that outcome.",
+    "method": "Outcome-specific meta-analysis of experimental sleep loss.",
+    "sourceId": "s-palmer-2024",
+    "locator": "Abstract anxiety estimates; full paper limitations on missing fragmentation outcomes",
+    "certainty": "Moderate",
+    "limitations": "Not a confidence interval, diagnosis rate or individual prediction. The abstract’s broad phrasing must be read with the explicit fragmentation-data gap.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Anxiety SMDs 0.57–0.63; selected discussion specifies no fragmentation anxiety data.",
+    "retrievalRefs": [
+      "turn701720584view1",
+      "turn249185988view1"
+    ]
+  },
+  {
+    "id": "sleeploss-meta-scope",
+    "value": {
+      "studies": 154,
+      "participants": 5717,
+      "effectSizes": 1338
+    },
+    "display": {
+      "en": "154 studies involving 5,717 participants",
+      "pa": "154 ਅਧਿਐਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ 5,717 ਭਾਗੀਦਾਰ ਸਨ"
+    },
+    "estimand": "Included study/participant counts; not a treatment outcome.",
+    "population": "Experimental sleep loss studies in otherwise healthy participants across the review’s eligible ages and manipulation types.",
+    "method": "Systematic review and meta-analysis of experimental deprivation, restriction and fragmentation.",
+    "sourceId": "s-palmer-2024",
+    "locator": "Abstract: Results and methods",
+    "certainty": "Moderate",
+    "limitations": "Counts do not imply that every study assessed every emotion outcome; experiments and age groups differed. No direct individual prognosis.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Reported study count 154, participant count 5717, effect-size count 1338.",
+    "retrievalRefs": [
+      "turn936473445search6",
+      "turn701720584view1"
+    ]
+  },
+  {
+    "id": "sleeploss-positive-affect",
+    "value": {
+      "SMDMin": -1.14,
+      "SMDMax": -0.27
+    },
+    "display": {
+      "en": "SMDs from −0.27 to −1.14",
+      "pa": "SMD −0.27 ਤੋਂ −1.14 ਤੱਕ"
+    },
+    "estimand": "Range of pooled standardized effects on positive affect across sleep-loss manipulation categories.",
+    "population": "Eligible experimental sleep-loss samples reporting positive affect.",
+    "method": "Meta-analysis comparing sleep-loss conditions with control conditions.",
+    "sourceId": "s-palmer-2024",
+    "locator": "Abstract: Results, positive affect",
+    "certainty": "Moderate",
+    "limitations": "The endpoints are a range across pooled manipulation estimates, not a confidence interval, a range of individual responses or a percentage change.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Positive-affect pooled SMD estimates ranged from -0.27 to -1.14.",
+    "retrievalRefs": [
+      "turn701720584view1",
+      "turn249185988view1"
+    ]
+  },
+  {
+    "id": "slow-breathing-studies",
+    "value": 223,
+    "display": {
+      "en": "223 studies",
+      "pa": "223 ਅਧਿਐਨ"
+    },
+    "estimand": "Number of studies included in a systematic review and meta-analysis of voluntary slow breathing and heart-rate variability.",
+    "population": "Human studies of voluntary slow breathing, pooled across during-session, immediately-after and post-intervention comparisons.",
+    "method": "Systematic review and meta-analysis with distinct during-session, immediately-after and multi-session-intervention comparisons; comparison counts are not treated as a disjoint partition.",
+    "sourceId": "s-laborde-2022",
+    "locator": "Abstract, methods and results",
+    "certainty": "well supported as a count of included studies; the direction of the pooled effect on vagally mediated heart-rate variability was an increase in all three comparisons.",
+    "limitations": "A count of studies is not a measure of their quality. The outcome is a heart-rate-variability index, not a symptom, a diagnosis or a daily-life outcome, and the included studies vary in breathing protocol, duration and population.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted study count, not a quotation: 223 studies included in the review; during-session, immediate and intervention-end comparisons were distinguished.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "stress-working-memory-sample",
+    "value": 27,
+    "display": {
+      "en": "27 healthy women",
+      "pa": "27 ਸਿਹਤਮੰਦ ਔਰਤਾਂ"
+    },
+    "estimand": "Number of participants in the functional MRI experiment that tested whether an acute stress manipulation reduced working-memory-related prefrontal activity.",
+    "population": "27 healthy female volunteers.",
+    "method": "Aversive versus neutral film material with self-referencing instructions during a numerical n-back task; the publisher Results specify stress/control group as a between-subjects factor. Repeated time measurements do not make the stress contrast within-person.",
+    "sourceId": "s-qin-2009",
+    "locator": "Abstract, methods and results",
+    "certainty": "well supported for what it shows: reduced working-memory-related dorsolateral prefrontal activity under the aversive condition, with less deactivation of default-mode regions.",
+    "limitations": "A small, all-female sample and a film-based laboratory stressor, which is not the same as uncontrollable real-world stress. A change in task-related activity is not the same as a change in decision quality in life, and this single experiment does not establish any ranking of brain regions by stress sensitivity.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted sample description, not a quotation: 27 healthy female participants; aversive-film stress compared with a control group.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "sz-h2",
+    "value": 79,
+    "display": {
+      "en": "79% estimated heritability of schizophrenia liability",
+      "pa": "ਸਕਿਜ਼ੋਫ੍ਰੀਨੀਆ ਵੱਲ ਆਬਾਦੀ ਦੇ ਝੁਕਾਅ ਦੀ 79% ਅੰਦਾਜ਼ਿਤ ਵਿਰਾਸਤੀ ਹਿੱਸੇਦਾਰੀ"
+    },
+    "estimand": "Genetic component of liability variance",
+    "population": "Danish twin-register sample",
+    "method": "Liability-threshold models adjusted for censoring",
+    "sourceId": "schizophrenia-twins-hilker-2018",
+    "locator": "Abstract Results",
+    "certainty": "Moderate observational estimate",
+    "limitations": "A population variance estimate; not 79% personal risk.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 79% estimated heritability of schizophrenia liability. Genetic component of liability variance.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "sz-mz-concordance",
+    "value": 33,
+    "display": {
+      "en": "33% estimated identical-twin probandwise concordance",
+      "pa": "ਇੱਕੋ ਜਿਹੇ ਜੁੜਵਾਂ ਵਿੱਚ 33% ਅੰਦਾਜ਼ਿਤ ਪ੍ਰੋਬੈਂਡਵਾਈਜ਼ ਸਹਿਮੌਜੂਦਗੀ"
+    },
+    "estimand": "Probandwise concordance for schizophrenia",
+    "population": "Danish twins born 1951–2000, followed to June 1, 2011",
+    "method": "Register-linked inverse-probability censoring adjustment",
+    "sourceId": "schizophrenia-twins-hilker-2018",
+    "locator": "Abstract Results",
+    "certainty": "Moderate observational estimate",
+    "limitations": "Not a guarantee that every other co-twin never develops schizophrenia; distinguish from heritability.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Original extraction, not quotation: 33% estimated identical-twin probandwise concordance. Probandwise concordance for schizophrenia.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "vagal-afferent-share",
+    "value": 80,
+    "display": {
+      "en": "the review’s approximate 80% sensory-fibre estimate",
+      "pa": "ਸਮੀਖਿਆ ਵਿੱਚ ਦਿੱਤਾ ਲਗਭਗ 80% ਸੰਵੇਦੀ ਤੰਤੂਆਂ ਦਾ ਅੰਦਾਜ਼ਾ"
+    },
+    "estimand": "A frequently repeated review approximation for afferent fibre composition, not a new measurement of human vagal anatomy.",
+    "population": "Bonaz2018 states the proportion generally; its cited primary source, Agostoni1957, is explicitly a cat study. The primary numerical counts were not independently inspected here.",
+    "method": "Review statement citing older functional and histological anatomy in cats.",
+    "sourceId": "s-bonaz-2018",
+    "locator": "Introduction, sentence on vagal composition, with its 1957 citation",
+    "certainty": "Verified as a statement made by the review only. It is not verified as a universal human percentage; prefer mostly sensory in general teaching.",
+    "limitations": "Species, nerve level and counting method matter. The review and cited cat-study metadata do not establish a precise individual human proportion. This number must not be used to infer emotional regulation capacity or to make treatment claims.",
+    "checked": "2026-11-29",
+    "evidenceExcerpt": "Extracted review statement, not a quotation: approximate 80% afferent share; review cites older cat anatomy and does not establish a precise human constant.",
+    "independentlyChecked": true,
+    "checkedBy": "ChatGPT independent source check"
+  },
+  {
+    "id": "woo-classifier-accuracy",
+    "value": {
+      "painVersusWarmthPercent": 92,
+      "exPartnerVersusFriendPercent": 80
+    },
+    "display": {
+      "en": "92% and 80% accuracy, respectively",
+      "pa": "ਕ੍ਰਮਵਾਰ 92% ਅਤੇ 80% ਸ਼ੁੱਧਤਾ"
+    },
+    "estimand": "Out-of-sample classification accuracy for each target condition versus its own control.",
+    "population": "Woo experimental participants: heat pain versus warmth; ex-partner versus friend.",
+    "method": "Multivariate fMRI classifiers evaluated in participants held out of training.",
+    "sourceId": "s-woo-2014",
+    "locator": "Abstract; target/control classification results",
+    "certainty": "Moderate",
+    "limitations": "Not a pain-versus-heartbreak diagnosis or individual clinical validity. Chance cross-condition transfer challenges interchangeable representations for these tasks but cannot prove the absence of all shared processes.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Pain/control accuracy92%; rejection/control accuracy80%.",
+    "retrievalRefs": [
+      "turn968863846search0",
+      "turn968863846search1",
+      "turn896700778search3"
+    ]
+  },
+  {
+    "id": "woo-sample",
+    "value": 60,
+    "display": {
+      "en": "60 participants",
+      "pa": "60 ਭਾਗੀਦਾਰਾਂ"
+    },
+    "estimand": "Participant count in the task comparison for pain and recalled rejection.",
+    "population": "Participants in the experimental heat/warmth and ex-partner/friend fMRI tasks.",
+    "method": "Multivariate fMRI classification with held-out participant evaluation.",
+    "sourceId": "s-woo-2014",
+    "locator": "Abstract; task-results overview",
+    "certainty": "Moderate",
+    "limitations": "Not the separate resting-state sample. A selected laboratory sample and specific stimuli do not represent every form of social suffering or a clinical diagnostic sample.",
+    "checked": "2026-11-30",
+    "checkedBy": "ChatGPT independent source check",
+    "independentlyChecked": true,
+    "evidenceExcerpt": "Main task sample60.",
+    "retrievalRefs": [
+      "turn968863846search0",
+      "turn968863846search1",
+      "turn896700778search3"
+    ]
+  }
+]
