@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:43:52.930Z",
+  "recordedAt": "2026-11-30T22:44:15.100Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -24263,6 +24263,86 @@
           "path": "review/claude-maajh-186-request.txt",
           "sha256": "5410a686d839b1bb805e86b2892123ce2e934ddb6d6b99ac83a638a47e298bc0",
           "bytes": 651
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-13",
+      "title": "Chandi Charittar, group 13 (WD3)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-13.md",
+      "currentManuscriptSha256": "3a25bae9dc75d5e4b3eb66c71087df4ea09a199c1a437ca12c02a4b7b296c258",
+      "currentManuscriptBytes": 5767,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-13-receipt.json",
+        "sha256": "8e1cec37cc2703f2ff9cca585cdfb61c3bb03888aa6776b9dbe912e4f5cd9694",
+        "bytes": 2751
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the extent to which explicit kinship and a time interval are supplied by Narain Singh."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-13-request.txt",
+          "sha256": "0d97cbe8bc35aaac601a6150b5d6aa8eb556aa098e69da30f67ca37710546452",
+          "bytes": 671
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-45",
+      "title": "Raag Gauree, group 45 (UHK)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-45.md",
+      "currentManuscriptSha256": "dc8f476daa22961574fe0c6a7a40f2fdff1e6dad2f6fb38d1bd7e88c67b46a2b",
+      "currentManuscriptBytes": 11541,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-45-receipt.json",
+        "sha256": "05989028acef794cc42e319ddab7b0eae68b15ba3fda0e52a5d830cdb633a713",
+        "bytes": 2731
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the capital and purchase imagery, the subject of ਮਨਿ ਭਾਇਆ, and the scope of the final account."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-45-request.txt",
+          "sha256": "8556465beeab2050b89bd6d5798b0ac53c0f07e8a41a2fb9fb3608db4729bc5a",
+          "bytes": 672
         },
         "automaticRetryScheduled": false
       },
