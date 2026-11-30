@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਸ਼ਾਹਜ਼ਾਦੇ ਦਾ ਆਉਣਾ ਅਤੇ ਬੇਮੁਖ ਹੋਣ ਦਾ ਭਾਵ
 
-Canonical SHA-256: 2fc7faa397d70acc82e0c1b7ebee234de40a524500bac4f6657c5315659b0982
+Canonical SHA-256: 79d5e43d50f4aaa5fab07e9f2bc0d594d2e0702a842656421b7e9149edfc31d1
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 9e0996f0dcb3187b323596060af22b70c1e16d09d643f8210bd501a77d977583.
 
 Pinned group SHA-256: 58a0f608206626d3a81ed6b3cbff524228dfb91b7d2e149bf08cd0d2d1fd4a73
 
@@ -91,6 +93,12 @@ The shift from ‘everyone feared’ to ‘they frightened us’ distinguishes t
 ਸਾਰੇ ਡਰੇ ਤੋਂ ਸਾਨੂੰ ਡਰਾਇਆ ਵੱਲ ਮੋੜ ਡਰ ਦੇ ਫੈਲਣ ਅਤੇ ਬੋਲਣ ਵਾਲੇ ਦੇ ਆਪਣੇ ਰੁਖ ਵਿਚਲਾ ਫ਼ਰਕ ਦੱਸਦਾ ਹੈ। ਸਾਥ ਛੱਡ ਕੇ ਥਾਂ ਬਦਲਣਾ ਅਗਲੇ ਛੰਦਾਂ ਵਿੱਚ ਖੁੱਲ੍ਹਦੇ ਆਤਮਕ ਸੰਬੰਧ ਦਾ ਪਹਿਲਾ ਚਿੱਤਰ ਬਣਦਾ ਹੈ।
 
 Rows: 7RPF, 18DH, Y7DW, FTJZ, 4H0T, DZTG, Q812, N89W, E1C7, Q5J0, 2WLZ, 5LH9, ELV2, N7RY, TXR0, 61E9, Z0WF, N9Y6 · Sources: original, narain-262-266
+
+SGPC notes on printed p. 119 explicitly connect leaving the company with abandoning ‘our’ company, and read fear and safety in the following phrases. In stanza 4, Narain Singh assigns the officer’s dispatch to Aurangzeb’s son, while Jaggi names Aurangzeb. The SGPC edition prints Aurang’s anger across its page break, without a note specifying a son as sender.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਪੰਨਾ ੧੧੯ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਵਿਚ ਸੰਗ ਛੱਡਣ ਦਾ ਭਾਵ ‘ਸਾਡਾ’ ਸਾਥ ਛੱਡਣਾ ਹੈ, ਫਿਰ ਡਰ ਤੇ ਬਚਾਅ ਦੇ ਸ਼ਬਦ ਖੋਲ੍ਹੇ ਹਨ। ਚੌਥੇ ਛੰਦ ਵਿਚ ਨਰੈਣ ਸਿੰਘ ਅਧਿਕਾਰੀ ਨੂੰ ਭੇਜਣ ਵਾਲਾ ਔਰੰਗਜ਼ੇਬ ਦਾ ਪੁੱਤਰ ਸਮਝਦੇ ਹਨ ਜਦਕਿ ਜੱਗੀ ਔਰੰਗਜ਼ੇਬ ਦਾ ਨਾਂ ਲਿਖਦੇ ਹਨ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦਾ ਛਾਪਾ ਪੰਨਾ ਬਦਲਣ ਉੱਤੇ ਔਰੰਗ ਦਾ ਰੋਸ ਦੱਸਦਾ ਹੈ ਤੇ ਭੇਜਣ ਵਾਲਾ ਪੁੱਤਰ ਹੋਣ ਦੀ ਕੋਈ ਟਿੱਪਣੀ ਨਹੀਂ ਦਿੰਦਾ।
+
+Rows: 2WLZ, 5LH9, ELV2, N7RY, TXR0, 61E9, Z0WF · Sources: original, narain-262-266, sgpc-bn-119, jaggi-d7j
 
 ### Warning, kinship and two kinds of authority
 
@@ -198,6 +206,12 @@ The paired titles ਦੀਨ ਸਾਹ and ਦੁਨੀ ਪੱਤਿ make a disti
 
 Rows: QCA1, BHNN, 9KQM, CE76, D9AU, G13S, 7HMN, YGJZ, Z6DM, JACW, 1YG0, 94BS, XBBA, JPR8, Z2QG, R882, L472, 8ZHD, T8U1, 7JKE, LN6Q, KXFS, VQBD, RN7R · Sources: original, narain-262-266
 
+SGPC’s two notes on these titles name Guru Nanak as sovereign of faith and the line of Babur as worldly rulers. Narain Singh also distinguishes the two jurisdictions. Jaggi explicitly names the successors to Guru Nanak’s seat alongside Babur’s heirs. This expansion of ‘Baba’s’ and ‘Babur’s’ helps explain why the next stanza can speak about what their respective followers receive or seize.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀਆਂ ਦੋ ਟਿੱਪਣੀਆਂ ਇਨ੍ਹਾਂ ਖ਼ਿਤਾਬਾਂ ਵਿਚ ਗੁਰੂ ਨਾਨਕ ਨੂੰ ਧਰਮ ਦਾ ਪਾਤਸ਼ਾਹ ਤੇ ਬਾਬਰ ਵਾਲਿਆਂ ਨੂੰ ਦੁਨੀਆਂ ਦੇ ਹਾਕਮ ਦੱਸਦੀਆਂ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਵੀ ਦੋਹਾਂ ਅਧਿਕਾਰ-ਖੇਤਰਾਂ ਦਾ ਭੇਦ ਰੱਖਦੇ ਹਨ। ਜੱਗੀ ਬਾਬਰ ਦੇ ਵਾਰਸਾਂ ਦੇ ਨਾਲ ਗੁਰੂ ਨਾਨਕ ਦੀ ਗੱਦੀ ਦੇ ਵਾਰਸਾਂ ਦਾ ਵੀ ਸਪਸ਼ਟ ਜ਼ਿਕਰ ਕਰਦੇ ਹਨ। ਇਸ ਵਿਸਤਾਰ ਨਾਲ ਅਗਲੇ ਛੰਦ ਵਿਚ ਦੋਹਾਂ ਪਾਸਿਆਂ ਨੂੰ ਧਨ ਮਿਲਣ ਜਾਂ ਖੋਹੇ ਜਾਣ ਦੀ ਗੱਲ ਸਮਝ ਆਉਂਦੀ ਹੈ।
+
+Rows: L472, 8ZHD, T8U1, 7JKE · Sources: original, narain-262-266, sgpc-bn-119, jaggi-d7j
+
 ### Turning a face away or toward the Guru
 
 ਗੁਰੂ ਵੱਲ ਪਿੱਠ ਜਾਂ ਮੁਖ ਕਰਨਾ
@@ -304,6 +318,12 @@ Face, door, home, shadow and hair give concrete form to devotional belonging. Th
 
 Rows: NEG3, ZDX2, GSHD, KRNZ, 6Q5T, PQJ8, N1AU, LEF3, NEB7, BH9V, 6HMN, TPW7, NCNZ, 6Z95, KQYH, P7SV, PMBB, MBZ2, XW3A, M6CK, J0SE, JSV5, L1WT, WXJ2 · Sources: original, narain-262-266
 
+A difference in one word changes the blessing’s final image. Jaggi reads ਹਾਸ ਕਰਤ in the sense of going about one's efforts cheerfully or naturally. SGPC note 4 on printed p. 122 instead takes the effort as an eager wish to gain the Guru’s love. In both, the nine treasures come to the house of the person so described.
+
+ਇਕ ਸ਼ਬਦ ਦੀ ਪੜ੍ਹਤ ਬਦਲਣ ਨਾਲ ਅਸੀਸ ਦਾ ਅਖ਼ੀਰਲਾ ਚਿੱਤਰ ਬਦਲਦਾ ਹੈ। ਜੱਗੀ ‘ਹਾਸ ਕਰਤ’ ਵਿਚ ਹੱਸਦੇ ਜਾਂ ਸਹਿਜ ਸੁਭਾਅ ਉੱਦਮ ਕਰਨ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਪੰਨਾ ੧੨੨ ਦੀ ਟਿੱਪਣੀ ੪ ਉਸ ਉੱਦਮ ਨੂੰ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਦੀ ਪ੍ਰੀਤ ਪ੍ਰਾਪਤ ਕਰਨ ਦੀ ਹਸਰਤ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਦੋਹਾਂ ਵਿਚ ਅਜਿਹੇ ਵਿਅਕਤੀ ਦੇ ਘਰ ਨੌਂ ਨਿਧੀਆਂ ਆਉਂਦੀਆਂ ਹਨ।
+
+Rows: PMBB, MBZ2, XW3A, M6CK · Sources: original, narain-262-266, sgpc-bn-119, jaggi-d7j
+
 ### Humiliation recounted in bitter comparisons
 
 ਅਪਮਾਨ ਲਈ ਤਿੱਖੀਆਂ ਉਪਮਾਵਾਂ
@@ -396,6 +416,12 @@ The ironies depend on knowing what a welcome, an offering, a meal and a tilak or
 
 Rows: 71XM, MRTP, S138, LRGL, YUU6, 3B5J, 25UB, VPSD, BV9T, V7YR, Q9FY, TMXB, S2XW, TU59, HPT2, GUBZ, EPK5, HR80, CCNU, KCYE · Sources: original, narain-262-266
 
+At printed p. 123 the SGPC notes explicitly compare an initiated Sikh receiving drops of Amrit with the degradation described by the narrator. Narain Singh and Jaggi likewise hear an ironic reference to pāhul. On the next page SGPC identifies the bags over the face and the marks from shoes, thus fixing the literal objects beneath the poem's similes of a meal and a tilak. The notes identify the objects, while the taunting comparison belongs to the narrator.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਪੰਨਾ ੧੨੩ ਦੀਆਂ ਟਿੱਪਣੀਆਂ ਸਿੱਖ ਦੇ ਸਿਰ ਅੰਮ੍ਰਿਤ ਦੇ ਛੱਟੇ ਪੈਣ ਨਾਲ ਕਥਾਕਾਰ ਵੱਲੋਂ ਵਰਣੀ ਬੇਪਤੀ ਦਾ ਸਿੱਧਾ ਮੁਕਾਬਲਾ ਕਰਦੀਆਂ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਤੇ ਜੱਗੀ ਵੀ ਇੱਥੇ ਪਾਹੁਲ ਦਾ ਵਿਅੰਗ ਸੁਣਦੇ ਹਨ। ਅਗਲੇ ਪੰਨੇ ਕਮੇਟੀ ਦੇ ਛਾਪੇ ਵਿਚ ਮੂੰਹ ਉੱਤੇ ਚੜ੍ਹੇ ਤੋਬਰੇ ਤੇ ਜੁੱਤੀਆਂ ਦੇ ਨਿਸ਼ਾਨ ਪਛਾਣੇ ਹਨ। ਇਨ੍ਹਾਂ ਤੋਂ ਭੋਜਨ ਤੇ ਟਿੱਕੇ ਦੀਆਂ ਉਪਮਾਵਾਂ ਹੇਠਲੀਆਂ ਅਸਲ ਵਸਤਾਂ ਸਮਝ ਆਉਂਦੀਆਂ ਹਨ। ਵਸਤਾਂ ਦੀ ਪਛਾਣ ਟਿੱਪਣੀਆਂ ਵਿਚ ਹੈ ਤੇ ਤਨਜ਼ ਭਰੀ ਉਪਮਾ ਕਥਾਕਾਰ ਦੀ ਹੈ।
+
+Rows: YUU6, 3B5J, 25UB, VPSD, BV9T, V7YR, Q9FY, TMXB, S2XW, TU59, HPT2, GUBZ, EPK5, HR80 · Sources: original, narain-262-266, sgpc-bn-119, jaggi-d7j
+
 ### Word notes
 
 **ਮਰਮ** · Q5J0
@@ -469,3 +495,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed pp. 262–266 (one-based PDF pp. 257–261), chapter XIII heading, Chaupai 1–21 and accompanying prose.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:05:33.880Z
+
+sgpc-bn-119 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed pp. 119–124 (PDF 124–129), chapter XIII heading through Chaupai 21. P.119 notes 4, 6 and 7; p.120 note 1; p.121 notes 2–3; p.122 note 4; p.123 notes 1, 5–7; p.124 notes 1–4.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:23:03.699Z
+
+jaggi-d7j · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, D7J, pinned lines 7RPF through KCYE, 86 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:23:03.699Z

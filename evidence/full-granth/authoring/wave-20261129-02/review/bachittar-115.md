@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਘੋੜਿਆਂ ਤੋਂ ਡਿੱਗਣਾ
 
-Canonical SHA-256: 5a4960e1bb0d11c956d6aa7d5582c1c9c23f7ad391f3d54607e8fdd3ff38d177
+Canonical SHA-256: dc4d3e1a033c3f4e3f1d77499a376149a2ee2e86b0875a150e2fef6a92e33190
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 294667cb590b25adb4872031d3e4e52ccf50339167ae17443151b86d7a6ac467.
 
 Pinned group SHA-256: ea92754a0d8660dcdaabb37fe8cd7e0ea0c8b9035968ca479b7ee1bf8949f9b8
 
@@ -50,6 +52,12 @@ The previous stanza gave the men a wish for heaven. This couplet gives that wish
 
 Rows: TPG2, JUVP, TJ8K · Sources: original, narain-260
 
+The SGPC gloss first identifies the point of the fall as ‘from the horses’. Its next note makes the men the ones who marry apsaras. Jaggi preserves that direction of the verb. In Narain Singh's prose the heavenly women choose the warriors instead. All three see a marriage image after the fall, but the one choosing differs.
+
+ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਪਹਿਲੀ ਸੰਬੰਧਿਤ ਟਿੱਪਣੀ ‘ਪਵੰਗ ਤੇ’ ਦਾ ਭਾਵ ਘੋੜਿਆਂ ਤੋਂ ਡਿੱਗਣਾ ਦਿੰਦੀ ਹੈ। ਅਗਲੀ ਟਿੱਪਣੀ ਵਿਚ ਜੋਧੇ ਅਪੱਛਰਾਵਾਂ ਨੂੰ ਵਿਆਹੁੰਦੇ ਹਨ। ਜੱਗੀ ਵੀ ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਜੋਧਿਆਂ ਨੂੰ ਰੱਖਦੇ ਹਨ। ਨਰੈਣ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਅਪੱਛਰਾਵਾਂ ਜੋਧਿਆਂ ਨੂੰ ਵਰਦੀਆਂ ਹਨ। ਤਿੰਨੇ ਡਿੱਗਣ ਪਿੱਛੋਂ ਵਿਆਹ ਦਾ ਦ੍ਰਿਸ਼ ਪੜ੍ਹਦੇ ਹਨ, ਪਰ ਵਰ ਚੁਣਨ ਵਾਲਾ ਪਾਸਾ ਬਦਲਦਾ ਹੈ।
+
+Rows: TJ8K · Sources: original, narain-260, sgpc-bn-115, jaggi-her
+
 ### Word notes
 
 **ਨੈਕ ਨ** · JUVP
@@ -91,3 +99,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed p. 260 (one-based PDF p. 255), chapter XII, Dohra 9 and commentary.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-115 · SGPC, Bachittar Natak, annotated Punjabi edition, seventh printing (July 2000), Amritsar
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed p. 117 (PDF 122), chapter XII, Dohra 9; notes 2 and 3 at ਪਵੰਗ and ਬਰੇਂ respectively.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:22:56.333Z
+
+jaggi-her · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, HER, pinned lines TPG2 through TJ8K, 3 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:22:56.333Z

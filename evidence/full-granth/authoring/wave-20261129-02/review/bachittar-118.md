@@ -6,7 +6,9 @@ English and Punjabi teaching draft. All three formal reviews are pending. Public
 
 ਉੱਜੜੇ ਘਰ ਅਤੇ ਜੁਝਾਰ ਸਿੰਘ ਦੀ ਮੌਤ
 
-Canonical SHA-256: 76cd007d250a8842a09d62d86f96859b391c0176ad34cb5d41e0ecc90dfa8f1c
+Canonical SHA-256: 497b2f769803a78943ef053de6bf0b4d46ce4f1b9e37f651920708f99e7699b6
+
+This digest identifies the exact saved JSON bytes. The intake validator separately hashes its compact serialization and returns 4dd7a170503c6686e3e3674d4534a30458a1f5e4de0520290fd3e0b6f658e9ee.
 
 Pinned group SHA-256: 83c717cef8589528f5a22fd8bdb30735d9460590e951c232b84f5266523e3bb2
 
@@ -62,6 +64,12 @@ The line about homes takes the account beyond those immediately present on the f
 
 Rows: RX8K, 170D, VUDL, GZ80, 6CKY, 25WC · Sources: original, narain-261
 
+SGPC supplies no gloss here, but independently prints the closing movement from chosen opponents to the hero’s own departure and the chapter total 435. Narain Singh and Jaggi both understand the opponents as mounted men and the hero’s destination as heaven. Jaggi's aligned rendering of the colophon retains the counts 12 and 435 while omitting an equivalent for ਅਫਜੂ, a marker present in the pinned and SGPC texts.
+
+ਇੱਥੇ ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਵੱਖਰੀ ਟਿੱਪਣੀ ਨਹੀਂ। ਉਸ ਦੇ ਛਾਪੇ ਵਿਚ ਚੁਣੇ ਵਿਰੋਧੀਆਂ ਤੋਂ ਜੋਧੇ ਦੇ ਆਪਣੇ ਜਾਣ ਵੱਲ ਮੋੜ ਅਤੇ ਕੁੱਲ ਗਿਣਤੀ ੪੩੫ ਮੌਜੂਦ ਹੈ। ਨਰੈਣ ਸਿੰਘ ਤੇ ਜੱਗੀ ਦੋਵੇਂ ਵਿਰੋਧੀਆਂ ਨੂੰ ਘੋੜਸਵਾਰ ਤੇ ਜੋਧੇ ਦੇ ਜਾਣ ਦੀ ਥਾਂ ਸਵਰਗ ਸਮਝਦੇ ਹਨ। ਜੱਗੀ ਦੇ ਪੁਸ਼ਪਿਕਾ ਦੇ ਅਰਥ ਵਿਚ ੧੨ ਤੇ ੪੩੫ ਕਾਇਮ ਹਨ, ਪਰ ‘ਅਫਜੂ’ ਦਾ ਵੱਖਰਾ ਅਰਥ ਨਹੀਂ ਆਉਂਦਾ। ਇਹ ਚਿੰਨ੍ਹ ਮੂਲ ਅਤੇ ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਛਾਪੇ ਵਿਚ ਹੈ।
+
+Rows: GZ80, 6CKY, 25WC · Sources: original, narain-261, sgpc-bn-118, jaggi-7ek
+
 ### Word notes
 
 **ਘਰਨ** · 170D
@@ -111,3 +119,19 @@ https://gurmatveechar.com/books/Steeks_and_Teekas/Sri_Dasam_Granth_Steeks_and_Te
 Locator: Vol. 1, printed p. 261 (one-based PDF p. 256), chapter XII, Chaupai 12, colophon and following chapter summary.
 
 AUTHOR_REPORTS_INSPECTED · 2026-11-30T22:00:18.686Z
+
+sgpc-bn-118 · SGPC, Bachittar Natak, seventh printing (July 2000), printed wording only at these chhands
+
+https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Bachittar%20Natak%20(SGPC).pdf
+
+Locator: Printed p. 118 (PDF 123), chapter XII, Chaupai 12 and chapter colophon. No attached lexical gloss. The chapter number 12 and cumulative figure 435 appear in print.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:23:01.827Z
+
+jaggi-7ek · Ratan S. Jaggi, Sri Dasam Granth, Punjabi translation (Gobind Sadan, New Delhi, 2007), Shabad OS asset RSJD
+
+https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Locator: Shabad OS database 5.0.0-next.0, asset RSJD, 7EK, pinned lines RX8K through 25WC, 6 aligned rows.
+
+AUTHOR_REPORTS_INSPECTED · 2026-11-30T23:23:01.827Z
