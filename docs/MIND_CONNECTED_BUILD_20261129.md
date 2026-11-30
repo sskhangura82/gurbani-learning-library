@@ -74,6 +74,8 @@ Initial failures and their resolution receipts are retained. They involved stale
 
 The first GitHub run found one additional isolated-test fixture missing the new inventory dependency. Its original catalog/offline command now passes 17 tests, and the unchanged private-library contract passes 24 checks. The exact correction and unchanged protected-file hashes are in [the CI boundary receipt](../evidence/mind-science/reviews/ci-private-boundary-resolution.json).
 
+The broader real-browser worker-upgrade test also needed the declared connected assets in its independently enumerated expected inventory. With that two-line test correction, all seven upgrade, corruption, cache-integrity and saved-learning checks pass. [The resolution receipt](../evidence/mind-science/reviews/ci-library-offline-test-resolution.json) records both CI jobs that shared the same stale assertion; their other 22 checks passed before this correction.
+
 ## Review and publication status
 
 The source is ready for a **draft code/content review**, not a claim of professional qualification or exhaustive coverage of every psychological school and book. Independent ChatGPT content and code reviews are recorded with exact file hashes. Actual Claude performed an earlier engine-only preflight; its final release/code review is **blocked by the observed weekly account limit**. That preflight is not a final content or release approval.
