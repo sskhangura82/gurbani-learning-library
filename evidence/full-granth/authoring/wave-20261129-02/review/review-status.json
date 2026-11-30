@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:10:23.693Z",
+  "recordedAt": "2026-11-30T22:10:38.975Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 37,
   "quotaBlockedRecheckCohorts": [
@@ -13601,6 +13601,86 @@
           "path": "review/claude-maajh-77-request.txt",
           "sha256": "4ef5c25e72242c54c20ad610265a7e7bbf86108ffbdf0c9cf2d80a28b98136ac",
           "bytes": 745
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-122",
+      "title": "Bachittar Natak, group 122 (BS2)",
+      "groups": 1,
+      "currentManuscript": "review/bachittar-122.md",
+      "currentManuscriptSha256": "a417e28045ee6ae6a86cc4c68e58648c2c35d8a1a72c552bf9f99e1732270296",
+      "currentManuscriptBytes": 8535,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/bachittar-122-receipt.json",
+        "sha256": "311b8d3f9542b5e1190ea16336d6b63a22081039f3f795962e5cc18ff3e68570",
+        "bytes": 2711
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the Charani/Dohra designation, the construal of ਦੁਸਟ ਅਰਿਸਟ, and the witness-specific descriptions in the colophon."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-122-request.txt",
+          "sha256": "e1eb7068db65e7973ef2dd74496f49028a888dfb9fd1dd12b3f9e693c2c7cf07",
+          "bytes": 790
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "maajh-78",
+      "title": "Raag Maajh, group 78 (6XK)",
+      "groups": 1,
+      "currentManuscript": "review/maajh-78.md",
+      "currentManuscriptSha256": "05f1f770716f3cc17dcc5be2fd0dcf89ea6080d718f3e58892cf9a28f3debfd6",
+      "currentManuscriptBytes": 17673,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/maajh-78-receipt.json",
+        "sha256": "ec3f8e98263db22d5cfc0efa8d5c79544f9da0db3cf84d05517e6d333901822c",
+        "bytes": 2697
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Does the explanation keep the pinned order of stanzas three and four and distinguish the commentators’ images for the inward cosmos?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-maajh-78-request.txt",
+          "sha256": "cb447d532c44854477de21175aa55983bacd86dd601797475b462dbe0b010afb",
+          "bytes": 768
         },
         "automaticRetryScheduled": false
       },
