@@ -27,6 +27,7 @@ names = [
     ('sant sewa singh', 'Sant Sewa Singh, Nitnem Saral Steek', 'commentary'),
     ('talib', 'Gurbachan Singh Talib, translation', 'translation'),
     ('jaggi', 'Ratan S. Jaggi, Punjabi translation', 'translation'),
+    ('surinder s. kohli', 'Surinder S. Kohli, English translation', 'translation'),
     ('jodh singh', 'Jodh Singh, translation', 'translation'),
     ('sikh translations', 'Aaeenaa, Sikh Translations, Jaap Sahib series', 'mediated'),
 ]
