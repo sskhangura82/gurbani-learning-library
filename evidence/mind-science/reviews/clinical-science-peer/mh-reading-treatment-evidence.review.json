@@ -1,0 +1,77 @@
+{
+  "id": "mh-reading-treatment-evidence",
+  "reviewer": "ChatGPT science_evidence — separate authoring lane peer review",
+  "reviewDate": "2026-11-30T02:46:53.093290+00:00",
+  "originalLocalPath": "/workspace/scratch/a0f40e6e1086/mind-clinical-evidence/direct-authored/mh-reading-treatment-evidence.json",
+  "originalSha256": "294041b0887637138a7f76c6adb8b02de8cc1eeee630eae4b079bf3eb1b279ed",
+  "reviewedSha256": "c606b9ea81ec65bfbbdfed0c58e032d485ef6e4978e362199b5b38dd883fb8a3",
+  "originalAuthor": "ChatGPT clinical_expansion original",
+  "reviewScope": [
+    "Complete English teaching read",
+    "Paired Punjabi checked for substantive fidelity and safety; not fluent human approval",
+    "Selected primary study or official source anchors independently retrieved",
+    "Study-design, outcome scope and causal-inference checks",
+    "Case, exercise, cross-talk and knowledge-check coherence"
+  ],
+  "changes": [
+    {
+      "location": "outcomes, paired paragraph",
+      "change": "Distinguished observed response variation from variation in individual causal drug effects, including natural fluctuation and measurement error."
+    },
+    {
+      "location": "caseStudy.analysis",
+      "change": "Added a second substantive paired reasoning paragraph on next evidence, collaborative planning and limits."
+    }
+  ],
+  "independentlyRetrievedSources": [
+    {
+      "sourceId": "mcs-stone-depression-ipd",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35918097/",
+      "retrievalRefs": [
+        "turn672404340search2"
+      ],
+      "access": "Original indexed abstract; individual-participant symptom-change distributions and finite-mixture analysis, not individual treatment-effect prediction."
+    },
+    {
+      "sourceId": "mcs-placebo-consensus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6191882/",
+      "retrievalRefs": [
+        "turn942857794search0"
+      ],
+      "access": "Selected full-text conceptual definitions, consensus and limitation sections. Expert consensus, not randomized outcome trial."
+    },
+    {
+      "sourceId": "mcs-sandbank-autism-aim",
+      "url": "https://www.bmj.com/content/383/bmj-2023-076733",
+      "retrievalRefs": [
+        "turn942857794search1",
+        "turn942857794search2",
+        "turn942857794search4"
+      ],
+      "access": "Selected primary review research questions, bias methods and indexed discussion; checked informant/detection-bias distinctions, not every included trial."
+    },
+    {
+      "sourceId": "cc-asa",
+      "url": "https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf",
+      "retrievalRefs": [
+        "turn942857794search3"
+      ],
+      "access": "Official statement six principles in indexed text; significance is not effect magnitude or probability a hypothesis is true."
+    }
+  ],
+  "notes": [
+    "No empirical quantities added. Confidence intervals remain conditional on analysis assumptions, non-significance does not establish equivalence, and evidence labels are not substituted for source GRADE ratings."
+  ],
+  "substantiveEnglishWords": 1437,
+  "limitations": [
+    "Not clinician approval",
+    "Not human Punjabi review",
+    "No actual Claude review of ChatGPT originals claimed",
+    "Full texts and supplements not claimed read beyond the stated access scopes"
+  ],
+  "caseAnalysisParagraphs": {
+    "en": 2,
+    "pa": 2
+  },
+  "finalizedOn": "2026-11-30"
+}

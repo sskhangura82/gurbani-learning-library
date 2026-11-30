@@ -52,9 +52,13 @@ PAGE_FAMILIES.update({name: "psychology-room" for name in PSYCHOLOGY_PAGES})
 COURSE_PAGES = json.loads((Path(__file__).parent / "course-pages.json").read_text())
 if len(COURSE_PAGES) != 152 or len(set(COURSE_PAGES)) != 152:
     raise ValueError("Incomplete Mind course appearance inventory")
-PAGE_FAMILIES.update({name: "psychology-room" for name in COURSE_PAGES})
+SCIENCE_PAGES = json.loads((Path(__file__).parent / "science-pages.json").read_text())
+if len(SCIENCE_PAGES) != 264 or len(set(SCIENCE_PAGES)) != 264:
+    raise ValueError("Incomplete connected learning appearance inventory")
+STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES)
+PAGE_FAMILIES.update({name: "psychology-room" for name in STATIC_LEARNING_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
-                                 if name not in COURSE_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
+                                 if name not in STATIC_LEARNING_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
 
 
 def appearance_page(relative: str) -> str | None:

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checked": "2026-11-30",
+  "author": "ChatGPT clinical_expansion",
+  "scope": "Two test files only; no runtime, source content, scope helper or fixture-pin edits.",
+  "originalSha256": {
+    "tests/psychology-room.mjs": "454d951995328859fdd3414dc32c21ebf759d28e6c05174528a1d3d9ed8d3150",
+    "tests/integration-preservation.mjs": "d1f351b5364a5a83af0b9c7fa9a0b71089722dddd596d47d9ce2cad13151ca45"
+  },
+  "modifiedSha256": {
+    "tests/psychology-room.mjs": "9d26cf42563e4c85dfba5fdec879c00e537091bd2df86255349684591e8ccdb4",
+    "tests/integration-preservation.mjs": "e07ab60f5f641cd0a6a929aa5cbb7b47c610a5e0458ee4289636753ec8250896"
+  },
+  "changes": [
+    "Negative page-loader fixture expects the exact outer parent-byte preservation rejection.",
+    "Inventory fixtures expect the current parent inventory rejection.",
+    "Tooling mutations expect the file-specific connected-tool pin rejection.",
+    "Worker fixtures replace the exact current SCIENCE_VERSION declaration and retain non-no-op assertions.",
+    "Worker asset omissions, private additions and wrong hashes retain precise connected inventory/current-byte rejection.",
+    "Room mutation helper now asserts that each synthetic change alters candidate bytes."
+  ],
+  "validation": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/psychology-room.mjs",
+        "tests/integration-preservation.mjs"
+      ],
+      "cwd": "source",
+      "exitCode": 0,
+      "log": "logs/final-gates/old-room-negative-test-resolution.log",
+      "logSha256": "8d3e82d71d5f4ef83ee708f0427902f3b95c1de237de184c1d12b60108f918fe",
+      "summary": [
+        "# tests 17",
+        "# pass 17",
+        "# fail 0",
+        "# cancelled 0",
+        "# skipped 0",
+        "# duration_ms 26169.975209"
+      ]
+    }
+  ],
+  "finishedAt": "2026-11-30T03:39:51.059095+00:00"
+}

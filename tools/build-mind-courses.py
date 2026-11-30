@@ -241,13 +241,16 @@ def sources_page(courses,lang):
     return out
 
 def build():
+    from mind_connections import connect_page
     courses,inv=load();modules={m['id']:m for c in courses for m in c['modules']};outputs={}
     for lang in LANGS:
         pages={'index':(tr(lang,'Learn in depth','ਡੂੰਘਾਈ ਨਾਲ ਸਿੱਖੋ'),index_page(courses,lang)),'coverage':(tr(lang,'Coverage and further learning','ਦਾਇਰਾ ਅਤੇ ਅੱਗੇ ਦਾ ਅਧਿਐਨ'),coverage_page(courses,lang)),'sources':(tr(lang,'Sources and access','ਸਰੋਤ ਅਤੇ ਪਹੁੰਚ'),sources_page(courses,lang))}
         for c in courses:
             pages[c['id']]=(c['title'][lang],course_page(c,lang))
             for m in c['modules']:pages[m['id']]=(m['title'][lang],module_page(c,m,lang,modules))
-        for key,(title,body) in pages.items():outputs['psychology/courses/'+fn(key,lang)]=shell(key,lang,title,body).encode()
+        for key,(title,body) in pages.items():
+            relative='psychology/courses/'+fn(key,lang)
+            outputs[relative]=connect_page(ROOT,relative,shell(key,lang,title,body).encode())
     require(sorted(outputs)==inv['pages'],'Exact complete course HTML inventory')
     catalog={'schema':'glp.mind.courses.v1','buildDate':'2026-11-29','editorialStatus':'AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING','languages':list(LANGS),'moduleCount':len(modules),'htmlPages':len(inv['pages']),'sourceCount':sum(len(c['sources']) for c in courses),'englishTeachingWords':sum(english_words(m) for m in modules.values()),'punjabiTeachingCharacters':sum(punjabi_characters(m) for m in modules.values()),'courses':[{'id':c['id'],'title':c['title'],'moduleCount':len(c['modules']),'modules':[{'id':m['id'],'title':m['title'],'summary':m['summary'],'englishTeachingWords':english_words(m),'punjabiTeachingCharacters':punjabi_characters(m),'sectionCount':len(m['sections']),'relatedModules':m.get('relatedModules',[]),'teachingAnswers':len(m['checks']),'coverage':m['coverage']} for m in c['modules']]} for c in courses],'pages':inv['pages'],'sourceInputSHA256':{lane:hashlib.sha256((ROOM/'content'/(lane+'.json')).read_bytes()).hexdigest() for lane in inv['lanes']}}
     outputs['psychology/courses/catalog.json']=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()

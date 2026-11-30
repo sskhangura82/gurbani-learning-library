@@ -44,7 +44,7 @@ for name in m.TRANSFORMED_FILES:
     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
     subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
     out[name]=after.decode()
-assert len(m.PAGE_FAMILIES)==566
+assert len(m.PAGE_FAMILIES)==830
 assert m.appearance_page('simran.html') is None
 for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
@@ -99,9 +99,9 @@ for name,family in m.PAGE_FAMILIES.items():
                 pinned=pack.pin_local_scripts(shared[0][0],name,stage)
                 parser=pack.References();parser.feed(pinned)
                 assert len(parser.scripts)==1 and parser.scripts[0]['integrity']==appearance_digest, name+' hash-only CSP must match the final external-script SRI'
-assert sorted(set(restricted)-set(m.COURSE_PAGES))==sorted(['practice-sources.html','gurmat-breath.html','psychology/attention.html','psychology/emotion-regulation.html','psychology/intellectual-humility.html','collections/dasam/index.html'])
-assert set(restricted)&set(m.COURSE_PAGES)==set(m.COURSE_PAGES)
-print(json.dumps({'scripts':out,'families':m.PAGE_FAMILIES,'native':sorted(m.NATIVE_CONTROL_PAGES),'restrictedPages':restricted,'courseRestrictedPages':sorted(set(restricted)&set(m.COURSE_PAGES)),'staticRestrictedPages':sorted(set(restricted)-set(m.COURSE_PAGES))}))
+assert sorted(set(restricted)-set(m.STATIC_LEARNING_PAGES))==sorted(['practice-sources.html','gurmat-breath.html','psychology/attention.html','psychology/emotion-regulation.html','psychology/intellectual-humility.html','collections/dasam/index.html'])
+assert set(restricted)&set(m.STATIC_LEARNING_PAGES)==set(m.STATIC_LEARNING_PAGES)
+print(json.dumps({'scripts':out,'families':m.PAGE_FAMILIES,'native':sorted(m.NATIVE_CONTROL_PAGES),'restrictedPages':restricted,'courseRestrictedPages':sorted(set(restricted)&set(m.STATIC_LEARNING_PAGES)),'staticRestrictedPages':sorted(set(restricted)-set(m.STATIC_LEARNING_PAGES))}))
 `], {cwd: root, encoding: 'utf8', maxBuffer: 8 * 1024 * 1024}));
 
 class Target {
@@ -185,8 +185,8 @@ function environment({saved = {}, darkOS = false, family = 'home', blocked = fal
     reads, writes, data, run, sendStorage, os};
 }
 
-check('566 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
-  assert.equal(Object.keys(fixture.families).length, 566);
+check('830 pages are classified explicitly; Simran and all unrelated bytes pass through', () => {
+  assert.equal(Object.keys(fixture.families).length, 830);
   assert.equal(fixture.families['simran.html'], null);
   assert.equal(Object.keys(fixture.scripts).length, 8);
   assert.ok(!fixture.native.includes('hukamnama/index.html'));
@@ -197,13 +197,13 @@ check('566 pages are classified explicitly; Simran and all unrelated bytes pass 
 check('Packaged shared appearance runs after CSP and before native consumers on every supported page', () => {
   // The Python package-order assertions above use each actual source HTML page
   // and the current packager, including the four early Nitnem-family scripts.
-  assert.equal(Object.values(fixture.families).filter(Boolean).length, 565);
+  assert.equal(Object.values(fixture.families).filter(Boolean).length, 829);
 });
 
 check('158 restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI', () => {
-  assert.equal(fixture.restrictedPages.length, 158);
+  assert.equal(fixture.restrictedPages.length, 422);
   assert.equal(fixture.staticRestrictedPages.length, 6);
-  assert.equal(fixture.courseRestrictedPages.length, 152);
+  assert.equal(fixture.courseRestrictedPages.length, 416);
   assert.ok(fixture.restrictedPages.includes('gurmat-breath.html'));
   assert.ok(fixture.restrictedPages.includes('collections/dasam/index.html'));
 });
@@ -440,4 +440,4 @@ check('New palette and small breathing instruction text meet normal-text contras
 });
 
 console.log(JSON.stringify({status: 'PASS', checks: checks.length, transformedExecutables: 8,
-  classifiedPages: 566, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));
+  classifiedPages: 830, unchangedSimran: true, browserAutomation: false, assertions: checks}, null, 2));

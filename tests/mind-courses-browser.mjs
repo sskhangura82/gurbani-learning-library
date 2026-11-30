@@ -5,7 +5,7 @@ import http from 'node:http';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const out=path.join(root,'evidence/mind-courses/browser');await fs.mkdir(out,{recursive:true});
+const out=path.join(root,'evidence/mind-science/regression/courses-browser');await fs.mkdir(out,{recursive:true});
 const prefix='/course-review/';
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};
 const server=http.createServer(async(req,res)=>{

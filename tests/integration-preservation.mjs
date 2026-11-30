@@ -10,7 +10,7 @@ import {integrationScope, integratedParentView, integrationArchivedEvidence,
   INTEGRATION_MERGED_APPLICATION} from './helpers/integration-scope.mjs';
 import {meditationReviewR3Scope} from './helpers/meditation-review-r3-scope.mjs';
 import {readAlongScope} from './helpers/youtube-read-along-scope.mjs';
-import {COURSE_VERSION} from '../tools/mind-course-inventory.mjs';
+import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -60,7 +60,7 @@ test('Current changes in any feature, original source or encrypted pack cannot d
 test('Inventories reject a removed old asset and an undeclared new application file', async () => {
   const current = files();
   for (const listFiles of [() => current.filter(name => name !== 'simran.html'), () => [...current, 'unexpected-preview.js']]) {
-    await assert.rejects(() => integratedParentView('farid', {listFiles}), /no deleted prior paths or undeclared application additions/);
+    await assert.rejects(() => integratedParentView('farid', {listFiles}), /no deleted parent paths or undeclared application additions/);
   }
   await assert.rejects(() => integrationScope({readFile: name => {
     if (name === 'private-library/app.mjs') throw Error('synthetic missing private code');
@@ -70,16 +70,18 @@ test('Inventories reject a removed old asset and an undeclared new application f
 
 test('Homepage, offline builder and script policy admit only their exact mechanical merges', async () => {
   for (const [name, reason] of [['index.html', /exact current parent application bytes/],
-    ['tools/build-offline.mjs', /exact reviewed course tooling/],
-    ['tools/script-integrity/policy.mjs', /exact reviewed course tooling/]]) {
+    ['tools/build-offline.mjs', /tools\/build-offline\.mjs exact reviewed connected tooling/],
+    ['tools/script-integrity/policy.mjs', /tools\/script-integrity\/policy\.mjs exact reviewed connected tooling/]]) {
     await assert.rejects(() => integrationScope({readFile: mutation(name)}), reason);
   }
 });
 
-// The generated worker now belongs to the complete course layer, which checks it before
+// The generated worker now belongs to the connected science layer, which checks it before
 // projecting the combined-preview worker; the same five repinning attempts must still be refused.
 test('Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release', async () => {
   const original = (await read('sw.js')).toString();
+  const versionLine = 'const VERSION=' + JSON.stringify(SCIENCE_VERSION) + ';';
+  assert.equal(original.split(versionLine).length - 1, 1, 'Worker declares current SCIENCE_VERSION exactly once');
   const assets = JSON.parse(original.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
   const missing = {...assets}; delete missing['./listen/index.html'];
   const extra = {...assets, './private-library/index.html': '0'.repeat(64)};
@@ -87,9 +89,9 @@ test('Worker behavior, version, assets and current-byte bindings cannot be repin
   const manifest = values => original.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(values) + ';');
   for (const [worker, reason] of [
     [original + '\n// changed worker behavior\n', /worker behavior and private exclusions/],
-    [original.replace(COURSE_VERSION, 'old-version'), /exact fresh combined worker version/],
-    [manifest(missing), /exact Mind offline inventory/], [manifest(extra), /exact Mind offline inventory/],
-    [manifest(wrongHash), /exact current offline bytes/]
+    [original.replace(versionLine, 'const VERSION="old-version";'), /exact fresh connected worker version/],
+    [manifest(missing), /exact connected offline inventory/], [manifest(extra), /exact connected offline inventory/],
+    [manifest(wrongHash), /\.\/js\/simran\.js exact current offline bytes/]
   ]) {
     assert.notEqual(worker, original, 'Each worker mutation changes the candidate bytes');
     await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);

@@ -47,7 +47,7 @@ class PreviewPackage(unittest.TestCase):
             shutil.copyfile(REPO / name, target)
         (cls.source / "tools").mkdir()
         shutil.copyfile(REPO / "tools/package-device-preview.py", cls.source / "tools/package-device-preview.py")
-        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "mind-course-inventory.mjs"):
+        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "mind-course-inventory.mjs", "mind-science-inventory.mjs"):
             shutil.copyfile(REPO / "tools" / filename, cls.source / "tools" / filename)
         shutil.copytree(REPO / "tools/preview", cls.source / "tools/preview",
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
@@ -89,6 +89,7 @@ class PreviewPackage(unittest.TestCase):
         self.assertEqual(receipt["physicalDeviceTesting"], "NOT_PERFORMED")
         self.assertEqual(receipt["staticPageAppearanceScriptHashAllowances"], sorted(package.CSP_APPEARANCE_ONLY_PAGES))
         self.assertEqual(receipt["courseAppearanceScriptHashAllowances"], sorted(appearance.COURSE_PAGES))
+        self.assertEqual(receipt["scienceAppearanceScriptHashAllowances"], sorted(appearance.SCIENCE_PAGES))
         self.assertFalse(build["youtubeProviderKeyConfigured"])
         originals = receipt["sourceRuntimeFilesSha256"]
         self.assertEqual(set(originals), set(self.runtime))
@@ -132,8 +133,8 @@ class PreviewPackage(unittest.TestCase):
         self.assertEqual(normalize(sw), normalize(original))
         expected = json.loads(package.EXPECTED_RE.search(sw)[1])
         self.assertEqual(len(expected), self.receipt["cacheAssetCount"])
-        self.assertEqual(self.receipt["cacheAssetCount"], 690)
-        self.assertEqual(self.receipt["validation"]["htmlPages"], 566)
+        self.assertEqual(self.receipt["cacheAssetCount"], 1005)
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 830)
         for name, digest in expected.items():
             relative = name.removeprefix("./")
             target = self.output / (relative + "index.html" if name.endswith("/") else relative)
@@ -214,6 +215,29 @@ class PreviewPackage(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("Uncommitted snapshots are for local preview only", result.stderr)
         self.assertFalse(publish.exists())
+
+
+class RestrictedLearningOverlay(unittest.TestCase):
+    def test_exact_policy_required_before_appearance_script_is_added(self):
+        original = (REPO / "psychology/courses/aa-core-step-04.html").read_text()
+        meta = re.search(r'<meta\b[^>]*http-equiv=["\']Content-Security-Policy["\'][^>]*>', original, re.I)
+        self.assertIsNotNone(meta)
+        digest = "sha384-7+rYoF3k3vFlb/xxW6IpBETlXsBeKvliO36uIA4nFQe2GP/IPAFSTS/8jNjTmt1k"
+        for relative in ("psychology/courses/aa-core-step-04.html", "psychology/learn/bkx-defenses-function.html"):
+            with self.subTest(relative=relative, case="exact original policy"):
+                result = package.overlay_html(original, relative, appearance, {"latest": None}, digest)
+                self.assertEqual(result.count('src="../../qa-appearance.js"'), 1)
+                self.assertIn("script-src '" + digest + "'", result)
+                self.assertNotIn("unsafe-inline", result)
+            bad = {
+                "missing policy": original.replace(meta[0], "", 1),
+                "duplicated policy": original.replace(meta[0], meta[0] + meta[0], 1),
+                "unreviewed executable policy": original.replace("script-src 'none'", "script-src 'unsafe-inline'", 1),
+            }
+            for label, text in bad.items():
+                with self.subTest(relative=relative, case=label):
+                    with self.assertRaisesRegex(RuntimeError, "Restricted page"):
+                        package.overlay_html(text, relative, appearance, {"latest": None}, digest)
 
 
 if __name__ == "__main__":

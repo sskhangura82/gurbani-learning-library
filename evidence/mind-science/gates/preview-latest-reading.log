@@ -1,0 +1,14 @@
+PASS latest is the greatest fully verified date, honestly labelled in Amritsar
+PASS historical latest stays explicitly historical while today has no record
+PASS future staging fails closed across Amritsar midnight, with no older fallback
+PASS tampered newer signature refuses the whole result instead of choosing an older record
+PASS a signed event renamed to another date is refused
+PASS source-byte tampering refuses a valid signed event
+PASS even a resealed source requires the complete continuation and witnesses
+PASS missing source and orphan source are refused
+PASS invalid calendar dates and ambiguous alternate filenames are refused
+PASS symlinked event, source and directories cannot supply a staged record
+PASS empty sets are explicit and do not synthesize today's reading
+PASS verification has no network access and captures its clock once
+PASS CLI emits only pinned-key JSON and offers no date or key bypass
+Preview latest Hukamnama: 13 passed, 0 failed.

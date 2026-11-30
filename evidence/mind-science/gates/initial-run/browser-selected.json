@@ -1,0 +1,19 @@
+{
+  "group": "browser",
+  "status": "PASS",
+  "checkedAtUtc": "2026-11-30T03:39:14.372304+00:00",
+  "gates": [
+    {
+      "gate": "science-browser",
+      "command": [
+        "node",
+        "tests/mind-science-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 5.15,
+      "log": "logs/final-gates/science-browser.log"
+    }
+  ],
+  "scope": "Local integrated working-tree checks; no physical-device or professional content approval."
+}

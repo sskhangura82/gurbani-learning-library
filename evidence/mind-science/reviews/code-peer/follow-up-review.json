@@ -1,0 +1,219 @@
+{
+  "schema": "mind.independent-code-follow-up.v1",
+  "reviewedAt": "2026-11-30T03:31:42.723278+00:00",
+  "reviewer": "ChatGPT books_connections agent",
+  "status": "NO_NEW_BLOCKING_FINDING_IN_BOUNDED_REVIEW",
+  "sourceRoot": "source",
+  "parent": "69f13e861e50e7914797d3dea07ba9a05f892b56",
+  "headAtSnapshot": "69f13e861e50e7914797d3dea07ba9a05f892b56",
+  "sourceEdited": false,
+  "claudeCalled": false,
+  "claudeReleaseApproval": false,
+  "publishedOrMerged": false,
+  "scope": "Follow-up on F1/F2 and bilingual reading locators; latest fact-orphan and inherited-file type/mode guards; no-JS, print and packaged-preview browser-test changes.",
+  "resolutions": [
+    {
+      "id": "F1",
+      "previousSeverity": "P1",
+      "status": "RESOLVED_IN_CODE_AND_BOUNDED_REPRODUCTION",
+      "file": "tools/build-offline.mjs",
+      "lines": [
+        65,
+        68
+      ],
+      "evidence": "Regex literals now escape newline/braces once. The actual replacement tail was executed against the on-disk worker with an in-memory write sink. Exactly one rewrite succeeded; worker behavior outside VERSION/EXPECTED remained byte-equivalent. Duplicate version, duplicate manifest and missing version inputs were rejected.",
+      "limit": "Full asset-hashing regeneration remains part of root’s integrated assembly; this pass did not write sw.js."
+    },
+    {
+      "id": "F2",
+      "previousSeverity": "P2",
+      "status": "RESOLVED_IN_CURRENT_TEST_CODE",
+      "files": [
+        "tests/mind-integration-preservation.mjs",
+        "tests/preview-package.py",
+        "tests/psychology-preview-browser.mjs"
+      ],
+      "lines": {
+        "tests/mind-integration-preservation.mjs": [
+          16,
+          17,
+          74,
+          124
+        ],
+        "tests/preview-package.py": [
+          129,
+          142
+        ],
+        "tests/psychology-preview-browser.mjs": [
+          15,
+          27,
+          104,
+          132
+        ]
+      },
+      "evidence": "Integration negatives now invoke mindScienceScope and SCIENCE_VERSION, and target current invariant messages. Both preview suites expect 1005 cache assets and 830 HTML pages. The additional stale browser-suite assertion found by root is corrected. Current JS/Python syntax checks pass.",
+      "limit": "These whole suites were not rerun in this independent pass; root owns the assembled-corpus and packaged-browser runs."
+    },
+    {
+      "id": "BILINGUAL_LOCATORS",
+      "status": "IMPLEMENTED_AND_VERIFIED",
+      "file": "tools/build-mind-science.py",
+      "lines": [
+        49,
+        58,
+        171,
+        342,
+        343
+      ],
+      "evidence": "Schema accepts a nonempty legacy string or a bilingual object validated by the same pairing/Gurmukhi/fact-token checks. Rendering selects the requested language, escapes text, and labels legacy English strings as English. Positive and negative in-memory cases passed; prior nine-module peer packet also rendered all 57 paired locators successfully."
+    }
+  ],
+  "newGuards": [
+    {
+      "name": "Exact fact-use coverage",
+      "file": "tools/build-mind-science.py",
+      "lines": [
+        344,
+        349
+      ],
+      "status": "PASS",
+      "evidence": "Resolved references are checked within every module, then FACTS must equal the recursively collected set of module fact tokens. The actual extracted AST accepted used/nested facts and rejected both orphan and missing facts.",
+      "limits": "This is a reference-coverage guard, not a semantic check that each number or causal claim is scientifically correct. It scans all module strings, including metadata."
+    },
+    {
+      "name": "Inherited application/tool type and executable mode",
+      "file": "tests/helpers/mind-science-scope.mjs",
+      "lines": [
+        72,
+        94
+      ],
+      "status": "PASS",
+      "evidence": "Both inherited-application and inherited-tool loops use lstat, require ordinary nonsymlink files and compare executable presence with the parent Git tree mode. The actual assertion fragments passed twelve positive/negative synthetic stat cases. A read-only real-filesystem scan confirmed all 1049 inherited application/tool files had the expected type and executable status.",
+      "limits": "These checks cover inherited application and tool paths. Historical evidence bytes are separately preserved by the scope helper; this pass does not claim a blanket filesystem-permissions audit."
+    }
+  ],
+  "browserTestReview": [
+    {
+      "file": "tests/mind-science-browser.mjs",
+      "lines": [
+        85,
+        100
+      ],
+      "status": "SOURCE_AND_SYNTAX_REVIEW_PASSED",
+      "evidence": "No-JS coverage uses a distinct javaScriptEnabled:false context, checks an English and a Punjabi lesson, and opens native details. Print coverage starts with a closed disclosure, switches to print media, checks ::details-content visibility and the child explanation, then restores screen media.",
+      "limits": "The new contexts are closed in finally. This pass reviewed test behavior and syntax but did not execute Playwright or claim physical-device/Safari/print-PDF verification."
+    },
+    {
+      "file": "psychology/learn/learn.css",
+      "lines": [
+        4,
+        4
+      ],
+      "status": "SOURCE_REVIEW_PASSED",
+      "evidence": "Print rules explicitly expose the details content and direct children, matching the closed-disclosure test; navigation is hidden for printing.",
+      "limits": "Actual pagination and cross-engine support require the separate browser/print checks."
+    },
+    {
+      "file": "tests/psychology-preview-browser.mjs",
+      "lines": [
+        15,
+        27,
+        104,
+        132
+      ],
+      "status": "FINAL_BYTES_REVIEWED",
+      "evidence": "Final 143-line file has the corrected 1005/830 assertions, an optional explicit Chromium executable path, and packaged connected-room checks for topic navigation, exactly one appearance script/control, both themes, Punjabi switching, native reasoning disclosure and preservation of an unrelated synthetic storage value. Four new connected pages are included in the phone/tablet overflow sweep."
+    }
+  ],
+  "reproductions": {
+    "pythonGuardCases": 10,
+    "workerMalformedInputsRejected": 3,
+    "fileStatCases": 12,
+    "actualInheritedPathsChecked": 1049,
+    "syntaxChecked": [
+      "tools/build-offline.mjs",
+      "tests/helpers/mind-science-scope.mjs",
+      "tests/mind-integration-preservation.mjs",
+      "tests/mind-science-browser.mjs",
+      "tests/psychology-preview-browser.mjs",
+      "tools/build-mind-science.py",
+      "tests/preview-package.py"
+    ]
+  },
+  "expectedAssemblyState": {
+    "inspectedWorkerManifestEntries": 681,
+    "declaredSourceReleaseManifestEntries": 996,
+    "packagedPreviewExpectedAssets": 1005,
+    "packagedPreviewExpectedHtml": 830,
+    "interpretation": "At inspection the worker still contained the parent manifest while root assembled data. This is an expected pre-regeneration state, not a newly reported defect or an offline release pass."
+  },
+  "newFindings": [],
+  "remainingLimits": [
+    "No full assembled-corpus, package, browser or service-worker suite execution in this pass. Root is running those gates.",
+    "No actual Claude final release approval: the account weekly limit remains a distinct unresolved workflow gate. This ChatGPT review is labeled separately.",
+    "This report covers the exact source hashes below and should be paired with root’s final assembly/test results.",
+    "No runtime file, service worker, candidate source, publication or merge was modified by this follow-up."
+  ],
+  "sourceHashes": {
+    "psychology/learn/learn.css": {
+      "bytes": 5749,
+      "sha256": "15d80638c24afec2debad97eb58219f1986c57cb7a994a788362223d235f9fbe",
+      "readForThisPass": true
+    },
+    "tests/helpers/mind-science-scope.mjs": {
+      "bytes": 12472,
+      "sha256": "272fcbdc54be5b6ef5bb5890ea9512d67cb7a34d6d8aeb42991f956af7d5f340",
+      "readForThisPass": true
+    },
+    "tests/mind-integration-preservation.mjs": {
+      "bytes": 9811,
+      "sha256": "626776418ecd17677b8bef0b8f132a9434e08ed18cd55b1730d7ea8287b03a7b",
+      "readForThisPass": true
+    },
+    "tests/mind-science-browser.mjs": {
+      "bytes": 12065,
+      "sha256": "f167050e8c093d701d20ceb022151ee67fdd0b19b4f59e02fc8e0935cbf22a40",
+      "readForThisPass": true
+    },
+    "tests/mind-science.mjs": {
+      "bytes": 10403,
+      "sha256": "c6f70fe1fc61de5be2b9996d19088dc51630afd8eb7b8202c2f6f696dbc84ed3",
+      "readForThisPass": true
+    },
+    "tests/preview-package.py": {
+      "bytes": 14042,
+      "sha256": "15f9f719d26854767ffdbdde08c938ec1f67765cb144a5d34a39811d602bf2c0",
+      "readForThisPass": true
+    },
+    "tools/build-mind-science.py": {
+      "bytes": 56473,
+      "sha256": "3abc71fa417d23fba78d7ba7c38ff11dfe18b586041446436978933778e98706",
+      "readForThisPass": true
+    },
+    "tools/build-offline.mjs": {
+      "bytes": 6661,
+      "sha256": "fe13691dc81d320b7a39cc13aa6421c4f8b4a246f92e7064fe988e770f38b412",
+      "readForThisPass": true
+    },
+    "tools/mind-science-inventory.mjs": {
+      "bytes": 5566,
+      "sha256": "5934d3edccfcec56c9d44e889d868d04939ef4ce0e94fa45629dbf45325f4845",
+      "readForThisPass": true
+    },
+    "tools/package-device-preview.py": {
+      "bytes": 39905,
+      "sha256": "7b0f914a04a89e5dc074377b8af2ebc83cb4a360758d2e7adaf5b3a487143b21",
+      "readForThisPass": false
+    },
+    "tools/script-integrity/policy.mjs": {
+      "bytes": 14981,
+      "sha256": "f0b753c6ce96ce060fac645274e4c00170a57b189df9cd7fd95a278b328bbaad",
+      "readForThisPass": false
+    },
+    "tests/psychology-preview-browser.mjs": {
+      "sha256": "43594957eaf7fbc03997ecda3fa7d9da3a50d14dab3c1d463f936344f0207177",
+      "readForThisPass": true
+    }
+  },
+  "hashRecheckedAt": "2026-11-30T03:32:15.216724+00:00"
+}

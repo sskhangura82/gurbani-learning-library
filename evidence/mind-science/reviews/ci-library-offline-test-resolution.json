@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "date": "2026-11-30T04:02:40.894280+00:00",
+  "headInspected": "0efb593efd3e0ad0ff92e85778a1759ee7ce3df7",
+  "test": "tests/library-script-integrity-offline.mjs",
+  "jobUrl": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46349969256/job/141620998562",
+  "originalSha256": "537a2fc35e1450da0477af768a964a7b64fd483d561ee8f10b2a793da12a6a34",
+  "modifiedSha256": "7e87a49e2ce46835af2e546dbb5af68167e2791c7c20641302e46594f3d69315",
+  "cause": "The independently assembled expected offline additions omitted the current SCIENCE_ASSETS set. The worker contained the declared new assets and correctly differed from the outdated expected list.",
+  "changes": [
+    "Import SCIENCE_ASSETS from the explicit closed release inventory.",
+    "Add the declared science assets to the expected additions."
+  ],
+  "scienceAssets": 315,
+  "invariantsPreserved": [
+    "Frozen prior release and 85-asset count",
+    "Strict full inventory equality",
+    "Every prior and candidate cached-byte hash",
+    "Actual service-worker install and update lifecycle",
+    "Corrupt/missing candidate rejection and prior-cache preservation",
+    "Synthetic saved learning remains byte-identical"
+  ],
+  "scope": "Only the identified test source changed. No runtime or workflow change, no commit/push, no Claude or clinical approval.",
+  "completedAt": "2026-11-30T04:03:50.172530+00:00",
+  "command": "CHROMIUM_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' node tests/library-script-integrity-offline.mjs",
+  "exitCode": 0,
+  "runtimeSeconds": 24.39,
+  "checks": [
+    {
+      "name": "Candidate inventory preserves the prior release and exact declared library, study, rooms and Farid teaching additions",
+      "status": "PASS"
+    },
+    {
+      "name": "Prior git release installs and renders before any candidate update is attempted",
+      "status": "PASS"
+    },
+    {
+      "name": "corrupt candidate bundle fails installation while prior worker, exact cache and learning survive",
+      "status": "PASS"
+    },
+    {
+      "name": "missing candidate bundle fails installation while prior worker, exact cache and learning survive",
+      "status": "PASS"
+    },
+    {
+      "name": "Valid candidate waits for explicit activation and then replaces only the prior shell",
+      "status": "PASS"
+    },
+    {
+      "name": "Library, complete source sheets and both Knowledge URLs render through the cached bundled graph offline",
+      "status": "PASS"
+    },
+    {
+      "name": "All three public psychology studies remain readable from the verified shell offline",
+      "status": "PASS"
+    }
+  ],
+  "checkCount": 7,
+  "reportPath": "source/evidence/mind-science/regression/library-offline/2026-11-30T04-02-43-916Z/report.json",
+  "reportSha256": "e96d2af4257b55465a3adef72b621f9f4355e173b0c5ea9d61fe814dbc634d76",
+  "secondJobUrl": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46349969434/job/141622764462",
+  "secondFailureSameCause": true,
+  "failedLogFiles": [
+    "authoring/ci-focused-browser-failure.log",
+    "authoring/ci-integrity-browser-failure.log"
+  ],
+  "currentHeadFinalCI": {
+    "head": "0efb593efd3e0ad0ff92e85778a1759ee7ce3df7",
+    "successful": 22,
+    "failed": 2,
+    "pending": 0,
+    "note": "Both failures were independently inspected and invoke the same outdated exact inventory assertion in this test."
+  },
+  "priorAssetCount": 85,
+  "candidateAssetCount": 996,
+  "testDiff": "diff --git a/tests/library-script-integrity-offline.mjs b/tests/library-script-integrity-offline.mjs\nindex c5eba2b..f2f7a70 100644\n--- a/tests/library-script-integrity-offline.mjs\n+++ b/tests/library-script-integrity-offline.mjs\n@@ -11,6 +11,7 @@ import {promisify} from 'node:util';\n import {fileURLToPath} from 'node:url';\n import {chromium} from 'playwright';\n import {COURSE_ASSETS} from '../tools/mind-course-inventory.mjs';\n+import {SCIENCE_ASSETS} from '../tools/mind-science-inventory.mjs';\n import {PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';\n import {meditationRoomScope,MEDITATION_ROOM_ADDITIONS} from './helpers/meditation-room-scope.mjs';\n import {BREATHING_COMPLETION_ADDITIONS,breathingCompletionScope} from './helpers/breathing-completion-scope.mjs';\n@@ -24,6 +25,7 @@ const out=path.join(root,'evidence/mind-science/regression/library-offline',stam\n const exec=promisify(execFile),sha=bytes=>createHash('sha256').update(bytes).digest('hex');\n const additions=[\n  ...COURSE_ASSETS.map(name=>'./'+name),\n+ ...SCIENCE_ASSETS.map(name=>'./'+name),\n  ...PSYCHOLOGY_ASSETS.map(name=>'./'+name),\n  './library/app.bundle.mjs','./articles/app.bundle.mjs',\n  './library/complete-passages.json','./library/passage-contracts.mjs','./library/passages.mjs',\n",
+  "limitations": [
+    "Actual desktop Chromium service workers and Cache Storage on localhost; offline is browser network emulation.",
+    "Fresh nonpersistent browser context and synthetic notes only. No real iPhone, Safari, iPad, VoiceOver or physical airplane-mode claim.",
+    "Tests missing and altered bundle installation plus explicit activation of the valid candidate; not storage exhaustion or every possible failed update.",
+    "A service-worker hash manifest is relative to trusted worker bytes. It does not authenticate rewritten HTML or a compromised worker."
+  ]
+}

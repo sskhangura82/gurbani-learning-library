@@ -184,6 +184,6 @@ test('Existing library entry and offline shell include the functional reader', (
 });
 
 const report={status:'PASS', total:checks.length, checks, sourceOccurrences:lines.length, newSourceOccurrences:504, firstSixPreserved:true, firstTwelvePreserved:true, firstEighteenPreserved:true, completeComposition:true, pauriVerseLines:1920, salokVerseLines:55, rahauLines:2, headings:50, meaningDrafts:Object.keys(teaching.meanings).length, passageStudyDrafts:217, humanReviewed:0};
-fs.mkdirSync(new URL('evidence/mind-courses/regression/contracts/',root),{recursive:true});
-fs.writeFileSync(new URL('evidence/mind-courses/regression/contracts/sukhmani-content-verification.json',root),JSON.stringify(report,null,2)+'\n');
+fs.mkdirSync(new URL('evidence/mind-science/regression/contracts/',root),{recursive:true});
+fs.writeFileSync(new URL('evidence/mind-science/regression/contracts/sukhmani-content-verification.json',root),JSON.stringify(report,null,2)+'\n');
 console.log(JSON.stringify(report));

@@ -1,0 +1,47 @@
+{
+  "scope": "Apply these changes to the root fact registry by id; original authoring facts are preserved. Values and bilingual displays are unchanged.",
+  "reviewer": "ChatGPT /root/books_connections",
+  "checked": "2026-11-30",
+  "corrections": [
+    {
+      "id": "ptsd-provocation-sample",
+      "sourceId": "s-rauch-1996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8624181/",
+      "changes": {
+        "population": {
+          "before": "Eight patients with PTSD; no comparison group.",
+          "after": "Eight patients with PTSD, selected as physiologically responsive to script-driven imagery; no separate non-PTSD comparison group."
+        },
+        "limitations": {
+          "before": "Without a comparison group the reported changes cannot be shown to be specific to PTSD; a later controlled study made exactly this point about it. The abstract reports decreases in left inferior frontal and middle temporal cortex and does not use the term 'Broca's area'.",
+          "after": "Traumatic and neutral scripts supplied a within-person comparison, but there was no separate group without PTSD to establish PTSD specificity. Later controlled work included trauma-exposed participants with and without PTSD. Relative regional blood-flow changes do not show literal shutdown or permanent injury. The abstract reports decreases in left inferior frontal and middle temporal cortex and does not use the term 'Broca's area'."
+        },
+        "evidenceExcerpt": {
+          "before": "Eight patients with PTSD participated",
+          "after": "Eight patients with PTSD, screened as physiologically responsive to a script-driven imagery symptom provocation paradigm"
+        },
+        "checked": {
+          "before": "2026-11-29",
+          "after": "2026-11-30"
+        }
+      },
+      "reason": "The source contained a within-person control condition; the stale record accidentally implied no comparison of any kind. The prior excerpt was a paraphrase rather than the accessible abstract’s exact wording."
+    },
+    {
+      "id": "ptsd-enigma-sample",
+      "sourceId": "s-logue-2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29217296/",
+      "changes": {
+        "limitations": {
+          "before": "Cohorts differ in trauma type, scanner, comorbidity and medication, which is part of why the pooled effect is small. Comparison groups are mostly trauma-exposed, so the contrast is not 'PTSD versus unexposed'.",
+          "after": "Cohorts differ in exposure, measurement and clinical characteristics; residual confounding and unavailable clinical information limit causal interpretation and generalizability. Those differences are not demonstrated to be the reason the pooled effect is small. Comparison participants were mostly trauma-exposed, so the comparison is not simply PTSD versus no trauma."
+        },
+        "checked": {
+          "before": "2026-11-29",
+          "after": "2026-11-30"
+        }
+      },
+      "reason": "Between-cohort variation was not established as a cause of the small pooled effect; retain the limitation without presenting an unsupported explanation."
+    }
+  ]
+}

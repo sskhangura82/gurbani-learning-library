@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA7)
+ok 1 - configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA7)
+  ---
+  duration_ms: 26.849708
+  type: 'test'
+  ...
+# Subtest: configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA6)
+ok 2 - configured artifact preserves unrelated bytes, repins SRI/cache aliases, and records its provenance (QA6)
+  ---
+  duration_ms: 19.606625
+  type: 'test'
+  ...
+# Subtest: absent, whitespace, script-like, too-short, and oversized keys fail without writes or log exposure
+ok 3 - absent, whitespace, script-like, too-short, and oversized keys fail without writes or log exposure
+  ---
+  duration_ms: 65.285292
+  type: 'test'
+  ...
+# Subtest: CLI succeeds without exposing the key or artifact bytes
+ok 4 - CLI succeeds without exposing the key or artifact bytes
+  ---
+  duration_ms: 42.448959
+  type: 'test'
+  ...
+# Subtest: refuses source checkout, staging inside any repository, and ambiguous paths
+ok 5 - refuses source checkout, staging inside any repository, and ambiguous paths
+  ---
+  duration_ms: 8.197
+  type: 'test'
+  ...
+# Subtest: refuses symlinked staging, linked files, and hard links
+ok 6 - refuses symlinked staging, linked files, and hard links
+  ---
+  duration_ms: 8.040042
+  type: 'test'
+  ...
+# Subtest: rejects wrong host before touching the artifact
+ok 7 - rejects wrong host before touching the artifact
+  ---
+  duration_ms: 7.872958
+  type: 'test'
+  ...
+# Subtest: rejects provisional input before touching the artifact
+ok 8 - rejects provisional input before touching the artifact
+  ---
+  duration_ms: 7.8335
+  type: 'test'
+  ...
+# Subtest: rejects receipt traversal before touching the artifact
+ok 9 - rejects receipt traversal before touching the artifact
+  ---
+  duration_ms: 8.801125
+  type: 'test'
+  ...
+# Subtest: rejects extra unreceipted file before touching the artifact
+ok 10 - rejects extra unreceipted file before touching the artifact
+  ---
+  duration_ms: 9.512083
+  type: 'test'
+  ...
+# Subtest: rejects tampered source bytes before touching the artifact
+ok 11 - rejects tampered source bytes before touching the artifact
+  ---
+  duration_ms: 8.698959
+  type: 'test'
+  ...
+# Subtest: rejects stale cache fingerprint before touching the artifact
+ok 12 - rejects stale cache fingerprint before touching the artifact
+  ---
+  duration_ms: 9.366084
+  type: 'test'
+  ...
+# Subtest: rejects missing directory-style listen cache alias before touching the artifact
+ok 13 - rejects missing directory-style listen cache alias before touching the artifact
+  ---
+  duration_ms: 7.597709
+  type: 'test'
+  ...
+# Subtest: rejects stale listen SRI before touching the artifact
+ok 14 - rejects stale listen SRI before touching the artifact
+  ---
+  duration_ms: 10.139583
+  type: 'test'
+  ...
+# Subtest: rejects missing empty compiled slot before touching the artifact
+ok 15 - rejects missing empty compiled slot before touching the artifact
+  ---
+  duration_ms: 8.074792
+  type: 'test'
+  ...
+# Subtest: rejects duplicate empty compiled slot before touching the artifact
+ok 16 - rejects duplicate empty compiled slot before touching the artifact
+  ---
+  duration_ms: 11.232958
+  type: 'test'
+  ...
+# Subtest: rejects unrecognized guide sentence before touching the artifact
+ok 17 - rejects unrecognized guide sentence before touching the artifact
+  ---
+  duration_ms: 19.009042
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 281.5625

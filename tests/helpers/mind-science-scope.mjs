@@ -1,0 +1,138 @@
+// Validate the actual connected release before exposing any historical view.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {SCIENCE_PARENT,SCIENCE_VERSION,SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_TOPICS,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_INPUTS,SCIENCE_OUTPUTS,SCIENCE_ADDITIONS,SCIENCE_NEW_TOOLS,SCIENCE_EDITABLE_TOOLS,SCIENCE_OFFLINE_ASSETS} from '../../tools/mind-science-inventory.mjs';
+import {COURSE_VERSION,COURSE_PARENT,COURSE_HTML,COURSE_OFFLINE_ASSETS} from '../../tools/mind-course-inventory.mjs';
+const root=fileURLToPath(new URL('../../',import.meta.url));
+const read=name=>fs.readFile(path.join(root,name));
+const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:256*1024*1024});
+const files=()=>git('ls-files','--cached','--others','--exclude-standard','-z').toString().split('\0').filter(Boolean);
+const sha=b=>createHash('sha256').update(b).digest('hex');
+const blob=b=>createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');
+const application=name=>!/^(?:\.github|docs|evidence|tests|tools)\//.test(name);
+const tree=new Map(git('ls-tree','-r','-z',SCIENCE_PARENT).toString().split('\0').filter(Boolean).map(row=>{const m=row.match(/^(\d+) blob ([a-f0-9]+)\t([\s\S]+)$/);assert.ok(m&&['100644','100755'].includes(m[1]),'Ordinary parent files');return[m[3],{mode:m[1],oid:m[2]}];}));
+const parentBlobs=new Map();
+export function scienceParentBytes(name){
+ assert.ok(tree.has(name),'Declared course parent path: '+name);
+ if(!parentBlobs.has(name))parentBlobs.set(name,git('show',SCIENCE_PARENT+':'+name));
+ return Buffer.from(parentBlobs.get(name));
+}
+const parentApplication=[...tree.keys()].filter(application).sort();
+const expectedApplication=[...parentApplication,...SCIENCE_ADDITIONS].sort();
+const expectedTools=[...[...tree.keys()].filter(x=>x.startsWith('tools/')),...SCIENCE_NEW_TOOLS].sort();
+const editableTools=new Set(SCIENCE_EDITABLE_TOOLS);
+const CSP="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
+const BEGIN='<!-- mind-connected-learning:start -->',END='<!-- mind-connected-learning:end -->';
+function workerParts(bytes){
+ const s=bytes.toString(),v=[...s.matchAll(/^const VERSION=("[^"\n]+");$/gm)],m=[...s.matchAll(/^const EXPECTED=(\{[^\n]+\});$/gm)];
+ assert.equal(v.length,1,'one exact worker version');assert.equal(m.length,1,'one exact worker manifest');
+ return{version:JSON.parse(v[0][1]),assets:JSON.parse(m[0][1]),behavior:s.replace(v[0][0],'const VERSION=<VERSION>;').replace(m[0][0],'const EXPECTED=<ASSETS>;')};
+}
+const parentWorker=workerParts(scienceParentBytes('sw.js'));
+function policies(html){return [...html.matchAll(/<meta\b[^>]*>/gi)].map(x=>x[0]).filter(t=>/\shttp-equiv\s*=\s*(["'])Content-Security-Policy\1(?=\s|\/?>)/i.test(t)).map(t=>t.match(/\scontent\s*=\s*(["'])(.*?)\1/i)?.[2]);}
+function count(s,fragment){return s.split(fragment).length-1;}
+
+export async function mindScienceScope({readFile=read,listFiles=files}={}){
+ const actual=[...new Set(await listFiles())],cache=new Map();
+ const current=async name=>{if(!cache.has(name))cache.set(name,Promise.resolve(readFile(name)).then(Buffer.from));return cache.get(name);};
+ assert.equal(Object.values(SCIENCE_MODULES).flat().length,108,'Exactly108 connected lessons');assert.equal(SCIENCE_COURSES.length,5,'Exactly5 added courses');assert.equal(SCIENCE_TOPICS.length,12,'Exactly12 shared topics');assert.equal(SCIENCE_HTML.length,264,'Exactly264 bilingual pages');assert.equal(SCIENCE_FIGURES.length,50,'Exactly25 bilingual diagrams');
+ assert.equal(new Set(expectedApplication).size,expectedApplication.length,'No release path collision');
+ assert.deepEqual(actual.filter(application).sort(),expectedApplication,'no deleted parent paths or undeclared application additions');
+ assert.deepEqual(actual.filter(x=>x.startsWith('tools/')).sort(),expectedTools,'exact inherited and added tooling inventory');
+ // Verify local executable tooling before calling the pure bridge renderer or
+ // any build check. An injected reader must match the same pinned disk bytes.
+ const pins=JSON.parse(await read('tests/fixtures/mind-science-tool-digests.json'));
+ const pinned=[...SCIENCE_EDITABLE_TOOLS,...SCIENCE_NEW_TOOLS.filter(x=>!x.endsWith('.json')),'psychology/learn/learn.css'].sort();
+ assert.deepEqual(Object.keys(pins).sort(),pinned,'Exact reviewed connected tool/style pin set');
+ for(const [name,digest] of Object.entries(pins)){
+  assert.equal(sha(await current(name)),digest,name+' exact reviewed connected tooling');
+  assert.equal(sha(await read(name)),digest,name+' exact reviewed on-disk connected tooling');
+ }
+ for(const name of COURSE_HTML){
+  const s=(await current(name)).toString();
+  assert.equal((s.match(/<script\b/gi)||[]).length,0,name+' source course pages are script-free');
+  assert.deepEqual(policies(s),[CSP],name+' exact script-free course CSP');
+ }
+ const connections=JSON.parse(await current('psychology/learn/content/connections.json'));
+ assert.equal(Object.keys(connections).length,488,'Exact existing lesson/home bridge inventory');
+ assert.ok(Object.keys(connections).every(n=>parentApplication.includes(n)),'Every declared bridge targets an inherited application page');
+ assert.deepEqual(sha(await current('psychology/learn/content/connections.json')),sha(await read('psychology/learn/content/connections.json')),'exact current bridge inputs');
+ // The blocks are generated by a pinned pure function. No inherited paragraph,
+ // script or policy is made mutable merely because its page has new navigation.
+ const blocks=JSON.parse(execFileSync('python3',['-B','-c',String.raw`import json,sys
+from pathlib import Path
+sys.path.insert(0,str(Path.cwd()/'tools'))
+from mind_connections import connection_block
+c=json.loads((Path.cwd()/'psychology/learn/content/connections.json').read_text())
+print(json.dumps({p:connection_block(Path.cwd(),p) for p in c},ensure_ascii=False))`],{cwd:root,encoding:'utf8',maxBuffer:32*1024*1024}));
+ for(const name of parentApplication){
+  const stat=await fs.lstat(path.join(root,name));
+  assert.ok(stat.isFile()&&!stat.isSymbolicLink(),name+' ordinary inherited application file');
+  assert.equal(Boolean(stat.mode&0o111),tree.get(name).mode==='100755',name+' inherited executable mode');
+  if(name==='sw.js')continue;
+  let bytes=await current(name);
+  if(Object.hasOwn(connections,name)){
+   assert.ok(name.endsWith('.html')&&name.startsWith('psychology/'),'Only declared Mind pages receive bridges');
+   const s=bytes.toString();assert.equal(count(s,BEGIN),1,name+' exact bridge start');assert.equal(count(s,END),1,name+' exact bridge end');assert.equal(count(s,blocks[name]),1,name+' exact generated bridge');
+   assert.ok(s.indexOf('<h1')>=0&&s.indexOf('<h1')<s.indexOf(BEGIN),name+' title precedes related learning');
+   bytes=Buffer.from(s.replace(blocks[name],''));
+  }else if(name.endsWith('.html'))assert.equal(bytes.includes(Buffer.from(BEGIN))||bytes.includes(Buffer.from(END)),false,name+' no undeclared bridge');
+  assert.equal(blob(bytes),tree.get(name).oid,name+' exact current parent application bytes after removing only its bridge');
+ }
+ for(const name of expectedTools){
+  if(tree.has(name)){
+   const stat=await fs.lstat(path.join(root,name));
+   assert.ok(stat.isFile()&&!stat.isSymbolicLink(),name+' ordinary inherited tool file');
+   assert.equal(Boolean(stat.mode&0o111),tree.get(name).mode==='100755',name+' inherited tool executable mode');
+  }
+  if(editableTools.has(name)||SCIENCE_NEW_TOOLS.includes(name))continue;
+  assert.equal(blob(await current(name)),tree.get(name).oid,name+' exact inherited tooling bytes');
+ }
+ let archives=0;
+ for(const [name,item] of tree){
+  if(!name.startsWith('evidence/'))continue;
+  assert.ok(actual.includes(name),name+' historical evidence remains present');assert.equal(blob(await current(name)),item.oid,name+' exact archived evidence');archives++;
+ }
+ for(const name of SCIENCE_HTML){
+  const s=(await current(name)).toString();assert.equal((s.match(/<script\b/gi)||[]).length,0,name+' source pages are script-free');assert.deepEqual(policies(s),[CSP],name+' closed script-free CSP');
+  assert.equal(/<(?:iframe|audio|video|form|input|textarea|foreignObject)\b|\son\w+\s*=/i.test(s),false,name+' no embeds, handlers or personal-data inputs');
+  assert.ok(s.includes('href="help'+(name.endsWith('-pa.html')?'-pa':'')+'.html"'),name+' localized help');
+  assert.equal(/\{\{fact:/.test(s),false,name+' no unresolved facts');
+  assert.equal(/oai_link_source|href="(?:tel|sms):[^"]*\?/.test(s),false,name+' standard contact URIs without referral parameters');
+ }
+ for(const name of SCIENCE_FIGURES){
+  const s=(await current(name)).toString();assert.ok(s.includes('<title ')&&s.includes('<desc '),name+' accessible title and description');
+  assert.equal(/<script|foreignObject|\son\w+\s*=|(?:href|src)\s*=|style\s*=/i.test(s),false,name+' declarative local diagram only');
+ }
+ const worker=workerParts(await current('sw.js'));
+ assert.equal(worker.behavior,parentWorker.behavior,'worker behavior and private exclusions remain unchanged');
+ assert.equal(worker.version,SCIENCE_VERSION,'exact fresh connected worker version');assert.notEqual(worker.version,parentWorker.version,'fresh release worker version');
+ assert.deepEqual(Object.keys(worker.assets).sort(),[...SCIENCE_OFFLINE_ASSETS].sort(),'exact connected offline inventory');
+ for(const asset of SCIENCE_OFFLINE_ASSETS){
+  const name=asset.endsWith('/')?asset.slice(2)+'index.html':asset.slice(2);
+  assert.ok(expectedApplication.includes(name),'Only declared public runtime assets');assert.ok(!/^\.\/(?:private-library|collections\/source-data|hukamnama\/(?:events|sources|receipts))/.test(asset),'No private or on-demand corpus cache additions');
+  assert.equal(worker.assets[asset],sha(await current(name)),asset+' exact current offline bytes');
+ }
+ const generated=[...new Set([...SCIENCE_INPUTS,...SCIENCE_OUTPUTS,...SCIENCE_EDITABLE_TOOLS,...SCIENCE_NEW_TOOLS,...Object.keys(connections),'psychology/learn/learn.css','sw.js'])];
+ const snapshots=await Promise.all(generated.map(async name=>[name,await current(name)]));
+ for(const [name,bytes] of snapshots)assert.equal(sha(bytes),sha(await read(name)),name+' exact generator-checked current bytes');
+ for(const script of ['tools/build-psychology-room.py','tools/build-mind-courses.py','tools/build-mind-science.py']){
+  const r=JSON.parse(execFileSync('python3',['-B',script,'--check'],{cwd:root,encoding:'utf8',maxBuffer:16*1024*1024}));
+  assert.equal(r.status,'PASS',script+' deterministic output');assert.equal(r.mode,'check');assert.deepEqual(r.languages,['en','pa']);
+  assert.equal(r.htmlPages,script.includes('science')?264:script.includes('courses')?152:384);
+ }
+ for(const [name,bytes] of snapshots)assert.equal(sha(bytes),sha(await read(name)),name+' unchanged after checks');
+ const catalog=JSON.parse(await current('psychology/learn/catalog.json'));
+ assert.equal(catalog.moduleCount,108);assert.equal(catalog.scienceModules,84);assert.equal(catalog.bookModules,24);assert.equal(catalog.topicCount,12);assert.equal(catalog.figureCount,25);assert.deepEqual(catalog.pages,SCIENCE_HTML);
+ for(const c of catalog.courses)assert.deepEqual(c.modules.map(m=>m.id),SCIENCE_MODULES[c.id]);
+ return Object.freeze({parent:SCIENCE_PARENT,version:SCIENCE_VERSION,applicationCount:expectedApplication.length,applicationFiles:Object.freeze(expectedApplication),offlineAssets:SCIENCE_OFFLINE_ASSETS.length,archivedEvidence:archives,moduleCount:108,htmlPages:264,files:Object.freeze(actual),readFile:async name=>Buffer.from(await current(name))});
+}
+
+export async function verifiedScienceCourseParentScope(options={}){
+ const checked=await mindScienceScope(options);
+ return Object.freeze({parent:COURSE_PARENT,version:COURSE_VERSION,applicationCount:parentApplication.length,applicationFiles:Object.freeze(parentApplication),offlineAssets:COURSE_OFFLINE_ASSETS.length,archivedEvidence:checked.archivedEvidence,moduleCount:70,htmlPages:152,files:Object.freeze([...tree.keys()]),readFile:async name=>scienceParentBytes(name),currentRelease:Object.freeze({version:checked.version,moduleCount:checked.moduleCount,offlineAssets:checked.offlineAssets})});
+}

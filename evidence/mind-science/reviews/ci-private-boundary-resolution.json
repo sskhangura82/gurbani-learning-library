@@ -1,0 +1,129 @@
+{
+  "schema": "mind.ci-boundary-test-resolution.v1",
+  "createdAt": "2026-11-30T03:53:52.965574+00:00",
+  "reviewer": "ChatGPT books_connections agent",
+  "status": "LOCAL_FIX_VERIFIED_AWAITING_ROOT_COMMIT_AND_CI",
+  "ci": {
+    "runId": 46349454419,
+    "jobId": 141619360657,
+    "workflow": "Open collections/private reading",
+    "job": "source-and-access-boundaries",
+    "metadata": {
+      "conclusion": "failure",
+      "headSha": "988591fb5b44b77a61e245c1cd603abe21f41db2",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/actions/runs/46349454419"
+    },
+    "failedLog": "authoring/ci-private-boundary-failed.log"
+  },
+  "sourceHead": "988591fb5b44b77a61e245c1cd603abe21f41db2",
+  "diagnosis": {
+    "failingTest": "tests/private-offline-boundary.mjs",
+    "testName": "Offline regeneration refuses private entries inherited from any earlier inventory",
+    "failureLocation": "Temporary fixture module loading before the intended boundary assertion",
+    "observedError": "ERR_MODULE_NOT_FOUND: tools/mind-science-inventory.mjs",
+    "why": "The current offline generator directly imports mind-science-inventory.mjs. The temporary test fixture copied its older dependency set only. Its expected refusal text also predated the current private-or-on-demand wording.",
+    "runtimeAssessment": "No production-boundary defect found. The real generator still rejects private and URL-encoded private entries before reading assets or rewriting the worker."
+  },
+  "change": {
+    "file": "tests/private-offline-boundary.mjs",
+    "beforeSHA256": "037bb9f840a5c277cff59e8dc61eda83976dc01673b800c7bad713e72e1d1371",
+    "afterSHA256": "97b860da02f866ef7b8c421b3cc10480e0929277e3dce67bf8afe0f69d63ecf7",
+    "details": [
+      "Copy the actual declared mind-science-inventory.mjs into the isolated fixture alongside the existing transitive inventories.",
+      "Match the precise current refusal message, including its final period."
+    ],
+    "preservedAssertions": [
+      "Exit code must be 1.",
+      "All three canonical/URL-encoded private-path cases remain.",
+      "The rejected temporary service-worker inventory must remain byte-identical."
+    ],
+    "skippedCases": 0,
+    "protectedRuntimeModified": false,
+    "privateLibraryContractModified": false,
+    "privateLibraryContractSHA256": "a9b11001364b0c15db8cd5e582963c93e28f18afe4c80c0e8cd3f45fba351539"
+  },
+  "verification": {
+    "environment": "Mac device 73bc1e69-d429-4710-aaf2-28a3cbcbc914",
+    "node": "v22.15.0",
+    "checkedAt": "2026-11-30T03:52:43.157978+00:00",
+    "commands": [
+      {
+        "name": "syntax",
+        "command": [
+          "node",
+          "--check",
+          "tests/private-offline-boundary.mjs"
+        ],
+        "exitCode": 0,
+        "log": "authoring/ci-private-boundary-syntax.log",
+        "stdoutSummary": [],
+        "stderr": ""
+      },
+      {
+        "name": "catalog-offline-boundary",
+        "command": [
+          "node",
+          "--test",
+          "tests/library-catalog.mjs",
+          "tests/private-offline-boundary.mjs"
+        ],
+        "exitCode": 0,
+        "log": "authoring/ci-private-boundary-catalog-offline-boundary.log",
+        "stdoutSummary": [
+          "  duration_ms: 74.183125",
+          "  type: 'test'",
+          "  ...",
+          "1..17",
+          "# tests 17",
+          "# suites 0",
+          "# pass 17",
+          "# fail 0",
+          "# cancelled 0",
+          "# skipped 0",
+          "# todo 0",
+          "# duration_ms 424.697333"
+        ],
+        "stderr": ""
+      },
+      {
+        "name": "private-library-contract",
+        "command": [
+          "node",
+          "tests/private-library-contract.mjs"
+        ],
+        "exitCode": 0,
+        "log": "authoring/ci-private-boundary-private-library-contract.log",
+        "stdoutSummary": [
+          "Private library contract: 24 checks passed."
+        ],
+        "stderr": ""
+      }
+    ],
+    "summary": "Syntax PASS; original CI catalog/offline command: 17 passed, 0 failed; private-library contract: 24 checks passed.",
+    "remaining": "Root must commit/push the owned change and inspect the new GitHub CI result. No claim that the failed GitHub run itself became green."
+  },
+  "protectedFileHashes": {
+    "tools/build-offline.mjs": "fe13691dc81d320b7a39cc13aa6421c4f8b4a246f92e7064fe988e770f38b412",
+    "sw.js": "109de311631d90481c0ef32b6330262ca1b828a090683041a77f0abcf2868126",
+    "private-library/app.mjs": "1f553882551e6b6c6dc2a4c7a15f9fd5e13b5c41248fd69011d8c435605bd280",
+    "private-library/index.html": "28fe57401ca8b9f4cedabad9af10f87bf789500f2fe5eb27247efab6f16ae087",
+    "private-library/collection.enc.json": "dee685bf4fce060b9f3f8eb625ad18d18c56748afd7584f44ef5e15668e220b9",
+    "tools/private-library/seal.mjs": "f900037d558a172e8c0207e143ef7c9a6f904a44baa75c6c518e29be2976fd78",
+    "tools/private-library/pin-sri.mjs": "745470680fa603ba723510875507c1326e2bec05477b9d6a3a62d8c48315b318"
+  },
+  "protectedFilesChanged": {},
+  "artifacts": {
+    "ci-private-boundary-failed.log": "b4b91c73689f3a9f791d286d2be874a96610c4ec10754a460abf05d9ca8fce72",
+    "ci-private-offline-boundary-before.mjs": "037bb9f840a5c277cff59e8dc61eda83976dc01673b800c7bad713e72e1d1371",
+    "ci-private-boundary-test.patch": "568ada75e425f07694705de78ac1c3850e096ee03d2715eaf3d16b99ca62ada6",
+    "ci-private-boundary-local-run.json": "01d3863e604fd016dbbf9ac1196877501f2af4ced46d0025e9ea54d1177fd5fd",
+    "ci-private-boundary-catalog-offline-boundary.log": "ac22792d971731646fb3b9d28d559e6752300ffa1d7586f5749972548b7fe518",
+    "ci-private-boundary-private-library-contract.log": "c9d41d206d4f972e590f8122464645645b6fb034fe5018cb0568e367852e310f"
+  },
+  "generatedTestOutput": "evidence/mind-science/regression/private-library/contracts/contract-results.json",
+  "boundaries": [
+    "No commit, push, merge, publication or Claude call.",
+    "Only tests/private-offline-boundary.mjs was edited in the source worktree.",
+    "Standard test evidence was generated in the new science regression evidence path; unrelated concurrent root output was untouched."
+  ]
+}

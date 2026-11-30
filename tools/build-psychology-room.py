@@ -347,6 +347,7 @@ def about_page(lang):
     return out
 
 def build():
+    from mind_connections import connect_page
     lessons,sources,inv=load_content()
     pathways=load_pathways(lessons,inv)
     mind=MindPages(ROOT,lessons)
@@ -370,7 +371,8 @@ def build():
             # Source scope links resolve to their exact source entry without script.
             import re
             text=re.sub(r'href="(sources(?:-pa)?\.html)" data-source-ref="([^"]+)"',r'href="\1#\2"',text)
-            result['psychology/'+file_for(key,lang)]=text.encode()
+            relative='psychology/'+file_for(key,lang)
+            result[relative]=connect_page(ROOT,relative,text.encode())
     require(set(result)==set(inv['pages']),'Generated HTML inventory mismatch')
     catalog={'schema':'glp.psychology.catalog.v1','buildDate':'2026-11-29','editorialStatus':'AI_ASSISTED_DRAFT_CONTENT_REVIEW_PENDING','languages':['en','pa'],'lessonCount':len(lessons),'connectionCount':6,'historicalEditionCount':3,'localOriginalTextCount':1,'sourceCount':len(sources),'pathways':[{'id':p['id'],'title':p['title'],'lessonCount':len(path_lessons(p)),'groups':p['groups']} for p in pathways],'pages':inv['pages'],'lessons':[{'id':l['id'],'section':l['section'],'title':l['title'],'kind':l['kind'],'sources':l['sources']} for l in lessons.values()]}
     result['psychology/catalog.json']=(json.dumps(catalog,ensure_ascii=False,indent=2)+'\n').encode()

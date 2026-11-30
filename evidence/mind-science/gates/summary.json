@@ -1,0 +1,379 @@
+{
+  "schema": "glp.mind.connected.final-local-gates.v1",
+  "status": "PASS",
+  "gateCount": 22,
+  "gates": [
+    {
+      "gate": "science-contracts",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-science.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 6.04,
+      "log": "logs/final-gates/science-contracts.log",
+      "checkedAtUtc": "2026-11-30T03:43:04.926574+00:00",
+      "runReceipt": "logs/final-gates/contracts-selected.json",
+      "originalLogSHA256": "468a3b850971cda785f2e2580ec412df63009e1eea27584394baaa4014ac1b14",
+      "savedLog": "evidence/mind-science/gates/science-contracts.log",
+      "savedLogSHA256": "468a3b850971cda785f2e2580ec412df63009e1eea27584394baaa4014ac1b14"
+    },
+    {
+      "gate": "course-contracts",
+      "command": [
+        "node",
+        "--test",
+        "tests/mind-courses.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 5.97,
+      "log": "logs/final-gates/course-contracts.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "fe68dfc2ea3f93ffb599eb143bc6395b1c1023dedea6e15d2a0c549f3f4e5bed",
+      "savedLog": "evidence/mind-science/gates/course-contracts.log",
+      "savedLogSHA256": "fe68dfc2ea3f93ffb599eb143bc6395b1c1023dedea6e15d2a0c549f3f4e5bed"
+    },
+    {
+      "gate": "room-and-preservation",
+      "command": [
+        "node",
+        "--test",
+        "tests/psychology-room.mjs",
+        "tests/psychology-room-shared-theme.mjs",
+        "tests/integration-preservation.mjs",
+        "tests/mind-integration-preservation.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 28.27,
+      "log": "logs/final-gates/room-and-preservation.log",
+      "checkedAtUtc": "2026-11-30T03:41:33.807986+00:00",
+      "runReceipt": "logs/final-gates/contracts-room-and-preservation.json",
+      "originalLogSHA256": "3e3fdc56f5bcdc200ddce1b88bb3973684a22d365ae2ffe3e2dc6f209d266164",
+      "savedLog": "evidence/mind-science/gates/room-and-preservation.log",
+      "savedLogSHA256": "3e3fdc56f5bcdc200ddce1b88bb3973684a22d365ae2ffe3e2dc6f209d266164"
+    },
+    {
+      "gate": "workflow-coverage",
+      "command": [
+        "node",
+        "--test",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "logs/final-gates/workflow-coverage.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "a91a04b0bcf61436b096af5fb665e31c8e429830e814a381fc43b88f68ba716e",
+      "savedLog": "evidence/mind-science/gates/workflow-coverage.log",
+      "savedLogSHA256": "a91a04b0bcf61436b096af5fb665e31c8e429830e814a381fc43b88f68ba716e"
+    },
+    {
+      "gate": "toolchain-lock",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-toolchain-lock.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.06,
+      "log": "logs/final-gates/toolchain-lock.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "130121310ce0c7eca4ca3a1116eac3dc8f1ba0edb6c929f9bf10769f60c6c0cd",
+      "savedLog": "evidence/mind-science/gates/toolchain-lock.log",
+      "savedLogSHA256": "130121310ce0c7eca4ca3a1116eac3dc8f1ba0edb6c929f9bf10769f60c6c0cd"
+    },
+    {
+      "gate": "app-bundles",
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.6,
+      "log": "logs/final-gates/app-bundles.log",
+      "checkedAtUtc": "2026-11-30T03:43:04.926574+00:00",
+      "runReceipt": "logs/final-gates/contracts-selected.json",
+      "originalLogSHA256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "savedLog": "evidence/mind-science/gates/app-bundles.log",
+      "savedLogSHA256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8"
+    },
+    {
+      "gate": "app-sri",
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.54,
+      "log": "logs/final-gates/app-sri.log",
+      "checkedAtUtc": "2026-11-30T03:43:04.926574+00:00",
+      "runReceipt": "logs/final-gates/contracts-selected.json",
+      "originalLogSHA256": "cb62b01bcf6eaaeb1ba16a738115ad71162aa975325178e465056cdd4a920fe3",
+      "savedLog": "evidence/mind-science/gates/app-sri.log",
+      "savedLogSHA256": "cb62b01bcf6eaaeb1ba16a738115ad71162aa975325178e465056cdd4a920fe3"
+    },
+    {
+      "gate": "reader-sri-build",
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/reader-sri-build.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "savedLog": "evidence/mind-science/gates/reader-sri-build.log",
+      "savedLogSHA256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781"
+    },
+    {
+      "gate": "script-integrity",
+      "command": [
+        "node",
+        "--test",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 137.4,
+      "log": "logs/final-gates/script-integrity.log",
+      "checkedAtUtc": "2026-11-30T03:43:04.926574+00:00",
+      "runReceipt": "logs/final-gates/contracts-selected.json",
+      "originalLogSHA256": "046eb790ccb82d094605b807800931a9eb2693444d4936924e2dc39986c840ce",
+      "savedLog": "evidence/mind-science/gates/script-integrity.log",
+      "savedLogSHA256": "046eb790ccb82d094605b807800931a9eb2693444d4936924e2dc39986c840ce"
+    },
+    {
+      "gate": "reader-sri",
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.18,
+      "log": "logs/final-gates/reader-sri.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "28eaa0f40e5d95826df3575f4721ff80d7efd7c5d1ea8d55b7027fba5c19fdbf",
+      "savedLog": "evidence/mind-science/gates/reader-sri.log",
+      "savedLogSHA256": "28eaa0f40e5d95826df3575f4721ff80d7efd7c5d1ea8d55b7027fba5c19fdbf"
+    },
+    {
+      "gate": "service-worker",
+      "command": [
+        "node",
+        "tests/service-worker.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 9.79,
+      "log": "logs/final-gates/service-worker.log",
+      "checkedAtUtc": "2026-11-30T03:43:04.926574+00:00",
+      "runReceipt": "logs/final-gates/contracts-selected.json",
+      "originalLogSHA256": "b441a300e8f4b741b60177fe6d79d235d44dea7214520dfa95494fe1ca40c323",
+      "savedLog": "evidence/mind-science/gates/service-worker.log",
+      "savedLogSHA256": "b441a300e8f4b741b60177fe6d79d235d44dea7214520dfa95494fe1ca40c323"
+    },
+    {
+      "gate": "core-verification",
+      "command": [
+        "node",
+        "tests/verify.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/core-verification.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "92b86cf7da289f7d9912e11d84cc3703a12558d8fef5b91388031e3997d6b37d",
+      "savedLog": "evidence/mind-science/gates/core-verification.log",
+      "savedLogSHA256": "92b86cf7da289f7d9912e11d84cc3703a12558d8fef5b91388031e3997d6b37d"
+    },
+    {
+      "gate": "shared-learning",
+      "command": [
+        "node",
+        "tests/shared-learning.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.03,
+      "log": "logs/final-gates/shared-learning.log",
+      "checkedAtUtc": "2026-11-30T03:39:02.938374+00:00",
+      "runReceipt": "logs/final-gates/initial-run/contracts.json",
+      "originalLogSHA256": "819ba6b3768505bd84d3ce1be66c912eb3750b34615919cdb8127cca12bcc539",
+      "savedLog": "evidence/mind-science/gates/shared-learning.log",
+      "savedLogSHA256": "819ba6b3768505bd84d3ce1be66c912eb3750b34615919cdb8127cca12bcc539"
+    },
+    {
+      "gate": "preview-appearance",
+      "command": [
+        "node",
+        "tests/preview-appearance.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 2.03,
+      "log": "logs/final-gates/preview-appearance.log",
+      "checkedAtUtc": "2026-11-30T03:36:04.862947+00:00",
+      "runReceipt": "logs/final-gates/initial-run/packaging.json",
+      "originalLogSHA256": "91dd9cba587a9959f40289a7be708e7da35e8069ce6938947a23582996495b6c",
+      "savedLog": "evidence/mind-science/gates/preview-appearance.log",
+      "savedLogSHA256": "91dd9cba587a9959f40289a7be708e7da35e8069ce6938947a23582996495b6c"
+    },
+    {
+      "gate": "preview-latest-reading",
+      "command": [
+        "node",
+        "tests/preview-latest-hukamnama.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.19,
+      "log": "logs/final-gates/preview-latest-reading.log",
+      "checkedAtUtc": "2026-11-30T03:40:33.420779+00:00",
+      "runReceipt": "logs/final-gates/packaging-selected.json",
+      "originalLogSHA256": "a9c4c519c410956b25613123ffc854ec0f3d18fd1abcaf2779d893497ac0da58",
+      "savedLog": "evidence/mind-science/gates/preview-latest-reading.log",
+      "savedLogSHA256": "a9c4c519c410956b25613123ffc854ec0f3d18fd1abcaf2779d893497ac0da58"
+    },
+    {
+      "gate": "preview-package",
+      "command": [
+        "python3",
+        "-B",
+        "tests/preview-package.py"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 11.71,
+      "log": "logs/final-gates/preview-package.log",
+      "checkedAtUtc": "2026-11-30T03:36:04.862947+00:00",
+      "runReceipt": "logs/final-gates/initial-run/packaging.json",
+      "originalLogSHA256": "355d0864da356faab1719efc9af710922d4eab7b2c55641387147958c6140cb0",
+      "savedLog": "evidence/mind-science/gates/preview-package.log",
+      "savedLogSHA256": "355d0864da356faab1719efc9af710922d4eab7b2c55641387147958c6140cb0"
+    },
+    {
+      "gate": "preview-youtube-overlay",
+      "command": [
+        "node",
+        "tests/preview-youtube-deployment.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 0.31,
+      "log": "logs/final-gates/preview-youtube-overlay.log",
+      "checkedAtUtc": "2026-11-30T03:36:04.862947+00:00",
+      "runReceipt": "logs/final-gates/initial-run/packaging.json",
+      "originalLogSHA256": "ac3deac5312bca7c9951674c7160fb1ca082664a50a9a5dbbd3fceac615385d4",
+      "savedLog": "evidence/mind-science/gates/preview-youtube-overlay.log",
+      "savedLogSHA256": "ac3deac5312bca7c9951674c7160fb1ca082664a50a9a5dbbd3fceac615385d4"
+    },
+    {
+      "gate": "science-browser",
+      "command": [
+        "node",
+        "tests/mind-science-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 5.15,
+      "log": "logs/final-gates/science-browser.log",
+      "checkedAtUtc": "2026-11-30T03:39:14.372304+00:00",
+      "runReceipt": "logs/final-gates/initial-run/browser-selected.json",
+      "originalLogSHA256": "b9d7b7021ca389a2f2585e564283655c9fa36cee78d242837141bc0fa515c0dc",
+      "savedLog": "evidence/mind-science/gates/science-browser.log",
+      "savedLogSHA256": "b9d7b7021ca389a2f2585e564283655c9fa36cee78d242837141bc0fa515c0dc"
+    },
+    {
+      "gate": "courses-browser",
+      "command": [
+        "node",
+        "tests/mind-courses-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 3.03,
+      "log": "logs/final-gates/courses-browser.log",
+      "checkedAtUtc": "2026-11-30T03:36:21.874289+00:00",
+      "runReceipt": "logs/final-gates/initial-run/browser.json",
+      "originalLogSHA256": "2ad817df311bb8030a1e5e0040ebe283b6f9707d0189b0e70fa5dec8018e590f",
+      "savedLog": "evidence/mind-science/gates/courses-browser.log",
+      "savedLogSHA256": "2ad817df311bb8030a1e5e0040ebe283b6f9707d0189b0e70fa5dec8018e590f"
+    },
+    {
+      "gate": "room-browser",
+      "command": [
+        "node",
+        "tests/psychology-room-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 11.74,
+      "log": "logs/final-gates/room-browser.log",
+      "checkedAtUtc": "2026-11-30T03:36:21.874289+00:00",
+      "runReceipt": "logs/final-gates/initial-run/browser.json",
+      "originalLogSHA256": "98962edb9efcf0b20269169e827c48b78a41ee2bacdce3a90138cfadc046ed85",
+      "savedLog": "evidence/mind-science/gates/room-browser.log",
+      "savedLogSHA256": "98962edb9efcf0b20269169e827c48b78a41ee2bacdce3a90138cfadc046ed85"
+    },
+    {
+      "gate": "mind-room-browser",
+      "command": [
+        "node",
+        "tests/mind-room-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 4.48,
+      "log": "logs/final-gates/mind-room-browser.log",
+      "checkedAtUtc": "2026-11-30T03:36:21.874289+00:00",
+      "runReceipt": "logs/final-gates/initial-run/browser.json",
+      "originalLogSHA256": "b5fda2dc118cdbe082cc9f7276e0ed4d32735083f5e2f3adc11149072d480c3c",
+      "savedLog": "evidence/mind-science/gates/mind-room-browser.log",
+      "savedLogSHA256": "b5fda2dc118cdbe082cc9f7276e0ed4d32735083f5e2f3adc11149072d480c3c"
+    },
+    {
+      "gate": "packaged-preview-browser",
+      "command": [
+        "node",
+        "tests/psychology-preview-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 9.5,
+      "log": "logs/final-gates/packaged-preview-browser.log",
+      "checkedAtUtc": "2026-11-30T03:40:42.956103+00:00",
+      "runReceipt": "logs/final-gates/browser-selected.json",
+      "originalLogSHA256": "0af82ad18f442acd855396f7e33cb62ef626d13dd8f55794230d54a41ba480ae",
+      "savedLog": "evidence/mind-science/gates/packaged-preview-browser.log",
+      "savedLogSHA256": "0af82ad18f442acd855396f7e33cb62ef626d13dd8f55794230d54a41ba480ae"
+    }
+  ],
+  "scope": "Assembled local source and generated local preview. Desktop Chromium with simulated viewport sizes; no physical-device, clinical, human Punjabi or final Claude approval.",
+  "actualClaudeFinalReleaseReview": "BLOCKED_WEEKLY_LIMIT",
+  "clinicalReview": "PENDING_QUALIFIED_HUMAN",
+  "punjabiReview": "PENDING_FLUENT_HUMAN",
+  "qa12Published": false,
+  "productionMerged": false
+}

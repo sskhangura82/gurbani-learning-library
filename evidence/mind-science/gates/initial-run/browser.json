@@ -1,0 +1,63 @@
+{
+  "group": "browser",
+  "status": "FAIL",
+  "checkedAtUtc": "2026-11-30T03:36:21.874289+00:00",
+  "gates": [
+    {
+      "gate": "science-browser",
+      "command": [
+        "node",
+        "tests/mind-science-browser.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 1.14,
+      "log": "logs/final-gates/science-browser.log"
+    },
+    {
+      "gate": "courses-browser",
+      "command": [
+        "node",
+        "tests/mind-courses-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 3.03,
+      "log": "logs/final-gates/courses-browser.log"
+    },
+    {
+      "gate": "room-browser",
+      "command": [
+        "node",
+        "tests/psychology-room-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 11.74,
+      "log": "logs/final-gates/room-browser.log"
+    },
+    {
+      "gate": "mind-room-browser",
+      "command": [
+        "node",
+        "tests/mind-room-browser.mjs"
+      ],
+      "status": "PASS",
+      "exitCode": 0,
+      "seconds": 4.48,
+      "log": "logs/final-gates/mind-room-browser.log"
+    },
+    {
+      "gate": "packaged-preview-browser",
+      "command": [
+        "node",
+        "tests/psychology-preview-browser.mjs"
+      ],
+      "status": "FAIL",
+      "exitCode": 1,
+      "seconds": 5.54,
+      "log": "logs/final-gates/packaged-preview-browser.log"
+    }
+  ],
+  "scope": "Local integrated working-tree checks; no physical-device or professional content approval."
+}

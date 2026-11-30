@@ -109,7 +109,7 @@ test('New course input, stylesheet and page mutations cannot hide behind a resea
   const old=(await read('sw.js')).toString();const assets=JSON.parse(old.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
   if(Object.hasOwn(assets,'./'+name))assets['./'+name]=sha(bytes);
   const worker=Buffer.from(old.replace(/^const EXPECTED=\{[^\n]+\};$/m,'const EXPECTED='+JSON.stringify(assets)+';'));
-  await assert.rejects(()=>mindCourseScope({readFile:p=>p===name?Promise.resolve(bytes):p==='sw.js'?Promise.resolve(worker):read(p)}),/exact generator-checked current bytes/,name);
+  await assert.rejects(()=>mindCourseScope({readFile:p=>p===name?Promise.resolve(bytes):p==='sw.js'?Promise.resolve(worker):read(p)}),/exact current parent application bytes/,name);
  }
 });
 

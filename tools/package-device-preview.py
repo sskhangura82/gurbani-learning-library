@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare the isolated QA11 public tree. Never push or change the source checkout.
+"""Prepare the isolated QA12 public tree. Never push or change the source checkout.
 
 Examples:
   python tools/package-device-preview.py --source /path/to/integration --output /path/to/qa \
@@ -33,10 +33,11 @@ from urllib.parse import unquote, urljoin, urlparse
 
 QA_REPOSITORY = "glp001-iphone-qa/glp001-iphone-test"
 QA_URL = "https://glp001-iphone-qa.github.io/glp001-iphone-test/"
-PREDECESSOR = "b0775753f665f42f099145e03b63bd74f5867ee3"
-BRANCH = "preview/qa11-mind-courses-20261129"
-PACKAGE_MARKER = "glp001-qa11-static-runtime-v1"
+PREDECESSOR = "d24711deac6cb7d95276157010b53e7a0610fc61"
+BRANCH = "preview/qa12-mind-connected-20261129"
+PACKAGE_MARKER = "glp001-qa12-static-runtime-v1"
 COMPONENT_HEADS = {
+    "PR94_reviewed_full_learning": "69f13e861e50e7914797d3dea07ba9a05f892b56",
     "PR88_expanded_psychology_room": "a3d9309997f456d23f9c07df78fa72987294acbe",
     "PR89_reviewed_breathing_and_simran": "bd62d26ad1117eb4401d6c9f1e5e01c3f77ab729",
     "PR87_complete_psychology_room": "558327dfe0d74a2aa3583038d10bcbe8e0d8f75e",
@@ -131,7 +132,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
         require(replace_generated, "Nonempty local preview requires --replace-generated.")
         receipt = json.loads((output / "qa-verification.json").read_text())
         require(receipt.get("packageMarker") == PACKAGE_MARKER and receipt.get("localPreviewOnly") is True,
-                "Refusing to replace a folder not created by this local QA11 packager.")
+                "Refusing to replace a folder not created by this local QA12 packager.")
         require(receipt["publishedFilesSha256"] == file_map(output),
                 "Local preview was edited after packaging; preserve those edits first.")
         return
@@ -148,7 +149,7 @@ def guard_output(output: Path, replace_generated: bool, local_preview: bool = Fa
     require(replace_generated, "Output is not clean; --replace-generated is required.")
     receipt = json.loads((output / "qa-verification.json").read_text())
     require(receipt.get("packageMarker") == PACKAGE_MARKER,
-            "Refusing to replace files not created by this QA11 packager.")
+            "Refusing to replace files not created by this QA12 packager.")
     require(receipt["publishedFilesSha256"] == file_map(output),
             "Output was edited after packaging; preserve and inspect those edits first.")
 
@@ -256,9 +257,13 @@ def overlay_html(text: str, relative: str, appearance: object, latest: dict,
     family = appearance.appearance_page(relative)
     # frame-ancestors cannot be enforced by a meta CSP. Preserve every effective
     # directive while removing only this ignored directive and its console warning.
+    restricted = relative in CSP_APPEARANCE_ONLY_PAGES or relative in appearance.STATIC_LEARNING_PAGES
+    seen_restricted_csp = 0
     def clean_meta(match: re.Match) -> str:
+        nonlocal seen_restricted_csp
         tag = re.sub(r"frame-ancestors\s+'none'\s*;?\s*", "", match[0], flags=re.I)
-        if relative in CSP_APPEARANCE_ONLY_PAGES or relative in appearance.COURSE_PAGES:
+        if restricted:
+            seen_restricted_csp += 1
             require(appearance_digest is not None and re.fullmatch(r"sha384-[A-Za-z0-9+/]{64}", appearance_digest),
                     "Restricted page requires the exact appearance script digest.")
             content = re.search(r'\bcontent=(["\'])(.*?)\1', tag, re.I)
@@ -274,6 +279,7 @@ def overlay_html(text: str, relative: str, appearance: object, latest: dict,
             tag = tag[:content.start(2)] + "; ".join(directives) + tag[content.end(2):]
         return tag
     text = re.sub(r'<meta\b[^>]*http-equiv=["\']Content-Security-Policy["\'][^>]*>', clean_meta, text, flags=re.I)
+    require(not restricted or seen_restricted_csp == 1, "Restricted page requires exactly one inspected Content-Security-Policy: " + relative)
     if family is not None:
         text, count = re.subn(r"<html\b", '<html data-preview-page="' + family + '"', text, count=1, flags=re.I)
         require(count == 1, "Missing HTML root: " + relative)
@@ -294,7 +300,7 @@ def overlay_html(text: str, relative: str, appearance: object, latest: dict,
         additions += '<meta name="robots" content="noindex,nofollow">\n'
     text = text[:head.start()] + additions + text[head.start():]
     text, count = re.subn(r"(<title\b[^>]*>)(.*?)(</title>)",
-                         lambda m: m[1] + ("" if "Preview 11" in m[2] else "Preview 11 · ") + m[2] + m[3],
+                         lambda m: m[1] + ("" if "Preview 12" in m[2] else "Preview 12 · ") + m[2] + m[3],
                          text, count=1, flags=re.I | re.S)
     require(count == 1, f"Missing HTML title: {relative}")
     body = re.search(r"<body\b[^>]*>", text, re.I)
@@ -366,15 +372,15 @@ def main() -> None:
     spec.loader.exec_module(appearance)
     packaging_inputs = {"tools/package-device-preview.py": sha(Path(__file__).read_bytes())}
     for filename in ["guide.template", "banner.css", "home.css", "home.js", "appearance.js",
-                     "appearance.css", "appearance_overlay.py", "psychology-pages.json", "course-pages.json", "latest-hukamnama.mjs", "routes.json"]:
+                     "appearance.css", "appearance_overlay.py", "psychology-pages.json", "course-pages.json", "science-pages.json", "latest-hukamnama.mjs", "routes.json"]:
         asset = preview_sources / filename
         require(asset.is_file() and not asset.is_symlink(), "Missing ordinary packaging input: " + filename)
         packaging_inputs["tools/preview/" + filename] = sha(asset.read_bytes())
-    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs", "tools/mind-course-inventory.mjs"]:
+    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs", "tools/mind-course-inventory.mjs", "tools/mind-science-inventory.mjs"]:
         packaging_inputs[filename] = sha((source / filename).read_bytes())
     mind_inventory = json.loads(subprocess.check_output([
         "node", "--input-type=module", "-e",
-        "import {COURSE_OFFLINE_ASSETS as MIND_OFFLINE_ASSETS,COURSE_HTML} from './tools/mind-course-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS,coursePages:COURSE_HTML}));"
+        "import {COURSE_HTML} from './tools/mind-course-inventory.mjs'; import {SCIENCE_OFFLINE_ASSETS as MIND_OFFLINE_ASSETS,SCIENCE_HTML} from './tools/mind-science-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS,coursePages:COURSE_HTML,sciencePages:SCIENCE_HTML}));"
     ], cwd=source, text=True))
     source_head = git_text(source, "rev-parse", "HEAD")
     ancestor_checks = {name: git(source, "merge-base", "--is-ancestor", commit, source_head,
@@ -384,9 +390,9 @@ def main() -> None:
         require(all(ancestor_checks.values()), "Final source commit does not contain every recorded feature head.")
     now = datetime.now(timezone.utc)
     provisional = bool(args.allow_uncommitted)
-    cache_version = "iphone-qa11-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
+    cache_version = "iphone-qa12-" + ("candidate" if provisional else source_head[:7]) + now.strftime("-%Y%m%d-%H%M%S")
     source_hashes: dict[str, str] = {}
-    with tempfile.TemporaryDirectory(prefix="qa11-runtime-", dir=output.parent) as temporary:
+    with tempfile.TemporaryDirectory(prefix="qa12-runtime-", dir=output.parent) as temporary:
         stage = Path(temporary)
         for name in names:
             src = source / name
@@ -443,6 +449,7 @@ def main() -> None:
         write_json(manifest_path, manifest)
         html_adaptations = []
         appearance_digest = "sha384-" + base64.b64encode(hashlib.sha384((stage / "qa-appearance.js").read_bytes()).digest()).decode()
+        require(appearance_digest == 'sha384-7+rYoF3k3vFlb/xxW6IpBETlXsBeKvliO36uIA4nFQe2GP/IPAFSTS/8jNjTmt1k', "Appearance script differs from the independently reviewed parent.")
         for page in sorted(stage.rglob("*.html")):
             name = page.relative_to(stage).as_posix()
             original = page.read_bytes()
@@ -467,6 +474,9 @@ def main() -> None:
         require(sorted(expected_source) == sorted(mind_inventory["assets"]), "The exact combined Mind and Breathing offline inventory is required.")
         course_catalog = json.loads((stage / "psychology/courses/catalog.json").read_text())
         require(course_catalog["moduleCount"] == 70 and course_catalog["pages"] == mind_inventory["coursePages"], "Exact complete Mind course catalog required.")
+        science_catalog = json.loads((stage / "psychology/learn/catalog.json").read_text())
+        require(science_catalog["moduleCount"] == 108 and science_catalog["pages"] == mind_inventory["sciencePages"], "Exact connected learning catalog required.")
+        require(science_catalog["scienceModules"] == 84 and science_catalog["bookModules"] == 24 and science_catalog["topicCount"] == 12 and science_catalog["figureCount"] == 25, "Complete connected curriculum and figures required.")
         psychology_catalog = json.loads((stage / "psychology/catalog.json").read_text())
         require(psychology_catalog["lessonCount"] == 171 and psychology_catalog["pages"] == mind_inventory["pages"]
                 and [item["id"] for item in psychology_catalog["lessons"]] == mind_inventory["lessons"],
@@ -478,7 +488,7 @@ def main() -> None:
             require(not re.match(r"\./(?:private-library(?:/|$)|collections/source-data/|hukamnama/(?:events|sources)/)", name),
                     "An on-demand/private asset entered the application shell: " + name)
         build = {
-            "buildId": "qa11-" + ("provisional" if provisional else source_head[:7]),
+            "buildId": "qa12-" + ("provisional" if provisional else source_head[:7]),
             "preparedAtUtc": now.isoformat(), "sourceRepository": "sskhangura82/gurbani-learning-library",
             "sourceCommit": None if provisional else source_head,
             "integrationCheckoutHead": source_head,
@@ -498,6 +508,7 @@ def main() -> None:
             "mindRoomName": "ਮਨ · The Mind", "comparisonLessons": 6, "historicalEditions": 3, "localHistoricalOriginals": 1,
             "breathingPractices": 8, "manualSimranCompanionIncluded": True,
             "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 384, "mindCourseModules": 70, "mindCourseHtmlPages": 152,
+            "mindConnectedModules": 108, "mindScienceModules": 84, "mindBookExtensions": 24, "mindConnectedHtmlPages": 264, "mindTopicHubs": 12, "mindScienceFigures": 25,
             "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
@@ -531,7 +542,7 @@ def main() -> None:
         require(all(sha((source / name).read_bytes()) == digest for name, digest in packaging_inputs.items()),
                 "Preview tools changed while packaging; rerun against a stable snapshot.")
         (stage / "README.md").write_text(
-            "# GLP-001 — Integrated phone and iPad preview 11\n\n"
+            "# GLP-001 — Integrated phone and iPad preview 12\n\n"
             "TEST COPY — DEVELOPMENT PREVIEW. Public and unlisted.\n\n"
             "Open " + QA_URL + "start.html for the quiet entrance and visible collection cards. "
             "The previous welcome.html and preview.html links remain aliases. If an update is offered, "
@@ -567,6 +578,7 @@ def main() -> None:
             "htmlAdaptations": html_adaptations, "workerLogicUnchangedFromIntegratedSource": True,
             "staticPageAppearanceScriptHashAllowances": sorted(CSP_APPEARANCE_ONLY_PAGES),
             "courseAppearanceScriptHashAllowances": sorted(appearance.COURSE_PAGES),
+            "scienceAppearanceScriptHashAllowances": sorted(appearance.SCIENCE_PAGES),
             "staticPageAppearanceScriptCspHash": appearance_digest,
             "latestVerifiedHukamnama": latest,
             "sourceOfflineAssets": len(expected_source), "cacheAssetCount": len(expected),

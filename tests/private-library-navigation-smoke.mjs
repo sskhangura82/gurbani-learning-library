@@ -8,7 +8,7 @@ import {createHash} from 'node:crypto';
 const {chromium}=await import(process.env.GLP_PLAYWRIGHT_MODULE||'playwright');
 const directory=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const root=process.env.GLP_TARGET_DIRECTORY?await fs.realpath(process.env.GLP_TARGET_DIRECTORY):directory;
-const out=process.env.GLP_SMOKE_OUTPUT?path.resolve(process.env.GLP_SMOKE_OUTPUT):path.join(directory,'evidence/mind-courses/regression/private-library/navigation');
+const out=process.env.GLP_SMOKE_OUTPUT?path.resolve(process.env.GLP_SMOKE_OUTPUT):path.join(directory,'evidence/mind-science/regression/private-library/navigation');
 await fs.mkdir(out,{recursive:true});
 const prefix='/glp-combined-test/',requests=[],errors=[],checks=[],sourceHashes={};
 const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json','.png':'image/png','.svg':'image/svg+xml','.woff2':'font/woff2'};

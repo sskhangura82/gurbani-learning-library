@@ -1,0 +1,80 @@
+{
+  "schema": "mind.test-portability-resolution.v1",
+  "reviewedAt": "2026-11-30T03:40:04.300594+00:00",
+  "reviewer": "ChatGPT books_connections agent",
+  "status": "RESOLVED_TEST_FIXTURE_PORTABILITY",
+  "authorizedScope": "tests/preview-latest-hukamnama.mjs only; protected production helper unchanged",
+  "originalFailure": {
+    "log": "logs/final-gates/preview-latest-reading.log",
+    "line": 106,
+    "message": "AssertionError: Missing expected rejection.",
+    "focusedBefore": "12 passed, 1 failed"
+  },
+  "rootCause": {
+    "classification": "Case-insensitive filesystem fixture aliasing, not a production validation defect",
+    "observedProbe": {
+      "attemptedCopyTarget": "2026-11-27.JSON",
+      "actualDirectoryEntries": [
+        "2026-11-27.json"
+      ]
+    },
+    "explanation": "The old fixture copied an existing canonical filename to a name differing only in extension case. On this Mac the copy addressed the same filesystem entry and did not create the malformed directory entry that the test expected the verifier to reject. The verifier therefore saw a valid canonical event and correctly accepted it.",
+    "productionEvidence": {
+      "file": "tools/preview/latest-hukamnama.mjs",
+      "lines": [
+        12,
+        26,
+        32,
+        65,
+        70
+      ],
+      "behavior": "The inventory requires ordinary files matching the exact lowercase canonical pattern; validDate separately rejects impossible dates. A malformed entry is rejected when it is actually present."
+    }
+  },
+  "change": {
+    "file": "tests/preview-latest-hukamnama.mjs",
+    "beforeSHA256": "955a3b17f553e26f753570aa0b4e3d2a630928775c2ca1de129ee9f1be9dfe9e",
+    "afterSHA256": "15b37a79bc8de7193823df0e3553eac84abc9e5b18f5496e3e45669bb82e639e",
+    "description": "Create each malformed signed event directly beside a different valid sibling date. Assert the exact directory entries before asserting rejection.",
+    "validSibling": "2026-11-26.json",
+    "malformedCasesRetained": [
+      "2026-02-30.json",
+      "2026-11-27-copy.json",
+      "2026-11-27.JSON",
+      "2026-11-27.payload.json"
+    ],
+    "rejectionAssertionRetained": "assert.rejects(read,/calendar date|ambiguous/,name)",
+    "skippedCases": 0,
+    "whyNotWeaker": "All four rejection inputs remain and are now proven to exist under their exact names. The valid older sibling also preserves the fail-closed condition: a malformed staged record cannot be hidden by returning an older valid record."
+  },
+  "verification": {
+    "environment": "Mac device 73bc1e69-d429-4710-aaf2-28a3cbcbc914; observed case-insensitive filename aliasing",
+    "commands": [
+      "node --check tests/preview-latest-hukamnama.mjs",
+      "node tests/preview-latest-hukamnama.mjs"
+    ],
+    "syntaxExitCode": 0,
+    "testExitCode": 0,
+    "result": "Preview latest Hukamnama: 13 passed, 0 failed.",
+    "runAt": "2026-11-30T03:39:02.280972+00:00",
+    "otherPlatformRunClaimed": false
+  },
+  "protectedRuntime": {
+    "file": "tools/preview/latest-hukamnama.mjs",
+    "beforeSHA256": "fd990f1404c3995720999346e25bc5dfffcafdc25bf5375031a2759a788ec4d2",
+    "afterSHA256": "fd990f1404c3995720999346e25bc5dfffcafdc25bf5375031a2759a788ec4d2",
+    "unchanged": true
+  },
+  "artifacts": {
+    "latest-reading-before-probe.log": "f69a272eb4ee09b19f6b26103486c8a147813f081eeff404c1f2104b287079d1",
+    "latest-reading-test-before.mjs": "955a3b17f553e26f753570aa0b4e3d2a630928775c2ca1de129ee9f1be9dfe9e",
+    "latest-reading-test-run.log": "8f4423c13dc6f7491096d491daf05c7933d2801792637846bb1eba36f74bf359",
+    "latest-reading-test-portability.patch": "0e0e43951ed19726c3cfd7bb0f51d29a22baff56e03a17cbffffbbfaf0d09933",
+    "latest-reading-test-run-receipt.json": "485b6920fcb75a2451342d52da1c1917a6f42840b3d00639e4db0c7ca3861e0a"
+  },
+  "notClaimed": [
+    "No changes to verifier runtime, date rules, signatures, key restrictions, safety assertions or publication behavior.",
+    "No Claude call, release approval, publish or merge.",
+    "No full integrated gate rerun; root owns the remaining integrated tests."
+  ]
+}

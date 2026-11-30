@@ -10,7 +10,7 @@ import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
 
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
-const evidence=path.join(root,'evidence/mind-courses/regression/nitnem'),shots=path.join(evidence,'screenshots');
+const evidence=path.join(root,'evidence/mind-science/regression/nitnem'),shots=path.join(evidence,'screenshots');
 const PREFIX='/gurbani-learning-library/',NAMES=['jaap','savaiye','chaupai','anand','rehras','sohila'];
 const SENTINELS={'glp001.continuous.v2':'SYNTHETIC JAPJI — unchanged','glp001.sukhmani.v1':'SYNTHETIC SUKHMANI — unchanged'};
 const readJSON=async file=>JSON.parse(await fs.readFile(path.join(root,file),'utf8'));
@@ -75,7 +75,7 @@ const server=http.createServer(async(req,res)=>{
   res.writeHead(200,{'Content-Type':mime[path.extname(filename)]||'application/octet-stream','Cache-Control':'no-store'});res.end(bytes);
  }catch{res.writeHead(404);res.end('Not found');}
 });
-async function screenshot(page,name){await page.screenshot({path:path.join(shots,name+'.png'),fullPage:false});report.screenshots.push('evidence/mind-courses/regression/nitnem/screenshots/'+name+'.png');}
+async function screenshot(page,name){await page.screenshot({path:path.join(shots,name+'.png'),fullPage:false});report.screenshots.push('evidence/mind-science/regression/nitnem/screenshots/'+name+'.png');}
 async function check(name,fn,details={}){
  try{await fn();report.checks.push({name,status:'passed',...details});return true;}
  catch(e){report.checks.push({name,status:'failed',error:e.stack||String(e),...details});try{if(activePage&&!activePage.isClosed())await screenshot(activePage,'failure-'+report.checks.length);}catch{}return false;}
