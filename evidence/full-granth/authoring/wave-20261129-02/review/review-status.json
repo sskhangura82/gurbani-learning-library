@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:31:39.029Z",
+  "recordedAt": "2026-11-30T22:31:58.364Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 39,
   "quotaBlockedRecheckCohorts": [
@@ -19986,6 +19986,46 @@
           "path": "review/claude-maajh-154-request.txt",
           "sha256": "c9643377e299b2cfa1a9890de23188d72f8428a6e7ff51f0790f9281e773f44d",
           "bytes": 761
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-33",
+      "title": "Chandi Charittar, group 33 (942)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-33.md",
+      "currentManuscriptSha256": "b04ab06c9741470d94b3ab01d1fdc154a383ad3db4db5fd3815cf121390e4dd5",
+      "currentManuscriptBytes": 8047,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-33-receipt.json",
+        "sha256": "1285dec8dfce7e1fd44ed939c0e8f7b9036f2bcfa7afd54d62d3c42cf4d14d8e",
+        "bytes": 2723
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the two count sequences and the chapter-four colophon against the second composition."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-33-request.txt",
+          "sha256": "a1f8e3e3c1872fed05082054cfd98a7e956d3fd70e4a5386088fb7d73b5a764b",
+          "bytes": 748
         },
         "automaticRetryScheduled": false
       },
