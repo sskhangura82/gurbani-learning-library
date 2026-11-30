@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T23:17:04.451Z",
+  "recordedAt": "2026-11-30T23:17:33.476Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 43,
   "quotaBlockedRecheckCohorts": [
@@ -35767,6 +35767,86 @@
           "path": "review/claude-gauree-231-request.txt",
           "sha256": "c11193ccbd335be458e343aaf1806fbbcdeba3389098db3f79ab7f3c89bc7763",
           "bytes": 636
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-232",
+      "title": "Raag Gauree, group 232 (MB1)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-232.md",
+      "currentManuscriptSha256": "0783b98aa14f3fc05ac959b8ca39e8af29c73d768abc25f7166872d129089393",
+      "currentManuscriptBytes": 9192,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-232-receipt.json",
+        "sha256": "0ac7115b7062a22e0837a6862e6259e75b56c22924ef4ab7af80725e60543e3f",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Are the two distinct interpretations of Maya ke mandal kept attached to their respective witnesses?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-232-request.txt",
+          "sha256": "c6e54bd3f376f408dd3d988e13473b4769ed1fee61c54bb4d95ccbaaf2365fa2",
+          "bytes": 660
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-233",
+      "title": "Raag Gauree, group 233 (B3G)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-233.md",
+      "currentManuscriptSha256": "2b4eabc55de75a3305209808c8b686fa5ac20f9c662b148a1ed4b3584a962b88",
+      "currentManuscriptBytes": 9563,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-233-receipt.json",
+        "sha256": "2b596c6df4f1ab6ed296edb8fd43f8af07894845505f3ad729f9d7686274fd93",
+        "bytes": 2733
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Is the gurmukh in the refrain clearly attributed to Darpan’s exposition?"
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-233-request.txt",
+          "sha256": "12aa294dc74f6397991ce4fcfa3f67a5c13cc2193ee77d0a1e589e2b58abcad7",
+          "bytes": 635
         },
         "automaticRetryScheduled": false
       },
