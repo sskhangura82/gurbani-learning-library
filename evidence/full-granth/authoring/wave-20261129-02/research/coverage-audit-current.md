@@ -1,6 +1,6 @@
 # Independent coverage recount
 
-Snapshot: 2026-11-30T23:10:50.311Z–2026-11-30T23:11:02.031Z. HEAD: `17ab898f67ad12121ffc8d3a436a22ccf183cf72`.
+Snapshot: 2026-11-30T23:11:17.755Z–2026-11-30T23:11:29.223Z. HEAD: `08d392626763e3c1d995f1db573cc7cc72eaf002`.
 
 Status: **STRUCTURAL_COVERAGE_VERIFIED**. Canonical drafts and runtime records were read only.
 
@@ -9,14 +9,14 @@ Status: **STRUCTURAL_COVERAGE_VERIFIED**. Canonical drafts and runtime records w
 | Scope | Groups | Original rows | Sections | Bilingual paragraph pairs | Word notes |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Frozen first wave | 103 | 1906 | 477 | 2183 | 410 |
-| Completed second wave | 892 | 12501 | 2089 | 8722 | 2472 |
-| Both waves | 995 | 14407 | 2566 | 10905 | 2882 |
+| Completed second wave | 909 | 12733 | 2112 | 8833 | 2508 |
+| Both waves | 1012 | 14639 | 2589 | 11016 | 2918 |
 | Preexisting held KKH | 1 | 10 | 4 | 12 | 10 |
-| All strict intake drafts | 996 | 14417 | 2570 | 10917 | 2892 |
+| All strict intake drafts | 1013 | 14649 | 2593 | 11028 | 2928 |
 | Preexisting DMP / LLL native runtime lessons | 2 | 16 | 7 | 36 | 0 |
-| All distinct completed groups located | 998 | 14433 | 2577 | 10953 | 2892 |
+| All distinct completed groups located | 1015 | 14665 | 2600 | 11064 | 2928 |
 
-The pinned corpus contains **11019 groups / 128313 original rows**. Located completed material covers **998 distinct groups / 14433 distinct rows**, leaving **10021 groups / 113880 rows** without a located completed draft.
+The pinned corpus contains **11019 groups / 128313 original rows**. Located completed material covers **1015 distinct groups / 14665 distinct rows**, leaving **10004 groups / 113648 rows** without a located completed draft.
 
 There are **2 previously admitted runtime lessons, zero newly admitted lessons, and zero qualified approvals**. The writing inventory contains 11017 groups in 682 batches because DMP and LLL were already admitted.
 
@@ -37,7 +37,7 @@ Only cohorts with complete manuscripts and source receipts or current revision e
 
 ## Generated progress report comparison
 
-The generated progress counts agree with this separate recount. 838 local README links and 8998 manifest file references were checked. External URLs were not opened.
+The generated progress counts agree with this separate recount. 855 local README links and 9169 manifest file references were checked. External URLs were not opened.
 
 Saved Claude process records independently total 25 successful plus 1 failed in the frozen first wave, and 41 successful plus 2 failed in the second wave. The second wave has first-pass records for 113 groups in 16 cohorts, with follow-up records in 12 cohorts. These process counts do not grant approval.
 
@@ -50,4 +50,4 @@ Saved Claude process records independently total 25 successful plus 1 failed in 
 - Historical initial receipts intentionally preserve prior hashes. A historical hash difference alone is not a current mismatch when the current revision pack matches.
 - All original corpus rows were checked structurally against their pinned chunk hashes. External commentary and semantic interpretation were not reread for this audit.
 
-The JSON report contains every included group, exact row IDs, current hashes, cohort and section totals, exclusions, batch membership, baseline comparisons and 4655 input-file hashes.
+The JSON report contains every included group, exact row IDs, current hashes, cohort and section totals, exclusions, batch membership, baseline comparisons and 4740 input-file hashes.
