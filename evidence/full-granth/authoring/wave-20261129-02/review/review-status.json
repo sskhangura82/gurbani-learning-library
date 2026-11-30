@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T01:55:42.652Z",
+  "recordedAt": "2026-11-30T02:39:52.760Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 33,
   "quotaBlockedRecheckCohorts": [
@@ -1024,6 +1024,92 @@
         "NamedSource voice, inferred addressee/gender, source lexical choices and Punjabi register remain qualified matters.",
         "Current cached HTML hashes match initialretrieval; extractedtext bytes differ. Prior whitespace/BOM equivalence is preserved as historical evidence and was not rerun because the earlier temporarycache is absent."
       ],
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "sireeraag-117-118",
+      "title": "Siree Raag, groups 117–118",
+      "groups": 2,
+      "currentManuscript": "review/sggs-sireeraag-117-118.md",
+      "currentManuscriptSha256": "db7295b0c1d081b788584c34e48d64553fe5bb93a39576d2b02e58dcf3fcc4b9",
+      "currentManuscriptBytes": 85674,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/sggs-sireeraag-117-118-receipt.json",
+        "sha256": "2cdcee1d478b5884bd5094370dd14352c2d761f759c9baad26fc33d09c3dd91a",
+        "bytes": 7260
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "P6Q: local sabdah mahi sense and Darpan ਬਗੋਇ versus pinned ਬੁਗੋਇ gloss relation.",
+        "70Q: agents in stanzas1/2/6/8 and recipient of the stanza7 self-offering, following Sahib Singh.",
+        "70Q stanza3: Sahib Singh supplies the finder's honour as immeasurable; compare the original relational clause.",
+        "Independent Claude reading has not been performed; Punjabi idiom and all qualified gates remain outstanding."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-sireeraag-117-118-request.txt",
+          "sha256": "1b23ad2e5293a31a51f7d577e1a67c18ee3dfb370a12581e4269ff42b838a973",
+          "bytes": 1585
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "bachittar-1-2",
+      "title": "Bachittar Natak, groups 1–2",
+      "groups": 2,
+      "currentManuscript": "review/dasam-bachittar-1-2.md",
+      "currentManuscriptSha256": "6151591bf71336d3a8d87699dcaa6fa1dbfefcb7311e595b4c1b27d162429247",
+      "currentManuscriptBytes": 31422,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/dasam-bachittar-1-2-receipt.json",
+        "sha256": "3d20c842ac0592d3a21a551db6066353fb51f9a2adea84fd523c13c6cc04d621",
+        "bytes": 7256
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Relation of original Sri Kaal heading, sword address and Narain Singh's Bhagauti/creative-power explanation needs qualified assessment.",
+        "Literal sword, literary personification and theological referent must remain distinguished in both languages.",
+        "No manuscript collation, independent authorship proof or metrical scansion has been performed.",
+        "Independent Claude review and all formal/rights reviews remain outstanding."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-bachittar-1-2-request.txt",
+          "sha256": "aae85696d9b5dc0e2d32b5f951ae97537cc00fbf68eef3648b8f8dad75863645",
+          "bytes": 1581
+        },
+        "automaticRetryScheduled": false
+      },
       "formalReview": "PENDING",
       "gates": {
         "independentEditorial": "PENDING",

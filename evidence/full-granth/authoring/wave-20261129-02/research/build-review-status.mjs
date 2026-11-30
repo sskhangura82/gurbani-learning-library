@@ -35,10 +35,11 @@ for (const config of configs) {
     reviewedManuscriptSha256:disposition?.reviewedManuscriptSha256??null,
     currentManuscriptMatchesLatestReviewedBytes:disposition?manuscript.sha256===disposition.reviewedManuscriptSha256:false,
     postReviewChange:disposition?.postReviewChange??null,
-    latestReportReadingScope:disposition?.latestReportReadingScope??'Only the actual reading scope stated in the saved report; no additional full-cohort coverage is inferred.',
+    latestReportReadingScope:disposition?.latestReportReadingScope??(reportChain.length?'Only the actual reading scope stated in the saved report; no additional full-cohort coverage is inferred.':'No model review has been performed for this cohort; no model reading scope is claimed.'),
     firstPassReadingIncomplete:disposition?.firstPassReadingIncomplete??false,
     pendingRecheck,
-    latestAmendment:amendment,reportChain,openQuestions:disposition?.openQuestions??['First model review and all qualified review remain outstanding.'],
+    latestAmendment:amendment,reportChain,openQuestions:disposition?.openQuestions??config.openQuestions??['First model review and all qualified review remain outstanding.'],
+    ...(config.firstReviewRequest?{pendingFirstReview:{status:'UNPERFORMED_NO_CLAUDE_CALL',request:await artifact(config.firstReviewRequest),automaticRetryScheduled:false}}:{}),
     formalReview:'PENDING',gates:{independentEditorial:'PENDING',qualifiedGurbani:'PENDING',qualifiedPunjabi:'PENDING'},publicationAllowed:false});
 }
 const status={schema:'glp.current-model-review-status.v1',recordedAt:new Date().toISOString(),

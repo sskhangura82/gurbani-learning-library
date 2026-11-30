@@ -1,0 +1,137 @@
+{
+  "schema": "glp.existing-local-checks.v1",
+  "startedAt": "2026-11-30T02:40:20.886Z",
+  "completedAt": "2026-11-30T02:41:17.368Z",
+  "headBeforeCommit": "41a0ce08aa38882b207b5cca34abd15609cbbb6a",
+  "node": "v22.15.0",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/build-full-granth-curriculum.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.052,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/01.log",
+      "logSha256": "a91d7bd4e053250333d65db2320b1035179d8ebed3f4a2d49c8aaa6546f745bb",
+      "testCount": 0,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/full-granth-curriculum.mjs",
+        "tests/full-granth-intake.mjs",
+        "tests/full-granth-ui.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.312,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/02.log",
+      "logSha256": "c35204b0ac29cad30679a8e35d7874dc0e88f47d5c294577436b8911818c756a",
+      "testCount": 24,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/full-granth-lesson-intake.mjs",
+        "validate",
+        "evidence/full-granth/authoring/KKH/candidate.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.047,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/03.log",
+      "logSha256": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308",
+      "testCount": 0,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/integration-preservation.mjs",
+        "tests/psychology-room.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 19.439,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/04.log",
+      "logSha256": "7f0c41c8f8f708a4a37dcdd75fc5c193241b16ee0f1fe6bbd4fddcf6ceb12028",
+      "testCount": 17,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.mjs",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs",
+        "tests/library-script-toolchain-lock.mjs",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 56.432,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/05.log",
+      "logSha256": "7fe89b84b96213956ae62bd3611764306dba3b72634eb9a3291e2eb2f419d0f3",
+      "testCount": 77,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.268,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/06.log",
+      "logSha256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "testCount": 0,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.435,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/07.log",
+      "logSha256": "d37637ac95e22d7540941fbe630f2132d18219dc3e2d701d2ece8f3b5e8d0c09",
+      "testCount": 0,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.043,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/08.log",
+      "logSha256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "testCount": 0,
+      "failedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.152,
+      "logPath": "review/bounded-117-118-bachittar-1-2-checks/09.log",
+      "logSha256": "402df1ac1f6a2ea1a735bd18085c15dea10b582a26095d4c7bf3c5e3aa020def",
+      "testCount": 5,
+      "failedTests": 0
+    }
+  ],
+  "testCount": 123,
+  "failedTests": 0,
+  "scope": "Existing check commands against four new draft groups and current evidence worktree. No semantic or qualified approval.",
+  "newTestCodeAdded": false
+}
