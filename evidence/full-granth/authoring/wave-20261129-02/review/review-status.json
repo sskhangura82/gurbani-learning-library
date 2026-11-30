@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T22:50:32.578Z",
+  "recordedAt": "2026-11-30T22:50:55.287Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 40,
   "quotaBlockedRecheckCohorts": [
@@ -26383,6 +26383,86 @@
           "path": "review/claude-chandicharitr-62-request.txt",
           "sha256": "241af95f02e760cf575b4391a5d5bf347a7184fab5728f24858adbd15faa55b9",
           "bytes": 702
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-31",
+      "title": "Chandi Charittar, group 31 (5J7)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-31.md",
+      "currentManuscriptSha256": "3f265e6a6bb6c77f673f8ff711792e182c63a9b6f3f79ce4b2a345196f1cee93",
+      "currentManuscriptBytes": 14533,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-31-receipt.json",
+        "sha256": "d8d7920a364809b20d47121f3049e83b050111b0c0fd42403f77557320cc19dd",
+        "bytes": 2756
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review Jaggi’s geographical construal of ਬਾਗੜਦੰ against Narain Singh’s explicit metrical note and the meanings assigned to the poets’ verse."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-31-request.txt",
+          "sha256": "fb9ed9cf34c91cf050db8e20ecb118e211ee618bd3b14a7984c62e354c11c303",
+          "bytes": 736
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chandicharitr-32",
+      "title": "Chandi Charittar, group 32 (1U5)",
+      "groups": 1,
+      "currentManuscript": "review/chandicharitr-32.md",
+      "currentManuscriptSha256": "094e7c058b9e2cfb75a4d141ac3e3105baa5295efdd97751d1664564cd596b6a",
+      "currentManuscriptBytes": 8048,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chandicharitr-32-receipt.json",
+        "sha256": "8602c26b58dd79c702d9845e709d7440b808ec91af35b5c9dff3511c5bdae450",
+        "bytes": 2752
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the aspect of ਧਾਰਹੀ/ਸੰਘਾਰਹੀ and the precise distinction between repeated and forward-looking readings."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chandicharitr-32-request.txt",
+          "sha256": "e73bc1dafa13855ce0087ac42cd4511d8fad997d27573d672ac6ad338bcf28c7",
+          "bytes": 710
         },
         "automaticRetryScheduled": false
       },
