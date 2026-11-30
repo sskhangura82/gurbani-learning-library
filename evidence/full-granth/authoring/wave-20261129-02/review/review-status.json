@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-11-30T23:47:22.187Z",
+  "recordedAt": "2026-11-30T23:49:19.751Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -46539,6 +46539,46 @@
           "path": "review/claude-gauree-496-request.txt",
           "sha256": "e17dda7b24c45ecf9c35fac3bf0793e694eb19dea85e4044a5a9c76e1ab66820",
           "bytes": 697
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-1",
+      "title": "Chaubees Avtaar, group 1 (9QK)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-1.md",
+      "currentManuscriptSha256": "38a4073f65dea1bf209bfcb5372ec08e4da0b41f0da78b44e05e756af27720e2",
+      "currentManuscriptBytes": 74172,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-1-receipt.json",
+        "sha256": "0e9efd7cdf8bda6ce6528b4c830ed01950eb1a93e0354ed2b6ce00aee66f9b3e",
+        "bytes": 2744
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Qualified review of Bhavani and Tej in verse 29, the subject and sense of verse 35 and the final responsibility language, with the opening rubrics independently collated."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-1-request.txt",
+          "sha256": "75bad8661ff79a8fe8442c78a4b9a11a177ca177d456d2d40403a3b70ed9fada",
+          "bytes": 734
         },
         "automaticRetryScheduled": false
       },
