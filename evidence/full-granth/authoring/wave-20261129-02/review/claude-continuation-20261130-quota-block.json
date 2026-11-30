@@ -1,0 +1,73 @@
+{
+  "schema": "glp.model-review-quota-block.v1",
+  "recordedAt": "2026-11-30T01:55:42.599Z",
+  "status": "BLOCKED_QUOTA",
+  "observedFailures": [
+    {
+      "path": "review/claude-akal-211-271-continuation-r1-unread-tails-result.json",
+      "sha256": "878a52e105c982ba0d4afc71be3e4e7ab55d943ae26c4b62f3ac753108655359",
+      "bytes": 1186,
+      "isError": true,
+      "reportedSubtype": "success",
+      "message": "You've hit your weekly limit · resets 9am (America/Los_Angeles)",
+      "usage": {
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 0,
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "",
+        "iterations": [],
+        "speed": "standard"
+      },
+      "costUsd": 0,
+      "modelReviewPerformed": false
+    },
+    {
+      "path": "review/claude-akal-211-271-continuation-r1-unread-sn9-result.json",
+      "sha256": "d2041c0dcf1fcf626666c76a48d33128e83d4c5c1ce8593aa78568d6570c2125",
+      "bytes": 1186,
+      "isError": true,
+      "reportedSubtype": "success",
+      "message": "You've hit your weekly limit · resets 9am (America/Los_Angeles)",
+      "usage": {
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 0,
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "",
+        "iterations": [],
+        "speed": "standard"
+      },
+      "costUsd": 0,
+      "modelReviewPerformed": false
+    }
+  ],
+  "scope": "Two actual completion attempts for unread211–271inputs returned weekly-limit errors before any model tokens. No additional focused rechecks were invoked in the other correction lanes.",
+  "resetCalendarDate": null,
+  "automaticRetryScheduled": false,
+  "limits": "The response mentions9am America/Los_Angeles but supplies no calendar date. Failed process artifacts are not review reports or approvals."
+}

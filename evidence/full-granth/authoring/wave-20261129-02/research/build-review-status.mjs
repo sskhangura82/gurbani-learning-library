@@ -15,7 +15,7 @@ for (const config of configs) {
   catch {continue;}
   const disposition=dispositions.cohorts.find(c=>c.key===config.key);
   const reportChain=[];
-  for(const phase of ['', '-focused', '-precision', '-grammar']) {
+  for(const phase of ['', '-focused', '-precision', '-grammar', '-continuation-r1-focused']) {
     const name=`claude-${config.key}${phase}-result.json`;
     if(!names.includes(name))continue;
     const result=await read('review/'+name);
@@ -26,18 +26,27 @@ for (const config of configs) {
   }
   if(disposition&&!reportChain.some(r=>r.path===disposition.latestReport&&r.successful))throw Error('Missing latest successful report '+config.key);
   const amendment=disposition?.latestAmendment?await artifact(disposition.latestAmendment):await artifact(config.initialReceipt);
+  const pendingRecheck=disposition?.pendingRecheck?{...disposition.pendingRecheck,
+    requests:await Promise.all((disposition.pendingRecheck.requestPaths??[]).map(artifact)),
+    blockedEvidence:await Promise.all((disposition.pendingRecheck.blockedEvidencePaths??[]).map(artifact))}:null;
   cohorts.push({key:config.key,title:config.title,groups:config.ids.length,currentManuscript:manuscript.path,
     currentManuscriptSha256:manuscript.sha256,currentManuscriptBytes:manuscript.bytes,
     modelStatus:disposition?.modelStatus??'Written; first independent Claude review not yet performed.',
     reviewedManuscriptSha256:disposition?.reviewedManuscriptSha256??null,
     currentManuscriptMatchesLatestReviewedBytes:disposition?manuscript.sha256===disposition.reviewedManuscriptSha256:false,
     postReviewChange:disposition?.postReviewChange??null,
+    latestReportReadingScope:disposition?.latestReportReadingScope??'Only the actual reading scope stated in the saved report; no additional full-cohort coverage is inferred.',
+    firstPassReadingIncomplete:disposition?.firstPassReadingIncomplete??false,
+    pendingRecheck,
     latestAmendment:amendment,reportChain,openQuestions:disposition?.openQuestions??['First model review and all qualified review remain outstanding.'],
     formalReview:'PENDING',gates:{independentEditorial:'PENDING',qualifiedGurbani:'PENDING',qualifiedPunjabi:'PENDING'},publicationAllowed:false});
 }
 const status={schema:'glp.current-model-review-status.v1',recordedAt:new Date().toISOString(),
   scope:'Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.',
-  reportCount:cohorts.reduce((n,c)=>n+c.reportChain.length,0),qualifiedApprovals:0,newAdmissions:0,newPublications:0,cohorts,
+  reportCount:cohorts.reduce((n,c)=>n+c.reportChain.length,0),
+  quotaBlockedRecheckCohorts:cohorts.filter(c=>c.pendingRecheck?.status==='BLOCKED_QUOTA').map(c=>c.key),
+  knownIncompleteFirstPassCohorts:cohorts.filter(c=>c.firstPassReadingIncomplete).map(c=>c.key),
+  qualifiedApprovals:0,newAdmissions:0,newPublications:0,cohorts,
   limits:['Model review is not a qualified Gurbani or Punjabi judgment or formal independent editorial approval.',
     'Author disposition labels summarize the report and source response; the exact report remains the evidence of reading scope.',
     'Current manuscript hashes are recorded here, while structural and source identity checks are performed separately.',

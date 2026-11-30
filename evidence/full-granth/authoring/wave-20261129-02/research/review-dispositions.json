@@ -99,31 +99,141 @@
     },
     {
       "key": "akal-ustat-91-160",
-      "modelStatus": "Focused recheck closed all seven material findings and verified the recorded variants/alternatives. Bounded R2 addresses its remaining attribution refinements; actual R2 recheck pending.",
-      "latestReport": "review/claude-akal-ustat-91-160-focused-result.json",
-      "reviewedManuscriptSha256": "4264303ce918cf094a73b801306dbce7602402081c177e0fe04c32aa27a24a26",
-      "latestAmendment": "review/claude-akal-ustat-91-160-r2-author-response.json",
+      "modelStatus": "Actual precision recheck found no new material meaning error in the bounded R2 changes. Its two evidence-binding issues were author-corrected afterward; no later model recheck of that metadata amendment is claimed.",
+      "latestReport": "review/claude-akal-ustat-91-160-precision-result.json",
+      "reviewedManuscriptSha256": "454f5315952971ee83f0ec2633f9b96dcde23d839aefb1324c919f376a57d7c6",
+      "latestAmendment": "review/claude-akal-ustat-91-160-evidence-binding-author-response.json",
       "openQuestions": [
-        "Focused Claude read all42 source images and the full R1 change pack, but only about1430 of4100 manuscript lines; no canonical/hash verification by that report.",
-        "The focused reviewer withdrew its overbroad geham finding; Harbans house senses at92/98 remain supported.",
-        "R2 precision questions concern110 padarth/arth split,128 local Puranic attribution,91 deceit, already-present141 sky/mountain alternative, and the historical92/98 headword correction.",
-        "Qualified questions include101 ਭਾਇਅੰ,146/154 directions and worlds,147 line-end variants,159 ਜਪਿ/ਭਜਿ,160 ਬ੍ਰਤੀ/ਬ੍ਰਿਤੀ, and historical terminology at114/118/150."
+        "Actual precision report found no new meaning error in the changed R2strings; subsequent evidence metadata has no new model recheck.",
+        "Qualified questions remain at101,146/154,147,159,160 and historical terminology114/118/150; source-image and grammar judgment remain distinct from model agreement.",
+        "The previously withdrawn blanket geham claim stays withdrawn; supported Harbans house senses at92/98 are retained."
       ],
-      "postReviewChange": "R2 changes eight EN/PA prose strings and six source locators; already-correct141 Deep and all TKA bytes remain unchanged. A separate note corrects historical R1 headword transcription. No R2 model recheck claimed yet."
+      "postReviewChange": "Two source-reference arrays and two locator strings in LEZ were corrected; all authored EN/PA prose and GAU/TKA bytes remained unchanged. Historical R2 headword correction remains documented.",
+      "latestReportReadingScope": "Precision report read the full bounded R2 pack, about900of4100manuscript lines and12sourceimages. It did not re-read the wholecohort or verify canonical hashes."
     },
     {
       "key": "sireeraag-89-100",
-      "modelStatus": "Author R1 corrects the one material clause-function finding and one local softening qualifier; actual focused model recheck pending.",
-      "latestReport": "review/claude-sireeraag-89-100-result.json",
-      "reviewedManuscriptSha256": "9a373bfa79e706e8b333c8199a7f8aa4947a863da9b07c3b7ce6f6b72e6c25c3",
+      "modelStatus": "Actual focused recheck confirmed the WJD clause-function and softening corrections with no new material error; optional precision and qualified questions remain.",
+      "latestReport": "review/claude-sireeraag-89-100-focused-result.json",
+      "reviewedManuscriptSha256": "5beed4edba61cd9aa28f7be1c98f9ff25a8b62f6ef75bb348c990a91b63a340f",
       "latestAmendment": "review/claude-sireeraag-89-100-r1-author-response.json",
       "openQuestions": [
-        "The corrected WJD ਸੁਖਿ ਵਸੁ now follows Darpan’s future consequential reading, with attribution in Detailed; actual model recheck remains pending.",
-        "Ten optional precision observations remain for qualified/editorial judgment; no unperformed correction is claimed.",
-        "Qualified questions include MPH ਅਭਿਮਾਨ, previous-birth framing, Guru-as-Divine-form predicates and6CH referents.",
-        "The author’s R1 reread covers complete Darpan50 only; other source observations remain in the actual full first report."
+        "Focused report preserves eight residual precision observations; earlier optional observations are not all claimed resolved.",
+        "Tense/modality parity, causal strength in Punjabi, never/always precision and body/person referents remain editorial or qualified matters.",
+        "MPH abhimaan, previous-birth framing, Guru-as-Divine-form predicates and6CHreferents remain in the first report for qualified review."
       ],
-      "postReviewChange": "Six EN/PA prose strings and one source locator changed in WJD only. Other11 canonical drafts and all initial author/review evidence preserved."
+      "postReviewChange": null,
+      "latestReportReadingScope": "Focused report read the complete WJD manuscript segment and complete Darpan50cachedtext. It did not re-review the other11drafts or independently verify HTML/hashes."
+    },
+    {
+      "key": "akal-ustat-161-210",
+      "reviewedManuscriptSha256": "15eabbc696e1ccfa0918015cfc9eb71124da86a2251cc47c9106168573b3b370",
+      "latestAmendment": "review/claude-akal-ustat-161-210-continuation-r1-author-response.json",
+      "modelStatus": "Author corrections address nine material findings; the208glyph proposal is disputed with native-pixel evidence. Structural checks pass; actual focused Claude recheck is blocked by quota.",
+      "latestReportReadingScope": "Initial report states full12draft manuscript, all29sourceimages and initialreceipt reading, before these revisions. It explicitly did not verify hashes, timestamps or canonical parity.",
+      "postReviewChange": "117prose strings plus bounded source metadata/reference amendments across12drafts; current334817byte manuscript has not been re-reviewed by Claude.",
+      "openQuestions": [
+        "Actual recheck of all continuation-r1amendments remains unperformed, including the author dispute of208naas/naam.",
+        "164localgloss;171quraan;178syntax;179sitsuti;197din;205scan/division;206raagi;207risht/dhrisht remain qualified.",
+        "185negative scope,198Sant/Sanat and subject alternatives, Punjabi register and rights remain pending."
+      ],
+      "latestReport": "review/claude-akal-ustat-161-210-result.json",
+      "pendingRecheck": {
+        "status": "BLOCKED_QUOTA",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-akal-ustat-161-210-continuation-r1-focused-request.txt"
+        ],
+        "blockedEvidencePaths": [
+          "review/claude-akal-ustat-161-210-continuation-r1-focused-blocked.json",
+          "review/claude-continuation-20261130-quota-block.json"
+        ],
+        "automaticRetryScheduled": false,
+        "reason": "Actual weekly-limit errors are preserved; no reset calendar date inferred."
+      }
+    },
+    {
+      "key": "sireeraag-101-108",
+      "reviewedManuscriptSha256": "893a3ad450eb98d5563426a07285568254062bd6d0df54a200e656f02598ba00",
+      "latestAmendment": "review/claude-sireeraag-101-108-continuation-r1-author-response.json",
+      "modelStatus": "All eight material A findings have source-grounded author corrections; seven drafts changed and LA0 remains byte-identical. Actual focused Claude recheck is blocked by quota.",
+      "latestReportReadingScope": "Actual initial report is retained. It predates the73canonical-field amendments; no correction closure is inferred from its process success.",
+      "postReviewChange": "66EN/PAprose strings and seven source locators changed; all214originalrows and identities remain unchanged.",
+      "openQuestions": [
+        "Actual model follow-up remains unperformed.",
+        "22Sagency differs between padarth and runningarth; this is disclosed without qualified adjudication.",
+        "G6Zeight-stanza heading versus seven numbered stanzas, K4BcontextualNaam reading and Vyasa/Veda interpretation remain qualified.",
+        "Full-cohort Simple attribution convention, the remaining C/D/E source and Punjabi observations, and rights remain open."
+      ],
+      "latestReport": "review/claude-sireeraag-101-108-result.json",
+      "pendingRecheck": {
+        "status": "BLOCKED_QUOTA",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-sireeraag-101-108-continuation-r1-focused-request.txt"
+        ],
+        "blockedEvidencePaths": [
+          "review/claude-sireeraag-101-108-continuation-r1-focused-blocked.json",
+          "review/claude-continuation-20261130-quota-block.json"
+        ],
+        "automaticRetryScheduled": false,
+        "reason": "Actual weekly-limit errors are preserved; no reset calendar date inferred."
+      }
+    },
+    {
+      "key": "akal-ustat-211-271",
+      "reviewedManuscriptSha256": "f6f837e73cf53bb531298cd62baf8318be4d9bdf254bc774cf75d53542a990d9",
+      "latestAmendment": "review/claude-akal-ustat-211-271-continuation-r1-evidence-binding.json",
+      "modelStatus": "Initial Claude manuscript reading is incomplete. Author corrections address M1–M12/M14–M19 and additional source findings;45bilingual pairs changed. Completion and focused review are blocked by quota.",
+      "latestReportReadingScope": "Initial report did not finish the GT0tail or YWE252/tail and read no SN9teaching prose. It states all59sourceimages were read; source-image reading does not cover unread authored prose.",
+      "firstPassReadingIncomplete": true,
+      "postReviewChange": "90EN/PAstrings changed acrossQJ3,GT0,YWE,SN9;MJVunchanged. Fresh corrected unread-input snapshots and an unexecuted request are saved.",
+      "openQuestions": [
+        "Actual review completion of the recorded unread passages and recheck of current corrections remain unperformed.",
+        "The author disputes the initial253surat-mout transcription: native-source detail supports surat-matt; no false death-related correction was applied.",
+        "M13mediated272numbering linkage is deferred as the reviewer’s optional omission, not claimed corrected.",
+        "Durga/Chandi attribution, historical textual boundaries and terminology, Punjabi quality and rights require qualified review."
+      ],
+      "latestReport": "review/claude-akal-ustat-211-271-result.json",
+      "pendingRecheck": {
+        "status": "BLOCKED_QUOTA",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-akal-211-271-continuation-r1-post-correction-request.txt"
+        ],
+        "blockedEvidencePaths": [
+          "review/claude-continuation-20261130-quota-block.json"
+        ],
+        "automaticRetryScheduled": false,
+        "reason": "Actual weekly-limit errors are preserved; no reset calendar date inferred."
+      }
+    },
+    {
+      "key": "sireeraag-109-116",
+      "reviewedManuscriptSha256": "093205db3b39903a14bbdd4a3e41954274172400cc4388fab9de4c7bbdfdd909",
+      "latestAmendment": "review/claude-sireeraag-109-116-continuation-r1-author-response.json",
+      "modelStatus": "All13Afindings have author dispositions and source-grounded amendments. All225originalrows are preserved; actual focused Claude recheck is blocked by quota.",
+      "latestReportReadingScope": "Initial report states full manuscript/source reading but disclaims hash, source-identity and canonical-parity verification; it predates the current91field amendments.",
+      "postReviewChange": "37bilingual paragraphpairs, four additional prose fields, three source-ref arrays and ten locators changed. Current manuscript independently passes author structural checks only.",
+      "openQuestions": [
+        "Actual model follow-up remains unperformed; all C1–C10qualifiedquestions remain open.",
+        "NamedSource voice, inferred addressee/gender, source lexical choices and Punjabi register remain qualified matters.",
+        "Current cached HTML hashes match initialretrieval; extractedtext bytes differ. Prior whitespace/BOM equivalence is preserved as historical evidence and was not rerun because the earlier temporarycache is absent."
+      ],
+      "latestReport": "review/claude-sireeraag-109-116-result.json",
+      "pendingRecheck": {
+        "status": "BLOCKED_QUOTA",
+        "attemptedForCurrentCorrectedManuscript": false,
+        "requestPaths": [
+          "review/claude-sireeraag-109-116-continuation-r1-request.txt"
+        ],
+        "blockedEvidencePaths": [
+          "review/claude-continuation-20261130-quota-block.json"
+        ],
+        "automaticRetryScheduled": false,
+        "reason": "Actual weekly-limit errors are preserved; no reset calendar date inferred."
+      }
     }
-  ]
+  ],
+  "recordedAt": "2026-11-30T01:55:42.603Z"
 }

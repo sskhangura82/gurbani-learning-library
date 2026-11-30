@@ -6,12 +6,14 @@ All formal review gates remain PENDING. Publication is disallowed. Reflections a
 
 Scope: 8 complete Mahalla 1 / NANK provider groups; 214 unchanged original rows; 71 sections; 213 bilingual paragraph pairs; 16 word notes; 8 separate bilingual reflections.
 
+Current revision: continuation R1. The author response preserves every before/after change and source-reading limit. Hashes below are author-generated identifiers; structural checks and actual model-review scope are recorded separately.
+
 ## G6Z — Praise before the immeasurable Giver
 
 ਬੇਅੰਤ ਦਾਤੇ ਅੱਗੇ ਸਿਫ਼ਤਿ
 
 Canonical draft: drafts/sggs/G6Z.json
-Canonical SHA-256: 6de74460e75bc5e49a2f2854758c9299a6c96756734b49af952ceced48381a98
+Canonical SHA-256: ad60b99784f3446d30155c75c3fe0df126497bd5009598afcf8f1c4f49b24890
 Pinned original unit SHA-256: e849bf7c05a8641833c3773d839ef40429738798aa0aa1de77802f0f9d30511c
 
 ### stanza-1 — Speech reaches its limit
@@ -30,11 +32,11 @@ Pinned original unit SHA-256: e849bf7c05a8641833c3773d839ef40429738798aa0aa1de77
 
 **English**
 
-The opening invokes the One through the True Guru’s grace. Speaking about the Divine can exhaust the mind: even those who speak with deep attention cannot measure the One they praise or specify the extent of that dwelling.
+The opening invokes the One through the True Guru’s grace. As understanding grows, speakers recognise that no description measures the Divine or fixes the Divine dwelling. Even those who speak with absorbed attention grow weary of trying to finish the account.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭ ਇਕ ਪ੍ਰਭੂ ਅਤੇ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਦਾ ਮੰਗਲ ਹੈ। ਪ੍ਰਭੂ ਬਾਰੇ ਬੋਲਦਿਆਂ ਮਨ ਥੱਕ ਸਕਦਾ ਹੈ: ਸੁਰਤਿ ਜੋੜ ਕੇ ਸਿਫ਼ਤਿ ਕਰਨ ਵਾਲੇ ਵੀ ਉਸ ਦੀ ਵਡਿਆਈ ਜਾਂ ਉਸ ਦੇ ਟਿਕਾਣੇ ਦਾ ਵਿਸਥਾਰ ਨਹੀਂ ਮਾਪ ਸਕਦੇ।
+ਆਰੰਭ ਇਕ ਪ੍ਰਭੂ ਅਤੇ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਦਾ ਮੰਗਲ ਹੈ। ਸਮਝ ਵਧਣ ਨਾਲ ਬੋਲਣ ਵਾਲੇ ਜਾਣਦੇ ਹਨ ਕਿ ਕੋਈ ਬਿਆਨ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਜਾਂ ਉਸ ਦੇ ਟਿਕਾਣੇ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਦੱਸ ਸਕਦਾ। ਸੁਰਤਿ ਜੋੜ ਕੇ ਸਿਫ਼ਤਿ ਕਰਨ ਵਾਲੇ ਵੀ ਪੂਰਾ ਬਿਆਨ ਕਰਨ ਦਾ ਜਤਨ ਕਰਦੇ ਥੱਕ ਜਾਂਦੇ ਹਨ।
 
 Rows: NDJ4, W2MR, KWBB, 4UVU, 41YA. Sources: original, darpan-53.
 
@@ -54,11 +56,11 @@ Rows: NDJ4, W2MR, KWBB, 4UVU, 41YA. Sources: original, darpan-53.
 
 **English**
 
-The stanza holds effort and humility together. ਆਖਿ ਆਖਿ repeats the act of speaking, while ਲਿਵ ਲਾਇ retains inward attention: the failure to finish describing does not end praise. Darpan reads the opening as a growing awareness of this limit. The Astpadi heading introduces a composition whose visible sequence here has seven numbered stanzas, all directed toward the immeasurable Divine.
+The stanza holds effort and humility together: ਆਖਿ ਆਖਿ repeats speaking, while ਲਿਵ ਲਾਇ retains absorbed attention even as the speakers grow weary. Darpan reads this as increasing awareness of description’s limits. Its word note defines an Astpadi as eight stanzas, yet both the pinned group and Darpan’s quoted composition end at ੭॥੧॥ with seven numbered stanzas. Darpan supplies no explanation of that tension here. This draft preserves the heading and all seven stanzas; the formal question remains for qualified review.
 
 **ਪੰਜਾਬੀ**
 
-ਬੰਦ ਉੱਦਮ ਅਤੇ ਨਿਮਰਤਾ ਇਕੱਠੇ ਰੱਖਦਾ ਹੈ। ਆਖਿ ਆਖਿ ਬੋਲਣ ਦੀ ਕਿਰਿਆ ਦੁਹਰਾਉਂਦਾ ਹੈ, ਜਦਕਿ ਲਿਵ ਲਾਇ ਅੰਦਰਲੀ ਸੁਰਤਿ ਕਾਇਮ ਰੱਖਦਾ ਹੈ: ਪੂਰਾ ਬਿਆਨ ਨਾ ਹੋ ਸਕਣਾ ਸਿਫ਼ਤਿ ਨੂੰ ਮੁਕਾਉਂਦਾ ਨਹੀਂ। ਦਰਪਣ ਆਰੰਭ ਨੂੰ ਇਸ ਹੱਦ ਦੀ ਵਧਦੀ ਸੂਝ ਵਜੋਂ ਪੜ੍ਹਦਾ ਹੈ। ਅਸਟਪਦੀ ਦਾ ਸਿਰਲੇਖ ਇੱਥੇ ਦਿਸਦੇ ਸੱਤ ਅੰਕਿਤ ਬੰਦਾਂ ਵਾਲੀ ਰਚਨਾ ਅੱਗੇ ਹੈ, ਜਿਨ੍ਹਾਂ ਦਾ ਰੁਖ਼ ਬੇਅੰਤ ਪ੍ਰਭੂ ਵੱਲ ਹੈ।
+ਬੰਦ ਉੱਦਮ ਅਤੇ ਨਿਮਰਤਾ ਇਕੱਠੇ ਰੱਖਦਾ ਹੈ: ਆਖਿ ਆਖਿ ਬੋਲਣਾ ਦੁਹਰਾਉਂਦਾ ਹੈ ਅਤੇ ਲਿਵ ਲਾਇ ਥੱਕ ਜਾਣ ਦੇ ਬਾਵਜੂਦ ਜੁੜੀ ਸੁਰਤਿ ਰੱਖਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਨੂੰ ਬਿਆਨ ਦੀ ਹੱਦ ਦੀ ਵਧਦੀ ਸੂਝ ਪੜ੍ਹਦਾ ਹੈ। ਉਸ ਦਾ ਪਦ ਅਰਥ ਅਸਟਪਦੀ ਨੂੰ ਅੱਠ ਬੰਦਾਂ ਵਾਲੀ ਦੱਸਦਾ ਹੈ, ਪਰ ਪਿੰਨ ਕੀਤੀ ਰਚਨਾ ਅਤੇ ਦਰਪਣ ਦਾ ਛਪਿਆ ਪਾਠ ਸੱਤ ਅੰਕਿਤ ਬੰਦਾਂ ਨਾਲ ੭॥੧॥ ਉੱਤੇ ਮੁੱਕਦੇ ਹਨ। ਦਰਪਣ ਇੱਥੇ ਇਸ ਫ਼ਰਕ ਦਾ ਕਾਰਨ ਨਹੀਂ ਦਿੰਦਾ। ਇਹ ਖਰੜਾ ਸਿਰਲੇਖ ਅਤੇ ਸਾਰੇ ਸੱਤ ਬੰਦ ਰੱਖਦਾ ਹੈ; ਰਚਨਾ ਦੇ ਰੂਪ ਵਾਲਾ ਪ੍ਰਸ਼ਨ ਯੋਗ ਸਮੀਖਿਅਕ ਲਈ ਖੁੱਲ੍ਹਾ ਹੈ।
 
 Rows: NDJ4, W2MR, KWBB, 4UVU, 41YA. Sources: original, darpan-53.
 
@@ -87,11 +89,11 @@ Rows: 10G4, 17BC. Sources: original, darpan-53.
 
 **English**
 
-ਬਾਬਾ is an address to the hearer. Darpan explains ਅਲਹੁ as Allah, the Divine; ਅਗਮ marks inaccessibility and ਅਪਾਰੁ the unbounded greatness. It reads ਨਾਈ here as praise or glory, with an Arabic lexical connection, rather than treating it as an unexplained form of Naam. ਪਰਵਦਿਗਾਰੁ names the One who nourishes everyone.
+ਬਾਬਾ addresses the hearer. Darpan explains ਅਲਹੁ as Allah, the Divine; ਅਗਮ marks inaccessibility and ਅਪਾਰੁ unbounded greatness. Its note traces ਨਾਈ, praise or glory, to an Arabic word and lists the Punjabi forms ਅਸਨਾਈ and ਨਾਈ. It illustrates this paired form with ਥਾਨ and ਅਸਥਾਨ from a Sanskrit word. The note does not discuss or reject a Naam reading. ਪਰਵਦਿਗਾਰੁ names the One who nourishes everyone.
 
 **ਪੰਜਾਬੀ**
 
-ਬਾਬਾ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਸੰਬੋਧਨ ਹੈ। ਦਰਪਣ ਅਲਹੁ ਨੂੰ ਅੱਲਾ, ਪਰਮਾਤਮਾ; ਅਗਮ ਨੂੰ ਅਪਹੁੰਚ ਅਤੇ ਅਪਾਰੁ ਨੂੰ ਬੇਅੰਤ ਵਡਿਆਈ ਵਾਲਾ ਦੱਸਦਾ ਹੈ। ਇੱਥੇ ਨਾਈ ਨੂੰ ਅਰਬੀ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਕੇ ਵਡਿਆਈ ਜਾਂ ਸਿਫ਼ਤਿ ਸਮਝਾਉਂਦਾ ਹੈ; ਇਸ ਨੂੰ ਬਿਨਾ ਖੋਲ੍ਹੇ ਨਾਮ ਦਾ ਰੂਪ ਨਹੀਂ ਮੰਨਦਾ। ਪਰਵਦਿਗਾਰੁ ਸਭ ਨੂੰ ਪਾਲਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।
+ਬਾਬਾ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਸੰਬੋਧਨ ਹੈ। ਦਰਪਣ ਅਲਹੁ ਨੂੰ ਅੱਲਾ, ਪਰਮਾਤਮਾ; ਅਗਮ ਨੂੰ ਅਪਹੁੰਚ ਅਤੇ ਅਪਾਰੁ ਨੂੰ ਬੇਅੰਤ ਵਡਿਆਈ ਵਾਲਾ ਦੱਸਦਾ ਹੈ। ਨਾਈ, ਵਡਿਆਈ ਜਾਂ ਸਿਫ਼ਤਿ, ਨੂੰ ਅਰਬੀ ਸ਼ਬਦ ਨਾਲ ਜੋੜ ਕੇ ਪੰਜਾਬੀ ਦੇ ਅਸਨਾਈ ਅਤੇ ਨਾਈ ਦੋ ਰੂਪ ਦਿੰਦਾ ਹੈ। ਇਸ ਲਈ ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਬਣੇ ਥਾਨ ਅਤੇ ਅਸਥਾਨ ਦਾ ਦ੍ਰਿਸ਼ਟਾਂਤ ਵਰਤਦਾ ਹੈ। ਉਹ ਟਿੱਪਣੀ ਨਾਮ ਵਾਲੀ ਪੜ੍ਹਤ ਬਾਰੇ ਨਾ ਵਿਚਾਰ ਕਰਦੀ ਹੈ, ਨਾ ਉਸ ਨੂੰ ਰੱਦ ਕਰਦੀ ਹੈ। ਪਰਵਦਿਗਾਰੁ ਸਭ ਨੂੰ ਪਾਲਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਹੈ।
 
 Rows: 10G4, 17BC. Sources: original, darpan-53.
 
@@ -179,11 +181,11 @@ Rows: KNMK, RMZU, KALU. Sources: original, darpan-53.
 
 **English**
 
-The list names pirs, prophets, path-guides, the faithful, absorbed faqirs, martyrs, sheikhs, qadis, mullahs and dervishes who have reached the Divine door. Darpan places the list within the preceding limit on knowing the Divine fully. ਅਗਲੀ means abundant, and ਦਰੂਦ is glossed as prayer after namaz. The concluding action is continued supplication, not the mere possession of a title.
+The pinned list names pirs, prophets, path-guides, the faithful, absorbed faqirs, martyrs, sheikhs, qadis, mullahs and dervishes at the Divine door. This full enumeration is the draft’s reading of the original; Darpan’s running explanation abbreviates it and does not separately gloss ਸਹੀਦ. Darpan places these callings within the preceding limit on complete knowledge of the Divine. ਅਗਲੀ is abundant; ਦਰੂਦ is glossed as prayer after namaz. Blessing is linked to continued supplication.
 
 **ਪੰਜਾਬੀ**
 
-ਲੜੀ ਵਿੱਚ ਪੀਰ, ਪੈਗ਼ੰਬਰ, ਰਾਹ ਦੱਸਣ ਵਾਲੇ, ਸਿਦਕ ਵਾਲੇ, ਮਸਤ ਫ਼ਕੀਰ, ਸ਼ਹੀਦ, ਸ਼ੇਖ਼, ਕਾਜ਼ੀ, ਮੁੱਲਾਂ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਤੱਕ ਪਹੁੰਚੇ ਦਰਵੇਸ਼ ਆਉਂਦੇ ਹਨ। ਦਰਪਣ ਇਸ ਲੜੀ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਅੰਤ ਨਾ ਜਾਣ ਸਕਣ ਵਾਲੇ ਪਿਛਲੇ ਭਾਵ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਅਗਲੀ ਬਹੁਤ ਹੈ ਅਤੇ ਦਰੂਦ ਨਮਾਜ਼ ਤੋਂ ਪਿੱਛੋਂ ਦੀ ਦੁਆ ਦੱਸਿਆ ਹੈ। ਅੰਤ ਦੀ ਕਿਰਿਆ ਲਗਾਤਾਰ ਅਰਜ਼ੋਈ ਹੈ, ਕੇਵਲ ਪਦਵੀ ਰੱਖਣਾ ਨਹੀਂ।
+ਪਿੰਨ ਕੀਤੀ ਲੜੀ ਵਿੱਚ ਪੀਰ, ਪੈਗ਼ੰਬਰ, ਰਾਹ ਦੱਸਣ ਵਾਲੇ, ਸਿਦਕ ਵਾਲੇ, ਮਸਤ ਫ਼ਕੀਰ, ਸ਼ਹੀਦ, ਸ਼ੇਖ਼, ਕਾਜ਼ੀ, ਮੁੱਲਾਂ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਦੇ ਦਰਵੇਸ਼ ਹਨ। ਇਹ ਪੂਰੀ ਗਿਣਤੀ ਖਰੜੇ ਦੀ ਮੂਲ ਤੁਕ ਤੋਂ ਕੀਤੀ ਵਿਆਖਿਆ ਹੈ; ਦਰਪਣ ਦਾ ਚਲਦਾ ਅਰਥ ਲੜੀ ਸੰਖੇਪ ਕਰਦਾ ਹੈ ਅਤੇ ਸਹੀਦ ਦਾ ਵੱਖਰਾ ਪਦ ਅਰਥ ਨਹੀਂ ਦਿੰਦਾ। ਦਰਪਣ ਇਨ੍ਹਾਂ ਪਦਵੀਆਂ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਅੰਤ ਨਾ ਜਾਣ ਸਕਣ ਦੇ ਪਿਛਲੇ ਭਾਵ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਅਗਲੀ ਬਹੁਤ ਅਤੇ ਦਰੂਦ ਨਮਾਜ਼ ਪਿੱਛੋਂ ਦੀ ਦੁਆ ਹੈ। ਬਰਕਤਿ ਲਗਾਤਾਰ ਅਰਜ਼ੋਈ ਨਾਲ ਜੁੜੀ ਹੈ।
 
 Rows: KNMK, RMZU, KALU. Sources: original, darpan-53.
 
@@ -259,11 +261,11 @@ Rows: 0KWL, ECRE, V3K1. Sources: original, darpan-53.
 
 **English**
 
-Even the names of creation’s many places are beyond our complete knowledge. What name could contain the Sovereign’s greatness, or who could measure that dwelling? I cannot find someone who has reached such complete knowledge to answer me.
+Even the names of creation’s many places are beyond our complete knowledge. What name could express the Sovereign’s greatness? How great is the place where my Sovereign dwells? Since no one reaches that complete understanding, to whom can I go and ask?
 
 **ਪੰਜਾਬੀ**
 
-ਰਚਨਾ ਦੀਆਂ ਅਨੇਕ ਥਾਵਾਂ ਦੇ ਨਾਮ ਵੀ ਪੂਰੇ ਨਹੀਂ ਜਾਣੇ ਜਾਂਦੇ। ਕਿਹੜਾ ਨਾਮ ਪਾਤਿਸ਼ਾਹ ਦੀ ਵਡਿਆਈ ਸਮੇਟ ਸਕੇ ਜਾਂ ਕੌਣ ਉਸ ਦਾ ਟਿਕਾਣਾ ਮਾਪ ਸਕੇ? ਮੈਨੂੰ ਉੱਤਰ ਦੇਣ ਲਈ ਅਜਿਹੀ ਪੂਰੀ ਜਾਣਕਾਰੀ ਤੱਕ ਪਹੁੰਚਿਆ ਕੋਈ ਨਹੀਂ ਮਿਲਦਾ।
+ਰਚਨਾ ਦੀਆਂ ਅਨੇਕ ਥਾਵਾਂ ਦੇ ਨਾਮ ਵੀ ਪੂਰੇ ਨਹੀਂ ਜਾਣੇ ਜਾਂਦੇ। ਕਿਹੜਾ ਨਾਮ ਪਾਤਿਸ਼ਾਹ ਦੀ ਵਡਿਆਈ ਦੱਸ ਸਕੇ? ਮੇਰਾ ਪਾਤਿਸ਼ਾਹ ਜਿੱਥੇ ਵੱਸਦਾ ਹੈ, ਉਹ ਥਾਂ ਕਿੰਨੀ ਵੱਡੀ ਹੈ? ਜਦ ਕੋਈ ਉਸ ਪੂਰੀ ਸਮਝ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਸਕਦਾ, ਮੈਂ ਪੁੱਛਣ ਕਿਸ ਕੋਲ ਜਾਵਾਂ?
 
 Rows: L2N7, VCKR, 3JHZ. Sources: original, darpan-53.
 
@@ -271,11 +273,11 @@ Rows: L2N7, VCKR, 3JHZ. Sources: original, darpan-53.
 
 **English**
 
-Darpan distinguishes plural ਨਾਵ, names, from singular ਨਾਉ. The question moves from the uncounted names of created places to the name adequate to Divine greatness. It then returns to the dwelling of ਮੇਰਾ ਪਾਤਿਸਾਹੁ, my Sovereign. ਹਉ and ਜਾਉ preserve the speaker’s own question: to whom should I go, when no one can reach the required measure?
+Darpan distinguishes plural ਨਾਵ, names, from singular ਨਾਉ. The inquiry moves from the uncounted names of created places to a name adequate to Divine greatness. ਸੋ ਕੇਵਡੁ ਹੈ ਥਾਉ then asks how great the dwelling of ਮੇਰਾ ਪਾਤਿਸਾਹੁ is; Darpan says its greatness cannot be fully stated. ਹਉ and ਜਾਉ keep the final question personal: to whom should I go and ask, when no one can attain that understanding?
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਬਹੁ-ਵਚਨ ਨਾਵ, ਨਾਮਾਂ, ਅਤੇ ਇਕ-ਵਚਨ ਨਾਉ ਦਾ ਫ਼ਰਕ ਦੱਸਦਾ ਹੈ। ਪ੍ਰਸ਼ਨ ਰਚੀਆਂ ਥਾਵਾਂ ਦੇ ਅਣਗਿਣਤ ਨਾਮਾਂ ਤੋਂ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਲਈ ਕਾਫ਼ੀ ਨਾਮ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਫਿਰ ਮੇਰਾ ਪਾਤਿਸਾਹੁ ਦੇ ਟਿਕਾਣੇ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਹਉ ਅਤੇ ਜਾਉ ਬੋਲਣ ਵਾਲੇ ਦਾ ਆਪਣਾ ਪ੍ਰਸ਼ਨ ਕਾਇਮ ਰੱਖਦੇ ਹਨ: ਜਦ ਕੋਈ ਉਸ ਮਾਪ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਸਕਦਾ, ਮੈਂ ਪੁੱਛਣ ਕਿਸ ਕੋਲ ਜਾਵਾਂ?
+ਦਰਪਣ ਬਹੁ-ਵਚਨ ਨਾਵ, ਨਾਮਾਂ, ਅਤੇ ਇਕ-ਵਚਨ ਨਾਉ ਦਾ ਫ਼ਰਕ ਦੱਸਦਾ ਹੈ। ਖੋਜ ਰਚੀਆਂ ਥਾਵਾਂ ਦੇ ਅਣਗਿਣਤ ਨਾਮਾਂ ਤੋਂ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਲਈ ਕਾਫ਼ੀ ਨਾਮ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਸੋ ਕੇਵਡੁ ਹੈ ਥਾਉ ਫਿਰ ਪੁੱਛਦਾ ਹੈ ਕਿ ਮੇਰਾ ਪਾਤਿਸਾਹੁ ਦਾ ਨਿਵਾਸ ਕਿੰਨਾ ਵੱਡਾ ਹੈ; ਦਰਪਣ ਅਨੁਸਾਰ ਇਹ ਵਡੱਪਣ ਪੂਰਾ ਦੱਸਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਹਉ ਅਤੇ ਜਾਉ ਅੰਤਲਾ ਪ੍ਰਸ਼ਨ ਨਿੱਜੀ ਰੱਖਦੇ ਹਨ: ਜਦ ਕੋਈ ਉਸ ਸਮਝ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕਦਾ, ਮੈਂ ਪੁੱਛਣ ਕਿਸ ਕੋਲ ਜਾਵਾਂ?
 
 Rows: L2N7, VCKR, 3JHZ. Sources: original, darpan-53.
 
@@ -305,11 +307,11 @@ Rows: L2N7, VCKR, 3JHZ. Sources: original, darpan-53.
 
 **English**
 
-Divine favour cannot be assigned by high or low caste. Honour belongs to the great Giver, who bestows it as pleased. Through Hukam the Divine can transform a life without even a moment’s delay.
+In Darpan’s reading, we cannot claim that the Divine favours a particular high or low caste and therefore raises it above others. Honour is in the great Giver’s hands, bestowed as the Giver pleases. Through Hukam the Divine transforms a life without even a moment’s delay.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਉੱਚੀ ਜਾਂ ਨੀਵੀਂ ਜਾਤਿ ਦੇ ਹਿਸਾਬ ਨਾਲ ਨਹੀਂ ਵੰਡੀ ਜਾ ਸਕਦੀ। ਵਡਿਆਈ ਵੱਡੇ ਦਾਤੇ ਦੇ ਹੱਥ ਹੈ, ਜੋ ਆਪਣੀ ਰਜ਼ਾ ਨਾਲ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਹੁਕਮ ਰਾਹੀਂ ਉਹ ਰਤਾ ਭਰ ਦੇਰ ਬਿਨਾ ਜੀਵਨ ਸੰਵਾਰ ਸਕਦਾ ਹੈ।
+ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਅਸੀਂ ਇਹ ਨਹੀਂ ਆਖ ਸਕਦੇ ਕਿ ਪ੍ਰਭੂ ਕਿਸੇ ਖ਼ਾਸ ਉੱਚੀ ਜਾਂ ਨੀਵੀਂ ਜਾਤਿ ਨੂੰ ਪਸੰਦ ਕਰ ਕੇ ਦੂਜਿਆਂ ਤੋਂ ਵੱਡੀ ਕਰਦਾ ਹੈ। ਵਡਿਆਈ ਵੱਡੇ ਦਾਤੇ ਦੇ ਹੱਥ ਹੈ, ਜੋ ਆਪਣੀ ਰਜ਼ਾ ਨਾਲ ਬਖ਼ਸ਼ਦਾ ਹੈ। ਆਪਣੇ ਹੁਕਮ ਵਿੱਚ ਪ੍ਰਭੂ ਰਤਾ ਭਰ ਦੇਰ ਬਿਨਾ ਜੀਵਨ ਸੰਵਾਰਦਾ ਹੈ।
 
 Rows: AL8D, 6GB1, 4S2N. Sources: original, darpan-53.
 
@@ -418,7 +420,7 @@ When you ask for something today, pause to consider the giver and the care alrea
 - **darpan-53: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0053.html
-  Locator: Professor Sahib Singh, Darpan page 53, complete Mahalla 1 Ghar 1 Astpadi beginning ਆਖਿ ਆਖਿ ਮਨੁ ਵਾਵਣਾ and ending 7/1. All original, pad arth and running arth inspected. The preceding Mahalla 5 ending and author-count table establish context. The Astpadi heading is retained with the actual seven numbered stanzas and Rahao; no eighth stanza is supplied. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Professor Sahib Singh, Darpan page 53, complete Mahalla 1 Ghar 1 Astpadi beginning ਆਖਿ ਆਖਿ ਮਨੁ ਵਾਵਣਾ and ending 7/1. All original, pad arth and running arth inspected. The preceding Mahalla 5 ending and author-count table establish context. The Astpadi heading is retained with the actual seven numbered stanzas and Rahao; no eighth stanza is supplied. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Complete G6Z quoted original, pad arth, lexical note and all running arth on cached Darpan page53; preceding author-count context also seen. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## 9BG — The soul’s adornment and awakening
@@ -426,7 +428,7 @@ When you ask for something today, pause to consider the giver and the care alrea
 ਜਿੰਦ ਦਾ ਸਿੰਗਾਰ ਅਤੇ ਜਾਗਣਾ
 
 Canonical draft: drafts/sggs/9BG.json
-Canonical SHA-256: 132361388f12c0f99430279eefa0a98d7526d45e86d1a350a63bde2a9f8e19a6
+Canonical SHA-256: 86b53c1b44078c44af19aceeb2fa229b5c1cd032ac6ecf62c68a50095f360e8c
 Pinned original unit SHA-256: 005c564b8dcecb121a6598f02e39ef29e2f125b6874f95fbc05a1128bcd43d76
 
 ### stanza-1 — Adornment without pretence
@@ -456,11 +458,11 @@ Rows: U7S9, 6B81, FZZ5, 25Q1. Sources: original, darpan-54.
 
 **English**
 
-The heading here says ਮਹਲਾ ੧. Darpan explicitly notes the absence of the Raag name in this particular heading. ਸਭੇ and ਸਗਲੀਆ give the bridal image its inclusive scope. ਗਣਤ is glossed as display, and the attractive red dress becomes ਵਿਕਾਰ when its wearer boasts of adornment. ਪਾਖੰਡਿ and ਖੋਟਾ ਪਾਜੁ expose the gap between inward falsity and outward love.
+The heading here says ਮਹਲਾ ੧. Darpan explicitly notes that this particular heading lacks the Raag name. ਸਭੇ and ਸਗਲੀਆ extend the bridal image to all beings. ਗਣਤ is display; in Darpan’s explanation the attractive red clothing produces vice when the wearer boasts of adornment. ਪਾਖੰਡਿ and ਖੋਟਾ ਪਾਜੁ expose the gap between inward falsity and outward shows of love.
 
 **ਪੰਜਾਬੀ**
 
-ਇੱਥੇ ਸਿਰਲੇਖ ਮਹਲਾ ੧ ਹੈ। ਦਰਪਣ ਇਸ ਖ਼ਾਸ ਸਿਰਲੇਖ ਵਿੱਚ ਰਾਗ ਦਾ ਨਾਮ ਨਾ ਹੋਣ ਦੀ ਸਪਸ਼ਟ ਟਿੱਪਣੀ ਕਰਦਾ ਹੈ। ਸਭੇ ਅਤੇ ਸਗਲੀਆ ਨਾਰ ਦੇ ਬਿੰਬ ਨੂੰ ਸਾਰੇ ਜੀਵਾਂ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਗਣਤ ਦਾ ਅਰਥ ਵਿਖਾਵਾ ਹੈ; ਮਨ ਖਿੱਚਣ ਵਾਲਾ ਲਾਲ ਪਹਿਰਾਵਾ ਸਿੰਗਾਰ ਦੇ ਮਾਣ ਨਾਲ ਵਿਕਾਰ ਬਣਦਾ ਹੈ। ਪਾਖੰਡਿ ਅਤੇ ਖੋਟਾ ਪਾਜੁ ਅੰਦਰਲੀ ਖੋਟ ਤੇ ਬਾਹਰਲੇ ਪ੍ਰੇਮ ਦੇ ਦਿਖਾਵੇ ਵਿਚਲਾ ਫ਼ਰਕ ਖੋਲ੍ਹਦੇ ਹਨ।
+ਇੱਥੇ ਸਿਰਲੇਖ ਮਹਲਾ ੧ ਹੈ। ਦਰਪਣ ਇਸ ਖ਼ਾਸ ਸਿਰਲੇਖ ਵਿੱਚ ਰਾਗ ਦਾ ਨਾਮ ਨਾ ਹੋਣ ਦੀ ਸਪਸ਼ਟ ਟਿੱਪਣੀ ਕਰਦਾ ਹੈ। ਸਭੇ ਅਤੇ ਸਗਲੀਆ ਨਾਰ ਦਾ ਬਿੰਬ ਸਾਰੇ ਜੀਵਾਂ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਗਣਤ ਵਿਖਾਵਾ ਹੈ; ਦਰਪਣ ਦੇ ਅਰਥ ਵਿੱਚ ਮਨ ਖਿੱਚਣ ਵਾਲਾ ਲਾਲ ਪਹਿਰਾਵਾ ਸਿੰਗਾਰ ਦੇ ਮਾਣ ਨਾਲ ਵਿਕਾਰ ਪੈਦਾ ਕਰਦਾ ਹੈ। ਪਾਖੰਡਿ ਅਤੇ ਖੋਟਾ ਪਾਜੁ ਅੰਦਰਲੀ ਖੋਟ ਤੇ ਬਾਹਰਲੇ ਪ੍ਰੇਮ ਦੇ ਦਿਖਾਵੇ ਵਿਚਲਾ ਫ਼ਰਕ ਖੋਲ੍ਹਦੇ ਹਨ।
 
 Rows: U7S9, 6B81, FZZ5, 25Q1. Sources: original, darpan-54.
 
@@ -468,11 +470,11 @@ Rows: U7S9, 6B81, FZZ5, 25Q1. Sources: original, darpan-54.
 
 **English**
 
-The stanza does not abandon the language of adornment; it questions what makes adornment meaningful. Later stanzas will return to clothing, jewels and fragrance, transformed by the Shabad and love. Darpan places the fault in proud display and inward falsehood. This prepares the poem’s progression from being seen as beautiful to living in a truthful relation with the Divine Husband.
+The stanza keeps the language of adornment while asking what gives it worth. Later stanzas return to clothes, jewels and a sandalwood forehead mark, all reworked through Shabad and love. Darpan places the fault in proud display and inward falsehood. This prepares the movement from appearing beautiful to living in a truthful relation with the Divine Husband.
 
 **ਪੰਜਾਬੀ**
 
-ਬੰਦ ਸਿੰਗਾਰ ਦੀ ਬੋਲੀ ਛੱਡਦਾ ਨਹੀਂ; ਉਹ ਪੁੱਛਦਾ ਹੈ ਕਿ ਸਿੰਗਾਰ ਨੂੰ ਅਰਥ ਕੀ ਦਿੰਦਾ ਹੈ। ਅੱਗੇ ਕੱਪੜੇ, ਗਹਿਣੇ ਅਤੇ ਸੁਗੰਧ ਫਿਰ ਆਉਣਗੇ, ਪਰ ਸ਼ਬਦ ਅਤੇ ਪ੍ਰੇਮ ਨਾਲ ਸੰਵਰੇ ਹੋਏ। ਦਰਪਣ ਦੋਸ਼ ਮਾਣ ਦੇ ਵਿਖਾਵੇ ਅਤੇ ਅੰਦਰਲੀ ਖੋਟ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਇਸ ਨਾਲ ਸੋਹਣਾ ਦਿੱਸਣ ਤੋਂ ਪ੍ਰਭੂ-ਪਤੀ ਨਾਲ ਸੱਚੇ ਸੰਬੰਧ ਵਿੱਚ ਜੀਉਣ ਤੱਕ ਦਾ ਕ੍ਰਮ ਤਿਆਰ ਹੁੰਦਾ ਹੈ।
+ਬੰਦ ਸਿੰਗਾਰ ਦੀ ਬੋਲੀ ਰੱਖਦਿਆਂ ਪੁੱਛਦਾ ਹੈ ਕਿ ਉਸ ਨੂੰ ਮੁੱਲ ਕੀ ਦਿੰਦਾ ਹੈ। ਅੱਗੇ ਕੱਪੜੇ, ਗਹਿਣੇ ਅਤੇ ਮੱਥੇ ਦਾ ਚੰਦਨ-ਟਿੱਕਾ ਸ਼ਬਦ ਤੇ ਪ੍ਰੇਮ ਰਾਹੀਂ ਨਵਾਂ ਭਾਵ ਲੈਂਦੇ ਹਨ। ਦਰਪਣ ਦੋਸ਼ ਮਾਣ ਦੇ ਵਿਖਾਵੇ ਅਤੇ ਅੰਦਰਲੀ ਖੋਟ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਇਸ ਨਾਲ ਸੋਹਣਾ ਦਿੱਸਣ ਤੋਂ ਪ੍ਰਭੂ-ਪਤੀ ਨਾਲ ਸੱਚੇ ਸੰਬੰਧ ਵਿੱਚ ਜੀਉਣ ਤੱਕ ਦਾ ਚਲਣ ਤਿਆਰ ਹੁੰਦਾ ਹੈ।
 
 Rows: U7S9, 6B81, FZZ5, 25Q1. Sources: original, darpan-54.
 
@@ -489,11 +491,11 @@ Rows: U7S9, 6B81, FZZ5, 25Q1. Sources: original, darpan-54.
 
 **English**
 
-O Divine, the blessed brides are those who please You and whom You graciously make beautiful in life. The soul meets the Husband with this trust in Your grace.
+O Divine One, the Husband loves the soul-bride in this way: she trusts that the blessed brides are those pleasing to You, whom You Yourself adorn through grace. The loving action and the gift that prepares the soul both come from You.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਪ੍ਰਭੂ, ਸੁਹਾਗਣਾਂ ਉਹ ਹਨ ਜੋ ਤੈਨੂੰ ਭਾਉਂਦੀਆਂ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਦਾ ਜੀਵਨ ਤੂੰ ਮਿਹਰ ਨਾਲ ਸੰਵਾਰਦਾ ਹੈਂ। ਤੇਰੀ ਮਿਹਰ ਵਿੱਚ ਇਹ ਭਰੋਸਾ ਧਾਰ ਕੇ ਜਿੰਦ ਪਤੀ ਨੂੰ ਮਿਲਦੀ ਹੈ।
+ਹੇ ਪ੍ਰਭੂ, ਪਤੀ ਜਿੰਦ-ਨਾਰ ਨੂੰ ਇਸ ਤਰ੍ਹਾਂ ਪਿਆਰ ਕਰਦਾ ਹੈ: ਉਹ ਇਹ ਸ਼ਰਧਾ ਰੱਖਦੀ ਹੈ ਕਿ ਉਹੀ ਸੁਹਾਗਣਾਂ ਹਨ ਜੋ ਤੈਨੂੰ ਭਾਉਂਦੀਆਂ ਹਨ ਅਤੇ ਜਿਨ੍ਹਾਂ ਨੂੰ ਤੂੰ ਆਪਣੀ ਕਿਰਪਾ ਨਾਲ ਆਪ ਸੰਵਾਰਦਾ ਹੈਂ। ਪਿਆਰ ਕਰਨ ਅਤੇ ਜਿੰਦ ਨੂੰ ਸੰਵਾਰਨ ਦੀ ਮਿਹਰ ਦੋਵੇਂ ਤੇਰੇ ਵੱਲੋਂ ਹਨ।
 
 Rows: MZD4, 3PCU. Sources: original, darpan-54.
 
@@ -501,11 +503,11 @@ Rows: MZD4, 3PCU. Sources: original, darpan-54.
 
 **English**
 
-ਹਰਿ ਜੀਉ makes the refrain a direct address. Darpan explains ਇਉ as holding the trust expressed in the next line: the Divine personally adorns those who are pleasing to the Divine. The subject of ਲੈਹਿ ਸਵਾਰਿ is You, not the soul acting alone. ਸੋਹਾਗਣੀ identifies the blessed relationship with the Husband that outward display could not establish.
+ਹਰਿ ਜੀਉ addresses the Divine directly. Darpan reads ਇਉ as the trust unfolded in the next line: the blessed soul-brides are those whom the Divine favours and graciously prepares. In ਪਿਰੁ ਰਾਵੈ ਨਾਰਿ, the Husband is the one who loves the soul-bride. ਲੈਹਿ ਸਵਾਰਿ likewise has You as its agent. These two clauses therefore name Divine actions; the soul’s trust is not substituted for the Husband’s loving action.
 
 **ਪੰਜਾਬੀ**
 
-ਹਰਿ ਜੀਉ ਰਹਾਉ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਬਣਾਉਂਦਾ ਹੈ। ਦਰਪਣ ਇਉ ਨੂੰ ਅਗਲੀ ਤੁਕ ਵਾਲੀ ਸ਼ਰਧਾ ਧਾਰਨਾ ਦੱਸਦਾ ਹੈ: ਪ੍ਰਭੂ ਆਪ ਉਨ੍ਹਾਂ ਨੂੰ ਸੰਵਾਰਦਾ ਹੈ ਜੋ ਉਸ ਨੂੰ ਚੰਗੀਆਂ ਲੱਗਦੀਆਂ ਹਨ। ਲੈਹਿ ਸਵਾਰਿ ਦਾ ਕਰਤਾ ਤੂੰ ਹੈ, ਇਕੱਲੀ ਆਪਣੇ ਬਲ ਨਾਲ ਕਰਦੀ ਜਿੰਦ ਨਹੀਂ। ਸੋਹਾਗਣੀ ਪਤੀ ਨਾਲ ਉਸ ਭਾਗਾਂ ਵਾਲੇ ਸੰਬੰਧ ਨੂੰ ਦੱਸਦਾ ਹੈ ਜੋ ਬਾਹਰਲਾ ਵਿਖਾਵਾ ਨਹੀਂ ਬਣਾ ਸਕਿਆ।
+ਹਰਿ ਜੀਉ ਪ੍ਰਭੂ ਨੂੰ ਸਿੱਧਾ ਸੰਬੋਧਨ ਹੈ। ਦਰਪਣ ਇਉ ਨੂੰ ਅਗਲੀ ਤੁਕ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਸ਼ਰਧਾ ਪੜ੍ਹਦਾ ਹੈ: ਸੁਹਾਗਣ ਜਿੰਦਾਂ ਉਹ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਭੂ ਪਸੰਦ ਕਰ ਕੇ ਆਪਣੀ ਮਿਹਰ ਨਾਲ ਸੰਵਾਰਦਾ ਹੈ। ਪਿਰੁ ਰਾਵੈ ਨਾਰਿ ਵਿੱਚ ਪਤੀ ਜਿੰਦ-ਨਾਰ ਨੂੰ ਪਿਆਰ ਕਰਨ ਵਾਲਾ ਹੈ। ਲੈਹਿ ਸਵਾਰਿ ਦਾ ਕਰਤਾ ਵੀ ਤੂੰ ਹੈਂ। ਇਸ ਤਰ੍ਹਾਂ ਦੋਵੇਂ ਵਾਕ ਪ੍ਰਭੂ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਦੱਸਦੇ ਹਨ; ਜਿੰਦ ਦੀ ਸ਼ਰਧਾ ਨੂੰ ਪਤੀ ਦੇ ਪਿਆਰ ਕਰਨ ਦੀ ਕਿਰਿਆ ਦੀ ਥਾਂ ਨਹੀਂ ਰੱਖਿਆ ਗਿਆ।
 
 Rows: MZD4, 3PCU. Sources: original, darpan-54.
 
@@ -535,11 +537,11 @@ Rows: MZD4, 3PCU. Sources: original, darpan-54.
 
 **English**
 
-The soul is adorned through the Guru’s Shabad and entrusts body and mind to the Beloved. With joined hands she stays attentive in prayer. Love and reverent awareness colour her whole life.
+The soul is adorned through the Guru’s Shabad and entrusts body and mind to the Beloved. With hands joined she stands awake and looks to the Divine Husband alone for support, praying to the True One. Love and reverent awareness colour her whole life.
 
 **ਪੰਜਾਬੀ**
 
-ਜਿੰਦ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਸੰਵਰ ਕੇ ਤਨ ਮਨ ਪਿਆਰੇ ਦੇ ਹਵਾਲੇ ਕਰਦੀ ਹੈ। ਹੱਥ ਜੋੜ ਕੇ ਸੁਚੇਤ ਅਰਦਾਸ ਵਿੱਚ ਟਿਕਦੀ ਹੈ। ਪ੍ਰੇਮ ਅਤੇ ਡਰ-ਅਦਬ ਉਸ ਦੇ ਜੀਵਨ ਨੂੰ ਰੰਗਦੇ ਹਨ।
+ਜਿੰਦ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਸੰਵਰ ਕੇ ਤਨ ਮਨ ਪਿਆਰੇ ਦੇ ਹਵਾਲੇ ਕਰਦੀ ਹੈ। ਹੱਥ ਜੋੜ ਕੇ ਸੁਚੇਤ ਖੜੀ ਪ੍ਰਭੂ-ਪਤੀ ਦਾ ਹੀ ਆਸਰਾ ਤੱਕਦੀ ਅਤੇ ਸੱਚੇ ਅੱਗੇ ਅਰਦਾਸ ਕਰਦੀ ਹੈ। ਪ੍ਰੇਮ ਅਤੇ ਡਰ-ਅਦਬ ਉਸ ਦੇ ਪੂਰੇ ਜੀਵਨ ਨੂੰ ਰੰਗਦੇ ਹਨ।
 
 Rows: HA0K, 2RZ9, XKQW. Sources: original, darpan-54.
 
@@ -547,11 +549,11 @@ Rows: HA0K, 2RZ9, XKQW. Sources: original, darpan-54.
 
 **English**
 
-Darpan explains body and mind at the Husband’s side as senses and thought staying within remembrance. ਖੜੀ carries alertness, not only the physical posture of standing. ਲਾਲਿ is in the love of the Beloved; ਸਚ ਭੈ is reverence for the enduring Divine. The paired ਭਾਇ ਰਤੀ and ਰੰਗਿ ਰਾਸਿ develop the soul’s absorption in this love.
+Darpan explains body and mind at the Husband’s side as senses and thought remaining in remembrance. ਖੜੀ carries alertness; ਤਕੈ is looking to the Husband for support, with joined hands and trust. ਸਚੁ ਕਹੈ ਅਰਦਾਸਿ keeps the prayer directed to the True One. ਲਾਲਿ is in the Beloved’s love, ਸਚ ਭੈ reverence for the enduring Divine. ਭਾਇ ਰਤੀ and ਰੰਗਿ ਰਾਸਿ unfold the soul’s absorption in that love.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਤਨ ਮਨ ਪਤੀ ਕੋਲ ਹੋਣ ਨੂੰ ਇੰਦ੍ਰਿਆਂ ਅਤੇ ਸੋਚ ਦੇ ਸਿਮਰਨ ਤੋਂ ਕੁਰਾਹੇ ਨਾ ਜਾਣ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਖੜੀ ਵਿੱਚ ਸੁਚੇਤਤਾ ਦਾ ਭਾਵ ਹੈ, ਸਿਰਫ਼ ਸਰੀਰ ਦੀ ਖਲੋਤੀ ਮੁਦਰਾ ਨਹੀਂ। ਲਾਲਿ ਪਿਆਰੇ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਅਤੇ ਸਚ ਭੈ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਡਰ-ਅਦਬ ਵਿੱਚ ਹੈ। ਭਾਇ ਰਤੀ ਅਤੇ ਰੰਗਿ ਰਾਸਿ ਇਸ ਪ੍ਰੇਮ ਵਿੱਚ ਜਿੰਦ ਦੇ ਰਚਣ ਨੂੰ ਹੋਰ ਖੋਲ੍ਹਦੇ ਹਨ।
+ਦਰਪਣ ਤਨ ਮਨ ਪਤੀ ਕੋਲ ਹੋਣ ਨੂੰ ਇੰਦ੍ਰਿਆਂ ਅਤੇ ਸੋਚ ਦੇ ਸਿਮਰਨ ਤੋਂ ਕੁਰਾਹੇ ਨਾ ਜਾਣ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਖੜੀ ਸੁਚੇਤਤਾ ਹੈ; ਤਕੈ ਜੁੜੇ ਹੱਥਾਂ ਅਤੇ ਸ਼ਰਧਾ ਨਾਲ ਪਤੀ ਦਾ ਆਸਰਾ ਤੱਕਣਾ ਹੈ। ਸਚੁ ਕਹੈ ਅਰਦਾਸਿ ਅਰਜ਼ੋਈ ਨੂੰ ਸੱਚੇ ਪ੍ਰਭੂ ਵੱਲ ਰੱਖਦਾ ਹੈ। ਲਾਲਿ ਪਿਆਰੇ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਅਤੇ ਸਚ ਭੈ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੇ ਡਰ-ਅਦਬ ਵਿੱਚ ਹੈ। ਭਾਇ ਰਤੀ ਅਤੇ ਰੰਗਿ ਰਾਸਿ ਉਸ ਪ੍ਰੇਮ ਵਿੱਚ ਜਿੰਦ ਦੇ ਰਚਣ ਨੂੰ ਖੋਲ੍ਹਦੇ ਹਨ।
 
 Rows: HA0K, 2RZ9, XKQW. Sources: original, darpan-54.
 
@@ -581,11 +583,11 @@ Rows: HA0K, 2RZ9, XKQW. Sources: original, darpan-54.
 
 **English**
 
-The beloved servant makes the Divine Name her support. Her true love does not break, and her mind is pierced by the Shabad. I offer myself in reverence to such a soul.
+The soul who accepts Naam as her life’s support is called the Beloved’s servant. Her true love does not break, and her union with the True One endures. Coloured in the Shabad, with her mind pierced by it, she draws my continual reverence.
 
 **ਪੰਜਾਬੀ**
 
-ਪਿਆਰੇ ਦੀ ਸੇਵਕਾ ਪ੍ਰਭੂ ਦੇ ਨਾਮ ਨੂੰ ਆਸਰਾ ਬਣਾਉਂਦੀ ਹੈ। ਉਸ ਦੀ ਸੱਚੀ ਪ੍ਰੀਤਿ ਨਹੀਂ ਟੁੱਟਦੀ ਅਤੇ ਸ਼ਬਦ ਉਸ ਦੇ ਮਨ ਨੂੰ ਵਿੰਨ੍ਹਦਾ ਹੈ। ਮੈਂ ਅਜਿਹੀ ਜਿੰਦ ਤੋਂ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ।
+ਜਿਹੜੀ ਜਿੰਦ ਨਾਮ ਨੂੰ ਆਪਣੀ ਜ਼ਿੰਦਗੀ ਦਾ ਆਸਰਾ ਮੰਨਦੀ ਹੈ, ਉਹ ਪਿਆਰੇ ਦੀ ਦਾਸੀ ਆਖੀ ਜਾਂਦੀ ਹੈ। ਉਸ ਦੀ ਸੱਚੀ ਪ੍ਰੀਤਿ ਨਹੀਂ ਟੁੱਟਦੀ ਅਤੇ ਸੱਚੇ ਨਾਲ ਮਿਲਾਪ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ। ਉਹ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੀ ਹੈ, ਉਸ ਦਾ ਮਨ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹਿਆ ਹੈ; ਮੈਂ ਅਜਿਹੀ ਜਿੰਦ ਤੋਂ ਸਦਾ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ।
 
 Rows: AG9L, VRYQ, 0M50. Sources: original, darpan-54.
 
@@ -593,11 +595,11 @@ Rows: AG9L, VRYQ, 0M50. Sources: original, darpan-54.
 
 **English**
 
-Darpan glosses both ਚੇਰੀ and ਲਾਲੀ as a female servant, and reads ਮਾਨੈ ਨਾਉ as taking the Divine Name as life’s support. ਸਾਚੇ ਮੇਲਿ ਮਿਲਾਉ places the continuing union in the enduring Divine’s company. ਵੇਧਿਆ is pierced or threaded through. The final ਹਉ changes to the speaker’s explicit first-person homage to the soul just described.
+Darpan glosses ਚੇਰੀ and ਲਾਲੀ as a female servant, and ਕਾਂਢੀਐ as is called. Its running explanation makes accepting Naam as life’s support the condition for being called the Beloved’s servant. ਸਾਚੇ ਮੇਲਿ ਮਿਲਾਉ is enduring union in the True One’s company. ਸਬਦਿ ਰਤੀ says she is coloured in the Shabad; ਮਨੁ ਵੇਧਿਆ adds the mind pierced or threaded by it. ਹਉ gives the speaker’s own homage.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਚੇਰੀ ਅਤੇ ਲਾਲੀ ਦੋਵਾਂ ਨੂੰ ਦਾਸੀ ਆਖਦਾ ਹੈ ਅਤੇ ਮਾਨੈ ਨਾਉ ਨੂੰ ਨਾਮ ਦਾ ਜੀਵਨ-ਆਸਰਾ ਮੰਨਣਾ ਪੜ੍ਹਦਾ ਹੈ। ਸਾਚੇ ਮੇਲਿ ਮਿਲਾਉ ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦੀ ਸੰਗਤਿ ਵਿੱਚ ਟਿਕਿਆ ਮਿਲਾਪ ਹੈ। ਵੇਧਿਆ ਵਿੰਨ੍ਹਿਆ ਜਾਂ ਪ੍ਰੋਤਾ ਹੋਇਆ ਹੈ। ਅੰਤਲਾ ਹਉ ਹੁਣੇ ਦੱਸੀ ਜਿੰਦ ਲਈ ਬੋਲਣ ਵਾਲੇ ਦੀ ਸਪਸ਼ਟ ਪਹਿਲੇ ਪੁਰਖ ਦੀ ਸਦਕੇ ਵਾਲੀ ਭਾਵਨਾ ਲਿਆਉਂਦਾ ਹੈ।
+ਦਰਪਣ ਚੇਰੀ ਅਤੇ ਲਾਲੀ ਨੂੰ ਦਾਸੀ ਅਤੇ ਕਾਂਢੀਐ ਨੂੰ ਕਹੀ ਜਾਂਦੀ ਹੈ ਦੱਸਦਾ ਹੈ। ਉਸ ਦੇ ਚਲਦੇ ਅਰਥ ਵਿੱਚ ਨਾਮ ਨੂੰ ਜੀਵਨ ਦਾ ਆਸਰਾ ਮੰਨਣ ਵਾਲੀ ਹੀ ਪਿਆਰੇ ਦੀ ਦਾਸੀ ਆਖੀ ਜਾਂਦੀ ਹੈ। ਸਾਚੇ ਮੇਲਿ ਮਿਲਾਉ ਸੱਚੇ ਦੀ ਸੰਗਤਿ ਵਿੱਚ ਟਿਕਿਆ ਮਿਲਾਪ ਹੈ। ਸਬਦਿ ਰਤੀ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੀ ਹੋਣ ਨੂੰ ਅਤੇ ਮਨੁ ਵੇਧਿਆ ਉਸ ਨਾਲ ਵਿੰਨ੍ਹੇ ਜਾਂ ਪ੍ਰੋਤੇ ਮਨ ਨੂੰ ਦੱਸਦਾ ਹੈ। ਹਉ ਬੋਲਣ ਵਾਲੇ ਦੀ ਆਪਣੀ ਸਦਕੇ ਦੀ ਭਾਵਨਾ ਹੈ।
 
 Rows: AG9L, VRYQ, 0M50. Sources: original, darpan-54.
 
@@ -627,11 +629,11 @@ Rows: AG9L, VRYQ, 0M50. Sources: original, darpan-54.
 
 **English**
 
-When the soul remains absorbed in the True Guru’s guidance, she is never bereft of this Husband. The Divine is an ever-new source of joy, beyond death and birth. Under enduring grace, the blessed soul continually receives that love.
+If the soul remains absorbed in the True Guru’s guidance, she is never bereft of this Husband. The Divine is an ever-new source of joy, beyond death and birth. With enduring gracious regard and according to Divine will, the Husband continually loves the blessed soul-bride.
 
 **ਪੰਜਾਬੀ**
 
-ਜਦ ਜਿੰਦ ਸਤਿਗੁਰੂ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਲੀਨ ਰਹਿੰਦੀ ਹੈ, ਇਸ ਪਤੀ ਤੋਂ ਵਿਹੂਣੀ ਨਹੀਂ ਹੁੰਦੀ। ਪ੍ਰਭੂ ਨਿੱਤ ਨਵਾਂ ਅਨੰਦ-ਸੋਮਾ ਹੈ, ਮਰਨ ਅਤੇ ਜੰਮਣ ਤੋਂ ਪਰੇ ਹੈ। ਸਦਾ-ਥਿਰ ਮਿਹਰ ਵਿੱਚ ਸੁਹਾਗਣ ਜਿੰਦ ਉਸ ਦਾ ਪਿਆਰ ਮਾਣਦੀ ਰਹਿੰਦੀ ਹੈ।
+ਜੇ ਜਿੰਦ ਸਤਿਗੁਰੂ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਲੀਨ ਰਹੇ ਤਾਂ ਇਸ ਪਤੀ ਤੋਂ ਵਿਹੂਣੀ ਨਹੀਂ ਹੁੰਦੀ। ਪ੍ਰਭੂ ਨਿੱਤ ਨਵਾਂ ਅਨੰਦ-ਸੋਮਾ ਹੈ, ਮਰਨ ਅਤੇ ਜੰਮਣ ਤੋਂ ਪਰੇ ਹੈ। ਆਪਣੀ ਸਦਾ-ਥਿਰ ਮਿਹਰ ਦੀ ਨਜ਼ਰ ਅਤੇ ਰਜ਼ਾ ਅਨੁਸਾਰ ਪਤੀ ਸੁਹਾਗਣ ਜਿੰਦ ਨੂੰ ਸਦਾ ਪਿਆਰ ਕਰਦਾ ਹੈ।
 
 Rows: USLC, 4Q5J, YC1Y. Sources: original, darpan-54.
 
@@ -639,11 +641,11 @@ Rows: USLC, 4Q5J, YC1Y. Sources: original, darpan-54.
 
 **English**
 
-The widowhood image is conditional: ਜੇ introduces remaining absorbed in the Guru. Darpan explains this as the Divine Husband’s protective presence continuing with the soul. ਰੀਸਾਲੂ names the source of joy, ਨਉਤਨੋ love that never grows old, and ਨ ਜਾਇ is glossed here as not being born. The final ਨਦਰਿ and ਰਜਾਇ keep grace and Divine will together.
+ਜੇ makes remaining absorbed in the Guru the condition of the widowhood image. Darpan explains it as the Divine Husband’s protective presence staying with the soul. ਰੀਸਾਲੂ is the source of joy, ਨਉਤਨੋ love that never grows old, and ਨ ਜਾਇ is glossed here as not being born. In the last line Darpan keeps the Husband as the one who continually loves her; ਨਦਰਿ and ਰਜਾਇ name His enduring gracious regard and will.
 
 **ਪੰਜਾਬੀ**
 
-ਵਿਧਵਾ ਹੋਣ ਦਾ ਬਿੰਬ ਸ਼ਰਤ ਨਾਲ ਹੈ: ਜੇ ਗੁਰੂ ਵਿੱਚ ਲੀਨ ਰਹਿਣ ਦੀ ਗੱਲ ਲਿਆਉਂਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਨੂੰ ਜਿੰਦ ਉੱਤੇ ਪ੍ਰਭੂ-ਪਤੀ ਦੀ ਓਟ ਕਾਇਮ ਰਹਿਣਾ ਸਮਝਾਉਂਦਾ ਹੈ। ਰੀਸਾਲੂ ਅਨੰਦ ਦਾ ਸੋਮਾ, ਨਉਤਨੋ ਕਦੇ ਪੁਰਾਣਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪ੍ਰੇਮ ਅਤੇ ਨ ਜਾਇ ਇੱਥੇ ਨਾ ਜੰਮਣ ਦੇ ਅਰਥ ਵਿੱਚ ਹੈ। ਅੰਤਲੇ ਨਦਰਿ ਅਤੇ ਰਜਾਇ ਮਿਹਰ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਇਕੱਠੇ ਰੱਖਦੇ ਹਨ।
+ਜੇ ਵਿਧਵਾ ਨਾ ਹੋਣ ਦੇ ਬਿੰਬ ਨਾਲ ਗੁਰੂ ਵਿੱਚ ਲੀਨ ਰਹਿਣ ਦੀ ਸ਼ਰਤ ਜੋੜਦਾ ਹੈ। ਦਰਪਣ ਇਸ ਨੂੰ ਜਿੰਦ ਉੱਤੇ ਪ੍ਰਭੂ-ਪਤੀ ਦੀ ਓਟ ਟਿਕੀ ਰਹਿਣਾ ਸਮਝਾਉਂਦਾ ਹੈ। ਰੀਸਾਲੂ ਅਨੰਦ ਦਾ ਸੋਮਾ, ਨਉਤਨੋ ਕਦੇ ਪੁਰਾਣਾ ਨਾ ਹੋਣ ਵਾਲਾ ਪ੍ਰੇਮ ਅਤੇ ਨ ਜਾਇ ਇੱਥੇ ਨਾ ਜੰਮਣਾ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਵਿੱਚ ਦਰਪਣ ਪਤੀ ਨੂੰ ਸਦਾ ਪਿਆਰ ਕਰਨ ਵਾਲਾ ਰੱਖਦਾ ਹੈ; ਨਦਰਿ ਅਤੇ ਰਜਾਇ ਉਸ ਦੀ ਸਦਾ-ਥਿਰ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਅਤੇ ਰਜ਼ਾ ਹਨ।
 
 Rows: USLC, 4Q5J, YC1Y. Sources: original, darpan-54.
 
@@ -673,11 +675,11 @@ Rows: USLC, 4Q5J, YC1Y. Sources: original, darpan-54.
 
 **English**
 
-Remembering the True One becomes the soul’s arranged hair, love her clothing and adornment. The Divine in her thoughts is sandalwood fragrance; the Shabad lights her heart. Naam becomes the necklace close to her breast.
+In Darpan’s reading, remembering the True One arranges the soul’s hair, and love becomes her clothing and adornment. The Divine held in thought is like a sandalwood mark on her forehead; her inner awareness becomes a home for the Beloved. The Shabad lights her heart, and Naam is the necklace close to her breast.
 
 **ਪੰਜਾਬੀ**
 
-ਸੱਚੇ ਦੀ ਯਾਦ ਜਿੰਦ ਦੀਆਂ ਸੰਵਰੀਆਂ ਪੱਟੀਆਂ ਅਤੇ ਪ੍ਰੇਮ ਉਸ ਦਾ ਕੱਪੜਾ ਤੇ ਸਿੰਗਾਰ ਬਣਦੇ ਹਨ। ਚਿੱਤ ਵਿੱਚ ਪ੍ਰਭੂ ਚੰਦਨ ਹੈ; ਸ਼ਬਦ ਹਿਰਦੇ ਵਿੱਚ ਦੀਵਾ ਜਗਾਉਂਦਾ ਹੈ। ਨਾਮ ਛਾਤੀ ਨਾਲ ਲੱਗਾ ਹਾਰ ਬਣਦਾ ਹੈ।
+ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਸੱਚੇ ਦੀ ਯਾਦ ਜਿੰਦ ਦੀਆਂ ਪੱਟੀਆਂ ਸੰਵਾਰਦੀ ਅਤੇ ਪ੍ਰੇਮ ਉਸ ਦਾ ਕੱਪੜਾ ਤੇ ਸਿੰਗਾਰ ਬਣਦਾ ਹੈ। ਚਿੱਤ ਵਿੱਚ ਵਸਿਆ ਪ੍ਰਭੂ ਮੱਥੇ ਦੇ ਚੰਦਨ-ਟਿੱਕੇ ਵਾਂਗ ਹੈ; ਅੰਦਰਲੀ ਸੁਰਤਿ ਪਿਆਰੇ ਲਈ ਘਰ ਬਣਦੀ ਹੈ। ਸ਼ਬਦ ਹਿਰਦੇ ਵਿੱਚ ਦੀਵਾ ਜਗਾਉਂਦਾ ਅਤੇ ਨਾਮ ਛਾਤੀ ਨਾਲ ਲੱਗਾ ਹਾਰ ਬਣਦਾ ਹੈ।
 
 Rows: LENG, 75K8, 5KYJ. Sources: original, darpan-54.
 
@@ -685,11 +687,11 @@ Rows: LENG, 75K8, 5KYJ. Sources: original, darpan-54.
 
 **English**
 
-The stanza refashions each ornament around remembrance. Darpan takes ਧੜੀ as the arranged sections of hair and reads sandalwood as the Divine established in thought. It explains ਦਸਵਾ ਦੁਆਰੁ through the mind’s inner sphere, giving ਦਿਮਾਗ਼ and ਚਿੱਤ-ਆਕਾਸ਼ as its terms. The Shabad brings the heart into joyful illumination, and ਰਾਮ ਨਾਮੁ is the heart’s necklace.
+The stanza refashions adornment through remembrance. Darpan takes ਧੜੀ as arranged sections of hair. It explains ਚੰਦਨੁ as remembering the Divine, pictured as a sandalwood mark on the forehead, not a scent. For ਦਸਵਾ ਦੁਆਰੁ it supplies ਦਿਮਾਗ਼ and ਚਿੱਤ-ਆਕਾਸ਼, the inward sphere made into a home for the Husband. The Shabad brings the heart into joyful illumination; ਰਾਮ ਨਾਮੁ is the necklace at the heart.
 
 **ਪੰਜਾਬੀ**
 
-ਬੰਦ ਹਰ ਸਿੰਗਾਰ ਨੂੰ ਸਿਮਰਨ ਨਾਲ ਨਵਾਂ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਦਰਪਣ ਧੜੀ ਨੂੰ ਕੇਸਾਂ ਦੀਆਂ ਪੱਟੀਆਂ ਅਤੇ ਚੰਦਨ ਨੂੰ ਚਿੱਤ ਵਿੱਚ ਵਸਾਇਆ ਪ੍ਰਭੂ ਪੜ੍ਹਦਾ ਹੈ। ਦਸਵਾ ਦੁਆਰੁ ਲਈ ਦਿਮਾਗ਼ ਅਤੇ ਚਿੱਤ-ਆਕਾਸ਼ ਦੇ ਸ਼ਬਦ ਦੇ ਕੇ ਮਨ ਦਾ ਅੰਦਰਲਾ ਖੇਤਰ ਖੋਲ੍ਹਦਾ ਹੈ। ਸ਼ਬਦ ਹਿਰਦੇ ਨੂੰ ਚਾਨਣ ਦੇ ਹੁਲਾਰੇ ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ ਅਤੇ ਰਾਮ ਨਾਮੁ ਹਿਰਦੇ ਦਾ ਹਾਰ ਹੈ।
+ਬੰਦ ਸਿੰਗਾਰ ਨੂੰ ਸਿਮਰਨ ਨਾਲ ਨਵਾਂ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਦਰਪਣ ਧੜੀ ਨੂੰ ਕੇਸਾਂ ਦੀਆਂ ਸੰਵਰੀਆਂ ਪੱਟੀਆਂ ਲੈਂਦਾ ਹੈ। ਚੰਦਨੁ ਵਿੱਚ ਚਿੱਤ ਅੰਦਰ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਨੂੰ ਮੱਥੇ ਦੇ ਚੰਦਨ-ਟਿੱਕੇ ਵਾਂਗ ਸਮਝਾਉਂਦਾ ਹੈ, ਸੁਗੰਧ ਵਜੋਂ ਨਹੀਂ। ਦਸਵਾ ਦੁਆਰੁ ਲਈ ਦਿਮਾਗ਼ ਅਤੇ ਚਿੱਤ-ਆਕਾਸ਼ ਦਿੰਦਾ ਹੈ, ਜੋ ਪਤੀ ਲਈ ਸੰਵਾਰਿਆ ਅੰਦਰਲਾ ਘਰ ਹੈ। ਸ਼ਬਦ ਹਿਰਦੇ ਨੂੰ ਚਾਨਣ ਦੇ ਹੁਲਾਰੇ ਵਿੱਚ ਲਿਆਉਂਦਾ ਅਤੇ ਰਾਮ ਨਾਮੁ ਹਿਰਦੇ ਦਾ ਹਾਰ ਹੈ।
 
 Rows: LENG, 75K8, 5KYJ. Sources: original, darpan-54.
 
@@ -697,11 +699,11 @@ Rows: LENG, 75K8, 5KYJ. Sources: original, darpan-54.
 
 **English**
 
-The opening’s showy clothing is answered by a complete scene of inward preparation: hair, dress, fragrance, dwelling, lamp and necklace. Darpan’s tenth-door explanation belongs to this preparation of a home for the Beloved. The images work together through nearness: what is worn, remembered, illuminated and held at the heart all express one sustained attachment to the Divine.
+The opening’s display is answered by inward preparation: hair, dress, forehead mark, dwelling, lamp and necklace. Darpan’s sandalwood mark here is followed by its jewelled forehead ornament in stanza 6; remembrance and love give these ornaments their worth. The tenth-door reading belongs to preparing a home for the Beloved. What is worn, remembered, lit and held at the heart describes one sustained relation.
 
 **ਪੰਜਾਬੀ**
 
-ਆਰੰਭ ਦੇ ਵਿਖਾਵੇ ਵਾਲੇ ਕੱਪੜੇ ਦਾ ਉੱਤਰ ਅੰਦਰਲੀ ਤਿਆਰੀ ਦੇ ਪੂਰੇ ਦ੍ਰਿਸ਼ ਨਾਲ ਮਿਲਦਾ ਹੈ: ਪੱਟੀਆਂ, ਪਹਿਰਾਵਾ, ਸੁਗੰਧ, ਘਰ, ਦੀਵਾ ਅਤੇ ਹਾਰ। ਦਰਪਣ ਦਾ ਦਸਵੇਂ ਦੁਆਰ ਵਾਲਾ ਅਰਥ ਪਿਆਰੇ ਲਈ ਘਰ ਤਿਆਰ ਕਰਨ ਦੇ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ। ਬਿੰਬ ਨੇੜਤਾ ਰਾਹੀਂ ਇਕੱਠੇ ਕੰਮ ਕਰਦੇ ਹਨ: ਪਹਿਨਿਆ, ਯਾਦ ਕੀਤਾ, ਰੌਸ਼ਨ ਕੀਤਾ ਅਤੇ ਹਿਰਦੇ ਨਾਲ ਰੱਖਿਆ ਸਭ ਕੁਝ ਪ੍ਰਭੂ ਨਾਲ ਇਕ ਟਿਕੀ ਲਗਨ ਦੱਸਦਾ ਹੈ।
+ਆਰੰਭ ਦੇ ਵਿਖਾਵੇ ਦਾ ਉੱਤਰ ਅੰਦਰਲੀ ਤਿਆਰੀ ਹੈ: ਪੱਟੀਆਂ, ਪਹਿਰਾਵਾ, ਮੱਥੇ ਦਾ ਟਿੱਕਾ, ਘਰ, ਦੀਵਾ ਅਤੇ ਹਾਰ। ਦਰਪਣ ਇੱਥੇ ਚੰਦਨ ਦਾ ਟਿੱਕਾ ਅਤੇ ਛੇਵੇਂ ਬੰਦ ਵਿੱਚ ਜੜਾਊ ਟਿੱਕਾ ਪੜ੍ਹਦਾ ਹੈ; ਸਿਮਰਨ ਅਤੇ ਪ੍ਰੇਮ ਇਨ੍ਹਾਂ ਸਿੰਗਾਰਾਂ ਨੂੰ ਮੁੱਲ ਦਿੰਦੇ ਹਨ। ਦਸਵੇਂ ਦੁਆਰ ਦੀ ਪੜ੍ਹਤ ਪਿਆਰੇ ਲਈ ਘਰ ਤਿਆਰ ਕਰਨ ਦੇ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹੈ। ਪਹਿਨਿਆ, ਯਾਦ ਕੀਤਾ, ਜਗਾਇਆ ਅਤੇ ਹਿਰਦੇ ਨਾਲ ਰੱਖਿਆ ਇਕ ਟਿਕੇ ਸੰਬੰਧ ਨੂੰ ਖੋਲ੍ਹਦੇ ਹਨ।
 
 Rows: LENG, 75K8, 5KYJ. Sources: original, darpan-54.
 
@@ -765,11 +767,11 @@ Rows: FCP9, ET45, 9MNX. Sources: original, darpan-54.
 
 **English**
 
-O soul asleep in attachment’s dark night, how will life pass without the Beloved? The burning language laments a heart and life wasted in forgetfulness. Without the Husband’s love, youth passes without its fulfilment.
+O soul asleep in attachment’s dark night, how will life pass without the Beloved? Darpan reads the forceful wish as: may that heart burn and that body be burned where Divine remembrance is absent. Mind is consumed by vice and wealth goes to waste. If the Husband has not loved the soul, her youth passes unfulfilled.
 
 **ਪੰਜਾਬੀ**
 
-ਮੋਹ ਦੀ ਹਨੇਰੀ ਰਾਤ ਵਿੱਚ ਸੁੱਤੀ ਜਿੰਦੇ, ਪਿਆਰੇ ਬਿਨਾ ਜੀਵਨ ਕਿਵੇਂ ਲੰਘੇਗਾ? ਸੜਨ ਦੀ ਬੋਲੀ ਭੁੱਲ ਵਿੱਚ ਵਿਅਰਥ ਜਾਂਦੇ ਹਿਰਦੇ ਅਤੇ ਜੀਵਨ ਦਾ ਹੇਰਵਾ ਹੈ। ਪਤੀ ਦੇ ਪਿਆਰ ਬਿਨਾ ਜਵਾਨੀ ਆਪਣੇ ਮਨੋਰਥ ਤੋਂ ਖੁੰਝ ਜਾਂਦੀ ਹੈ।
+ਮੋਹ ਦੀ ਹਨੇਰੀ ਰਾਤ ਵਿੱਚ ਸੁੱਤੀ ਜਿੰਦੇ, ਪਿਆਰੇ ਬਿਨਾ ਜੀਵਨ ਕਿਵੇਂ ਲੰਘੇਗਾ? ਦਰਪਣ ਇਨ੍ਹਾਂ ਤਿੱਖੇ ਬੋਲਾਂ ਦਾ ਭਾਵ ਲੈਂਦਾ ਹੈ: ਜਿਸ ਹਿਰਦੇ ਤੇ ਸਰੀਰ ਵਿੱਚ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਨਹੀਂ, ਉਹ ਸੜ ਜਾਣ। ਮਨ ਵਿਕਾਰਾਂ ਵਿੱਚ ਸੜਦਾ ਅਤੇ ਧਨ ਵਿਅਰਥ ਜਾਂਦਾ ਹੈ। ਜੇ ਪਤੀ ਨੇ ਜਿੰਦ ਨੂੰ ਪਿਆਰ ਨਹੀਂ ਕੀਤਾ ਤਾਂ ਉਸ ਦੀ ਜਵਾਨੀ ਬੇਫਲ ਲੰਘਦੀ ਹੈ।
 
 Rows: HXMX, G7VE, BVC6. Sources: original, darpan-54.
 
@@ -777,11 +779,11 @@ Rows: HXMX, G7VE, BVC6. Sources: original, darpan-54.
 
 **English**
 
-Darpan identifies the dark night as attachment to Maya and ਰੈਣਿ as the night of life. ਅੰਕੁ is the heart. The forceful expressions ਜਲਉ and ਜਾਲੀਅਉ lament the condition without remembrance; the explanation continues with mind consumed by vice and wealth wasted. ਕੰਤਿ keeps the Husband as agent in the final clause about the unfulfilled soul’s youth.
+Darpan reads the dark night as attachment to Maya and ਰੈਣਿ as life’s night. ਅੰਕੁ is the heart. Its ਜਲਉ = ਸੜ ਜਾਏ and ਜਾਲੀਅਉ = ਸਾੜਿਆ ਜਾਏ preserve a wish and a passive wish: may the heart burn, may the body be burned. Its running explanation restricts that lament to the heart and body without Divine remembrance. ਮਨੁ and ਧਨੁ then name the mind consumed by vice and wealth wasted. ਕੰਤਿ keeps the Husband as agent in the final conditional clause.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਹਨੇਰੀ ਰਾਤ ਨੂੰ ਮਾਇਆ ਦਾ ਮੋਹ ਅਤੇ ਰੈਣਿ ਨੂੰ ਜ਼ਿੰਦਗੀ ਦੀ ਰਾਤ ਦੱਸਦਾ ਹੈ। ਅੰਕੁ ਹਿਰਦਾ ਹੈ। ਜਲਉ ਅਤੇ ਜਾਲੀਅਉ ਦੇ ਤਿੱਖੇ ਬੋਲ ਯਾਦ ਤੋਂ ਬਿਨਾ ਹਾਲਤ ਦਾ ਹੇਰਵਾ ਕਰਦੇ ਹਨ; ਵਿਆਖਿਆ ਅੱਗੇ ਵਿਕਾਰਾਂ ਵਿੱਚ ਸੜਦੇ ਮਨ ਅਤੇ ਵਿਅਰਥ ਜਾਂਦੇ ਧਨ ਨੂੰ ਖੋਲ੍ਹਦੀ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਵਿੱਚ ਕੰਤਿ ਅਧੂਰੀ ਜਿੰਦ ਦੀ ਜਵਾਨੀ ਬਾਰੇ ਪਤੀ ਨੂੰ ਕਰਤਾ ਰੱਖਦਾ ਹੈ।
+ਦਰਪਣ ਹਨੇਰੀ ਰਾਤ ਨੂੰ ਮਾਇਆ ਦਾ ਮੋਹ ਅਤੇ ਰੈਣਿ ਨੂੰ ਜੀਵਨ ਦੀ ਰਾਤ ਲੈਂਦਾ ਹੈ। ਅੰਕੁ ਹਿਰਦਾ ਹੈ। ਜਲਉ ਲਈ ਸੜ ਜਾਏ ਅਤੇ ਜਾਲੀਅਉ ਲਈ ਸਾੜਿਆ ਜਾਏ ਦੇ ਪਦ ਅਰਥ ਇੱਛਾ-ਭਾਵ ਅਤੇ ਕਰਮਣੀ ਇੱਛਾ-ਭਾਵ ਰੱਖਦੇ ਹਨ। ਉਸ ਦਾ ਚਲਦਾ ਅਰਥ ਇਸ ਤਿੱਖੇ ਹੇਰਵੇ ਨੂੰ ਉਸ ਹਿਰਦੇ ਤੇ ਸਰੀਰ ਤੱਕ ਸੀਮਿਤ ਕਰਦਾ ਹੈ ਜਿੱਥੇ ਪ੍ਰਭੂ ਦੀ ਯਾਦ ਨਹੀਂ। ਮਨੁ ਅਤੇ ਧਨੁ ਅੱਗੇ ਵਿਕਾਰਾਂ ਵਿੱਚ ਸੜਦੇ ਮਨ ਅਤੇ ਵਿਅਰਥ ਜਾਂਦੇ ਧਨ ਨੂੰ ਦੱਸਦੇ ਹਨ। ਅੰਤਲੀ ਸ਼ਰਤ ਵਿੱਚ ਕੰਤਿ ਪਤੀ ਨੂੰ ਪਿਆਰ ਕਰਨ ਵਾਲਾ ਕਰਤਾ ਰੱਖਦਾ ਹੈ।
 
 Rows: HXMX, G7VE, BVC6. Sources: original, darpan-54.
 
@@ -789,11 +791,11 @@ Rows: HXMX, G7VE, BVC6. Sources: original, darpan-54.
 
 **English**
 
-After the lit dwelling of stanza 5, the dark night gives forgetfulness a contrary setting. Burning is the poem’s language for a squandered inner life, as Darpan’s explanation of vice and wasted wealth confirms. The address seeks awakening: its urgency comes from time already passing. The next stanza will reveal that the Beloved’s presence has been near even while the soul sleeps.
+The lit dwelling of stanza 5 is followed by the opposite scene of an unawakened life. The wish expressed by ਜਲਉ and ਜਾਲੀਅਉ gives the lament its sharpness; Darpan locates it in the absence of remembrance and then explains vice consuming the mind and wealth being wasted. This is a reproach within the soul-bride address, not a direction to burn a body. The urgency of passing youth prepares the next stanza’s disclosure: the Husband is awake beside the sleeping soul.
 
 **ਪੰਜਾਬੀ**
 
-ਪੰਜਵੇਂ ਬੰਦ ਦੇ ਰੌਸ਼ਨ ਘਰ ਪਿੱਛੋਂ ਹਨੇਰੀ ਰਾਤ ਭੁੱਲ ਨੂੰ ਉਲਟ ਪਿਛੋਕੜ ਦਿੰਦੀ ਹੈ। ਸੜਨਾ ਗਵਾਏ ਅੰਦਰਲੇ ਜੀਵਨ ਦੀ ਬੋਲੀ ਹੈ, ਜਿਵੇਂ ਦਰਪਣ ਵਿਕਾਰ ਅਤੇ ਵਿਅਰਥ ਧਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਸੰਬੋਧਨ ਜਗਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ: ਇਸ ਦੀ ਤੀਬਰਤਾ ਲੰਘਦੇ ਸਮੇਂ ਤੋਂ ਆਉਂਦੀ ਹੈ। ਅਗਲਾ ਬੰਦ ਦੱਸੇਗਾ ਕਿ ਜਿੰਦ ਦੇ ਸੁੱਤੇ ਹੋਣ ਵਿੱਚ ਵੀ ਪਿਆਰੇ ਦੀ ਹਾਜ਼ਰੀ ਨੇੜੇ ਸੀ।
+ਪੰਜਵੇਂ ਬੰਦ ਦੇ ਰੌਸ਼ਨ ਘਰ ਪਿੱਛੋਂ ਨਾ ਜਾਗੇ ਜੀਵਨ ਦਾ ਉਲਟ ਦ੍ਰਿਸ਼ ਹੈ। ਜਲਉ ਅਤੇ ਜਾਲੀਅਉ ਦਾ ਇੱਛਾ-ਭਾਵ ਹੇਰਵੇ ਨੂੰ ਤੀਖਾ ਕਰਦਾ ਹੈ; ਦਰਪਣ ਇਸ ਨੂੰ ਸਿਮਰਨ ਦੀ ਅਣਹੋਂਦ ਨਾਲ ਜੋੜ ਕੇ ਫਿਰ ਵਿਕਾਰਾਂ ਨਾਲ ਸੜਦੇ ਮਨ ਅਤੇ ਵਿਅਰਥ ਧਨ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਇਹ ਜਿੰਦ-ਨਾਰ ਨੂੰ ਸੰਬੋਧਨ ਅੰਦਰ ਫਿਟਕਾਰ ਹੈ, ਸਰੀਰ ਸਾੜਨ ਲਈ ਹਦਾਇਤ ਨਹੀਂ। ਲੰਘਦੀ ਜਵਾਨੀ ਦੀ ਕਾਹਲ ਅਗਲੇ ਬੰਦ ਦੇ ਖੁਲਾਸੇ ਦੀ ਤਿਆਰੀ ਕਰਦੀ ਹੈ: ਸੁੱਤੀ ਜਿੰਦ ਕੋਲ ਪਤੀ ਜਾਗਦਾ ਹੈ।
 
 Rows: HXMX, G7VE, BVC6. Sources: original, darpan-54.
 
@@ -878,7 +880,7 @@ Think of one outward sign by which you hope to appear attentive or caring. What 
 - **darpan-54: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0054.html
-  Locator: Darpan page 54, complete Mahalla 1 composition ਸਭੇ ਕੰਤ ਮਹੇਲੀਆ, ending 8/2. Includes the pinned Ang 53 opening. All pad arth, arth and the note that this heading has ਮਹਲਾ ੧ without ਸਿਰੀਰਾਗੁ were inspected. Specific checks: ਲਾਲੀ ਮਾਨੈ ਨਾਉ, the undying Husband, the tenth-door gloss, ਨਾਰੀ ਅੰਦਰਿ, burning as spiritual ruin, and the first-person sleeping soul. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 54, complete Mahalla 1 composition ਸਭੇ ਕੰਤ ਮਹੇਲੀਆ, ending 8/2. Includes the pinned Ang 53 opening. All pad arth, arth and the note that this heading has ਮਹਲਾ ੧ without ਸਿਰੀਰਾਗੁ were inspected. Specific checks: ਲਾਲੀ ਮਾਨੈ ਨਾਉ, the undying Husband, the tenth-door gloss, ਨਾਰੀ ਅੰਦਰਿ, burning as spiritual ruin, and the first-person sleeping soul. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Complete cached Darpan page54, including the complete 9BG and 3V9 passages, both pad arth and running arth. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## 3V9 — The One present in every part of the journey
@@ -886,7 +888,7 @@ Think of one outward sign by which you hope to appear attentive or caring. What 
 ਸਫ਼ਰ ਦੇ ਹਰ ਪੱਖ ਵਿੱਚ ਇਕ ਪ੍ਰਭੂ
 
 Canonical draft: drafts/sggs/3V9.json
-Canonical SHA-256: 34af3320239a8d6e9d589487e28b9d7cfeae0438ccaa765a99914f70fb0bca1b
+Canonical SHA-256: 2a322a91ae8f05b4260489f58689acdab3d8f72f8dbfb4ccdc9431a17b0aea2e
 Pinned original unit SHA-256: 5f28899fa290bb7030ddd0bcb275f6e93a2ba4b59aa59b0803a6f48850e06eb8
 
 ### stanza-1 — The jewel and its appraiser
@@ -1041,11 +1043,11 @@ Rows: NNLL, A1FD, 96M4. Sources: original, darpan-54.
 
 **English**
 
-You are the sea, the ship and both shores. You know the true path and carry beings across through the Shabad. Without the Guru the journey is dark; without reverence for You, worldly fear holds the mind.
+Following Darpan’s local reading, You are the sea, the ship, the far shore and the near shore. You know the true path and carry beings across through the Shabad. Without the Guru the journey is dark; without reverence for You, worldly fear holds the mind.
 
 **ਪੰਜਾਬੀ**
 
-ਤੂੰ ਸਮੁੰਦਰ, ਜਹਾਜ਼ ਅਤੇ ਦੋਵੇਂ ਕੰਢੇ ਹੈਂ। ਤੂੰ ਸੱਚਾ ਰਾਹ ਜਾਣਦਾ ਅਤੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਵਾਂ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦਾ ਹੈਂ। ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਸਫ਼ਰ ਹਨੇਰਾ ਹੈ; ਤੇਰਾ ਡਰ-ਅਦਬ ਨਾ ਹੋਵੇ ਤਾਂ ਦੁਨੀਆ ਦਾ ਸਹਮ ਮਨ ਨੂੰ ਫੜਦਾ ਹੈ।
+ਦਰਪਣ ਦੀ ਸਥਾਨਕ ਪੜ੍ਹਤ ਅਨੁਸਾਰ ਤੂੰ ਸਮੁੰਦਰ, ਜਹਾਜ਼, ਪਾਰਲਾ ਕੰਢਾ ਅਤੇ ਉਰਲਾ ਕੰਢਾ ਹੈਂ। ਤੂੰ ਸੱਚਾ ਰਾਹ ਜਾਣਦਾ ਅਤੇ ਸ਼ਬਦ ਰਾਹੀਂ ਜੀਵਾਂ ਨੂੰ ਪਾਰ ਲੰਘਾਉਂਦਾ ਹੈਂ। ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਸਫ਼ਰ ਹਨੇਰਾ ਹੈ; ਤੇਰਾ ਡਰ-ਅਦਬ ਨਾ ਹੋਵੇ ਤਾਂ ਦੁਨੀਆ ਦਾ ਸਹਮ ਮਨ ਨੂੰ ਫੜਦਾ ਹੈ।
 
 Rows: P9M5, 532L, Y6HX. Sources: original, darpan-54.
 
@@ -1065,11 +1067,11 @@ Rows: P9M5, 532L, Y6HX. Sources: original, darpan-54.
 
 **English**
 
-Every part of the crossing belongs to the Divine, yet the passage still names the need for the Guru and Shabad. This preserves the difference between universal presence and a person’s guided participation in it. The shore gloss is crucial: translating ਅਪਾਰੁ generically as limitless would obscure the complete journey-image. Reverence gives the journey its orientation, and the Guru’s guidance dispels its darkness.
+The Divine is named across the crossing image, while the Guru and Shabad remain necessary to the traveller’s passage. Darpan’s near-shore reading of ਅਪਾਰੁ makes the sea, vessel and both shores a connected scene. In stanza 1 of this same shabad it takes ਮੋਲੁ ਅਪਾਰੁ as immeasurable value: the local phrase changes the sense. These are the named commentator’s two readings, not this draft’s ruling against other interpretations. Reverence and Guru-guidance orient the journey.
 
 **ਪੰਜਾਬੀ**
 
-ਪਾਰ ਲੰਘਣ ਦਾ ਹਰ ਪੱਖ ਪ੍ਰਭੂ ਵਿੱਚ ਹੈ, ਫਿਰ ਵੀ ਬੰਦ ਗੁਰੂ ਅਤੇ ਸ਼ਬਦ ਦੀ ਲੋੜ ਆਖਦਾ ਹੈ। ਇਸ ਨਾਲ ਸਭ ਥਾਂ ਹਾਜ਼ਰੀ ਅਤੇ ਮਨੁੱਖ ਦੇ ਅਗਵਾਈ ਨਾਲ ਉਸ ਵਿੱਚ ਜੁੜਨ ਦਾ ਫ਼ਰਕ ਰਹਿੰਦਾ ਹੈ। ਕੰਢੇ ਵਾਲਾ ਅਰਥ ਜ਼ਰੂਰੀ ਹੈ: ਅਪਾਰੁ ਨੂੰ ਇੱਥੇ ਆਮ ਤੌਰ ਉੱਤੇ ਬੇਅੰਤ ਪੜ੍ਹਨ ਨਾਲ ਪੂਰੇ ਸਫ਼ਰ ਦਾ ਬਿੰਬ ਧੁੰਦਲਾ ਹੋ ਜਾਵੇਗਾ। ਡਰ-ਅਦਬ ਸਫ਼ਰ ਨੂੰ ਰੁਖ਼ ਦਿੰਦਾ ਹੈ ਅਤੇ ਗੁਰੂ ਦੀ ਅਗਵਾਈ ਉਸ ਦਾ ਹਨੇਰਾ ਮਿਟਾਉਂਦੀ ਹੈ।
+ਪਾਰ ਲੰਘਣ ਦੇ ਬਿੰਬ ਵਿੱਚ ਪ੍ਰਭੂ ਹਰ ਪਾਸੇ ਨਾਮਿਆ ਹੈ, ਜਦਕਿ ਰਾਹੀ ਲਈ ਗੁਰੂ ਅਤੇ ਸ਼ਬਦ ਦੀ ਲੋੜ ਰਹਿੰਦੀ ਹੈ। ਅਪਾਰੁ ਦਾ ਦਰਪਣ ਵਾਲਾ ਉਰਲੇ ਕੰਢੇ ਦਾ ਅਰਥ ਸਮੁੰਦਰ, ਜਹਾਜ਼ ਅਤੇ ਦੋਵੇਂ ਕੰਢਿਆਂ ਨੂੰ ਇਕ ਦ੍ਰਿਸ਼ ਬਣਾਉਂਦਾ ਹੈ। ਇਸੇ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਬੰਦ ਵਿੱਚ ਉਹ ਮੋਲੁ ਅਪਾਰੁ ਨੂੰ ਬੇਅੰਤ ਮੁੱਲ ਲੈਂਦਾ ਹੈ: ਸਥਾਨਕ ਵਾਕ ਨਾਲ ਭਾਵ ਬਦਲਦਾ ਹੈ। ਇਹ ਨਾਮੇ ਟੀਕਾਕਾਰ ਦੀਆਂ ਦੋ ਪੜ੍ਹਤਾਂ ਹਨ, ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਖ਼ਿਲਾਫ਼ ਖਰੜੇ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ। ਡਰ-ਅਦਬ ਅਤੇ ਗੁਰੂ ਦੀ ਅਗਵਾਈ ਸਫ਼ਰ ਨੂੰ ਰੁਖ਼ ਦਿੰਦੇ ਹਨ।
 
 Rows: P9M5, 532L, Y6HX. Sources: original, darpan-54.
 
@@ -1338,7 +1340,7 @@ Choose a quality you readily praise in words. How might attentive practice let t
 - **darpan-54: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0054.html
-  Locator: Darpan page 54, complete Siree Raag Mahalla 1 Astpadi ਆਪੇ ਗੁਣ ਆਪੇ ਕਥੈ, ending 8/3, including pinned Ang 55 closing rows. All original, pad arth and arth inspected. Checks include repeated ਆਪੇ, ਆਚਾਰੁ, ਭਗਤ ਬਸੀਠੁ, ਅਪਾਰੁ as nearer shore, the Guru’s utterance in stanza 5, Divine gracious regard, and first-person seeing in the close. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 54, complete Siree Raag Mahalla 1 Astpadi ਆਪੇ ਗੁਣ ਆਪੇ ਕਥੈ, ending 8/3, including pinned Ang 55 closing rows. All original, pad arth and arth inspected. Checks include repeated ਆਪੇ, ਆਚਾਰੁ, ਭਗਤ ਬਸੀਠੁ, ਅਪਾਰੁ as nearer shore, the Guru’s utterance in stanza 5, Divine gracious regard, and first-person seeing in the close. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Complete cached Darpan page54, including the complete 9BG and 3V9 passages, both pad arth and running arth. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## BFC — The net, the Friend and freedom from fear
@@ -1346,7 +1348,7 @@ Choose a quality you readily praise in words. How might attentive practice let t
 ਜਾਲ, ਸੱਜਣ ਅਤੇ ਸਹਮ ਤੋਂ ਖ਼ਲਾਸੀ
 
 Canonical draft: drafts/sggs/BFC.json
-Canonical SHA-256: 40ff06981f92172be94572c16ee39ed2ae006e332c9614717e2ff84ea5a90f76
+Canonical SHA-256: 6527d1cd31656b2fee006ea5ff3ffe272b67ac22d3381265099403426285c425
 Pinned original unit SHA-256: 1ad14769ce3665cac0a5ef1798b8ba5d3c558b83e2720d4cefddcf95efa10075
 
 ### stanza-1 — Trust placed in the net
@@ -1605,11 +1607,11 @@ Rows: NZLM, 1GDA, 0365. Sources: original, darpan-55.
 
 **English**
 
-Darpan supplies the Divine as ਸਾਜਨੁ and keeps the Guru as the one who effects the meeting. ਜਮਦੂਤ ਮੁਏ ਬਿਖੁ ਖਾਇ pictures the messengers as dead from poison; Darpan explains the force as their no longer approaching the joined soul. The last line is explicitly personal: ਹਉ ਵਸਾਂ and ਨਾਮੁ ਵਸੈ form reciprocal dwelling, the speaker in Naam and Naam in the mind.
+Darpan supplies the Divine as ਸਾਜਨੁ and keeps the Guru as the one who effects the meeting. ਜਮਦੂਤ ਮੁਏ ਬਿਖੁ ਖਾਇ pictures the messengers as dead from poison; Darpan explains the force as their no longer approaching the joined soul. The last line is explicitly personal: ਹਉ ਵਸਾਂ and ਨਾਉ ਵਸੈ form reciprocal dwelling, the speaker in Naam and Naam in the mind.
 
 **ਪੰਜਾਬੀ**
 
-ਦਰਪਣ ਸਾਜਨੁ ਨੂੰ ਪ੍ਰਭੂ ਦੱਸਦਾ ਅਤੇ ਗੁਰੂ ਨੂੰ ਮਿਲਾਪ ਕਰਾਉਣ ਵਾਲਾ ਰੱਖਦਾ ਹੈ। ਜਮਦੂਤ ਮੁਏ ਬਿਖੁ ਖਾਇ ਜਮਦੂਤਾਂ ਨੂੰ ਜ਼ਹਿਰ ਨਾਲ ਮਰੇ ਚਿੱਤਰਦਾ ਹੈ; ਦਰਪਣ ਦਾ ਭਾਵ ਹੈ ਕਿ ਉਹ ਮਿਲੀ ਜਿੰਦ ਦੇ ਨੇੜੇ ਨਹੀਂ ਢੁੱਕਦੇ। ਅੰਤਲੀ ਤੁਕ ਸਪਸ਼ਟ ਨਿੱਜੀ ਹੈ: ਹਉ ਵਸਾਂ ਅਤੇ ਨਾਮੁ ਵਸੈ ਦੋਹਰਾ ਵਸੇਬਾ ਬਣਾਉਂਦੇ ਹਨ, ਮੈਂ ਨਾਮ ਵਿੱਚ ਅਤੇ ਨਾਮ ਮਨ ਵਿੱਚ।
+ਦਰਪਣ ਸਾਜਨੁ ਨੂੰ ਪ੍ਰਭੂ ਦੱਸਦਾ ਅਤੇ ਗੁਰੂ ਨੂੰ ਮਿਲਾਪ ਕਰਾਉਣ ਵਾਲਾ ਰੱਖਦਾ ਹੈ। ਜਮਦੂਤ ਮੁਏ ਬਿਖੁ ਖਾਇ ਜਮਦੂਤਾਂ ਨੂੰ ਜ਼ਹਿਰ ਨਾਲ ਮਰੇ ਚਿੱਤਰਦਾ ਹੈ; ਦਰਪਣ ਦਾ ਭਾਵ ਹੈ ਕਿ ਉਹ ਮਿਲੀ ਜਿੰਦ ਦੇ ਨੇੜੇ ਨਹੀਂ ਢੁੱਕਦੇ। ਅੰਤਲੀ ਤੁਕ ਸਪਸ਼ਟ ਨਿੱਜੀ ਹੈ: ਹਉ ਵਸਾਂ ਅਤੇ ਨਾਉ ਵਸੈ ਦੋਹਰਾ ਵਸੇਬਾ ਬਣਾਉਂਦੇ ਹਨ, ਮੈਂ ਨਾਮ ਵਿੱਚ ਅਤੇ ਨਾਮ ਮਨ ਵਿੱਚ।
 
 Rows: NZLM, 1GDA, 0365. Sources: original, darpan-55.
 
@@ -1798,7 +1800,7 @@ Notice one attraction that repeatedly unsettles your judgment. What source of gu
 - **darpan-55: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0055.html
-  Locator: Darpan page 55, complete Siree Raag Mahalla 1 Astpadi ਮਛੁਲੀ ਜਾਲੁ ਨ ਜਾਣਿਆ, ending 8/4. All original, pad arth and arth read. Checks distinguish unexpected physical death, spiritual death through attachment, and freedom from death’s fear; ਕੀਤੇ ਕਾਰਣਿ is the fish’s misplaced trust; the Jam-poison image, first-person Naam dwelling and final Hukam clauses are retained. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 55, complete Siree Raag Mahalla 1 Astpadi ਮਛੁਲੀ ਜਾਲੁ ਨ ਜਾਣਿਆ, ending 8/4. All original, pad arth and arth read. Checks distinguish unexpected physical death, spiritual death through attachment, and freedom from death’s fear; ਕੀਤੇ ਕਾਰਣਿ is the fish’s misplaced trust; the Jam-poison image, first-person Naam dwelling and final Hukam clauses are retained. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Complete cached Darpan page55, including all BFC original, pad arth and running arth. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## 22S — The Shabad’s cleansing and a life of truth
@@ -1806,7 +1808,7 @@ Notice one attraction that repeatedly unsettles your judgment. What source of gu
 ਸ਼ਬਦ ਦੀ ਧੋਤ ਅਤੇ ਸੱਚ ਦੀ ਰਹਿਣੀ
 
 Canonical draft: drafts/sggs/22S.json
-Canonical SHA-256: a8ee15eb1e5df66ad2e0620681c07cd0aeee1979661bfad5eedb04e7cec96f6b
+Canonical SHA-256: ba2bc240ea8e13ae9693cd7671a806aa73ab752af5f71d18a31fc1224451c431
 Pinned original unit SHA-256: ccc63158a451afa79de2b1690e5c1e7e4c830d7116d470add2a96583d66f74dc
 
 ### stanza-1 — What can cleanse a false heart?
@@ -1985,11 +1987,11 @@ Rows: 5AV6, WG4B, TTBR. Sources: original, darpan-56.
 
 **English**
 
-The isolated lament of stanza 2 is followed by a communal invitation. The companions provide a setting for praise, while the change itself is described within the heart. Darpan’s reading of ਨਿਹਾਲਿ matters because the beholding subject here is the soul; it should not be confused with the Divine’s gracious gaze in the preceding stanza. Received grace and awakened sight form a developing relation.
+The isolated lament of stanza 2 becomes an invitation to praise with companions. Darpan’s ਨਿਹਾਲਿ has the soul beholding the Divine, distinct from the Divine’s gracious gaze in the preceding stanza. A separate source tension concerns the last clause: its word note prints ਰਾਵੈ = ਮਾਣਦੀ ਹੈ, with feminine agency, while its running explanation has the Husband loving the soul. This draft follows the latter for the pinned ਪਿਰੁ ਰਾਵੇ. The difference is preserved for qualified grammatical review.
 
 **ਪੰਜਾਬੀ**
 
-ਦੂਜੇ ਬੰਦ ਦੇ ਇਕੱਲੇ ਤਰਲੇ ਪਿੱਛੋਂ ਸਾਂਝਾ ਸੱਦਾ ਆਉਂਦਾ ਹੈ। ਸਖੀਆਂ ਸਿਫ਼ਤਿ ਲਈ ਸੰਗਤਿ ਦਿੰਦੀਆਂ ਹਨ, ਜਦਕਿ ਬਦਲਾਅ ਹਿਰਦੇ ਵਿੱਚ ਦੱਸਿਆ ਹੈ। ਨਿਹਾਲਿ ਦੀ ਦਰਪਣ ਵਾਲੀ ਪੜ੍ਹਤ ਜ਼ਰੂਰੀ ਹੈ ਕਿਉਂਕਿ ਇੱਥੇ ਵੇਖਣ ਵਾਲੀ ਜਿੰਦ ਹੈ; ਇਸ ਨੂੰ ਪਿਛਲੇ ਬੰਦ ਦੀ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਵਾਲੀ ਨਿਗਾਹ ਨਾਲ ਨਹੀਂ ਮਿਲਾਉਣਾ। ਮਿਲੀ ਮਿਹਰ ਅਤੇ ਜਾਗਿਆ ਦਰਸ਼ਨ ਵਧਦਾ ਸੰਬੰਧ ਬਣਾਉਂਦੇ ਹਨ।
+ਦੂਜੇ ਬੰਦ ਦੇ ਇਕੱਲੇ ਤਰਲੇ ਪਿੱਛੋਂ ਸਖੀਆਂ ਨਾਲ ਸਿਫ਼ਤਿ ਦਾ ਸੱਦਾ ਹੈ। ਦਰਪਣ ਦੇ ਨਿਹਾਲਿ ਵਿੱਚ ਜਿੰਦ ਪ੍ਰਭੂ ਨੂੰ ਵੇਖਦੀ ਹੈ; ਇਹ ਪਿਛਲੇ ਬੰਦ ਦੀ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਵਾਲੀ ਨਿਗਾਹ ਤੋਂ ਵੱਖ ਹੈ। ਅੰਤਲੇ ਵਾਕ ਵਿੱਚ ਸਰੋਤ ਦਾ ਇਕ ਹੋਰ ਫ਼ਰਕ ਹੈ: ਪਦ ਅਰਥ ਰਾਵੈ = ਮਾਣਦੀ ਹੈ ਦੇ ਕੇ ਇਸਤ੍ਰੀ ਨੂੰ ਕਰਤਾ ਰੱਖਦਾ ਹੈ, ਪਰ ਚਲਦਾ ਅਰਥ ਪਤੀ ਨੂੰ ਜਿੰਦ ਨਾਲ ਪਿਆਰ ਕਰਨ ਵਾਲਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਖਰੜਾ ਪਿੰਨ ਕੀਤੇ ਪਿਰੁ ਰਾਵੇ ਲਈ ਚਲਦਾ ਅਰਥ ਵਰਤਦਾ ਹੈ। ਫ਼ਰਕ ਯੋਗ ਵਿਆਕਰਨੀ ਸਮੀਖਿਆ ਲਈ ਸੰਭਾਲਿਆ ਹੈ।
 
 Rows: 5AV6, WG4B, TTBR. Sources: original, darpan-56.
 
@@ -2258,7 +2260,7 @@ Recall one piece of advice you often give. Where does your own daily conduct alr
 - **darpan-56: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0056.html
-  Locator: Darpan page 56, complete Siree Raag Mahalla 1 Astpadi ਮਨਿ ਜੂਠੈ ਤਨਿ ਜੂਠਿ ਹੈ, ending 8/5, including pinned Ang 55 opening rows. All original, pad arth and arth inspected. Checks: ਅਭ = water, separate ਸਾਚਿ/ਸਬਦਿ/ਨੇਹਿ relations, conditional separation, ਨਿਹਾਲਿ as the soul’s seeing, this-world/hereafter bride imagery, ਗੁਰ ਕਰਮ as Guru’s grace, and the close’s first-person conditional love. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 56, complete Siree Raag Mahalla 1 Astpadi ਮਨਿ ਜੂਠੈ ਤਨਿ ਜੂਠਿ ਹੈ, ending 8/5, including pinned Ang 55 opening rows. All original, pad arth and arth inspected. Checks: ਅਭ = water, separate ਸਾਚਿ/ਸਬਦਿ/ਨੇਹਿ relations, conditional separation, ਨਿਹਾਲਿ as the soul’s seeing, this-world/hereafter bride imagery, ਗੁਰ ਕਰਮ as Guru’s grace, and the close’s first-person conditional love. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Cached Darpan page56 lines1–27: the complete 22S original, pad arth and running arth. No new full LA0 source-reading claim. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## LA0 — The treasure within and the path of service
@@ -2726,7 +2728,7 @@ Which ordinary practice helps you cultivate a quality you value? Consider how gu
 ਨਾਮ ਦਾ ਜਲ ਅਤੇ ਰੌਸ਼ਨ ਘਰ
 
 Canonical draft: drafts/sggs/K4B.json
-Canonical SHA-256: 150a87a3e0a761843709792df55f95801b4f4af194e0e7f4afbacfb65f8c09bd
+Canonical SHA-256: 3277ec4917f48aed57f22746b20336ee694133b6efc0af53c59c481810f88cdf
 Pinned original unit SHA-256: 775c649dc8b136bbafaa175ff86e06e42e33a5f38a7c9d88dcf56c01631bda7e
 
 ### stanza-1 — The One who knows the heart’s pain
@@ -2835,11 +2837,11 @@ Rows: HYJR, 7BYG. Sources: original, darpan-57.
 
 **English**
 
-The Creator has made this life a beautiful Divine dwelling. Knowledge and peace shine like sun and moon within it. The stanza adds markets, towns, forts and chambers, directing their exchange toward the enduring true treasure of Naam.
+Darpan reads the Creator’s beautiful temple as the body or heart, with knowledge and peace shining like sun and moon. The next row names markets, towns, forts and chambers and speaks of true commerce. Here the draft connects that commerce with Naam from the surrounding passage; this is a contextual explanation, since Darpan does not separately unfold that row.
 
 **ਪੰਜਾਬੀ**
 
-ਕਰਤਾਰ ਨੇ ਇਸ ਜੀਵਨ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਸੋਹਣਾ ਮੰਦਰ ਬਣਾਇਆ ਹੈ। ਅੰਦਰ ਗਿਆਨ ਅਤੇ ਸ਼ਾਂਤੀ ਸੂਰਜ ਚੰਦ ਵਾਂਗ ਚਮਕਦੇ ਹਨ। ਬੰਦ ਹੱਟ, ਸ਼ਹਿਰ, ਕਿਲ੍ਹੇ ਅਤੇ ਕੋਠੜੀਆਂ ਵੀ ਲਿਆਉਂਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਣਜ ਨੂੰ ਨਾਮ ਦੀ ਸੱਚੀ, ਟਿਕਣ ਵਾਲੀ ਵਸਤੁ ਵੱਲ ਕਰਦਾ ਹੈ।
+ਦਰਪਣ ਕਰਤਾਰ ਦੇ ਸੋਹਣੇ ਮੰਦਰ ਨੂੰ ਸਰੀਰ ਜਾਂ ਹਿਰਦਾ ਪੜ੍ਹਦਾ ਹੈ, ਜਿੱਥੇ ਗਿਆਨ ਅਤੇ ਸ਼ਾਂਤੀ ਸੂਰਜ ਚੰਦ ਵਾਂਗ ਚਮਕਦੇ ਹਨ। ਅਗਲੀ ਤੁਕ ਹੱਟ, ਸ਼ਹਿਰ, ਕਿਲ੍ਹੇ ਅਤੇ ਕੋਠੜੀਆਂ ਨਾਲ ਸੱਚਾ ਵਪਾਰ ਆਖਦੀ ਹੈ। ਇਹ ਖਰੜਾ ਉਸ ਵਪਾਰ ਨੂੰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਬੰਦਾਂ ਦੇ ਨਾਮ ਵਾਲੇ ਭਾਵ ਨਾਲ ਜੋੜਦਾ ਹੈ; ਇਹ ਪ੍ਰਸੰਗਕ ਵਿਆਖਿਆ ਹੈ, ਕਿਉਂਕਿ ਦਰਪਣ ਇਸ ਤੁਕ ਨੂੰ ਵੱਖਰਾ ਨਹੀਂ ਖੋਲ੍ਹਦਾ।
 
 Rows: 2BNX, 0CM2, Y4X7. Sources: original, darpan-57.
 
@@ -2893,11 +2895,11 @@ Rows: P91L, JA1V, 4UA3. Sources: original, darpan-57.
 
 **English**
 
-ਅੰਜਨੁ is eye-salve, here the knowledge that removes worldly fears. Darpan glosses ਨਿਰੰਜਨ ਭਾਇ as love for the unstained Divine and explains the resulting vision as perceiving Divine presence everywhere. ਮਨੁ ਰਾਖੈ ਠਾਇ is holding attention steady. The conditional ਜੇ ਮਿਲੈ preserves the meeting with the Guru who gives this understanding and joins the person to spiritual equipoise.
+ਅੰਜਨੁ is eye-salve, here understanding that removes worldly fear. Darpan’s word note glosses ਨਿਰੰਜਨ ਭਾਇ as love for the unstained Divine; its running explanation instead uses living in Divine will. This draft follows the word note’s love phrasing and records the difference. ਮਨੁ ਰਾਖੈ ਠਾਇ holds attention steady to recognise the Divine in the hidden and manifest. ਜੇ ਮਿਲੈ retains meeting the Guru who gives this understanding and joins the person to spiritual poise.
 
 **ਪੰਜਾਬੀ**
 
-ਅੰਜਨੁ ਸੁਰਮਾ ਹੈ, ਇੱਥੇ ਦੁਨੀਆ ਦੇ ਡਰ ਦੂਰ ਕਰਨ ਵਾਲਾ ਗਿਆਨ। ਦਰਪਣ ਨਿਰੰਜਨ ਭਾਇ ਨੂੰ ਮਾਇਆ-ਰਹਿਤ ਪ੍ਰਭੂ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਪੜ੍ਹਦਾ ਅਤੇ ਦਰਸ਼ਨ ਹਰ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਵੇਖਣਾ ਖੋਲ੍ਹਦਾ ਹੈ। ਮਨੁ ਰਾਖੈ ਠਾਇ ਸੁਰਤਿ ਟਿਕਾਣੇ ਰੱਖਣਾ ਹੈ। ਜੇ ਮਿਲੈ ਦੀ ਸ਼ਰਤ ਉਹ ਗੁਰੂ ਮਿਲਣਾ ਰੱਖਦੀ ਹੈ ਜੋ ਇਹ ਸਮਝ ਦੇ ਕੇ ਮਨੁੱਖ ਨੂੰ ਆਤਮਕ ਅਡੋਲਤਾ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।
+ਅੰਜਨੁ ਸੁਰਮਾ ਹੈ, ਇੱਥੇ ਦੁਨੀਆ ਦਾ ਡਰ ਦੂਰ ਕਰਨ ਵਾਲਾ ਗਿਆਨ। ਦਰਪਣ ਦਾ ਪਦ ਅਰਥ ਨਿਰੰਜਨ ਭਾਇ ਨੂੰ ਮਾਇਆ-ਰਹਿਤ ਪ੍ਰਭੂ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਲੈਂਦਾ ਹੈ; ਚਲਦਾ ਅਰਥ ਇਸ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਵਿੱਚ ਰਹਿਣਾ ਆਖਦਾ ਹੈ। ਖਰੜਾ ਪਦ ਅਰਥ ਦੀ ਪ੍ਰੇਮ ਵਾਲੀ ਬੋਲੀ ਵਰਤ ਕੇ ਇਹ ਫ਼ਰਕ ਦਰਜ ਕਰਦਾ ਹੈ। ਮਨੁ ਰਾਖੈ ਠਾਇ ਸੁਰਤਿ ਟਿਕਾ ਕੇ ਗੁਪਤ ਤੇ ਪ੍ਰਗਟ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਪਛਾਣਨਾ ਹੈ। ਜੇ ਮਿਲੈ ਉਹ ਗੁਰੂ ਮਿਲਣ ਦੀ ਸ਼ਰਤ ਰੱਖਦਾ ਹੈ ਜੋ ਇਹ ਸੂਝ ਦੇ ਕੇ ਮਨੁੱਖ ਨੂੰ ਅਡੋਲਤਾ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।
 
 Rows: P91L, JA1V, 4UA3. Sources: original, darpan-57.
 
@@ -3019,11 +3021,11 @@ Rows: 7E5V, 0BS5, US0E. Sources: original, darpan-57.
 
 **English**
 
-Read and live in Divine praise. The true sages, servants and seekers are those coloured in the Name of the treasury of virtues. Those imbued in the True One win the life’s struggle; I continually offer myself in reverence to them.
+In Sahib Singh’s reading, Vyasa repeatedly recites the Veda, but the call is to read the Bani of Divine praise. True sages, servants and seekers are coloured in the Name of the treasury of virtues. Those imbued in the True One win life’s struggle; I continually offer myself in reverence to them.
 
 **ਪੰਜਾਬੀ**
 
-ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤਿ ਦੀ ਬਾਣੀ ਪੜ੍ਹ ਅਤੇ ਉਸ ਵਿੱਚ ਜੀਉ। ਅਸਲ ਮੁਨੀ, ਸੇਵਕ ਅਤੇ ਸਾਧਿਕ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੇ ਨਾਮ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਸੱਚੇ ਵਿੱਚ ਰੱਤੇ ਜੀਵਨ ਦੀ ਬਾਜ਼ੀ ਜਿੱਤਦੇ ਹਨ; ਮੈਂ ਉਨ੍ਹਾਂ ਤੋਂ ਸਦਾ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ।
+ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਬਿਆਸ ਵੇਦ ਨੂੰ ਮੁੜ ਮੁੜ ਉਚਾਰਦਾ ਹੈ, ਪਰ ਸੱਦਾ ਪ੍ਰਭੂ ਦੀ ਸਿਫ਼ਤਿ ਦੀ ਬਾਣੀ ਪੜ੍ਹਨ ਦਾ ਹੈ। ਅਸਲ ਮੁਨੀ, ਸੇਵਕ ਅਤੇ ਸਾਧਿਕ ਗੁਣਾਂ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੇ ਨਾਮ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਸੱਚੇ ਵਿੱਚ ਰੱਤੇ ਜੀਵਨ ਦੀ ਬਾਜ਼ੀ ਜਿੱਤਦੇ ਹਨ; ਮੈਂ ਉਨ੍ਹਾਂ ਤੋਂ ਸਦਾ ਸਦਕੇ ਜਾਂਦਾ ਹਾਂ।
 
 Rows: YQW4, MFPZ, EEF5. Sources: original, darpan-57.
 
@@ -3178,7 +3180,7 @@ When pleasure or disappointment pulls your attention sharply, what helps you ret
 - **darpan-57: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0057.html
-  Locator: Darpan page 57, complete Siree Raag Mahalla 1 Astpadi ਗੁਰ ਤੇ ਨਿਰਮਲੁ ਜਾਣੀਐ, ending 8/7. All original, pad arth and running arth read. Checks: ਅਭ ਪੀਰ as the heart’s pain, Naam-water, body-temple and sun/moon interpretations, Creator as assayer, the local Vyasa/Veda clause reading, dishonour imagery and concluding self-recognition. Darpan’s running arth does not separately unfold stanza 2’s final market/city/fort/chamber row; the manuscript marks its contextual close reading explicitly. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 57, complete Siree Raag Mahalla 1 Astpadi ਗੁਰ ਤੇ ਨਿਰਮਲੁ ਜਾਣੀਐ, ending 8/7. All original, pad arth and running arth read. Checks: ਅਭ ਪੀਰ as the heart’s pain, Naam-water, body-temple and sun/moon interpretations, Creator as assayer, the local Vyasa/Veda clause reading, dishonour imagery and concluding self-recognition. Darpan’s running arth does not separately unfold stanza 2’s final market/city/fort/chamber row; the manuscript marks its contextual close reading explicitly. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Complete cached Darpan page57, including all K4B original, pad arth, running arth and the stanza2 running-arth gap. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
 
 ## 3Q1 — Naam’s treasure and the end of self-praise
@@ -3186,7 +3188,7 @@ When pleasure or disappointment pulls your attention sharply, what helps you ret
 ਨਾਮ ਦਾ ਖ਼ਜ਼ਾਨਾ ਅਤੇ ਆਪਣੀ ਵਡਿਆਈ ਦਾ ਅੰਤ
 
 Canonical draft: drafts/sggs/3Q1.json
-Canonical SHA-256: c57ef78db5618f9637d28fe66a59cae2119227d1f380a0a7ed8bdb5f36632eea
+Canonical SHA-256: ab3070e67f2d2914f8172bcea9a21dbb2883390066998b8cdcf5d18d232c8b3b
 Pinned original unit SHA-256: ab4263fabe4a4b725d3181acd1a96350e777926a79bdc47838bf10928a7eefda
 
 ### stanza-1 — Listen, wandering mind
@@ -3204,11 +3206,11 @@ Pinned original unit SHA-256: ab4263fabe4a4b725d3181acd1a96350e777926a79bdc47838
 
 **English**
 
-O wandering mind, listen and take refuge in the Guru. Remember Hari’s Name: even Jam is pictured as afraid, and suffering flees. The soul who forgets the Husband knows much distress and cannot feel that abiding companionship.
+O wandering mind, listen and take refuge in the Guru. Remember Hari’s Name: even Jam is pictured as afraid, and suffering flees. The unfortunate soul-bride suffers greatly; in Darpan’s reading, without remembering the Husband she cannot perceive His abiding shelter.
 
 **ਪੰਜਾਬੀ**
 
-ਹੇ ਭੁੱਲੇ ਮਨ, ਸੁਣ ਅਤੇ ਗੁਰੂ ਦੀ ਸਰਨ ਲੈ। ਹਰਿ ਦਾ ਨਾਮ ਸਿਮਰ: ਜਮ ਵੀ ਡਰਦਾ ਅਤੇ ਦੁੱਖ ਭੱਜਦੇ ਚਿੱਤਰੇ ਹਨ। ਪਤੀ ਨੂੰ ਭੁੱਲੀ ਜਿੰਦ ਬਹੁਤ ਕਲੇਸ਼ ਪਾਂਦੀ ਅਤੇ ਉਸ ਦਾ ਟਿਕਿਆ ਸਾਥ ਨਹੀਂ ਅਨੁਭਵ ਕਰਦੀ।
+ਹੇ ਭੁੱਲੇ ਮਨ, ਸੁਣ ਅਤੇ ਗੁਰੂ ਦੀ ਸਰਨ ਲੈ। ਹਰਿ ਦਾ ਨਾਮ ਸਿਮਰ: ਜਮ ਵੀ ਡਰਦਾ ਅਤੇ ਦੁੱਖ ਭੱਜਦੇ ਚਿੱਤਰੇ ਹਨ। ਭਾਗ-ਹੀਣ ਜਿੰਦ-ਨਾਰ ਬਹੁਤ ਕਲੇਸ਼ ਪਾਂਦੀ ਹੈ; ਦਰਪਣ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਤੀ ਨੂੰ ਯਾਦ ਕੀਤੇ ਬਿਨਾ ਉਸ ਦੀ ਟਿਕੀ ਓਟ ਉਸ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਤੀਤ ਹੋਵੇ?
 
 Rows: 6F37, XBGP, ZCY0, G4DE. Sources: original, darpan-58.
 
@@ -3216,11 +3218,11 @@ Rows: 6F37, XBGP, ZCY0, G4DE. Sources: original, darpan-58.
 
 **English**
 
-ਸੁਣਿ and ਲਾਗੁ call the erring mind to attention and refuge. Darpan connects the Guru’s feet with receiving Naam, and preserves the reversal ਜਮੁ ਡਰਪੈ: Jam himself fears. ਦੋਹਾਗਣੀ is the soul deprived of blessed companionship. It reads the final question as asking how the Husband’s support can be perceived as present when His Name is never remembered.
+ਸੁਣਿ and ਲਾਗੁ call the erring mind to attention and refuge. Darpan connects the Guru’s feet with receiving Naam and retains ਜਮੁ ਡਰਪੈ: Jam himself fears. It glosses ਦੋਹਾਗਣੀ as unfortunate or ill-fated. Its running explanation then links her suffering and the final question to absence of remembrance: how can the Husband’s shelter be perceived as abiding if His Name is never recalled? The contextual cause is distinguished from the word’s gloss.
 
 **ਪੰਜਾਬੀ**
 
-ਸੁਣਿ ਅਤੇ ਲਾਗੁ ਕੁਰਾਹੇ ਪਏ ਮਨ ਨੂੰ ਸੁਰਤਿ ਅਤੇ ਸਰਨ ਵੱਲ ਬੁਲਾਉਂਦੇ ਹਨ। ਦਰਪਣ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਨੂੰ ਨਾਮ ਦੀ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੋੜਦਾ ਅਤੇ ਜਮੁ ਡਰਪੈ ਦਾ ਉਲਟਾਅ ਰੱਖਦਾ ਹੈ: ਜਮ ਆਪ ਡਰਦਾ ਹੈ। ਦੋਹਾਗਣੀ ਭਾਗਾਂ ਵਾਲੇ ਸਾਥ ਤੋਂ ਵਾਂਝੀ ਜਿੰਦ ਹੈ। ਅੰਤਲਾ ਪ੍ਰਸ਼ਨ ਇਹ ਪੜ੍ਹਦਾ ਹੈ ਕਿ ਜਿਸ ਦਾ ਨਾਮ ਕਦੇ ਚੇਤੇ ਨਹੀਂ, ਉਸ ਪਤੀ ਦੀ ਓਟ ਹਾਜ਼ਰ ਕਿਵੇਂ ਪ੍ਰਤੀਤ ਹੋਵੇ।
+ਸੁਣਿ ਅਤੇ ਲਾਗੁ ਕੁਰਾਹੇ ਪਏ ਮਨ ਨੂੰ ਸੁਰਤਿ ਅਤੇ ਸਰਨ ਵੱਲ ਬੁਲਾਉਂਦੇ ਹਨ। ਦਰਪਣ ਗੁਰੂ ਦੇ ਚਰਨਾਂ ਨੂੰ ਨਾਮ ਦੀ ਪ੍ਰਾਪਤੀ ਨਾਲ ਜੋੜਦਾ ਅਤੇ ਜਮੁ ਡਰਪੈ ਰੱਖਦਾ ਹੈ: ਜਮ ਆਪ ਡਰਦਾ ਹੈ। ਦੋਹਾਗਣੀ ਦਾ ਪਦ ਅਰਥ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜਾਂ ਭਾਗ-ਹੀਣ ਹੈ। ਚਲਦਾ ਅਰਥ ਫਿਰ ਉਸ ਦੇ ਦੁੱਖ ਅਤੇ ਅੰਤਲੇ ਪ੍ਰਸ਼ਨ ਨੂੰ ਸਿਮਰਨ ਦੀ ਅਣਹੋਂਦ ਨਾਲ ਜੋੜਦਾ ਹੈ: ਜੇ ਨਾਮ ਕਦੇ ਯਾਦ ਨਹੀਂ ਤਾਂ ਪਤੀ ਦੀ ਓਟ ਟਿਕੀ ਕਿਵੇਂ ਪ੍ਰਤੀਤ ਹੋਵੇ? ਪ੍ਰਸੰਗ ਵਿੱਚ ਦਿੱਤਾ ਕਾਰਨ ਸ਼ਬਦ ਦੇ ਪਦ ਅਰਥ ਤੋਂ ਵੱਖ ਰੱਖਿਆ ਹੈ।
 
 Rows: 6F37, XBGP, ZCY0, G4DE. Sources: original, darpan-58.
 
@@ -3295,11 +3297,11 @@ Rows: UDYL, LWYQ. Sources: original, darpan-58.
 
 **English**
 
-Honour comes through the Guru’s teaching; may I remain in that Guru’s company. I cannot live spiritually apart from the Guru who gives Naam. May the Name never leave my clouded awareness, so I remain supported in the Divine dwelling.
+Honour comes through the Guru’s teaching; may I remain in that Guru’s company. Without the Guru who gives Naam, I cannot live even a moment in spiritual life. May I, blinded by attachment, never forget the Name; taking the Guru’s support, may I dwell in the Divine presence.
 
 **ਪੰਜਾਬੀ**
 
-ਗੁਰੂ ਦੀ ਮਤਿ ਨਾਲ ਇੱਜ਼ਤ ਮਿਲਦੀ ਹੈ; ਮੈਂ ਉਸ ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਵਿੱਚ ਰਹਾਂ। ਨਾਮ ਦੇਣ ਵਾਲੇ ਗੁਰੂ ਬਿਨਾ ਮੇਰਾ ਆਤਮਕ ਜੀਵਨ ਨਹੀਂ ਨਿਭਦਾ। ਮੇਰੀ ਢੱਕੀ ਸੁਰਤਿ ਵਿੱਚੋਂ ਨਾਮ ਨਾ ਭੁੱਲੇ, ਤਾਂ ਜੋ ਆਸਰੇ ਨਾਲ ਪ੍ਰਭੂ ਦੇ ਘਰ ਟਿਕਾਂ।
+ਗੁਰੂ ਦੀ ਮਤਿ ਨਾਲ ਇੱਜ਼ਤ ਮਿਲਦੀ ਹੈ; ਮੈਂ ਉਸ ਗੁਰੂ ਦੀ ਸੰਗਤਿ ਵਿੱਚ ਰਹਾਂ। ਨਾਮ ਦੇਣ ਵਾਲੇ ਗੁਰੂ ਬਿਨਾ ਮੇਰਾ ਇਕ ਪਲ ਵੀ ਆਤਮਕ ਜੀਵਨ ਨਹੀਂ ਨਿਭਦਾ। ਮੋਹ ਵਿੱਚ ਅੰਨ੍ਹੇ ਹੋਏ ਮੈਨੂੰ ਨਾਮ ਨਾ ਭੁੱਲੇ; ਗੁਰੂ ਦਾ ਆਸਰਾ ਲੈ ਕੇ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਵਿੱਚ ਟਿਕਿਆ ਰਹਾਂ।
 
 Rows: VMV4, TSJU, FM75. Sources: original, darpan-58.
 
@@ -3638,5 +3640,5 @@ At a moment when you want your effort to be noticed, pause to recognise the guid
 - **darpan-58: Professor Sahib Singh, Sri Guru Granth Darpan; Punjabi commentary, attributed lexical, grammatical and interpretive checks**
   Kind: COMMENTARY
   https://gurugranthdarpan.net/0058.html
-  Locator: Darpan page 58, complete Siree Raag Mahalla 1 Astpadi ਸੁਣਿ ਮਨ ਭੂਲੇ ਬਾਵਰੇ, ending 8/8, including pinned Ang 57 opening rows. All original, pad arth and arth inspected. The following Astpadi 8/9 was boundary context only. Checks: Guru referents of ਤਿਸੁ in stanza 2, spiritual blindness, body-wall image, first-person resolve and prayer, death to vice versus spiritual death and repeated birth, and final self-recognition. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original.
+  Locator: Darpan page 58, complete Siree Raag Mahalla 1 Astpadi ਸੁਣਿ ਮਨ ਭੂਲੇ ਬਾਵਰੇ, ending 8/8, including pinned Ang 57 opening rows. All original, pad arth and arth inspected. The following Astpadi 8/9 was boundary context only. Checks: Guru referents of ਤਿਸੁ in stanza 2, spiritual blindness, body-wall image, first-person resolve and prayer, death to vice versus spiritual death and repeated birth, and final self-recognition. Complete page text directly inspected. Exact retrieval hashes, actual inspection time and boundary scope appear in research/sggs-sireeraag-101-108-sources.json. The teaching is newly authored close reading of the pinned original. Continuation R1 reinspection by ChatGPT /root/siree_corrections at 2026-11-30T01:24:29.000Z: Cached Darpan page58 lines1–25: complete 3Q1 original, pad arth and running arth; following4CR original seen as boundary context only. Earlier inspectedAt retained as historical author declaration. This later correction is recorded separately in review/claude-sireeraag-101-108-continuation-r1-author-response.json.
   Inspection: AUTHOR_REPORTS_INSPECTED; 2026-11-29T23:11:33.000Z
