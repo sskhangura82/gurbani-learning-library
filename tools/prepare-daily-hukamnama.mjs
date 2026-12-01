@@ -32,7 +32,7 @@ const stamp=value=>value.toISOString();
 // Codes are from the existing importer. Arbitrary child output/exception text
 // is deliberately not copied into a report or workflow summary.
 const UNAVAILABLE=new Set(['SOURCE_UNAVAILABLE','OFFICIAL_UNAVAILABLE','OFFICIAL_DATE_MISMATCH']);
-const DISCREPANCY=new Set(['SOURCE_REDIRECT','SOURCE_URL','SOURCE_SIZE','SOURCE_ENCODING','SOURCE_HTTP','SOURCE_QUERY','ORIGINAL_ENCODING','ENCODING','DUPLICATE_JSON_KEY','JSON_SCHEMA','PORTAL_SCHEMA','VISIBLE_STRUCTURED_MISMATCH','OFFICIAL_SOURCE_CONFLICT','ARCHIVE_SCHEMA','ORIGINAL_SCHEMA','ANG_SCHEMA','FULL_TEXT_MISMATCH','AMBIGUOUS_SELECTION','START_BOUNDARY','END_BOUNDARY','HEADING_BOUNDARY','WITNESS_BOUND','WITNESS_HEADING','WITNESS_SCHEMA','TIME_SCHEMA','VISIBLE_DATE','POLICY_PIN_MISMATCH','INTERNAL_COMPARISON','DATE_SCHEMA','FUTURE_DATE']);
+const DISCREPANCY=new Set(['SOURCE_REDIRECT','SOURCE_URL','SOURCE_SIZE','SOURCE_ENCODING','SOURCE_HTTP','SOURCE_QUERY','ORIGINAL_ENCODING','ENCODING','DUPLICATE_JSON_KEY','JSON_SCHEMA','PORTAL_SCHEMA','VISIBLE_STRUCTURED_MISMATCH','OFFICIAL_SOURCE_CONFLICT','ARCHIVE_SCHEMA','ORIGINAL_SCHEMA','ANG_SCHEMA','FULL_TEXT_MISMATCH','WORD_DIVISION_DIFFERS','AMBIGUOUS_SELECTION','START_BOUNDARY','END_BOUNDARY','HEADING_BOUNDARY','WITNESS_BOUND','WITNESS_HEADING','WITNESS_SCHEMA','TIME_SCHEMA','VISIBLE_DATE','POLICY_PIN_MISMATCH','INTERNAL_COMPARISON','DATE_SCHEMA','FUTURE_DATE']);
 const LOCAL=new Set(['OUTPUT_EXISTS','OUTPUT_PARENT','OUTPUT_PATH','OUTPUT_BUSY','STAGING_IO']);
 const MESSAGES={
  RUNNING:'Preparation has started. No candidate has been admitted or published.',
@@ -81,7 +81,7 @@ export async function inspectCapture(input,date,{now=new Date()}={}){
  const root=await fs.realpath(input);
  const manifestBytes=await readFileInside(root,'manifest.json',16*1024),manifest=parse(manifestBytes);
  insist(sameKeys(manifest,['schema','date','source','payload','receipt','publicationApproved'])&&manifest.schema==='glp.hukamnama.ingest-manifest.v1'&&manifest.date===date&&manifest.publicationApproved===false,'MANIFEST_INVALID');
- const patterns={source:/^sources\/[a-f0-9]{64}\.json$/,payload:/^events\/\d{4}-\d{2}-\d{2}\.payload\.json$/,receipt:/^receipts\/\d{4}-\d{2}-\d{2}\.original\.json$/};
+ const patterns={source:/^sources\/[a-f0-9]{64}(?:\.mark-spacing)?\.json$/,payload:/^events\/\d{4}-\d{2}-\d{2}\.payload\.json$/,receipt:/^receipts\/\d{4}-\d{2}-\d{2}\.original\.json$/};
  const limits={source:1024*1024,payload:64*1024,receipt:256*1024},bytes={},values={};
  for(const kind of ['source','payload','receipt']){
   const item=manifest[kind];
@@ -91,7 +91,7 @@ export async function inspectCapture(input,date,{now=new Date()}={}){
  }
  const {payload,source,receipt}=values;
  insist(payload.date===date&&manifest.payload.path==='events/'+date+'.payload.json'&&manifest.receipt.path==='receipts/'+date+'.original.json','CAPTURE_DATE');
- insist(manifest.source.path==='sources/'+source.textSha256+'.json'&&payload.source.sha256===sha(bytes.source)&&payload.officialReceiptSha256===sha(bytes.receipt),'ARTIFACT_BINDING');
+ insist(manifest.source.path==='sources/'+source.textSha256+(payload.verification==='COMPLETE_ORDERED_TEXT_EQUALITY'?'':'.mark-spacing')+'.json'&&payload.source.sha256===sha(bytes.source)&&payload.officialReceiptSha256===sha(bytes.receipt),'ARTIFACT_BINDING');
  try{validateStage(values);}catch{throw new PreparationRefusal('STAGE_CONTRACT');}
  insist(Date.parse(payload.checkedAtUtc)<=+clock(now)+300000,'CAPTURE_CLOCK');
  await strictTree(root,['manifest.json',...['source','payload','receipt'].map(k=>manifest[k].path)]);

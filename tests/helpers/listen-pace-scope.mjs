@@ -5,6 +5,7 @@
 import assert from 'node:assert/strict';
 import {LISTEN_PACE_VERSION, LISTEN_PACE_ADDED, LISTEN_PACE_MODIFIED, LISTEN_PACE_OFFLINE} from '../../tools/listen-pace-inventory.mjs';
 import {BUILDER, GRAPHS, POLICY, cached, checkRecord, files, hash, priorAt, projectGraphs, projectWorker, read, sameCapabilities, swapOnce} from './declared-layer.mjs';
+import {hukamnamaMarkSpacingScope} from './hukamnama-mark-spacing-scope.mjs';
 
 export {LISTEN_PACE_VERSION};
 export const LISTEN_PACE_BASE = 'b693ec81b6a9714e424f24bbc8c3e4746e45ffa6';
@@ -21,6 +22,10 @@ const EDGES_AFTER = edge('collections/source-reader/read-along-player.mjs') + ',
   + edge('collections/source-reader/read-along-core.mjs') + '\n    ],\n    "collections/source-reader/read-along-core.mjs": [],\n';
 
 export async function listenPaceScope({readFile = read, listFiles = files} = {}) {
+  // The later Daily Hukamnama layer must pass its own current-byte boundary before this view.
+  const daily = await hukamnamaMarkSpacingScope({readFile, listFiles});
+  readFile = daily.readFile;
+  listFiles = () => daily.files;
   const current = cached(readFile), names = [...new Set(await listFiles())];
   await checkRecord({record: JSON.parse(await current(LISTEN_PACE_RECORD)), schema: 'glp.listen-pace.change-scope.v1', base: LISTEN_PACE_BASE,
     groups: [['modified', LISTEN_PACE_MODIFIED, 'exact current parent application bytes'], ['added', LISTEN_PACE_ADDED, '']],

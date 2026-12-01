@@ -1,0 +1,62 @@
+{
+  "schema": "glp.hukamnama-mark-spacing.change-scope.v1",
+  "base": "6eeb3948dc0e744af6156debb96b3e7404241b6b",
+  "offlineVersion": "0.40-hukamnama-mark-spacing-20261130-1",
+  "reviewStatus": "BUILDER_RECORD_UNREVIEWED",
+  "summary": "The Daily Hukamnama pipeline and reader admit one more comparison class: the official page matches the pinned text in every letter, sign, numeral and word division and differs only in ASCII spacing beside a danda. The pinned text is what is shown. A different word division is reported and refused.",
+  "modified": [
+    {
+      "path": "hukamnama/delivery.mjs",
+      "beforeSha256": "c6edc3356a656a668f05f8efc9519f7a5798749f3e6c14d8bea66e76d25c509e",
+      "afterSha256": "dad8d63518dff2c3de928f6fc3392bae943f842080a3a8137a2c9b1e08ee2f26"
+    },
+    {
+      "path": "hukamnama/index.html",
+      "beforeSha256": "e5043bf222c647fb9b7e01d5d86e940efbb690199e913df94de46d653e25a138",
+      "afterSha256": "22050d5b63c240c65dee607da6601bdc11304be456b567b3c6cf1d0d95ed1122"
+    },
+    {
+      "path": "hukamnama/reader.bundle.mjs",
+      "beforeSha256": "c093c6968be05cec60a13991849ffc9f9a4cf28e7dbd2d7a2dde84837a5f1159",
+      "afterSha256": "c131ab8e56c95db59c676a4d733887d68bf9068d3e0564d37a7fa2b60f9c4109"
+    },
+    {
+      "path": "hukamnama/reader.mjs",
+      "beforeSha256": "d73a43a1f73626561d547c9b361dc4549b82c4d8f23c254fa3482900162a3b17",
+      "afterSha256": "a6fd1cb4d8e99f99152237cdd183d924336455802c48dbd2d7e198534e16a464"
+    }
+  ],
+  "added": [],
+  "tooling": [
+    {
+      "path": "tools/hukamnama-stage-contract.mjs",
+      "beforeSha256": "f654b89ccb15f30a84858dcb6578f83d7bece78643753468f9055ff26ca1c07f",
+      "afterSha256": "33844ec86fb8f4f81b00eba726930be4fb26f11ed8c64785996d0a451f3946c7"
+    },
+    {
+      "path": "tools/ingest-hukamnama.py",
+      "beforeSha256": "c623c8dd70ec49f5ab336db982cab9c4d4a5c4cd3a47a170ef7d6faa7296eec2",
+      "afterSha256": "c7ff7dcaf785e8be4f1dbd7ad3f7df1744e14f9383f18ca032d16a74e5e8abbf"
+    },
+    {
+      "path": "tools/prepare-daily-hukamnama.mjs",
+      "beforeSha256": "46c1d4b4ac8e776f4e69e09faa019131bdce4d205f0500aea3200b780d7f1117",
+      "afterSha256": "236fd267d3ed9dbc9d791bad00cd7f62ae29ddb8ff3a30c97f535bef766e4e5c"
+    },
+    {
+      "path": "tools/propose-daily-install.mjs",
+      "beforeSha256": "680d5ead27f75193bf6a547d6d8397ab8d37619bf1308cc11ccd5527bf098fa6",
+      "afterSha256": "7961fe7600d8918faf37f232d4d9376afca1a9de54afead83f33be8f54b61ff6"
+    },
+    {
+      "path": "tools/publish-daily-test.mjs",
+      "beforeSha256": "5f1b5aee0b1cd6220b9a1cb127e40b12ca6ecdbcddc940027b87cd3e2055a8b6",
+      "afterSha256": "04964a5e471aa3abced3f4c5baeb9e1797f5ce1818a411326e5c090ecaf113cd"
+    },
+    {
+      "path": "tools/sign-hukamnama.mjs",
+      "beforeSha256": "fda800bf6fce78e657797d34f6b63087a335a41fa45342eee5c448c5639621d5",
+      "afterSha256": "dcea33935d8c48e04ea49a86cb55339e4414290bbe14f130e6d8c9209261bb49"
+    }
+  ]
+}

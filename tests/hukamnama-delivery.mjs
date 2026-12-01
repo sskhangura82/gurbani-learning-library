@@ -179,5 +179,36 @@ await check("duplicate JSON keys cannot hide content inside signed payload bytes
  const changed=raw(duplicatedSource),e=copy(event);e.source.sha256=digest(Buffer.from(changed));
  await assert.rejects(()=>decodeSource(changed,e),/could not be read/);
 });
+// --- Mark-spacing class: admitted only when the signed record states it consistently everywhere. ---
+const MARK="COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS",EXACT="COMPLETE_ORDERED_TEXT_EQUALITY";
+const markSource={...copy(source),provenance:{...copy(source.provenance),comparison:MARK}},markSourceRaw=raw(markSource);
+const markEvent={...copy(event),verification:MARK,officialOriginalSha256:digest("synthetic official page with different danda spacing"),
+ source:{...event.source,sha256:digest(Buffer.from(markSourceRaw)),path:"./sources/"+textSha256+".mark-spacing.json"}};
+await check("a signed mark-spacing record opens, shows the pinned text unchanged and is fetched from its own file",async()=>{
+ const e=await decodeEvent(await signed(markEvent),date,verify),s=await decodeSource(markSourceRaw,e);
+ assert.equal(e.verification,MARK);assert.deepEqual(s.occurrences.map(line=>line.text),original);
+ const requests=[],markURL=new URL(markEvent.source.path,baseURL).href;
+ const result=await loadReading(date,options({fetchImpl:fetching(new Map([[eventURL,await signed(markEvent)],[markURL,markSourceRaw]]),requests)}));
+ assert.equal(result.status,"DIGITAL_TEXT_VERIFIED_PREVIEW");assert.equal(result.event.verification,MARK);
+ assert.deepEqual(result.source.occurrences.map(line=>line.text),original);
+ assert.ok(requests.some(request=>request.url===markURL));assert.ok(!requests.some(request=>request.url===sourceURL));
+});
+await check("a mark-spacing label that contradicts its digests, file name or source refuses even when signed",async()=>{
+ for(const mutate of [
+  e=>e.officialOriginalSha256=textSha256,
+  e=>e.source.path="./sources/"+textSha256+".json",
+  e=>e.verification="LETTERS_ROUGHLY_EQUAL",
+  e=>e.officialOriginalSha256="not-a-digest"
+ ]){const e=copy(markEvent);mutate(e);await assert.rejects(async()=>decodeEvent(await signed(e),date,verify));}
+ const exactWithSuffix=copy(event);exactWithSuffix.source.path="./sources/"+textSha256+".mark-spacing.json";
+ await assert.rejects(async()=>decodeEvent(await signed(exactWithSuffix),date,verify));
+ const admitted=await decodeEvent(await signed(markEvent),date,verify);
+ const exactSourceUnderMark={...copy(markEvent),source:{...markEvent.source,sha256:digest(Buffer.from(sourceRaw))}};
+ await assert.rejects(async()=>decodeSource(sourceRaw,await decodeEvent(await signed(exactSourceUnderMark),date,verify)),/witness|comparison|incomplete/i);
+ const markSourceUnderExact={...copy(event),source:{...event.source,sha256:digest(Buffer.from(markSourceRaw))}};
+ await assert.rejects(async()=>decodeSource(markSourceRaw,await decodeEvent(await signed(markSourceUnderExact),date,verify)),/witness|comparison|incomplete/i);
+ const changed=copy(markSource);changed.occurrences[1].text=changed.occurrences[1].text.replace(" ॥","॥");
+ await assert.rejects(()=>decodeSource(raw(changed),admitted));
+});
 console.log("Delivery synthetic checks: "+passed+" passed; "+failures+" failed.");
 if(failures)process.exitCode=1;

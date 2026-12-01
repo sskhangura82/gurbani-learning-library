@@ -60,7 +60,7 @@ export async function inspectSealedCandidate(input,date,{now=new Date(),publicKe
  const eventPath='events/'+date+'.json',receiptPath='receipts/'+date+'.original.json',files=new Map();
  for(const entry of manifest.files){
   insist(exact(entry,['path','sha256'])&&typeof entry.path==='string'&&typeof entry.sha256==='string'&&HEX.test(entry.sha256)&&!files.has(entry.path),'MANIFEST_INVALID');
-  const source=/^sources\/[a-f0-9]{64}\.json$/.test(entry.path);
+  const source=/^sources\/[a-f0-9]{64}(?:\.mark-spacing)?\.json$/.test(entry.path);
   insist(source||entry.path===eventPath||entry.path===receiptPath,'MANIFEST_INVALID');
   const limit=source?1024*1024:entry.path===eventPath?512*1024:256*1024;
   const bytes=await readBounded(root,entry.path,limit);insist(sha(bytes)===entry.sha256,'INPUT_DIGEST');files.set(entry.path,bytes);

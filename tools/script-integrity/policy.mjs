@@ -179,9 +179,9 @@ const graphs={
     "entry": "hukamnama/reader.mjs",
     "output": "hukamnama/reader.bundle.mjs",
     "inputs": {
-      "hukamnama/reader.mjs": "d73a43a1f73626561d547c9b361dc4549b82c4d8f23c254fa3482900162a3b17",
+      "hukamnama/reader.mjs": "a6fd1cb4d8e99f99152237cdd183d924336455802c48dbd2d7e198534e16a464",
       "hukamnama/core.mjs": "b93d06e8d3347e39dba5524b04c36c629a762f001e571822f662d0f3cd7bab6d",
-      "hukamnama/delivery.mjs": "c6edc3356a656a668f05f8efc9519f7a5798749f3e6c14d8bea66e76d25c509e",
+      "hukamnama/delivery.mjs": "dad8d63518dff2c3de928f6fc3392bae943f842080a3a8137a2c9b1e08ee2f26",
       "hukamnama/learning.mjs": "b27aa14332dcb07f589faecf4616a31f90414afcdd628ab6d66399328d203d54",
       "hukamnama/publication-key.mjs": "e4c830924caa89fb6d64a0b2770b47340e1be0b8e10536e2684398adce2481c3",
       "hukamnama/json.mjs": "123efc807da6442e7d800863648ad4e196748f355bf1a00fc48a7b453174d5d5"

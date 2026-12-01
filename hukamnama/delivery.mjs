@@ -17,6 +17,8 @@ function instant(now){const date=new Date(typeof now==="function"?now():now??Dat
 function checkDate(date,now){if(!validDate(date))reject("INVALID_DATE","Choose a complete calendar date.");const today=amritsarDate(instant(now));if(date>today)reject("FUTURE_DATE","This date has not arrived in Amritsar.");return today;}
 function bytes(raw,limit){insist(raw instanceof ArrayBuffer&&raw.byteLength>0&&raw.byteLength<=limit,"The source size could not be verified.");return new Uint8Array(raw);}
 function base64(data){let s="";for(let i=0;i<data.length;i+=16384)s+=String.fromCharCode(...data.subarray(i,i+16384));return btoa(s);}
+export const EXACT_COMPARISON="COMPLETE_ORDERED_TEXT_EQUALITY",MARK_SPACING_COMPARISON="COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS";
+const COMPARISONS=Object.freeze([EXACT_COMPARISON,MARK_SPACING_COMPARISON]);
 function unbase64(value,limit){
  insist(typeof value==="string"&&value.length>0&&value.length<=Math.ceil(limit/3)*4&&/^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(value),"The signed source encoding is invalid.");
  const result=Uint8Array.from(atob(value),c=>c.charCodeAt(0));
@@ -32,11 +34,13 @@ function officialDate(event,date,now){
  insist(event.sourceUrl==="https://hs.sgpc.net/"&&event.archiveUrl==="https://hs.sgpc.net/archiveView.php","The official source reference is invalid.");
  insist(event.officialDisplayedTime===null||typeof event.officialDisplayedTime==="string"&&event.officialDisplayedTime.length<=100,"The publication time is invalid.");
  insist(utc(event.checkedAtUtc)&&Date.parse(event.checkedAtUtc)<=+instant(now)+300000,"The source check date is invalid.");
- insist(event.status===VERIFIED&&event.publicationApproved===false&&event.verification==="COMPLETE_ORDERED_TEXT_EQUALITY","This reader only admits digitally checked development records.");
+ insist(event.status===VERIFIED&&event.publicationApproved===false&&COMPARISONS.includes(event.verification),"This reader only admits digitally checked development records.");
  insist(Number.isSafeInteger(event.revision)&&event.revision>=1,"The event revision is invalid.");
  const s=event.source;
- insist(exactKeys(s,["id","edition","textSha256","sha256","path"])&&HEX.test(s.textSha256)&&HEX.test(s.sha256)&&s.id==="sggs.text."+s.textSha256&&s.edition===EDITION&&s.path==="./sources/"+s.textSha256+".json","The original source binding is invalid.");
- insist(event.officialOriginalSha256===s.textSha256&&HEX.test(event.officialReceiptSha256),"The official original does not match the source.");
+ insist(exactKeys(s,["id","edition","textSha256","sha256","path"])&&HEX.test(s.textSha256)&&HEX.test(s.sha256)&&s.id==="sggs.text."+s.textSha256&&s.edition===EDITION&&s.path==="./sources/"+s.textSha256+(event.verification===EXACT_COMPARISON?"":".mark-spacing")+".json","The original source binding is invalid.");
+ // Exact: the official page and the pinned text are the same bytes. Mark spacing: the signed record says they differ only in
+ // ASCII spacing beside ॥ or ।; this page then shows the pinned text and says so.
+ insist(HEX.test(event.officialOriginalSha256)&&HEX.test(event.officialReceiptSha256)&&(event.verification===EXACT_COMPARISON?event.officialOriginalSha256===s.textSha256:event.officialOriginalSha256!==s.textSha256),"The official original does not match the source.");
  insist(exactKeys(event.lessons,["simple","detailed","learning"]),"The explanation states are missing or unsupported.");
  return event;
 }
@@ -72,9 +76,9 @@ export async function decodeSource(raw,event){
   previousAng=line.ang;texts.push(line.text);
  }
  insist(source.occurrences[0].ang===source.angStart&&source.occurrences.at(-1).ang===source.angEnd&&source.occurrences[0].kind==="heading","The source boundaries are incomplete.");
- insist(await sha256(encoder.encode(texts.join(" ")))===source.textSha256&&source.textSha256===event.officialOriginalSha256,"The complete original selection does not match.");
+ insist(await sha256(encoder.encode(texts.join(" ")))===source.textSha256&&(event.verification===EXACT_COMPARISON?source.textSha256===event.officialOriginalSha256:source.textSha256!==event.officialOriginalSha256),"The complete original selection does not match.");
  const p=source.provenance;
- insist(exactKeys(p,["repository","commit","pages","comparison","comparisonScope","precedingSha256","followingSha256"])&&p.comparisonScope==="Unique full ordered sequence among entries beginning at the official starting Ang; adjacent pages establish continuation and boundaries. Global corpus uniqueness is not asserted."&&p.repository==="opengranth/open-granth"&&p.commit==="34d2a7cab032c8ea24d21ff20f64653bd03766f4"&&p.comparison==="COMPLETE_ORDERED_TEXT_EQUALITY"&&HEX.test(p.precedingSha256)&&HEX.test(p.followingSha256)&&Array.isArray(p.pages)&&p.pages.length>0,"The source witness is incomplete.");
+ insist(exactKeys(p,["repository","commit","pages","comparison","comparisonScope","precedingSha256","followingSha256"])&&p.comparisonScope==="Unique full ordered sequence among entries beginning at the official starting Ang; adjacent pages establish continuation and boundaries. Global corpus uniqueness is not asserted."&&p.repository==="opengranth/open-granth"&&p.commit==="34d2a7cab032c8ea24d21ff20f64653bd03766f4"&&p.comparison===event.verification&&COMPARISONS.includes(p.comparison)&&HEX.test(p.precedingSha256)&&HEX.test(p.followingSha256)&&Array.isArray(p.pages)&&p.pages.length>0,"The source witness is incomplete.");
  const pageAngs=new Set();
  for(const page of p.pages){
   insist(exactKeys(page,["ang","url","sha256"])&&Number.isInteger(page.ang)&&page.ang>=1&&page.ang<=1430&&!pageAngs.has(page.ang)&&HEX.test(page.sha256)&&typeof page.url==="string"&&page.url==="https://raw.githubusercontent.com/"+p.repository+"/"+p.commit+"/corpus/ang-"+String(page.ang).padStart(4,"0")+".md","A source witness page is invalid.");

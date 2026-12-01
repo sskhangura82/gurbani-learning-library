@@ -199,6 +199,102 @@ class ImporterTests(unittest.TestCase):
         changed[0] = changed[0].replace("ਨਾਮ", "ਨਾਮ;")
         self.refusal(FakeClient(original(body=changed)), "FULL_TEXT_MISMATCH")
 
+    # --- Mark-spacing class: the narrow second pass. Pinned text is always what is kept. ---
+    def admitted(self, client):
+        manifest, output = M.ingest(DAY, self.output, client=client, now=NOW)
+        read = lambda kind: json.loads((output / manifest[kind]["path"]).read_text())
+        return manifest, read("source"), read("payload"), read("receipt")
+
+    def assert_mark_spacing_record(self, client):
+        manifest, source, event, receipt = self.admitted(client)
+        official = " ".join(v for v in (client.row["gheading1"], client.row["gheading2"], client.row["ghukamnama"]) if v)
+        self.assertEqual([row["text"] for row in source["occurrences"]], [HEADING] + BODY, "the pinned edition's text is kept unchanged")
+        self.assertEqual(source["textSha256"], M.sha256(" ".join([HEADING] + BODY)))
+        self.assertEqual(event["verification"], M.MARK_SPACING_COMPARISON)
+        self.assertEqual(source["provenance"]["comparison"], M.MARK_SPACING_COMPARISON)
+        self.assertEqual(event["officialOriginalSha256"], M.sha256(official), "the official page's own bytes are what is recorded as official")
+        self.assertEqual(receipt["officialOriginalSha256"], M.sha256(official))
+        self.assertNotEqual(event["officialOriginalSha256"], source["textSha256"])
+        self.assertEqual(receipt["original"]["ghukamnama"], client.row["ghukamnama"], "the receipt keeps the official text exactly as published")
+        self.assertEqual(receipt["witness"]["normalization"], M.MARK_SPACING_NORMALIZATION)
+        self.assertEqual(manifest["source"]["path"], "sources/" + source["textSha256"] + ".mark-spacing.json")
+        self.assertEqual(event["source"]["path"], "./" + manifest["source"]["path"])
+
+    def test_exact_day_keeps_the_exact_label_and_the_original_file_name(self):
+        manifest, source, event, receipt = self.admitted(FakeClient())
+        self.assertEqual(event["verification"], M.EXACT_COMPARISON)
+        self.assertEqual(source["provenance"]["comparison"], "COMPLETE_ORDERED_TEXT_EQUALITY")
+        self.assertEqual(event["officialOriginalSha256"], source["textSha256"])
+        self.assertEqual(receipt["witness"]["normalization"], "NONE; original witness entries joined by one ASCII space")
+        self.assertEqual(manifest["source"]["path"], "sources/" + source["textSha256"] + ".json")
+
+    def test_missing_space_before_danda_is_admitted_as_mark_spacing(self):
+        self.assert_mark_spacing_record(FakeClient(original(body=[line.replace(" ॥", "॥") for line in BODY])))
+
+    def test_extra_space_after_danda_and_repeated_spaces_are_admitted_as_mark_spacing(self):
+        changed = BODY.copy()
+        changed[1] = changed[1].replace("॥੧॥ ਰਹਾਉ ॥", "॥ ੧ ॥  ਰਹਾਉ ॥")
+        changed[2] = changed[2].replace("ਜੋ ਕਿਛੁ", "ਜੋ  ਕਿਛੁ")
+        self.assert_mark_spacing_record(FakeClient(original(body=changed)))
+
+    def test_heading_without_its_closing_danda_is_admitted_as_mark_spacing(self):
+        row = original()
+        row["gheading1"] = HEADING[:-2]
+        self.assertEqual(row["gheading1"], "ਬੈਰਾੜੀ ਮਹਲਾ ੪")
+        self.assert_mark_spacing_record(FakeClient(row))
+
+    def test_different_word_division_is_reported_and_never_admitted(self):
+        changed = BODY.copy()
+        changed[0] = changed[0].replace("ਰਾਮ ਨਾਮ", "ਰਾਮਨਾਮ")
+        self.assertNotEqual(changed[0], BODY[0])
+        self.refusal(FakeClient(original(body=changed)), "WORD_DIVISION_DIFFERS")
+
+    def test_one_changed_sign_is_refused_even_when_spacing_also_differs(self):
+        changed = [line.replace(" ॥", "॥") for line in BODY]
+        changed[-1] = changed[-1].replace("ਝਗਰੁ", "ਝਗਰ")
+        self.refusal(FakeClient(original(body=changed)), "FULL_TEXT_MISMATCH")
+
+    def test_missing_danda_inside_the_text_is_refused(self):
+        changed = BODY.copy()
+        changed[0] = changed[0].replace(" ॥", "")
+        self.refusal(FakeClient(original(body=changed)), "FULL_TEXT_MISMATCH")
+
+    def test_missing_verse_number_is_refused(self):
+        changed = BODY.copy()
+        changed[3] = changed[3].replace("॥੧॥", "॥")
+        self.refusal(FakeClient(original(body=changed)), "FULL_TEXT_MISMATCH")
+
+    def test_non_ascii_space_is_not_treated_as_spacing(self):
+        changed = BODY.copy()
+        changed[0] = changed[0].replace(" ॥", "\u00a0॥")
+        with self.assertRaises(M.Refusal) as caught:
+            M.ingest(DAY, self.output, client=FakeClient(original(body=changed)), now=NOW)
+        self.assertIn(caught.exception.code, ("FULL_TEXT_MISMATCH", "ORIGINAL_SCHEMA", "ORIGINAL_ENCODING"))
+        self.assertFalse(self.output.exists())
+
+    def test_spacing_rule_does_not_hide_an_ambiguous_selection(self):
+        client = FakeClient(original(body=[line.replace(" ॥", "॥") for line in BODY]))
+        client.data[M.page_url(719)] = (page(719, [BEFORE, HEADING] + BODY + [HEADING] + BODY + [HEADING]), "text/plain")
+        self.refusal(client, "AMBIGUOUS_SELECTION")
+
+    def test_spacing_rule_keeps_the_complete_unit_boundary(self):
+        self.refusal(FakeClient(original(body=[line.replace(" ॥", "॥") for line in BODY[:-1]])), "END_BOUNDARY")
+
+    def test_witness_pages_are_fetched_once_across_both_passes(self):
+        client = FakeClient(original(body=[line.replace(" ॥", "॥") for line in BODY]))
+        self.admitted(client)
+        pages = [url for url, _ in client.calls if "/corpus/ang-" in url]
+        self.assertEqual(len(pages), len(set(pages)))
+
+    def test_key_functions_set_aside_only_ascii_space_beside_a_danda(self):
+        self.assertEqual(M.mark_spacing_key("ਕ ਖ ॥ ੧ ॥  ਗ"), "ਕ ਖ॥੧॥ਗ")
+        self.assertEqual(M.mark_spacing_key(" ਕ  ਖ ।ਗ "), "ਕ ਖ।ਗ")
+        self.assertNotEqual(M.mark_spacing_key("ਕਖ"), M.mark_spacing_key("ਕ ਖ"))
+        self.assertNotEqual(M.mark_spacing_key("ਕ\u00a0॥"), M.mark_spacing_key("ਕ ॥"))
+        self.assertNotEqual(M.mark_spacing_key("ਮਹਲਾ ੫"), M.mark_spacing_key("ਮਹਲਾ੫"), "spacing beside a numeral alone is compared")
+        self.assertEqual(M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪"))
+        self.assertNotEqual(M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੫"))
+
     def test_duplicate_complete_witness_sequence_is_refused(self):
         client = FakeClient()
         client.data[M.page_url(719)] = (page(719, [BEFORE, HEADING] + BODY + [HEADING] + BODY + [HEADING]), "text/plain")
