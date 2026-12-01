@@ -6,19 +6,19 @@ Builder record, 30 November 2026. Unreviewed. Tested with a simulated player onl
 
 Before this change the text moved only to lines the listener had marked by hand. A full Japji Sahib is several hundred lines, so in practice nobody would mark it all, and the text sat still.
 
-Now there is one new switch on the Listen page, on by default: **Keep pace between my marks**.
+Now there is one new switch on the Listen page: **Keep pace between my marks**. It starts **off**, so the page behaves exactly as it did before until the listener chooses it. (The first version of this change started it on; the independent review asked for off.)
 
 - Mark the line being recited **once**: the text starts moving from that line, assuming the text runs to the end of the recording. This is rough, and the page says so.
 - Mark a **second** line later on: the text now moves at this reciter's actual speed, measured from those two marks.
 - Every further mark corrects it. If the reciter speeds up or slows down, the newest marks decide the pace.
 - A line the listener marked is shown with a solid border ("Timed line"). A line the page worked out is shown with a dashed border ("Estimated line").
-- Turn the switch off and the page behaves exactly as it did before.
+- With the switch off, which is how the page opens, only marked lines are shown, as before.
 
 ## Rules it keeps
 
 1. **Marks are the only timings that are stored or exported.** An estimate is worked out again from the marks each time; it is never written into the listener's timing record, never exported, never imported.
 2. **A mark always wins.** At the moment of a mark, the marked line is shown, whatever the estimate would have said.
-3. **A marked pause or end stops the text.** No line is shown during a pause the listener marked.
+3. **A marked pause or end only stops the text at its own time.** No line is shown during a pause the listener marked, and a pause is never read as "the reading finished here". Before the pause the text moves exactly as it would with no pause marked; a pause that follows a marked line closely belongs to that line alone. (The first version treated "one line marked, then a pause" as the whole reading fitting in between, which raced the text to its last line. The independent review caught it; a test now holds the reviewer's case.)
 4. **A repeated or earlier line is the listener's decision.** If the reciter goes back, the listener marks it and the page shows exactly that. It is not smoothed over.
 5. **It reads the recording's own clock.** Changing playback speed, pausing or seeking needs no correction, because the page asks the player where the recording is, not how much time has passed.
 6. **No scripture text is touched.** The module only counts letters in lines the reader has already verified. It changes, reorders and stores nothing.
@@ -65,11 +65,12 @@ The test `tests/youtube-read-along-pace.mjs` repeats this measurement from `test
 - `listen/index.html`, `listen/read-along.css` — the switch and the dashed "estimated" style.
 - `collections/source-reader/read-along.bundle.mjs`, `tools/script-integrity/*`, `sw.js` — regenerated bundle, pins and offline list.
 - `tools/listen-pace-inventory.mjs`, `tools/listen-pace-record.mjs`, `tests/helpers/listen-pace-scope.mjs`, `evidence/listen-pace/change-scope.json` — the declared boundary of this change, checked before any earlier layer's guard runs.
-- `tests/youtube-read-along-pace.mjs` — 13 tests of the estimate.
+- `tests/youtube-read-along-pace.mjs` — 13 tests of the estimate, including the reviewer's pause case.
 
 ## To check it by hand
 
-1. Open the Listen page, choose Japji Sahib, load a recording.
+1. Open the Listen page, choose Japji Sahib, load a recording, and turn on "Keep pace between my marks".
 2. Play. When the reciter begins a line, tap that line and choose to mark it.
 3. Watch the dashed line move. A minute later, mark the line being recited again. The pace now belongs to that reciter.
-4. Turn "Keep pace between my marks" off: only the marked lines are shown, as before.
+4. Mark a pause: the highlight stops there and the text does not jump ahead.
+5. Turn "Keep pace between my marks" off: only the marked lines are shown, as before.

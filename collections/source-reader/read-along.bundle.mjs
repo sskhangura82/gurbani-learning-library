@@ -1592,12 +1592,11 @@ function estimateLineAt(map, pace2, mediaSeconds, durationSeconds) {
       return answer(walk(pace2, a, b, cue.at, msPerUnit2, time), PACE_BASIS.BETWEEN_MARKS, msPerUnit2);
     }
     if (b === null && a < total - 1) {
-      const stretch = next.at - cue.at, msPerUnit2 = measuredPace(cues, pace2, at);
-      if (msPerUnit2 !== null) {
-        if (stretch > SPARSE_STRETCH * pace2.weights[a] * msPerUnit2) return answer(walk(pace2, a, total, cue.at, msPerUnit2, time), PACE_BASIS.MEASURED_PACE, msPerUnit2);
-      } else if (at === 0 && cues.length === 2) {
-        const share = stretch / span(pace2, a, total);
-        return answer(walk(pace2, a, total, cue.at, share, time), PACE_BASIS.BETWEEN_MARKS, share);
+      const stretch = next.at - cue.at, measured = measuredPace(cues, pace2, at), durationMs2 = mediaTimeMs(durationSeconds);
+      const rough = measured === null && durationMs2 !== null && durationMs2 > cue.at ? (durationMs2 - cue.at) / span(pace2, a, total) : null;
+      const msPerUnit2 = measured ?? rough;
+      if (msPerUnit2 !== null && stretch > SPARSE_STRETCH * pace2.weights[a] * msPerUnit2) {
+        return answer(walk(pace2, a, total, cue.at, msPerUnit2, time), measured !== null ? PACE_BASIS.MEASURED_PACE : PACE_BASIS.TO_END_OF_RECORDING, msPerUnit2);
       }
     }
     return marked(next.at);

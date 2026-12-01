@@ -8,6 +8,8 @@
 //     listener's recent marks, so it follows this reciter's speed;
 //   - after a single mark, with nothing yet to measure, it assumes the remaining
 //     text runs to the end of the recording, and says so.
+// A marked pause or end only stops the text at its own time; it is never read as
+// "the reading finished here".
 // It reads only the media clock handed to it. It never reads wall-clock time,
 // never writes a mark, and returns null whenever it has nothing to go on. Every
 // result names its basis so the page can label it as an estimate.
@@ -124,15 +126,15 @@ export function estimateLineAt(map, pace, mediaSeconds, durationSeconds) {
       return answer(walk(pace, a, b, cue.at, msPerUnit, time), PACE_BASIS.BETWEEN_MARKS, msPerUnit);
     }
     if (b === null && a < total - 1) {
-      const stretch = next.at - cue.at, msPerUnit = measuredPace(cues, pace, at);
-      if (msPerUnit !== null) {
-        // Sparse marking before a pause: carry the measured pace on, up to the pause.
-        if (stretch > SPARSE_STRETCH * pace.weights[a] * msPerUnit) return answer(walk(pace, a, total, cue.at, msPerUnit, time), PACE_BASIS.MEASURED_PACE, msPerUnit);
-      } else if (at === 0 && cues.length === 2) {
-        // Two taps only, "it starts here" and "it ends here": the text from the
-        // marked line to its end fills that stretch.
-        const share = stretch / span(pace, a, total);
-        return answer(walk(pace, a, total, cue.at, share, time), PACE_BASIS.BETWEEN_MARKS, share);
+      // A marked pause only stops the text at its own time. It says nothing about how far the
+      // reciter got, so it never sets the pace. Before it, the pace comes from the listener's
+      // marks, or failing that from the recording's length; a pause close after the marked line
+      // belongs to that line alone.
+      const stretch = next.at - cue.at, measured = measuredPace(cues, pace, at), durationMs = mediaTimeMs(durationSeconds);
+      const rough = measured === null && durationMs !== null && durationMs > cue.at ? (durationMs - cue.at) / span(pace, a, total) : null;
+      const msPerUnit = measured ?? rough;
+      if (msPerUnit !== null && stretch > SPARSE_STRETCH * pace.weights[a] * msPerUnit) {
+        return answer(walk(pace, a, total, cue.at, msPerUnit, time), measured !== null ? PACE_BASIS.MEASURED_PACE : PACE_BASIS.TO_END_OF_RECORDING, msPerUnit);
       }
     }
     // The next line, a repeat, an earlier line or a close pause follows: this stretch is the marked line.

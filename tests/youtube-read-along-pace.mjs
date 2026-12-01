@@ -121,13 +121,36 @@ test('One mark alone gives a rough estimate to the end of the recording, and say
   assert.match(paceNote(PACE_BASIS.TO_END_OF_RECORDING), /Rough estimate/);
 });
 
-test('A marked pause or end stops the text; two taps, start and end, fill the whole text', () => {
-  const twoTaps = marks([15, 0], [1215, null]);
-  assert.equal(at(twoTaps, 15, 1300).index, 0);
-  assert.equal(at(twoTaps, 1214.9, 1300).index, ids.length - 1);
-  assert.equal(at(twoTaps, 600, 1300).basis, PACE_BASIS.BETWEEN_MARKS);
-  assert.equal(at(twoTaps, 1215, 1300), null, 'after the end mark no line is shown');
-  assert.equal(at(twoTaps, 1290, 1300), null);
+test('A marked pause only stops the text at its own time; it never implies the reading ended there', () => {
+  // The reviewer's case: line 1 marked at the start and a pause ten seconds later. The text must not race to its end.
+  // Before the pause the page shows exactly what it would show with no pause marked at all.
+  const early = marks([0, 0], [10, null]), start = marks([0, 0]);
+  for (const duration of [600, 3600, undefined]) {
+    for (const seconds of [0, 5, 9, 9.999]) {
+      const found = at(early, seconds, duration), free = at(start, seconds, duration);
+      assert.ok(found.index <= (free?.index ?? 0), 'never further on than the pace alone at ' + seconds + ' s');
+      assert.ok(found.index < 20, 'nowhere near the end of a ' + ids.length + '-line reading: line ' + (found.index + 1));
+    }
+    assert.equal(at(early, 10, duration), null, 'the pause shows no line');
+    assert.equal(at(early, 300, duration), null);
+  }
+  // With a long recording, ten seconds is less than the marked line itself would take: the line simply holds.
+  for (const seconds of [0, 5, 9.999]) {
+    assert.equal(at(early, seconds, 3600).index, 0);
+    assert.equal(at(early, seconds, 3600).basis, PACE_BASIS.MARKED);
+  }
+  assert.equal(at(early, 9, undefined).index, 0, 'and with no known recording length');
+  // A far pause after a single mark: the rough pace from the recording's length carries on up to the pause,
+  // exactly as it would with no pause marked, and the pause then stops it.
+  const far = marks([15, 0], [315, null]), alone = marks([15, 0]);
+  for (const seconds of [100, 200, 314.9]) assert.deepEqual({...at(far, seconds, 1215)}, {...at(alone, seconds, 1215)});
+  const reached = at(far, 314.9, 1215);
+  assert.equal(reached.basis, PACE_BASIS.TO_END_OF_RECORDING);
+  assert.ok(reached.index > 0 && reached.index < ids.length - 1, 'the pause does not pull the text to its last line');
+  assert.equal(at(far, 315, 1215), null, 'after the pause no line is shown');
+  assert.equal(at(far, 1200, 1215), null);
+  assert.equal(at(far, 200, undefined).index, 0, 'with no recording length the marked line simply holds until the pause');
+  assert.equal(at(far, 200, undefined).basis, PACE_BASIS.MARKED);
   // A close pause after carefully marked lines belongs to the last marked line alone.
   const careful = marks([0, 0], [6, 1], [12, 2], [19, null], [40, 3]);
   assert.equal(at(careful, 18.9, 900).index, 2);
@@ -140,6 +163,11 @@ test('A marked pause or end stops the text; two taps, start and end, fill the wh
   const later = at(sparse, 12 + (between(2, 4) * perUnit + 10) / 1000, 900);
   assert.equal(later.index, 4);
   assert.equal(later.basis, PACE_BASIS.MEASURED_PACE);
+  // Whatever the marks, the line shown just before a pause is never further on than the pace alone would reach.
+  for (const pauseAt of [20, 60, 180, 500]) {
+    const map = marks([10, 0], [pauseAt, null]), before = at(map, pauseAt - 0.001, 600), free = at(marks([10, 0]), pauseAt - 0.001, 600);
+    assert.ok(before.index <= free.index, 'pause at ' + pauseAt + ' s');
+  }
 });
 
 test('A repeated or earlier line is the listener’s decision and is never smoothed over', () => {
