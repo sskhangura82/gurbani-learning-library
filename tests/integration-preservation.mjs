@@ -86,7 +86,7 @@ test('Worker behavior, version, assets and current-byte bindings cannot be repin
   const manifest = values => original.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(values) + ';');
   for (const [worker, reason] of [
     [original + '\n// changed worker behavior\n', /worker behavior and private exclusions/],
-    [original.replace(FULL_GRANTH_VERSION, 'old-version'), /exact fresh combined worker version/],
+    [original.replace(/^const VERSION="[^"\n]+";$/m, 'const VERSION="old-version";'), /exact fresh combined worker version/],
     [manifest(missing), /exact 139-asset union/], [manifest(extra), /exact 139-asset union/],
     [manifest(wrongHash), /exact current offline bytes/]
   ]) await assert.rejects(() => integrationScope({readFile: name => name === 'sw.js' ? Buffer.from(worker) : read(name)}), reason);
