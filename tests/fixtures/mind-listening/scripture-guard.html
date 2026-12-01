@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'"><title>Scripture guard fixture</title></head>
+<body>
+<!-- Test fixture for tests/mind-listening-browser.mjs. It proves the listening
+     engine never hands Gurmukhi script, or anything marked data-gurbani, to a
+     synthetic voice. The Punjabi line is an everyday sentence ("this is an
+     ordinary remark written in Punjabi"). No scripture is stored in this file. -->
+<button type="button" id="ls-toggle">Listen</button> <span id="ls-status">Ready</span>
+<button type="button" class="ls-line" data-step="say">This sentence may be spoken.</button>
+<button type="button" class="ls-line" id="guard-gurmukhi" data-step="say">ਇਹ ਪੰਜਾਬੀ ਵਿੱਚ ਲਿਖੀ ਆਮ ਗੱਲ ਹੈ।</button>
+<div data-gurbani><button type="button" class="ls-line" id="guard-marked" data-step="say">A stand-in for a line of scripture, written in English letters.</button></div>
+<div id="guard-declared" data-step="quiet">A block the page itself marks as silent.</div>
+<button type="button" class="ls-line" data-step="say">This sentence may be spoken too.</button>
+<script src="../../../psychology/listening/listening.js" defer></script>
+</body></html>

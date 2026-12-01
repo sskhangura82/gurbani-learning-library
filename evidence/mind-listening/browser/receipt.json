@@ -1,0 +1,39 @@
+{
+  "schema": "glp.mind.listening.browser.v1",
+  "emulation": "Chromium, phone-sized viewport, stand-in voices. No real voice was heard. Not a physical iPhone.",
+  "checks": [
+    {
+      "name": "A speaking phone: all 18 sentences of a piece spoken in order, with four pauses that wait for the listener",
+      "detail": true
+    },
+    {
+      "name": "Nothing stored, fetched or sent while listening and typing a reflection",
+      "detail": true
+    },
+    {
+      "name": "All 9 pages load clean and fit a 320px screen; the shelf runs no script",
+      "detail": true
+    },
+    {
+      "name": "No speech feature: the page says so and the sentences pace silently",
+      "detail": true
+    },
+    {
+      "name": "A silent voice: after a short wait the page explains and paces silently",
+      "detail": true
+    },
+    {
+      "name": "A voice with no signals: the page keeps time by the clock and does not cut it off",
+      "detail": true
+    },
+    {
+      "name": "Scripture guard: Gurmukhi script, a block marked as Gurbani and a declared silent block were shown in silence; none reached the voice",
+      "detail": true
+    },
+    {
+      "name": "Without scripts: every sentence is readable and the page says why Listen does nothing",
+      "detail": true
+    }
+  ],
+  "status": "PASS"
+}
