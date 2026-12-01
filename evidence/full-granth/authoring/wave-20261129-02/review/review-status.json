@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T01:13:50.771Z",
+  "recordedAt": "2026-12-01T01:16:46.993Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -51259,6 +51259,86 @@
           "path": "review/claude-gauree-581-request.txt",
           "sha256": "b9f9864d7347450b88dc2b460ea73d97b674a6c5df864f7ec5962783b69235b7",
           "bytes": 630
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-93",
+      "title": "Chaubees Avtaar, group 93 (88L)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-93.md",
+      "currentManuscriptSha256": "a828f82ec04b0988c326beb1d0f1ee78e7276171972fb9674b6eb7ca15e4739c",
+      "currentManuscriptBytes": 18365,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-93-receipt.json",
+        "sha256": "22fa0fe509e4069d588e27d2428930249c1f83474b3fca7d62a1f4f59e1a067b",
+        "bytes": 2742
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check Gurdev and the printed explanatory wording at ਨਾਮ ਦਾਨ. Keep the narrator’s evaluation distinct from historical claims about Jain communities."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-93-request.txt",
+          "sha256": "68fcce5eb3c000d69c6759178455bb46092017b257d2b28e6ac26ee5af4536f6",
+          "bytes": 728
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-94",
+      "title": "Chaubees Avtaar, group 94 (W4G)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-94.md",
+      "currentManuscriptSha256": "0b3b82b830bdf94d6a2743ea1cd8eb933568bebd3cd3df42f6fca9ecc0db5cbe",
+      "currentManuscriptBytes": 8337,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-94-receipt.json",
+        "sha256": "ce8ebce3d886131884f1d0035d05cc19944549d0de392ae3c6420181d9000f69",
+        "bytes": 2737
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check scope of the final universal claim against the people who fled in the prior group and the exact placement of the variant printed colophon."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-94-request.txt",
+          "sha256": "e7cbbb3fd75130e3cb87f96a25a6653269f148b7202b724737a89a47ab7962a1",
+          "bytes": 711
         },
         "automaticRetryScheduled": false
       },
