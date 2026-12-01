@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T00:38:11.967Z",
+  "recordedAt": "2026-12-01T00:39:36.948Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -47979,6 +47979,46 @@
           "path": "review/claude-gauree-518-request.txt",
           "sha256": "e967099b038ff8036989913783302b0ddfe8e0098d04e3ff5d22fa5094451c4f",
           "bytes": 628
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-271",
+      "title": "Raag Gauree, group 271 (9T8)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-271.md",
+      "currentManuscriptSha256": "ab45909725369e4a517e0f04c48dceb310d2e867d56a884d53a9515274405940",
+      "currentManuscriptBytes": 17278,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-271-receipt.json",
+        "sha256": "8b21a5b1516a1e448deb9210d0816d9a4e6cea358dca6f23744f2ff9030a4031",
+        "bytes": 2735
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the different expansions of ਹਰਿ ਪੜੁ and the relation of the heron image to the address to the scholar."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-271-request.txt",
+          "sha256": "22ee39288416bdc9f850c8b4f3c3dd02cb7ecb71e6bd36b8f71c98ee975a2194",
+          "bytes": 682
         },
         "automaticRetryScheduled": false
       },
