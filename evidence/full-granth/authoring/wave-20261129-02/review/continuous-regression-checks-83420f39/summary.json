@@ -1,0 +1,157 @@
+{
+  "schema": "glp.existing-local-checks.v1",
+  "startedAt": "2026-11-30T23:58:17.146Z",
+  "completedAt": "2026-11-30T23:59:15.443Z",
+  "headBeforeCommit": "83420f3935e2461bc3d519e365f517067bd53b96",
+  "node": "v22.15.0",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/build-full-granth-curriculum.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.362,
+      "logPath": "review/continuous-regression-checks-83420f39/01.log",
+      "logSha256": "a91d7bd4e053250333d65db2320b1035179d8ebed3f4a2d49c8aaa6546f745bb",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/full-granth-curriculum.mjs",
+        "tests/full-granth-intake.mjs",
+        "tests/full-granth-ui.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.607,
+      "logPath": "review/continuous-regression-checks-83420f39/02.log",
+      "logSha256": "0eeedb47873d1562af8f19abaf1cd95a7fe4f4eeb9b2bb8469ef05a700b5c319",
+      "testCount": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/full-granth-lesson-intake.mjs",
+        "validate",
+        "evidence/full-granth/authoring/KKH/candidate.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.059,
+      "logPath": "review/continuous-regression-checks-83420f39/03.log",
+      "logSha256": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/integration-preservation.mjs",
+        "tests/psychology-room.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 20.485,
+      "logPath": "review/continuous-regression-checks-83420f39/04.log",
+      "logSha256": "631de66b53bdf2ce9dfd212265775eb2b80d3d5b939eaa8474b0fab3b84b44b3",
+      "testCount": 17,
+      "passedTests": 17,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.mjs",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs",
+        "tests/library-script-toolchain-lock.mjs",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 58.292,
+      "logPath": "review/continuous-regression-checks-83420f39/05.log",
+      "logSha256": "9f29a9ee0213ee3cbd34966881681a6f16cdb74a076adfd02d2b9a6de50fc0d9",
+      "testCount": 77,
+      "passedTests": 77,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.444,
+      "logPath": "review/continuous-regression-checks-83420f39/06.log",
+      "logSha256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.872,
+      "logPath": "review/continuous-regression-checks-83420f39/07.log",
+      "logSha256": "d37637ac95e22d7540941fbe630f2132d18219dc3e2d701d2ece8f3b5e8d0c09",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.047,
+      "logPath": "review/continuous-regression-checks-83420f39/08.log",
+      "logSha256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.153,
+      "logPath": "review/continuous-regression-checks-83420f39/09.log",
+      "logSha256": "8d4be3bf45448a9487db3110ce1d92845427d896e0258e188061f572f5e7f2bc",
+      "testCount": 5,
+      "passedTests": 5,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  ],
+  "scope": "Existing repository checks on the exact detached commit recorded here. Source-bound draft validation and manuscript parity are reported in the group receipts and corpus recount.",
+  "newTestCodeAdded": false,
+  "testCount": 123,
+  "passedTests": 123,
+  "failedTests": 0,
+  "skippedTests": 0
+}
