@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T01:18:52.997Z",
+  "recordedAt": "2026-12-01T01:22:21.167Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -51515,8 +51515,8 @@
       "title": "Raag Gauree, group 586 (8WW)",
       "groups": 1,
       "currentManuscript": "review/gauree-586.md",
-      "currentManuscriptSha256": "62817f1f6daa54472858bb8586e1b97db3e57e98152569b3f1a494a038c29e8e",
-      "currentManuscriptBytes": 9966,
+      "currentManuscriptSha256": "5c75c85e1770720cfef76117b24164d9975a8e1ab339c480f9bc8feb47ba87f7",
+      "currentManuscriptBytes": 10111,
       "modelStatus": "Written; first independent Claude review not yet performed.",
       "reviewedManuscriptSha256": null,
       "currentManuscriptMatchesLatestReviewedBytes": false,
@@ -51525,20 +51525,20 @@
       "firstPassReadingIncomplete": false,
       "pendingRecheck": null,
       "latestAmendment": {
-        "path": "research/gauree-586-receipt.json",
-        "sha256": "eb46f36306874bd45624a067e8efbed4f4ce90c7cfef3d1a5fe0bd1d9ed2ab91",
-        "bytes": 2769
+        "path": "review/gauree-586-source-correction.json",
+        "sha256": "9ea9930c13990bc519ee12941e95bb2d0f074713c5c2f8ba698944d4e8421386",
+        "bytes": 4913
       },
       "reportChain": [],
       "openQuestions": [
-        "Check the two possible subjects in the opening line."
+        "Check the revised comparison at the opening against both Punjabi witnesses."
       ],
       "pendingFirstReview": {
         "status": "UNPERFORMED_NO_CLAUDE_CALL",
         "request": {
-          "path": "review/claude-gauree-586-request.txt",
-          "sha256": "79af7be6d8ca730eef5e9be4a9646a281c66bbf51efe611c7539218b38f4c497",
-          "bytes": 613
+          "path": "review/claude-gauree-586-current-request.txt",
+          "sha256": "8ec5bfc7ae5ff4d26a7e5f94407b4bb27f9d1d3bd986f77a816dea5fa92b2ed6",
+          "bytes": 662
         },
         "automaticRetryScheduled": false
       },
@@ -51699,6 +51699,366 @@
           "path": "review/claude-gauree-590-request.txt",
           "sha256": "242854c83524a27b2e60ff1c5fd184a419bac35ea296428e230a4e1cad449d05",
           "bytes": 617
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-591",
+      "title": "Raag Gauree, group 591 (MAH)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-591.md",
+      "currentManuscriptSha256": "5d05aec7dd4d1cf987b7af8c204ba556d01e8aa49c60d80aa2aaeb1b774f08db",
+      "currentManuscriptBytes": 7321,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-591-receipt.json",
+        "sha256": "962fba46714b711d1e8dfc9102ef809ecc81cb0cf9cc01ca4d92d08135ddb882",
+        "bytes": 2767
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check what the commentaries add to the picture of wandering."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-591-request.txt",
+          "sha256": "bd31f4d1a69531a3eaa16444b99ff14e2aa8c67b4cab34b07825a7ea80d80f9d",
+          "bytes": 621
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-592",
+      "title": "Raag Gauree, group 592 (B34)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-592.md",
+      "currentManuscriptSha256": "9075ce1e76e33083abea33996581c09acd86a203f8cdc16ad507823168f44cbb",
+      "currentManuscriptBytes": 9533,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-592-receipt.json",
+        "sha256": "152bde8b939fcd49eb2a500587477581ac1cfdfd384acb56fcae53acf552eb6a",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the sustained first person in the petition."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-592-request.txt",
+          "sha256": "43a0dc66cfc5353bf01238c22645158d6e5db4280b20e4a43a991966d9727565",
+          "bytes": 610
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-593",
+      "title": "Raag Gauree, group 593 (U7A)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-593.md",
+      "currentManuscriptSha256": "e981505f16b215c113178dda218ea1f23751cba6aae4307cd8a06444b52d173b",
+      "currentManuscriptBytes": 9678,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-593-receipt.json",
+        "sha256": "e3004f83b3f89dfcc1d39808b6365ebf1e551be6a238ab35e5adcfe26ef96dfb",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the commentaries on being satisfied after tasting."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-593-request.txt",
+          "sha256": "44369807fa0c028df470490ab02a0888835f2ff50988837b8f3becdbbaf0fa70",
+          "bytes": 617
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-594",
+      "title": "Raag Gauree, group 594 (T4F)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-594.md",
+      "currentManuscriptSha256": "d2e02d6119dfc8f96564b67ee9dc1e791434cdebc9022f03c9aa233ea46f15be",
+      "currentManuscriptBytes": 9870,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-594-receipt.json",
+        "sha256": "0c8b06e39186d07ff17584b5776a4adbe98f49b7b2a5204404a80bb4c6644cbf",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the change in order between the first two commentary entries and the pinned lines."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-594-request.txt",
+          "sha256": "b384237df6ab071e39edc4bdd1c12af6175186a2e40e862aef8ae68cf79a4de3",
+          "bytes": 649
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-595",
+      "title": "Raag Gauree, group 595 (VD2)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-595.md",
+      "currentManuscriptSha256": "a38a32263bf6dd8094bf54cbc01b68c89d16163cc37c9b7a67ccd7a8b7b58e3a",
+      "currentManuscriptBytes": 10285,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-595-receipt.json",
+        "sha256": "e3024d6cdda3c47aed1c36c3a3cb7b018af227598fdae4a43a8a0a394a3b3492",
+        "bytes": 2770
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the two explanations of labour not being lost."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-595-request.txt",
+          "sha256": "09f49b21004b78a4bafe3dca706d7e3a3b6269345a69b4ab701abb40ce6a9431",
+          "bytes": 613
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-596",
+      "title": "Raag Gauree, group 596 (GDB)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-596.md",
+      "currentManuscriptSha256": "8c2021fae426814bad0a2f6a5c192f0c011b7cd1fce6ad724861183f68354d6f",
+      "currentManuscriptBytes": 9770,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-596-receipt.json",
+        "sha256": "28570f2811e64ba2c5fdb37f33246ff2684606c9e24cec7d332796a8806881ba",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the different emphases in the triple invitation to remember."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-596-request.txt",
+          "sha256": "07b99ce0526755db94ce50ae8d9f6d2f721f309dba04ec415a8aec879f00139a",
+          "bytes": 627
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-597",
+      "title": "Raag Gauree, group 597 (BAP)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-597.md",
+      "currentManuscriptSha256": "e34e307b52c969ca386d460bb0161f4a2f47c57d0eac5a58f94387ee8fba4b6a",
+      "currentManuscriptBytes": 9495,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-597-receipt.json",
+        "sha256": "ef6977f503a14da613a58d849f555d446b93de99fe20ce29584cc1f513ca5f26",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the range of senses for ਸੁਆਉ and the final petition."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-597-request.txt",
+          "sha256": "fe01bccd469e5d574e331d7d93fb5e5077e48e2ab18dc2ee83c8665f9870401d",
+          "bytes": 627
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-598",
+      "title": "Raag Gauree, group 598 (0NR)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-598.md",
+      "currentManuscriptSha256": "46a681c33b0363a87a3355821498d5a1d32699e99719bc01cb1d05665e835586",
+      "currentManuscriptBytes": 9725,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-598-receipt.json",
+        "sha256": "fae9723b9e4c25a4eb406380f383a39c08546e3e00055cb4580ddda81fe4065d",
+        "bytes": 2769
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the referent of love in ਭਗਤਿ ਵਛਲ."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-598-request.txt",
+          "sha256": "6c94c3c7d6d2f53914f8059a60ff929d8babc2835ef05e5f61f43c237c3512d2",
+          "bytes": 614
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "gauree-599",
+      "title": "Raag Gauree, group 599 (5HC)",
+      "groups": 1,
+      "currentManuscript": "review/gauree-599.md",
+      "currentManuscriptSha256": "b54877d7d43532c4a5c65285db58a3980f73136959576df74faa901a540f324e",
+      "currentManuscriptBytes": 10170,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/gauree-599-receipt.json",
+        "sha256": "7d3e13da86563ec8858c282b99ee01c9cc4a59e8db02416c50bb54d7a22b30f9",
+        "bytes": 2770
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check how the comparisons of reward lead to the request for company."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-gauree-599-request.txt",
+          "sha256": "13eb9c9a41ce419b345c4ed02916b8c013a789d541c6cadff0911c0d63b8cbba",
+          "bytes": 629
         },
         "automaticRetryScheduled": false
       },

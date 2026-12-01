@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਕੀਮਤੀ ਜੀਵਨ ਦੀ ਸਫਲਤਾ
 
-Canonical SHA-256: 4546817bdf9e1a886983b102da3f27bf241125854b59e815be47fa8fa1fbbcd0
+Canonical SHA-256: 7a8fdcda98b4e071a4831dde544e58179a8cc89e1e4fcc6ba775612ed0a4ea66
 
 Pinned group SHA-256: 3c65b08f150c83225e79af277607b0ecf5e85f749e8ec675c9d8c2402e3ea374
 
@@ -106,9 +106,9 @@ Nanak, the heart then receives its longed-for fruit.
 
 Rows: FLK6 · Sources: original, companion
 
-Faridkot allows the opening to mean that the person who considers reality is called true, even supplying the scriptures as those who say so. Sahib Singh reads the true servant as the one speaking the essential consideration. The position of ਕਹੈ matters for whose judgment is being heard.
+Sahib Singh understands the opening as describing someone who truly lives as a human being by reflecting in praise of the Divine. Faridkot describes the person who reflects on true spiritual knowledge as being called true, and offers scripture as the voice affirming this. The difference lies in how the commentators explain the reflection and the recognition it brings.
 
-ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਤੱਤ ਦੀ ਵਿਚਾਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਸੱਚਾ ਕਿਹਾ ਜਾਣਾ ਲੈਂਦਾ ਹੈ ਤੇ ਇਕ ਅਰਥ ਵਿਚ ਵੇਦ-ਸ਼ਾਸਤਰ ਨੂੰ ਕਹਿਣ ਵਾਲੇ ਦੱਸਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਸੱਚੇ ਸੇਵਕ ਨੂੰ ਤੱਤ ਦੀ ਗੱਲ ਕਹਿਣ ਵਾਲਾ ਸਮਝਦੇ ਹਨ। ‘ਕਹੈ’ ਨੂੰ ਕਿਵੇਂ ਜੋੜੀਏ, ਇਸ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਕਿਸ ਦਾ ਬਚਨ ਸੁਣ ਰਹੇ ਹਾਂ।
+ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿਚ ਪਾਰਬ੍ਰਹਮ ਦੀ ਸਿਫ਼ਤਿ ਵਾਲੀ ਸੋਚ ਰੱਖਣ ਵਾਲਾ ਸਚਮੁੱਚ ਮਨੁੱਖ ਹੈ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਯਥਾਰਥ ਗਿਆਨ ਦੀ ਵਿਚਾਰ ਕਰਨ ਵਾਲੇ ਨੂੰ ਸੱਚਾ ਕਿਹਾ ਜਾਣਾ ਲੈਂਦਾ ਹੈ ਤੇ ਇਕ ਅਰਥ ਵਿਚ ਵੇਦ-ਸ਼ਾਸਤਰ ਨੂੰ ਇਸ ਦੀ ਗਵਾਹੀ ਦਿੰਦੇ ਦੱਸਦਾ ਹੈ। ਫ਼ਰਕ ਵਿਚਾਰ ਦੀ ਕਿਸਮ ਤੇ ਉਸ ਨਾਲ ਮਿਲਦੀ ਪਛਾਣ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਹੈ।
 
 Rows: VFBQ, U321, ZX2F, 4XVU · Sources: original, darpan, faridkot-288, companion
 
