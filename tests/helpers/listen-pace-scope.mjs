@@ -120,7 +120,7 @@ export async function listenPaceScope({readFile = read, listFiles = files} = {})
   // Offline worker: same behaviour and asset list, fresh version, current bytes for this layer's four entries.
   const after = worker((await current('sw.js')).toString()), old = worker(prior('sw.js').toString());
   assert.equal(after.behavior, old.behavior, 'worker behavior and private exclusions remain unchanged');
-  assert.equal(after.version, LISTEN_PACE_VERSION, 'exact fresh worker version for the keep-pace layer');
+  assert.equal(after.version, LISTEN_PACE_VERSION, 'exact fresh combined worker version for the keep-pace layer');
   assert.notEqual(after.version, old.version, 'offline cache must not reuse the parent version');
   assert.deepEqual(Object.keys(after.assets).sort(), Object.keys(old.assets).sort(), 'this layer adds or removes no offline asset');
   for (const [asset, target] of Object.entries(LISTEN_PACE_OFFLINE)) {
