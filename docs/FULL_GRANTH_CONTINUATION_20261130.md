@@ -16,6 +16,22 @@ Checkpoint 20261201T011424Z. Work continues on draft PR [#92](https://github.com
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
 
+## Current Work session
+
+This session added 101 groups covering 1,086 original rows. The manuscript and matching source-inspection file for each addition have been reconciled with the authoring copy. The [session record](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-work-session-20261201T011528Z.json) gives their SHA-256 hashes, both corpus denominators, the review state and the pinned source chunks for resuming. The [regression results](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-regression-checks-351a701a/summary.json) record nine checks and 123 passing tests on manuscript commit `351a701a283c98594ff5f98531785fde70c04e1d`.
+
+| Passage | Next unwritten group | Pinned unit | Original rows | Remaining reserved ranges |
+| --- | ---: | --- | ---: | --- |
+| Raag Gauree | 272 | 9XP | 27 | 272–320, 636–685 |
+| Raag Gauree | 345 | 7XF | 3 | 345–370, 686–735 |
+| Raag Gauree | 371 | D5M | 3 | 371–419, 736–785 |
+| Sukhmani Sahib within Raag Gauree | 582 | H70 | 3 | 582–635 |
+| Chaubees Avtaar | 146 | S8J | 33 | 146–190, 301–355 |
+| Chaubees Avtaar | 93 | 88L | 31 | 93–100, 191–245 |
+| Chaubees Avtaar | 117 | 7H6 | 73 | 117–145, 246–300 |
+
+The previous [session handoff](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-work-session-20261130.json) remains available. Every reviewed and unreviewed count is retained in its own register.
+
 ## Measured progress
 
 | Collection | Written groups / pinned groups | Written rows / pinned rows |
