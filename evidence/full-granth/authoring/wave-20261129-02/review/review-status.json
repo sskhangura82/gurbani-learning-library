@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T01:25:07.661Z",
+  "recordedAt": "2026-12-01T01:26:33.623Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -52219,6 +52219,86 @@
           "path": "review/claude-chaubees-98-request.txt",
           "sha256": "61209f5f78cd2743ee18dd78e30559abde27cbb68ecc12dddb72154890c3db6d",
           "bytes": 697
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-99",
+      "title": "Chaubees Avtaar, group 99 (EZ1)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-99.md",
+      "currentManuscriptSha256": "258b3577016619668e8fcc5a4d596f89030ff0d6525ea9e6709f685165d5e2d0",
+      "currentManuscriptBytes": 8644,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-99-receipt.json",
+        "sha256": "fb2a08af0471b03e140c59d2bae5ee88a94d9ef678a77e0170c6058930b5ed15",
+        "bytes": 2740
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the subject of the last line and avoid harmonising the two readings."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-99-request.txt",
+          "sha256": "f7f1006ef588825fe1e67fb759a3d7f7123749c11ccdfe97dd74421b641fc961",
+          "bytes": 641
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-100",
+      "title": "Chaubees Avtaar, group 100 (1WE)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-100.md",
+      "currentManuscriptSha256": "50fdd72e0c7a2d877049b4fc51a10af0dc48f6e37f68e1bad9a5a4231acfa674",
+      "currentManuscriptBytes": 10152,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-100-receipt.json",
+        "sha256": "b3ae44276a42d087c7c35b0c184b994ccbd69b67618c574181b617b09db32e60",
+        "bytes": 2741
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the plural verbs, the attribution of the different ancestral-rite readings, and the narration of observances without making them prescriptions."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-100-request.txt",
+          "sha256": "bf53b91726641aadc8225af9b7c5f3d95d0d3564f99ca7df01fb28d1c095fb18",
+          "bytes": 719
         },
         "automaticRetryScheduled": false
       },
