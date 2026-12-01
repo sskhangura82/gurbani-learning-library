@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-12-01T00:47:07.061Z",
+  "recordedAt": "2026-12-01T00:50:33.913Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "3b8f30c4b8cedb1a6941e34b2150e55e5a913404",
+  "headBeforeManifest": "edb4fab05da9509dc105d36c2867c0157947136a",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 1297,
-    "sourceRows": 18459,
-    "sections": 2636,
-    "bilingualParagraphs": 12157,
-    "wordNotes": 3436
+    "groups": 1301,
+    "sourceRows": 18494,
+    "sections": 2640,
+    "bilingualParagraphs": 12176,
+    "wordNotes": 3444
   },
   "combinedNewCounts": {
-    "groups": 1400,
-    "sourceRows": 20365,
-    "sections": 3113,
-    "bilingualParagraphs": 14340,
-    "wordNotes": 3846
+    "groups": 1404,
+    "sourceRows": 20400,
+    "sections": 3117,
+    "bilingualParagraphs": 14359,
+    "wordNotes": 3854
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 1400,
-    "allLocatedDraftGroups": 1403,
-    "allLocatedDraftSourceRows": 20391,
-    "groupsWithoutLocatedFullThreeLevelDraft": 9616,
-    "sourceRowsWithoutLocatedDraft": 107922,
-    "groupCoveragePercent": 12.73255286323623,
-    "rowCoveragePercent": 15.89160880035538,
+    "newDraftGroups": 1404,
+    "allLocatedDraftGroups": 1407,
+    "allLocatedDraftSourceRows": 20426,
+    "groupsWithoutLocatedFullThreeLevelDraft": 9612,
+    "sourceRowsWithoutLocatedDraft": 107887,
+    "groupCoveragePercent": 12.768853797985297,
+    "rowCoveragePercent": 15.918885849446276,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -59,12 +59,12 @@
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 537,
-      "locatedDraftGroups": 538,
-      "locatedDraftRows": 9226,
-      "remainingGroups": 4932,
-      "groupCoveragePercent": 9.83546617915905,
-      "rowCoveragePercent": 13.616104371439535
+      "newDraftGroups": 541,
+      "locatedDraftGroups": 542,
+      "locatedDraftRows": 9261,
+      "remainingGroups": 4928,
+      "groupCoveragePercent": 9.908592321755027,
+      "rowCoveragePercent": 13.667758788630124
     }
   ],
   "sectionCoverage": [
@@ -185,7 +185,7 @@
       "sectionId": "QUTV",
       "title": "Chaubees Avtaar",
       "sourceGroups": 1498,
-      "locatedDraftGroups": 96,
+      "locatedDraftGroups": 100,
       "completeDraftCoverage": false
     }
   ],
@@ -1370,7 +1370,11 @@
       "chaubees-10",
       "chaubees-11",
       "chaubees-12",
-      "chaubees-13"
+      "chaubees-13",
+      "chaubees-14",
+      "chaubees-15",
+      "chaubees-16",
+      "chaubees-17"
     ],
     "currentWaveFirstPassCohorts": 18,
     "currentWaveFirstPassGroups": 115,
@@ -1395,7 +1399,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "5551866195e6ce6d6deba68ad1476aaa57659994e770c3b6c1ded431abf82bf7"
+      "sha256": "8c1870f7ab8062fd0afc2d7133d31cdef1004a1068b40e51428ad96f2381cf35"
     }
   },
   "firstWave": {
@@ -72265,6 +72269,234 @@
           "path": "research/chaubees-13-sources.json",
           "sha256": "f1488ccac28f1b7b71ab84dd8f3caed15514829b13b698aca577c853df51cf06",
           "bytes": 4224
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-14",
+      "title": "Chaubees Avtaar, group 14 (1D3)",
+      "collection": "dasam",
+      "ids": [
+        "1D3"
+      ],
+      "manuscript": "review/chaubees-14.md",
+      "initialReceipt": "research/chaubees-14-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-14-request.txt",
+      "openQuestions": [
+        "Review animal identification in verse 3 and the title differences."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-14.md",
+        "sha256": "e7311d1c1a8c670c6fc48cfec2ec2a21bad5d081168698e76307c192e7e17901",
+        "bytes": 11308,
+        "verifiedTeachingNoteReflectionStrings": 20
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-14-receipt.json",
+        "sha256": "ab900ebefd94db1ef98c45d6c2a4c504cf78e83977df7f73231de784f104834b",
+        "bytes": 2741
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-14.md",
+          "sha256": "e7311d1c1a8c670c6fc48cfec2ec2a21bad5d081168698e76307c192e7e17901",
+          "bytes": 11308
+        },
+        {
+          "path": "review/claude-chaubees-14-request.txt",
+          "sha256": "53d965207c085467cec08bde9a533aeaad62484037f5799c6f1321714fc24ab5",
+          "bytes": 633
+        },
+        {
+          "path": "research/chaubees-14-receipt.json",
+          "sha256": "ab900ebefd94db1ef98c45d6c2a4c504cf78e83977df7f73231de784f104834b",
+          "bytes": 2741
+        },
+        {
+          "path": "research/chaubees-14-sources.json",
+          "sha256": "90449a5b9b05eefda9b9c27dae353ed0e899ff8ea458f8ae24c4300abd95e269",
+          "bytes": 3238
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-15",
+      "title": "Chaubees Avtaar, group 15 (967)",
+      "collection": "dasam",
+      "ids": [
+        "967"
+      ],
+      "manuscript": "review/chaubees-15.md",
+      "initialReceipt": "research/chaubees-15-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-15-request.txt",
+      "openQuestions": [
+        "Review the tree and Lakshmi readings across all three witnesses."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 5,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-15.md",
+        "sha256": "233e92cddb6da03e3ee896373cc68e55a37b28be457d32a15c8e4149a889b5ce",
+        "bytes": 6641,
+        "verifiedTeachingNoteReflectionStrings": 14
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-15-receipt.json",
+        "sha256": "4c98fc3de7bd55203bc7079f33bf6b5a60ee651d8f0bba5fdc91ca336f7a6cfb",
+        "bytes": 2736
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-15.md",
+          "sha256": "233e92cddb6da03e3ee896373cc68e55a37b28be457d32a15c8e4149a889b5ce",
+          "bytes": 6641
+        },
+        {
+          "path": "review/claude-chaubees-15-request.txt",
+          "sha256": "d0404bd63e3a9103bf31a2c17446a9af3bcf8e51a62377fec9ad465f4929af61",
+          "bytes": 631
+        },
+        {
+          "path": "research/chaubees-15-receipt.json",
+          "sha256": "4c98fc3de7bd55203bc7079f33bf6b5a60ee651d8f0bba5fdc91ca336f7a6cfb",
+          "bytes": 2736
+        },
+        {
+          "path": "research/chaubees-15-sources.json",
+          "sha256": "2df7014b4a9dafde74864f476d60729565f4418accebae0db11ca78c27f93a0e",
+          "bytes": 2708
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-16",
+      "title": "Chaubees Avtaar, group 16 (KAK)",
+      "collection": "dasam",
+      "ids": [
+        "KAK"
+      ],
+      "manuscript": "review/chaubees-16.md",
+      "initialReceipt": "research/chaubees-16-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-16-request.txt",
+      "openQuestions": [
+        "Check the opening agricultural image and the translation of the visible light."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 5,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-16.md",
+        "sha256": "1424af9e418a5f6dbc747fc40069a7ddca47725c1e83ccb6751a524bc31efd79",
+        "bytes": 7463,
+        "verifiedTeachingNoteReflectionStrings": 14
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-16-receipt.json",
+        "sha256": "fdfa8fe0d0c6a4ab904383ad773b6f2c7b9937e315f123e7bf2ad5131f7923cf",
+        "bytes": 2737
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-16.md",
+          "sha256": "1424af9e418a5f6dbc747fc40069a7ddca47725c1e83ccb6751a524bc31efd79",
+          "bytes": 7463
+        },
+        {
+          "path": "review/claude-chaubees-16-request.txt",
+          "sha256": "7e51cb7114f628566d4c37ed4e7c47c01af7abf17254da9f924ebbcae9bfd3cb",
+          "bytes": 645
+        },
+        {
+          "path": "research/chaubees-16-receipt.json",
+          "sha256": "fdfa8fe0d0c6a4ab904383ad773b6f2c7b9937e315f123e7bf2ad5131f7923cf",
+          "bytes": 2737
+        },
+        {
+          "path": "research/chaubees-16-sources.json",
+          "sha256": "5f6203347294e997e3a5ead9542dcefdd1abe0cd830b89c791d7a60f5671a2c9",
+          "bytes": 2731
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-17",
+      "title": "Chaubees Avtaar, group 17 (9P1)",
+      "collection": "dasam",
+      "ids": [
+        "9P1"
+      ],
+      "manuscript": "review/chaubees-17.md",
+      "initialReceipt": "research/chaubees-17-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-17-request.txt",
+      "openQuestions": [
+        "Review the deer-sound gloss and the wording of the closing formula."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 6,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-17.md",
+        "sha256": "eae4175d01546ebcd5d194b44a2ac59cd8a05ddfef29043606d387a262c3f4f8",
+        "bytes": 7231,
+        "verifiedTeachingNoteReflectionStrings": 14
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-17-receipt.json",
+        "sha256": "b66a74de8940c82d883bed742ac2e894865b7945f82ac3b0bc6d8b342115bd91",
+        "bytes": 2737
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-17.md",
+          "sha256": "eae4175d01546ebcd5d194b44a2ac59cd8a05ddfef29043606d387a262c3f4f8",
+          "bytes": 7231
+        },
+        {
+          "path": "review/claude-chaubees-17-request.txt",
+          "sha256": "c6be5b22f47680f02d6a21ad301fdc78dc0aa9cb4c69fb851e11694a76d9ef1d",
+          "bytes": 634
+        },
+        {
+          "path": "research/chaubees-17-receipt.json",
+          "sha256": "b66a74de8940c82d883bed742ac2e894865b7945f82ac3b0bc6d8b342115bd91",
+          "bytes": 2737
+        },
+        {
+          "path": "research/chaubees-17-sources.json",
+          "sha256": "7c9e1e4ebed6b0d81683dd4daeb5c43754436d7d0956b02fff353a3d7f58a3c7",
+          "bytes": 3114
         }
       ],
       "modelReports": [],
@@ -148797,6 +149029,242 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "dasam",
+      "id": "1D3",
+      "cohort": "chaubees-14",
+      "path": "drafts/dasam/1D3.json",
+      "sha256": "d3def77d98a5eded48bf94284dfe799293fb3b78675dd06052b6f7c053d4ed6e",
+      "bytes": 17299,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "1D3",
+        "unitSha256": "3da31d9875494412333f5d581d9504129b85cc1da5d8ff65fb62fc24287bbd1c"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 14,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 19,
+        "sections": 1,
+        "bilingualParagraphs": 7,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "1D3",
+          "unitSha256": "3da31d9875494412333f5d581d9504129b85cc1da5d8ff65fb62fc24287bbd1c"
+        },
+        "sections": 1,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "5fd1127efc6bf2bb0176fefb0da212073557d1dc915d740834c3fde343fb9695",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "967",
+      "cohort": "chaubees-15",
+      "path": "drafts/dasam/967.json",
+      "sha256": "ca7827c3bcfe7570b6be149229cca86df6a0632f7753c9c7427a46141097d548",
+      "bytes": 9634,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "967",
+        "unitSha256": "b140901e31b72cbd8572b1d3ed947c3c90d5132a067172887d773e10bf990f7d"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 15,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 5,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "967",
+          "unitSha256": "b140901e31b72cbd8572b1d3ed947c3c90d5132a067172887d773e10bf990f7d"
+        },
+        "sections": 1,
+        "sourceRows": 5,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "52eeca319c668ce5fd9ee49bde4ec6ef12ad85c29f4336d9e1960e7dcdd8fcda",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "KAK",
+      "cohort": "chaubees-16",
+      "path": "drafts/dasam/KAK.json",
+      "sha256": "af7f1fdeb328bc6267929aec4b3f25c92289cb01fdbe8651360140db536276b6",
+      "bytes": 10463,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "KAK",
+        "unitSha256": "e263df9f098b38f0147586d11ba1733852c7ae4979392e352049d9771e6d30e0"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 16,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 5,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "KAK",
+          "unitSha256": "e263df9f098b38f0147586d11ba1733852c7ae4979392e352049d9771e6d30e0"
+        },
+        "sections": 1,
+        "sourceRows": 5,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "458f0131e442797dc6ac3dbff4f2ab2f119d19f8446cf8ba8de6dbae61be5988",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "collection": "dasam",
+      "id": "9P1",
+      "cohort": "chaubees-17",
+      "path": "drafts/dasam/9P1.json",
+      "sha256": "c151b7f9eab95ce567e6b94ada8761e156832754849907754ac906c3947e4055",
+      "bytes": 10406,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "9P1",
+        "unitSha256": "aa67a58c1e7d856c58a559c7aa66baac98134e2c77a9150aa588a559dafc4be6"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 17,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 6,
+        "sections": 1,
+        "bilingualParagraphs": 4,
+        "wordNotes": 2
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "9P1",
+          "unitSha256": "aa67a58c1e7d856c58a559c7aa66baac98134e2c77a9150aa588a559dafc4be6"
+        },
+        "sections": 1,
+        "sourceRows": 6,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "6315554b0f2a8677ebbe80cbbd6f7b815d4e86671a264f6b4f3f2b14039143ba",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -151045,13 +151513,13 @@
         "NAZ",
         "60U",
         "U03",
-        "K4N"
-      ],
-      "missingDrafts": [
+        "K4N",
         "1D3",
         "967",
         "KAK",
-        "9P1",
+        "9P1"
+      ],
+      "missingDrafts": [
         "TKE"
       ]
     },
@@ -151231,8 +151699,8 @@
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 18459,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 33780,
+    "currentManuscriptOriginalRowsChecked": 18494,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 33842,
     "uniqueGroupsAndRows": true
   },
   "protected": {
