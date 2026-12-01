@@ -20,6 +20,7 @@ import hashlib
 import html
 import io
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -28,6 +29,9 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import daily          # noqa: E402  (same folder)
+import youtube_key    # noqa: E402
 ROOT = HERE.parent
 NOT_THE_APP = ("evidence/", "tests/", "tools/", "docs/", "research/", "content-intake/", ".github/", "delivery/")
 
@@ -151,6 +155,11 @@ def main():
         source = Path(scratch) / "src"
         run("git", "-C", str(ROOT), "worktree", "add", "--detach", "--quiet", str(source), entry["sha"])
         try:
+            daily_report = None
+            if entry.get("daily") and (source / "tools/ingest-hukamnama.py").exists():
+                signing_key = os.environ.get("GLP_DAILY_TEST_SIGNING_KEY_PEM") if entry["daily"].get("import", True) else None
+                daily_report = daily.prepare(source, live=entry["daily"].get("live"), key_pem=signing_key or None,
+                                             days=int(entry["daily"].get("days", 7)))
             mode, packager_report = package_lane(source, out)
         finally:
             run("git", "-C", str(ROOT), "worktree", "remove", "--force", str(source))
@@ -172,6 +181,15 @@ def main():
             entry=html.escape(entry_page), cards=cards), encoding="utf-8")
     (out / "_headers").write_text(HEADERS, encoding="utf-8")
 
+    # Optional, both off unless their secret is saved: the YouTube check for Listen Along, and the daily status note.
+    youtube_report = {"youtubeProviderKeyConfigured": False}
+    if os.environ.get("GLP_YOUTUBE_DATA_API_KEY"):
+        try:
+            youtube_report = youtube_key.apply(out, os.environ["GLP_YOUTUBE_DATA_API_KEY"])
+        except youtube_key.KeyRefusal as refusal:
+            youtube_report = {"youtubeProviderKeyConfigured": False, "notApplied": str(refusal)}
+    if daily_report is not None:
+        (out / daily.STATUS_FILE).write_text(json.dumps(daily_report, indent=1) + "\n", encoding="utf-8")
     files = sorted(path for path in out.rglob("*") if path.is_file())
     largest = max(files, key=lambda path: path.stat().st_size)
     total = sum(path.stat().st_size for path in files)
@@ -180,6 +198,7 @@ def main():
         "lane": entry["alias"], "title": entry["title"], "branch": entry["branch"], "commit": entry["sha"],
         "key": entry["key"], "built": built, "howBuilt": mode, "packager": packager_report,
         "overlays": overlays, "openFirst": "preview-additions.html" if overlays else entry_page,
+        "dailyHukamnama": daily_report, "youtube": youtube_report,
         "files": len(files) + 1, "bytes": total,
         "largestFile": {"path": str(largest.relative_to(out)), "bytes": largest.stat().st_size},
         "notInThisPreview": entry.get("alsoAhead", []),

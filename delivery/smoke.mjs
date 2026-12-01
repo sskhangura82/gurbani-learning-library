@@ -103,6 +103,36 @@ try {
     check('the "what is in this preview" page opens', shown.status() === 200);
   }
 
+  // 3b. Listen Along loads under its integrity pin; if the YouTube key was put in, the served bundle has it.
+  if ((await answer('/listen/index.html')).status === 200) {
+    const blocked = [];
+    const watch = message => { if (message.type() === 'error' && /integrity|digest/i.test(message.text())) blocked.push(message.text().slice(0, 120)); };
+    page.on('console', watch);
+    const shown = await page.goto(`${base}/listen/index.html`, {waitUntil: 'load'});
+    await page.waitForTimeout(500);
+    page.off('console', watch);
+    check('Listen Along opens and its script passes its integrity pin', shown.status() === 200 && blocked.length === 0, blocked.join(' | '));
+    if (receipt.youtube?.youtubeProviderKeyConfigured) {
+      const bundle = await (await answer('/collections/source-reader/read-along.bundle.mjs')).text();
+      check('the YouTube check is switched on in the served bundle', !bundle.includes('YOUTUBE_DATA_API_KEY = ""') && /YOUTUBE_DATA_API_KEY = "AIza/.test(bundle));
+    }
+  }
+  // 3c. The newest Daily Hukamnama opens, which means the reader accepted its signature and its source.
+  if (receipt.dailyHukamnama?.latest) {
+    const date = receipt.dailyHukamnama.latest;
+    await page.goto(`${base}/hukamnama/index.html?date=${date}`, {waitUntil: 'load'});
+    let line = '';
+    try {
+      await page.waitForFunction(() => /Development preview/.test(document.getElementById('status')?.textContent || ''), null, {timeout: 20000});
+      line = await page.locator('#status').textContent();
+    } catch { line = (await page.locator('#status').textContent().catch(() => '')) || 'no status line'; }
+    const lines = await page.evaluate(() => document.querySelectorAll('[data-line-id], .gurmukhi, [lang="pa"]').length);
+    check(`Daily Hukamnama for ${date} opens with its source checked`, /Development preview/.test(line), line.slice(0, 140) + ` (${lines} text elements)`);
+    if (receipt.dailyHukamnama.todayAvailable === false)
+      console.error(`Note: today's reading (${receipt.dailyHukamnama.today} in Amritsar) is not in this preview: ` +
+        JSON.stringify(receipt.dailyHukamnama.days[receipt.dailyHukamnama.today] || {}));
+  }
+
   // 4. Reading continues with the network off.
   await page.goto(`${base}/${entry}`, {waitUntil: 'load'});
   await context.setOffline(true);

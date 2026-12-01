@@ -9,6 +9,7 @@
     {
       "alias": "gurbani",
       "worker": "glp-gurbani",
+      "daily": {"days": 7},
       "title": "Gurbani lane",
       "ref": "feature/full-granth-authoring-20261129",
       "follow": ["feature/full-granth-*", "feature/gurbani-*"],
@@ -20,6 +21,7 @@
     {
       "alias": "mind-body",
       "worker": "glp-mind-body",
+      "daily": {"days": 7, "carryFrom": "glp-gurbani"},
       "title": "Mind & Body lane",
       "ref": "feature/mind-science-connected-20261129",
       "follow": ["feature/mind-*", "feature/book-study-*"],

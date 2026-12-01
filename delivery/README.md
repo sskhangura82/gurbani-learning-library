@@ -38,6 +38,21 @@ Each link is its own web address, so each has its own private storage on the pho
 
 Nothing else. No server to rent, no domain to buy, no software to keep running. This workflow file must also be on the `main` branch, because GitHub only runs scheduled workflows from the default branch.
 
+## Two optional switches (each is one saved secret)
+
+Both are off until their secret is saved in this repository (Settings, Secrets and variables, Actions). Without them the previews are still built and delivered.
+
+| Secret | What it switches on | What else it needs |
+|---|---|---|
+| `GLP_YOUTUBE_DATA_API_KEY` | Listen Along can load a YouTube recording. The app ships with an empty key on purpose, which keeps the player off. | In Google Cloud, the key's website restriction must list the preview addresses (`https://glp-gurbani.<your-subdomain>.workers.dev/*` and `https://glp-mind-body.<your-subdomain>.workers.dev/*`). A browser key like this is public by design; the restriction is what protects it. |
+| `GLP_DAILY_TEST_SIGNING_KEY_PEM` | Each run brings in the Daily Hukamnama for the last 7 Amritsar days. | The private key that matches the public key pinned in `hukamnama/publication-key.mjs`. It exists only on the Mac. A pull request never receives it. |
+
+**YouTube key** (`youtube_key.py`). After packaging, the key goes into the one empty slot of the companion bundle. Everything that names that file is then re-sealed: the page's integrity pin, the offline list's hashes, and the cache version. The step refuses, and leaves the build untouched, if there is not exactly one empty slot or any seal does not match. The smoke test then proves the browser accepts the re-sealed bundle.
+
+**Daily Hukamnama** (`daily.py`). For each of the last 7 days, in this order: the lane already has that day; else the live preview already serves it, and its exact bytes are carried forward; else the lane's own importer and signer are run. The lane's tools do all the judging. A refusal is a normal result and is recorded by its code in `hukamnama-daily-status.json` on the preview, so "why is there no Hukamnama today" always has a written answer. The schedule looks again every half hour until the official page is out, and at most every 6 hours after a refusal. The Mind & Body preview never imports; it carries the days over from the Gurbani preview.
+
+What a day's status means: `IN_LANE` and `CARRIED_FORWARD` and `ADMITTED` are available to read. `NOT_PUBLISHED_YET` means the official page is not out. `REFUSED` names the importer's reason. `NO_SIGNING_KEY` means the secret is not saved.
+
 ## What "frontend" and "backend" mean here
 
 - **Frontend:** the built site folder. Cloudflare stores it and serves it. Requests for stored files are free and do not run any of our code.

@@ -22,6 +22,8 @@ import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import daily  # noqa: E402  (same folder)
 ROOT = HERE.parent
 TOOLING = ["delivery/lanes.json", "delivery/build.py", "delivery/plan.py", "delivery/smoke.mjs",
            "delivery/worker.mjs", "delivery/wrangler.jsonc", ".github/workflows/deliver-previews.yml"]
@@ -86,6 +88,36 @@ def workers_subdomain(account, token):
         return json.load(response)["result"]["subdomain"]
 
 
+def live_json(url):
+    try:
+        with urllib.request.urlopen(url, timeout=20) as response:
+            return json.load(response) if response.status == 200 else None
+    except (urllib.error.URLError, ValueError, TimeoutError):
+        return None
+
+
+def daily_plan(lane, subdomain):
+    """Where a lane's Daily Hukamnama comes from, and whether today's still needs fetching."""
+    wanted = lane.get("daily")
+    if not wanted:
+        return None, False, None
+    own = "https://%s.%s.workers.dev/" % (lane["worker"], subdomain) if subdomain else None
+    carry = wanted.get("carryFrom")
+    live = "https://%s.%s.workers.dev/" % (carry, subdomain) if carry and subdomain else own
+    entry = {"days": wanted.get("days", 7), "import": not carry, "live": live}
+    if not own:
+        return entry, False, None
+    status = live_json(own + daily.STATUS_FILE)
+    if carry:   # this lane never imports; it is due when the importing lane has today's reading and this one does not
+        today = daily.amritsar_today().isoformat()
+        has = status and status.get("today") == today and status.get("todayAvailable")
+        ready = live_json(live + daily.STATUS_FILE) or {}
+        due = bool(not has and ready.get("today") == today and ready.get("todayAvailable"))
+        return entry, due, "today's reading is ready to carry over" if due else None
+    due, why = daily.due(status)
+    return entry, due, why
+
+
 def live_key(worker, subdomain):
     url = "https://%s.%s.workers.dev/delivery-receipt.json" % (worker, subdomain)
     try:
@@ -137,6 +169,7 @@ def main():
         entry = {"alias": lane["alias"], "worker": lane["worker"], "title": lane["title"], "branch": branch,
                  "sha": heads[branch], "overlays": overlays, "key": key, "smoke": lane["smoke"],
                  "alsoAhead": also_ahead, "limits": config["limits"]}
+        entry["daily"], daily_due, daily_why = daily_plan(lane, subdomain)
         if branch != lane["ref"]:
             notes.append("%s: following '%s', stacked on '%s'." % (lane["alias"], branch, lane["ref"]))
         if also_ahead:
@@ -147,8 +180,10 @@ def main():
         if args.event == "pull_request":
             entry["deploy"] = False            # a proposed change is built and tested, never delivered
         elif args.event == "schedule":
-            if not connected or already_live:  # nothing to do on the clock without an account or a change
+            if not connected or (already_live and not daily_due):  # nothing to do without an account, a change or a new day
                 continue
+            if already_live:
+                notes.append("%s: no code change; building for the Daily Hukamnama (%s)." % (lane["alias"], daily_why))
             entry["deploy"] = True
         else:                                  # a person pressed the button (or a local run)
             if already_live and not args.force:
