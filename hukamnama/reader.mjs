@@ -127,7 +127,7 @@ function refreshReadingLabels() {
  $("checked").textContent = "Source checked " + formatChecked(active.event.checkedAtUtc) + ".";
  const spaced = active.event.verification !== "COMPLETE_ORDERED_TEXT_EQUALITY";
  $("status").textContent = (active.fromCache ? "Opened from this browser's verified source cache." : "Complete original text checked.")
-  + (spaced ? " Every letter and word matches the official page; only the spacing beside ॥ differs there. The text shown is this library's pinned edition." : "") + " Development preview.";
+  + (spaced ? " Every letter, mark and word break matches the official page; only the ordinary spaces directly beside ॥ or । differ there. The text shown is this library's pinned edition." : "") + " Development preview.";
 }
 function showSourceLine(id) {
  const node = [...$("scripture").children].find(item => item.dataset.occurrence === id);

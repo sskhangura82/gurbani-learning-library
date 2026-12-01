@@ -9,7 +9,7 @@ import {HUKAMNAMA_MARK_SPACING_VERSION, HUKAMNAMA_MARK_SPACING_MODIFIED, HUKAMNA
 import {BUILDER, GRAPHS, POLICY, cached, checkRecord, files, hash, priorAt, projectGraphs, projectWorker, read, sameCapabilities, swapOnce} from './declared-layer.mjs';
 
 export {HUKAMNAMA_MARK_SPACING_VERSION};
-export const HUKAMNAMA_MARK_SPACING_BASE = '6eeb3948dc0e744af6156debb96b3e7404241b6b';
+export const HUKAMNAMA_MARK_SPACING_BASE = '8adc0a633bccaf10778824cdf9c0205f3e6d0f6b';
 export const HUKAMNAMA_MARK_SPACING_RECORD = 'evidence/hukamnama-mark-spacing/change-scope.json';
 const SOURCES = ['hukamnama/delivery.mjs', 'hukamnama/reader.mjs'], BUNDLE = 'hukamnama/reader.bundle.mjs', PAGE = 'hukamnama/index.html';
 const prior = priorAt(HUKAMNAMA_MARK_SPACING_BASE);

@@ -7,7 +7,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 import {createHash} from "node:crypto";
-import {validateStage,EXACT_COMPARISON,MARK_SPACING_COMPARISON,MARK_SPACING_NORMALIZATION,markSpacingKey,headingMarkKey} from "../tools/hukamnama-stage-contract.mjs";
+import {validateStage,EXACT_COMPARISON,MARK_SPACING_COMPARISON,MARK_SPACING_NORMALIZATION,markSpacingKey} from "../tools/hukamnama-stage-contract.mjs";
 const directory=new URL("../evidence/daily-hukamnama/capture-2026-11-27/",import.meta.url);
 const manifest=JSON.parse(await fs.readFile(new URL("manifest.json",directory),"utf8"));
 const [payload,source,receipt]=await Promise.all(["payload","source","receipt"].map(async kind=>JSON.parse(await fs.readFile(new URL(manifest[kind].path,directory),"utf8"))));
@@ -105,10 +105,17 @@ check("a record whose official page differs only in spacing beside ॥ passes as
  assert.deepEqual(x.source.occurrences,fixture.source.occurrences);
  assert.equal(validateStage(x),true);
 });
-check("a heading without its closing ॥, extra space after ॥ and repeated spaces are the same class",()=>{
+check("extra or missing spaces directly beside ॥, in a heading or in the text, are the same class",()=>{
  assert.match(fixture.receipt.original.gheading1,/ ॥$/u);
- assert.equal(validateStage(markSpacing(o=>{o.gheading1=o.gheading1.replace(/ ॥$/u,"");})),true);
- assert.equal(validateStage(markSpacing(o=>{o.ghukamnama=o.ghukamnama.replace("॥੧॥","॥ ੧ ॥ ").replace(" ","  ");})),true);
+ assert.equal(validateStage(markSpacing(o=>{o.gheading1=o.gheading1.replace(/ ॥$/u,"॥");})),true);
+ assert.equal(validateStage(markSpacing(o=>{o.ghukamnama=o.ghukamnama.replace("॥੧॥","॥ ੧ ॥  ");})),true);
+});
+check("a heading without its closing ॥ and a repeated space between words are refused under the mark-spacing label",()=>{
+ refuses(markSpacing(o=>{o.gheading1=o.gheading1.replace(/ ॥$/u,"");}),/beyond danda spacing/);
+ const words=fixture.receipt.original.ghukamnama.split(" ").slice(0,2);
+ assert.ok(!/[॥।]/u.test(words.join("")),"the fixture's first two words are not beside a danda");
+ refuses(markSpacing(o=>{o.ghukamnama=o.ghukamnama.replace(words.join(" "),words.join("  "));}),/beyond danda spacing/);
+ refuses(markSpacing(o=>{o.ghukamnama=" "+o.ghukamnama;}),/beyond danda spacing|invalid|original/i);
 });
 check("the stated comparison may not contradict the bytes in either direction",()=>{
  const spaced=markSpacing();spaced.payload.verification=EXACT_COMPARISON;refuses(spaced,/different comparisons|contradicts|identity/);
@@ -135,13 +142,15 @@ check("the mark-spacing record keeps its own file name, digest and stated normal
  const stated=markSpacing();stated.receipt.witness.normalization=fixture.receipt.witness.normalization;refuses(stated,/normalization/);
  const text=markSpacing();text.source.occurrences[1].text=text.source.occurrences[1].text.replace(" ॥","॥");refuses(text,/identity|digest/);
 });
-check("the key functions set aside only ASCII space beside a danda, as the importer does",()=>{
+check("the key function sets aside only ASCII spaces directly beside a danda, as the importer does",()=>{
  assert.equal(markSpacingKey("ਕ ਖ ॥ ੧ ॥  ਗ"),"ਕ ਖ॥੧॥ਗ");
- assert.equal(markSpacingKey(" ਕ  ਖ ।ਗ "),"ਕ ਖ।ਗ");
+ assert.equal(markSpacingKey(" ਕ  ਖ ।ਗ ")," ਕ  ਖ।ਗ ");
+ assert.notEqual(markSpacingKey("ਕ  ਖ"),markSpacingKey("ਕ ਖ"));
  assert.notEqual(markSpacingKey("ਕਖ"),markSpacingKey("ਕ ਖ"));
  assert.notEqual(markSpacingKey("ਕ ॥"),markSpacingKey("ਕ ॥"));
  assert.notEqual(markSpacingKey("ਮਹਲਾ ੫"),markSpacingKey("ਮਹਲਾ੫"));
- assert.equal(headingMarkKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"),headingMarkKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪"));
+ assert.notEqual(markSpacingKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"),markSpacingKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪"));
+ assert.equal(markSpacingKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"),markSpacingKey("ਬੈਰਾੜੀ ਮਹਲਾ ੪॥"));
 });
 console.log("Stage contract checks: "+passed+" passed; "+failed+" failed. No provider requests or output publication.");
 if(failed)process.exitCode=1;

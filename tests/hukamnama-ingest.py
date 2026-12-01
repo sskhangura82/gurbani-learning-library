@@ -231,17 +231,41 @@ class ImporterTests(unittest.TestCase):
     def test_missing_space_before_danda_is_admitted_as_mark_spacing(self):
         self.assert_mark_spacing_record(FakeClient(original(body=[line.replace(" ॥", "॥") for line in BODY])))
 
-    def test_extra_space_after_danda_and_repeated_spaces_are_admitted_as_mark_spacing(self):
+    def test_extra_spaces_beside_a_danda_are_admitted_as_mark_spacing(self):
         changed = BODY.copy()
         changed[1] = changed[1].replace("॥੧॥ ਰਹਾਉ ॥", "॥ ੧ ॥  ਰਹਾਉ ॥")
-        changed[2] = changed[2].replace("ਜੋ ਕਿਛੁ", "ਜੋ  ਕਿਛੁ")
         self.assert_mark_spacing_record(FakeClient(original(body=changed)))
 
-    def test_heading_without_its_closing_danda_is_admitted_as_mark_spacing(self):
+    def test_heading_spaced_differently_beside_its_danda_is_admitted_as_mark_spacing(self):
+        row = original()
+        row["gheading1"] = HEADING.replace(" ॥", "॥")
+        self.assertEqual(row["gheading1"], "ਬੈਰਾੜੀ ਮਹਲਾ ੪॥")
+        self.assert_mark_spacing_record(FakeClient(row))
+
+    def test_heading_without_its_closing_danda_is_reported_and_never_admitted(self):
         row = original()
         row["gheading1"] = HEADING[:-2]
         self.assertEqual(row["gheading1"], "ਬੈਰਾੜੀ ਮਹਲਾ ੪")
-        self.assert_mark_spacing_record(FakeClient(row))
+        self.refusal(FakeClient(row), "HEADING_MARK_DIFFERS")
+
+    def test_repeated_space_between_words_is_reported_and_never_admitted(self):
+        changed = BODY.copy()
+        changed[2] = changed[2].replace("ਜੋ ਕਿਛੁ", "ਜੋ  ਕਿਛੁ")
+        self.assertNotEqual(changed[2], BODY[2])
+        self.refusal(FakeClient(original(body=changed)), "REPEATED_SPACE_DIFFERS")
+
+    def test_near_misses_are_named_by_the_most_serious_difference(self):
+        row = original(body=[BODY[0].replace("ਰਾਮ ਨਾਮ", "ਰਾਮਨਾਮ")] + BODY[1:])
+        row["gheading1"] = HEADING[:-2]
+        self.refusal(FakeClient(row), "WORD_DIVISION_DIFFERS")
+        row = original(body=BODY[:2] + [BODY[2].replace("ਜੋ ਕਿਛੁ", "ਜੋ  ਕਿਛੁ")] + BODY[3:])
+        row["gheading1"] = HEADING[:-2]
+        self.refusal(FakeClient(row), "HEADING_MARK_DIFFERS")
+
+    def test_a_near_miss_with_a_changed_sign_is_still_a_plain_mismatch(self):
+        row = original(body=BODY[:-1] + [BODY[-1].replace("ਝਗਰੁ", "ਝਗਰ")])
+        row["gheading1"] = HEADING[:-2]
+        self.refusal(FakeClient(row), "WITNESS_HEADING")
 
     def test_different_word_division_is_reported_and_never_admitted(self):
         changed = BODY.copy()
@@ -286,14 +310,16 @@ class ImporterTests(unittest.TestCase):
         pages = [url for url, _ in client.calls if "/corpus/ang-" in url]
         self.assertEqual(len(pages), len(set(pages)))
 
-    def test_key_functions_set_aside_only_ascii_space_beside_a_danda(self):
+    def test_key_function_sets_aside_only_ascii_spaces_directly_beside_a_danda(self):
         self.assertEqual(M.mark_spacing_key("ਕ ਖ ॥ ੧ ॥  ਗ"), "ਕ ਖ॥੧॥ਗ")
-        self.assertEqual(M.mark_spacing_key(" ਕ  ਖ ।ਗ "), "ਕ ਖ।ਗ")
+        self.assertEqual(M.mark_spacing_key(" ਕ  ਖ ।ਗ "), " ਕ  ਖ।ਗ ", "edge and repeated spaces away from a danda are kept")
+        self.assertNotEqual(M.mark_spacing_key("ਕ  ਖ"), M.mark_spacing_key("ਕ ਖ"))
         self.assertNotEqual(M.mark_spacing_key("ਕਖ"), M.mark_spacing_key("ਕ ਖ"))
         self.assertNotEqual(M.mark_spacing_key("ਕ\u00a0॥"), M.mark_spacing_key("ਕ ॥"))
         self.assertNotEqual(M.mark_spacing_key("ਮਹਲਾ ੫"), M.mark_spacing_key("ਮਹਲਾ੫"), "spacing beside a numeral alone is compared")
-        self.assertEqual(M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪"))
-        self.assertNotEqual(M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.heading_mark_key("ਬੈਰਾੜੀ ਮਹਲਾ ੫"))
+        self.assertNotEqual(M.mark_spacing_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.mark_spacing_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪"), "a missing mark is never set aside")
+        self.assertEqual(M.mark_spacing_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪ ॥"), M.mark_spacing_key("ਬੈਰਾੜੀ ਮਹਲਾ ੪॥"))
+        self.assertNotEqual(M.mark_spacing_key("ਕ ॥ ਖ"), M.mark_spacing_key("ਕ ਖ"), "a danda itself is always compared")
 
     def test_duplicate_complete_witness_sequence_is_refused(self):
         client = FakeClient()

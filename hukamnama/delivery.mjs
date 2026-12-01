@@ -39,7 +39,7 @@ function officialDate(event,date,now){
  const s=event.source;
  insist(exactKeys(s,["id","edition","textSha256","sha256","path"])&&HEX.test(s.textSha256)&&HEX.test(s.sha256)&&s.id==="sggs.text."+s.textSha256&&s.edition===EDITION&&s.path==="./sources/"+s.textSha256+(event.verification===EXACT_COMPARISON?"":".mark-spacing")+".json","The original source binding is invalid.");
  // Exact: the official page and the pinned text are the same bytes. Mark spacing: the signed record says they differ only in
- // ASCII spacing beside ॥ or ।; this page then shows the pinned text and says so.
+ // ASCII spaces directly beside ॥ or ।; this page then shows the pinned text and says so.
  insist(HEX.test(event.officialOriginalSha256)&&HEX.test(event.officialReceiptSha256)&&(event.verification===EXACT_COMPARISON?event.officialOriginalSha256===s.textSha256:event.officialOriginalSha256!==s.textSha256),"The official original does not match the source.");
  insist(exactKeys(event.lessons,["simple","detailed","learning"]),"The explanation states are missing or unsupported.");
  return event;

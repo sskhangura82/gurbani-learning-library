@@ -10,12 +10,10 @@ const PORTAL="https://hs.sgpc.net/",ARCHIVE=PORTAL+"hssearchhukmanamaTestCalende
 const SCOPE="Unique full ordered sequence among entries beginning at the official starting Ang; adjacent pages establish continuation and boundaries. Global corpus uniqueness is not asserted.";
 const NORMALIZATION="NONE; original witness entries joined by one ASCII space";
 export const EXACT_COMPARISON="COMPLETE_ORDERED_TEXT_EQUALITY",MARK_SPACING_COMPARISON="COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS";
-export const MARK_SPACING_NORMALIZATION="DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII-space layout beside ॥ or ।, repeated or edge ASCII spaces, and one closing ॥ on a heading field. Every letter, sign, numeral and word division was compared exactly.";
-// Independent restatement of the importer's narrow rule. Only ASCII spaces beside a danda, repeated or edge
-// ASCII spaces, and one closing ॥ on a heading field are set aside. No Unicode folding; word division is compared.
-const squeeze=value=>value.split(" ").filter(Boolean).join(" ");
-export const markSpacingKey=value=>squeeze(value).replace(/ ?([॥।]) ?/gu,"$1");
-export const headingMarkKey=value=>markSpacingKey(value).replace(/॥$/u,"");
+export const MARK_SPACING_NORMALIZATION="DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. Every letter, sign, numeral, mark and word division was compared exactly.";
+// Independent restatement of the importer's whole tolerance: ASCII spaces directly beside a danda. Nothing is
+// trimmed, collapsed or folded, no mark is set aside, and headings use this same key.
+export const markSpacingKey=value=>value.replace(/ *([॥।]) */gu,"$1");
 const sourceSuffix=comparison=>comparison===EXACT_COMPARISON?"":".mark-spacing";
 const ORIGINAL_KEYS=["date","ang","gheading1","gheading2","ghukamnama","gfooter1","gfooter2"];
 const TRANSPORT_KEYS=["Content-Type","Date","X-Frame-Options","Content-Security-Policy","Access-Control-Allow-Origin"];
@@ -150,8 +148,8 @@ export function validateStage({payload,source,receipt}={}){
  const texts=source.occurrences.map(line=>line.text),entries=witness.headingEntries;
  if(exact)requireThat(texts.slice(0,entries).join(" ")===headingText,"Witness heading count differs from the official heading prefix.");
  else{
-  requireThat(headingMarkKey(texts[0])===headingMarkKey(receipt.original.gheading1),"The first heading differs beyond danda spacing.");
-  requireThat(receipt.original.gheading2?headingMarkKey(texts.slice(1,entries).join(" "))===headingMarkKey(receipt.original.gheading2):entries===1,"The second heading differs beyond danda spacing.");
+  requireThat(markSpacingKey(texts[0])===markSpacingKey(receipt.original.gheading1),"The first heading differs beyond danda spacing.");
+  requireThat(receipt.original.gheading2?markSpacingKey(texts.slice(1,entries).join(" "))===markSpacingKey(receipt.original.gheading2):entries===1,"The second heading differs beyond danda spacing.");
   requireThat(markSpacingKey(texts.slice(entries).join(" "))===markSpacingKey(receipt.original.ghukamnama),"The official text differs from the pinned text beyond danda spacing.");
  }
  source.occurrences.forEach((line,index)=>{

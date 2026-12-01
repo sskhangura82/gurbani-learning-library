@@ -375,32 +375,58 @@ EXACT_COMPARISON = "COMPLETE_ORDERED_TEXT_EQUALITY"
 MARK_SPACING_COMPARISON = "COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS"
 EXACT_NORMALIZATION = "NONE; original witness entries joined by one ASCII space"
 MARK_SPACING_NORMALIZATION = ("DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. "
-                              "Comparison with the official text ignored only ASCII-space layout beside ॥ or ।, repeated or "
-                              "edge ASCII spaces, and one closing ॥ on a heading field. Every letter, sign, numeral and word division was compared exactly.")
-
-
-def squeeze_spaces(value):
-    return " ".join(part for part in value.split(" ") if part)
+                              "Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. "
+                              "Every letter, sign, numeral, mark and word division was compared exactly.")
 
 
 def mark_spacing_key(value):
-    # Only ASCII-space layout beside a danda is set aside. No Unicode folding, no other character.
-    return re.sub(r" ?([॥।]) ?", r"\1", squeeze_spaces(value))
+    # The whole admitted tolerance: ASCII spaces directly beside a danda. Nothing is trimmed,
+    # collapsed or folded, and no mark is ever set aside. Headings and text use this same key.
+    return re.sub(r" *([॥।]) *", r"\1", value)
 
 
-def heading_mark_key(value):
-    key = mark_spacing_key(value)
+# --- Diagnostics only. These name a near miss for review; they never admit a reading. ---
+def without_closing_danda(key):
     return key[:-1] if key.endswith("॥") else key
 
 
+def repeated_space_key(value):
+    return mark_spacing_key(" ".join(part for part in value.split(" ") if part))
+
+
 def letters_only_key(value):
-    # Diagnostic only: tells a word-division difference apart from a different text. Never admits a reading.
     return value.replace(" ", "")
 
 
 def heading_letters_key(value):
-    key = letters_only_key(value)
-    return key[:-1] if key.endswith("॥") else key
+    return without_closing_danda(letters_only_key(value))
+
+
+NEAR_MISS_MESSAGES = {
+    "HEADING_MARK_DIFFERS": "Every letter and word division matches the pinned witness, but a heading on the official page lacks or adds its closing ॥. A mark is never set aside; this is reported for separate review and is not admitted.",
+    "REPEATED_SPACE_DIFFERS": "Every letter, mark and word division matches the pinned witness, but the official page repeats or pads ordinary spaces away from a danda. This is reported for review and is not admitted.",
+    "WORD_DIVISION_DIFFERS": "Every letter matches the pinned witness, but the official page divides words differently. This is reported for review and is not admitted.",
+}
+
+
+def classify_near_miss(original, selected, heading_count):
+    """Name what differs in a selection that is NOT admitted. Word division outranks a heading mark, which outranks spacing."""
+    pairs = [(original["gheading1"], selected[0]["text"], True)]
+    if original["gheading2"]:
+        pairs.append((original["gheading2"], " ".join(row["text"] for row in selected[1:heading_count]), True))
+    pairs.append((original["ghukamnama"], " ".join(row["text"] for row in selected[heading_count:]), False))
+    heading_mark = repeated = False
+    for official, pinned, heading in pairs:
+        if mark_spacing_key(official) == mark_spacing_key(pinned):
+            continue
+        spaced_official, spaced_pinned = repeated_space_key(official), repeated_space_key(pinned)
+        if spaced_official == spaced_pinned:
+            repeated = True
+        elif heading and without_closing_danda(spaced_official) == without_closing_danda(spaced_pinned):
+            heading_mark = True
+        else:
+            return "WORD_DIVISION_DIFFERS"
+    return "HEADING_MARK_DIFFERS" if heading_mark else "REPEATED_SPACE_DIFFERS" if repeated else None
 
 
 def witness_page(ang, client, cache):
@@ -561,14 +587,16 @@ def assemble(requested_date, client, now=None):
     except Refusal as exact:
         if exact.code not in ("WITNESS_HEADING", "FULL_TEXT_MISMATCH"):
             raise
-        found = fetch_tolerant_witness(original, client, cache, heading_mark_key, mark_spacing_key)
+        found = fetch_tolerant_witness(original, client, cache, mark_spacing_key, mark_spacing_key)
         if found is None:
+            # Not admitted. One loose probe finds the passage, only so the refusal can say what differs.
             try:
-                divided = fetch_tolerant_witness(original, client, cache, heading_letters_key, letters_only_key)
+                near = fetch_tolerant_witness(original, client, cache, heading_letters_key, letters_only_key)
             except Refusal:
-                divided = None
-            if divided is not None:
-                refuse("WORD_DIVISION_DIFFERS", "Every letter matches the pinned witness, but the official page divides words differently. This is reported for review and is not admitted.")
+                near = None
+            code = classify_near_miss(original, near[0], near[1]) if near is not None else None
+            if code is not None:
+                refuse(code, NEAR_MISS_MESSAGES[code])
             raise exact
         selected, heading_count, pages, before, after = found
         comparison = MARK_SPACING_COMPARISON
@@ -583,8 +611,8 @@ def assemble(requested_date, client, now=None):
     else:
         heading_rows = selected[1:heading_count]
         agrees = (full_text != official_text
-                  and heading_mark_key(selected[0]["text"]) == heading_mark_key(original["gheading1"])
-                  and (heading_mark_key(" ".join(row["text"] for row in heading_rows)) == heading_mark_key(original["gheading2"])
+                  and mark_spacing_key(selected[0]["text"]) == mark_spacing_key(original["gheading1"])
+                  and (mark_spacing_key(" ".join(row["text"] for row in heading_rows)) == mark_spacing_key(original["gheading2"])
                        if original["gheading2"] else heading_count == 1)
                   and mark_spacing_key(" ".join(row["text"] for row in selected[heading_count:])) == mark_spacing_key(original["ghukamnama"]))
         if not agrees:

@@ -126,7 +126,7 @@ await check('reader rejects duplicate decoded payload fields even with a valid e
 
 // --- Mark-spacing class, built from the same real capture by changing only the official page's danda spacing. ---
 const MARK = 'COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS';
-const MARK_NOTE = 'DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII-space layout beside ॥ or ।, repeated or edge ASCII spaces, and one closing ॥ on a heading field. Every letter, sign, numeral and word division was compared exactly.';
+const MARK_NOTE = 'DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. Every letter, sign, numeral, mark and word division was compared exactly.';
 function markSpacingStage(change = text => text.replaceAll(' ॥', '॥')) {
   const source = JSON.parse(sourceBytes), changed = copy(receipt), event = copy(payload);
   for (const original of [changed.original, ...changed.observations.map(observation => observation.original)]) original.ghukamnama = change(original.ghukamnama);
@@ -152,6 +152,7 @@ await check('the signer refuses a mark-spacing label over a different word divis
   await assert.rejects(() => sealPayload(markSpacingStage(text => text.replace(words.join(' '), words.join('')))), /beyond danda spacing/);
   await assert.rejects(() => sealPayload(markSpacingStage(text => text.replaceAll(' ॥', '॥').replace('ੁ', ''))), /beyond danda spacing/);
   await assert.rejects(() => sealPayload(markSpacingStage(text => text)), /contradict/);
+  await assert.rejects(() => sealPayload(markSpacingStage(text => text.replace(words.join(' '), words.join('  ')))), /beyond danda spacing/);
 });
 
 console.log('Signing checks: ' + passed + ' passed; ' + failed + ' failed. Keys existed only in memory.');
