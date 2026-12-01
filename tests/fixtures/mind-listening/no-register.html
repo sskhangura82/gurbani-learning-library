@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'"><title>Refusal fixture: no-register</title></head>
+<body>
+<!-- Test fixture for tests/mind-listening-browser.mjs. A page that loads the engine without any register.
+     The voice must not be used at all, although both sentences are in the fixture script. -->
+<main data-script="fixture" data-script-version="1">
+<button type="button" id="ls-toggle">Listen</button> <span id="ls-status">Ready</span><p id="ls-note" hidden></p>
+<p class="ls-line" data-step="say" data-line="0">This sentence may be spoken.</p>
+<p class="ls-line" data-step="say" data-line="4">This sentence may be spoken too.</p>
+</main>
+
+<script src="../../../psychology/listening/listening.js" defer></script>
+</body></html>

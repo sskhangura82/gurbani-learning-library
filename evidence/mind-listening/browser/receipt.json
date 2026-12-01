@@ -1,0 +1,59 @@
+{
+  "schema": "glp.mind.listening.browser.v2",
+  "emulation": "Chromium, phone-sized viewport, stand-in voices. No real voice was heard. Not a physical iPhone. Whether a real on-device voice works offline was not tested.",
+  "checks": [
+    {
+      "name": "A speaking phone: all 18 lines of the narration script spoken in order with the on-device voice, four pauses that wait for the listener",
+      "detail": true
+    },
+    {
+      "name": "The online voice was offered by the stand-in device and was neither listed nor used",
+      "detail": true
+    },
+    {
+      "name": "The page itself stored, fetched and sent nothing while listening and typing a reflection",
+      "detail": true
+    },
+    {
+      "name": "Sentences are plain paragraphs; the marked sentence has a bar and aria-current; the light can be switched off while playback is still stated in words",
+      "detail": true
+    },
+    {
+      "name": "All 9 pages load clean and fit a 320px screen; the shelf runs no script",
+      "detail": true
+    },
+    {
+      "name": "No speech feature: the page says so and the sentences pace silently",
+      "detail": true
+    },
+    {
+      "name": "A silent voice: after a short wait the page explains and paces silently",
+      "detail": true
+    },
+    {
+      "name": "A voice with no signals: the page keeps time by the clock and does not cut it off",
+      "detail": true
+    },
+    {
+      "name": "Only online or unlabelled voices: the page stays silent and hands them nothing",
+      "detail": true
+    },
+    {
+      "name": "Late voices: silent until an on-device voice arrives, then spoken",
+      "detail": true
+    },
+    {
+      "name": "Refused and shown in silence: Gurmukhi script and a block marked as Gurbani even though a script held them, a declared silent block, a sentence changed on the page, an unknown line number, an unnumbered sentence, and a sentence borrowing an approved number",
+      "detail": true
+    },
+    {
+      "name": "A page naming an unknown script, another version, or loading no register at all: the voice is never used",
+      "detail": true
+    },
+    {
+      "name": "Reduced motion: the light does not pulse. Without scripts: every sentence is readable and the page says why Listen does nothing",
+      "detail": true
+    }
+  ],
+  "status": "PASS"
+}

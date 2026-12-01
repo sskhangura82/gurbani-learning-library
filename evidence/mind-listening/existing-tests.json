@@ -1,0 +1,30 @@
+{
+  "schema": "glp.mind.listening.existing-tests.v1",
+  "what": "Every existing node:test file under tests/ (browser tests excluded), run on the parent commit and again with this lane added, in the build workspace. The workspace has no access to some outside sites, so some failures may be environmental.",
+  "parent": "f9fbe75ecd4fd042fe1cd2e7a54f7e4456657f02",
+  "files": 48,
+  "parent_pass": 599,
+  "parent_fail": 60,
+  "with_lane_pass": 599,
+  "with_lane_fail": 60,
+  "identical_per_file": true,
+  "identical_failing_test_names": true,
+  "files_with_failures_on_parent": [
+    "tests/explore-complete-passages.mjs",
+    "tests/gurbani-learning-inputs.mjs",
+    "tests/integration-preservation.mjs",
+    "tests/library-script-integrity-inputs.mjs",
+    "tests/library-script-integrity.mjs",
+    "tests/meditation-preservation.mjs",
+    "tests/meditation-review-r2-preservation.mjs",
+    "tests/meditation-review-r3-preservation.mjs",
+    "tests/mind-courses.mjs",
+    "tests/mind-integration-preservation.mjs",
+    "tests/mind-science.mjs",
+    "tests/psychology-room.mjs",
+    "tests/salok-farid-content.mjs",
+    "tests/youtube-loader-capability.mjs",
+    "tests/youtube-read-along-inputs.mjs"
+  ],
+  "rerun": "Repeated on 1 December 2026 after the review repairs, with the same result."
+}

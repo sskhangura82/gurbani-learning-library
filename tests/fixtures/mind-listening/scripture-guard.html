@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'"><title>Refusal fixture</title></head>
+<body>
+<!-- Test fixture for tests/mind-listening-browser.mjs. Only the first and last
+     sentences may reach the voice. Everything between must be refused:
+     Gurmukhi script, a block marked as Gurbani, a block the page declares
+     silent, a sentence changed on the page, a line number no script holds, a
+     sentence with no number, and a sentence that borrows an approved number.
+     The Punjabi line is an everyday sentence. No scripture is stored here. -->
+<main data-script="fixture" data-script-version="1">
+<button type="button" id="ls-toggle">Listen</button> <span id="ls-status">Ready</span><p id="ls-note" hidden></p>
+<p class="ls-line" id="ok-first" data-step="say" data-line="0">This sentence may be spoken.</p>
+<p class="ls-line" id="guard-gurmukhi" data-step="say" data-line="1">ਇਹ ਪੰਜਾਬੀ ਵਿੱਚ ਲਿਖੀ ਆਮ ਗੱਲ ਹੈ।</p>
+<div data-gurbani><p class="ls-line" id="guard-marked" data-step="say" data-line="2">A stand-in for a line of scripture, written in English letters.</p></div>
+<div id="guard-declared" data-step="quiet">A block the page itself marks as silent.</div>
+<p class="ls-line" id="guard-changed" data-step="say" data-line="3">This sentence was changed on the page.</p>
+<p class="ls-line" id="guard-unknown" data-step="say" data-line="9">A romanized or translated quotation that no script holds.</p>
+<p class="ls-line" id="guard-unnumbered" data-step="say">A sentence with no line number.</p>
+<p class="ls-line" id="guard-borrowed" data-step="say" data-line="0">A sentence that borrows the number of an approved line.</p>
+<p class="ls-line" id="ok-last" data-step="say" data-line="4">This sentence may be spoken too.</p>
+</main>
+<script src="fixture-scripts.js" defer></script>
+<script src="../../../psychology/listening/listening.js" defer></script>
+</body></html>

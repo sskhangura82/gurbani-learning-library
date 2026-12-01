@@ -1,0 +1,88 @@
+/* Mind Library listening room. Uses the room's palette and type (../room.css).
+   Phone first: nothing here needs sideways scrolling at 320px.
+   The light is the only presence on the page. There is no face. */
+
+.ls-main{max-width:680px;padding-bottom:7.5rem}
+.ls-page h1{font-size:clamp(1.75rem,6.4vw,2.7rem);line-height:1.15;margin:.2rem 0 .6rem}
+.ls-page h2{font-size:1.18rem;margin:2rem 0 .5rem;color:var(--gold);font-family:inherit;font-weight:650;letter-spacing:.01em}
+.ls-page a:focus-visible,.ls-page button:focus-visible,.ls-page summary:focus-visible,.ls-page select:focus-visible,.ls-page textarea:focus-visible,.ls-page input:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.ls-page .top-actions a{display:inline-flex;align-items:center;min-height:44px;padding:0 .15rem}
+.ls-page .eyebrow a{color:inherit;text-decoration:none}
+.ls-head{padding:1.6rem 0 .2rem}
+.ls-sub,.ls-small{color:var(--muted);font-size:.9rem;margin:0}
+
+/* The stage: light, main button, voice and speed */
+.ls-stage{display:flex;flex-direction:column;align-items:center;gap:.9rem;padding:1.2rem 0 .4rem}
+.ls-light{width:8rem;height:8rem;border-radius:50%;background:radial-gradient(circle at 50% 46%,#fff6dc 0%,#f1d596 26%,#e2c68b8c 52%,#e2c68b14 72%,#e2c68b00 78%);box-shadow:0 0 3.5rem .6rem #e2c68b29;opacity:.6;transform:scale(.94);transition:opacity .8s ease,transform .8s ease,box-shadow .8s ease}
+.ls-light.ls-speaking{opacity:1;box-shadow:0 0 4.5rem 1.2rem #e2c68b4d;animation:ls-shimmer 2.6s ease-in-out infinite}
+.ls-light.ls-quiet{opacity:.3;transform:scale(.86)}
+@keyframes ls-shimmer{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.ls-btn{min-height:48px;padding:.7rem 1.4rem;border:1px solid var(--gold);border-radius:999px;background:var(--gold);color:var(--bg);font-weight:650}
+.ls-btn.ls-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.ls-controls{display:flex;flex-wrap:wrap;gap:.8rem;align-items:flex-end;justify-content:center;width:100%}
+.ls-field{display:flex;flex-direction:column;gap:.3rem;min-width:0;flex:1 1 12rem}
+.ls-field label,.ls-legend{font-size:.8rem;font-weight:650;color:var(--muted)}
+.ls-field select{width:100%;min-width:0;min-height:44px;padding:.5rem .6rem;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink)}
+.ls-speeds{display:flex;gap:.4rem}
+.ls-chip{min-height:44px;padding:.4rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:.9rem}
+.ls-chip[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+.ls-light[hidden]{display:none}
+.ls-option{display:flex;gap:.5rem;align-items:center;min-height:44px;color:var(--muted);font-size:.9rem}
+.ls-option input{width:1.15rem;height:1.15rem;accent-color:var(--gold)}
+.ls-voice-label{color:var(--muted);font-size:.86rem;text-align:center;margin:0}
+.ls-note{width:100%;margin:0;border-left:3px solid var(--gold);background:var(--raised);padding:.7rem .9rem;border-radius:0 9px 9px 0;font-size:.92rem}
+.ls-note[hidden]{display:none}
+.ls-needs-script{color:var(--muted);font-size:.9rem;text-align:center;margin:0}
+.ls-ready .ls-needs-script{display:none}
+
+/* The piece: one sentence per line, so the lit line is easy to find */
+.ls-piece{display:flex;flex-direction:column;gap:.1rem}
+.ls-line{margin:0;border-radius:10px;padding:.5rem .7rem;color:var(--ink);font-family:Georgia,serif;font-size:1.16rem;line-height:1.55;transition:color .5s ease,background .5s ease,text-shadow .5s ease}
+.ls-ready .ls-line{cursor:pointer}
+.ls-line.ls-done{color:var(--muted)}
+/* The spoken sentence is marked by a bar as well as by colour. */
+.ls-line.ls-now{color:#fff8e6;background:var(--raised);text-shadow:0 0 1.1rem #e2c68b99;box-shadow:inset 4px 0 0 var(--gold)}
+.ls-line[data-refused]{color:var(--muted)}
+:root[data-theme="day"] .ls-line.ls-now{color:var(--ink);text-shadow:none}
+.ls-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:1rem 1.05rem 1.1rem;margin:.6rem 0;transition:border-color .5s ease,box-shadow .5s ease}
+.ls-card.ls-now{border-color:var(--gold);box-shadow:0 0 1.6rem #e2c68b2e}
+.ls-card h3{margin:0 0 .3rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.ls-card p{margin:0 0 .7rem}
+.ls-ask{font-family:Georgia,serif;font-size:1.1rem;line-height:1.5}
+.ls-card textarea{width:100%;min-height:4.6rem;resize:vertical;margin:0 0 .5rem;padding:.6rem;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}
+.ls-answer{margin:.2rem 0 .8rem;border-left:2px solid var(--line);padding-left:.4rem}
+.ls-answer summary{min-height:44px;display:flex;align-items:center;padding:0 .7rem;color:var(--muted);font-size:.9rem;cursor:pointer}
+.ls-quiet-block{border:1px dashed var(--line);border-radius:14px;padding:1rem;margin:.6rem 0;text-align:center;color:var(--muted)}
+.ls-quiet-block.ls-now{border-color:var(--gold);background:var(--raised)}
+
+/* Ways on, the shelf, and the voice check */
+.ls-pager{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;justify-content:space-between;margin-top:2.2rem;padding-top:1.1rem;border-top:1px solid var(--line)}
+.ls-pager span{display:flex;flex-direction:column;min-width:0}
+.ls-pager small{color:var(--muted);font-size:.78rem}
+.ls-pager a{display:inline-flex;align-items:center;min-height:44px}
+.ls-shelf{list-style:none;margin:1.2rem 0 0;padding:0;display:flex;flex-direction:column;gap:.7rem}
+.ls-shelf li{border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.ls-shelf a{display:block;padding:.9rem 1rem;text-decoration:none;color:var(--ink)}
+.ls-shelf strong{display:block;font-family:Georgia,serif;font-weight:400;font-size:1.14rem;color:var(--gold)}
+.ls-shelf span{display:block;color:var(--muted);font-size:.9rem;line-height:1.5;margin-top:.2rem}
+.ls-shelf small{display:block;color:var(--muted);font-size:.78rem;margin-top:.35rem}
+.ls-rules{margin:.6rem 0 0;padding-left:1.2rem;color:var(--muted);font-size:.93rem}
+.ls-rules li{margin:.3rem 0}
+.ls-check{margin-top:2rem;border-top:1px solid var(--line);padding-top:.6rem}
+.ls-check summary{min-height:44px;display:flex;align-items:center;color:var(--muted);font-size:.9rem;cursor:pointer}
+.ls-check dl{margin:.4rem 0 0;display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.4rem .9rem;font-size:.92rem}
+.ls-check dt{color:var(--muted)}
+.ls-check dd{margin:0;overflow-wrap:anywhere}
+
+/* Transport bar */
+.ls-bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom,0px))}
+.ls-bar-in{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:.5rem}
+.ls-bar .ls-btn{padding:.6rem 1.05rem}
+.ls-bar .ls-ghost{padding:.6rem .8rem}
+.ls-status{flex:1 1 auto;min-width:0;color:var(--muted);font-size:.86rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ls-page .footer{padding-bottom:6.5rem}
+html:not(.ls-ready) .ls-bar{display:none}
+
+@media (max-width:420px){.ls-check dl{grid-template-columns:minmax(0,1fr)}.ls-check dt{margin-top:.3rem}}
+@media (prefers-reduced-motion:reduce){.ls-light{transition:opacity .4s ease;transform:none}.ls-light.ls-speaking{animation:none}.ls-line,.ls-card{transition:none}}
+@media print{.ls-stage,.ls-bar,.ls-card textarea,.ls-card button{display:none!important}.ls-line{color:#000;font-size:12pt;padding:.1rem 0;box-shadow:none}.ls-answer{border:0}}
