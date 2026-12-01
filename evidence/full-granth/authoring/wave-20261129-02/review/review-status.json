@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T00:50:19.296Z",
+  "recordedAt": "2026-12-01T00:52:44.798Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -48779,6 +48779,46 @@
           "path": "review/claude-chaubees-17-request.txt",
           "sha256": "c6be5b22f47680f02d6a21ad301fdc78dc0aa9cb4c69fb851e11694a76d9ef1d",
           "bytes": 634
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-18",
+      "title": "Chaubees Avtaar, group 18 (TKE)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-18.md",
+      "currentManuscriptSha256": "ba281e65710a973bee001b6ebf5f9ffca66e3449cbdf4c5201f6434aaa3d11eb",
+      "currentManuscriptBytes": 32570,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-18-receipt.json",
+        "sha256": "30560d2383d8a779b8690624da5bfb937f93f31cb14244f0788938a8f8d4cbcc",
+        "bytes": 2742
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Check the variant subjects at stanza 14 and the timekeeper versus crocodile at stanza 10 against the three cited witnesses."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-18-request.txt",
+          "sha256": "fe8941cbdeb7e986bb4ab5c556140d65c99cd560a75531a1765374d403207e48",
+          "bytes": 690
         },
         "automaticRetryScheduled": false
       },
