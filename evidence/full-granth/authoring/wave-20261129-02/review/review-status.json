@@ -1,6 +1,6 @@
 {
   "schema": "glp.current-model-review-status.v1",
-  "recordedAt": "2026-12-01T01:05:23.624Z",
+  "recordedAt": "2026-12-01T01:07:32.529Z",
   "scope": "Links current manuscripts to the actual report and amendment chains. A later manuscript is not retroactively covered by an earlier report.",
   "reportCount": 45,
   "quotaBlockedRecheckCohorts": [
@@ -50379,6 +50379,46 @@
           "path": "review/claude-gauree-563-request.txt",
           "sha256": "b28803a0c7ec3cc352468904c503fac327dba66af631cb55d684fa000997f5a6",
           "bytes": 632
+        },
+        "automaticRetryScheduled": false
+      },
+      "formalReview": "PENDING",
+      "gates": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-89",
+      "title": "Chaubees Avtaar, group 89 (SG6)",
+      "groups": 1,
+      "currentManuscript": "review/chaubees-89.md",
+      "currentManuscriptSha256": "d2c0188ca8b13a862b7c394be2e5c88f2f5ab9e6f0340cbfb2b8e2b582294b46",
+      "currentManuscriptBytes": 29179,
+      "modelStatus": "Written; first independent Claude review not yet performed.",
+      "reviewedManuscriptSha256": null,
+      "currentManuscriptMatchesLatestReviewedBytes": false,
+      "postReviewChange": null,
+      "latestReportReadingScope": "No model review has been performed for this cohort; no model reading scope is claimed.",
+      "firstPassReadingIncomplete": false,
+      "pendingRecheck": null,
+      "latestAmendment": {
+        "path": "research/chaubees-89-receipt.json",
+        "sha256": "aa68ac2c6513637185873cb4c8ab59599b3f6263b68bfe8cb5cbe4dae1e8825a",
+        "bytes": 2742
+      },
+      "reportChain": [],
+      "openQuestions": [
+        "Review the speaker at chaupai 5, the object of destruction in chaupai 7, and the distinction between the narrator’s polemic and a self-description by a living community."
+      ],
+      "pendingFirstReview": {
+        "status": "UNPERFORMED_NO_CLAUDE_CALL",
+        "request": {
+          "path": "review/claude-chaubees-89-request.txt",
+          "sha256": "dc46b1078523dc883f74718c7798f5b4aba913ec616676f59795f996f48e01e1",
+          "bytes": 738
         },
         "automaticRetryScheduled": false
       },

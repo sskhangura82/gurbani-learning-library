@@ -1,8 +1,8 @@
 {
   "schema": "glp.authoring-continuation-progress.v1",
-  "recordedAt": "2026-12-01T01:05:38.460Z",
+  "recordedAt": "2026-12-01T01:07:47.128Z",
   "baselineCommit": "a2add687913ad193774b056f0353951738f7e77c",
-  "headBeforeManifest": "da1d790f9dd95f74de305e0a35db86a4fc7b027f",
+  "headBeforeManifest": "bc9268b1b7fdc3f07e36b7e90d9f35ec19fcb0ef",
   "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
   "status": "PARTIAL_CORPUS_DRAFTS_REVIEW_PENDING",
   "languages": [
@@ -15,29 +15,29 @@
     "deep"
   ],
   "currentWaveCounts": {
-    "groups": 1341,
-    "sourceRows": 18905,
-    "sections": 2683,
-    "bilingualParagraphs": 12659,
-    "wordNotes": 3528
+    "groups": 1342,
+    "sourceRows": 18960,
+    "sections": 2687,
+    "bilingualParagraphs": 12681,
+    "wordNotes": 3533
   },
   "combinedNewCounts": {
-    "groups": 1444,
-    "sourceRows": 20811,
-    "sections": 3160,
-    "bilingualParagraphs": 14842,
-    "wordNotes": 3938
+    "groups": 1445,
+    "sourceRows": 20866,
+    "sections": 3164,
+    "bilingualParagraphs": 14864,
+    "wordNotes": 3943
   },
   "aggregate": {
     "totalSourceGroups": 11019,
     "totalSourceRows": 128313,
-    "newDraftGroups": 1444,
-    "allLocatedDraftGroups": 1447,
-    "allLocatedDraftSourceRows": 20837,
-    "groupsWithoutLocatedFullThreeLevelDraft": 9572,
-    "sourceRowsWithoutLocatedDraft": 107476,
-    "groupCoveragePercent": 13.131863145475997,
-    "rowCoveragePercent": 16.239196340199356,
+    "newDraftGroups": 1445,
+    "allLocatedDraftGroups": 1448,
+    "allLocatedDraftSourceRows": 20892,
+    "groupsWithoutLocatedFullThreeLevelDraft": 9571,
+    "sourceRowsWithoutLocatedDraft": 107421,
+    "groupCoveragePercent": 13.140938379163265,
+    "rowCoveragePercent": 16.28206027448505,
     "newAdmittedGroups": 0,
     "totalAdmittedGroups": 2,
     "qualifiedApprovedGroups": 0,
@@ -59,12 +59,12 @@
       "collection": "dasam",
       "totalGroups": 5470,
       "totalRows": 67758,
-      "newDraftGroups": 545,
-      "locatedDraftGroups": 546,
-      "locatedDraftRows": 9336,
-      "remainingGroups": 4924,
-      "groupCoveragePercent": 9.981718464351005,
-      "rowCoveragePercent": 13.778446825467103
+      "newDraftGroups": 546,
+      "locatedDraftGroups": 547,
+      "locatedDraftRows": 9391,
+      "remainingGroups": 4923,
+      "groupCoveragePercent": 10,
+      "rowCoveragePercent": 13.859618052480888
     }
   ],
   "sectionCoverage": [
@@ -185,7 +185,7 @@
       "sectionId": "QUTV",
       "title": "Chaubees Avtaar",
       "sourceGroups": 1498,
-      "locatedDraftGroups": 104,
+      "locatedDraftGroups": 105,
       "completeDraftCoverage": false
     }
   ],
@@ -1414,7 +1414,8 @@
       "gauree-560",
       "gauree-561",
       "gauree-562",
-      "gauree-563"
+      "gauree-563",
+      "chaubees-89"
     ],
     "currentWaveFirstPassCohorts": 18,
     "currentWaveFirstPassGroups": 115,
@@ -1439,7 +1440,7 @@
     "scope": "Successful CLI completion is not a correctness or approval verdict. Read each report, response and exact amendment pack; model coverage is limited to what each report states.",
     "register": {
       "path": "review/review-status.json",
-      "sha256": "4d059c8021f4c90c30e6e04e96db1f40d7dd46ec13b8859202014d47ff549332"
+      "sha256": "bd39f674fe2d31141d3c4a0f91e94277c647a2faa633a244855da72344651d3c"
     }
   },
   "firstWave": {
@@ -74817,6 +74818,63 @@
           "path": "research/gauree-563-sources.json",
           "sha256": "75c71ebeba5f6fb9ab1696bb13e89c1c5b88cb1e575899cc23fc10b2f30a38f2",
           "bytes": 5494
+        }
+      ],
+      "modelReports": [],
+      "formalReview": "PENDING",
+      "publicationAllowed": false
+    },
+    {
+      "key": "chaubees-89",
+      "title": "Chaubees Avtaar, group 89 (SG6)",
+      "collection": "dasam",
+      "ids": [
+        "SG6"
+      ],
+      "manuscript": "review/chaubees-89.md",
+      "initialReceipt": "research/chaubees-89-receipt.json",
+      "firstReviewRequest": "review/claude-chaubees-89-request.txt",
+      "openQuestions": [
+        "Review the speaker at chaupai 5, the object of destruction in chaupai 7, and the distinction between the narrator’s polemic and a self-description by a living community."
+      ],
+      "counts": {
+        "groups": 1,
+        "sourceRows": 55,
+        "sections": 4,
+        "bilingualParagraphs": 22,
+        "wordNotes": 5
+      },
+      "manuscriptEvidence": {
+        "path": "review/chaubees-89.md",
+        "sha256": "d2c0188ca8b13a862b7c394be2e5c88f2f5ab9e6f0340cbfb2b8e2b582294b46",
+        "bytes": 29179,
+        "verifiedTeachingNoteReflectionStrings": 56
+      },
+      "initialReceiptEvidence": {
+        "path": "research/chaubees-89-receipt.json",
+        "sha256": "aa68ac2c6513637185873cb4c8ab59599b3f6263b68bfe8cb5cbe4dae1e8825a",
+        "bytes": 2742
+      },
+      "relatedEvidence": [
+        {
+          "path": "review/chaubees-89.md",
+          "sha256": "d2c0188ca8b13a862b7c394be2e5c88f2f5ab9e6f0340cbfb2b8e2b582294b46",
+          "bytes": 29179
+        },
+        {
+          "path": "review/claude-chaubees-89-request.txt",
+          "sha256": "dc46b1078523dc883f74718c7798f5b4aba913ec616676f59795f996f48e01e1",
+          "bytes": 738
+        },
+        {
+          "path": "research/chaubees-89-receipt.json",
+          "sha256": "aa68ac2c6513637185873cb4c8ab59599b3f6263b68bfe8cb5cbe4dae1e8825a",
+          "bytes": 2742
+        },
+        {
+          "path": "research/chaubees-89-sources.json",
+          "sha256": "e47b6d99b6a1889913b86990ccde4e4bd112e642cfd55a77ce0f350f8dfd7b50",
+          "bytes": 3941
         }
       ],
       "modelReports": [],
@@ -153945,6 +154003,65 @@
         },
         "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
       }
+    },
+    {
+      "collection": "dasam",
+      "id": "SG6",
+      "cohort": "chaubees-89",
+      "path": "drafts/dasam/SG6.json",
+      "sha256": "17600692e70b49cd5232f3f4356f73c660929def1bf26efce764d6d691410940",
+      "bytes": 45147,
+      "identity": {
+        "collectionId": "dasam",
+        "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+        "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+        "unitId": "SG6",
+        "unitSha256": "c7a5701852bcc447273f89029daa218a28029474f4355696a46d0f5de5c1f2f1"
+      },
+      "sectionId": "QUTV",
+      "providerSectionOrder": 89,
+      "counts": {
+        "groups": 1,
+        "sourceRows": 55,
+        "sections": 4,
+        "bilingualParagraphs": 22,
+        "wordNotes": 5
+      },
+      "review": {
+        "independentEditorial": "PENDING",
+        "qualifiedGurbani": "PENDING",
+        "qualifiedPunjabi": "PENDING"
+      },
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "SG6",
+          "unitSha256": "c7a5701852bcc447273f89029daa218a28029474f4355696a46d0f5de5c1f2f1"
+        },
+        "sections": 4,
+        "sourceRows": 55,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "ade70219721def1854319c8e9bda53273081a92eee3492df5777d9bd11390794",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
     }
   ],
   "batchDraftCoverage": [
@@ -156379,10 +156496,10 @@
         "B7M",
         "0HT",
         "CRZ",
-        "CYE"
+        "CYE",
+        "SG6"
       ],
       "missingDrafts": [
-        "SG6",
         "8P7",
         "501",
         "JQP"
@@ -156444,8 +156561,8 @@
   ],
   "verification": {
     "allCompletedDraftsStrictlyValid": true,
-    "currentManuscriptOriginalRowsChecked": 18905,
-    "currentManuscriptTeachingNoteReflectionStringsChecked": 35056,
+    "currentManuscriptOriginalRowsChecked": 18960,
+    "currentManuscriptTeachingNoteReflectionStringsChecked": 35112,
     "uniqueGroupsAndRows": true
   },
   "protected": {
