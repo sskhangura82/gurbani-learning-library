@@ -16,6 +16,22 @@ Checkpoint 20261201T000437Z. Work continues on draft PR [#92](https://github.com
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
 
+## Work session handoff
+
+All six parallel writers reached the Work usage limit. The final batches include the opening nine Sukhmani Ashtpadis, the Chaubees Avtaar introduction and complete first incarnation account, and Raag Gauree 189–195. All completed manuscript and source-inspection pairs are checkpointed. The next Work session can resume from the following pinned groups.
+
+| Passage | Next group | Pinned unit | Original rows | Assigned ranges still unwritten |
+| --- | ---: | --- | ---: | --- |
+| Raag Gauree | 271 | 9T8 | 27 | 271–320, 636–685 |
+| Raag Gauree | 345 | 7XF | 3 | 345–370, 686–735 |
+| Raag Gauree | 371 | D5M | 3 | 371–419, 736–785 |
+| Sukhmani Sahib within Raag Gauree | 501 | YCP | 3 | 501–635 |
+| Chaubees Avtaar | 7 | 2U2 | 23 | 7–18, 146–190, 301–355 |
+| Chaubees Avtaar | 86 | 0HT | 3 | 86–100, 191–245 |
+| Chaubees Avtaar | 117 | 7H6 | 73 | 117–145, 246–300 |
+
+The nine repository checks passed on manuscript commit `87b88607d11fb6c89d4903319014f4811db22860`, including all 123 tests. The [session record](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-work-session-20261130.json) includes the pinned resume identities, source reconciliation and review counts. The [test results](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-regression-checks-87b88607/summary.json) identify every command and its log.
+
 ## Measured progress
 
 | Collection | Written groups / pinned groups | Written rows / pinned rows |
