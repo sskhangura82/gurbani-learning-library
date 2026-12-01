@@ -279,7 +279,8 @@ graphs['read-along']={
   "entry": "collections/source-reader/read-along.mjs",
   "output": "collections/source-reader/read-along.bundle.mjs",
   "inputs": {
-    "collections/source-reader/read-along.mjs": "17c97daedd305f7ea2363998c78e5fdc6fa91b01e6a7edd588b3f3a975ffee42",
+    "collections/source-reader/read-along.mjs": "f45f125de32f10a4e160866464da24f0e7876df4a775968bf13746db7ab48133",
+    "collections/source-reader/read-along-pace.mjs": "8d18f3d77c8c1857a3a53512911ddb7777e06a3aa255376d70a2a3c9e467ff0e",
     "collections/source-reader/read-along-core.mjs": "c2416a61de85d9c7ff4b386d4fc02b8448e5df6eaceab8b3a2729ca16aa814f6",
     "collections/source-reader/read-along-source.mjs": "cd0060d031c79219dec4e9ae07813d8eef36a23795f551c17992f42d41bb89ef",
     "collections/source-reader/read-along-player.mjs": "1c3aa3a0184ef0471565f60230f1900dea771ae1f237c4ea1199084bb59da797",
@@ -306,6 +307,16 @@ graphs['read-along']={
       [
         "import-statement",
         "collections/source-reader/read-along-player.mjs"
+      ],
+      [
+        "import-statement",
+        "collections/source-reader/read-along-pace.mjs"
+      ]
+    ],
+    "collections/source-reader/read-along-pace.mjs": [
+      [
+        "import-statement",
+        "collections/source-reader/read-along-core.mjs"
       ]
     ],
     "collections/source-reader/read-along-core.mjs": [],

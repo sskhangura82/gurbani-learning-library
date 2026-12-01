@@ -1501,6 +1501,123 @@ async function createYouTubePlayer({ mount: mount2, videoId, onUpdate, onError, 
   }
 }
 
+// collections/source-reader/read-along-pace.mjs
+var PACE_BASIS = Object.freeze({
+  MARKED: "MARKED",
+  // the same answer the listener's marks assert
+  BETWEEN_MARKS: "BETWEEN_MARKS",
+  // shared out between two of the listener's marks
+  MEASURED_PACE: "MEASURED_PACE",
+  // carried forward at the pace of recent marks
+  TO_END_OF_RECORDING: "TO_END_OF_RECORDING"
+  // one mark only: assumes the text ends with the recording
+});
+var PACE_WINDOW = 6;
+var LINE_PAUSE = 2;
+var isLetter = (code) => code >= 2565 && code <= 2617 || code >= 2649 && code <= 2654 || code === 2674 || code === 2675 || code === 2676;
+function lineWeight(text3) {
+  if (typeof text3 !== "string") return 1 + LINE_PAUSE;
+  let letters = 0;
+  for (const character of text3.normalize("NFC")) if (isLetter(character.codePointAt(0))) letters++;
+  return Math.max(1, letters) + LINE_PAUSE;
+}
+function readingPace(lines) {
+  if (!Array.isArray(lines) || !lines.length || lines.length > 2048) throw new Error("PACE_LINES");
+  const ids = [], weights = [], before = [0], index = /* @__PURE__ */ new Map();
+  for (const line of lines) {
+    if (!line || typeof line.id !== "string" || index.has(line.id)) throw new Error("PACE_LINES");
+    index.set(line.id, ids.length);
+    ids.push(line.id);
+    const weight = lineWeight(line.text);
+    weights.push(weight);
+    before.push(before[before.length - 1] + weight);
+  }
+  return Object.freeze({ ids: Object.freeze(ids), weights: Object.freeze(weights), before: Object.freeze(before), index });
+}
+var span = (pace2, from, to) => pace2.before[to] - pace2.before[from];
+function walk(pace2, from, limit, startMs, msPerUnit, time) {
+  let begin = startMs;
+  for (let line = from; line < limit; line++) {
+    const end = begin + pace2.weights[line] * msPerUnit;
+    if (time < end) return { index: line, startMs: Math.round(begin), endMs: Math.round(end) };
+    begin = end;
+  }
+  return null;
+}
+function measuredPace(cues, pace2, last) {
+  let time = 0, weight = 0, used = 0;
+  for (let cue = last; cue > 0 && used < PACE_WINDOW; cue--) {
+    const to = cues[cue], from = cues[cue - 1];
+    if (to.lineId === null || from.lineId === null) break;
+    const a = pace2.index.get(from.lineId), b = pace2.index.get(to.lineId);
+    if (a === void 0 || b === void 0 || b <= a) break;
+    time += to.at - from.at;
+    weight += span(pace2, a, b);
+    used++;
+  }
+  return used && weight > 0 && time > 0 ? time / weight : null;
+}
+var SPARSE_STRETCH = 2.5;
+function estimateLineAt(map, pace2, mediaSeconds, durationSeconds) {
+  const time = mediaTimeMs(mediaSeconds);
+  const cues = map?.cues;
+  if (time === null || !Array.isArray(cues) || !cues.length || !pace2?.index) return null;
+  let left = 0, right = cues.length;
+  while (left < right) {
+    const middle = left + right >>> 1;
+    if (cues[middle].at <= time) left = middle + 1;
+    else right = middle;
+  }
+  const at = left - 1;
+  if (at < 0) return null;
+  const cue = cues[at];
+  if (cue.lineId === null) return null;
+  const a = pace2.index.get(cue.lineId);
+  if (a === void 0) return null;
+  const total = pace2.ids.length;
+  const answer = (found, basis, msPerUnit2 = null) => found && Object.freeze({
+    lineId: pace2.ids[found.index],
+    index: found.index,
+    basis: found.index === a ? PACE_BASIS.MARKED : basis,
+    startMs: found.startMs,
+    endMs: found.endMs,
+    msPerUnit: msPerUnit2
+  });
+  const marked = (endMs) => answer({ index: a, startMs: cue.at, endMs }, PACE_BASIS.MARKED);
+  const next = cues[at + 1];
+  if (next) {
+    const b = next.lineId === null ? null : pace2.index.get(next.lineId);
+    if (b !== null && b !== void 0 && b > a + 1) {
+      const msPerUnit2 = (next.at - cue.at) / span(pace2, a, b);
+      return answer(walk(pace2, a, b, cue.at, msPerUnit2, time), PACE_BASIS.BETWEEN_MARKS, msPerUnit2);
+    }
+    if (b === null && a < total - 1) {
+      const stretch = next.at - cue.at, msPerUnit2 = measuredPace(cues, pace2, at);
+      if (msPerUnit2 !== null) {
+        if (stretch > SPARSE_STRETCH * pace2.weights[a] * msPerUnit2) return answer(walk(pace2, a, total, cue.at, msPerUnit2, time), PACE_BASIS.MEASURED_PACE, msPerUnit2);
+      } else if (at === 0 && cues.length === 2) {
+        const share = stretch / span(pace2, a, total);
+        return answer(walk(pace2, a, total, cue.at, share, time), PACE_BASIS.BETWEEN_MARKS, share);
+      }
+    }
+    return marked(next.at);
+  }
+  const msPerUnit = measuredPace(cues, pace2, at);
+  if (msPerUnit !== null) return answer(walk(pace2, a, total, cue.at, msPerUnit, time), PACE_BASIS.MEASURED_PACE, msPerUnit);
+  const durationMs = mediaTimeMs(durationSeconds);
+  if (durationMs !== null && durationMs > cue.at) {
+    const share = (durationMs - cue.at) / span(pace2, a, total);
+    return answer(walk(pace2, a, total, cue.at, share, time), PACE_BASIS.TO_END_OF_RECORDING, share);
+  }
+  return null;
+}
+function paceNote(basis) {
+  if (basis === PACE_BASIS.BETWEEN_MARKS) return "Estimated between your marks";
+  if (basis === PACE_BASIS.MEASURED_PACE) return "Estimated from the pace of your marks";
+  if (basis === PACE_BASIS.TO_END_OF_RECORDING) return "Rough estimate from one mark. Mark another line to match this reciter’s pace";
+  return "";
+}
+
 // collections/source-reader/read-along.mjs
 var $ = (id) => document.getElementById(id);
 var textPanel = $("read-along-text"), mount = $("youtube-player");
@@ -1512,6 +1629,7 @@ var sourceSequence = 0, playerSequence = 0, contextSequence = 0, browseSequence 
 var selectedId = null, activeId = null, baseline = null, dirty = false, connecting = false, browsing = false;
 var pendingStart = null, startNotice = null, undo = [], options = [], optionBinding = null, pendingAction = null, dialogReturn = null;
 var teaching = false, teachLineId = null;
+var pace = null, activeBasis = null;
 var rows = /* @__PURE__ */ new Map(), lineIndices = /* @__PURE__ */ new Map();
 function node(tag, className, text3) {
   const element = document.createElement(tag);
@@ -1609,12 +1727,14 @@ function rowState(id) {
   row.dataset.active = String(active);
   row.tabIndex = selected ? 0 : -1;
   row.setAttribute("aria-pressed", String(selected));
+  const estimated = active && activeBasis !== null;
+  row.dataset.estimated = String(estimated);
   if (active) row.setAttribute("aria-current", "true");
   else row.removeAttribute("aria-current");
   row.querySelector(".read-along-line-state").textContent = [
     row.dataset.kind === "heading" ? "Source heading" : "",
     selected ? "Selected" : "",
-    active ? "Timed line" : ""
+    active ? estimated ? "Estimated line" : "Timed line" : ""
   ].filter(Boolean).join(" · ");
 }
 function revealRow(id, { follow = false } = {}) {
@@ -1639,20 +1759,32 @@ function selectLine(id, { focus = false, reveal = false, updateTeach = true, rev
   updateControls();
   if (teaching && updateTeach && revealTeach) revealTeaching();
 }
-function setActive(id) {
+function setActive(id, basis = null) {
   if (id && !rows.has(id)) id = null;
-  if (id === activeId) return;
-  const previous = activeId;
+  if (!id) basis = null;
+  if (id === activeId && basis === activeBasis) return;
+  const previous = activeId, moved = id !== activeId;
   activeId = id;
+  activeBasis = basis;
   rowState(previous);
   rowState(id);
-  if (id) revealRow(id, { follow: true });
+  if (id && moved) revealRow(id, { follow: true });
+}
+function keepingPace() {
+  return Boolean($("estimate-pace")?.checked && pace);
+}
+function alignedLine() {
+  if (!hasClock() || !timing) return { id: null, basis: null };
+  if (!keepingPace()) return { id: lineAt(timing, media.timeSeconds), basis: null };
+  const estimate = estimateLineAt(timing, pace, media.timeSeconds, media.durationSeconds);
+  return estimate ? { id: estimate.lineId, basis: estimate.basis === PACE_BASIS.MARKED ? null : estimate.basis } : { id: null, basis: null };
 }
 function alignmentMessage() {
   if (!reading) return "Original text is not yet available.";
   if (!video || !timing) return "Connect a recording when you want to mark its timing.";
   if (!timing.cues.length) return "No timing markers yet. Select a line and mark its start.";
   if (!hasClock()) return "Timings are open. Connect the recording to follow its clock.";
+  if (activeId && activeBasis) return "Estimated line " + (lineIndices.get(activeId) + 1) + " · " + reading.lines[lineIndices.get(activeId)].label + " · " + paceNote(activeBasis) + ".";
   if (activeId) return "Timed line " + (lineIndices.get(activeId) + 1) + " · " + reading.lines[lineIndices.get(activeId)].label;
   const at = mediaTimeMs(media.timeSeconds);
   let left = 0, right = timing.cues.length;
@@ -1664,11 +1796,12 @@ function alignmentMessage() {
   const index = left - 1;
   if (index < 0) return "No marked text for this part of the recording.";
   if (index < timing.cues.length - 1 && timing.cues[index].lineId === null) return "A text pause is marked for this interval.";
-  if (index === timing.cues.length - 1 && timing.cues[index].lineId !== null) return "The latest line mark needs a following mark or a text pause/end.";
+  if (index === timing.cues.length - 1 && timing.cues[index].lineId !== null) return keepingPace() ? "The estimated text has reached its end. Mark a line to continue." : "The latest line mark needs a following mark or a text pause/end.";
   return "After the final text pause/end marker. No line is highlighted.";
 }
 function updateAlignment() {
-  setActive(hasClock() && timing ? lineAt(timing, media.timeSeconds) : null);
+  const { id, basis } = alignedLine();
+  setActive(id, basis);
   text2("alignment-status", alignmentMessage());
 }
 function updateClock() {
@@ -1773,6 +1906,12 @@ function renderSource() {
   lineIndices.clear();
   selectedId = null;
   activeId = null;
+  activeBasis = null;
+  try {
+    pace = readingPace(expected.lines);
+  } catch {
+    pace = null;
+  }
   expected.lines.forEach((line, index) => {
     const row = node("button", "read-along-line");
     row.type = "button";
@@ -1780,6 +1919,7 @@ function renderSource() {
     row.dataset.kind = line.kind || "line";
     row.dataset.selected = "false";
     row.dataset.active = "false";
+    row.dataset.estimated = "false";
     row.tabIndex = -1;
     const original = node("span", "read-along-original", line.text);
     original.lang = "pa-Guru";
@@ -2047,7 +2187,7 @@ function renderTiming() {
     go.dataset.cueAt = String(cue.at);
     go.addEventListener("click", () => seek(cue.at / 1e3, { showPlayer: true }));
     item.append(go);
-    if (index === timing.cues.length - 1 && cue.lineId !== null) item.append(node("small", "", "This final line marker needs a following marker to define its interval."));
+    if (index === timing.cues.length - 1 && cue.lineId !== null) item.append(node("small", "", keepingPace() ? "After this marker the text is estimated. Mark a text pause or the end to stop it." : "This final line marker needs a following marker to define its interval."));
     $("timing-cues").append(item);
   }
   updateControls();
@@ -2256,6 +2396,10 @@ $("timing-undo").addEventListener("click", () => {
 });
 $("follow-timings").addEventListener("change", () => {
   if (activeId) revealRow(activeId, { follow: true });
+});
+$("estimate-pace").addEventListener("change", () => {
+  renderTiming();
+  updateAlignment();
 });
 $("timing-save").addEventListener("click", saveTiming);
 $("timing-load").addEventListener("click", loadSaved);
