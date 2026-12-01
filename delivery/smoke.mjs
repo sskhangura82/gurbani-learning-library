@@ -128,9 +128,11 @@ try {
     } catch { line = (await page.locator('#status').textContent().catch(() => '')) || 'no status line'; }
     const lines = await page.evaluate(() => document.querySelectorAll('[data-line-id], .gurmukhi, [lang="pa"]').length);
     check(`Daily Hukamnama for ${date} opens with its source checked`, /Development preview/.test(line), line.slice(0, 140) + ` (${lines} text elements)`);
+    const listed = await (await answer('/hukamnama-archive-index.json')).json().catch(() => null);
+    check('the preview lists every Daily Hukamnama it serves', listed && Object.keys(listed).length === receipt.dailyHukamnama.readings &&
+      Object.keys(listed).sort().at(-1) === date, JSON.stringify(listed && Object.keys(listed).slice(-3)));
     if (receipt.dailyHukamnama.todayAvailable === false)
-      console.error(`Note: today's reading (${receipt.dailyHukamnama.today} in Amritsar) is not in this preview: ` +
-        JSON.stringify(receipt.dailyHukamnama.days[receipt.dailyHukamnama.today] || {}));
+      console.error(`Note: today's reading (${receipt.dailyHukamnama.today} in Amritsar) is not in this preview.`);
   }
 
   // 4. Reading continues with the network off.

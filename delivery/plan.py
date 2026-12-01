@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decide which previews need building. Never builds, deploys or changes a branch.
+"""Decide which previews need building. Never builds, deploys or changes a branch. Holds no secret.
 
 For every lane in delivery/lanes.json this works out
   * which branch tip the lane is at right now (the named branch, or a newer
@@ -25,8 +25,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import daily  # noqa: E402  (same folder)
 ROOT = HERE.parent
-TOOLING = ["delivery/lanes.json", "delivery/build.py", "delivery/plan.py", "delivery/smoke.mjs",
-           "delivery/worker.mjs", "delivery/wrangler.jsonc", ".github/workflows/deliver-previews.yml"]
+TOOLING = ["delivery/lanes.json", "delivery/build.py", "delivery/plan.py", "delivery/smoke.mjs", "delivery/daily.py",
+           "delivery/verify_daily.mjs", "delivery/youtube_key.py", "delivery/worker.mjs", "delivery/wrangler.jsonc",
+           ".github/workflows/deliver-previews.yml"]
 
 
 def git(*args, check=True):
@@ -80,51 +81,46 @@ def resolve_lane(lane, heads, remote, fetch):
     return chosen, [name for _, name in ahead[1:]], None
 
 
-def workers_subdomain(account, token):
-    request = urllib.request.Request(
-        "https://api.cloudflare.com/client/v4/accounts/%s/workers/subdomain" % account,
-        headers={"Authorization": "Bearer " + token})
-    with urllib.request.urlopen(request, timeout=20) as response:
-        return json.load(response)["result"]["subdomain"]
+def live_receipt(worker, subdomain):
+    document, _ = daily.fetch_json("https://%s.%s.workers.dev/delivery-receipt.json" % (worker, subdomain))
+    return document if isinstance(document, dict) else {}
 
 
-def live_json(url):
-    try:
-        with urllib.request.urlopen(url, timeout=20) as response:
-            return json.load(response) if response.status == 200 else None
-    except (urllib.error.URLError, ValueError, TimeoutError):
-        return None
-
-
-def daily_plan(lane, subdomain):
-    """Where a lane's Daily Hukamnama comes from, and whether today's still needs fetching."""
-    wanted = lane.get("daily")
+def archive_state(config, remote):
+    """(head commit, key of its records, last status) of the Daily Hukamnama archive branch. All None before it exists."""
+    wanted = config.get("daily")
     if not wanted:
-        return None, False, None
-    own = "https://%s.%s.workers.dev/" % (lane["worker"], subdomain) if subdomain else None
-    carry = wanted.get("carryFrom")
-    live = "https://%s.%s.workers.dev/" % (carry, subdomain) if carry and subdomain else own
-    entry = {"days": wanted.get("days", 7), "import": not carry, "live": live}
-    if not own:
-        return entry, False, None
-    status = live_json(own + daily.STATUS_FILE)
-    if carry:   # this lane never imports; it is due when the importing lane has today's reading and this one does not
-        today = daily.amritsar_today().isoformat()
-        has = status and status.get("today") == today and status.get("todayAvailable")
-        ready = live_json(live + daily.STATUS_FILE) or {}
-        due = bool(not has and ready.get("today") == today and ready.get("todayAvailable"))
-        return entry, due, "today's reading is ready to carry over" if due else None
-    due, why = daily.due(status)
-    return entry, due, why
+        return None, None, None
+    head = daily.remote_head(remote, wanted["archiveBranch"])
+    if head is None:
+        return None, None, None
+    if git("cat-file", "-e", head + "^{commit}", check=False) is None:
+        git("fetch", "--quiet", "--no-tags", "--depth=1", remote, head)
+    return head, archive_key(head), json.loads(git("show", head + ":" + daily.STATUS_FILE, check=False) or "null")
 
 
-def live_key(worker, subdomain):
-    url = "https://%s.%s.workers.dev/delivery-receipt.json" % (worker, subdomain)
-    try:
-        with urllib.request.urlopen(url, timeout=20) as response:
-            return json.load(response).get("key")
-    except (urllib.error.URLError, ValueError, TimeoutError):
-        return None
+def archive_key(commit):
+    """Changes only when a reading is added: a fingerprint of the archived event and source files, not of the status note."""
+    listing = git("ls-tree", "-r", commit, "--", "events", "sources") or ""
+    return hashlib.sha256(listing.encode()).hexdigest()[:20] if listing else None
+
+
+def select(candidates, new_archive_key):
+    """After the signing job: build what was already due, plus every delivered daily lane if a reading was added."""
+    chosen = []
+    for lane in candidates:
+        added = lane.get("daily") and lane.get("deploy") and new_archive_key != lane.get("archiveKey")
+        if lane.get("stale") or added:
+            chosen.append({**lane, "archiveKey": new_archive_key if lane.get("daily") else lane.get("archiveKey")})
+    return chosen
+
+
+def emit(values):
+    output = os.environ.get("GITHUB_OUTPUT")
+    if output:
+        with open(output, "a") as handle:
+            for name, value in values.items():
+                handle.write("%s=%s\n" % (name, value if isinstance(value, str) else json.dumps(value, separators=(",", ":"))))
 
 
 def main():
@@ -135,21 +131,31 @@ def main():
     parser.add_argument("--force", action="store_true", default=os.environ.get("INPUT_FORCE", "") == "true")
     parser.add_argument("--remote", default="origin")
     parser.add_argument("--no-fetch", action="store_true", help="use branch history already in this clone")
+    parser.add_argument("--select", action="store_true",
+                        help="after signing: read CANDIDATES and NEW_ARCHIVE_COMMIT from the environment and print the final build list")
     args = parser.parse_args()
+
+    if args.select:
+        commit = os.environ.get("NEW_ARCHIVE_COMMIT") or None
+        chosen = select(json.loads(os.environ.get("CANDIDATES") or "[]"), archive_key(commit) if commit else None)
+        emit({"lanes": chosen})
+        print(json.dumps({"lanes": chosen}, indent=1))
+        return 0
 
     config = json.loads((HERE / "lanes.json").read_text())
     heads = remote_heads(args.remote)
-    token, account = os.environ.get("CLOUDFLARE_API_TOKEN", ""), os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
-    connected = bool(token and account)
-    subdomain, notes = None, []
-    if connected:
-        try:
-            subdomain = workers_subdomain(account, token)
-        except Exception as error:  # a wrong or expired token must be visible, not fatal to a build-only run
-            connected = False
-            notes.append("Cloudflare did not accept the saved token (%s). Building without delivering." % type(error).__name__)
+    # Where the previews are delivered is not a secret: a repository variable, so planning needs no token.
+    subdomain = os.environ.get("GLP_WORKERS_SUBDOMAIN", "").strip().lower().removesuffix(".workers.dev")
+    notes = []
+    if subdomain and not all(part.isalnum() for part in subdomain.split("-")):
+        notes.append("GLP_WORKERS_SUBDOMAIN does not look like a workers.dev subdomain; treating delivery as not connected.")
+        subdomain = ""
+    connected = bool(subdomain)
+    pull_request = args.event == "pull_request"
+    archive_head, archive_fingerprint, archive_status = archive_state(config, args.remote)
+    daily_due, daily_why = daily.due(archive_status) if config.get("daily") and not pull_request else (False, None)
     tooling = tooling_digest()
-    plan = []
+    candidates = []
     for lane in config["lanes"]:
         if args.lane and lane["alias"] != args.lane:
             continue
@@ -166,38 +172,38 @@ def main():
         key = hashlib.sha256(json.dumps(
             {"sha": heads[branch], "overlays": [[o["ref"], o["sha"], o["paths"]] for o in overlays], "tooling": tooling},
             sort_keys=True).encode()).hexdigest()[:20]
+        takes_daily = bool(lane.get("daily") and config.get("daily"))
         entry = {"alias": lane["alias"], "worker": lane["worker"], "title": lane["title"], "branch": branch,
                  "sha": heads[branch], "overlays": overlays, "key": key, "smoke": lane["smoke"],
-                 "alsoAhead": also_ahead, "limits": config["limits"]}
-        entry["daily"], daily_due, daily_why = daily_plan(lane, subdomain)
+                 "alsoAhead": also_ahead, "limits": config["limits"], "daily": takes_daily,
+                 "archiveKey": archive_fingerprint if takes_daily else None,
+                 "url": "https://%s.%s.workers.dev/" % (lane["worker"], subdomain) if subdomain else None,
+                 "deploy": connected and not pull_request}   # a proposed change is built and tested, never delivered
         if branch != lane["ref"]:
             notes.append("%s: following '%s', stacked on '%s'." % (lane["alias"], branch, lane["ref"]))
         if also_ahead:
             notes.append("%s: other branches are also ahead and are NOT in this preview: %s"
                          % (lane["alias"], ", ".join(also_ahead)))
-        already_live = connected and live_key(lane["worker"], subdomain) == key
-        entry["url"] = "https://%s.%s.workers.dev/" % (lane["worker"], subdomain) if subdomain else None
-        if args.event == "pull_request":
-            entry["deploy"] = False            # a proposed change is built and tested, never delivered
+        live = live_receipt(lane["worker"], subdomain) if connected else {}
+        already_live = connected and live.get("key") == key and live.get("archiveKey") == entry["archiveKey"]
+        if pull_request:
+            entry["stale"] = True
         elif args.event == "schedule":
-            if not connected or (already_live and not daily_due):  # nothing to do without an account, a change or a new day
-                continue
-            if already_live:
-                notes.append("%s: no code change; building for the Daily Hukamnama (%s)." % (lane["alias"], daily_why))
-            entry["deploy"] = True
-        else:                                  # a person pressed the button (or a local run)
-            if already_live and not args.force:
+            entry["stale"] = connected and not already_live   # nothing to do on the clock without an address or a change
+        else:                                                  # a person pressed the button (or a local run)
+            entry["stale"] = args.force or not already_live
+            if not entry["stale"]:
                 notes.append("%s: this exact state is already live at %s" % (lane["alias"], entry["url"]))
-                continue
-            entry["deploy"] = connected
-        plan.append(entry)
+        candidates.append(entry)
+    plan = [entry for entry in candidates if entry["stale"]]
     if not connected and args.event == "schedule":
-        notes.append("Cloudflare is not connected yet, so scheduled runs do nothing. See delivery/README.md.")
-    result = {"connected": connected, "lanes": plan, "notes": notes}
-    output = os.environ.get("GITHUB_OUTPUT")
-    if output:
-        with open(output, "a") as handle:
-            handle.write("lanes=%s\nconnected=%s\n" % (json.dumps(plan, separators=(",", ":")), str(connected).lower()))
+        notes.append("No workers.dev subdomain is saved yet, so scheduled runs deliver nothing. See delivery/README.md.")
+    if daily_due:
+        notes.append("Daily Hukamnama: the signing job will try for today's reading (%s)." % daily_why)
+    result = {"connected": connected, "lanes": plan, "candidates": candidates, "notes": notes,
+              "daily": bool(config.get("daily")) and not pull_request, "dailyDue": daily_due, "archiveCommit": archive_head}
+    emit({"lanes": plan, "candidates": candidates, "connected": str(connected).lower(),
+          "daily": str(result["daily"]).lower(), "daily_due": str(daily_due).lower()})
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as handle:
@@ -207,7 +213,7 @@ def main():
                     entry["title"], entry["branch"], entry["sha"][:8],
                     "build, test and deliver" if entry["deploy"] else "build and test only"))
             if not plan:
-                handle.write("- Nothing to build.\n")
+                handle.write("- No lane needs building for a code change.\n")
             for note in notes:
                 handle.write("- Note: %s\n" % note)
     print(json.dumps(result, indent=1))

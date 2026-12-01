@@ -5,11 +5,17 @@
     "maxFiles": 20000,
     "maxFileBytes": 26214400
   },
+  "daily": {
+    "about": "The Daily Hukamnama. Signed days live on the archive branch and are never changed or removed. The importer, the signer and the public key are taken from toolsCommit, a reviewed commit, never from a moving lane branch. Change toolsCommit only by a reviewed pull request to main.",
+    "days": 7,
+    "archiveBranch": "daily-hukamnama-archive",
+    "toolsCommit": "b693ec81b6a9714e424f24bbc8c3e4746e45ffa6"
+  },
   "lanes": [
     {
       "alias": "gurbani",
       "worker": "glp-gurbani",
-      "daily": {"days": 7},
+      "daily": true,
       "title": "Gurbani lane",
       "ref": "feature/full-granth-authoring-20261129",
       "follow": ["feature/full-granth-*", "feature/gurbani-*"],
@@ -21,7 +27,7 @@
     {
       "alias": "mind-body",
       "worker": "glp-mind-body",
-      "daily": {"days": 7, "carryFrom": "glp-gurbani"},
+      "daily": true,
       "title": "Mind & Body lane",
       "ref": "feature/mind-science-connected-20261129",
       "follow": ["feature/mind-*", "feature/book-study-*"],

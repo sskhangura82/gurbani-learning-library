@@ -28,30 +28,51 @@ one stable link per lane, always showing the newest work
 
 Each link is its own web address, so each has its own private storage on the phone. A preview can never read or overwrite bookmarks and reflections saved in another preview or in the family's real copy.
 
-## One-time setup (three steps, all Steve's)
+## Who may hold what (the rule this is built around)
 
-1. **A Cloudflare account** (free). If one already exists, use it.
-2. **An API token**: in the Cloudflare dashboard, *My Profile → API Tokens → Create Token →* the template **Edit Cloudflare Workers**. Copy the token once.
-3. **Two repository secrets** in GitHub, *Settings → Secrets and variables → Actions*:
-   - `CLOUDFLARE_API_TOKEN`: the token from step 2
-   - `CLOUDFLARE_ACCOUNT_ID`: shown on the Cloudflare *Workers & Pages* overview page (menu names can change; search the dashboard for "Account ID")
+Each lane is packaged by **its own code, from a branch that keeps moving**. That code is not reviewed before each run, so it must never be able to read a secret. The work is therefore split into four jobs:
 
-Nothing else. No server to rent, no domain to buy, no software to keep running. This workflow file must also be on the `main` branch, because GitHub only runs scheduled workflows from the default branch.
-
-## Two optional switches (each is one saved secret)
-
-Both are off until their secret is saved in this repository (Settings, Secrets and variables, Actions). Without them the previews are still built and delivered.
-
-| Secret | What it switches on | What else it needs |
+| Job | Runs | Can read |
 |---|---|---|
-| `GLP_YOUTUBE_DATA_API_KEY` | Listen Along can load a YouTube recording. The app ships with an empty key on purpose, which keeps the player off. | In Google Cloud, the key's website restriction must list the preview addresses (`https://glp-gurbani.<your-subdomain>.workers.dev/*` and `https://glp-mind-body.<your-subdomain>.workers.dev/*`). A browser key like this is public by design; the restriction is what protects it. |
-| `GLP_DAILY_TEST_SIGNING_KEY_PEM` | Each run brings in the Daily Hukamnama for the last 7 Amritsar days. | The private key that matches the public key pinned in `hukamnama/publication-key.mjs`. It exists only on the Mac. A pull request never receives it. |
+| **plan** | this folder's planner | nothing secret |
+| **daily** | this folder's code, and the Hukamnama importer and signer **from a pinned, reviewed commit** | the signing key, and nothing else |
+| **build** | each lane's own packaging code, from its moving branch | **nothing**, and it cannot write to the repository |
+| **deploy** | this folder's code only; no lane code | the Cloudflare token and the YouTube key |
 
-**YouTube key** (`youtube_key.py`). After packaging, the key goes into the one empty slot of the companion bundle. Everything that names that file is then re-sealed: the page's integrity pin, the offline list's hashes, and the cache version. The step refuses, and leaves the build untouched, if there is not exactly one empty slot or any seal does not match. The smoke test then proves the browser accepts the re-sealed bundle.
+The secrets are kept in two GitHub **environments**, each limited to the `main` branch. A pull request cannot read an environment secret, even a pull request that edits the workflow file.
 
-**Daily Hukamnama** (`daily.py`). For each of the last 7 days, in this order: the lane already has that day; else the live preview already serves it, and its exact bytes are carried forward; else the lane's own importer and signer are run. The lane's tools do all the judging. A refusal is a normal result and is recorded by its code in `hukamnama-daily-status.json` on the preview, so "why is there no Hukamnama today" always has a written answer. The schedule looks again every half hour until the official page is out, and at most every 6 hours after a refusal. The Mind & Body preview never imports; it carries the days over from the Gurbani preview.
+## One-time setup (all Steve's; about ten minutes)
 
-What a day's status means: `IN_LANE` and `CARRIED_FORWARD` and `ADMITTED` are available to read. `NOT_PUBLISHED_YET` means the official page is not out. `REFUSED` names the importer's reason. `NO_SIGNING_KEY` means the secret is not saved.
+1. **A Cloudflare account** (free), and its `workers.dev` subdomain. Cloudflare assigns one the first time *Workers & Pages* is opened.
+2. **An API token**: *My Profile → API Tokens → Create Token →* the template **Edit Cloudflare Workers**. Copy it once.
+3. In GitHub, *Settings → Environments*, create **`preview-delivery`**. Under *Deployment branches and tags* choose *Selected branches* and add `main`. Add three environment secrets:
+   - `CLOUDFLARE_API_TOKEN`: the token from step 2
+   - `CLOUDFLARE_ACCOUNT_ID`: shown on the Cloudflare *Workers & Pages* page
+   - `GLP_YOUTUBE_DATA_API_KEY` (optional): the restricted browser key. In Google Cloud its website restriction must list `https://glp-gurbani.<subdomain>.workers.dev/*` and `https://glp-mind-body.<subdomain>.workers.dev/*`.
+4. Create a second environment, **`daily-signing`**, limited to `main` the same way. Add one environment secret:
+   - `GLP_DAILY_TEST_SIGNING_KEY_PEM` (optional): the private key matching the public key pinned in `hukamnama/publication-key.mjs`.
+5. *Settings → Secrets and variables → Actions → Variables*: add the repository **variable** `GLP_WORKERS_SUBDOMAIN`, for example `steve-abc`. It is an address, not a secret.
+
+Do **not** save any of these as plain repository secrets. A repository secret can be read by a workflow run from any branch of this repository.
+
+This workflow file must also be on the `main` branch, because GitHub only runs scheduled workflows from the default branch. No server to rent, no domain to buy, no software to keep running.
+
+**The very first delivery of a lane** is run by hand once (*Actions → Deliver previews → Run workflow*, tick "first delivery"), because the guard below cannot read a preview that does not exist yet.
+
+## The Daily Hukamnama: signed once, kept for good
+
+- **Where the days live.** Every signed day is committed to the branch `daily-hukamnama-archive`. That branch is the permanent record. It is append-only: the signing job refuses to change or remove a file that is already there, and it never force-pushes.
+- **What signs them.** The importer, the signer and the public key are taken from `toolsCommit` in `lanes.json`, a commit that has been reviewed. They are never taken from a moving lane branch. Changing `toolsCommit` takes a reviewed pull request to `main`. The key is written to a private temporary file for the signer only; the importer never receives it.
+- **What a build gets.** Every archived day, not a rolling window. Before a build uses the archive, every signature is checked against the pinned public key (`verify_daily.mjs`). If one does not verify, the build stops.
+- **What a deploy checks.** Each preview publishes a list of the days it serves (`hukamnama-archive-index.json`). A new build is delivered only if every day on the live list is still present, byte for byte. If the live list cannot be read, nothing is delivered. Either way the previous preview stays live.
+- **Days already published by the reviewed commit** (27 November) are taken into the archive as they are, so they are never signed a second time.
+- **When it tries.** The 7-day window only decides which missing days to *try to add*. The schedule looks every half hour until the official page is out, and at most every 6 hours after a refusal. Each day's outcome, with the importer's reason for any refusal, is written to `status.json` on the archive branch.
+
+What a day's status means: `ARCHIVED` and `ADMITTED` are available to read. `NOT_PUBLISHED_YET` means the official page is not out. `REFUSED` names the importer's reason. `NO_SIGNING_KEY` means the secret is not saved.
+
+## The YouTube check
+
+The app ships with an empty key on purpose, which keeps the player off. A browser key like this is public by design; Google's website restriction is what protects it. In the deploy job, after the build has been tested, `youtube_key.py` puts the key into the one empty slot of the companion bundle and re-seals everything that names that file: the page's integrity pin, the offline list's hashes, and the cache version. It refuses, and leaves the site untouched, unless there is exactly one empty slot and every seal matches. The site is then tested once more in a real browser before it is delivered.
 
 ## What "frontend" and "backend" mean here
 
@@ -98,8 +119,8 @@ The Mind lane's newest pieces live on sibling branches that are not merged into 
 ## What this does not do
 
 - **It does not publish the family's real copy.** `main` still publishes to GitHub Pages as before. Moving production here is a later, separate decision.
-- **It does not merge anything.** It reads branches and never writes to them.
-- **It does not start the Daily Hukamnama schedule.** Those two workflows live on lane branches, and GitHub does not run schedules from there. They need to be on `main`. That belongs to the Gurbani lane.
+- **It does not merge anything.** It reads the lane branches and never writes to them. The only branch it writes is `daily-hukamnama-archive`, and only to add newly signed days.
+- **It does not use the two older Hukamnama workflows** that live on lane branches. It calls the same reviewed importer and signer, from the pinned commit, itself.
 - **It is not a physical iPhone test.** The smoke test is an emulated phone on a build machine.
 
 ## Run it yourself
@@ -110,6 +131,9 @@ python3 delivery/build.py --lane mind-body --out _site  # build one lane into ./
 npm install --no-save --package-lock=false playwright@1.62.1 wrangler@4.169.1
 npx playwright install chromium
 node delivery/smoke.mjs --site _site                    # the same test the workflow runs
+python3 -B delivery/test_steps.py                      # checks of the archive, the guards and the key step
+python3 delivery/daily.py fetch --out _archive           # the archive, with every signature verified
+python3 delivery/build.py --lane gurbani --out _site --archive _archive
 ```
 
 To add, move or retire a preview, edit `lanes.json`. A lane names one branch and a list of patterns to `follow`: when a newer branch matching a pattern is stacked on top of the named one, the preview follows it without anyone editing this file.

@@ -31,7 +31,6 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import daily          # noqa: E402  (same folder)
-import youtube_key    # noqa: E402
 ROOT = HERE.parent
 NOT_THE_APP = ("evidence/", "tests/", "tools/", "docs/", "research/", "content-intake/", ".github/", "delivery/")
 
@@ -136,6 +135,7 @@ def main():
     parser.add_argument("--lane", help="lane alias; the plan is resolved from delivery/lanes.json")
     parser.add_argument("--plan-entry", help="one lane entry as JSON, exactly as delivery/plan.py printed it")
     parser.add_argument("--out", required=True, help="empty folder to build the site into")
+    parser.add_argument("--archive", help="folder holding the verified Daily Hukamnama archive (see daily.py fetch)")
     args = parser.parse_args()
     if args.plan_entry:
         entry = json.loads(args.plan_entry)
@@ -155,11 +155,9 @@ def main():
         source = Path(scratch) / "src"
         run("git", "-C", str(ROOT), "worktree", "add", "--detach", "--quiet", str(source), entry["sha"])
         try:
-            daily_report = None
-            if entry.get("daily") and (source / "tools/ingest-hukamnama.py").exists():
-                signing_key = os.environ.get("GLP_DAILY_TEST_SIGNING_KEY_PEM") if entry["daily"].get("import", True) else None
-                daily_report = daily.prepare(source, live=entry["daily"].get("live"), key_pem=signing_key or None,
-                                             days=int(entry["daily"].get("days", 7)))
+            # Every archived Daily Hukamnama, not a rolling window: a published day never drops out of a build.
+            if args.archive and entry.get("daily"):
+                daily.install(args.archive, source)
             mode, packager_report = package_lane(source, out)
         finally:
             run("git", "-C", str(ROOT), "worktree", "remove", "--force", str(source))
@@ -181,15 +179,12 @@ def main():
             entry=html.escape(entry_page), cards=cards), encoding="utf-8")
     (out / "_headers").write_text(HEADERS, encoding="utf-8")
 
-    # Optional, both off unless their secret is saved: the YouTube check for Listen Along, and the daily status note.
-    youtube_report = {"youtubeProviderKeyConfigured": False}
-    if os.environ.get("GLP_YOUTUBE_DATA_API_KEY"):
-        try:
-            youtube_report = youtube_key.apply(out, os.environ["GLP_YOUTUBE_DATA_API_KEY"])
-        except youtube_key.KeyRefusal as refusal:
-            youtube_report = {"youtubeProviderKeyConfigured": False, "notApplied": str(refusal)}
-    if daily_report is not None:
-        (out / daily.STATUS_FILE).write_text(json.dumps(daily_report, indent=1) + "\n", encoding="utf-8")
+    # What this build serves of the Daily Hukamnama, written down so the next deploy can prove nothing was lost.
+    readings = daily.site_index(out) if (out / "hukamnama").is_dir() else {}
+    (out / daily.INDEX_FILE).write_text(json.dumps(readings, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    today = daily.amritsar_today().isoformat()
+    daily_report = {"readings": len(readings), "latest": max(readings) if readings else None,
+                    "today": today, "todayAvailable": today in readings, "fromArchive": bool(args.archive and entry.get("daily"))}
     files = sorted(path for path in out.rglob("*") if path.is_file())
     largest = max(files, key=lambda path: path.stat().st_size)
     total = sum(path.stat().st_size for path in files)
@@ -198,7 +193,8 @@ def main():
         "lane": entry["alias"], "title": entry["title"], "branch": entry["branch"], "commit": entry["sha"],
         "key": entry["key"], "built": built, "howBuilt": mode, "packager": packager_report,
         "overlays": overlays, "openFirst": "preview-additions.html" if overlays else entry_page,
-        "dailyHukamnama": daily_report, "youtube": youtube_report,
+        "dailyHukamnama": daily_report, "archiveHead": entry.get("archiveHead"),
+        "youtube": {"youtubeProviderKeyConfigured": False},   # the deploy job switches this on; a build never holds the key
         "files": len(files) + 1, "bytes": total,
         "largestFile": {"path": str(largest.relative_to(out)), "bytes": largest.stat().st_size},
         "notInThisPreview": entry.get("alsoAhead", []),

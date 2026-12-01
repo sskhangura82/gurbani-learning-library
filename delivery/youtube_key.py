@@ -89,3 +89,32 @@ def apply(site, key):
         note_path.write_bytes(new_note)
     record["offlineVersion"] = fresh
     return record
+
+
+def main():
+    """Deploy job only: python3 delivery/youtube_key.py --site DIR, with GLP_YOUTUBE_DATA_API_KEY in the environment."""
+    import argparse
+    import os
+    import sys
+    parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    parser.add_argument("--site", required=True)
+    args = parser.parse_args()
+    key = os.environ.get("GLP_YOUTUBE_DATA_API_KEY", "")
+    receipt_path = Path(args.site) / "delivery-receipt.json"
+    if not key:
+        print(json.dumps({"youtubeProviderKeyConfigured": False, "notApplied": "no key is saved"}))
+        return 0
+    try:
+        record = apply(args.site, key)
+    except KeyRefusal as refusal:
+        record = {"youtubeProviderKeyConfigured": False, "notApplied": str(refusal)}
+    if receipt_path.is_file():
+        receipt = json.loads(receipt_path.read_text("utf-8"))
+        receipt["youtube"] = record
+        receipt_path.write_text(json.dumps(receipt, indent=1) + "\n", encoding="utf-8")
+    print(json.dumps(record))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
