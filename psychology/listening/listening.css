@@ -5,7 +5,7 @@
 .ls-main{max-width:680px;padding-bottom:7.5rem}
 .ls-page h1{font-size:clamp(1.75rem,6.4vw,2.7rem);line-height:1.15;margin:.2rem 0 .6rem}
 .ls-page h2{font-size:1.18rem;margin:2rem 0 .5rem;color:var(--gold);font-family:inherit;font-weight:650;letter-spacing:.01em}
-.ls-page a:focus-visible,.ls-page button:focus-visible,.ls-page summary:focus-visible,.ls-page select:focus-visible,.ls-page textarea:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.ls-page a:focus-visible,.ls-page button:focus-visible,.ls-page summary:focus-visible,.ls-page select:focus-visible,.ls-page textarea:focus-visible,.ls-page input:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
 .ls-page .top-actions a{display:inline-flex;align-items:center;min-height:44px;padding:0 .15rem}
 .ls-page .eyebrow a{color:inherit;text-decoration:none}
 .ls-head{padding:1.6rem 0 .2rem}
@@ -26,6 +26,9 @@
 .ls-speeds{display:flex;gap:.4rem}
 .ls-chip{min-height:44px;padding:.4rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:.9rem}
 .ls-chip[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+.ls-light[hidden]{display:none}
+.ls-option{display:flex;gap:.5rem;align-items:center;min-height:44px;color:var(--muted);font-size:.9rem}
+.ls-option input{width:1.15rem;height:1.15rem;accent-color:var(--gold)}
 .ls-voice-label{color:var(--muted);font-size:.86rem;text-align:center;margin:0}
 .ls-note{width:100%;margin:0;border-left:3px solid var(--gold);background:var(--raised);padding:.7rem .9rem;border-radius:0 9px 9px 0;font-size:.92rem}
 .ls-note[hidden]{display:none}
@@ -34,10 +37,13 @@
 
 /* The piece: one sentence per line, so the lit line is easy to find */
 .ls-piece{display:flex;flex-direction:column;gap:.1rem}
-.ls-line{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:10px;padding:.5rem .7rem;color:var(--ink);font-family:Georgia,serif;font-size:1.16rem;line-height:1.55;transition:color .5s ease,background .5s ease,text-shadow .5s ease}
+.ls-line{margin:0;border-radius:10px;padding:.5rem .7rem;color:var(--ink);font-family:Georgia,serif;font-size:1.16rem;line-height:1.55;transition:color .5s ease,background .5s ease,text-shadow .5s ease}
+.ls-ready .ls-line{cursor:pointer}
 .ls-line.ls-done{color:var(--muted)}
-.ls-line.ls-now{color:#fff8e6;background:var(--raised);text-shadow:0 0 1.1rem #e2c68b99}
-:root[data-theme="day"] .ls-line.ls-now{color:var(--ink);text-shadow:none;box-shadow:inset 3px 0 0 var(--gold)}
+/* The spoken sentence is marked by a bar as well as by colour. */
+.ls-line.ls-now{color:#fff8e6;background:var(--raised);text-shadow:0 0 1.1rem #e2c68b99;box-shadow:inset 4px 0 0 var(--gold)}
+.ls-line[data-refused]{color:var(--muted)}
+:root[data-theme="day"] .ls-line.ls-now{color:var(--ink);text-shadow:none}
 .ls-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:1rem 1.05rem 1.1rem;margin:.6rem 0;transition:border-color .5s ease,box-shadow .5s ease}
 .ls-card.ls-now{border-color:var(--gold);box-shadow:0 0 1.6rem #e2c68b2e}
 .ls-card h3{margin:0 0 .3rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
@@ -79,4 +85,4 @@ html:not(.ls-ready) .ls-bar{display:none}
 
 @media (max-width:420px){.ls-check dl{grid-template-columns:minmax(0,1fr)}.ls-check dt{margin-top:.3rem}}
 @media (prefers-reduced-motion:reduce){.ls-light{transition:opacity .4s ease;transform:none}.ls-light.ls-speaking{animation:none}.ls-line,.ls-card{transition:none}}
-@media print{.ls-stage,.ls-bar,.ls-card textarea,.ls-card button{display:none!important}.ls-line{color:#000;font-size:12pt;padding:.1rem 0}.ls-answer{border:0}}
+@media print{.ls-stage,.ls-bar,.ls-card textarea,.ls-card button{display:none!important}.ls-line{color:#000;font-size:12pt;padding:.1rem 0;box-shadow:none}.ls-answer{border:0}}

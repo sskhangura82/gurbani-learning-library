@@ -1,0 +1,82 @@
+{
+  "schema": "glp.mind.listening.script.v1",
+  "id": "hpa-axis",
+  "version": 1,
+  "language": "en",
+  "title": "The HPA axis and cortisol",
+  "source": {
+    "kind": "mind-idea",
+    "file": "psychology/ideas/content/ideas.json",
+    "idea": "hpa-axis",
+    "fields": [
+      "glance",
+      "minute",
+      "checks"
+    ]
+  },
+  "containsScripture": false,
+  "linesSha256": "f81795fc96e2fb12e287761438fb191804fe02e830218b66fb4cb7599fb24425",
+  "approval": {
+    "status": "draft",
+    "approvedBy": null,
+    "approvedOn": null,
+    "approvedSha256": null,
+    "note": "AI-assisted draft. Not independently reviewed."
+  },
+  "sections": [
+    {
+      "kind": "say",
+      "heading": "In one line",
+      "lines": [
+        "Three glands pass a signal down a chain to release cortisol, and cortisol itself turns the chain back down."
+      ]
+    },
+    {
+      "kind": "say",
+      "heading": "The one-minute version",
+      "lines": [
+        "HPA stands for hypothalamus, pituitary and adrenal: a small brain region, the gland beneath it, and the glands above the kidneys.",
+        "Each releases a chemical messenger that tells the next to act.",
+        "The last messenger is cortisol.",
+        "Cortisol frees fuel, adjusts immune activity and acts on the brain.",
+        "It also feeds back on the first two glands and turns the signal down.",
+        "Cortisol is released in pulses on a daily rhythm, stress or no stress.",
+        "One reading says little without the time of day."
+      ]
+    },
+    {
+      "kind": "reflect",
+      "prompt": "Where did this idea show up in your own week?"
+    },
+    {
+      "kind": "check",
+      "question": [
+        "What does cortisol do to the chain that released it?"
+      ],
+      "answer": [
+        "It turns it down.",
+        "Cortisol acts on the pituitary and brain to reduce CRH and ACTH.",
+        "This is negative feedback."
+      ]
+    },
+    {
+      "kind": "check",
+      "question": [
+        "Why does one cortisol reading mean little?"
+      ],
+      "answer": [
+        "Cortisol is released in pulses on a daily rhythm, so the value depends on when it was taken."
+      ]
+    },
+    {
+      "kind": "check",
+      "question": [
+        "Can a cortisol test diagnose burnout?"
+      ],
+      "answer": [
+        "No.",
+        "A systematic review found no reliable body marker for burnout."
+      ]
+    }
+  ]
+}
