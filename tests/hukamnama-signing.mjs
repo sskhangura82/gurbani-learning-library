@@ -124,5 +124,36 @@ await check('reader rejects duplicate decoded payload fields even with a valid e
   await assert.rejects(() => decodeEvent(buffer(bytes(envelope)), payload.date, {now, publicKey, keyId}));
 });
 
+// --- Mark-spacing class, built from the same real capture by changing only the official page's danda spacing. ---
+const MARK = 'COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS';
+const MARK_NOTE = 'DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. Every letter, sign, numeral, mark and word division was compared exactly.';
+function markSpacingStage(change = text => text.replaceAll(' ॥', '॥')) {
+  const source = JSON.parse(sourceBytes), changed = copy(receipt), event = copy(payload);
+  for (const original of [changed.original, ...changed.observations.map(observation => observation.original)]) original.ghukamnama = change(original.ghukamnama);
+  const official = [changed.original.gheading1, changed.original.gheading2, changed.original.ghukamnama].filter(Boolean).join(' ');
+  source.provenance.comparison = changed.witness.provenance.comparison = event.verification = MARK;
+  changed.witness.normalization = MARK_NOTE;
+  changed.officialOriginalSha256 = event.officialOriginalSha256 = digest(official);
+  const alteredSource = bytes(source), alteredReceipt = bytes(changed);
+  event.source.sha256 = digest(alteredSource); event.source.path = './sources/' + source.textSha256 + '.mark-spacing.json';
+  event.officialReceiptSha256 = digest(alteredReceipt);
+  return {...options, sourceBytes: alteredSource, receiptBytes: alteredReceipt, payloadBytes: bytes(event), pinned: source.occurrences.map(line => line.text)};
+}
+await check('a mark-spacing day seals, decodes independently and carries the pinned text unchanged', async () => {
+  const stage = markSpacingStage(), sealed = await sealPayload(stage);
+  const event = await decodeEvent(buffer(sealed.envelope), payload.date, {now, publicKey, keyId});
+  const source = await decodeSource(buffer(stage.sourceBytes), event);
+  assert.equal(event.verification, MARK);
+  assert.notEqual(event.officialOriginalSha256, source.textSha256);
+  assert.deepEqual(source.occurrences.map(line => line.text), JSON.parse(sourceBytes).occurrences.map(line => line.text));
+});
+await check('the signer refuses a mark-spacing label over a different word division, a changed sign, or identical text', async () => {
+  const words = receipt.original.ghukamnama.split(' ').slice(0, 2);
+  await assert.rejects(() => sealPayload(markSpacingStage(text => text.replace(words.join(' '), words.join('')))), /beyond danda spacing/);
+  await assert.rejects(() => sealPayload(markSpacingStage(text => text.replaceAll(' ॥', '॥').replace('ੁ', ''))), /beyond danda spacing/);
+  await assert.rejects(() => sealPayload(markSpacingStage(text => text)), /contradict/);
+  await assert.rejects(() => sealPayload(markSpacingStage(text => text.replace(words.join(' '), words.join('  ')))), /beyond danda spacing/);
+});
+
 console.log('Signing checks: ' + passed + ' passed; ' + failed + ' failed. Keys existed only in memory.');
 if (failed) process.exitCode = 1;

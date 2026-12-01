@@ -371,16 +371,148 @@ def has_numbered_close(value):
     return bool(re.search(r"॥[੦-੯]+(?:॥[੦-੯]+)*॥$", value))
 
 
-def fetch_complete_witness(original, client):
+EXACT_COMPARISON = "COMPLETE_ORDERED_TEXT_EQUALITY"
+MARK_SPACING_COMPARISON = "COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS"
+EXACT_NORMALIZATION = "NONE; original witness entries joined by one ASCII space"
+MARK_SPACING_NORMALIZATION = ("DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. "
+                              "Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. "
+                              "Every letter, sign, numeral, mark and word division was compared exactly.")
+
+
+def mark_spacing_key(value):
+    # The whole admitted tolerance: ASCII spaces directly beside a danda. Nothing is trimmed,
+    # collapsed or folded, and no mark is ever set aside. Headings and text use this same key.
+    return re.sub(r" *([॥।]) *", r"\1", value)
+
+
+# --- Diagnostics only. These name a near miss for review; they never admit a reading. ---
+def without_closing_danda(key):
+    return key[:-1] if key.endswith("॥") else key
+
+
+def repeated_space_key(value):
+    return mark_spacing_key(" ".join(part for part in value.split(" ") if part))
+
+
+def letters_only_key(value):
+    return value.replace(" ", "")
+
+
+def heading_letters_key(value):
+    return without_closing_danda(letters_only_key(value))
+
+
+NEAR_MISS_MESSAGES = {
+    "HEADING_MARK_DIFFERS": "Every letter and word division matches the pinned witness, but a heading on the official page lacks or adds its closing ॥. A mark is never set aside; this is reported for separate review and is not admitted.",
+    "REPEATED_SPACE_DIFFERS": "Every letter, mark and word division matches the pinned witness, but the official page repeats or pads ordinary spaces away from a danda. This is reported for review and is not admitted.",
+    "WORD_DIVISION_DIFFERS": "Every letter matches the pinned witness, but the official page divides words differently. This is reported for review and is not admitted.",
+}
+
+
+def classify_near_miss(original, selected, heading_count):
+    """Name what differs in a selection that is NOT admitted. Word division outranks a heading mark, which outranks spacing."""
+    pairs = [(original["gheading1"], selected[0]["text"], True)]
+    if original["gheading2"]:
+        pairs.append((original["gheading2"], " ".join(row["text"] for row in selected[1:heading_count]), True))
+    pairs.append((original["ghukamnama"], " ".join(row["text"] for row in selected[heading_count:]), False))
+    heading_mark = repeated = False
+    for official, pinned, heading in pairs:
+        if mark_spacing_key(official) == mark_spacing_key(pinned):
+            continue
+        spaced_official, spaced_pinned = repeated_space_key(official), repeated_space_key(pinned)
+        if spaced_official == spaced_pinned:
+            repeated = True
+        elif heading and without_closing_danda(spaced_official) == without_closing_danda(spaced_pinned):
+            heading_mark = True
+        else:
+            return "WORD_DIVISION_DIFFERS"
+    return "HEADING_MARK_DIFFERS" if heading_mark else "REPEATED_SPACE_DIFFERS" if repeated else None
+
+
+def witness_page(ang, client, cache):
+    if ang not in cache:
+        response = client.fetch(page_url(ang), limit=MAX_PAGE_BYTES)
+        if response.content_type not in ("text/plain", "text/markdown", "application/octet-stream"):
+            refuse("WITNESS_SCHEMA", "The pinned original witness did not return a text source.")
+        cache[ang] = (parse_page(response.body, ang), {"ang": ang, "url": page_url(ang), "sha256": sha256(response.body)})
+    found, page = cache[ang]
+    return list(found), dict(page)
+
+
+def fetch_tolerant_witness(original, client, cache, heading_key, body_key):
+    """Second, narrower-than-it-sounds pass: the same ordered search and the same boundaries,
+    comparing through the given keys. Returns None when nothing matches under those keys."""
+    start_ang = int(original["ang"])
+    rows, pages = [], []
+    def fetch_page(ang, prepend=False):
+        found, page = witness_page(ang, client, cache)
+        if prepend:
+            rows[:0], pages[:0] = found, [page]
+        else:
+            rows.extend(found)
+            pages.append(page)
+    fetch_page(start_ang)
+    first_key, second, body = heading_key(original["gheading1"]), original["gheading2"], body_key(original["ghukamnama"])
+    if heading_key(rows[0]["text"]) == first_key and start_ang > 1:
+        fetch_page(start_ang - 1, prepend=True)
+    for extra in range(MAX_WITNESS_ANGS):
+        candidates = [i for i, row in enumerate(rows) if row["ang"] == start_ang and heading_key(row["text"]) == first_key]
+        if not candidates:
+            return None
+        matches, incomplete = [], False
+        for begin in candidates:
+            heading_count = 1
+            if second:
+                heading_count, wanted = None, heading_key(second)
+                for end in range(begin + 1, len(rows)):
+                    key = heading_key(" ".join(row["text"] for row in rows[begin + 1:end + 1]))
+                    if key == wanted:
+                        heading_count = end + 1 - begin
+                        break
+                    if not wanted.startswith(key) or len(key) >= len(wanted):
+                        break
+                else:
+                    incomplete = True
+                if heading_count is None:
+                    continue
+            for end in range(begin + heading_count, len(rows)):
+                key = body_key(" ".join(row["text"] for row in rows[begin + heading_count:end + 1]))
+                if key == body:
+                    matches.append((begin, end + 1, heading_count))
+                    break
+                if not body.startswith(key) or len(key) >= len(body):
+                    break
+            else:
+                incomplete = True
+        if len(matches) > 1:
+            refuse("AMBIGUOUS_SELECTION", "More than one complete ordered selection matches at the official starting Ang.")
+        if matches and not incomplete:
+            begin, end, heading_count = matches[0]
+            if end < len(rows):
+                selected = rows[begin:end]
+                before = rows[begin - 1]["text"] if begin else None
+                after = rows[end]["text"]
+                if before is None or not has_numbered_close(before):
+                    refuse("START_BOUNDARY", "A complete preceding-unit boundary was not established.")
+                if not has_numbered_close(selected[-1]["text"]) or not is_boundary_heading(after):
+                    refuse("END_BOUNDARY", "The official selection does not reach a supported complete-unit ending and following heading.")
+                return selected, heading_count, pages, before, after
+        if not matches and not incomplete:
+            return None
+        next_ang = pages[-1]["ang"] + 1
+        if next_ang > 1430 or extra + 1 >= MAX_WITNESS_ANGS:
+            refuse("WITNESS_BOUND", "A complete supported selection and its boundaries were not established within the bounded witness window.")
+        fetch_page(next_ang)
+    refuse("WITNESS_BOUND", "The witness window is exhausted.")
+
+
+def fetch_complete_witness(original, client, cache=None):
+    cache = {} if cache is None else cache
     start_ang = int(original["ang"])
     target = original_joined(original)
     rows, pages = [], []
     def fetch_page(ang, prepend=False):
-        response = client.fetch(page_url(ang), limit=MAX_PAGE_BYTES)
-        if response.content_type not in ("text/plain", "text/markdown", "application/octet-stream"):
-            refuse("WITNESS_SCHEMA", "The pinned original witness did not return a text source.")
-        found = parse_page(response.body, ang)
-        page = {"ang": ang, "url": page_url(ang), "sha256": sha256(response.body)}
+        found, page = witness_page(ang, client, cache)
         if prepend:
             rows[:0], pages[:0] = found, [page]
         else:
@@ -449,12 +581,42 @@ def verify_policy_pins(client):
 def assemble(requested_date, client, now=None):
     now = now or utc_now()
     original, observations = fetch_official(requested_date, client, now)
-    selected, heading_count, pages, before, after = fetch_complete_witness(original, client)
+    cache, comparison = {}, EXACT_COMPARISON
+    try:
+        selected, heading_count, pages, before, after = fetch_complete_witness(original, client, cache)
+    except Refusal as exact:
+        if exact.code not in ("WITNESS_HEADING", "FULL_TEXT_MISMATCH"):
+            raise
+        found = fetch_tolerant_witness(original, client, cache, mark_spacing_key, mark_spacing_key)
+        if found is None:
+            # Not admitted. One loose probe finds the passage, only so the refusal can say what differs.
+            try:
+                near = fetch_tolerant_witness(original, client, cache, heading_letters_key, letters_only_key)
+            except Refusal:
+                near = None
+            code = classify_near_miss(original, near[0], near[1]) if near is not None else None
+            if code is not None:
+                refuse(code, NEAR_MISS_MESSAGES[code])
+            raise exact
+        selected, heading_count, pages, before, after = found
+        comparison = MARK_SPACING_COMPARISON
     policy_pins = verify_policy_pins(client)
     full_text = " ".join(row["text"] for row in selected)
     digest = sha256(full_text)
-    if full_text != original_joined(original):
-        refuse("INTERNAL_COMPARISON", "Full source equality was not preserved.")
+    official_text = original_joined(original)
+    official_digest = sha256(official_text)
+    if comparison == EXACT_COMPARISON:
+        if full_text != official_text or official_digest != digest:
+            refuse("INTERNAL_COMPARISON", "Full source equality was not preserved.")
+    else:
+        heading_rows = selected[1:heading_count]
+        agrees = (full_text != official_text
+                  and mark_spacing_key(selected[0]["text"]) == mark_spacing_key(original["gheading1"])
+                  and (mark_spacing_key(" ".join(row["text"] for row in heading_rows)) == mark_spacing_key(original["gheading2"])
+                       if original["gheading2"] else heading_count == 1)
+                  and mark_spacing_key(" ".join(row["text"] for row in selected[heading_count:])) == mark_spacing_key(original["ghukamnama"]))
+        if not agrees:
+            refuse("INTERNAL_COMPARISON", "The mark-spacing comparison was not preserved.")
     unit_id = "sggs.text." + digest
     occurrence_counts = {}
     occurrences = []
@@ -465,7 +627,7 @@ def assemble(requested_date, client, now=None):
         occurrences.append({"id": unit_id + ".line." + line_digest + "." + str(occurrence_counts[line_digest]),
                             "text": row["text"], "sha256": line_digest, "kind": kind, "ang": row["ang"]})
     provenance = {"repository": REPOSITORY, "commit": COMMIT, "pages": pages,
-                  "comparison": "COMPLETE_ORDERED_TEXT_EQUALITY",
+                  "comparison": comparison,
                   "comparisonScope": "Unique full ordered sequence among entries beginning at the official starting Ang; adjacent pages establish continuation and boundaries. Global corpus uniqueness is not asserted.",
                   "precedingSha256": sha256(before) if before is not None else None,
                   "followingSha256": sha256(after)}
@@ -475,10 +637,10 @@ def assemble(requested_date, client, now=None):
     checked_at = max(observation["retrievedAtUtc"] for observation in observations)
     receipt = {"schema": "glp.hukamnama.receipt.v1", "requestedDate": requested_date, "timezone": "Asia/Kolkata",
                "original": {**original, "hukamnama_time": original.get("hukamnama_time")},
-               "checkedAtUtc": checked_at, "officialOriginalSha256": digest, "observations": observations,
+               "checkedAtUtc": checked_at, "officialOriginalSha256": official_digest, "observations": observations,
                "witness": {"provenance": provenance, "headingEntries": heading_count, "originalEntries": len(selected),
                            "precedingOriginal": before, "followingOriginal": after,
-                           "normalization": "NONE; original witness entries joined by one ASCII space"},
+                           "normalization": EXACT_NORMALIZATION if comparison == EXACT_COMPARISON else MARK_SPACING_NORMALIZATION},
                "policyPins": policy_pins,
                "limitations": [
                    "Digital full-text comparison is not qualified scholarly or printed-page approval.",
@@ -490,16 +652,17 @@ def assemble(requested_date, client, now=None):
                    "No publisher time-zone offset is invented for the displayed time.",
                ]}
     source_raw, receipt_raw = json_bytes(source), json_bytes(receipt)
-    source_path = "sources/" + digest + ".json"
+    # The same pinned passage compared two ways yields two honest records; they must not share one file.
+    source_path = "sources/" + digest + ("" if comparison == EXACT_COMPARISON else ".mark-spacing") + ".json"
     receipt_path = "receipts/" + requested_date + ".original.json"
     payload_path = "events/" + requested_date + ".payload.json"
     event = {"schema": "glp.hukamnama.event.v1", "id": "harmandir-morning." + requested_date,
              "date": requested_date, "timezone": "Asia/Kolkata", "venue": "sri-harmandir-sahib", "ritual": "morning-mukhwak",
              "sourceUrl": PORTAL, "archiveUrl": ARCHIVE, "officialPublishedDate": original["date"],
              "officialDisplayedTime": original.get("hukamnama_time"), "checkedAtUtc": checked_at,
-             "officialOriginalSha256": digest, "officialReceiptSha256": sha256(receipt_raw),
+             "officialOriginalSha256": official_digest, "officialReceiptSha256": sha256(receipt_raw),
              "source": {"id": unit_id, "edition": EDITION, "textSha256": digest, "sha256": sha256(source_raw), "path": "./" + source_path},
-             "verification": "COMPLETE_ORDERED_TEXT_EQUALITY", "status": "DIGITAL_TEXT_VERIFIED_PREVIEW",
+             "verification": comparison, "status": "DIGITAL_TEXT_VERIFIED_PREVIEW",
              "publicationApproved": False, "revision": 1, "lessons": {"simple": None, "detailed": None, "learning": None}}
     payload_raw = json_bytes(event)
     manifest = {"schema": "glp.hukamnama.ingest-manifest.v1", "date": requested_date,

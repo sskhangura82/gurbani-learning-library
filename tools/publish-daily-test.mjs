@@ -44,7 +44,7 @@ export function createTestTransport(repo,{token=process.env.GITHUB_TOKEN,fetchIm
    const response=await fetchImpl(API+'/pages/builds',{method:'POST',redirect:'error',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+token,'X-GitHub-Api-Version':'2022-11-28','Content-Type':'application/json'},body:'{}',signal:AbortSignal.timeout(20000)});
    requireThat(response.status===201||response.status===202,'BUILD_REFUSED');await boundedResponse(response,65536);return {requested:true};
   },
-  async served(relative){requireThat(/^hukamnama\/(events\/\d{4}-\d{2}-\d{2}|sources\/[a-f0-9]{64})\.json$/.test(relative),'SERVED_PATH');const response=await fetchImpl(SITE+relative,{credentials:'omit',redirect:'error',cache:'no-store',signal:AbortSignal.timeout(20000)});return boundedResponse(response,relative.includes('/events/')?512*1024:1024*1024);}
+  async served(relative){requireThat(/^hukamnama\/(events\/\d{4}-\d{2}-\d{2}|sources\/[a-f0-9]{64}(?:\.mark-spacing)?)\.json$/.test(relative),'SERVED_PATH');const response=await fetchImpl(SITE+relative,{credentials:'omit',redirect:'error',cache:'no-store',signal:AbortSignal.timeout(20000)});return boundedResponse(response,relative.includes('/events/')?512*1024:1024*1024);}
  };
 }
 async function persist(root,record,{initial=false}={}){

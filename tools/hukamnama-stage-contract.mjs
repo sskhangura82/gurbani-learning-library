@@ -9,6 +9,12 @@ const RAW="https://raw.githubusercontent.com/"+REPOSITORY+"/"+COMMIT+"/";
 const PORTAL="https://hs.sgpc.net/",ARCHIVE=PORTAL+"hssearchhukmanamaTestCalender.php";
 const SCOPE="Unique full ordered sequence among entries beginning at the official starting Ang; adjacent pages establish continuation and boundaries. Global corpus uniqueness is not asserted.";
 const NORMALIZATION="NONE; original witness entries joined by one ASCII space";
+export const EXACT_COMPARISON="COMPLETE_ORDERED_TEXT_EQUALITY",MARK_SPACING_COMPARISON="COMPLETE_ORDERED_LETTERS_EQUAL_MARK_SPACING_DIFFERS";
+export const MARK_SPACING_NORMALIZATION="DISPLAY NONE; the pinned witness entries joined by one ASCII space are shown unchanged. Comparison with the official text ignored only ASCII spaces directly beside ॥ or ।. Every letter, sign, numeral, mark and word division was compared exactly.";
+// Independent restatement of the importer's whole tolerance: ASCII spaces directly beside a danda. Nothing is
+// trimmed, collapsed or folded, no mark is set aside, and headings use this same key.
+export const markSpacingKey=value=>value.replace(/ *([॥।]) */gu,"$1");
+const sourceSuffix=comparison=>comparison===EXACT_COMPARISON?"":".mark-spacing";
 const ORIGINAL_KEYS=["date","ang","gheading1","gheading2","ghukamnama","gfooter1","gfooter2"];
 const TRANSPORT_KEYS=["Content-Type","Date","X-Frame-Options","Content-Security-Policy","Access-Control-Allow-Origin"];
 const POLICY=[
@@ -59,7 +65,7 @@ function validateOriginal(original,{withTime,date,label}){
 }
 function validateProvenance(provenance,source){
  keys(provenance,["repository","commit","pages","comparison","comparisonScope","precedingSha256","followingSha256"],"Source provenance");
- requireThat(provenance.repository===REPOSITORY&&provenance.commit===COMMIT&&provenance.comparison==="COMPLETE_ORDERED_TEXT_EQUALITY"&&provenance.comparisonScope===SCOPE,"Source provenance identity or comparison scope differs.");
+ requireThat(provenance.repository===REPOSITORY&&provenance.commit===COMMIT&&[EXACT_COMPARISON,MARK_SPACING_COMPARISON].includes(provenance.comparison)&&provenance.comparisonScope===SCOPE,"Source provenance identity or comparison scope differs.");
  requireThat(HEX.test(provenance.precedingSha256)&&HEX.test(provenance.followingSha256),"Source boundary digests are missing.");
  requireThat(Array.isArray(provenance.pages)&&provenance.pages.length>0&&provenance.pages.length<=17,"Witness pages are missing or unbounded.");
  let previous=null;const witnessed=new Set();
@@ -80,15 +86,18 @@ export function validateStage({payload,source,receipt}={}){
  keys(payload,["schema","id","date","timezone","venue","ritual","sourceUrl","archiveUrl","officialPublishedDate","officialDisplayedTime","checkedAtUtc","officialOriginalSha256","officialReceiptSha256","source","verification","status","publicationApproved","revision","lessons"],"Event payload");
  requireThat(payload.schema==="glp.hukamnama.event.v1"&&validDate(payload.date)&&payload.id==="harmandir-morning."+payload.date&&payload.officialPublishedDate===payload.date,"Event identity or official date differs.");
  requireThat(payload.timezone==="Asia/Kolkata"&&payload.venue==="sri-harmandir-sahib"&&payload.ritual==="morning-mukhwak"&&payload.sourceUrl===PORTAL&&payload.archiveUrl===PORTAL+"archiveView.php","Event venue, ritual or source differs.");
- requireThat(payload.status==="DIGITAL_TEXT_VERIFIED_PREVIEW"&&payload.publicationApproved===false&&payload.verification==="COMPLETE_ORDERED_TEXT_EQUALITY"&&Number.isSafeInteger(payload.revision)&&payload.revision>=1,"Only a complete unapproved development event may be sealed.");
+ requireThat(payload.status==="DIGITAL_TEXT_VERIFIED_PREVIEW"&&payload.publicationApproved===false&&[EXACT_COMPARISON,MARK_SPACING_COMPARISON].includes(payload.verification)&&Number.isSafeInteger(payload.revision)&&payload.revision>=1,"Only a complete unapproved development event may be sealed.");
  requireThat(utc(payload.checkedAtUtc)&&time(payload.officialDisplayedTime)&&HEX.test(payload.officialOriginalSha256)&&HEX.test(payload.officialReceiptSha256),"Event metadata is invalid.");
  keys(payload.source,["id","edition","textSha256","sha256","path"],"Event source binding");
- requireThat(HEX.test(payload.source.sha256)&&HEX.test(payload.source.textSha256)&&payload.source.id==="sggs.text."+payload.source.textSha256&&payload.source.edition===EDITION&&payload.source.path==="./sources/"+payload.source.textSha256+".json","Event source identity is invalid.");
+ requireThat(HEX.test(payload.source.sha256)&&HEX.test(payload.source.textSha256)&&payload.source.id==="sggs.text."+payload.source.textSha256&&payload.source.edition===EDITION&&payload.source.path==="./sources/"+payload.source.textSha256+sourceSuffix(payload.verification)+".json","Event source identity is invalid.");
  keys(payload.lessons,["simple","detailed","learning"],"Explanation states");
  requireThat(Object.values(payload.lessons).every(value=>value===null),"This staging publisher has no qualified explanatory content.");
 
  keys(source,["schema","id","edition","textSha256","angStart","angEnd","occurrences","provenance"],"Original source");
- requireThat(source.schema==="glp.hukamnama.source.v1"&&source.id===payload.source.id&&source.edition===EDITION&&source.textSha256===payload.source.textSha256&&source.textSha256===payload.officialOriginalSha256,"Source identity differs from the event.");
+ requireThat(source.schema==="glp.hukamnama.source.v1"&&source.id===payload.source.id&&source.edition===EDITION&&source.textSha256===payload.source.textSha256,"Source identity differs from the event.");
+ const exact=payload.verification===EXACT_COMPARISON;
+ requireThat(plain(source.provenance)&&source.provenance.comparison===payload.verification,"The source and the event state different comparisons.");
+ requireThat(exact?source.textSha256===payload.officialOriginalSha256:source.textSha256!==payload.officialOriginalSha256,"The official text digest contradicts the stated comparison.");
  requireThat(Number.isInteger(source.angStart)&&Number.isInteger(source.angEnd)&&source.angStart>=1&&source.angEnd<=1430&&source.angStart<=source.angEnd,"The source Ang span is invalid.");
  requireThat(Array.isArray(source.occurrences)&&source.occurrences.length>=2&&source.occurrences.length<=3000,"The complete source sequence is missing.");
  const counts=new Map();let previousAng=source.angStart;
@@ -104,11 +113,12 @@ export function validateStage({payload,source,receipt}={}){
  validateProvenance(source.provenance,source);
 
  keys(receipt,["schema","requestedDate","timezone","original","checkedAtUtc","officialOriginalSha256","observations","witness","policyPins","limitations"],"Original-only receipt");
- requireThat(receipt.schema==="glp.hukamnama.receipt.v1"&&receipt.requestedDate===payload.date&&receipt.timezone===payload.timezone&&receipt.checkedAtUtc===payload.checkedAtUtc&&receipt.officialOriginalSha256===source.textSha256,"Receipt date, clock or source digest differs.");
+ requireThat(receipt.schema==="glp.hukamnama.receipt.v1"&&receipt.requestedDate===payload.date&&receipt.timezone===payload.timezone&&receipt.checkedAtUtc===payload.checkedAtUtc&&receipt.officialOriginalSha256===payload.officialOriginalSha256,"Receipt date, clock or source digest differs.");
  validateOriginal(receipt.original,{withTime:true,date:payload.date,label:"Receipt original"});
  requireThat(Number(receipt.original.ang)===source.angStart&&receipt.original.hukamnama_time===payload.officialDisplayedTime,"Receipt Ang or displayed time differs.");
  const official=[receipt.original.gheading1,receipt.original.gheading2,receipt.original.ghukamnama].filter(Boolean).join(" ");
- requireThat(official===joined,"Receipt complete original differs from the source sequence.");
+ requireThat(sha(official)===payload.officialOriginalSha256,"Receipt complete original differs from the signed official digest.");
+ requireThat(exact?official===joined:official!==joined,"Receipt complete original contradicts the stated comparison.");
 
  requireThat(Array.isArray(receipt.observations)&&receipt.observations.length>=1&&receipt.observations.length<=2,"Official observations are missing or ambiguous.");
  const kinds=new Set();let latest=null;
@@ -133,9 +143,15 @@ export function validateStage({payload,source,receipt}={}){
  const witness=receipt.witness;
  keys(witness,["provenance","headingEntries","originalEntries","precedingOriginal","followingOriginal","normalization"],"Receipt witness");
  requireThat(equal(witness.provenance,source.provenance),"Receipt witness provenance differs from the source.");
- requireThat(witness.normalization===NORMALIZATION&&witness.originalEntries===source.occurrences.length&&Number.isInteger(witness.headingEntries)&&witness.headingEntries>=1&&witness.headingEntries<source.occurrences.length,"Witness entry counts or normalization differ.");
+ requireThat(witness.normalization===(exact?NORMALIZATION:MARK_SPACING_NORMALIZATION)&&witness.originalEntries===source.occurrences.length&&Number.isInteger(witness.headingEntries)&&witness.headingEntries>=1&&witness.headingEntries<source.occurrences.length,"Witness entry counts or normalization differ.");
  const headingText=[receipt.original.gheading1,receipt.original.gheading2].filter(Boolean).join(" ");
- requireThat(source.occurrences.slice(0,witness.headingEntries).map(line=>line.text).join(" ")===headingText,"Witness heading count differs from the official heading prefix.");
+ const texts=source.occurrences.map(line=>line.text),entries=witness.headingEntries;
+ if(exact)requireThat(texts.slice(0,entries).join(" ")===headingText,"Witness heading count differs from the official heading prefix.");
+ else{
+  requireThat(markSpacingKey(texts[0])===markSpacingKey(receipt.original.gheading1),"The first heading differs beyond danda spacing.");
+  requireThat(receipt.original.gheading2?markSpacingKey(texts.slice(1,entries).join(" "))===markSpacingKey(receipt.original.gheading2):entries===1,"The second heading differs beyond danda spacing.");
+  requireThat(markSpacingKey(texts.slice(entries).join(" "))===markSpacingKey(receipt.original.ghukamnama),"The official text differs from the pinned text beyond danda spacing.");
+ }
  source.occurrences.forEach((line,index)=>{
   const kind=index<witness.headingEntries?"heading":(/ਰਹਾਉ(?:\s+ਦੂਜਾ)?\s*॥/u.test(line.text)?"rahao":"verse");
   requireThat(line.kind===kind,"An original occurrence's structural kind differs.");
