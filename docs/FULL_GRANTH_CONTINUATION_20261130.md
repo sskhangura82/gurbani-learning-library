@@ -6,10 +6,10 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,803 / 5,549 (32.49%) | 16,761 / 60,555 (27.68%) | 972 | 13,517 |
-| Sri Dasam Granth Sahib Ji | 1,481 / 5,470 (27.07%) | 20,585 / 67,758 (30.38%) | 1,254 | 13,294 |
+| Sri Guru Granth Sahib Ji | 1,809 / 5,549 (32.60%) | 16,884 / 60,555 (27.88%) | 966 | 13,394 |
+| Sri Dasam Granth Sahib Ji | 1,494 / 5,470 (27.31%) | 20,702 / 67,758 (30.55%) | 1,241 | 13,177 |
 
-Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The next missing group there is 1041 (1CD), opening at chhand 1741. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
+Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. The next group is 1054. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
@@ -18,14 +18,15 @@ The written waves count distinct pinned source rows. The admissions DMP and LLL 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | Complete draft | — | — | — |
-| Chaubees Avtaar | 1041 | 1CD | 25 | 1041–1498 |
+| Raag Aasaa | 7 | BBM | 11 | 7–450 |
+| Chaubees Avtaar | 1054 | EXS | 45 | 1054–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
 
 The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.
 
-All 53 new manuscript groups passed structural intake. At 390 × 844, 15 sampled studies displayed both languages at all three levels. Original-row navigation, the availability of the saved place after reload and rejection of a modified study were checked. All 13 curriculum and intake tests passed. Both private EPUB exports passed ZIP and XML validation and contain exactly the chapter IDs in the two writing waves. Qualified review and a physical iPhone check remain open.
+The 19 Aasaa and Krishna Avtar manuscripts passed individual structural validation. The preceding 53 manuscript groups passed structural intake. At 390 × 844, 15 sampled studies displayed both languages at all three levels. Original-row navigation, the availability of the saved place after reload and rejection of a modified study were checked. All 13 curriculum and intake tests passed. Both private EPUB exports passed ZIP and XML validation and contain exactly the chapter IDs in the two writing waves. Qualified review and a physical iPhone check remain open.
 
 ## December 1 historical checkpoint
 
