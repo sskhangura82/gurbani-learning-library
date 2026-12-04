@@ -5,7 +5,9 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {PSYCHOLOGY_ASSETS} from './psychology-inventory.mjs';
 import {COURSE_ASSETS} from './mind-course-inventory.mjs';
-import {SCIENCE_ASSETS,SCIENCE_VERSION} from './mind-science-inventory.mjs';
+import {SCIENCE_ASSETS} from './mind-science-inventory.mjs';
+// Draft learning modules registered once in tools/learning-modules.json.
+import {LEARNING_OFFLINE_ADDITIONS,CURRENT_WORKER_VERSION} from './learning-modules.mjs';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const file=path.join(root,'sw.js'),source=fs.readFileSync(file,'utf8');
 const previous=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]);
@@ -45,6 +47,9 @@ additions.push('./psychology/intellectual-humility.html','./psychology/attention
 additions.push(...PSYCHOLOGY_ASSETS.map(name=>'./'+name));
 additions.push(...COURSE_ASSETS.map(name=>'./'+name));
 additions.push(...SCIENCE_ASSETS.map(name=>'./'+name));
+// Learning-module pages and the stylesheets they load. Their build inputs
+// (content JSON, catalogs) are not runtime assets and stay out of the cache.
+additions.push(...LEARNING_OFFLINE_ADDITIONS);
 // The optional YouTube companion shell contains no video, provider scripts or
 // provider metadata. Playback and the full-source corpus require a connection.
 additions.push('./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs');
@@ -64,5 +69,5 @@ for(const name of inventory){
 }
 const versionPattern=/^const VERSION="[^"\n]+";$/gm,manifestPattern=/^const EXPECTED=\{[^\n]+\};$/gm;
 if([...source.matchAll(versionPattern)].length!==1||[...source.matchAll(manifestPattern)].length!==1)throw Error('Exactly one worker version and manifest must be rewritten.');
-const next=source.replace(versionPattern,()=>'const VERSION='+JSON.stringify(SCIENCE_VERSION)+';').replace(manifestPattern,()=>'const EXPECTED='+JSON.stringify(expected)+';');
+const next=source.replace(versionPattern,()=>'const VERSION='+JSON.stringify(CURRENT_WORKER_VERSION)+';').replace(manifestPattern,()=>'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

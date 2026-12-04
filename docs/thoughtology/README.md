@@ -31,11 +31,11 @@ Each module links into the existing library rather than repeating it: the brain-
 ## Build and test
 
 ```
-python3 tools/build-mind-ideas.py --room psychology/thoughtology --check
-python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --check
-python3 tools/build-mind-ideas.py --room psychology/thoughtology-talk --check
-python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --preview /tmp/module2.html
-PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoughtology.mjs tests/mind-ideas.mjs
+for room in $(node --input-type=module -e "import {LEARNING_MODULES} from './tools/learning-modules.mjs'; console.log(LEARNING_MODULES.map(m=>m.room).join(' '))"); do
+  python3 -B tools/build-mind-ideas.py --room "$room" --check
+done
+python3 -B tools/build-mind-ideas.py --room psychology/thoughtology-defense --preview /tmp/module2.html
+PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoughtology.mjs tests/mind-ideas.mjs tests/learning-modules.mjs tests/mind-science.mjs
 ```
 
 56 tests pass with module four. Every page of all four modules was opened at phone width (390 pixels) in an emulated browser with no overflow and no console errors. No physical iPhone check has been done.
@@ -50,8 +50,8 @@ PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoug
 
 1. Independent review of each module's pages, cards and numbers (ChatGPT), recorded per module.
 2. Pull request and merge decision by the founder.
-3. A link from the Mind room home, and service worker and deployment manifest entries, coordinated with the Gurbani lane.
-4. Declare these lanes in the repository's release inventory; its preservation tests reject undeclared additions by design.
+3. Done in the draft: the Mind home links every module, and the offline worker caches every module page (see below). Production deployment waits for review and the founder's authorisation.
+4. Done in the draft: every lane is declared in `tools/learning-modules.json`.
 5. Licensed anatomy illustrations; a check on a physical iPhone.
 
 ## Known limits
@@ -64,9 +64,16 @@ PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoug
 
 - Cause: the connected Mind release gate (`tests/helpers/mind-science-scope.mjs`) compares every application file against its parent plus declared additions, so the Stress idea pages and all Thoughtology folders failed nine workflows.
 - Fix (commit `cae579d`): `tools/learning-modules.mjs` registers each module once (pages by name, content, stylesheets; no wildcards). The gate accepts exactly those files, byte-pins module tooling in `tests/fixtures/learning-module-tool-digests.json`, and requires every module page to be script-free under the closed policy. `tests/learning-modules.mjs` proves an extra file, a missing file, a script, handler or weaker policy, and altered tooling are all refused. The Psychology Room workflow runs the module checks.
-- To register a new module: add one `module(...)` entry in `tools/learning-modules.mjs`, add it to `TL_MODULES` in `tools/thoughtology-inventory.mjs`, and add its room to the loop in `.github/workflows/psychology-room-qa.yml`. If builder or inventory code changed, refresh the digests in `tests/fixtures/learning-module-tool-digests.json` in the same commit and say so in the message.
+- To register a new module (current method, see the next section): add one entry to `tools/learning-modules.json`; for a Thoughtology module also add it to `TL_MODULES` in `tools/thoughtology-inventory.mjs`. Then regenerate `tools/preview/learning-pages.json`, the Mind home (`python3 -B tools/build-psychology-room.py`) and the worker (`node tools/build-offline.mjs`), and refresh `tests/fixtures/learning-module-tool-digests.json` in the same commit, saying so in the message.
 - Dependency: PR #103 now targets `feature/mind-science-connected-20261129` (PR #96, green). It already contains the Stress commits of PR #98, so it no longer waits on #98.
-- Next integration step: Mind home navigation and offline caching. Plan: an `entry` block on `psychology/index.html` between `<!-- learning-modules:start -->` and `<!-- learning-modules:end -->` markers, generated from the registry and stripped by the gate before the parent-bytes comparison (the same pattern as the existing bridge blocks). Module assets are added to `sw.js` with a fresh learning-layer worker version, and the gate checks that version and the extra assets explicitly. Then run the browser suites (`tests/mind-room-browser.mjs`, `tests/mind-science-browser.mjs`, `tests/psychology-preview-browser.mjs`), which need Node Playwright.
+
+## Mind home entry and offline worker (4 December 2026)
+
+- One manifest: `tools/learning-modules.json` now holds every registration (rooms, pages by name, stylesheets, the everyday question each module starts from, the home-entry wording and the worker version). `tools/learning-modules.mjs` turns it into exact lists and refuses a bad registration (no question, reused worker version, a non-stylesheet extra file, two modules in one room, a page named like a door). Every validator reads it: the release gate, script integrity, the phone-preview packager and appearance overlay, the offline builder, the CI room loop and the tests. The counts that were written as "+72" now follow the registry.
+- Mind home: `tools/learning_nav.py` generates one block, "New learning modules", labelled draft and independent review pending, with each module's title and everyday question. `tools/mind_connections.py` inserts it directly after the connected-learning bridge on `psychology/index.html` and `psychology/index-pa.html` only. On the Punjabi home the wording is Punjabi and the English titles are marked as English. The gate checks the exact generated block, its position, and that no other page carries one, then removes it and compares the rest with the parent bytes.
+- Offline: `tools/build-offline.mjs` adds the 72 module pages and the two module stylesheets (74 files); content JSON and catalogs stay out. The worker is a fresh release, `0.41-mind-learning-20261204-1`, on top of `0.40-mind-connected-20261129-1`; behaviour and private exclusions are unchanged. The gate requires this version and exactly 1,070 assets, each with its current bytes. The phone preview now packs 1,079 cached files and 902 pages, and its build record names the five draft modules as review pending.
+- New negative tests (`tests/learning-modules.mjs`, nine in total): a hand-edited, moved or undeclared home entry; a worker missing a module page, caching a build input, carrying a wrong hash or reusing the previous version; and five kinds of broken registration are all refused.
+- Local results: every deterministic build check passes; mind-science 10, learning-modules 9, mind-ideas 29, thoughtology 12, thoughtology-modules 15, mind-courses 10, mind-integration-preservation 8, integration-preservation 9, psychology-room 8, library-script-integrity 8, preview-appearance, preview package 7, service worker. Browser suites with Node Playwright: psychology room 8 checks, Mind connections 9, courses 8, science 13, all PASS. `tests/psychology-preview-browser.mjs` fails one theme-label check locally on Chromium 158 on the unchanged previous commit too, so it is an environment difference; CI runs it on its own browser.
 
 ## Review
 

@@ -44,8 +44,9 @@ for name in m.TRANSFORMED_FILES:
     assert restored.encode()==frozen, 'An undeclared executable byte changed: '+name
     subprocess.run(['node','--check','--input-type=module'],input=after,check=True,capture_output=True)
     out[name]=after.decode()
-assert len(m.LEARNING_PAGES)==72
-assert len(m.PAGE_FAMILIES)==830+72
+LEARNING=json.loads((root/'tools/preview/learning-pages.json').read_text())
+assert m.LEARNING_PAGES==LEARNING and len(LEARNING)>0
+assert len(m.PAGE_FAMILIES)==830+len(LEARNING)
 assert m.appearance_page('simran.html') is None
 for p in ['js/simran.js','private-library/app.mjs','js/japji-full-data.js','source-data/example.json']:
     assert m.apply_theme_overlay(p,b'SYNTHETIC private/original bytes')==b'SYNTHETIC private/original bytes'
@@ -186,8 +187,9 @@ function environment({saved = {}, darkOS = false, family = 'home', blocked = fal
     reads, writes, data, run, sendStorage, os};
 }
 
-check('902 pages are classified explicitly (830 plus 72 registered learning-module pages); Simran and all unrelated bytes pass through', () => {
-  assert.equal(Object.keys(fixture.families).length, 830 + 72);
+const LEARNING = JSON.parse(fs.readFileSync(path.join(root, 'tools/preview/learning-pages.json'), 'utf8')).length;
+check('Every page is classified explicitly (830 plus the registered learning-module pages); Simran and all unrelated bytes pass through', () => {
+  assert.equal(Object.keys(fixture.families).length, 830 + LEARNING);
   assert.equal(fixture.families['simran.html'], null);
   assert.equal(Object.keys(fixture.scripts).length, 8);
   assert.ok(!fixture.native.includes('hukamnama/index.html'));
@@ -198,13 +200,13 @@ check('902 pages are classified explicitly (830 plus 72 registered learning-modu
 check('Packaged shared appearance runs after CSP and before native consumers on every supported page', () => {
   // The Python package-order assertions above use each actual source HTML page
   // and the current packager, including the four early Nitnem-family scripts.
-  assert.equal(Object.values(fixture.families).filter(Boolean).length, 829 + 72);
+  assert.equal(Object.values(fixture.families).filter(Boolean).length, 829 + LEARNING);
 });
 
 check('158 restrictive static pages allow only the exact shared-script SHA-384, matching its final SRI', () => {
-  assert.equal(fixture.restrictedPages.length, 422 + 72);
+  assert.equal(fixture.restrictedPages.length, 422 + LEARNING);
   assert.equal(fixture.staticRestrictedPages.length, 6);
-  assert.equal(fixture.courseRestrictedPages.length, 416 + 72);
+  assert.equal(fixture.courseRestrictedPages.length, 416 + LEARNING);
   assert.ok(fixture.restrictedPages.includes('gurmat-breath.html'));
   assert.ok(fixture.restrictedPages.includes('collections/dasam/index.html'));
 });

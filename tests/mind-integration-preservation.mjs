@@ -14,7 +14,8 @@ import {
  MIND_ADDITIONS,MIND_OFFLINE_ASSETS,MIND_GENERATED_APPLICATION
 } from '../tools/mind-integration-inventory.mjs';
 import {mindScienceScope as mindIntegrationScope} from './helpers/mind-science-scope.mjs';
-import {SCIENCE_VERSION as MIND_VERSION,SCIENCE_OFFLINE_ASSETS as CURRENT_OFFLINE_ASSETS} from '../tools/mind-science-inventory.mjs';
+import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
+import {CURRENT_WORKER_VERSION as MIND_VERSION,CURRENT_OFFLINE_ASSETS} from '../tools/learning-modules.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from '../tools/psychology-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -104,7 +105,7 @@ test('Freshly resealed workers still reject changed behavior, reused versions, o
  const parentVersions=[MIND_BASE,...Object.values(MIND_PARENTS)].map(ref=>git('show',ref+':sw.js').toString().match(/^const VERSION="([^"\n]+)";$/m)[1]);
  const cases=[
   [worker+'\n// changed worker behavior\n',/worker behavior and private exclusions/],
-  ...[...parentVersions,'unreviewed-version'].map(version=>[worker.replace(MIND_VERSION,version),/exact fresh connected worker version/]),
+  ...[...parentVersions,SCIENCE_VERSION,'unreviewed-version'].map(version=>[worker.replace(MIND_VERSION,version),/exact fresh connected worker version/]),
   [manifest(missing),/exact connected offline inventory/],
   [manifest(extra),/exact connected offline inventory/],
   [manifest(wrong),/exact current offline bytes/]

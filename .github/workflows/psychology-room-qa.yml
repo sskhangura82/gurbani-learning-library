@@ -33,7 +33,10 @@ jobs:
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs
       - name: Verify draft learning modules and their registry
         run: |
-          for room in psychology/ideas psychology/thoughtology psychology/thoughtology-defense psychology/thoughtology-talk psychology/thoughtology-calm; do
+          # Rooms come from the one registry, tools/learning-modules.json.
+          rooms=$(node --input-type=module -e "import {LEARNING_MODULES} from './tools/learning-modules.mjs'; console.log(LEARNING_MODULES.map(m=>m.room).join(' '))")
+          test -n "$rooms"
+          for room in $rooms; do
             python3 -B tools/build-mind-ideas.py --room "$room" --check
           done
           PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs

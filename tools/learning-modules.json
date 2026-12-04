@@ -1,0 +1,56 @@
+{
+  "schema": "glp.learning-modules.v1",
+  "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
+  "workerVersion": "0.41-mind-learning-20261204-1",
+  "workerParentVersion": "0.40-mind-connected-20261129-1",
+  "entry": {
+    "pages": ["psychology/index.html", "psychology/index-pa.html"],
+    "eyebrow": {"en": "NEW · DRAFT · INDEPENDENT REVIEW PENDING", "pa": "ਨਵਾਂ · ਡ੍ਰਾਫਟ · ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ"},
+    "title": {"en": "New learning modules", "pa": "ਨਵੇਂ ਅਧਿਐਨ ਮਾਡਿਊਲ"},
+    "note": {"en": "Written in English. Every page says it is a draft until someone other than its author has checked it.", "pa": "ਇਹ ਪਾਠ ਹਾਲੇ ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ। ਹਰ ਪੰਨਾ ਦੱਸਦਾ ਹੈ ਕਿ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਤੱਕ ਇਹ ਡ੍ਰਾਫਟ ਹੈ।"}
+  },
+  "series": [
+    {
+      "id": "thoughtology",
+      "title": {"en": "Thoughtology: start from an everyday question", "pa": "Thoughtology: ਰੋਜ਼ਾਨਾ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"},
+      "intro": {"en": "How minds meet: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, and how breathing and attention settle the nervous system. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਅਤੇ ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ।"}
+    },
+    {
+      "id": "mind-ideas",
+      "title": {"en": "Also new: the stress room", "pa": "ਇਹ ਵੀ ਨਵਾਂ: ਤਣਾਅ ਬਾਰੇ ਕਮਰਾ"},
+      "intro": {"en": "How a healthy stress response works, what happens when it never switches off, and what the evidence says about recovery.", "pa": "ਤਣਾਅ ਦਾ ਸਰੀਰ ਉੱਤੇ ਅਸਰ ਅਤੇ ਮੁੜ ਸੰਭਲਣ ਬਾਰੇ ਸਬੂਤ।"}
+    }
+  ],
+  "modules": [
+    {
+      "id": "thoughtology-1", "series": "thoughtology", "room": "psychology/thoughtology",
+      "question": "Why did they act as if I had agreed to something I never said?",
+      "ideas": ["private-plan", "thought-or-said", "feels-obvious", "common-ground", "taking-vs-getting", "mind-network", "expectation-resentment", "closing-loop"],
+      "extraPages": ["lab-shared-reality"], "extraFiles": ["thoughtology.css"], "runtimeFiles": ["thoughtology.css"], "labs": true
+    },
+    {
+      "id": "thoughtology-2", "series": "thoughtology", "room": "psychology/thoughtology-defense",
+      "question": "Why do I get defensive the moment someone criticises me?",
+      "ideas": ["sting-of-criticism", "alarm-and-brake", "stress-chemistry", "thinking-goes-offline", "defending-the-self", "replaying-it", "naming-and-reframing", "lowering-the-shield"],
+      "extraPages": ["lab-criticism"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-3", "series": "thoughtology", "room": "psychology/thoughtology-talk",
+      "question": "How do I raise a problem without it turning into a fight?",
+      "ideas": ["complaint-not-criticism", "direct-or-gentle", "listening-that-shows", "repair-and-apology", "cooling-down", "children-and-feelings", "feedback-at-work", "not-a-communication-problem"],
+      "extraPages": ["lab-kitchen-table"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-4", "series": "thoughtology", "room": "psychology/thoughtology-calm",
+      "question": "Can slowing my breathing really calm my body down?",
+      "ideas": ["two-branches", "vagus-nerve", "heart-rate-variability", "breathing-machinery", "rsa-and-baroreflex", "breathing-practices", "interoception-insula", "polyvagal-claims", "meditation-brain", "calm-toolkit"],
+      "extraPages": ["lab-racing-heart"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
+      "question": "What does stress that never switches off do to the body, and what helps?",
+      "ideas": ["stress-response", "hpa-axis", "autonomic-ns", "stress-pfc", "allostatic-load", "burnout", "creativity-art", "recovery"],
+      "extraPages": ["book-body-keeps-the-score"], "extraFiles": ["ideas.css", "preview.css"], "runtimeFiles": ["ideas.css"], "labs": false
+    }
+  ]
+}

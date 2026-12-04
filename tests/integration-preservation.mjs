@@ -10,7 +10,7 @@ import {integrationScope, integratedParentView, integrationArchivedEvidence,
   INTEGRATION_MERGED_APPLICATION} from './helpers/integration-scope.mjs';
 import {meditationReviewR3Scope} from './helpers/meditation-review-r3-scope.mjs';
 import {readAlongScope} from './helpers/youtube-read-along-scope.mjs';
-import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
+import {CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name));
@@ -80,8 +80,8 @@ test('Homepage, offline builder and script policy admit only their exact mechani
 // projecting the combined-preview worker; the same five repinning attempts must still be refused.
 test('Worker behavior, version, assets and current-byte bindings cannot be repinned into a different release', async () => {
   const original = (await read('sw.js')).toString();
-  const versionLine = 'const VERSION=' + JSON.stringify(SCIENCE_VERSION) + ';';
-  assert.equal(original.split(versionLine).length - 1, 1, 'Worker declares current SCIENCE_VERSION exactly once');
+  const versionLine = 'const VERSION=' + JSON.stringify(CURRENT_WORKER_VERSION) + ';';
+  assert.equal(original.split(versionLine).length - 1, 1, 'Worker declares the current release version exactly once');
   const assets = JSON.parse(original.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
   const missing = {...assets}; delete missing['./listen/index.html'];
   const extra = {...assets, './private-library/index.html': '0'.repeat(64)};

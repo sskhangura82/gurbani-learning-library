@@ -5,9 +5,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import {execFileSync} from 'node:child_process';
+import os from 'node:os';
+import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
+import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope} from './helpers/mind-science-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -60,4 +62,94 @@ test('The gate rejects altered learning-module tooling', async () => {
   const target = 'tools/build-mind-ideas.py';
   await assert.rejects(() => mindScienceScope({readFile: async name => name === target ? Buffer.concat([await read(name), Buffer.from('\n# changed\n')]) : read(name)}),
     /exact reviewed learning-module tooling/);
+});
+
+// Mind home entry: generated from the registry, only on the declared pages,
+// directly after the connected-learning bridge.
+const entryFor = name => execFileSync('python3', ['-B', '-c',
+  'import sys;sys.path.insert(0,"tools");from learning_nav import learning_block;print(learning_block(".",sys.argv[1]),end="")', name],
+  {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+const escaped = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+const hubHref = m => path.posix.relative('psychology', m.room) + '/index.html';
+
+test('The Mind home carries one generated, draft-labelled entry to every registered module', async () => {
+  assert.deepEqual([...LEARNING_ENTRY_PAGES], ['psychology/index-pa.html', 'psychology/index.html']);
+  for (const page of LEARNING_ENTRY_PAGES) {
+    const html = (await read(page)).toString(), entry = entryFor(page);
+    assert.equal(html.split(entry).length - 1, 1, page + ' holds the exact generated entry once');
+    assert.ok(html.indexOf(entry) === html.indexOf('<!-- mind-connected-learning:end -->') + '<!-- mind-connected-learning:end -->'.length, page + ' entry directly follows the bridge');
+    for (const m of LEARNING_MODULES) {
+      assert.equal(entry.split('href="' + hubHref(m) + '"').length - 1, 1, page + ' links ' + m.id + ' exactly once');
+      assert.ok(entry.includes(escaped(m.question)), page + ' starts ' + m.id + ' from its everyday question');
+    }
+    assert.match(entry, page.endsWith('-pa.html') ? /ਡ੍ਰਾਫਟ/ : /DRAFT · INDEPENDENT REVIEW PENDING/, page + ' labels the modules as drafts');
+  }
+  assert.ok(entryFor('psychology/index-pa.html').includes('<ul lang="en">'), 'English module titles are marked as English on the Punjabi home');
+  assert.equal(entryFor('psychology/aa-01.html'), '', 'no other page receives an entry');
+});
+
+test('The gate rejects a hand-edited, moved or undeclared learning entry', async () => {
+  const home = 'psychology/index.html', html = (await read(home)).toString(), entry = entryFor(home);
+  const edited = html.replace('href="' + hubHref(LEARNING_MODULES[0]) + '"', 'href="' + LEARNING_MODULES[0].room.slice('psychology/'.length) + '/map.html"');
+  const withoutEntry = html.replace(entry, ''), pathway = withoutEntry.indexOf('</section>', withoutEntry.indexOf('<section class="pathway"')) + '</section>'.length;
+  const moved = withoutEntry.slice(0, pathway) + entry + withoutEntry.slice(pathway);
+  const lesson = 'psychology/aa-01.html', lessonHtml = (await read(lesson)).toString(), end = '<!-- mind-connected-learning:end -->';
+  const undeclared = lessonHtml.replace(end, end + entry);
+  for (const [target, changed, error] of [
+    [home, edited, /exact generated learning entry/],
+    [home, moved, /learning entry directly follows the bridge/],
+    [lesson, undeclared, /no undeclared learning entry/],
+  ]) {
+    assert.notEqual(changed, target === home ? html : lessonHtml, 'each mutation changes the page');
+    await assert.rejects(() => mindScienceScope({readFile: name => name === target ? Buffer.from(changed) : read(name)}), error);
+  }
+});
+
+test('The worker is the fresh learning release and caches every module page, but no build input', async () => {
+  const worker = (await read('sw.js')).toString();
+  const assets = JSON.parse(worker.match(/^const EXPECTED=(\{[^\n]+\});$/m)[1]);
+  assert.equal(worker.split('const VERSION=' + JSON.stringify(CURRENT_WORKER_VERSION) + ';').length - 1, 1, 'current release version');
+  assert.notEqual(CURRENT_WORKER_VERSION, SCIENCE_VERSION, 'the learning layer never reuses the connected release version');
+  for (const page of LEARNING_PAGES) assert.ok(Object.hasOwn(assets, './' + page), page + ' available offline');
+  assert.ok(LEARNING_OFFLINE_ADDITIONS.every(name => Object.hasOwn(assets, name)), 'every registered runtime file is cached');
+  assert.equal(Object.keys(assets).filter(name => LEARNING_MODULES.some(m => name.startsWith('./' + m.room + '/') && /\/content\/|catalog\.json$/.test(name))).length, 0, 'content JSON and catalogs stay out of the cache');
+  const manifest = value => worker.replace(/^const EXPECTED=\{[^\n]+\};$/m, 'const EXPECTED=' + JSON.stringify(value) + ';');
+  const missing = {...assets}; delete missing[LEARNING_OFFLINE_ADDITIONS[0]];
+  const extra = {...assets, ['./' + LEARNING_MODULES[0].room + '/catalog.json']: '0'.repeat(64)};
+  const wrong = {...assets, [LEARNING_OFFLINE_ADDITIONS[0]]: '0'.repeat(64)};
+  const reused = worker.replace('const VERSION=' + JSON.stringify(CURRENT_WORKER_VERSION) + ';', 'const VERSION=' + JSON.stringify(SCIENCE_VERSION) + ';');
+  for (const [source, error] of [
+    [manifest(missing), /exact connected offline inventory/],
+    [manifest(extra), /exact connected offline inventory/],
+    [manifest(wrong), /exact current offline bytes/],
+    [reused, /exact fresh connected worker version/],
+  ]) await assert.rejects(() => mindScienceScope({readFile: name => name === 'sw.js' ? Buffer.from(source) : read(name)}), error);
+});
+
+test('The registry refuses a module without its question, a reused worker version or a non-stylesheet extra file', async () => {
+  const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'learning-registry-'));
+  try {
+    await fs.mkdir(path.join(temporary, 'tools'));
+    for (const name of ['learning-modules.mjs', 'mind-ideas-inventory.mjs', 'mind-science-inventory.mjs', 'mind-course-inventory.mjs', 'mind-integration-inventory.mjs', 'psychology-inventory.mjs'])
+      await fs.copyFile(path.join(root, 'tools', name), path.join(temporary, 'tools', name));
+    const original = JSON.parse(await fs.readFile(path.join(root, 'tools/learning-modules.json'), 'utf8'));
+    const load = async manifest => {
+      await fs.writeFile(path.join(temporary, 'tools/learning-modules.json'), JSON.stringify(manifest));
+      return spawnSync('node', ['--input-type=module', '-e', "await import('./tools/learning-modules.mjs')"], {cwd: temporary, encoding: 'utf8'});
+    };
+    assert.equal((await load(original)).status, 0, 'the real manifest loads');
+    const variants = [
+      m => { delete m.modules[0].question; },
+      m => { m.workerVersion = m.workerParentVersion; },
+      m => { m.modules[1].extraFiles = ['app.js']; },
+      m => { m.modules[2].room = m.modules[1].room; },
+      m => { m.modules[3].extraPages = ['index']; },
+    ];
+    for (const change of variants) {
+      const manifest = structuredClone(original); change(manifest);
+      const result = await load(manifest);
+      assert.notEqual(result.status, 0, 'a broken registration is refused');
+      assert.match(result.stderr, /tools\/learning-modules\.json: /);
+    }
+  } finally { await fs.rm(temporary, {recursive: true, force: true}); }
 });

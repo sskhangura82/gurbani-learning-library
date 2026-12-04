@@ -32,6 +32,19 @@ export const IDEAS_ALLOWED_CHANGES = [
   'tests/preview-appearance.mjs',
   'tests/preview-package.py',
   'tests/psychology-preview-browser.mjs',
+  // Mind home entry and offline worker for the registered modules.
+  'psychology/index.html',
+  'psychology/index-pa.html',
+  'tools/mind_connections.py',
+  'tools/build-offline.mjs',
+  'sw.js',
+  'tools/package-device-preview.py',
+  'tests/mind-science.mjs',
+  'tests/integration-preservation.mjs',
+  'tests/mind-integration-preservation.mjs',
+  'tests/psychology-room.mjs',
+  'tests/service-worker.mjs',
+  'tests/library-script-integrity-offline.mjs',
 ];
-IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/);
+IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/, /^tools\/learning-modules\.json$/, /^tools\/learning_nav\.py$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";

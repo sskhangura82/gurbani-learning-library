@@ -1,57 +1,78 @@
 // Registry of draft learning modules that sit on top of the connected Mind
 // release (the Mind Science gate in tests/helpers/mind-science-scope.mjs).
 //
-// Register a module once, here. The release gate then:
+// Register a module once, in tools/learning-modules.json. This file turns that
+// manifest into exact file lists. The release gate then:
 //   - accepts exactly these files as new application files, and no others;
 //   - accepts exactly LEARNING_TOOLS as new tooling, pinned by digest in
 //     tests/fixtures/learning-module-tool-digests.json;
 //   - requires every module page to be script-free with the strict policy;
+//   - requires the generated Mind home entry and nothing else on parent pages;
+//   - requires the fresh worker version and the exact offline inventory;
 //   - still rejects deleted parent files, changed protected bytes, unknown
 //     files inside a module folder, executable additions and cache drift.
 //
 // Each entry lists its pages by name. There are no folder wildcards: a file
-// that is not listed here is an undeclared addition and fails the gate.
+// that is not listed is an undeclared addition and fails the gate.
+import fs from 'node:fs';
 import {IDEAS_CSP} from './mind-ideas-inventory.mjs';
+import {SCIENCE_VERSION,SCIENCE_OFFLINE_ASSETS} from './mind-science-inventory.mjs';
 
+const manifest = JSON.parse(fs.readFileSync(new URL('./learning-modules.json', import.meta.url), 'utf8'));
 const IDEA_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps'];
 const DOORS = ['index', 'questions', 'map', 'evidence', 'sources'];
+const NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const ROOM = /^psychology\/[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-function module(id, room, ideas, extraPages, extraFiles, labs) {
+function fail(message) { throw new Error('tools/learning-modules.json: ' + message); }
+if (manifest.schema !== 'glp.learning-modules.v1') fail('unknown schema');
+if (manifest.workerParentVersion !== SCIENCE_VERSION) fail('worker parent must be the connected Mind release');
+if (typeof manifest.workerVersion !== 'string' || !/^[0-9.]+-[a-z0-9-]+$/.test(manifest.workerVersion) || manifest.workerVersion === SCIENCE_VERSION) fail('a fresh worker version is required');
+const seriesIds = (manifest.series || []).map(s => s.id);
+
+function module(entry) {
+  const {id, series, room, question, ideas, extraPages, extraFiles, runtimeFiles, labs} = entry;
+  if (!NAME.test(id) || !ROOM.test(room) || !seriesIds.includes(series)) fail('bad module identity: ' + id);
+  if (typeof question !== 'string' || !question.trim().endsWith('?')) fail('each module starts from one everyday question: ' + id);
+  for (const name of [...ideas, ...extraPages]) if (!NAME.test(name) || DOORS.includes(name)) fail('bad page name in ' + id + ': ' + name);
+  for (const name of extraFiles) if (!/^[a-z0-9-]+\.css$/.test(name)) fail('extra files are stylesheets only: ' + name);
+  if (!runtimeFiles.every(name => extraFiles.includes(name))) fail('runtime files must be declared files: ' + id);
+  if (typeof labs !== 'boolean') fail('labs must be true or false: ' + id);
   const content = [...IDEA_CONTENT, ...(labs ? ['labs'] : [])].map(name => room + '/content/' + name + '.json');
   const pages = [...ideas, ...DOORS, ...extraPages].map(name => room + '/' + name + '.html');
   return Object.freeze({
-    id, room, ideas: Object.freeze([...ideas]),
-    pages: Object.freeze(pages.sort()),
+    id, series, room, question, ideas: Object.freeze([...ideas]),
+    pages: Object.freeze([...pages].sort()),
+    runtime: Object.freeze([...pages, ...runtimeFiles.map(name => room + '/' + name)].sort()),
     files: Object.freeze([...pages, ...content, room + '/catalog.json', ...extraFiles.map(name => room + '/' + name)].sort()),
   });
 }
 
-export const LEARNING_MODULES = Object.freeze([
-  module('mind-ideas-stress', 'psychology/ideas',
-    ['stress-response', 'hpa-axis', 'autonomic-ns', 'stress-pfc', 'allostatic-load', 'burnout', 'creativity-art', 'recovery'],
-    ['book-body-keeps-the-score'], ['ideas.css', 'preview.css'], false),
-  module('thoughtology-1', 'psychology/thoughtology',
-    ['private-plan', 'thought-or-said', 'feels-obvious', 'common-ground', 'taking-vs-getting', 'mind-network', 'expectation-resentment', 'closing-loop'],
-    ['lab-shared-reality'], ['thoughtology.css'], true),
-  module('thoughtology-2', 'psychology/thoughtology-defense',
-    ['sting-of-criticism', 'alarm-and-brake', 'stress-chemistry', 'thinking-goes-offline', 'defending-the-self', 'replaying-it', 'naming-and-reframing', 'lowering-the-shield'],
-    ['lab-criticism'], [], true),
-  module('thoughtology-3', 'psychology/thoughtology-talk',
-    ['complaint-not-criticism', 'direct-or-gentle', 'listening-that-shows', 'repair-and-apology', 'cooling-down', 'children-and-feelings', 'feedback-at-work', 'not-a-communication-problem'],
-    ['lab-kitchen-table'], [], true),
-  module('thoughtology-4', 'psychology/thoughtology-calm',
-    ['two-branches', 'vagus-nerve', 'heart-rate-variability', 'breathing-machinery', 'rsa-and-baroreflex', 'breathing-practices', 'interoception-insula', 'polyvagal-claims', 'meditation-brain', 'calm-toolkit'],
-    ['lab-racing-heart'], [], true),
-]);
+export const LEARNING_MODULES = Object.freeze(manifest.modules.map(module));
+if (new Set(LEARNING_MODULES.map(m => m.id)).size !== LEARNING_MODULES.length) fail('duplicate module id');
+if (new Set(LEARNING_MODULES.map(m => m.room)).size !== LEARNING_MODULES.length) fail('one room per module');
 
 // Application files added by all registered modules.
 export const LEARNING_ADDITIONS = Object.freeze(LEARNING_MODULES.flatMap(m => m.files).sort());
 // Every module page, for the page-safety checks.
 export const LEARNING_PAGES = Object.freeze(LEARNING_MODULES.flatMap(m => m.pages).sort());
+// Parent pages that carry the one generated entry block (and nothing else new).
+export const LEARNING_ENTRY_PAGES = Object.freeze([...manifest.entry.pages].sort());
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
 export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
-  'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/preview/learning-pages.json',
+  'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/learning-modules.json',
+  'tools/learning_nav.py', 'tools/preview/learning-pages.json',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;
+
+// Offline: the learning layer is a fresh worker release on top of the
+// connected Mind release. It adds the module pages and the stylesheets they
+// load; build inputs (content JSON, catalogs) stay out of the cache.
+export const LEARNING_VERSION = manifest.workerVersion;
+export const LEARNING_OFFLINE_ADDITIONS = Object.freeze(LEARNING_MODULES.flatMap(m => m.runtime).map(name => './' + name).sort());
+// The current release: what sw.js must declare today.
+export const CURRENT_WORKER_VERSION = LEARNING_VERSION;
+export const CURRENT_OFFLINE_ASSETS = Object.freeze([...SCIENCE_OFFLINE_ASSETS, ...LEARNING_OFFLINE_ADDITIONS].sort());
+if (new Set(CURRENT_OFFLINE_ASSETS).size !== CURRENT_OFFLINE_ASSETS.length) fail('offline asset collision');

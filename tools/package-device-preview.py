@@ -372,15 +372,16 @@ def main() -> None:
     spec.loader.exec_module(appearance)
     packaging_inputs = {"tools/package-device-preview.py": sha(Path(__file__).read_bytes())}
     for filename in ["guide.template", "banner.css", "home.css", "home.js", "appearance.js",
-                     "appearance.css", "appearance_overlay.py", "psychology-pages.json", "course-pages.json", "science-pages.json", "latest-hukamnama.mjs", "routes.json"]:
+                     "appearance.css", "appearance_overlay.py", "psychology-pages.json", "course-pages.json", "science-pages.json", "learning-pages.json", "latest-hukamnama.mjs", "routes.json"]:
         asset = preview_sources / filename
         require(asset.is_file() and not asset.is_symlink(), "Missing ordinary packaging input: " + filename)
         packaging_inputs["tools/preview/" + filename] = sha(asset.read_bytes())
-    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs", "tools/mind-course-inventory.mjs", "tools/mind-science-inventory.mjs"]:
+    for filename in ["tools/psychology-inventory.mjs", "tools/mind-integration-inventory.mjs", "tools/mind-course-inventory.mjs", "tools/mind-science-inventory.mjs",
+                     "tools/learning-modules.mjs", "tools/learning-modules.json"]:
         packaging_inputs[filename] = sha((source / filename).read_bytes())
     mind_inventory = json.loads(subprocess.check_output([
         "node", "--input-type=module", "-e",
-        "import {COURSE_HTML} from './tools/mind-course-inventory.mjs'; import {SCIENCE_OFFLINE_ASSETS as MIND_OFFLINE_ASSETS,SCIENCE_HTML} from './tools/mind-science-inventory.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS,coursePages:COURSE_HTML,sciencePages:SCIENCE_HTML}));"
+        "import {COURSE_HTML} from './tools/mind-course-inventory.mjs'; import {SCIENCE_HTML} from './tools/mind-science-inventory.mjs'; import {CURRENT_OFFLINE_ASSETS as MIND_OFFLINE_ASSETS,LEARNING_MODULES,LEARNING_PAGES} from './tools/learning-modules.mjs'; import {PSYCHOLOGY_HTML,PSYCHOLOGY_LESSONS} from './tools/psychology-inventory.mjs'; console.log(JSON.stringify({assets:MIND_OFFLINE_ASSETS,pages:PSYCHOLOGY_HTML,lessons:PSYCHOLOGY_LESSONS,coursePages:COURSE_HTML,sciencePages:SCIENCE_HTML,learningModules:LEARNING_MODULES.length,learningPages:LEARNING_PAGES.length}));"
     ], cwd=source, text=True))
     source_head = git_text(source, "rev-parse", "HEAD")
     ancestor_checks = {name: git(source, "merge-base", "--is-ancestor", commit, source_head,
@@ -510,6 +511,8 @@ def main() -> None:
             "psychologyLanguages": ["en", "pa"], "psychologyHtmlPages": 384, "mindCourseModules": 70, "mindCourseHtmlPages": 152,
             "mindConnectedModules": 108, "mindScienceModules": 84, "mindBookExtensions": 24, "mindConnectedHtmlPages": 264, "mindTopicHubs": 12, "mindScienceFigures": 25,
             "psychologyContentReview": "AI_ASSISTED_DRAFT_QUALIFIED_REVIEW_PENDING",
+            "mindLearningModules": mind_inventory["learningModules"], "mindLearningHtmlPages": mind_inventory["learningPages"],
+            "mindLearningContentReview": "AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING",
             "listenAlongIncluded": True, "youtubeProviderKeyConfigured": False,
             "dailyDatedReaderIncluded": True, "dailyAvailableDates": latest["dates"],
             "latestVerifiedHukamnama": latest["latest"],
