@@ -1,0 +1,287 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-four-patterns",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal observational study",
+   "claim": "Criticism, contempt, defensiveness and stonewalling during conflict predict unhappiness and separation better than conflict itself.",
+   "who": "Newlywed couples followed over several years.",
+   "did": "Recorded couples discussing a disagreement and followed their marriages.",
+   "found": "Patterns such as harsh openings, contempt and failure to accept influence predicted later outcomes; positive feeling during conflict predicted stability.",
+   "cannot": "Not re-read for this build. Prediction claims from this work have been criticised as overstated, and observational links do not prove that changing one pattern changes the outcome.",
+   "sourceIds": [
+    "s-gottman-1998"
+   ]
+  },
+  {
+   "id": "ev-pronouns",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Observational study of couples",
+   "claim": "Spouses who say 'you' a lot during conflict tend to be more negative; those who say 'we' tend to find better solutions.",
+   "who": "{{fact:f-simmons-couples}} discussing a problem.",
+   "did": "Counted pronouns and rated the discussions.",
+   "found": "More second-person pronouns went with more negative behaviour; more 'we' went with more positive solutions; more 'I' went with higher satisfaction.",
+   "cannot": "A word count is a clue, not a rule. Saying 'I' with contempt does not help.",
+   "sourceIds": [
+    "s-simmons-2005"
+   ]
+  },
+  {
+   "id": "ev-hostile-healing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Crossover study",
+   "claim": "Hostile marital conflict slows wound healing and raises inflammatory signals.",
+   "who": "{{fact:f-kg-couples}} in a hospital research unit.",
+   "did": "Each couple had a supportive discussion on one visit and a conflict discussion on another, after small skin wounds were made.",
+   "found": "Wounds healed more slowly after conflict. Consistently high-hostility couples healed at {{fact:f-kg-heal}} of low-hostility couples, with larger rises in inflammatory markers the next morning.",
+   "cannot": "A small study; the comparison between hostile and non-hostile couples is observational.",
+   "sourceIds": [
+    "s-kiecolt-2005"
+   ]
+  },
+  {
+   "id": "ev-marriage-health",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Better marital quality goes with better physical health, including a lower risk of death.",
+   "who": "Married adults across {{fact:f-robles-scope}}.",
+   "did": "Pooled studies of marital quality and health outcomes.",
+   "found": "Associations were small, {{fact:f-robles-range}}, including {{fact:f-robles-mort}} for mortality, and lower cardiovascular reactivity during conflict.",
+   "cannot": "Mostly correlational. Healthy people may also have better marriages.",
+   "sourceIds": [
+    "s-robles-2014"
+   ]
+  },
+  {
+   "id": "ev-context-matters",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Two longitudinal studies and a review",
+   "claim": "Direct, even blunt, problem-solving is harmful for minor problems but can help with serious ones; indirect negativity harms in both.",
+   "who": "Newlywed couples followed over time, and later studies summarised in a review.",
+   "did": "Tested whether the effect of blaming, demanding and rejecting depended on how severe the couple's problems were.",
+   "found": "With minor problems, direct negativity predicted falling satisfaction; with severe problems, it predicted more stable satisfaction, because problems improved. Hints, sulking and guilt-tripping went with lower satisfaction regardless.",
+   "cannot": "Couples in early marriage. Directness without safety and respect is not what was studied.",
+   "sourceIds": [
+    "s-mcnulty-2010",
+    "s-overall-2017"
+   ]
+  },
+  {
+   "id": "ev-always-positive",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Common advice compared with research",
+   "claim": "In conflict, you should always stay positive and avoid any negative words.",
+   "who": "Couples research on the effects of conflict behaviour in context.",
+   "did": "Compared the advice with studies showing that the best approach depends on the problem and the partner.",
+   "found": "Validation helps with minor or unchangeable problems and with defensive partners, but can leave serious problems unsolved; clear, direct requests help when problems are serious and change is possible.",
+   "cannot": "Contempt and threats are harmful in every context.",
+   "sourceIds": [
+    "s-overall-2017",
+    "s-mcnulty-2010"
+   ]
+  },
+  {
+   "id": "ev-capitalization",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Four studies",
+   "claim": "How you respond to someone's good news matters: active, enthusiastic responses build closeness.",
+   "who": "Students and couples across {{fact:f-gable-studies}}.",
+   "did": "Measured sharing good news and how partners usually responded.",
+   "found": "Sharing good news raised well-being beyond the event itself, especially when the other person responded actively and constructively. Partners who usually responded enthusiastically had more intimate, satisfying relationships.",
+   "cannot": "Mostly self-report and correlational.",
+   "sourceIds": [
+    "s-gable-2004"
+   ]
+  },
+  {
+   "id": "ev-responsiveness",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Diary studies",
+   "claim": "Feeling understood, accepted and cared for by the listener is what turns disclosure into intimacy.",
+   "who": "Adults keeping diaries of daily interactions.",
+   "did": "Recorded self-disclosure, partner disclosure and perceived responsiveness.",
+   "found": "Perceived partner responsiveness explained much of the link between disclosure and feelings of intimacy.",
+   "cannot": "Diaries capture perceptions, which can differ from what the listener did.",
+   "sourceIds": [
+    "s-laurenceau-1998"
+   ]
+  },
+  {
+   "id": "ev-forgiveness",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Apology, empathy and seeing harm as unintended go with forgiveness; ongoing anger goes against it.",
+   "who": "{{fact:f-fehr-scope}}.",
+   "did": "Pooled correlates of forgiving a single offender.",
+   "found": "Apology {{fact:f-fehr-apology}}, empathy {{fact:f-fehr-empathy}}, perceived intent {{fact:f-fehr-intent}} and current anger {{fact:f-fehr-anger}}. Situations mattered more than the victim's personality.",
+   "cannot": "Correlations; some studies used imagined offences.",
+   "sourceIds": [
+    "s-fehr-2010"
+   ]
+  },
+  {
+   "id": "ev-calming-marriage",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal study",
+   "claim": "Spouses who calm down faster after a negative moment in conflict have happier marriages.",
+   "who": "Long-married couples followed over {{fact:f-bloch-years}}.",
+   "did": "Measured how quickly spouses reduced negative experience, behaviour and arousal during a conflict discussion.",
+   "found": "Faster calming by wives predicted greater satisfaction for both spouses at the time and rising satisfaction for wives later, through more constructive communication.",
+   "cannot": "The clearest effects were for wives in long marriages; the authors did not find the same pattern for husbands.",
+   "sourceIds": [
+    "s-bloch-2014"
+   ]
+  },
+  {
+   "id": "ev-children-conflict",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of process research",
+   "claim": "Children are affected less by whether parents disagree than by how they disagree and whether it is resolved.",
+   "who": "Children studied across many family conflict studies.",
+   "did": "Reviewed research on which features of parental conflict matter for children.",
+   "found": "Specific features of conflict, children's emotional and physiological responses, and links between conflict and parenting help explain children's outcomes.",
+   "cannot": "A review of mostly observational research.",
+   "sourceIds": [
+    "s-cummings-2002"
+   ]
+  },
+  {
+   "id": "ev-emotion-coaching",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised controlled trial",
+   "claim": "Parents can learn to coach their children's emotions, and children's emotional understanding and behaviour improve.",
+   "who": "{{fact:f-hav-parents}} of preschool children.",
+   "did": "Randomised parents to a short group programme on emotion coaching or a waiting list.",
+   "found": "Parents became more aware of their own emotions, coached more and dismissed less; children's emotional knowledge improved and parents and teachers reported fewer behaviour problems.",
+   "cannot": "One programme, mostly self-report, with observation in a subgroup.",
+   "sourceIds": [
+    "s-havighurst-2010",
+    "s-gottman-1996"
+   ]
+  },
+  {
+   "id": "ev-feedback-mixed",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Feedback improves performance on average, but in a large share of cases it makes performance worse, especially when it turns attention to the self.",
+   "who": "Feedback studies across {{fact:f-kd-scope}}.",
+   "did": "Pooled the effects of feedback interventions and tested a theory of why they vary.",
+   "found": "Feedback helped on average, {{fact:f-kd-d}}, but {{fact:f-kd-third}} of interventions lowered performance. Effects weakened as feedback drew attention away from the task and towards the self.",
+   "cannot": "Workplace and laboratory tasks; family life was not studied.",
+   "sourceIds": [
+    "s-kluger-1996"
+   ]
+  },
+  {
+   "id": "ev-psych-safety",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Field study of teams",
+   "claim": "Teams where people feel safe to speak up learn more from mistakes.",
+   "who": "Work teams in one manufacturing company.",
+   "did": "Measured team psychological safety and learning behaviour.",
+   "found": "Psychological safety went with more learning behaviour, which went with better performance.",
+   "cannot": "Not re-read for this build. A single company in the original study.",
+   "sourceIds": [
+    "s-edmondson-1999"
+   ]
+  },
+  {
+   "id": "ev-coercive-control",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Public health definitions and research",
+   "claim": "Psychological aggression and coercive control are forms of abuse, not communication problems.",
+   "who": "National public health definitions and survey research.",
+   "did": "Defined intimate partner violence to include physical and sexual violence, stalking and psychological aggression, which includes humiliation and behaviours meant to monitor, control or threaten a partner.",
+   "found": "Coercive control includes isolating a partner from family or friends, monitoring them and making threats.",
+   "cannot": "Definitions cannot tell whether a particular relationship is safe; trained advocates can help assess that.",
+   "sourceIds": [
+    "s-cdc-ipv",
+    "s-cdc-nisvs"
+   ]
+  },
+  {
+   "id": "ev-two-patterns",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Theory paper with later research",
+   "claim": "Conflict that sometimes escalates between equals is different from a pattern of control and fear.",
+   "who": "Couples studied in general surveys and in shelter and agency samples.",
+   "did": "Compared the kinds of violence found in different samples and proposed that they reflect different patterns.",
+   "found": "Situational conflict that escalates and a pattern of control and intimidation have different causes, courses and dangers, and call for different responses.",
+   "cannot": "Not re-read for this build. The typology is debated, and the two patterns can overlap.",
+   "sourceIds": [
+    "s-johnson-1995"
+   ]
+  }
+ ]
+}

@@ -8,7 +8,7 @@ Status of everything below: **AI-assisted draft. Not independently reviewed. Not
 
 - Branch: `claude/thoughtology-module1-20261204` on GitHub (pushed).
 - Built on `f9fbe75` (the Mind Library Stress showpiece branch, `claude/psychology-library-showpiece-20261130`), which sits on `7c3b64a`. `main` was at `a3476ac` when this work started.
-- Commits: `6c97db7` module one, `c93124e` module two, then this log.
+- Commits: `6c97db7` module one, `c93124e` module two, `ce05e2c` build log, then module three.
 - Needs Python 3 (built with 3.13) and Node with `node --test` (built with 22). Playwright for Python is used only for phone screenshots.
 
 ## Modules
@@ -17,10 +17,13 @@ Status of everything below: **AI-assisted draft. Not independently reviewed. Not
 |---|---|---|---|---|---|---|
 | 1. The private mind and the shared world | `psychology/thoughtology/` | 8 | Shared reality lab | 25 | 26 | 5,391 |
 | 2. Under pressure: the science of defensive thinking | `psychology/thoughtology-defense/` | 8 | Criticism lab | 26 | 28 | 4,915 |
+| 3. Saying it so it lands: communication you can practise | `psychology/thoughtology-talk/` | 8 | Kitchen-table lab | 17 | 18 | 4,214 |
 
 Module one follows a plan made in one head and never said: memory source errors, the curse of knowledge, common ground, perspective taking versus getting, the self-and-other network, the slide from unmet expectation to resentment, closed-loop communication.
 
 Module two follows one hard moment from a critical remark to an open conversation, linking each step to brain networks, stress physiology and molecules: social-evaluative threat and the pain of rejection; the salience, default mode and executive networks with the amygdala alarm and prefrontal brake; fast and slow stress chemistry and cortisol's two receptors; the α1 and D1 receptor path that opens HCN and KCNQ channels and weakens prefrontal networks; defense mechanisms and the self-serving bias; rumination and the body; affect labelling, reappraisal and suppression; lowering defensiveness through values, self-kindness and self-distancing.
+
+Module three teaches communication through scenes with spouses, children, family, friends and colleagues: complaint versus criticism and contempt; when to be gentle and when direct; listening that shows; repair, apology and forgiveness; flooding and agreed breaks; children, parental conflict and emotion coaching; feedback and psychological safety at work; and the safety line where a problem is coercive control rather than communication.
 
 Each module links into the existing library rather than repeating it: the brain-and-body lessons (`psychology/learn/bb-*`), topic pages, book studies, theme pages, the Stress idea pages and earlier Thoughtology modules.
 
@@ -29,11 +32,12 @@ Each module links into the existing library rather than repeating it: the brain-
 ```
 python3 tools/build-mind-ideas.py --room psychology/thoughtology --check
 python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --check
+python3 tools/build-mind-ideas.py --room psychology/thoughtology-talk --check
 python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --preview /tmp/module2.html
 PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoughtology.mjs tests/mind-ideas.mjs
 ```
 
-46 tests pass at commit `c93124e`. Every page of both modules was opened at phone width (390 pixels) in an emulated browser with no overflow and no console errors. No physical iPhone check has been done.
+51 tests pass with module three. Every page of all three modules was opened at phone width (390 pixels) in an emulated browser with no overflow and no console errors. No physical iPhone check has been done.
 
 ## Changes to shared code
 
@@ -51,15 +55,15 @@ PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoug
 
 ## Known limits
 
-- Most sources were read as abstracts. In module two, three key reviews were read in full-text sections; four landmark works are cited without being read and carry no link.
+- Most sources were read as abstracts. Module three's two public health definitions were read on the official pages. In module two, three key reviews were read in full-text sections; four landmark works are cited without being read and carry no link.
 - Diagrams marked as teaching models are drawn for this library and are not tested sequences.
 - Medicines are named only to explain mechanisms, never as advice.
 
 ## Continuation point
 
-Next in order, using the same format and checks:
+Next in order, using the same format and checks. Module four is the next build:
 
-3. **Saying it so it lands** (`psychology/thoughtology-talk/`): communication you can practise with spouses, children, family, friends and at work — criticism versus complaint and the four corrosive patterns, starting hard conversations, listening that shows, repair and apology, physiological flooding and taking a break, emotion coaching with children, feedback and psychological safety at work, and when it is not a communication problem (coercive control and safety).
+3. Done: module three, **Saying it so it lands** (`psychology/thoughtology-talk/`).
 4. **Calming the system** (`psychology/thoughtology-calm/`): breathing, heart rate variability and the vagus, interoception, attention training and meditation research, contemplative neuroscience and its limits, linked to the existing Breathing and Yoga content.
 5. **Where patterns come from** (`psychology/thoughtology-roots/`): temperament and heritability, attachment, childhood experiences and learned behaviour, personality development and change, and how personality disorders are actually assessed, linked to the existing personality and disorder pages.
 6. Integration pages that connect all modules to the existing Psychology, Breathing and Yoga libraries.

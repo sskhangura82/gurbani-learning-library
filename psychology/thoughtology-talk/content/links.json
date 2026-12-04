@@ -1,0 +1,274 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "complaint-not-criticism",
+   "rel": "learn-first",
+   "to": "direct-or-gentle",
+   "statement": "Learn the difference between a complaint and a criticism before choosing how direct to be."
+  },
+  {
+   "from": "complaint-not-criticism",
+   "rel": "goes-with",
+   "to": "listening-that-shows",
+   "statement": "Raising problems as complaints goes with partners feeling listened to and responding constructively.",
+   "evidence": [
+    "ev-pronouns",
+    "ev-responsiveness"
+   ]
+  },
+  {
+   "from": "cooling-down",
+   "rel": "learn-first",
+   "to": "repair-and-apology",
+   "statement": "Calm down first; repair works better when both people can listen."
+  },
+  {
+   "from": "listening-that-shows",
+   "rel": "shows-up-in",
+   "to": "children-and-feelings",
+   "statement": "Validation and listening show up in how parents coach children's feelings.",
+   "evidence": [
+    "ev-emotion-coaching"
+   ]
+  },
+  {
+   "from": "repair-and-apology",
+   "rel": "distinct-from",
+   "to": "feedback-at-work",
+   "statement": "Repair restores a relationship; workplace feedback improves a task. They need different approaches."
+  },
+  {
+   "from": "children-and-feelings",
+   "rel": "distinct-from",
+   "to": "not-a-communication-problem",
+   "statement": "Ordinary family conflict is different from a pattern of control and fear."
+  },
+  {
+   "from": "complaint-not-criticism",
+   "rel": "contributes-to",
+   "to": "cooling-down",
+   "statement": "Hostile conflict raises the body's stress responses, making cooling down harder.",
+   "evidence": [
+    "ev-hostile-healing"
+   ]
+  },
+  {
+   "from": "direct-or-gentle",
+   "rel": "distinct-from",
+   "to": "not-a-communication-problem",
+   "statement": "Directness between equals is different from threats and control."
+  },
+  {
+   "from": "repair-and-apology",
+   "rel": "eased-by",
+   "to": "listening-that-shows",
+   "statement": "Empathy for the other person goes with forgiving.",
+   "evidence": [
+    "ev-forgiveness"
+   ]
+  },
+  {
+   "from": "feedback-at-work",
+   "rel": "often-confused-with",
+   "to": "complaint-not-criticism",
+   "statement": "Workplace feedback that names traits is a criticism, and it tends to fail."
+  },
+  {
+   "from": "cooling-down",
+   "rel": "goes-with",
+   "to": "complaint-not-criticism",
+   "statement": "Calming down faster goes with more constructive communication.",
+   "evidence": [
+    "ev-calming-marriage"
+   ]
+  },
+  {
+   "from": "complaint-not-criticism",
+   "rel": "explained-in",
+   "to": "learn-gottman",
+   "statement": "Repair and the four patterns in a book study."
+  },
+  {
+   "from": "complaint-not-criticism",
+   "rel": "explained-in",
+   "to": "tl2-shield",
+   "statement": "How to hear a complaint without collapsing, from module two."
+  },
+  {
+   "from": "direct-or-gentle",
+   "rel": "explained-in",
+   "to": "learn-tawwab",
+   "statement": "Making clear requests and setting boundaries."
+  },
+  {
+   "from": "listening-that-shows",
+   "rel": "explained-in",
+   "to": "learn-johnson",
+   "statement": "Responsiveness and connection in couples."
+  },
+  {
+   "from": "listening-that-shows",
+   "rel": "explained-in",
+   "to": "tl-taking-getting",
+   "statement": "Why asking beats guessing, from module one."
+  },
+  {
+   "from": "repair-and-apology",
+   "rel": "explained-in",
+   "to": "connection-repair",
+   "statement": "Responsibility and repair."
+  },
+  {
+   "from": "repair-and-apology",
+   "rel": "explained-in",
+   "to": "theme-boundaries-repair",
+   "statement": "Boundaries and repair as a theme."
+  },
+  {
+   "from": "cooling-down",
+   "rel": "explained-in",
+   "to": "tl2-thinking-offline",
+   "statement": "Why flooded people cannot think flexibly, from module two."
+  },
+  {
+   "from": "cooling-down",
+   "rel": "explained-in",
+   "to": "tl2-naming",
+   "statement": "Naming and reframing strong feelings, from module two."
+  },
+  {
+   "from": "children-and-feelings",
+   "rel": "explained-in",
+   "to": "learn-attachment",
+   "statement": "Attachment and relationships."
+  },
+  {
+   "from": "children-and-feelings",
+   "rel": "explained-in",
+   "to": "learn-gibson",
+   "statement": "Growing up with emotionally immature parents, in a book study."
+  },
+  {
+   "from": "feedback-at-work",
+   "rel": "explained-in",
+   "to": "tl-closing-loop",
+   "statement": "Closed-loop communication in teams, from module one."
+  },
+  {
+   "from": "not-a-communication-problem",
+   "rel": "explained-in",
+   "to": "trauma-relationships",
+   "statement": "Trauma and relationships."
+  },
+  {
+   "from": "not-a-communication-problem",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}
