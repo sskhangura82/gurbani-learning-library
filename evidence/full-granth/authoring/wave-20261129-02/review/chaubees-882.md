@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਰਾਜਾ ਘਰ ਦੀ ਗੱਲ ਕਰਦਾ ਤੇ ਕਵੀ ਕੀਮਤ ਵਿਖਾਉਂਦਾ ਹੈ
 
-Canonical SHA-256: bf91ca2e760d4c9880e19f59c41219926c0c2deec06dc8296d2d97c6bc6904a0
+Canonical SHA-256: fba42c66d2496e9a3a1f640875c8ac66482ad2cad2b2b0e905381cd27df7aafb
 
 Pinned group SHA-256: e58a3870ba14544deb25e163b9cce390f2a37737e15f58fccc5d2fe235101586
 
@@ -86,11 +86,23 @@ Rows: F5TX, 02ZR, PYAB, NN4R, 6G4B, U1AZ, HWG0, VS9W, CSG8, 8PA4, VJ2Z, R4CM, 4D
 
 #### Detailed
 
-In 1447 the king describes youth, a newly appearing moustache and parents left bereft. In 1448 he condemns anger and war while promising death if the opponent stays. In 1449–1450 the opponents wound each other, the sky darkens like cloud, and Krishan's supporters enter a struggle that turns against them. In 1451 separate lives diverge into death, flight, injury and continued resistance. At 1452 destruction reaches chariots and animals and is named Rudra's play. At 1453 the king again faces Balram and Krishan. The rain filling a pool becomes an image of what Krishan's body endures.
+In 1447 the king describes youth, a newly appearing moustache and parents left bereft. In 1448 he condemns anger and war while promising death if the opponent stays.
 
-੧੪੪੭ ਵਿਚ ਰਾਜਾ ਨਵੀਂ ਉਮਰ, ਫੁੱਟਦੀ ਮੁੱਛ ਤੇ ਪਿੱਛੇ ਰਹਿ ਜਾਂਦੇ ਮਾਪਿਆਂ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ। ੧੪੪੮ ਵਿਚ ਕ੍ਰੋਧ ਤੇ ਜੁੱਧ ਦੀ ਨਿੰਦਾ ਨਾਲ ਰਹਿ ਜਾਣ ਉੱਤੇ ਮੌਤ ਦੀ ਧਮਕੀ ਹੈ। ੧੪੪੯–੧੪੫੦ ਵਿਚ ਦੋਵੇਂ ਘਾਇਲ, ਅਕਾਸ਼ ਬੱਦਲ ਵਾਂਗ ਢਕਿਆ ਤੇ ਕ੍ਰਿਸ਼ਨ ਦੀ ਸਹਾਇਤਾ ਲਈ ਆਏ ਬੰਦੇ ਆਪ ਭੀੜ ਵਿਚ ਹਨ। ੧੪੫੧ ਵਿਚ ਕੋਈ ਮਰਦਾ, ਕੋਈ ਭੱਜਦਾ, ਕੋਈ ਘਾਇਲ ਤੇ ਕੋਈ ਅੜਿਆ ਹੈ। ੧੪੫੨ ਵਿਚ ਰਥ ਤੇ ਪਸ਼ੂ ਵੀ ਤਬਾਹੀ ਵਿਚ ਆਉਂਦੇ ਤੇ ਇਸ ਨੂੰ ਰੁਦ੍ਰ ਦੀ ਖੇਡ ਆਖਿਆ ਹੈ। ੧੪੫੩ ਵਿਚ ਰਾਜਾ ਫਿਰ ਬਲਰਾਮ ਤੇ ਕ੍ਰਿਸ਼ਨ ਸਾਹਮਣੇ ਹੈ। ਬੂੰਦਾਂ ਨਾਲ ਭਰਦਾ ਤਲਾਬ ਕ੍ਰਿਸ਼ਨ ਦੇ ਤਨ ਦੀ ਹਾਲਤ ਦਾ ਬਿੰਬ ਬਣਦਾ ਹੈ।
+੧੪੪੭ ਵਿਚ ਰਾਜਾ ਨਵੀਂ ਉਮਰ, ਫੁੱਟਦੀ ਮੁੱਛ ਤੇ ਪਿੱਛੇ ਰਹਿ ਜਾਂਦੇ ਮਾਪਿਆਂ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ। ੧੪੪੮ ਵਿਚ ਕ੍ਰੋਧ ਤੇ ਜੁੱਧ ਦੀ ਨਿੰਦਾ ਨਾਲ ਰਹਿ ਜਾਣ ਉੱਤੇ ਮੌਤ ਦੀ ਧਮਕੀ ਹੈ।
 
-Rows: F5TX, 02ZR, PYAB, NN4R, 6G4B, U1AZ, HWG0, VS9W, CSG8, 8PA4, VJ2Z, R4CM, 4DGG, KPKS, WCL1, 5363, ZGCQ, 88EH, QWCD, LQQT, 6NSB, F9HT, D3WQ, KTPB, QQA7, DLUY, D0W9, XYDK, 0DLD, T3PS · Sources: original, narain, jaggi
+Rows: F5TX, 02ZR, PYAB, NN4R, 6G4B, U1AZ, HWG0, VS9W, CSG8, 8PA4 · Sources: original, narain, jaggi
+
+In 1449–1450 the opponents wound each other, the sky darkens like cloud, and Krishan's supporters enter a struggle that turns against them.
+
+੧੪੪੯–੧੪੫੦ ਵਿਚ ਦੋਵੇਂ ਘਾਇਲ, ਅਕਾਸ਼ ਬੱਦਲ ਵਾਂਗ ਢਕਿਆ ਤੇ ਕ੍ਰਿਸ਼ਨ ਦੀ ਸਹਾਇਤਾ ਲਈ ਆਏ ਬੰਦੇ ਆਪ ਭੀੜ ਵਿਚ ਹਨ।
+
+Rows: VJ2Z, R4CM, 4DGG, KPKS, WCL1, 5363, ZGCQ, 88EH · Sources: original, narain, jaggi
+
+In 1451 separate lives diverge into death, flight, injury and continued resistance. At 1452 destruction reaches chariots and animals and is named Rudra's play. At 1453 the king again faces Balram and Krishan. The rain filling a pool becomes an image of what Krishan's body endures.
+
+੧੪੫੧ ਵਿਚ ਕੋਈ ਮਰਦਾ, ਕੋਈ ਭੱਜਦਾ, ਕੋਈ ਘਾਇਲ ਤੇ ਕੋਈ ਅੜਿਆ ਹੈ। ੧੪੫੨ ਵਿਚ ਰਥ ਤੇ ਪਸ਼ੂ ਵੀ ਤਬਾਹੀ ਵਿਚ ਆਉਂਦੇ ਤੇ ਇਸ ਨੂੰ ਰੁਦ੍ਰ ਦੀ ਖੇਡ ਆਖਿਆ ਹੈ। ੧੪੫੩ ਵਿਚ ਰਾਜਾ ਫਿਰ ਬਲਰਾਮ ਤੇ ਕ੍ਰਿਸ਼ਨ ਸਾਹਮਣੇ ਹੈ। ਬੂੰਦਾਂ ਨਾਲ ਭਰਦਾ ਤਲਾਬ ਕ੍ਰਿਸ਼ਨ ਦੇ ਤਨ ਦੀ ਹਾਲਤ ਦਾ ਬਿੰਬ ਬਣਦਾ ਹੈ।
+
+Rows: QWCD, LQQT, 6NSB, F9HT, D3WQ, KTPB, QQA7, DLUY, D0W9, XYDK, 0DLD, T3PS · Sources: original, narain, jaggi
 
 #### Deep Study
 

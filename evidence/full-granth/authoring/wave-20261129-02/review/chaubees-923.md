@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਬੇਜਵਾਬ ਲਲਕਾਰ ਤੇ ਕ੍ਰਿਸ਼ਨ ਦਾ ਨਿਸ਼ਚਾ
 
-Canonical SHA-256: 66e99acd83881559aa161b8c0cc4ca153cd33050f5e3422ae0b394f58be81438
+Canonical SHA-256: 5f64257f126c4adc6300530bfc59961019883f646feeaae0415338904e8d3655
 
 Pinned group SHA-256: 3c8c0884774fe66e7e272e48dd507c8e3cc9d308bb8513cd3c24efd18bd094ce
 
@@ -94,7 +94,7 @@ Sources: original, narain, jaggi
 
 What difference is there between the answer in Krishna’s heart and the answer the next stanza shows?
 
-ਕ੍ਰਿਸ਼ਨ ਦੇ ਮਨ ਦੇ ਉੱਤਰ ਤੇ ਅਗਲੇ ਸਵੈਯੇ ਵਿਚ ਵਾਪਰੇ ਸਿੱਟੇ ਦਾ ਫ਼ਰਕ ਕੀ ਹੈ?
+ਕ੍ਰਿਸ਼ਨ ਦੇ ਮਨ ਦੇ ਉੱਤਰ ਤੇ ਅਗਲੀ ਚੌਪਈ ਵਿਚ ਵਾਪਰੇ ਸਿੱਟੇ ਦਾ ਫ਼ਰਕ ਕੀ ਹੈ?
 
 ### Sources and inspection declarations
 

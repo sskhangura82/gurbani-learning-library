@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਘੋੜਾ, ਗਵਾਲੇ ਤੇ ਦ੍ਰਿਸ਼ ਦੇ ਬਦਲਦੇ ਮਾਪ
 
-Canonical SHA-256: 403e849ec33a60e665de4b8e047778ae82750b4b0c47849bad7b5fd90f4640c8
+Canonical SHA-256: 9776b90e5297fb85cffbb9563b3e0354b897a5bd47d6fa4a320a3e0d39bc9533
 
 Pinned group SHA-256: d49277f140c7cba709127bb2dda0ddab009347c6a75b8b183ede4ba2de7f772e
 
@@ -104,9 +104,9 @@ Rows: 0NZV, LATA, SEHY, HND5, 7PHG · Sources: original, narain, jaggi
 
 #### Deep Study
 
-Narain makes the melting hail refer to Kesi’s frustrated expectations, while Jaggi attaches it closely to the fallen teeth with which Kesi had hoped to prevail. The wording lets a visible loss carry an inward meaning. Set the account beside Brikhbhasur at 769. Both adversaries encounter Hari’s touch, yet here the precise claim is the removal of sin. What do the herders experience that neither comparison can express alone?
+Narain and Jaggi both picture the teeth that tried to bite as melting like hail. The image turns the agent of a threat into something that cannot hold its form. Set the account beside Brikhbhasur at 769. Both adversaries encounter Hari’s touch, yet here the precise claim is the removal of sin. What do the herders experience that neither comparison can express alone?
 
-ਨਰਾਇਣ ਸਿੰਘ ਗੜਿਆਂ ਦੇ ਗਲਣ ਨੂੰ ਕੇਸੀ ਦੀਆਂ ਆਸਾਂ ਦੇ ਮੁੱਕ ਜਾਣ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਜੱਗੀ ਇਸ ਨੂੰ ਉਨ੍ਹਾਂ ਦੰਦਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਉਸ ਦਾ ਮਨੋਰਥ ਟਿਕਿਆ ਸੀ। ਦਿਸਦੇ ਘਾਟੇ ਵਿਚ ਮਨ ਦਾ ਭਾਵ ਵੀ ਆ ਜਾਂਦਾ ਹੈ। ਸਵੈਯਾ ੭੬੯ ਵਿਚ ਬ੍ਰਿਖਭਾਸੁਰ ਨੂੰ ਵੀ ਹਰੀ ਦੀ ਛੋਹ ਮਿਲੀ ਸੀ। ਇੱਥੇ ਉਚੇਚਾ ਬੋਲ ਪਾਪ ਦੂਰ ਹੋਣ ਬਾਰੇ ਹੈ। ਗਵਾਲਿਆਂ ਦਾ ਅਨੁਭਵ ਕੀ ਹੈ ਜੋ ਇਕੱਲੀ ਉਪਮਾ ਨਾਲ ਪੂਰਾ ਨਹੀਂ ਕਿਹਾ ਜਾਂਦਾ?
+ਨਰਾਇਣ ਸਿੰਘ ਤੇ ਜੱਗੀ ਦੋਵੇਂ ਵੱਢਣ ਨੂੰ ਆਏ ਦੰਦਾਂ ਦਾ ਗੜਿਆਂ ਵਾਂਗ ਗਲਣਾ ਦੱਸਦੇ ਹਨ। ਉਪਮਾ ਵਿਚ ਜਿਸ ਚੀਜ਼ ਤੋਂ ਖ਼ਤਰਾ ਸੀ ਉਹ ਆਪਣਾ ਰੂਪ ਤੱਕ ਕਾਇਮ ਨਹੀਂ ਰੱਖ ਸਕਦੀ। ਸਵੈਯਾ ੭੬੯ ਵਿਚ ਬ੍ਰਿਖਭਾਸੁਰ ਨੂੰ ਵੀ ਹਰੀ ਦੀ ਛੋਹ ਮਿਲੀ ਸੀ। ਇੱਥੇ ਉਚੇਚਾ ਬੋਲ ਪਾਪ ਦੂਰ ਹੋਣ ਬਾਰੇ ਹੈ। ਗਵਾਲਿਆਂ ਦਾ ਅਨੁਭਵ ਕੀ ਹੈ ਜੋ ਇਕੱਲੀ ਉਪਮਾ ਨਾਲ ਪੂਰਾ ਨਹੀਂ ਕਿਹਾ ਜਾਂਦਾ?
 
 Rows: 3HV3, YU97, 4AH8, N1ZV, PY9Y, UA62, S6UP, GGYP, 5J1G, QDY5, XCL7, 4BAJ, 0NHQ, A1SJ, YQL7, VTWU, TKFV, K4W3, H0VB, 5F6R, 9XDF, 0NZV, LATA, SEHY, HND5, 7PHG · Sources: original, narain, jaggi
 

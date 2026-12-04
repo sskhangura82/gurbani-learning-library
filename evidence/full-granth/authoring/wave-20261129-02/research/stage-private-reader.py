@@ -48,17 +48,18 @@ def install_private_worker(target, worker, expected):
         expected[asset] = digest((target/rel).read_bytes())
     raw = json.dumps(expected,separators=(',',':'))
     worker = re.sub(r'const EXPECTED=\{[^\n]+\};',lambda _: 'const EXPECTED='+raw+';',worker,count=1)
-    marker=' e.respondWith(caches.open(CACHE)'
+    marker='e.respondWith(caches.open(CACHE)'
     if worker.count(marker)!=1:
         raise ValueError('Unexpected reader cache implementation')
-    worker = worker.replace(marker, """ if(Object.hasOwn(LAZY,relative)){
+    worker = worker.replace(marker, """ const assetPath=decodeURIComponent(u.pathname.slice(base.pathname.length));
+ if(Object.hasOwn(LAZY,assetPath)){
   e.respondWith(caches.open(CACHE).then(async c=>{
-   const url=new URL(relative,base).href, hit=await c.match(url);
+   const url=new URL(assetPath,base).href, hit=await c.match(url);
    if(hit)return hit;
    const res=await fetch(e.request);if(!res.ok)return res;
    const bytes=await res.clone().arrayBuffer(),hash=await crypto.subtle.digest('SHA-256',bytes);
    const hex=Array.from(new Uint8Array(hash),x=>x.toString(16).padStart(2,'0')).join('');
-   if(hex!==LAZY[relative])return new Response('Review asset mismatch',{status:502});
+   if(hex!==LAZY[assetPath])return new Response('Review asset mismatch',{status:502});
    await c.put(url,res.clone());return res;
   }));return;
  }

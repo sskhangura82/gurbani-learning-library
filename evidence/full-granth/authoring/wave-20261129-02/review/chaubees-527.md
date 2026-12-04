@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਰਾਸ ਦੇ ਆਰੰਭ ਵਿਚ ਮੁਰਲੀ ਦੀ ਧੁਨ
 
-Canonical SHA-256: 6c4fe146fcd161278116fe0ef8385f0564a51174b019682aa717f45f15312416
+Canonical SHA-256: 6b094216d0731dbeb5bf55fa96df54bdd19ccc349ad37762484f5285e299226f
 
 Pinned group SHA-256: ab37b84763277d6fa53e2f7c70b51280c5b0b2b194bc860786b0ba2ae7a80892
 
@@ -190,7 +190,7 @@ EBT6 · 339 · ਜਾ ਭਗਵਾਨ ਕਿਧੋ ਸੀਯ ਜੀਤ ਕੈ; �
 
 #### Simple
 
-On a cool evening in Katak, Krishan prepares to play. Women from all over Braj hear his music and come running. One sings, one sways, another stands quite still. The poet asks how so many people can turn toward one figure, and what happens to their ordinary sense of themselves when they do. Recall a time when you heard the same song as someone else and responded differently.
+As the cool season of Katak arrives, Krishan prepares to play. Women from all over Braj hear his music and come running. One sings, one sways, another stands quite still. The poet asks how so many people can turn toward one figure, and what happens to their ordinary sense of themselves when they do. Recall a time when you heard the same song as someone else and responded differently.
 
 ਕੱਤਕ ਦੀ ਠੰਢੀ ਰੁੱਤ ਵਿਚ ਕ੍ਰਿਸ਼ਨ ਖੇਡ ਦੀ ਤਿਆਰੀ ਕਰਦਾ ਹੈ। ਬ੍ਰਜ ਦੀਆਂ ਇਸਤਰੀਆਂ ਹਰੇਕ ਪਾਸਿਓਂ ਉਸ ਦੀ ਧੁਨ ਸੁਣ ਕੇ ਦੌੜਦੀਆਂ ਹਨ। ਕੋਈ ਗਾਉਂਦੀ, ਕੋਈ ਝੂਮਦੀ ਤੇ ਕੋਈ ਖੜ੍ਹੀ ਦੀ ਖੜ੍ਹੀ ਰਹਿ ਜਾਂਦੀ ਹੈ। ਕਵੀ ਦਿਖਾਉਂਦਾ ਹੈ ਕਿ ਏਨੀਆਂ ਵੱਖਰੀਆਂ ਸੁਰਤਾਂ ਇਕ ਵੱਲ ਕਿਵੇਂ ਮੁੜਦੀਆਂ ਤੇ ਆਪਾ ਕਿਵੇਂ ਭੁੱਲਦੀਆਂ ਹਨ। ਚੇਤੇ ਕਰੋ ਜਦੋਂ ਇਕੋ ਗੀਤ ਸੁਣ ਕੇ ਤੁਹਾਡਾ ਤੇ ਕਿਸੇ ਹੋਰ ਦਾ ਮਨ ਵੱਖਰੇ ਢੰਗ ਨਾਲ ਹਿੱਲਿਆ ਸੀ।
 

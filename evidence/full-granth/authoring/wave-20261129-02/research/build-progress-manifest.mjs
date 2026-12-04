@@ -107,8 +107,11 @@ const byCollection=inventory.collections.map(c=>{
 const sectionCoverage=inventory.collections.flatMap(c=>c.sections.filter(s=>sectionCounts.has(c.id+'/'+s.id)).map(s=>({collection:c.id,sectionId:s.id,title:s.title,sourceGroups:s.groups,locatedDraftGroups:sectionCounts.get(c.id+'/'+s.id),completeDraftCoverage:sectionCounts.get(c.id+'/'+s.id)===s.groups})));
 const batchDraftCoverage=batches.map(b=>({id:b.id,collection:b.collectionId,section:b.sectionTitle,groups:b.groupIds.length,draftsPresent:b.groupIds.filter(id=>allKeys.has(b.collectionId+'/'+id)),missingDrafts:b.groupIds.filter(id=>!allKeys.has(b.collectionId+'/'+id))})).filter(b=>b.draftsPresent.length);
 const baseline='a2add687913ad193774b056f0353951738f7e77c';
-const changed=git('diff','--name-only',baseline).split('\n').filter(Boolean);
-if(changed.some(p=>!p.startsWith('docs/')&&!p.startsWith('evidence/')))throw Error('Changes outside authorized documentation/evidence scope');
+const outsideAuthoring = ['--', '.', ':(exclude)docs/**', ':(exclude)evidence/**'];
+if (git('diff', '--name-only', baseline, ...outsideAuthoring) ||
+    git('ls-files', '--others', '--exclude-standard', ...outsideAuthoring)) {
+  throw Error('Changes outside authorized documentation/evidence scope');
+}
 const priorReports=[];
 for(const name of await fs.readdir(path.join(prior,'review')))if(/^claude-.*\.json$/.test(name)){
  const r=await readJson(path.join(prior,'review',name));if(r.type!=='result'||typeof r.subtype!=='string')continue;priorReports.push({path:priorBase+'/review/'+name,successful:r.subtype==='success'&&r.is_error===false});
