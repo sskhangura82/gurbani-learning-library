@@ -25,4 +25,4 @@ python3 tools/nitnem-review/build.py ../family-study
 python3 tools/nitnem-review/stage.py ../family-reader-review
 ```
 
-The [first independent Savaiye reading](savaiye-independent-first-read.json) records the issues raised against the earlier manuscript. The revised ten lessons address those findings and identify the two editions at row level. An independent recheck of the revised text is pending. Qualified Gurbani, Punjabi, editorial and rights reviews remain open for the family editions.
+The [first Savaiye reading](savaiye-independent-first-read.json) raised questions about the teaching and its sources. The [second reading](savaiye-independent-second-read.json) compared all 40 verse rows in the two digital editions and confirmed the ten word-form notes. The [author response](savaiye-author-response.json) records the subsequent teaching corrections, printed-page checks and four separately verified preface correspondences. Qualified Gurbani, Punjabi, editorial and rights reviews remain open.
