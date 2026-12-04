@@ -7,7 +7,7 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 | Granth | Written groups | Written source rows | Additional groups for 25% | Additional rows for 25% |
 | --- | ---: | ---: | ---: | ---: |
 | Sri Guru Granth Sahib Ji | 1,599 / 5,549 (28.82%) | 15,547 / 60,555 (25.67%) | 0 | 0 |
-| Sri Dasam Granth Sahib Ji | 974 / 5,470 (17.81%) | 15,318 / 67,758 (22.61%) | 394 | 1,622 |
+| Sri Dasam Granth Sahib Ji | 1,055 / 5,470 (19.29%) | 16,326 / 67,758 (24.09%) | 313 | 614 |
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
@@ -16,7 +16,7 @@ The written waves count distinct pinned source rows. The admissions DMP and LLL 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | 766 | XHP | 3 | 766–905 |
-| Chaubees Avtaar | 439 | 9JF | 14 | 439–440, 451–470, 536–600, 616–660, 666–1498 |
+| Chaubees Avtaar | 461 | E0W | 6 | 461–470, 551–570, 582–600, 633–660, 676–720, 727–780, 791–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | 65 | 4TC | 2 | 65–128 |
