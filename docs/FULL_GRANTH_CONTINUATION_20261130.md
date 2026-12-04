@@ -6,10 +6,10 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,763 / 5,549 (31.77%) | 16,579 / 60,555 (27.38%) | 1,012 | 13,699 |
-| Sri Dasam Granth Sahib Ji | 1,468 / 5,470 (26.84%) | 20,488 / 67,758 (30.24%) | 1,267 | 13,391 |
+| Sri Guru Granth Sahib Ji | 1,803 / 5,549 (32.49%) | 16,761 / 60,555 (27.68%) | 972 | 13,517 |
+| Sri Dasam Granth Sahib Ji | 1,481 / 5,470 (27.07%) | 20,585 / 67,758 (30.38%) | 1,254 | 13,294 |
 
-Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. The 78 consecutive groups in the Gauree sequence filed with Kabir Ji, groups 834–911 on Angs 323–345, now all have bilingual studies covering 1,053 original rows. Group 847 bears the Mahalla 5 heading and is taught as a shabad of Guru Arjan Ji placed with the Bani of Bhagat Kabir Ji. The Krishna Avtar studies now extend through group 1017, chhand 1703, where the poet explains the purpose of the music and the descent of the celestial women. Resume that sequence from group 1018 (chhand 1704).
+Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The next missing group there is 1041 (1CD), opening at chhand 1741. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
@@ -17,15 +17,15 @@ The written waves count distinct pinned source rows. The admissions DMP and LLL 
 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
-| Raag Gauree | 766 | XHP | 3 | 766–805 |
-| Chaubees Avtaar | 1018 | E5G | 29 | 1018–1030, 1041–1498 |
+| Raag Gauree | Complete draft | — | — | — |
+| Chaubees Avtaar | 1041 | 1CD | 25 | 1041–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
 
 The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.
 
-At a 390 × 844 simulated phone size, 15 sampled passages displayed English and Punjabi at Simple, Detailed and Deep levels. The reader followed the original-row links, restored the saved location control after reload and rejected a tampered manuscript. All 13 Full Granth curriculum and intake tests passed. Both family study EPUBs were checked against the complete manuscript inventory and passed ZIP and XML validation. Physical iPhone and qualified review remain open.
+All 53 new manuscript groups passed structural intake. At 390 × 844, 15 sampled studies displayed both languages at all three levels. Original-row navigation, the availability of the saved place after reload and rejection of a modified study were checked. All 13 curriculum and intake tests passed. Both private EPUB exports passed ZIP and XML validation and contain exactly the chapter IDs in the two writing waves. Qualified review and a physical iPhone check remain open.
 
 ## December 1 historical checkpoint
 
