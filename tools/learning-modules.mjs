@@ -52,6 +52,33 @@ export const LEARNING_MODULES = Object.freeze(manifest.modules.map(module));
 if (new Set(LEARNING_MODULES.map(m => m.id)).size !== LEARNING_MODULES.length) fail('duplicate module id');
 if (new Set(LEARNING_MODULES.map(m => m.room)).size !== LEARNING_MODULES.length) fail('one room per module');
 
+// Connected science lessons that registered modules link to. Each one carries a
+// generated "Go further" section listing those idea pages (written by
+// tools/build-mind-science.py from the same content files). These pages, and
+// only these, change in place; tests/learning-modules.mjs checks the two agree.
+// Computed on request, so loading the registry alone reads no module content.
+let backlinkCache = null;
+export function learningBacklinkPages() {
+  if (backlinkCache) return backlinkCache;
+  const pages = new Set();
+  const readJson = file => JSON.parse(fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8'));
+  for (const m of LEARNING_MODULES) {
+    const ideaIds = new Set(readJson(m.room + '/content/ideas.json').ideas.map(i => i.id));
+    const externals = new Map(readJson(m.room + '/content/externals.json').externals.map(e => [e.id, e]));
+    for (const link of readJson(m.room + '/content/links.json').links) {
+      const ext = externals.get(link.to);
+      if (!ext || !ideaIds.has(link.from)) continue;
+      const parts = [];
+      for (const part of (m.room + '/' + ext.href.split('#')[0]).split('/')) part === '..' ? parts.pop() : part !== '.' && parts.push(part);
+      const target = parts.join('/');
+      if (!/^psychology\/learn\/[a-z0-9-]+\.html$/.test(target) || target === 'psychology/learn/help.html') continue;
+      pages.add(target); pages.add(target.replace(/\.html$/, '-pa.html'));
+    }
+  }
+  backlinkCache = Object.freeze([...pages].sort());
+  return backlinkCache;
+}
+
 // The start page: one library of every module's everyday questions. It has its
 // own room, its pages by name and its curated routes file; nothing else.
 function library(entry) {

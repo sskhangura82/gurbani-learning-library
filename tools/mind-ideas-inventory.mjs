@@ -46,6 +46,10 @@ export const IDEAS_ALLOWED_CHANGES = [
   'tests/service-worker.mjs',
   'tests/library-script-integrity-offline.mjs',
   'tests/private-offline-boundary.mjs',
+  // Return links from the connected lessons to the module pages that build on
+  // them. The lesson pages that change are listed exactly by
+  // LEARNING_BACKLINK_PAGES in tools/learning-modules.mjs.
+  'tools/build-mind-science.py',
 ];
 // The library start page and its builder (registered in tools/learning-modules.json).
 IDEAS_ALLOWED_ADDITIONS.push(/^psychology\/start-anywhere\//, /^tools\/build-start-anywhere\.py$/);

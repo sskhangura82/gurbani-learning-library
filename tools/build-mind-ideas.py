@@ -47,6 +47,20 @@ REVIEW = 'Read by the author on the date shown. Not yet independently reviewed.'
 NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve')
 
 
+def section_heading(text, frag):
+    """The English heading of the element carrying id=frag, or None."""
+    m = re.search(r'<(\w+)\b[^>]*\bid="%s"[^>]*>(.*?)</\1>' % re.escape(frag), text, re.S)
+    if not m:
+        return None
+    inner = m.group(2)
+    if not re.fullmatch(r'h[1-6]|strong|summary', m.group(1)):
+        h = re.search(r'<(h[1-6]|strong|summary)\b[^>]*>(.*?)</\1>', inner, re.S)
+        inner = h.group(2) if h else inner
+    en = re.search(r'<[^>]*\blang="en"[^>]*>(.*?)</', inner, re.S)
+    inner = en.group(1) if en else inner
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', inner))).strip() or None
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -296,12 +310,23 @@ class Library:
             for value in strings([book['lede'], book['caution'], book['adds'], book['inspection']['statement']]):
                 self.tokens_ok(value, where)
 
-        # Pages that already exist elsewhere in the app.
+        # Pages that already exist elsewhere in the app. A link may point at one
+        # section of a page (href ending in #id); then the page title and the
+        # section heading are both recorded and checked, so neither can drift.
         for ext in self.external.values():
-            target = (ROOM / ext['href']).resolve()
+            path, _, frag = ext['href'].partition('#')
+            target = (ROOM / path).resolve()
             require(str(target).startswith(str(ROOT)) and target.is_file(), 'Linked page is missing: ' + ext['href'])
-            title = re.search(r'<title>(.*?)</title>', target.read_text(encoding='utf-8'), re.S)
-            require(title and html.unescape(title.group(1)).split(' · ')[0].strip() == ext['title'], 'Linked page title has changed: ' + ext['href'])
+            text = target.read_text(encoding='utf-8')
+            title = re.search(r'<title>(.*?)</title>', text, re.S)
+            page_title = html.unescape(title.group(1)).split(' · ')[0].strip() if title else None
+            if frag:
+                require(re.fullmatch(r'[A-Za-z0-9_-]+', frag), 'Bad section link: ' + ext['href'])
+                require(page_title and page_title == ext.get('page'), 'Linked page title has changed: ' + ext['href'])
+                require(section_heading(text, frag) == ext.get('section'), 'Linked section has changed or is missing: ' + ext['href'])
+                require(isinstance(ext['title'], str) and ext['title'].strip() and '<' not in ext['title'], 'A section link needs a plain label: ' + ext['href'])
+            else:
+                require(page_title == ext['title'], 'Linked page title has changed: ' + ext['href'])
 
         # Thought laboratories: branching scenarios with no script.
         lab_ids = [lab['id'] for lab in self.labs]

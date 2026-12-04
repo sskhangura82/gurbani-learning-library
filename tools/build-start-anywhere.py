@@ -137,8 +137,9 @@ def route(room, modules, labels, layers, kind_layer, ref):
             continue
         ext = mod['externals'][link['to']]
         require(ext['kind'] in kind_layer, 'Link kind has no layer on the start page: ' + ext['kind'])
-        path = os.path.normpath(os.path.join(mod['room'], ext['href'])).replace(os.sep, '/')
-        href = rel(path)
+        page, _, frag = ext['href'].partition('#')
+        path = os.path.normpath(os.path.join(mod['room'], page)).replace(os.sep, '/')
+        href = rel(path) + ('#' + frag if frag else '')
         if href in seen:
             continue
         seen.add(href)
