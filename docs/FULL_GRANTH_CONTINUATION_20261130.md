@@ -6,8 +6,8 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 25% | Additional rows for 25% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,534 / 5,549 (27.64%) | 14,991 / 60,555 (24.76%) | 0 | 148 |
-| Sri Dasam Granth Sahib Ji | 879 / 5,470 (16.07%) | 14,222 / 67,758 (20.99%) | 489 | 2,718 |
+| Sri Guru Granth Sahib Ji | 1,573 / 5,549 (28.35%) | 15,218 / 60,555 (25.13%) | 0 | 0 |
+| Sri Dasam Granth Sahib Ji | 923 / 5,470 (16.87%) | 14,668 / 67,758 (21.65%) | 445 | 2,272 |
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
@@ -15,9 +15,10 @@ The written waves count distinct pinned source rows. The admissions DMP and LLL 
 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
-| Raag Gauree | 697 | A8S | 8 | 697–720, 743–907, 909–916 |
-| Chaubees Avtaar | 396 | MN9 | 13 | 396–410, 418–470, 489–500, 519–1498 |
+| Raag Gauree | 709 | S8L | 13 | 709–720, 759–905, 910–916 |
+| Chaubees Avtaar | 427 | FLX | 23 | 427–470, 527–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
+| Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | 65 | 4TC | 2 | 65–128 |
 
 The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.

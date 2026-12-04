@@ -30,13 +30,17 @@ def chapter(d,label):
     for section in d['sections']:
         body.append('<h2>'+escape(section['title']['en'])+'</h2><p lang="pa">'+escape(section['title']['pa'])+'</p><blockquote lang="pa">')
         for key in section['lineIds']:
-            body.append('<p>'+escape(lines[key]['text'])+'</p>')
+            body.append('<p id="line-'+escape(key,quote=True)+'"><small>'+escape(key)+'</small><br/>'+escape(lines[key]['text'])+'</p>')
         body.append('</blockquote>')
         for level,name in LEVELS:
             body.append('<h3>'+name+'</h3>')
             for p in section[level]:
                 body.append(pair(p['text']))
-                body.append('<small>'+escape(', '.join(p['lineIds']))+' · '+escape(', '.join(p['sourceIds']))+'</small>')
+                first,last=p['lineIds'][0],p['lineIds'][-1]
+                anchors='<a href="#line-'+escape(first,quote=True)+'">'+escape(first)+'</a>'
+                if last!=first:
+                    anchors+='–<a href="#line-'+escape(last,quote=True)+'">'+escape(last)+'</a>'
+                body.append('<small>'+anchors+' · '+escape(', '.join(p['sourceIds']))+'</small>')
     body.append('<h2>Words in context · ਸ਼ਬਦਾਂ ਦੀ ਸਮਝ</h2>')
     for note in d['wordNotes']:
         body.append('<h3 lang="pa">'+escape(note['term'])+'</h3>'+pair(note['meaning']))
