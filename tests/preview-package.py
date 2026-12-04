@@ -134,7 +134,8 @@ class PreviewPackage(unittest.TestCase):
         expected = json.loads(package.EXPECTED_RE.search(sw)[1])
         self.assertEqual(len(expected), self.receipt["cacheAssetCount"])
         self.assertEqual(self.receipt["cacheAssetCount"], 1005)
-        self.assertEqual(self.receipt["validation"]["htmlPages"], 830)
+        # 830 earlier pages plus 72 registered learning-module pages (tools/learning-modules.mjs).
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 830 + 72)
         for name, digest in expected.items():
             relative = name.removeprefix("./")
             target = self.output / (relative + "index.html" if name.endswith("/") else relative)

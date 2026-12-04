@@ -30,6 +30,8 @@ export const IDEAS_ALLOWED_CHANGES = [
   'tests/library-script-integrity.mjs',
   'tools/preview/appearance_overlay.py',
   'tests/preview-appearance.mjs',
+  'tests/preview-package.py',
+  'tests/psychology-preview-browser.mjs',
 ];
 IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
