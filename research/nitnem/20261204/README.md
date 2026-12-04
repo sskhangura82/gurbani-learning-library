@@ -25,4 +25,4 @@ python3 tools/nitnem-review/build.py ../family-study
 python3 tools/nitnem-review/stage.py ../family-reader-review
 ```
 
-Independent, qualified Gurbani, qualified Punjabi, formal editorial and rights decisions for these adaptations remain pending. Production release requires the applicable reviews and founder authorization.
+The [first independent Savaiye reading](savaiye-independent-first-read.json) records the issues raised against the earlier manuscript. The revised ten lessons address those findings and identify the two editions at row level. An independent recheck of the revised text is pending. Qualified Gurbani, Punjabi, editorial and rights reviews remain open for the family editions.
