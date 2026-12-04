@@ -1,0 +1,1478 @@
+{
+  "compositionId": "savaiye",
+  "status": "UNPUBLISHED_EDUCATIONAL_DRAFT",
+  "publicationAllowed": false,
+  "editionId": "savaiye-discover-narrow-repairs-20261125",
+  "sourcePath": "nitnem/data/savaiye.json",
+  "sourceBlob": "930258fe026bb0ba519e41ee643f6b93cd6e1f2d",
+  "comparisonSource": {
+    "path": "collections/source-data/dasam/chunks/c0001.json",
+    "ref": "9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6",
+    "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+    "unitId": "CG2",
+    "cumulativeChhands": "21–30",
+    "identifiers": {
+      "package": "@shabados/database 5.0.0-next.0",
+      "SDGR": "provider source ID for Dasam Granth",
+      "DGDG": "provider asset ID for the Gurmukhi source text",
+      "VN4R": "provider section ID for Akal Ustat",
+      "CG2": "provider teaching-group ID within VN4R",
+      "traditionalRecension": "A specific historical recension or institutional issuing body is not established by these identifiers."
+    }
+  },
+  "teachingReuse": {
+    "path": "research/nitnem/20261204/savaiye-three-level-reuse-candidate.md",
+    "ref": "a6e8ff944deade08e62c1c7ef155d709ba46c6fd",
+    "extent": "Selected project-owned detailed and deep paragraphs, adapted and checked against the Nitnem row sequence."
+  },
+  "sources": [
+    {
+      "id": "harbans",
+      "title": "Giani Harbans Singh, Akal Ustat Darshan",
+      "url": "https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf",
+      "inspection": "Read printed pages 34–43 in page images, including the word notes and exposition, 2026-12-04."
+    },
+    {
+      "id": "kulwant",
+      "title": "Dr. Kulwant Singh Khokhar, Nit-Nem, second electronic edition (2003)",
+      "url": "https://www.punjabonline.com/translations/Nitnem%20by%20Dr.%20Kulwant%20Singh%2C%20with%20Punjabi%20%26%20Eng%20transla%20%26%20PT.pdf",
+      "inspection": "Inspected the opening and Savaiya 1 on printed p. 158, Savaiya 2 on p. 159, Savaiye 4, 7 and 8 on their cited pages, and the Punjabi and English explanations of Savaiya 10, line 1, on p. 164. Printed page numbers are one greater than zero-based PDF page indices."
+    },
+    {
+      "id": "sahib-singh-printed-savaiye",
+      "title": "Professor Sahib Singh, ਜਾਪੁ ਸਾਹਿਬ, ਸਵੱਯੇ, ਚੌਪਈ ਸਟੀਕ (Singh Book Stall, Amritsar)",
+      "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+      "sha256": "1284a06232d35ed25b0a9c2ce4e745fcc81b86dcd256f4099604ccb070a764a3",
+      "inspection": "Visually checked the two words on printed pages 130 and 132. One-based PDF page number is printed page number plus one."
+    },
+    {
+      "id": "banidb-direct",
+      "title": "BaniDB, Tav-Prasad Savaiye, Bani 6",
+      "url": "https://api.banidb.com/v2/banis/6",
+      "sha256": "7ab0a62c09efb028eb9b71ca8bfa39fd4f401ad6108eeccef916b750226215cd",
+      "inspection": "Direct-provider snapshot identified by the November 25, 2026 edition amendment ledger. Applies to the two specific word repairs."
+    }
+  ],
+  "review": {
+    "variantInterpretations": "Ten row-level word-form or orthographic differences have draft explanations. None requires a change to the teaching’s central sense on the evidence inspected. Neither primary text has been edited. Qualified collation is pending.",
+    "independent": "Two independent model reads are recorded. The second read examined the prior revision alongside both digital witnesses. The author made further corrections afterward. Qualified review remains pending.",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING",
+    "editorial": "PENDING",
+    "rights": "PENDING",
+    "founderRelease": "PENDING",
+    "firstRead": "research/nitnem/20261204/savaiye-independent-first-read.json",
+    "secondRead": "research/nitnem/20261204/savaiye-independent-second-read.json",
+    "authorResponse": "research/nitnem/20261204/savaiye-author-response.json"
+  },
+  "preface": {
+    "sourceHashes": [
+      "1cd0846b2924d9185ab6df52c5db88c7b9dc3a554b216d4e3e1f44046acb5194",
+      "5873c1162aea52e5249314ca0558571ec2cc9bbb288cf139798a10ded1e05733",
+      "aa6fd49b590bdff8d9eb28584b681f520d26725d76192a841474be3ef2b40990"
+    ],
+    "note": {
+      "en": "Entry 1 names the One. Entry 2 joins the Guru’s grace to the acclaim of Vahiguru’s victory. Entry 3 contains the Tenth Guru’s attribution and the grace-and-verse-form heading. The ten numbered passages that follow correspond to Akal Ustat 21–30.",
+      "pa": "ਪਹਿਲਾ ਇੰਦਰਾਜ ਇੱਕ ਦੀ ਯਾਦ ਹੈ। ਦੂਜੇ ਵਿਚ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਤੇ ਵਾਹਿਗੁਰੂ ਜੀ ਦੀ ਫ਼ਤਹ ਹੈ। ਤੀਜੇ ਵਿਚ ਦਸਵੇਂ ਗੁਰੂ ਦੀ ਨਿਸਬਤ ਦੇ ਨਾਲ ਕਿਰਪਾ ਤੇ ਛੰਦ ਦੇ ਨਾਂ ਵਾਲਾ ਸਿਰਲੇਖ ਹੈ। ਇਸ ਪਿੱਛੋਂ ਗਿਣਤੀ ਵਾਲੇ ਦਸ ਪਾਠ ਅਕਾਲ ਉਸਤਤਿ ਦੇ ੨੧ ਤੋਂ ੩੦ ਨਾਲ ਮਿਲਦੇ ਹਨ।"
+    },
+    "simple": {
+      "en": "Start with the One. The opening turns us toward the Guru’s grace and declares that victory belongs to Vahiguru. Before reading about rulers and victories, pause and ask whose gift makes any of our strength possible.",
+      "pa": "ਸ਼ੁਰੂ ਵਿਚ ਇੱਕ ਦੀ ਯਾਦ ਹੈ। ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਚੇਤੇ ਆਉਂਦੀ ਹੈ ਤੇ ਫ਼ਤਹ ਵਾਹਿਗੁਰੂ ਜੀ ਦੀ ਆਖੀ ਜਾਂਦੀ ਹੈ। ਅੱਗੇ ਰਾਜਿਆਂ ਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਜਿੱਤਾਂ ਦੀ ਗੱਲ ਪੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਠਹਿਰ ਕੇ ਸੋਚੋ ਕਿ ਸਾਡਾ ਬਲ ਵੀ ਕਿਸ ਦੀ ਦਾਤ ਹੈ।"
+    },
+    "detailed": {
+      "en": "Read the three entries in order. The first names the One through ੴ. The second joins the Guru’s grace to the acclaim of Vahiguru’s victory. In the third, ਪਾਤਿਸਾਹੀ੧੦ attributes the composition to the Tenth Guru, Guru Gobind Singh Ji. The words following the attribution invoke grace and identify the verse form. The first numbered savaiya opens after this heading.",
+      "pa": "ਤਿੰਨੇ ਇੰਦਰਾਜ ਤਰਤੀਬ ਨਾਲ ਪੜ੍ਹੋ। ਪਹਿਲੇ ਵਿਚ ੴ ਰਾਹੀਂ ਇੱਕ ਦੀ ਯਾਦ ਹੈ। ਦੂਜੇ ਵਿਚ ਸਤਿਗੁਰੂ ਦੀ ਕਿਰਪਾ ਚੇਤੇ ਕਰ ਕੇ ਵਾਹਿਗੁਰੂ ਜੀ ਦੀ ਫ਼ਤਹ ਆਖੀ ਹੈ। ਤੀਜੇ ਵਿਚ ਪਾਤਿਸਾਹੀ੧੦ ਤੋਂ ਦਸਵੇਂ ਗੁਰੂ, ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਨਿਸਬਤ ਪਤਾ ਲੱਗਦੀ ਹੈ। ਇਸ ਤੋਂ ਅੱਗੇ ਕਿਰਪਾ ਦਾ ਜ਼ਿਕਰ ਤੇ ਛੰਦ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ। ਗਿਣਤੀ ਵਾਲਾ ਪਹਿਲਾ ਸਵੱਯਾ ਸਿਰਲੇਖ ਪਿੱਛੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
+    },
+    "deep": {
+      "en": "In his Punjabi explanation Kulwant Singh reads the title as an address to the One in the second person, ‘Your grace’. Keep that address in mind when the first savaiya describes many paths and the fifth imagines warriors boasting of self-sufficiency. The One to whom the heading gives the victory is already present to the reader before the parade of conquerors appears. This is a reading connection between the heading and the verses. The source editions present their opening material differently, so the thematic connection provides no reason to alter a heading or carry its numbering from one edition into the other.",
+      "pa": "ਕੁਲਵੰਤ ਸਿੰਘ ਆਪਣੀ ਪੰਜਾਬੀ ਵਿਆਖਿਆ ਵਿਚ ਸਿਰਲੇਖ ਦਾ ਭਾਵ ਪ੍ਰਭੂ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਤੇਰੀ ਕਿਰਪਾ ਲੈਂਦੇ ਹਨ। ਪਹਿਲਾ ਸਵੱਯਾ ਕਈ ਮੱਤਾਂ ਦੀ ਗੱਲ ਕਰਦਾ ਹੈ, ਪੰਜਵਾਂ ਆਪਣੇ ਬਲ ਦਾ ਦਾਅਵਾ ਕਰਦੇ ਸੂਰਮਿਆਂ ਦੀ। ਇਨ੍ਹਾਂ ਨੂੰ ਪੜ੍ਹਦਿਆਂ ਉਹ ਸੰਬੋਧਨ ਚੇਤੇ ਰੱਖੋ। ਜੇਤੂਆਂ ਦਾ ਜਲੂਸ ਸਾਹਮਣੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਪਾਠਕ ਉਸ ਨੂੰ ਯਾਦ ਕਰ ਚੁੱਕਾ ਹੈ ਜਿਸ ਦੀ ਫ਼ਤਹ ਬੋਲੀ ਗਈ ਹੈ। ਇਹ ਸਿਰਲੇਖ ਤੇ ਅਗਲੇ ਛੰਦਾਂ ਵਿਚਕਾਰ ਭਾਵ ਦਾ ਰਿਸ਼ਤਾ ਹੈ। ਵੱਖਰੇ ਸੰਸਕਰਨਾਂ ਦੇ ਸ਼ੁਰੂ ਦੇ ਬੋਲਾਂ ਤੇ ਗਿਣਤੀ ਦਾ ਆਪਣਾ-ਆਪਣਾ ਰੂਪ ਹੈ। ਇਸ ਭਾਵ ਦੀ ਸਾਂਝ ਕਰਕੇ ਅਸੀਂ ਇਕ ਸੰਸਕਰਨ ਦਾ ਸਿਰਲੇਖ ਜਾਂ ਗਿਣਤੀ ਦੂਜੇ ਵਿਚ ਨਹੀਂ ਲਿਆਉਂਦੇ।"
+    },
+    "sources": [
+      {
+        "id": "kulwant",
+        "printedPages": "158",
+        "locator": "Opening heading before Savaiya 1"
+      },
+      {
+        "id": "harbans",
+        "printedPages": "34",
+        "locator": "Heading before Akal Ustat chhand 21 and accompanying note"
+      }
+    ],
+    "sourceEntries": [
+      {
+        "nitnemOrdinal": 1,
+        "sourcePointer": "/preface/0",
+        "sha256": "1cd0846b2924d9185ab6df52c5db88c7b9dc3a554b216d4e3e1f44046acb5194",
+        "akalUstatComparisons": [
+          {
+            "unitId": "D6Z",
+            "rowId": "4YJS",
+            "sha256": "d214cd5c454395ebcb0d63bbebe7e1a5e1adc57040027301abab3ff0ad232013",
+            "correspondence": "The One appears in a single combined Akal Ustat opening row with the grace formula. This is a partial correspondence."
+          }
+        ]
+      },
+      {
+        "nitnemOrdinal": 2,
+        "sourcePointer": "/preface/1",
+        "sha256": "5873c1162aea52e5249314ca0558571ec2cc9bbb288cf139798a10ded1e05733",
+        "akalUstatComparisons": [
+          {
+            "unitId": "D6Z",
+            "rowId": "4YJS",
+            "sha256": "d214cd5c454395ebcb0d63bbebe7e1a5e1adc57040027301abab3ff0ad232013",
+            "correspondence": "The grace formula corresponds to the latter part of this Akal Ustat opening row. The victory acclamation has no matching row in the selected CG2 heading."
+          }
+        ]
+      },
+      {
+        "nitnemOrdinal": 3,
+        "sourcePointer": "/preface/2",
+        "sha256": "aa6fd49b590bdff8d9eb28584b681f520d26725d76192a841474be3ef2b40990",
+        "akalUstatComparisons": [
+          {
+            "unitId": "D6Z",
+            "rowId": "EZH0",
+            "sha256": "f001944194659d820b7f76edf6c672a11770463da53f3b7921d16d8191084200",
+            "correspondence": "The Tenth Sovereign attribution occurs earlier in Akal Ustat."
+          },
+          {
+            "unitId": "CG2",
+            "rowId": "B1FB",
+            "sha256": "301e03bcb6b7aaa6d0b49849d83ba04112a62294ae893bd257e0ba09e1608bd6",
+            "correspondence": "The grace-and-metre heading alone opens CG2 immediately before 21. The spelling and spacing are edition-specific."
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "unitId": "savaiye01",
+      "title": {
+        "en": "Savaiya 1",
+        "pa": "ਸਵੱਯਾ ੧"
+      },
+      "sourceLineIds": [
+        "savaiye01.line01",
+        "savaiye01.line02",
+        "savaiye01.line03",
+        "savaiye01.line04"
+      ],
+      "akalUstatChhand": 21,
+      "simple": {
+        "en": "The speaker goes looking for people who really belong to the Giver of life. He finds many impressive ways of living. What counts in the end is love for the One and the One’s grace. A family can keep every outward detail of a celebration and still forget whom it came together to remember.",
+        "pa": "ਜ਼ਿੰਦਗੀ ਦੇਣ ਵਾਲੇ ਨਾਲ ਪਿਆਰ ਕਿੱਥੇ ਦਿੱਸਦਾ ਹੈ? ਬੋਲਣ ਵਾਲਾ ਸਾਧਕਾਂ ਦੇ ਕਈ ਡੇਰੇ ਵੇਖਦਾ ਹੈ। ਕਿਸੇ ਦਾ ਨਾਂ ਵੱਡਾ ਹੈ, ਕਿਸੇ ਦਾ ਸੰਜਮ। ਪਰ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਤੇ ਉਹਦੇ ਪਿਆਰ ਬਿਨਾਂ ਇਹ ਵਡਿਆਈ ਕਿੰਨੇ ਕੁ ਮੁੱਲ ਦੀ ਹੈ? ਘਰ ਦੇ ਸਮਾਗਮ ਦੀ ਹਰ ਤਿਆਰੀ ਹੋ ਜਾਵੇ, ਫਿਰ ਵੀ ਜਿਸ ਨੂੰ ਯਾਦ ਕਰਨ ਲਈ ਜੁੜੇ ਸੀ, ਉਸੇ ਨੂੰ ਭੁੱਲ ਸਕਦੇ ਹਾਂ।"
+      },
+      "detailed": {
+        "en": "1. The speaker has visited the communities of shravaks, the ritually pure, accomplished siddhas, yogis and celibate practitioners.\n\n2. Heroes, opponents of the gods, pure or nectar-associated celestial figures, and saints of many opinions also enter the survey.\n\n3. Having surveyed the traditions throughout the land, the speaker says that none was seen devoted to the Lord of life.\n\n4. Without love for the One and divine grace, all these attainments weigh scarcely a single ratti.",
+        "pa": "੧. ਬੋਲਣ ਵਾਲੇ ਨੇ ਸ਼੍ਰਾਵਕਾਂ, ਸੁੱਧ ਮੰਨੇ ਸਾਧਕਾਂ, ਸਿੱਧਾਂ, ਜੋਗੀਆਂ ਅਤੇ ਜਤੀਆਂ ਦੇ ਡੇਰੇ ਵੇਖੇ ਹਨ।\n\n੨. ਸੂਰਮੇ, ਦੇਵਤਿਆਂ ਦੇ ਵਿਰੋਧੀ ਦਾਨਵ, ਸੁੱਧ ਜਾਂ ਅੰਮ੍ਰਿਤ ਨਾਲ ਜੁੜੇ ਦੇਵਤੇ ਅਤੇ ਅਨੇਕ ਮੱਤਾਂ ਦੇ ਸੰਤ ਵੀ ਇਸ ਝਲਕ ਵਿਚ ਹਨ।\n\n੩. ਸਾਰੇ ਦੇਸਾਂ ਦੇ ਮਤ ਵੇਖ ਕੇ ਬੋਲਣ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਵਿਚ ਪ੍ਰਾਣਾਂ ਦੇ ਮਾਲਕ ਨਾਲ ਪ੍ਰੇਮ ਵਾਲਾ ਮਤ ਨਹੀਂ ਦਿੱਸਿਆ।\n\n੪. ਇੱਕ ਨਾਲ ਪ੍ਰੀਤ ਤੇ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਤੋਂ ਬਿਨਾਂ ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਪ੍ਰਾਪਤੀਆਂ ਦਾ ਮੋਲ ਮਸਾਂ ਇਕ ਰੱਤੀ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
+      },
+      "deep": {
+        "en": "The rhetoric moves from ਸਮੂਹ, ਅਨੇਕ and ਸਾਰੇ to ਏਕ and ਰਤੀ. The broad catalogue is measured against a tiny unit, making numbers and prestige inadequate measures of spiritual attainment. Harbans Singh distinguishes the two occurrences in ਏਕ ਰਤੀ ਬਿਨੁ, ਏਕ ਰਤੀ ਕੇ: the first concerns love, the second the small ratti weight used as a measure of worth. ਭਾਇ and ਕ੍ਰਿਪਾ keep this reversal within a relation of devotion and grace. The speaker’s severe judgment concerns the spiritual claim made by the surveyed practices. It should not become a declaration that every member of a named community lacks sincerity, or that learning and restraint can have no value.\n\nRead this with Savaiya 9. There the speaker tells everyone to listen and names love directly. Here the same question emerges through the unequal weights of reputation and devotion.\n\nOn printed p. 35 Harbans gives the repeated rati two senses, love and a small weight, and gives the practices a mere ratti of worth without love. Kulwant Singh on p. 158 understands them as worth less than even that. Both make devotional love and divine favour decisive. Their difference concerns how the closing weight is reckoned.",
+        "pa": "ਕਾਵਿ ਸਮੂਹ, ਅਨੇਕ ਅਤੇ ਸਾਰੇ ਤੋਂ ਏਕ ਅਤੇ ਰਤੀ ਵੱਲ ਆਉਂਦਾ ਹੈ। ਵੱਡੀ ਸੂਚੀ ਨਿੱਕੇ ਮਾਪ ਅੱਗੇ ਰੱਖ ਕੇ ਦੱਸਦੀ ਹੈ ਕਿ ਗਿਣਤੀ ਅਤੇ ਪ੍ਰਤਿਸ਼ਠਾ ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਦੇ ਪੂਰੇ ਮਾਪ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਏਕ ਰਤੀ ਬਿਨੁ, ਏਕ ਰਤੀ ਕੇ ਵਿਚ ਦੋ ਵਾਰ ਆਏ ਰਤੀ ਦਾ ਫ਼ਰਕ ਦੱਸਦੇ ਹਨ: ਪਹਿਲਾ ਪ੍ਰੀਤ ਹੈ ਅਤੇ ਦੂਜਾ ਮੋਲ ਦਾ ਨਿੱਕਾ ਰੱਤੀ-ਮਾਪ। ਭਾਇ ਅਤੇ ਕ੍ਰਿਪਾ ਇਸ ਉਲਟਾਅ ਨੂੰ ਭਗਤੀ ਅਤੇ ਮਿਹਰ ਦੇ ਸੰਬੰਧ ਵਿਚ ਰੱਖਦੇ ਹਨ। ਬੋਲਣ ਵਾਲੇ ਦੀ ਤਿੱਖੀ ਪਰਖ ਵੇਖੀਆਂ ਰੀਤਾਂ ਦੇ ਆਤਮਕ ਦਾਅਵੇ ਬਾਰੇ ਹੈ। ਇਸ ਤੋਂ ਕਿਸੇ ਨਾਮੀ ਭਾਈਚਾਰੇ ਦੇ ਹਰ ਜੀਵ ਦੀ ਨਿਸ਼ਠਾ ਦਾ ਇਨਕਾਰ ਜਾਂ ਵਿਦਿਆ ਅਤੇ ਸੰਜਮ ਦੀ ਹਰ ਕਦਰ ਮਿਟਾਉਣ ਦਾ ਨਤੀਜਾ ਨਹੀਂ ਕੱਢਣਾ।\n\nਇਸ ਦੇ ਨਾਲ ਨੌਵਾਂ ਸਵੱਯਾ ਪੜ੍ਹੋ। ਉੱਥੇ ਬੋਲਣ ਵਾਲਾ ਸਾਰਿਆਂ ਨੂੰ ਸੁਣਨ ਲਈ ਆਖ ਕੇ ਸਿੱਧਾ ਪ੍ਰੇਮ ਦਾ ਨਾਂ ਲੈਂਦਾ ਹੈ। ਇੱਥੇ ਉਹੀ ਸਵਾਲ ਸ਼ੁਹਰਤ ਅਤੇ ਪ੍ਰੀਤ ਦਾ ਮੋਲ ਤੋਲ ਕੇ ਖੁੱਲ੍ਹਦਾ ਹੈ।\n\nਹਰਬੰਸ ਸਿੰਘ ਸਫ਼ਾ ੩੫ ਉੱਤੇ ਦੋ ਵਾਰ ਆਏ ਰਤੀ ਤੋਂ ਪ੍ਰੀਤ ਤੇ ਛੋਟਾ ਭਾਰ ਲੈਂਦੇ ਹਨ ਅਤੇ ਪ੍ਰੀਤ ਤੋਂ ਬਿਨਾਂ ਇਨ੍ਹਾਂ ਸਾਧਨਾਂ ਦਾ ਮੋਲ ਸਿਰਫ਼ ਇਕ ਰੱਤੀ ਦੱਸਦੇ ਹਨ। ਕੁਲਵੰਤ ਸਿੰਘ ਸਫ਼ਾ ੧੫੮ ਉੱਤੇ ਇਕ ਰੱਤੀ ਜਿੰਨਾ ਮੋਲ ਵੀ ਨਹੀਂ ਮੰਨਦੇ। ਦੋਹਾਂ ਵਿਚ ਪ੍ਰੇਮ ਤੇ ਕਿਰਪਾ ਦੀ ਮਹੱਤਤਾ ਹੈ। ਫ਼ਰਕ ਅੰਤਲੇ ਤੋਲ ਨੂੰ ਸਮਝਣ ਵਿਚ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਪ੍ਰਾਨਪਤੀ",
+          "en": "the One to whom life belongs",
+          "pa": "ਪ੍ਰਾਣਾਂ ਦਾ ਮਾਲਕ"
+        },
+        {
+          "term": "ਰਤੀ",
+          "en": "love in one use, a tiny unit of weight in the other",
+          "pa": "ਇੱਕ ਥਾਂ ਪ੍ਰੀਤ, ਦੂਜੀ ਥਾਂ ਭਾਰ ਤੋਲਣ ਦੀ ਛੋਟੀ ਰੱਤੀ"
+        },
+        {
+          "term": "ਭਾਇ",
+          "en": "loving, reverent regard",
+          "pa": "ਪ੍ਰੇਮ-ਭਾਵ, ਸ਼ਰਧਾ"
+        }
+      ],
+      "reflection": {
+        "en": "Whose quiet kindness has helped you remember the One? What about it would escape a list of titles?",
+        "pa": "ਕਿਸੇ ਦੇ ਚੁੱਪ-ਚਾਪ ਕੀਤੇ ਭਲੇ ਕੰਮ ਨੇ ਤੁਹਾਨੂੰ ਰੱਬ ਦੀ ਯਾਦ ਕਦੋਂ ਦਿਵਾਈ? ਉਸ ਦੇ ਨਾਂ ਜਾਂ ਪਦਵੀ ਤੋਂ ਇਹ ਗੱਲ ਕਿਉਂ ਪਤਾ ਨਹੀਂ ਲੱਗਣੀ ਸੀ?"
+      },
+      "teachBack": {
+        "en": "How does the tiny ratti answer the long opening list, and why does grace matter to the answer?",
+        "pa": "ਸ਼ੁਰੂ ਦੀ ਲੰਮੀ ਸੂਚੀ ਦਾ ਜਵਾਬ ਨਿੱਕੀ ਜਿਹੀ ਰੱਤੀ ਕਿਵੇਂ ਦਿੰਦੀ ਹੈ? ਇਸ ਜਵਾਬ ਵਿਚ ਮਿਹਰ ਦੀ ਕੀ ਥਾਂ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye01.line01",
+          "sha256": "c01176ae4f09dd620be823a3a8f4d7de7c7eb91a8f47b0be9a6d395c5c340db9",
+          "akalUstatRow": "674B",
+          "akalUstatRowSha256": "39d5774764b4a96869a627499a026b233ae4c046868e7cab58f03cf013e7ff60",
+          "meaning": {
+            "en": "The speaker has visited the communities of shravaks, the ritually pure, accomplished siddhas, yogis and celibate practitioners.",
+            "pa": "ਬੋਲਣ ਵਾਲੇ ਨੇ ਸ਼੍ਰਾਵਕਾਂ, ਸੁੱਧ ਮੰਨੇ ਸਾਧਕਾਂ, ਸਿੱਧਾਂ, ਜੋਗੀਆਂ ਅਤੇ ਜਤੀਆਂ ਦੇ ਡੇਰੇ ਵੇਖੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye01.line02",
+          "sha256": "1526adb95942ed1237e87b06a16057400fe314f71c78e8a1cfd5fe08ac0d1129",
+          "akalUstatRow": "ZTA0",
+          "akalUstatRowSha256": "69616d202f06a02883091a27e66d07d3f9419e69c618e293fe3e8f40a1594872",
+          "meaning": {
+            "en": "Heroes, opponents of the gods, pure or nectar-associated celestial figures, and saints of many opinions also enter the survey.",
+            "pa": "ਸੂਰਮੇ, ਦੇਵਤਿਆਂ ਦੇ ਵਿਰੋਧੀ ਦਾਨਵ, ਸੁੱਧ ਜਾਂ ਅੰਮ੍ਰਿਤ ਨਾਲ ਜੁੜੇ ਦੇਵਤੇ ਅਤੇ ਅਨੇਕ ਮੱਤਾਂ ਦੇ ਸੰਤ ਵੀ ਇਸ ਝਲਕ ਵਿਚ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye01.line03",
+          "sha256": "ef474bba3123b3cf27fd9052759812545398c89abf63a5e54a496e16537d08a1",
+          "akalUstatRow": "HEUN",
+          "akalUstatRowSha256": "d8c68bd624275c3df3b7b57bde94270f31438225a5f447ea9538c7a7389a96f4",
+          "meaning": {
+            "en": "Having surveyed the traditions throughout the land, the speaker says that none was seen devoted to the Lord of life.",
+            "pa": "ਸਾਰੇ ਦੇਸਾਂ ਦੇ ਮਤ ਵੇਖ ਕੇ ਬੋਲਣ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਵਿਚ ਪ੍ਰਾਣਾਂ ਦੇ ਮਾਲਕ ਨਾਲ ਪ੍ਰੇਮ ਵਾਲਾ ਮਤ ਨਹੀਂ ਦਿੱਸਿਆ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye01.line04",
+          "sha256": "c86b7e62106fd14a2405976e37199cb5049c15443aadbd418c3d83f83b5a92fa",
+          "akalUstatRow": "0AY2",
+          "akalUstatRowSha256": "c1c5c97d23ed35bd6915c369863c963f4a90a4901037cd096a8748083e5080ca",
+          "meaning": {
+            "en": "Without love for the One and divine grace, all these attainments weigh scarcely a single ratti.",
+            "pa": "ਇੱਕ ਨਾਲ ਪ੍ਰੀਤ ਤੇ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਤੋਂ ਬਿਨਾਂ ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਪ੍ਰਾਪਤੀਆਂ ਦਾ ਮੋਲ ਮਸਾਂ ਇਕ ਰੱਤੀ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "34–35",
+          "locator": "Akal Ustat, Savaiya 1, cumulative 21"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "158",
+          "locator": "Savaiya 1, line 4; contrast with Harbans Singh, p. 35"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye02",
+      "title": {
+        "en": "Savaiya 2",
+        "pa": "ਸਵੱਯਾ ੨"
+      },
+      "sourceLineIds": [
+        "savaiye02.line01",
+        "savaiye02.line02",
+        "savaiye02.line03",
+        "savaiye02.line04"
+      ],
+      "akalUstatChhand": 22,
+      "simple": {
+        "en": "Look first at the ruler’s procession, then at his feet. Horses seem faster than the wind and other rulers bow. At the end he goes barefoot. Think about what a big purchase promises you, and what it can actually give when someone you love needs you beside them.",
+        "pa": "ਪਹਿਲਾਂ ਰਾਜੇ ਦੀ ਸਵਾਰੀ ਵੇਖੋ, ਫਿਰ ਉਸ ਦੇ ਪੈਰ। ਉਹਦੇ ਘੋੜੇ ਹਵਾ ਨਾਲੋਂ ਤੇਜ਼ ਜਾਪਦੇ ਹਨ, ਹੋਰ ਰਾਜੇ ਉਸ ਅੱਗੇ ਝੁਕਦੇ ਹਨ। ਅਖ਼ੀਰ ਉਹ ਵੀ ਨੰਗੇ ਪੈਰੀਂ ਤੁਰ ਜਾਂਦਾ ਹੈ। ਕੋਈ ਮਹਿੰਗੀ ਚੀਜ਼ ਖ਼ਰੀਦਣ ਲੱਗਿਆਂ ਸੋਚੋ, ਜਦੋਂ ਆਪਣੇ ਕਿਸੇ ਨੂੰ ਤੁਹਾਡੇ ਸਾਥ ਦੀ ਲੋੜ ਹੋਵੇਗੀ ਤਾਂ ਉਸ ਚੀਜ਼ ਨੇ ਕੀ ਕਰਨਾ ਹੈ?"
+      },
+      "detailed": {
+        "en": "1. Tall, magnificent, intoxicated elephants are ornamented with gold and fine colours.\n\n2. Countless horses leap like deer and seem to outrun the wind.\n\n3. So many strong-armed rulers bow their heads that their number cannot be reckoned.\n\n4. With all this, what does kingship amount to when the ruler goes barefoot in the end?",
+        "pa": "੧. ਉੱਚੇ, ਅਨੂਪ ਅਤੇ ਮਸਤ ਹਾਥੀ ਸੋਨੇ ਅਤੇ ਸੋਹਣੇ ਰੰਗਾਂ ਨਾਲ ਸਜੇ ਹਨ।\n\n੨. ਅਣਗਿਣਤ ਘੋੜੇ ਹਿਰਨਾਂ ਵਾਂਗ ਕੁੱਦਦੇ ਅਤੇ ਪਵਣ ਦੀ ਚਾਲ ਨੂੰ ਵੀ ਪਿੱਛੇ ਛੱਡਦੇ ਦਿਸਦੇ ਹਨ।\n\n੩. ਇੰਨੇ ਬਲਵਾਨ ਬਾਹਾਂ ਵਾਲੇ ਰਾਜੇ ਸੀਸ ਨਿਵਾਉਂਦੇ ਹਨ ਕਿ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।\n\n੪. ਇਹ ਸਭ ਕੁਝ ਪਾ ਕੇ ਵੀ ਰਾਜਾ ਹੋਣ ਦਾ ਕੀ ਫਲ ਹੋਇਆ, ਜਦੋਂ ਅੰਤ ਨੂੰ ਨੰਗੇ ਪੈਰੀਂ ਹੀ ਚਲੇ ਜਾਣਾ ਹੈ?"
+      },
+      "deep": {
+        "en": "The first three rows build a spectacle of height, speed, precious material and submission. The last row strips that spectacle down to bare feet. Its rhetorical question does not deny that such a ruler held power; it asks what that power can carry across the boundary of death. The contrast is therefore sharper than a general warning against wealth. Horses that seem to outrun wind cannot outrun the final condition shared by the ruler. The bodily image gives the argument its force without requiring a separate historical story about a particular king.\n\nSavaiya 3 lets us hear the royal procession. Set its drums beside these bare feet. The two verses approach the same mortality through different senses.",
+        "pa": "ਪਹਿਲੀਆਂ ਤਿੰਨ ਤੁਕਾਂ ਕੱਦ, ਤੇਜ਼ੀ, ਕੀਮਤੀ ਸਜਾਵਟ ਅਤੇ ਸਲਾਮੀ ਦਾ ਦ੍ਰਿਸ਼ ਵਧਾਉਂਦੀਆਂ ਹਨ। ਆਖ਼ਰੀ ਤੁਕ ਉਸ ਸ਼ਾਨ ਨੂੰ ਨੰਗੇ ਪੈਰਾਂ ਤੱਕ ਲਿਆਉਂਦੀ ਹੈ। ਸਵਾਲ ਇਹ ਨਹੀਂ ਕਿ ਰਾਜੇ ਕੋਲ ਤਾਕਤ ਸੀ ਹੀ ਨਹੀਂ; ਪੁੱਛਿਆ ਹੈ ਕਿ ਉਹ ਤਾਕਤ ਮੌਤ ਦੀ ਹੱਦ ਪਾਰ ਕੀ ਲੈ ਜਾ ਸਕਦੀ ਹੈ। ਇਸ ਲਈ ਤੁਲਨਾ ਸਿਰਫ਼ ਧਨ ਤੋਂ ਸਾਵਧਾਨ ਕਰਨ ਨਾਲੋਂ ਤਿੱਖੀ ਹੈ। ਪਵਣ ਨੂੰ ਪਿੱਛੇ ਛੱਡਦੇ ਘੋੜੇ ਵੀ ਅੰਤ ਦੀ ਸਾਂਝੀ ਹਾਲਤ ਨੂੰ ਪਿੱਛੇ ਨਹੀਂ ਛੱਡ ਸਕਦੇ। ਸਰੀਰਕ ਚਿੱਤਰ ਆਪਣਾ ਜ਼ੋਰ ਰੱਖਦਾ ਹੈ; ਕਿਸੇ ਖ਼ਾਸ ਰਾਜੇ ਦੀ ਵੱਖਰੀ ਕਹਾਣੀ ਘੜਨ ਦੀ ਲੋੜ ਨਹੀਂ।\n\nਤੀਜੇ ਸਵੱਯੇ ਵਿਚ ਸ਼ਾਹੀ ਜਲੂਸ ਸੁਣਾਈ ਵੀ ਦਿੰਦਾ ਹੈ। ਉਸ ਦੇ ਨਗਾਰਿਆਂ ਨਾਲ ਇੱਥੇ ਦੇ ਨੰਗੇ ਪੈਰ ਜੋੜ ਕੇ ਵੇਖੋ। ਇਕੋ ਅੰਤ ਤੱਕ ਦੋਵੇਂ ਸਵੱਯੇ ਵੱਖਰੇ ਰਾਹੀਂ ਲੈ ਜਾਂਦੇ ਹਨ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਤੁਰੰਗ",
+          "en": "horse",
+          "pa": "ਘੋੜਾ"
+        },
+        {
+          "term": "ਕੁਰੰਗ",
+          "en": "deer, the image for a horse’s leap",
+          "pa": "ਹਿਰਨ, ਜਿਸ ਨਾਲ ਘੋੜੇ ਦੀ ਛਾਲ ਦੀ ਤੁਲਨਾ ਹੈ"
+        },
+        {
+          "term": "ਭੂਪਤਿ",
+          "en": "ruler of the land",
+          "pa": "ਧਰਤੀ ਦਾ ਰਾਜਾ"
+        }
+      ],
+      "reflection": {
+        "en": "Imagine a child watching the procession. What might the child notice first? Which detail would you point out on a second reading?",
+        "pa": "ਸੋਚੋ ਕੋਈ ਬੱਚਾ ਇਹ ਜਲੂਸ ਵੇਖ ਰਿਹਾ ਹੈ। ਪਹਿਲਾਂ ਉਸ ਦੀ ਅੱਖ ਕਿਸ ਉੱਤੇ ਪਵੇਗੀ? ਦੂਜੀ ਵਾਰ ਪੜ੍ਹਦਿਆਂ ਤੁਸੀਂ ਉਸ ਦਾ ਧਿਆਨ ਕਿੱਧਰ ਲੈ ਜਾਓਗੇ?"
+      },
+      "teachBack": {
+        "en": "Why is the horse that outruns the wind an especially telling image beside the ruler’s bare feet?",
+        "pa": "ਪਵਣ ਨੂੰ ਪਿੱਛੇ ਛੱਡਦਾ ਘੋੜਾ ਅਤੇ ਰਾਜੇ ਦੇ ਨੰਗੇ ਪੈਰ ਇਕੱਠੇ ਚੇਤੇ ਕਰੀਏ ਤਾਂ ਕੀ ਸਮਝ ਪੈਂਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye02.line01",
+          "sha256": "708f27a9feed19d2f6b594f6d7e0e615702c127e364670db98b8aa2566e100d0",
+          "akalUstatRow": "U1ML",
+          "akalUstatRowSha256": "32a82324c170e8d6398a43198299722db659f0009e886ac7f883500834fe827c",
+          "meaning": {
+            "en": "Tall, magnificent, intoxicated elephants are ornamented with gold and fine colours.",
+            "pa": "ਉੱਚੇ, ਅਨੂਪ ਅਤੇ ਮਸਤ ਹਾਥੀ ਸੋਨੇ ਅਤੇ ਸੋਹਣੇ ਰੰਗਾਂ ਨਾਲ ਸਜੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye02.line02",
+          "sha256": "383135bfdcf7dc69a18c0f671324b0b535bc45bb7bd6bef7303dd616e607b5c9",
+          "akalUstatRow": "211X",
+          "akalUstatRowSha256": "a2e01f7c2093829cd0459dc0298411a86185eccd5bafec94c0e15e4358e3978b",
+          "meaning": {
+            "en": "Countless horses leap like deer and seem to outrun the wind.",
+            "pa": "ਅਣਗਿਣਤ ਘੋੜੇ ਹਿਰਨਾਂ ਵਾਂਗ ਕੁੱਦਦੇ ਅਤੇ ਪਵਣ ਦੀ ਚਾਲ ਨੂੰ ਵੀ ਪਿੱਛੇ ਛੱਡਦੇ ਦਿਸਦੇ ਹਨ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਕਉ",
+            "akalUstat": "ਕੋ",
+            "decision": {
+              "en": "The object of comparison is still the wind’s pace. The account of the racing horse requires no change in the Nitnem reading.",
+              "pa": "ਤੁਲਨਾ ਅਜੇ ਵੀ ਪਵਣ ਦੀ ਚਾਲ ਨਾਲ ਹੈ। ਘੋੜੇ ਦੀ ਤੇਜ਼ੀ ਵਾਲਾ ਅਰਥ ਇਸ ਨਿਤਨੇਮ ਪਾਠ ਨਾਲ ਬਣਦਾ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye02.line03",
+          "sha256": "534c0cdf1e57960649d87f9fbd2ae3d6e0dbcab8ac37fd7ac96cd0d40f4a10d5",
+          "akalUstatRow": "MBND",
+          "akalUstatRowSha256": "27041c79a26ffbee012becae1d7419059dc2647a6d28e1f594d97104f153162c",
+          "meaning": {
+            "en": "So many strong-armed rulers bow their heads that their number cannot be reckoned.",
+            "pa": "ਇੰਨੇ ਬਲਵਾਨ ਬਾਹਾਂ ਵਾਲੇ ਰਾਜੇ ਸੀਸ ਨਿਵਾਉਂਦੇ ਹਨ ਕਿ ਉਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye02.line04",
+          "sha256": "8805213d9d0331b2297c311bc3299dd0493ed7684ec6b8fb6fd7bd7f5dc9a3c3",
+          "akalUstatRow": "9TDS",
+          "akalUstatRowSha256": "257dab03f07ff6c1231dfb09cdd40d5d0173caeb7c41a8778acb580bbb635a97",
+          "meaning": {
+            "en": "With all this, what does kingship amount to when the ruler goes barefoot in the end?",
+            "pa": "ਇਹ ਸਭ ਕੁਝ ਪਾ ਕੇ ਵੀ ਰਾਜਾ ਹੋਣ ਦਾ ਕੀ ਫਲ ਹੋਇਆ, ਜਦੋਂ ਅੰਤ ਨੂੰ ਨੰਗੇ ਪੈਰੀਂ ਹੀ ਚਲੇ ਜਾਣਾ ਹੈ?"
+          },
+          "wordingDifference": {
+            "nitnem": "ਕੌ",
+            "akalUstat": "ਕੋ",
+            "decision": {
+              "en": "In ਅੰਤ ਕੌ the phrase sets the time of departure, at the end. Keep the Nitnem vowel and its single stanza numeral.",
+              "pa": "ਅੰਤ ਕੌ ਤੁਰ ਜਾਣ ਦਾ ਵੇਲਾ ਦੱਸਦਾ ਹੈ, ਭਾਵ ਅਖ਼ੀਰ ਨੂੰ। ਨਿਤਨੇਮ ਦੀ ਲਗ ਅਤੇ ਛੰਦ ਦਾ ਇਕਹਿਰਾ ਅੰਕ ਆਪਣੇ ਰੂਪ ਵਿਚ ਰਹਿੰਦੇ ਹਨ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "35–36",
+          "locator": "Akal Ustat, Savaiya 2, cumulative 22"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "159",
+          "locator": "Savaiya 2, question and barefoot departure in line 4"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye03",
+      "title": {
+        "en": "Savaiya 3",
+        "pa": "ਸਵੱਯਾ ੩"
+      },
+      "sourceLineIds": [
+        "savaiye03.line01",
+        "savaiye03.line02",
+        "savaiye03.line03",
+        "savaiye03.line04"
+      ],
+      "akalUstatChhand": 23,
+      "simple": {
+        "en": "For a moment the drums make one ruler sound as if he fills the whole world. Then we are asked how many such rulers there have been. Applause passes. When a success draws everyone’s attention, remember the One to whom life belongs, even after the room grows quiet.",
+        "pa": "ਕੁਝ ਪਲਾਂ ਲਈ ਨਗਾਰਿਆਂ ਦੀ ਗੂੰਜ ਵਿਚ ਲੱਗਦਾ ਹੈ ਜਿਵੇਂ ਸਾਰਾ ਜਗ ਇੱਕੋ ਰਾਜੇ ਦਾ ਹੋਵੇ। ਫਿਰ ਸਵਾਲ ਉੱਠਦਾ ਹੈ ਕਿ ਅਜਿਹੇ ਕਿੰਨੇ ਰਾਜੇ ਹੋ ਗਏ। ਵਾਹ-ਵਾਹ ਮੁੱਕ ਜਾਂਦੀ ਹੈ। ਜਦੋਂ ਕਿਸੇ ਸਫਲਤਾ ’ਤੇ ਸਾਰੇ ਤੁਹਾਡੀ ਗੱਲ ਕਰਨ, ਉਸ ਮਾਲਕ ਨੂੰ ਵੀ ਯਾਦ ਕਰੋ ਜੋ ਰੌਲਾ ਮੁੱਕਣ ਮਗਰੋਂ ਵੀ ਚੇਤੇ ਰਹਿਣ ਜੋਗਾ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. Conquerors move through countries and directions amid drums, mridangs and kettledrums.\n\n2. Elephants trumpet deeply and thousands of splendid horses neigh.\n\n3. Who could count all rulers of past, future and present?\n\n4. At the end, the kings who have lived without remembering the Lord of all riches go to the dwelling of death.",
+        "pa": "੧. ਦੇਸਾਂ ਅਤੇ ਦਿਸ਼ਾਵਾਂ ਨੂੰ ਜਿੱਤਦੇ ਰਾਜੇ ਢੋਲ, ਮ੍ਰਿਦੰਗ ਅਤੇ ਨਗਾਰਿਆਂ ਦੀ ਗੂੰਜ ਵਿਚ ਫਿਰਦੇ ਹਨ।\n\n੨. ਹਾਥੀਆਂ ਦੀ ਡੂੰਘੀ ਗੂੰਜ ਅਤੇ ਹਜ਼ਾਰਾਂ ਸੋਹਣੇ ਘੋੜਿਆਂ ਦੀ ਹਿਣਹਿਣਾਹਟ ਹੈ।\n\n੩. ਭੂਤ, ਭਵਿੱਖ ਅਤੇ ਵਰਤਮਾਨ ਦੇ ਸਾਰੇ ਰਾਜਿਆਂ ਦੀ ਗਿਣਤੀ ਕੌਣ ਕਰ ਸਕਦਾ ਹੈ?\n\n੪. ਸ੍ਰੀ ਦੇ ਮਾਲਕ ਪ੍ਰਭੂ ਨੂੰ ਭਜਣ ਤੋਂ ਬਿਨਾਂ ਜੀਉਣ ਵਾਲੇ ਰਾਜੇ ਅੰਤ ਵੇਲੇ ਮੌਤ ਦੇ ਘਰ ਚਲੇ ਜਾਂਦੇ ਹਨ।"
+      },
+      "deep": {
+        "en": "This companion to the previous savaiya uses sound rather than ornament as its dominant image. Public acclaim is loud, but the question of countless rulers makes any one triumph brief within a larger succession. The close repeats ਅੰਤ in two positions: at the end, toward the dwelling of death. That verbal turn closes the expanding noise. ਭਜੇ ਬਿਨੁ states the spiritual condition; it does not say that devotion makes a body immortal. The contrast concerns what conquest can secure and what remains absent when remembrance is omitted.\n\nThe ruler in Savaiya 2 loses the very signs that marked him out. Here the great number of rulers makes each triumph small. One verse takes away possessions, the other widens time.",
+        "pa": "ਪਿਛਲੇ ਸਵੱਯੇ ਨਾਲ ਜੁੜੇ ਇਸ ਛੰਦ ਦਾ ਮੁੱਖ ਚਿੱਤਰ ਸਜਾਵਟ ਦੀ ਥਾਂ ਧੁਨੀ ਹੈ। ਲੋਕਾਂ ਦੀ ਜੈਕਾਰ ਉੱਚੀ ਹੈ, ਪਰ ਅਣਗਿਣਤ ਰਾਜਿਆਂ ਦਾ ਸਵਾਲ ਕਿਸੇ ਇੱਕ ਜਿੱਤ ਨੂੰ ਲੰਮੀ ਲੜੀ ਵਿਚ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੀ ਕਰਦਾ ਹੈ। ਅੰਤਲਾ ਅੰਤ ਦੋ ਥਾਵਾਂ ਆਉਂਦਾ ਹੈ: ਅਖ਼ੀਰ ਵੇਲੇ ਅਤੇ ਮੌਤ ਦੇ ਧਾਮ ਵੱਲ। ਇਹ ਬੋਲ ਫੈਲਦੇ ਸ਼ੋਰ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ। ਭਜੇ ਬਿਨੁ ਆਤਮਕ ਹਾਲਤ ਦੱਸਦਾ ਹੈ; ਭਜਨ ਨਾਲ ਸਰੀਰ ਅਮਰ ਹੋਣ ਦਾ ਦਾਅਵਾ ਨਹੀਂ। ਪਰਖ ਜਿੱਤ ਦੀ ਸਮਰੱਥਾ ਅਤੇ ਸਿਮਰਨ ਛੁੱਟ ਜਾਣ ਨਾਲ ਰਹਿੰਦੀ ਘਾਟ ਦੀ ਹੈ।\n\nਦੂਜੇ ਸਵੱਯੇ ਵਿਚ ਰਾਜੇ ਦੀ ਸ਼ਾਨ ਦੇ ਨਿਸ਼ਾਨ ਅਖ਼ੀਰ ਨਾਲ ਨਹੀਂ ਜਾਂਦੇ। ਇੱਥੇ ਰਾਜਿਆਂ ਦੀ ਵੱਡੀ ਗਿਣਤੀ ਹਰ ਇੱਕ ਦੀ ਜਿੱਤ ਨੂੰ ਛੋਟਾ ਕਰ ਦਿੰਦੀ ਹੈ। ਉੱਥੇ ਸਾਜੋ-ਸਾਮਾਨ ਲਹਿੰਦਾ ਹੈ, ਇੱਥੇ ਨਿਗਾਹ ਲੰਮੇ ਸਮੇਂ ਉੱਤੇ ਜਾਂਦੀ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਹਯਰਾਜ",
+          "en": "fine or chief horses",
+          "pa": "ਉੱਤਮ ਘੋੜੇ"
+        },
+        {
+          "term": "ਭਵਾਨ",
+          "en": "the present in the sequence of three times",
+          "pa": "ਤਿੰਨਾਂ ਕਾਲਾਂ ਦੀ ਲੜੀ ਵਿਚ ਵਰਤਮਾਨ"
+        },
+        {
+          "term": "ਧਾਮ",
+          "en": "dwelling or abode",
+          "pa": "ਘਰ ਜਾਂ ਟਿਕਾਣਾ"
+        }
+      ],
+      "reflection": {
+        "en": "After the praise for a good piece of work passes, which part of that work would still be worth doing?",
+        "pa": "ਤੁਹਾਡੇ ਕਿਸੇ ਚੰਗੇ ਕੰਮ ਦੀ ਵਾਹ-ਵਾਹ ਮੁੱਕ ਜਾਵੇ ਤਾਂ ਵੀ ਉਸ ਵਿਚੋਂ ਕੀ ਕਰਨ ਜੋਗ ਰਹੇਗਾ?"
+      },
+      "teachBack": {
+        "en": "What does the third line do to the noise of the first two? How does the doubled ਅੰਤ complete the change?",
+        "pa": "ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਦੀ ਗੂੰਜ ਨੂੰ ਤੀਜੀ ਤੁਕ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ? ਅੰਤ ਦੋ ਵਾਰ ਆਉਣ ਨਾਲ ਅਖ਼ੀਰ ਦੀ ਗੱਲ ਕਿਵੇਂ ਪੂਰੀ ਹੁੰਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye03.line01",
+          "sha256": "f45f80559d819444f412a032dd1c1eff1247df47ac23851983c167a9c859d4ca",
+          "akalUstatRow": "F7WT",
+          "akalUstatRowSha256": "71bf5df4b7e591a9642eb8ac457b71bd0525afbdeb56dfca35f315b5a73b8848",
+          "meaning": {
+            "en": "Conquerors move through countries and directions amid drums, mridangs and kettledrums.",
+            "pa": "ਦੇਸਾਂ ਅਤੇ ਦਿਸ਼ਾਵਾਂ ਨੂੰ ਜਿੱਤਦੇ ਰਾਜੇ ਢੋਲ, ਮ੍ਰਿਦੰਗ ਅਤੇ ਨਗਾਰਿਆਂ ਦੀ ਗੂੰਜ ਵਿਚ ਫਿਰਦੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye03.line02",
+          "sha256": "cd0d651425b927182471ef571a999d350b4d36ccb9c65b4f28f498b102419732",
+          "akalUstatRow": "RJJZ",
+          "akalUstatRowSha256": "cd0d651425b927182471ef571a999d350b4d36ccb9c65b4f28f498b102419732",
+          "meaning": {
+            "en": "Elephants trumpet deeply and thousands of splendid horses neigh.",
+            "pa": "ਹਾਥੀਆਂ ਦੀ ਡੂੰਘੀ ਗੂੰਜ ਅਤੇ ਹਜ਼ਾਰਾਂ ਸੋਹਣੇ ਘੋੜਿਆਂ ਦੀ ਹਿਣਹਿਣਾਹਟ ਹੈ।"
+          },
+          "comparison": "IDENTICAL",
+          "differenceFeatures": []
+        },
+        {
+          "lineId": "savaiye03.line03",
+          "sha256": "0a72034cbba0e079dd8d5c60144a26759666d955aba68959319492fee5b25ad8",
+          "akalUstatRow": "6TYZ",
+          "akalUstatRowSha256": "7041b2e815b81f51677e90f3242696ddd83188afc2a880a3af021dc3370f8b8b",
+          "meaning": {
+            "en": "Who could count all rulers of past, future and present?",
+            "pa": "ਭੂਤ, ਭਵਿੱਖ ਅਤੇ ਵਰਤਮਾਨ ਦੇ ਸਾਰੇ ਰਾਜਿਆਂ ਦੀ ਗਿਣਤੀ ਕੌਣ ਕਰ ਸਕਦਾ ਹੈ?"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye03.line04",
+          "sha256": "062c0e6e3426070ad3eb901f3208745b3fa61f249f2ce7e4ced125d24b2b2421",
+          "akalUstatRow": "RWCX",
+          "akalUstatRowSha256": "c56961da11df0e2d1aa74ac77deb2996cad8edc179e9f27444a9e95cd5160c61",
+          "meaning": {
+            "en": "At the end, the kings who have lived without remembering the Lord of all riches go to the dwelling of death.",
+            "pa": "ਸ੍ਰੀ ਦੇ ਮਾਲਕ ਪ੍ਰਭੂ ਨੂੰ ਭਜਣ ਤੋਂ ਬਿਨਾਂ ਜੀਉਣ ਵਾਲੇ ਰਾਜੇ ਅੰਤ ਵੇਲੇ ਮੌਤ ਦੇ ਘਰ ਚਲੇ ਜਾਂਦੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "36–37",
+          "locator": "Akal Ustat, Savaiya 3, cumulative 23"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye04",
+      "title": {
+        "en": "Savaiya 4",
+        "pa": "ਸਵੱਯਾ ੪"
+      },
+      "sourceLineIds": [
+        "savaiye04.line01",
+        "savaiye04.line02",
+        "savaiye04.line03",
+        "savaiye04.line04"
+      ],
+      "akalUstatChhand": 24,
+      "simple": {
+        "en": "Bathing at sacred places, giving and showing mercy all appear in the same long list. The question comes at its end. Can counting good things we do stand in for love of the One? When you give, let the person’s need hold your attention after the gift has left your hand.",
+        "pa": "ਤੀਰਥਾਂ ਦੇ ਇਸ਼ਨਾਨ, ਦਾਨ ਤੇ ਦਇਆ, ਸਭ ਇੱਥੇ ਇੱਕ ਲੰਮੀ ਸੂਚੀ ਵਿਚ ਆਉਂਦੇ ਹਨ। ਅਖ਼ੀਰ ਵਿਚ ਸਵਾਲ ਹੈ ਕਿ ਆਪਣੇ ਚੰਗੇ ਕੰਮ ਗਿਣ ਲੈਣ ਨਾਲ ਕੀ ਪ੍ਰਭੂ ਨਾਲ ਪਿਆਰ ਵੀ ਹੋ ਗਿਆ? ਕਿਸੇ ਨੂੰ ਕੁਝ ਦਿਓ ਤਾਂ ਹੱਥੋਂ ਦਾਨ ਦੇਣ ਮਗਰੋਂ ਵੀ ਉਸ ਦੀ ਲੋੜ ਦਾ ਖ਼ਿਆਲ ਰੱਖੋ।"
+      },
+      "detailed": {
+        "en": "1. The list includes pilgrimage bathing, compassion, control of the senses, generosity, discipline and many special observances.\n\n2. I have surveyed the world and its sacred writings, the Vedas, Puranas, Katebs and Quran.\n\n3. Air-sustained austerity, celibate restraint and thousands of other disciplines are considered.\n\n4. O ruler, without remembrance of the Lord and love of the One, none counts for even a tiny measure here.",
+        "pa": "੧. ਸੂਚੀ ਵਿਚ ਤੀਰਥ-ਇਸ਼ਨਾਨ, ਦਇਆ, ਇੰਦ੍ਰੀਆਂ ਦਾ ਦਮਨ, ਦਾਨ, ਸੰਜਮ ਅਤੇ ਅਨੇਕ ਖ਼ਾਸ ਨੇਮ ਹਨ।\n\n੨. ਮੈਂ ਜਗਤ ਤੇ ਇਸ ਦੀਆਂ ਧਰਮ-ਪੁਸਤਕਾਂ ਵੇਖੀਆਂ ਹਨ। ਬੇਦ, ਪੁਰਾਣ, ਕਤੇਬ ਤੇ ਕੁਰਾਨ ਸਾਰੇ ਵੇਖੇ ਹਨ।\n\n੩. ਪੌਣ-ਆਹਾਰੀ ਤਪ, ਜਤੀ ਦਾ ਜਤ ਅਤੇ ਹਜ਼ਾਰਾਂ ਹੋਰ ਅਭਿਆਸ ਵਿਚਾਰੇ ਜਾਂਦੇ ਹਨ।\n\n੪. ਹੇ ਰਾਜੇ, ਪ੍ਰਭੂ ਦੇ ਭਜਨ ਅਤੇ ਇੱਕ ਦੀ ਪ੍ਰੀਤ ਤੋਂ ਬਿਨਾਂ ਇੱਥੇ ਇੱਕ ਵੀ ਰੱਤੀ ਜਿੰਨੇ ਲੇਖੇ ਨਹੀਂ ਆਉਂਦਾ।"
+      },
+      "deep": {
+        "en": "The catalogue includes compassion and giving, practices that can be worthy. The question is whether they suffice for spiritual attainment without remembrance. Harbans Singh gives ਦਮ as restraint of the senses and ਸਬਾਨ as all; neither word needs to be left unexplained. His account reads ਜਮਾਨ as sky in the earth-and-sky pairing. At the close he takes ਰਤੀ as love for the One, linking this tiny-measure language with the earlier savaiya’s play on love and worth. Thus the passage tests the inward relation that animates respected conduct rather than dismissing every listed act as hypocrisy. The air-food image describes extreme austerity. The opening and close hold practice and devotion together instead of substituting a tally of acts for remembrance.\n\nOn ਜਮੀਨ ਜਮਾਨ, Harbans Singh reads a sweep across earth and sky. Kulwant Singh reads books appearing on earth in different periods. The first enlarges the scene in space, the second in time. Both readings make the scale of the survey felt before the return to remembrance.",
+        "pa": "ਸੂਚੀ ਵਿਚ ਦਇਆ ਅਤੇ ਦਾਨ ਵਰਗੇ ਕਦਰ ਵਾਲੇ ਕਰਮ ਵੀ ਹਨ। ਸਵਾਲ ਹੈ ਕਿ ਭਜਨ ਤੋਂ ਬਿਨਾਂ ਇਹ ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਲਈ ਕਾਫ਼ੀ ਹਨ ਜਾਂ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਦਮ ਨੂੰ ਇੰਦ੍ਰੀਆਂ ਦਾ ਦਮਨ ਅਤੇ ਸਬਾਨ ਨੂੰ ਸਾਰੇ ਹੀ ਕਹਿੰਦੇ ਹਨ; ਦੋਵੇਂ ਸ਼ਬਦ ਅਣਖੋਲ੍ਹੇ ਛੱਡਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਉਨ੍ਹਾਂ ਦੀ ਵਿਆਖਿਆ ਵਿਚ ਧਰਤੀ-ਅਸਮਾਨ ਦੇ ਜੋੜ ਵਿਚ ਜਮਾਨ ਅਸਮਾਨ ਹੈ। ਅੰਤ ਦਾ ਰਤੀ ਉਹ ਇੱਕ ਨਾਲ ਪ੍ਰੀਤ ਲੈਂਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਨਿੱਕੇ ਮਾਪ ਦੀ ਭਾਸ਼ਾ ਪਹਿਲੇ ਸਵੱਯੇ ਦੇ ਪ੍ਰੇਮ ਅਤੇ ਮੋਲ ਵਾਲੇ ਸ਼ਬਦ-ਖੇਡ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਇਸ ਲਈ ਪਰਖ ਉਸ ਅੰਦਰਲੇ ਸੰਬੰਧ ਦੀ ਹੈ ਜੋ ਮੰਨੇ ਹੋਏ ਨੇਕ ਕਰਮ ਨੂੰ ਜੀਵਨ ਦਿੰਦਾ ਹੈ; ਹਰ ਦੱਸੇ ਕਰਮ ਨੂੰ ਪਾਖੰਡ ਨਹੀਂ ਕਿਹਾ। ਪੌਣ-ਆਹਾਰ ਕਠਨ ਤਪ ਦਾ ਚਿੱਤਰ ਹੈ। ਆਰੰਭ ਅਤੇ ਅੰਤ ਕਰਮ ਤੇ ਭਗਤੀ ਨੂੰ ਜੋੜਦੇ ਹਨ; ਕਰਮਾਂ ਦੀ ਗਿਣਤੀ ਸਿਮਰਨ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ।\n\nਜਮੀਨ ਜਮਾਨ ਵਿਚ ਹਰਬੰਸ ਸਿੰਘ ਧਰਤੀ ਤੇ ਅਸਮਾਨ ਦਾ ਪਸਾਰਾ ਲੈਂਦੇ ਹਨ। ਕੁਲਵੰਤ ਸਿੰਘ ਧਰਤੀ ਉੱਤੇ ਵੱਖ-ਵੱਖ ਸਮਿਆਂ ਵਿਚ ਹੋਈਆਂ ਪੁਸਤਕਾਂ ਦੀ ਗੱਲ ਲੈਂਦੇ ਹਨ। ਪਹਿਲੇ ਅਰਥ ਵਿਚ ਥਾਂ ਦਾ ਪਸਾਰਾ ਹੈ, ਦੂਜੇ ਵਿਚ ਸਮੇਂ ਦਾ। ਦੋਹਾਂ ਰਾਹੀਂ ਸਮਝ ਪੈਂਦੀ ਹੈ ਕਿ ਕਿੰਨਾ ਕੁਝ ਵੇਖ ਲੈਣ ਮਗਰੋਂ ਵੀ ਤੁਕ ਭਜਨ ਵੱਲ ਮੋੜਦੀ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਦਮ",
+          "en": "restraint of the senses",
+          "pa": "ਇੰਦ੍ਰੀਆਂ ਨੂੰ ਵੱਸ ਵਿਚ ਰੱਖਣਾ"
+        },
+        {
+          "term": "ਨੇਮ",
+          "en": "a rule of observance",
+          "pa": "ਪਾਲਣ ਲਈ ਧਾਰੀ ਰੀਤ"
+        },
+        {
+          "term": "ਲੇਖੈ",
+          "en": "in the reckoning, of account",
+          "pa": "ਲੇਖੇ ਵਿਚ, ਮੁੱਲ ਵਾਲਾ"
+        },
+        {
+          "term": "ਕਤੇਬ",
+          "en": "The revealed books named alongside the Quran.",
+          "pa": "ਕੁਰਾਨ ਦੇ ਨਾਲ ਗਿਣੀਆਂ ਅਸਮਾਨੀ ਧਰਮ-ਪੁਸਤਕਾਂ।"
+        }
+      ],
+      "reflection": {
+        "en": "Recall a time someone helped you without keeping score. What changed because they paid attention to you?",
+        "pa": "ਉਹ ਵੇਲਾ ਚੇਤੇ ਕਰੋ ਜਦੋਂ ਕਿਸੇ ਨੇ ਬਿਨਾਂ ਹਿਸਾਬ ਰੱਖੇ ਤੁਹਾਡੀ ਮਦਦ ਕੀਤੀ। ਉਸ ਨੇ ਤੁਹਾਡੀ ਗੱਲ ਧਿਆਨ ਨਾਲ ਸੁਣੀ ਤਾਂ ਕੀ ਫ਼ਰਕ ਪਿਆ?"
+      },
+      "teachBack": {
+        "en": "Why does the stanza include compassion among the practices it examines? How would the last line change the way one gives?",
+        "pa": "ਸਵੱਯਾ ਜਿਨ੍ਹਾਂ ਕੰਮਾਂ ਨੂੰ ਪਰਖਦਾ ਹੈ, ਉਨ੍ਹਾਂ ਵਿਚ ਦਇਆ ਵੀ ਕਿਉਂ ਆਉਂਦੀ ਹੈ? ਅਖ਼ੀਰਲੀ ਤੁਕ ਨਾਲ ਦਾਨ ਦੇਣ ਦਾ ਢੰਗ ਕਿਵੇਂ ਬਦਲ ਸਕਦਾ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye04.line01",
+          "sha256": "693065b1687f1535dfee7b775c49bd0c8dd10bee12c9d9ff970183a36ac78222",
+          "akalUstatRow": "A426",
+          "akalUstatRowSha256": "693065b1687f1535dfee7b775c49bd0c8dd10bee12c9d9ff970183a36ac78222",
+          "meaning": {
+            "en": "The list includes pilgrimage bathing, compassion, control of the senses, generosity, discipline and many special observances.",
+            "pa": "ਸੂਚੀ ਵਿਚ ਤੀਰਥ-ਇਸ਼ਨਾਨ, ਦਇਆ, ਇੰਦ੍ਰੀਆਂ ਦਾ ਦਮਨ, ਦਾਨ, ਸੰਜਮ ਅਤੇ ਅਨੇਕ ਖ਼ਾਸ ਨੇਮ ਹਨ।"
+          },
+          "comparison": "IDENTICAL",
+          "differenceFeatures": []
+        },
+        {
+          "lineId": "savaiye04.line02",
+          "sha256": "8b5bfd3dc4e395aa23157a60c6f9246575517e035bf22c67de89a54342a21496",
+          "akalUstatRow": "DNSB",
+          "akalUstatRowSha256": "8fd4f8b34f126912254e12cccd0972d8182a13b67eb467ff7abca918e0553ac7",
+          "meaning": {
+            "en": "I have surveyed the world and its sacred writings, the Vedas, Puranas, Katebs and Quran.",
+            "pa": "ਮੈਂ ਜਗਤ ਤੇ ਇਸ ਦੀਆਂ ਧਰਮ-ਪੁਸਤਕਾਂ ਵੇਖੀਆਂ ਹਨ। ਬੇਦ, ਪੁਰਾਣ, ਕਤੇਬ ਤੇ ਕੁਰਾਨ ਸਾਰੇ ਵੇਖੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye04.line03",
+          "sha256": "60f167dc2b16c641707409102f014abc4d071be1b360ee26967b26ccac1b3e2e",
+          "akalUstatRow": "TLVC",
+          "akalUstatRowSha256": "f61b9e769ae6e266e66fcfe6cc28fc18b4fa45c3e744bc3ec14bb359f2a5d791",
+          "meaning": {
+            "en": "Air-sustained austerity, celibate restraint and thousands of other disciplines are considered.",
+            "pa": "ਪੌਣ-ਆਹਾਰੀ ਤਪ, ਜਤੀ ਦਾ ਜਤ ਅਤੇ ਹਜ਼ਾਰਾਂ ਹੋਰ ਅਭਿਆਸ ਵਿਚਾਰੇ ਜਾਂਦੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "SPACING"
+          ]
+        },
+        {
+          "lineId": "savaiye04.line04",
+          "sha256": "a7361ac9d72121e3475a28b39c15c3ca600a4acd2bd97abca67d914807dd6468",
+          "akalUstatRow": "EKAF",
+          "akalUstatRowSha256": "4fa9c19986af130c7dd0e60d5dcff0363fa7710f6ee17e1df982a52651a0c7f9",
+          "meaning": {
+            "en": "O ruler, without remembrance of the Lord and love of the One, none counts for even a tiny measure here.",
+            "pa": "ਹੇ ਰਾਜੇ, ਪ੍ਰਭੂ ਦੇ ਭਜਨ ਅਤੇ ਇੱਕ ਦੀ ਪ੍ਰੀਤ ਤੋਂ ਬਿਨਾਂ ਇੱਥੇ ਇੱਕ ਵੀ ਰੱਤੀ ਜਿੰਨੇ ਲੇਖੇ ਨਹੀਂ ਆਉਂਦਾ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "37–38",
+          "locator": "Akal Ustat, Savaiya 4, cumulative 24"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "160–161",
+          "locator": "Tav Prasad Savaiye 4"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye05",
+      "title": {
+        "en": "Savaiya 5",
+        "pa": "ਸਵੱਯਾ ੫"
+      },
+      "sourceLineIds": [
+        "savaiye05.line01",
+        "savaiye05.line02",
+        "savaiye05.line03",
+        "savaiye05.line04"
+      ],
+      "akalUstatChhand": 25,
+      "simple": {
+        "en": "The soldiers imagine that even mountains could move while they would stand firm. Yet one day they too will leave the world. ਗੁਮਾਨ is the pride that whispers, ‘I can manage everything myself.’ When others depend on your strength, remember how much of your own life has been given to you.",
+        "pa": "ਸਿਪਾਹੀ ਸੋਚਦੇ ਹਨ ਕਿ ਪਹਾੜ ਭਾਵੇਂ ਹਿੱਲ ਜਾਣ, ਉਹ ਆਪ ਨਹੀਂ ਹਿੱਲਣਗੇ। ਪਰ ਇੱਕ ਦਿਨ ਉਨ੍ਹਾਂ ਨੇ ਵੀ ਜਗਤ ਛੱਡਣਾ ਹੈ। ਗੁਮਾਨ ਮਨ ਦੀ ਉਹ ਆਕੜ ਹੈ ਜੋ ਕਹਿੰਦੀ ਹੈ ਕਿ ਮੈਂ ਸਭ ਕੁਝ ਆਪ ਕਰ ਸਕਦਾ ਹਾਂ। ਜਦੋਂ ਕੋਈ ਤੁਹਾਡੇ ਬਲ ’ਤੇ ਟਿਕਿਆ ਹੋਵੇ, ਚੇਤੇ ਕਰੋ ਕਿ ਤੁਹਾਨੂੰ ਆਪ ਕਿੰਨਾ ਕੁਝ ਮਿਲਿਆ ਹੋਇਆ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. Fine soldiers of formidable strength will put on armour and crush hostile forces.\n\n2. Filled with pride, they claim that even if mountains grow wings and move, they themselves will not be shaken.\n\n3. They will break their adversaries, overpower rebels and crush the pride of intoxicated elephants.\n\n4. Yet without the Lord’s grace they too will finally leave the world.",
+        "pa": "੧. ਚੰਗੇ ਅਤੇ ਵੱਡੇ ਬਲ ਵਾਲੇ ਸਿਪਾਹੀ ਸਨਾਹ ਸਜਾ ਕੇ ਵੈਰੀ ਦਲਾਂ ਨੂੰ ਦਲਣਗੇ।\n\n੨. ਗੁਮਾਨ ਨਾਲ ਭਰੇ ਉਹ ਦਾਅਵਾ ਕਰਦੇ ਹਨ ਕਿ ਪਰਬਤ ਪੰਖ ਲਾ ਕੇ ਹਿੱਲ ਜਾਣ ਤਾਂ ਵੀ ਉਹ ਆਪ ਨਹੀਂ ਹਿੱਲਣਗੇ।\n\n੩. ਉਹ ਵੈਰੀਆਂ ਦਾ ਜ਼ੋਰ ਤੋੜਨਗੇ, ਬਾਗੀਆਂ ਨੂੰ ਮਰੋੜਨਗੇ ਅਤੇ ਮਸਤ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਮਲਣਗੇ।\n\n੪. ਪਰ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਤੋਂ ਬਿਨਾਂ ਉਹ ਵੀ ਅੰਤ ਨੂੰ ਜਗਤ ਛੱਡ ਕੇ ਚਲੇ ਜਾਣਗੇ।"
+      },
+      "deep": {
+        "en": "The stanza names ਗੁਮਾਨ, the inward inflation accompanying strength. The future forms first voice what the warriors expect to do: crush enemies, stand firm and humble elephants. Harbans Singh develops this as their confident claim, not as a prediction about a particular army. Mountains growing wings exaggerate the claim to firmness. The last future, ਚਲੈਂਗੇ, then announces departure and breaks the illusion of independence. A warrior may overcome opponents while remaining unable to command the conditions of existence. ਕ੍ਰਿਪਾ changes the basis of confidence from self-sufficient force to dependence on the One. Courage is not erased; the claim that courage and equipment exempt a person from finitude is exposed.\n\nPlace this verse beside Savaiya 6. Here strength is tested by the certainty of departure. There the same warriors appear among those who receive from one Giver.",
+        "pa": "ਛੰਦ ਤਾਕਤ ਦੇ ਨਾਲ ਗੁਮਾਨ, ਭਾਵ ਮਨ ਦੀ ਫੂਲੀ ਹਾਲਤ, ਦਾ ਨਾਮ ਲੈਂਦਾ ਹੈ। ਭਵਿੱਖਤ ਰੂਪ ਪਹਿਲਾਂ ਸੂਰਮਿਆਂ ਦੀਆਂ ਆਸਾਂ ਦੱਸਦੇ ਹਨ: ਵੈਰੀ ਦਲਣੇ, ਅਡੋਲ ਰਹਿਣਾ ਅਤੇ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਤੋੜਨਾ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਨੂੰ ਉਨ੍ਹਾਂ ਦਾ ਭਰੋਸੇ ਵਾਲਾ ਦਾਅਵਾ ਖੋਲ੍ਹਦੇ ਹਨ, ਕਿਸੇ ਖ਼ਾਸ ਫ਼ੌਜ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ। ਪਰਬਤਾਂ ਦੇ ਪੰਖ ਅਡੋਲਤਾ ਦੇ ਦਾਅਵੇ ਨੂੰ ਵਧਾਉਂਦੇ ਹਨ। ਅੰਤਲਾ ਭਵਿੱਖਤ ਰੂਪ ਚਲੈਂਗੇ ਚਲੇ ਜਾਣ ਨੂੰ ਸਾਹਮਣੇ ਲਿਆ ਕੇ ਸੁਤੰਤਰ ਹੋਣ ਦਾ ਭਰਮ ਤੋੜਦਾ ਹੈ। ਸੂਰਮਾ ਵੈਰੀਆਂ ਨੂੰ ਹਰਾ ਸਕਦਾ ਹੈ ਪਰ ਹੋਂਦ ਦੀਆਂ ਸਾਰੀਆਂ ਹਾਲਤਾਂ ਦਾ ਮਾਲਕ ਨਹੀਂ ਬਣਦਾ। ਕ੍ਰਿਪਾ ਭਰੋਸੇ ਦਾ ਆਧਾਰ ਆਪਣੇ ਬਲ ਤੋਂ ਇੱਕ ਦੇ ਆਸਰੇ ਵੱਲ ਮੋੜਦੀ ਹੈ। ਦਲੇਰੀ ਮਿਟਦੀ ਨਹੀਂ; ਦਲੇਰੀ ਅਤੇ ਸਾਜ਼ ਨਾਲ ਨਾਸਵੰਤਤਾ ਤੋਂ ਛੋਟ ਮਿਲਣ ਦੇ ਦਾਅਵੇ ਦੀ ਪੋਲ ਖੁੱਲ੍ਹਦੀ ਹੈ।\n\nਇਸ ਨੂੰ ਛੇਵੇਂ ਸਵੱਯੇ ਨਾਲ ਪੜ੍ਹੋ। ਇੱਥੇ ਤੁਰ ਜਾਣ ਦੀ ਸੱਚਾਈ ਸੂਰਮੇ ਦੇ ਬਲ ਦੀ ਪਰਖ ਕਰਦੀ ਹੈ। ਅੱਗੇ ਇਹੋ ਜਿਹੇ ਸੂਰਮੇ ਵੀ ਇੱਕ ਦਾਤੇ ਤੋਂ ਮੰਗਣ ਵਾਲਿਆਂ ਵਿਚ ਆਉਂਦੇ ਹਨ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਸਨਾਹ",
+          "en": "protective armour",
+          "pa": "ਸਰੀਰ ਦੀ ਰਾਖੀ ਲਈ ਪਹਿਨਿਆ ਕਵਚ"
+        },
+        {
+          "term": "ਗੁਮਾਨ",
+          "en": "pride in one’s own power",
+          "pa": "ਆਪਣੇ ਬਲ ਦੀ ਆਕੜ"
+        },
+        {
+          "term": "ਨਿਦਾਨ",
+          "en": "in the end",
+          "pa": "ਅਖ਼ੀਰ ਨੂੰ"
+        }
+      ],
+      "reflection": {
+        "en": "Where could you admit a limit or receive help today while still doing the work you are able to do?",
+        "pa": "ਅੱਜ ਕਿਹੜੇ ਕੰਮ ਵਿਚ ਤੁਸੀਂ ਆਪਣਾ ਹਿੱਸਾ ਨਿਭਾਉਂਦਿਆਂ ਵੀ ਆਪਣੀ ਹੱਦ ਮੰਨ ਸਕਦੇ ਹੋ ਜਾਂ ਕਿਸੇ ਦੀ ਮਦਦ ਲੈ ਸਕਦੇ ਹੋ?"
+      },
+      "teachBack": {
+        "en": "Compare ਹਲੈਂਗੇ and ਚਲੈਂਗੇ. Who imagines the first future, and what does the last future disclose?",
+        "pa": "ਹਲੈਂਗੇ ਤੇ ਚਲੈਂਗੇ ਨੂੰ ਇਕੱਠੇ ਸੁਣੋ। ਪਹਿਲੇ ਬੋਲ ਵਿਚ ਭਵਿੱਖ ਬਾਰੇ ਕਿਸ ਦਾ ਦਾਅਵਾ ਹੈ? ਅਖ਼ੀਰਲਾ ਬੋਲ ਕੀ ਖੋਲ੍ਹਦਾ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye05.line01",
+          "sha256": "f71458b3ec944aae1fd03844d83250cc8c6e3810ad518ed8f05cc8e5601717ff",
+          "akalUstatRow": "C20T",
+          "akalUstatRowSha256": "8196d2ddb6b4e02b27b708ca14f40776c6468864c750a1fbe0dca0ad2947647a",
+          "meaning": {
+            "en": "Fine soldiers of formidable strength will put on armour and crush hostile forces.",
+            "pa": "ਚੰਗੇ ਅਤੇ ਵੱਡੇ ਬਲ ਵਾਲੇ ਸਿਪਾਹੀ ਸਨਾਹ ਸਜਾ ਕੇ ਵੈਰੀ ਦਲਾਂ ਨੂੰ ਦਲਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye05.line02",
+          "sha256": "3f76ec362873fc76539e08a3c610acad44a4f1c8452d3cc3d889ced1c41e9227",
+          "akalUstatRow": "8VPV",
+          "akalUstatRowSha256": "1545fa000cf509fa596c130cc5dbfd2a6bc7578163d85a8a18af103f4c1971d9",
+          "meaning": {
+            "en": "Filled with pride, they claim that even if mountains grow wings and move, they themselves will not be shaken.",
+            "pa": "ਗੁਮਾਨ ਨਾਲ ਭਰੇ ਉਹ ਦਾਅਵਾ ਕਰਦੇ ਹਨ ਕਿ ਪਰਬਤ ਪੰਖ ਲਾ ਕੇ ਹਿੱਲ ਜਾਣ ਤਾਂ ਵੀ ਉਹ ਆਪ ਨਹੀਂ ਹਿੱਲਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye05.line03",
+          "sha256": "fc06ee9b58965a5f44647aeb9e3dd765fe5ff4f57233d7b6447304ec791d9e8f",
+          "akalUstatRow": "K1AS",
+          "akalUstatRowSha256": "5d2f4df8b0ef24a63753b5a9615ef7071d9dc24453f534fa33b3a897a424f1b5",
+          "meaning": {
+            "en": "They will break their adversaries, overpower rebels and crush the pride of intoxicated elephants.",
+            "pa": "ਉਹ ਵੈਰੀਆਂ ਦਾ ਜ਼ੋਰ ਤੋੜਨਗੇ, ਬਾਗੀਆਂ ਨੂੰ ਮਰੋੜਨਗੇ ਅਤੇ ਮਸਤ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਮਲਣਗੇ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਮਤੰਗਨ",
+            "akalUstat": "ਮਤੰਗਨਿ",
+            "decision": {
+              "en": "The final vowel sign differs. The surrounding ਮਾਤੇ and ਮਾਨ place elephants and their pride in the same image in both readings.",
+              "pa": "ਅੰਤਲੀ ਲਗ ਦਾ ਫ਼ਰਕ ਹੈ। ਮਾਤੇ ਅਤੇ ਮਾਨ ਤੋਂ ਦੋਹਾਂ ਪਾਠਾਂ ਵਿਚ ਮਸਤ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਤੋੜਨ ਦਾ ਚਿੱਤਰ ਬਣਦਾ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye05.line04",
+          "sha256": "01d69a35b638ed82f767faa7447bbc97204a7e26e87a3538528d51b99da52950",
+          "akalUstatRow": "G091",
+          "akalUstatRowSha256": "6e20a4337c170ee6e1c8eb656ceb76978d4071ec460996d44c07db23219b32d9",
+          "meaning": {
+            "en": "Yet without the Lord’s grace they too will finally leave the world.",
+            "pa": "ਪਰ ਪ੍ਰਭੂ ਦੀ ਕਿਰਪਾ ਤੋਂ ਬਿਨਾਂ ਉਹ ਵੀ ਅੰਤ ਨੂੰ ਜਗਤ ਛੱਡ ਕੇ ਚਲੇ ਜਾਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "38–39",
+          "locator": "Akal Ustat, Savaiya 5, cumulative 25"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye06",
+      "title": {
+        "en": "Savaiya 6",
+        "pa": "ਸਵੱਯਾ ੬"
+      },
+      "sourceLineIds": [
+        "savaiye06.line01",
+        "savaiye06.line02",
+        "savaiye06.line03",
+        "savaiye06.line04"
+      ],
+      "akalUstatChhand": 26,
+      "simple": {
+        "en": "We hear of someone so courageous that even a blade cannot turn him back. The verse follows him from a battlefield to the door of the one Giver. He still receives the life and strength he uses. Think of the strongest person you know. What has that person received from others and from the Divine?",
+        "pa": "ਇੱਥੇ ਅਜਿਹੇ ਸੂਰਮੇ ਦਾ ਚਿੱਤਰ ਹੈ ਜੋ ਤਲਵਾਰ ਦੀ ਮਾਰ ਤੋਂ ਵੀ ਪਿੱਛੇ ਨਹੀਂ ਹਟਦਾ। ਸਵੱਯਾ ਉਸ ਨੂੰ ਰਣ-ਭੂਮੀ ਤੋਂ ਇੱਕ ਦਾਤੇ ਦੇ ਦਰ ਤੱਕ ਲੈ ਆਉਂਦਾ ਹੈ। ਜਿਸ ਜਾਨ ਤੇ ਬਲ ਨਾਲ ਉਹ ਖੜ੍ਹਾ ਹੈ, ਉਹ ਵੀ ਉਹਨੂੰ ਮਿਲੇ ਹਨ। ਜਿਸ ਨੂੰ ਤੁਸੀਂ ਸਭ ਤੋਂ ਤਕੜਾ ਮੰਨਦੇ ਹੋ, ਸੋਚੋ ਉਹਨੂੰ ਆਪ ਕੀ-ਕੀ ਮਿਲਿਆ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. Countless mighty warriors are called devourers of the edge of iron: a fierce image of taking weapon blows without flinching.\n\n2. They conquer lands, subdue rebels and crush the pride of intoxicated elephants.\n\n3. They break mighty fortresses and bring all four quarters under their power by their words alone.\n\n4. Yet the revered Lord is the master above all: those asking are many, while the Giver is One.",
+        "pa": "੧. ਅਣਗਿਣਤ ਬਲਵਾਨ ਸੂਰਮੇ ਲੋਹੇ ਦੀ ਧਾਰ ਨੂੰ ਖਾਣ ਵਾਲੇ ਕਹੇ ਹਨ: ਇਹ ਸ਼ਸਤ੍ਰਾਂ ਦੀ ਮਾਰ ਨਿਡਰ ਹੋ ਕੇ ਸਹਾਰਨ ਦਾ ਤਿੱਖਾ ਚਿੱਤਰ ਹੈ।\n\n੨. ਉਹ ਦੇਸਾਂ ਨੂੰ ਜਿੱਤਦੇ, ਬਾਗੀਆਂ ਨੂੰ ਦਬਾਉਂਦੇ ਅਤੇ ਮਸਤ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਤੋੜਦੇ ਹਨ।\n\n੩. ਉਹ ਮਜ਼ਬੂਤ ਕਿਲ੍ਹੇ ਤੋੜਦੇ ਅਤੇ ਆਪਣੀਆਂ ਗੱਲਾਂ ਨਾਲ ਹੀ ਚਾਰਾਂ ਦਿਸ਼ਾਵਾਂ ਨੂੰ ਆਪਣੇ ਅਧੀਨ ਕਰ ਲੈਂਦੇ ਹਨ।\n\n੪. ਪਰ ਸ੍ਰੀ ਸਾਹਿਬ ਸਭ ਦੇ ਸਿਰ ਦਾ ਮਾਲਕ ਹੈ: ਮੰਗਣ ਵਾਲੇ ਅਨੇਕ ਹਨ, ਦੇਣ ਵਾਲਾ ਇੱਕ ਹੈ।"
+      },
+      "deep": {
+        "en": "The first three rows accumulate verbs of overcoming. The final row recasts those seemingly self-sufficient agents as ਜਾਚਕ. This is a reversal of relation: the conqueror who receives submission must also receive life, capacity and support. The contrast ਅਨੇਕ and ਏਕ gives the stanza its centre. It need not be read as hostility to every exercise of leadership; the point is that leadership cannot establish ultimate independence. The sharp iron imagery remains a description of warrior prowess, while the close moves the reader toward gratitude and humility before the source of all giving.\n\nNotice that the verse also counts the petitioners. Savaiya 3 asked who could count the rulers. Now those many rulers can all be described by the same relation to the Giver.",
+        "pa": "ਪਹਿਲੀਆਂ ਤਿੰਨ ਤੁਕਾਂ ਜਿੱਤਣ ਅਤੇ ਭੰਨਣ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਜੋੜਦੀਆਂ ਹਨ। ਅੰਤਲੀ ਤੁਕ ਇਨ੍ਹਾਂ ਆਪਣੇ ਆਪ ਕਾਫ਼ੀ ਦਿਸਦੇ ਲੋਕਾਂ ਨੂੰ ਜਾਚਕ ਬਣਾ ਕੇ ਪੜ੍ਹਦੀ ਹੈ। ਸੰਬੰਧ ਉਲਟਦਾ ਹੈ: ਜਿਸ ਜੇਤੂ ਅੱਗੇ ਹੋਰ ਝੁਕਦੇ ਹਨ, ਉਸ ਨੂੰ ਵੀ ਜੀਵਨ, ਸਮਰੱਥਾ ਅਤੇ ਆਸਰਾ ਮਿਲਿਆ ਹੈ। ਅਨੇਕ ਅਤੇ ਏਕ ਦਾ ਫ਼ਰਕ ਛੰਦ ਦਾ ਕੇਂਦਰ ਹੈ। ਇਸ ਨੂੰ ਹਰ ਅਗਵਾਈ ਦੇ ਵਿਰੋਧ ਵਜੋਂ ਪੜ੍ਹਨ ਦੀ ਲੋੜ ਨਹੀਂ; ਗੱਲ ਹੈ ਕਿ ਅਗਵਾਈ ਅੰਤਿਮ ਸੁਤੰਤਰਤਾ ਨਹੀਂ ਬਣਾ ਸਕਦੀ। ਲੋਹੇ ਦੀ ਧਾਰ ਸੂਰਮੇ ਦਾ ਚਿੱਤਰ ਰਹਿੰਦੀ ਹੈ, ਪਰ ਅੰਤ ਦਾਤਾਂ ਦੇ ਮੂਲ ਅੱਗੇ ਸ਼ੁਕਰ ਅਤੇ ਨਿਮਰਤਾ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ।\n\nਇੱਥੇ ਗਿਣਤੀ ਮੰਗਣ ਵਾਲਿਆਂ ਦੀ ਵੀ ਹੈ। ਤੀਜੇ ਸਵੱਯੇ ਵਿਚ ਸਵਾਲ ਸੀ ਕਿ ਰਾਜਿਆਂ ਨੂੰ ਕੌਣ ਗਿਣ ਸਕਦਾ ਹੈ। ਇੱਥੇ ਉਨ੍ਹਾਂ ਅਨੇਕਾਂ ਦਾ ਦਾਤੇ ਨਾਲ ਇੱਕੋ ਰਿਸ਼ਤਾ ਦਿੱਸਦਾ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਸਾਰ",
+          "en": "iron or steel, here the blade",
+          "pa": "ਲੋਹਾ, ਇੱਥੇ ਸ਼ਸਤਰ ਦੀ ਧਾਰ"
+        },
+        {
+          "term": "ਜਾਚਕ",
+          "en": "one who asks or receives in dependence",
+          "pa": "ਮੰਗਣ ਵਾਲਾ"
+        },
+        {
+          "term": "ਦਿਵੱਯਾ",
+          "en": "the one who gives",
+          "pa": "ਦੇਣ ਵਾਲਾ ਦਾਤਾ"
+        }
+      ],
+      "reflection": {
+        "en": "Name one ability for which people thank you. Who helped you acquire it? How does that change the way you use it?",
+        "pa": "ਕਿਸੇ ਇੱਕ ਹੁਨਰ ਬਾਰੇ ਸੋਚੋ ਜਿਸ ਲਈ ਲੋਕ ਤੁਹਾਡਾ ਧੰਨਵਾਦ ਕਰਦੇ ਹਨ। ਉਹ ਹੁਨਰ ਸਿੱਖਣ ਵੇਲੇ ਕਿਸ-ਕਿਸ ਦਾ ਸਹਾਰਾ ਮਿਲਿਆ? ਇਹ ਚੇਤਾ ਉਸ ਹੁਨਰ ਦੀ ਵਰਤੋਂ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?"
+      },
+      "teachBack": {
+        "en": "How can one person be both a conqueror in the third line and a petitioner in the fourth? What do ਅਨੇਕ and ਏਕ explain?",
+        "pa": "ਤੀਜੀ ਤੁਕ ਦਾ ਜੇਤੂ ਚੌਥੀ ਤੁਕ ਵਿਚ ਮੰਗਣ ਵਾਲਾ ਕਿਵੇਂ ਹੈ? ਅਨੇਕ ਤੇ ਏਕ ਕੀ ਸਮਝਾਉਂਦੇ ਹਨ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye06.line01",
+          "sha256": "4516dc895c8ddca911bbc5ec4982f201bb6a6b595f9f0540cd18a44e47fed9b4",
+          "akalUstatRow": "DUTX",
+          "akalUstatRowSha256": "42d8719b5f2c1bea819e030274650f69470a8a35886adb7434a5462a8bb92c28",
+          "meaning": {
+            "en": "Countless mighty warriors are called devourers of the edge of iron: a fierce image of taking weapon blows without flinching.",
+            "pa": "ਅਣਗਿਣਤ ਬਲਵਾਨ ਸੂਰਮੇ ਲੋਹੇ ਦੀ ਧਾਰ ਨੂੰ ਖਾਣ ਵਾਲੇ ਕਹੇ ਹਨ: ਇਹ ਸ਼ਸਤ੍ਰਾਂ ਦੀ ਮਾਰ ਨਿਡਰ ਹੋ ਕੇ ਸਹਾਰਨ ਦਾ ਤਿੱਖਾ ਚਿੱਤਰ ਹੈ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye06.line02",
+          "sha256": "2ec5c4fdb48ce589e703fddf8b44d1126f574e0f214ba3f0f3ef842993c45139",
+          "akalUstatRow": "JK3G",
+          "akalUstatRowSha256": "78d1688895c39eb09c185b07056269e0312e6dfb232822436377345ffebf7099",
+          "meaning": {
+            "en": "They conquer lands, subdue rebels and crush the pride of intoxicated elephants.",
+            "pa": "ਉਹ ਦੇਸਾਂ ਨੂੰ ਜਿੱਤਦੇ, ਬਾਗੀਆਂ ਨੂੰ ਦਬਾਉਂਦੇ ਅਤੇ ਮਸਤ ਹਾਥੀਆਂ ਦਾ ਮਾਣ ਤੋੜਦੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye06.line03",
+          "sha256": "54540d9eb1e7382b17cb0084deeb38b222b3225bb66f860385ef8bb6fb3a3cef",
+          "akalUstatRow": "H016",
+          "akalUstatRowSha256": "a6e69f0961451190f72e2bb6d83363f1d9aedf4ee41ec46948439f4c3c84aae2",
+          "meaning": {
+            "en": "They break mighty fortresses and bring all four quarters under their power by their words alone.",
+            "pa": "ਉਹ ਮਜ਼ਬੂਤ ਕਿਲ੍ਹੇ ਤੋੜਦੇ ਅਤੇ ਆਪਣੀਆਂ ਗੱਲਾਂ ਨਾਲ ਹੀ ਚਾਰਾਂ ਦਿਸ਼ਾਵਾਂ ਨੂੰ ਆਪਣੇ ਅਧੀਨ ਕਰ ਲੈਂਦੇ ਹਨ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye06.line04",
+          "sha256": "e769b48168f56f3d128c98db1d972deffea53b00a6294bb7c9ae4d5e5b692ae2",
+          "akalUstatRow": "6U4L",
+          "akalUstatRowSha256": "12d5af082ba27dcfad12b909c4958e18ef572d432f3aa25876da34cac6109a24",
+          "meaning": {
+            "en": "Yet the revered Lord is the master above all: those asking are many, while the Giver is One.",
+            "pa": "ਪਰ ਸ੍ਰੀ ਸਾਹਿਬ ਸਭ ਦੇ ਸਿਰ ਦਾ ਮਾਲਕ ਹੈ: ਮੰਗਣ ਵਾਲੇ ਅਨੇਕ ਹਨ, ਦੇਣ ਵਾਲਾ ਇੱਕ ਹੈ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS",
+            "SPACING"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "39–40",
+          "locator": "Akal Ustat, Savaiya 6, cumulative 26"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye07",
+      "title": {
+        "en": "Savaiya 7",
+        "pa": "ਸਵੱਯਾ ੭"
+      },
+      "sourceLineIds": [
+        "savaiye07.line01",
+        "savaiye07.line02",
+        "savaiye07.line03",
+        "savaiye07.line04"
+      ],
+      "akalUstatChhand": 27,
+      "simple": {
+        "en": "The poem looks beyond one ruler to living things in water and on land. Moment by moment their lives depend on the One. The saints can move through the world with joy. Even a small living thing you pass on an ordinary walk belongs within the sweep of this praise.",
+        "pa": "ਕਿਸੇ ਇੱਕ ਰਾਜੇ ਤੋਂ ਨਿਗਾਹ ਹਟ ਕੇ ਪਾਣੀ ਤੇ ਧਰਤੀ ਦੇ ਸਾਰੇ ਜੀਵਾਂ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਜ਼ਿੰਦਗੀ ਪਲ-ਪਲ ਇੱਕ ਦੇ ਆਸਰੇ ਹੈ। ਸਾਧ ਜਗਤ ਵਿਚ ਖ਼ੁਸ਼ੀ ਨਾਲ ਵਿਚਰਦੇ ਹਨ। ਸੈਰ ਕਰਦਿਆਂ ਰਾਹ ਵਿਚ ਦਿੱਸਦਾ ਨਿੱਕਾ ਜਿਹਾ ਜੀਵ ਵੀ ਇਸ ਉਸਤਤਿ ਦੇ ਘੇਰੇ ਵਿਚ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. Demons, gods, serpent-lords and night-roaming beings will keep remembering the One through past, future and present.\n\n2. All creatures in water and on land will continue to be brought into being, moment by moment.\n\n3. Through the power of good deeds the sound of victory will grow, and great heaps of wrongdoing will come to an end.\n\n4. Those devoted to the One will go about the world joyfully. At the sight of them all their enemies will be brought low.",
+        "pa": "੧. ਦਾਨਵ, ਦੇਵਤੇ, ਨਾਗਾਂ ਦੇ ਰਾਜੇ ਤੇ ਨਿਸਾਚਰ ਇੱਕ ਦਾ ਜਾਪ ਕਰਦੇ ਰਹਿਣਗੇ। ਇਹ ਉਸਤਤਿ ਬੀਤੇ, ਆਉਣ ਵਾਲੇ ਤੇ ਅੱਜ ਦੇ ਸਮੇਂ ਤੱਕ ਫੈਲਦੀ ਹੈ।\n\n੨. ਜਲ ਅਤੇ ਥਲ ਦੇ ਸਾਰੇ ਜੀਵ ਪਲ-ਪਲ ਵਿਚ ਅੱਗੇ ਵੀ ਥਾਪੇ ਜਾਂਦੇ ਰਹਿਣਗੇ।\n\n੩. ਪੁੰਨ ਦੇ ਪ੍ਰਤਾਪ ਨਾਲ ਜਿੱਤ ਦੀ ਧੁਨ ਵਧੇਗੀ ਤੇ ਪਾਪਾਂ ਦੇ ਵੱਡੇ ਪੁੰਜ ਖਪ ਜਾਣਗੇ।\n\n੪. ਪ੍ਰਭੂ ਦੇ ਪਿਆਰੇ ਜਗਤ ਵਿਚ ਖ਼ੁਸ਼ੀ ਨਾਲ ਵਿਚਰਨਗੇ। ਉਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਸਾਰੇ ਵੈਰੀ ਦਬ ਜਾਣਗੇ।"
+      },
+      "deep": {
+        "en": "The poem has been testing rulers’ power. Now it names beings from the mythic imagination, then every creature on land and in water. ਭੂਤ ਭਵਿੱਖ ਭਵਾਨ stretches across past, future and present, while ਪਲ ਹੀ ਪਲ brings the scale down to the shortest human experience of time. Listen to the repeated future endings. Harbans Singh explains them as a confidence that remembrance and the work of creation continue. The praise moves from creation to moral life, the rise of good and the undoing of wrong, before resting on the joy of those devoted to the One.\n\nHarbans Singh explains the adversaries’ end in terms of Time’s snare. Kulwant Singh sees them ashamed in the presence of the good. These explanations give different force to the last verb. In either case the measure of victory follows the preceding contrast between good and harmful deeds.",
+        "pa": "ਪਿਛਲੇ ਸਵੱਯਿਆਂ ਵਿਚ ਰਾਜਿਆਂ ਦੇ ਬਲ ਦੀ ਪਰਖ ਸੀ। ਹੁਣ ਪਹਿਲਾਂ ਪੁਰਾਣਕ ਜਗਤ ਦੇ ਜੀਵ ਆਉਂਦੇ ਹਨ, ਫਿਰ ਜਲ ਤੇ ਥਲ ਦਾ ਹਰ ਜੀਵ। ਭੂਤ ਭਵਿੱਖ ਭਵਾਨ ਨਾਲ ਨਿਗਾਹ ਤਿੰਨਾਂ ਕਾਲਾਂ ਉੱਤੇ ਜਾਂਦੀ ਹੈ, ਪਲ ਹੀ ਪਲ ਨਾਲ ਗੱਲ ਸਾਡੇ ਜੀਵਨ ਦੇ ਨਿੱਕੇ ਜਿਹੇ ਪਲ ਤੱਕ ਆ ਜਾਂਦੀ ਹੈ। ਕਿਰਿਆਵਾਂ ਦੇ ਅੰਤ ਵਿਚ ਆਉਂਦਾ ਭਵਿੱਖਤ ਕਾਲ ਸੁਣੋ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਵਿਚ ਜਾਪ ਅਤੇ ਰਚਨਾ ਦੇ ਅੱਗੇ ਵੀ ਚੱਲਦੇ ਰਹਿਣ ਦਾ ਭਰੋਸਾ ਲੈਂਦੇ ਹਨ। ਉਸਤਤਿ ਜੀਵਾਂ ਦੀ ਰਚਨਾ ਤੋਂ ਨੇਕੀ ਦੇ ਵਾਧੇ ਤੇ ਪਾਪਾਂ ਦੇ ਨਾਸ ਵੱਲ ਜਾਂਦੀ ਹੈ, ਫਿਰ ਪ੍ਰਭੂ ਦੇ ਪਿਆਰਿਆਂ ਦੀ ਖ਼ੁਸ਼ੀ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।\n\nਹਰਬੰਸ ਸਿੰਘ ਵੈਰੀਆਂ ਦਾ ਅੰਤ ਕਾਲ ਦੇ ਫਾਹੇ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਕੁਲਵੰਤ ਸਿੰਘ ਚੰਗੇ ਬੰਦਿਆਂ ਨੂੰ ਵੇਖ ਕੇ ਵੈਰੀਆਂ ਦਾ ਸ਼ਰਮਿੰਦਾ ਹੋਣਾ ਲੈਂਦੇ ਹਨ। ਅਖ਼ੀਰਲੀ ਕਿਰਿਆ ਦੀ ਛਾਂ ਦੋਹਾਂ ਵਿਚ ਵੱਖਰੀ ਹੈ। ਜਿੱਤ ਦੀ ਗੱਲ ਨੂੰ ਸਮਝਣ ਲਈ ਪਹਿਲਾਂ ਆਇਆ ਪੁੰਨ ਤੇ ਪਾਪ ਦਾ ਫ਼ਰਕ ਵੀ ਚੇਤੇ ਰੱਖਣਾ ਪੈਂਦਾ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਭਵਿੱਖ",
+          "en": "the time still to come",
+          "pa": "ਆਉਣ ਵਾਲਾ ਸਮਾਂ"
+        },
+        {
+          "term": "ਥਾਪ",
+          "en": "bringing into being or establishing",
+          "pa": "ਹੋਂਦ ਵਿਚ ਲਿਆਉਣਾ, ਕਾਇਮ ਕਰਨਾ"
+        },
+        {
+          "term": "ਪੁੰਜ",
+          "en": "a heap or accumulation",
+          "pa": "ਢੇਰ ਜਾਂ ਇਕੱਠ"
+        }
+      ],
+      "reflection": {
+        "en": "Pause beside some living thing you usually overlook. What becomes visible when you take ਪਲ, a single moment, seriously?",
+        "pa": "ਕਿਸੇ ਅਜਿਹੇ ਜੀਵ ਕੋਲ ਇੱਕ ਪਲ ਠਹਿਰੋ ਜਿਸ ਵੱਲ ਆਮ ਤੌਰ ’ਤੇ ਤੁਹਾਡਾ ਧਿਆਨ ਨਹੀਂ ਜਾਂਦਾ। ਪਲ-ਪਲ ਦੀ ਸੰਭਾਲ ਬਾਰੇ ਸੋਚ ਕੇ ਹੁਣ ਕੀ ਦਿੱਸਿਆ?"
+      },
+      "teachBack": {
+        "en": "What changes when the poem moves from three vast stretches of time to one ਪਲ? Where does it turn from creation to good and harmful conduct?",
+        "pa": "ਤਿੰਨਾਂ ਕਾਲਾਂ ਤੋਂ ਇੱਕ ਪਲ ਵੱਲ ਆਉਣ ਨਾਲ ਕੀ ਬਦਲਦਾ ਹੈ? ਰਚਨਾ ਦੀ ਗੱਲ ਤੋਂ ਨੇਕੀ ਤੇ ਬੁਰਾਈ ਦੀ ਗੱਲ ਕਿਹੜੀ ਤੁਕ ਵਿਚ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye07.line01",
+          "sha256": "38514953c611d7e5a24b3ba04fc53842e758698fc5503a4d3a3675faad688d56",
+          "akalUstatRow": "N5KM",
+          "akalUstatRowSha256": "a80bba58c4dd9a2567e7efa5bb3b774105b1e469bb41b665b4286547830aca5f",
+          "meaning": {
+            "en": "Demons, gods, serpent-lords and night-roaming beings will keep remembering the One through past, future and present.",
+            "pa": "ਦਾਨਵ, ਦੇਵਤੇ, ਨਾਗਾਂ ਦੇ ਰਾਜੇ ਤੇ ਨਿਸਾਚਰ ਇੱਕ ਦਾ ਜਾਪ ਕਰਦੇ ਰਹਿਣਗੇ। ਇਹ ਉਸਤਤਿ ਬੀਤੇ, ਆਉਣ ਵਾਲੇ ਤੇ ਅੱਜ ਦੇ ਸਮੇਂ ਤੱਕ ਫੈਲਦੀ ਹੈ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਭਵਿੱਖ",
+            "akalUstat": "ਭਵਿਖ",
+            "decision": {
+              "en": "The Nitnem form carries an addak. It names the future between the terms for past and present. The lesson uses the spelling displayed here.",
+              "pa": "ਨਿਤਨੇਮ ਵਿਚ ਅੱਧਕ ਹੈ। ਬੀਤੇ ਅਤੇ ਵਰਤਮਾਨ ਦੇ ਸ਼ਬਦਾਂ ਵਿਚਕਾਰ ਇਹ ਆਉਣ ਵਾਲੇ ਸਮੇਂ ਦਾ ਨਾਂ ਹੈ। ਪਾਠ ਦੀ ਚਰਚਾ ਵਿਚ ਇੱਥੇ ਦਿੱਤਾ ਭਵਿੱਖ ਹੀ ਵਰਤਿਆ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye07.line02",
+          "sha256": "64164955e43ee162a47e4bb132b3c8faac43d62886fca34bce7035686aa8fc52",
+          "akalUstatRow": "6K4J",
+          "akalUstatRowSha256": "d738c28e72b53513c789c73673bd1980c2cbe91f1c3e3ab1e51389dc41a59ae3",
+          "meaning": {
+            "en": "All creatures in water and on land will continue to be brought into being, moment by moment.",
+            "pa": "ਜਲ ਅਤੇ ਥਲ ਦੇ ਸਾਰੇ ਜੀਵ ਪਲ-ਪਲ ਵਿਚ ਅੱਗੇ ਵੀ ਥਾਪੇ ਜਾਂਦੇ ਰਹਿਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye07.line03",
+          "sha256": "ec64b5efa57cc6ea7f9c9e120bed78608eac6411b1b30a94b2718ec228e636ec",
+          "akalUstatRow": "4RJ3",
+          "akalUstatRowSha256": "3e7d7b2d1d8ce044cbff4d8cac8c9fccbd82ab18a0738bd0cce6de276d26ecbc",
+          "meaning": {
+            "en": "Through the power of good deeds the sound of victory will grow, and great heaps of wrongdoing will come to an end.",
+            "pa": "ਪੁੰਨ ਦੇ ਪ੍ਰਤਾਪ ਨਾਲ ਜਿੱਤ ਦੀ ਧੁਨ ਵਧੇਗੀ ਤੇ ਪਾਪਾਂ ਦੇ ਵੱਡੇ ਪੁੰਜ ਖਪ ਜਾਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye07.line04",
+          "sha256": "d331f18e40548046d8b0b7b650adbc541526c0c148e832c3570c95117bf23931",
+          "akalUstatRow": "2CH6",
+          "akalUstatRowSha256": "5ded8c5d2872fed177d59aed6c2ab72267629f6a444e025219accbf5c6739497",
+          "meaning": {
+            "en": "Those devoted to the One will go about the world joyfully. At the sight of them all their enemies will be brought low.",
+            "pa": "ਪ੍ਰਭੂ ਦੇ ਪਿਆਰੇ ਜਗਤ ਵਿਚ ਖ਼ੁਸ਼ੀ ਨਾਲ ਵਿਚਰਨਗੇ। ਉਨ੍ਹਾਂ ਨੂੰ ਵੇਖ ਕੇ ਸਾਰੇ ਵੈਰੀ ਦਬ ਜਾਣਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "40–41",
+          "locator": "Akal Ustat, Savaiya 7, cumulative 27"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "162–163",
+          "locator": "Tav Prasad Savaiye 7"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye08",
+      "title": {
+        "en": "Savaiya 8",
+        "pa": "ਸਵੱਯਾ ੮"
+      },
+      "sourceLineIds": [
+        "savaiye08.line01",
+        "savaiye08.line02",
+        "savaiye08.line03",
+        "savaiye08.line04"
+      ],
+      "akalUstatChhand": 28,
+      "simple": {
+        "en": "The richest gifts and highest offices are placed beside a snare that catches even the great. The poem then turns to the feet of the Divine, an image of taking refuge. When you feel a need to prove your worth, consider how different it feels to receive shelter as a gift.",
+        "pa": "ਵੱਡੇ ਤੋਂ ਵੱਡੇ ਦਾਨ ਤੇ ਉੱਚੀਆਂ ਪਦਵੀਆਂ ਦੇ ਨਾਲ ਅਜਿਹਾ ਫਾਹਾ ਵਿਖਾਇਆ ਹੈ ਜਿਸ ਤੋਂ ਵੱਡੇ ਵੀ ਨਹੀਂ ਬਚਦੇ। ਫਿਰ ਗੱਲ ਪ੍ਰਭੂ ਦੇ ਚਰਨਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਚਰਨ ਪਰਸਣ ਵਿਚ ਸ਼ਰਨ ਲੈਣ ਦਾ ਭਾਵ ਹੈ। ਜਦੋਂ ਆਪਣਾ ਮੁੱਲ ਸਾਬਤ ਕਰਨ ਦਾ ਬੋਝ ਪਵੇ, ਸੋਚੋ ਕਿ ਆਸਰਾ ਦਾਤ ਵਾਂਗ ਕਬੂਲ ਕਰਨਾ ਕਿਹੋ ਜਿਹਾ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. Picture rulers of men and mighty elephants. The rule of these sovereigns will reach across the three worlds.\n\n2. They will perform countless baths, give elephants and other gifts, and arrange splendid svayamvara ceremonies to marry.\n\n3. Even Brahma, Mahesh, Vishnu and Shachipati, Indra, will finally fall within death’s snare.\n\n4. Those who touch the Lord’s feet in refuge will never again take bodily birth.",
+        "pa": "੧. ਮਨੁੱਖਾਂ ਦੇ ਰਾਜੇ ਤੇ ਵੱਡੇ ਹਾਥੀ ਚਿੱਤ ਵਿਚ ਲਿਆਓ। ਇਨ੍ਹਾਂ ਰਾਜਿਆਂ ਦਾ ਰਾਜ ਤਿੰਨਾਂ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚੇਗਾ।\n\n੨. ਉਹ ਅਣਗਿਣਤ ਇਸ਼ਨਾਨ ਕਰਨਗੇ, ਹਾਥੀ ਆਦਿਕ ਦਾਨ ਦੇਣਗੇ ਅਤੇ ਅਨੇਕ ਸੁਅੰਬਰ ਰਚਾ ਕੇ ਵਿਆਹ ਕਰਨਗੇ।\n\n੩. ਬ੍ਰਹਮਾ, ਮਹੇਸ਼, ਵਿਸ਼ਨੂ ਅਤੇ ਸ਼ਚੀਪਤੀ ਇੰਦਰ ਵੀ ਅੰਤ ਨੂੰ ਜਮ ਦੇ ਫੰਧੇ ਵਿਚ ਪੈਣਗੇ।\n\n੪. ਜੋ ਪ੍ਰਭੂ ਦੇ ਚਰਨ ਪਰਸ ਕੇ ਸ਼ਰਨ ਲੈਂਦੇ ਹਨ, ਉਹ ਮੁੜ ਦੇਹ ਨਹੀਂ ਧਾਰਨਗੇ।"
+      },
+      "deep": {
+        "en": "Three lines imagine an ever greater reach for power, ceremony and even divine office. Then the direction changes. In the last line the devotee reaches for the feet of the Divine. Authority has given way to the gesture of someone receiving shelter. The paired ਜੇ … ਤੇ connects those who touch those feet to the declaration about birth. ਫੇਰ, again, matters. Harbans Singh reads the ending as freedom from taking another body in the cycle of birth. The two outcomes in the verse concern bondage and liberation.\n\nThe other witness supplies commas where this Nitnem line does not. Harbans Singh groups the opening words as human rulers and goes on to great elephants and overlords. Kulwant Singh pictures exalted human rulers with royal elephants. Both pictures help explain just how high a rank the snare can reach.",
+        "pa": "ਤਿੰਨ ਤੁਕਾਂ ਵਿਚ ਰਾਜ, ਵੱਡੇ ਸਮਾਗਮ ਤੇ ਦੇਵਤਿਆਂ ਦੀ ਉੱਚੀ ਪਦਵੀ ਸਾਹਮਣੇ ਆਉਂਦੀ ਹੈ। ਅਖ਼ੀਰਲੀ ਤੁਕ ਦੀ ਚਾਲ ਵੱਖਰੀ ਹੈ। ਭਗਤ ਪ੍ਰਭੂ ਦੇ ਚਰਨ ਪਰਸਦਾ ਹੈ। ਹੁਕਮ ਚਲਾਉਣ ਵਾਲੇ ਦੀ ਥਾਂ ਹੁਣ ਸ਼ਰਨ ਲੈਣ ਵਾਲੇ ਦਾ ਚਿੱਤਰ ਹੈ। ਜੇ ਅਤੇ ਤੇ ਉਨ੍ਹਾਂ ਮਨੁੱਖਾਂ ਨੂੰ, ਜੋ ਚਰਨ ਪਰਸਦੇ ਹਨ, ਅਖ਼ੀਰਲੇ ਕਥਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਇੱਥੇ ਫੇਰ ਸ਼ਬਦ ਵੱਲ ਧਿਆਨ ਦਿਓ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਦਾ ਭਾਵ ਮੁੜ ਸਰੀਰ ਧਾਰਨ ਦੇ ਗੇੜ ਤੋਂ ਛੁਟਕਾਰਾ ਲੈਂਦੇ ਹਨ। ਸਵੱਯੇ ਵਿਚ ਇੱਕ ਪਾਸੇ ਬੰਧਨ ਤੇ ਦੂਜੇ ਪਾਸੇ ਮੁਕਤੀ ਦੀ ਗੱਲ ਹੈ।\n\nਦੂਜੇ ਪਾਠ ਵਿਚ ਕਾਮੇ ਹਨ, ਇਸ ਨਿਤਨੇਮ ਵਾਲੀ ਤੁਕ ਵਿਚ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਪਹਿਲੇ ਸ਼ਬਦਾਂ ਤੋਂ ਮਨੁੱਖਾਂ ਦੇ ਰਾਜੇ ਲੈਂਦੇ ਹਨ ਤੇ ਅੱਗੇ ਵੱਡੇ ਹਾਥੀ ਅਤੇ ਅਧਿਰਾਜ ਗਿਣਦੇ ਹਨ। ਕੁਲਵੰਤ ਸਿੰਘ ਸ਼ਾਹੀ ਹਾਥੀਆਂ ਵਾਲੇ, ਇੰਦਰ ਵਰਗੇ ਉੱਚੇ ਰਾਜਿਆਂ ਦਾ ਚਿੱਤਰ ਲੈਂਦੇ ਹਨ। ਦੋਹਾਂ ਵਿਚ ਫਾਹਾ ਉੱਚੀ ਤੋਂ ਉੱਚੀ ਪਦਵੀ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਸੁਅੰਬਰ",
+          "en": "a ceremony in which a bride chooses a spouse",
+          "pa": "ਵਰ ਚੁਣਨ ਦੀ ਪੁਰਾਣੀ ਰੀਤ"
+        },
+        {
+          "term": "ਫਾਸਿ",
+          "en": "snare, here the snare of death",
+          "pa": "ਫਾਹਾ, ਇੱਥੇ ਮੌਤ ਦਾ ਫਾਹਾ"
+        },
+        {
+          "term": "ਪਗ",
+          "en": "feet, here associated with seeking refuge",
+          "pa": "ਚਰਨ, ਇੱਥੇ ਸ਼ਰਨ ਦਾ ਭਾਵ"
+        }
+      ],
+      "reflection": {
+        "en": "What do rank, praise and impressive gifts promise in the first half? What do you seek when you bow in the second half?",
+        "pa": "ਪਹਿਲੇ ਅੱਧ ਵਿਚ ਪਦਵੀ, ਵਡਿਆਈ ਤੇ ਵੱਡੇ ਦਾਨ ਤੋਂ ਕੀ ਆਸ ਰੱਖੀ ਜਾ ਸਕਦੀ ਹੈ? ਦੂਜੇ ਅੱਧ ਦੀ ਰੌਸ਼ਨੀ ਵਿਚ ਤੁਸੀਂ ਸੀਸ ਨਿਵਾਉਂਦਿਆਂ ਕੀ ਭਾਲਦੇ ਹੋ?"
+      },
+      "teachBack": {
+        "en": "How do the snare and the feet lead to different endings? Explain how the last line speaks of freedom from another birth.",
+        "pa": "ਫਾਹੇ ਦਾ ਚਿੱਤਰ ਤੇ ਚਰਨਾਂ ਦਾ ਚਿੱਤਰ ਦੋ ਵੱਖਰੇ ਅੰਤਾਂ ਵੱਲ ਕਿਵੇਂ ਲੈ ਜਾਂਦੇ ਹਨ? ਅਖ਼ੀਰਲੀ ਤੁਕ ਮੁੜ ਜਨਮ ਤੋਂ ਛੁਟਕਾਰੇ ਬਾਰੇ ਕੀ ਕਹਿੰਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye08.line01",
+          "sha256": "0c9d0507a8a7d05f1eb4d8981c6f8e58dfd56881ad0c02eed532e951165ba7d5",
+          "akalUstatRow": "8X52",
+          "akalUstatRowSha256": "09feba5e532e863af4d8408f6cf7b541704b82329f65d5cedaa9092cf030ef24",
+          "meaning": {
+            "en": "Picture rulers of men and mighty elephants. The rule of these sovereigns will reach across the three worlds.",
+            "pa": "ਮਨੁੱਖਾਂ ਦੇ ਰਾਜੇ ਤੇ ਵੱਡੇ ਹਾਥੀ ਚਿੱਤ ਵਿਚ ਲਿਆਓ। ਇਨ੍ਹਾਂ ਰਾਜਿਆਂ ਦਾ ਰਾਜ ਤਿੰਨਾਂ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚੇਗਾ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye08.line02",
+          "sha256": "981ffc4fe8e6b5eb62fb66836204274f61d2c1afe4f1c5149ac53faf595e8e07",
+          "akalUstatRow": "DTH6",
+          "akalUstatRowSha256": "ba4fe5da8c04baf105a4d194d9b1a934cb19d8e8a44298a597c086d05d8b6592",
+          "meaning": {
+            "en": "They will perform countless baths, give elephants and other gifts, and arrange splendid svayamvara ceremonies to marry.",
+            "pa": "ਉਹ ਅਣਗਿਣਤ ਇਸ਼ਨਾਨ ਕਰਨਗੇ, ਹਾਥੀ ਆਦਿਕ ਦਾਨ ਦੇਣਗੇ ਅਤੇ ਅਨੇਕ ਸੁਅੰਬਰ ਰਚਾ ਕੇ ਵਿਆਹ ਕਰਨਗੇ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਸਾਜ",
+            "akalUstat": "ਸਾਜਿ",
+            "decision": {
+              "en": "The two written endings differ. The neighbouring words place preparing a svayamvara beside marrying. The lesson follows that sequence without inserting the other ending.",
+              "pa": "ਦੋਹਾਂ ਵਿਚ ਅੰਤਲੀ ਲਗ ਵੱਖਰੀ ਹੈ। ਨਾਲ ਦੇ ਸ਼ਬਦ ਸੁਅੰਬਰ ਰਚਾਉਣ ਤੇ ਵਿਆਹ ਕਰਨ ਨੂੰ ਇਕੱਠੇ ਲਿਆਉਂਦੇ ਹਨ। ਦੂਜੀ ਪੜ੍ਹਤ ਦੀ ਅੰਤਲੀ ਲਗ ਜੋੜੇ ਬਿਨਾਂ ਅਸੀਂ ਇਹੋ ਕ੍ਰਮ ਸਮਝਾਇਆ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye08.line03",
+          "sha256": "71e2dd232b29114f6efb49005e9e06899ccc569bee096806ea52c1d95132c9cd",
+          "akalUstatRow": "K51Y",
+          "akalUstatRowSha256": "e87338c902cd30fff037586e5c417562749a9672ad4dc79736df0e60bbaeb80e",
+          "meaning": {
+            "en": "Even Brahma, Mahesh, Vishnu and Shachipati, Indra, will finally fall within death’s snare.",
+            "pa": "ਬ੍ਰਹਮਾ, ਮਹੇਸ਼, ਵਿਸ਼ਨੂ ਅਤੇ ਸ਼ਚੀਪਤੀ ਇੰਦਰ ਵੀ ਅੰਤ ਨੂੰ ਜਮ ਦੇ ਫੰਧੇ ਵਿਚ ਪੈਣਗੇ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਫਾਸਿ",
+            "akalUstat": "ਫਾਸ",
+            "decision": {
+              "en": "Read with ਫਸੇ and ਪਰੈਂਗੇ, the image is falling captive in death’s noose. The final vowel in this Nitnem edition is retained, including the documented earlier repair to this row.",
+              "pa": "ਫਸੇ ਅਤੇ ਪਰੈਂਗੇ ਨਾਲ ਇੱਥੇ ਜਮ ਦੇ ਫਾਹੇ ਵਿਚ ਪੈਣ ਦਾ ਚਿੱਤਰ ਹੈ। ਨਿਤਨੇਮ ਦੀ ਅੰਤਲੀ ਸਿਹਾਰੀ ਅਤੇ ਇਸ ਤੁਕ ਦੀ ਪਹਿਲਾਂ ਦਰਜ ਕੀਤੀ ਸੋਧ ਸਾਂਭੀ ਗਈ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye08.line04",
+          "sha256": "a904b9eaa45e4f18cc90f1b991ae4bddafeaa0579546ab9303393616e0cb35f1",
+          "akalUstatRow": "904M",
+          "akalUstatRowSha256": "66389b2488db63605307530125ae512ab770e4c93a8b1f324df97c0802564076",
+          "meaning": {
+            "en": "Those who touch the Lord’s feet in refuge will never again take bodily birth.",
+            "pa": "ਜੋ ਪ੍ਰਭੂ ਦੇ ਚਰਨ ਪਰਸ ਕੇ ਸ਼ਰਨ ਲੈਂਦੇ ਹਨ, ਉਹ ਮੁੜ ਦੇਹ ਨਹੀਂ ਧਾਰਨਗੇ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "41–42",
+          "locator": "Akal Ustat, Savaiya 8, cumulative 28"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "163–164",
+          "locator": "Tav Prasad Savaiye 8"
+        },
+        {
+          "id": "sahib-singh-printed-savaiye",
+          "printedPages": "130",
+          "locator": "Savaiya 8, line 3 · ਸਚੀਪਤਿ · PDF page 131"
+        },
+        {
+          "id": "banidb-direct",
+          "locator": "Bani 6 · Savaiya 8, line 3 · ਸਚੀਪਤਿ · edition record 2026-11-25"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye09",
+      "title": {
+        "en": "Savaiya 9",
+        "pa": "ਸਵੱਯਾ ੯"
+      },
+      "sourceLineIds": [
+        "savaiye09.line01",
+        "savaiye09.line02",
+        "savaiye09.line03",
+        "savaiye09.line04"
+      ],
+      "akalUstatChhand": 29,
+      "simple": {
+        "en": "A heron stands still too. From outside, we cannot tell what someone’s stillness is for. The verse asks what fills a life after the eyes close and the journey to bathe is over. Its answer is love for the Divine. After you finish paath, notice how you speak to the next person who needs your time.",
+        "pa": "ਬਗਲਾ ਵੀ ਅਡੋਲ ਖੜ੍ਹਾ ਦਿੱਸਦਾ ਹੈ। ਬਾਹਰੋਂ ਵੇਖ ਕੇ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਕਿਸੇ ਦਾ ਧਿਆਨ ਕਿੱਥੇ ਹੈ। ਅੱਖਾਂ ਮੀਟ ਲਈਆਂ, ਇਸ਼ਨਾਨ ਵੀ ਕਰ ਆਏ, ਪਰ ਉਮਰ ਕਿਸ ਵਿਚ ਲੰਘ ਰਹੀ ਹੈ? ਸਵੱਯੇ ਦਾ ਜਵਾਬ ਹੈ ਪ੍ਰਭੂ ਨਾਲ ਪ੍ਰੇਮ। ਪਾਠ ਮਗਰੋਂ ਜਦੋਂ ਕੋਈ ਤੁਹਾਡੇ ਕੋਲ ਸਮਾਂ ਮੰਗੇ, ਧਿਆਨ ਦਿਓ ਕਿ ਤੁਸੀਂ ਉਸ ਨਾਲ ਕਿਵੇਂ ਬੋਲਦੇ ਹੋ।"
+      },
+      "detailed": {
+        "en": "1. What is achieved by closing both eyes and sitting in crane-like meditation?\n\n2. One may travel bathing through the seven seas and still lose the purpose of this world and the next.\n\n3. One may dwell among people absorbed in sensual pleasures and spend a whole life in their company, letting the years pass in vain.\n\n4. Hear this truth: those who practise love are the ones who attain the Divine.",
+        "pa": "੧. ਦੋਵੇਂ ਅੱਖਾਂ ਮੀਟ ਕੇ ਬਗਲੇ ਵਰਗਾ ਧਿਆਨ ਲਾ ਬੈਠਣ ਨਾਲ ਕੀ ਬਣਿਆ?\n\n੨. ਸੱਤ ਸਮੁੰਦਰਾਂ ਵਿਚ ਇਸ਼ਨਾਨ ਕਰਦਾ ਫਿਰ ਕੇ ਵੀ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਗਵਾ ਸਕਦਾ ਹੈ।\n\n੩. ਵਿਸ਼ਿਆਂ ਵਿਚ ਡੁੱਬੇ ਲੋਕਾਂ ਨਾਲ ਬਹਿ ਕੇ ਮਨੁੱਖ ਉਨ੍ਹਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਸਾਰੀ ਉਮਰ ਐਵੇਂ ਹੀ ਬਿਤਾ ਸਕਦਾ ਹੈ।\n\n੪. ਇਹ ਸੱਚ ਸੁਣੋ: ਜਿਨ੍ਹਾਂ ਨੇ ਪ੍ਰੇਮ ਕੀਤਾ, ਉਨ੍ਹਾਂ ਨੇ ਹੀ ਪ੍ਰਭੂ ਨੂੰ ਪਾਇਆ।"
+      },
+      "deep": {
+        "en": "The crane image questions the relation between an outwardly still posture and its inward purpose. The seven seas then enlarge physical effort without supplying the missing love. The third row exposes a further contradiction when the life behind a religious appearance remains absorbed in sensual attachment. The closing ਸਾਚੁ ਕਹੋਂ directly interrupts that sequence and addresses everyone. ਪ੍ਰੇਮ is therefore the stanza’s explicit criterion, not an ornamental sentiment added afterward. The argument need not dismiss sincere meditation or washing; it denies that their outward performance can replace the loving relation they ought to serve.\n\nNotice the small word ਹੀ after ਤਿਨ. It gives the answer its force. Earlier titles, journeys and displays cannot confer what this line ties to living in love. Savaiya 1 prepared us for this claim through the two senses of ਰਤੀ.",
+        "pa": "ਬਗਲੇ ਦਾ ਚਿੱਤਰ ਬਾਹਰੋਂ ਅਡੋਲ ਮੁਦਰਾ ਅਤੇ ਉਸ ਦੇ ਅੰਦਰਲੇ ਮਕਸਦ ਦਾ ਰਿਸ਼ਤਾ ਪੁੱਛਦਾ ਹੈ। ਸੱਤ ਸਮੁੰਦਰ ਸਰੀਰਕ ਯਤਨ ਵਧਾਉਂਦੇ ਹਨ, ਪਰ ਗੁੰਮ ਪ੍ਰੇਮ ਨਹੀਂ ਦੇ ਦਿੰਦੇ। ਤੀਜੀ ਤੁਕ ਹੋਰ ਵਿਰੋਧ ਖੋਲ੍ਹਦੀ ਹੈ, ਜਦੋਂ ਧਾਰਮਿਕ ਦਿਖਾਵੇ ਪਿੱਛੇ ਜੀਵਨ ਵਿਸ਼ਿਆਂ ਵਿਚ ਹੀ ਲੀਨ ਰਹਿੰਦਾ ਹੈ। ਸਾਚੁ ਕਹੋਂ ਉਸ ਲੜੀ ਨੂੰ ਰੋਕ ਕੇ ਸਭ ਨੂੰ ਸਿੱਧਾ ਸੁਣਾਉਂਦਾ ਹੈ। ਪ੍ਰੇਮ ਛੰਦ ਦੀ ਆਪਣੀ ਪਰਖ ਹੈ, ਬਾਅਦ ਵਿਚ ਜੋੜੀ ਸਜਾਵਟੀ ਭਾਵਨਾ ਨਹੀਂ। ਗੱਲ ਨਿਸ਼ਠਾ ਵਾਲੇ ਧਿਆਨ ਜਾਂ ਇਸ਼ਨਾਨ ਨੂੰ ਮਿਟਾਉਣ ਦੀ ਨਹੀਂ; ਉਨ੍ਹਾਂ ਦਾ ਬਾਹਰਲਾ ਰੂਪ ਉਸ ਪ੍ਰੇਮ-ਸੰਬੰਧ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈ ਸਕਦਾ ਜਿਸ ਦੀ ਸੇਵਾ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।\n\nਤਿਨ ਪਿੱਛੋਂ ਛੋਟਾ ਜਿਹਾ ਸ਼ਬਦ ਹੀ ਜਵਾਬ ਨੂੰ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਜਿਹੜੀ ਪ੍ਰਾਪਤੀ ਇੱਥੇ ਪ੍ਰੇਮ ਨਾਲ ਜੁੜਦੀ ਹੈ, ਪਹਿਲਾਂ ਗਿਣੀਆਂ ਪਦਵੀਆਂ, ਯਾਤਰਾਵਾਂ ਤੇ ਵਿਖਾਵੇ ਉਹ ਨਹੀਂ ਦੇ ਸਕਦੇ। ਪਹਿਲੇ ਸਵੱਯੇ ਦੇ ਰਤੀ ਵਾਲੇ ਦੋ ਅਰਥਾਂ ਤੋਂ ਇਸ ਦੀ ਤਿਆਰੀ ਹੋ ਚੁੱਕੀ ਸੀ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਬਕ",
+          "en": "a heron or crane, the image of seeming stillness",
+          "pa": "ਬਗਲਾ, ਬਾਹਰੋਂ ਅਡੋਲ ਦਿੱਸਣ ਦਾ ਚਿੱਤਰ"
+        },
+        {
+          "term": "ਬੈਸ",
+          "en": "the span of a life",
+          "pa": "ਉਮਰ"
+        },
+        {
+          "term": "ਜਿਨ … ਤਿਨ",
+          "en": "those who … those very ones",
+          "pa": "ਜਿਨ੍ਹਾਂ ਨੇ … ਉਨ੍ਹਾਂ ਨੇ ਹੀ"
+        }
+      ],
+      "reflection": {
+        "en": "Recall a time your body was still while your mind was busy keeping score. What might loving attention have looked like?",
+        "pa": "ਕਦੇ ਸਰੀਰ ਟਿਕਿਆ ਸੀ ਪਰ ਮਨ ਆਪਣਾ ਲੇਖਾ-ਜੋਖਾ ਕਰਨ ਵਿਚ ਰੁੱਝਾ ਸੀ? ਉਸ ਵੇਲੇ ਪ੍ਰੇਮ ਨਾਲ ਧਿਆਨ ਦੇਣਾ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ?"
+      },
+      "teachBack": {
+        "en": "What do we discover about the person in line three that we could not see from their posture in line one? Who is asked to listen in line four?",
+        "pa": "ਤੀਜੀ ਤੁਕ ਵਿਚ ਮਨੁੱਖ ਦੇ ਜੀਵਨ ਬਾਰੇ ਕੀ ਪਤਾ ਲੱਗਦਾ ਹੈ ਜੋ ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਬੈਠਣ ਦਾ ਢੰਗ ਵੇਖ ਕੇ ਨਹੀਂ ਸੀ ਪਤਾ ਲੱਗਦਾ? ਚੌਥੀ ਤੁਕ ਕਿਸ ਨੂੰ ਸੁਣਨ ਲਈ ਆਖਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye09.line01",
+          "sha256": "ca8affee7b33fd075cdcf4eb37285861ade11eb128e31daa49b1855c0ef704fd",
+          "akalUstatRow": "3G1K",
+          "akalUstatRowSha256": "074810cb377d7d475952a6b7e8c208fcb8725944ffd97e0281bd1b054f92ed38",
+          "meaning": {
+            "en": "What is achieved by closing both eyes and sitting in crane-like meditation?",
+            "pa": "ਦੋਵੇਂ ਅੱਖਾਂ ਮੀਟ ਕੇ ਬਗਲੇ ਵਰਗਾ ਧਿਆਨ ਲਾ ਬੈਠਣ ਨਾਲ ਕੀ ਬਣਿਆ?"
+          },
+          "wordingDifference": {
+            "nitnem": "ਦੋਉ",
+            "akalUstat": "ਦੋਊ",
+            "decision": {
+              "en": "The difference is in the final vowel. Both eyes are closed in the first line. The point about the heron’s stillness holds for the reading shown.",
+              "pa": "ਅੰਤਲੇ ਸ੍ਵਰ ਦਾ ਫ਼ਰਕ ਹੈ। ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਦੋਵੇਂ ਅੱਖਾਂ ਮੀਟੀਆਂ ਹਨ। ਬਗਲੇ ਦੀ ਅਡੋਲਤਾ ਵਾਲਾ ਚਿੱਤਰ ਨਿਤਨੇਮ ਦੀ ਪੜ੍ਹਤ ਨਾਲ ਬਣਦਾ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY"
+          ]
+        },
+        {
+          "lineId": "savaiye09.line02",
+          "sha256": "50a015d3c670a06f6aa8367deef3789861a53cab463cc520f9c948921596d246",
+          "akalUstatRow": "0Q4J",
+          "akalUstatRowSha256": "50a015d3c670a06f6aa8367deef3789861a53cab463cc520f9c948921596d246",
+          "meaning": {
+            "en": "One may travel bathing through the seven seas and still lose the purpose of this world and the next.",
+            "pa": "ਸੱਤ ਸਮੁੰਦਰਾਂ ਵਿਚ ਇਸ਼ਨਾਨ ਕਰਦਾ ਫਿਰ ਕੇ ਵੀ ਲੋਕ ਅਤੇ ਪਰਲੋਕ ਗਵਾ ਸਕਦਾ ਹੈ।"
+          },
+          "comparison": "IDENTICAL",
+          "differenceFeatures": []
+        },
+        {
+          "lineId": "savaiye09.line03",
+          "sha256": "d10dc40408a9860c97790dc658aabada43e7fe42fdc09e732f5997680c558b1b",
+          "akalUstatRow": "74U2",
+          "akalUstatRowSha256": "4a9ef458965f6e9dbd6587b8a4a58cfae9e09369a22a597d4e93dbcf9c7d9bb3",
+          "meaning": {
+            "en": "One may dwell among people absorbed in sensual pleasures and spend a whole life in their company, letting the years pass in vain.",
+            "pa": "ਵਿਸ਼ਿਆਂ ਵਿਚ ਡੁੱਬੇ ਲੋਕਾਂ ਨਾਲ ਬਹਿ ਕੇ ਮਨੁੱਖ ਉਨ੍ਹਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਸਾਰੀ ਉਮਰ ਐਵੇਂ ਹੀ ਬਿਤਾ ਸਕਦਾ ਹੈ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਸੋ",
+            "akalUstat": "ਸੋਂ",
+            "decision": {
+              "en": "This Nitnem particle has no nasal sign. In context the speaker evokes a life spent in the company of attachments or those given to them. Keep that contextual explanation without prescribing a nasal pronunciation.",
+              "pa": "ਨਿਤਨੇਮ ਵਿਚ ਇਸ ਸ਼ਬਦ ਉੱਤੇ ਬਿੰਦੀ ਨਹੀਂ। ਪ੍ਰਸੰਗ ਵਿਸ਼ਿਆਂ ਜਾਂ ਵਿਸ਼ਿਆਂ ਵਿਚ ਖਚਿਤ ਲੋਕਾਂ ਦੀ ਸੰਗਤ ਵਿਚ ਲੰਘੀ ਉਮਰ ਦਾ ਹੈ। ਇਸ ਅਰਥ ਤੋਂ ਉਚਾਰਨ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ ਲਿਆ ਗਿਆ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye09.line04",
+          "sha256": "85f303d91618c10f31ade02375a2503cce1cb194c993a3e50dd9ab54737d6170",
+          "akalUstatRow": "LCQL",
+          "akalUstatRowSha256": "57e88fecc9f4c68accd2f87318b50e1771393837674c9c998a857702e8e11617",
+          "meaning": {
+            "en": "Hear this truth: those who practise love are the ones who attain the Divine.",
+            "pa": "ਇਹ ਸੱਚ ਸੁਣੋ: ਜਿਨ੍ਹਾਂ ਨੇ ਪ੍ਰੇਮ ਕੀਤਾ, ਉਨ੍ਹਾਂ ਨੇ ਹੀ ਪ੍ਰਭੂ ਨੂੰ ਪਾਇਆ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਪ੍ਰਭ",
+            "akalUstat": "ਪ੍ਰਭੁ",
+            "decision": {
+              "en": "The Nitnem noun has no final aunkar. The paired ਜਿਨ … ਤਿਨ ਹੀ still ties those who love to attaining the Divine. The lesson keeps ਪ੍ਰਭ when discussing this verse.",
+              "pa": "ਨਿਤਨੇਮ ਦੇ ਨਾਂਵ ਦੇ ਅੰਤ ਤੇ ਔਂਕੜ ਨਹੀਂ। ਜਿਨ ਅਤੇ ਤਿਨ ਹੀ ਅਜੇ ਵੀ ਪ੍ਰੇਮ ਕਰਨ ਵਾਲਿਆਂ ਅਤੇ ਪ੍ਰਭ ਦੀ ਪ੍ਰਾਪਤੀ ਨੂੰ ਜੋੜਦੇ ਹਨ। ਇਸ ਤੁਕ ਦੀ ਚਰਚਾ ਵਿਚ ਨਿਤਨੇਮ ਵਾਲਾ ਪ੍ਰਭ ਹੀ ਰੱਖਿਆ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "42–43",
+          "locator": "Akal Ustat, Savaiya 9, cumulative 29"
+        }
+      ]
+    },
+    {
+      "unitId": "savaiye10",
+      "title": {
+        "en": "Savaiya 10",
+        "pa": "ਸਵੱਯਾ ੧੦"
+      },
+      "sourceLineIds": [
+        "savaiye10.line01",
+        "savaiye10.line02",
+        "savaiye10.line03",
+        "savaiye10.line04"
+      ],
+      "akalUstatChhand": 30,
+      "simple": {
+        "en": "Someone bows here, another person looks in a different direction. By the end everyone is caught up in their own actions. Ask what you are looking for when you bow your head. The previous verse gives a way to begin answering, through love for the One.",
+        "pa": "ਕੋਈ ਇੱਧਰ ਸੀਸ ਨਿਵਾਉਂਦਾ ਹੈ, ਕੋਈ ਉੱਧਰ ਵੇਖਦਾ ਹੈ। ਅਖ਼ੀਰ ਚਿੱਤਰ ਸਾਰੇ ਜਗਤ ਦਾ ਹੈ ਜੋ ਆਪਣੇ ਕੀਤੇ ਕੰਮਾਂ ਵਿਚ ਹੀ ਉਲਝ ਗਿਆ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਮੱਥਾ ਟੇਕਦੇ ਹੋ, ਆਪਣੇ ਆਪ ਨੂੰ ਪੁੱਛੋ ਕਿ ਤੁਸੀਂ ਕੀ ਭਾਲਦੇ ਹੋ। ਪਿਛਲੇ ਸਵੱਯੇ ਦਾ ਪ੍ਰਭੂ ਨਾਲ ਪ੍ਰੇਮ ਇਸ ਸਵਾਲ ਨੂੰ ਸਮਝਣ ਦਾ ਰਾਹ ਦਿੰਦਾ ਹੈ।"
+      },
+      "detailed": {
+        "en": "1. One worships a stone and honours it with the head, another wears a lingam of Shiva around the neck.\n\n2. One locates the Divine toward the south, while another bows toward the west.\n\n3. Some worship idols as heedlessly as beasts, while others rush to worship the dead.\n\n4. The world becomes entangled in hollow acts and fails to discover the Divine’s mystery.",
+        "pa": "੧. ਕੋਈ ਪੱਥਰ ਨੂੰ ਪੂਜਣ-ਜੋਗ ਜਾਣ ਕੇ ਸਿਰ ਨਾਲ ਉਸ ਦਾ ਸਤਿਕਾਰ ਕਰਦਾ ਹੈ ਤੇ ਕੋਈ ਸ਼ਿਵਲਿੰਗ ਗਲ ਵਿਚ ਲਟਕਾਉਂਦਾ ਹੈ।\n\n੨. ਕੋਈ ਪ੍ਰਭੂ ਨੂੰ ਦੱਖਣ ਦਿਸ਼ਾ ਵਿਚ ਲੱਭਦਾ ਹੈ ਅਤੇ ਕੋਈ ਪੱਛਮ ਵੱਲ ਸੀਸ ਨਿਵਾਉਂਦਾ ਹੈ।\n\n੩. ਕੋਈ ਪਸ਼ੂ ਵਾਂਗ ਬਿਨਾਂ ਵਿਚਾਰੇ ਬੁੱਤ ਪੂਜਦਾ ਹੈ ਤੇ ਕੋਈ ਮ੍ਰਿਤਕਾਂ ਦੀ ਪੂਜਾ ਵੱਲ ਦੌੜਦਾ ਹੈ।\n\n੪. ਜਗਤ ਕੂੜੀਆਂ ਕਿਰਿਆਵਾਂ ਵਿਚ ਉਲਝ ਕੇ ਪ੍ਰਭੂ ਦਾ ਭੇਦ ਨਹੀਂ ਪਾਉਂਦਾ।"
+      },
+      "deep": {
+        "en": "The stanza changes objects and directions while repeating the same underlying question: has the act disclosed the One, or become an end in itself? ਅਵਾਚੀ specifies the south, so replacing it with an unnamed direction would lose part of the contrast. The severe word ਪਸੁ is a polemical judgment within the verse; an explanation must acknowledge its force without using it as a label for present-day communities. The final ਕੂਰ ਕ੍ਰਿਆ gathers the criticism around entanglement and failed recognition. Read beside the preceding declaration of ਪ੍ਰੇਮ, the passage asks for a transformed relation, not merely a different outward token. Harbans Singh explains the worshipper as bowing before the stone. Kulwant Singh’s Punjabi gives the surface image of placing it on the head and immediately explains it as resting one’s head at its feet. His English gives the act of bowing. The head alongside the neck in the parallel clause makes the literal image worth hearing too.\n\nThe refrain-like ਕਾਹੂ gives each example a different subject. In the last line ਸਭ ਹੀ ਜਗ brings the speaker’s audience into the picture too. Read the closing with Savaiya 9, whose invitation was addressed to ਸਭੈ, everyone.",
+        "pa": "ਵਸਤਾਂ ਅਤੇ ਦਿਸ਼ਾਵਾਂ ਬਦਲਦੀਆਂ ਹਨ, ਪਰ ਅੰਦਰਲਾ ਸਵਾਲ ਇੱਕ ਹੈ: ਕੀ ਕਰਮ ਨੇ ਇੱਕ ਦੀ ਪਛਾਣ ਦਿੱਤੀ ਜਾਂ ਕਰਮ ਹੀ ਅੰਤਿਮ ਮੰਜ਼ਿਲ ਬਣ ਗਿਆ? ਅਵਾਚੀ ਦੱਖਣ ਦੱਸਦਾ ਹੈ; ਇਸ ਨੂੰ ਬਿਨਾਂ ਨਾਮ ਦੀ ਦਿਸ਼ਾ ਕਹਿਣ ਨਾਲ ਤੁਲਨਾ ਦਾ ਹਿੱਸਾ ਗੁੰਮ ਹੁੰਦਾ ਹੈ। ਪਸੁ ਛੰਦ ਦਾ ਤਿੱਖਾ ਆਲੋਚਨਾਤਮਕ ਬੋਲ ਹੈ; ਅਰਥ ਉਸ ਦਾ ਜ਼ੋਰ ਮੰਨੇ ਪਰ ਅੱਜ ਦੇ ਭਾਈਚਾਰਿਆਂ ਨੂੰ ਨਾਂ ਧਰਨ ਲਈ ਨਾ ਵਰਤੇ। ਅੰਤਲਾ ਕੂਰ ਕ੍ਰਿਆ ਉਲਝਣ ਅਤੇ ਪਛਾਣ ਦੀ ਘਾਟ ਉੱਤੇ ਪਰਖ ਜੋੜਦਾ ਹੈ। ਪਿਛਲੇ ਪ੍ਰੇਮ ਵਾਲੇ ਕਥਨ ਨਾਲ ਪੜ੍ਹਿਆਂ ਲੋੜ ਬਦਲੇ ਸੰਬੰਧ ਦੀ ਹੈ, ਕੇਵਲ ਬਦਲੇ ਬਾਹਰਲੇ ਚਿੰਨ੍ਹ ਦੀ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਤੋਂ ਪੱਥਰ ਅੱਗੇ ਮੱਥਾ ਟੇਕਣਾ ਲੈਂਦੇ ਹਨ। ਕੁਲਵੰਤ ਸਿੰਘ ਪੰਜਾਬੀ ਵਿਚ ਪਹਿਲਾਂ ਪੱਥਰ ਨੂੰ ਸਿਰ ਉੱਤੇ ਰੱਖਣ ਦਾ ਸ਼ਾਬਦਿਕ ਚਿੱਤਰ ਦਿੰਦੇ ਹਨ ਤੇ ਨਾਲ ਹੀ ਉਸ ਦੇ ਪੈਰਾਂ ਉੱਤੇ ਆਪਣਾ ਸਿਰ ਟਿਕਾਉਣ ਦਾ ਭਾਵ ਖੋਲ੍ਹਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਅੰਗਰੇਜ਼ੀ ਵਿਆਖਿਆ ਮੱਥਾ ਟੇਕਣ ਦਾ ਭਾਵ ਲੈਂਦੀ ਹੈ। ਅਗਲੇ ਅੱਧ ਦੇ ਗਲ ਨਾਲ ਪਹਿਲੇ ਅੱਧ ਦਾ ਸਿਰ ਰੱਖ ਕੇ ਪੜ੍ਹਿਆਂ ਸ਼ਾਬਦਿਕ ਚਿੱਤਰ ਵੀ ਸੁਣਦਾ ਹੈ।\n\nਕਾਹੂ ਮੁੜ-ਮੁੜ ਆਉਂਦਾ ਹੈ, ਹਰ ਵਾਰ ਕਿਸੇ ਹੋਰ ਵੱਲ ਇਸ਼ਾਰਾ ਹੁੰਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਿਚ ਸਭ ਹੀ ਜਗ ਆਖਣ ਨਾਲ ਸੁਣਨ ਵਾਲਾ ਵੀ ਇਸ ਤਸਵੀਰ ਵਿਚ ਆ ਜਾਂਦਾ ਹੈ। ਨੌਵੇਂ ਸਵੱਯੇ ਵਿਚ ਵੀ ਸੁਣਨ ਦਾ ਸੱਦਾ ਸਭੈ, ਭਾਵ ਸਾਰਿਆਂ ਨੂੰ ਸੀ।"
+      },
+      "vocabulary": [
+        {
+          "term": "ਅਵਾਚੀ",
+          "en": "south",
+          "pa": "ਦੱਖਣ"
+        },
+        {
+          "term": "ਪਛਾਹ",
+          "en": "west",
+          "pa": "ਪੱਛਮ"
+        },
+        {
+          "term": "ਉਰਝਿਓ",
+          "en": "caught up or entangled",
+          "pa": "ਉਲਝਿਆ ਹੋਇਆ"
+        }
+      ],
+      "reflection": {
+        "en": "Which familiar gesture can you carry out while thinking only of how it looks? What would you bring to mind next time?",
+        "pa": "ਕਿਹੜੀ ਜਾਣੀ-ਪਛਾਣੀ ਰੀਤ ਕਰਦਿਆਂ ਤੁਹਾਡਾ ਖ਼ਿਆਲ ਕਦੇ ਸਿਰਫ਼ ਇਸ ’ਤੇ ਟਿਕ ਜਾਂਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਵੇਂ ਦਿੱਸ ਰਹੇ ਹੋ? ਅਗਲੀ ਵਾਰ ਕੀ ਚੇਤੇ ਕਰੋਗੇ?"
+      },
+      "teachBack": {
+        "en": "Why does the poet end with the whole world after saying ‘someone’ so many times? How does the last line speak to the person doing the reading?",
+        "pa": "ਕਈ ਵਾਰੀ ਕੋਈ ਆਖਣ ਪਿੱਛੋਂ ਅਖ਼ੀਰ ਵਿਚ ਸਾਰੇ ਜਗਤ ਦੀ ਗੱਲ ਕਿਉਂ ਆਉਂਦੀ ਹੈ? ਆਖ਼ਰੀ ਤੁਕ ਪੜ੍ਹਨ ਵਾਲੇ ਨੂੰ ਆਪ ਕਿਹੜਾ ਸਵਾਲ ਪੁੱਛਦੀ ਹੈ?"
+      },
+      "lineAlignment": [
+        {
+          "lineId": "savaiye10.line01",
+          "sha256": "02ccd261ced71cb466d56d8370cadd133227a0206c8d9f096a0888b90cc80c47",
+          "akalUstatRow": "VJN8",
+          "akalUstatRowSha256": "60e4660d649ad9cf01f12d3bcaae822cb75585044291c6b12c77d3a45003847d",
+          "meaning": {
+            "en": "One worships a stone and honours it with the head, another wears a lingam of Shiva around the neck.",
+            "pa": "ਕੋਈ ਪੱਥਰ ਨੂੰ ਪੂਜਣ-ਜੋਗ ਜਾਣ ਕੇ ਸਿਰ ਨਾਲ ਉਸ ਦਾ ਸਤਿਕਾਰ ਕਰਦਾ ਹੈ ਤੇ ਕੋਈ ਸ਼ਿਵਲਿੰਗ ਗਲ ਵਿਚ ਲਟਕਾਉਂਦਾ ਹੈ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye10.line02",
+          "sha256": "3c0b2f3a5a9d82386f44b44263d4ebed2a976a1cc52306462fea614a0eaa7d00",
+          "akalUstatRow": "BUP9",
+          "akalUstatRowSha256": "fe19bc5c80ed4a6e08a4540bc912000c6b328517e69d9973da04b35845a86037",
+          "meaning": {
+            "en": "One locates the Divine toward the south, while another bows toward the west.",
+            "pa": "ਕੋਈ ਪ੍ਰਭੂ ਨੂੰ ਦੱਖਣ ਦਿਸ਼ਾ ਵਿਚ ਲੱਭਦਾ ਹੈ ਅਤੇ ਕੋਈ ਪੱਛਮ ਵੱਲ ਸੀਸ ਨਿਵਾਉਂਦਾ ਹੈ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye10.line03",
+          "sha256": "de313c3701b5969ea7dc9201ebe027fc046c46372ef3196417e64157992e1dad",
+          "akalUstatRow": "ZDA3",
+          "akalUstatRowSha256": "aa1c63f256dedc8ecdbae12aa8ea3c39845fa2d5485b6401e58f97e62f4e8be1",
+          "meaning": {
+            "en": "Some worship idols as heedlessly as beasts, while others rush to worship the dead.",
+            "pa": "ਕੋਈ ਪਸ਼ੂ ਵਾਂਗ ਬਿਨਾਂ ਵਿਚਾਰੇ ਬੁੱਤ ਪੂਜਦਾ ਹੈ ਤੇ ਕੋਈ ਮ੍ਰਿਤਕਾਂ ਦੀ ਪੂਜਾ ਵੱਲ ਦੌੜਦਾ ਹੈ।"
+          },
+          "wordingDifference": {
+            "nitnem": "ਕੋਉ … ਕੋਉ",
+            "akalUstat": "ਕੋਊ … ਕੋਊ",
+            "decision": {
+              "en": "The repeated indefinite pronoun has a different final vowel in both positions. Keep the two subjects distinct as the argument moves from idols to worship of the dead.",
+              "pa": "ਦੋਹਾਂ ਥਾਵਾਂ ਤੇ ਅਨਿਸ਼ਚਿਤ ਪੜਨਾਂਵ ਦੀ ਅੰਤਲੀ ਲਗ ਵੱਖਰੀ ਹੈ। ਪਹਿਲਾ ਕੋਈ ਬੁੱਤਾਂ ਵੱਲ ਤੇ ਦੂਜਾ ਮ੍ਰਿਤਕਾਂ ਦੀ ਪੂਜਾ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਪਹਿਲੇ ਤੇ ਦੂਜੇ ਕਰਤੇ ਵੱਖਰੇ ਰੱਖ ਕੇ ਤੁਕ ਸਮਝਾਈ ਹੈ।"
+            },
+            "scope": "Draft interpretation only; retain the original text of both witnesses."
+          },
+          "comparison": "WORDING",
+          "differenceFeatures": [
+            "WORD_FORM_OR_ORTHOGRAPHY",
+            "INTERIOR_PUNCTUATION"
+          ]
+        },
+        {
+          "lineId": "savaiye10.line04",
+          "sha256": "15ad7a05fa0b6996c00992b0fd87135eeee36ab45d8e14f73719aa96e0ac48af",
+          "akalUstatRow": "DY6J",
+          "akalUstatRowSha256": "2097862d72f550b88bbb1237d15060736bc95046c4410fca32c73dfafe1eb753",
+          "meaning": {
+            "en": "The world becomes entangled in hollow acts and fails to discover the Divine’s mystery.",
+            "pa": "ਜਗਤ ਕੂੜੀਆਂ ਕਿਰਿਆਵਾਂ ਵਿਚ ਉਲਝ ਕੇ ਪ੍ਰਭੂ ਦਾ ਭੇਦ ਨਹੀਂ ਪਾਉਂਦਾ।"
+          },
+          "comparison": "PUNCTUATION_SPACING_NUMBERING",
+          "differenceFeatures": [
+            "INTERIOR_PUNCTUATION",
+            "STANZA_NUMERALS"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "harbans",
+          "printedPages": "43",
+          "locator": "Akal Ustat, Savaiya 10, cumulative 30"
+        },
+        {
+          "id": "kulwant",
+          "printedPages": "164",
+          "locator": "Savaiya 10, line 1; Punjabi literal image and parenthetical explanation; English explanation below."
+        },
+        {
+          "id": "sahib-singh-printed-savaiye",
+          "printedPages": "132",
+          "locator": "Savaiya 10, line 4 · ਉਰਝਿਓ · PDF page 133"
+        },
+        {
+          "id": "banidb-direct",
+          "locator": "Bani 6 · Savaiya 10, line 4 · ਉਰਝਿਓ · edition record 2026-11-25"
+        }
+      ]
+    }
+  ],
+  "sourceIdentity": {
+    "packProducer": "Gurbani Learning Library",
+    "editionId": "savaiye-discover-narrow-repairs-20261125",
+    "baselineEditionId": "dasam-sravag-sudh-digital-candidate-20261025",
+    "baselineSourceRepositoryCommit": "373ccc34f4a1c0ccb6ce36654bf6e9574087200f",
+    "editionHistory": "research/nitnem/20261125/source-amendments.json",
+    "traditionalRecension": "Not established in the source pack. The named digital selection includes two documented transcription repairs."
+  }
+}
