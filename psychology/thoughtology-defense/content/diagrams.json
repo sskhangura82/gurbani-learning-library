@@ -1,0 +1,1035 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "sting-of-criticism",
+     "x": 6,
+     "y": 10,
+     "w": 348,
+     "h": 46,
+     "label": "Why criticism feels like danger",
+     "strong": true,
+     "link": "sting-of-criticism"
+    },
+    {
+     "id": "alarm-and-brake",
+     "x": 6,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Alarm and brake",
+     "link": "alarm-and-brake"
+    },
+    {
+     "id": "stress-chemistry",
+     "x": 126,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Stress chemistry",
+     "link": "stress-chemistry"
+    },
+    {
+     "id": "thinking-goes-offline",
+     "x": 246,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Thinking goes offline",
+     "link": "thinking-goes-offline"
+    },
+    {
+     "id": "defending-the-self",
+     "x": 6,
+     "y": 240,
+     "w": 108,
+     "h": 66,
+     "label": "Defending the self",
+     "link": "defending-the-self"
+    },
+    {
+     "id": "replaying-it",
+     "x": 246,
+     "y": 240,
+     "w": 108,
+     "h": 66,
+     "label": "Replaying it",
+     "link": "replaying-it"
+    },
+    {
+     "id": "naming-and-reframing",
+     "x": 6,
+     "y": 372,
+     "w": 108,
+     "h": 66,
+     "label": "Naming and reframing",
+     "link": "naming-and-reframing"
+    },
+    {
+     "id": "lowering-the-shield",
+     "x": 246,
+     "y": 372,
+     "w": 108,
+     "h": 66,
+     "label": "Lowering the shield",
+     "strong": true,
+     "link": "lowering-the-shield"
+    }
+   ],
+   "edges": [
+    {
+     "from": "alarm-and-brake",
+     "to": "sting-of-criticism",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "alarm-and-brake",
+      "is-part-of",
+      "sting-of-criticism"
+     ]
+    },
+    {
+     "from": "stress-chemistry",
+     "to": "sting-of-criticism",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "stress-chemistry",
+      "is-part-of",
+      "sting-of-criticism"
+     ]
+    },
+    {
+     "from": "stress-chemistry",
+     "to": "thinking-goes-offline",
+     "label": "leads to",
+     "link": [
+      "stress-chemistry",
+      "leads-to",
+      "thinking-goes-offline"
+     ]
+    },
+    {
+     "from": "thinking-goes-offline",
+     "to": "defending-the-self",
+     "label": "contributes to",
+     "wrap": 70,
+     "link": [
+      "thinking-goes-offline",
+      "contributes-to",
+      "defending-the-self"
+     ]
+    },
+    {
+     "from": "replaying-it",
+     "to": "stress-chemistry",
+     "label": "reinforces",
+     "link": [
+      "replaying-it",
+      "reinforces",
+      "stress-chemistry"
+     ]
+    },
+    {
+     "from": "defending-the-self",
+     "to": "naming-and-reframing",
+     "label": "eased by",
+     "link": [
+      "defending-the-self",
+      "eased-by",
+      "naming-and-reframing"
+     ]
+    },
+    {
+     "from": "replaying-it",
+     "to": "lowering-the-shield",
+     "label": "opposite end of",
+     "plain": true,
+     "wrap": 70,
+     "link": [
+      "replaying-it",
+      "opposite-end-of",
+      "lowering-the-shield"
+     ]
+    }
+   ],
+   "twin": [
+    "Why criticism feels like danger is at the top. The alarm and brake networks and the stress chemistry are parts of it.",
+    "Stress chemistry leads to the thinking brain going quiet, which contributes to defending the self. Replaying a hurt reinforces the stress chemistry.",
+    "Defending the self is eased by naming and reframing, and replaying a hurt sits at the opposite end from lowering the shield."
+   ],
+   "honesty": "Each line on this map is a link recorded in the library, with its own wording on the idea pages."
+  },
+  {
+   "id": "d-social-threat",
+   "type": "process",
+   "title": "From a remark to a narrowed mind",
+   "caption": "A typical sequence. The early steps take seconds; the hormone steps take minutes.",
+   "steps": [
+    {
+     "label": "Words arrive",
+     "note": "About a task, felt as about the self"
+    },
+    {
+     "label": "Appraisal",
+     "chip": "meaning",
+     "note": "Is my standing at risk? Can I act?"
+    },
+    {
+     "label": "Salience network flags it",
+     "chip": "brain",
+     "note": "Anterior insula and anterior cingulate"
+    },
+    {
+     "label": "Fast chemistry",
+     "chip": "body",
+     "note": "Noradrenaline in the brain, adrenaline in the body"
+    },
+    {
+     "label": "Slow chemistry",
+     "chip": "body",
+     "note": "Cortisol rises over the next half hour or so"
+    },
+    {
+     "label": "Thinking narrows",
+     "note": "Defend, attack or escape"
+    }
+   ],
+   "twin": [
+    "Step one: words arrive. They are about a task but felt as about the self.",
+    "Step two, a meaning step: a fast appraisal asks whether standing is at risk and whether anything can be done.",
+    "Step three, a brain step: the salience network, built around the anterior insula and anterior cingulate, flags the moment.",
+    "Step four, a body step: noradrenaline rises in the brain and adrenaline in the body.",
+    "Step five, a body step: cortisol rises over the next half hour or so.",
+    "Step six: thinking narrows towards defending, attacking or escaping."
+   ],
+   "honesty": "A teaching sequence drawn for this library from stress and social neuroscience research. Real responses overlap and vary."
+  },
+  {
+   "id": "d-pain-rejection",
+   "type": "comparison",
+   "title": "Physical pain and the pain of rejection",
+   "caption": "Close neighbours in the brain, but not the same process.",
+   "rowHead": "Question",
+   "columns": [
+    "Physical pain",
+    "Rejection"
+   ],
+   "rows": [
+    {
+     "label": "Broad regions active",
+     "cells": [
+      "Anterior cingulate, insula and others",
+      "Overlapping regions, including the anterior cingulate"
+     ]
+    },
+    {
+     "label": "Fine-grained pattern",
+     "cells": [
+      "Its own pattern",
+      "A different pattern in the same regions"
+     ]
+    },
+    {
+     "label": "Pattern predicts the other?",
+     "cells": [
+      "No",
+      "No"
+     ]
+    },
+    {
+     "label": "Is the hurt real?",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "twin": [
+    "A table comparing physical pain and rejection. Both activate overlapping broad regions, including the anterior cingulate.",
+    "Within those regions, each has its own fine-grained pattern, and neither pattern predicts the other. Both hurts are real."
+   ],
+   "honesty": "Original summary of two imaging studies, drawn for this page."
+  },
+  {
+   "id": "d-three-networks",
+   "type": "map",
+   "title": "Three networks and an alarm",
+   "caption": "A diagram of relationships, not a picture of the brain.",
+   "nodes": [
+    {
+     "id": "sal",
+     "x": 100,
+     "y": 10,
+     "w": 160,
+     "h": 60,
+     "label": "Salience network: insula and anterior cingulate",
+     "strong": true
+    },
+    {
+     "id": "dmn",
+     "x": 6,
+     "y": 160,
+     "w": 108,
+     "h": 80,
+     "label": "Default mode network: self and story"
+    },
+    {
+     "id": "amy",
+     "x": 126,
+     "y": 160,
+     "w": 108,
+     "h": 80,
+     "label": "Amygdala: threat detection",
+     "external": true
+    },
+    {
+     "id": "cen",
+     "x": 246,
+     "y": 160,
+     "w": 108,
+     "h": 80,
+     "label": "Central executive network: control"
+    },
+    {
+     "id": "body",
+     "x": 126,
+     "y": 330,
+     "w": 108,
+     "h": 80,
+     "label": "Hypothalamus and brainstem: the body"
+    },
+    {
+     "id": "vm",
+     "x": 246,
+     "y": 330,
+     "w": 108,
+     "h": 92,
+     "label": "Ventromedial prefrontal cortex: safety memory"
+    }
+   ],
+   "edges": [
+    {
+     "from": "sal",
+     "to": "dmn",
+     "label": "switch",
+     "plain": true
+    },
+    {
+     "from": "amy",
+     "to": "sal",
+     "label": "alerts",
+     "plain": true
+    },
+    {
+     "from": "sal",
+     "to": "cen",
+     "label": "switch",
+     "plain": true
+    },
+    {
+     "from": "amy",
+     "to": "body",
+     "label": "drives",
+     "plain": true
+    },
+    {
+     "from": "vm",
+     "to": "amy",
+     "label": "holds back",
+     "plain": true,
+     "wrap": 60
+    }
+   ],
+   "twin": [
+    "The salience network, built around the insula and anterior cingulate, sits at the top and switches attention between the default mode network, which carries self, memory and story, and the central executive network, which carries plans and control.",
+    "The amygdala detects threat and alerts the salience network. It also drives the hypothalamus and brainstem, which change the body.",
+    "The ventromedial prefrontal cortex holds safety memories and holds the amygdala back."
+   ],
+   "honesty": "Original schematic combining the triple network model with threat and extinction research. Arrows show relationships described in reviews, not single wires."
+  },
+  {
+   "id": "d-two-systems",
+   "type": "comparison",
+   "title": "Detecting threat is not the same as feeling fear",
+   "caption": "Two systems that usually work together and can come apart.",
+   "rowHead": "Feature",
+   "columns": [
+    "Threat detection and response",
+    "Conscious feeling of fear"
+   ],
+   "rows": [
+    {
+     "label": "Centre of gravity",
+     "cells": [
+      "Amygdala and connected circuits",
+      "Wider cortical systems"
+     ]
+    },
+    {
+     "label": "Speed",
+     "cells": [
+      "Fast, automatic",
+      "Slower, built from many signals"
+     ]
+    },
+    {
+     "label": "Shows up as",
+     "cells": [
+      "Heart rate, freezing, startle",
+      "'I feel afraid'"
+     ]
+    },
+    {
+     "label": "Can happen without the other?",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "twin": [
+    "Threat detection centres on the amygdala and connected circuits. It is fast and automatic and shows up as changes in heart rate, freezing and startle.",
+    "The conscious feeling of fear depends on wider cortical systems, is slower, and shows up as 'I feel afraid'. Each can happen without the other."
+   ],
+   "honesty": "Original summary of a two-system framework that other researchers debate."
+  },
+  {
+   "id": "d-two-waves",
+   "type": "comparison",
+   "title": "The fast wave and the slow wave",
+   "caption": "The waves overlap; the labels describe their main tendencies.",
+   "rowHead": "Feature",
+   "columns": [
+    "Fast wave",
+    "Slow wave"
+   ],
+   "rows": [
+    {
+     "label": "Main messengers",
+     "cells": [
+      "Noradrenaline, adrenaline, CRH",
+      "Cortisol"
+     ]
+    },
+    {
+     "label": "Receptors",
+     "cells": [
+      "On the cell surface",
+      "Inside the cell, then in the nucleus"
+     ]
+    },
+    {
+     "label": "Starts",
+     "cells": [
+      "Seconds",
+      "Gene effects after an hour or more"
+     ]
+    },
+    {
+     "label": "Lasts",
+     "cells": [
+      "Minutes, while the stressor lasts",
+      "Hours to days"
+     ]
+    },
+    {
+     "label": "Helps with",
+     "cells": [
+      "Alertness, appraisal, action",
+      "Storing the memory, restoring balance"
+     ]
+    }
+   ],
+   "twin": [
+    "The fast wave is carried by noradrenaline, adrenaline and corticotropin-releasing hormone, acting on receptors on the cell surface within seconds and lasting minutes. It supports alertness, appraisal and action.",
+    "The slow wave is carried by cortisol acting on receptors inside the cell that move into the nucleus. Gene effects start after an hour or more and last hours to days, helping store the memory and restore balance."
+   ],
+   "honesty": "Original summary of a review based mostly on rodent studies."
+  },
+  {
+   "id": "d-receptor-occupancy",
+   "type": "layers",
+   "title": "How the two cortisol receptors fill up",
+   "caption": "From quiet rest to a stressful moment.",
+   "layers": [
+    {
+     "label": "Rest, low cortisol",
+     "examples": "Mineralocorticoid receptors mostly occupied; glucocorticoid receptors mostly empty."
+    },
+    {
+     "label": "Daily peak",
+     "examples": "Glucocorticoid receptors begin to fill."
+    },
+    {
+     "label": "Acute stress",
+     "examples": "Glucocorticoid receptors heavily occupied; gene programmes for adaptation switch on."
+    },
+    {
+     "label": "Recovery",
+     "examples": "Feedback through glucocorticoid receptors lowers cortisol; the balance returns."
+    }
+   ],
+   "twin": [
+    "Four layers. At rest, mineralocorticoid receptors are mostly occupied and glucocorticoid receptors mostly empty. At the daily peak, glucocorticoid receptors begin to fill. In acute stress they are heavily occupied and adaptation programmes switch on. In recovery, feedback lowers cortisol and the balance returns."
+   ],
+   "honesty": "Original simplification of receptor research summarised in two reviews, mostly from animal studies."
+  },
+  {
+   "id": "d-receptor-pathway",
+   "type": "process",
+   "title": "From a stress surge to weaker prefrontal networks",
+   "caption": "The signalling path described in animal research on the prefrontal cortex.",
+   "steps": [
+    {
+     "label": "High noradrenaline and dopamine",
+     "note": "Uncontrollable stress"
+    },
+    {
+     "label": "α1 and D1 receptors",
+     "chip": "receptors",
+     "note": "Stimulated strongly"
+    },
+    {
+     "label": "Calcium, PKC, cAMP, PKA",
+     "chip": "signals",
+     "note": "Feed-forward signalling inside the neuron"
+    },
+    {
+     "label": "HCN and KCNQ channels open",
+     "chip": "channels",
+     "note": "On dendritic spines near synapses"
+    },
+    {
+     "label": "Network connections weaken",
+     "note": "Working memory fades"
+    },
+    {
+     "label": "Reflexive circuits win",
+     "note": "Amygdala, habits, senses"
+    }
+   ],
+   "twin": [
+    "Step one: uncontrollable stress releases high levels of noradrenaline and dopamine.",
+    "Step two, receptors: α1 and D1 receptors are stimulated strongly.",
+    "Step three, signals: calcium and protein kinase C, and cAMP and protein kinase A, signal inside the neuron.",
+    "Step four, channels: HCN and KCNQ potassium channels open on dendritic spines near synapses.",
+    "Step five: network connections weaken and working memory fades.",
+    "Step six: reflexive circuits, the amygdala, habits and the senses, win control."
+   ],
+   "honesty": "Original diagram of a pathway described in expert reviews of mostly monkey and rodent research. Human evidence is largely indirect."
+  },
+  {
+   "id": "d-reflective-reflexive",
+   "type": "comparison",
+   "title": "Reflective and reflexive control",
+   "caption": "High stress chemistry tips the balance to the right.",
+   "rowHead": "Feature",
+   "columns": [
+    "Reflective",
+    "Reflexive"
+   ],
+   "rows": [
+    {
+     "label": "Main circuits",
+     "cells": [
+      "Prefrontal networks",
+      "Amygdala, striatal habits, senses"
+     ]
+    },
+    {
+     "label": "Speed",
+     "cells": [
+      "Slower",
+      "Fast"
+     ]
+    },
+    {
+     "label": "Good at",
+     "cells": [
+      "Holding another view, planning",
+      "Quick reactions, well-practised routines"
+     ]
+    },
+    {
+     "label": "In an argument",
+     "cells": [
+      "'What is she worried about?'",
+      "The old script, word for word"
+     ]
+    }
+   ],
+   "twin": [
+    "Reflective control relies on prefrontal networks. It is slower and good at holding another view and planning: 'What is she worried about?'",
+    "Reflexive control relies on the amygdala, striatal habits and the senses. It is fast and good at quick reactions and practised routines: the old script, word for word."
+   ],
+   "honesty": "Original summary drawn for this page from reviews of stress and habit research."
+  },
+  {
+   "id": "d-defense-ladder",
+   "type": "classification",
+   "title": "A ladder of defenses",
+   "caption": "One research tradition's grouping, from less to more mature.",
+   "root": {
+    "label": "Ways the mind protects the self",
+    "children": [
+     {
+      "label": "Mature",
+      "note": "linked with better adaptation",
+      "children": [
+       {
+        "label": "Humour"
+       },
+       {
+        "label": "Anticipation"
+       },
+       {
+        "label": "Sublimation"
+       },
+       {
+        "label": "Conscious suppression"
+       }
+      ]
+     },
+     {
+      "label": "Middle",
+      "note": "common in everyday stress",
+      "children": [
+       {
+        "label": "Intellectualising"
+       },
+       {
+        "label": "Displacement"
+       },
+       {
+        "label": "Reaction formation"
+       }
+      ]
+     },
+     {
+      "label": "Immature",
+      "note": "more common in personality difficulties",
+      "children": [
+       {
+        "label": "Projection"
+       },
+       {
+        "label": "Acting out"
+       },
+       {
+        "label": "Passive aggression"
+       },
+       {
+        "label": "Fantasy"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree of defenses in three groups. Mature defenses, linked with better adaptation: humour, anticipation, sublimation and conscious suppression.",
+    "Middle defenses, common in everyday stress: intellectualising, displacement and reaction formation.",
+    "Immature defenses, more common in personality difficulties: projection, acting out, passive aggression and fantasy."
+   ],
+   "honesty": "Original grouping based on the hierarchy described in clinical research. Other traditions use different groupings, and anyone can use any of these under pressure."
+  },
+  {
+   "id": "d-bias-groups",
+   "type": "comparison",
+   "title": "The self-serving bias is everywhere, but not the same size",
+   "caption": "Words, not numbers, here; the numbers are on the evidence card.",
+   "rowHead": "Group",
+   "columns": [
+    "Size of the bias"
+   ],
+   "rows": [
+    {
+     "label": "US samples",
+     "cells": [
+      "Largest"
+     ]
+    },
+    {
+     "label": "Other Western samples",
+     "cells": [
+      "Large"
+     ]
+    },
+    {
+     "label": "Asian samples",
+     "cells": [
+      "Smaller"
+     ]
+    },
+    {
+     "label": "Samples with depression",
+     "cells": [
+      "Smallest"
+     ]
+    }
+   ],
+   "twin": [
+    "A table of the self-serving bias by group: largest in US samples, large in other Western samples, smaller in Asian samples and smallest in samples with depression."
+   ],
+   "honesty": "Original summary of one meta-analysis. Group averages hide large individual differences."
+  },
+  {
+   "id": "d-replay-loop",
+   "type": "loop",
+   "title": "The replay loop",
+   "caption": "Each turn makes the next more likely. The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "The scene returns",
+     "note": "A reminder or a quiet moment"
+    },
+    {
+     "label": "The feeling returns",
+     "note": "Anger or hurt, as if now"
+    },
+    {
+     "label": "The body rises",
+     "note": "Blood pressure, heart rate, cortisol"
+    },
+    {
+     "label": "The verdict hardens",
+     "note": "'They always', 'they never'"
+    }
+   ],
+   "signals": [
+    "replayed",
+    "felt in the body",
+    "searched for proof"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     1,
+     0
+    ],
+    "label": "A harder verdict makes the next replay easier",
+    "sign": "+"
+   },
+   "twin": [
+    "The scene returns and is replayed, bringing the feeling back as if it were happening now.",
+    "The feeling is felt in the body: blood pressure, heart rate and cortisol rise.",
+    "The mind searches for proof and the verdict hardens.",
+    "A dashed line runs back to the feeling and the scene, each marked with a plus sign: a harder verdict makes the next replay easier."
+   ],
+   "honesty": "A teaching model built from research on rumination and its effects on the body. The loop as a whole has not been tested."
+  },
+  {
+   "id": "d-regulation-path",
+   "type": "process",
+   "title": "Five points to shape a feeling",
+   "caption": "Earlier points can prevent a storm; later points help in the middle of one.",
+   "steps": [
+    {
+     "label": "Choose the situation",
+     "note": "Time and place"
+    },
+    {
+     "label": "Change the situation",
+     "note": "Side by side, phones away"
+    },
+    {
+     "label": "Direct attention",
+     "chip": "careful",
+     "note": "Distraction helps; dwelling hurts"
+    },
+    {
+     "label": "Change the meaning",
+     "chip": "strongest",
+     "note": "Reinterpret or step back"
+    },
+    {
+     "label": "Shape the response",
+     "note": "Breathe slowly; hiding feelings has costs"
+    }
+   ],
+   "twin": [
+    "Point one: choose the situation, its time and place.",
+    "Point two: change the situation, for example sitting side by side with phones away.",
+    "Point three, marked careful: direct attention. Distraction helps for a while; dwelling on the hurt makes it worse.",
+    "Point four, marked strongest: change the meaning by reinterpreting or stepping back.",
+    "Point five: shape the response, such as breathing slowly. Hiding feelings has costs."
+   ],
+   "honesty": "Drawn from the process model of emotion regulation, with labels based on one meta-analysis of laboratory studies."
+  },
+  {
+   "id": "d-labeling-map",
+   "type": "map",
+   "title": "How naming a feeling may calm the alarm",
+   "caption": "A pathway proposed from one imaging study, drawn as relationships.",
+   "nodes": [
+    {
+     "id": "word",
+     "x": 100,
+     "y": 10,
+     "w": 160,
+     "h": 52,
+     "label": "Putting the feeling into words",
+     "strong": true
+    },
+    {
+     "id": "rvl",
+     "x": 100,
+     "y": 120,
+     "w": 160,
+     "h": 62,
+     "label": "Right ventrolateral prefrontal cortex"
+    },
+    {
+     "id": "mp",
+     "x": 100,
+     "y": 240,
+     "w": 160,
+     "h": 52,
+     "label": "Medial prefrontal cortex"
+    },
+    {
+     "id": "am",
+     "x": 100,
+     "y": 350,
+     "w": 160,
+     "h": 52,
+     "label": "Amygdala response falls",
+     "external": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "word",
+     "to": "rvl",
+     "label": "engages",
+     "plain": true
+    },
+    {
+     "from": "rvl",
+     "to": "mp",
+     "label": "via",
+     "plain": true
+    },
+    {
+     "from": "mp",
+     "to": "am",
+     "label": "damps",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "Putting a feeling into words engages the right ventrolateral prefrontal cortex, which works via the medial prefrontal cortex to damp the amygdala's response."
+   ],
+   "honesty": "Original diagram of a pathway proposed in one study. The direction of influence was inferred from statistics, not tested directly."
+  },
+  {
+   "id": "d-receiving-steps",
+   "type": "process",
+   "title": "Hearing criticism without collapsing",
+   "caption": "A practical sequence drawn for this library.",
+   "steps": [
+    {
+     "label": "Notice the sting",
+     "note": "Name it to yourself"
+    },
+    {
+     "label": "Buy a little time",
+     "note": "'Let me think about that'"
+    },
+    {
+     "label": "Steady the self",
+     "chip": "values",
+     "note": "One remark does not decide your worth"
+    },
+    {
+     "label": "Get the specifics",
+     "note": "Ask for an example"
+    },
+    {
+     "label": "Sort it",
+     "note": "Accurate, partly, see it differently"
+    },
+    {
+     "label": "Respond",
+     "note": "Own what is true, say what you will do"
+    }
+   ],
+   "twin": [
+    "Step one: notice the sting and name it to yourself.",
+    "Step two: buy a little time by saying you want to think about it.",
+    "Step three, a values step: steady the self. One remark does not decide your worth.",
+    "Step four: ask for a specific example.",
+    "Step five: sort what is accurate, partly accurate, or seen differently.",
+    "Step six: respond by owning what is true and saying what you will do."
+   ],
+   "honesty": "A teaching sequence drawn for this library from self-affirmation, self-distancing and emotion regulation research. The sequence itself has not been tested."
+  },
+  {
+   "id": "d-affirmation-chart",
+   "type": "chart",
+   "title": "Self-affirmation: small but reliable effects",
+   "caption": "Each dot is a pooled effect size; the bar is the 95% confidence interval. Further right means a bigger benefit.",
+   "axis": {
+    "min": 0,
+    "max": 0.5,
+    "zero": 0,
+    "ticks": [
+     0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ],
+    "lowLabel": "Left edge: no effect",
+    "zeroLabel": "bigger benefit →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of self-affirmation before health messages (Epton and colleagues, 2015)",
+     "rows": [
+      {
+       "label": "Accepting the message",
+       "fact": "f-epton-accept"
+      },
+      {
+       "label": "Intending to change",
+       "fact": "f-epton-intent"
+      },
+      {
+       "label": "Changing behaviour",
+       "fact": "f-epton-behav"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three pooled effects of self-affirmation.",
+    "Accepting the message: {{fact:f-epton-accept}}.",
+    "Intending to change: {{fact:f-epton-intent}}.",
+    "Changing behaviour: {{fact:f-epton-behav}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. All intervals are above zero, and all effects are small."
+  },
+  {
+   "id": "d-def-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Three decades of research on stress, defenses and emotion regulation.",
+   "events": [
+    {
+     "year": "1993",
+     "sourceId": "s-kirschbaum-1993",
+     "title": "A standard social stress test",
+     "text": "Clemens Kirschbaum and colleagues describe a laboratory test built on public speaking in front of judges."
+    },
+    {
+     "year": "1994",
+     "sourceId": "s-vaillant-1994",
+     "title": "Mature and immature defenses",
+     "text": "George Vaillant argues that defensive style helps clinicians understand personality difficulties."
+    },
+    {
+     "year": "2002",
+     "sourceId": "s-bushman-2002",
+     "title": "Venting tested",
+     "text": "Brad Bushman tests whether venting anger releases it."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-eisenberger-2003",
+     "title": "Does rejection hurt?",
+     "text": "Naomi Eisenberger and colleagues scan people as they are left out of a game."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-butler-2003",
+     "title": "The cost of hiding feelings",
+     "text": "Emily Butler and colleagues show that suppression affects both people in a conversation."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-gross-john-2003",
+     "title": "Reappraisal and suppression",
+     "text": "James Gross and Oliver John compare two everyday regulation habits."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-dickerson-2004",
+     "title": "What raises cortisol",
+     "text": "Sally Dickerson and Margaret Kemeny identify social judgment and lack of control."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-mezulis-2004",
+     "title": "The self-serving bias measured",
+     "text": "Amy Mezulis and colleagues pool hundreds of studies across ages and cultures."
+    },
+    {
+     "year": "2005",
+     "sourceId": "s-dekloet-2005",
+     "title": "Two receptors, one switch",
+     "text": "Ron de Kloet and colleagues describe how cortisol's two receptors steer adaptation."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-brosschot-2006",
+     "title": "Perseverative cognition",
+     "text": "Jos Brosschot and colleagues propose that worry prolongs stress in the body."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-lieberman-2007",
+     "title": "Putting feelings into words",
+     "text": "Matthew Lieberman and colleagues show that labelling calms the amygdala."
+    },
+    {
+     "year": "2009",
+     "sourceId": "s-joels-2009",
+     "title": "The stress symphony",
+     "text": "Marian Joëls and Tallie Baram describe the timing of stress messengers."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-menon-2011",
+     "title": "Three networks",
+     "text": "Vinod Menon proposes the triple network model."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-webb-2012",
+     "title": "Which strategies work",
+     "text": "Thomas Webb and colleagues compare regulation strategies across hundreds of experiments."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-woo-2014",
+     "title": "Pain and rejection apart",
+     "text": "Choong-Wan Woo and colleagues find distinct patterns for physical and social pain."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-arnsten-2015",
+     "title": "Molecular insults to thinking",
+     "text": "Amy Arnsten sets out how stress chemistry weakens prefrontal networks."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-ledoux-2016",
+     "title": "Two systems",
+     "text": "Joseph LeDoux and Daniel Pine separate threat detection from the feeling of fear."
+    }
+   ],
+   "twin": [
+    "A timeline from a standard social stress test and the ladder of defenses in the early nineteen-nineties, through work on rejection, suppression, cortisol and the self-serving bias, to network models, receptor pathways and the two-system view of fear."
+   ],
+   "honesty": "A selection of landmarks cited on these pages, not a complete history."
+  }
+ ]
+}

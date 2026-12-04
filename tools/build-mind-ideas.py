@@ -97,6 +97,12 @@ class Library:
         self.question_list = self.questions['questions']
         self.book_list = self.book_maps['books']
         self.book = {b['id']: b for b in self.book_list}
+        # Scientific names that contain digits (receptor names such as D1) are declared once in the hub.
+        # They are names, not numbers, so they pass the number rule; anything else with a digit still fails.
+        self.named_terms = self.hub.get('namedTerms', [])
+        for term in self.named_terms:
+            require(re.search(r'[A-Za-z\u0370-\u03ff]', term) and len(term) <= 12, 'Named term must be a short name with letters, not a number: ' + term)
+        self.named_re = re.compile('|'.join(re.escape(t) for t in sorted(self.named_terms, key=len, reverse=True))) if self.named_terms else None
         self.input_hash = hashlib.sha256(b''.join(self.raw[n] for n in FILES + tuple(self.optional))).hexdigest()
         self.check()
 
@@ -106,6 +112,8 @@ class Library:
             require(fact_id in self.fact, where + ' names an unknown number record: ' + fact_id)
             self.used_facts.add(fact_id)
         loose = ALLOWED_NUMBERS.sub('', TOKEN.sub('', value))
+        if self.named_re:
+            loose = self.named_re.sub('', loose)
         require(not re.search(r'\d', loose), where + ' has a number typed into the text; move it to facts.json: ' + value[:90])
         require(not GURMUKHI.search(value), where + ' must be English: ' + value[:60])
 

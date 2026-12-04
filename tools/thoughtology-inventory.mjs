@@ -10,3 +10,11 @@ export const TL_DOORS = ['index', 'questions', 'map', 'lab-shared-reality', 'evi
 export const TL_HTML = [...TL_ORDER, ...TL_DOORS].map(key => TL_ROOT + key + '.html').sort();
 export const TL_APPLICATION = [...TL_HTML, ...TL_CONTENT, TL_ROOT + 'thoughtology.css', TL_ROOT + 'catalog.json'].sort();
 export const TL_STYLESHEETS = ['../room.css', '../ideas/ideas.css', 'thoughtology.css'];
+
+// Later modules live in sibling folders, psychology/thoughtology-<name>/, and
+// share module one's stylesheet. Each is checked by tests/thoughtology-modules.mjs.
+export const TL_MODULES = [
+  {room: 'psychology/thoughtology-defense', title: 'Under pressure: the science of defensive thinking', ideas: 8},
+];
+export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
+export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];

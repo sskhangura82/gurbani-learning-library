@@ -1,0 +1,337 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "alarm-and-brake",
+   "rel": "is-part-of",
+   "to": "sting-of-criticism",
+   "statement": "The alarm networks are part of why criticism stings."
+  },
+  {
+   "from": "stress-chemistry",
+   "rel": "is-part-of",
+   "to": "sting-of-criticism",
+   "statement": "The stress chemistry is part of the response to criticism."
+  },
+  {
+   "from": "stress-chemistry",
+   "rel": "leads-to",
+   "to": "thinking-goes-offline",
+   "statement": "High stress chemistry leads to weaker prefrontal networks.",
+   "evidence": [
+    "ev-catechol-pfc"
+   ]
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "contributes-to",
+   "to": "defending-the-self",
+   "statement": "With reflective control weakened, fast defensive habits are more likely.",
+   "evidence": [
+    "ev-habit-shift"
+   ]
+  },
+  {
+   "from": "replaying-it",
+   "rel": "reinforces",
+   "to": "stress-chemistry",
+   "statement": "Replaying a hurt keeps restarting the stress response.",
+   "evidence": [
+    "ev-perseverative"
+   ]
+  },
+  {
+   "from": "defending-the-self",
+   "rel": "eased-by",
+   "to": "naming-and-reframing",
+   "statement": "Naming and reinterpreting feelings reduces the need for automatic defenses.",
+   "evidence": [
+    "ev-affect-labeling",
+    "ev-strategies"
+   ]
+  },
+  {
+   "from": "replaying-it",
+   "rel": "opposite-end-of",
+   "to": "lowering-the-shield",
+   "statement": "Replay hardens the verdict; lowering the shield opens it to new information."
+  },
+  {
+   "from": "sting-of-criticism",
+   "rel": "learn-first",
+   "to": "alarm-and-brake",
+   "statement": "Learn the networks before the sting makes full sense."
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "distinct-from",
+   "to": "defending-the-self",
+   "statement": "Losing your train of thought is a state of the brain; defending the self is a protective strategy."
+  },
+  {
+   "from": "lowering-the-shield",
+   "rel": "eased-by",
+   "to": "naming-and-reframing",
+   "statement": "Stepping back from the self makes criticism easier to hear.",
+   "evidence": [
+    "ev-self-distancing"
+   ]
+  },
+  {
+   "from": "naming-and-reframing",
+   "rel": "often-confused-with",
+   "to": "defending-the-self",
+   "statement": "Reframing can look like making excuses. Reframing changes meaning; excuses move blame."
+  },
+  {
+   "from": "sting-of-criticism",
+   "rel": "leads-to",
+   "to": "stress-chemistry",
+   "statement": "Being judged without control is the strongest laboratory trigger for cortisol.",
+   "evidence": [
+    "ev-social-evaluative"
+   ]
+  },
+  {
+   "from": "alarm-and-brake",
+   "rel": "goes-with",
+   "to": "replaying-it",
+   "statement": "Self-focused default mode activity goes with rumination in depression.",
+   "evidence": [
+    "ev-rumination-dmn"
+   ]
+  },
+  {
+   "from": "replaying-it",
+   "rel": "distinct-from",
+   "to": "naming-and-reframing",
+   "statement": "Replaying circles the hurt; naming it once and reinterpreting moves on."
+  },
+  {
+   "from": "defending-the-self",
+   "rel": "eased-by",
+   "to": "lowering-the-shield",
+   "statement": "Affirming core values reduces defensive resistance.",
+   "evidence": [
+    "ev-self-affirmation"
+   ]
+  },
+  {
+   "from": "sting-of-criticism",
+   "rel": "explained-in",
+   "to": "idea-stress-response",
+   "statement": "The stress response in full."
+  },
+  {
+   "from": "sting-of-criticism",
+   "rel": "explained-in",
+   "to": "bb-pain-mind-social",
+   "statement": "Pain, the mind and social life."
+  },
+  {
+   "from": "alarm-and-brake",
+   "rel": "explained-in",
+   "to": "bb-emotion-circuits",
+   "statement": "Emotion circuits in more depth."
+  },
+  {
+   "from": "alarm-and-brake",
+   "rel": "explained-in",
+   "to": "bb-brain-networks",
+   "statement": "Large-scale networks and their limits."
+  },
+  {
+   "from": "alarm-and-brake",
+   "rel": "explained-in",
+   "to": "bb-threat-responses",
+   "statement": "Freeze, fight, flight and appeasement."
+  },
+  {
+   "from": "alarm-and-brake",
+   "rel": "explained-in",
+   "to": "tl-mind-network",
+   "statement": "The self-and-other network from module one."
+  },
+  {
+   "from": "stress-chemistry",
+   "rel": "explained-in",
+   "to": "idea-hpa-axis",
+   "statement": "The hormone axis step by step."
+  },
+  {
+   "from": "stress-chemistry",
+   "rel": "explained-in",
+   "to": "bb-hypothalamus-hpa",
+   "statement": "The hypothalamus and the stress hormone axis."
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "explained-in",
+   "to": "idea-stress-pfc",
+   "statement": "The prefrontal cortex under stress, with the inverted-U curve."
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "explained-in",
+   "to": "bb-monoamine-systems",
+   "statement": "Dopamine, serotonin and noradrenaline in context."
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "explained-in",
+   "to": "bb-prefrontal-executive",
+   "statement": "Executive functions and the prefrontal cortex."
+  },
+  {
+   "from": "thinking-goes-offline",
+   "rel": "explained-in",
+   "to": "bb-stress-and-thinking",
+   "statement": "Stress and thinking."
+  },
+  {
+   "from": "defending-the-self",
+   "rel": "explained-in",
+   "to": "topic-ego-defenses",
+   "statement": "The full topic on ego defenses."
+  },
+  {
+   "from": "defending-the-self",
+   "rel": "explained-in",
+   "to": "bkx-defenses-function",
+   "statement": "What defenses do, in a book study."
+  },
+  {
+   "from": "defending-the-self",
+   "rel": "explained-in",
+   "to": "theme-defensiveness",
+   "statement": "Defensiveness as a theme."
+  },
+  {
+   "from": "replaying-it",
+   "rel": "explained-in",
+   "to": "theme-anger-resentment",
+   "statement": "Anger and resentment as a theme."
+  },
+  {
+   "from": "replaying-it",
+   "rel": "explained-in",
+   "to": "tl-expectation-resentment",
+   "statement": "How an unmet expectation becomes resentment."
+  },
+  {
+   "from": "naming-and-reframing",
+   "rel": "explained-in",
+   "to": "topic-emotion-regulation",
+   "statement": "The full topic on emotion regulation."
+  },
+  {
+   "from": "lowering-the-shield",
+   "rel": "explained-in",
+   "to": "topic-shame-compassion",
+   "statement": "Shame and self-compassion."
+  }
+ ]
+}

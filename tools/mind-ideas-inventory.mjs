@@ -18,6 +18,6 @@ export const IDEAS_ALLOWED_ADDITIONS = [
   /^tests\/mind-ideas(?:-browser)?\.mjs$/, /^docs\/mind-ideas\//, /^evidence\/mind-ideas\//,
   // Thoughtology module one is built on this lane with the same builder.
   // Its own scope is declared in tools/thoughtology-inventory.mjs.
-  /^psychology\/thoughtology\//, /^tools\/thoughtology-inventory\.mjs$/, /^tests\/thoughtology\.mjs$/, /^docs\/thoughtology\//, /^evidence\/thoughtology\//,
+  /^psychology\/thoughtology\//, /^psychology\/thoughtology-[a-z]+\//, /^tests\/thoughtology-modules\.mjs$/, /^tools\/thoughtology-inventory\.mjs$/, /^tests\/thoughtology\.mjs$/, /^docs\/thoughtology\//, /^evidence\/thoughtology\//,
 ];
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
