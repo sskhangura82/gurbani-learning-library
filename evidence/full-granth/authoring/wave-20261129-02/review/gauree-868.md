@@ -1,4 +1,4 @@
-# Whom is Kabir asking to listen? · ਕਬੀਰ ਜੀ ਸੁਣਨ ਲਈ ਕਿਸ ਨੂੰ ਆਖਦੇ ਹਨ?
+# The head that once wore a turban · ਜਿਸ ਸਿਰ ਉੱਤੇ ਪੱਗ ਸੀ
 
 **Unpublished authoring draft.** Bhagat Kabir Ji, Raag Gauree, Ang 330. All formal review pending.
 
@@ -24,39 +24,51 @@
 
 **Rows 1–8**
 
-Someone once took time to tie a beautiful turban. A crow now rubs its beak on the same head. The picture is hard to stay with. Kabir Ji stays with it long enough to turn the question about pride upon his own mind.
+Someone once took great care to tie a turban. Crows now rub their beaks on that same head. Kabir Ji asks his own mind what its pride in body and wealth will come to. After this two-stanza shabad comes a count of the thirty-five padas in the preceding Gauree Guaareeree sequence.
 
-ਕਦੇ ਕਿਸੇ ਨੇ ਸਮਾਂ ਲਾ ਕੇ ਸੋਹਣੀ ਪੱਗ ਬੰਨ੍ਹੀ ਸੀ। ਹੁਣ ਉਸੇ ਸਿਰ ਉੱਤੇ ਕਾਂ ਆਪਣੀ ਚੁੰਝ ਰਗੜਦਾ ਹੈ। ਇਸ ਦ੍ਰਿਸ਼ ਕੋਲ ਠਹਿਰਨਾ ਔਖਾ ਹੈ। ਕਬੀਰ ਜੀ ਇਸੇ ਕੋਲ ਠਹਿਰ ਕੇ ਮਾਣ ਦਾ ਸਵਾਲ ਆਪਣੇ ਮਨ ਵੱਲ ਮੋੜਦੇ ਹਨ।
+ਕਦੇ ਇਸ ਸਿਰ ਉੱਤੇ ਬੜੇ ਚਾਅ ਨਾਲ ਪੱਗ ਬੰਨ੍ਹੀ ਜਾਂਦੀ ਸੀ। ਹੁਣ ਇਸੇ ਸਿਰ ਉੱਤੇ ਕਾਂ ਚੁੰਝਾਂ ਰਗੜਦੇ ਹਨ। ਕਬੀਰ ਜੀ ਆਪਣੇ ਮਨ ਨੂੰ ਪੁੱਛਦੇ ਹਨ ਕਿ ਦੇਹ ਤੇ ਧਨ ਦਾ ਮਾਣ ਕਿੱਥੋਂ ਤਕ ਨਿਭੇਗਾ। ਇਸ ਦੋ ਬੰਦਾਂ ਵਾਲੇ ਸ਼ਬਦ ਪਿੱਛੋਂ ਗਉੜੀ ਗੁਆਰੇਰੀ ਦੇ ਹੁਣ ਤੱਕ ਆਏ ਪੈਂਤੀ ਪਦਿਆਂ ਦਾ ਜੋੜ ਦਿੱਤਾ ਹੈ।
 
 ## Detailed · ਤੁਕਾਂ ਦੀ ਵਿਚਾਰ
 
 **Rows 1–8**
 
-The care in ਰਚਿ ਰਚਿ slows our reading. Then ਸਵਾਰਹਿ gives another creature the action of grooming. The refrain asks about pride in body and wealth and neglect of Naam. In the last stanza the person addressed is explicitly my mind. A closing count of thirty-five padas follows the shabad in this edition.
+Read ਰਚਿ ਰਚਿ slowly to feel the care once spent tying the turban. Then notice the beaks. The refrain asks why the mind clings to its pride and fails to hold fast to Ram Naam. In the closing address, ਮਨ ਮੇਰੇ, the speaker includes himself in the mortal condition he has just described. The tally that follows is a line of Sri Guru Granth Sahib Ji.
 
-ਰਚਿ ਰਚਿ ਵਿਚ ਸਜਾਉਣ ਨੂੰ ਲੱਗਾ ਸਮਾਂ ਸੁਣਦਾ ਹੈ। ਫਿਰ ਸਵਾਰਹਿ ਦਾ ਕੰਮ ਕਿਸੇ ਹੋਰ ਜੀਵ ਕੋਲ ਆ ਜਾਂਦਾ ਹੈ। ਰਹਾਉ ਵਿਚ ਦੇਹ ਤੇ ਧਨ ਦੇ ਮਾਣ ਅਤੇ ਨਾਮ ਨੂੰ ਪੱਕਾ ਨਾ ਕਰਨ ਬਾਰੇ ਸਵਾਲ ਹੈ। ਅਖ਼ੀਰਲੇ ਬੰਦ ਵਿਚ ਸੁਣਨ ਵਾਲੇ ਦਾ ਨਾਂ ਸਾਫ਼ ਹੈ, ਮਨ ਮੇਰੇ। ਇਸ ਸਰੂਪ ਵਿਚ ਸ਼ਬਦ ਪਿੱਛੋਂ ਪੈਂਤੀ ਪਦਿਆਂ ਦੀ ਗਿਣਤੀ ਆਉਂਦੀ ਹੈ।
+ਰਚਿ ਰਚਿ ਨੂੰ ਹੌਲੀ ਪੜ੍ਹੋ ਤਾਂ ਪੱਗ ਬੰਨ੍ਹਣ ਵੇਲੇ ਲਾਇਆ ਚਾਅ ਮਹਿਸੂਸ ਹੁੰਦਾ ਹੈ। ਫਿਰ ਕਾਵਾਂ ਦੀਆਂ ਚੁੰਝਾਂ ਵੱਲ ਧਿਆਨ ਦਿਓ। ਰਹਾਉ ਵਿਚ ਪੁੱਛਿਆ ਹੈ ਕਿ ਮਨ ਦੇਹ ਤੇ ਧਨ ਦਾ ਮਾਣ ਕਿਉਂ ਕਰਦਾ ਹੈ ਤੇ ਰਾਮ ਨਾਮ ਨੂੰ ਪੱਕਾ ਕਿਉਂ ਨਹੀਂ ਫੜਦਾ। ਅੰਤ ਵਿਚ ਮਨ ਮੇਰੇ ਆਖ ਕੇ ਕਬੀਰ ਜੀ ਆਪਣੀ ਦੇਹ ਦਾ ਹਾਲ ਵੀ ਇਸੇ ਵਿਚ ਗਿਣਦੇ ਹਨ। ਇਸ ਪਿੱਛੋਂ ਆਉਂਦੀ ਗਿਣਤੀ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਤੁਕ ਹੈ।
 
 ## Deep study · ਡੂੰਘੀ ਵਿਚਾਰ
 
 **Rows 1–8**
 
-The two commentaries retain the bodily force of the image. Faridkot makes explicit the crow sharpening its beak. Sahib Singh lets the echo of arranging and grooming carry the reversal. Read the closing address before reading the opening again. The speaker places himself within the same mortal future as the person first observed.
+Sahib Singh draws attention to what the crows do to the head that once received such care. Faridkot gives a close physical picture of a crow sharpening its beak. Now read the word ਹਵਾਲ alongside the opening. The speaker who saw another person’s condition sees his own future in it. In the two digital sources the tally is grouped on different sides of a boundary. Both preserve its words.
 
-ਦੋਵੇਂ ਟੀਕੇ ਸਿਰ ਤੇ ਚੁੰਝ ਦੇ ਚਿੱਤਰ ਨੂੰ ਸਰੀਰ ਨਾਲ ਜੋੜ ਕੇ ਪੜ੍ਹਦੇ ਹਨ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਚੁੰਝ ਤਿੱਖੀ ਕਰਨ ਦੀ ਗੱਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿਚ ਦੋ ਵਾਰ ਆਉਂਦਾ ਸੰਵਾਰਨ ਦਾ ਭਾਵ ਇਹ ਉਲਟਾਅ ਸੁਣਾਉਂਦਾ ਹੈ। ਪਹਿਲੀ ਤੁਕ ਮੁੜ ਪੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਮਨ ਮੇਰੇ ਸੁਣੋ। ਜਿਸ ਦਾ ਹਾਲ ਪਹਿਲਾਂ ਵੇਖਿਆ, ਬੋਲਣ ਵਾਲਾ ਆਪਣੇ ਆਪ ਨੂੰ ਵੀ ਉਸੇ ਅੰਤ ਵਿਚ ਗਿਣਦਾ ਹੈ।
+ਸਾਹਿਬ ਸਿੰਘ ਉਸ ਸਿਰ ਉੱਤੇ ਕਾਵਾਂ ਦੀਆਂ ਚੁੰਝਾਂ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦੇ ਹਨ ਜਿਸ ਨੂੰ ਕਦੇ ਇੰਨੇ ਚਾਅ ਨਾਲ ਸੰਵਾਰਿਆ ਜਾਂਦਾ ਸੀ। ਫਰੀਦਕੋਟੀ ਟੀਕੇ ਵਿਚ ਇਕ ਕਾਂ ਦੀ ਚੁੰਝ ਤਿੱਖੀ ਕਰਨ ਦਾ ਦ੍ਰਿਸ਼ ਹੋਰ ਖੋਲ੍ਹਿਆ ਹੈ। ਹੁਣ ਹਵਾਲ ਨੂੰ ਪਹਿਲੀ ਤੁਕ ਨਾਲ ਜੋੜ ਕੇ ਪੜ੍ਹੋ। ਕਿਸੇ ਹੋਰ ਦਾ ਹਾਲ ਦੇਖਣ ਵਾਲੇ ਨੂੰ ਇਸ ਵਿਚ ਆਪਣਾ ਆਉਣ ਵਾਲਾ ਕੱਲ੍ਹ ਦਿੱਸਦਾ ਹੈ। ਦੋ ਡਿਜ਼ਿਟਲ ਸਰੋਤ ਗਿਣਤੀ ਵਾਲੀ ਤੁਕ ਨੂੰ ਵੱਖਰੇ ਸ਼ਬਦ-ਸਮੂਹਾਂ ਵਿਚ ਰੱਖਦੇ ਹਨ। ਦੋਹਾਂ ਵਿਚ ਤੁਕ ਮੌਜੂਦ ਹੈ।
 
 ## Words in context · ਸ਼ਬਦਾਂ ਦੀ ਸਮਝ
 
 **ਹਵਾਲ**
 
-Condition or fate. Here the word carries what was seen in another person back to the speaker’s own mind.
+Condition or fate. What the speaker sees in someone else is brought home to his own mind.
 
-ਹਾਲ ਜਾਂ ਦਸ਼ਾ। ਜੋ ਹਾਲ ਕਿਸੇ ਹੋਰ ਦਾ ਵੇਖਿਆ ਸੀ, ਇਹ ਸ਼ਬਦ ਉਹੀ ਗੱਲ ਆਪਣੇ ਮਨ ਵੱਲ ਮੋੜਦਾ ਹੈ।
+ਹਾਲ ਜਾਂ ਦਸ਼ਾ। ਜੋ ਹਾਲ ਕਿਸੇ ਹੋਰ ਦਾ ਵੇਖਿਆ ਸੀ, ਉਹੀ ਗੱਲ ਹੁਣ ਆਪਣੇ ਮਨ ਨੂੰ ਸਮਝਾਈ ਹੈ।
+
+**ਪਾਗ**
+
+A turban. The opening draws attention to the care taken in tying it.
+
+ਪੱਗ। ਮੁੱਢਲੀ ਤੁਕ ਇਸ ਨੂੰ ਬੰਨ੍ਹਣ ਵੇਲੇ ਲਾਏ ਚਾਅ ਵੱਲ ਧਿਆਨ ਦਿਵਾਉਂਦੀ ਹੈ।
+
+**ਦ੍ਰਿੜੑੀਆ**
+
+Held firmly, here in a question about keeping Ram Naam in the heart.
+
+ਪੱਕਾ ਕੀਤਾ। ਇੱਥੇ ਸਵਾਲ ਰਾਮ ਦਾ ਨਾਮ ਹਿਰਦੇ ਵਿਚ ਵਸਾਉਣ ਬਾਰੇ ਹੈ।
 
 ## Teach-back · ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿਚ
 
-How does ਮਨ ਮੇਰੇ change the way you hear the question about wealth and the body?
+How do the words ਮਨ ਮੇਰੇ change whom you hear the question about pride addressing?
 
-ਮਨ ਮੇਰੇ ਸੁਣਨ ਨਾਲ ਦੇਹ ਤੇ ਧਨ ਬਾਰੇ ਸਵਾਲ ਦਾ ਰੁਖ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?
+ਮਨ ਮੇਰੇ ਸੁਣ ਕੇ ਤੁਹਾਨੂੰ ਮਾਣ ਬਾਰੇ ਸਵਾਲ ਕਿਸ ਵੱਲ ਮੁੜਦਾ ਜਾਪਦਾ ਹੈ?
 
 ## Sources
 

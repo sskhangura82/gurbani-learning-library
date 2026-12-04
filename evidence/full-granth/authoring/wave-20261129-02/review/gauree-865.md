@@ -1,4 +1,4 @@
-# What the mouth asks for at the end · ਅੰਤ ਵਿਚ ਮੂੰਹ ਕੀ ਮੰਗਦਾ ਹੈ
+# Seeing Hari before death · ਮੌਤ ਤੋਂ ਪਹਿਲਾਂ ਹਰਿ ਦੇ ਦਰਸ਼ਨ
 
 **Unpublished authoring draft.** Bhagat Kabir Ji, Raag Gauree, Ang 329. All formal review pending.
 
@@ -26,39 +26,51 @@
 
 **Rows 1–9**
 
-Think of all the tastes one mouth has known. Kabir Ji brings us from that familiar pleasure to a funeral and then lets us hear a prayer. The one who prays asks to see the Divine’s feet. Listen for the difference between a mouth that enjoys a gift and a mouth that asks for its Giver.
+In this Gauree shabad, a mouth that once tasted five rich foods now has a funeral brand brought to it. Kabir Ji speaks as a living person who has seen that sight. He asks Ram Rai, the sovereign Lord, to lift the grief of burning and dwelling in the womb. His final request has an order to it. Let me see Your feet first. Then even the messenger of death may come.
 
-ਸੋਚੋ ਇਕ ਮੂੰਹ ਨੇ ਕਿੰਨੇ ਸੁਆਦ ਚੱਖੇ ਹਨ। ਕਬੀਰ ਜੀ ਉਸ ਜਾਣੇ-ਪਛਾਣੇ ਸੁਆਦ ਤੋਂ ਸਾਨੂੰ ਸਸਕਾਰ ਤੱਕ ਲਿਆਉਂਦੇ ਹਨ ਤੇ ਫਿਰ ਅਰਦਾਸ ਸੁਣਾਉਂਦੇ ਹਨ। ਅਰਦਾਸ ਕਰਨ ਵਾਲਾ ਹਰਿ ਦੇ ਚਰਨਾਂ ਦਾ ਦਰਸ਼ਨ ਮੰਗਦਾ ਹੈ। ਪਹਿਲਾਂ ਮੂੰਹ ਦਾਤ ਦਾ ਸੁਆਦ ਲੈਂਦਾ ਹੈ, ਅੰਤ ਵਿਚ ਦਾਤਾਰ ਨੂੰ ਮਿਲਣਾ ਲੋਚਦਾ ਹੈ।
+ਗਉੜੀ ਦੇ ਇਸ ਸ਼ਬਦ ਵਿਚ ਜਿਸ ਮੂੰਹ ਨੇ ਪੰਜੇ ਉੱਤਮ ਪਦਾਰਥ ਖਾਧੇ ਸਨ, ਹੁਣ ਉਸ ਨੂੰ ਚੁਆਤੀ ਲਾਈ ਜਾ ਰਹੀ ਹੈ। ਇਹ ਦ੍ਰਿਸ਼ ਵੇਖ ਕੇ ਕਬੀਰ ਜੀ ਰਾਮ ਰਾਇ ਅੱਗੇ ਬੇਨਤੀ ਕਰਦੇ ਹਨ ਕਿ ਸੜਨ ਤੇ ਗਰਭ ਵਿਚ ਵੱਸਣ ਦਾ ਇਹ ਦੁੱਖ ਕੱਟ ਦਿਉ। ਅਖ਼ੀਰ ਵਿਚ ਉਹ ਪਹਿਲਾਂ ਹਰਿ ਦੇ ਚਰਨਾਂ ਦਾ ਦਰਸ਼ਨ ਮੰਗਦੇ ਹਨ। ਫਿਰ ਭਾਵੇਂ ਜਮ ਆ ਜਾਵੇ।
 
 ## Detailed · ਤੁਕਾਂ ਦੀ ਵਿਚਾਰ
 
 **Rows 1–9**
 
-The repeated word ਮੁਖ holds together two sights, fine food received and a funeral flame brought near. The refrain calls burning and dwelling in the womb one grief. Burial and cremation follow as two ways a body passes out of our keeping. Kabir’s last request leaves the time of death to the One he addresses.
+Twice the opening names the mouth. The same body once received fine food and now receives fire. The refrain brings the sight home to the speaker. He names fire and the womb together as one grief. Some burn the dead and some bury them. Neither custom settles the question that matters to him. The words ਪਾਛੈ ਤੇ put the encounter with Jam after the sight of Hari’s feet.
 
-ਮੁਖ ਦੀ ਦੁਹਰਾਈ ਦੋ ਦ੍ਰਿਸ਼ਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਇਸੇ ਮੂੰਹ ਨੇ ਚੰਗੇ ਪਦਾਰਥ ਖਾਧੇ ਤੇ ਇਸੇ ਕੋਲ ਚੁਆਤੀ ਲਿਆਂਦੀ ਗਈ। ਰਹਾਉ ਵਿਚ ਸੜਨ ਤੇ ਗਰਭ ਵਿਚ ਵੱਸਣ ਨੂੰ ਇਕ ਦੁੱਖ ਆਖਿਆ ਹੈ। ਅੱਗੇ ਦੇਹ ਨੂੰ ਸਾੜਨ ਤੇ ਦੱਬਣ ਦੋਹਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਅਖ਼ੀਰ ਵਿਚ ਕਬੀਰ ਜੀ ਮੌਤ ਦਾ ਵੇਲਾ ਉਸੇ ਦੇ ਹੱਥ ਛੱਡਦੇ ਹਨ ਜਿਸ ਦੇ ਚਰਨਾਂ ਦਾ ਦਰਸ਼ਨ ਮੰਗਿਆ ਹੈ।
+ਮੁੱਢ ਵਿਚ ਦੋ ਵਾਰੀ ਮੂੰਹ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਜਿਸ ਦੇਹ ਨੇ ਚੰਗੇ ਪਦਾਰਥ ਖਾਧੇ ਸਨ, ਉਸੇ ਨੂੰ ਅੱਗ ਲੱਗਦੀ ਹੈ। ਰਹਾਉ ਵਿਚ ਕਬੀਰ ਜੀ ਅੱਗ ਤੇ ਗਰਭ ਦੇ ਵਾਸ ਨੂੰ ਇਕੱਠਿਆਂ ਆਪਣਾ ਇਕ ਦੁੱਖ ਆਖਦੇ ਹਨ। ਕੋਈ ਦੇਹ ਨੂੰ ਸਾੜਦਾ ਹੈ, ਕੋਈ ਮਿੱਟੀ ਵਿਚ ਦੱਬਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਦਾ ਸਵਾਲ ਅੰਤਮ ਰਸਮ ਨਾਲ ਹੱਲ ਨਹੀਂ ਹੁੰਦਾ। ਪਾਛੈ ਤੇ ਆਖ ਕੇ ਉਹ ਜਮ ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਹਰਿ ਦੇ ਚਰਨਾਂ ਦਾ ਦਰਸ਼ਨ ਮੰਗਦੇ ਹਨ।
 
 ## Deep study · ਡੂੰਘੀ ਵਿਚਾਰ
 
 **Rows 1–9**
 
-Sahib Singh hears the fire of craving in the refrain, binding a person to repeated birth. Faridkot hears the fire of death paired with the pain of birth. Go back to the fire at the mouth in the first stanza, then read the closing willingness to face Jam. The two readings illuminate different parts of this movement. Neither turns the prayer into a request for a longer life.
+Sahib Singh reads the fire in the refrain as craving that burns through repeated birth. Faridkot hears the fire of death alongside the pain of birth. Follow each reading back to the funeral brand and forward to the speaker’s willingness to face Jam. What he longs for is darshan, the sight of the One to whom he speaks.
 
-ਸਾਹਿਬ ਸਿੰਘ ਰਹਾਉ ਦੀ ਅੱਗ ਵਿਚ ਤ੍ਰਿਸ਼ਨਾ ਪੜ੍ਹਦੇ ਹਨ ਜਿਸ ਨਾਲ ਮੁੜ ਮੁੜ ਜਨਮ ਦਾ ਗੇੜ ਜੁੜਦਾ ਹੈ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਮੌਤ ਦੀ ਅੱਗ ਨੂੰ ਜਨਮ ਦੇ ਦੁੱਖ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪਹਿਲੇ ਬੰਦ ਵਿਚ ਮੂੰਹ ਕੋਲ ਲਾਈ ਅੱਗ ਤੇ ਅਖ਼ੀਰ ਵਿਚ ਜਮ ਦੇ ਆਉਣ ਨੂੰ ਕਬੂਲ ਕਰਨ ਵਾਲੇ ਬੋਲ ਮੁੜ ਪੜ੍ਹੋ। ਦੋਵੇਂ ਅਰਥ ਇਸ ਚਾਲ ਦੇ ਵੱਖਰੇ ਪੱਖ ਖੋਲ੍ਹਦੇ ਹਨ। ਅਰਦਾਸ ਵਿਚ ਲੰਮੀ ਉਮਰ ਦੀ ਥਾਂ ਦਰਸ਼ਨ ਦੀ ਤਾਂਘ ਹੈ।
+ਸਾਹਿਬ ਸਿੰਘ ਰਹਾਉ ਦੀ ਅੱਗ ਨੂੰ ਤ੍ਰਿਸ਼ਨਾ ਦੀ ਅੱਗ ਸਮਝਦੇ ਹਨ ਜੋ ਜਨਮ ਮਰਨ ਦੇ ਗੇੜ ਵਿਚ ਸਾੜਦੀ ਹੈ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਮੌਤ ਦੀ ਅੱਗ ਤੇ ਜਨਮ ਦਾ ਦੁੱਖ ਇਕੱਠੇ ਪੜ੍ਹਦਾ ਹੈ। ਦੋਵੇਂ ਅਰਥ ਲੈ ਕੇ ਪਹਿਲਾਂ ਚੁਆਤੀ ਵਾਲੀ ਤੁਕ ਵੱਲ, ਫਿਰ ਜਮ ਨੂੰ ਮਿਲਣ ਦੀ ਤਿਆਰੀ ਵੱਲ ਮੁੜੋ। ਕਬੀਰ ਜੀ ਜਿਸ ਅੱਗੇ ਬੇਨਤੀ ਕਰਦੇ ਹਨ, ਉਸੇ ਦੇ ਦਰਸ਼ਨ ਦੀ ਤਾਂਘ ਰੱਖਦੇ ਹਨ।
 
 ## Words in context · ਸ਼ਬਦਾਂ ਦੀ ਸਮਝ
 
 **ਲੂਕਟ**
 
-A burning brand brought near at cremation. It changes what we see when the mouth is named a second time.
+A burning brand brought to the mouth at cremation.
 
-ਸਸਕਾਰ ਵੇਲੇ ਲਾਈ ਚੁਆਤੀ। ਮੂੰਹ ਦਾ ਦੂਜੀ ਵਾਰ ਜ਼ਿਕਰ ਹੋਣ ਨਾਲ ਇਹ ਚਿੱਤਰ ਪਹਿਲੇ ਸੁਆਦ ਨੂੰ ਨਵਾਂ ਅਰਥ ਦਿੰਦਾ ਹੈ।
+ਸਸਕਾਰ ਵੇਲੇ ਮੂੰਹ ਨੂੰ ਲਾਈ ਜਾਣ ਵਾਲੀ ਚੁਆਤੀ।
+
+**ਪਾਂਚਉ ਅੰਮ੍ਰਿਤ**
+
+Five choice foods, recalling the pleasures of a living mouth.
+
+ਪੰਜ ਉੱਤਮ ਪਦਾਰਥ, ਜਿਨ੍ਹਾਂ ਦਾ ਜਿਉਂਦਾ ਮਨੁੱਖ ਸੁਆਦ ਲੈਂਦਾ ਹੈ।
+
+**ਜਮੁ**
+
+Jam, the messenger or figure of death addressed in the final request.
+
+ਜਮ, ਮੌਤ ਦਾ ਦੂਤ, ਜਿਸ ਨੂੰ ਭੇਜਣ ਦੀ ਗੱਲ ਅੰਤਲੀ ਬੇਨਤੀ ਵਿਚ ਆਉਂਦੀ ਹੈ।
 
 ## Teach-back · ਆਪਣੇ ਸ਼ਬਦਾਂ ਵਿਚ
 
-What can the speaker now face after asking to see Hari’s feet?
+What must come before the messenger of death in Kabir Ji’s request?
 
-ਹਰਿ ਦੇ ਚਰਨਾਂ ਦਾ ਦਰਸ਼ਨ ਮੰਗ ਕੇ ਬੋਲਣ ਵਾਲਾ ਹੁਣ ਕਿਸ ਦਾ ਸਾਹਮਣਾ ਕਰਨ ਨੂੰ ਤਿਆਰ ਹੈ?
+ਕਬੀਰ ਜੀ ਦੀ ਬੇਨਤੀ ਵਿਚ ਜਮ ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਕੀ ਹੋਵੇ?
 
 ## Sources
 
