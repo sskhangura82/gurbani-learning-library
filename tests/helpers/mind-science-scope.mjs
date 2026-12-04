@@ -7,6 +7,8 @@ import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {SCIENCE_PARENT,SCIENCE_VERSION,SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_TOPICS,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_INPUTS,SCIENCE_OUTPUTS,SCIENCE_ADDITIONS,SCIENCE_NEW_TOOLS,SCIENCE_EDITABLE_TOOLS,SCIENCE_OFFLINE_ASSETS} from '../../tools/mind-science-inventory.mjs';
 import {COURSE_VERSION,COURSE_PARENT,COURSE_HTML,COURSE_OFFLINE_ASSETS} from '../../tools/mind-course-inventory.mjs';
+// Draft learning modules registered once in tools/learning-modules.mjs.
+import {LEARNING_ADDITIONS,LEARNING_PAGES,LEARNING_TOOLS,LEARNING_CSP} from '../../tools/learning-modules.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name));
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:256*1024*1024});
@@ -22,8 +24,8 @@ export function scienceParentBytes(name){
  return Buffer.from(parentBlobs.get(name));
 }
 const parentApplication=[...tree.keys()].filter(application).sort();
-const expectedApplication=[...parentApplication,...SCIENCE_ADDITIONS].sort();
-const expectedTools=[...[...tree.keys()].filter(x=>x.startsWith('tools/')),...SCIENCE_NEW_TOOLS].sort();
+const expectedApplication=[...parentApplication,...SCIENCE_ADDITIONS,...LEARNING_ADDITIONS].sort();
+const expectedTools=[...[...tree.keys()].filter(x=>x.startsWith('tools/')),...SCIENCE_NEW_TOOLS,...LEARNING_TOOLS].sort();
 const editableTools=new Set(SCIENCE_EDITABLE_TOOLS);
 const CSP="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const BEGIN='<!-- mind-connected-learning:start -->',END='<!-- mind-connected-learning:end -->';
@@ -51,6 +53,20 @@ export async function mindScienceScope({readFile=read,listFiles=files}={}){
  for(const [name,digest] of Object.entries(pins)){
   assert.equal(sha(await current(name)),digest,name+' exact reviewed connected tooling');
   assert.equal(sha(await read(name)),digest,name+' exact reviewed on-disk connected tooling');
+ }
+ // Registered learning modules: their tooling is byte-pinned, and every page
+ // is script-free under the same closed policy, with no embeds or inputs.
+ const learningPins=JSON.parse(await read('tests/fixtures/learning-module-tool-digests.json'));
+ assert.deepEqual(Object.keys(learningPins).sort(),[...LEARNING_TOOLS],'Exact reviewed learning-module tool pin set');
+ for(const [name,digest] of Object.entries(learningPins)){
+  assert.equal(sha(await current(name)),digest,name+' exact reviewed learning-module tooling');
+  assert.equal(sha(await read(name)),digest,name+' exact reviewed on-disk learning-module tooling');
+ }
+ for(const name of LEARNING_PAGES){
+  const s=(await current(name)).toString();
+  assert.equal((s.match(/<script\b/gi)||[]).length,0,name+' learning pages are script-free');
+  assert.deepEqual(policies(s),[LEARNING_CSP],name+' exact script-free learning CSP');
+  assert.equal(/<(?:iframe|audio|video|form|input|textarea|foreignObject|object|embed)\b|\son\w+\s*=|javascript:/i.test(s),false,name+' no embeds, handlers or personal-data inputs');
  }
  for(const name of COURSE_HTML){
   const s=(await current(name)).toString();
@@ -89,7 +105,7 @@ print(json.dumps({p:connection_block(Path.cwd(),p) for p in c},ensure_ascii=Fals
    assert.ok(stat.isFile()&&!stat.isSymbolicLink(),name+' ordinary inherited tool file');
    assert.equal(Boolean(stat.mode&0o111),tree.get(name).mode==='100755',name+' inherited tool executable mode');
   }
-  if(editableTools.has(name)||SCIENCE_NEW_TOOLS.includes(name))continue;
+  if(editableTools.has(name)||SCIENCE_NEW_TOOLS.includes(name)||LEARNING_TOOLS.includes(name))continue;
   assert.equal(blob(await current(name)),tree.get(name).oid,name+' exact inherited tooling bytes');
  }
  let archives=0;

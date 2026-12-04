@@ -31,6 +31,12 @@ jobs:
           node --test tests/mind-science.mjs
           node --test tests/mind-courses.mjs
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs
+      - name: Verify draft learning modules and their registry
+        run: |
+          for room in psychology/ideas psychology/thoughtology psychology/thoughtology-defense psychology/thoughtology-talk psychology/thoughtology-calm; do
+            python3 -B tools/build-mind-ideas.py --room "$room" --check
+          done
+          PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs
       - name: Install the browser test tool
         run: |
           npm install --no-save --package-lock=false playwright@1.62.1
