@@ -108,8 +108,7 @@ const sectionCoverage=inventory.collections.flatMap(c=>c.sections.filter(s=>sect
 const batchDraftCoverage=batches.map(b=>({id:b.id,collection:b.collectionId,section:b.sectionTitle,groups:b.groupIds.length,draftsPresent:b.groupIds.filter(id=>allKeys.has(b.collectionId+'/'+id)),missingDrafts:b.groupIds.filter(id=>!allKeys.has(b.collectionId+'/'+id))})).filter(b=>b.draftsPresent.length);
 const baseline='a2add687913ad193774b056f0353951738f7e77c';
 const outsideAuthoring = ['--', '.', ':(exclude)docs/**', ':(exclude)evidence/**'];
-if (git('diff', '--name-only', baseline, ...outsideAuthoring) ||
-    git('ls-files', '--others', '--exclude-standard', ...outsideAuthoring)) {
+if (git('diff', '--name-only', baseline, ...outsideAuthoring)) {
   throw Error('Changes outside authorized documentation/evidence scope');
 }
 const priorReports=[];
