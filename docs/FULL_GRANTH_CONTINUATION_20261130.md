@@ -4,10 +4,12 @@
 
 Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). The [verified manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) and [manuscript index](../evidence/full-granth/authoring/wave-20261129-02/README.md) identify the exact original rows, teaching groups, manuscript hashes and review state.
 
-| Granth | Written groups | Written source rows | Additional groups for 25% | Additional rows for 25% |
+| Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,705 / 5,549 (30.73%) | 15,960 / 60,555 (26.36%) | 0 | 0 |
-| Sri Dasam Granth Sahib Ji | 1,436 / 5,470 (26.25%) | 20,226 / 67,758 (29.85%) | 0 | 0 |
+| Sri Guru Granth Sahib Ji | 1,705 / 5,549 (30.73%) | 15,960 / 60,555 (26.36%) | 1,070 | 14,318 |
+| Sri Dasam Granth Sahib Ji | 1,443 / 5,470 (26.38%) | 20,311 / 67,758 (29.98%) | 1,292 | 13,568 |
+
+Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. New Kabir studies in Gauree cover groups 861–864. The Krishna Avtar sequence now continues through group 992, chhand 1660, where the two sides wake after the night on the field.
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
@@ -16,12 +18,14 @@ The written waves count distinct pinned source rows. The admissions DMP and LLL 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | 766 | XHP | 3 | 766–805, 834–850, 865–905 |
-| Chaubees Avtaar | 986 | 3YY | 45 | 986–1030, 1041–1498 |
+| Chaubees Avtaar | 993 | GVV | 13 | 993–1030, 1041–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
 
 The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.
+
+The combined family reader was checked at 390 × 844 in a simulated phone browser. Thirteen passages, including all seven newly written Krishna Avtar groups, displayed both languages at all three depths. Source navigation, saved-place reload and rejection of a modified draft passed. All 13 Full Granth curriculum and intake regression tests passed. Physical iPhone and qualified content review remain open.
 
 ## December 1 historical checkpoint
 
