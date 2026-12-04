@@ -132,6 +132,7 @@ def loop(did, d, ctx):
             y += 40
     # The feedback path leaves the named signal, runs up the right edge and
     # points back into each target with a minus sign: it turns them down.
+    # A loop that feeds itself instead sets "sign": "+".
     fx, start = 330, mids[fb['fromSignal']]
     tops = [centres[t] for t in fb['targets']]
     sig_w = len(signals[fb['fromSignal']]) * 7.4
@@ -140,7 +141,7 @@ def loop(did, d, ctx):
     for top in tops:
         out.append(arrow(fx, top, x + bw + 22, top, 'dg-feedback'))
         out.append('<circle class="dg-minus" cx="%s" cy="%s" r="9"/>' % (r(x + bw + 12), r(top)))
-        out.append(text(x + bw + 12, top + 4.5, ['−'], 'dg-minustext', 'middle'))
+        out.append(text(x + bw + 12, top + 4.5, [fb.get('sign', '−')], 'dg-minustext', 'middle'))
     label = wrap(fb['label'], 84, 12.5)
     ly = (max(tops) + start) / 2 - len(label) * 8 + 8
     out.append(text(fx - 8, ly, label, 'dg-fbtext', 'end', 16))

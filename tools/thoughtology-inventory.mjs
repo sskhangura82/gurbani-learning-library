@@ -1,0 +1,12 @@
+// Thoughtology, module one: The private mind and the shared world.
+// Built with tools/build-mind-ideas.py --room psychology/thoughtology on top
+// of the Mind Library idea-page lane. English only, by the founder's decision
+// of 4 December 2026.
+export const TL_ROOT = 'psychology/thoughtology/';
+export const TL_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs']
+  .map(name => TL_ROOT + 'content/' + name + '.json');
+export const TL_ORDER = ['private-plan', 'thought-or-said', 'feels-obvious', 'common-ground', 'taking-vs-getting', 'mind-network', 'expectation-resentment', 'closing-loop'];
+export const TL_DOORS = ['index', 'questions', 'map', 'lab-shared-reality', 'evidence', 'sources'];
+export const TL_HTML = [...TL_ORDER, ...TL_DOORS].map(key => TL_ROOT + key + '.html').sort();
+export const TL_APPLICATION = [...TL_HTML, ...TL_CONTENT, TL_ROOT + 'thoughtology.css', TL_ROOT + 'catalog.json'].sort();
+export const TL_STYLESHEETS = ['../room.css', '../ideas/ideas.css', 'thoughtology.css'];

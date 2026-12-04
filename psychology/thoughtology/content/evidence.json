@@ -1,0 +1,423 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-source-monitoring",
+   "category": "established",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review and theoretical framework",
+   "claim": "Memories are not stored with a label saying where they came from. People judge the source from the qualities of the memory, and those judgments can be wrong.",
+   "who": "Decades of memory experiments in healthy adults, older adults and people with memory disorders, summarised in a major review.",
+   "did": "Brought together studies of recognising, recalling and attributing memories to their sources, including imagination, eyewitness reports and confabulation.",
+   "found": "Source judgments rely on perceptual detail, context and the traces of thinking, use flexible criteria, and are open to error and disruption. Frontal brain regions play a particular part.",
+   "cannot": "It explains kinds of error. It cannot say whether a particular memory, in a particular argument, is accurate.",
+   "sourceIds": [
+    "s-johnson-1993",
+    "s-johnson-raye-1981"
+   ]
+  },
+  {
+   "id": "ev-imagination-inflation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Two laboratory experiments",
+   "claim": "Imagining an action several times can make people remember doing it when they did not.",
+   "who": "Adult volunteers in a laboratory.",
+   "did": "Participants heard, performed or imagined simple actions, then later imagined some actions again one, three or five times before a memory test.",
+   "found": "The more often an action was imagined, the more often people later remembered having performed it, even for actions they had only heard or never met in the first session.",
+   "cannot": "The actions were simple, like breaking a toothpick. The study did not test plans or conversations between people who know each other.",
+   "sourceIds": [
+    "s-goff-1998"
+   ]
+  },
+  {
+   "id": "ev-prospective-rpfc",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of brain imaging studies",
+   "claim": "Holding an intention to act later engages the front-most part of the prefrontal cortex.",
+   "who": "Healthy adults in brain imaging studies of prospective memory.",
+   "did": "Reviewed imaging studies in which people performed one task while holding an intention to do something else when a cue appeared.",
+   "found": "Activity in the rostral prefrontal cortex was consistently linked with creating, keeping and carrying out delayed intentions, together with parietal regions and the anterior cingulate.",
+   "cannot": "Imaging shows which regions are active during laboratory tasks. It does not explain why a particular person forgot a particular plan.",
+   "sourceIds": [
+    "s-burgess-2011"
+   ]
+  },
+  {
+   "id": "ev-not-lying",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Common belief tested against memory research",
+   "claim": "If someone sincerely insists they told you something you never heard, they must be lying.",
+   "who": "The memory research summarised on this page.",
+   "did": "Compared the belief with what is known about source errors and imagination inflation.",
+   "found": "Sincere people regularly misjudge the source of memories, including mistaking imagined acts for real ones. Lying means knowingly saying what is false, and these errors are not knowing.",
+   "cannot": "This does not mean people never lie. It means certainty and disagreement alone are not evidence of deception.",
+   "sourceIds": [
+    "s-johnson-1993",
+    "s-goff-1998"
+   ]
+  },
+  {
+   "id": "ev-curse-knowledge",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory experiment",
+   "claim": "Knowing how something turned out makes it harder to reason about what someone without that knowledge believes.",
+   "who": "Adult university students.",
+   "did": "Gave adults a sensitive version of a false-belief task, in which they had to predict where a person who had not seen a change would look.",
+   "found": "Adults showed a curse-of-knowledge bias similar to young children's difficulty, and the bias was larger when the outcome seemed plausible.",
+   "cannot": "One task in one group of students. The size of the bias in daily life is not known.",
+   "sourceIds": [
+    "s-birch-2007",
+    "s-camerer-1989"
+   ]
+  },
+  {
+   "id": "ev-transparency",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Three sets of laboratory experiments",
+   "claim": "People overestimate how much others can see of their inner states, such as nervousness, disgust or lying.",
+   "who": "Adult volunteers.",
+   "did": "Asked people to hide a feeling or tell a lie, then compared how detectable they expected to be with how often observers actually detected it.",
+   "found": "People expected their inner states to show more than they did, which the authors explained as adjusting too little from one's own experience.",
+   "cannot": "Short laboratory tasks with strangers as observers.",
+   "sourceIds": [
+    "s-gilovich-1998"
+   ]
+  },
+  {
+   "id": "ev-anchoring",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Five experiments",
+   "claim": "People imagine another person's view by starting from their own and adjusting, and they tend to stop adjusting too soon.",
+   "who": "Adult volunteers.",
+   "did": "Measured how people estimated others' perceptions, how fast they did it, and how time pressure and incentives changed the estimates.",
+   "found": "Estimates stayed close to people's own view; the bias grew under time pressure, shrank with a reason to be accurate, and adjustment stopped once an answer seemed plausible.",
+   "cannot": "Laboratory judgments; the size of the bias in relationships is not known.",
+   "sourceIds": [
+    "s-epley-2004"
+   ]
+  },
+  {
+   "id": "ev-email-overconfidence",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Five experiments",
+   "claim": "People believe their written messages convey tone, such as sarcasm or seriousness, better than they do.",
+   "who": "University students, mostly working in pairs.",
+   "did": "Senders wrote or spoke statements meant to sound sarcastic, serious, funny or sad, and predicted how many their partner would read correctly.",
+   "found": "Senders were overconfident, especially in writing, where readers did little better than chance. The last two studies traced this to egocentrism: senders hear their own intended tone in the words.",
+   "cannot": "Students and short statements. Longer messages and familiar shorthand between close partners were not tested in depth.",
+   "sourceIds": [
+    "s-kruger-2005"
+   ]
+  },
+  {
+   "id": "ev-speaker-overestimate",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory experiments",
+   "claim": "Speakers overestimate how well their listeners understand what they meant.",
+   "who": "Adult volunteers.",
+   "did": "Speakers said ambiguous sentences while trying to convey one meaning, then estimated whether the listener understood it.",
+   "found": "Speakers expected to be understood more often than they were. Informed overhearers did not make the same overestimate.",
+   "cannot": "Ambiguous sentences chosen for the experiment, not natural conversation.",
+   "sourceIds": [
+    "s-keysar-henly-2002"
+   ]
+  },
+  {
+   "id": "ev-egocentric-listener",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Eye-tracking experiments",
+   "claim": "Listeners first interpret what they hear from their own point of view, then correct using what they know the speaker knows.",
+   "who": "Adult volunteers following spoken instructions.",
+   "did": "Tracked eye movements while people moved objects at a speaker's request, including objects the speaker could not see.",
+   "found": "Listeners looked at objects the speaker could not see, considering them as the meaning before correcting.",
+   "cannot": "A laboratory task with objects. The correction usually succeeded, so most of the time the bias was brief.",
+   "sourceIds": [
+    "s-keysar-2000"
+   ]
+  },
+  {
+   "id": "ev-grounding",
+   "category": "established",
+   "kind": "theory",
+   "inference": "definition",
+   "design": "Theory of conversation",
+   "claim": "Common ground is built in conversation through signals that a message has been understood well enough for the purpose.",
+   "who": "Analysis of conversation in many settings.",
+   "did": "Described how speakers and listeners present, accept and repair what is said until both believe it is understood.",
+   "found": "Grounding is a joint activity, and the effort put into it depends on the medium and on how much a mistake would cost.",
+   "cannot": "A theory that names the process. It does not measure how often grounding fails in families.",
+   "sourceIds": [
+    "s-clark-brennan-1991"
+   ]
+  },
+  {
+   "id": "ev-perspective-getting",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Series of experiments",
+   "claim": "Imagining another person's perspective does not reliably make people more accurate about them; asking them does.",
+   "who": "Adult volunteers, including people predicting a spouse's activity preferences and attitudes.",
+   "did": "Across {{fact:f-eyal-experiments}}, compared people told to take another's perspective with people given no instruction, then tested getting perspective through conversation.",
+   "found": "Perspective taking did not consistently improve accuracy and sometimes lowered it while raising confidence. Asking the person did improve accuracy.",
+   "cannot": "The accuracy tasks were specific. Empathy and warmth were not the outcome, and perspective taking may still help with those.",
+   "sourceIds": [
+    "s-eyal-2018"
+   ]
+  },
+  {
+   "id": "ev-mind-reading-love",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Common belief tested against experiments",
+   "claim": "People who truly care about each other can read each other's unspoken thoughts and needs.",
+   "who": "The perspective and transparency experiments summarised on this page.",
+   "did": "Compared the belief with tests of how well people, including spouses, predict another's thoughts and preferences.",
+   "found": "Even spouses were not made accurate by imagining harder, and people consistently overrate how much their inner states show.",
+   "cannot": "This does not say partners know nothing about each other. Familiarity helps with some judgments; it does not replace saying what you need.",
+   "sourceIds": [
+    "s-eyal-2018",
+    "s-gilovich-1998"
+   ]
+  },
+  {
+   "id": "ev-hypermentalizing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Reading too much into other people's intentions, called hypermentalizing, is linked with many kinds of mental health difficulty, not only borderline personality disorder.",
+   "who": "{{fact:f-mclaren-scope}}.",
+   "did": "Pooled studies that measured hypermentalizing with a film-based test of social understanding.",
+   "found": "Hypermentalizing went with psychopathology overall ({{fact:f-mclaren-all}}), and the link was not significantly stronger for borderline personality disorder ({{fact:f-mclaren-bpd}}) than for other disorders ({{fact:f-mclaren-other}}).",
+   "cannot": "One test, mostly in Western samples; the authors note it may not capture cultural variation. An association does not show cause.",
+   "sourceIds": [
+    "s-mclaren-2022"
+   ]
+  },
+  {
+   "id": "ev-tom-network",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of brain imaging",
+   "claim": "Thinking about other people's mental states reliably engages a core network: the medial prefrontal cortex and the temporoparietal junction on both sides.",
+   "who": "Healthy adults across many brain imaging studies of theory of mind.",
+   "did": "Grouped imaging studies by task type and looked for regions active across all of them.",
+   "found": "All task groups overlapped in the medial prefrontal cortex and both posterior temporoparietal junctions; the precuneus, temporal lobes and inferior frontal gyri varied by task.",
+   "cannot": "Imaging shows where activity rises on average, not what each region computes.",
+   "sourceIds": [
+    "s-schurz-2014"
+   ]
+  },
+  {
+   "id": "ev-self-projection",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of brain imaging",
+   "claim": "The brain network used to think about other minds overlaps heavily with the network used to remember our own past and imagine our future.",
+   "who": "Healthy adults across imaging studies of memory, imagining the future, navigation, theory of mind and rest.",
+   "did": "Combined separate meta-analyses and looked for regions they shared.",
+   "found": "Autobiographical memory and theory of mind, studied separately before, showed extensive overlap, including the medial prefrontal cortex, posterior cingulate, precuneus and temporoparietal junction.",
+   "cannot": "Overlap in location does not prove the same process. That we read others through ourselves is an interpretation the overlap fits, not a finding it proves.",
+   "sourceIds": [
+    "s-spreng-2009"
+   ]
+  },
+  {
+   "id": "ev-tpj-stim",
+   "category": "promising",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Randomised laboratory experiment with brain stimulation",
+   "claim": "Mild electrical stimulation of the right temporoparietal junction improved people's control of self and other perspectives.",
+   "who": "Healthy adult volunteers.",
+   "did": "Gave excitatory, inhibitory or sham stimulation before imitation, perspective-taking and self-referential tasks.",
+   "found": "Excitatory stimulation improved performance on tasks that required switching between one's own and another's view, but not on a self-referential task.",
+   "cannot": "One study with laboratory tasks. It is not a treatment and needs independent repetition.",
+   "sourceIds": [
+    "s-santiesteban-2012"
+   ]
+  },
+  {
+   "id": "ev-stress-pfc",
+   "category": "supported",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Expert review, mostly animal research",
+   "claim": "Uncontrollable stress quickly weakens the prefrontal networks that hold information in mind, while faster threat and habit systems strengthen.",
+   "who": "Monkeys and rats for cell-level work; humans for behaviour and imaging.",
+   "did": "Reviewed how high levels of stress chemicals change signalling inside prefrontal nerve cells.",
+   "found": "Even mild uncontrollable stress can rapidly impair prefrontal abilities; high noradrenaline and dopamine act through receptors and signalling pathways that weaken network connections.",
+   "cannot": "Most cell-level detail is from animals. It explains a tendency; it cannot say that a particular argument was caused by stress chemistry.",
+   "sourceIds": [
+    "s-arnsten-2009"
+   ]
+  },
+  {
+   "id": "ev-rejection-sensitivity",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Four studies, including an experiment and studies of couples",
+   "claim": "People who anxiously expect rejection are quicker to see intentional rejection in ambiguous or insensitive behaviour.",
+   "who": "Students and people starting romantic relationships.",
+   "did": "Measured anxious expectations of rejection, tested reactions to an ambiguous rejection in the laboratory, and followed couples.",
+   "found": "Rejection-sensitive people perceived intentional rejection more readily, and they and their partners were less satisfied with their relationships.",
+   "cannot": "Mostly young adults in the United States. The measures capture a tendency, not a fixed trait.",
+   "sourceIds": [
+    "s-downey-1996"
+   ]
+  },
+  {
+   "id": "ev-attributions",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of experimental, clinical and long-term studies",
+   "claim": "Dissatisfied partners tend to explain each other's behaviour in ways that cast it in a negative light, and these explanations may in turn affect satisfaction.",
+   "who": "Married couples in many studies.",
+   "did": "Reviewed studies of the explanations spouses give for each other's behaviour, and the evidence on which comes first.",
+   "found": "Distressed spouses made more negative attributions, for example seeing a lapse as stable, global and intended; experimental and longitudinal data suggested attributions can influence satisfaction.",
+   "cannot": "Mostly married couples in Western countries. Cause runs in both directions and is hard to separate.",
+   "sourceIds": [
+    "s-bradbury-1990"
+   ]
+  },
+  {
+   "id": "ev-emotional-reasoning",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory experiment with patients and controls",
+   "claim": "People with anxiety disorders tend to take their own anxiety as evidence of danger, a pattern called emotional reasoning.",
+   "who": "Adults with several anxiety disorders and a small control group.",
+   "did": "Rated the danger in short scripts that varied objective danger and whether the person in the script felt anxious.",
+   "found": "Patients judged situations more dangerous when the script mentioned an anxious response, even when objective safety was the same. Controls did not.",
+   "cannot": "One experiment with written scripts; emotional reasoning about other people's intentions was not tested directly.",
+   "sourceIds": [
+    "s-arntz-1995",
+    "s-beck-1979"
+   ]
+  },
+  {
+   "id": "ev-demand-withdraw",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "The pattern in which one person presses for discussion or change and the other withdraws goes with worse outcomes for both.",
+   "who": "{{fact:f-schrodt-scope}}.",
+   "did": "Pooled studies linking demand-withdraw to individual, relationship and communication outcomes.",
+   "found": "Across the studies the overall association was moderate ({{fact:f-schrodt-r}}), with similar sizes whichever partner was demanding, and stronger in distressed couples.",
+   "cannot": "Mostly associations measured at one time; the pattern may follow distress as well as cause it.",
+   "sourceIds": [
+    "s-schrodt-2014"
+   ]
+  },
+  {
+   "id": "ev-responsiveness",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Two diary studies",
+   "claim": "Feeling that the listener understands and responds is part of what makes sharing feel close.",
+   "who": "University students reporting on their social interactions over one or two weeks.",
+   "did": "After each interaction, participants rated their own disclosure, the other person's disclosure, how responsive the other seemed, and how intimate it felt.",
+   "found": "Intimacy reflected disclosure on both sides, partly through perceived responsiveness; sharing emotions mattered more than sharing facts.",
+   "cannot": "Self-reports from students. It shows how the parts go together, not that one causes the other.",
+   "sourceIds": [
+    "s-laurenceau-1998"
+   ]
+  },
+  {
+   "id": "ev-closed-loop",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Prospective observational study",
+   "claim": "In real trauma resuscitations, orders given with closed-loop communication were completed faster.",
+   "who": "Pediatric trauma teams at one trauma centre ({{fact:f-elshafy-orders}}).",
+   "did": "Reviewed video of every activation and classified each spoken order, including whether it was checked back.",
+   "found": "Only {{fact:f-elshafy-closed}} were closed-loop, and those were completed faster than open-loop orders ({{fact:f-elshafy-hr}}).",
+   "cannot": "One hospital and no random assignment, so other differences between orders may explain part of the result. Families were not studied.",
+   "sourceIds": [
+    "s-elshafy-2018"
+   ]
+  },
+  {
+   "id": "ev-checkback-guidance",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "definition",
+   "design": "National patient-safety guidance",
+   "claim": "In a check-back, the receiver repeats the information and the sender confirms it, closing the loop.",
+   "who": "Healthcare teams, patients and families.",
+   "did": "Set out call-out, check-back and handoff as standard communication tools.",
+   "found": "Defines the check-back as a closed-loop strategy to verify and validate exchanged information, and recommends it for patients and families as well as staff.",
+   "cannot": "Guidance describes good practice. It is not a study of outcomes at home.",
+   "sourceIds": [
+    "s-ahrq-checkback"
+   ]
+  }
+ ]
+}

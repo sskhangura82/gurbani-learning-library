@@ -1,0 +1,14 @@
+/* Thoughtology additions to the idea-page styles (../ideas/ideas.css).
+   Only the thought lab needs its own rules. No script; choices are
+   <details> elements, so every result can be opened and nothing is stored. */
+.lab-notice{border-color:var(--line)}
+.lab-step h2{display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:baseline}
+.lab-n{color:var(--gold);font-size:.85rem;font-weight:650;letter-spacing:.02em;text-transform:uppercase}
+.lab-choices{display:grid;gap:.1rem}
+.ideas-page .lab-choice summary{min-height:44px;display:flex;align-items:center;padding:.55rem 0;cursor:pointer;line-height:1.45}
+.lab-result{border-top:1px solid var(--line);padding-top:.6rem}
+.lab-choice-best[open]{border-color:var(--gold)}
+.lab-choice-best[open] .lab-result::before{content:"A closer fit";display:block;color:var(--gold);font-size:.8rem;font-weight:650;margin-bottom:.2rem}
+.lab-more{margin:.4rem 0 0}
+.lab-ideas li{margin:.5rem 0}
+.lab-ideas .link-say{display:block;color:var(--muted);font-size:.9rem}

@@ -13,6 +13,8 @@ explanation at three depths, switched with plain radio buttons and CSS.
     python3 tools/build-mind-ideas.py --check    fail if any page is stale
     python3 tools/build-mind-ideas.py --preview out.html
                                                  also write a one-file preview
+    python3 tools/build-mind-ideas.py --room psychology/thoughtology
+                                                 build another topic folder
 
 Every rule in check() is a promise the pages make. A page is not built if
 one is broken.
@@ -39,8 +41,10 @@ TOKEN = re.compile(r'\{\{fact:([a-z0-9-]+)\}\}')
 ALLOWED_NUMBERS = re.compile(r'\b(?:19|20)\d\d\b|ICD-11|95% confidence interval')
 GURMUKHI = re.compile('[਀-੿]')
 FILES = ('ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps')
+OPTIONAL_FILES = ('labs',)
 STATIC_PAGES = ('index', 'questions', 'map', 'evidence', 'sources')
 REVIEW = 'Read by the author on the date shown. Not yet independently reviewed.'
+NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve')
 
 
 def require(ok, message):
@@ -76,6 +80,10 @@ class Library:
             data = (content / (name + '.json')).read_bytes()
             self.raw[name] = data
             setattr(self, name.replace('-', '_'), json.loads(data))
+        self.optional = [name for name in OPTIONAL_FILES if (content / (name + '.json')).is_file()]
+        for name in self.optional:
+            self.raw[name] = (content / (name + '.json')).read_bytes()
+        self.labs = json.loads(self.raw['labs'])['labs'] if 'labs' in self.optional else []
         self.hub = self.ideas['hub']
         self.idea_list = sorted(self.ideas['ideas'], key=lambda i: i['order'])
         self.idea = {i['id']: i for i in self.idea_list}
@@ -89,7 +97,7 @@ class Library:
         self.question_list = self.questions['questions']
         self.book_list = self.book_maps['books']
         self.book = {b['id']: b for b in self.book_list}
-        self.input_hash = hashlib.sha256(b''.join(self.raw[n] for n in FILES)).hexdigest()
+        self.input_hash = hashlib.sha256(b''.join(self.raw[n] for n in FILES + tuple(self.optional))).hexdigest()
         self.check()
 
     # -- the checker -------------------------------------------------------
@@ -287,8 +295,27 @@ class Library:
             title = re.search(r'<title>(.*?)</title>', target.read_text(encoding='utf-8'), re.S)
             require(title and html.unescape(title.group(1)).split(' · ')[0].strip() == ext['title'], 'Linked page title has changed: ' + ext['href'])
 
+        # Thought laboratories: branching scenarios with no script.
+        lab_ids = [lab['id'] for lab in self.labs]
+        require(len(lab_ids) == len(set(lab_ids)) and not set(lab_ids) & (set(self.idea) | set(self.external)), 'Each lab needs its own id')
+        for lab in self.labs:
+            where = 'Lab ' + lab['id']
+            require(lab['scenario'].startswith('Fictional example:'), where + ' scenario must be labelled as fictional')
+            require(lab.get('notice'), where + ' must say it is a learning exercise, not an assessment')
+            require(len(lab['steps']) >= 2, where + ' needs at least two steps')
+            for step in lab['steps']:
+                require(2 <= len(step['choices']) <= 5, where + ' each step offers two to five choices')
+                for choice in step['choices']:
+                    require(choice.get('label') and choice.get('result'), where + ' each choice needs a label and a result')
+                    require('score' not in choice and 'diagnosis' not in choice, where + ' gives no scores and no labels')
+                    require(not choice.get('idea') or choice['idea'] in self.idea, where + ' choice points at an unknown idea')
+            for value in strings({k: v for k, v in lab.items() if k not in ('id', 'ideas')}):
+                self.tokens_ok(value, where)
+            for idea_id in lab['ideas']:
+                require(idea_id in self.idea, where + ' points at an unknown idea ' + idea_id)
+
         # Nothing unused, nothing orphaned.
-        for diagram_id in ('d-hub-map', 'd-stress-timeline'):
+        for diagram_id in ('d-hub-map', self.hub.get('timeline', 'd-stress-timeline')):
             self.used_diagrams.add(diagram_id)
         for name, have, used in (('Picture', self.diagram, self.used_diagrams), ('Evidence card', self.card, self.used_cards),
                                  ('Number record', self.fact, self.used_facts), ('Source', self.source, self.used_sources)):
@@ -305,7 +332,7 @@ class Library:
             categories[card['category']] = categories.get(card['category'], 0) + 1
         claim_links = [l for l in self.link_list if self.relation[l['rel']]['claim']]
         types = sorted({self.diagram[d]['type'] for d in self.used_diagrams})
-        book = self.book_list[0]
+        book = self.book_list[0] if self.book_list else {'chapters': [], 'inspection': {'chapterTextInspected': 0}}
         return {
             'ideasPlanned': len(self.idea_list), 'ideasWithHomePage': len(self.idea_list),
             'ideasWithAnchorPicture': sum(1 for i in self.idea_list if i['anchor'] in self.diagram),
@@ -322,7 +349,7 @@ class Library:
             'englishTeachingWords': sum(i['_words'] for i in self.idea_list),
             'ideasIndependentlyReviewed': 0, 'evidenceCardsIndependentlyReviewed': 0, 'numbersIndependentlyChecked': sum(1 for f in self.fact.values() if f.get('inherited')),
             'testedOnPhysicalIphone': False,
-        }
+        } | ({'labs': len(self.labs)} if self.labs else {})
 
 
 class Site:
@@ -331,7 +358,7 @@ class Site:
 
     def __init__(self, lib: Library, preview=False):
         self.lib, self.preview = lib, preview
-        self.keys = ['index'] + [i['id'] for i in lib.idea_list] + ['questions', 'map'] + [b['id'] for b in lib.book_list] + ['evidence', 'sources']
+        self.keys = ['index'] + [i['id'] for i in lib.idea_list] + ['questions', 'map'] + [l['id'] for l in lib.labs] + [b['id'] for b in lib.book_list] + ['evidence', 'sources']
 
     # -- links -------------------------------------------------------------
     def href(self, target, frag=None):
@@ -358,6 +385,9 @@ class Site:
             return lib.external[target]['title']
         if target in lib.book:
             return lib.book[target]['title']
+        for lab in lib.labs:
+            if lab['id'] == target:
+                return lab['title']
         return {'index': lib.hub['title'], 'questions': 'Questions', 'map': 'The map', 'evidence': 'Evidence and scoreboard', 'sources': 'Sources'}[target]
 
     def inline(self, value, page=None):
@@ -415,11 +445,12 @@ class Site:
                 % (self.a('evidence', 'Evidence and scoreboard'), self.a('sources', 'Sources'), help_link))
 
     def topbar(self):
-        book = self.lib.book_list[0]['id']
+        lib = self.lib
+        fourth = self.a(lib.book_list[0]['id'], 'Book') if lib.book_list else self.a(lib.labs[0]['id'], 'Lab') if lib.labs else ''
         home = '#p-index' if self.preview else '../index.html'
         return ('<header class="topbar"><div class="shell"><a class="brand" href="%s">ਮਨ · The Mind<small>Mind Library</small></a>'
                 '<nav class="top-actions" aria-label="Four doors into the library">%s%s%s%s</nav></div></header>'
-                % (home, self.a('index', 'Topic'), self.a('questions', 'Questions'), self.a('map', 'Map'), self.a(book, 'Book')))
+                % (home, self.a('index', 'Topic'), self.a('questions', 'Questions'), self.a('map', 'Map'), fourth))
 
     # -- idea page ---------------------------------------------------------
     def links_html(self, idea):
@@ -507,28 +538,31 @@ class Site:
         prev = lib.idea_list[idea['order'] - 2] if idea['order'] > 1 else None
         nxt = lib.idea_list[idea['order']] if idea['order'] < n else None
         out += '<nav class="pager" aria-label="The path through this topic">%s%s</nav>' % (
-            '<span class="pager-prev"><small>Previous idea</small>%s</span>' % self.a(prev['id'], prev['title']) if prev else '<span class="pager-prev"><small>Start</small>%s</span>' % self.a('index', 'All eight ideas'),
+            '<span class="pager-prev"><small>Previous idea</small>%s</span>' % self.a(prev['id'], prev['title']) if prev else '<span class="pager-prev"><small>Start</small>%s</span>' % self.a('index', 'All %s ideas' % NUMBER_WORDS[n]),
             '<span class="pager-next"><small>Next idea</small>%s</span>' % self.a(nxt['id'], nxt['title']) if nxt else '<span class="pager-next"><small>Then</small>%s</span>' % self.a('map', 'See the whole map'))
         return out + '</article>'
 
     # -- doors -------------------------------------------------------------
     def index_page(self):
         lib, hub, board = self.lib, self.lib.hub, self.lib.scoreboard()
-        book = lib.book_list[0]
-        out = '<header class="hub-hero"><p class="eyebrow">Mind Library · first topic</p><h1>%s</h1><p class="lede">%s</p><p>%s</p></header>' % (
-            esc(hub['title']), self.inline(hub['lede']), self.inline(hub['promise']))
-        doors = (('By topic', 'Eight ideas in order, from normal function to recovery.', self.href('index', 'path')),
+        count = NUMBER_WORDS[len(lib.idea_list)]
+        out = '<header class="hub-hero"><p class="eyebrow">%s</p><h1>%s</h1><p class="lede">%s</p><p>%s</p></header>' % (
+            esc(hub.get('eyebrow', 'Mind Library · first topic')), esc(hub['title']), self.inline(hub['lede']), self.inline(hub['promise']))
+        doors = [('By topic', hub.get('pathDoor', 'Eight ideas in order, from normal function to recovery.'), self.href('index', 'path')),
                  ('By question', 'Start from something you have wondered about.', self.href('questions')),
-                 ('By map', 'See how the ideas connect, and what each link means.', self.href('map')),
-                 ('By book', 'Where The Body Keeps the Score touches these ideas.', self.href(book['id'])))
+                 ('By map', 'See how the ideas connect, and what each link means.', self.href('map'))]
+        if lib.book_list:
+            doors.append(('By book', hub.get('bookDoor', 'Where The Body Keeps the Score touches these ideas.'), self.href(lib.book_list[0]['id'])))
+        for lab in lib.labs:
+            doors.append(('Thought lab', lab['door'], self.href(lab['id'])))
         out += '<nav class="doors" aria-label="Four doors into the same pages">%s</nav>' % ''.join(
             '<a href="%s"><strong>%s</strong><span>%s</span></a>' % (esc(url), esc(name), esc(say)) for name, say, url in doors)
-        out += '<section id="index--path"><h2>The eight ideas</h2><ol class="path">%s</ol></section>' % ''.join(
+        out += '<section id="index--path"><h2>The %s ideas</h2><ol class="path">%s</ol></section>' % (count, ''.join(
             '<li><span class="path-n" aria-hidden="true">%d</span><div>%s<p>%s</p><p class="path-kind">Picture: %s</p></div></li>' % (
                 idea['order'], self.a(idea['id'], idea['title'], cls='path-title'), self.inline(idea['glance']),
-                esc(dg.TYPE_NAMES[lib.diagram[idea['anchor']]['type']].lower())) for idea in lib.idea_list)
+                esc(dg.TYPE_NAMES[lib.diagram[idea['anchor']]['type']].lower())) for idea in lib.idea_list))
         out += '<section><h2>How to read an idea page</h2><ul class="howto">%s</ul></section>' % ''.join('<li>%s</li>' % self.inline(line) for line in hub['howToRead'])
-        out += '<section><h2>How the ideas developed</h2>%s</section>' % self.figure('index', 'd-stress-timeline')
+        out += '<section><h2>How the ideas developed</h2>%s</section>' % self.figure('index', hub.get('timeline', 'd-stress-timeline'))
         out += ('<section class="stand"><h2>Where this stands</h2><p class="stand-head"><strong>Independent review: %d of %d ideas.</strong> '
                 'The weakest measure is the headline. Every page here is an AI-assisted draft until someone other than its author has checked it.</p><p>%s</p></section>'
                 % (board['ideasIndependentlyReviewed'], board['ideasPlanned'], self.a('evidence', 'See the full scoreboard', 'score')))
@@ -562,6 +596,31 @@ class Site:
             '<div><dt>%s</dt><dd>%s</dd></div>' % (esc(rel['phrase']), 'Needs evidence' if rel['claim'] else 'Signpost') for rel in lib.relation.values())
         return out
 
+    def lab_page(self, lab):
+        """A branching scenario built from nested details. No script, no
+        score, nothing stored: each choice opens what follows from it."""
+        lib = self.lib
+        out = '<header class="hub-hero"><p class="eyebrow">%s · thought lab</p><h1>%s</h1><p class="lede">%s</p></header>' % (
+            self.a('index', lib.hub['title']), esc(lab['title']), self.inline(lab['lede']))
+        out += '<aside class="care lab-notice"><p>%s</p></aside>' % self.inline(lab['notice'])
+        out += '<section class="lab-scene"><h2>The situation</h2><p class="scenario">%s</p></section>' % self.inline(lab['scenario'])
+        for n, step in enumerate(lab['steps'], 1):
+            out += '<section class="lab-step" id="%s--step-%d"><h2><span class="lab-n">Step %s</span> %s</h2>' % (lab['id'], n, NUMBER_WORDS[n], self.inline(step['question']))
+            if step.get('hint'):
+                out += '<p class="hint">%s</p>' % self.inline(step['hint'])
+            out += '<div class="lab-choices">'
+            for choice in step['choices']:
+                out += '<details class="lab-choice%s"><summary>%s</summary><div class="lab-result"><p>%s</p>' % (
+                    ' lab-choice-best' if choice.get('best') else '', self.inline(choice['label']), self.inline(choice['result']))
+                if choice.get('idea'):
+                    out += '<p class="lab-more">%s</p>' % self.a(choice['idea'], 'Read: ' + lib.idea[choice['idea']]['title'])
+                out += '</div></details>'
+            out += '</div></section>'
+        out += '<section class="lab-take"><h2>What to take away</h2><ul>%s</ul></section>' % ''.join('<li>%s</li>' % self.inline(line) for line in lab['takeaways'])
+        out += '<section class="next"><h2>The ideas behind this lab</h2><ul class="lab-ideas">%s</ul></section>' % ''.join(
+            '<li>%s<span class="link-say">%s</span></li>' % (self.a(i, lib.idea[i]['title']), self.inline(lib.idea[i]['glance'])) for i in lab['ideas'])
+        return out
+
     def book_page(self, book):
         lib, page = self.lib, book['id']
         out = '<header class="hub-hero"><p class="eyebrow">%s · by book</p><h1>%s</h1><p class="byline">%s, %s</p><p class="lede">%s</p></header>' % (
@@ -592,7 +651,7 @@ class Site:
                 out += '<span class="ch-nolink">No link to this topic.</span>'
             out += '</li>'
         out += '</ol></section>'
-        out += '<section><h2>The book itself</h2><p>%s</p><p>%s</p></section>' % (self.source_link(book['sourceId']), self.a('page-tbks-book', 'The existing book page in the library'))
+        out += '<section><h2>The book itself</h2><p>%s</p><p>%s</p></section>' % (self.source_link(book['sourceId']), self.a(book.get('libraryPage', 'page-tbks-book'), 'The existing book page in the library'))
         return out
 
     def evidence_page(self):
@@ -608,7 +667,8 @@ class Site:
             board['ideasIndependentlyReviewed'], board['ideasPlanned'])
         out += bar('Ideas checked by an independent reviewer', board['ideasIndependentlyReviewed'], board['ideasPlanned'])
         out += bar('Evidence cards checked by an independent reviewer', board['evidenceCardsIndependentlyReviewed'], board['evidenceCards'])
-        out += bar('Book chapters whose text was inspected for the map', board['bookChapterTextInspected'], board['bookChaptersListed'])
+        if lib.book_list:
+            out += bar('Book chapters whose text was inspected for the map', board['bookChapterTextInspected'], board['bookChaptersListed'])
         out += bar('Sources read in full by the author', 0, board['sources'], 'Abstracts and selected sections only. See Sources.')
         out += bar('Sources read at least in part for this build', read, board['sources'],
                    '%d inherited from existing lessons, %d cited as landmarks without being read.' % (access.get('inherited', 0), access.get('citation-only', 0)))
@@ -617,7 +677,8 @@ class Site:
         out += bar('Claim links that name their evidence', board['claimLinksWithEvidence'], board['claimLinks'], 'Enforced by the builder.')
         out += bar('Ideas with a home page and an anchor picture', board['ideasWithAnchorPicture'], board['ideasPlanned'])
         out += bar('Picture types in use', len(board['pictureTypesUsed']), board['pictureTypesAvailable'], 'The anatomy type waits for licensed illustrations. No anatomy is drawn by AI.')
-        out += bar('Book chapters linked to an idea', board['bookChaptersLinked'], board['bookChaptersListed'], 'Chapters with no real connection are left unlinked.')
+        if lib.book_list:
+            out += bar('Book chapters linked to an idea', board['bookChaptersLinked'], board['bookChaptersListed'], 'Chapters with no real connection are left unlinked.')
         out += '</ul><p class="source-note">Tested in an emulated phone browser. Not yet tested on a physical iPhone.</p></section>'
 
         out += '<section id="evidence--labels"><h2>What the labels mean</h2><dl class="legend">%s</dl><h3>Kinds of knowledge</h3><p class="hint">A brain study, a guideline, a theory and a person’s own account are different things, and each card says which it is.</p><ul class="kinds">%s</ul><h3>Kinds of inference</h3><ul class="kinds">%s</ul></section>' % (
@@ -643,7 +704,11 @@ class Site:
                 out += '<section id="sources--%s"><h2>%s <small>(%d)</small></h2><p class="hint">%s</p><ol class="source-list">%s</ol></section>' % (
                     level, esc(level.replace('-', ' ').capitalize()), len(rows), esc(meaning), ''.join(
                         '<li>%s <small>%s · checked %s%s</small></li>' % (self.source_link(s['id']), esc(s['kind']), esc(s['checked']), ' · ' + esc(s['note']) if s.get('note') else '') for s in rows))
-        out += '<section><h2>What is not here</h2><ul><li>No text, table or figure is copied from a modern book or paper. Explanations are original and point to their sources.</li><li>OpenStax is linked for reading only. Nothing from it was imported or adapted.</li><li>No anatomy has been drawn. Brain and body illustrations will be added only from licensed, credited sources.</li></ul></section>'
+        not_here = lib.hub.get('notHere')
+        if not_here:
+            out += '<section><h2>What is not here</h2><ul>%s</ul></section>' % ''.join('<li>%s</li>' % self.inline(line) for line in not_here)
+        else:
+            out += '<section><h2>What is not here</h2><ul><li>No text, table or figure is copied from a modern book or paper. Explanations are original and point to their sources.</li><li>OpenStax is linked for reading only. Nothing from it was imported or adapted.</li><li>No anatomy has been drawn. Brain and body illustrations will be added only from licensed, credited sources.</li></ul></section>'
         return out
 
     # -- assembling --------------------------------------------------------
@@ -654,6 +719,8 @@ class Site:
             pages[idea['id']] = (idea['title'], self.idea_page(idea))
         pages['questions'] = ('Questions people ask', self.questions_page())
         pages['map'] = ('How the ideas connect', self.map_page())
+        for lab in lib.labs:
+            pages[lab['id']] = (lab['title'], self.lab_page(lab))
         for book in lib.book_list:
             pages[book['id']] = (book['title'] + ' · book map', self.book_page(book))
         pages['evidence'] = ('Evidence and scoreboard', self.evidence_page())
@@ -665,9 +732,11 @@ class Site:
         return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
                 '<meta http-equiv="Content-Security-Policy" content="%s"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="dark light">'
                 '<meta name="description" content="%s · Mind Library: one idea, one picture, named links, evidence you can see."><title>%s · ਮਨ · The Mind</title>'
-                '<link rel="stylesheet" href="../room.css"><link rel="stylesheet" href="ideas.css"></head><body class="ideas-page"><a class="skip" href="#main">Skip to the page</a>'
+                '<link rel="stylesheet" href="../room.css"><link rel="stylesheet" href="%s">%s</head><body class="ideas-page"><a class="skip" href="#main">Skip to the page</a>'
                 '%s<main class="shell ideas-main" id="main">%s</main>%s</body></html>\n'
-                % (CSP, esc(title), esc(title), self.topbar(), body, self.footer()))
+                % (CSP, esc(title), esc(title), esc(self.lib.hub.get('stylesheet', 'ideas.css')),
+                   ''.join('<link rel="stylesheet" href="%s">' % esc(extra) for extra in self.lib.hub.get('extraStylesheets', [])),
+                   self.topbar(), body, self.footer()))
 
 
 def build(content: Path):
@@ -694,7 +763,9 @@ def preview(lib: Library, target: Path, label: str):
     anything is merged or deployed. Same content, same pictures, same CSS."""
     site = Site(lib, preview=True)
     pages = site.bodies()
-    css = (ROOT / 'psychology/room.css').read_text(encoding='utf-8') + '\n' + (ROOM / 'ideas.css').read_text(encoding='utf-8') + '\n' + (ROOM / 'preview.css').read_text(encoding='utf-8')
+    hub = lib.hub
+    sheets = [ROOT / 'psychology/room.css', ROOM / hub.get('stylesheet', 'ideas.css')] + [ROOM / extra for extra in hub.get('extraStylesheets', [])] + [ROOM / hub.get('previewStylesheet', 'preview.css')]
+    css = '\n'.join(sheet.read_text(encoding='utf-8') for sheet in sheets)
     require('</style' not in css.lower(), 'Stylesheet cannot be inlined')
     body = ''.join('<main class="shell ideas-main pv-page" id="p-%s">%s</main>' % (key, text) for key, (title, text) in pages.items())
     doc = ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -708,13 +779,17 @@ def preview(lib: Library, target: Path, label: str):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('--room', default='psychology/ideas', help='topic folder, relative to the repository')
     parser.add_argument('--check', action='store_true', help='fail if a generated page differs from what is on disk')
-    parser.add_argument('--content', default=str(ROOM / 'content'), help='content folder (tests point this at a changed copy)')
+    parser.add_argument('--content', help='content folder (tests point this at a changed copy); default: the topic folder\'s content')
     parser.add_argument('--dry-run', action='store_true', help='check the content and build in memory; write nothing')
     parser.add_argument('--preview', help='also write a one-file preview to this path')
     parser.add_argument('--preview-label', default='Preview build. Not merged, not deployed.')
     args = parser.parse_args()
-    outputs, catalog, lib = build(Path(args.content))
+    global ROOM, OUT
+    ROOM, OUT = ROOT / args.room, args.room.rstrip('/') + '/'
+    require(ROOM.resolve().is_relative_to(ROOT / 'psychology') and ROOM.is_dir(), 'Topic folder must be inside psychology/: ' + args.room)
+    outputs, catalog, lib = build(Path(args.content) if args.content else ROOM / 'content')
     stale = []
     if not args.dry_run:
         for name, data in outputs.items():
