@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-6",
+  "workerVersion": "0.41-mind-learning-20261204-7",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -14,6 +14,204 @@
     "title": {"en": "Start anywhere: one library of everyday questions", "pa": "ਕਿਤੋਂ ਵੀ ਸ਼ੁਰੂ ਕਰੋ: ਰੋਜ਼ਾਨਾ ਸਵਾਲਾਂ ਦੀ ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ"},
     "intro": {"en": "Every question from every module below, grouped by everyday situation, each with a route to the ideas, lessons, books, practices and labs that answer it.", "pa": "ਹੇਠਲੇ ਹਰ ਮਾਡਿਊਲ ਦਾ ਹਰ ਸਵਾਲ, ਰੋਜ਼ਾਨਾ ਹਾਲਾਤ ਮੁਤਾਬਕ, ਜਵਾਬ ਦੇਣ ਵਾਲੇ ਪਾਠਾਂ, ਕਿਤਾਬਾਂ, ਅਭਿਆਸਾਂ ਅਤੇ ਲੈਬਾਂ ਤੱਕ ਰਾਹ ਸਮੇਤ।"}
   },
+  "practiceLinks": [
+    {
+      "page": "breathing.html",
+      "style": "breathing",
+      "after": "<section class=\"practice-evidence\"",
+      "eyebrow": {
+        "en": "WHY IT WORKS",
+        "pa": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
+      },
+      "title": {
+        "en": "The science behind each practice",
+        "pa": "ਹਰ ਅਭਿਆਸ ਪਿੱਛੇ ਵਿਗਿਆਨ"
+      },
+      "intro": {
+        "en": "Each practice links to a short Mind Library page on what happens in the body and what the trials show. The pages are in English and are AI-assisted drafts awaiting independent review.",
+        "pa": "ਹਰ ਅਭਿਆਸ ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਇੱਕ ਛੋਟੇ ਪੰਨੇ ਨਾਲ ਜੁੜਿਆ ਹੈ, ਜੋ ਦੱਸਦਾ ਹੈ ਕਿ ਸਰੀਰ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖੋਜ ਕੀ ਦਿਖਾਉਂਦੀ ਹੈ। ਇਹ ਪੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ ਹੈ।"
+      },
+      "more": {
+        "en": "More questions about breath, heart and calm",
+        "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+      },
+      "items": [
+        {
+          "practice": "even",
+          "ideas": [
+            "thoughtology-4:rsa-and-baroreflex"
+          ]
+        },
+        {
+          "practice": "longer-exhale",
+          "ideas": [
+            "thoughtology-4:breathing-practices",
+            "thoughtology-4:two-branches"
+          ]
+        },
+        {
+          "practice": "humming",
+          "ideas": [
+            "thoughtology-4:polyvagal-claims"
+          ]
+        },
+        {
+          "practice": "find-your-pace",
+          "ideas": [
+            "thoughtology-4:rsa-and-baroreflex",
+            "thoughtology-4:heart-rate-variability"
+          ]
+        },
+        {
+          "practice": "cyclic-sigh",
+          "ideas": [
+            "thoughtology-4:breathing-practices"
+          ]
+        },
+        {
+          "practice": "belly-breathing",
+          "ideas": [
+            "thoughtology-4:breathing-machinery"
+          ]
+        },
+        {
+          "practice": "box",
+          "ideas": [
+            "thoughtology-4:calm-toolkit",
+            "thoughtology-4:breathing-practices"
+          ]
+        },
+        {
+          "practice": "alternate-nostril",
+          "ideas": [
+            "thoughtology-4:breathing-practices"
+          ]
+        }
+      ]
+    },
+    {
+      "page": "meditation.html",
+      "style": "meditation",
+      "after": "<section id=\"natural-attention\"",
+      "eyebrow": {
+        "en": "Why it works",
+        "pa": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
+      },
+      "title": {
+        "en": "What science says about attention and breath.",
+        "pa": "ਧਿਆਨ ਅਤੇ ਸਾਹ ਬਾਰੇ ਵਿਗਿਆਨ ਕੀ ਕਹਿੰਦਾ ਹੈ।"
+      },
+      "intro": {
+        "en": "These short Mind Library pages explain what attention and slow breathing do in the brain and body, what the trials show, and where the evidence stops. They are in English and are AI-assisted drafts awaiting independent review.",
+        "pa": "ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਇਹ ਛੋਟੇ ਪੰਨੇ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਧਿਆਨ ਅਤੇ ਹੌਲੀ ਸਾਹ ਦਿਮਾਗ਼ ਅਤੇ ਸਰੀਰ ਵਿੱਚ ਕੀ ਕਰਦੇ ਹਨ, ਖੋਜ ਕੀ ਦਿਖਾਉਂਦੀ ਹੈ ਅਤੇ ਸਬੂਤ ਕਿੱਥੇ ਮੁੱਕਦੇ ਹਨ। ਇਹ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ ਹੈ।"
+      },
+      "more": {
+        "en": "More questions about breath, heart and calm",
+        "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+      },
+      "items": [
+        {
+          "label": {
+            "en": "One moment of attention",
+            "pa": "ਧਿਆਨ ਦਾ ਇੱਕ ਪਲ"
+          },
+          "ideas": [
+            "thoughtology-4:meditation-brain",
+            "thoughtology-4:interoception-insula"
+          ]
+        },
+        {
+          "label": {
+            "en": "Breathing with a guide",
+            "pa": "ਸੇਧ ਨਾਲ ਸਾਹ"
+          },
+          "ideas": [
+            "thoughtology-4:breathing-practices",
+            "thoughtology-4:rsa-and-baroreflex"
+          ]
+        },
+        {
+          "label": {
+            "en": "When calm does not come",
+            "pa": "ਜਦੋਂ ਸ਼ਾਂਤੀ ਨਾ ਆਵੇ"
+          },
+          "ideas": [
+            "thoughtology-4:calm-toolkit"
+          ]
+        }
+      ]
+    },
+    {
+      "page": "practice-sources.html",
+      "style": "sources",
+      "after": "<section class=\"evidence-card\" aria-labelledby=\"research-title\">",
+      "eyebrow": {
+        "en": "WHY IT WORKS",
+        "pa": "ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ"
+      },
+      "title": {
+        "en": "From these studies to the body",
+        "pa": "ਇਨ੍ਹਾਂ ਅਧਿਐਨਾਂ ਤੋਂ ਸਰੀਰ ਤੱਕ"
+      },
+      "intro": {
+        "en": "The studies above describe what was measured. These Mind Library pages explain the body systems involved and how far the findings reach. They are AI-assisted drafts awaiting independent review.",
+        "pa": "ਉੱਪਰਲੇ ਅਧਿਐਨ ਦੱਸਦੇ ਹਨ ਕਿ ਕੀ ਮਾਪਿਆ ਗਿਆ। ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਇਹ ਪੰਨੇ, ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ, ਸਰੀਰ ਦੇ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਅਤੇ ਨਤੀਜਿਆਂ ਦੀ ਪਹੁੰਚ ਸਮਝਾਉਂਦੇ ਹਨ। ਇਹ AI ਦੀ ਮਦਦ ਨਾਲ ਬਣੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ ਹੈ।"
+      },
+      "more": {
+        "en": "More questions about breath, heart and calm",
+        "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+      },
+      "items": [
+        {
+          "label": {
+            "en": "Slow, even breathing and a resonance pace",
+            "pa": "ਹੌਲੀ, ਬਰਾਬਰ ਸਾਹ ਅਤੇ ਆਪਣੀ ਲੈਅ"
+          },
+          "ideas": [
+            "thoughtology-4:rsa-and-baroreflex",
+            "thoughtology-4:heart-rate-variability"
+          ]
+        },
+        {
+          "label": {
+            "en": "Exhale-focused breathing and cyclic sighing",
+            "pa": "ਲੰਮਾ ਸਾਹ ਬਾਹਰ ਅਤੇ ਦੋਹਰਾ ਸਾਹ"
+          },
+          "ideas": [
+            "thoughtology-4:breathing-practices"
+          ]
+        },
+        {
+          "label": {
+            "en": "Humming and claims about the vagus nerve",
+            "pa": "ਗੁਣਗੁਣਾਉਣਾ ਅਤੇ ਵੇਗਸ ਨਸ ਬਾਰੇ ਦਾਅਵੇ"
+          },
+          "ideas": [
+            "thoughtology-4:polyvagal-claims",
+            "thoughtology-4:vagus-nerve"
+          ]
+        },
+        {
+          "label": {
+            "en": "Belly breathing and how breathing is controlled",
+            "pa": "ਪੇਟ ਨਾਲ ਸਾਹ ਅਤੇ ਸਾਹ ਦਾ ਕੰਟਰੋਲ"
+          },
+          "ideas": [
+            "thoughtology-4:breathing-machinery"
+          ]
+        },
+        {
+          "label": {
+            "en": "Meditation and attention",
+            "pa": "ਧਿਆਨ ਅਤੇ ਇਕਾਗਰਤਾ"
+          },
+          "ideas": [
+            "thoughtology-4:meditation-brain"
+          ]
+        }
+      ]
+    }
+  ],
   "series": [
     {
       "id": "thoughtology",

@@ -89,3 +89,151 @@ def learning_block(root, relative):
             out += '<li><a href="' + esc(href) + '">' + esc(item['title']) + '</a> — ' + esc(item['question']) + '</li>'
         out += '</ul>'
     return out + '</section>' + END
+
+
+# Practice pages: one generated "why it works" block per declared page.
+# The Breathing room, the Meditation room and the practice sources page are
+# reviewed pages frozen by earlier release gates. The only change allowed on
+# them is this block, built from tools/learning-modules.json (practiceLinks)
+# and the modules' own idea titles, placed directly after one declared element.
+# Removing the exact block recovers the reviewed parent page byte for byte.
+PRACTICE_BEGIN = '<!-- mind-learning-practice:start -->'
+PRACTICE_END = '<!-- mind-learning-practice:end -->'
+PRACTICE_STYLES = ('breathing', 'meditation', 'sources')
+START_ROUTE = 'psychology/start-anywhere/index.html#theme-calm'
+
+
+def _ideas(root, manifest):
+    found = {}
+    for entry in manifest['modules']:
+        ideas = json.loads((Path(root) / entry['room'] / 'content/ideas.json').read_text(encoding='utf-8'))['ideas']
+        for idea in ideas:
+            found[entry['id'] + ':' + idea['id']] = (entry['room'] + '/' + idea['id'] + '.html', idea['title'])
+    return found
+
+
+def practice_specs(root):
+    """The declared practice pages, validated, keyed by page path."""
+    root = Path(root)
+    manifest = json.loads((root / 'tools/learning-modules.json').read_text(encoding='utf-8'))
+    ideas = _ideas(root, manifest)
+    specs = {}
+    for spec in manifest.get('practiceLinks', []):
+        page = spec['page']
+        if page in specs or not re.fullmatch(r'[a-z0-9-]+\.html', page) or spec.get('style') not in PRACTICE_STYLES:
+            raise ValueError('Bad practice page declaration: ' + str(page))
+        for key in ('eyebrow', 'title', 'intro', 'more'):
+            bilingual(spec[key], page + ' ' + key)
+        if not isinstance(spec.get('after'), str) or not spec['after'].startswith('<'):
+            raise ValueError(page + ' needs the opening tag of the element the block follows')
+        items = []
+        for item in spec['items']:
+            if spec['style'] == 'breathing':
+                record = json.loads((root / 'practice-data/breathing' / (item['practice'] + '.json')).read_text(encoding='utf-8'))
+                label = bilingual(record['name'], page + ' ' + item['practice'])
+            else:
+                label = bilingual(item['label'], page + ' item')
+            refs = item['ideas']
+            if not refs or len(set(refs)) != len(refs) or any(r not in ideas for r in refs):
+                raise ValueError(page + ' names an unknown or repeated idea page: ' + ', '.join(refs))
+            for r in refs:
+                if not (root / ideas[r][0]).is_file():
+                    raise ValueError('Linked idea page is missing: ' + ideas[r][0])
+            items.append((label, [ideas[r] for r in refs]))
+        if not items:
+            raise ValueError(page + ' has no practices to link')
+        specs[page] = dict(spec, _items=items)
+    return specs
+
+
+def _span(value):
+    return ('<span data-lang="en" lang="en">' + esc(value['en']) + '</span><span data-lang="pa" lang="pa">'
+            + esc(value['pa']) + '</span>')
+
+
+def _links(targets):
+    return ' · '.join('<a href="' + esc(href) + '" lang="en">' + esc(title) + '</a>' for href, title in targets)
+
+
+def practice_block(root, page):
+    spec = practice_specs(root).get(page)
+    if not spec:
+        return ''
+    style, items = spec['style'], spec['_items']
+    if style == 'sources':
+        lis = ''.join('<li><strong>' + esc(label['en']) + '</strong> · ' + _links(t) + '</li>' for label, t in items)
+        body = ('<section id="science" class="evidence-card" aria-labelledby="science-title"><h2 id="science-title">'
+                + esc(spec['title']['en']) + '</h2><p>' + esc(spec['intro']['en']) + '</p><p class="punjabi-summary" lang="pa">'
+                + esc(spec['intro']['pa']) + '</p><ul>' + lis + '</ul><p><a href="' + START_ROUTE + '">'
+                + esc(spec['more']['en']) + '</a></p></section>')
+    else:
+        lis = ''.join('<li><strong>' + _span(label) + '</strong> · ' + _links(t) + '</li>' for label, t in items)
+        heading = ('<p class="eyebrow">' + _span(spec['eyebrow']) + '</p><h2 id="practice-science-title">' + _span(spec['title']) + '</h2>')
+        more = '<a class="source-link" href="' + START_ROUTE + '">' + _span(spec['more']) + '</a>'
+        if style == 'breathing':
+            body = ('<section class="practice-evidence practice-science" aria-labelledby="practice-science-title"><div>' + heading
+                    + '</div><div><p>' + _span(spec['intro']) + '</p><ul class="science-links">' + lis + '</ul>' + more + '</div></section>')
+        else:
+            body = ('<section class="context-section practice-science" aria-labelledby="practice-science-title"><div class="section-heading"><div>'
+                    + heading + '</div><p>' + _span(spec['intro']) + '</p></div><ul class="science-links">' + lis + '</ul><p>' + more + '</p></section>')
+    return PRACTICE_BEGIN + body + PRACTICE_END
+
+
+def element_end(text, opening):
+    """Index just after the element that starts with `opening` (unique)."""
+    if text.count(opening) != 1:
+        raise ValueError('The declared element must appear exactly once: ' + opening)
+    start = text.index(opening)
+    tag = re.match(r'<([a-z0-9]+)', opening).group(1)
+    depth = 0
+    for m in re.compile(r'<(/?)' + tag + r'\b[^>]*>').finditer(text, start):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            return m.end()
+    raise ValueError('The declared element is not closed: ' + opening)
+
+
+def strip_practice(text):
+    if text.count(PRACTICE_BEGIN) != text.count(PRACTICE_END) or text.count(PRACTICE_BEGIN) > 1:
+        raise ValueError('A practice page carries at most one practice block')
+    if PRACTICE_BEGIN not in text:
+        return text
+    a = text.index(PRACTICE_BEGIN)
+    b = text.index(PRACTICE_END) + len(PRACTICE_END)
+    return text[:a] + text[b:]
+
+
+def practice_page(root, page, parent_text):
+    """The exact expected page: the reviewed parent plus its one block."""
+    spec = practice_specs(root)[page]
+    if PRACTICE_BEGIN in parent_text or PRACTICE_END in parent_text:
+        raise ValueError('The parent page already carries a practice block: ' + page)
+    at = element_end(parent_text, spec['after'])
+    return parent_text[:at] + practice_block(root, page) + parent_text[at:]
+
+
+def main():
+    import argparse
+    import sys
+    parser = argparse.ArgumentParser(description='Write or check the practice pages\' "why it works" blocks.')
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    stale = []
+    for page in practice_specs(root):
+        path = root / page
+        current = path.read_bytes().decode('utf-8')
+        expected = practice_page(root, page, strip_practice(current))
+        if current != expected:
+            if args.check:
+                stale.append(page)
+            else:
+                path.write_bytes(expected.encode('utf-8'))
+    if stale:
+        print(json.dumps({'status': 'FAIL', 'stale': stale}))
+        sys.exit(1)
+    print(json.dumps({'status': 'PASS', 'mode': 'check' if args.check else 'write', 'pages': sorted(practice_specs(root))}))
+
+
+if __name__ == '__main__':
+    main()

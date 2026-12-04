@@ -50,6 +50,16 @@ export const IDEAS_ALLOWED_CHANGES = [
   // them. The lesson pages that change are listed exactly by
   // LEARNING_BACKLINK_PAGES in tools/learning-modules.mjs.
   'tools/build-mind-science.py',
+  // One generated "why it works" block on each reviewed practice page
+  // (founder authorization, 4 December 2026). The release gate requires
+  // each page to equal its reviewed parent plus exactly that block.
+  'breathing.html',
+  'meditation.html',
+  'practice-sources.html',
+  // The new Breathing block reuses the room's evidence styling, so the one
+  // older check that found "the evidence section" by style now names it by
+  // its label; the assertion itself is unchanged.
+  'tests/breathing-browser.mjs',
 ];
 // The library start page and its builder (registered in tools/learning-modules.json).
 IDEAS_ALLOWED_ADDITIONS.push(/^psychology\/start-anywhere\//, /^tools\/build-start-anywhere\.py$/);

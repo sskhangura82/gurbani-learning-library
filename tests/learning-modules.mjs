@@ -8,9 +8,9 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
-import {mindScienceScope} from './helpers/mind-science-scope.mjs';
+import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const listed = () => execFileSync('git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z'], {cwd: root, maxBuffer: 256 * 1024 * 1024})
@@ -220,4 +220,40 @@ test('Connected lessons that modules link to list those idea pages back, and no 
   assert.deepEqual(changed.filter(n => n.endsWith('.html')).sort(), [...LEARNING_BACKLINK_PAGES], 'no other lesson page changed');
   const result = spawnSync('python3', ['-B', 'tools/build-mind-science.py', '--check'], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
   assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
+// Reviewed practice pages: one generated "why it works" block each.
+const PRACTICE_BEGIN = '<!-- mind-learning-practice:start -->', PRACTICE_END = '<!-- mind-learning-practice:end -->';
+const withoutBlock = text => text.slice(0, text.indexOf(PRACTICE_BEGIN)) + text.slice(text.indexOf(PRACTICE_END) + PRACTICE_END.length);
+
+test('Each practice page is its reviewed parent plus one generated science-links block; Gurmat pages are untouched', async () => {
+  assert.deepEqual([...LEARNING_PRACTICE_PAGES], ['breathing.html', 'meditation.html', 'practice-sources.html']);
+  const check = spawnSync('python3', ['-B', 'tools/learning_nav.py', '--check'], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+  assert.equal(check.status, 0, check.stdout + check.stderr);
+  for (const name of LEARNING_PRACTICE_PAGES) {
+    const text = (await read(name)).toString();
+    assert.equal(text.split(PRACTICE_BEGIN).length - 1, 1, name + ' one block');
+    assert.deepEqual(Buffer.from(withoutBlock(text)), scienceParentBytes(name), name + ' minus its block is the reviewed page');
+    assert.ok(text.includes('href="psychology/thoughtology-calm/breathing-practices.html"') || text.includes('href="psychology/thoughtology-calm/meditation-brain.html"'), name + ' links to module four');
+  }
+  for (const name of ['gurmat-breath.html', 'simran.html', 'practice-data/gurmat-breath.json'])
+    assert.deepEqual(await read(name), scienceParentBytes(name), name + ' is byte-identical to the reviewed page');
+});
+
+test('The gate rejects an altered, moved, missing or misplaced practice block and any other edit to a practice page', async () => {
+  const name = 'breathing.html', text = (await read(name)).toString();
+  const block = text.slice(text.indexOf(PRACTICE_BEGIN), text.indexOf(PRACTICE_END) + PRACTICE_END.length);
+  const variants = [
+    text.replace('thoughtology-calm/rsa-and-baroreflex.html', 'thoughtology-calm/calm-toolkit.html'),
+    withoutBlock(text).replace('</main>', block + '</main>'),
+    withoutBlock(text),
+    text.replace('</main>', '<p>synthetic unreviewed teaching</p></main>'),
+  ];
+  for (const changed of variants) {
+    await assert.rejects(() => mindScienceScope({readFile: p => p === name ? Promise.resolve(Buffer.from(changed)) : read(p)}),
+      /exact practice block|exact reviewed practice page/);
+  }
+  const gurmat = (await read('gurmat-breath.html')).toString().replace('</main>', block + '</main>');
+  await assert.rejects(() => mindScienceScope({readFile: p => p === 'gurmat-breath.html' ? Promise.resolve(Buffer.from(gurmat)) : read(p)}),
+    /no undeclared practice block/);
 });

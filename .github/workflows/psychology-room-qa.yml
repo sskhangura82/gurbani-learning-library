@@ -28,6 +28,7 @@ jobs:
           python3 tools/build-psychology-room.py --check
           python3 tools/build-mind-courses.py --check
           python3 tools/build-mind-science.py --check
+          python3 -B tools/learning_nav.py --check
           node --test tests/mind-science.mjs
           node --test tests/mind-courses.mjs
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs

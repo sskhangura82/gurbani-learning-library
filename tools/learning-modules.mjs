@@ -79,6 +79,18 @@ export function learningBacklinkPages() {
   return backlinkCache;
 }
 
+// Reviewed practice pages that carry one generated "why it works" block
+// (tools/learning_nav.py, practiceLinks in the manifest). The release gate
+// requires each to equal its reviewed parent plus exactly that block.
+const PRACTICE_PAGE = /^[a-z0-9-]+\.html$/;
+export const LEARNING_PRACTICE_PAGES = Object.freeze((manifest.practiceLinks || []).map(spec => {
+  if (!PRACTICE_PAGE.test(spec.page)) fail('bad practice page: ' + spec.page);
+  if (!['breathing', 'meditation', 'sources'].includes(spec.style)) fail('bad practice style: ' + spec.page);
+  if (!Array.isArray(spec.items) || !spec.items.length || !spec.items.every(item => Array.isArray(item.ideas) && item.ideas.length)) fail('practice links need ideas: ' + spec.page);
+  return spec.page;
+}).sort());
+if (new Set(LEARNING_PRACTICE_PAGES).size !== LEARNING_PRACTICE_PAGES.length) fail('a practice page is declared twice');
+
 // The start page: one library of every module's everyday questions. It has its
 // own room, its pages by name and its curated routes file; nothing else.
 function library(entry) {

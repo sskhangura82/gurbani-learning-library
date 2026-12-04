@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {SCIENCE_PARENT,SCIENCE_VERSION,SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_TOPICS,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_INPUTS,SCIENCE_OUTPUTS,SCIENCE_ADDITIONS,SCIENCE_NEW_TOOLS,SCIENCE_EDITABLE_TOOLS,SCIENCE_OFFLINE_ASSETS} from '../../tools/mind-science-inventory.mjs';
 import {COURSE_VERSION,COURSE_PARENT,COURSE_HTML,COURSE_OFFLINE_ASSETS} from '../../tools/mind-course-inventory.mjs';
 // Draft learning modules registered once in tools/learning-modules.mjs.
-import {LEARNING_ADDITIONS,LEARNING_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS} from '../../tools/learning-modules.mjs';
+import {LEARNING_ADDITIONS,LEARNING_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,LEARNING_PRACTICE_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS} from '../../tools/learning-modules.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name));
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:256*1024*1024});
@@ -30,6 +30,7 @@ const editableTools=new Set(SCIENCE_EDITABLE_TOOLS);
 const CSP="default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const BEGIN='<!-- mind-connected-learning:start -->',END='<!-- mind-connected-learning:end -->';
 const LEARNING_BEGIN='<!-- mind-learning-modules:start -->',LEARNING_END='<!-- mind-learning-modules:end -->';
+const PRACTICE_BEGIN='<!-- mind-learning-practice:start -->',PRACTICE_END='<!-- mind-learning-practice:end -->';
 function workerParts(bytes){
  const s=bytes.toString(),v=[...s.matchAll(/^const VERSION=("[^"\n]+");$/gm)],m=[...s.matchAll(/^const EXPECTED=(\{[^\n]+\});$/gm)];
  assert.equal(v.length,1,'one exact worker version');assert.equal(m.length,1,'one exact worker manifest');
@@ -84,10 +85,16 @@ export async function mindScienceScope({readFile=read,listFiles=files}={}){
 from pathlib import Path
 sys.path.insert(0,str(Path.cwd()/'tools'))
 from mind_connections import connection_block
-from learning_nav import learning_block
+from learning_nav import learning_block,practice_specs,practice_page
+import subprocess
 c=json.loads((Path.cwd()/'psychology/learn/content/connections.json').read_text())
-print(json.dumps({'bridges':{p:connection_block(Path.cwd(),p) for p in c},'entries':{p:learning_block(Path.cwd(),p) for p in c}},ensure_ascii=False))`],{cwd:root,encoding:'utf8',maxBuffer:32*1024*1024}));
- const blocks=generatedBlocks.bridges,entries=generatedBlocks.entries;
+practice={p:practice_page(Path.cwd(),p,subprocess.check_output(['git','show',sys.argv[1]+':'+p]).decode('utf-8')) for p in practice_specs(Path.cwd())}
+print(json.dumps({'bridges':{p:connection_block(Path.cwd(),p) for p in c},'entries':{p:learning_block(Path.cwd(),p) for p in c},'practice':practice},ensure_ascii=False))`,SCIENCE_PARENT],{cwd:root,encoding:'utf8',maxBuffer:32*1024*1024}));
+ const blocks=generatedBlocks.bridges,entries=generatedBlocks.entries,practice=generatedBlocks.practice;
+ // Reviewed practice pages may carry one generated science-links block each,
+ // at its declared place; with that block removed they must be the parent bytes.
+ assert.deepEqual(Object.keys(practice).sort(),[...LEARNING_PRACTICE_PAGES],'Exact declared practice pages');
+ assert.ok(Object.keys(practice).every(n=>parentApplication.includes(n)&&!Object.hasOwn(connections,n)),'Practice links sit only on inherited non-Mind practice pages');
  // The learning entry is declared once in tools/learning-modules.json and only
  // ever sits on the Mind home pages, directly after their bridge.
  assert.deepEqual(Object.keys(entries).filter(n=>entries[n]).sort(),[...LEARNING_ENTRY_PAGES],'Exact declared learning entry pages');
@@ -97,6 +104,11 @@ print(json.dumps({'bridges':{p:connection_block(Path.cwd(),p) for p in c},'entri
   assert.equal(Boolean(stat.mode&0o111),tree.get(name).mode==='100755',name+' inherited executable mode');
   if(name==='sw.js')continue;
   let bytes=await current(name);
+  if(Object.hasOwn(practice,name)){
+   const s=bytes.toString();assert.equal(count(s,PRACTICE_BEGIN),1,name+' exact practice block start');assert.equal(count(s,PRACTICE_END),1,name+' exact practice block end');
+   assert.equal(s,practice[name],name+' exact reviewed practice page plus only its generated science links, in its declared place');
+   bytes=Buffer.from(s.slice(0,s.indexOf(PRACTICE_BEGIN))+s.slice(s.indexOf(PRACTICE_END)+PRACTICE_END.length));
+  }else if(name.endsWith('.html'))assert.equal(bytes.includes(Buffer.from(PRACTICE_BEGIN))||bytes.includes(Buffer.from(PRACTICE_END)),false,name+' no undeclared practice block');
   if(Object.hasOwn(connections,name)){
    assert.ok(name.endsWith('.html')&&name.startsWith('psychology/'),'Only declared Mind pages receive bridges');
    const s=bytes.toString();assert.equal(count(s,BEGIN),1,name+' exact bridge start');assert.equal(count(s,END),1,name+' exact bridge end');assert.equal(count(s,blocks[name]),1,name+' exact generated bridge');
