@@ -60,9 +60,17 @@ PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoug
 - Diagrams marked as teaching models are drawn for this library and are not tested sequences.
 - Medicines are named only to explain mechanisms, never as advice.
 
+## CI repair and integration (4 December 2026, founder's standing engineering authorization)
+
+- Cause: the connected Mind release gate (`tests/helpers/mind-science-scope.mjs`) compares every application file against its parent plus declared additions, so the Stress idea pages and all Thoughtology folders failed nine workflows.
+- Fix (commit `cae579d`): `tools/learning-modules.mjs` registers each module once (pages by name, content, stylesheets; no wildcards). The gate accepts exactly those files, byte-pins module tooling in `tests/fixtures/learning-module-tool-digests.json`, and requires every module page to be script-free under the closed policy. `tests/learning-modules.mjs` proves an extra file, a missing file, a script, handler or weaker policy, and altered tooling are all refused. The Psychology Room workflow runs the module checks.
+- To register a new module: add one `module(...)` entry in `tools/learning-modules.mjs`, add it to `TL_MODULES` in `tools/thoughtology-inventory.mjs`, and add its room to the loop in `.github/workflows/psychology-room-qa.yml`. If builder or inventory code changed, refresh the digests in `tests/fixtures/learning-module-tool-digests.json` in the same commit and say so in the message.
+- Dependency: PR #103 now targets `feature/mind-science-connected-20261129` (PR #96, green). It already contains the Stress commits of PR #98, so it no longer waits on #98.
+- Next integration step: Mind home navigation and offline caching. Plan: an `entry` block on `psychology/index.html` between `<!-- learning-modules:start -->` and `<!-- learning-modules:end -->` markers, generated from the registry and stripped by the gate before the parent-bytes comparison (the same pattern as the existing bridge blocks). Module assets are added to `sw.js` with a fresh learning-layer worker version, and the gate checks that version and the extra assets explicitly. Then run the browser suites (`tests/mind-room-browser.mjs`, `tests/mind-science-browser.mjs`, `tests/psychology-preview-browser.mjs`), which need Node Playwright.
+
 ## Review
 
-Draft pull request #103 (`claude/thoughtology-module1-20261204` into `claude/psychology-library-showpiece-20261130`) carries modules one to three for ChatGPT's independent review. It targets the unmerged Psychology branch so only Thoughtology commits show. Do not merge or publish without the founder's authorisation. Review is a release gate, not a reason to stop authoring.
+Draft pull request #103 (`claude/thoughtology-module1-20261204` into `feature/mind-science-connected-20261129`) carries the Stress idea pages and modules one to four for ChatGPT's independent review. Do not merge or publish without the founder's authorisation. Review is a release gate, not a reason to stop authoring.
 
 ## Continuation point
 
