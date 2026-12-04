@@ -1,54 +1,65 @@
-# Thoughtology, module one: The private mind and the shared world
+# Thoughtology build log
 
-Built 4 December 2026 by Claude for GLP-001, in the Mind & Body Library lane. English only, by the founder's decision of 4 December 2026.
+Claude's lane for GLP-001: Thoughtology, Psychology & Mind, Breathing and Yoga. English only, by the founder's decision of 4 December 2026. Gurbani content belongs to the founder and ChatGPT and is not touched here.
 
-Status: **AI-assisted draft. Not independently reviewed. Not merged, not deployed, not linked from the app.**
+Status of everything below: **AI-assisted draft. Not independently reviewed. Not merged, not deployed, not linked from the app.**
 
-## What it is
+## Where the work lives
 
-The first worked module of Thoughtology. It follows one everyday case from start to finish: Person A makes a plan in their head, never says it, and later expects Person B to have carried it out.
+- Branch: `claude/thoughtology-module1-20261204` on GitHub (pushed).
+- Built on `f9fbe75` (the Mind Library Stress showpiece branch, `claude/psychology-library-showpiece-20261130`), which sits on `7c3b64a`. `main` was at `a3476ac` when this work started.
+- Commits: `6c97db7` module one, `c93124e` module two, then this log.
+- Needs Python 3 (built with 3.13) and Node with `node --test` (built with 22). Playwright for Python is used only for phone screenshots.
 
-| Order | Page | Covers |
-|---|---|---|
-| 1 | `private-plan` | The whole case as a six-step chain (a teaching model) |
-| 2 | `thought-or-said` | Source and reality monitoring, imagination inflation, prospective memory, honest error versus lying |
-| 3 | `feels-obvious` | Curse of knowledge, illusion of transparency, egocentric anchoring, e-mail overconfidence |
-| 4 | `common-ground` | Grounding, mutual knowledge, speaker overestimation, egocentric listening |
-| 5 | `taking-vs-getting` | Theory of mind, mentalizing, hypermentalizing, perspective taking versus getting, both directions of mind reading |
-| 6 | `mind-network` | The core theory-of-mind network, overlap with autobiographical memory, the amygdala as a separate alarm, stress and prefrontal control |
-| 7 | `expectation-resentment` | Kinds of expectation, attributions, emotional reasoning, rejection sensitivity, demand-withdraw, the slide from event to character label |
-| 8 | `closing-loop` | Closed-loop communication and check-back, responsiveness, repair phrases, safety limits |
+## Modules
 
-Doors: by topic (`index`), by question (`questions`), by map (`map`) and a thought lab (`lab-shared-reality`), a branching scenario built from `<details>`: no script, no score, nothing stored. Reference pages: `evidence` and `sources`.
+| Module | Folder | Ideas | Lab | Cards | Sources | Words |
+|---|---|---|---|---|---|---|
+| 1. The private mind and the shared world | `psychology/thoughtology/` | 8 | Shared reality lab | 25 | 26 | 5,391 |
+| 2. Under pressure: the science of defensive thinking | `psychology/thoughtology-defense/` | 8 | Criticism lab | 26 | 28 | 4,915 |
 
-Numbers at build time: 5,391 English teaching words; 25 evidence cards (4 established, 18 supported with limits, 1 promising, 2 common beliefs marked not established); 10 number records; 26 sources (19 abstracts, 2 selected sections, 1 official page, 4 landmarks cited without being read); 14 pictures in seven types; 31 links, every claim link naming its evidence.
+Module one follows a plan made in one head and never said: memory source errors, the curse of knowledge, common ground, perspective taking versus getting, the self-and-other network, the slide from unmet expectation to resentment, closed-loop communication.
+
+Module two follows one hard moment from a critical remark to an open conversation, linking each step to brain networks, stress physiology and molecules: social-evaluative threat and the pain of rejection; the salience, default mode and executive networks with the amygdala alarm and prefrontal brake; fast and slow stress chemistry and cortisol's two receptors; the α1 and D1 receptor path that opens HCN and KCNQ channels and weakens prefrontal networks; defense mechanisms and the self-serving bias; rumination and the body; affect labelling, reappraisal and suppression; lowering defensiveness through values, self-kindness and self-distancing.
+
+Each module links into the existing library rather than repeating it: the brain-and-body lessons (`psychology/learn/bb-*`), topic pages, book studies, theme pages, the Stress idea pages and earlier Thoughtology modules.
 
 ## Build and test
 
 ```
-python3 tools/build-mind-ideas.py --room psychology/thoughtology
 python3 tools/build-mind-ideas.py --room psychology/thoughtology --check
-python3 tools/build-mind-ideas.py --room psychology/thoughtology --preview /tmp/thoughtology.html
-node --test tests/thoughtology.mjs tests/mind-ideas.mjs
+python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --check
+python3 tools/build-mind-ideas.py --room psychology/thoughtology-defense --preview /tmp/module2.html
+PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoughtology.mjs tests/mind-ideas.mjs
 ```
 
-## What changed in shared code
+46 tests pass at commit `c93124e`. Every page of both modules was opened at phone width (390 pixels) in an emulated browser with no overflow and no console errors. No physical iPhone check has been done.
 
-The idea-page builder now builds any topic folder under `psychology/` (`--room`). Topic-specific wording that was fixed in code (timeline id, door text, the "What is not here" list, stylesheets) is read from the topic's hub record, with the old values as defaults. A topic without a book gets no book door. A new optional `labs.json` adds thought-lab pages, with checks that refuse scores, diagnostic labels and non-fictional scenarios. Loop pictures accept `"sign": "+"` for loops that feed themselves.
+## Changes to shared code
 
-The Stress topic builds byte for byte as before: `--check` passes, its one-file preview has the same hash, and its 29 tests pass. `tools/mind-ideas-inventory.mjs` now allows this lane's paths as additions.
+- `tools/build-mind-ideas.py` builds any topic folder under `psychology/` (`--room`), reads topic wording from the hub record, supports topics without a book, optional thought labs (`labs.json`), and plus-signed loops. A topic may declare short scientific names containing digits (`hub.namedTerms`, for example `α1`, `D1`); they pass the number rule, and anything else with a digit still fails.
+- `tools/mind-ideas-inventory.mjs` allows this lane's paths as additions. `tools/thoughtology-inventory.mjs` lists the modules; `tests/thoughtology-modules.mjs` checks each later module.
+- The Stress topic still builds byte for byte as before.
 
-## Before it can join a release
+## Before release
 
-1. Independent review of all eight pages, 25 cards and 10 numbers by someone other than the author (ChatGPT, under the 30 November seat split).
-2. Push to a branch and pull request: this session could read the repository but was not permitted to push.
-3. A link from the Mind room home, and a decision on the service worker and deployment manifest, coordinated with the Gurbani lane.
-4. The repository's preservation tests reject undeclared additions by design, as they already do for the Stress idea pages; declare both lanes together in the release inventory.
-5. Licensed anatomy illustrations for the brain pages, and a check on a physical iPhone.
+1. Independent review of each module's pages, cards and numbers (ChatGPT), recorded per module.
+2. Pull request and merge decision by the founder.
+3. A link from the Mind room home, and service worker and deployment manifest entries, coordinated with the Gurbani lane.
+4. Declare these lanes in the repository's release inventory; its preservation tests reject undeclared additions by design.
+5. Licensed anatomy illustrations; a check on a physical iPhone.
 
 ## Known limits
 
-- No source was read in full. Most were read as abstracts.
-- The six-step chain, the resentment loop and the kinds of expectation are teaching models drawn for this library, labelled as such on the pages.
-- Use of closed-loop communication at home is an application of clinical practice, not a tested intervention, and the pages say so.
-- No Gurbani connections yet. They will be prepared separately and reviewed by the Gurbani lane before publication.
+- Most sources were read as abstracts. In module two, three key reviews were read in full-text sections; four landmark works are cited without being read and carry no link.
+- Diagrams marked as teaching models are drawn for this library and are not tested sequences.
+- Medicines are named only to explain mechanisms, never as advice.
+
+## Continuation point
+
+Next in order, using the same format and checks:
+
+3. **Saying it so it lands** (`psychology/thoughtology-talk/`): communication you can practise with spouses, children, family, friends and at work — criticism versus complaint and the four corrosive patterns, starting hard conversations, listening that shows, repair and apology, physiological flooding and taking a break, emotion coaching with children, feedback and psychological safety at work, and when it is not a communication problem (coercive control and safety).
+4. **Calming the system** (`psychology/thoughtology-calm/`): breathing, heart rate variability and the vagus, interoception, attention training and meditation research, contemplative neuroscience and its limits, linked to the existing Breathing and Yoga content.
+5. **Where patterns come from** (`psychology/thoughtology-roots/`): temperament and heritability, attachment, childhood experiences and learned behaviour, personality development and change, and how personality disorders are actually assessed, linked to the existing personality and disorder pages.
+6. Integration pages that connect all modules to the existing Psychology, Breathing and Yoga libraries.
