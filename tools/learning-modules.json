@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-3",
+  "workerVersion": "0.41-mind-learning-20261204-4",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -13,7 +13,7 @@
     {
       "id": "thoughtology",
       "title": {"en": "Thoughtology: start from an everyday question", "pa": "Thoughtology: ਰੋਜ਼ਾਨਾ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"},
-      "intro": {"en": "How minds meet and where patterns come from: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, how breathing and attention settle the nervous system, how genes, childhood and learning shape the way people react, and how personality changes. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ, ਸਾਡੇ ਰੁਝਾਨਾਂ ਦੀਆਂ ਜੜ੍ਹਾਂ, ਅਤੇ ਸ਼ਖ਼ਸੀਅਤ ਵਿੱਚ ਬਦਲਾਅ।"}
+      "intro": {"en": "How minds meet and where patterns come from: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, how breathing and attention settle the nervous system, how genes, childhood and learning shape the way people react, how personality changes, and what emotional maturity looks like in everyday life. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ, ਸਾਡੇ ਰੁਝਾਨਾਂ ਦੀਆਂ ਜੜ੍ਹਾਂ, ਸ਼ਖ਼ਸੀਅਤ ਵਿੱਚ ਬਦਲਾਅ, ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਭਾਵਨਾਤਮਕ ਪਰਿਪੱਕਤਾ।"}
     },
     {
       "id": "mind-ideas",
@@ -57,6 +57,12 @@
       "question": "Can a person really change who they are?",
       "ideas": ["big-five", "states-and-traits", "traits-and-life", "stability-and-maturity", "changing-on-purpose", "personality-disorder", "one-behaviour-is-not-a-diagnosis", "recovery-and-treatment", "emotional-intelligence", "psychological-flexibility", "habits", "relearning-fear"],
       "extraPages": ["lab-personality-labels"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-7", "series": "thoughtology", "room": "psychology/thoughtology-maturity",
+      "question": "Why do I keep reacting in ways I know are not helping?",
+      "ideas": ["emotional-maturity", "blind-spots", "owning-your-part", "shame-and-guilt", "need-to-be-right", "control-and-uncertainty", "emotional-reasoning", "avoiding-hard-conversations", "insight-to-action", "repeating-patterns", "boundaries-or-withdrawal", "forgiveness-and-reconciliation"],
+      "extraPages": ["lab-growing-up"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",

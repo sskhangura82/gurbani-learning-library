@@ -1,0 +1,432 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "emotional-maturity",
+   "rel": "learn-first",
+   "to": "blind-spots",
+   "statement": "Know what maturity means before looking at what you cannot see in yourself."
+  },
+  {
+   "from": "blind-spots",
+   "rel": "learn-first",
+   "to": "owning-your-part",
+   "statement": "Seeing your part comes before owning it."
+  },
+  {
+   "from": "owning-your-part",
+   "rel": "eased-by",
+   "to": "shame-and-guilt",
+   "statement": "Owning a mistake is easier when shame is met with self-compassion.",
+   "evidence": [
+    "ev-self-compassion-exp",
+    "ev-shame-guilt"
+   ]
+  },
+  {
+   "from": "need-to-be-right",
+   "rel": "goes-with",
+   "to": "emotional-reasoning",
+   "statement": "Wants and feelings both steer reasoning towards a conclusion before the evidence is weighed.",
+   "evidence": [
+    "ev-motivated",
+    "ev-emotional-reasoning"
+   ]
+  },
+  {
+   "from": "emotional-reasoning",
+   "rel": "learn-first",
+   "to": "control-and-uncertainty",
+   "statement": "Treating anxiety as evidence of danger helps explain why uncertainty feels so threatening."
+  },
+  {
+   "from": "control-and-uncertainty",
+   "rel": "goes-with",
+   "to": "avoiding-hard-conversations",
+   "statement": "Checking and avoiding are both kept going by short-term relief.",
+   "evidence": [
+    "ev-avoid-relief",
+    "ev-uncertainty-brain"
+   ]
+  },
+  {
+   "from": "insight-to-action",
+   "rel": "learn-first",
+   "to": "repeating-patterns",
+   "statement": "The gap between intention and behaviour comes before the forces that keep patterns running."
+  },
+  {
+   "from": "repeating-patterns",
+   "rel": "learn-first",
+   "to": "boundaries-or-withdrawal",
+   "statement": "Knowing why patterns repeat helps you choose a boundary instead of an old retreat."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "learn-first",
+   "to": "forgiveness-and-reconciliation",
+   "statement": "Boundaries and safety come before decisions about reconciliation."
+  },
+  {
+   "from": "avoiding-hard-conversations",
+   "rel": "goes-with",
+   "to": "boundaries-or-withdrawal",
+   "statement": "Withdrawal is one half of the demand-withdraw cycle; a stated boundary is the alternative.",
+   "evidence": [
+    "ev-demand-withdraw"
+   ]
+  },
+  {
+   "from": "forgiveness-and-reconciliation",
+   "rel": "eased-by",
+   "to": "owning-your-part",
+   "statement": "Forgiving is more likely when the person who caused harm offers a sincere apology.",
+   "evidence": [
+    "ev-forgiveness-correlates"
+   ]
+  },
+  {
+   "from": "insight-to-action",
+   "rel": "open-question",
+   "to": "repeating-patterns",
+   "statement": "How far if-then plans help with complex relationship patterns, rather than simple behaviours, is not yet well tested.",
+   "evidence": [
+    "ev-if-then"
+   ]
+  },
+  {
+   "from": "emotional-maturity",
+   "rel": "goes-with",
+   "to": "need-to-be-right",
+   "statement": "Holding beliefs with humility is one visible part of emotional maturity.",
+   "evidence": [
+    "ev-humility"
+   ]
+  },
+  {
+   "from": "emotional-maturity",
+   "rel": "explained-in",
+   "to": "emotion-regulation",
+   "statement": "How emotions are regulated."
+  },
+  {
+   "from": "emotional-maturity",
+   "rel": "explained-in",
+   "to": "ps-maturity",
+   "statement": "What personality science says about maturing with age."
+  },
+  {
+   "from": "emotional-maturity",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Psychological flexibility, from module six."
+  },
+  {
+   "from": "emotional-maturity",
+   "rel": "explained-in",
+   "to": "tl5-emotions-home",
+   "statement": "How families teach feelings, from module five."
+  },
+  {
+   "from": "blind-spots",
+   "rel": "explained-in",
+   "to": "theme-defensiveness",
+   "statement": "When criticism makes you defensive."
+  },
+  {
+   "from": "blind-spots",
+   "rel": "explained-in",
+   "to": "tl2-shield",
+   "statement": "Hearing criticism without collapsing, from module two."
+  },
+  {
+   "from": "owning-your-part",
+   "rel": "explained-in",
+   "to": "tl2-defending",
+   "statement": "Defence mechanisms and self-serving explanations, from module two."
+  },
+  {
+   "from": "owning-your-part",
+   "rel": "explained-in",
+   "to": "connection-responsibility-repair",
+   "statement": "Responsibility and repair."
+  },
+  {
+   "from": "owning-your-part",
+   "rel": "explained-in",
+   "to": "tl3-repair",
+   "statement": "Apology, ownership and forgiveness, from module three."
+  },
+  {
+   "from": "shame-and-guilt",
+   "rel": "explained-in",
+   "to": "theme-shame-guilt",
+   "statement": "Shame, guilt and proportionate responsibility."
+  },
+  {
+   "from": "shame-and-guilt",
+   "rel": "explained-in",
+   "to": "theme-self-compassion",
+   "statement": "Responding to the inner critic with care."
+  },
+  {
+   "from": "shame-and-guilt",
+   "rel": "explained-in",
+   "to": "topic-shame-compassion",
+   "statement": "Shame, compassion and responsibility."
+  },
+  {
+   "from": "shame-and-guilt",
+   "rel": "explained-in",
+   "to": "bkx-neff-compassion",
+   "statement": "Compassion with responsibility."
+  },
+  {
+   "from": "need-to-be-right",
+   "rel": "explained-in",
+   "to": "intellectual-humility",
+   "statement": "Intellectual humility."
+  },
+  {
+   "from": "need-to-be-right",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Flexibility as the opposite of rigidity, from module six."
+  },
+  {
+   "from": "need-to-be-right",
+   "rel": "explained-in",
+   "to": "tl1-obvious",
+   "statement": "Why your own meaning feels obvious, from module one."
+  },
+  {
+   "from": "control-and-uncertainty",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "Anxiety disorders: fear, worry, learning and care."
+  },
+  {
+   "from": "control-and-uncertainty",
+   "rel": "explained-in",
+   "to": "theme-fear-avoidance",
+   "statement": "Fear, avoidance and informed choice."
+  },
+  {
+   "from": "emotional-reasoning",
+   "rel": "explained-in",
+   "to": "tl1-obvious",
+   "statement": "How meaning gets filled in, from module one."
+  },
+  {
+   "from": "emotional-reasoning",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "How fear and worry are learned and treated."
+  },
+  {
+   "from": "avoiding-hard-conversations",
+   "rel": "explained-in",
+   "to": "tl3-complaint",
+   "statement": "Raising a problem without attacking, from module three."
+  },
+  {
+   "from": "avoiding-hard-conversations",
+   "rel": "explained-in",
+   "to": "tl3-cooling",
+   "statement": "Taking breaks and coming back, from module three."
+  },
+  {
+   "from": "avoiding-hard-conversations",
+   "rel": "explained-in",
+   "to": "tl1-expectation",
+   "statement": "How unspoken expectations turn into resentment, from module one."
+  },
+  {
+   "from": "avoiding-hard-conversations",
+   "rel": "explained-in",
+   "to": "theme-fear-avoidance",
+   "statement": "Fear, avoidance and informed choice."
+  },
+  {
+   "from": "insight-to-action",
+   "rel": "explained-in",
+   "to": "tl6-purpose",
+   "statement": "Changing personality on purpose, from module six."
+  },
+  {
+   "from": "insight-to-action",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "How habits run on autopilot, from module six."
+  },
+  {
+   "from": "repeating-patterns",
+   "rel": "explained-in",
+   "to": "tl5-learned",
+   "statement": "How patterns are learned, from module five."
+  },
+  {
+   "from": "repeating-patterns",
+   "rel": "explained-in",
+   "to": "tl6-relearning",
+   "statement": "Why old learning returns, from module six."
+  },
+  {
+   "from": "repeating-patterns",
+   "rel": "explained-in",
+   "to": "tl3-not-communication",
+   "statement": "When a pattern is a safety matter, from module three."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "explained-in",
+   "to": "tl3-not-communication",
+   "statement": "When it is not a communication problem, from module three."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "explained-in",
+   "to": "theme-boundaries-repair",
+   "statement": "Boundaries, accountability and repair."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "explained-in",
+   "to": "personality-relationships-boundaries",
+   "statement": "Relationships, support and workable boundaries."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "explained-in",
+   "to": "bkx-tawwab-boundaries",
+   "statement": "Needs, limits and workable agreements."
+  },
+  {
+   "from": "boundaries-or-withdrawal",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "forgiveness-and-reconciliation",
+   "rel": "explained-in",
+   "to": "tl3-repair",
+   "statement": "Apology, ownership and forgiveness, from module three."
+  },
+  {
+   "from": "forgiveness-and-reconciliation",
+   "rel": "explained-in",
+   "to": "theme-anger-resentment",
+   "statement": "Anger, resentment and the next response."
+  },
+  {
+   "from": "forgiveness-and-reconciliation",
+   "rel": "explained-in",
+   "to": "tl1-expectation",
+   "statement": "From unmet expectation to resentment, from module one."
+  }
+ ]
+}

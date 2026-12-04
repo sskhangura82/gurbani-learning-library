@@ -1,0 +1,328 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-soka",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Study of self, friend and stranger ratings",
+   "claim": "We know some parts of ourselves better than others do, and others know some parts of us better than we do.",
+   "who": "{{fact:f-vazire-n}} rated by themselves, friends and strangers.",
+   "did": "Compared each perspective's accuracy against behavioural tests.",
+   "found": "The self was the best judge of anxiety-related traits, which are hard to see from outside; friends were the best judges of intellect-related traits, which carry strong judgements of worth; all were similar for sociability.",
+   "cannot": "Students in one study; accuracy measures are imperfect.",
+   "sourceIds": [
+    "s-vazire-2010"
+   ]
+  },
+  {
+   "id": "ev-unaware",
+   "category": "contested",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Four studies",
+   "claim": "People with the least skill in an area often overestimate it most, partly because the same skills are needed to notice mistakes.",
+   "who": "Students tested on humour, grammar and logic.",
+   "did": "Compared actual scores with self-estimates, and trained some participants.",
+   "found": "The lowest quarter scored around the {{fact:f-kruger-gap}}; training improved their ability to see their limits.",
+   "cannot": "A famous finding whose size and explanation are debated; part of the pattern can arise from statistics alone.",
+   "sourceIds": [
+    "s-kruger-1999"
+   ]
+  },
+  {
+   "id": "ev-motivated",
+   "category": "established",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review",
+   "claim": "When people want a particular conclusion, they search, remember and judge evidence in ways that favour it, within the limits of what seems reasonable.",
+   "who": "Experimental research on reasoning and beliefs.",
+   "did": "Reviewed how goals shape which strategies people use to reach conclusions.",
+   "found": "Wanting to be accurate improves reasoning; wanting a particular answer biases it, but only as far as a plausible justification can be built.",
+   "cannot": "A review of laboratory work; real disputes involve identity and relationships too.",
+   "sourceIds": [
+    "s-kunda-1990"
+   ]
+  },
+  {
+   "id": "ev-humility",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Four questionnaire and experimental studies",
+   "claim": "Intellectual humility, recognising that one's beliefs might be wrong, goes with openness, curiosity and fairer judgements of others.",
+   "who": "Adults completing a new intellectual humility scale and related tasks.",
+   "did": "Linked the scale to personality, religious and political judgements, and sensitivity to argument strength.",
+   "found": "People higher in intellectual humility were more curious and less dogmatic, judged others less by their opinions, were less likely to call a changed mind 'flip-flopping', and were more sensitive to strong versus weak arguments.",
+   "cannot": "Mostly self-report and correlational; causes not tested.",
+   "sourceIds": [
+    "s-leary-2017"
+   ]
+  },
+  {
+   "id": "ev-shame-guilt",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Guilt focuses on what one did and tends to motivate repair; shame focuses on who one is and tends to motivate hiding or defending.",
+   "who": "Research on self-conscious emotions in children and adults.",
+   "did": "Reviewed the distinction between shame and guilt and their consequences.",
+   "found": "Guilt about a specific behaviour is linked with empathy and making amends; shame about the whole self is linked with withdrawal, defensiveness and anger. Shame-proneness is linked with childhood abuse.",
+   "cannot": "Much evidence is correlational and relies on questionnaires.",
+   "sourceIds": [
+    "s-tangney-2007"
+   ]
+  },
+  {
+   "id": "ev-self-compassion-exp",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Five studies, one experimental",
+   "claim": "Treating oneself kindly after a failure helps people own their part without being overwhelmed.",
+   "who": "Students and adults reporting daily events, imagining scenarios, receiving feedback and reflecting on past mistakes.",
+   "did": "Measured self-compassion and, in one study, induced a self-compassionate perspective at random.",
+   "found": "Self-compassion softened reactions to negative events, especially for people low in self-esteem, and when it was induced people acknowledged their role in a bad event without being swamped by negative feelings.",
+   "cannot": "Short-term laboratory effects, mostly in students.",
+   "sourceIds": [
+    "s-leary-2007"
+   ]
+  },
+  {
+   "id": "ev-compassion-trials",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Programmes that train compassion towards oneself and others improve self-compassion and reduce depression and anxiety.",
+   "who": "Adults in {{fact:f-kirby-scope}}.",
+   "did": "Pooled differences between programme and control groups.",
+   "found": "Self-compassion {{fact:f-kirby-self}}, depression {{fact:f-kirby-dep}}, anxiety {{fact:f-kirby-anx}}; results held against active controls.",
+   "cannot": "Small trials and self-report; long-term effects unclear.",
+   "sourceIds": [
+    "s-kirby-2017"
+   ]
+  },
+  {
+   "id": "ev-uncertainty-brain",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of brain and behaviour research",
+   "claim": "Uncertainty about a possible threat is itself a driver of anxiety, because it stops people preparing or avoiding.",
+   "who": "Animal and human research on anxiety and anticipation.",
+   "did": "Proposed five processes people need to respond well to uncertain threat.",
+   "found": "Changes in these processes, such as overestimating threat or reacting strongly to uncertainty itself, may turn normal anticipation into pathological anxiety.",
+   "cannot": "A theoretical framework drawing together many kinds of evidence.",
+   "sourceIds": [
+    "s-grupe-2013"
+   ]
+  },
+  {
+   "id": "ev-iu-meta",
+   "category": "established",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Difficulty tolerating uncertainty is linked with many kinds of distress, not only anxiety.",
+   "who": "Participants in {{fact:f-mcevoy-scope}}.",
+   "did": "Pooled correlations between intolerance of uncertainty and symptoms of several conditions.",
+   "found": "The association was {{fact:f-mcevoy-r}}, across generalised anxiety, social anxiety, panic, obsessive-compulsive problems, depression and eating problems.",
+   "cannot": "Correlations with high variation between studies.",
+   "sourceIds": [
+    "s-mcevoy-2019"
+   ]
+  },
+  {
+   "id": "ev-emotional-reasoning",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Experiment with written scenarios",
+   "claim": "People with anxiety disorders tend to treat their own anxiety as evidence of danger.",
+   "who": "{{fact:f-arntz-scope}}.",
+   "did": "Asked people to rate the danger in stories that varied objective danger and whether the character felt anxious.",
+   "found": "People with anxiety disorders rated stories as more dangerous when the character felt anxious, even when objective information said it was safe; controls did not.",
+   "cannot": "Written stories, not real situations; a small control group.",
+   "sourceIds": [
+    "s-arntz-1995"
+   ]
+  },
+  {
+   "id": "ev-demand-withdraw",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Observational study of couples",
+   "claim": "When one partner presses for change and the other retreats, each move provokes the other.",
+   "who": "{{fact:f-christensen-n}} discussing one change each partner wanted.",
+   "did": "Observed and rated demanding and withdrawing behaviour.",
+   "found": "Each partner was more demanding when discussing a change they wanted and more withdrawing when the other wanted change; the pattern depended on whose issue was discussed.",
+   "cannot": "A small, older sample of married couples.",
+   "sourceIds": [
+    "s-christensen-1990"
+   ]
+  },
+  {
+   "id": "ev-avoid-relief",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Avoiding something feared brings relief, which keeps the avoidance going and prevents learning that the feared outcome may not happen.",
+   "who": "Laboratory and clinical research on avoidance.",
+   "did": "Reviewed theories of how avoidance is learned and maintained.",
+   "found": "Avoidance is maintained by relief and blocks new learning; reducing unnecessary avoidance is central to treatment.",
+   "cannot": "Mostly anxiety research; avoidance is sometimes wise.",
+   "sourceIds": [
+    "s-krypotos-2015"
+   ]
+  },
+  {
+   "id": "ev-intention-gap",
+   "category": "established",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Meta-analysis of experiments",
+   "claim": "Changing what people intend changes what they do, but by much less than it changes the intention.",
+   "who": "{{fact:f-webb-tests}} that changed intentions at random.",
+   "did": "Compared later behaviour between groups whose intentions had and had not been changed.",
+   "found": "A change in intention of {{fact:f-webb-intent}} produced a change in behaviour of {{fact:f-webb-behav}}.",
+   "cannot": "Many kinds of behaviour pooled together.",
+   "sourceIds": [
+    "s-webb-2006"
+   ]
+  },
+  {
+   "id": "ev-habit-default",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Habits run as the default in familiar contexts, which is why good intentions often lose to old routines.",
+   "who": "Laboratory, field and brain research on habits.",
+   "did": "Reviewed how habits interact with deliberate goals.",
+   "found": "Habits are the efficient default response in recurring contexts; changing behaviour usually means changing cues and contexts.",
+   "cannot": "A review; individual differences are large.",
+   "sourceIds": [
+    "s-wood-2016"
+   ]
+  },
+  {
+   "id": "ev-if-then",
+   "category": "promising",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Two randomised longitudinal experiments",
+   "claim": "Specific if-then plans help turn wanting to change into actual change.",
+   "who": "Students who wanted to change a personality trait.",
+   "did": "Randomly assigned coaching in if-then plans or other support.",
+   "found": "If-then planning helped people achieve the changes they wanted; the other support did not.",
+   "cannot": "Students over a few months.",
+   "sourceIds": [
+    "s-hudson-2015"
+   ]
+  },
+  {
+   "id": "ev-control-markers",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Control, jealousy and power are stronger warning signs of severe partner abuse than ordinary communication problems.",
+   "who": "{{fact:f-love-scope}} of partner violence in clinical and general samples.",
+   "did": "Compared the strength of risk markers across samples.",
+   "found": "Communication problems and demand-withdraw patterns were linked with violence in both kinds of sample, but controlling behaviour, jealousy, power and rigid gender beliefs were much stronger markers in clinical samples.",
+   "cannot": "Heterosexual samples with male perpetrators; markers are not predictions.",
+   "sourceIds": [
+    "s-love-2020"
+   ]
+  },
+  {
+   "id": "ev-ipv-definition",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Public health definition",
+   "claim": "Psychological aggression and controlling behaviour are forms of abuse, not differences of opinion.",
+   "who": "National public health guidance.",
+   "did": "Defined intimate partner violence to include physical and sexual violence, stalking and psychological aggression.",
+   "found": "Psychological aggression includes humiliating a partner and behaviour meant to monitor, control or threaten them.",
+   "cannot": "A definition cannot judge a particular relationship; trained advocates can help.",
+   "sourceIds": [
+    "s-cdc-ipv"
+   ]
+  },
+  {
+   "id": "ev-forgiveness-trials",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis",
+   "claim": "Structured programmes help people forgive a specific hurt, and they also reduce depression and anxiety.",
+   "who": "{{fact:f-wade-n}} in studies of forgiveness programmes.",
+   "did": "Compared programmes with no treatment and with other treatments.",
+   "found": "Forgiveness programmes outperformed no treatment by {{fact:f-wade-none}} and also beat alternative treatments; longer and individual programmes worked best.",
+   "cannot": "Self-reported forgiveness; many small studies.",
+   "sourceIds": [
+    "s-wade-2014"
+   ]
+  },
+  {
+   "id": "ev-forgiveness-correlates",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Forgiving goes with receiving a sincere apology and with empathy, and against ongoing anger and the belief that harm was intended.",
+   "who": "Victims of an offence by a single person, in many studies.",
+   "did": "Pooled correlates of forgiveness.",
+   "found": "Receiving an apology was linked with forgiving ({{fact:f-fehr-apology}}); situations mattered more than personality.",
+   "cannot": "Correlations; some studies used imagined offences.",
+   "sourceIds": [
+    "s-fehr-2010"
+   ]
+  }
+ ]
+}
