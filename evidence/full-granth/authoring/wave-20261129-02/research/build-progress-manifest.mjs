@@ -151,8 +151,15 @@ const sireeThrough=await contiguousThrough('sggs','Y3BC');
 const bachittarThrough=await contiguousThrough('dasam','9HTU');
 const maajhThrough=await contiguousThrough('sggs','2QFW');
 const chandiThrough=await contiguousThrough('dasam','OVYN');
-const nextSggs=sireeThrough<215 ? 'Siree Raag group '+(sireeThrough+1) : 'Raag Maajh group '+(maajhThrough+1);
-const nextDasam=bachittarThrough<123 ? 'Bachittar Natak group '+(bachittarThrough+1) : 'Chandi Charittar Ukat Bilas group '+(chandiThrough+1);
+async function nextPassage(collection) {
+ const source = await readJson(path.join(root,'collections/source-data',collection,'manifest.json'));
+ const next = source.units.find(unit=>!allKeys.has(collection+'/'+unit.id));
+ if(!next) return 'all source groups drafted';
+ const section = source.sections.find(section=>section.id===next.sectionId);
+ return section.name.Latn+' group '+next.sectionOrder+' ('+next.id+')';
+}
+const nextSggs=await nextPassage('sggs');
+const nextDasam=await nextPassage('dasam');
 const akalThrough=Math.max(30,...completed.filter(c=>/^akal-ustat-/.test(c.key)).map(c=>Number(c.key.split('-').at(-1))));
 const table=completed.map(c=>{
  const reports=c.relatedEvidence.filter(r=>/\/claude-.*-findings\.md$/.test(r.path));
