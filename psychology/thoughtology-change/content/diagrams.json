@@ -1,0 +1,1025 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the twelve ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "big-five",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The Big Five",
+     "link": "big-five",
+     "strong": true
+    },
+    {
+     "id": "states-and-traits",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "States and traits",
+     "link": "states-and-traits"
+    },
+    {
+     "id": "emotional-intelligence",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Emotional intelligence",
+     "link": "emotional-intelligence"
+    },
+    {
+     "id": "traits-and-life",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Traits and life",
+     "link": "traits-and-life"
+    },
+    {
+     "id": "one-behaviour-is-not-a-diagnosis",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Not from one behaviour",
+     "link": "one-behaviour-is-not-a-diagnosis"
+    },
+    {
+     "id": "psychological-flexibility",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Psychological flexibility",
+     "link": "psychological-flexibility"
+    },
+    {
+     "id": "stability-and-maturity",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Stability and maturity",
+     "link": "stability-and-maturity"
+    },
+    {
+     "id": "personality-disorder",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Personality disorder",
+     "link": "personality-disorder"
+    },
+    {
+     "id": "habits",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Habits",
+     "link": "habits"
+    },
+    {
+     "id": "changing-on-purpose",
+     "x": 6,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Changing on purpose",
+     "link": "changing-on-purpose"
+    },
+    {
+     "id": "recovery-and-treatment",
+     "x": 126,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Recovery and treatment",
+     "link": "recovery-and-treatment"
+    },
+    {
+     "id": "relearning-fear",
+     "x": 246,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Relearning",
+     "link": "relearning-fear",
+     "strong": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "big-five",
+     "to": "traits-and-life",
+     "label": "contributes to",
+     "link": [
+      "big-five",
+      "contributes-to",
+      "traits-and-life"
+     ]
+    },
+    {
+     "from": "traits-and-life",
+     "to": "stability-and-maturity",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "traits-and-life",
+      "learn-first",
+      "stability-and-maturity"
+     ]
+    },
+    {
+     "from": "stability-and-maturity",
+     "to": "changing-on-purpose",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "stability-and-maturity",
+      "learn-first",
+      "changing-on-purpose"
+     ]
+    },
+    {
+     "from": "states-and-traits",
+     "to": "one-behaviour-is-not-a-diagnosis",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "states-and-traits",
+      "learn-first",
+      "one-behaviour-is-not-a-diagnosis"
+     ]
+    },
+    {
+     "from": "one-behaviour-is-not-a-diagnosis",
+     "to": "personality-disorder",
+     "label": "go deeper",
+     "plain": true,
+     "link": [
+      "one-behaviour-is-not-a-diagnosis",
+      "explained-in",
+      "personality-disorder"
+     ]
+    },
+    {
+     "from": "personality-disorder",
+     "to": "recovery-and-treatment",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "personality-disorder",
+      "learn-first",
+      "recovery-and-treatment"
+     ]
+    },
+    {
+     "from": "emotional-intelligence",
+     "to": "psychological-flexibility",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "emotional-intelligence",
+      "distinct-from",
+      "psychological-flexibility"
+     ]
+    },
+    {
+     "from": "psychological-flexibility",
+     "to": "habits",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "psychological-flexibility",
+      "learn-first",
+      "habits"
+     ]
+    },
+    {
+     "from": "habits",
+     "to": "relearning-fear",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "habits",
+      "learn-first",
+      "relearning-fear"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column: the Big Five contribute to life outcomes; then come stability and maturity, then changing on purpose.",
+    "Middle column: states and traits come before why one behaviour is not a diagnosis, which leads deeper into personality disorder and then recovery and treatment.",
+    "Right column: emotional intelligence is distinct from psychological flexibility, which comes before habits and then relearning old patterns."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-change-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "1936",
+     "sourceId": "s-allport-1936",
+     "title": "Trait names",
+     "text": "Gordon Allport and Henry Odbert catalogue the personality words in an English dictionary."
+    },
+    {
+     "year": "1968",
+     "sourceId": "s-mischel-1968",
+     "title": "The situation challenge",
+     "text": "Walter Mischel argues that traits predict single actions poorly."
+    },
+    {
+     "year": "1990",
+     "sourceId": "s-goldberg-1990",
+     "title": "The Big Five",
+     "text": "Lewis Goldberg shows five factors recurring across large sets of trait words."
+    },
+    {
+     "year": "1990",
+     "sourceId": "s-salovey-1990",
+     "title": "Emotional intelligence",
+     "text": "Peter Salovey and John Mayer define emotional intelligence as a set of abilities."
+    },
+    {
+     "year": "1993",
+     "sourceId": "s-linehan-1993",
+     "title": "Dialectical behaviour therapy",
+     "text": "Marsha Linehan publishes a treatment manual for borderline personality disorder."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-hayes-1999",
+     "title": "Acceptance and commitment therapy",
+     "text": "Steven Hayes and colleagues set out a therapy built on psychological flexibility."
+    },
+    {
+     "year": "2000",
+     "sourceId": "s-roberts-delvecchio-2000",
+     "title": "Stability across life",
+     "text": "Brent Roberts and Wendy DelVecchio show trait consistency rising with age."
+    },
+    {
+     "year": "2001",
+     "sourceId": "s-fleeson-2001",
+     "title": "Traits as distributions",
+     "text": "William Fleeson finds wide moment-to-moment variation around stable averages."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-bouton-2004",
+     "title": "Extinction is new learning",
+     "text": "Mark Bouton reviews evidence that unlearning does not erase the original learning."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-zanarini-2010",
+     "title": "Recovery over ten years",
+     "text": "Mary Zanarini and colleagues report long remissions in borderline personality disorder."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-roberts-2017",
+     "title": "Change through intervention",
+     "text": "Brent Roberts and colleagues find trait change during therapy."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-bach-first-2018",
+     "title": "Applying ICD-11",
+     "text": "Bo Bach and Michael First show how the new dimensional system works in practice."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-soto-2019",
+     "title": "Replicating trait findings",
+     "text": "Christopher Soto retests published links between traits and life outcomes."
+    }
+   ],
+   "twin": [
+    "Trait words were catalogued in 1936, and the challenge from situations came in 1968.",
+    "In 1990 the Big Five structure was shown across word sets and emotional intelligence was defined as abilities.",
+    "Treatment manuals for borderline personality disorder and for acceptance and commitment therapy followed in 1993 and 1999.",
+    "Trait stability across life was pooled in 2000, traits were described as distributions of states in 2001, and extinction was shown to be new learning in 2004.",
+    "Long remissions were reported in 2010, change through intervention in 2017, the ICD-11 approach was applied in 2018, and trait findings were retested in 2019."
+   ]
+  },
+  {
+   "id": "d-five-dimensions",
+   "type": "layers",
+   "title": "The five broad dimensions",
+   "caption": "Each is a continuum; most people sit near the middle.",
+   "layers": [
+    {
+     "label": "Openness",
+     "examples": "Curious, imaginative and open to new ideas, or practical and conventional."
+    },
+    {
+     "label": "Conscientiousness",
+     "examples": "Organised, dependable and careful, or flexible and spontaneous."
+    },
+    {
+     "label": "Extraversion",
+     "examples": "Sociable, energetic and assertive, or reserved and quiet."
+    },
+    {
+     "label": "Agreeableness",
+     "examples": "Warm, trusting and cooperative, or blunt and competitive."
+    },
+    {
+     "label": "Neuroticism",
+     "examples": "Prone to worry and low mood, or calm and emotionally stable."
+    }
+   ],
+   "twin": [
+    "Five continuums: openness, from curious and imaginative to practical and conventional; conscientiousness, from organised and careful to flexible and spontaneous; extraversion, from sociable and energetic to reserved and quiet; agreeableness, from warm and cooperative to blunt and competitive; and neuroticism, from prone to worry to calm and emotionally stable."
+   ],
+   "honesty": "Original summary of the five-factor model; the words are illustrative, not test items."
+  },
+  {
+   "id": "d-states-curve",
+   "type": "curve",
+   "title": "One person's moments",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       4
+      ],
+      [
+       15,
+       15
+      ],
+      [
+       30,
+       45
+      ],
+      [
+       45,
+       80
+      ],
+      [
+       55,
+       82
+      ],
+      [
+       70,
+       45
+      ],
+      [
+       85,
+       15
+      ],
+      [
+       100,
+       4
+      ]
+     ],
+     "yLabel": "How often",
+     "xLabel": "How outgoing in a given moment, from very reserved to very outgoing",
+     "zones": [
+      {
+       "from": 0,
+       "to": 30,
+       "tone": "plain",
+       "label": "Reserved moments",
+       "note": "Happen to everyone"
+      },
+      {
+       "from": 30,
+       "to": 70,
+       "tone": "ok",
+       "label": "Usual range",
+       "note": "The average sits here"
+      },
+      {
+       "from": 70,
+       "to": 100,
+       "tone": "plain",
+       "label": "Outgoing moments",
+       "note": "Also happen"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A hill-shaped curve of how often one person is more or less outgoing in a given moment. Most moments fall in the usual range around the average, but reserved and outgoing moments happen too."
+   ],
+   "honesty": "A teaching picture of the finding that each person shows a wide spread of behaviour around a stable average."
+  },
+  {
+   "id": "d-trait-outcomes",
+   "type": "process",
+   "title": "From a trait to a life outcome",
+   "caption": "A teaching sequence; many other causes act at every step.",
+   "steps": [
+    {
+     "label": "A tendency",
+     "note": "For example, planning and following through"
+    },
+    {
+     "label": "Daily choices",
+     "note": "Appointments kept, tasks finished"
+    },
+    {
+     "label": "Accumulation",
+     "note": "Small differences add up over years"
+    },
+    {
+     "label": "Feedback",
+     "note": "Opportunities reinforce the tendency"
+    },
+    {
+     "label": "Outcomes",
+     "note": "Health, relationships, work, alongside income and luck"
+    }
+   ],
+   "twin": [
+    "A tendency such as planning leads to daily choices, which accumulate over years and bring feedback that reinforces the tendency, ending in outcomes in health, relationships and work, alongside income and luck."
+   ],
+   "honesty": "A teaching model of how prospective links might arise. The steps have not been tested as a sequence."
+  },
+  {
+   "id": "d-stability-curve",
+   "type": "curve",
+   "title": "Keeping your place: consistency with age",
+   "caption": "A teaching picture of pooled correlations, not to scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       30
+      ],
+      [
+       25,
+       52
+      ],
+      [
+       40,
+       62
+      ],
+      [
+       65,
+       72
+      ],
+      [
+       100,
+       73
+      ]
+     ],
+     "yLabel": "Consistency of relative position",
+     "xLabel": "Age, from childhood to later life",
+     "zones": [
+      {
+       "from": 0,
+       "to": 25,
+       "tone": "plain",
+       "label": "Childhood",
+       "note": "Least consistent"
+      },
+      {
+       "from": 25,
+       "to": 60,
+       "tone": "plain",
+       "label": "Young adulthood",
+       "note": "Rising"
+      },
+      {
+       "from": 60,
+       "to": 100,
+       "tone": "ok",
+       "label": "Later adulthood",
+       "note": "Highest, never fixed"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A rising curve: consistency of people's relative position is lowest in childhood, rises through young adulthood, and is highest in later adulthood without ever becoming fixed."
+   ],
+   "honesty": "Shape based on the pooled correlations in a meta-analysis; drawn without a scale."
+  },
+  {
+   "id": "d-two-kinds-of-change",
+   "type": "comparison",
+   "title": "Two kinds of personality change",
+   "caption": "Researchers measure change in two different ways.",
+   "rowHead": "",
+   "columns": [
+    "Relative position",
+    "Average level"
+   ],
+   "rows": [
+    {
+     "label": "Question",
+     "cells": [
+      "Do people keep their place compared with others?",
+      "Does the group as a whole go up or down?"
+     ]
+    },
+    {
+     "label": "Typical finding",
+     "cells": [
+      "More consistent with age, never fixed",
+      "More conscientious and stable in young adulthood"
+     ]
+    },
+    {
+     "label": "Can both be true?",
+     "cells": [
+      "Yes: everyone can mature while keeping their order",
+      "Yes: averages hide individuals who change differently"
+     ]
+    }
+   ],
+   "twin": [
+    "Relative position asks whether people keep their place compared with others; it becomes more consistent with age but is never fixed.",
+    "Average level asks whether the group goes up or down; conscientiousness and stability rise in young adulthood.",
+    "Both can be true at once: everyone can mature while keeping their order, and averages hide individuals who change differently."
+   ],
+   "honesty": "Summary of two meta-analyses."
+  },
+  {
+   "id": "d-change-loop",
+   "type": "loop",
+   "title": "How deliberate change can build on itself",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "A specific plan",
+     "note": "If this situation, then this action"
+    },
+    {
+     "label": "New behaviour",
+     "note": "Done before it feels natural"
+    },
+    {
+     "label": "Feedback",
+     "note": "Others respond; success follows"
+    },
+    {
+     "label": "Self-view shifts",
+     "note": "'I am someone who speaks up'"
+    }
+   ],
+   "signals": [
+    "triggers",
+    "brings",
+    "changes"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "A new self-view makes the next plan easier to keep",
+    "sign": "+"
+   },
+   "twin": [
+    "A specific if-then plan triggers new behaviour, done before it feels natural.",
+    "The behaviour brings feedback as others respond and success follows.",
+    "Feedback changes the person's self-view.",
+    "A dashed line marked with a plus sign returns to the plan: a new self-view makes the next plan easier to keep."
+   ],
+   "honesty": "A teaching model consistent with research on volitional change. The loop as a whole has not been tested."
+  },
+  {
+   "id": "d-icd11-tree",
+   "type": "classification",
+   "title": "The ICD-11 approach to personality disorder",
+   "caption": "Severity first, then optional trait descriptions.",
+   "root": {
+    "label": "Personality functioning",
+    "children": [
+     {
+      "label": "Severity",
+      "note": "personality difficulty, then mild, moderate or severe disorder"
+     },
+     {
+      "label": "Trait domains",
+      "note": "optional descriptions",
+      "children": [
+       {
+        "label": "Negative affectivity",
+        "note": "intense negative emotion"
+       },
+       {
+        "label": "Detachment",
+        "note": "social and emotional distance"
+       },
+       {
+        "label": "Dissociality",
+        "note": "disregard for others' rights and feelings"
+       },
+       {
+        "label": "Disinhibition",
+        "note": "acting on impulse"
+       },
+       {
+        "label": "Anankastia",
+        "note": "rigid control and perfectionism"
+       }
+      ]
+     },
+     {
+      "label": "Borderline pattern",
+      "note": "an optional qualifier"
+     }
+    ]
+   },
+   "twin": [
+    "A tree: personality functioning is described first by severity, from personality difficulty to mild, moderate or severe disorder; then optionally by trait domains: negative affectivity, detachment, dissociality, disinhibition and anankastia; and optionally by a borderline pattern."
+   ],
+   "honesty": "Simplified from a clinical article describing the ICD-11 guidelines. Short descriptions are teaching glosses, not official definitions."
+  },
+  {
+   "id": "d-icd11-comparison",
+   "type": "comparison",
+   "title": "Types or dimensions?",
+   "caption": "Two ways of describing personality problems.",
+   "rowHead": "",
+   "columns": [
+    "Older category system",
+    "ICD-11"
+   ],
+   "rows": [
+    {
+     "label": "Basic unit",
+     "cells": [
+      "Ten named types",
+      "Severity of problems in self and relationships"
+     ]
+    },
+    {
+     "label": "Detail",
+     "cells": [
+      "{{fact:f-dsm-criteria}}",
+      "Five optional trait domains"
+     ]
+    },
+    {
+     "label": "Fits people who",
+     "cells": [
+      "Match one type well",
+      "Have mixed or partial patterns, which is most people"
+     ]
+    }
+   ],
+   "twin": [
+    "The older category system used ten named types with {{fact:f-dsm-criteria}}, and fitted people who matched one type well.",
+    "The ICD-11 describes severity of problems in self and relationships, with five optional trait domains, and fits mixed or partial patterns, which is most people."
+   ],
+   "honesty": "Summary based on a clinical article; other systems remain in use."
+  },
+  {
+   "id": "d-label-check",
+   "type": "process",
+   "title": "Before reaching for a label",
+   "caption": "A practical check, not a diagnostic tool.",
+   "steps": [
+    {
+     "label": "Describe the behaviour",
+     "note": "In plain words"
+    },
+    {
+     "label": "Count the situations",
+     "note": "One moment, or years across settings?"
+    },
+    {
+     "label": "Consider circumstances",
+     "note": "Stress, illness, loss, conflict"
+    },
+    {
+     "label": "Check your own role",
+     "note": "Each side sees the other as the problem"
+    },
+    {
+     "label": "Decide what you need",
+     "note": "A request, a boundary or safety"
+    }
+   ],
+   "twin": [
+    "Describe the behaviour in plain words; count whether it is one moment or a pattern across years and settings; consider circumstances such as stress or loss; check your own role; and decide what you actually need: a request, a boundary or safety."
+   ],
+   "honesty": "A teaching sequence based on the requirements clinicians use. It does not assess anyone."
+  },
+  {
+   "id": "d-narcissism-comparison",
+   "type": "comparison",
+   "title": "Two faces of narcissism",
+   "caption": "A distinction researchers use to reduce confusion.",
+   "rowHead": "",
+   "columns": [
+    "Grandiose",
+    "Vulnerable"
+   ],
+   "rows": [
+    {
+     "label": "Outward style",
+     "cells": [
+      "Overtly confident, immodest, domineering",
+      "Anxious, distrustful, withdrawn"
+     ]
+    },
+    {
+     "label": "Shared core",
+     "cells": [
+      "Self-centred, entitled",
+      "Self-centred, entitled"
+     ]
+    },
+    {
+     "label": "Easily mistaken for",
+     "cells": [
+      "High self-esteem",
+      "Shyness or depression"
+     ]
+    }
+   ],
+   "twin": [
+    "Grandiose narcissism is overtly confident, immodest and domineering and can be mistaken for high self-esteem.",
+    "Vulnerable narcissism is anxious, distrustful and withdrawn and can be mistaken for shyness or depression.",
+    "Both share self-centredness and entitlement."
+   ],
+   "honesty": "Summarised from a review; researchers still debate the core of narcissism."
+  },
+  {
+   "id": "d-storebo-chart",
+   "type": "chart",
+   "title": "Specialised therapy compared with usual care",
+   "caption": "Each dot is a pooled standardised mean difference; the bar is the 95% confidence interval. Further left means more improvement.",
+   "axis": {
+    "min": -0.8,
+    "max": 0.2,
+    "zero": 0,
+    "ticks": [
+     -0.8,
+     -0.6,
+     -0.4,
+     -0.2,
+     0,
+     0.2
+    ],
+    "lowLabel": "Further left: more improvement",
+    "zeroLabel": "no difference at zero"
+   },
+   "groups": [
+    {
+     "label": "Cochrane review of therapies for borderline personality disorder (Storebø and colleagues, 2020)",
+     "rows": [
+      {
+       "label": "Symptom severity",
+       "fact": "f-storebo-sev"
+      },
+      {
+       "label": "Everyday functioning",
+       "fact": "f-storebo-func"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of two pooled effects of specialised therapy compared with usual care.",
+    "Symptom severity: {{fact:f-storebo-sev}}.",
+    "Everyday functioning: {{fact:f-storebo-func}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. Much of the evidence was rated low quality."
+  },
+  {
+   "id": "d-ei-process",
+   "type": "process",
+   "title": "Four emotion abilities",
+   "caption": "The ability model of emotional intelligence.",
+   "steps": [
+    {
+     "label": "Perceive",
+     "note": "Read emotions in faces, voices and yourself"
+    },
+    {
+     "label": "Use",
+     "note": "Let emotions guide attention and thinking"
+    },
+    {
+     "label": "Understand",
+     "note": "Know how emotions arise and change"
+    },
+    {
+     "label": "Manage",
+     "note": "Regulate your own and help others'"
+    }
+   ],
+   "twin": [
+    "Four abilities in order: perceiving emotions in faces, voices and yourself; using emotions to guide attention and thinking; understanding how emotions arise and change; and managing your own emotions and helping others with theirs."
+   ],
+   "honesty": "Original diagram of the ability model described in its authors' work."
+  },
+  {
+   "id": "d-ei-comparison",
+   "type": "comparison",
+   "title": "Two things called emotional intelligence",
+   "caption": "Why claims about 'EQ' often disagree.",
+   "rowHead": "",
+   "columns": [
+    "Ability model",
+    "Mixed or trait measures"
+   ],
+   "rows": [
+    {
+     "label": "How measured",
+     "cells": [
+      "Tasks with better and worse answers",
+      "Self-report questionnaires"
+     ]
+    },
+    {
+     "label": "Overlaps with",
+     "cells": [
+      "Cognitive ability",
+      "Personality traits"
+     ]
+    },
+    {
+     "label": "Work prediction",
+     "cells": [
+      "Helps in emotionally demanding jobs",
+      "Adds some prediction, but overlaps"
+     ]
+    }
+   ],
+   "twin": [
+    "The ability model uses tasks with better and worse answers, overlaps with cognitive ability, and helps in emotionally demanding jobs.",
+    "Mixed or trait measures use self-report questionnaires, overlap with personality, and add some prediction."
+   ],
+   "honesty": "Summary of a meta-analysis and the ability model's test development."
+  },
+  {
+   "id": "d-flexibility-loop",
+   "type": "loop",
+   "title": "A flexible cycle",
+   "caption": "The plus sign means each turn strengthens the next.",
+   "nodes": [
+    {
+     "label": "Notice",
+     "note": "What is happening, inside and out"
+    },
+    {
+     "label": "Make room",
+     "note": "Allow the feeling"
+    },
+    {
+     "label": "Choose by values",
+     "note": "What matters here?"
+    },
+    {
+     "label": "Act and adjust",
+     "note": "Try, see what happens, change course"
+    }
+   ],
+   "signals": [
+    "then",
+    "then",
+    "then"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Each flexible action makes noticing easier next time",
+    "sign": "+"
+   },
+   "twin": [
+    "Notice what is happening inside and out, then make room for the feeling, then choose by what matters, then act and adjust.",
+    "A dashed line marked with a plus sign returns to noticing: each flexible action makes noticing easier next time."
+   ],
+   "honesty": "A teaching model inspired by acceptance and commitment therapy. It is not the therapy's own diagram."
+  },
+  {
+   "id": "d-habit-loop",
+   "type": "loop",
+   "title": "The habit loop",
+   "caption": "Repetition in a stable context makes the loop automatic. The plus sign means it feeds itself.",
+   "nodes": [
+    {
+     "label": "Context cue",
+     "note": "Bed, evening, tiredness"
+    },
+    {
+     "label": "Automatic action",
+     "note": "Reach for the phone"
+    },
+    {
+     "label": "Reward",
+     "note": "A little novelty or relief"
+    },
+    {
+     "label": "Link strengthens",
+     "note": "Cue and action bond"
+    }
+   ],
+   "signals": [
+    "triggers",
+    "brings",
+    "strengthens"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "A stronger link makes the cue more powerful next time",
+    "sign": "+"
+   },
+   "twin": [
+    "A context cue such as bed and tiredness triggers an automatic action such as reaching for the phone.",
+    "The action brings a little novelty or relief.",
+    "The reward strengthens the link between cue and action.",
+    "A dashed line marked with a plus sign returns to the cue: a stronger link makes the cue more powerful next time."
+   ],
+   "honesty": "A teaching model based on a review of habit research."
+  },
+  {
+   "id": "d-two-memories",
+   "type": "map",
+   "title": "Old and new learning compete",
+   "caption": "A diagram of relationships, not a picture of the brain.",
+   "nodes": [
+    {
+     "id": "old",
+     "x": 6,
+     "y": 10,
+     "w": 160,
+     "h": 62,
+     "label": "Old learning: 'dogs are dangerous'"
+    },
+    {
+     "id": "new",
+     "x": 194,
+     "y": 10,
+     "w": 160,
+     "h": 62,
+     "label": "New learning: 'dogs are usually safe'",
+     "strong": true
+    },
+    {
+     "id": "ctx",
+     "x": 100,
+     "y": 150,
+     "w": 160,
+     "h": 62,
+     "label": "Context and stress decide"
+    },
+    {
+     "id": "beh",
+     "x": 100,
+     "y": 290,
+     "w": 160,
+     "h": 56,
+     "label": "What you feel and do"
+    }
+   ],
+   "edges": [
+    {
+     "from": "old",
+     "to": "ctx",
+     "label": "competes",
+     "plain": true
+    },
+    {
+     "from": "new",
+     "to": "ctx",
+     "label": "competes",
+     "plain": true
+    },
+    {
+     "from": "ctx",
+     "to": "beh",
+     "label": "selects",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "Old learning, such as 'dogs are dangerous', and new learning, such as 'dogs are usually safe', both survive and compete.",
+    "Context and stress decide which one wins and selects what you feel and do."
+   ],
+   "honesty": "Original schematic of the inhibitory learning account, based mostly on animal research."
+  }
+ ]
+}

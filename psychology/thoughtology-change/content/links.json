@@ -1,0 +1,317 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "big-five",
+   "rel": "contributes-to",
+   "to": "traits-and-life",
+   "statement": "Trait levels contribute to health, relationship and work outcomes, alongside background and ability.",
+   "evidence": [
+    "ev-traits-outcomes",
+    "ev-loopr"
+   ]
+  },
+  {
+   "from": "traits-and-life",
+   "rel": "learn-first",
+   "to": "stability-and-maturity",
+   "statement": "Know what traits predict before asking how they change."
+  },
+  {
+   "from": "stability-and-maturity",
+   "rel": "learn-first",
+   "to": "changing-on-purpose",
+   "statement": "Natural change with age comes before deliberate change."
+  },
+  {
+   "from": "states-and-traits",
+   "rel": "learn-first",
+   "to": "one-behaviour-is-not-a-diagnosis",
+   "statement": "Understanding moment-to-moment variation explains why one behaviour says little."
+  },
+  {
+   "from": "one-behaviour-is-not-a-diagnosis",
+   "rel": "explained-in",
+   "to": "personality-disorder",
+   "statement": "What an actual assessment requires is explained here."
+  },
+  {
+   "from": "personality-disorder",
+   "rel": "learn-first",
+   "to": "recovery-and-treatment",
+   "statement": "Understand the ICD-11 view before reading about course and treatment."
+  },
+  {
+   "from": "emotional-intelligence",
+   "rel": "distinct-from",
+   "to": "psychological-flexibility",
+   "statement": "Emotional intelligence is about reading and managing emotions; flexibility is about adapting behaviour to situations and values."
+  },
+  {
+   "from": "psychological-flexibility",
+   "rel": "learn-first",
+   "to": "habits",
+   "statement": "Flexibility describes the goal; habits are one way patterns resist it."
+  },
+  {
+   "from": "habits",
+   "rel": "learn-first",
+   "to": "relearning-fear",
+   "statement": "Habits come before the deeper question of how old learning is replaced."
+  },
+  {
+   "from": "changing-on-purpose",
+   "rel": "goes-with",
+   "to": "habits",
+   "statement": "Deliberate trait change and habit change both rely on tying specific situations to new responses.",
+   "evidence": [
+    "ev-volitional",
+    "ev-habits"
+   ]
+  },
+  {
+   "from": "emotional-intelligence",
+   "rel": "open-question",
+   "to": "traits-and-life",
+   "statement": "Whether emotional intelligence predicts success beyond personality and ability is still debated.",
+   "evidence": [
+    "ev-ei-meta"
+   ]
+  },
+  {
+   "from": "big-five",
+   "rel": "explained-in",
+   "to": "ps-traits-not-types",
+   "statement": "Traits, not types, in the personality science lessons."
+  },
+  {
+   "from": "big-five",
+   "rel": "measured-by",
+   "to": "ps-measuring",
+   "statement": "How personality is measured, and the limits of each method."
+  },
+  {
+   "from": "states-and-traits",
+   "rel": "explained-in",
+   "to": "ps-traits-not-types",
+   "statement": "Dimensions, facets, states and contexts."
+  },
+  {
+   "from": "traits-and-life",
+   "rel": "explained-in",
+   "to": "ps-what-predict",
+   "statement": "What traits predict, and what prediction means."
+  },
+  {
+   "from": "stability-and-maturity",
+   "rel": "explained-in",
+   "to": "ps-stability",
+   "statement": "Rank order, mean level and individual continuity."
+  },
+  {
+   "from": "stability-and-maturity",
+   "rel": "explained-in",
+   "to": "ps-maturity",
+   "statement": "The limits of a maturity story."
+  },
+  {
+   "from": "changing-on-purpose",
+   "rel": "explained-in",
+   "to": "ps-change",
+   "statement": "Can personality change on purpose?"
+  },
+  {
+   "from": "personality-disorder",
+   "rel": "explained-in",
+   "to": "ps-pd-models",
+   "statement": "Three diagnostic models compared."
+  },
+  {
+   "from": "personality-disorder",
+   "rel": "explained-in",
+   "to": "personality-foundations",
+   "statement": "Personality traits, patterns and two diagnostic models."
+  },
+  {
+   "from": "one-behaviour-is-not-a-diagnosis",
+   "rel": "explained-in",
+   "to": "ps-stigma",
+   "statement": "Explanations, stigma and responsibility without blame."
+  },
+  {
+   "from": "one-behaviour-is-not-a-diagnosis",
+   "rel": "explained-in",
+   "to": "pd-narcissistic",
+   "statement": "Narcissistic personality disorder beyond the popular insult."
+  },
+  {
+   "from": "one-behaviour-is-not-a-diagnosis",
+   "rel": "explained-in",
+   "to": "tl3-complaint",
+   "statement": "Describing behaviour instead of attacking character, from module three."
+  },
+  {
+   "from": "recovery-and-treatment",
+   "rel": "explained-in",
+   "to": "ps-pd-course",
+   "statement": "Remission, recovery and everyday life."
+  },
+  {
+   "from": "recovery-and-treatment",
+   "rel": "explained-in",
+   "to": "ps-pd-treatment",
+   "statement": "What the treatment evidence supports."
+  },
+  {
+   "from": "recovery-and-treatment",
+   "rel": "explained-in",
+   "to": "pd-borderline",
+   "statement": "Borderline personality disorder."
+  },
+  {
+   "from": "recovery-and-treatment",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "emotional-intelligence",
+   "rel": "explained-in",
+   "to": "emotions-regulation",
+   "statement": "Understanding and regulating emotions."
+  },
+  {
+   "from": "psychological-flexibility",
+   "rel": "explained-in",
+   "to": "therapy-approaches",
+   "statement": "A map of therapy approaches, including acceptance-based ones."
+  },
+  {
+   "from": "habits",
+   "rel": "explained-in",
+   "to": "bkx-habits",
+   "statement": "Habits by design: cues, repetition, identity and systems."
+  },
+  {
+   "from": "habits",
+   "rel": "explained-in",
+   "to": "topic-habits",
+   "statement": "Habits, craving and recovery."
+  },
+  {
+   "from": "relearning-fear",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "Anxiety disorders: fear, worry, learning and care."
+  },
+  {
+   "from": "relearning-fear",
+   "rel": "explained-in",
+   "to": "tl5-learned",
+   "statement": "How patterns are learned, from module five."
+  }
+ ]
+}
