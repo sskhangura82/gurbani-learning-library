@@ -1,0 +1,90 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "G4W",
+  "sectionOrder": 2,
+  "sectionId": "X63C",
+  "inspectedAt": "2026-12-04T14:33:34.669Z",
+  "commentary": [
+    {
+      "id": "project",
+      "kind": "COMMENTARY",
+      "label": "Project-owned Salok Farid bilingual teaching",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/salok-farid/learning/course.draft.json",
+      "locator": "Unit sggs.salok-farid.salok002, source-specific original line meanings, attributed comments, vocabulary, and reflection.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "comparisons",
+      "kind": "COMMENTARY",
+      "label": "GLP-001 documented comparison of commentary and translation witnesses",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/research/salok-farid/teaching-evidence-001-016.json",
+      "locator": "Salok 2, individual IDs and PSST/NKFT/SBMS/DSSK witness declarations. Additional voices in adapted close reading are reported through the project comparison.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "darpan",
+      "kind": "COMMENTARY",
+      "label": "Prof. Sahib Singh, Sri Guru Granth Darpan",
+      "url": "https://www.gurugranthdarpan.net/1377.html",
+      "locator": "Ang(s) 1377,1378, Salok Sheikh Farid Ke, number 2, pad arth and arth. Source-bound BaniDB rows 58546 through 58547.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "faridkot",
+      "kind": "COMMENTARY",
+      "label": "Faridkot Teeka, Gurmukhi transcription in BaniDB",
+      "url": "https://api.banidb.com/v2/angs/1377/G",
+      "locator": "Ang(s) 1377,1378, Salok Sheikh Farid Ke, number 2, Punjabi ft field on the row IDs in the evidence register.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    }
+  ],
+  "companionAlignmentIds": [
+    "salok-farid:sggs.salok-farid.salok002"
+  ],
+  "witnesses": [
+    {
+      "pinnedAng": 1377,
+      "witnessAng": 1377,
+      "originalId": "9RH3",
+      "witnessVerseId": 58546,
+      "originalText": "ਫਰੀਦਾ. ਦਰ ਦਰਵੇਸੀ ਗਾਖੜੀ; ਚਲਾਂ ਦੁਨੀਆਂ ਭਤਿ ॥",
+      "witnessText": "ਫਰੀਦਾ ਦਰ ਦਰਵੇਸੀ ਗਾਖੜੀ ਚਲਾਂ ਦੁਨੀਆਂ ਭਤਿ ॥",
+      "comparison": "exact match after stripping punctuation and layout"
+    },
+    {
+      "pinnedAng": 1377,
+      "witnessAng": 1378,
+      "originalId": "V41B",
+      "witnessVerseId": 58547,
+      "originalText": "ਬੰਨੑਿ ਉਠਾਈ ਪੋਟਲੀ; ਕਿਥੈ ਵੰਞਾ ਘਤਿ ॥੨॥",
+      "witnessText": "ਬੰਨਿੑ ਉਠਾਈ ਪੋਟਲੀ ਕਿਥੈ ਵੰਞਾ ਘਤਿ ॥੨॥",
+      "comparison": "checked sequence and spelling with different order of vowel and subjoined marks; retain both readings"
+    }
+  ],
+  "companionRows": [
+    {
+      "companionId": "sggs.salok-farid.salok002.line01",
+      "companionSha256": "c636c9b30f847d82dfe059978622a4f32534f8c17c2c160801817df6b5194eff",
+      "originalId": "9RH3",
+      "originalText": "ਫਰੀਦਾ. ਦਰ ਦਰਵੇਸੀ ਗਾਖੜੀ; ਚਲਾਂ ਦੁਨੀਆਂ ਭਤਿ ॥",
+      "companionText": "ਫਰੀਦਾ ਦਰ ਦਰਵੇਸੀ ਗਾਖੜੀ ਚਲਾਂ ਦੁਨੀਆਂ ਭਤਿ ॥"
+    },
+    {
+      "companionId": "sggs.salok-farid.salok002.line02",
+      "companionSha256": "f9312b97a0b94ce0412cc998d0289563b75d966001558a156d94f616d5ab01b0",
+      "originalId": "V41B",
+      "originalText": "ਬੰਨੑਿ ਉਠਾਈ ਪੋਟਲੀ; ਕਿਥੈ ਵੰਞਾ ਘਤਿ ॥੨॥",
+      "companionText": "ਬੰਨੑਿ ਉਠਾਈ ਪੋਟਲੀ ਕਿਥੈ ਵੰਞਾ ਘਤਿ ॥੨॥"
+    }
+  ],
+  "existingEvidence": "research/salok-farid/teaching-evidence-001-016.json",
+  "scope": "Project-owned passages and prior attributed comparisons adapted for the pinned reader. New bilingual full-passage reading exercise, with original headings taught at three levels where present. Changes in punctuation or Unicode representation remain visible in the attested rows.",
+  "openQuestions": [
+    "Explain the two readings of the bundle and how each one changes the meaning of the second line.",
+    "Check interpretation against the named witnesses, including any contested gloss and the scope of the local author heading."
+  ]
+}
