@@ -1,5 +1,29 @@
 # Full Granth authoring continuation
 
+## December 4 family study drafts
+
+Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). The [verified manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) and [manuscript index](../evidence/full-granth/authoring/wave-20261129-02/README.md) identify the exact original rows, teaching groups, manuscript hashes and review state.
+
+| Granth | Written groups | Written source rows | Additional groups for 25% | Additional rows for 25% |
+| --- | ---: | ---: | ---: | ---: |
+| Sri Guru Granth Sahib Ji | 1,534 / 5,549 (27.64%) | 14,991 / 60,555 (24.76%) | 0 | 148 |
+| Sri Dasam Granth Sahib Ji | 879 / 5,470 (16.07%) | 14,222 / 67,758 (20.99%) | 489 | 2,718 |
+
+The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
+
+## Next unwritten groups
+
+| Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
+| --- | ---: | --- | ---: | --- |
+| Raag Gauree | 697 | A8S | 8 | 697–720, 743–907, 909–916 |
+| Chaubees Avtaar | 396 | MN9 | 13 | 396–410, 418–470, 489–500, 519–1498 |
+| Salok Ninth Mehl | Complete draft | — | — | — |
+| Salok Fareed Jee | 65 | 4TC | 2 | 65–128 |
+
+The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.
+
+## December 1 historical checkpoint
+
 Checkpoint 20261201T013649Z. Work continues on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92).
 
 | Collection | First unwritten provider group | Contiguous teaching through | Further orders already drafted |
@@ -16,7 +40,7 @@ Checkpoint 20261201T013649Z. Work continues on draft PR [#92](https://github.com
 
 Before resuming, fetch the authoring branch and compare PR #92’s actual head. Use the first unwritten group and skip every already registered group. The JSON checkpoint includes the exact unit and chunk identifiers and hashes.
 
-## Current Work session
+### December 1 Work session
 
 This session added 163 groups covering 1,672 original rows. The manuscript and matching source-inspection file for each addition have been reconciled with the authoring copy. The [session record](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-work-session-20261201T013758Z.json) gives their SHA-256 hashes, both corpus denominators, the review state and the pinned source chunks for resuming. The [regression results](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-regression-checks-ad426208/summary.json) record nine checks and 123 passing tests on manuscript commit `ad4262087fc1a9b80ef45bb56496f194a9ac407a`.
 
@@ -31,7 +55,7 @@ This session added 163 groups covering 1,672 original rows. The manuscript and m
 
 The previous [session handoff](../evidence/full-granth/authoring/wave-20261129-02/review/continuous-work-session-20261130.json) remains available. Every reviewed and unreviewed count is retained in its own register.
 
-## Measured progress
+### December 1 measured progress
 
 | Collection | Written groups / pinned groups | Written rows / pinned rows |
 | --- | ---: | ---: |
@@ -48,7 +72,7 @@ The [Sukhmani teaching provenance record](../evidence/full-granth/authoring/wave
 
 The current wave has 1,308 first-review requests pending. Qualified Gurbani, qualified Punjabi and formal editorial approvals remain at zero.
 
-## Resume the authoring batch
+### Authoring commands
 
 Fetch the PR branch and match its head to the remote before writing. The table above lists the exact first unwritten group in each section. Check the manifest for completed groups beyond that cursor. In a separate checkout, use the following commands from the repository root, replacing placeholders with the pinned collection, unit and cohort key.
 
