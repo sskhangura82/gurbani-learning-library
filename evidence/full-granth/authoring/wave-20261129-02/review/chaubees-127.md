@@ -8,7 +8,7 @@ The sources beside a paragraph support its wording or a comparison it reports. A
 
 ਦੋ ਵਿਰੋਧੀ ਤੇ ਦੋ ਵੱਖਰੇ ਅੰਤ
 
-Canonical SHA-256: e0af5bd75ad36260a26641a8f8cd099e0bc4191b494aa69784296212feda80fa
+Canonical SHA-256: bcf807b04298561bd6c3f936d8213332a59537489c8c829b016d13b7abd512be
 
 Pinned group SHA-256: 71401c88ae33376b2c9ae607bd202e42fcb48ef5b5a5eab1bee0962bfa44728d
 
@@ -256,19 +256,19 @@ The pair rush in. Images of hawks and encirclement briefly hold the eye before t
 
 ਦੋਵੇਂ ਇਕਦਮ ਅੱਗੇ ਵਧਦੇ ਹਨ। ਬਾਜ਼ਾਂ ਤੇ ਘੇਰੇ ਦੇ ਬਿੰਬ ਥੋੜ੍ਹੀ ਦੇਰ ਨਿਗਾਹ ਰੋਕਦੇ ਹਨ। ਫਿਰ ਲਲਕਾਰਾਂ ਤੇ ਗਰਜਣ ਦੀ ਧੁਨੀ ਆਉਂਦੀ ਹੈ। ਰਾਮ ਥਾਂ ਉੱਤੇ ਡਟਿਆ ਹੈ ਤੇ ਸਾਹਮਣੀ ਸੈਨਾ ਖਿੰਡਦੀ ਹੈ। ਮਰੀਚ ਸੈਨਾ ਨੂੰ ਭੱਜਦਿਆਂ ਵੇਖ ਕੇ ਰੋਹ ਵਿਚ ਮੁੜਦਾ ਹੈ। ਕਵੀ ਉਸ ਦੇ ਇਸ ਮੋੜ ਨੂੰ ਛੇੜੇ ਹੋਏ ਸੱਪ ਨਾਲ ਤੁਲਦਾ ਹੈ।
 
-Rows: M5WK, 5CLY, WQHB, BCCC, PCB2, HAVD, LQ02, 8JU4, VYWL, C83E, YWR8, 27EH, HMEE, CX2F, QVTH, 6640, 8UVV, 0AZC, MUAT, J3HS, 9BFQ, 3TP9, BMAN, D8SQ · Sources: original, narain
+Rows: M5WK, 5CLY, WQHB, BCCC, PCB2, HAVD, LQ02, 8JU4, VYWL, C83E, YWR8, 27EH, HMEE, CX2F, QVTH, 6640, 8UVV, 0AZC, MUAT, J3HS, 9BFQ, 3TP9, BMAN, D8SQ, E1AT, 60ZG, R5HR, L6PF · Sources: original, narain
 
 Ram's arrow sends Marich towards the sea. He gives up his land and royal station, changes into ochre clothes, and lives in a garden in Lanka. The statement about giving up hostility describes him at this stage of the narrative. Subahu, by contrast, comes on in anger with troops and raises the cry of battle again.
 
 ਰਾਮ ਦੇ ਤੀਰ ਨਾਲ ਮਰੀਚ ਸਮੁੰਦਰ ਵੱਲ ਜਾ ਪੈਂਦਾ ਹੈ। ਉਹ ਆਪਣਾ ਦੇਸ ਤੇ ਰਾਜ ਛੱਡ ਕੇ ਭਗਵੇ ਕੱਪੜੇ ਪਾਉਂਦਾ ਤੇ ਲੰਕਾ ਦੇ ਇਕ ਬਾਗ਼ ਵਿਚ ਵੱਸਦਾ ਹੈ। ਵੈਰ ਛੱਡਣ ਦੀ ਗੱਲ ਉਸ ਦੀ ਕਥਾ ਦੇ ਇਸ ਪੜਾਅ ਬਾਰੇ ਹੈ। ਉਧਰ ਸੁਬਾਹ ਰੋਹ ਵਿਚ ਫ਼ੌਜ ਲੈ ਕੇ ਆਉਂਦਾ ਤੇ ਲੜਾਈ ਦੀ ਧੁਨ ਮੁੜ ਉਠਾਉਂਦਾ ਹੈ।
 
-Rows: E1AT, 60ZG, R5HR, L6PF, Y5TD, PBLB, 35Q1, RDRZ, 7XD2, KEUB, 94YE, CCAL · Sources: original, narain
+Rows: Y5TD, PBLB, 35Q1, RDRZ, 7XD2, KEUB, 94YE, CCAL, VZD1, 44Z5, HFAN, JZ8S · Sources: original, narain
 
 Subahu's arrival brings horses, elephants, shields and instruments back into the scene. The account reaches for startling comparisons. Blood-red clothing recalls a wedding party, reeling bodies suggest intoxication, and red flowers come to mind. Then even Rudra's meditation is disturbed. The comparisons convey spectacle and bewilderment together.
 
 ਸੁਬਾਹ ਦੇ ਆਉਣ ਨਾਲ ਘੋੜੇ, ਹਾਥੀ, ਢਾਲਾਂ ਤੇ ਵਾਜੇ ਦ੍ਰਿਸ਼ ਵਿਚ ਮੁੜ ਆ ਜਾਂਦੇ ਹਨ। ਕਵੀ ਹੈਰਾਨ ਕਰਨ ਵਾਲੇ ਉਪਮਾਨ ਲਿਆਉਂਦਾ ਹੈ। ਲਹੂ ਨਾਲ ਲਾਲ ਹੋਏ ਬਸਤਰ ਬਰਾਤ ਚੇਤੇ ਕਰਾਉਂਦੇ ਹਨ, ਡੋਲਦੇ ਸਰੀਰ ਨਸ਼ੇ ਦਾ ਭੁਲੇਖਾ ਪਾਉਂਦੇ ਹਨ ਤੇ ਲਾਲ ਫੁੱਲਾਂ ਦਾ ਬਿੰਬ ਉੱਠਦਾ ਹੈ। ਫਿਰ ਰੁਦ੍ਰ ਦੀ ਸਮਾਧੀ ਵੀ ਖੁੱਲ੍ਹ ਜਾਂਦੀ ਹੈ। ਤੁਲਨਾਵਾਂ ਦ੍ਰਿਸ਼ ਦੀ ਚਮਕ ਤੇ ਘਬਰਾਹਟ ਦੋਵੇਂ ਵਿਖਾਉਂਦੀਆਂ ਹਨ।
 
-Rows: VZD1, 44Z5, HFAN, JZ8S, EKQJ, 1ER9, JGW5, HFB2, M4NA, QWE4, 8UZX, 6VGM, NEW0, CTW0, LV0D, 3481, MG62, Q5DZ, 9J92, LAYL, ZXDH, B7T1, 2BRQ, 3QUC, 67SQ, E45Y, A7TZ, GWQV · Sources: original, narain
+Rows: EKQJ, 1ER9, JGW5, HFB2, M4NA, QWE4, 8UZX, 6VGM, NEW0, CTW0, LV0D, 3481, MG62, Q5DZ, 9J92, LAYL, ZXDH, B7T1, 2BRQ, 3QUC, 67SQ, E45Y, A7TZ, GWQV · Sources: original, narain
 
 The percussion continues into the duel. The words ਛਤ੍ਰ ਧਰਮ appear amid damaged armour and the cries of combat. Subahu dies, the remaining attackers flee, and the sages are described as delivered. Songs, Vedic discussion and an offering from the sky replace the earlier uproar. The colophon names the completion of the sacrifice and closes this episode within Ram Avtar.
 
