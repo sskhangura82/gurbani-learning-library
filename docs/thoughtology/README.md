@@ -59,11 +59,21 @@ PYTHONDONTWRITEBYTECODE=1 node --test tests/thoughtology-modules.mjs tests/thoug
 - Diagrams marked as teaching models are drawn for this library and are not tested sequences.
 - Medicines are named only to explain mechanisms, never as advice.
 
+## Review
+
+Draft pull request #103 (`claude/thoughtology-module1-20261204` into `claude/psychology-library-showpiece-20261130`) carries modules one to three for ChatGPT's independent review. It targets the unmerged Psychology branch so only Thoughtology commits show. Do not merge or publish without the founder's authorisation. Review is a release gate, not a reason to stop authoring.
+
 ## Continuation point
 
-Next in order, using the same format and checks. Module four is the next build:
+Founder direction of 4 December 2026 (second message): build the whole interconnected library, not demonstrations; continue through batches without asking; if a session fills up, save everything to GitHub and Drive, then continue in a fresh session from this log. Governed Studio and Medical Atlas stay on hold; create no schedules; Gurbani stays with the founder and ChatGPT.
 
-3. Done: module three, **Saying it so it lands** (`psychology/thoughtology-talk/`).
-4. **Calming the system** (`psychology/thoughtology-calm/`): breathing, heart rate variability and the vagus, interoception, attention training and meditation research, contemplative neuroscience and its limits, linked to the existing Breathing and Yoga content.
-5. **Where patterns come from** (`psychology/thoughtology-roots/`): temperament and heritability, attachment, childhood experiences and learned behaviour, personality development and change, and how personality disorders are actually assessed, linked to the existing personality and disorder pages.
-6. Integration pages that connect all modules to the existing Psychology, Breathing and Yoga libraries.
+Done: modules one to three (see table above).
+
+Next, in order, same format and checks. Up to twelve ideas per module are supported.
+
+4. **Calming the system** (`psychology/thoughtology-calm/`), deep mind-body physiology: sympathetic and parasympathetic systems; vagus nerve anatomy and physiology (nuclei, afferent and efferent fibres, acetylcholine at cardiac muscarinic receptors); autonomic regulation; heart rate variability and its limits; respiratory physiology, the brainstem rhythm, central and peripheral chemoreceptors and carbon dioxide; respiratory sinus arrhythmia; the baroreceptor reflex and resonance breathing; interoception and the insula; the HPA axis (link to module two and the Stress pages rather than repeat); meditation, attention, networks and neuroplasticity, including null and adverse findings; evidence for different breathing practices with safety notes. Link directly to the existing Breathing and Yoga pages. Do not overstate vagal claims, polyvagal theory, heart rate variability or meditation.
+5. **Where patterns come from** (`psychology/thoughtology-roots/`), extensive: genetics, temperament and heritability; childhood development; parenting and emotional development; attachment; early experience, conditioning and reinforcement; emotional neglect and trauma; self-esteem and identity; ego and defenses (link module two); the Big Five; personality disorders (dimensional ICD-11 view, never from one behaviour); emotional intelligence and its measurement debates; psychological flexibility; personality change in adulthood; why similar childhoods lead to different outcomes (differential susceptibility, resilience); how established patterns change. May need two rooms.
+6. **Growing up inside** (additional areas): emotional maturity and immaturity; self-awareness and blind spots; accountability versus defensiveness; shame, guilt and self-compassion; the need to be right; control and uncertainty; emotional reasoning; silent expectations (link module one); avoiding difficult conversations; repeating destructive patterns despite insight; cognitive rigidity and flexibility; how insight becomes behaviour change; healthy boundaries versus withdrawal; forgiveness, acceptance and reconciliation. Likely two rooms.
+7. **One library**: a start-anywhere question page that routes an everyday question through psychology, brain structures, physiology, molecules, personality, communication skills, techniques, books and labs; cross-links between all modules and the existing Psychology, Breathing and Yoga pages. The founder proposed four interconnected pathways for Thoughtology; treat that as a proposal, not yet an app change.
+
+Standards for every module: full-text sections for key mechanism claims where open access; label animal and cellular findings separately from human findings; include contradictory findings and limits; original diagrams or openly licensed anatomy art with the licence recorded; no scores, no diagnoses, no labels on people.
