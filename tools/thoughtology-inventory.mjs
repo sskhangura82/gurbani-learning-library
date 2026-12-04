@@ -16,6 +16,7 @@ export const TL_STYLESHEETS = ['../room.css', '../ideas/ideas.css', 'thoughtolog
 export const TL_MODULES = [
   {room: 'psychology/thoughtology-defense', title: 'Under pressure: the science of defensive thinking', ideas: 8},
   {room: 'psychology/thoughtology-talk', title: 'Saying it so it lands: communication you can practise', ideas: 8},
+  {room: 'psychology/thoughtology-calm', title: 'Calming the system: breath, heart and attention', ideas: 10},
 ];
 export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
 export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];

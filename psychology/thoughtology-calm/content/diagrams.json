@@ -1,0 +1,1038 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the ten ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "two-branches",
+     "x": 6,
+     "y": 10,
+     "w": 160,
+     "h": 56,
+     "label": "Two branches",
+     "strong": true,
+     "link": "two-branches"
+    },
+    {
+     "id": "vagus-nerve",
+     "x": 194,
+     "y": 10,
+     "w": 160,
+     "h": 56,
+     "label": "The vagus nerve",
+     "link": "vagus-nerve"
+    },
+    {
+     "id": "heart-rate-variability",
+     "x": 6,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Heart rate variability",
+     "link": "heart-rate-variability"
+    },
+    {
+     "id": "breathing-machinery",
+     "x": 126,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Breathing machinery",
+     "link": "breathing-machinery"
+    },
+    {
+     "id": "rsa-and-baroreflex",
+     "x": 246,
+     "y": 110,
+     "w": 108,
+     "h": 66,
+     "label": "Breath and heart in step",
+     "link": "rsa-and-baroreflex"
+    },
+    {
+     "id": "polyvagal-claims",
+     "x": 6,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "Polyvagal claims",
+     "link": "polyvagal-claims"
+    },
+    {
+     "id": "interoception-insula",
+     "x": 126,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "Interoception",
+     "link": "interoception-insula"
+    },
+    {
+     "id": "breathing-practices",
+     "x": 246,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "Breathing practices",
+     "link": "breathing-practices"
+    },
+    {
+     "id": "meditation-brain",
+     "x": 6,
+     "y": 360,
+     "w": 160,
+     "h": 56,
+     "label": "Meditation and the brain",
+     "link": "meditation-brain"
+    },
+    {
+     "id": "calm-toolkit",
+     "x": 194,
+     "y": 360,
+     "w": 160,
+     "h": 56,
+     "label": "Calming toolkit",
+     "strong": true,
+     "link": "calm-toolkit"
+    }
+   ],
+   "edges": [
+    {
+     "from": "vagus-nerve",
+     "to": "two-branches",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "vagus-nerve",
+      "is-part-of",
+      "two-branches"
+     ]
+    },
+    {
+     "from": "two-branches",
+     "to": "heart-rate-variability",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "two-branches",
+      "learn-first",
+      "heart-rate-variability"
+     ]
+    },
+    {
+     "from": "breathing-machinery",
+     "to": "rsa-and-baroreflex",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "breathing-machinery",
+      "learn-first",
+      "rsa-and-baroreflex"
+     ]
+    },
+    {
+     "from": "heart-rate-variability",
+     "to": "polyvagal-claims",
+     "label": "confused with",
+     "plain": true,
+     "wrap": 70,
+     "link": [
+      "heart-rate-variability",
+      "often-confused-with",
+      "polyvagal-claims"
+     ]
+    },
+    {
+     "from": "breathing-practices",
+     "to": "rsa-and-baroreflex",
+     "label": "goes with",
+     "link": [
+      "breathing-practices",
+      "goes-with",
+      "rsa-and-baroreflex"
+     ]
+    },
+    {
+     "from": "meditation-brain",
+     "to": "calm-toolkit",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "meditation-brain",
+      "is-part-of",
+      "calm-toolkit"
+     ]
+    }
+   ],
+   "twin": [
+    "The two branches of the nervous system come first; the vagus nerve is part of them. Learn the two branches before heart rate variability, which is often confused with the claims of polyvagal theory.",
+    "Learn the breathing machinery before seeing how breath and heart move in step, which goes with the effects of breathing practices.",
+    "Interoception sits in the middle. Meditation and the brain is part of the calming toolkit at the end."
+   ],
+   "honesty": "Each line on this map is a link recorded in the library, with its own wording on the idea pages."
+  },
+  {
+   "id": "d-two-branches",
+   "type": "comparison",
+   "title": "The two branches at a glance",
+   "caption": "A simplified summary of standard physiology.",
+   "rowHead": "Feature",
+   "columns": [
+    "Sympathetic",
+    "Parasympathetic"
+   ],
+   "rows": [
+    {
+     "label": "Main chemical at the heart",
+     "cells": [
+      "Noradrenaline",
+      "Acetylcholine, via the vagus"
+     ]
+    },
+    {
+     "label": "Heart",
+     "cells": [
+      "Faster, stronger",
+      "Slower"
+     ]
+    },
+    {
+     "label": "Airways",
+     "cells": [
+      "Wider",
+      "Narrower"
+     ]
+    },
+    {
+     "label": "Digestion",
+     "cells": [
+      "Slowed",
+      "Promoted"
+     ]
+    },
+    {
+     "label": "Speed of effect on heart rate",
+     "cells": [
+      "Seconds to minutes",
+      "Within a beat or two"
+     ]
+    }
+   ],
+   "twin": [
+    "The sympathetic branch uses noradrenaline at the heart, makes it faster and stronger, widens airways and slows digestion; its effect on heart rate takes seconds to minutes.",
+    "The parasympathetic branch uses acetylcholine via the vagus, slows the heart, narrows airways and promotes digestion; its effect on heart rate comes within a beat or two."
+   ],
+   "honesty": "Original summary of standard physiology, simplified; organs receive different mixes of input."
+  },
+  {
+   "id": "d-heart-dial",
+   "type": "layers",
+   "title": "Setting the heart rate",
+   "caption": "From the pacemaker's own rate to the rate you feel.",
+   "layers": [
+    {
+     "label": "The pacemaker's own rate",
+     "examples": "Faster than a typical resting rate."
+    },
+    {
+     "label": "The vagal brake",
+     "examples": "Steady acetylcholine holds the rate lower at rest."
+    },
+    {
+     "label": "Lifting the brake",
+     "examples": "The quickest way to speed up, within a beat or two."
+    },
+    {
+     "label": "Adding the accelerator",
+     "examples": "Noradrenaline and adrenaline raise rate and force over seconds to minutes."
+    }
+   ],
+   "twin": [
+    "Four layers: the pacemaker's own rate, faster than resting; the vagal brake holding it lower; lifting the brake as the quickest way to speed up; and adding the sympathetic accelerator over seconds to minutes."
+   ],
+   "honesty": "Original teaching picture based on a review of cardiovascular control."
+  },
+  {
+   "id": "d-vagus-map",
+   "type": "map",
+   "title": "The vagus nerve as a two-way cable",
+   "caption": "A diagram of relationships, not an anatomical drawing.",
+   "nodes": [
+    {
+     "id": "brain",
+     "x": 100,
+     "y": 10,
+     "w": 160,
+     "h": 62,
+     "label": "Higher brain: feelings, memory",
+     "external": true
+    },
+    {
+     "id": "nts",
+     "x": 6,
+     "y": 140,
+     "w": 160,
+     "h": 62,
+     "label": "Solitary nucleus: sensory input",
+     "strong": true
+    },
+    {
+     "id": "motor",
+     "x": 194,
+     "y": 140,
+     "w": 160,
+     "h": 62,
+     "label": "Vagal motor nuclei: output",
+     "strong": true
+    },
+    {
+     "id": "gut",
+     "x": 6,
+     "y": 300,
+     "w": 108,
+     "h": 56,
+     "label": "Gut and liver"
+    },
+    {
+     "id": "heart",
+     "x": 126,
+     "y": 300,
+     "w": 108,
+     "h": 56,
+     "label": "Heart"
+    },
+    {
+     "id": "lungs",
+     "x": 246,
+     "y": 300,
+     "w": 108,
+     "h": 56,
+     "label": "Airways"
+    }
+   ],
+   "edges": [
+    {
+     "from": "gut",
+     "to": "nts",
+     "label": "sensing",
+     "plain": true
+    },
+    {
+     "from": "nts",
+     "to": "brain",
+     "label": "relays",
+     "plain": true
+    },
+    {
+     "from": "motor",
+     "to": "heart",
+     "label": "slows",
+     "plain": true
+    },
+    {
+     "from": "motor",
+     "to": "lungs",
+     "label": "narrows",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "The solitary nucleus in the brainstem receives sensory signals from organs including the gut and liver, and relays them to higher brain regions involved in feelings and memory.",
+    "Vagal motor nuclei send output that slows the heart and narrows the airways."
+   ],
+   "honesty": "Original schematic based on a review of vagal anatomy. Many connections are omitted for clarity."
+  },
+  {
+   "id": "d-ach-pathway",
+   "type": "process",
+   "title": "How vagal acetylcholine slows a pacemaker cell",
+   "caption": "Cell signalling at the heart's pacemaker.",
+   "steps": [
+    {
+     "label": "Vagal nerve fires",
+     "note": "From the brainstem"
+    },
+    {
+     "label": "Acetylcholine released",
+     "chip": "chemical",
+     "note": "Near the sinoatrial node"
+    },
+    {
+     "label": "Muscarinic receptors",
+     "chip": "receptor",
+     "note": "On pacemaker cells"
+    },
+    {
+     "label": "Inhibitory G protein",
+     "chip": "signal",
+     "note": "Activated inside the cell"
+    },
+    {
+     "label": "Potassium channels open",
+     "chip": "channel",
+     "note": "Including GIRK4 subunits; about half the slowing in mice"
+    },
+    {
+     "label": "Next beat later",
+     "note": "Slower rate, fast beat-to-beat change"
+    }
+   ],
+   "twin": [
+    "Step one: the vagal nerve fires from the brainstem.",
+    "Step two, a chemical: acetylcholine is released near the sinoatrial node.",
+    "Step three, a receptor: muscarinic receptors on pacemaker cells respond.",
+    "Step four, a signal: an inhibitory G protein is activated inside the cell.",
+    "Step five, a channel: potassium channels including GIRK4 subunits open; in mice this carried about half the slowing.",
+    "Step six: the next beat comes later, giving a slower rate and fast beat-to-beat change."
+   ],
+   "honesty": "Original diagram. The channel step is from mouse research; other channels and signals also contribute."
+  },
+  {
+   "id": "d-hrv-influences",
+   "type": "classification",
+   "title": "What moves heart rate variability",
+   "caption": "Reasons one reading can mislead.",
+   "root": {
+    "label": "Influences on heart rate variability",
+    "children": [
+     {
+      "label": "Vagal influence",
+      "note": "what people hope to measure"
+     },
+     {
+      "label": "Breathing",
+      "note": "rate and depth",
+      "children": [
+       {
+        "label": "Slow breathing raises it in the moment"
+       }
+      ]
+     },
+     {
+      "label": "Movement and posture",
+      "note": "activity lowers it"
+     },
+     {
+      "label": "Sympathetic tone",
+      "note": "beta-adrenergic effects"
+     },
+     {
+      "label": "Between-person differences",
+      "note": "harder to interpret"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of influences on heart rate variability: vagal influence, which people hope to measure; breathing rate and depth, since slow breathing raises it in the moment; movement and posture; sympathetic, beta-adrenergic tone; and differences between people, which are harder to interpret."
+   ],
+   "honesty": "Original summary of critical and methods reviews."
+  },
+  {
+   "id": "d-breath-control",
+   "type": "map",
+   "title": "Who controls each breath",
+   "caption": "A diagram of relationships, not an anatomical drawing.",
+   "nodes": [
+    {
+     "id": "cortex",
+     "x": 6,
+     "y": 10,
+     "w": 160,
+     "h": 60,
+     "label": "Cortex and emotion circuits",
+     "external": true
+    },
+    {
+     "id": "muscles",
+     "x": 194,
+     "y": 10,
+     "w": 160,
+     "h": 60,
+     "label": "Diaphragm and breathing muscles"
+    },
+    {
+     "id": "prebotc",
+     "x": 100,
+     "y": 150,
+     "w": 160,
+     "h": 62,
+     "label": "PreBötzinger complex: rhythm",
+     "strong": true
+    },
+    {
+     "id": "rtn",
+     "x": 6,
+     "y": 300,
+     "w": 160,
+     "h": 70,
+     "label": "Retrotrapezoid nucleus: senses carbon dioxide"
+    },
+    {
+     "id": "cb",
+     "x": 194,
+     "y": 300,
+     "w": 160,
+     "h": 70,
+     "label": "Carotid bodies: sense low oxygen and acid"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cortex",
+     "to": "prebotc",
+     "label": "shapes",
+     "plain": true
+    },
+    {
+     "from": "rtn",
+     "to": "prebotc",
+     "label": "drives",
+     "plain": true
+    },
+    {
+     "from": "cb",
+     "to": "prebotc",
+     "label": "drives",
+     "plain": true
+    },
+    {
+     "from": "prebotc",
+     "to": "muscles",
+     "label": "commands",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "The preBötzinger complex generates the rhythm and commands the diaphragm and breathing muscles.",
+    "The retrotrapezoid nucleus senses carbon dioxide and the carotid bodies sense low oxygen and acid; both drive the rhythm.",
+    "The cortex and emotion circuits shape it from above."
+   ],
+   "honesty": "Original schematic based on two reviews of mostly animal research."
+  },
+  {
+   "id": "d-rsa-cycle",
+   "type": "process",
+   "title": "One slow breath, beat by beat",
+   "caption": "How breathing and the pressure reflex move the heart.",
+   "steps": [
+    {
+     "label": "In-breath",
+     "note": "Vagal input eases"
+    },
+    {
+     "label": "Heart speeds",
+     "note": "Slightly"
+    },
+    {
+     "label": "Pressure rises",
+     "chip": "pressure",
+     "note": "Baroreceptors stretched"
+    },
+    {
+     "label": "Out-breath",
+     "note": "Vagal input returns"
+    },
+    {
+     "label": "Heart slows",
+     "chip": "reflex",
+     "note": "Breathing and baroreflex together"
+    }
+   ],
+   "twin": [
+    "Step one: on the in-breath, vagal input eases. Step two: the heart speeds slightly.",
+    "Step three, about pressure: pressure rises and stretches the baroreceptors.",
+    "Step four: on the out-breath, vagal input returns. Step five, the reflex: the heart slows as breathing and the baroreflex act together."
+   ],
+   "honesty": "Original teaching sequence based on reviews of respiratory sinus arrhythmia and biofeedback."
+  },
+  {
+   "id": "d-resonance-curve",
+   "type": "curve",
+   "title": "Resonance: when breathing and the pressure reflex line up",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       20
+      ],
+      [
+       15,
+       28
+      ],
+      [
+       30,
+       45
+      ],
+      [
+       45,
+       75
+      ],
+      [
+       55,
+       90
+      ],
+      [
+       65,
+       72
+      ],
+      [
+       80,
+       45
+      ],
+      [
+       100,
+       30
+      ]
+     ],
+     "yLabel": "Size of heart rate swings",
+     "xLabel": "Breathing pace, from fast to slow",
+     "zones": [
+      {
+       "from": 0,
+       "to": 40,
+       "tone": "low",
+       "label": "Faster breathing",
+       "note": "Smaller swings"
+      },
+      {
+       "from": 40,
+       "to": 70,
+       "tone": "ok",
+       "label": "Resonance",
+       "note": "Largest swings"
+      },
+      {
+       "from": 70,
+       "to": 100,
+       "tone": "low",
+       "label": "Very slow",
+       "note": "Swings fall again"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve of heart rate swings against breathing pace. With faster breathing the swings are small; they peak at a personal resonance pace; and they fall again at very slow paces."
+   ],
+   "honesty": "A teaching picture drawn for this library. Resonance pace differs between people and is found with biofeedback."
+  },
+  {
+   "id": "d-practices-table",
+   "type": "comparison",
+   "title": "Breathing practices compared",
+   "caption": "Evidence and cautions in brief.",
+   "rowHead": "Practice",
+   "columns": [
+    "What it is",
+    "Evidence",
+    "Caution"
+   ],
+   "rows": [
+    {
+     "label": "Slow breathing",
+     "cells": [
+      "Under ten breaths a minute",
+      "Supported in small studies",
+      "Stop if dizzy"
+     ]
+    },
+    {
+     "label": "Cyclic sighing",
+     "cells": [
+      "Double in-breath, long out-breath",
+      "One promising trial",
+      "Gentle, not forced"
+     ]
+    },
+    {
+     "label": "Biofeedback",
+     "cells": [
+      "Paced at personal resonance",
+      "Supported, small studies",
+      "Heart conditions: ask first"
+     ]
+    },
+    {
+     "label": "Fast or forceful breathing",
+     "cells": [
+      "Rapid, deep cycles",
+      "Mixed; activating",
+      "Not for some conditions"
+     ]
+    },
+    {
+     "label": "Breath-holding",
+     "cells": [
+      "Long pauses",
+      "Little calming evidence",
+      "Never in water"
+     ]
+    }
+   ],
+   "twin": [
+    "Slow breathing, under ten breaths a minute, is supported in small studies; stop if dizzy.",
+    "Cyclic sighing, a double in-breath and long out-breath, has one promising trial; keep it gentle.",
+    "Biofeedback paced at personal resonance is supported in small studies; people with heart conditions should ask first.",
+    "Fast or forceful breathing has mixed, activating effects and is not for some conditions. Breath-holding has little calming evidence and must never be done in water."
+   ],
+   "honesty": "Original summary of the sources on this page; it is not a prescription."
+  },
+  {
+   "id": "d-interoception-path",
+   "type": "process",
+   "title": "From body signals to a feeling",
+   "caption": "One influential model; parts are hypotheses.",
+   "steps": [
+    {
+     "label": "Body changes",
+     "note": "Heart, breath, gut"
+    },
+    {
+     "label": "Sensory nerves",
+     "note": "Vagal and spinal fibres"
+    },
+    {
+     "label": "Brainstem and thalamus",
+     "note": "Relay"
+    },
+    {
+     "label": "Posterior insula",
+     "chip": "map",
+     "note": "Body state mapped"
+    },
+    {
+     "label": "Anterior insula",
+     "chip": "hypothesis",
+     "note": "Combined with context"
+    },
+    {
+     "label": "A feeling",
+     "note": "Guides action"
+    }
+   ],
+   "twin": [
+    "Step one: the body changes. Step two: vagal and spinal sensory fibres carry the signals. Step three: the brainstem and thalamus relay them.",
+    "Step four, a map: the posterior insula maps the body's state. Step five, a hypothesis: the anterior insula combines it with context.",
+    "Step six: the result is experienced as a feeling that guides action."
+   ],
+   "honesty": "Original diagram of a widely cited model; the role of the anterior insula in awareness is a hypothesis."
+  },
+  {
+   "id": "d-polyvagal-table",
+   "type": "comparison",
+   "title": "Polyvagal claims and the evidence",
+   "caption": "A summary of a theory and its critics.",
+   "rowHead": "Claim",
+   "columns": [
+    "Theory says",
+    "Critics find"
+   ],
+   "rows": [
+    {
+     "label": "Two vagal circuits",
+     "cells": [
+      "Ventral for engagement, dorsal for shutdown",
+      "Brainstem control is not split this way"
+     ]
+    },
+    {
+     "label": "Evolution",
+     "cells": [
+      "The social circuit is uniquely mammalian",
+      "Breath-linked heart changes predate mammals"
+     ]
+    },
+    {
+     "label": "Measurement",
+     "cells": [
+      "Respiratory sinus arrhythmia measures it",
+      "An index, not the system itself"
+     ]
+    },
+    {
+     "label": "Useful idea",
+     "cells": [
+      "Safety shapes the body",
+      "Safety matters, for other reasons"
+     ]
+    }
+   ],
+   "twin": [
+    "On two vagal circuits, the theory says ventral for engagement and dorsal for shutdown; critics find brainstem control is not split this way.",
+    "On evolution, the theory says the social circuit is uniquely mammalian; critics find breath-linked heart changes predate mammals.",
+    "On measurement, the theory uses respiratory sinus arrhythmia; critics call it an index, not the system. Both agree safety matters, for different reasons."
+   ],
+   "honesty": "Original summary of a theory paper and critical reviews; it does not settle the debate."
+  },
+  {
+   "id": "d-meditation-networks",
+   "type": "map",
+   "title": "Attention practice and three networks",
+   "caption": "A diagram of relationships, not a picture of the brain.",
+   "nodes": [
+    {
+     "id": "dmn",
+     "x": 6,
+     "y": 10,
+     "w": 160,
+     "h": 66,
+     "label": "Default mode network: wandering, self",
+     "strong": true
+    },
+    {
+     "id": "sal",
+     "x": 194,
+     "y": 10,
+     "w": 160,
+     "h": 66,
+     "label": "Salience network: noticing"
+    },
+    {
+     "id": "cen",
+     "x": 100,
+     "y": 170,
+     "w": 160,
+     "h": 66,
+     "label": "Executive control: returning"
+    },
+    {
+     "id": "breath",
+     "x": 100,
+     "y": 320,
+     "w": 160,
+     "h": 56,
+     "label": "Attention on the breath",
+     "external": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "dmn",
+     "to": "sal",
+     "label": "drift noticed",
+     "plain": true
+    },
+    {
+     "from": "sal",
+     "to": "cen",
+     "label": "switch",
+     "plain": true
+    },
+    {
+     "from": "cen",
+     "to": "breath",
+     "label": "returns to",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "When the mind wanders, default mode network activity rises. The salience network notices the drift and switches to executive control, which returns attention to the breath."
+   ],
+   "honesty": "Original schematic of a commonly described cycle, consistent with imaging studies of meditators. It is a model, not a recording."
+  },
+  {
+   "id": "d-goyal-chart",
+   "type": "chart",
+   "title": "Meditation programmes: modest benefits",
+   "caption": "Each dot is a pooled effect size; the bar is the 95% confidence interval. Further right means a bigger benefit.",
+   "axis": {
+    "min": 0,
+    "max": 0.7,
+    "zero": 0,
+    "ticks": [
+     0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6,
+     0.7
+    ],
+    "lowLabel": "Left edge: no effect",
+    "zeroLabel": "bigger benefit →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of meditation programmes with active controls (Goyal and colleagues, 2014)",
+     "rows": [
+      {
+       "label": "Anxiety, eight weeks",
+       "fact": "f-goyal-anx"
+      },
+      {
+       "label": "Depression, eight weeks",
+       "fact": "f-goyal-dep"
+      },
+      {
+       "label": "Pain",
+       "fact": "f-goyal-pain"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three pooled effects.",
+    "Anxiety: {{fact:f-goyal-anx}}.",
+    "Depression: {{fact:f-goyal-dep}}.",
+    "Pain: {{fact:f-goyal-pain}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. The depression interval reaches zero."
+  },
+  {
+   "id": "d-toolkit",
+   "type": "classification",
+   "title": "Which tool for which moment",
+   "caption": "A teaching summary, not a prescription.",
+   "root": {
+    "label": "Calming tools by moment",
+    "children": [
+     {
+      "label": "Before a stressor",
+      "children": [
+       {
+        "label": "A few minutes of slow exhales"
+       }
+      ]
+     },
+     {
+      "label": "During conflict",
+      "children": [
+       {
+        "label": "Agreed break and return"
+       }
+      ]
+     },
+     {
+      "label": "At night",
+      "children": [
+       {
+        "label": "Write one plan, then slow breathing"
+       }
+      ]
+     },
+     {
+      "label": "Daily",
+      "children": [
+       {
+        "label": "Breathing, biofeedback or meditation"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "Before a stressor, a few minutes of slow exhales. During conflict, an agreed break and return. At night, write one plan and then breathe slowly. Daily, regular breathing practice, biofeedback or meditation."
+   ],
+   "honesty": "Original teaching summary drawing on this module and modules two and three."
+  },
+  {
+   "id": "d-calm-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "1998",
+     "sourceId": "s-wickman-1998",
+     "title": "A channel for the vagal brake",
+     "text": "Kevin Wickman and colleagues show the role of an acetylcholine-gated potassium channel in mice."
+    },
+    {
+     "year": "2000",
+     "sourceId": "s-berthoud-2000",
+     "title": "Mapping vagal sensing",
+     "text": "Hans-Rudolf Berthoud and Winfried Neuhuber review the vagus nerve's sensory fibres."
+    },
+    {
+     "year": "2000",
+     "sourceId": "s-thayer-lane-2000",
+     "title": "Neurovisceral integration",
+     "text": "Julian Thayer and Richard Lane link emotion regulation with the heart."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-porges-2007",
+     "title": "The polyvagal perspective",
+     "text": "Stephen Porges states polyvagal theory."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-grossman-2007",
+     "title": "What respiratory sinus arrhythmia means",
+     "text": "Paul Grossman and Edwin Taylor set out caveats."
+    },
+    {
+     "year": "2009",
+     "sourceId": "s-craig-2009",
+     "title": "The anterior insula",
+     "text": "Bud Craig proposes a role in awareness."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-brewer-2011",
+     "title": "Meditation and the default mode",
+     "text": "Judson Brewer and colleagues scan experienced meditators."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-goyal-2014",
+     "title": "Meditation meta-analysis",
+     "text": "Madhav Goyal and colleagues pool trials with active controls."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-guyenet-2015",
+     "title": "Sensing carbon dioxide",
+     "text": "Patrice Guyenet and Douglas Bayliss review brainstem chemoreception."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-delnegro-2018",
+     "title": "Breathing matters",
+     "text": "Christopher Del Negro and colleagues review the breathing rhythm generator."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-zaccaro-2018",
+     "title": "Slow breathing reviewed",
+     "text": "Andrea Zaccaro and colleagues review slow breathing's effects."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-farias-2020",
+     "title": "Meditation's side effects",
+     "text": "Miguel Farias and colleagues review adverse events."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-kral-2022",
+     "title": "No structural change",
+     "text": "Tammi Kral and colleagues test an eight-week course in two trials."
+    },
+    {
+     "year": "2023",
+     "sourceId": "s-fincham-2023",
+     "title": "Breathwork trials pooled",
+     "text": "Guy Fincham and colleagues meta-analyse randomised trials."
+    },
+    {
+     "year": "2023",
+     "sourceId": "s-grossman-2023",
+     "title": "Polyvagal premises challenged",
+     "text": "Paul Grossman argues the theory's premises fail."
+    }
+   ],
+   "twin": [
+    "A timeline from the late nineteen-nineties, with work on the heart's vagal brake and vagal sensing, through debates about polyvagal theory and research on the insula and meditation, to recent trials of meditation and breathwork."
+   ],
+   "honesty": "A selection of landmarks cited on these pages, not a complete history."
+  }
+ ]
+}

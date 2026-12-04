@@ -1,0 +1,294 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "vagus-nerve",
+   "rel": "is-part-of",
+   "to": "two-branches",
+   "statement": "The vagus nerve carries most parasympathetic output to the heart and much sensory input from the organs."
+  },
+  {
+   "from": "two-branches",
+   "rel": "learn-first",
+   "to": "heart-rate-variability",
+   "statement": "Understand the accelerator and brake before reading heart rate variability."
+  },
+  {
+   "from": "breathing-machinery",
+   "rel": "learn-first",
+   "to": "rsa-and-baroreflex",
+   "statement": "Learn how breathing is controlled before seeing how it moves the heart."
+  },
+  {
+   "from": "heart-rate-variability",
+   "rel": "often-confused-with",
+   "to": "polyvagal-claims",
+   "statement": "Heart rate variability measures are often treated as proof of polyvagal states; they are indirect indices."
+  },
+  {
+   "from": "breathing-practices",
+   "rel": "goes-with",
+   "to": "rsa-and-baroreflex",
+   "statement": "Slow breathing raises heart rate variability, consistent with breath and heart moving in step.",
+   "evidence": [
+    "ev-slow-breathing"
+   ]
+  },
+  {
+   "from": "meditation-brain",
+   "rel": "is-part-of",
+   "to": "calm-toolkit",
+   "statement": "Regular meditation is one daily tool in the toolkit."
+  },
+  {
+   "from": "vagus-nerve",
+   "rel": "leads-to",
+   "to": "heart-rate-variability",
+   "statement": "Vagal acetylcholine acting through potassium channels produces fast beat-to-beat variation.",
+   "evidence": [
+    "ev-ikach"
+   ]
+  },
+  {
+   "from": "interoception-insula",
+   "rel": "goes-with",
+   "to": "vagus-nerve",
+   "statement": "Vagal sensory fibres carry much of the body information that interoception relies on.",
+   "evidence": [
+    "ev-vagal-afferents"
+   ]
+  },
+  {
+   "from": "breathing-machinery",
+   "rel": "contributes-to",
+   "to": "interoception-insula",
+   "statement": "Strong chemoreceptor signals produce breathlessness and alarm, among the strongest body feelings.",
+   "evidence": [
+    "ev-co2-sensing"
+   ]
+  },
+  {
+   "from": "breathing-practices",
+   "rel": "is-part-of",
+   "to": "calm-toolkit",
+   "statement": "Slow, exhale-focused breathing is the toolkit's first tool."
+  },
+  {
+   "from": "polyvagal-claims",
+   "rel": "distinct-from",
+   "to": "breathing-practices",
+   "statement": "Whether a practice helps is a separate question from whether its claimed mechanism is right."
+  },
+  {
+   "from": "meditation-brain",
+   "rel": "distinct-from",
+   "to": "interoception-insula",
+   "statement": "Meditation trains attention broadly; interoception is one kind of awareness it can involve."
+  },
+  {
+   "from": "two-branches",
+   "rel": "explained-in",
+   "to": "bb-autonomic-balance",
+   "statement": "Autonomic balance in more depth."
+  },
+  {
+   "from": "two-branches",
+   "rel": "explained-in",
+   "to": "bb-sympathetic",
+   "statement": "The sympathetic system."
+  },
+  {
+   "from": "vagus-nerve",
+   "rel": "explained-in",
+   "to": "bb-parasympathetic-vagus",
+   "statement": "The parasympathetic system and the vagus."
+  },
+  {
+   "from": "heart-rate-variability",
+   "rel": "explained-in",
+   "to": "bb-breath-heart",
+   "statement": "Breath and heart in the brain and body series."
+  },
+  {
+   "from": "breathing-machinery",
+   "rel": "explained-in",
+   "to": "bb-brainstem",
+   "statement": "The brainstem."
+  },
+  {
+   "from": "breathing-machinery",
+   "rel": "explained-in",
+   "to": "tl2-stress-chemistry",
+   "statement": "Fast and slow stress chemistry, from module two."
+  },
+  {
+   "from": "rsa-and-baroreflex",
+   "rel": "explained-in",
+   "to": "breathing",
+   "statement": "Try paced breathing in the guided breathing room."
+  },
+  {
+   "from": "breathing-practices",
+   "rel": "explained-in",
+   "to": "breathing",
+   "statement": "The guided breathing room."
+  },
+  {
+   "from": "breathing-practices",
+   "rel": "explained-in",
+   "to": "meditation",
+   "statement": "The meditation and breathing room."
+  },
+  {
+   "from": "interoception-insula",
+   "rel": "explained-in",
+   "to": "bb-interoception",
+   "statement": "Interoception in the brain and body series."
+  },
+  {
+   "from": "polyvagal-claims",
+   "rel": "explained-in",
+   "to": "polyvagal-evidence",
+   "statement": "The library's page on polyvagal evidence."
+  },
+  {
+   "from": "meditation-brain",
+   "rel": "explained-in",
+   "to": "bb-brain-networks",
+   "statement": "Large-scale brain networks."
+  },
+  {
+   "from": "meditation-brain",
+   "rel": "explained-in",
+   "to": "bb-plasticity-lifespan",
+   "statement": "Plasticity across the lifespan."
+  },
+  {
+   "from": "meditation-brain",
+   "rel": "explained-in",
+   "to": "meditation",
+   "statement": "The meditation and breathing room."
+  },
+  {
+   "from": "calm-toolkit",
+   "rel": "explained-in",
+   "to": "tl3-cooling",
+   "statement": "Agreed breaks during conflict, from module three."
+  },
+  {
+   "from": "calm-toolkit",
+   "rel": "explained-in",
+   "to": "tl2-replaying",
+   "statement": "Night-time replay, from module two."
+  },
+  {
+   "from": "calm-toolkit",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}
