@@ -3,6 +3,7 @@ import {READER_SCRIPT_POLICY} from '../refresh-reader-sri.mjs';
 import {PSYCHOLOGY_HTML} from '../psychology-inventory.mjs';
 import {COURSE_HTML} from '../mind-course-inventory.mjs';
 import {SCIENCE_HTML} from '../mind-science-inventory.mjs';
+import {LEARNING_PAGES} from '../learning-modules.mjs';
 
 export const BASELINE_COMMIT='44401e35690322fb3dbc29c443bff86d73279fcb';
 export const TOOL_VERSIONS=Object.freeze({esbuild:'0.28.2',acorn:'8.19.0'});
@@ -354,6 +355,8 @@ const nonreaders=[
   ...PSYCHOLOGY_HTML.map(page=>({page,scripts:[classic('room.js',true)]})),
   ...COURSE_HTML.map(page=>({page,scripts:[]})),
   ...SCIENCE_HTML.map(page=>({page,scripts:[]})),
+  // Draft learning modules, registered once in tools/learning-modules.mjs: script-free pages.
+  ...LEARNING_PAGES.map(page=>({page,scripts:[]})),
   {page:'psychology/intellectual-humility.html',scripts:[]},
   {page:'psychology/attention.html',scripts:[]},
   {page:'psychology/emotion-regulation.html',scripts:[]},

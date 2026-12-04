@@ -20,4 +20,14 @@ export const IDEAS_ALLOWED_ADDITIONS = [
   // Its own scope is declared in tools/thoughtology-inventory.mjs.
   /^psychology\/thoughtology\//, /^psychology\/thoughtology-[a-z]+\//, /^tests\/thoughtology-modules\.mjs$/, /^tools\/thoughtology-inventory\.mjs$/, /^tests\/thoughtology\.mjs$/, /^docs\/thoughtology\//, /^evidence\/thoughtology\//,
 ];
+// Integration edits to existing shared files, made under the founder's standing
+// engineering authorization of 4 December 2026. Nothing else may change.
+export const IDEAS_ALLOWED_CHANGES = [
+  '.github/workflows/psychology-room-qa.yml',
+  'tests/helpers/mind-science-scope.mjs',
+  'tools/script-integrity/policy.mjs',
+  'tests/fixtures/mind-science-tool-digests.json',
+  'tests/library-script-integrity.mjs',
+];
+IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";

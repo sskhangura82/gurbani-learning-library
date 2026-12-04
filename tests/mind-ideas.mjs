@@ -6,7 +6,7 @@ import path from 'node:path';
 import {execFileSync, spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
-import {IDEAS_PARENT, IDEAS_ROOT, IDEAS_CONTENT, IDEAS_ORDER, IDEAS_HTML, IDEAS_APPLICATION, IDEAS_ALLOWED_ADDITIONS, IDEAS_CSP} from '../tools/mind-ideas-inventory.mjs';
+import {IDEAS_PARENT, IDEAS_ROOT, IDEAS_CONTENT, IDEAS_ORDER, IDEAS_HTML, IDEAS_APPLICATION, IDEAS_ALLOWED_ADDITIONS, IDEAS_ALLOWED_CHANGES, IDEAS_CSP} from '../tools/mind-ideas-inventory.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => fs.readFile(path.join(root, name), 'utf8');
@@ -34,6 +34,7 @@ test('This lane adds files and changes nothing that already exists', () => {
   const changed = git('diff', '--name-status', IDEAS_PARENT, '--').split('\n').filter(Boolean).map(row => row.split('\t'));
   const untracked = git('ls-files', '--others', '--exclude-standard').split('\n').filter(Boolean).map(name => ['A', name]);
   for (const [status, name] of [...changed, ...untracked]) {
+    if (status === 'M' && IDEAS_ALLOWED_CHANGES.includes(name)) continue;
     assert.equal(status, 'A', 'An existing file was changed or removed: ' + name);
     assert.ok(IDEAS_ALLOWED_ADDITIONS.some(rule => rule.test(name)), 'A file was added outside this lane: ' + name);
   }
