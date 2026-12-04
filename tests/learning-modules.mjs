@@ -25,6 +25,8 @@ test('Every registered module folder holds exactly its registered files', () => 
   }
   assert.equal(new Set(LEARNING_ADDITIONS).size, LEARNING_ADDITIONS.length, 'no file is registered twice');
   assert.ok(LEARNING_TOOLS.every(name => files.includes(name)), 'registered tools exist');
+  const preview = JSON.parse(execFileSync('cat', [path.join(root, 'tools/preview/learning-pages.json')]).toString());
+  assert.deepEqual(preview, [...LEARNING_PAGES], 'the phone-preview appearance list is generated from the registry');
 });
 
 test('The gate rejects an unregistered file inside a module folder', async () => {

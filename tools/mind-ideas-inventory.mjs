@@ -28,6 +28,8 @@ export const IDEAS_ALLOWED_CHANGES = [
   'tools/script-integrity/policy.mjs',
   'tests/fixtures/mind-science-tool-digests.json',
   'tests/library-script-integrity.mjs',
+  'tools/preview/appearance_overlay.py',
+  'tests/preview-appearance.mjs',
 ];
-IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/);
+IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";

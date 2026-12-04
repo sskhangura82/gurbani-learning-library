@@ -51,7 +51,7 @@ export const LEARNING_PAGES = Object.freeze(LEARNING_MODULES.flatMap(m => m.page
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
 export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
-  'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs',
+  'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/preview/learning-pages.json',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;

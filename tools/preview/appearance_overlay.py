@@ -55,7 +55,12 @@ if len(COURSE_PAGES) != 152 or len(set(COURSE_PAGES)) != 152:
 SCIENCE_PAGES = json.loads((Path(__file__).parent / "science-pages.json").read_text())
 if len(SCIENCE_PAGES) != 264 or len(set(SCIENCE_PAGES)) != 264:
     raise ValueError("Incomplete connected learning appearance inventory")
-STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES)
+# Draft learning modules registered in tools/learning-modules.mjs. The list is
+# generated from that registry and checked against it by tests/learning-modules.mjs.
+LEARNING_PAGES = json.loads((Path(__file__).parent / "learning-pages.json").read_text())
+if len(LEARNING_PAGES) != 72 or len(set(LEARNING_PAGES)) != 72:
+    raise ValueError("Incomplete learning-module appearance inventory")
+STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES + LEARNING_PAGES)
 PAGE_FAMILIES.update({name: "psychology-room" for name in STATIC_LEARNING_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
                                  if name not in STATIC_LEARNING_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
