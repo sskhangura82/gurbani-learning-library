@@ -52,26 +52,46 @@ export const LEARNING_MODULES = Object.freeze(manifest.modules.map(module));
 if (new Set(LEARNING_MODULES.map(m => m.id)).size !== LEARNING_MODULES.length) fail('duplicate module id');
 if (new Set(LEARNING_MODULES.map(m => m.room)).size !== LEARNING_MODULES.length) fail('one room per module');
 
-// Application files added by all registered modules.
-export const LEARNING_ADDITIONS = Object.freeze(LEARNING_MODULES.flatMap(m => m.files).sort());
-// Every module page, for the page-safety checks.
-export const LEARNING_PAGES = Object.freeze(LEARNING_MODULES.flatMap(m => m.pages).sort());
+// The start page: one library of every module's everyday questions. It has its
+// own room, its pages by name and its curated routes file; nothing else.
+function library(entry) {
+  if (!entry) fail('the library start page must be registered');
+  const {room, pages, content} = entry;
+  if (!ROOM.test(room) || LEARNING_MODULES.some(m => m.room === room)) fail('the library needs its own room');
+  if (JSON.stringify(pages) !== JSON.stringify(['index'])) fail('the library has one page, index');
+  if (JSON.stringify(content) !== JSON.stringify(['routes'])) fail('the library has one content file, routes');
+  for (const key of ['title', 'intro']) {
+    const value = entry[key] || {};
+    if (Object.keys(value).sort().join() !== 'en,pa' || !value.en.trim() || !/[\u0A00-\u0A7F]/.test(value.pa)) fail('the library needs English and Punjabi ' + key);
+  }
+  const html = pages.map(name => room + '/' + name + '.html');
+  return Object.freeze({
+    room, pages: Object.freeze(html), runtime: Object.freeze(html),
+    files: Object.freeze([...html, ...content.map(name => room + '/content/' + name + '.json')].sort()),
+  });
+}
+export const LEARNING_LIBRARY = library(manifest.library);
+
+// Application files added by all registered modules and the start page.
+export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files].sort());
+// Every module page and the start page, for the page-safety checks.
+export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages].sort());
 // Parent pages that carry the one generated entry block (and nothing else new).
 export const LEARNING_ENTRY_PAGES = Object.freeze([...manifest.entry.pages].sort());
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
 export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
   'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/learning-modules.json',
-  'tools/learning_nav.py', 'tools/preview/learning-pages.json',
+  'tools/learning_nav.py', 'tools/preview/learning-pages.json', 'tools/build-start-anywhere.py',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;
 
 // Offline: the learning layer is a fresh worker release on top of the
-// connected Mind release. It adds the module pages and the stylesheets they
-// load; build inputs (content JSON, catalogs) stay out of the cache.
+// connected Mind release. It adds the module pages, the start page and the
+// stylesheets they load; build inputs (content JSON, catalogs) stay out of the cache.
 export const LEARNING_VERSION = manifest.workerVersion;
-export const LEARNING_OFFLINE_ADDITIONS = Object.freeze(LEARNING_MODULES.flatMap(m => m.runtime).map(name => './' + name).sort());
+export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime].map(name => './' + name).sort());
 // The current release: what sw.js must declare today.
 export const CURRENT_WORKER_VERSION = LEARNING_VERSION;
 export const CURRENT_OFFLINE_ASSETS = Object.freeze([...SCIENCE_OFFLINE_ASSETS, ...LEARNING_OFFLINE_ADDITIONS].sort());

@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope} from './helpers/mind-science-scope.mjs';
 
@@ -152,4 +152,57 @@ test('The registry refuses a module without its question, a reused worker versio
       assert.match(result.stderr, /tools\/learning-modules\.json: /);
     }
   } finally { await fs.rm(temporary, {recursive: true, force: true}); }
+});
+
+// The start page: one library of every module's everyday questions.
+const startTool = path.join(root, 'tools/build-start-anywhere.py');
+const runStart = (...args) => spawnSync('python3', ['-B', startTool, ...args], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+
+test('The start page folder holds exactly its registered files and is current', () => {
+  const inFolder = listed().filter(name => name.startsWith(LEARNING_LIBRARY.room + '/')).sort();
+  assert.deepEqual(inFolder, [...LEARNING_LIBRARY.files], 'start page folder matches its registration');
+  assert.ok(LEARNING_PAGES.includes(LEARNING_LIBRARY.room + '/index.html'), 'the start page gets the page-safety checks');
+  assert.ok(LEARNING_OFFLINE_ADDITIONS.includes('./' + LEARNING_LIBRARY.room + '/index.html'), 'the start page is cached offline');
+  assert.ok(!LEARNING_OFFLINE_ADDITIONS.some(name => name.startsWith('./' + LEARNING_LIBRARY.room + '/content/')), 'routes stay out of the cache');
+  const result = runStart('--check');
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
+test('The start page routes every module question exactly once, to pages that exist', async () => {
+  const routes = JSON.parse((await read(LEARNING_LIBRARY.room + '/content/routes.json')).toString());
+  const listedRefs = routes.themes.flatMap(t => t.questions);
+  const every = [];
+  for (const m of LEARNING_MODULES) {
+    const questions = JSON.parse((await read(m.room + '/content/questions.json')).toString()).questions;
+    for (const q of questions) every.push(m.id + ':' + q.id);
+  }
+  assert.deepEqual([...listedRefs].sort(), every.sort(), 'each question once, none invented');
+  const page = (await read(LEARNING_LIBRARY.room + '/index.html')).toString();
+  for (const ref of every) assert.equal(page.split('id="' + ref.replace(':', '--') + '"').length - 1, 1, 'one route for ' + ref);
+  for (const href of page.match(/href="[^"#]+/g).map(h => h.slice(6))) {
+    await fs.access(path.join(root, LEARNING_LIBRARY.room, href));
+  }
+  for (const name of LEARNING_ENTRY_PAGES) {
+    assert.ok((await read(name)).toString().includes('href="start-anywhere/index.html"'), name + ' links the start page from the home entry');
+  }
+});
+
+test('The start page builder refuses a dropped, doubled or invented question and an unmapped link kind', async () => {
+  const original = JSON.parse((await read(LEARNING_LIBRARY.room + '/content/routes.json')).toString());
+  const variants = {
+    dropped: r => { r.themes[0].questions.pop(); },
+    doubled: r => { r.themes[1].questions.push(r.themes[0].questions[0]); },
+    invented: r => { r.themes[0].questions.push('thoughtology-1:q-not-real'); },
+    unmapped: r => { r.layers = r.layers.filter(l => l.id !== 'books'); },
+    numbers: r => { r.themes[0].intro = 'Seven out of 10 people'; },
+  };
+  for (const [name, change] of Object.entries(variants)) {
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'start-anywhere-'));
+    const copy = structuredClone(original); change(copy);
+    await fs.writeFile(path.join(dir, 'routes.json'), JSON.stringify(copy));
+    const result = runStart('--dry-run', '--content', dir);
+    assert.notEqual(result.status, 0, name + ' must be refused');
+    assert.match(result.stdout, /"status": "FAIL"/, name + ' reports a failure');
+    await fs.rm(dir, {recursive: true, force: true});
+  }
 });

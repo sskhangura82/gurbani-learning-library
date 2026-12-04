@@ -1,13 +1,18 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-4",
+  "workerVersion": "0.41-mind-learning-20261204-5",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
     "eyebrow": {"en": "NEW · DRAFT · INDEPENDENT REVIEW PENDING", "pa": "ਨਵਾਂ · ਡ੍ਰਾਫਟ · ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ"},
     "title": {"en": "New learning modules", "pa": "ਨਵੇਂ ਅਧਿਐਨ ਮਾਡਿਊਲ"},
     "note": {"en": "Written in English. Every page says it is a draft until someone other than its author has checked it.", "pa": "ਇਹ ਪਾਠ ਹਾਲੇ ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ। ਹਰ ਪੰਨਾ ਦੱਸਦਾ ਹੈ ਕਿ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਤੱਕ ਇਹ ਡ੍ਰਾਫਟ ਹੈ।"}
+  },
+  "library": {
+    "room": "psychology/start-anywhere", "pages": ["index"], "content": ["routes"],
+    "title": {"en": "Start anywhere: one library of everyday questions", "pa": "ਕਿਤੋਂ ਵੀ ਸ਼ੁਰੂ ਕਰੋ: ਰੋਜ਼ਾਨਾ ਸਵਾਲਾਂ ਦੀ ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ"},
+    "intro": {"en": "Every question from every module below, grouped by everyday situation, each with a route to the ideas, lessons, books, practices and labs that answer it.", "pa": "ਹੇਠਲੇ ਹਰ ਮਾਡਿਊਲ ਦਾ ਹਰ ਸਵਾਲ, ਰੋਜ਼ਾਨਾ ਹਾਲਾਤ ਮੁਤਾਬਕ, ਜਵਾਬ ਦੇਣ ਵਾਲੇ ਪਾਠਾਂ, ਕਿਤਾਬਾਂ, ਅਭਿਆਸਾਂ ਅਤੇ ਲੈਬਾਂ ਤੱਕ ਰਾਹ ਸਮੇਤ।"}
   },
   "series": [
     {

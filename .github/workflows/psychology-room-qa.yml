@@ -39,6 +39,8 @@ jobs:
           for room in $rooms; do
             python3 -B tools/build-mind-ideas.py --room "$room" --check
           done
+          # The start page routes every registered question; fail if stale.
+          python3 -B tools/build-start-anywhere.py --check
           PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs
       - name: Install the browser test tool
         run: |

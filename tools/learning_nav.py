@@ -60,11 +60,16 @@ def learning_data(root):
                         'title': catalog['title'], 'question': item['question']})
     if {m['series'] for m in modules} != {s['id'] for s in series}:
         raise ValueError('Every series has modules and every module has a series')
-    return tuple(pages), entry, tuple(series), tuple(modules)
+    library = manifest.get('library')
+    if not library or not re.fullmatch(r'psychology/[a-z0-9]+(?:-[a-z0-9]+)*', library.get('room', '')):
+        raise ValueError('The library start page must be registered')
+    bilingual(library['title'], 'library title')
+    bilingual(library['intro'], 'library intro')
+    return tuple(pages), entry, tuple(series), tuple(modules), library
 
 
 def learning_block(root, relative):
-    pages, entry, series, modules = learning_data(str(Path(root).resolve()))
+    pages, entry, series, modules, library = learning_data(str(Path(root).resolve()))
     if relative not in pages:
         return ''
     lang = 'pa' if relative.endswith('-pa.html') else 'en'
@@ -73,6 +78,8 @@ def learning_block(root, relative):
     out = BEGIN + '<section class="reading-panel mind-learning-modules" id="mind-learning-modules">'
     out += '<p class="eyebrow">' + esc(entry['eyebrow'][lang]) + '</p><h2>' + esc(entry['title'][lang]) + '</h2>'
     out += '<p>' + esc(entry['note'][lang]) + '</p>'
+    start = os.path.relpath(library['room'] + '/index.html', directory).replace(os.sep, '/')
+    out += '<p><a href="' + esc(start) + '"><strong>' + esc(library['title'][lang]) + '</strong></a> — ' + esc(library['intro'][lang]) + '</p>'
     for group in series:
         out += '<h3>' + esc(group['title'][lang]) + '</h3><p>' + esc(group['intro'][lang]) + '</p><ul' + english + '>'
         for item in modules:
