@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-1",
+  "workerVersion": "0.41-mind-learning-20261204-2",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -13,7 +13,7 @@
     {
       "id": "thoughtology",
       "title": {"en": "Thoughtology: start from an everyday question", "pa": "Thoughtology: ਰੋਜ਼ਾਨਾ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"},
-      "intro": {"en": "How minds meet: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, and how breathing and attention settle the nervous system. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਅਤੇ ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ।"}
+      "intro": {"en": "How minds meet and where patterns come from: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, how breathing and attention settle the nervous system, and how genes, childhood and learning shape the way people react. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ, ਅਤੇ ਸਾਡੇ ਰੁਝਾਨਾਂ ਦੀਆਂ ਜੜ੍ਹਾਂ।"}
     },
     {
       "id": "mind-ideas",
@@ -45,6 +45,12 @@
       "question": "Can slowing my breathing really calm my body down?",
       "ideas": ["two-branches", "vagus-nerve", "heart-rate-variability", "breathing-machinery", "rsa-and-baroreflex", "breathing-practices", "interoception-insula", "polyvagal-claims", "meditation-brain", "calm-toolkit"],
       "extraPages": ["lab-racing-heart"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-5", "series": "thoughtology", "room": "psychology/thoughtology-roots",
+      "question": "Why do I react the way I do, and where did it come from?",
+      "ideas": ["nature-and-nurture", "temperament", "attachment", "emotions-at-home", "learned-by-consequence", "adverse-experiences", "under-the-skin", "neglect-and-timing", "different-outcomes", "self-and-identity", "tracing-a-pattern"],
+      "extraPages": ["lab-family-pattern"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
