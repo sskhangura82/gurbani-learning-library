@@ -38,9 +38,9 @@ The two posts are the divided mind. Attachment is the roof beam, craving the tha
 
 **Rows 1–7**
 
-Sahib Singh sees the shelter propped up by Maya and the rain as Naam. Faridkot also reads the refrain as the breaking of Maya’s bonds, and hears the rain as the peace that follows knowledge. Both readings invite you to stay with the servant after the screen has gone. The last verb, ਚੀਨਾ, adds an act of recognition. The speaker recognises the risen sun, and light comes to the mind.
+Sahib Singh uses the thatched shelter as a whole to explain the refrain’s ਟਾਟੀ, the screen of delusion held up by Maya. In the next stanza the thatch, ਛਾਨਿ, is explicitly craving. He reads the rain as Naam. Faridkot also reads the refrain as the breaking of Maya’s bonds, and hears the rain as the peace that follows knowledge. Both readings invite you to stay with the servant after the screen has gone. The last verb, ਚੀਨਾ, adds an act of recognition. Sahib Singh sees the sun of Naam recognised within. Faridkot compares inward recognition of the self in relation to Brahm to sunrise dispelling darkness.
 
-ਸਾਹਿਬ ਸਿੰਘ ਓਟ ਨੂੰ ਮਾਇਆ ਦੇ ਆਸਰੇ ਖੜ੍ਹੀ ਸਮਝਦੇ ਹਨ ਤੇ ਮੀਂਹ ਨੂੰ ਨਾਮ ਦਾ ਮੀਂਹ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਰਹਾਉ ਵਿਚ ਮਾਇਆ ਦੇ ਬੰਧਨ ਟੁੱਟਣ ਦਾ ਅਰਥ ਵੀ ਲੈਂਦਾ ਹੈ ਤੇ ਵਰ੍ਹਦੇ ਪਾਣੀ ਨੂੰ ਗਿਆਨ ਪਿੱਛੋਂ ਮਿਲੀ ਸ਼ਾਂਤੀ ਸਮਝਦਾ ਹੈ। ਦੋਹਾਂ ਅਰਥਾਂ ਵਿਚ ਓਟ ਉੱਡ ਜਾਣ ਪਿੱਛੋਂ ਭਿੱਜ ਰਹੇ ਜਨ ਵੱਲ ਧਿਆਨ ਦਿਓ। ਅਖ਼ੀਰ ਵਿਚ ਚੀਨਾ ਪਛਾਣ ਕਰਨ ਦੀ ਗੱਲ ਹੈ। ਚੜ੍ਹੇ ਸੂਰਜ ਦੀ ਪਛਾਣ ਹੁੰਦੀ ਹੈ ਤੇ ਮਨ ਵਿਚ ਚਾਨਣ ਆਉਂਦਾ ਹੈ।
+ਸਾਹਿਬ ਸਿੰਘ ਰਹਾਉ ਦੀ ਟਾਟੀ ਨੂੰ ਸਾਰੇ ਛੱਪਰ ਦੀ ਮਿਸਾਲ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ। ਇਹ ਭਰਮ ਦੀ ਓਟ ਮਾਇਆ ਦੇ ਆਸਰੇ ਖੜ੍ਹੀ ਹੈ। ਅਗਲੇ ਬੰਦ ਵਿਚ ਛਾਨਿ ਨੂੰ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਤ੍ਰਿਸ਼ਨਾ ਆਖਿਆ ਹੈ। ਉਹ ਮੀਂਹ ਨੂੰ ਨਾਮ ਦਾ ਮੀਂਹ ਪੜ੍ਹਦੇ ਹਨ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਰਹਾਉ ਵਿਚ ਮਾਇਆ ਦੇ ਬੰਧਨ ਟੁੱਟਣ ਦਾ ਅਰਥ ਵੀ ਲੈਂਦਾ ਹੈ ਤੇ ਵਰ੍ਹਦੇ ਪਾਣੀ ਨੂੰ ਗਿਆਨ ਪਿੱਛੋਂ ਮਿਲੀ ਸ਼ਾਂਤੀ ਸਮਝਦਾ ਹੈ। ਦੋਹਾਂ ਅਰਥਾਂ ਵਿਚ ਓਟ ਉੱਡ ਜਾਣ ਪਿੱਛੋਂ ਭਿੱਜ ਰਹੇ ਜਨ ਵੱਲ ਧਿਆਨ ਦਿਓ। ਅਖ਼ੀਰ ਵਿਚ ਚੀਨਾ ਪਛਾਣ ਕਰਨ ਦੀ ਗੱਲ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅੰਦਰ ਚੜ੍ਹੇ ਨਾਮ ਦੇ ਸੂਰਜ ਦੀ ਪਛਾਣ ਦਾ ਅਰਥ ਲੈਂਦੇ ਹਨ। ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਆਤਮਾ ਨੂੰ ਬ੍ਰਹਮ ਰੂਪ ਜਾਣਨ ਦੀ ਤੁਲਨਾ ਸੂਰਜ ਚੜ੍ਹਨ ਨਾਲ ਹਨੇਰਾ ਮੁੱਕਣ ਨਾਲ ਕਰਦਾ ਹੈ।
 
 ## Words in context · ਸ਼ਬਦਾਂ ਦੀ ਸਮਝ
 
