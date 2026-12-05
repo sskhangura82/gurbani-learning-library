@@ -30,8 +30,8 @@ class LifeJourneys(unittest.TestCase):
 
     def test_generated_pages_match_disk_and_exact_manifest(self):
         outputs, counts = builder.build(data=self.original)
-        self.assertEqual(counts['journeys'], 9)
-        self.assertEqual(counts['pages'], 13)
+        self.assertEqual(counts['journeys'], 11)
+        self.assertEqual(counts['pages'], 15)
         self.assertEqual(counts['areas'], 12)
         self.assertEqual(counts['pillars'], 5)
         manifest = builder.read(ROOT / 'tools/learning-modules.json')['journeys']

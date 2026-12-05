@@ -75,7 +75,7 @@ IDEAS_ALLOWED_ADDITIONS.push(/^wisdom\//, /^tools\/build-wisdom\.py$/, /^tests\/
 // Living Wisdom foundation: explicit files, with the complete current union
 // also enforced by tools/learning-modules.mjs and mind-science-scope.mjs.
 IDEAS_ALLOWED_ADDITIONS.push(
-  /^psychology\/living-wisdom\/(?:index|anger-and-repair|thinking-in-circles|values-into-action|learn-and-remember|raising-a-hard-subject|apology-and-repair|family-expectations|receiving-correction|saying-no|curriculum|sources|method)\.html$/,
+  /^psychology\/living-wisdom\/(?:index|anger-and-repair|thinking-in-circles|values-into-action|learn-and-remember|raising-a-hard-subject|apology-and-repair|family-expectations|receiving-correction|saying-no|reaching-out-again|repair-with-a-child|curriculum|sources|method)\.html$/,
   /^psychology\/living-wisdom\/content\/(?:foundation|journeys|sources)\.json$/,
   /^psychology\/living-wisdom\/living-wisdom\.css$/,
   /^tools\/build-life-journeys\.py$/,
