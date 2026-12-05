@@ -24,7 +24,7 @@ The wanderers travel in all four directions until they are tired. They still fee
 
 ## Detailed
 
-The pauri links the missed inward search to a failure to examine the sacred writings deeply. The true Name is found through the Guru. Reflecting on essential knowledge and remembering Hari bring the deliverance for which mere travel could not provide.
+The pauri links the missed inward search to a failure to examine the sacred writings deeply. The true Name is found through the Guru. Reflecting on essential knowledge and remembering Hari bring the deliverance that mere travel could not provide.
 
 ਪਉੜੀ ਅੰਦਰ ਭਾਲ ਨਾ ਕਰਨ ਨੂੰ ਗ੍ਰੰਥਾਂ ਦੀ ਡੂੰਘੀ ਵਿਚਾਰ ਤੋਂ ਖੁੰਝਣ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਸੱਚਾ ਨਾਮ ਗੁਰੂ ਰਾਹੀਂ ਮਿਲਦਾ ਹੈ। ਤੱਤ ਗਿਆਨ ਦੀ ਵਿਚਾਰ ਤੇ ਹਰੀ ਦੇ ਸਿਮਰਨ ਨਾਲ ਉਹ ਗਤਿ ਮਿਲਦੀ ਹੈ ਜੋ ਕੇਵਲ ਸਫ਼ਰ ਤੋਂ ਨਹੀਂ ਮਿਲੀ।
 
