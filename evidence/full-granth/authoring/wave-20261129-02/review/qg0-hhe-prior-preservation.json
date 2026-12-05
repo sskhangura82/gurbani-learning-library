@@ -1,0 +1,62 @@
+{
+  "schema": "glp.prior-review-preservation.v1",
+  "baselineCommit": "99ace4abd0c1a8043c195d850d6dac7501e513fe",
+  "checkedAt": "2026-11-30T03:55:09.306Z",
+  "method": "Enumerated review and draft blobs in the baseline Git tree for both waves. Compared the Git blob hash of each current file with its baseline object ID. Per-prefix digest includes path, NUL, hex SHA-256 of content and LF in Git tree order. Compared all 20 complete prior cohort objects with the regenerated register and verified all prior pending request hashes.",
+  "exceptRegenerated": "evidence/full-granth/authoring/wave-20261129-02/review/review-status.json",
+  "checkedFileSets": [
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/review",
+      "fileCount": 149,
+      "pathAndSha256Digest": "dd87b7703c7a06d6d6b8a79b10c12f6ac2e7413aca4d3589b46caa9318633683"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/review",
+      "fileCount": 286,
+      "pathAndSha256Digest": "1d505a83eda4dc67a67ccf07b8587f272e716ea310abe7a47b69ea2378995773"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/drafts",
+      "fileCount": 103,
+      "pathAndSha256Digest": "6fc5340397d66b98fcac29ace6b14ca9cdbf03df34987cc13f385da5d457d99d"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/drafts",
+      "fileCount": 119,
+      "pathAndSha256Digest": "6b74043c6282304b6f6598a72a52e9645cd92393d998823d5f60347ae18e41ad"
+    }
+  ],
+  "priorReviewFiles": 435,
+  "priorCanonicalDrafts": 222,
+  "priorRegisterCohorts": 20,
+  "currentRegisterCohorts": 22,
+  "baselineMismatches": 0,
+  "quotaBlocked": [
+    "akal-ustat-161-210",
+    "sireeraag-101-108",
+    "akal-ustat-211-271",
+    "sireeraag-109-116"
+  ],
+  "incompleteFirstPass": [
+    "akal-ustat-211-271"
+  ],
+  "firstReviews": [
+    "sireeraag-117-118",
+    "bachittar-1-2",
+    "sireeraag-119",
+    "bachittar-3",
+    "sireeraag-120",
+    "bachittar-4",
+    "sireeraag-121",
+    "bachittar-5"
+  ],
+  "priorQuotaEvidence": {
+    "path": "review/claude-continuation-20261130-quota-block.json",
+    "sha256": "c735169dcebe916e1cc3c3cc9110c8e23b595b553190f81a37bdfaef90e2426c",
+    "bytes": 2551
+  },
+  "newClaudeCalls": 0,
+  "newClaudeReports": 0,
+  "automaticRetryScheduled": false,
+  "publicationAllowed": false
+}

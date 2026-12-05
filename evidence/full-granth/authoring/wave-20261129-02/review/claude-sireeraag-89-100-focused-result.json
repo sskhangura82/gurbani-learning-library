@@ -1,0 +1,110 @@
+{
+  "duration_api_ms": 301777,
+  "stop_reason": "end_turn",
+  "session_id": "8a392916-8ab5-46a1-9e76-aa4772c57b5e",
+  "total_cost_usd": 1.4929715,
+  "usage": {
+    "input_tokens": 12,
+    "cache_creation_input_tokens": 89386,
+    "cache_read_input_tokens": 104353,
+    "output_tokens": 21807,
+    "output_tokens_details": {
+      "thinking_tokens": 15576
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 89386,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 19853,
+        "cache_read_input_tokens": 49533,
+        "cache_creation_input_tokens": 44141,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 44141
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-haiku-4-5-20251001": {
+      "inputTokens": 1580,
+      "outputTokens": 24,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.0017000000000000001,
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "thinkingTokens": 0,
+      "canonicalModel": "claude-haiku-4-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-opus-5": {
+      "inputTokens": 12,
+      "outputTokens": 21807,
+      "cacheReadInputTokens": 104353,
+      "cacheCreationInputTokens": 89386,
+      "webSearchRequests": 0,
+      "costUSD": 1.4912714999999999,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 15576,
+      "canonicalModel": "claude-opus-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "is_error": false,
+  "num_turns": 11,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "## What I actually read\n\nPath note: the three review artifacts are not at `source/review/...` but under the wave directory (the JSON's `inputReview.path` is relative to the wave root). Actual paths read:\n\n- `source/evidence/full-granth/authoring/wave-20261129-02/review/claude-sireeraag-89-100-findings.md` — complete, lines 1–68.\n- `.../review/claude-sireeraag-89-100-r1-author-response.json` — complete, lines 1–631.\n- `.../review/claude-sireeraag-89-100-r1-revision-pack.txt` — complete, lines 1–78 (all seven changed fields, preserved questions, reread block).\n- `.../review/sggs-sireeraag-89-100.md` — read lines 950–1369 and 1370–1789. **The complete WJD group is lines 1113–1383**: heading/canonical-hash block 1113–1119, stanza‑1 1121–1165, rahao 1167–1210, stanza‑2 1212–1255, stanza‑3 1257–1300, stanza‑4 1302–1345, word notes 1347–1363 (`ਸਾਥੀ`, `ਸਿਖੁ`), separate reflection 1365–1369, both source declarations 1371–1383. Next group `## AJW` begins at 1385. All three depths in both languages, all pinned rows, all row-lists — no gaps inside 1113–1383.\n- `/Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/darpan-0050.txt` — complete to EOF, lines 1–39 (header, all three original blocks with their `{ਪੰਨਾ 50}` markers, every pad arth line, every running arth, the `ਸਿਖੁ` grammatical note, the `ਸਹੁ`/`ਸਹ` note, footer). The first report counted 40 extracted lines for this page; my read returned 39 numbered lines through the footer. I computed no byte counts, so I cannot reconcile that off-by-one.\n\n**I did not read `darpan-0050.html`** — the extracted text contained everything the questions require, so I made no use of the markup and claim nothing about it.\n\nNot read, nothing below rests on them: manuscript lines 1–949 and 1790–3303 (outside this bounded scope; 950–1112 and 1385–1789 were read only as surrounding context), `darpan-0049/0051/0052/0053.txt`, `drafts/sggs/WJD.json`, `research/sggs-sireeraag-89-100-{receipt,sources}.json`, the `.mjs` files, parity/validation reports, and any pre-R1 version of the manuscript or draft (so I did not diff Deep or the untouched strings against their before-state — I read only the current text). I computed no hashes and checked no Ang or line numbers against the Shabad OS edition.\n\n## Answers\n\n**1. Stanza‑3 Simple — yes.** Lines 1270 and 1274. English now reads remembrance in this world, semicolon, \"you will then dwell peacefully in the hereafter\"; Punjabi reads `ਯਾਦ ਕਰ; ਫਿਰ … ਤੂੰ ਸੁਖ ਨਾਲ ਵੱਸੇਂਗੀ`. Darpan's running arth (darpan-0050.txt:36) has the imperative to keep remembering while in the parental home, then the hereafter dwelling in the future tense `ਵੱਸੇਂਗੀ`. The Punjabi now uses Darpan's own verb form; the English carries the same consequence. The parallel-imperative reading flagged as Material1 is gone. The Punjabi `ਸੁਖ ਨਾਲ` is the page's pad arth gloss of `ਸੁਖਿ` (line 31), so both halves of the clause stay on the page.\n\n**2. Detailed — yes, on all three counts.** Line 1282/1286 adds one sentence attributing the consequential rendering to Darpan's running explanation specifically (`ਉਸ ਦਾ ਚੱਲਦਾ ਅਰਥ`), not to the original's grammar. `ਸਿਖੁ` remains separately identified as a singular imperative in the same paragraph and in the unchanged word note at 1357–1363; Darpan's note at darpan-0050.txt:31 supports that. The body/soul → soul/Divine-Husband change is intact: Detailed still opens with the explicit shift of address and `ਸਹੁ` now meaning the Divine Husband; stanza‑2 Deep (1249/1253) still withholds that identification until the next passage; Deep (1294) and the `ਸਾਥੀ` note (1351) still hold the two relations apart. The `the instruction` → `that instruction` / `ਇਹ ਹੁਕਮ` → `ਉਹ ਹੁਕਮ` tweak is a correct disambiguation forced by the inserted sentence, and it is disclosed in the diff rather than slipped in.\n\n**3. Stanza‑2 Simple — yes.** Lines 1225 and 1229: \"no one asks after you\" / `ਤੇਰੀ ਵਾਤ ਕੋਈ ਨਹੀਂ ਪੁੱਛਦਾ`. The `in the same way` / `ਉਸੇ ਤਰ੍ਹਾਂ` softening is removed, matching Darpan's unqualified clause (darpan-0050.txt:35). Dropping Darpan's emphatic `ਭੀ` is if anything closer to the pinned `ਕੋਇ ਨ ਪੁਛੈ`; the present tense after a future \"when he leaves\" mirrors Darpan's own tense mix.\n\n**4. The six strings are mutually faithful and source-grounded; I found no new material regression.** Every amended claim is supported by page 50 alone, no new gloss or attribution is introduced, the stanza‑3 Simple remains consistent with stanza‑4's universal departure and the unchanged Deep, and the parallel \"imperative → future result\" shape the English and Punjabi now share is itself Darpan's shape for both halves of the stanza. Two small bilingual/precision residuals are listed below.\n\n**5. The locator's source scope is correctly bounded and the page50/Ang51 observation is accurate.** The locator (1382) claims only page 50, and the response's scope field explicitly makes no fresh claim for pages 49 or 51–53 — consistent with everything I could check. Darpan marks the `ਤਿਚਰੁ ਵਸਹਿ ਸੁਹੇਲੜੀ` shabad `{ਪੰਨਾ 50}` only (darpan-0050.txt:27) while the manuscript pins the closing row F6J1 to Ang 51 line 1 (1309), and the original declaration reads \"Ang 50, 51\" (1376) — so the hosting/marker distinction is real and stated correctly. Caveat: I confirmed the marker in the reviewer-side text extract, not on the live site, and I did not verify that Ang 51 is the correct pinning; I confirm only that the manuscript pins it there. The locator's `4/23/93` matches both the original block and the running arth on page 50 (the one counter variant on that page is GP9's printed `4।25।91` at line 14, outside this group).\n\n## Material issues\n\nNone new. Material1 is resolved by the first of the two routes my first report offered, and the amendment stays inside the page it claims.\n\n## Residual precision (no error; qualified or editorial judgment)\n\n1. **The fix creates a tense asymmetry inside the same group.** Page 50's pad arth glosses `ਵਸਹਿ` explicitly as future (`ਤੂੰ ਵੱਸੇਂਗੀ`, line 28) and the running arth repeats it (line 34). Stanza‑3 now follows Darpan's future for `ਵਸੁ`, but stanza‑1 Simple (1135/1139) still reads \"you live at ease\" / `ਤੂੰ ਸੁਖ ਨਾਲ ਵੱਸਦੀ ਹੈਂ`, and stanza‑1 Detailed treats `ਤਿਚਰੁ`/`ਜਿਚਰੁ` without the future gloss. The condition survives either way, so meaning is not wrong — but the same verb is now handled two ways in one group, and Darpan is explicit about the future at both loci. This is the only point I would raise as arising *from* the amendment rather than beside it.\n2. **EN/PA causal strength differs slightly in the new Detailed sentence.** English says the dwelling \"follows\" remembrance; Punjabi says it is the `ਫਲ` of it. Darpan supplies the future verb and the juxtaposition but no explicit result-marker, so the English is the more conservative of the pair. Either is defensible; they are not quite the same strength.\n3. **Stanza‑3 Simple drops `ਕਦੇ`.** The pinned row and Darpan both have never/`ਕਦੇ ਕੋਈ … ਨਹੀਂ`; the Simple reads only \"suffering will not overtake you\" / `ਦੁੱਖ ਤੈਨੂੰ ਨਹੀਂ ਪੋਹੇਗਾ`. Pre-existing, unchanged by R1, but it sits in a touched string whose subject is exactly clause consequence.\n4. **\"singular imperative\" is less than Darpan's category.** The page gives `ਹੁਕਮੀ ਭਵਿੱਖਤ, ਮੱਧਮ ਪੁਰਖ, ਇਕ-ਵਚਨ`; both languages render only \"singular imperative\" / `ਇਕਵਚਨ ਹੁਕਮ`. The dropped *imperative-future* element is the term that bears most directly on the preserved `ਸੁਖਿ ਵਸੁ` question, so surfacing it would strengthen the very paragraph that now attributes the future reading.\n5. **Rahao Simple (1180/1184) collapses two subjects Darpan keeps apart.** Darpan's running arth blesses the body for being the Divine's dwelling and then, in a separate parenthetical, the *person* in whose mind love and the longing for darshan arose; the Simple attributes both to the body. The Punjabi also renders the longing as `ਮਿਲਾਪ ਦੀ ਲੋਚਾ` where Darpan and the draft's own English have darshan/beholding. Detailed and Deep handle `ਦਰਸਨੁ` correctly. Pre-existing, outside the R1 scope, flagged once.\n6. **Amended stanza‑2 still renders `ਕੰਤੜਾ` as \"companion\" / `ਸਾਥੀ`.** Darpan's pad arth is `ਵਿਚਾਰਾ ਕੰਤ` and its arth `ਨਿਮਾਣਾ ਕੰਤ` — husband, not companion; the referent (`ਜੀਵਾਤਮਾ`) is right either way, and the sentence's first clause does say soul-husband.\n7. **The locator now mixes process provenance into a reader-facing source field.** Author identity, a revision timestamp, what the revision changed, and a repo-internal review-file path are all appended to `/sources/1/locator`. The source scope is honest and bounded, which is what was asked; but this is provenance that the response JSON and revision pack already carry, and the singular \"grammatical note\" does not disambiguate the two notes relevant to WJD on that page (`ਸਿਖੁ`, and `ਸਹੁ`/`ਸਹ`).\n8. **Two page‑50 printed-witness artifacts not in the first report's enumeration**, offered only for completeness of that list, not as teaching defects: a doubled `ਉਹ ਉਹ` in the stanza‑4 arth and an unclosed parenthesis in the 0T7 stanza‑2 arth. The receipt's general limits already cover them in principle. I re-confirmed `ਜਿਵਂੇ` (line 12), the `ਸੁਰਦਿ`/`ਸੁਰਿਦ` divergence (lines 5 vs 4) and the `4।25।91` counter (line 14) from the first report.\n\nThe ten unimplemented optional suggestions from the first report stand exactly as written there, undiagnosed as errors and untouched here; the `PRESERVED_FOR_QUALIFIED_OR_OPTIONAL_EDITORIAL_REVIEW` dispositions are an accurate description of their status, including Optional4's `ਸਹੁ`/`ਸਹ` note, which I confirm is on the page and still unused.\n\n## Qualified questions\n\n- The `ਸੁਖਿ ਵਸੁ` form question is now sharper rather than closed: on the same page Darpan classes `ਸਿਖੁ` as imperative-future second-person singular and glosses `ਸੇਵਿ` as an imperative, yet renders the morphologically comparable `ਵਸੁ` as a future outcome. The draft now carries the commentator's rendering with attribution and leaves the form undiscussed. Whether that is the right posture, and whether residual 1 above should be settled the same way at stanza 1, is for qualified Gurbani/Punjabi review.\n- `ਚੱਲਦਾ ਅਰਥ` as the standing Punjabi term for Darpan's running arth — the group elsewhere uses `ਅਰਥ` and `ਪੂਰਾ ਅਰਥ`; one qualified decision on terminology would be worth more than per-string edits.\n- The first report's open questions remain open and unaddressed by this amendment, as the response states: MPH `ਅਭਿਮਾਨ`, previous-birth framing at Simple, the Guru-as-Divine-form predicates, and the 6CH stanza‑3 referents.\n\n## Not verified\n\nNo hash, byte count, timestamp, Ang/line, title-parity or canonical-draft check was performed. Specifically unverified: every SHA-256 and byte figure in the response (including the R1 `textSha256`/`rawHtmlSha256` and whether `review-sources/darpan-0050.txt` is the same artifact the author hashed), the `inspectedAt` values, `drafts/sggs/WJD.json` and its agreement with the manuscript, the `changedProseStrings: 6` / `unchangedDrafts: 11` counts as a repo fact, the claim that Deep and the untouched strings are byte-identical to their pre-R1 state, the row counts and `manuscriptTitleStrings`, and the parity and validation reports. Punjabi reads to me as fluent and faithful to its English pair in all six amended strings — one model's reading, not qualified Punjabi review.\n\nAll three gates remain **PENDING** and `publicationAllowed=false`. I changed nothing, approved nothing, merged nothing and admit no lesson.",
+  "ttft_ms": 4827,
+  "type": "result",
+  "duration_ms": 301460,
+  "uuid": "78e37cf8-3b0c-4335-898b-6412b4f7c16a",
+  "ttft_stream_ms": 3854,
+  "time_to_request_ms": 81,
+  "first_content_frame_ms": 3855,
+  "queued_turn_count": 0
+}

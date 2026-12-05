@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "author": "ChatGPT",
+  "reviewer": "Actual Claude CLI model review, not qualified human approval",
+  "cohort": "akal-ustat-31-90",
+  "revision": 2,
+  "inputCommit": "c0f0d64304f434e840606ea301a521d6843f05da",
+  "reviewInput": "review/claude-akal-ustat-31-90-focused-findings.md",
+  "preparedAt": "2026-11-29T21:58:20.573284+00:00",
+  "sourceChecks": [
+    {
+      "imagePath": "/tmp/akal-sardara-88-stanza-review1.png",
+      "sha256": "0fb003e568e156b39bf29d2936d8e26cb4a60bc0b9c9c761f52511277d994b92",
+      "bytes": 874899,
+      "scope": "Exact88 stanza/padarth crop visually reinspected; conflicting headword readings remain unresolved.",
+      "reinspectedAt": "2026-11-29T21:56:19Z"
+    },
+    {
+      "imagePath": "/tmp/akal-sardara-24-review1-high.png",
+      "sha256": "fbcb17ecd8b3cc853e8b10f7a263e234026fbad8395bd6796be2a89ff34206f2",
+      "bytes": 4442104,
+      "scope": "Full24 spread displayed; complete88 running arth visually read, including young birds becoming strong and flying.",
+      "reinspectedAt": "2026-11-29T21:56:19Z"
+    },
+    {
+      "imagePath": "/tmp/pdfs/akal-sardara/sardara-16-left.png",
+      "sha256": "53414baa8a2cfe61a07f66be74c53419ad22f53a1f32846aedd927840ab1ad38",
+      "bytes": 1459318,
+      "scope": "Bounded39 stanza/padarth/arth reinspection on printed28; the displayed half-image crops the far right edge, but the lemma/gloss and goddesses clause are visible.",
+      "reinspectedAt": "2026-11-29T21:56:19Z"
+    }
+  ],
+  "sourceLimits": [
+    "The author and root earlier read ਅੰਡ/ਅੰਡੇ; Claude subsequently read ਅੱਛ/ਅੱਛੇ from the same exact crop. Reinspection does not justify treating a model’s confidence as confirmation. The claimed variant is withdrawn from teaching and source locator. Only the clearly visible running-arth account of young birds becoming strong and flying is used. The source scan’s exact headword remains an explicit qualified-reader question; pinned scripture is unchanged.",
+    "Bounded direct reinspection of Sardara printed28 confirms ਦੇਵਿ–ਦੇਵੀਆਂ as a lemma-and-gloss pair and goddesses in the running arth. The gods-and-goddesses claim from the earlier review was wrong; the author’s R1 inspection did not catch that misreading. Removed the unsupported clause in both languages while retaining the correct goddesses explanation."
+  ],
+  "findings": [
+    {
+      "id": "M3",
+      "disposition": "ASSERTED_VARIANT_WITHDRAWN_QUALIFIED_READING_PENDING",
+      "reason": "The author and root earlier read ਅੰਡ/ਅੰਡੇ; Claude subsequently read ਅੱਛ/ਅੱਛੇ from the same exact crop. Reinspection does not justify treating a model’s confidence as confirmation. The claimed variant is withdrawn from teaching and source locator. Only the clearly visible running-arth account of young birds becoming strong and flying is used. The source scan’s exact headword remains an explicit qualified-reader question; pinned scripture is unchanged.",
+      "edits": [
+        {
+          "groupId": "HS6",
+          "pointer": "/sections/18/detailed/0/text/en"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/sections/18/detailed/0/text/pa"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/sections/18/deep/0/text/en"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/sections/18/deep/0/text/pa"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/wordNotes/19/meaning/en"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/wordNotes/19/meaning/pa"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/sources/27/locator"
+        },
+        {
+          "groupId": "HS6",
+          "pointer": "/sources/27/inspectedAt"
+        }
+      ]
+    },
+    {
+      "id": "N5",
+      "disposition": "ACCEPTED_CORRECTED_AFTER_REVIEWER_WITHDRAWAL",
+      "reason": "Bounded direct reinspection of Sardara printed28 confirms ਦੇਵਿ–ਦੇਵੀਆਂ as a lemma-and-gloss pair and goddesses in the running arth. The gods-and-goddesses claim from the earlier review was wrong; the author’s R1 inspection did not catch that misreading. Removed the unsupported clause in both languages while retaining the correct goddesses explanation.",
+      "edits": [
+        {
+          "groupId": "3XH",
+          "pointer": "/sections/9/detailed/2/text/en"
+        },
+        {
+          "groupId": "3XH",
+          "pointer": "/sections/9/detailed/2/text/pa"
+        },
+        {
+          "groupId": "3XH",
+          "pointer": "/sources/21/inspectedAt"
+        }
+      ]
+    },
+    {
+      "id": "P1",
+      "disposition": "RECORDED_NOT_RECHECKED_IN_R2",
+      "reason": "The model’s minor observation about the printed78 title remains available for qualified textual review; no new source assertion is made here.",
+      "edits": []
+    },
+    {
+      "id": "P2",
+      "disposition": "NOT_ADOPTED",
+      "reason": "The source’s vernacular flower name may be considered by the qualified editor. The existing night-blooming-flower wording avoids an unsupported modern botanical species and remains sufficient.",
+      "edits": []
+    },
+    {
+      "id": "P3",
+      "disposition": "RECORDED_NOT_RECHECKED_IN_R2",
+      "reason": "The model inspected the68 running arth and noted that gloss is a broad label. The current attribution is not converted into a new claim about uninspected padarth.",
+      "edits": []
+    },
+    {
+      "id": "P4",
+      "disposition": "RECORDED_NOT_RECHECKED_IN_R2",
+      "reason": "The82 stanza-versus-arth boundary precision observation remains in the report; no teaching depends on it and no additional source inspection is claimed.",
+      "edits": []
+    },
+    {
+      "id": "Q1",
+      "disposition": "QUALIFIED_EDITORIAL_QUESTION_PENDING",
+      "reason": "The source’s attribution and the manuscript’s editorial authorship/context question remain explicitly pending. No model approval or new global authorship policy is introduced.",
+      "edits": []
+    }
+  ],
+  "changes": [
+    {
+      "groupId": "3XH",
+      "pointer": "/sections/9/detailed/2/text/en",
+      "findingIds": [
+        "N5"
+      ],
+      "before": "Goddesses and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence. Harbans Singh’s local devi gloss is specifically goddesses; Sardara Singh speaks of gods and goddesses.",
+      "after": "Goddesses and primordial Kumar sages, such as Sanak and Sanandan, extend the range to celestial and ascetic excellence. Harbans Singh’s local devi gloss is specifically goddesses."
+    },
+    {
+      "groupId": "3XH",
+      "pointer": "/sections/9/detailed/2/text/pa",
+      "findingIds": [
+        "N5"
+      ],
+      "before": "ਦੇਵੀਆਂ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਗਿਣਤੀ ਨੂੰ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਦੇਵਿ ਅਰਥ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਦੇਵੀਆਂ ਹੈ; ਸਰਦਾਰਾ ਸਿੰਘ ਦੇਵ-ਦੇਵੀਆਂ ਲੈਂਦੇ ਹਨ।",
+      "after": "ਦੇਵੀਆਂ ਅਤੇ ਸਨਕ ਸਨੰਦਨ ਵਰਗੇ ਆਦਿ ਕੁਮਾਰ ਰਿਸ਼ੀ ਗਿਣਤੀ ਨੂੰ ਦੈਵੀ ਅਤੇ ਤਪੱਸਵੀ ਮਹਾਨਤਾ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਦੇਵਿ ਅਰਥ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਦੇਵੀਆਂ ਹੈ।"
+    },
+    {
+      "groupId": "3XH",
+      "pointer": "/sources/21/inspectedAt",
+      "findingIds": [
+        "N5"
+      ],
+      "before": "2026-11-29T21:25:55.000Z",
+      "after": "2026-11-29T21:56:19.000Z"
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sections/18/detailed/0/text/en",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "There are many tortoises and fish, and creatures that consume them. Bird young grow wings and fly. Harbans Singh explains achh vachh through Garud or anal-type birds and their young. Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), glosses ਅੰਡ as eggs and ਵੱਛ as young, then explains fledgling birds. The pinned ਅਛ ਵਛ remains unchanged.",
+      "after": "There are many tortoises and fish, and creatures that consume them. Bird young grow wings and fly. Harbans Singh explains achh vachh through Garud or anal-type birds and their young. Sardara Singh’s running explanation describes young birds becoming strong and flying with wings. This visible explanation is recorded without asserting a different printed reading of the pinned ਅਛ ਵਛ."
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sections/18/detailed/0/text/pa",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "ਅਨੇਕ ਕੱਛੂ ਅਤੇ ਮੱਛੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵ ਵੀ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭ ਲੈ ਕੇ ਉੱਡਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ ਕਿਸਮ ਦੇ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਅੰਡ ਦਾ ਅਰਥ ਅੰਡੇ ਅਤੇ ਵੱਛ ਦਾ ਬੱਚੇ ਕਰਦੇ ਹਨ, ਫਿਰ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਮੂਲ ਅਛ ਵਛ ਨਹੀਂ ਬਦਲਿਆ।",
+      "after": "ਅਨੇਕ ਕੱਛੂ ਅਤੇ ਮੱਛੀਆਂ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵ ਵੀ। ਪੰਛੀਆਂ ਦੇ ਬੱਚੇ ਖੰਭ ਲੈ ਕੇ ਉੱਡਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਅਛ ਵਛ ਨੂੰ ਗਰੁੜ ਜਾਂ ਅਨਲ ਕਿਸਮ ਦੇ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਪੰਛੀਆਂ ਦੇ ਬੱਚਿਆਂ ਦਾ ਤਕੜੇ ਹੋ ਕੇ ਖੰਭਾਂ ਨਾਲ ਉੱਡਣਾ ਆਉਂਦਾ ਹੈ। ਇਹ ਅਰਥ ਦਰਜ ਕਰਦਿਆਂ ਮੂਲ ਅਛ ਵਛ ਤੋਂ ਵੱਖਰੇ ਛਪੇ ਪਾਠ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।"
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sections/18/deep/0/text/en",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "The source-and-return teaching of Chhand 87 now includes predation and death. None of the habitats exempts life from change. Sardara Singh’s ਅੰਡ ਵੱਛ differs from the pinned ਅਛ ਵਛ; the distinct print and bird-young explanation are recorded without emending the scripture. The light/darkness image completes the movement from appearance to disappearance. Kaal as ultimate power locates life’s dependence and finitude; it does not prescribe violence.",
+      "after": "The source-and-return teaching of Chhand 87 now includes predation and death. None of the habitats exempts life from change. The birds’ movement belongs to the wider sequence of birth, feeding and disappearance. The light/darkness image completes the movement from appearance to disappearance. Kaal as ultimate power locates life’s dependence and finitude; it does not prescribe violence."
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sections/18/deep/0/text/pa",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "ਛੰਦ 87 ਦੀ ਮੂਲ ਤੋਂ ਉਪਜਣ ਅਤੇ ਮੁੜਨ ਦੀ ਸਿੱਖਿਆ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਲੈਂਦੀ ਹੈ। ਕੋਈ ਵਾਸ-ਥਾਂ ਜੀਵਨ ਨੂੰ ਬਦਲਾਅ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦੀ। ਸਰਦਾਰਾ ਸਿੰਘ ਦਾ ਅੰਡ ਵੱਛ ਮੂਲ ਅਛ ਵਛ ਤੋਂ ਵੱਖ ਹੈ; ਵੱਖ ਛਪਾਈ ਅਤੇ ਪੰਛੀ-ਬੱਚਿਆਂ ਦਾ ਅਰਥ ਦਰਜ ਹਨ, ਬਾਣੀ ਸੋਧੇ ਬਿਨਾ। ਚਾਨਣ-ਹਨੇਰੇ ਦਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਤੋਂ ਲੀਨ ਹੋਣ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਪਰਮ ਸ਼ਕਤੀ ਵਜੋਂ ਕਾਲ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ, ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ।",
+      "after": "ਛੰਦ 87 ਦੀ ਮੂਲ ਤੋਂ ਉਪਜਣ ਅਤੇ ਮੁੜਨ ਦੀ ਸਿੱਖਿਆ ਹੁਣ ਸ਼ਿਕਾਰ ਅਤੇ ਮੌਤ ਲੈਂਦੀ ਹੈ। ਕੋਈ ਵਾਸ-ਥਾਂ ਜੀਵਨ ਨੂੰ ਬਦਲਾਅ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦੀ। ਪੰਛੀਆਂ ਦੀ ਚਾਲ ਜਨਮ, ਖਾਣ ਅਤੇ ਖਪ ਜਾਣ ਦੀ ਵੱਡੀ ਲੜੀ ਦਾ ਹਿੱਸਾ ਹੈ। ਚਾਨਣ-ਹਨੇਰੇ ਦਾ ਬਿੰਬ ਪ੍ਰਗਟ ਹੋਣ ਤੋਂ ਲੀਨ ਹੋਣ ਦੀ ਚਾਲ ਪੂਰੀ ਕਰਦਾ ਹੈ। ਪਰਮ ਸ਼ਕਤੀ ਵਜੋਂ ਕਾਲ ਜੀਵਨ ਦੀ ਨਿਰਭਰਤਾ ਅਤੇ ਸੀਮਾ ਦੱਸਦਾ ਹੈ, ਹਿੰਸਾ ਦਾ ਹੁਕਮ ਨਹੀਂ।"
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/wordNotes/19/meaning/en",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "Pinned wording preserved. Harbans Singh explains mythic birds and their young; Sardara Singh prints ਅੰਡ ਵੱਛ (aṇḍ vachh), with the explicit padarth ਅੰਡ–ਅੰਡੇ and ਵੱਛ–ਬੱਚੇ. His running arth explains fledgling birds. The alternate print is recorded without changing the original.",
+      "after": "The pinned wording is preserved. Harbans Singh explains mythic birds and their young; Sardara Singh’s running explanation describes young birds becoming strong and flying. The exact headword in the available Sardara scan needs confirmation by a qualified reader; no alternate printed reading is treated as established here."
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/wordNotes/19/meaning/pa",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਡ ਵੱਛ ਛਾਪ ਕੇ ਸਪਸ਼ਟ ਪਦ-ਅਰਥ ਅੰਡ–ਅੰਡੇ ਅਤੇ ਵੱਛ–ਬੱਚੇ ਦਿੰਦੇ ਹਨ। ਚੱਲਦੇ ਅਰਥ ਉੱਡਣ-ਯੋਗ ਪੰਛੀ ਸਮਝਾਉਂਦੇ ਹਨ। ਵੱਖ ਛਪਾਈ ਮੂਲ ਬਦਲੇ ਬਿਨਾ ਦਰਜ ਕੀਤੀ ਹੈ।",
+      "after": "ਮੂਲ ਸ਼ਬਦ ਰੱਖੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਕਥਾਤਮਕ ਪੰਛੀ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਬੱਚੇ ਸਮਝਾਉਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਪੰਛੀਆਂ ਦੇ ਬੱਚਿਆਂ ਦਾ ਤਕੜੇ ਹੋ ਕੇ ਉੱਡਣਾ ਆਉਂਦਾ ਹੈ। ਉਪਲਬਧ ਸਰਦਾਰਾ ਸਿੰਘ ਟੀਕੇ ਦੀ ਸਕੈਨ ਵਿੱਚ ਛਪੇ ਮੁੱਖ ਲਫ਼ਜ਼ ਦੀ ਪਛਾਣ ਲਈ ਯੋਗ ਪਾਠਕ ਦੀ ਪੁਸ਼ਟੀ ਲੋੜੀਂਦੀ ਹੈ; ਇੱਥੇ ਵੱਖਰਾ ਛਪਿਆ ਪਾਠ ਸਿੱਧ ਨਹੀਂ ਮੰਨਿਆ ਗਿਆ।"
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sources/27/locator",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "PDF page 24, full spread, printed pages 44–45; final 85 arth, full 86–88 and beginning 89. Rechecked: 86 retains ears and four lexical materials, but its running arth says five elements plus ਆਦਿ. At 88 the high-resolution stanza and padarth read ਅੰਡ ਵੱਛ / ਅੰਡ–ਅੰਡੇ, ਵੱਛ–ਬੱਚੇ; the arth explains fledgling birds. This confirms the variant relative to the pinned ਅਛ ਵਛ.",
+      "after": "PDF page 24, full spread, printed pages 44–45; final85 arth, full86–88 and beginning89. At86 the padarth retains ears and four lexical materials, while the running arth says five elements plus ਆਦਿ. At88 the running arth describes young birds becoming strong and flying. The scan headword has conflicting model readings, ਅੰਡ versus ਅੱਛ; the prior author claim of a confirmed textual variant is withdrawn pending a qualified reader’s inspection. No alternative to pinned ਅਛ ਵਛ is established by this lesson."
+    },
+    {
+      "groupId": "HS6",
+      "pointer": "/sources/27/inspectedAt",
+      "findingIds": [
+        "M3"
+      ],
+      "before": "2026-11-29T21:25:03.000Z",
+      "after": "2026-11-29T21:56:19.000Z"
+    }
+  ],
+  "canonicalOutputs": [
+    {
+      "id": "3XH",
+      "path": "drafts/dasam/3XH.json",
+      "inputSha256": "2f099732787ea66c43837456b00c1be261e68c02bc40b47d49258fdadce66fab",
+      "sha256": "e4fb158ad52a205e01a5e469d3264d3aa976d80040255be8728beb003ddfe39d",
+      "bytes": 138217
+    },
+    {
+      "id": "PHY",
+      "path": "drafts/dasam/PHY.json",
+      "inputSha256": "82e2ec4d17fa07849c673603fb67bd59425b64fac33c6353858afe522c8658c0",
+      "sha256": "82e2ec4d17fa07849c673603fb67bd59425b64fac33c6353858afe522c8658c0",
+      "bytes": 129370
+    },
+    {
+      "id": "HS6",
+      "path": "drafts/dasam/HS6.json",
+      "inputSha256": "9d279cba4e8cd5d758d17d9270c365ddf1d0979420cee5b0d5913425cfcd12fa",
+      "sha256": "6e57d946377044468a72d23d268fd5f44e9cc2c5724a77a27d8ee9f63d49a395",
+      "bytes": 198159
+    }
+  ],
+  "manuscript": {
+    "path": "review/dasam-akal-ustat-continuation.md",
+    "inputSha256": "d5ba4f650e3c5761a4c918c14110da5a0f88690a19f756339414c4b2e6578a25",
+    "sha256": "826efde4c53e874d2b71a2d4c9ddc4731c32d2ec213020158887849eacc7f404",
+    "bytes": 342969
+  },
+  "verification": {
+    "originalRows": 243,
+    "teachingNoteReflectionStrings": 822,
+    "allCurrentStringsPresent": true,
+    "originalIdentityRightsGatesUnchanged": true,
+    "sourceChangesLimitedToOneDisclosedLocatorAndTwoInspectionTimes": true,
+    "historicalReceiptAndAuthoringBlueprintsUnchanged": true,
+    "strictValidation": [
+      {
+        "id": "3XH",
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "3XH",
+          "unitSha256": "ef7d5806714ffc61deab2b86cbfb73f4ea8b17dcd47261b075c7d48909436352"
+        },
+        "sections": 21,
+        "sourceRows": 81,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "8e0df5594300d4c8cd619ade71efacda40330e8cbf670f5028a50a15f8593433",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      },
+      {
+        "id": "PHY",
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "PHY",
+          "unitSha256": "8f8a69fb5c9e11106cc8c2b806d2ae2041514cb3101b4e14fd7f650618ae7350"
+        },
+        "sections": 21,
+        "sourceRows": 81,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "e0cfd1fb503b180c436cae83c646b061a293c529c729950144d23e0af130112f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      },
+      {
+        "id": "HS6",
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "HS6",
+          "unitSha256": "21b9c4a43ef3f9c38bf303266e1688b319437f43dcc096f1e9f0aae93828b986"
+        },
+        "sections": 21,
+        "sourceRows": 81,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "11689309f8b1bd8c1d003e3cc3dba8f424164d857ce75ff43bbdd60e0ef82d01",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    ],
+    "currentManuscriptRebuiltFromCanonicalDrafts": true,
+    "metadataParityReport": "review/claude-akal-ustat-31-90-r2-revision-parity.json"
+  },
+  "gates": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING",
+    "publicationAllowed": false
+  },
+  "limits": [
+    "These author amendments have not yet received a focused model recheck.",
+    "All formal human review remains pending.",
+    "No runtime admission, merge, deployment or publication."
+  ]
+}

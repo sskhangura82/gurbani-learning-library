@@ -1,0 +1,1127 @@
+{
+  "schemaVersion": 1,
+  "kind": "AUTHOR_RESPONSE_TO_SECOND_MODEL_EDITORIAL_RECHECK",
+  "preparedAt": "2026-11-29T19:21:54.933Z",
+  "author": "ChatGPT",
+  "status": "SUPPLEMENTAL_REVISIONS_REQUIRE_SOURCE_IMAGE_RECHECK",
+  "publicationAllowed": false,
+  "baselineCommit": "e5becfc66e948ab8664e65e59fce77addf354f9e",
+  "reviewReport": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-recheck-findings.md",
+    "sha256": "737abce964290d27be250169033336214b0693a02026ab54012f15277211133b",
+    "readInFull": true
+  },
+  "scope": {
+    "groupIds": [
+      "SS2",
+      "9F0",
+      "KSP",
+      "LFH",
+      "ABN",
+      "8Y8",
+      "F0D",
+      "GF1",
+      "CEE"
+    ],
+    "numberedChhands": 67,
+    "originalRows": 277,
+    "changedDrafts": [
+      "SS2",
+      "LFH",
+      "ABN",
+      "8Y8",
+      "GF1"
+    ],
+    "changedTeachingParagraphs": 7,
+    "newWordNotes": 3,
+    "changedWordNotes": 1,
+    "newScopedSourceRecords": 6,
+    "heldProposalValuesChanged": 2,
+    "findings": "All seven §5 residuals, plus §6’s matching ornament-attribution residual"
+  },
+  "findingResponses": [
+    {
+      "findingId": "5.1",
+      "severity": "MATERIAL_BILINGUAL_PARITY",
+      "decision": "ACCEPT_CORRECTED",
+      "groupIds": [
+        "GF1"
+      ],
+      "locations": [
+        "chhand-189/deep/0/pa"
+      ],
+      "response": "Added the missing Punjabi caution against treating the traditional metre heading as an unverified rule about modern pronunciation or reading speed. English is unchanged.",
+      "evidence": [
+        "The exact existing English paragraph and pinned metrical heading; this is a bilingual parity correction, not a new claim about prosody."
+      ]
+    },
+    {
+      "findingId": "5.2",
+      "severity": "MATERIAL_BILINGUAL_PARITY",
+      "decision": "ACCEPT_CORRECTED",
+      "groupIds": [
+        "ABN"
+      ],
+      "locations": [
+        "chhand-170/simple/0/pa"
+      ],
+      "response": "Added one short Punjabi sentence distinguishing the praise of Divine resoluteness from a description of human stubbornness. Simple remains a concise overview.",
+      "evidence": [
+        "The existing English Simple paragraph, pinned 41TE ਅਤਿ ਢੀਠ ਕਰਮ, and Aaeenaa chh-5 lines 105–116 including the resolute-action footnote."
+      ]
+    },
+    {
+      "findingId": "5.3",
+      "severity": "MATERIAL_ATTRIBUTION",
+      "decision": "ACCEPT_TRACEABILITY_GAP_RETAIN_DIRECTLY_SUPPORTED_READING",
+      "groupIds": [
+        "ABN"
+      ],
+      "locations": [
+        "chhand-162/deep/0",
+        "chhand-165/deep/0",
+        "wordNotes ER1K ਅਮੰਡ",
+        "wordNotes 3YJM ਅਮੰਡ",
+        "HELD legacy proposal closeReading and closeReadingPa"
+      ],
+      "response": "Named Sahib Singh as the selected ornament witness in both Deep languages at both occurrences; added two bilingual word notes with Aaeenaa’s unappointedness at 162 and particular glory / inability to be torn apart at 165. The selected sense is directly supported on PDF 104 and 105 and therefore is retained. The reviewer’s suggested ਮੰਡਨ derivation is not asserted as an inspected source statement: these pages explicitly provide the meaning, but not that etymological analysis. The held legacy proposal receives the identical revised 165 Deep texts and refreshed proposed-value/in-memory hashes; no legacy file is changed.",
+      "evidence": [
+        "Sahib Singh one-based PDF 104 / printed 103, top continuation of Chhand 162 ਪਦ ਅਰਥ and full ਅਰਥ: no need for adornment.",
+        "Sahib Singh PDF 105 / printed 104, Chhand 165 ਪਦ ਅਰਥ and full ਅਰਥ: no need for adornment, plus ਭੰਡ as woman and ਅਭੰਡ as freedom from birth through a woman.",
+        "Aaeenaa chh-5 lines 27–30 (162 footnote) and 51–63 (165 footnotes)."
+      ],
+      "pdfPages": [
+        104,
+        105
+      ]
+    },
+    {
+      "findingId": "5.4",
+      "severity": "MINOR_LANGUAGE",
+      "decision": "ACCEPT_CORRECTED",
+      "groupIds": [
+        "SS2",
+        "8Y8"
+      ],
+      "locations": [
+        "chhand-135/detailed/2/pa",
+        "chhand-183/deep/0/pa"
+      ],
+      "response": "Completed both Punjabi passive constructions with ਲਈ ਗਈ ਹੈ. English and the selected meanings are unchanged.",
+      "evidence": [
+        "Exact before/after Punjabi clauses in this response and final pack."
+      ]
+    },
+    {
+      "findingId": "5.5",
+      "severity": "OPTIONAL_SPELLING",
+      "decision": "ACCEPT_CORRECTED",
+      "groupIds": [
+        "GF1"
+      ],
+      "locations": [
+        "chhand-191/deep/0/pa"
+      ],
+      "response": "Standardized ਮੁਥਾਜੀ to ਮੁਹਤਾਜੀ, matching the same lesson’s word note and nearby explanations. No semantic change.",
+      "evidence": [
+        "The existing 191 note and 196 paragraphs provide the consistent spelling; exact single-token diff recorded below."
+      ]
+    },
+    {
+      "findingId": "5.6",
+      "severity": "OPTIONAL_WORD_NOTE",
+      "decision": "ACCEPT_ADDED",
+      "groupIds": [
+        "SS2"
+      ],
+      "locations": [
+        "wordNotes 2RE6 ਉਦਾਸ"
+      ],
+      "response": "Added a bounded bilingual word note for the detachment sense already taught at all three depths. Named Aaeenaa’s detachment and Sahib Singh’s ਉਪਰਾਮ/absence-of-worry explanation, distinguishing the passage from everyday sadness.",
+      "evidence": [
+        "Aaeenaa chh-3 lines 41–50; Sahib Singh PDF 94 / printed 93, Chhand 136 ਪਦ ਅਰਥ and full ਅਰਥ."
+      ],
+      "pdfPages": [
+        94
+      ]
+    },
+    {
+      "findingId": "5.7",
+      "severity": "OPTIONAL_ATTRIBUTION_PRECISION",
+      "decision": "ACCEPT_CORRECTED_WITH_EXTENDED_OWNERSHIP",
+      "groupIds": [
+        "LFH"
+      ],
+      "locations": [
+        "wordNotes MTSP ਸਾਹਿਬ ਕਿਰਾਂ"
+      ],
+      "response": "Corrected only this existing bilingual note and attached scoped sources: Aaeenaa’s main explanation and Sahib Singh both give sovereign greatness; the auspicious-conjunction title is additional material in Aaeenaa’s footnote. Retained the personal-fortune caution. Root explicitly extended ownership to this LFH note; KSP contains 145–149 and was not the location of this issue.",
+      "evidence": [
+        "Aaeenaa chh-4 lines 111–121, especially main text 114–115 and footnote 117; Sahib Singh PDF 101 / printed 100, Chhand 155 ਪਦ ਅਰਥ and full ਅਰਥ."
+      ],
+      "pdfPages": [
+        101
+      ]
+    }
+  ],
+  "sourceInspections": [
+    {
+      "id": "sahib-singh-focused-final",
+      "type": "DIRECT_LOCAL_PAGE_IMAGE_READING",
+      "completedAt": "2026-11-29T19:18:01.000Z",
+      "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+      "localPdf": "/tmp/jaap-sahib-singh.pdf",
+      "pdfSha256": "1284a06232d35ed25b0a9c2ce4e745fcc81b86dcd256f4099604ccb070a764a3",
+      "claudeMacPdf": "/Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/sahib-singh-jaap.pdf",
+      "images": [
+        {
+          "pdfPage": 94,
+          "printedPage": 93,
+          "path": "/tmp/pdfs/jaap/recheck-94.png",
+          "bytes": 124614,
+          "sha256": "3fa127ab7589f677236dc14bba6cf85b2a8c4b8b7763201cd3ce7e0088c73c2f"
+        },
+        {
+          "pdfPage": 101,
+          "printedPage": 100,
+          "path": "/tmp/pdfs/jaap/recheck-101.png",
+          "bytes": 114067,
+          "sha256": "159bf3e46e841d85cde6d955dc1360b133e4c7636ac8fe48be09f0e43ddb9b9d"
+        },
+        {
+          "pdfPage": 103,
+          "printedPage": 102,
+          "path": "/tmp/pdfs/jaap/recheck-103.png",
+          "bytes": 118001,
+          "sha256": "a35cac0ab31bf365357cd71542db52b49309c52154dad6acba16e470566e812d"
+        },
+        {
+          "pdfPage": 104,
+          "printedPage": 103,
+          "path": "/tmp/pdfs/jaap/recheck-104.png",
+          "bytes": 125182,
+          "sha256": "5de0c3d93f2329bf8164d3a0d8455faac418671819f0ad599f23cb29ef5c8309"
+        },
+        {
+          "pdfPage": 105,
+          "printedPage": 104,
+          "path": "/tmp/pdfs/jaap/recheck-105.png",
+          "bytes": 132322,
+          "sha256": "ca7d35f248d767a2c69d93aec44453c1c6f07c2827aee8bcdf80d1429db39b62"
+        }
+      ],
+      "scope": "Read 136 on PDF 94; 155 on PDF 101; the beginning of 162 on PDF 103 and its continuation on 104; 165 padarth and full arth on 105. This supplemental author did not re-read all PDF 93–119 and does not replace the prior author’s broader receipt.",
+      "findings": [
+        "5.3",
+        "5.6",
+        "5.7"
+      ]
+    },
+    {
+      "id": "aaeenaa-focused-final",
+      "type": "DIRECT_WEB_PAGE_TEXT_AND_FOOTNOTE_READING",
+      "completedAt": "2026-11-29T19:18:01.000Z",
+      "pages": [
+        {
+          "url": "https://www.sikhtranslations.com/chh-5/",
+          "scope": "162 lines 27–30; 165 lines 51–63 with footnotes; 170 lines 105–116",
+          "toolRef": "turn211330744view0"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-3/",
+          "scope": "136 lines 41–50",
+          "toolRef": "turn211330744view1"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-4/",
+          "scope": "155 lines 111–121 including main explanation 114–115 and footnote 117",
+          "toolRef": "turn211330744view2"
+        }
+      ],
+      "limits": "Aaeenaa’s mediated English is directly readable; Bhai Vir Singh’s printed Punjabi original was not directly inspected.",
+      "findings": [
+        "5.2",
+        "5.3",
+        "5.6",
+        "5.7"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "groupId": "SS2",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/SS2.json",
+      "changed": true,
+      "beforeFileSha256": "21a44b1f6b3f3667badb0134b7e5e3d20461c1e49cc6be6969c10c778052dfa4",
+      "afterFileSha256": "9f19ba3cf45dce5750c00037e1eb19dbdc7a82256d51070f18e8eb89590b9b8b",
+      "beforeCanonicalSha256": "cb6910f03affcf59d261e295fc002635ac20b82210e5aefaa0d03182a438b23c",
+      "afterCanonicalSha256": "5177bdd333d1b21dc28ac42c27712a0384b332d3bdaadc683a39b47a8e3d6971",
+      "originalUnitSha256": "564f990c0611bd843ea7abd637f14291e6bb06c4820d4bc359f5df59efc6ed77",
+      "sourceRows": 37,
+      "sections": 10,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "9F0",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/9F0.json",
+      "changed": false,
+      "beforeFileSha256": "d08b37c162414fe1f09119f3e857cb875cbb47e9022cb55a5ee16ac02b1a0fd8",
+      "afterFileSha256": "d08b37c162414fe1f09119f3e857cb875cbb47e9022cb55a5ee16ac02b1a0fd8",
+      "beforeCanonicalSha256": "8423b808c8f4612f999a6ac9caa5e96ca475e3b377d45e7a3246c368056eafdf",
+      "afterCanonicalSha256": "8423b808c8f4612f999a6ac9caa5e96ca475e3b377d45e7a3246c368056eafdf",
+      "originalUnitSha256": "25cad7427a5fd97c4484bca6f9c6d470852fa647c41c08428bcf6d4f50fc8006",
+      "sourceRows": 13,
+      "sections": 4,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "KSP",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/KSP.json",
+      "changed": false,
+      "beforeFileSha256": "43bd451f298a2b26e191ebeb29f15573bf03d3f8e15969cc07075a90d43391d1",
+      "afterFileSha256": "43bd451f298a2b26e191ebeb29f15573bf03d3f8e15969cc07075a90d43391d1",
+      "beforeCanonicalSha256": "3f6d25af61457ec833bdcc6a69ffe144095806c62084b1117be4a7adad5973ea",
+      "afterCanonicalSha256": "3f6d25af61457ec833bdcc6a69ffe144095806c62084b1117be4a7adad5973ea",
+      "originalUnitSha256": "3a227d18f2677062cf70ebeed710bc97de24778d5ef82b117fd4f897e6f112ab",
+      "sourceRows": 21,
+      "sections": 6,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "LFH",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/LFH.json",
+      "changed": true,
+      "beforeFileSha256": "ff57f83b6d675f5516f7f539e27284cf18ef01d022f4ad6296ab5f9285f1530c",
+      "afterFileSha256": "0fb8862bc3b46f5c25ca6af393bc19a119481104dd6e30138796ddf34324f6fe",
+      "beforeCanonicalSha256": "e78a0bd7080d05aff3e1e6fe88c669210c7274a69c355db06d250d74ce30182e",
+      "afterCanonicalSha256": "95eaa3e83476532deed203fe69c8b2f7365b41624e30fa6d45ab4c4d917e7496",
+      "originalUnitSha256": "b2f01acb47fcf340b4e0563c0739b70a3079d700b2b88676b39cf05aa04bb5cc",
+      "sourceRows": 45,
+      "sections": 12,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "ABN",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/ABN.json",
+      "changed": true,
+      "beforeFileSha256": "8570ec97f7fd092f1de4c29f1a9ac1b00723fbf6791d369b6a779fac2f8fe76e",
+      "afterFileSha256": "64c815e5fb09bc87c0689e44e4131768b7e420b003867f39b515248aaca0a234",
+      "beforeCanonicalSha256": "57a97abdc47ce74924d016bb2b322c7264aa2c2af9e86b4da4cd6006ee22bb9c",
+      "afterCanonicalSha256": "f6dd8bbee121cf5a0691ec89c1eccaad32ac2a2c7c5451a1f8d9ce78dc295503",
+      "originalUnitSha256": "f7a2d2cb4db70d69147e5a57f0b984afda16f1ec938da07878c8078647396432",
+      "sourceRows": 41,
+      "sections": 11,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "8Y8",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/8Y8.json",
+      "changed": true,
+      "beforeFileSha256": "5c7a1f0dc0179041d6814bfc9019fc52af519e29672961aabdab225ba57b3070",
+      "afterFileSha256": "f064d6313a3661cf30307d6e982a4ea46a034a0cb9e518ff8201c472473fa402",
+      "beforeCanonicalSha256": "01ed00288c00d10ea865b3b1f01bf1a37d18dcec93e3de2f5f9affad515aae69",
+      "afterCanonicalSha256": "adc19d87c034a7456af766e84e4e870387facc6292915f8f5d992f9d0bcfbc5a",
+      "originalUnitSha256": "9789ba990f2f82f3d0cb9e3c4f24b33ab1ff9d6c08e403b1b3d5ebea266c2eb8",
+      "sourceRows": 57,
+      "sections": 15,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "F0D",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/F0D.json",
+      "changed": false,
+      "beforeFileSha256": "86618287dcbc6cdb29b2aad8bc7debbf8b1fee007c44b9b612d86e173a9c7b9d",
+      "afterFileSha256": "86618287dcbc6cdb29b2aad8bc7debbf8b1fee007c44b9b612d86e173a9c7b9d",
+      "beforeCanonicalSha256": "44e5bf5f38fe3b6bfa36bc3f59b6a741799116f26ce4d07d3aec65251a394acd",
+      "afterCanonicalSha256": "44e5bf5f38fe3b6bfa36bc3f59b6a741799116f26ce4d07d3aec65251a394acd",
+      "originalUnitSha256": "8d278b6e5f4e3299fa6b02e5abcda1f562c49402707959c47bb0424f24d2dbd3",
+      "sourceRows": 17,
+      "sections": 5,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "GF1",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/GF1.json",
+      "changed": true,
+      "beforeFileSha256": "3d55d342d1316a31ce10f2156e838f54b37f78babf7f95fb7b9346d4758f17fc",
+      "afterFileSha256": "c520d4c742fee674be2f8012b069a3bab1bc3ad4564e11f79e67c32829f92628",
+      "beforeCanonicalSha256": "336215ac0de17d0e9def7197f1c8d592d43ea8892b8d80075cb1d9475b47737b",
+      "afterCanonicalSha256": "3abf390cc26171f175a05c4d0e27af85701194c87b6891670cd8bf28ea39acab",
+      "originalUnitSha256": "d1395511769024ec36ff1c89ac82780b1694d128211654aea26a7c23ae2590a3",
+      "sourceRows": 33,
+      "sections": 9,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    },
+    {
+      "groupId": "CEE",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/CEE.json",
+      "changed": false,
+      "beforeFileSha256": "57ab88ba490f7bcd128803440f64c823fb23edbe5692e21257c585504e644eb8",
+      "afterFileSha256": "57ab88ba490f7bcd128803440f64c823fb23edbe5692e21257c585504e644eb8",
+      "beforeCanonicalSha256": "71c44da386b223ffb7d3d43a2f430e986c4f50415eba2d2e3a46355dfcbf6c10",
+      "afterCanonicalSha256": "71c44da386b223ffb7d3d43a2f430e986c4f50415eba2d2e3a46355dfcbf6c10",
+      "originalUnitSha256": "005ba2f641da76d42c263e1b885cb345e2b0c2fcfc6fec1ee28b54911d4198fe",
+      "sourceRows": 13,
+      "sections": 4,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+      "originalIdentityAndControlsUnchanged": true
+    }
+  ],
+  "changeIndex": [
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "SS2",
+      "sectionId": "chhand-135",
+      "jsonPointer": "/sections/3/detailed/2",
+      "findingIds": [
+        "5.4"
+      ],
+      "level": "detailed",
+      "index": 2,
+      "lineIds": [
+        "YEK1"
+      ],
+      "before": {
+        "text": {
+          "en": "You are not composed of the material elements of the world; this follows Sahib Singh’s element-related reading.",
+          "pa": "ਤੂੰ ਜਗਤ ਦੇ ਭੌਤਿਕ ਤੱਤਾਂ ਨਾਲ ਬਣਿਆ ਹੋਇਆ ਨਹੀਂ; ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਤੱਤਾਂ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਹੈ।"
+        },
+        "lineIds": [
+          "YEK1"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-133-144",
+          "sahib-singh-133-199"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "You are not composed of the material elements of the world; this follows Sahib Singh’s element-related reading.",
+          "pa": "ਤੂੰ ਜਗਤ ਦੇ ਭੌਤਿਕ ਤੱਤਾਂ ਨਾਲ ਬਣਿਆ ਹੋਇਆ ਨਹੀਂ; ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਤੱਤਾਂ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਗਈ ਹੈ।"
+        },
+        "lineIds": [
+          "YEK1"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-133-144",
+          "sahib-singh-133-199"
+        ]
+      },
+      "beforeCanonicalSha256": "069c751b467ac0dcac9c665b8c9d65182fd9184e7412611dbe117df349fc10d2",
+      "afterCanonicalSha256": "c5eb16e77d7267904d143cf7b9866c525d84ed6df1fb15d14c251a32500a29f5"
+    },
+    {
+      "kind": "WORD_NOTE_ADDED",
+      "groupId": "SS2",
+      "sectionId": "chhand-136",
+      "jsonPointer": "/wordNotes/7",
+      "findingIds": [
+        "5.6"
+      ],
+      "lineId": "2RE6",
+      "term": "ਉਦਾਸ",
+      "before": null,
+      "after": {
+        "lineId": "2RE6",
+        "term": "ਉਦਾਸ",
+        "meaning": {
+          "en": "Here the word names detachment, not sadness. Aaeenaa explicitly gives detachment from all; Sahib Singh explains freedom from worldly involvement and worry. The neighbouring ਅਨਾਸ, ਅਧੰਧ and ਅਬੰਧ place it within praise of Divine freedom.",
+          "pa": "ਇੱਥੇ ਉਦਾਸ ਦਾ ਭਾਵ ਨਿਰਲੇਪਤਾ ਹੈ, ਦੁਖੀ ਮਨ ਨਹੀਂ। ਆਇਨਾ ਸਭ ਤੋਂ ਨਿਰਲੇਪ ਹੋਣਾ ਦੱਸਦਾ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਉਪਰਾਮਤਾ ਅਤੇ ਚਿੰਤਾ ਤੋਂ ਪਰੇ ਹੋਣਾ ਖੋਲ੍ਹਦੇ ਹਨ। ਨਾਲ ਦੇ ਅਨਾਸ, ਅਧੰਧ ਅਤੇ ਅਬੰਧ ਇਸ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸੁਤੰਤਰਤਾ ਦੀ ਉਸਤਤ ਵਿੱਚ ਰੱਖਦੇ ਹਨ।"
+        },
+        "sourceIds": [
+          "original",
+          "aaeenaa-136-recheck",
+          "sahib-singh-136-recheck",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": null,
+      "afterCanonicalSha256": "288a8878394bd1722a30fed6404368111a1b0f2ddcb2a21b2185b4a00a93604e"
+    },
+    {
+      "kind": "WORD_NOTE_CHANGED",
+      "groupId": "LFH",
+      "sectionId": "chhand-155",
+      "jsonPointer": "/wordNotes/1",
+      "findingIds": [
+        "5.7"
+      ],
+      "lineId": "MTSP",
+      "term": "ਸਾਹਿਬ ਕਿਰਾਂ",
+      "before": {
+        "lineId": "MTSP",
+        "term": "ਸਾਹਿਬ ਕਿਰਾਂ",
+        "meaning": {
+          "en": "Aaeenaa explains an auspicious-conjunction title, while Sahib Singh emphasizes sovereign greatness. The title is used in Divine praise; the lesson does not turn it into a prediction about a person’s future.",
+          "pa": "ਆਇਨਾ ਸ਼ੁਭ ਜੋੜ ਨਾਲ ਜੁੜਿਆ ਖ਼ਿਤਾਬ ਅਤੇ ਸਾਹਿਬ ਸਿੰਘ ਸਰਬੋਤਮ ਪ੍ਰਭੁਤਾ ਦਾ ਭਾਵ ਦਿੰਦੇ ਹਨ। ਇੱਥੇ ਖ਼ਿਤਾਬ ਪ੍ਰਭੂ ਦੀ ਉਸਤਤ ਵਿੱਚ ਹੈ; ਕਿਸੇ ਮਨੁੱਖ ਦੇ ਭਵਿੱਖ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ।"
+        },
+        "sourceIds": [
+          "original",
+          "aaeenaa-145-160",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "lineId": "MTSP",
+        "term": "ਸਾਹਿਬ ਕਿਰਾਂ",
+        "meaning": {
+          "en": "Aaeenaa’s main text and Sahib Singh both emphasize sovereign greatness. Aaeenaa’s footnote additionally explains a title associated with an auspicious conjunction. The title is used in Divine praise; the lesson does not turn it into a prediction about a person’s future.",
+          "pa": "ਆਇਨਾ ਦੀ ਮੁੱਖ ਵਿਆਖਿਆ ਅਤੇ ਸਾਹਿਬ ਸਿੰਘ ਦੋਵੇਂ ਮਹਾਨ ਪ੍ਰਭੁਤਾ ਦਾ ਭਾਵ ਦਿੰਦੇ ਹਨ। ਆਇਨਾ ਦਾ ਪੈਰ-ਨੋਟ ਨਾਲ ਹੀ ਸ਼ੁਭ ਜੋੜ ਨਾਲ ਜੁੜਿਆ ਖ਼ਿਤਾਬ ਖੋਲ੍ਹਦਾ ਹੈ। ਇੱਥੇ ਖ਼ਿਤਾਬ ਪ੍ਰਭੂ ਦੀ ਉਸਤਤ ਵਿੱਚ ਹੈ; ਕਿਸੇ ਮਨੁੱਖ ਦੇ ਭਵਿੱਖ ਦੀ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ।"
+        },
+        "sourceIds": [
+          "original",
+          "aaeenaa-145-160",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance",
+          "aaeenaa-155-recheck",
+          "sahib-singh-155-recheck"
+        ]
+      },
+      "beforeCanonicalSha256": "31acca15d18118509fe5adae68a02191602b4b098b7b29cb27ca8d5c8f2899c5",
+      "afterCanonicalSha256": "8b37d4223657fba34bc918ca634a24b94eec76f64cfc40a820194252ecd1dbcd"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "ABN",
+      "sectionId": "chhand-162",
+      "jsonPointer": "/sections/2/deep/0",
+      "findingIds": [
+        "5.3"
+      ],
+      "level": "deep",
+      "index": 0,
+      "lineIds": [
+        "EZAU",
+        "8QTY",
+        "ANYA",
+        "ER1K"
+      ],
+      "before": {
+        "text": {
+          "en": "ਅਨਗਨ begins with an uncountable company, while ਮੁਨਿ ਮਨਿ returns to the inward life of the contemplative. The paired ਪ੍ਰਨਾਮ and ਸਲਾਮ make reverence audible in different vocabularies without changing its Divine addressee. ਅਖੰਡ then names completeness. Read beside it, ਅਮੰਡ does not suggest a lack waiting to be supplied; ornament cannot add to what is already whole. The stanza therefore distinguishes the splendour of the One from the human habit of creating importance through display. Its scale is both immense and intimate: countless beings, and a single mind bowing. The ਹਰਿ ਨਰ title follows Sahib Singh’s lord-of-humankind explanation, as in the previous stanza. Aaeenaa’s explanation instead brings in named divine figures and their creative, sustaining and dissolving functions. That is a commentarial expansion; the four pinned phrases remain unchanged, and ਅਖੰਡ describes the unbroken Divine source rather than a mortal body.",
+          "pa": "ਅਨਗਨ ਨਾਲ ਅਣਗਿਣਤ ਜੀਵਾਂ ਦਾ ਵਿਸਤਾਰ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਜਦਕਿ ਮੁਨਿ ਮਨਿ ਮਨ ਦੀ ਅੰਦਰਲੀ ਅਵਸਥਾ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਪ੍ਰਨਾਮ ਅਤੇ ਸਲਾਮ ਵੱਖਰੇ ਬੋਲ ਹਨ ਪਰ ਬੰਦਗੀ ਇੱਕੋ ਪ੍ਰਭੂ ਦੀ ਹੈ। ਅਖੰਡ ਸੰਪੂਰਨਤਾ ਦੱਸਦਾ ਹੈ। ਇਸ ਦੇ ਨਾਲ ਅਮੰਡ ਪੜ੍ਹਿਆਂ ਸਜਾਵਟ ਦਾ ਨਾ ਹੋਣਾ ਘਾਟ ਨਹੀਂ ਬਣਦਾ; ਜੋ ਆਪ ਸੰਪੂਰਨ ਹੈ ਉਸ ਨੂੰ ਗਹਿਣਿਆਂ ਨਾਲ ਪੂਰਾ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ। ਛੰਦ ਵੱਡੀ ਸ੍ਰਿਸ਼ਟੀ ਅਤੇ ਇੱਕ ਨਿਵਦੇ ਮਨ ਨੂੰ ਇੱਕੋ ਬੰਦਗੀ ਵਿੱਚ ਜੋੜਦਾ ਹੈ। ਹਰਿ ਨਰ ਲਈ ਪਿਛਲੇ ਛੰਦ ਵਾਂਗ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਮਨੁੱਖਾਂ ਦੇ ਮਾਲਕ ਵਾਲਾ ਭਾਵ ਲਿਆ ਹੈ। ਆਇਨਾ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਨਾਮ ਵਾਲੇ ਦੇਵ-ਰੂਪ ਅਤੇ ਰਚਨਾ, ਪਾਲਣਾ ਤੇ ਨਾਸ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਆਉਂਦੀਆਂ ਹਨ। ਇਹ ਟੀਕਾਈ ਵਿਸਤਾਰ ਹੈ; ਮੂਲ ਦੇ ਚਾਰ ਬੋਲ ਬਦਲੇ ਨਹੀਂ, ਅਤੇ ਅਖੰਡ ਦਾ ਭਾਵ ਅਟੁੱਟ ਦੈਵੀ ਮੂਲ ਹੈ, ਮਰਨ ਵਾਲਾ ਸਰੀਰ ਨਹੀਂ।"
+        },
+        "lineIds": [
+          "EZAU",
+          "8QTY",
+          "ANYA",
+          "ER1K"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "ਅਨਗਨ begins with an uncountable company, while ਮੁਨਿ ਮਨਿ returns to the inward life of the contemplative. The paired ਪ੍ਰਨਾਮ and ਸਲਾਮ make reverence audible in different vocabularies without changing its Divine addressee. ਅਖੰਡ then names completeness. For ਅਮੰਡ, the selected reading follows Sahib Singh’s explanation here: the One needs no adornment. Read beside ਅਖੰਡ, this means that ornament cannot complete what is already whole. Aaeenaa’s footnote instead emphasizes being unappointed; that is a distinct analysis of the same word. The stanza therefore distinguishes the splendour of the One from the human habit of creating importance through display. Its scale is both immense and intimate: countless beings, and a single mind bowing. The ਹਰਿ ਨਰ title follows Sahib Singh’s lord-of-humankind explanation, as in the previous stanza. Aaeenaa’s explanation instead brings in named divine figures and their creative, sustaining and dissolving functions. That is a commentarial expansion; the four pinned phrases remain unchanged, and ਅਖੰਡ describes the unbroken Divine source rather than a mortal body.",
+          "pa": "ਅਨਗਨ ਨਾਲ ਅਣਗਿਣਤ ਜੀਵਾਂ ਦਾ ਵਿਸਤਾਰ ਖੁੱਲ੍ਹਦਾ ਹੈ, ਜਦਕਿ ਮੁਨਿ ਮਨਿ ਮਨ ਦੀ ਅੰਦਰਲੀ ਅਵਸਥਾ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਪ੍ਰਨਾਮ ਅਤੇ ਸਲਾਮ ਵੱਖਰੇ ਬੋਲ ਹਨ ਪਰ ਬੰਦਗੀ ਇੱਕੋ ਪ੍ਰਭੂ ਦੀ ਹੈ। ਅਖੰਡ ਸੰਪੂਰਨਤਾ ਦੱਸਦਾ ਹੈ। ਅਮੰਡ ਦਾ ਚੁਣਿਆ ਅਰਥ ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਅਨੁਸਾਰ ਹੈ: ਪ੍ਰਭੂ ਨੂੰ ਸਜਾਵਟ ਦੀ ਲੋੜ ਨਹੀਂ। ਅਖੰਡ ਨਾਲ ਪੜ੍ਹਿਆਂ ਜੋ ਆਪ ਸੰਪੂਰਨ ਹੈ ਉਸ ਨੂੰ ਗਹਿਣਿਆਂ ਨਾਲ ਪੂਰਾ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ। ਆਇਨਾ ਦਾ ਪੈਰ-ਨੋਟ ਇਸ ਦੀ ਥਾਂ ਕਿਸੇ ਵੱਲੋਂ ਨਾ ਥਾਪਿਆ ਹੋਣਾ ਦੱਸਦਾ ਹੈ; ਇਹ ਉਸੇ ਸ਼ਬਦ ਦਾ ਵੱਖਰਾ ਵਿਸ਼ਲੇਸ਼ਣ ਹੈ। ਛੰਦ ਵੱਡੀ ਸ੍ਰਿਸ਼ਟੀ ਅਤੇ ਇੱਕ ਨਿਵਦੇ ਮਨ ਨੂੰ ਇੱਕੋ ਬੰਦਗੀ ਵਿੱਚ ਜੋੜਦਾ ਹੈ। ਹਰਿ ਨਰ ਲਈ ਪਿਛਲੇ ਛੰਦ ਵਾਂਗ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਮਨੁੱਖਾਂ ਦੇ ਮਾਲਕ ਵਾਲਾ ਭਾਵ ਲਿਆ ਹੈ। ਆਇਨਾ ਦੀ ਵਿਆਖਿਆ ਵਿੱਚ ਨਾਮ ਵਾਲੇ ਦੇਵ-ਰੂਪ ਅਤੇ ਰਚਨਾ, ਪਾਲਣਾ ਤੇ ਨਾਸ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਆਉਂਦੀਆਂ ਹਨ। ਇਹ ਟੀਕਾਈ ਵਿਸਤਾਰ ਹੈ; ਮੂਲ ਦੇ ਚਾਰ ਬੋਲ ਬਦਲੇ ਨਹੀਂ, ਅਤੇ ਅਖੰਡ ਦਾ ਭਾਵ ਅਟੁੱਟ ਦੈਵੀ ਮੂਲ ਹੈ, ਮਰਨ ਵਾਲਾ ਸਰੀਰ ਨਹੀਂ।"
+        },
+        "lineIds": [
+          "EZAU",
+          "8QTY",
+          "ANYA",
+          "ER1K"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance",
+          "sahib-singh-162-165-recheck",
+          "aaeenaa-162-165-recheck"
+        ]
+      },
+      "beforeCanonicalSha256": "200c4568f7d9484319fcc363700b8825cf8b88d32e9eade766624e4f80f8a6e9",
+      "afterCanonicalSha256": "50b4939ae37ecb57126127130b3e04dfb390559de6644c5868cd1fae42b50f0d"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "ABN",
+      "sectionId": "chhand-165",
+      "jsonPointer": "/sections/5/deep/0",
+      "findingIds": [
+        "5.3"
+      ],
+      "level": "deep",
+      "index": 0,
+      "lineIds": [
+        "3YJM",
+        "AZMH",
+        "HMS1",
+        "AYK6"
+      ],
+      "before": {
+        "text": {
+          "en": "The stanza alternates ਜਲ ਥਲ with ਦਿਸ ਵਿਸ: water and land, then directions and the intervening quarters. The same spatial scope is retained in both occurrences. ਅਮੰਡ concerns independence from ornament; ਮਹੰਤ and ਬਿਅੰਤ add greatness and limitlessness. The difficult ਅਭੰਡ requires precise attribution. Sahib Singh explains ਭੰਡ as woman and takes the compound as freedom from birth through a woman. Aaeenaa gives a different explanation through uniform, undivided being and freedom from reproach. The main explanation follows Sahib Singh’s birthlessness reading; it says nothing against the dignity of women or embodied human birth. Neither interpretation changes the pinned word.",
+          "pa": "ਛੰਦ ਜਲ ਥਲ ਤੋਂ ਦਿਸ ਵਿਸ ਵੱਲ ਵਾਰੀ-ਵਾਰੀ ਜਾਂਦਾ ਹੈ: ਪਾਣੀ ਅਤੇ ਧਰਤੀ, ਫਿਰ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿਚਕਾਰਲੀਆਂ ਨੁੱਕਰਾਂ। ਦਿਸ ਵਿਸ ਦਾ ਇੱਕੋ ਵਿਸਤਾਰ ਦੋਵਾਂ ਥਾਵਾਂ ਕਾਇਮ ਹੈ। ਅਮੰਡ ਸਜਾਵਟ ਦੀ ਮੁਹਤਾਜੀ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦੱਸਦਾ ਹੈ; ਮਹੰਤ ਅਤੇ ਬਿਅੰਤ ਮਹਾਨਤਾ ਅਤੇ ਬੇਹੱਦਤਾ ਜੋੜਦੇ ਹਨ। ਅਭੰਡ ਦਾ ਹਵਾਲਾ ਠੀਕ ਖੋਲ੍ਹਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਭੰਡ ਦਾ ਅਰਥ ਇਸਤ੍ਰੀ ਕਰਦੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਇਸਤ੍ਰੀ ਤੋਂ ਜਨਮ ਲੈਣ ਤੋਂ ਪਰੇ ਦੱਸਦੇ ਹਨ। ਆਇਨਾ ਇਕਰਸ, ਅਵੰਡ ਅਤੇ ਨਿੰਦਿਆ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਹੋਰ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਮੁੱਖ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਅਜਨਮਾ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਇਸਤ੍ਰੀਆਂ ਜਾਂ ਮਨੁੱਖੀ ਜਨਮ ਦਾ ਮਾਣ ਘੱਟ ਨਹੀਂ ਹੁੰਦਾ। ਮੂਲ ਸ਼ਬਦ ਕਾਇਮ ਹੈ।"
+        },
+        "lineIds": [
+          "3YJM",
+          "AZMH",
+          "HMS1",
+          "AYK6"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "The stanza alternates ਜਲ ਥਲ with ਦਿਸ ਵਿਸ: water and land, then directions and the intervening quarters. The same spatial scope is retained in both occurrences. For ਅਮੰਡ, the selected meaning follows Sahib Singh: the One needs no adornment. Aaeenaa’s footnote instead gives particular glory, or immunity to being torn into pieces. These are distinct explanations; ਮਹੰਤ and ਬਿਅੰਤ then add greatness and limitlessness. The difficult ਅਭੰਡ requires precise attribution. Sahib Singh explains ਭੰਡ as woman and takes the compound as freedom from birth through a woman. Aaeenaa gives a different explanation through uniform, undivided being and freedom from reproach. The main explanation follows Sahib Singh’s birthlessness reading; it says nothing against the dignity of women or embodied human birth. Neither interpretation changes the pinned word.",
+          "pa": "ਛੰਦ ਜਲ ਥਲ ਤੋਂ ਦਿਸ ਵਿਸ ਵੱਲ ਵਾਰੀ-ਵਾਰੀ ਜਾਂਦਾ ਹੈ: ਪਾਣੀ ਅਤੇ ਧਰਤੀ, ਫਿਰ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿਚਕਾਰਲੀਆਂ ਨੁੱਕਰਾਂ। ਦਿਸ ਵਿਸ ਦਾ ਇੱਕੋ ਵਿਸਤਾਰ ਦੋਵਾਂ ਥਾਵਾਂ ਕਾਇਮ ਹੈ। ਅਮੰਡ ਦਾ ਚੁਣਿਆ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਸਜਾਵਟ ਦੀ ਲੋੜ ਨਾ ਹੋਣਾ ਹੈ। ਆਇਨਾ ਦਾ ਪੈਰ-ਨੋਟ ਇਸ ਦੀ ਥਾਂ ਖ਼ਾਸ ਸ਼ੋਭਾ ਜਾਂ ਖੰਡ-ਖੰਡ ਨਾ ਕੀਤਾ ਜਾ ਸਕਣਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਵੱਖਰੇ ਅਰਥ ਹਨ; ਅੱਗੇ ਮਹੰਤ ਅਤੇ ਬਿਅੰਤ ਮਹਾਨਤਾ ਅਤੇ ਬੇਹੱਦਤਾ ਜੋੜਦੇ ਹਨ। ਅਭੰਡ ਦਾ ਹਵਾਲਾ ਠੀਕ ਖੋਲ੍ਹਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਭੰਡ ਦਾ ਅਰਥ ਇਸਤ੍ਰੀ ਕਰਦੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਇਸਤ੍ਰੀ ਤੋਂ ਜਨਮ ਲੈਣ ਤੋਂ ਪਰੇ ਦੱਸਦੇ ਹਨ। ਆਇਨਾ ਇਕਰਸ, ਅਵੰਡ ਅਤੇ ਨਿੰਦਿਆ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਹੋਰ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਮੁੱਖ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਅਜਨਮਾ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਇਸਤ੍ਰੀਆਂ ਜਾਂ ਮਨੁੱਖੀ ਜਨਮ ਦਾ ਮਾਣ ਘੱਟ ਨਹੀਂ ਹੁੰਦਾ। ਮੂਲ ਸ਼ਬਦ ਕਾਇਮ ਹੈ।"
+        },
+        "lineIds": [
+          "3YJM",
+          "AZMH",
+          "HMS1",
+          "AYK6"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance",
+          "sahib-singh-162-165-recheck",
+          "aaeenaa-162-165-recheck"
+        ]
+      },
+      "beforeCanonicalSha256": "d1ac018ea5dcf9d9f74477f574791d13467095d85a763ca804fd3f7743594fb7",
+      "afterCanonicalSha256": "6f9636a984a3306d0d46f2bae361078384a35519911af816d0b3a5f5ea6ec79c"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "ABN",
+      "sectionId": "chhand-170",
+      "jsonPointer": "/sections/10/simple/0",
+      "findingIds": [
+        "5.2"
+      ],
+      "level": "simple",
+      "index": 0,
+      "lineIds": [
+        "0SPR",
+        "41TE",
+        "B6L0",
+        "7NF9"
+      ],
+      "before": {
+        "text": {
+          "en": "This section ends with an order beyond our sight, resolute action, invulnerability and giving. Power culminates in the praise of the great Giver, not in a description of human stubbornness.",
+          "pa": "ਇਸ ਭਾਗ ਦੇ ਅੰਤ ਵਿੱਚ ਅਦ੍ਰਿਸ਼ਟ ਧਰਮ, ਦ੍ਰਿੜ੍ਹ ਕਰਮ, ਜ਼ਖ਼ਮ ਤੋਂ ਰਹਿਤ ਹੋਂਦ ਅਤੇ ਦਾਤਾਂ ਦਾ ਭਾਵ ਇਕੱਠਾ ਹੈ। ਸਮਰੱਥਾ ਦੀ ਉਸਤਤ ਮਹਾਨ ਦਾਤਾਰ ਉੱਤੇ ਆ ਟਿਕਦੀ ਹੈ।"
+        },
+        "lineIds": [
+          "0SPR",
+          "41TE",
+          "B6L0",
+          "7NF9"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "This section ends with an order beyond our sight, resolute action, invulnerability and giving. Power culminates in the praise of the great Giver, not in a description of human stubbornness.",
+          "pa": "ਇਸ ਭਾਗ ਦੇ ਅੰਤ ਵਿੱਚ ਅਦ੍ਰਿਸ਼ਟ ਧਰਮ, ਦ੍ਰਿੜ੍ਹ ਕਰਮ, ਜ਼ਖ਼ਮ ਤੋਂ ਰਹਿਤ ਹੋਂਦ ਅਤੇ ਦਾਤਾਂ ਦਾ ਭਾਵ ਇਕੱਠਾ ਹੈ। ਸਮਰੱਥਾ ਦੀ ਉਸਤਤ ਮਹਾਨ ਦਾਤਾਰ ਉੱਤੇ ਆ ਟਿਕਦੀ ਹੈ। ਇਹ ਮਨੁੱਖੀ ਅੜੀ ਦਾ ਬਿਆਨ ਨਹੀਂ।"
+        },
+        "lineIds": [
+          "0SPR",
+          "41TE",
+          "B6L0",
+          "7NF9"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199"
+        ]
+      },
+      "beforeCanonicalSha256": "d9e5da9ce6dfff8cab76e0e4fbffffae11d7b023e53b976e0613ec68fdca4de6",
+      "afterCanonicalSha256": "c8011f26a6f82241578624b99bdf4b2a9f15e96c5cd17a072a0855897c9fe073"
+    },
+    {
+      "kind": "WORD_NOTE_ADDED",
+      "groupId": "ABN",
+      "sectionId": "chhand-162",
+      "jsonPointer": "/wordNotes/5",
+      "findingIds": [
+        "5.3"
+      ],
+      "lineId": "ER1K",
+      "term": "ਅਮੰਡ",
+      "before": null,
+      "after": {
+        "lineId": "ER1K",
+        "term": "ਅਮੰਡ",
+        "meaning": {
+          "en": "Selected from Sahib Singh: needing no adornment. Aaeenaa’s chhand 162 footnote instead emphasizes being unappointed; its chhand 165 footnote offers particular glory or inability to be torn apart. These are different contextual analyses of the same spelling.",
+          "pa": "ਚੁਣਿਆ ਭਾਵ ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਸਜਾਵਟ ਦੀ ਲੋੜ ਨਾ ਹੋਣਾ ਹੈ। ਆਇਨਾ ਦੇ ਛੰਦ 162 ਦੇ ਪੈਰ-ਨੋਟ ਵਿੱਚ ਕਿਸੇ ਵੱਲੋਂ ਨਾ ਥਾਪਿਆ ਹੋਣਾ ਹੈ; ਛੰਦ 165 ਵਿੱਚ ਖ਼ਾਸ ਸ਼ੋਭਾ ਜਾਂ ਖੰਡ-ਖੰਡ ਨਾ ਕੀਤਾ ਜਾ ਸਕਣਾ ਹੈ। ਇੱਕੋ ਲਿਖਤ ਦੇ ਇਹ ਵੱਖਰੇ ਪ੍ਰਸੰਗੀ ਅਰਥ ਹਨ।"
+        },
+        "sourceIds": [
+          "original",
+          "sahib-singh-162-165-recheck",
+          "aaeenaa-162-165-recheck",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": null,
+      "afterCanonicalSha256": "afabc9dd2a73f7f27d448801169fed791679720963697ef88acc4be2fd7a7399"
+    },
+    {
+      "kind": "WORD_NOTE_ADDED",
+      "groupId": "ABN",
+      "sectionId": "chhand-165",
+      "jsonPointer": "/wordNotes/6",
+      "findingIds": [
+        "5.3"
+      ],
+      "lineId": "3YJM",
+      "term": "ਅਮੰਡ",
+      "before": null,
+      "after": {
+        "lineId": "3YJM",
+        "term": "ਅਮੰਡ",
+        "meaning": {
+          "en": "Following Sahib Singh, the selected meaning is freedom from any need for adornment. Aaeenaa’s footnote instead gives particular glory, or immunity to being torn into pieces. At chhand 162 Aaeenaa develops the word through being unappointed, while Sahib Singh again gives the adornment sense.",
+          "pa": "ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਚੁਣਿਆ ਅਰਥ ਸਜਾਵਟ ਦੀ ਲੋੜ ਤੋਂ ਪਰੇ ਹੋਣਾ ਹੈ। ਆਇਨਾ ਦਾ ਪੈਰ-ਨੋਟ ਖ਼ਾਸ ਸ਼ੋਭਾ ਜਾਂ ਖੰਡ-ਖੰਡ ਨਾ ਕੀਤਾ ਜਾ ਸਕਣ ਦਾ ਹੋਰ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਛੰਦ 162 ਵਿੱਚ ਆਇਨਾ ਕਿਸੇ ਵੱਲੋਂ ਨਾ ਥਾਪਿਆ ਹੋਣਾ ਦੱਸਦਾ ਹੈ, ਜਦਕਿ ਸਾਹਿਬ ਸਿੰਘ ਉੱਥੇ ਵੀ ਸਜਾਵਟ ਵਾਲਾ ਅਰਥ ਲੈਂਦੇ ਹਨ।"
+        },
+        "sourceIds": [
+          "original",
+          "sahib-singh-162-165-recheck",
+          "aaeenaa-162-165-recheck",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": null,
+      "afterCanonicalSha256": "e98bb61a0968ab6b43d717aa9a85ccc2d0714350f896fb7bc56c1e7bcaa08ad1"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "8Y8",
+      "sectionId": "chhand-183",
+      "jsonPointer": "/sections/13/deep/0",
+      "findingIds": [
+        "5.4"
+      ],
+      "level": "deep",
+      "index": 0,
+      "lineIds": [
+        "19Z6",
+        "GHF1",
+        "4LPE",
+        "8ZM6"
+      ],
+      "before": {
+        "text": {
+          "en": "The first two line meanings follow Sahib Singh’s compound analyses: ਅਕਲੰ ਕ੍ਰਿਤ as a being free from stain and ਸਰਬਾ ਕ੍ਰਿਤ as complete being. Aaeenaa’s page offers different analyses, linking the first to intellect or freedom from ਕਲਾ and the second to making all. The maker-of-all reading also relates naturally to the next ਕਰਤਾ ਕਰ, but it is recorded as an alternative rather than made indistinguishable from completeness. The last two lines intensify agency: creator of creators and destroyer of destroyers. Commentaries may illustrate these powers with Brahma and Shiva; those illustrative names are not substituted into the pinned rows. Wholeness, freedom from stain and sovereignty over subordinate powers form the selected reading of the stanza.",
+          "pa": "ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਜੋੜ-ਵਿਆਖਿਆ ਲਈ ਹੈ: ਅਕਲੰ ਕ੍ਰਿਤ ਦਾਗ਼ ਤੋਂ ਰਹਿਤ ਸਰੂਪ ਅਤੇ ਸਰਬਾ ਕ੍ਰਿਤ ਸੰਪੂਰਨ ਸਰੂਪ। ਆਇਨਾ ਦੇ ਪੰਨੇ ਉੱਤੇ ਹੋਰ ਵਿਸ਼ਲੇਸ਼ਣ ਹਨ: ਪਹਿਲੇ ਨੂੰ ਅਕਲ ਜਾਂ ਕਲਾ ਤੋਂ ਪਰੇ ਹੋਣ ਅਤੇ ਦੂਜੇ ਨੂੰ ਸਭ ਕੁਝ ਬਣਾਉਣ ਨਾਲ ਜੋੜਿਆ ਹੈ। ਸਭ ਦੇ ਰਚਨਹਾਰ ਵਾਲਾ ਭਾਵ ਅਗਲੇ ਕਰਤਾ ਕਰ ਨਾਲ ਵੀ ਜੁੜਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਸੰਪੂਰਨਤਾ ਦਾ ਬਿਲਕੁਲ ਇੱਕੋ ਅਰਥ ਨਹੀਂ ਬਣਾਇਆ। ਅੰਤ ਦੀਆਂ ਤੁਕਾਂ ਕਰਤਾਰੀ ਨੂੰ ਹੋਰ ਉਭਾਰਦੀਆਂ ਹਨ: ਰਚਨਹਾਰਾਂ ਦਾ ਰਚਨਹਾਰ ਅਤੇ ਨਾਸ ਕਰਨ ਵਾਲਿਆਂ ਦਾ ਨਾਸ ਕਰਨਹਾਰ। ਟੀਕੇ ਬ੍ਰਹਮਾ ਅਤੇ ਸ਼ਿਵ ਦੀ ਉਦਾਹਰਨ ਦੇ ਸਕਦੇ ਹਨ; ਉਹ ਨਾਮ ਮੂਲ ਤੁਕਾਂ ਦੀ ਥਾਂ ਨਹੀਂ ਪਾਏ ਜਾਂਦੇ। ਸੰਪੂਰਨਤਾ, ਨਿਰਦਾਗ਼ ਹੋਂਦ ਅਤੇ ਦੂਜੀਆਂ ਸ਼ਕਤੀਆਂ ਉੱਤੇ ਪ੍ਰਭੁਤਾ ਚੁਣੀ ਪੜ੍ਹਤ ਨੂੰ ਜੋੜਦੇ ਹਨ।"
+        },
+        "lineIds": [
+          "19Z6",
+          "GHF1",
+          "4LPE",
+          "8ZM6"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "The first two line meanings follow Sahib Singh’s compound analyses: ਅਕਲੰ ਕ੍ਰਿਤ as a being free from stain and ਸਰਬਾ ਕ੍ਰਿਤ as complete being. Aaeenaa’s page offers different analyses, linking the first to intellect or freedom from ਕਲਾ and the second to making all. The maker-of-all reading also relates naturally to the next ਕਰਤਾ ਕਰ, but it is recorded as an alternative rather than made indistinguishable from completeness. The last two lines intensify agency: creator of creators and destroyer of destroyers. Commentaries may illustrate these powers with Brahma and Shiva; those illustrative names are not substituted into the pinned rows. Wholeness, freedom from stain and sovereignty over subordinate powers form the selected reading of the stanza.",
+          "pa": "ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਜੋੜ-ਵਿਆਖਿਆ ਲਈ ਗਈ ਹੈ: ਅਕਲੰ ਕ੍ਰਿਤ ਦਾਗ਼ ਤੋਂ ਰਹਿਤ ਸਰੂਪ ਅਤੇ ਸਰਬਾ ਕ੍ਰਿਤ ਸੰਪੂਰਨ ਸਰੂਪ। ਆਇਨਾ ਦੇ ਪੰਨੇ ਉੱਤੇ ਹੋਰ ਵਿਸ਼ਲੇਸ਼ਣ ਹਨ: ਪਹਿਲੇ ਨੂੰ ਅਕਲ ਜਾਂ ਕਲਾ ਤੋਂ ਪਰੇ ਹੋਣ ਅਤੇ ਦੂਜੇ ਨੂੰ ਸਭ ਕੁਝ ਬਣਾਉਣ ਨਾਲ ਜੋੜਿਆ ਹੈ। ਸਭ ਦੇ ਰਚਨਹਾਰ ਵਾਲਾ ਭਾਵ ਅਗਲੇ ਕਰਤਾ ਕਰ ਨਾਲ ਵੀ ਜੁੜਦਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਸੰਪੂਰਨਤਾ ਦਾ ਬਿਲਕੁਲ ਇੱਕੋ ਅਰਥ ਨਹੀਂ ਬਣਾਇਆ। ਅੰਤ ਦੀਆਂ ਤੁਕਾਂ ਕਰਤਾਰੀ ਨੂੰ ਹੋਰ ਉਭਾਰਦੀਆਂ ਹਨ: ਰਚਨਹਾਰਾਂ ਦਾ ਰਚਨਹਾਰ ਅਤੇ ਨਾਸ ਕਰਨ ਵਾਲਿਆਂ ਦਾ ਨਾਸ ਕਰਨਹਾਰ। ਟੀਕੇ ਬ੍ਰਹਮਾ ਅਤੇ ਸ਼ਿਵ ਦੀ ਉਦਾਹਰਨ ਦੇ ਸਕਦੇ ਹਨ; ਉਹ ਨਾਮ ਮੂਲ ਤੁਕਾਂ ਦੀ ਥਾਂ ਨਹੀਂ ਪਾਏ ਜਾਂਦੇ। ਸੰਪੂਰਨਤਾ, ਨਿਰਦਾਗ਼ ਹੋਂਦ ਅਤੇ ਦੂਜੀਆਂ ਸ਼ਕਤੀਆਂ ਉੱਤੇ ਪ੍ਰਭੁਤਾ ਚੁਣੀ ਪੜ੍ਹਤ ਨੂੰ ਜੋੜਦੇ ਹਨ।"
+        },
+        "lineIds": [
+          "19Z6",
+          "GHF1",
+          "4LPE",
+          "8ZM6"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-161-184",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": "c8f555a9db8357b41c8b90a8a3387de75454e1f37cd310162ba87d9bf079a578",
+      "afterCanonicalSha256": "64ca0501ec49a32e93a43f74ced076700d086f34927ef43e6bcd097a4ad48813"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "GF1",
+      "sectionId": "chhand-189",
+      "jsonPointer": "/sections/1/deep/0",
+      "findingIds": [
+        "5.1"
+      ],
+      "level": "deep",
+      "index": 0,
+      "lineIds": [
+        "QQUS",
+        "13ZF",
+        "D2LE",
+        "BSB0"
+      ],
+      "before": {
+        "text": {
+          "en": "After the long paired salutations, the language contracts sharply. Each line is a brief Divine epithet, but the four are not interchangeable. ਅਜੈ concerns defeat, ਅਲੈ dissolution, ਅਭੈ fear, and ਅਬੈ death. Their shared negative shape removes four ordinary limits while preserving the differences between them. The shorter form does not make the content less substantial; it lets the reader dwell on one description at a time. The heading is retained as the traditional name of the verse form, without turning it into an unverified rule about modern pronunciation or reading speed. Here ਅਬੈ follows Sahib Singh’s death-related explanation. Aaeenaa gives freedom from change, while at chhand 135 its limb-related explanation was selected. The repeated spelling therefore does not by itself establish one uncontested analysis at every occurrence. These specific sources and selections are now listed in the word notes.",
+          "pa": "ਲੰਮੀਆਂ ਜੋੜੀਆਂ ਨਮਸਕਾਰਾਂ ਤੋਂ ਬਾਅਦ ਭਾਸ਼ਾ ਬਹੁਤ ਛੋਟੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਹਰ ਪੰਕਤੀ ਪ੍ਰਭੂ ਲਈ ਇੱਕ ਛੋਟਾ ਬੋਲ ਹੈ, ਪਰ ਚਾਰੇ ਇੱਕੋ ਅਰਥ ਨਹੀਂ। ਅਜੈ ਹਾਰ ਨਾਲ, ਅਲੈ ਨਾਸ ਨਾਲ, ਅਭੈ ਡਰ ਨਾਲ ਅਤੇ ਅਬੈ ਮੌਤ ਨਾਲ ਸੰਬੰਧ ਰੱਖਦਾ ਹੈ। ਨਕਾਰ ਵਾਲੀ ਬਣਤਰ ਆਮ ਹੱਦਾਂ ਹਟਾਉਂਦੀ ਹੈ ਪਰ ਉਨ੍ਹਾਂ ਦਾ ਫ਼ਰਕ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ। ਛੋਟਾ ਰੂਪ ਅਰਥ ਨੂੰ ਹਲਕਾ ਨਹੀਂ ਕਰਦਾ; ਹਰ ਬੋਲ ਉੱਤੇ ਟਿਕਣ ਦਾ ਮੌਕਾ ਦੇਂਦਾ ਹੈ। ਸਿਰਲੇਖ ਰਵਾਇਤੀ ਛੰਦ-ਨਾਮ ਵਜੋਂ ਕਾਇਮ ਹੈ। ਇੱਥੇ ਅਬੈ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਮੌਤ ਤੋਂ ਪਰੇ ਵਾਲਾ ਭਾਵ ਲਿਆ ਹੈ। ਆਇਨਾ ਬਦਲਾਅ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦਿੰਦਾ ਹੈ, ਜਦਕਿ ਛੰਦ 135 ਵਿੱਚ ਉਸ ਦਾ ਅੰਗਾਂ ਤੋਂ ਰਹਿਤ ਅਰਥ ਚੁਣਿਆ ਸੀ। ਇੱਕੋ ਲਿਖਤ ਹੋਣ ਨਾਲ ਹਰ ਥਾਂ ਇੱਕੋ ਨਿਰਵਿਵਾਦ ਵਿਸ਼ਲੇਸ਼ਣ ਸਿੱਧ ਨਹੀਂ ਹੁੰਦਾ। ਇਹ ਸਰੋਤ ਅਤੇ ਚੋਣਾਂ ਸ਼ਬਦ-ਨੋਟਾਂ ਵਿੱਚ ਵੀ ਦਰਜ ਹਨ।"
+        },
+        "lineIds": [
+          "QQUS",
+          "13ZF",
+          "D2LE",
+          "BSB0"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-185-199",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "After the long paired salutations, the language contracts sharply. Each line is a brief Divine epithet, but the four are not interchangeable. ਅਜੈ concerns defeat, ਅਲੈ dissolution, ਅਭੈ fear, and ਅਬੈ death. Their shared negative shape removes four ordinary limits while preserving the differences between them. The shorter form does not make the content less substantial; it lets the reader dwell on one description at a time. The heading is retained as the traditional name of the verse form, without turning it into an unverified rule about modern pronunciation or reading speed. Here ਅਬੈ follows Sahib Singh’s death-related explanation. Aaeenaa gives freedom from change, while at chhand 135 its limb-related explanation was selected. The repeated spelling therefore does not by itself establish one uncontested analysis at every occurrence. These specific sources and selections are now listed in the word notes.",
+          "pa": "ਲੰਮੀਆਂ ਜੋੜੀਆਂ ਨਮਸਕਾਰਾਂ ਤੋਂ ਬਾਅਦ ਭਾਸ਼ਾ ਬਹੁਤ ਛੋਟੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਹਰ ਪੰਕਤੀ ਪ੍ਰਭੂ ਲਈ ਇੱਕ ਛੋਟਾ ਬੋਲ ਹੈ, ਪਰ ਚਾਰੇ ਇੱਕੋ ਅਰਥ ਨਹੀਂ। ਅਜੈ ਹਾਰ ਨਾਲ, ਅਲੈ ਨਾਸ ਨਾਲ, ਅਭੈ ਡਰ ਨਾਲ ਅਤੇ ਅਬੈ ਮੌਤ ਨਾਲ ਸੰਬੰਧ ਰੱਖਦਾ ਹੈ। ਨਕਾਰ ਵਾਲੀ ਬਣਤਰ ਆਮ ਹੱਦਾਂ ਹਟਾਉਂਦੀ ਹੈ ਪਰ ਉਨ੍ਹਾਂ ਦਾ ਫ਼ਰਕ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ। ਛੋਟਾ ਰੂਪ ਅਰਥ ਨੂੰ ਹਲਕਾ ਨਹੀਂ ਕਰਦਾ; ਹਰ ਬੋਲ ਉੱਤੇ ਟਿਕਣ ਦਾ ਮੌਕਾ ਦੇਂਦਾ ਹੈ। ਸਿਰਲੇਖ ਰਵਾਇਤੀ ਛੰਦ-ਨਾਮ ਵਜੋਂ ਕਾਇਮ ਹੈ। ਇਸ ਨੂੰ ਅਜੋਕੇ ਉਚਾਰਨ ਜਾਂ ਪਾਠ ਦੀ ਰਫ਼ਤਾਰ ਬਾਰੇ ਕਿਸੇ ਬਿਨਾ-ਪਰਖੇ ਨਿਯਮ ਵਿੱਚ ਨਹੀਂ ਬਦਲਿਆ ਗਿਆ। ਇੱਥੇ ਅਬੈ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਮੌਤ ਤੋਂ ਪਰੇ ਵਾਲਾ ਭਾਵ ਲਿਆ ਹੈ। ਆਇਨਾ ਬਦਲਾਅ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦਿੰਦਾ ਹੈ, ਜਦਕਿ ਛੰਦ 135 ਵਿੱਚ ਉਸ ਦਾ ਅੰਗਾਂ ਤੋਂ ਰਹਿਤ ਅਰਥ ਚੁਣਿਆ ਸੀ। ਇੱਕੋ ਲਿਖਤ ਹੋਣ ਨਾਲ ਹਰ ਥਾਂ ਇੱਕੋ ਨਿਰਵਿਵਾਦ ਵਿਸ਼ਲੇਸ਼ਣ ਸਿੱਧ ਨਹੀਂ ਹੁੰਦਾ। ਇਹ ਸਰੋਤ ਅਤੇ ਚੋਣਾਂ ਸ਼ਬਦ-ਨੋਟਾਂ ਵਿੱਚ ਵੀ ਦਰਜ ਹਨ।"
+        },
+        "lineIds": [
+          "QQUS",
+          "13ZF",
+          "D2LE",
+          "BSB0"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-185-199",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": "893fef326affe67c428be9c80a39d696de32f4c624cf219c9429b3fbee6cf2f4",
+      "afterCanonicalSha256": "1e5a60a99a83e58652d6e35042792094792f9a5051cb640f13191a17a2539065"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "GF1",
+      "sectionId": "chhand-191",
+      "jsonPointer": "/sections/3/deep/0",
+      "findingIds": [
+        "5.5"
+      ],
+      "level": "deep",
+      "index": 0,
+      "lineIds": [
+        "CF29",
+        "HYAX",
+        "RL6K",
+        "4A6S"
+      ],
+      "before": {
+        "text": {
+          "en": "The stanza moves through three familiar human relations: being vulnerable to another's force, being known through sight, and needing nourishment. ਅਗੰਜ and ਅਭੰਜ address force in two ways, defeat and breakage. ਅਲੱਖ then shifts the issue from power to perception. ਅਭੱਖ makes a further turn toward dependence on food. The four terms therefore should not be flattened into one general claim of strength. Their sequence praises a being whose existence is not maintained by the conditions under which embodied creatures live. Human beings remain embodied and dependent, even while addressing that freedom in devotion. This follows Sahib Singh’s food-independent reading of ਅਭੱਖ. Aaeenaa instead associates the word with what speech cannot express. The difference is lexical and should remain visible rather than being presented as a single settled gloss. The sight-related explanation of ਅਲੱਖ is also explicit in Sahib Singh; Aaeenaa broadens it to what understanding cannot encompass. The present distinction between sight and speech therefore reflects the selected witness, while the alternative remains available in its own named note.",
+          "pa": "ਛੰਦ ਮਨੁੱਖ ਦੇ ਤਿੰਨ ਜਾਣੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਦੂਜੇ ਦੀ ਤਾਕਤ ਦੀ ਪਕੜ, ਨਜ਼ਰ ਰਾਹੀਂ ਪਛਾਣ ਅਤੇ ਖੁਰਾਕ ਦੀ ਲੋੜ। ਅਗੰਜ ਅਤੇ ਅਭੰਜ ਤਾਕਤ ਦੇ ਦੋ ਪਾਸੇ—ਹਾਰ ਅਤੇ ਟੁੱਟਣ—ਦੱਸਦੇ ਹਨ। ਅਲੱਖ ਨਜ਼ਰ ਦੀ ਪਕੜ ਵੱਲ ਮੋੜ ਹੈ। ਅਭੱਖ ਖੁਰਾਕ ਦੀ ਨਿਰਭਰਤਾ ਵੱਲ ਹੋਰ ਮੋੜ ਹੈ। ਇਸ ਲਈ ਚਾਰੇ ਨੂੰ ਕੇਵਲ ਬਲਵਾਨ ਦਾ ਇੱਕੋ ਅਰਥ ਨਹੀਂ ਦੇਣਾ। ਪ੍ਰਭੂ ਦੀ ਹੋਂਦ ਜੀਵਾਂ ਵਾਲੀਆਂ ਲੋੜਾਂ ਨਾਲ ਨਹੀਂ ਚੱਲਦੀ; ਬੰਦਗੀ ਕਰਦਾ ਮਨੁੱਖ ਫਿਰ ਵੀ ਸਰੀਰ ਅਤੇ ਆਸਰਿਆਂ ਵਾਲਾ ਜੀਵ ਹੈ। ਅਭੱਖ ਲਈ ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਖੁਰਾਕ ਦੀ ਮੁਥਾਜੀ ਤੋਂ ਪਰੇ ਵਾਲਾ ਅਰਥ ਲਿਆ ਹੈ। ਆਇਨਾ ਇਸ ਨੂੰ ਬੋਲ ਕੇ ਪੂਰਾ ਨਾ ਕਹਿ ਸਕਣ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਸ਼ਬਦ-ਅਰਥ ਦਾ ਫ਼ਰਕ ਹੈ; ਇਸ ਨੂੰ ਇੱਕੋ ਨਿਸ਼ਚਿਤ ਅਰਥ ਵਾਂਗ ਪੇਸ਼ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ। ਅਲੱਖ ਦਾ ਨਜ਼ਰ ਨਾਲ ਜੁੜਿਆ ਅਰਥ ਵੀ ਸਾਹਿਬ ਸਿੰਘ ਵਿੱਚ ਸਪਸ਼ਟ ਹੈ; ਆਇਨਾ ਇਸ ਨੂੰ ਸਮਝ ਦੀ ਪਕੜ ਤੋਂ ਪਰੇ ਹੋਣ ਵੱਲ ਵਧਾਉਂਦਾ ਹੈ। ਇਸ ਲਈ ਇੱਥੇ ਨਜ਼ਰ ਅਤੇ ਬੋਲ ਦਾ ਫ਼ਰਕ ਚੁਣੇ ਟੀਕੇ ਅਨੁਸਾਰ ਹੈ, ਅਤੇ ਹੋਰ ਭਾਵ ਆਪਣੇ ਨਾਮ ਵਾਲੇ ਨੋਟ ਵਿੱਚ ਕਾਇਮ ਹੈ।"
+        },
+        "lineIds": [
+          "CF29",
+          "HYAX",
+          "RL6K",
+          "4A6S"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-185-199",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "The stanza moves through three familiar human relations: being vulnerable to another's force, being known through sight, and needing nourishment. ਅਗੰਜ and ਅਭੰਜ address force in two ways, defeat and breakage. ਅਲੱਖ then shifts the issue from power to perception. ਅਭੱਖ makes a further turn toward dependence on food. The four terms therefore should not be flattened into one general claim of strength. Their sequence praises a being whose existence is not maintained by the conditions under which embodied creatures live. Human beings remain embodied and dependent, even while addressing that freedom in devotion. This follows Sahib Singh’s food-independent reading of ਅਭੱਖ. Aaeenaa instead associates the word with what speech cannot express. The difference is lexical and should remain visible rather than being presented as a single settled gloss. The sight-related explanation of ਅਲੱਖ is also explicit in Sahib Singh; Aaeenaa broadens it to what understanding cannot encompass. The present distinction between sight and speech therefore reflects the selected witness, while the alternative remains available in its own named note.",
+          "pa": "ਛੰਦ ਮਨੁੱਖ ਦੇ ਤਿੰਨ ਜਾਣੇ ਰਿਸ਼ਤਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਦੂਜੇ ਦੀ ਤਾਕਤ ਦੀ ਪਕੜ, ਨਜ਼ਰ ਰਾਹੀਂ ਪਛਾਣ ਅਤੇ ਖੁਰਾਕ ਦੀ ਲੋੜ। ਅਗੰਜ ਅਤੇ ਅਭੰਜ ਤਾਕਤ ਦੇ ਦੋ ਪਾਸੇ—ਹਾਰ ਅਤੇ ਟੁੱਟਣ—ਦੱਸਦੇ ਹਨ। ਅਲੱਖ ਨਜ਼ਰ ਦੀ ਪਕੜ ਵੱਲ ਮੋੜ ਹੈ। ਅਭੱਖ ਖੁਰਾਕ ਦੀ ਨਿਰਭਰਤਾ ਵੱਲ ਹੋਰ ਮੋੜ ਹੈ। ਇਸ ਲਈ ਚਾਰੇ ਨੂੰ ਕੇਵਲ ਬਲਵਾਨ ਦਾ ਇੱਕੋ ਅਰਥ ਨਹੀਂ ਦੇਣਾ। ਪ੍ਰਭੂ ਦੀ ਹੋਂਦ ਜੀਵਾਂ ਵਾਲੀਆਂ ਲੋੜਾਂ ਨਾਲ ਨਹੀਂ ਚੱਲਦੀ; ਬੰਦਗੀ ਕਰਦਾ ਮਨੁੱਖ ਫਿਰ ਵੀ ਸਰੀਰ ਅਤੇ ਆਸਰਿਆਂ ਵਾਲਾ ਜੀਵ ਹੈ। ਅਭੱਖ ਲਈ ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਖੁਰਾਕ ਦੀ ਮੁਹਤਾਜੀ ਤੋਂ ਪਰੇ ਵਾਲਾ ਅਰਥ ਲਿਆ ਹੈ। ਆਇਨਾ ਇਸ ਨੂੰ ਬੋਲ ਕੇ ਪੂਰਾ ਨਾ ਕਹਿ ਸਕਣ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਸ਼ਬਦ-ਅਰਥ ਦਾ ਫ਼ਰਕ ਹੈ; ਇਸ ਨੂੰ ਇੱਕੋ ਨਿਸ਼ਚਿਤ ਅਰਥ ਵਾਂਗ ਪੇਸ਼ ਨਹੀਂ ਕਰਨਾ ਚਾਹੀਦਾ। ਅਲੱਖ ਦਾ ਨਜ਼ਰ ਨਾਲ ਜੁੜਿਆ ਅਰਥ ਵੀ ਸਾਹਿਬ ਸਿੰਘ ਵਿੱਚ ਸਪਸ਼ਟ ਹੈ; ਆਇਨਾ ਇਸ ਨੂੰ ਸਮਝ ਦੀ ਪਕੜ ਤੋਂ ਪਰੇ ਹੋਣ ਵੱਲ ਵਧਾਉਂਦਾ ਹੈ। ਇਸ ਲਈ ਇੱਥੇ ਨਜ਼ਰ ਅਤੇ ਬੋਲ ਦਾ ਫ਼ਰਕ ਚੁਣੇ ਟੀਕੇ ਅਨੁਸਾਰ ਹੈ, ਅਤੇ ਹੋਰ ਭਾਵ ਆਪਣੇ ਨਾਮ ਵਾਲੇ ਨੋਟ ਵਿੱਚ ਕਾਇਮ ਹੈ।"
+        },
+        "lineIds": [
+          "CF29",
+          "HYAX",
+          "RL6K",
+          "4A6S"
+        ],
+        "sourceIds": [
+          "original",
+          "project-jaap-teaching",
+          "aaeenaa-185-199",
+          "sahib-singh-133-199",
+          "aaeenaa-series-provenance"
+        ]
+      },
+      "beforeCanonicalSha256": "c23b594667e7c721d9ac2d5a20d2d40c3bc12127877ef4f6e702f032c10083f1",
+      "afterCanonicalSha256": "8cad3181e7481e8e626a1f67d6dc9eb64105a30be51641e3a885440971da374f"
+    }
+  ],
+  "sourceMetadataChanges": [
+    {
+      "kind": "SCOPED_SOURCE_RECORDS_ADDED",
+      "groupId": "SS2",
+      "newSources": [
+        {
+          "id": "aaeenaa-136-recheck",
+          "kind": "COMMENTARY",
+          "label": "Aaeenaa / Sikh Translations: focused Chhand 136 detachment reading",
+          "url": "https://www.sikhtranslations.com/chh-3/",
+          "locator": "Chhand 136, lines 41–50, including the four epithets and footnotes: ਉਦਾਸ is explained as detachment. Directly read for this note; this does not replace the earlier complete-article inspection record.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        },
+        {
+          "id": "sahib-singh-136-recheck",
+          "kind": "COMMENTARY",
+          "label": "Professor Sahib Singh, Sri Jaap Sahib Steek: focused Chhand 136 page-image recheck",
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "One-based PDF 94 / printed 93: full Chhand 136 ਪਦ ਅਰਥ and ਅਰਥ. ਉਦਾਸ is explained through ਉਪਰਾਮ and freedom from worry. The local four-word sequence and the full explanation were read directly.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        }
+      ]
+    },
+    {
+      "kind": "SCOPED_SOURCE_RECORDS_ADDED",
+      "groupId": "LFH",
+      "newSources": [
+        {
+          "id": "aaeenaa-155-recheck",
+          "kind": "COMMENTARY",
+          "label": "Aaeenaa / Sikh Translations: Chhand 155 main explanation and distinct footnote",
+          "url": "https://www.sikhtranslations.com/chh-4/",
+          "locator": "Chhand 155, lines 111–121: the main English explanation at 114–115 gives great mastery; footnote 4 at 117 supplies the auspicious-conjunction title. Both inspected directly, and their respective roles distinguished in the word note.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        },
+        {
+          "id": "sahib-singh-155-recheck",
+          "kind": "COMMENTARY",
+          "label": "Professor Sahib Singh, Sri Jaap Sahib Steek: focused Chhand 155 page-image recheck",
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "One-based PDF 101 / printed 100, Chhand 155 ਪਦ ਅਰਥ and full ਅਰਥ: ਕਿਰਾਂ is explained through ਐਸ਼੍ਵਰਜ and ਪ੍ਰਤਾਪ, and the Divine as possessing great majesty. Directly read alongside Aaeenaa’s main explanation and footnote.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        }
+      ]
+    },
+    {
+      "kind": "PARAGRAPH_SOURCE_IDS_ONLY",
+      "groupId": "ABN",
+      "sectionId": "chhand-162",
+      "jsonPointer": "/sections/2/detailed/3",
+      "beforeSourceIds": [
+        "original",
+        "project-jaap-teaching",
+        "aaeenaa-161-184",
+        "sahib-singh-133-199"
+      ],
+      "afterSourceIds": [
+        "original",
+        "project-jaap-teaching",
+        "aaeenaa-161-184",
+        "sahib-singh-133-199",
+        "sahib-singh-162-165-recheck",
+        "aaeenaa-162-165-recheck"
+      ],
+      "findingIds": [
+        "5.3"
+      ]
+    },
+    {
+      "kind": "PARAGRAPH_SOURCE_IDS_ONLY",
+      "groupId": "ABN",
+      "sectionId": "chhand-165",
+      "jsonPointer": "/sections/5/detailed/0",
+      "beforeSourceIds": [
+        "original",
+        "project-jaap-teaching",
+        "aaeenaa-161-184",
+        "sahib-singh-133-199"
+      ],
+      "afterSourceIds": [
+        "original",
+        "project-jaap-teaching",
+        "aaeenaa-161-184",
+        "sahib-singh-133-199",
+        "sahib-singh-162-165-recheck",
+        "aaeenaa-162-165-recheck"
+      ],
+      "findingIds": [
+        "5.3"
+      ]
+    },
+    {
+      "kind": "SCOPED_SOURCE_RECORDS_ADDED",
+      "groupId": "ABN",
+      "newSources": [
+        {
+          "id": "sahib-singh-162-165-recheck",
+          "kind": "COMMENTARY",
+          "label": "Professor Sahib Singh, Sri Jaap Sahib Steek: focused direct page-image recheck for ਅਮੰਡ and ਅਭੰਡ",
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "One-based PDF 103–105 / printed 102–104 inspected directly. Chhand 162 begins on PDF 103 and its ਪਦ ਅਰਥ continues at the top of PDF 104: ਅਮੰਡ is explained through no need for adornment. PDF 105, Chhand 165 ਪਦ ਅਰਥ and full ਅਰਥ, repeats that sense and explicitly explains ਭੰਡ as woman and ਅਭੰਡ as freedom from birth through a woman. This is a focused reinspection; the earlier broad inspection record is preserved separately.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        },
+        {
+          "id": "aaeenaa-162-165-recheck",
+          "kind": "COMMENTARY",
+          "label": "Aaeenaa / Sikh Translations: focused reading of 162 and 165, including their footnotes",
+          "url": "https://www.sikhtranslations.com/chh-5/",
+          "locator": "Chhand 162, lines 27–30: the footnote develops unappointedness. Chhand 165, lines 51–63: the ਅਮੰਡ footnote gives particular glory or inability to be torn apart; the ਅਭੰਡ alternative concerns undivided/uniform being and freedom from reproach. Lines 105–116 at 170 were also read for the resolute-action context. This is the publisher’s mediated English presentation, not direct inspection of Bhai Vir Singh’s printed Punjabi original.",
+          "inspection": "AUTHOR_REPORTS_INSPECTED",
+          "inspectedAt": "2026-11-29T19:18:01.000Z"
+        }
+      ]
+    }
+  ],
+  "heldLegacyProposal": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/legacy-jaap165-correction-proposal.json",
+    "status": "HELD_NOT_APPLIED",
+    "beforeFileSha256": "8a6e976d29d94d2b45551ee728baf6de92eeea4e71499abdf790231c6ddc9ff4",
+    "afterFileSha256": "aaeaa46b051fdfc68023e10dcd247878ae65d8e3edf605d113b0568158680b12",
+    "beforeCanonicalSha256": "6d1c42298e4e1f5c4ce347d238786830ceb79e16391e30193e04fcd93bb429b1",
+    "afterCanonicalSha256": "fc8f6daaa75160166e71633c63f717283479e73825b0b549379460e2dcb9441b",
+    "beforeInMemoryProposedLegacySha256": "a495d412f4123fad15138e2a2235a0a3a76ca6c5d141e531e82e54435d88a23c",
+    "afterInMemoryProposedLegacySha256": "f68ab494400196ecb67a6a85cfd0ef10a4ce3b420556f9cd10ae92f7c56119bf",
+    "inMemoryHashDefinition": "SHA256 of UTF-8 JSON.stringify-compatible compact JSON of the legacy document after all seven proposed replacements, preserving object insertion order; no file containing that simulated legacy document is written.",
+    "allSevenExactOldValueGuardsUnchanged": true,
+    "allSevenAppliedFlagsFalse": true,
+    "reviewAndHeldControlsUnchanged": true,
+    "changes": [
+      {
+        "jsonPointer": "/proposedReplacements/2",
+        "legacyTarget": "/unitLessons/jaap|jaap165/study/closeReading",
+        "findingIds": [
+          "5.3"
+        ],
+        "beforeProposedText": "The stanza alternates ਜਲ ਥਲ with ਦਿਸ ਵਿਸ: water and land, then directions and the intervening quarters. The same spatial scope is retained in both occurrences. ਅਮੰਡ concerns independence from ornament; ਮਹੰਤ and ਬਿਅੰਤ add greatness and limitlessness. The difficult ਅਭੰਡ requires precise attribution. Sahib Singh explains ਭੰਡ as woman and takes the compound as freedom from birth through a woman. Aaeenaa gives a different explanation through uniform, undivided being and freedom from reproach. The main explanation follows Sahib Singh’s birthlessness reading; it says nothing against the dignity of women or embodied human birth. Neither interpretation changes the pinned word.",
+        "afterProposedText": "The stanza alternates ਜਲ ਥਲ with ਦਿਸ ਵਿਸ: water and land, then directions and the intervening quarters. The same spatial scope is retained in both occurrences. For ਅਮੰਡ, the selected meaning follows Sahib Singh: the One needs no adornment. Aaeenaa’s footnote instead gives particular glory, or immunity to being torn into pieces. These are distinct explanations; ਮਹੰਤ and ਬਿਅੰਤ then add greatness and limitlessness. The difficult ਅਭੰਡ requires precise attribution. Sahib Singh explains ਭੰਡ as woman and takes the compound as freedom from birth through a woman. Aaeenaa gives a different explanation through uniform, undivided being and freedom from reproach. The main explanation follows Sahib Singh’s birthlessness reading; it says nothing against the dignity of women or embodied human birth. Neither interpretation changes the pinned word.",
+        "beforeProposedValueUtf8Sha256": "5013e34f5fc3d03957556d4e9a9abbe9bfae33c484d78e3d31603f6822b7ef28",
+        "afterProposedValueUtf8Sha256": "16ca69af277ed3c18387026f9f8cc6103359752ebf2ec31f9fe5aa62d838a2ba"
+      },
+      {
+        "jsonPointer": "/proposedReplacements/3",
+        "legacyTarget": "/unitLessons/jaap|jaap165/study/closeReadingPa",
+        "findingIds": [
+          "5.3"
+        ],
+        "beforeProposedText": "ਛੰਦ ਜਲ ਥਲ ਤੋਂ ਦਿਸ ਵਿਸ ਵੱਲ ਵਾਰੀ-ਵਾਰੀ ਜਾਂਦਾ ਹੈ: ਪਾਣੀ ਅਤੇ ਧਰਤੀ, ਫਿਰ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿਚਕਾਰਲੀਆਂ ਨੁੱਕਰਾਂ। ਦਿਸ ਵਿਸ ਦਾ ਇੱਕੋ ਵਿਸਤਾਰ ਦੋਵਾਂ ਥਾਵਾਂ ਕਾਇਮ ਹੈ। ਅਮੰਡ ਸਜਾਵਟ ਦੀ ਮੁਹਤਾਜੀ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦੱਸਦਾ ਹੈ; ਮਹੰਤ ਅਤੇ ਬਿਅੰਤ ਮਹਾਨਤਾ ਅਤੇ ਬੇਹੱਦਤਾ ਜੋੜਦੇ ਹਨ। ਅਭੰਡ ਦਾ ਹਵਾਲਾ ਠੀਕ ਖੋਲ੍ਹਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਭੰਡ ਦਾ ਅਰਥ ਇਸਤ੍ਰੀ ਕਰਦੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਇਸਤ੍ਰੀ ਤੋਂ ਜਨਮ ਲੈਣ ਤੋਂ ਪਰੇ ਦੱਸਦੇ ਹਨ। ਆਇਨਾ ਇਕਰਸ, ਅਵੰਡ ਅਤੇ ਨਿੰਦਿਆ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਹੋਰ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਮੁੱਖ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਅਜਨਮਾ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਇਸਤ੍ਰੀਆਂ ਜਾਂ ਮਨੁੱਖੀ ਜਨਮ ਦਾ ਮਾਣ ਘੱਟ ਨਹੀਂ ਹੁੰਦਾ। ਮੂਲ ਸ਼ਬਦ ਕਾਇਮ ਹੈ।",
+        "afterProposedText": "ਛੰਦ ਜਲ ਥਲ ਤੋਂ ਦਿਸ ਵਿਸ ਵੱਲ ਵਾਰੀ-ਵਾਰੀ ਜਾਂਦਾ ਹੈ: ਪਾਣੀ ਅਤੇ ਧਰਤੀ, ਫਿਰ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿਚਕਾਰਲੀਆਂ ਨੁੱਕਰਾਂ। ਦਿਸ ਵਿਸ ਦਾ ਇੱਕੋ ਵਿਸਤਾਰ ਦੋਵਾਂ ਥਾਵਾਂ ਕਾਇਮ ਹੈ। ਅਮੰਡ ਦਾ ਚੁਣਿਆ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਸਜਾਵਟ ਦੀ ਲੋੜ ਨਾ ਹੋਣਾ ਹੈ। ਆਇਨਾ ਦਾ ਪੈਰ-ਨੋਟ ਇਸ ਦੀ ਥਾਂ ਖ਼ਾਸ ਸ਼ੋਭਾ ਜਾਂ ਖੰਡ-ਖੰਡ ਨਾ ਕੀਤਾ ਜਾ ਸਕਣਾ ਦੱਸਦਾ ਹੈ। ਇਹ ਵੱਖਰੇ ਅਰਥ ਹਨ; ਅੱਗੇ ਮਹੰਤ ਅਤੇ ਬਿਅੰਤ ਮਹਾਨਤਾ ਅਤੇ ਬੇਹੱਦਤਾ ਜੋੜਦੇ ਹਨ। ਅਭੰਡ ਦਾ ਹਵਾਲਾ ਠੀਕ ਖੋਲ੍ਹਣਾ ਜ਼ਰੂਰੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਭੰਡ ਦਾ ਅਰਥ ਇਸਤ੍ਰੀ ਕਰਦੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਇਸਤ੍ਰੀ ਤੋਂ ਜਨਮ ਲੈਣ ਤੋਂ ਪਰੇ ਦੱਸਦੇ ਹਨ। ਆਇਨਾ ਇਕਰਸ, ਅਵੰਡ ਅਤੇ ਨਿੰਦਿਆ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਹੋਰ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਮੁੱਖ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਅਜਨਮਾ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਇਸਤ੍ਰੀਆਂ ਜਾਂ ਮਨੁੱਖੀ ਜਨਮ ਦਾ ਮਾਣ ਘੱਟ ਨਹੀਂ ਹੁੰਦਾ। ਮੂਲ ਸ਼ਬਦ ਕਾਇਮ ਹੈ।",
+        "beforeProposedValueUtf8Sha256": "6549f51a2d54b7a83f620f710bd7885253b730c4c2f0b0a26ef02380aa853b83",
+        "afterProposedValueUtf8Sha256": "d73a8c79fb94fc713845a64efabb00c39656fc012b536db26cb2023f7efd888d"
+      }
+    ],
+    "metadataChanges": [
+      "updatedAt added",
+      "supplementalEvidence added",
+      "two proposedValueUtf8Sha256 values and inMemoryProposalCanonicalSha256 recomputed"
+    ]
+  },
+  "protectedFiles": [
+    {
+      "path": "nitnem/learning/course.complete.json",
+      "beforeSha256": "5f9f877b37e2e0dba58076cdf6bfb5ec9201b2b5f02619d7b52821ec12d0e10c",
+      "afterSha256": "5f9f877b37e2e0dba58076cdf6bfb5ec9201b2b5f02619d7b52821ec12d0e10c",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-revision-pack.txt",
+      "beforeSha256": "0e5c394289aee4b8db43c0e50a633076e7e5b5e94dad4b58c1dcb527b8a99fa2",
+      "afterSha256": "0e5c394289aee4b8db43c0e50a633076e7e5b5e94dad4b58c1dcb527b8a99fa2",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-author-response.json",
+      "beforeSha256": "5a0a2db0e3606b7e3d12f4c64db1e055fe081a5b889527711a45132e9b0e305e",
+      "afterSha256": "5a0a2db0e3606b7e3d12f4c64db1e055fe081a5b889527711a45132e9b0e305e",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-recheck-findings.md",
+      "beforeSha256": "737abce964290d27be250169033336214b0693a02026ab54012f15277211133b",
+      "afterSha256": "737abce964290d27be250169033336214b0693a02026ab54012f15277211133b",
+      "unchanged": true
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/research/dasam-jaap.json",
+      "beforeSha256": "9faa70bd9d7085c6e507f51893474796c41048c75a73428c0f8b827b82cc4d5d",
+      "afterSha256": "9faa70bd9d7085c6e507f51893474796c41048c75a73428c0f8b827b82cc4d5d",
+      "unchanged": true
+    }
+  ],
+  "integrity": {
+    "allNineStrictlyValid": true,
+    "all277OriginalRowsAndIdentitiesUnchanged": true,
+    "authorshipAndReviewAndRightsUnchanged": true,
+    "publicationAllowedFalse": true,
+    "legacyRuntimeFileUnchanged": true,
+    "earlierReviewPacksAndReportsPreserved": true,
+    "historicalResearchReceiptPreserved": true,
+    "runtimeAdmissionPerformed": false,
+    "legacyProposalApplied": false,
+    "commitPerformed": false
+  },
+  "reviewLimits": [
+    "Author source inspection is not independent qualified review.",
+    "The second-pass Claude report could not render the primary PDF. Its NOT_RECHECKED labels are not treated as contradictory source evidence.",
+    "This bounded supplement addresses the seven listed residuals; earlier review decisions and source limitations remain in their preserved reports.",
+    "Qualified Gurbani, qualified Punjabi and rights review remain pending."
+  ],
+  "nextStep": "Root launches a bounded supplemental Claude check using direct source PNGs, the two complete revised ਅਮੰਡ passages and notes, the held proposal, and the remaining exact bilingual changes. No approval or runtime action follows automatically.",
+  "artifacts": {
+    "newFinalRevisionPack": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-final-revision-pack.txt",
+      "sha256": "fd501dd746af77fc27358660fc3ba87fedad74e31f88b1974dd7f53924fbf580",
+      "bytes": 66165
+    },
+    "strictValidation": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-jaap-133-199-final-revision-validation.json",
+      "sha256": "b12c8b3016eb274de840816eea29806752ada13be67a476331f93f5699b0ec6e"
+    },
+    "currentManuscript": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-jaap-chhands133-199.md",
+      "sha256": "05225d7fd9682aa248d71dbd8e855c9a6bf1c4c1c1d5b68c39a82a21a28da1fa",
+      "bytes": 356890
+    }
+  }
+}

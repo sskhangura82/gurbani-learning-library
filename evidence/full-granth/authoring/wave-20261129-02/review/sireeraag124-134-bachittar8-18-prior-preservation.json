@@ -1,0 +1,88 @@
+{
+  "schema": "glp.prior-review-preservation.v1",
+  "baselineCommit": "e4d83a4db8dc1133fd01aa43b08298ec94c7bdcd",
+  "checkedAt": "2026-11-30T15:56:00.142Z",
+  "method": "Enumerated review and draft blobs in the baseline Git tree for both waves. Compared the Git blob hash of each current file with its baseline object ID. Per-prefix digest includes path, NUL, hex SHA-256 of content and LF in Git tree order. Compared all 26 complete prior cohort objects with the regenerated register and verified all prior pending request hashes.",
+  "exceptRegenerated": "evidence/full-granth/authoring/wave-20261129-02/review/review-status.json",
+  "checkedFileSets": [
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/review",
+      "fileCount": 149,
+      "pathAndSha256Digest": "dd87b7703c7a06d6d6b8a79b10c12f6ac2e7413aca4d3589b46caa9318633683"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/review",
+      "fileCount": 334,
+      "pathAndSha256Digest": "07b987380082184e5ed653ea5b63e3ca3ebe7585ac234322aa74fec55a75d451"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/drafts",
+      "fileCount": 103,
+      "pathAndSha256Digest": "6fc5340397d66b98fcac29ace6b14ca9cdbf03df34987cc13f385da5d457d99d"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/drafts",
+      "fileCount": 125,
+      "pathAndSha256Digest": "24ef605dc3ba0c11c78628be6a8b6f6e3e5f231e4bf9b774ee92ac4f2bdd92d9"
+    }
+  ],
+  "priorReviewFiles": 483,
+  "priorCanonicalDrafts": 228,
+  "priorRegisterCohorts": 26,
+  "currentRegisterCohorts": 48,
+  "baselineMismatches": 0,
+  "quotaBlocked": [
+    "akal-ustat-161-210",
+    "sireeraag-101-108",
+    "akal-ustat-211-271",
+    "sireeraag-109-116"
+  ],
+  "incompleteFirstPass": [
+    "akal-ustat-211-271"
+  ],
+  "firstReviews": [
+    "sireeraag-117-118",
+    "bachittar-1-2",
+    "sireeraag-119",
+    "bachittar-3",
+    "sireeraag-120",
+    "bachittar-4",
+    "sireeraag-121",
+    "bachittar-5",
+    "sireeraag-122",
+    "bachittar-6",
+    "sireeraag-123",
+    "bachittar-7",
+    "sireeraag-124",
+    "sireeraag-125",
+    "sireeraag-126",
+    "sireeraag-127",
+    "sireeraag-128",
+    "sireeraag-129",
+    "sireeraag-130",
+    "sireeraag-131",
+    "sireeraag-132",
+    "sireeraag-133",
+    "sireeraag-134",
+    "bachittar-8",
+    "bachittar-9",
+    "bachittar-10",
+    "bachittar-11",
+    "bachittar-12",
+    "bachittar-13",
+    "bachittar-14",
+    "bachittar-15",
+    "bachittar-16",
+    "bachittar-17",
+    "bachittar-18"
+  ],
+  "priorQuotaEvidence": {
+    "path": "review/claude-continuation-20261130-quota-block.json",
+    "sha256": "c735169dcebe916e1cc3c3cc9110c8e23b595b553190f81a37bdfaef90e2426c",
+    "bytes": 2551
+  },
+  "newClaudeCalls": 0,
+  "newClaudeReports": 0,
+  "automaticRetryScheduled": false,
+  "publicationAllowed": false
+}

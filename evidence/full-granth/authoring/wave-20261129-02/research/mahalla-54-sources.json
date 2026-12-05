@@ -1,0 +1,91 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "FRU",
+  "sectionOrder": 54,
+  "sectionId": "SO3P",
+  "inspectedAt": "2026-12-04T14:24:41.777Z",
+  "commentary": [
+    {
+      "id": "project",
+      "kind": "COMMENTARY",
+      "label": "GLP-001 project-owned Salok Mahalla 9 learning companion",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/salok-mahalla9/learning/course.complete.json",
+      "locator": "Unit salok-mahalla9|sggs.salok-mahalla9.salok054, own Simple, word notes, line explanations, close reading and teach-back. Alignment salok-mahalla9:sggs.salok-mahalla9.salok054.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    },
+    {
+      "id": "darpan",
+      "kind": "COMMENTARY",
+      "label": "Prof. Sahib Singh, Sri Guru Granth Darpan",
+      "url": "https://www.gurugranthdarpan.net/1429.html",
+      "locator": "Ang 1429, Salok Mahalla 9, salok 54, pad arth and arth; BaniDB provider rows 60323–60324 also checked.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    },
+    {
+      "id": "faridkot",
+      "kind": "COMMENTARY",
+      "label": "Faridkot Teeka, Punjabi transcription in BaniDB",
+      "url": "https://api.banidb.com/v2/angs/1429/G",
+      "locator": "Ang 1429, Salok Mahalla 9, salok 54, provider IDs [60323, 60324], translation.pu.ft.unicode. Narrative associations remain attributed to their witness.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    }
+  ],
+  "companionAlignmentIds": [
+    "salok-mahalla9:sggs.salok-mahalla9.salok054"
+  ],
+  "alignment": {
+    "id": "salok-mahalla9:sggs.salok-mahalla9.salok054",
+    "courseId": "salok-mahalla9",
+    "sourceUnitId": "sggs.salok-mahalla9.salok054",
+    "sourcePath": "salok-mahalla9/data/salok-mahalla9.json",
+    "sourceFileSha256": "f72690bb730b24e6631fbbabf574798e5451837987d227a807a3bcf49a366e75",
+    "teachingPath": "salok-mahalla9/learning/course.complete.json",
+    "teachingFileSha256": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
+    "sourceEditionId": "salok-mahalla9-opengranth-34d2a7c-20261126",
+    "collectionId": "sggs",
+    "groupId": "FRU",
+    "unitSha256": "a44bdc259a93ff1dccd088a85fd6b61db01eed1b2c4809cd5c172ed57548075c",
+    "start": 0,
+    "relation": "PAUSE_MARK_PROJECTION",
+    "scope": "WHOLE_GROUP",
+    "sourceLineIds": [
+      "sggs.salok-mahalla9.salok054.line01",
+      "sggs.salok-mahalla9.salok054.line02"
+    ],
+    "fullReaderLineIds": [
+      "V024",
+      "6HHQ"
+    ],
+    "status": "COMPANION_ONLY",
+    "differences": [
+      {
+        "sourceLineId": "sggs.salok-mahalla9.salok054.line01",
+        "fullReaderLineId": "V024",
+        "sourceText": "ਬਲੁ ਹੋਆ ਬੰਧਨ ਛੁਟੇ ਸਭੁ ਕਿਛੁ ਹੋਤ ਉਪਾਇ ॥",
+        "fullReaderText": "ਬਲੁ ਹੋਆ ਬੰਧਨ ਛੁਟੇ; ਸਭੁ ਕਿਛੁ ਹੋਤ ਉਪਾਇ ॥",
+        "sourceSha256": "1b0861959d38975a97dc2811fd90c10ce5ef8eb60b926e1e19967f6d1ad4da40",
+        "fullReaderSha256": "e1ae1b8ad5b6ddecb251c47dcf2083b0a3b03c27cbb09135f2a769699ba0b67e"
+      },
+      {
+        "sourceLineId": "sggs.salok-mahalla9.salok054.line02",
+        "fullReaderLineId": "6HHQ",
+        "sourceText": "ਨਾਨਕ ਸਭੁ ਕਿਛੁ ਤੁਮਰੈ ਹਾਥ ਮੈ ਤੁਮ ਹੀ ਹੋਤ ਸਹਾਇ ॥੫੪॥",
+        "fullReaderText": "ਨਾਨਕ. ਸਭੁ ਕਿਛੁ ਤੁਮਰੈ ਹਾਥ ਮੈ; ਤੁਮ ਹੀ ਹੋਤ ਸਹਾਇ ॥੫੪॥",
+        "sourceSha256": "dd2a0f745cabc5f4034dd190a2df03df07873a466fb0aefa269eab4ea4e2fb55",
+        "fullReaderSha256": "0b71c1fa2abe27faeadc6e1cf84e74041dbc681f015ce8fd463059edb42a1c7d"
+      }
+    ]
+  },
+  "newWriting": "New bilingual witnessed Deep Study for the source group. Section headings outside prior companion alignment have newly written three-level treatment; other wording from the named project-owned companion.",
+  "witnessRowIds": [
+    60323,
+    60324
+  ],
+  "openQuestions": [
+    "Name the three reversals between Saloks 53 and 54 and explain the role of the final line.",
+    "Check the two named commentaries against this salok and review Punjabi idiom and any differences in wording or attributed interpretation."
+  ]
+}

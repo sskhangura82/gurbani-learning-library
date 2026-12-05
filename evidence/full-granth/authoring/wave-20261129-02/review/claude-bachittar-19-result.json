@@ -1,0 +1,114 @@
+{
+  "duration_api_ms": 140847,
+  "stop_reason": "end_turn",
+  "session_id": "a198ac1e-03a1-4a3c-887e-f507d10fddf8",
+  "total_cost_usd": 0.470337,
+  "usage": {
+    "input_tokens": 8,
+    "cache_creation_input_tokens": 17300,
+    "cache_read_input_tokens": 38606,
+    "output_tokens": 11057,
+    "output_tokens_details": {
+      "thinking_tokens": 6269
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17300,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 9964,
+        "cache_read_input_tokens": 18652,
+        "cache_creation_input_tokens": 2644,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2644
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-haiku-4-5-20251001": {
+      "inputTokens": 1464,
+      "outputTokens": 21,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.001569,
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "thinkingTokens": 0,
+      "canonicalModel": "claude-haiku-4-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-opus-5[1m]": {
+      "inputTokens": 8,
+      "outputTokens": 11057,
+      "cacheReadInputTokens": 38606,
+      "cacheCreationInputTokens": 17300,
+      "webSearchRequests": 0,
+      "costUSD": 0.468768,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 6269,
+      "canonicalModel": "claude-opus-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "is_error": false,
+  "num_turns": 6,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "## What I actually inspected\n\n- **Draft** `drafts/dasam/0NA.json` — full file, all 5 original rows, 1 section × 3 depths × 2 languages, 2 word notes, reflection, sources block, review/rights blocks.\n- **Review render** `review/bachittar-19.md` — full file; checked it against the draft field by field.\n- **Research** `research/bachittar-19-sources.json` — full file, including the single open question.\n- **Scans** `/private/tmp/glp-bn19-26/full-178.jpg` (printed ੧੮੩ = 183) and `full-179.jpg` (printed ੧੮੪ = 184), read as images at the resolution supplied.\n\nI did **not** compute SHA-256 digests (read-only session, no shell), so the three digests in your request and the `pages[].image.sha256` / `pdf.sha256` values in the research file are unverified by me. I did not open the 127 MB PDF, only the two rendered page images.\n\n**Locator check:** confirmed. Chhand ੮੬ in the Rasaval section begins at the foot of printed p. 183 and its prose explanation finishes on the first line of printed p. 184. The printed folio numbers in the scans match the claimed 183/184 ↔ PDF 178/179 mapping.\n\n## What the commentary actually says at chhand 86\n\nVerse line, foot of p. 183 (matches the pinned rows):\n[Quoted source line omitted from this repository copy. See the cited scan.]\n\nNarain Singh's prose, reading across the turn (last line of 183 → first line of 184):\n[Quoted source line omitted from this repository copy. See the cited scan.]\n\nSo: he gives no word-level gloss of ਭਵਾਣੰ or ਭਵੇਅੰ individually. He renders the pair as a flat declarative — present, future, *that is to say at all times*, ਇਕ ਰੂਪ — addressed in the second person under a freshly supplied vocative ਹੇ ਪ੍ਰਭੂ.\n\n## Findings by row ID\n\n**5VRY — ਰਸਾਵਲ ਛੰਦ ॥** — Supported. The heading appears in the scan immediately before ਨਮੋ ਬਾਣ ਪਾਣੰ (set on the same printed line), following chhand ੮੫ under ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ. The Detailed row's \"The heading identifies Rasaval\" is accurate. No issue.\n\n**G2CA — ਨਮੋ ਬਾਣ ਪਾਣੰ ॥** — Supported. Narain Singh: ਤੀਰ ਫੜਨ ਵਾਲੇ … ਨੂੰ ਮੇਰੀ ਨਮਸਕਾਰ ਹੈ. Note his gloss here is \"the one who *grasps* an arrow,\" not literally \"in hand\"; the \"hand\" element is corroborated on the same spread at chhand ੮੭, where he glosses ਨਮੋ ਬਾਣ ਪਾਣੰ as ਤੇਰੇ ਹੱਥ ਵਿਚ ਤੀਰ ਤੇ ਡੰਡਾ ਹੈ. The word note \"Arrow in hand\" is fine; if you want it strictly inside the locator, the ੮੭ corroboration is on p. 184 and so still within the pinned range.\n\n**RC2P — ਨਮੋ ਨਿਰਭਯਾਣੰ ॥** — Supported. ਨਿਰਭੈ ਪ੍ਰਭੂ. The Detailed row's point that fearlessness is a quality of the addressee, not the speaker, matches his construction exactly. No issue.\n\n**5TBV — ਨਮੋ ਦੇਵ ਦੇਵੰ ॥** — Supported. ਦੇਵਤਿਆਂ ਦੇ ਵੱਡੇ ਦੇਵਤੇ ਨੂੰ ਨਮਸਕਾਰ ਹੈ. The word note's \"God of gods … relation of supremacy\" is a fair reading of ਵੱਡੇ ਦੇਵਤੇ.\n\n**5TBV + 2CSD (Detailed row) — two precision problems.**\n\n1. *\"Narain Singh carries the address across the break.\"* Ambiguous and, on the likelier reading, wrong. What straddles the page turn is the **ਦੇਵ ਦੇਵੰ** salutation (it breaks mid-phrase at ਵੱਡੇ ਦੇਵਤੇ / ਨੂੰ ਨਮਸਕਾਰ ਹੈ). He then **closes** the ਨਮਸਕਾਰ sentence and opens a new one, ਹੇ ਪ੍ਰਭੂ ! ਤੂੰ …, which is a predication about the Lord, not a salutation. He does keep the same addressee, but he does not extend the ਨਮੋ/ਨਮਸਕਾਰ into ਭਵਾਣੰ ਭਵੇਅੰ. If the draft means addressee-continuity, say so; as written a reader will take it as salutation-continuity.\n\n2. *\"understands present and future as alike for the One.\"* This shifts the predicate. He does not say the two times are alike; he says the Lord is **ਇਕ ਰੂਪ** at all times. The Punjabi of the same row (ਪ੍ਰਭੂ ਨੂੰ ਇਕੋ ਰੂਪ ਸਮਝਦੇ ਹਨ) gets this right, so EN and PA are not saying the same thing here.\n\n**2CSD — ਭਵਾਣੰ ਭਵੇਅੰ ॥੮੬॥ — the open question.**\n\nOn the degree of certainty: **the attribution level is right, the framing of the section is not.**\n\n- The Simple row (\"In Narain Singh's reading…\"), the Detailed row (\"Narain Singh … understands…\") and the Deep row (\"That time-reading belongs to his exposition\") all correctly mark this as his, and correctly avoid presenting it as the plain sense of the words. That is well calibrated — he states it flatly and unqualified, but it is visibly his supplement: the words ਭਵਾਣੰ ਭਵੇਅੰ carry no tense markers, and he offers no alternative (e.g. any ਭਵਾਨੀ or \"lord of becoming / of the world\" sense) and no word-by-word derivation.\n- One supporting observation for that caution: **ਇਕ ਰੂਪ is his house formula on this very spread.** He uses it to gloss ਸਦਾ ਏਕ ਰੂਪੰ at chhand ੮੫ (ਤੂੰ ਸਦਾ ਇਕ ਰੂਪ ਤੇ ਵਿਕਾਰ ਰਹਿਤ ਹੈਂ) and again at ੮੭. So the \"one form / unchanging\" element in his gloss of ੮੬ looks carried in from neighbouring verses rather than extracted from ਭਵਾਣੰ ਭਵੇਅੰ. This strengthens the draft's decision to attribute rather than assert.\n- **But the section title does assert it.** \"The fearless One, here and hereafter\" / \"ਹੁਣ ਤੇ ਅੱਗੇ ਵੀ ਉਹੀ ਨਿਰਭਉ ਪ੍ਰਭੂ\" builds the whole section's frame on the commentary's temporal reading, and a title carries no Rows/Sources line, so the one place the reading is unattributed is the most prominent one. This is the real over-certainty in the unit. A title drawn from the uncontested material (the salutations themselves) would leave the hedging in the body doing its job.\n- Two smaller points on the same row. (a) English **\"hereafter\"** carries an afterlife connotation that ਭਵਿਖ / \"future\" does not; \"now and in time to come\" is closer. (b) The draft never conveys his **ਭਾਵ ਹਰ ਸਮੇਂ** — the explicit generalisation from the two named tenses to *all times*. The Simple row's \"remains the same through time\" happens to land on it; the Detailed and Deep rows stop at \"present and future,\" which under-reports what he wrote.\n- Gap: there is **no word note for ਭਵਾਣੰ ਭਵੇਅੰ**, the one phrase in the chhand that actually needs one and the subject of the open question, while notes exist for the two transparent phrases. If a note is added, it should say plainly that Narain Singh treats the pair as a single temporal statement and does not gloss the two words separately.\n\n**Deep row (all five rows).** *\"At the page turn Narain Singh supplies present and future\"* is imprecise: the entire temporal clause sits on p. 184, inside one line. What falls at the page turn is the ਦੇਵ ਦੇਵੰ salutation. Also \"the densely paired final words\" and \"The hand can be pictured\" are the draft's own literary framing, not his — unobjectionable as original explanation, but they sit in a row sourced to `narain-183-184` and a reader may read them back onto him.\n\n## Uncertainties\n\n- The scan of the chhand ੮੬ verse line (p. 183, bottom, large spread type) and of the first line of p. 184 (top margin, skewed) is at the edge of legibility for diacritics. I read the final phrase as **ਭਵਾਣੰ ਭਵੇਅੰ** and the key clause as **ਵਰਤਮਾਨ ਭਵਿਖ ਭਾਵ ਹਰ ਸਮੇਂ ਇਕ ਰੂਪ ਹੈ**, both with moderate-to-good but not full confidence on nasalisation and short vowels. A higher-resolution crop of those two lines would settle it; the substance of the temporal finding does not depend on it.\n- `original` carries `PINNED_ORIGINAL_VERIFIED` with `inspectedAt: null`. I did not consult Shabad OS. The five row texts *are* corroborated character-for-character against the Narain Singh printing as far as I can read it, but that is corroboration from the commentary edition, not verification of the pinned original.\n- The research file's `method` says the page-image digests identify the rendered pages used. The two images I read are at `/private/tmp/…`, outside the evidence tree; I cannot confirm they are the same renders the digests refer to.\n\n## Unread ranges\n\n- Printed pp. 1–182 and 185–end of volume 1; the PDF itself.\n- Chhand ੮੫, ੮੭, ੮੮, ੮੯, ੯੦, ੯੧ text and prose are **visible** on the two pages I read but are outside the pinned locator; I used ੮੫ and ੮੭ only as context for the ਇਕ ਰੂਪ formula and the ਬਾਣ ਪਾਣੰ gloss noted above, and read nothing else in them closely.\n- The Shabad OS source group 0NA, pages 45–46.\n- Any other commentary on this chhand (only `narain-183-184` is pinned; a single commentary means the draft's \"In Narain Singh's reading\" has no comparator, which is consistent with the research file but worth knowing).\n\nNo approvals recorded; all three review gates remain PENDING and `publicationAllowed` stays false.",
+  "ttft_ms": 1921,
+  "type": "result",
+  "duration_ms": 140300,
+  "uuid": "acc136ac-897e-4537-af55-1be3ae498470",
+  "ttft_stream_ms": 1044,
+  "time_to_request_ms": 126,
+  "first_content_frame_ms": 1044,
+  "queued_turn_count": 0,
+  "editorialRedaction": {
+    "scope": "Two source quotation lines omitted. Findings and dispositions are the model’s own.",
+    "originalResponseSha256": "16db06479e458de8b0c3ed94aab7bdbd5fcaf7d5df890ee933fed1803b07db30"
+  }
+}

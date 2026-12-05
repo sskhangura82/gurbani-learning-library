@@ -1,0 +1,902 @@
+{
+  "schema": "glp.source-checked-author-response.v1",
+  "cohort": "sggs-sireeraag-57-60",
+  "revision": 2,
+  "recordedAt": "2026-11-29T21:44:33.917Z",
+  "author": "ChatGPT",
+  "baselineCommit": "9bf9972500d5c87c1d9c2c808f1264eaa76504a2",
+  "headAtRevision": "c080d8e2a2b7ebd6e0b86d360353ded270707af0",
+  "status": "SOURCE_CHECKED_BOUNDED_REVISION_AFTER_SECOND_MODEL_PASS",
+  "currentBoundedEditsFurtherModelReview": "NOT_PERFORMED",
+  "reviewReport": {
+    "path": "review/claude-sireeraag-57-60-focused-findings.md",
+    "sha256": "f8e088c9c2045e8c3ef17104591750e929843ac20146b655d5e8f8a7103cf9a3",
+    "readScope": "Complete focused report to EOF, including all prior-finding dispositions, residual R1–R7, and limits."
+  },
+  "priorAuthorResponse": {
+    "path": "review/claude-sireeraag-57-60-author-response.json",
+    "sha256": "d945eb6cfcf078b8ce4faed11c8345a6ee018da0d311854cf82c6d4fef931ef7"
+  },
+  "scope": {
+    "providerOrders": {
+      "from": 57,
+      "to": 60,
+      "inclusive": true
+    },
+    "ids": [
+      "JVY",
+      "67N",
+      "DQW",
+      "A04"
+    ],
+    "sourceRows": 72,
+    "sections": 20,
+    "bilingualParagraphPairs": 60,
+    "wordNotes": 8,
+    "reflections": 4
+  },
+  "sourceInspections": [
+    {
+      "sourceId": "darpan-36",
+      "author": "Professor Sahib Singh",
+      "url": "https://gurugranthdarpan.net/0036.html",
+      "inspectedAt": "2026-11-29T21:38:49.000Z",
+      "method": "COMPLETE_DIRECT_REREAD_OF_PREVIOUSLY_FETCHED_PRIVATE_TEXT_CACHE",
+      "scope": "Complete page36 to EOF: original shabads57/58, all pad arth, running arth, Rahao explanations and the ਬਿਖੁ gender note.",
+      "cacheHtml": "0036.html",
+      "cacheText": "0036.txt",
+      "rawSha256": "6e89816abfafd773c31a56386320656378c0c70353cafd2221072d187d0d3385",
+      "textSha256": "71b7452fcf15c7ef2352c922978319c8c8520269f00fd23ec92cae1aa110a39f",
+      "rawBytes": 21355,
+      "textBytes": 15792,
+      "htmlRole": "Integrity witness only; this revision reread the complete extracted text rather than claiming a new visual HTML inspection."
+    },
+    {
+      "sourceId": "darpan-37",
+      "author": "Professor Sahib Singh",
+      "url": "https://gurugranthdarpan.net/0037.html",
+      "inspectedAt": "2026-11-29T21:38:49.000Z",
+      "method": "COMPLETE_DIRECT_REREAD_OF_PREVIOUSLY_FETCHED_PRIVATE_TEXT_CACHE",
+      "scope": "Complete page37 to EOF: original shabads59/60, all pad arth, running arth and Rahao explanations, including the complete DQW passage assembled across the pinned Ang boundary.",
+      "cacheHtml": "0037.html",
+      "cacheText": "0037.txt",
+      "rawSha256": "eda823891ba50b216a10eab10bd6847c16bf4b4f893a3de46fe36665d21f94d0",
+      "textSha256": "63ac48176251be3845b0c290a46b5e02d6a9351d22e7decf6934257020a2682c",
+      "rawBytes": 24018,
+      "textBytes": 18200,
+      "htmlRole": "Integrity witness only; this revision reread the complete extracted text rather than claiming a new visual HTML inspection."
+    }
+  ],
+  "findings": [
+    {
+      "id": "R1",
+      "disposition": "ACCEPTED",
+      "groups": [
+        "JVY"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-36",
+          "url": "https://gurugranthdarpan.net/0036.html",
+          "locator": "JVY stanza3 NX3Q; ਗਣਤ pad arth and the whole ego/worry stanza"
+        }
+      ],
+      "rationale": "Both word-note languages now give the worry gloss and a short contextual explanation. Reviewer-directed justification is removed from learner prose. The distinction between Sahib Singh’s gloss and the ego-context explanation is retained.",
+      "edits": [
+        {
+          "groupId": "JVY",
+          "pointer": "/wordNotes/0/meaning/en"
+        },
+        {
+          "groupId": "JVY",
+          "pointer": "/wordNotes/0/meaning/pa"
+        }
+      ]
+    },
+    {
+      "id": "R2",
+      "disposition": "ACCEPTED",
+      "groups": [
+        "67N"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-36",
+          "url": "https://gurugranthdarpan.net/0036.html",
+          "locator": "67N stanza2 VWHW; ਕਹਣਾ ਕਛੂ ਨ ਜਾਇ and the complete explanation of the mind captivated by the Shabad"
+        }
+      ],
+      "rationale": "Removed the partial-description qualifier from Detailed Punjabi and both Deep languages. The same inability to describe is now stated throughout the affected paragraph set, without treating the original as merely a difficulty in giving a full account.",
+      "edits": [
+        {
+          "groupId": "67N",
+          "pointer": "/sections/2/detailed/0/text/pa"
+        },
+        {
+          "groupId": "67N",
+          "pointer": "/sections/2/deep/0/text/en"
+        },
+        {
+          "groupId": "67N",
+          "pointer": "/sections/2/deep/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "R3",
+      "disposition": "ACCEPTED",
+      "groups": [
+        "DQW"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-37",
+          "url": "https://gurugranthdarpan.net/0037.html",
+          "locator": "DQW stanza4 YQU8; repeated original ਸਚੁ with ਖਟਣਾ and ਰਾਸਿ, followed by the running arth’s Naam interpretation"
+        }
+      ],
+      "rationale": "Deep in both languages names the original’s repeated ਸਚੁ, then identifies Naam as Sahib Singh’s interpretation here. Original form and commentary gloss remain distinct; the trade imagery still links gain with its foundation.",
+      "edits": [
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/4/deep/0/text/en"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/4/deep/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "R4",
+      "disposition": "ACCEPTED",
+      "groups": [
+        "A04"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-37",
+          "url": "https://gurugranthdarpan.net/0037.html",
+          "locator": "A04 stanza2 F7PG/A3G8; ਸੋਹਣੇ in the Divine court, and the Creator joining people to the Guru’s feet"
+        }
+      ],
+      "rationale": "The adopted honor reading now continues through Simple and Deep English. The bounded Simple pair states the Creator’s joining and the recipients’ honor through the Shabad plainly, rather than treating beauty/honor as a place into which they are joined. The literal beauty sense is not declared erroneous.",
+      "edits": [
+        {
+          "groupId": "A04",
+          "pointer": "/sections/2/simple/0/text/en"
+        },
+        {
+          "groupId": "A04",
+          "pointer": "/sections/2/simple/0/text/pa"
+        },
+        {
+          "groupId": "A04",
+          "pointer": "/sections/2/deep/0/text/en"
+        }
+      ]
+    },
+    {
+      "id": "R5",
+      "disposition": "ACCEPTED_BOUNDED_REVOICING",
+      "groups": [
+        "JVY",
+        "DQW",
+        "A04"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-36",
+          "url": "https://gurugranthdarpan.net/0036.html",
+          "locator": "JVY stanza2 TC4W/GT32/NSGP; sole all-powerful Giver, readiness of spiritual joy, gracious gaze over creation, and willing bestowal"
+        },
+        {
+          "sourceId": "darpan-37",
+          "url": "https://gurugranthdarpan.net/0037.html",
+          "locator": "DQW Rahao7VT8, stanza2 UFB4, stanza4 YQU8; consequence, recognition of universal presence, likeness to the enduring Divine, Naam and lasting honor"
+        },
+        {
+          "sourceId": "darpan-37",
+          "url": "https://gurugranthdarpan.net/0037.html",
+          "locator": "A04 stanza2 0YU6; recognizing the Creator’s worth through the Shabad when grace is bestowed"
+        }
+      ],
+      "rationale": "Re-voiced the specifically identified Punjabi clauses while preserving each local claim. The pervasiveness reading and the Detailed trade reading now name Darpan/Sahib Singh explicitly in both languages. Rephrasing does not establish or waive rights clearance; no legal determination or broad rewriting is claimed. Technical terms shared with the original and commentary remain where needed.",
+      "edits": [
+        {
+          "groupId": "JVY",
+          "pointer": "/sections/2/simple/0/text/pa"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/1/detailed/0/text/pa"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/2/simple/0/text/en"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/2/simple/0/text/pa"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/2/detailed/0/text/en"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/2/detailed/0/text/pa"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/4/simple/0/text/pa"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/4/detailed/0/text/en"
+        },
+        {
+          "groupId": "DQW",
+          "pointer": "/sections/4/detailed/0/text/pa"
+        },
+        {
+          "groupId": "A04",
+          "pointer": "/sections/2/simple/0/text/pa"
+        },
+        {
+          "groupId": "A04",
+          "pointer": "/sections/2/detailed/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "R6",
+      "disposition": "ACCEPTED_ATTRIBUTION_NARROWING",
+      "groups": [
+        "JVY"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-36",
+          "url": "https://gurugranthdarpan.net/0036.html",
+          "locator": "JVY stanza1 4RPZ; explicit ਹਉਮੈ ਪੀੜ and the commentary’s bracketed birth/death explanation of ਰੋਗ"
+        }
+      ],
+      "rationale": "Both Simple languages now state the explicit pain of ego directly and attach the named commentary attribution specifically to the disease as birth and death. The remainder of the paragraph is untouched.",
+      "edits": [
+        {
+          "groupId": "JVY",
+          "pointer": "/sections/0/simple/0/text/en"
+        },
+        {
+          "groupId": "JVY",
+          "pointer": "/sections/0/simple/0/text/pa"
+        }
+      ]
+    },
+    {
+      "id": "R7",
+      "disposition": "ACCEPTED_CLARIFICATION",
+      "groups": [
+        "67N"
+      ],
+      "sourceRefs": [
+        {
+          "sourceId": "darpan-36",
+          "url": "https://gurugranthdarpan.net/0036.html",
+          "locator": "67N stanza3 GV37; Divine doer of ਦੇਇ ਬੁਝਾਇ and Guru-mediated understanding in the full running arth"
+        }
+      ],
+      "rationale": "Added ਆਪ after ਪ੍ਰਭੂ in Punjabi, making the Divine doer and Guru as means easier to distinguish while retaining the already-correct M2 meaning.",
+      "edits": [
+        {
+          "groupId": "67N",
+          "pointer": "/sections/3/deep/0/text/pa"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "id": "JVY",
+      "file": "drafts/sggs/JVY.json",
+      "beforeSha256": "79445d943bd24b1d8317d015473bff7e2252534846e4fe22c4d0346009ef90f6",
+      "afterSha256": "86339a06e0dcfabc963b8ad843ff9dcc019f1091325c0d8e71d13e04b1658df6",
+      "beforeBytes": 27704,
+      "afterBytes": 27809,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "JVY",
+          "unitSha256": "96a89b1e36a2644c4d56cbb9a5f7811d0bdf9532c897f8e3bd92b788093def6e"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "71e862d3ca690319f53a7062672832de3b5b44726731233acae68907ce64bab9",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "67N",
+      "file": "drafts/sggs/67N.json",
+      "beforeSha256": "25e59c42261e8524f07df8d82490342c850758aa3083053909c48324fdddf428",
+      "afterSha256": "e030675bd2e17d30221df507ddf3beaa4e1d5b1d74685486b3a0e1e9906d2d0b",
+      "beforeBytes": 28959,
+      "afterBytes": 28960,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "67N",
+          "unitSha256": "51145c2093feb27ecf34c86ec75dba0cea2096ad59f3cf6ba8010a77d673d089"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "47294cc816f6a37d350ca46035279cf6bd953dfa32b487217fee06e9985bc39c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "DQW",
+      "file": "drafts/sggs/DQW.json",
+      "beforeSha256": "c71b0fb17b987658121e3adf747435a8b05fb7f60266b68bf544a3cc608e3b64",
+      "afterSha256": "8e1aee4b4b2c98a2d1e7ba0675e8a1a7075f5511e7ee16ef8d17ef555a72e2c8",
+      "beforeBytes": 30137,
+      "afterBytes": 30882,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "DQW",
+          "unitSha256": "69714b5d38469b2e2e8ab429c1fe0a3637892014a1d59a538df24e201e7c57b3"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "a3e3385ba1984d4ba4a85646b727b8aa2c325d2f0a52aa9279f7c70a038d757f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "A04",
+      "file": "drafts/sggs/A04.json",
+      "beforeSha256": "e56e81864b51fa5a921229e0e904d37fdd8f0f79599b62eec00b2c257994d707",
+      "afterSha256": "5c5090e28bf1946e3e67fb52b3d5afdeef1a1f76c2221c52fc704858112b9493",
+      "beforeBytes": 28925,
+      "afterBytes": 29103,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "A04",
+          "unitSha256": "a6dd4af2862d7f7f69da94dbf0e401c7d432d1f6b65964b2f29a24d89a30fe77"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "347b2d42382b3dd7b567d3019dc83c0f971a73a1ddf91e96e1631423dec23842",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "changes": [
+    {
+      "groupId": "JVY",
+      "pointer": "/sections/0/simple/0/text/en",
+      "findingIds": [
+        "R6"
+      ],
+      "lineIds": [
+        "G9H3",
+        "4RPZ",
+        "9XHK",
+        "QZYK"
+      ],
+      "before": "In Sahib Singh’s reading, the pain of ego and the affliction of coming and going do not end without the Guru. Through the Guru’s grace, Naam settles within. The Shabad leads toward the Divine; without it, the mind keeps losing its way.",
+      "after": "The pain of ego does not end without the Guru; nor does the disease, which Sahib Singh connects here with birth and death. Through the Guru’s grace, Naam settles within. The Shabad leads toward the Divine; without it, the mind keeps losing its way."
+    },
+    {
+      "groupId": "JVY",
+      "pointer": "/sections/0/simple/0/text/pa",
+      "findingIds": [
+        "R6"
+      ],
+      "lineIds": [
+        "G9H3",
+        "4RPZ",
+        "9XHK",
+        "QZYK"
+      ],
+      "before": "ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਹਉਮੈ ਦੀ ਪੀੜ ਅਤੇ ਆਵਾਗਵਣ ਦਾ ਰੋਗ ਨਹੀਂ ਮਿਟਦਾ। ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸਦਾ ਹੈ। ਸ਼ਬਦ ਪ੍ਰਭੂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ; ਉਸ ਤੋਂ ਬਿਨਾ ਮਨ ਭਟਕ ਕੇ ਰਾਹ ਖੁੰਝਦਾ ਰਹਿੰਦਾ ਹੈ।",
+      "after": "ਗੁਰੂ ਤੋਂ ਬਿਨਾ ਹਉਮੈ ਦੀ ਪੀੜ ਨਹੀਂ ਜਾਂਦੀ ਅਤੇ ਰੋਗ ਵੀ ਨਹੀਂ ਮਿਟਦਾ; ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਰੋਗ ਨੂੰ ਜਨਮ ਮਰਨ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਗੁਰੂ ਦੀ ਮਿਹਰ ਨਾਲ ਨਾਮ ਅੰਦਰ ਵੱਸਦਾ ਹੈ। ਸ਼ਬਦ ਪ੍ਰਭੂ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ; ਉਸ ਤੋਂ ਬਿਨਾ ਮਨ ਭਟਕ ਕੇ ਰਾਹ ਖੁੰਝਦਾ ਰਹਿੰਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "JVY",
+      "pointer": "/sections/2/simple/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "TC4W",
+        "GT32",
+        "NSGP"
+      ],
+      "before": "ਸਭ ਦਾਤਾਂ ਦੇਣ ਵਾਲਾ ਅਤੇ ਸਾਰੀ ਸਮਰੱਥਾ ਰੱਖਣ ਵਾਲਾ ਪ੍ਰਭੂ ਇਕੱਲਾ ਹੀ ਹੈ; ਉਸ ਵਰਗਾ ਹੋਰ ਕੋਈ ਨਹੀਂ। ਸ਼ਬਦ ਰਾਹੀਂ ਸਲਾਹਿਆਂ ਪ੍ਰਭੂ ਮਨ ਵਿੱਚ ਵੱਸਦਾ ਅਤੇ ਸੁਖੈਨ ਆਤਮਕ ਆਨੰਦ ਹੁੰਦਾ ਹੈ। ਦਾਤਾਰ ਸਾਰੀ ਸ੍ਰਿਸ਼ਟੀ ਨੂੰ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਵੇਖਦਾ ਅਤੇ ਆਪਣੀ ਮਰਜ਼ੀ ਅਨੁਸਾਰ ਇਹ ਆਨੰਦ ਦੇਂਦਾ ਹੈ।",
+      "after": "ਸਰਬ ਸਮਰੱਥ ਪ੍ਰਭੂ ਹੀ ਹਰੇਕ ਦਾਤ ਦਾ ਸੋਮਾ ਹੈ ਅਤੇ ਉਸ ਦੇ ਬਰਾਬਰ ਕੋਈ ਦੂਜਾ ਨਹੀਂ। ਸ਼ਬਦ ਨਾਲ ਜੁੜ ਕੇ ਸਿਫ਼ਤਿ ਕਰਨ ਤੇ ਪ੍ਰਭੂ ਮਨ ਵਿੱਚ ਟਿਕਦਾ ਹੈ ਅਤੇ ਅੰਦਰ ਆਤਮਕ ਖ਼ੁਸ਼ੀ ਬਿਨਾ ਔਖ ਦੇ ਜਾਗ ਪੈਂਦੀ ਹੈ। ਉਹ ਸਮੂਹ ਜਗਤ ਵੱਲ ਮਿਹਰ ਨਾਲ ਤੱਕਦਾ ਹੈ; ਇਹ ਖ਼ੁਸ਼ੀ ਉਸ ਦੀ ਆਪਣੀ ਰਜ਼ਾ ਨਾਲ ਬਖ਼ਸ਼ੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    {
+      "groupId": "JVY",
+      "pointer": "/wordNotes/0/meaning/en",
+      "findingIds": [
+        "R1"
+      ],
+      "lineIds": [
+        "NX3Q"
+      ],
+      "before": "Sahib Singh glosses this as worry. Reckoning expresses the explanatory connection with ego’s restless calculations; it is not an additional gloss attributed to him.",
+      "after": "Worry, as Sahib Singh explains the term. In this passage, ego keeps the mind caught up in anxious reckoning."
+    },
+    {
+      "groupId": "JVY",
+      "pointer": "/wordNotes/0/meaning/pa",
+      "findingIds": [
+        "R1"
+      ],
+      "lineIds": [
+        "NX3Q"
+      ],
+      "before": "ਹਉਮੈ ਦੇ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਚਿੰਤਾ ਵਾਲੀ ਗਿਣਤੀ; ਸਾਹਿਬ ਸਿੰਘ ਦਾ ਅਰਥ ਚਿੰਤਾ ਹੈ।",
+      "after": "ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਦਾ ਅਰਥ ਚਿੰਤਾ ਦਿੰਦੇ ਹਨ। ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਹਉਮੈ ਮਨ ਨੂੰ ਬੇਚੈਨ ਹਿਸਾਬਾਂ ਵਿੱਚ ਉਲਝਾਈ ਰੱਖਦੀ ਹੈ।"
+    },
+    {
+      "groupId": "67N",
+      "pointer": "/sections/2/detailed/0/text/pa",
+      "findingIds": [
+        "R2"
+      ],
+      "lineIds": [
+        "KFZ2",
+        "VWHW",
+        "Z24R",
+        "QCZ1"
+      ],
+      "before": "ਸੱਚੀ ਭਗਤੀ ਵਿੱਚ ਮਨ ਲਾਲ, ਅਰਥਾਤ ਗੂੜਾ ਰੰਗਿਆ, ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਹਜ ਤੇ ਪ੍ਰੇਮ ਵਿੱਚ ਟਿਕਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਉਸ ਦੀ ਮਸਤੀ ਦਾ ਪੂਰਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਜੀਭ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੀ ਹੈ ਅਤੇ ਪ੍ਰੇਮ ਨਾਲ ਗੁਣ ਗਾ ਕੇ ਅੰਮ੍ਰਿਤ ਪੀਂਦੀ ਹੈ। ਫਿਰ ਬੰਦ ਇਸ ਰੰਗ ਦੀ ਪ੍ਰਾਪਤੀ ਦੱਸਦਾ ਹੈ: ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ, ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਹੋਈ ਮਿਹਰ ਨਾਲ।",
+      "after": "ਸੱਚੀ ਭਗਤੀ ਵਿੱਚ ਮਨ ਲਾਲ, ਅਰਥਾਤ ਗੂੜਾ ਰੰਗਿਆ, ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਹਜ ਤੇ ਪ੍ਰੇਮ ਵਿੱਚ ਟਿਕਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਵਿੱਚ ਉਸ ਦੀ ਮਸਤੀ ਦਾ ਬਿਆਨ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਜੀਭ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੀ ਹੈ ਅਤੇ ਪ੍ਰੇਮ ਨਾਲ ਗੁਣ ਗਾ ਕੇ ਅੰਮ੍ਰਿਤ ਪੀਂਦੀ ਹੈ। ਫਿਰ ਬੰਦ ਇਸ ਰੰਗ ਦੀ ਪ੍ਰਾਪਤੀ ਦੱਸਦਾ ਹੈ: ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ, ਪ੍ਰਭੂ ਦੀ ਰਜ਼ਾ ਅਨੁਸਾਰ ਹੋਈ ਮਿਹਰ ਨਾਲ।"
+    },
+    {
+      "groupId": "67N",
+      "pointer": "/sections/2/deep/0/text/en",
+      "findingIds": [
+        "R2"
+      ],
+      "lineIds": [
+        "KFZ2",
+        "VWHW",
+        "Z24R",
+        "QCZ1"
+      ],
+      "before": "Color passes from mind to tongue, joining inward experience and outward expression. Drinking and singing occur together, so the praise is both given voice and received as nourishment. The acknowledgment that it cannot be fully told belongs to this intensity of experience. The last line returns to grace, echoing the bestowed treasury of the opening rather than turning the experience into a personal credential.",
+      "after": "Color passes from mind to tongue, joining inward experience and outward expression. Drinking and singing occur together, so the praise is both given voice and received as nourishment. The acknowledgment that it cannot be described belongs to this intensity of experience. The last line returns to grace, echoing the bestowed treasury of the opening rather than turning the experience into a personal credential."
+    },
+    {
+      "groupId": "67N",
+      "pointer": "/sections/2/deep/0/text/pa",
+      "findingIds": [
+        "R2"
+      ],
+      "lineIds": [
+        "KFZ2",
+        "VWHW",
+        "Z24R",
+        "QCZ1"
+      ],
+      "before": "ਰੰਗ ਮਨ ਤੋਂ ਜੀਭ ਤੱਕ ਜਾਂਦਾ ਹੈ ਅਤੇ ਅੰਦਰਲੇ ਅਨੁਭਵ ਨੂੰ ਬਾਹਰਲੇ ਬੋਲ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪੀਣਾ ਅਤੇ ਗਾਉਣਾ ਇਕੱਠੇ ਹਨ; ਸਿਫ਼ਤਿ ਬੋਲੀ ਵੀ ਜਾਂਦੀ ਅਤੇ ਪੋਸ਼ਣ ਵਜੋਂ ਲਈ ਵੀ ਜਾਂਦੀ ਹੈ। ਪੂਰਾ ਨਾ ਆਖਿਆ ਜਾਣਾ ਇਸ ਅਨੁਭਵ ਦੀ ਗਹਿਰਾਈ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਫਿਰ ਮਿਹਰ ਵੱਲ ਮੁੜ ਕੇ ਪਹਿਲੇ ਬਖ਼ਸ਼ੇ ਭੰਡਾਰ ਨੂੰ ਯਾਦ ਕਰਾਉਂਦੀ ਹੈ; ਅਨੁਭਵ ਆਪਣੀ ਵਡਿਆਈ ਦਾ ਪ੍ਰਮਾਣ ਨਹੀਂ ਬਣਦਾ।",
+      "after": "ਰੰਗ ਮਨ ਤੋਂ ਜੀਭ ਤੱਕ ਜਾਂਦਾ ਹੈ ਅਤੇ ਅੰਦਰਲੇ ਅਨੁਭਵ ਨੂੰ ਬਾਹਰਲੇ ਬੋਲ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਪੀਣਾ ਅਤੇ ਗਾਉਣਾ ਇਕੱਠੇ ਹਨ; ਸਿਫ਼ਤਿ ਬੋਲੀ ਵੀ ਜਾਂਦੀ ਅਤੇ ਪੋਸ਼ਣ ਵਜੋਂ ਲਈ ਵੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਅਨੁਭਵ ਦਾ ਬਿਆਨ ਨਾ ਹੋ ਸਕਣਾ ਉਸ ਦੀ ਗਹਿਰਾਈ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਫਿਰ ਮਿਹਰ ਵੱਲ ਮੁੜ ਕੇ ਪਹਿਲੇ ਬਖ਼ਸ਼ੇ ਭੰਡਾਰ ਨੂੰ ਯਾਦ ਕਰਾਉਂਦੀ ਹੈ; ਅਨੁਭਵ ਆਪਣੀ ਵਡਿਆਈ ਦਾ ਪ੍ਰਮਾਣ ਨਹੀਂ ਬਣਦਾ।"
+    },
+    {
+      "groupId": "67N",
+      "pointer": "/sections/3/deep/0/text/pa",
+      "findingIds": [
+        "R7"
+      ],
+      "lineIds": [
+        "DL7Y",
+        "M3X7",
+        "SP2J",
+        "GV37"
+      ],
+      "before": "ਦੁਹਰਾਇਆ ਆਪਿ ਅਤੇ ਪੜਨਾਂਵ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ ਬਚਾਉ, ਮਿਲਾਪ, ਅੰਦਰ ਵੱਸਣ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਇੱਕੋ ਕਰਤਾ ਨਾਲ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਸਲਾਹਿਆ ਮਨੁੱਖ ਆਪਣੀ ਆਤਮਕ ਵਡਿਆਈ ਆਪ ਘੜਨ ਵਾਲਾ ਨਹੀਂ ਬਣਦਾ। ਰਾਤ ਅਤੇ ਨੀਂਦ ਦਾ ਚਿੱਤਰ ਲੰਘਦੇ ਜੀਵਨ ਵਿੱਚ ਗੱਲ ਦੀ ਲੋੜ ਉਭਾਰਦਾ ਹੈ, ਜਦਕਿ ਪ੍ਰਭੂ ਗੁਰੂ ਰਾਹੀਂ ਬਚੇ ਮਨੁੱਖ ਨੂੰ ਉਸ ਬਦਲਾਅ ਦੀ ਸਮਝ ਦਿੰਦਾ ਹੈ।",
+      "after": "ਦੁਹਰਾਇਆ ਆਪਿ ਅਤੇ ਪੜਨਾਂਵ ਵਾਲੀਆਂ ਕਿਰਿਆਵਾਂ ਬਚਾਉ, ਮਿਲਾਪ, ਅੰਦਰ ਵੱਸਣ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਇੱਕੋ ਕਰਤਾ ਨਾਲ ਰੱਖਦੀਆਂ ਹਨ। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਸਲਾਹਿਆ ਮਨੁੱਖ ਆਪਣੀ ਆਤਮਕ ਵਡਿਆਈ ਆਪ ਘੜਨ ਵਾਲਾ ਨਹੀਂ ਬਣਦਾ। ਰਾਤ ਅਤੇ ਨੀਂਦ ਦਾ ਚਿੱਤਰ ਲੰਘਦੇ ਜੀਵਨ ਵਿੱਚ ਗੱਲ ਦੀ ਲੋੜ ਉਭਾਰਦਾ ਹੈ, ਜਦਕਿ ਪ੍ਰਭੂ ਆਪ ਗੁਰੂ ਰਾਹੀਂ ਬਚੇ ਮਨੁੱਖ ਨੂੰ ਉਸ ਬਦਲਾਅ ਦੀ ਸਮਝ ਦਿੰਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/1/detailed/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "SGBR",
+        "7VT8"
+      ],
+      "before": "ਰਹਾਉ ਗੁਰੂ ਦੇ ਭਾਣੇ ਨੂੰ ਮਨੁੱਖ ਦੇ ਤੁਰਨ ਦੀ ਦਿਸ਼ਾ ਬਣਾਉਂਦਾ ਹੈ। ਭਾਣੇ ਵਿੱਚ ਤੁਰ ਕੇ ਆਪਣੇ ਅੰਦਰਲੇ ਘਰ ਵਿੱਚ ਟਿਕਣਾ ਅਤੇ ਅੰਮ੍ਰਿਤ ਪੀਣਾ ਹੁੰਦਾ ਹੈ; ਇਸ ਦੀ ਬਰਕਤਿ ਨਾਲ ਸੁਖ ਦਾ ਮਹਲ ਮਿਲਦਾ ਹੈ। ਟੀਕੇ ਵਿੱਚ ਇਹ ਅੰਮ੍ਰਿਤ ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਹੈ। ਹੁਕਮ ਇਸ ਤਰ੍ਹਾਂ ਕਰਣੀ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਤਮਕ ਪੋਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।",
+      "after": "ਰਹਾਉ ਗੁਰੂ ਦੇ ਭਾਣੇ ਨੂੰ ਮਨੁੱਖ ਦੇ ਤੁਰਨ ਦੀ ਦਿਸ਼ਾ ਬਣਾਉਂਦਾ ਹੈ। ਭਾਣੇ ਵਿੱਚ ਤੁਰ ਕੇ ਆਪਣੇ ਅੰਦਰਲੇ ਘਰ ਵਿੱਚ ਟਿਕਣਾ ਅਤੇ ਅੰਮ੍ਰਿਤ ਪੀਣਾ ਹੁੰਦਾ ਹੈ; ਇਸੇ ਦੇ ਫਲ ਵਜੋਂ ਸੁਖ ਦਾ ਮਹਲ ਮਿਲਦਾ ਹੈ। ਟੀਕੇ ਵਿੱਚ ਇਹ ਅੰਮ੍ਰਿਤ ਆਤਮਕ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਨਾਮ ਹੈ। ਹੁਕਮ ਇਸ ਤਰ੍ਹਾਂ ਕਰਣੀ, ਅੰਦਰਲੇ ਟਿਕਾਅ ਅਤੇ ਆਤਮਕ ਪੋਸ਼ਣ ਨੂੰ ਜੋੜਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/2/simple/0/text/en",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "XEDN",
+        "V4M4",
+        "UFB4",
+        "R63N"
+      ],
+      "before": "Faults obstruct intimacy with the Divine, leaving the self-directed seeker unable to value the Shabad. Those who recognize the True One as present everywhere remain colored in that love. Their minds are pierced by the Guru’s word, and the Divine is found close at hand.",
+      "after": "Faults obstruct intimacy with the Divine, leaving the self-directed seeker unable to value the Shabad. On Darpan’s reading, those who recognize the True One as present everywhere remain colored in that love. Their minds are pierced by the Guru’s word, and the Divine is found close at hand."
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/2/simple/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "XEDN",
+        "V4M4",
+        "UFB4",
+        "R63N"
+      ],
+      "before": "ਔਗੁਣ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਰੋਕਦੇ ਹਨ ਅਤੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ ਜੀਵ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦਾ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਹਰ ਥਾਂ ਵੱਸਦਾ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਪਿਆਰ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।",
+      "after": "ਔਗੁਣ ਪ੍ਰਭੂ ਦੀ ਨੇੜਤਾ ਰੋਕਦੇ ਹਨ ਅਤੇ ਮਨ ਪਿੱਛੇ ਤੁਰਦਾ ਜੀਵ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦਾ। ਦਰਪਣ ਮੁਤਾਬਕ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਸਦਾ ਰਹਿਣ ਵਾਲੇ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਹਰ ਪਾਸੇ ਦਿੱਸਦੀ ਹੈ, ਉਹ ਉਸ ਦੇ ਪਿਆਰ ਦੇ ਰੰਗ ਵਿੱਚ ਟਿਕੇ ਰਹਿੰਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹੇ ਹਨ ਅਤੇ ਪ੍ਰਭੂ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/2/detailed/0/text/en",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "XEDN",
+        "V4M4",
+        "UFB4",
+        "R63N"
+      ],
+      "before": "The bride filled with faults and lacking virtue is not granted a seat in the Divine presence. Following her own mind, she does not recognize the Shabad’s worth, and because of her faults the Lord seems distant. Those who recognize the True One as pervading everywhere remain immersed in that One’s love. Their minds are penetrated by the Guru’s Shabad, and the Lord himself is encountered as present and near.",
+      "after": "The bride filled with faults and lacking virtue is not granted a seat in the Divine presence. Following her own mind, she does not recognize the Shabad’s worth, and because of her faults the Lord seems distant. Following Sahib Singh’s explanation, recognition here is of the enduring Divine’s presence everywhere; those who recognize this remain immersed in love for that One. Their minds are penetrated by the Guru’s Shabad, and the Lord himself is encountered as present and near."
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/2/detailed/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "XEDN",
+        "V4M4",
+        "UFB4",
+        "R63N"
+      ],
+      "before": "ਔਗੁਣਾਂ ਭਰੀ ਅਤੇ ਗੁਣ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਬੈਠਣਾ ਨਹੀਂ ਮਿਲਦਾ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰ ਕੇ ਉਹ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦੀ ਅਤੇ ਔਗੁਣ ਕਾਰਨ ਪ੍ਰਭੂ ਦੂਰ ਜਾਪਦਾ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਨੂੰ ਹਰ ਥਾਂ ਵੱਸਦਾ ਪਛਾਣਨ ਵਾਲੇ ਉਸ ਦੇ ਪ੍ਰੇਮ ਵਿੱਚ ਰੰਗੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹਿਆ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਆਪ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।",
+      "after": "ਔਗੁਣਾਂ ਭਰੀ ਅਤੇ ਗੁਣ ਤੋਂ ਸੱਖਣੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਹਜ਼ੂਰੀ ਵਿੱਚ ਬੈਠਣਾ ਨਹੀਂ ਮਿਲਦਾ। ਆਪਣੇ ਮਨ ਪਿੱਛੇ ਤੁਰ ਕੇ ਉਹ ਸ਼ਬਦ ਦੀ ਕਦਰ ਨਹੀਂ ਜਾਣਦੀ ਅਤੇ ਔਗੁਣ ਕਾਰਨ ਪ੍ਰਭੂ ਦੂਰ ਜਾਪਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਅਨੁਸਾਰ, ਪਛਾਣ ਇਹ ਹੈ ਕਿ ਸਦਾ ਰਹਿਣ ਵਾਲਾ ਪ੍ਰਭੂ ਸਭ ਥਾਂ ਹਾਜ਼ਰ ਹੈ; ਇਸ ਨੂੰ ਜਾਣਨ ਵਾਲਿਆਂ ਦੇ ਮਨ ਉਸ ਦੇ ਪਿਆਰ ਵਿੱਚ ਡੁੱਬੇ ਰਹਿੰਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਮਨ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਨਾਲ ਵਿੰਨ੍ਹਿਆ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਆਪ ਅੰਗ-ਸੰਗ ਮਿਲਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/4/simple/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "41YL",
+        "G1VG",
+        "YQU8",
+        "TGB2"
+      ],
+      "before": "ਬੋਲਣ ਵਾਲੀ ਦੁੱਖ ਹਟਾਉਣ ਦੀ ਆਸ ਨਾਲ ਬਹੁਤ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕੀ ਹੈ, ਪਰ ਸ਼ਬਦ ਰਾਹੀਂ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲ ਕੇ ਰਾਹਤ ਪਾਂਦੀ ਹੈ। ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਣ ਵਾਲਿਆਂ ਲਈ ਨਾਮ ਹੀ ਪੂੰਜੀ ਅਤੇ ਟਿਕਾਊ ਖੱਟੀ ਬਣਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸੋਭਾ ਸਦਾ ਰਹਿੰਦੀ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਮਿਲੇ ਫਿਰ ਵਿਛੋੜੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੇ।",
+      "after": "ਬੋਲਣ ਵਾਲੀ ਦੁੱਖ ਹਟਾਉਣ ਦੀ ਆਸ ਨਾਲ ਬਹੁਤ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕੀ ਹੈ, ਪਰ ਸ਼ਬਦ ਰਾਹੀਂ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲ ਕੇ ਰਾਹਤ ਪਾਂਦੀ ਹੈ। ਜਿਹੜੇ ਆਪ ਉਸ ਅਟੱਲ ਪ੍ਰਭੂ ਵਰਗੇ ਬਣ ਜਾਂਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਲਈ ਨਾਮ ਹੀ ਪੂੰਜੀ ਅਤੇ ਟਿਕਾਊ ਖੱਟੀ ਬਣਦਾ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸੋਭਾ ਸਦਾ ਰਹਿੰਦੀ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਮਿਲੇ ਫਿਰ ਵਿਛੋੜੇ ਵਿੱਚ ਨਹੀਂ ਪੈਂਦੇ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/4/detailed/0/text/en",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "41YL",
+        "G1VG",
+        "YQU8",
+        "TGB2"
+      ],
+      "before": "The first-person feminine voice describes exhaustion after multiplying friendships in the hope that someone could cut away her pain. Meeting the Beloved removes that pain, and the Shabad is the means of meeting. The language then changes to trade: for the person who becomes like the enduring Divine, Naam is the earning and the capital, and that person receives lasting honor. The closing address to Nanak describes those who, as gurmukh, meet the True One and are not separated again.",
+      "after": "The first-person feminine voice describes exhaustion after multiplying friendships in the hope that someone could cut away her pain. Meeting the Beloved removes that pain, and the Shabad is the means of meeting. The language then changes to trade. Sahib Singh explains that for the person who becomes like the enduring Divine, Naam is the earning and the capital, and that person receives lasting honor. The closing address to Nanak describes those who, as gurmukh, meet the True One and are not separated again."
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/4/detailed/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "41YL",
+        "G1VG",
+        "YQU8",
+        "TGB2"
+      ],
+      "before": "ਉੱਤਮ ਪੁਰਖ ਦੀ ਇਸਤ੍ਰੀ-ਆਵਾਜ਼ ਦੱਸਦੀ ਹੈ ਕਿ ਕੋਈ ਦੁੱਖ ਕੱਟੇਗਾ, ਇਸ ਆਸ ਨਾਲ ਕਈ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕ ਗਈ ਹੈ। ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲਿਆਂ ਦੁੱਖ ਕੱਟਦਾ ਹੈ ਅਤੇ ਮਿਲਾਪ ਸ਼ਬਦ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ। ਫਿਰ ਬੋਲੀ ਵਪਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ: ਸਦਾ-ਥਿਰ ਪ੍ਰਭੂ ਦਾ ਰੂਪ ਹੋ ਜਾਣ ਵਾਲੇ ਲਈ ਨਾਮ ਹੀ ਕਮਾਈ ਅਤੇ ਸਰਮਾਇਆ ਹੈ ਅਤੇ ਉਸ ਮਨੁੱਖ ਦੀ ਸੋਭਾ ਟਿਕਾਊ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰ ਕੇ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ ਸੱਚ ਨਾਲ ਮਿਲਿਆਂ ਨੂੰ ਮੁੜ ਨਾ ਵਿਛੁੜਨ ਵਾਲੇ ਦੱਸਿਆ ਹੈ।",
+      "after": "ਉੱਤਮ ਪੁਰਖ ਦੀ ਇਸਤ੍ਰੀ-ਆਵਾਜ਼ ਦੱਸਦੀ ਹੈ ਕਿ ਕੋਈ ਦੁੱਖ ਕੱਟੇਗਾ, ਇਸ ਆਸ ਨਾਲ ਕਈ ਮਿੱਤਰ ਬਣਾ ਕੇ ਥੱਕ ਗਈ ਹੈ। ਪ੍ਰੀਤਮ ਨੂੰ ਮਿਲਿਆਂ ਦੁੱਖ ਕੱਟਦਾ ਹੈ ਅਤੇ ਮਿਲਾਪ ਸ਼ਬਦ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ। ਫਿਰ ਬੋਲੀ ਵਪਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ, ਜੋ ਆਪ ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ ਵਰਗਾ ਬਣ ਜਾਂਦਾ ਹੈ, ਉਸ ਲਈ ਨਾਮ ਹੀ ਕਮਾਈ ਅਤੇ ਸਰਮਾਇਆ ਹੈ ਅਤੇ ਉਸ ਮਨੁੱਖ ਦੀ ਸੋਭਾ ਟਿਕਾਊ ਹੈ। ਅੰਤ ਵਿੱਚ ਨਾਨਕ ਨੂੰ ਸੰਬੋਧਨ ਕਰ ਕੇ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਹੋ ਕੇ ਸੱਚ ਨਾਲ ਮਿਲਿਆਂ ਨੂੰ ਮੁੜ ਨਾ ਵਿਛੁੜਨ ਵਾਲੇ ਦੱਸਿਆ ਹੈ।"
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/4/deep/0/text/en",
+      "findingIds": [
+        "R3"
+      ],
+      "lineIds": [
+        "41YL",
+        "G1VG",
+        "YQU8",
+        "TGB2"
+      ],
+      "before": "The complaint concerns where the speaker sought relief for the pain she names here, before turning to the Divine Beloved. Her turn to the Beloved completes the soul-bride voice of the opening. Capital and earnings then share the same referent, Naam, so the gain is continuous with the foundation. The concluding freedom from separation also gives relational meaning to the dye that does not fade.",
+      "after": "The complaint concerns where the speaker sought relief for the pain she names here, before turning to the Divine Beloved. Her turn to the Beloved completes the soul-bride voice of the opening. The original repeats ਸਚੁ for earnings and capital; Sahib Singh reads it here as Naam. The gain is therefore continuous with its foundation. The concluding freedom from separation also gives relational meaning to the dye that does not fade."
+    },
+    {
+      "groupId": "DQW",
+      "pointer": "/sections/4/deep/0/text/pa",
+      "findingIds": [
+        "R3"
+      ],
+      "lineIds": [
+        "41YL",
+        "G1VG",
+        "YQU8",
+        "TGB2"
+      ],
+      "before": "ਗਿਲਾ ਇਸ ਗੱਲ ਦਾ ਹੈ ਕਿ ਬੋਲਣ ਵਾਲੀ ਇੱਥੇ ਦੱਸੇ ਦੁੱਖ ਦਾ ਹੱਲ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਵੱਲ ਮੁੜਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਲੱਭਦੀ ਰਹੀ। ਪ੍ਰੀਤਮ ਵੱਲ ਉਸ ਦਾ ਮੁੜਨਾ ਪਹਿਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਆਵਾਜ਼ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ। ਫਿਰ ਪੂੰਜੀ ਅਤੇ ਕਮਾਈ ਦੋਹਾਂ ਦਾ ਸੰਕੇਤ ਨਾਮ ਵੱਲ ਹੈ; ਖੱਟੀ ਦਾ ਆਧਾਰ ਨਾਲ ਇੱਕੋ ਸੰਬੰਧ ਹੈ। ਅੰਤ ਵਿੱਚ ਵਿਛੋੜਾ ਨਾ ਹੋਣਾ ਨਾ ਉਤਰਦੇ ਰੰਗ ਨੂੰ ਵੀ ਸੰਬੰਧ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ।",
+      "after": "ਗਿਲਾ ਇਸ ਗੱਲ ਦਾ ਹੈ ਕਿ ਬੋਲਣ ਵਾਲੀ ਇੱਥੇ ਦੱਸੇ ਦੁੱਖ ਦਾ ਹੱਲ ਪ੍ਰਭੂ ਪ੍ਰੀਤਮ ਵੱਲ ਮੁੜਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਲੱਭਦੀ ਰਹੀ। ਪ੍ਰੀਤਮ ਵੱਲ ਉਸ ਦਾ ਮੁੜਨਾ ਪਹਿਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ ਦੀ ਆਵਾਜ਼ ਨੂੰ ਪੂਰਾ ਕਰਦਾ ਹੈ। ਮੂਲ ਤੁਕ ਖੱਟੀ ਅਤੇ ਪੂੰਜੀ ਲਈ ਸਚੁ ਦੁਹਰਾਉਂਦੀ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਇਸ ਦਾ ਭਾਵ ਨਾਮ ਲੈਂਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਕਮਾਈ ਆਪਣੇ ਮੁੱਢਲੇ ਆਧਾਰ ਨਾਲ ਜੁੜੀ ਰਹਿੰਦੀ ਹੈ। ਅੰਤ ਵਿੱਚ ਵਿਛੋੜਾ ਨਾ ਹੋਣਾ ਨਾ ਉਤਰਦੇ ਰੰਗ ਨੂੰ ਵੀ ਸੰਬੰਧ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "A04",
+      "pointer": "/sections/2/simple/0/text/en",
+      "findingIds": [
+        "R4"
+      ],
+      "lineIds": [
+        "5G5U",
+        "0YU6",
+        "F7PG",
+        "A3G8"
+      ],
+      "before": "The One who establishes creation also attends to it. Through the Guru’s Shabad and the Divine’s gracious gaze, the Creator’s worth is recognized. The Creator himself brings the Guru-oriented people into the beauty of the True Shabad.",
+      "after": "The One who establishes creation also attends to it. Through the Guru’s Shabad and the Divine’s gracious gaze, the Creator’s worth is recognized. The Creator himself joins people to the Guru. Colored by the True Shabad, they receive honor in the Divine court."
+    },
+    {
+      "groupId": "A04",
+      "pointer": "/sections/2/simple/0/text/pa",
+      "findingIds": [
+        "R4",
+        "R5"
+      ],
+      "lineIds": [
+        "5G5U",
+        "0YU6",
+        "F7PG",
+        "A3G8"
+      ],
+      "before": "ਸ੍ਰਿਸ਼ਟੀ ਰਚਣ ਵਾਲਾ ਹੀ ਉਸ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਕਰਤਾਰ ਦੀ ਕਦਰ ਪੈਂਦੀ ਹੈ। ਕਰਤਾਰ ਆਪ ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਲੋਕਾਂ ਨੂੰ ਸੱਚੇ ਸ਼ਬਦ ਦੀ ਸੋਭਾ ਵਿੱਚ ਜੋੜਦਾ ਹੈ।",
+      "after": "ਸ੍ਰਿਸ਼ਟੀ ਰਚਣ ਵਾਲਾ ਹੀ ਉਸ ਦੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਨਾਲ ਮਨੁੱਖ ਦੇ ਅੰਦਰ ਕਰਤਾਰ ਲਈ ਕਦਰ ਜਾਗਦੀ ਹੈ। ਕਰਤਾਰ ਆਪ ਮਨੁੱਖਾਂ ਨੂੰ ਗੁਰੂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੇ ਉਹ ਪ੍ਰਭੂ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਆਦਰ ਪਾਂਦੇ ਹਨ।"
+    },
+    {
+      "groupId": "A04",
+      "pointer": "/sections/2/detailed/0/text/pa",
+      "findingIds": [
+        "R5"
+      ],
+      "lineIds": [
+        "5G5U",
+        "0YU6",
+        "F7PG",
+        "A3G8"
+      ],
+      "before": "ਜਿਸ ਕਰਤਾਰ ਨੇ ਜਗਤ ਦਾ ਮੂਲ ਰਚ ਕੇ ਉਸ ਨੂੰ ਧਾਰਿਆ ਹੈ, ਉਹੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਕਰੇ, ਤਾਂ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਕਰਤਾਰ ਦੀ ਕਦਰ ਪੈਂਦੀ ਹੈ। ਅਜਿਹੇ ਮਨੁੱਖ ਸਦਾ-ਥਿਰ ਦਰਬਾਰ ਵਿੱਚ ਸ਼ਬਦ ਰਾਹੀਂ ਸੋਭਾ ਪਾਂਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਰਹਿ ਕੇ ਉਹ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲਾ ਕਰਤਾਰ ਆਪ ਦੱਸਿਆ ਹੈ।",
+      "after": "ਜਿਸ ਕਰਤਾਰ ਨੇ ਜਗਤ ਦਾ ਮੂਲ ਰਚ ਕੇ ਉਸ ਨੂੰ ਧਾਰਿਆ ਹੈ, ਉਹੀ ਸੰਭਾਲ ਕਰਦਾ ਹੈ। ਜਦੋਂ ਪ੍ਰਭੂ ਮਿਹਰ ਦੀ ਨਿਗਾਹ ਕਰੇ, ਤਾਂ ਗੁਰੂ ਦੇ ਸ਼ਬਦ ਰਾਹੀਂ ਮਨੁੱਖ ਦੇ ਅੰਦਰ ਕਰਤਾਰ ਲਈ ਕਦਰ ਜਾਗਦੀ ਹੈ। ਅਜਿਹੇ ਮਨੁੱਖ ਸਦਾ-ਥਿਰ ਦਰਬਾਰ ਵਿੱਚ ਸ਼ਬਦ ਰਾਹੀਂ ਸੋਭਾ ਪਾਂਦੇ ਹਨ। ਗੁਰੂ ਦੇ ਸਨਮੁਖ ਰਹਿ ਕੇ ਉਹ ਸੱਚੇ ਸ਼ਬਦ ਵਿੱਚ ਰੰਗੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲਾ ਕਰਤਾਰ ਆਪ ਦੱਸਿਆ ਹੈ।"
+    },
+    {
+      "groupId": "A04",
+      "pointer": "/sections/2/deep/0/text/en",
+      "findingIds": [
+        "R4"
+      ],
+      "lineIds": [
+        "5G5U",
+        "0YU6",
+        "F7PG",
+        "A3G8"
+      ],
+      "before": "The stanza distinguishes the care already exercised from the moment the Creator’s worth is recognized. Its ਜਾ clause explicitly ties recognition to grace. The court image then places beauty in a relationship formed through the Shabad. Sahib Singh explains ਕਰਤਾਰਿ as the Creator being the agent who joins people to the Guru’s feet. His explanation thus preserves both the Creator’s action and the Guru as the locus of this joining.",
+      "after": "The stanza distinguishes the care already exercised from the moment the Creator’s worth is recognized. Its ਜਾ clause explicitly ties recognition to grace. The court image then places honor in a relationship formed through the Shabad. Sahib Singh explains ਕਰਤਾਰਿ as the Creator being the agent who joins people to the Guru’s feet. His explanation thus preserves both the Creator’s action and the Guru as the locus of this joining."
+    }
+  ],
+  "manuscript": {
+    "path": "review/sggs-sireeraag-57-60.md",
+    "beforeSha256": "44e0ef89a8b00d31e298f39c30e3198edb2f245186500670f26b6cae96d3df52",
+    "afterSha256": "46c99d3f6ecad10256ccd4771275b29570f595ade0877e9da4acc6063b970bc1",
+    "beforeBytes": 86383,
+    "afterBytes": 87412,
+    "lines": 759,
+    "exactlyOneFinalNewline": true
+  },
+  "revisionPack": {
+    "path": "review/claude-sireeraag-57-60-r2-revision-pack.txt",
+    "sha256": "54a983d7dd4d2c6d50c3ed400499f2b752a9f7b5da7facba5f722390571d9ded",
+    "bytes": 43369,
+    "lines": 305
+  },
+  "historicalEvidencePreserved": [
+    {
+      "path": "research/sggs-sireeraag-57-authored.json",
+      "sha256": "5625b824448a4e704c2f939f3b37256bc9ae0dfb28b3ebda68b0f6f3e19a1522",
+      "bytes": 17965
+    },
+    {
+      "path": "research/sggs-sireeraag-58-authored.json",
+      "sha256": "f203b2bb43aabd4fcec5ffa7caaea5c19b89326f0c2867adf9941603ed8426d4",
+      "bytes": 18470
+    },
+    {
+      "path": "research/sggs-sireeraag-59-authored.json",
+      "sha256": "39cccbc5304df5158a72046997189b7f8a8115ea650487a1042f7b23bec08ac0",
+      "bytes": 18838
+    },
+    {
+      "path": "research/sggs-sireeraag-60-authored.json",
+      "sha256": "e83615c55df09af286ee06e14fbe6aad46ca072dfc894f9567e5d157d41aec09",
+      "bytes": 17837
+    },
+    {
+      "path": "research/assemble-root-sireeraag-57-60.mjs",
+      "sha256": "b5fcd899129850d18f83bce84efa275cef885c47c375436bb626d781253264e6",
+      "bytes": 7637
+    },
+    {
+      "path": "research/sggs-sireeraag-57-60-receipt.json",
+      "sha256": "ab215a213474cc77ec4bfb9c2ff0dfc0882894c853b2e2ea70919e881d2fdf20",
+      "bytes": 11618
+    },
+    {
+      "path": "review/revise-sireeraag-57-60.mjs",
+      "sha256": "0beb9db6bf85375eb20b35e316e91fb1a67aee01fbd6de8f21fda628ce7403fa",
+      "bytes": 23064
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-findings.md",
+      "sha256": "c20fb21a1c69e840f464109b5a614e064744b5d144c4f294f1c450d85b6fb36e",
+      "bytes": 15970
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-result.json",
+      "sha256": "71ceadee0fc0f98022001ea934eecaa692b8362c728cd6d27cda553590c70fbb",
+      "bytes": 18965
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-author-response.json",
+      "sha256": "d945eb6cfcf078b8ce4faed11c8345a6ee018da0d311854cf82c6d4fef931ef7",
+      "bytes": 66095
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-revision-pack.txt",
+      "sha256": "f4388938a062baf00eed587390db07a16e0a415dffe5ce35b44b93441b9439df",
+      "bytes": 66224
+    },
+    {
+      "path": "review/sireeraag-57-60-review-launch-note.json",
+      "sha256": "727a1a41b9c5cb327dc4f1c72bc7d352c957feea09ee3dd9816f270611f0efc1",
+      "bytes": 863
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-focused-findings.md",
+      "sha256": "f8e088c9c2045e8c3ef17104591750e929843ac20146b655d5e8f8a7103cf9a3",
+      "bytes": 19005
+    },
+    {
+      "path": "review/claude-sireeraag-57-60-focused-result.json",
+      "sha256": "bcd4a8bf477bddd4ac8e2412272761c199d3c467faefc8e70e3f96a6c3d5b7ae",
+      "bytes": 21960
+    }
+  ],
+  "review": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING"
+  },
+  "publicationAllowed": false,
+  "verification": {
+    "strictIntake": "4/4 STRUCTURALLY_VALID_DRAFT_ONLY",
+    "changedDrafts": 4,
+    "changedStringFields": 23,
+    "allEditsMappedToFocusedFindings": true,
+    "originalRowsPreserved": 72,
+    "manuscriptOriginalRowsChecked": 72,
+    "manuscriptTeachingNoteReflectionStringsChecked": 144,
+    "duplicateEnglishParagraphs": 0,
+    "duplicatePunjabiParagraphs": 0,
+    "identityOriginalSourcesRightsAndReviewObjectsUnchanged": true,
+    "sourceRuntimeCatalogInventoryEdits": false
+  },
+  "limits": [
+    "The seven residual findings were addressed after the completed second focused model pass; no additional model pass on these bounded edits is claimed.",
+    "Formal independent editorial, qualified Gurbani and qualified Punjabi gates remain PENDING. No admission, publication or rights approval is implied.",
+    "Both complete cached primary-commentary text pages were reread; no fresh live retrieval, new complete-HTML read or comparison commentary is claimed.",
+    "R5 is a bounded original-prose rewording with source meaning and attribution retained. It is not a legal determination.",
+    "Historical initial/R1 scripts, receipts, reports, response, pack and stopped-launch note are preserved unchanged.",
+    "No first-wave, other-cohort, original scripture, source object, runtime, catalog or inventory edit is made."
+  ]
+}

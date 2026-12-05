@@ -1,0 +1,123 @@
+{
+  "schema": "glp.prior-review-preservation.v1",
+  "baselineCommit": "324795e366e0d3bebe78c2338f2b70be0aa5413e",
+  "checkedAt": "2026-11-30T03:13:16.341Z",
+  "method": "Enumerate tracked files in each prefix at baseline using git ls-tree -r. For each path except the regenerated current register, compare git cat-file baseline blob bytes directly with current worktree bytes. For each prefix, hash sorted UTF-8 path, NUL, lowercase SHA256(content), LF records. Compare every complete baseline register cohort JSON object by key and verify request and failed-output hashes from current register and quota evidence.",
+  "exceptions": [
+    "evidence/full-granth/authoring/wave-20261129-02/review/review-status.json"
+  ],
+  "checkedFileSets": [
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/review",
+      "comparedFiles": 149,
+      "orderedPathAndContentDigest": "dd87b7703c7a06d6d6b8a79b10c12f6ac2e7413aca4d3589b46caa9318633683"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/review",
+      "comparedFiles": 254,
+      "orderedPathAndContentDigest": "25d30efe146db92876d4d4ba11495eea4347ac33916aedfca9f0c3f0f7b85b06"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129/drafts",
+      "comparedFiles": 103,
+      "orderedPathAndContentDigest": "6fc5340397d66b98fcac29ace6b14ca9cdbf03df34987cc13f385da5d457d99d"
+    },
+    {
+      "prefix": "evidence/full-granth/authoring/wave-20261129-02/drafts",
+      "comparedFiles": 115,
+      "orderedPathAndContentDigest": "7a94cee03ceca85f6a1dcfda6f3bbf610b734a325623fc7ad5847574800e2df2"
+    }
+  ],
+  "changedBaselineFilesInComparison": 0,
+  "register": {
+    "path": "evidence/full-granth/authoring/wave-20261129-02/review/review-status.json",
+    "baselineSha256": "c5ee07cf9c67e6386fb578a95029c0254c87b45692e5c9417af6318f5cae6bcf",
+    "currentSha256": "df4881f9757923c609c81dc4f54078e9bd596b42211e74947aa5da276a28bec0",
+    "baselineCohortRecordsExactlyPreserved": 16,
+    "currentCohortRecords": 18,
+    "addedCohorts": [
+      "sireeraag-119",
+      "bachittar-3"
+    ],
+    "successfulReportsTotal": 33
+  },
+  "pendingByCohort": {
+    "akal-ustat-161-210": {
+      "status": "BLOCKED_QUOTA",
+      "requestPathsRelativeToWave": [
+        "review/claude-akal-ustat-161-210-continuation-r1-focused-request.txt"
+      ]
+    },
+    "sireeraag-101-108": {
+      "status": "BLOCKED_QUOTA",
+      "requestPathsRelativeToWave": [
+        "review/claude-sireeraag-101-108-continuation-r1-focused-request.txt"
+      ]
+    },
+    "akal-ustat-211-271": {
+      "status": "BLOCKED_QUOTA",
+      "requestPathsRelativeToWave": [
+        "review/claude-akal-211-271-continuation-r1-post-correction-request.txt"
+      ]
+    },
+    "sireeraag-109-116": {
+      "status": "BLOCKED_QUOTA",
+      "requestPathsRelativeToWave": [
+        "review/claude-sireeraag-109-116-continuation-r1-request.txt"
+      ]
+    },
+    "sireeraag-117-118": {
+      "status": "UNPERFORMED_NO_CLAUDE_CALL",
+      "requestPathsRelativeToWave": [
+        "review/claude-sireeraag-117-118-request.txt"
+      ]
+    },
+    "bachittar-1-2": {
+      "status": "UNPERFORMED_NO_CLAUDE_CALL",
+      "requestPathsRelativeToWave": [
+        "review/claude-bachittar-1-2-request.txt"
+      ]
+    },
+    "sireeraag-119": {
+      "status": "UNPERFORMED_NO_CLAUDE_CALL",
+      "requestPathsRelativeToWave": [
+        "review/claude-sireeraag-119-request.txt"
+      ]
+    },
+    "bachittar-3": {
+      "status": "UNPERFORMED_NO_CLAUDE_CALL",
+      "requestPathsRelativeToWave": [
+        "review/claude-bachittar-3-request.txt"
+      ]
+    }
+  },
+  "quotaEvidenceRelativeToWave": "review/claude-continuation-20261130-quota-block.json",
+  "priorFailedAttempts": [
+    {
+      "path": "review/claude-akal-211-271-continuation-r1-unread-tails-result.json",
+      "sha256": "878a52e105c982ba0d4afc71be3e4e7ab55d943ae26c4b62f3ac753108655359",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelReviewPerformed": false
+    },
+    {
+      "path": "review/claude-akal-211-271-continuation-r1-unread-sn9-result.json",
+      "sha256": "d2041c0dcf1fcf626666c76a48d33128e83d4c5c1ce8593aa78568d6570c2125",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "modelReviewPerformed": false
+    }
+  ],
+  "knownIncompleteFirstPassCohorts": [
+    "akal-ustat-211-271"
+  ],
+  "newClaudeCalls": 0,
+  "newClaudeReports": 0,
+  "automaticRetryScheduled": false,
+  "formalGates": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING"
+  },
+  "publicationAllowed": false
+}

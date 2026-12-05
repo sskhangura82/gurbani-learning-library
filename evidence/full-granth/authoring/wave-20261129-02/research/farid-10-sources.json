@@ -1,0 +1,90 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "P8Q",
+  "sectionOrder": 10,
+  "sectionId": "X63C",
+  "inspectedAt": "2026-12-04T14:33:34.669Z",
+  "commentary": [
+    {
+      "id": "project",
+      "kind": "COMMENTARY",
+      "label": "Project-owned Salok Farid bilingual teaching",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/salok-farid/learning/course.draft.json",
+      "locator": "Unit sggs.salok-farid.salok010, source-specific original line meanings, attributed comments, vocabulary, and reflection.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "comparisons",
+      "kind": "COMMENTARY",
+      "label": "GLP-001 documented comparison of commentary and translation witnesses",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/research/salok-farid/teaching-evidence-001-016.json",
+      "locator": "Salok 10, individual IDs and PSST/NKFT/SBMS/DSSK witness declarations. Additional voices in adapted close reading are reported through the project comparison.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "darpan",
+      "kind": "COMMENTARY",
+      "label": "Prof. Sahib Singh, Sri Guru Granth Darpan",
+      "url": "https://www.gurugranthdarpan.net/1378.html",
+      "locator": "Ang(s) 1378, Salok Sheikh Farid Ke, number 10, pad arth and arth. Source-bound BaniDB rows 58562 through 58563.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    },
+    {
+      "id": "faridkot",
+      "kind": "COMMENTARY",
+      "label": "Faridkot Teeka, Gurmukhi transcription in BaniDB",
+      "url": "https://api.banidb.com/v2/angs/1378/G",
+      "locator": "Ang(s) 1378, Salok Sheikh Farid Ke, number 10, Punjabi ft field on the row IDs in the evidence register.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:33:34.669Z"
+    }
+  ],
+  "companionAlignmentIds": [
+    "salok-farid:sggs.salok-farid.salok010"
+  ],
+  "witnesses": [
+    {
+      "pinnedAng": 1378,
+      "witnessAng": 1378,
+      "originalId": "CTJ4",
+      "witnessVerseId": 58562,
+      "originalText": "ਦੇਖੁ ਫਰੀਦਾ. ਜਿ ਥੀਆ; ਸਕਰ ਹੋਈ ਵਿਸੁ ॥",
+      "witnessText": "ਦੇਖੁ ਫਰੀਦਾ ਜਿ ਥੀਆ ਸਕਰ ਹੋਈ ਵਿਸੁ ॥",
+      "comparison": "exact match after stripping punctuation and layout"
+    },
+    {
+      "pinnedAng": 1378,
+      "witnessAng": 1378,
+      "originalId": "KVHW",
+      "witnessVerseId": 58563,
+      "originalText": "ਸਾਂਈ ਬਾਝਹੁ ਆਪਣੇ; ਵੇਦਣ ਕਹੀਐ ਕਿਸੁ ॥੧੦॥",
+      "witnessText": "ਸਾਂਈ ਬਾਝਹੁ ਆਪਣੇ ਵੇਦਣ ਕਹੀਐ ਕਿਸੁ ॥੧੦॥",
+      "comparison": "exact match after stripping punctuation and layout"
+    }
+  ],
+  "companionRows": [
+    {
+      "companionId": "sggs.salok-farid.salok010.line01",
+      "companionSha256": "efb32afb061b3dd0645924777efc718f02b5d459551b80066629e5c69cdb588c",
+      "originalId": "CTJ4",
+      "originalText": "ਦੇਖੁ ਫਰੀਦਾ. ਜਿ ਥੀਆ; ਸਕਰ ਹੋਈ ਵਿਸੁ ॥",
+      "companionText": "ਦੇਖੁ ਫਰੀਦਾ ਜਿ ਥੀਆ ਸਕਰ ਹੋਈ ਵਿਸੁ ॥"
+    },
+    {
+      "companionId": "sggs.salok-farid.salok010.line02",
+      "companionSha256": "14c09339766450bfa88661ad53ea7cc2c149e6f4e174fe3d798a542b71cbe77e",
+      "originalId": "KVHW",
+      "originalText": "ਸਾਂਈ ਬਾਝਹੁ ਆਪਣੇ; ਵੇਦਣ ਕਹੀਐ ਕਿਸੁ ॥੧੦॥",
+      "companionText": "ਸਾਂਈ ਬਾਝਹੁ ਆਪਣੇ ਵੇਦਣ ਕਹੀਐ ਕਿਸੁ ॥੧੦॥"
+    }
+  ],
+  "existingEvidence": "research/salok-farid/teaching-evidence-001-016.json",
+  "scope": "Project-owned passages and prior attributed comparisons adapted for the pinned reader. New bilingual full-passage reading exercise, with original headings taught at three levels where present. Changes in punctuation or Unicode representation remain visible in the attested rows.",
+  "openQuestions": [
+    "Explain how this Salok repeats and deepens the one before it.",
+    "Check interpretation against the named witnesses, including any contested gloss and the scope of the local author heading."
+  ]
+}
