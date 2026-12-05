@@ -14,16 +14,16 @@ Status of everything below: **AI-assisted draft. Not independently reviewed. Not
 
 | Part | Count |
 |---|---|
-| Generated pages | 61 |
+| Generated pages | 62 |
 | Teachings (three depths, eight sections each) | 14 |
 | Bridge cards | 5 (who am I, suffering, anger, acceptance, mortality) |
 | Connected Wisdom questions | 20 (17 with pages; 3 listed as being prepared) |
-| Teachers / traditions | 7 / 5 |
+| Teachers / traditions | 7 / 6 (the Vedas area added as a planned section) |
 | Verified quotations shown | 16, plus 3 recorded paraphrase or untraced sayings |
 | Sources in the registry | 19 |
 | Breathing practices classified | 18 in four classes |
-| Great Books entries | 31, 26 linked to existing studies or teachings |
-| Research registry | 35 institutions and sources, 12 backlog items |
+| Great Books entries | 35, 26 linked to existing studies or teachings |
+| Research registry | 35 institutions and sources, 14 backlog items |
 
 Teachings: Bulleh Shah (kafi 21), Rumi (Masnavi I, reed proem), Epictetus (Encheiridion 1 and 5), Marcus Aurelius (Meditations II.1, IV.17, V.16), Seneca (Shortness of Life I; Of Anger I.1 and III.36), the Buddha (SN 56.11, SN 22.59, MN 118 with MN 10, Dhammapada 1-2 and 5).
 
@@ -46,7 +46,7 @@ See the module docstring of `tools/build-wisdom.py`. In short: only verified ori
 
 ## Checks run (4 December 2026)
 
-- `python3 -B tools/build-wisdom.py --check`: 61 pages current.
+- `python3 -B tools/build-wisdom.py --check`: 62 pages current.
 - `node --test tests/wisdom.mjs tests/mind-ideas.mjs tests/learning-modules.mjs tests/mind-science.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs`: 130 pass.
 - `node --test tests/service-worker.mjs tests/mind-integration-preservation.mjs tests/private-offline-boundary.mjs tests/integration-preservation.mjs tests/psychology-room.mjs` (after a bounded deeper fetch): 28 pass.
 - Every room's `build-mind-ideas.py --check`, `build-start-anywhere.py --check`, `learning_nav.py --check`, `build-mind-science.py --check`: PASS. Offline worker unchanged (1,152 assets).
