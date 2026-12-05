@@ -44,7 +44,7 @@ FILES = ('ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'external
 OPTIONAL_FILES = ('labs',)
 STATIC_PAGES = ('index', 'questions', 'map', 'evidence', 'sources')
 REVIEW = 'Read by the author on the date shown. Not yet independently reviewed.'
-NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve')
+NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen')
 
 
 def section_heading(text, frag):
@@ -243,6 +243,9 @@ class Library:
             require(3 <= len(idea['minute']) <= 5 and len(idea['steps']) >= 3 and len(idea['checks']) == 3, where + ' needs a one-minute summary, steps and three checks')
             require(len(idea['mixups']) >= 2 and len(idea['showsUp']) >= 2 and len(idea['life']['reading']) >= 2, where + ' needs mix-ups, examples and a worked example')
             require(idea['life']['scenario'].startswith('Fictional example:'), where + ' example must be labelled as fictional')
+            if 'urgent' in idea:
+                # A visible safety panel, shown at every depth; never a substitute for the help page.
+                require(idea['urgent'].get('title') and 2 <= len(idea['urgent'].get('lines', [])) <= 7, where + ' safety panel needs a title and two to seven lines')
             study = idea['study']
             require(len(study['evidence']) >= 2 and len(study['lenses']) >= 2 and study['limits'], where + ' needs evidence, at least two lenses and stated limits')
             page_sources = set()
@@ -519,6 +522,10 @@ class Site:
         out = '<article class="idea" id="%s--glance">' % page
         out += '<header class="idea-head"><p class="eyebrow">%s · Idea %d of %d</p><h1>%s</h1><p class="glance">%s</p></header>' % (
             self.a('index', lib.hub['title']), idea['order'], n, esc(idea['title']), self.inline(idea['glance']))
+        if idea.get('urgent'):
+            panel = idea['urgent']
+            out += '<aside class="care urgent" id="%s--urgent" aria-labelledby="%s--urgent-title"><h2 id="%s--urgent-title">%s</h2>%s<p>%s</p></aside>' % (
+                page, page, page, esc(panel['title']), ''.join('<p>%s</p>' % self.inline(line) for line in panel['lines']), self.a('learn-help', 'Finding help'))
         out += '<nav class="zoom" aria-label="How deep do you want to go?">'
         for level, name, hint in ((1, 'Glance', 'one minute'), (2, 'Understand', 'how it works'), (3, 'Study', 'the evidence')):
             out += '<a class="z%d" href="%s"><strong>%s</strong><small>%s</small></a>' % (level, esc(self.href(page, name.lower())), name, hint)
