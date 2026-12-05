@@ -1,5 +1,48 @@
 # Full Granth authoring continuation
 
+## December 5 continuation toward full coverage
+
+These figures count original passages with source-checked bilingual manuscripts in the two authoring waves. Each manuscript remains a draft pending qualified review.
+
+| Granth | Written groups | Written original rows | Groups remaining in the two-wave count |
+| --- | ---: | ---: | ---: |
+| Sri Guru Granth Sahib Ji | 3,098 / 5,549 (55.83%) | 31,186 / 60,555 (51.50%) | 2,451 |
+| Sri Dasam Granth Sahib Ji | 2,765 / 5,470 (50.55%) | 40,417 / 67,758 (59.65%) | 2,705 |
+
+Written group totals exclude two separately admitted Jap passages and one held Jaap candidate. Their statuses are recorded in the manifest.
+
+| Section | Next unwritten group | Remaining ranges |
+| --- | ---: | --- |
+| Raag Sorath | 110 | 110–145, 179–259 |
+| Raag Tilang | 7 | 7–14 |
+| Raag Soohee | 1 | 1–207 |
+| Raag Bilaaval | 1 | 1–230 |
+| Raag Gond | 1 | 1–50 |
+| Raag Raamkalee | 1 | 1–336 |
+| Raag Nat Naaraayan | 1 | 1–25 |
+| Raag Maalee Gauraa | 1 | 1–17 |
+| Raag Maaroo | 1 | 1–322 |
+| Raag Tukhaari | 1 | 1–27 |
+| Raag Kaydaaraa | 1 | 1–25 |
+| Raag Bhairao | 1 | 1–132 |
+| Raag Basant | 1 | 1–90 |
+| Raag Saarang | 1 | 1–286 |
+| Raag Malaar | 1 | 1–161 |
+| Raag Kaanraa | 1 | 1–115 |
+| Raag Kalyaan | 1 | 1–22 |
+| Raag Prabhaatee | 1 | 1–67 |
+| Salok Sehshkritee | 1 | 1–63 |
+| Svaiyay Sri Mukhbak Mehl 5 | 1 | 1–20 |
+| Svaiyay First Mehl | 1 | 1–9 |
+| Svaiyay Second Mehl | 1 | 1–10 |
+| Svaiyay Third Mehl | 1 | 1–22 |
+| Svaiyay Fourth Mehl | 1 | 1–60 |
+| Svaiyay Fifth Mehl | 1 | 1–21 |
+| Salok Vaaran Thay Vadheek | 1 | 1–6 |
+| Raagmala | 1 | 1 |
+| Charitropakhyan | 338 | 338–415, 511–3134 |
+| Hikayat | 10 | 10–11 |
+
 ## December 4 family study drafts
 
 Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learning-library/pull/92). The [verified manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) and [manuscript index](../evidence/full-granth/authoring/wave-20261129-02/README.md) identify the exact original rows, teaching groups, manuscript hashes and review state.
