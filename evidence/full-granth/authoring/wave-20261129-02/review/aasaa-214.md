@@ -40,7 +40,7 @@ The last line lets the petitioner act, meditating, settling into sehaj and singi
 
 Carry through or sustain what has begun.
 
-ਸ਼ੁਰੂ ਹੋਈ ਗੱਲ ਨੂੰ ਅੰਤ ਤੱਕ ਤੋੜਨਾ ਜਾਂ ਨਿਭਾਉਣਾ।
+ਸ਼ੁਰੂ ਹੋਈ ਗੱਲ ਨੂੰ ਅੰਤ ਤੱਕ ਤੋਰਨਾ ਜਾਂ ਨਿਭਾਉਣਾ।
 
 ## Reflection
 
