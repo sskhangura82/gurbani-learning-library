@@ -45,7 +45,7 @@
    "minute": [
     "Cognitive behavioural therapy starts from a working model of a problem: what happens, what the person thinks it means, how they feel, and what they do next, which can keep the problem going.",
     "Therapist and client test those links together, with experiments, practice between sessions and gradual changes in what the person does.",
-    "Pooling {{fact:f-cbt-n}} for depression, it helped against usual care or waiting lists, {{fact:f-cbt-ctrl}}, with effects lasting to a year; against other psychotherapies the difference was small and unreliable, {{fact:f-cbt-other}}.",
+    "Pooling {{fact:f-cbt-n}} for depression, it helped against usual care or waiting lists, {{fact:f-cbt-ctrl}}, with effects lasting to a year; against other psychotherapies the difference was small, {{fact:f-cbt-other}}, significant in the main analysis but not in most sensitivity analyses.",
     "For anxiety and related disorders, placebo-controlled trials of {{fact:f-carp-n}} found a moderate effect, {{fact:f-carp-g}}, largest for obsessive-compulsive disorder and generalised anxiety.",
     "Guidelines list it among several first-line choices, alongside the person's preferences; module nine's pages on changing the meaning and doing before feeling show everyday versions of its ideas."
    ],
@@ -93,7 +93,7 @@
     },
     {
      "claim": "CBT is proven better than every other therapy.",
-     "correction": "For depression, its advantage over other good therapies was small and not reliable."
+     "correction": "For depression, its small advantage over other therapies in the main analysis disappeared in most sensitivity analyses."
     },
     {
      "claim": "If CBT didn't work, therapy can't help.",
@@ -107,7 +107,7 @@
     },
     {
      "q": "How did it compare with other psychotherapies for depression?",
-     "a": "The difference was small and not reliable."
+     "a": "A small difference, significant in the main analysis but not in most sensitivity analyses."
     },
     {
      "q": "For which anxiety problems were placebo-controlled effects largest?",
@@ -404,11 +404,11 @@
     "eye movement desensitisation",
     "trauma"
    ],
-   "glance": "For adults with PTSD, trauma-focused cognitive behavioural therapy and EMDR beat waiting or usual care, at low certainty. In children, benefits were short-term. How EMDR's eye movements work is still debated.",
+   "glance": "Trauma-focused CBT and EMDR helped adults with PTSD in trials, at low certainty. In children, trauma-focused CBT helped in the short, medium and long term. How EMDR's eye movements work is still debated.",
    "minute": [
     "Trauma-focused therapies help people process a traumatic memory and its meaning with a trained therapist, rather than avoiding it; examples include trauma-focused cognitive behavioural therapy, cognitive processing therapy, prolonged exposure and EMDR.",
     "A Cochrane review of {{fact:f-bisson-n}} found that individual trauma-focused cognitive behavioural therapy, {{fact:f-bisson-tf}}, and EMDR did better than waiting list or usual care, at very low certainty; more people dropped out of active treatment.",
-    "In children and adolescents, a review of {{fact:f-gillies-n}} found fewer young people with PTSD for up to a month after therapy, but not in the longer term.",
+    "For children and adolescents, a 2025 network meta-analysis of {{fact:f-hoppen-n}} found trauma-focused cognitive behavioural therapy reduced PTSD, {{fact:f-hoppen-g}}, with similar results up to two years later; an older Cochrane review had found only short-term benefits.",
     "EMDR adds guided eye movements while recalling the memory; a meta-analysis found they added {{fact:f-lee-d}}, but an earlier one found no effect, so the mechanism remains contested.",
     "Module fourteen's page on shame after trauma explains why shame can keep people from seeking this help."
    ],
@@ -459,8 +459,12 @@
      "correction": "EMDR is a full therapy; the specific role of the eye movements is still debated."
     },
     {
+     "claim": "Therapy only helps children for a few weeks.",
+     "correction": "The latest review found trauma-focused CBT helped children and adolescents in the short, medium and long term."
+    },
+    {
      "claim": "What works for adults works the same for children.",
-     "correction": "Child evidence is separate and showed benefits only in the short term."
+     "correction": "Child evidence is separate, and children's therapy usually involves caregivers."
     }
    ],
    "checks": [
@@ -473,13 +477,14 @@
      "a": "Very low certainty."
     },
     {
-     "q": "What did the children's review find?",
-     "a": "A short-term benefit only."
+     "q": "What did the 2025 review find for children and adolescents?",
+     "a": "Trauma-focused CBT reduced PTSD in the short, medium and long term."
     }
    ],
    "study": {
     "evidence": [
      "ev-ptsd-adults",
+     "ev-ptsd-children-2025",
      "ev-ptsd-children",
      "ev-emdr-eyes"
     ],
@@ -488,10 +493,11 @@
      {
       "name": "Systematic reviews",
       "kind": "science",
-      "view": "Pools trials in adults and in children.",
-      "limit": "Low or very low certainty.",
+      "view": "Pools trials in adults and, separately, in children.",
+      "limit": "Adult evidence of very low certainty; child evidence stronger in the 2025 review.",
       "sourceIds": [
        "s-bisson-2013",
+       "s-hoppen-2025",
        "s-gillies-2016"
       ]
      },
@@ -1516,7 +1522,7 @@
    "glance": "Good guidelines offer a choice of effective treatments and support the person's preference. Fit with the therapist matters, formats differ by problem, peer support is not the same as therapy, and progress should be reviewed.",
    "minute": [
     "England's depression guideline asks clinicians to discuss options and support the person's choice, and lists several effective treatments rather than one.",
-    "Format matters differently by problem: individual therapy did better than group for social anxiety and PTSD, made no significant difference for obsessive-compulsive disorder, and group courses were judged good first steps for less severe depression.",
+    "Format matters differently by problem: individual-therapy trials showed larger effects than group-therapy trials for social anxiety and PTSD, though that compares separate studies rather than testing the formats head to head; one review found no significant difference for obsessive-compulsive disorder, and group courses were judged good first steps for less severe depression.",
     "Across all therapies, a stronger working alliance went with better outcomes, {{fact:f-fluck-r}}, so it is reasonable to raise problems with fit and to ask for a change.",
     "Peer support and mutual-help groups offer shared experience and belonging; they are valuable but different from professional psychotherapy, which involves assessment, training and supervision.",
     "Therapy can be hard and some people drop out or feel worse at first, so goals, progress and any harms should be reviewed together."
@@ -1586,8 +1592,8 @@
      "a": "Discuss options and support the person's choice."
     },
     {
-     "q": "For which problems did individual therapy beat group?",
-     "a": "Social anxiety and PTSD, in placebo-controlled trials."
+     "q": "Why is the individual-versus-group finding for social anxiety weaker than it looks?",
+     "a": "It compares separate trials, not the two formats tested head to head in the same trial."
     },
     {
      "q": "How is peer support different from psychotherapy?",

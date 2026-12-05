@@ -48,7 +48,7 @@
    "claim": "Cognitive behavioural therapy helps with depression, across ages and formats.",
    "who": "{{fact:f-cbt-n}}.",
    "did": "Pooled trials comparing cognitive behavioural therapy with control conditions, other psychotherapies, medication and combined treatment.",
-   "found": "Against control conditions the effect was moderate to large, {{fact:f-cbt-ctrl}}, and lasted to six to twelve months. Against other psychotherapies the difference was small, {{fact:f-cbt-other}}, and not reliable. It matched medication in the short term and did somewhat better later, {{fact:f-cbt-meds}}, from few trials; in children and adolescents the effect was {{fact:f-cbt-young}}.",
+   "found": "Against control conditions the effect was moderate to large, {{fact:f-cbt-ctrl}}, and lasted to six to twelve months. Against other psychotherapies the difference was small, {{fact:f-cbt-other}}: statistically significant in the main analysis, but no longer significant in most sensitivity analyses. It matched medication in the short term and did somewhat better later, {{fact:f-cbt-meds}}, from few trials; in children and adolescents the effect was {{fact:f-cbt-young}}.",
    "cannot": "Averages across trials; it does not show that cognitive behavioural therapy is better than other therapies, or what will help any one person.",
    "sourceIds": [
     "s-cuijpers-2023"
@@ -130,16 +130,31 @@
    ]
   },
   {
+   "id": "ev-ptsd-children-2025",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and network meta-analysis of randomised trials",
+   "claim": "Trauma-focused cognitive behavioural therapy reduces PTSD in children and adolescents, and the benefit lasts.",
+   "who": "{{fact:f-hoppen-n}}.",
+   "did": "Compared psychological interventions for pediatric PTSD with passive and active control conditions in one network.",
+   "found": "Trauma-focused cognitive behavioural therapies were linked with large reductions in PTSD against passive controls, {{fact:f-hoppen-g}}, and the largest short-term reductions against both passive and active controls, across all sensitivity analyses; results up to five months and from six to twenty-four months after treatment were similar. EMDR, multidisciplinary and non-trauma-focused treatments also beat passive controls at the end of treatment, and in trials with parent involvement trauma-focused therapy outperformed non-trauma-focused interventions.",
+   "cannot": "More long-term data are needed for EMDR and other approaches; children's care is delivered by specialist services, usually with caregivers.",
+   "sourceIds": [
+    "s-hoppen-2025"
+   ]
+  },
+  {
    "id": "ev-ptsd-children",
    "category": "promising",
    "kind": "science",
    "inference": "review",
    "design": "Systematic review of randomised trials",
-   "claim": "Psychological therapies reduce PTSD in children and adolescents after trauma.",
+   "claim": "Psychological therapies reduce PTSD in children and adolescents after trauma (the earlier review).",
    "who": "{{fact:f-gillies-n}}.",
    "did": "Pooled trials of psychological therapies for children and adolescents exposed to trauma.",
    "found": "For up to a month after therapy, fewer young people had PTSD and symptoms were lower than with no treatment or usual care; these effects were not seen in the longer term, and cognitive behavioural therapy had a small short-term edge over EMDR, play and supportive therapies.",
-   "cannot": "Low or very low quality for the main outcomes; much more evidence is needed, especially over the long term.",
+   "cannot": "Low or very low quality for the main outcomes; it included children exposed to trauma, not only those with PTSD, and is superseded on the long-term question by the 2025 network meta-analysis.",
    "sourceIds": [
     "s-gillies-2016"
    ]
@@ -333,8 +348,8 @@
    "claim": "Individual therapy always works better than group therapy.",
    "who": "Trials summarised in three of this module's sources.",
    "did": "Compared individual and group delivery where reviews reported it.",
-   "found": "Individual cognitive behavioural therapy did better than group for social anxiety and PTSD in placebo-controlled trials, made no significant difference for obsessive-compulsive disorder, and group formats were judged most cost-effective first steps for less severe depression in England.",
-   "cannot": "Depends on the condition and the person; no single rule fits.",
+   "found": "In the anxiety review, trials of individual cognitive behavioural therapy showed larger effects than trials of group therapy for social anxiety and PTSD, a comparison across separate studies; the obsessive-compulsive review found no significant difference between individual and group treatment; and England's guideline judged group formats the most cost-effective first steps for less severe depression.",
+   "cannot": "Comparisons across separate trials can be confounded by differences between the trials; randomised head-to-head trials are the stronger test, and the answer depends on the condition and the person.",
    "sourceIds": [
     "s-carpenter-2018",
     "s-ost-2015",

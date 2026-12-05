@@ -45,3 +45,10 @@ Review read: "GLP-001 — Thoughtology Module 15 independent review" (Google Dri
 - P1 H: Roozen RR 2.15 against the Johnson Institute intervention added; engagement not abstinence; Archer comparisons labelled non-randomised; families can get support and set boundaries; hiding alcohol may set off withdrawal; practitioner protocol not reproduced. Kelly and Westerhoff: public and treatment decisions not measured; self-chosen labels respected.
 - P1 I: Megnin-Viggars 2026 network meta-analysis abstract read (52 trials, 9,013 participants; group then individual CBT; others uncertain; low quality).
 - Section 4: added "Recovery as rebuilding a life" with Kelly 2020 Cochrane (twelve-step facilitation), Beck 2017 (SMART Recovery, too little evidence to judge) and NIAAA. The Living Wisdom pathway and a Great Books companion to recovery literature belong to the combined-branch lanes; this page is linked for them to use. No Gurbani connections were made.
+
+
+## Refinement, 5 December 2026
+
+- s-aha-2025: American Heart Association 2025 guidelines (opioid-associated emergencies), official page: do not delay emergency activation, rescue breathing or CPR while giving naloxone or waiting for a response.
+- f-naloxone-interval '2 to 3 minutes' (s-cdc-naloxone): give another nasal dose as the product directs if breathing has not returned after the usual interval; repeat if breathing slows again.
+- Overdose panel, naloxone page, diagram d-overdose-response, a new mixup and the brother lab updated accordingly.

@@ -467,10 +467,10 @@
     "title": "If someone may have overdosed",
     "lines": [
      "Signs include: cannot be woken; slow, shallow or no breathing; choking, gurgling or snoring sounds; blue or grey lips or nails; very small pupils.",
-     "Call your local emergency number now; in the United States that is {{fact:f-us-911}}. Follow the call handler's instructions, which may include rescue breaths or chest compressions.",
+     "Call your local emergency number now; in the United States that is {{fact:f-us-911}}. Follow the call handler's instructions, which may include rescue breaths or chest compressions. Never delay the call, the breaths or CPR to give naloxone or to wait for it to work.",
      "If you have naloxone, give it straight away by following the instructions on the pack. Nasal spray naloxone needs no medical training.",
-     "If breathing has not come back after a few minutes, give another dose as the pack directs. Try to keep the person awake and breathing.",
-     "Lay the person on their side to prevent choking, and stay with them until help arrives.",
+     "If breathing has not come back after {{fact:f-naloxone-interval}}, give another dose as the pack directs, and another if breathing slows again. Keep supporting their breathing meanwhile.",
+     "If they are breathing, lay them on their side to prevent choking, and stay with them until help arrives.",
      "Naloxone reverses only the opioid part of an overdose. Alcohol or other sedatives taken too, such as xylazine, keep acting, which is another reason the emergency call matters."
     ]
    },
@@ -528,6 +528,10 @@
      "correction": "Naloxone can wear off and reverses opioids only; always call for emergency help."
     },
     {
+     "claim": "Give naloxone first and wait to see if it works before calling or starting breaths.",
+     "correction": "Resuscitation guidelines say not to delay the emergency call, rescue breaths or CPR while giving naloxone or waiting for it."
+    },
+    {
      "claim": "Only professionals can give naloxone.",
      "correction": "Nasal spray naloxone is designed for anyone to use by following the pack; no medical training is needed."
     },
@@ -568,13 +572,14 @@
     "diagrams": [],
     "lenses": [
      {
-      "name": "Public health guidance",
+      "name": "Public health and resuscitation guidance",
       "kind": "guidance",
       "view": "Sets out the signs and the response steps.",
       "limit": "General guidance; follow the pack and the call handler.",
       "sourceIds": [
        "s-cdc-response",
-       "s-cdc-naloxone"
+       "s-cdc-naloxone",
+       "s-aha-2025"
       ]
      },
      {
