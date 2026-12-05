@@ -110,7 +110,7 @@ The opening warns against being misled by appearance. The perfect Guru gives one
 
 The Guru’s dust, wish-fulfilling tree and cow, and transforming touchstone widen the imagery. Contentment comes in service. Even heavenly realms and liberation lose their attraction beside Ik Oankar known through the Guru.
 
-ਗੁਰੂ ਦੀ ਧੂੜ, ਮਨੋਕਾਮਨਾ ਪੂਰੀ ਕਰਨ ਵਾਲਾ ਰੁੱਖ ਤੇ ਗਾਂ ਅਤੇ ਪਾਰਸ ਦੀ ਛੋਹ ਚਿੱਤਰ ਵਧਾਉਂਦੇ ਹਨ। ਸੇਵਾ ਵਿਚ ਸੰਤੋਖ ਆਉਂਦਾ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਜਾਣੇ ਏਕੰਕਾਰ ਸਾਹਮਣੇ ਬੈਕੁੰਠਾਂ ਤੇ ਮੁਕਤੀ ਦੀ ਖਿੱਚ ਵੀ ਰਹਿ ਜਾਂਦੀ ਹੈ।
+ਗੁਰੂ ਦੀ ਧੂੜ, ਮਨੋਕਾਮਨਾ ਪੂਰੀ ਕਰਨ ਵਾਲਾ ਰੁੱਖ ਤੇ ਗਾਂ ਅਤੇ ਪਾਰਸ ਦੀ ਛੋਹ ਚਿੱਤਰ ਵਧਾਉਂਦੇ ਹਨ। ਸੇਵਾ ਵਿਚ ਸੰਤੋਖ ਆਉਂਦਾ ਹੈ। ਗੁਰੂ ਰਾਹੀਂ ਜਾਣੇ ਏਕੰਕਾਰ ਸਾਹਮਣੇ ਬੈਕੁੰਠਾਂ ਤੇ ਮੁਕਤੀ ਦੀ ਖਿੱਚ ਵੀ ਮਿਟ ਜਾਂਦੀ ਹੈ।
 
 The Guru’s greatness exceeds even the Vedas’ telling. Hearing that account gives life, inward remembrance cools the heart, and speaking from the Guru’s teaching brings dignity. The seeker offers life, breath and wealth to the saints and admits needing to learn service.
 

@@ -30,9 +30,9 @@ The Creator stretches the sky like a canopy and holds it without pillars. Sun an
 
 ## Detailed
 
-The pauri ranges from creation recognizing itself to the calendar of pilgrimage and bathing. Human observances take place within the larger time marked out by the lights above.
+The pauri ranges from the Creator’s self-recognition to the calendar of pilgrimage and bathing. Human observances take place within the larger time marked out by the lights above.
 
-ਪਉੜੀ ਆਪਣੇ ਆਪ ਨੂੰ ਪਛਾਣਦੀ ਰਚਨਾ ਤੋਂ ਤੀਰਥਾਂ ਤੇ ਇਸ਼ਨਾਨ ਦੇ ਪੁਰਬਾਂ ਤਕ ਜਾਂਦੀ ਹੈ। ਮਨੁੱਖੀ ਰੀਤਾਂ ਉੱਪਰਲੀਆਂ ਜੋਤਾਂ ਦੇ ਰਚੇ ਵੱਡੇ ਸਮੇਂ ਅੰਦਰ ਹਨ।
+ਪਉੜੀ ਕਰਤੇ ਦੀ ਆਪਣੀ ਪਛਾਣ ਤੋਂ ਤੀਰਥਾਂ ਤੇ ਇਸ਼ਨਾਨ ਦੇ ਪੁਰਬਾਂ ਤਕ ਜਾਂਦੀ ਹੈ। ਮਨੁੱਖੀ ਰੀਤਾਂ ਉੱਪਰਲੀਆਂ ਜੋਤਾਂ ਦੇ ਰਚੇ ਵੱਡੇ ਸਮੇਂ ਅੰਦਰ ਹਨ।
 
 ## Deep
 

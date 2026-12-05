@@ -1,4 +1,4 @@
-# A waterbird asks for release · ਜਾਲ ਵਿੱਚ ਫਸੀ ਜਲ ਪੰਛੀ
+# A waterbird in the net · ਜਾਲ ਵਿੱਚ ਫਸਿਆ ਜਲ ਪੰਛੀ
 
 Unpublished family study draft. Qualified and independent review pending.
 
