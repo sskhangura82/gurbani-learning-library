@@ -114,12 +114,13 @@ export const LEARNING_LIBRARY = library(manifest.library);
 // The World Wisdom library: its own room, every page by name, its registries and
 // content files, and one stylesheet. Built only by tools/build-wisdom.py, which
 // refuses unverified quotations, Gurbani text written outside the Gurbani lane,
-// instructions for supervised breathing practices and broken links. Not yet on
-// the phone-preview appearance list or in the offline cache: those wait for
-// review and for the founder's choice of where the library's door belongs.
+// instructions for supervised breathing practices and broken links. Its pages and
+// stylesheet are on the phone-preview list and in the offline cache; its registry
+// and content JSON (build inputs) stay out of the cache. Its door is on the Mind
+// home, under the Wisdom traditions series it shares a source registry with.
 const WISDOM_CONTENT = /^(?:registry|content)\/[a-z]+$/;
 function wisdom(entry) {
-  if (!entry) return Object.freeze({room: 'wisdom', pages: Object.freeze([]), files: Object.freeze([])});
+  if (!entry) return Object.freeze({room: 'wisdom', pages: Object.freeze([]), runtime: Object.freeze([]), files: Object.freeze([])});
   const {room, pages, content, extraFiles} = entry;
   if (room !== 'wisdom') fail('the World Wisdom library lives in wisdom/');
   if (!Array.isArray(pages) || !pages.length || new Set(pages).size !== pages.length || !pages.every(n => NAME.test(n))) fail('bad World Wisdom page list');
@@ -129,6 +130,7 @@ function wisdom(entry) {
   const html = pages.map(n => room + '/' + n + '.html');
   return Object.freeze({
     room, pages: Object.freeze([...html].sort()),
+    runtime: Object.freeze([...html, room + '/wisdom.css'].sort()),
     files: Object.freeze([...html, ...content.map(n => room + '/' + n + '.json'), room + '/wisdom.css'].sort()),
   });
 }
@@ -163,7 +165,7 @@ export const JOURNEY_PAGES = JOURNEYS.pages;
 // Wisdom and the Living Wisdom foundation.
 export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files, ...JOURNEYS.files].sort());
 // Every cached module, start and journey page, for page-safety and preview checks.
-export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages, ...JOURNEY_PAGES].sort());
+export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages, ...WISDOM_PAGES, ...JOURNEY_PAGES].sort());
 // Parent pages that carry the one generated entry block (and nothing else new).
 export const LEARNING_ENTRY_PAGES = Object.freeze([...manifest.entry.pages].sort());
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
@@ -180,7 +182,7 @@ export const LEARNING_CSP = IDEAS_CSP;
 // connected Mind release. It adds the module pages, the start page and the
 // stylesheets they load; build inputs (content JSON, catalogs) stay out of the cache.
 export const LEARNING_VERSION = manifest.workerVersion;
-export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime, ...JOURNEYS.runtime].map(name => './' + name).sort());
+export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime, ...WISDOM.runtime, ...JOURNEYS.runtime].map(name => './' + name).sort());
 // The current release: what sw.js must declare today.
 export const CURRENT_WORKER_VERSION = LEARNING_VERSION;
 export const CURRENT_OFFLINE_ASSETS = Object.freeze([...SCIENCE_OFFLINE_ASSETS, ...LEARNING_OFFLINE_ADDITIONS].sort());

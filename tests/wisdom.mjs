@@ -46,6 +46,12 @@ const refusals = {
   'evidence-card-without-source': /every evidence card cites a source/,
   'streak-language': /no streaks/,
   'gurbani-text-as-quotation': /Gurbani text belongs to the Gurbani lane/,
+  'course-source-off-registry': /needs its record in the shared registry/,
+  'course-source-unknown-record': /unknown registry record/,
+  'course-link-differs': /link differs from registry record/,
+  'course-unread-but-verified': /must record that verification/,
+  'course-read-but-pending': /must record that verification/,
+  'course-gurbani-in-registry': /belongs to the Gurbani lane, not this registry/,
 };
 for (const [defect, why] of Object.entries(refusals)) {
   test('Refuses: ' + defect, () => {
@@ -103,4 +109,26 @@ test('Gurbani perspectives are links to the Gurbani lane, never text written her
     assert.ok(!('text' in p) && !('quote' in p), b.id);
     assert.ok(/^\.\.\/(?:psychology\/connection-|full-japji|salok-farid\/)/.test(p.href), b.id + ' points to an existing Gurbani-lane page');
   }
+});
+
+test('One shared source registry: every Wisdom Traditions course source names its registry record', () => {
+  const reg = new Map(JSON.parse(fs.readFileSync(path.join(root, 'wisdom/registry/sources.json'), 'utf8')).sources.map(x => [x.id, x]));
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'tools/learning-modules.json'), 'utf8'));
+  const courses = manifest.modules.filter(m => m.series === 'wisdom');
+  assert.equal(courses.length, 3, 'three Wisdom Traditions courses');
+  let linked = 0;
+  for (const m of courses) {
+    for (const s of JSON.parse(fs.readFileSync(path.join(root, m.room, 'content/sources.json'), 'utf8')).sources) {
+      if (s.access === 'corpus') { assert.equal(s.registry, undefined, s.id + ' stays with the Gurbani lane'); continue; }
+      if (s.access === 'inherited' && !s.registry) continue;
+      const r = reg.get(s.registry);
+      assert.ok(r, m.id + ' ' + s.id + ' has a registry record');
+      if (s.url && r.url) assert.equal(s.url, r.url, s.id + ' same link');
+      assert.equal(s.access === 'citation-only', r.verification === 'pending', s.id + ' verification matches what was read');
+      linked++;
+    }
+  }
+  assert.ok(linked >= 60, 'course sources are registered (' + linked + ')');
+  const page = fs.readFileSync(path.join(root, 'wisdom/sources.html'), 'utf8');
+  assert.ok(page.includes('../psychology/wisdom-buddha/sources.html'), 'the registry page names the courses that use a record');
 });

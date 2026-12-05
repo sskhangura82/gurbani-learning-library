@@ -23,6 +23,10 @@ The builder refuses to write a page when an integrity rule is broken:
   * breathing practices in class three (teacher supervision) or four
     (historical study only) carry no steps or instructions;
   * every teaching has all three depths and all eight teaching sections;
+  * the registry is shared with the Wisdom Traditions courses (the `wisdom`
+    series in tools/learning-modules.json): every course source other than a
+    Gurbani corpus location names its registry record, with the same link and
+    a matching verification status;
   * every link inside the repository resolves, including its section anchor;
   * pages are script-free under the closed learning policy, with no inline
     style or event handler;
@@ -101,6 +105,23 @@ def load(name: str) -> dict:
 
 # --------------------------------------------------------------------------- data
 
+def load_courses():
+    """The Wisdom Traditions courses that share this registry: id, room, title and their source records."""
+    manifest = json.loads((ROOT / 'tools/learning-modules.json').read_text(encoding='utf-8'))
+    out = []
+    for m in manifest.get('modules', []):
+        if m.get('series') != 'wisdom':
+            continue
+        room = ROOT / m['room']
+        try:
+            sources = json.loads((room / 'content/sources.json').read_text(encoding='utf-8'))['sources']
+            hub = json.loads((room / 'content/ideas.json').read_text(encoding='utf-8'))['hub']
+        except FileNotFoundError as error:
+            raise BuildError('course %s is registered but not built: %s' % (m['id'], error))
+        out.append({'id': m['id'], 'room': m['room'], 'title': hub['title'], 'sources': sources})
+    return out
+
+
 class Library:
     def __init__(self):
         self.errors: list[str] = []
@@ -122,6 +143,7 @@ class Library:
         self.bridges = {b['id']: b for b in load('content/bridges.json')['bridges']}
         self.bridge_order = [b['id'] for b in load('content/bridges.json')['bridges']]
         self.daily = load('content/daily.json')
+        self.courses = load_courses()
 
     def err(self, message):
         self.errors.append(message)
@@ -196,6 +218,7 @@ class Library:
             for sid in p.get('sources', []):
                 if sid not in self.sources:
                     self.err('practice %s: unknown source %s' % (p['id'], sid))
+        self._courses()
         for b in self.books['books']:
             if b.get('isbn') and b.get('isbnVerified') is not True:
                 self.err('book %s: an ISBN is shown only once verified' % b['id'])
@@ -248,6 +271,42 @@ class Library:
                     self.err('%s: evidence card cites unknown source %s' % (where, sid))
             if not card.get('sources'):
                 self.err('%s: every evidence card cites a source' % where)
+
+    def _courses(self):
+        """One shared source registry: each course source points at its registry record."""
+        for c in self.courses:
+            for s in c['sources']:
+                where = 'course %s source %s' % (c['id'], s['id'])
+                rid = s.get('registry')
+                if s.get('access') == 'corpus':
+                    if rid:
+                        self.err(where + ': a Gurbani corpus location belongs to the Gurbani lane, not this registry')
+                    continue
+                if not rid:
+                    if s.get('access') != 'inherited':
+                        self.err(where + ': needs its record in the shared registry (registry field)')
+                    continue
+                r = self.sources.get(rid)
+                if not r:
+                    self.err(where + ': unknown registry record ' + rid)
+                    continue
+                if s.get('url') and r.get('url') and s['url'] != r['url']:
+                    self.err(where + ': link differs from registry record ' + rid)
+                if s.get('access') == 'citation-only' and r['verification'] != 'pending':
+                    self.err(where + ': cited but not read, so registry record %s must be pending' % rid)
+                if s.get('access') in ('text-read', 'excerpt', 'abstract', 'official-page') and not r['verification'].startswith('verified'):
+                    self.err(where + ': read on %s, so registry record %s must record that verification' % (s.get('checked'), rid))
+        for trid, tr in self.traditions.items():
+            for item in tr.get('courses', []):
+                self._link(item, 'tradition ' + trid)
+        for bid, b in self.bridges.items():
+            for item in b.get('courses', []):
+                self._link(item, 'bridge ' + bid)
+
+    def used_in(self, rid):
+        """Courses that cite a registry record, as (title, sources page) pairs."""
+        return [(c['title'], '../%s/sources.html' % c['room']) for c in self.courses
+                if any(s.get('registry') == rid for s in c['sources'])]
 
     def _link(self, item, where):
         if not item.get('href') or not item.get('label'):
@@ -501,6 +560,8 @@ class Renderer:
             out += '<section><h2>What science can say</h2>' + paras(b['science']) + '</section>'
         out += '<section><h2>What science cannot settle</h2>' + paras(b['cannot']) + '</section>'
         out += '<section class="wreflect"><h2>Reflect</h2><ul>' + ''.join('<li>%s</li>' % inline(r) for r in b['reflection']) + '</ul></section>'
+        if b.get('courses'):
+            out += '<section><h2>Study further, step by step</h2>' + self.connections(b['courses']) + '</section>'
         out += '<section><h2>References</h2><ul class="wlinks">' + ''.join('<li>%s</li>' % self.src_link(s) for s in b['references']) + '</ul></section>'
         return page('bridge-' + bid, b['title'], out, b['lede'])
 
@@ -522,6 +583,11 @@ class Renderer:
             t = lib.teachings[tid]
             out += '<li><a href="teaching-%s.html">%s</a> <span class="hint">%s</span></li>' % (esc(tid), esc(t['title']), esc(lib.teachers[t['teacher']]['name']))
         out += '</ul></section>'
+        courses = [c for c in lib.courses]
+        if courses:
+            out += ('<section><h2>Study a tradition step by step</h2><p>The Wisdom Traditions courses teach a tradition idea by idea, '
+                    'at three depths, with each comparison to Gurbani kept as a study note.</p><ul class="wdoors">' + ''.join(
+                        '<li><a href="../%s/index.html">%s</a></li>' % (esc(c['room']), esc(c['title'])) for c in courses) + '</ul></section>')
         out += ('<section><h2>Other ways in</h2><ul class="wdoors">'
                 '<li><a href="teachers.html">By teacher</a></li><li><a href="traditions.html">By tradition</a></li>'
                 '<li><a href="books.html">Great Books &amp; Teachers</a></li><li><a href="daily.html">Daily Wisdom</a></li>'
@@ -547,8 +613,13 @@ class Renderer:
                 out += '<li id="%s"><a href="question-%s.html"><strong>%s</strong></a><br><span class="hint">%s</span></li>' % (
                     esc(qid), esc(qid), esc(q['question']), esc(q['note']))
             else:
-                out += '<li id="%s"><strong>%s</strong><br><span class="hint">Being prepared. Planned perspectives: %s.</span></li>' % (
-                    esc(qid), esc(q['question']), esc(planned))
+                already = ''
+                if q.get('alsoIn'):
+                    already = '<br>Already in this library: ' + ' · '.join(
+                        '<a href="%s">%s</a>' % (esc(a['href']), esc(a['label'])) for a in q['alsoIn'])
+                still = ('Being prepared. Planned perspectives: %s.' % planned) if planned else 'A bridge card is being prepared.'
+                out += '<li id="%s"><strong>%s</strong><br><span class="hint">%s</span>%s</li>' % (
+                    esc(qid), esc(q['question']), esc(still), already)
         out += '</ol>'
         return page('questions', 'Twenty human questions', out, 'Connected Wisdom: human questions explored across traditions and sciences.')
 
@@ -622,6 +693,8 @@ class Renderer:
         out += '<section><h2>Context</h2>' + paras(tr['context']) + '</section>'
         if tr.get('pointer'):
             out += '<section><h2>Where to read</h2><p><a href="%s">%s</a></p></section>' % (esc(tr['pointer']['href']), esc(tr['pointer']['label']))
+        if tr.get('courses'):
+            out += '<section><h2>Structured courses</h2><p>Step-by-step courses in the Mind Library, each idea at three depths with its sources.</p>' + self.connections(tr['courses']) + '</section>'
         members = [t for t in lib.teachers.values() if t['tradition'] == trid]
         if members:
             out += '<section><h2>Teachers</h2><ul class="wlinks">' + ''.join('<li><a href="teacher-%s.html">%s</a></li>' % (esc(t['id']), esc(t['name'])) for t in members) + '</ul></section>'
@@ -688,7 +761,8 @@ class Renderer:
         lib = self.lib
         out = ('<header class="hub-hero"><p class="eyebrow">Source registry</p><h1>Sources</h1>'
                '<p class="lede">Every source this library quotes or cites, with its edition, translator, rights category and '
-               'verification status. A source that is cited but not quoted may still be under copyright.</p></header>')
+               'verification status. A source that is cited but not quoted may still be under copyright. This one registry also '
+               'serves the Wisdom Traditions courses; each record they use names the course.</p></header>')
         out += '<dl class="wsources">'
         for sid, s in sorted(lib.sources.items(), key=lambda kv: (kv[1]['author'], kv[1]['work'])):
             rows = [('Language', s['language']), ('Translator', s.get('translator')), ('Edition', s.get('edition')),
@@ -702,6 +776,10 @@ class Renderer:
                     out += '<li><span class="hint">%s:</span> %s</li>' % (esc(k), inline(v))
             if s.get('url'):
                 out += '<li><a href="%s" rel="noopener">%s</a></li>' % (esc(s['url']), esc(s['url']))
+            used = lib.used_in(sid)
+            if used:
+                out += '<li><span class="hint">Also cited in the Wisdom Traditions courses:</span> %s</li>' % ' · '.join(
+                    '<a href="%s">%s</a>' % (esc(href), esc(title)) for title, href in used)
             out += '</ul></dd>'
         out += '</dl>'
         return page('sources', 'Sources', out, 'The permanent source registry of the World Wisdom library.')

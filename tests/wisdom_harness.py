@@ -43,7 +43,18 @@ DEFECTS = {
     'streak-language': lambda lib: lib.daily.update(intro='Keep your streak going every day.'),
     'gurbani-text-as-quotation': lambda lib: (lib.teachers.__setitem__('guru', {'id': 'guru', 'name': 'x', 'tradition': 'gurbani', 'sources': []}), lib.quotes['q-bulleh-kaun'].update(teacher='guru')),
     'escaped-markup': lambda lib: t(lib, 'epictetus-control')['glance']['simple'].append('<script>alert(1)</script>'),
+    # One shared source registry with the Wisdom Traditions courses.
+    'course-source-off-registry': lambda lib: course_source(lib, 's-mn19').pop('registry'),
+    'course-source-unknown-record': lambda lib: course_source(lib, 's-mn19').update(registry='no-such-record'),
+    'course-link-differs': lambda lib: course_source(lib, 's-mn19').update(url='https://example.org/other'),
+    'course-unread-but-verified': lambda lib: course_source(lib, 's-rahula-1959').update(access='text-read'),
+    'course-read-but-pending': lambda lib: lib.sources['sc-mn19'].update(verification='pending'),
+    'course-gurbani-in-registry': lambda lib: next(s for c in lib.courses for s in c['sources'] if s.get('access') == 'corpus').update(registry='sc-mn19'),
 }
+
+
+def course_source(lib, sid):
+    return next(s for c in lib.courses for s in c['sources'] if s['id'] == sid)
 
 if __name__ == '__main__':
     print(json.dumps(run(DEFECTS[sys.argv[1]])))

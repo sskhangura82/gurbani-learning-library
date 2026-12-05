@@ -46,6 +46,14 @@ def learning_data(root):
     for item in manifest['series']:
         bilingual(item['title'], 'series title ' + item['id'])
         bilingual(item['intro'], 'series intro ' + item['id'])
+        for door in item.get('doors', []):
+            # A door to a companion library that is registered in its own right (World Wisdom).
+            if set(door) != {'page', 'title', 'intro'} or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*(?:/[a-z0-9]+(?:-[a-z0-9]+)*)*/index\.html', door['page']):
+                raise ValueError('A series door needs a page, a title and an intro: ' + item['id'])
+            if not (root / door['page']).is_file():
+                raise ValueError('A series door leads to a page that is not built: ' + door['page'])
+            bilingual(door['title'], 'door title ' + door['page'])
+            bilingual(door['intro'], 'door intro ' + door['page'])
         series.append(item)
     modules = []
     for item in manifest['modules']:
@@ -88,6 +96,9 @@ def learning_block(root, relative):
             href = os.path.relpath(item['room'] + '/index.html', directory).replace(os.sep, '/')
             out += '<li><a href="' + esc(href) + '">' + esc(item['title']) + '</a> — ' + esc(item['question']) + '</li>'
         out += '</ul>'
+        for door in group.get('doors', []):
+            href = os.path.relpath(door['page'], directory).replace(os.sep, '/')
+            out += '<p><a href="' + esc(href) + '"><strong>' + esc(door['title'][lang]) + '</strong></a> — ' + esc(door['intro'][lang]) + '</p>'
     return out + '</section>' + END
 
 

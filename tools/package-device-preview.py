@@ -59,7 +59,7 @@ RUNTIME_DIRS = {
     "articles", "collections", "css", "hukamnama", "icons", "js",
     "knowledge", "library", "listen", "nitnem", "private-library",
     "psychology", "salok-farid", "salok-kabir", "salok-mahalla9",
-    "practice-data",
+    "practice-data", "wisdom",
 }
 PUBLIC_NOTICES = {
     "vendor/opengranth/LICENSE", "vendor/opengranth/NOTICE",

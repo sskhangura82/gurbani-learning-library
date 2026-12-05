@@ -56,12 +56,13 @@ if len(COURSE_PAGES) != 152 or len(set(COURSE_PAGES)) != 152:
 SCIENCE_PAGES = json.loads((Path(__file__).parent / "science-pages.json").read_text())
 if len(SCIENCE_PAGES) != 264 or len(set(SCIENCE_PAGES)) != 264:
     raise ValueError("Incomplete connected learning appearance inventory")
-# Draft learning modules registered once in tools/learning-modules.json. This
+# Draft learning modules registered once in tools/learning-modules.json (the
+# module rooms, the start page, Living Wisdom and the World Wisdom library). This
 # list is generated from that registry and tests/learning-modules.mjs checks the
 # two are identical, so the count follows the registry instead of a literal.
 LEARNING_PAGES = json.loads((Path(__file__).parent / "learning-pages.json").read_text())
 if (not LEARNING_PAGES or len(set(LEARNING_PAGES)) != len(LEARNING_PAGES)
-        or not all(isinstance(name, str) and re.fullmatch(r"psychology/[a-z0-9-]+/[a-z0-9-]+\.html", name) for name in LEARNING_PAGES)
+        or not all(isinstance(name, str) and re.fullmatch(r"(?:psychology/[a-z0-9-]+|wisdom)/[a-z0-9-]+\.html", name) for name in LEARNING_PAGES)
         or set(LEARNING_PAGES) & set(PSYCHOLOGY_PAGES + COURSE_PAGES + SCIENCE_PAGES)):
     raise ValueError("Incomplete or overlapping learning-module appearance inventory")
 STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES + LEARNING_PAGES)

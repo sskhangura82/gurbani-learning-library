@@ -88,9 +88,16 @@ class LifeJourneys(unittest.TestCase):
         self.refuse(unsupported_foundation, 'needs a real journey')
 
     def test_existing_but_unshipped_destinations_cannot_be_advertised(self):
-        self.assertTrue((ROOT / 'wisdom/questions.html').is_file())
-        self.assertFalse(builder._preview_policy.included('wisdom/questions.html'))
-        self.refuse(lambda d: d['journeys']['journeys'][0]['connections'][0].__setitem__('href', 'wisdom/questions.html'), 'not included in device preview')
+        # World Wisdom is now delivered with the app, so a repository test page stands in for
+        # a page that exists but is deliberately left out of device delivery.
+        self.assertTrue((ROOT / 'tests/sw-browser.html').is_file())
+        self.assertFalse(builder._preview_policy.included('tests/sw-browser.html'))
+        self.refuse(lambda d: d['journeys']['journeys'][0]['connections'][0].__setitem__('href', 'tests/sw-browser.html'), 'not included in device preview')
+
+    def test_delivered_world_wisdom_destinations_are_accepted(self):
+        self.assertTrue(builder._preview_policy.included('wisdom/questions.html'))
+        data = self.altered(lambda d: d['journeys']['journeys'][0]['connections'][0].update(href='wisdom/questions.html'))
+        builder.build(data=data)
 
     def test_quotes_and_scripture_payloads_cannot_enter_as_links(self):
         self.refuse(lambda d: d['journeys']['journeys'][0]['connections'][0].__setitem__('quote', 'invented quotation'), 'unexpected or missing fields')
