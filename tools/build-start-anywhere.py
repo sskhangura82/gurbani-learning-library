@@ -33,6 +33,8 @@ CSP = ("default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self';
 DRAFT = 'AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING'
 NAME = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 STYLES = ('../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css')
+JOURNEY_BEGIN = '<!-- living-wisdom-door:start -->'
+JOURNEY_END = '<!-- living-wisdom-door:end -->'
 
 
 def require(ok, message):
@@ -53,6 +55,24 @@ def text(value, where):
 
 def load(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def journey_door():
+    """One bounded entrance; existing question routes remain byte-preserved."""
+    entry = load(ROOT / 'tools/learning-modules.json').get('journeys')
+    if entry is None:
+        return ''
+    require(entry.get('room') == 'psychology/living-wisdom', 'Journey door needs the registered Living Wisdom room')
+    door = entry.get('door') or {}
+    require(set(door) == {'label', 'title', 'intro'}, 'Journey door needs its exact text fields')
+    for key, value in door.items():
+        text(value, 'Journey door ' + key)
+    require(door['label'] == 'DRAFT · INDEPENDENT REVIEW PENDING', 'Journey door must retain draft review status')
+    require((ROOT / entry['room'] / 'index.html').is_file(), 'Journey door destination is not built')
+    return (JOURNEY_BEGIN + '<section class="reading-panel" id="living-wisdom-door" aria-labelledby="living-wisdom-title">'
+            '<p class="eyebrow">%s</p><h2 id="living-wisdom-title">%s</h2><p>%s</p>'
+            '<p><a class="q-link" href="../living-wisdom/index.html">Explore Living Wisdom</a></p></section>'
+            % (esc(door['label']), esc(door['title']), esc(door['intro'])) + JOURNEY_END)
 
 
 def read_library(content: Path):
@@ -155,6 +175,7 @@ def route(room, modules, labels, layers, kind_layer, ref):
 def render(room, routes, modules, labels, layers, kind_layer, themes):
     out = ['<header class="hub-hero"><p class="eyebrow">Mind Library · start anywhere</p><h1>%s</h1><p class="lede">%s</p><p>%s</p></header>'
            % (esc(routes['title']), esc(routes['lede']), esc(routes['note']))]
+    out.append(journey_door())
     out.append('<p class="source-note"><strong>%s</strong> <a href="#theme-safety">Safety questions</a> · <a href="../learn/help.html">Finding help</a></p>'
                % esc(routes['safety']))
     out.append('<nav class="q-links" aria-label="Everyday themes">%s</nav>' % ''.join(

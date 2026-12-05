@@ -1,0 +1,24 @@
+setUpClass (__main__.PreviewPackage) ... ERROR
+test_exact_policy_required_before_appearance_script_is_added (__main__.RestrictedLearningOverlay.test_exact_policy_required_before_appearance_script_is_added) ... ok
+
+======================================================================
+ERROR: setUpClass (__main__.PreviewPackage)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/a836b0cbbc64/gurbani-learning-library/tests/preview-package.py", line 62, in setUpClass
+    raise AssertionError("Local fixture packaging failed:\n" + result.stderr)
+AssertionError: Local fixture packaging failed:
+Traceback (most recent call last):
+  File "/tmp/glp-preview-package-test-tm32k_gd/source/tools/package-device-preview.py", line 632, in <module>
+    main()
+  File "/tmp/glp-preview-package-test-tm32k_gd/source/tools/package-device-preview.py", line 538, in main
+    require(target.is_file(), "Missing offline asset: " + name)
+  File "/tmp/glp-preview-package-test-tm32k_gd/source/tools/package-device-preview.py", line 100, in require
+    raise RuntimeError(message)
+RuntimeError: Missing offline asset: ./gurmat/daily-path-pa.html
+
+
+----------------------------------------------------------------------
+Ran 1 test in 5.568s
+
+FAILED (errors=1)
