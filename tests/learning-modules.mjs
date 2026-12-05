@@ -173,7 +173,7 @@ const runStart = (...args) => spawnSync('python3', ['-B', startTool, ...args], {
 test('Living Wisdom has an exact registered runtime and no source JSON in the cache', () => {
   const inFolder = listed().filter(name => name.startsWith(JOURNEYS.room + '/')).sort();
   assert.deepEqual(inFolder, [...JOURNEYS.files], 'every journey file is explicitly registered');
-  assert.equal(JOURNEY_PAGES.length, 11, 'seven journeys plus the entrance, curriculum, sources and method pages');
+  assert.equal(JOURNEY_PAGES.length, 12, 'eight journeys plus the entrance, curriculum, sources and method pages');
   assert.ok(JOURNEY_PAGES.every(name => LEARNING_PAGES.includes(name)), 'every journey page receives safety and preview checks');
   assert.deepEqual(LEARNING_OFFLINE_ADDITIONS.filter(name => name.startsWith('./' + JOURNEYS.room + '/')),
     JOURNEYS.runtime.map(name => './' + name), 'exact journey HTML and CSS runtime');
