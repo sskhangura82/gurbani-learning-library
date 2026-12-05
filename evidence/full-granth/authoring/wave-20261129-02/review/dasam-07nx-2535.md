@@ -1,4 +1,4 @@
-# A herd listening to music · ਧੁਨ ਸੁਣਦੀਆਂ ਹਿਰਨੀਆਂ
+# A doe listening to music · ਧੁਨ ਸੁਣਦੀ ਹਿਰਨੀ
 
 Unpublished family study draft. Qualified and independent review pending.
 
