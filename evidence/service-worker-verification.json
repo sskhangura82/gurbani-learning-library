@@ -2,7 +2,7 @@
   "environment": "Node service-worker simulation; not a physical offline test",
   "checks": [
     {
-      "name": "56 static responses hash-verified before install, including all six additional Nitnem readers",
+      "name": "65 static responses hash-verified before install, including Nitnem and the Music & Heritage library",
       "status": "PASS"
     },
     {
@@ -23,6 +23,14 @@
     },
     {
       "name": "Reader serves exact cached bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Music readiness is confirmed only when its active cache contains all music assets",
+      "status": "PASS"
+    },
+    {
+      "name": "A missing music data response makes the readiness probe return false",
       "status": "PASS"
     },
     {
