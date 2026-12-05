@@ -1,0 +1,619 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "scripture": {
+   "label": "In the scripture",
+   "meaning": "Stated in the tradition's own early text. It shows what the text teaches, not whether a historical or scientific claim is true."
+  },
+  "tradition": {
+   "label": "A tradition's reading",
+   "meaning": "How a living school or a classical commentator explains the text. Other schools may read it differently."
+  },
+  "teacher": {
+   "label": "A teacher's reading",
+   "meaning": "A modern teacher's interpretation or practice advice. Valuable, but one voice among many."
+  },
+  "scholarship": {
+   "label": "Scholarly view",
+   "meaning": "What historians and specialists in the languages broadly agree on, reasoned from manuscripts, language and history."
+  },
+  "debated": {
+   "label": "Debated",
+   "meaning": "Schools, scholars or traditions disagree, and the page shows the sides."
+  },
+  "research": {
+   "label": "Research supports, with limits",
+   "meaning": "Trials or reviews of a modern practice drawn from the tradition point this way, with named gaps."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A popular claim that the texts or the research do not support."
+  }
+ },
+ "kinds": {
+  "scripture": "Scripture",
+  "commentary": "Classical commentary",
+  "teacher": "Modern teacher",
+  "scholarship": "Scholarship",
+  "science": "Scientific evidence",
+  "comparison": "Comparison with Gurbani: a study note, not a ruling"
+ },
+ "inferences": {
+  "text": "Reading of the text itself: shows what it teaches",
+  "tradition": "Living tradition: how practitioners understand and practise it",
+  "history": "Historical reasoning from texts, language and archaeology",
+  "interpretation": "One author's interpretation",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "review": "Expert summary or meta-analysis of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-four-vedas",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Official heritage listing",
+   "claim": "The Vedas are four collections transmitted orally for thousands of years, and their chanting is recognised as world heritage.",
+   "who": "UNESCO, describing the tradition",
+   "did": "Official page read.",
+   "found": "Recitation techniques were designed to keep the texts intact; only {{fact:f-branches}} recitation branches survive.",
+   "cannot": "A heritage listing describes a living tradition; it does not settle dates or meanings.",
+   "sourceIds": [
+    "s-unesco-vedic"
+   ]
+  },
+  {
+   "id": "ev-shruti",
+   "category": "tradition",
+   "kind": "scholarship",
+   "inference": "tradition",
+   "design": "Scholarly translation and introduction",
+   "claim": "Hindu traditions regard the Vedas as shruti, what was heard by the ancient seers, distinct from later remembered texts such as the epics.",
+   "who": "Patrick Olivelle, introducing the tradition",
+   "did": "Cited from the published book.",
+   "found": "The Upanishads form the last layer of the Vedic corpus, which is why they are called Vedanta, the end of the Veda.",
+   "cannot": "Different Hindu schools hold different views on authorship and authority.",
+   "sourceIds": [
+    "s-olivelle-1996"
+   ]
+  },
+  {
+   "id": "ev-rv-structure",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Encyclopedia summary",
+   "claim": "The Rig Veda holds {{fact:f-rv-size}}, composed in an archaic Sanskrit about {{fact:f-rv-date}} in the Punjab region; its first and last books are later than the middle ones.",
+   "who": "Historians and linguists",
+   "did": "Excerpt read.",
+   "found": "The middle family books are the oldest layer.",
+   "cannot": "Dates are estimates from language and history, and remain debated.",
+   "sourceIds": [
+    "s-britannica-rigveda"
+   ]
+  },
+  {
+   "id": "ev-agni",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, book one, hymn one",
+   "claim": "The Rig Veda opens by praising Agni, the sacred fire, as the chosen priest of the ritual.",
+   "who": "The seer Madhuchchhandas, by tradition",
+   "did": "Excerpt read in a public-domain translation.",
+   "found": "Fire carries offerings to the gods; ritual is the setting of most hymns.",
+   "cannot": "A translation of an ancient poem; older and newer translations differ in wording.",
+   "sourceIds": [
+    "s-griffith-agni"
+   ]
+  },
+  {
+   "id": "ev-rita-wheel",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, RV 1.164",
+   "claim": "A riddle hymn pictures the year as a wheel of Order, rita, rolling round the heavens without wearing out.",
+   "who": "The seer Dirghatamas, by tradition",
+   "did": "Excerpt read.",
+   "found": "Rita, the cosmic and moral order, is a central Vedic idea later echoed by dharma.",
+   "cannot": "A poetic riddle; its images are interpreted in several ways.",
+   "sourceIds": [
+    "s-griffith-onetruth"
+   ]
+  },
+  {
+   "id": "ev-sama",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Official portal",
+   "claim": "The Sama Veda sets Rig Veda verses, chiefly from books eight and nine, to melody for priests chanting at the Soma ritual.",
+   "who": "Government of India Vedic Heritage Portal",
+   "did": "Excerpt read.",
+   "found": "It is a song-book rather than a separate body of new hymns.",
+   "cannot": "The portal summarises tradition; it is not a critical edition.",
+   "sourceIds": [
+    "s-vedic-heritage"
+   ]
+  },
+  {
+   "id": "ev-yajur",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Official portal",
+   "claim": "The Yajur Veda is mostly prose formulas for the priest who performs the ritual actions, in two branches called White and Black.",
+   "who": "Government of India Vedic Heritage Portal",
+   "did": "Excerpt read.",
+   "found": "The Black branch mixes formulas with explanation; the White keeps them separate.",
+   "cannot": "A summary; the branches have several recensions.",
+   "sourceIds": [
+    "s-vedic-heritage"
+   ]
+  },
+  {
+   "id": "ev-atharva",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Scholarly introduction",
+   "claim": "The Atharva Veda gathers hymns and charms for everyday life, healing, protection, marriage and the household, alongside speculative hymns.",
+   "who": "Patrick Olivelle and other scholars",
+   "did": "Cited from the published book.",
+   "found": "It shows Vedic religion in the home as well as the great rituals.",
+   "cannot": "Its status alongside the other three was debated in ancient times.",
+   "sourceIds": [
+    "s-olivelle-1996"
+   ]
+  },
+  {
+   "id": "ev-nasadiya",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, RV 10.129",
+   "claim": "The Creation Hymn begins before existence and non-existence, describes that One breathing without breath, and ends by asking who truly knows; perhaps even the one in highest heaven does not.",
+   "who": "An unnamed seer",
+   "did": "Read in a public-domain translation, with the last verses checked in a second translation.",
+   "found": "Desire is named as the first seed of mind; the gods came after creation.",
+   "cannot": "Its questions are open by design; any single reading claims more than the hymn says.",
+   "sourceIds": [
+    "s-griffith-creation"
+   ]
+  },
+  {
+   "id": "ev-brereton",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "interpretation",
+   "design": "Scholarly article",
+   "claim": "A Vedic scholar reads the Creation Hymn as an anti-cosmogony: it builds an account of origins and then shows that no final account can be given.",
+   "who": "Joel Brereton",
+   "did": "Excerpt of the article read.",
+   "found": "The hymn uses enigma to make the listener think, not to deliver doctrine.",
+   "cannot": "One scholar's reading among many.",
+   "sourceIds": [
+    "s-brereton-1999"
+   ]
+  },
+  {
+   "id": "ev-maru-darkness",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1035",
+   "claim": "In Raag Maru at Ang 1035, Guru Nanak Dev Ji describes, before creation, utter darkness for countless ages, with only the Lord's command.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Both texts reach back before the world began.",
+   "cannot": "The difference is sharp: Gurbani affirms the Creator and the Hukam; the Vedic hymn leaves even that open.",
+   "sourceIds": [
+    "g-ang-1035"
+   ]
+  },
+  {
+   "id": "ev-japji-limits",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 5",
+   "claim": "Japji Sahib at Ang 5 speaks of worlds beyond worlds and says the Vedas themselves agree that seekers grew weary searching for the limits.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani cites the Vedas as witnesses to the limits of knowing.",
+   "cannot": "A study note; read the whole pauri in the Japji reader.",
+   "sourceIds": [
+    "g-ang-0005"
+   ]
+  },
+  {
+   "id": "ev-ekam-sat",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, RV 1.164.46",
+   "claim": "One verse says the sages give many names to what is One: Indra, Mitra, Varuna, Agni and others.",
+   "who": "The seer Dirghatamas, by tradition",
+   "did": "Excerpt read in a public-domain translation.",
+   "found": "It became one of the most quoted lines in later Hindu thought.",
+   "cannot": "It does not by itself say all religions are the same.",
+   "sourceIds": [
+    "s-griffith-onetruth"
+   ]
+  },
+  {
+   "id": "ev-ekam-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Classical commentary and modern discussion",
+   "claim": "Readers disagree what the One is: the medieval commentator Sayana took it as the Sun; others read one supreme reality, or say the verse means the sages speak of it in many ways.",
+   "who": "Sayana, as translated by H. H. Wilson, and later discussions",
+   "did": "Excerpts read.",
+   "found": "Nineteenth-century scholars called the pattern henotheism, praising each god in turn as supreme.",
+   "cannot": "Popular use as a slogan of religious unity goes beyond any one reading.",
+   "sourceIds": [
+    "s-wilson-1866",
+    "s-hindupedia-ekam"
+   ]
+  },
+  {
+   "id": "ev-ik-oankar",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1",
+   "claim": "Sri Guru Granth Sahib opens at Ang 1 with the Mool Mantar, beginning with the One Creator, Ik Oankar.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani names the One directly as Creator, without fear or enmity, beyond time, self-existent, known by the Guru's grace.",
+   "cannot": "Similar phrasing about oneness does not make the two teachings the same; read the Mool Mantar in the Gurbani lane.",
+   "sourceIds": [
+    "g-ang-0001"
+   ]
+  },
+  {
+   "id": "ev-gayatri",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, RV 3.62.10",
+   "claim": "The Gayatri verse asks to attain the excellent glory of the god Savitar, so that he may stimulate our thoughts and prayers.",
+   "who": "The seer Vishvamitra, by tradition",
+   "did": "Read in a public-domain translation.",
+   "found": "It became the most widely recited Vedic verse in daily Hindu prayer.",
+   "cannot": "Translations of the last phrase vary.",
+   "sourceIds": [
+    "s-griffith-gayatri"
+   ]
+  },
+  {
+   "id": "ev-gayatri-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 603 and Ang 482",
+   "claim": "Guru Amar Das Ji at Ang 603 says rites and Gayatri recitation without understanding bring pain; Bhagat Kabir Ji at Ang 482 contrasts reading the Vedas and Gayatri with keeping the Lord in the heart.",
+   "who": "Guru Amar Das Ji and Bhagat Kabir Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani does not mock recitation; it asks for understanding and devotion.",
+   "cannot": "Study notes; read each shabad whole.",
+   "sourceIds": [
+    "g-ang-0603",
+    "g-ang-0482"
+   ]
+  },
+  {
+   "id": "ev-samjnana",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Vedic hymn, RV 10.191",
+   "claim": "The closing hymn of the Rig Veda calls people to assemble, speak together and be of one mind, so that all may happily agree.",
+   "who": "An unnamed seer",
+   "did": "Excerpt read in a public-domain translation.",
+   "found": "Harmony in a community is pictured as a shared mind and purpose.",
+   "cannot": "An ancient ritual setting; it is not a modern theory of communication.",
+   "sourceIds": [
+    "s-griffith-unity"
+   ]
+  },
+  {
+   "id": "ev-upanishad-dates",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "University textbook and scholarly translation",
+   "claim": "The oldest Upanishads, the Brihadaranyaka and Chandogya, are usually placed in the seventh or sixth century BCE, before the Buddha; the classical group continued for some centuries after.",
+   "who": "Specialists in early Indian texts",
+   "did": "Textbook excerpt read; Olivelle cited.",
+   "found": "They are edited collections whose parts are older than the whole.",
+   "cannot": "Precise dates are impossible; scholars give broad ranges.",
+   "sourceIds": [
+    "s-rug-upanishads",
+    "s-olivelle-1996"
+   ]
+  },
+  {
+   "id": "ev-tat-tvam-asi",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, ChU 6.13 and ChU 6.8.7",
+   "claim": "A father teaches his son with salt dissolved in water, unseen but tasted everywhere, and says of the subtle essence of all things: you are that.",
+   "who": "Uddalaka teaching Shvetaketu",
+   "did": "Cited from a public-domain translation; not reopened for this build.",
+   "found": "The self is taught as one with the essence of everything.",
+   "cannot": "Schools of Vedanta read this identity in different ways.",
+   "sourceIds": [
+    "s-muller-sbe1"
+   ]
+  },
+  {
+   "id": "ev-upanishad-plural",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "interpretation",
+   "design": "Scholarly translation",
+   "claim": "The Upanishads contain more than one view of how the self relates to Brahman, and later schools built opposite systems on them.",
+   "who": "Patrick Olivelle and later historians",
+   "did": "Cited from the published book.",
+   "found": "Non-dual, qualified non-dual and dual schools all claim the same texts.",
+   "cannot": "This page introduces the debate without taking a side.",
+   "sourceIds": [
+    "s-olivelle-1996"
+   ]
+  },
+  {
+   "id": "ev-light-in-all",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 13 and Ang 695",
+   "claim": "Sohila at Ang 13 teaches that the Light in all is the Lord's Light, and Bhagat Pipa Ji at Ang 695 that what is in the cosmos is in the body, and whoever searches finds it.",
+   "who": "Guru Nanak Dev Ji and Bhagat Pipa Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani also teaches the divine within, which invites comparison with the Upanishads.",
+   "cannot": "In Gurbani the inner light is reached through the Name and the Guru's grace; a study note, not a claim that the teachings are identical.",
+   "sourceIds": [
+    "g-ang-0013",
+    "g-ang-0695"
+   ]
+  },
+  {
+   "id": "ev-chariot",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, KaU 1.3.3",
+   "claim": "The Katha Upanishad compares the body to a chariot: the self is the rider, the intellect the charioteer, the mind the reins and the senses the horses.",
+   "who": "Yama, god of death, teaching the boy Nachiketas",
+   "did": "Excerpt read in a public-domain translation.",
+   "found": "If the reins are never firmly held, the senses run like vicious horses; with understanding they are like good horses.",
+   "cannot": "A teaching image, not an account of brain anatomy.",
+   "sourceIds": [
+    "s-muller-katha"
+   ]
+  },
+  {
+   "id": "ev-mind-conquer",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 6",
+   "claim": "Japji Sahib at Ang 6 teaches that conquering the mind is conquering the world.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani and the chariot image both place the decisive struggle in the mind.",
+   "cannot": "In Gurbani the mind is mastered through the Guru's word and the Name.",
+   "sourceIds": [
+    "g-ang-0006"
+   ]
+  },
+  {
+   "id": "ev-desire-deed",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, BU 4.4.5",
+   "claim": "As a person acts, so they become; a person is made of desire, and as the desire, so the will; as the will, so the deed; and whatever deed is done, that is reaped.",
+   "who": "The sage Yajnavalkya, by tradition",
+   "did": "Excerpt read in translation.",
+   "found": "This is one of the earliest clear statements of karma tied to desire.",
+   "cannot": "It belongs to a teaching about rebirth and liberation, not to modern self-help.",
+   "sourceIds": [
+    "s-brhat-bu"
+   ]
+  },
+  {
+   "id": "ev-sow-eat",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 4 and Ang 134",
+   "claim": "Japji Sahib at Ang 4 says we sow and we ourselves eat, and Guru Arjan Dev Ji at Ang 134 that as one sows, so one reaps.",
+   "who": "Guru Nanak Dev Ji and Guru Arjan Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani also teaches that actions bear fruit.",
+   "cannot": "It adds grace: by actions comes the body, by grace the door of liberation, as Japji says at Ang 2.",
+   "sourceIds": [
+    "g-ang-0004",
+    "g-ang-0134",
+    "g-ang-0002"
+   ]
+  },
+  {
+   "id": "ev-sheaths",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, TU 2.1",
+   "claim": "The Taittiriya Upanishad describes a person in five layers: made of food, of breath, of mind, of understanding and of bliss.",
+   "who": "The Taittiriya teaching",
+   "did": "Cited from a public-domain translation; not reopened for this build.",
+   "found": "Later yoga traditions called these the five sheaths.",
+   "cannot": "A teaching model; it does not describe anatomy or prove anything about the body.",
+   "sourceIds": [
+    "s-muller-sbe15"
+   ]
+  },
+  {
+   "id": "ev-states",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, MaU",
+   "claim": "The Mandukya Upanishad describes waking, dreaming, deep sleep and a fourth state beyond them, linked to the sounds of Aum.",
+   "who": "The Mandukya teaching",
+   "did": "Cited from a public-domain translation; not reopened for this build.",
+   "found": "The fourth is taught as the self beyond the three changing states.",
+   "cannot": "Modern sleep science studies stages of sleep in a different way; the two should not be merged.",
+   "sourceIds": [
+    "s-muller-sbe15"
+   ]
+  },
+  {
+   "id": "ev-two-birds",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad and hymn, MuU 3.1.1 and RV 1.164",
+   "claim": "Two birds share one tree: one eats the sweet fruit, the other looks on without eating. The image appears in a Rig Veda riddle hymn and again in the Mundaka Upanishad.",
+   "who": "Vedic seers and the Mundaka teaching",
+   "did": "Cited from public-domain translations.",
+   "found": "Later readers took the watching bird as the witnessing self.",
+   "cannot": "An image open to many readings.",
+   "sourceIds": [
+    "s-griffith-onetruth",
+    "s-muller-sbe15"
+   ]
+  },
+  {
+   "id": "ev-kabir-reflect",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1350",
+   "claim": "Bhagat Kabir Ji at Ang 1350 says not to call the Vedas and the Semitic scriptures false: false is the one who does not reflect on them.",
+   "who": "Bhagat Kabir Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani's criticism is aimed at empty reading, not at scripture as such.",
+   "cannot": "Kabir also sharply criticises scripture used without inner change, for example at Ang 727; read his Bani whole.",
+   "sourceIds": [
+    "g-ang-1350",
+    "g-ang-0727"
+   ]
+  },
+  {
+   "id": "ev-reading-not-enough",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 747, Ang 1050 and Ang 467",
+   "claim": "Gurbani teaches that reading the Vedas and other scriptures does not by itself bring liberation (Ang 747), that some read the Vedas yet do not understand the Name (Ang 1050), and that cartloads of reading count for little beside one thing (Ang 467).",
+   "who": "Guru Arjan Dev Ji, Guru Amar Das Ji and Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "The emphasis falls on living the truth, not accumulating learning.",
+   "cannot": "Study notes; read each passage whole.",
+   "sourceIds": [
+    "g-ang-0747",
+    "g-ang-1050",
+    "g-ang-0467"
+   ]
+  },
+  {
+   "id": "ev-vedas-from-name",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 262, Ang 297 and Ang 470",
+   "claim": "Sukhmani Sahib at Ang 262 says the Vedas, Puranas and Simritis came from the one Word of the Name; at Ang 297 the essence is drawn from hearing the four Vedas; at Ang 470 Guru Nanak Dev Ji speaks of the four Vedas in the four ages.",
+   "who": "Guru Arjan Dev Ji and Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani places the Vedas beneath the Name, as partial witnesses to the one truth.",
+   "cannot": "Interpretation of these passages belongs to the Gurbani lane.",
+   "sourceIds": [
+    "g-ang-0262",
+    "g-ang-0297",
+    "g-ang-0470"
+   ]
+  },
+  {
+   "id": "ev-caste",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1127",
+   "claim": "Guru Amar Das Ji teaches at Ang 1127 that no one should take pride in caste.",
+   "who": "Guru Amar Das Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani rejects the caste hierarchy that later Vedic society used to restrict learning.",
+   "cannot": "This is about social practice built on the Vedas, and Hindu reformers have also criticised caste.",
+   "sourceIds": [
+    "g-ang-1127"
+   ]
+  },
+  {
+   "id": "ev-yoga-later",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Scholarly sourcebook",
+   "claim": "Yoga as a system, and especially postures, developed long after the Vedas; the Yoga Sutras and later hatha texts are separate works.",
+   "who": "James Mallinson and Mark Singleton",
+   "did": "Cited from the published book.",
+   "found": "Breath control and meditation appear in the Upanishads, but most postures are documented much later.",
+   "cannot": "Dating the Yoga Sutras is debated within a range of centuries.",
+   "sourceIds": [
+    "s-mallinson-2017"
+   ]
+  },
+  {
+   "id": "ev-prana",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Upanishad, ChU 5.1",
+   "claim": "In a story in the Chandogya Upanishad, the senses quarrel over who is greatest; when breath begins to leave, all the others fail, so breath is honoured as chief.",
+   "who": "The Chandogya teaching",
+   "did": "Cited from a public-domain translation; not reopened for this build.",
+   "found": "Prana, breath and life-force, becomes a central idea in later yoga.",
+   "cannot": "A teaching story, not physiology.",
+   "sourceIds": [
+    "s-muller-sbe1"
+   ]
+  },
+  {
+   "id": "ev-gurbani-yoga",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 730 and Ang 938",
+   "claim": "Guru Nanak Dev Ji teaches at Ang 730 that yoga is not the patched coat, the staff or ashes, but staying pure amid the soot of the world; the Sidh Gosht at Ang 938 records his dialogue with yogis.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani reinterprets yoga as inner union lived in the householder world.",
+   "cannot": "Study notes; the library's breathing and yoga practices make no claim to Gurmat liberation.",
+   "sourceIds": [
+    "g-ang-0730",
+    "g-ang-0938"
+   ]
+  },
+  {
+   "id": "ev-air-guru",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 8",
+   "claim": "The closing salok of Japji Sahib at Ang 8 calls air the Guru, water the father and earth the great mother.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Breath and the elements are honoured within creation.",
+   "cannot": "This is not a breathing instruction; read it with its meaning in the Japji reader.",
+   "sourceIds": [
+    "g-ang-0008"
+   ]
+  }
+ ]
+}

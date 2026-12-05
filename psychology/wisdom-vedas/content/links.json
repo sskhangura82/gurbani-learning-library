@@ -1,0 +1,400 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  },
+  "compare-with": {
+   "phrase": "compare with",
+   "group": "Compare with",
+   "claim": false
+  },
+  "practise-in": {
+   "phrase": "practise it in",
+   "group": "Practise it",
+   "claim": false
+  }
+ },
+ "links": [
+  {
+   "from": "rig-veda",
+   "rel": "is-part-of",
+   "to": "what-are-the-vedas",
+   "statement": "The Rig Veda is the first and oldest of the four collections."
+  },
+  {
+   "from": "three-vedas",
+   "rel": "is-part-of",
+   "to": "what-are-the-vedas",
+   "statement": "The Sama, Yajur and Atharva complete the four."
+  },
+  {
+   "from": "creation-hymn",
+   "rel": "is-part-of",
+   "to": "rig-veda",
+   "statement": "The Creation Hymn is in the tenth book of the Rig Veda."
+  },
+  {
+   "from": "one-truth-many-names",
+   "rel": "is-part-of",
+   "to": "rig-veda",
+   "statement": "Both verses on this page are from the Rig Veda."
+  },
+  {
+   "from": "order-and-harmony",
+   "rel": "is-part-of",
+   "to": "rig-veda",
+   "statement": "Rita runs through the hymns, and the unity hymn closes the collection."
+  },
+  {
+   "from": "upanishads",
+   "rel": "is-part-of",
+   "to": "what-are-the-vedas",
+   "statement": "The Upanishads are the last layer of each Veda."
+  },
+  {
+   "from": "chariot-of-the-mind",
+   "rel": "is-part-of",
+   "to": "upanishads",
+   "statement": "The chariot image comes from the Katha Upanishad."
+  },
+  {
+   "from": "desire-will-deed",
+   "rel": "is-part-of",
+   "to": "upanishads",
+   "statement": "The teaching on desire and deed comes from the Brihadaranyaka Upanishad."
+  },
+  {
+   "from": "layers-and-states",
+   "rel": "is-part-of",
+   "to": "upanishads",
+   "statement": "The layers and states come from the Taittiriya and Mandukya Upanishads."
+  },
+  {
+   "from": "creation-hymn",
+   "rel": "learn-first",
+   "to": "upanishads",
+   "statement": "The hymn's questions about the One lead toward the Upanishads' inquiry."
+  },
+  {
+   "from": "vedas-in-gurbani",
+   "rel": "compare-with",
+   "to": "one-truth-many-names",
+   "statement": "Gurbani's Ik Oankar and its view of recitation sit alongside the Vedic verses."
+  },
+  {
+   "from": "vedas-in-gurbani",
+   "rel": "compare-with",
+   "to": "what-are-the-vedas",
+   "statement": "Gurbani's many references to the Vedas are gathered on one page."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "learn-first",
+   "to": "layers-and-states",
+   "statement": "Breath, prana, is the second of the five layers."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "distinct-from",
+   "toText": "modern posture sequences presented as Vedic",
+   "statement": "Most postures are documented much later than the Vedas."
+  },
+  {
+   "from": "one-truth-many-names",
+   "rel": "often-confused-with",
+   "toText": "proof that all religions are the same",
+   "statement": "The verse speaks within Vedic religion; universal readings are later."
+  },
+  {
+   "from": "what-are-the-vedas",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "The practice sources page explains how the library names traditions clearly."
+  },
+  {
+   "from": "what-are-the-vedas",
+   "rel": "compare-with",
+   "to": "japji",
+   "statement": "Japji Sahib mentions the Vedas; read it in the continuous reader."
+  },
+  {
+   "from": "rig-veda",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The Mind room's connection pages show the library's careful approach to comparison."
+  },
+  {
+   "from": "three-vedas",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "Traditions are named in their own terms on the practice sources page."
+  },
+  {
+   "from": "creation-hymn",
+   "rel": "compare-with",
+   "to": "japji",
+   "statement": "Read Japji Sahib on countless worlds and the limits of knowing."
+  },
+  {
+   "from": "creation-hymn",
+   "rel": "explained-in",
+   "to": "tl8-predicting",
+   "statement": "For how the mind builds its picture of the world, see module eight."
+  },
+  {
+   "from": "one-truth-many-names",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "Comparison in this library keeps each tradition's meaning distinct."
+  },
+  {
+   "from": "one-truth-many-names",
+   "rel": "compare-with",
+   "to": "wb-early-texts",
+   "statement": "The Buddhist module explains how to tell scripture, commentary and modern teaching apart."
+  },
+  {
+   "from": "order-and-harmony",
+   "rel": "explained-in",
+   "to": "tl3-listening",
+   "statement": "Module three teaches listening that shows."
+  },
+  {
+   "from": "order-and-harmony",
+   "rel": "explained-in",
+   "to": "tl3-cooling",
+   "statement": "Module three explains agreed breaks when a discussion overheats."
+  },
+  {
+   "from": "order-and-harmony",
+   "rel": "compare-with",
+   "to": "wb-speech",
+   "statement": "The Buddhist module's right speech page gives five checks before speaking."
+  },
+  {
+   "from": "upanishads",
+   "rel": "compare-with",
+   "to": "wb-three-marks",
+   "statement": "The Buddha's teaching of not-self contrasts with the Upanishads' Atman."
+  },
+  {
+   "from": "upanishads",
+   "rel": "compare-with",
+   "to": "sukhmani",
+   "statement": "Read Sukhmani Sahib in the reader."
+  },
+  {
+   "from": "upanishads",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The Mind room's connection pages model careful comparison."
+  },
+  {
+   "from": "chariot-of-the-mind",
+   "rel": "explained-in",
+   "to": "tl2-alarm",
+   "statement": "Module two explains the brain's alarm and brake."
+  },
+  {
+   "from": "chariot-of-the-mind",
+   "rel": "explained-in",
+   "to": "bb-prefrontal",
+   "statement": "The brain lesson on the prefrontal cortex explains executive control."
+  },
+  {
+   "from": "chariot-of-the-mind",
+   "rel": "compare-with",
+   "to": "wb-thoughts",
+   "statement": "The Buddhist module's page on working with thoughts gives five tools."
+  },
+  {
+   "from": "desire-will-deed",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "Module six explains how habits form through repetition."
+  },
+  {
+   "from": "desire-will-deed",
+   "rel": "compare-with",
+   "to": "japji",
+   "statement": "Read Japji Sahib on sowing and eating, and on grace."
+  },
+  {
+   "from": "layers-and-states",
+   "rel": "explained-in",
+   "to": "tl8-sleep",
+   "statement": "Module eight explains sleep and memory."
+  },
+  {
+   "from": "layers-and-states",
+   "rel": "explained-in",
+   "to": "bb-sleep",
+   "statement": "The brain lesson on sleep architecture explains sleep stages."
+  },
+  {
+   "from": "layers-and-states",
+   "rel": "practise-in",
+   "to": "meditation",
+   "statement": "The meditation room offers a gentle start."
+  },
+  {
+   "from": "vedas-in-gurbani",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The connection pages show how Gurbani is placed beside other knowledge."
+  },
+  {
+   "from": "vedas-in-gurbani",
+   "rel": "compare-with",
+   "to": "wb-gurbani",
+   "statement": "The Buddhist module compares the Buddha's teaching with Gurbani in the same careful way."
+  },
+  {
+   "from": "vedas-in-gurbani",
+   "rel": "compare-with",
+   "to": "sukhmani",
+   "statement": "Read Sukhmani Sahib, which speaks of the Vedas and the Name."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "explained-in",
+   "to": "practice-yoga",
+   "statement": "The practice sources page introduces yoga and pranayama in the library."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "explained-in",
+   "to": "practice-hatha",
+   "statement": "The practice sources page describes the Hatha Yoga Pradipika."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "explained-in",
+   "to": "tl4-breathing",
+   "statement": "Module four reviews what breathing trials show."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "explained-in",
+   "to": "tl4-machinery",
+   "statement": "Module four explains how breathing is controlled."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "practise-in",
+   "to": "breathing",
+   "statement": "The guided breathing room offers gentle practices with evidence and safety notes."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "compare-with",
+   "to": "gurmat-breath",
+   "statement": "The Gurmat breath lesson explains Gurbani's view of breath and techniques."
+  },
+  {
+   "from": "from-vedas-to-yoga",
+   "rel": "compare-with",
+   "to": "wb-mindfulness",
+   "statement": "The Buddhist module explains breath meditation in the early discourses."
+  }
+ ]
+}
