@@ -115,3 +115,23 @@ ChatGPT's checkpoint C review (Project Archive, 5 December) accepted the ten-sec
 **Still open.** Replace the four unresolved witnesses (Sanskrit Wikisource or GRETIL files with stated terms; a critical Masnavi edition; a printed Bulleh Shah edition), or obtain permission. Reviews by qualified readers of Sanskrit, Persian, Punjabi and Classical Chinese. The Gītā chapter-by-chapter curriculum and Upaniṣads by text (not started in this checkpoint). Sufi studies: Gertrude Bell's Hafiz (1897) and Nicholson's Kashf al-Mahjub (1911) are available as public-domain English witnesses; Punjabi originals of Shah Hussain and Sultan Bahu need a cleared witness. The Gita Supersite is recorded as a lead, not yet read. Earlier comparison-card review obligations remain.
 
 Checks (local): every builder `--check` passes; learning-modules, wisdom (50 tests), mind-ideas, thoughtology, gurmat-guide, psychology-room, preservation, toolchain, source-integrity, verify and service-worker suites pass; preview-package passes. CI on `581da5d` and `a7fc5c8`: 24/24. 96 World Wisdom pages; 104 registry records; 34 quotation records; 29 teachings; worker `0.44-wisdom-gurmat-integration-20261205-18`.
+
+## Checkpoint E (5 December 2026, afternoon)
+
+Founder message of 12:39 PT, relaying ChatGPT's review of checkpoint D (corrections accepted at the inspected scope).
+
+**Source witnesses.**
+- Sanskrit is now shown from Sanskrit Wikisource under CC BY-SA 4.0, with credit and a licence link beside every Sanskrit quotation. Page revision ids are recorded in `wisdom/registry/sources.json` (`sawikisource-gita`, `sawikisource-upanishads`, `sawikisource-rigveda`), and every display change (markup removed, verse numbers restyled, a dropped visarga in Īśā 1, a closed space in Kaṭha 1.3.4) is listed.
+- All 700 Gītā verses were collated between Wikisource and the Advaita Sharada text: 539 agree letter for letter, and most others differ only in how a nasal is written. Real variants in the verses shown are recorded on each quotation (for example the plural reading of 1.28 and *tvā* for *tvāṁ* in 11.32 and 18.66).
+- Rumi's opening couplets now follow Nicholson's 1925 critical edition (Leiden), read from the page image on the Internet Archive scan. His first line reads "listen to the reed, how it tells a tale, complaining of separations"; the popular text (Ganjoor) swaps the two verbs. The Source Library copy found by the reviewer blocks automated reading and reserves text and data mining, so it was used only to identify the edition.
+- The Advaita Sharada, Saswara and Ganjoor texts are now collation witnesses only: nothing from them is shown.
+- Still unresolved: the Bulleh Shah witness (punjabi-kavita.com). It stays listed in `release-blockers.json`.
+
+**Bhagavad Gītā.**
+- A new course, `psychology/wisdom-gita` (wisdom-5): eighteen chapter lessons in order, each taught as a whole, with two evidence cards, a picture and a link to a verse study.
+- Sixteen new verse studies, so every chapter now has at least one. Each shows the Sanskrit, a software transliteration (review pending), Telang's 1882 translation with its printed page, and the readings of Śaṅkara, Rāmānuja and Madhva kept apart. Commentary was read on the Heritage IIT Kanpur Gītā pages: Śaṅkara and Rāmānuja in their English translations (summarised, never quoted), and Madhva in Sanskrit (the library's reading, marked for review).
+- New registry records: `telang-sbe8`, `heritage-shankara-gita`, `heritage-ramanuja-gita`, `heritage-madhva-gita`, `nicholson-masnavi-1925`.
+
+**Tooling.** `tools/build-mind-ideas.py` now has number words up to twenty, because the course has eighteen lessons. Digests were repinned.
+
+**Still open:** a qualified Sanskrit reader for the Wikisource texts, the transliterations and the Madhva summaries; a Persian reader for Nicholson; a cleared Bulleh Shah witness; the Upanishads text by text; the Sufi studies; more Chinese chapters; and the Connected Wisdom themes.
