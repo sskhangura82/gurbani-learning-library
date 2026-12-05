@@ -64,7 +64,7 @@ export async function mindScienceScope({readFile=read,listFiles=files}={}){
   assert.equal(sha(await current(name)),digest,name+' exact reviewed learning-module tooling');
   assert.equal(sha(await read(name)),digest,name+' exact reviewed on-disk learning-module tooling');
  }
- for(const name of [...LEARNING_PAGES,...WISDOM_PAGES]){
+ for(const name of new Set([...LEARNING_PAGES,...WISDOM_PAGES])){
   const s=(await current(name)).toString();
   assert.equal((s.match(/<script\b/gi)||[]).length,0,name+' learning pages are script-free');
   assert.deepEqual(policies(s),[LEARNING_CSP],name+' exact script-free learning CSP');

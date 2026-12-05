@@ -39,10 +39,8 @@ const expected={
  ...Object.fromEntries(PSYCHOLOGY_HTML.map(page=>[page,['room.js']])),
  ...Object.fromEntries(COURSE_HTML.map(page=>[page,[]])),
  ...Object.fromEntries(SCIENCE_HTML.map(page=>[page,[]])),
- // Registered draft learning modules: script-free pages.
+ // Registered draft learning modules, start page, World Wisdom and Living Wisdom: script-free pages.
  ...Object.fromEntries(LEARNING_PAGES.map(page=>[page,[]])),
- // The World Wisdom library: script-free pages.
- ...Object.fromEntries(WISDOM_PAGES.map(page=>[page,[]])),
  'psychology/intellectual-humility.html':[],
  'psychology/attention.html':[],
  'psychology/emotion-regulation.html':[],
@@ -63,8 +61,8 @@ function walk(node,visit){if(!node||typeof node!=='object')return;visit(node);fo
 test('827 application pages retain448 script pins; all416 learning pages are script-free',async()=>{
  assert.deepEqual(APP_SCRIPT_POLICY.map(p=>p.page).sort(),Object.keys(expected).sort());
  assert.ok(LEARNING_PAGES.length>0&&new Set(LEARNING_PAGES).size===LEARNING_PAGES.length,'registered learning-module pages are unique');
- assert.ok(WISDOM_PAGES.length>0&&WISDOM_PAGES.every(page=>page.startsWith('wisdom/')),'registered World Wisdom pages');
- assert.equal(Object.keys(expected).length,827+LEARNING_PAGES.length+WISDOM_PAGES.length);
+ assert.ok(WISDOM_PAGES.length>0&&WISDOM_PAGES.every(page=>page.startsWith('wisdom/')&&LEARNING_PAGES.includes(page)),'registered World Wisdom pages are among the learning pages');
+ assert.equal(Object.keys(expected).length,827+LEARNING_PAGES.length);
  let total=0,baselineUnpinned=0;
  for(const [page,ordered] of Object.entries(expected)){
   const html=(await read(page)).toString(),list=tags(html);
