@@ -1,0 +1,283 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "thinking-it-over",
+   "rel": "learn-first",
+   "to": "rumination",
+   "statement": "Knowing when thinking helps makes it easier to spot when it has turned into rumination."
+  },
+  {
+   "from": "rumination",
+   "rel": "learn-first",
+   "to": "worry",
+   "statement": "Rumination looks back; worry looks forward, and the two often travel together."
+  },
+  {
+   "from": "rumination",
+   "rel": "eased-by",
+   "to": "getting-concrete",
+   "statement": "Practising concrete thinking reduced rumination in trials.",
+   "evidence": [
+    "ev-concreteness",
+    "ev-rfcbt"
+   ]
+  },
+  {
+   "from": "rumination",
+   "rel": "eased-by",
+   "to": "stepping-back",
+   "statement": "Mindfulness-based programmes reduced rumination compared with usual care.",
+   "evidence": [
+    "ev-mindful-rumination"
+   ]
+  },
+  {
+   "from": "pushing-thoughts-away",
+   "rel": "learn-first",
+   "to": "stepping-back",
+   "statement": "Seeing why suppression backfires explains why stepping back is taught instead."
+  },
+  {
+   "from": "intrusive-thoughts",
+   "rel": "learn-first",
+   "to": "when-thoughts-take-over",
+   "statement": "Ordinary intrusive thoughts come first; obsessive-compulsive disorder is when the response to them takes over."
+  },
+  {
+   "from": "thinking-it-over",
+   "rel": "explained-in",
+   "to": "tl2-replaying",
+   "statement": "Replaying it, from module two."
+  },
+  {
+   "from": "thinking-it-over",
+   "rel": "explained-in",
+   "to": "tl8-wandering",
+   "statement": "The wandering mind, from module eight."
+  },
+  {
+   "from": "rumination",
+   "rel": "explained-in",
+   "to": "tl9-feeling",
+   "statement": "Handling a strong feeling, from module nine."
+  },
+  {
+   "from": "rumination",
+   "rel": "explained-in",
+   "to": "bkx-burns-cognitive",
+   "statement": "A book companion on cognitive therapy."
+  },
+  {
+   "from": "rumination",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "worry",
+   "rel": "explained-in",
+   "to": "tl7-control",
+   "statement": "Control and uncertainty, from module seven."
+  },
+  {
+   "from": "worry",
+   "rel": "explained-in",
+   "to": "tl9-problems",
+   "statement": "Solving problems step by step, from module nine."
+  },
+  {
+   "from": "worry",
+   "rel": "explained-in",
+   "to": "topic-sleep-stress",
+   "statement": "Sleep and stress."
+  },
+  {
+   "from": "pushing-thoughts-away",
+   "rel": "explained-in",
+   "to": "tl9-feeling",
+   "statement": "Handling a strong feeling, from module nine."
+  },
+  {
+   "from": "pushing-thoughts-away",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Psychological flexibility, from module six."
+  },
+  {
+   "from": "intrusive-thoughts",
+   "rel": "explained-in",
+   "to": "tl7-emotional-reasoning",
+   "statement": "Emotional reasoning, from module seven."
+  },
+  {
+   "from": "intrusive-thoughts",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "when-thoughts-take-over",
+   "rel": "explained-in",
+   "to": "tl6-fear",
+   "statement": "Relearning fear, from module six."
+  },
+  {
+   "from": "when-thoughts-take-over",
+   "rel": "explained-in",
+   "to": "theme-fear-avoidance",
+   "statement": "Fear and avoidance, as a Mind theme."
+  },
+  {
+   "from": "when-thoughts-take-over",
+   "rel": "explained-in",
+   "to": "topic-clinical-care",
+   "statement": "Clinical care."
+  },
+  {
+   "from": "when-thoughts-take-over",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "getting-concrete",
+   "rel": "explained-in",
+   "to": "tl9-meaning",
+   "statement": "Changing the meaning, from module nine."
+  },
+  {
+   "from": "getting-concrete",
+   "rel": "explained-in",
+   "to": "tl9-problems",
+   "statement": "Solving problems step by step, from module nine."
+  },
+  {
+   "from": "stepping-back",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "Meditation and the brain, from module four."
+  },
+  {
+   "from": "stepping-back",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Psychological flexibility, from module six."
+  },
+  {
+   "from": "stepping-back",
+   "rel": "explained-in",
+   "to": "bkx-hayes-flexibility",
+   "statement": "A book companion on acceptance and flexibility."
+  },
+  {
+   "from": "stepping-back",
+   "rel": "explained-in",
+   "to": "topic-emotion-regulation",
+   "statement": "Emotion regulation."
+  }
+ ]
+}
