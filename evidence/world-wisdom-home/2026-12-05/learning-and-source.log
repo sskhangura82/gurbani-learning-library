@@ -1,0 +1,376 @@
+TAP version 13
+# Subtest: The generated bilingual guide and exact source receipt are reproducible
+ok 1 - The generated bilingual guide and exact source receipt are reproducible
+  ---
+  duration_ms: 304.0745
+  type: 'test'
+  ...
+# Subtest: Source edits cannot silently substitute an edition, unit, focus line or digest
+ok 2 - Source edits cannot silently substitute an edition, unit, focus line or digest
+  ---
+  duration_ms: 2.522541
+  type: 'test'
+  ...
+# Subtest: Contextual words must be exact whole tokens within their stated passage
+ok 3 - Contextual words must be exact whole tokens within their stated passage
+  ---
+  duration_ms: 2.875
+  type: 'test'
+  ...
+# Subtest: Teaching retains bilingual content, honest review state and actual source-inspection scope
+ok 4 - Teaching retains bilingual content, honest review state and actual source-inspection scope
+  ---
+  duration_ms: 2.013708
+  type: 'test'
+  ...
+# Subtest: Every vocabulary quotation is emitted unchanged from its authenticated source
+ok 5 - Every vocabulary quotation is emitted unchanged from its authenticated source
+  ---
+  duration_ms: 1.242334
+  type: 'test'
+  ...
+# Subtest: Generated pages are static, language-paired and free of answer capture
+ok 6 - Generated pages are static, language-paired and free of answer capture
+  ---
+  duration_ms: 2.631083
+  type: 'test'
+  ...
+# Subtest: A link to an existing but undelivered page or a nonexistent anchor is refused
+ok 7 - A link to an existing but undelivered page or a nonexistent anchor is refused
+  ---
+  duration_ms: 136.497042
+  type: 'test'
+  ...
+# Subtest: The new guide leaves all prior scripture, readers and private-learning code untouched
+ok 8 - The new guide leaves all prior scripture, readers and private-learning code untouched
+  ---
+  duration_ms: 26.200292
+  type: 'test'
+  ...
+# Subtest: Every registered module folder holds exactly its registered files
+ok 9 - Every registered module folder holds exactly its registered files
+  ---
+  duration_ms: 75.6095
+  type: 'test'
+  ...
+# Subtest: The gate rejects an unregistered file inside a module folder
+ok 10 - The gate rejects an unregistered file inside a module folder
+  ---
+  duration_ms: 62.234833
+  type: 'test'
+  ...
+# Subtest: The gate rejects a missing registered module file
+ok 11 - The gate rejects a missing registered module file
+  ---
+  duration_ms: 30.563708
+  type: 'test'
+  ...
+# Subtest: The gate rejects a module page that gains a script, a handler or a weaker policy
+ok 12 - The gate rejects a module page that gains a script, a handler or a weaker policy
+  ---
+  duration_ms: 105.288959
+  type: 'test'
+  ...
+# Subtest: The gate rejects altered learning-module tooling
+ok 13 - The gate rejects altered learning-module tooling
+  ---
+  duration_ms: 29.94125
+  type: 'test'
+  ...
+# Subtest: The Mind home carries one generated, draft-labelled entry to every registered module
+ok 14 - The Mind home carries one generated, draft-labelled entry to every registered module
+  ---
+  duration_ms: 111.09125
+  type: 'test'
+  ...
+# Subtest: The gate rejects a hand-edited, moved or undeclared learning entry
+ok 15 - The gate rejects a hand-edited, moved or undeclared learning entry
+  ---
+  duration_ms: 1238.184625
+  type: 'test'
+  ...
+# Subtest: The worker is the fresh learning release and caches every module page, but no build input
+ok 16 - The worker is the fresh learning release and caches every module page, but no build input
+  ---
+  duration_ms: 2839.368459
+  type: 'test'
+  ...
+# Subtest: The registry refuses a module without its question, a reused worker version or a non-stylesheet extra file
+ok 17 - The registry refuses a module without its question, a reused worker version or a non-stylesheet extra file
+  ---
+  duration_ms: 455.18125
+  type: 'test'
+  ...
+# Subtest: Living Wisdom has an exact registered runtime and no source JSON in the cache
+ok 18 - Living Wisdom has an exact registered runtime and no source JSON in the cache
+  ---
+  duration_ms: 28.003708
+  type: 'test'
+  ...
+# Subtest: The Living Wisdom door is the sole change to the inherited start page
+ok 19 - The Living Wisdom door is the sole change to the inherited start page
+  ---
+  duration_ms: 84.9455
+  type: 'test'
+  ...
+# Subtest: Gurmat has one exact bilingual runtime and the preview admits exactly its registered files
+ok 20 - Gurmat has one exact bilingual runtime and the preview admits exactly its registered files
+  ---
+  duration_ms: 68.367416
+  type: 'test'
+  ...
+# Subtest: The source and preview homes add only their exact generated Gurmat and World Wisdom doorways
+ok 21 - The source and preview homes add only their exact generated Gurmat and World Wisdom doorways
+  ---
+  duration_ms: 28.36225
+  type: 'test'
+  ...
+# Subtest: The gate rejects edited, moved, duplicated and undeclared Gurmat doorways
+ok 22 - The gate rejects edited, moved, duplicated and undeclared Gurmat doorways
+  ---
+  duration_ms: 1618.732167
+  type: 'test'
+  ...
+# Subtest: The gate rejects missing, edited, moved, duplicated or undeclared World Wisdom home cards
+ok 23 - The gate rejects missing, edited, moved, duplicated or undeclared World Wisdom home cards
+  ---
+  duration_ms: 1630.273875
+  type: 'test'
+  ...
+# Subtest: The Gurmat addition preserves every existing Living Wisdom source and page byte
+ok 24 - The Gurmat addition preserves every existing Living Wisdom source and page byte
+  ---
+  duration_ms: 351.420084
+  type: 'test'
+  ...
+# Subtest: The start page folder holds exactly its registered files and is current
+ok 25 - The start page folder holds exactly its registered files and is current
+  ---
+  duration_ms: 120.880167
+  type: 'test'
+  ...
+# Subtest: The start page routes every module question exactly once, to pages that exist
+ok 26 - The start page routes every module question exactly once, to pages that exist
+  ---
+  duration_ms: 19.471417
+  type: 'test'
+  ...
+# Subtest: The start page builder refuses a dropped, doubled or invented question and an unmapped link kind
+ok 27 - The start page builder refuses a dropped, doubled or invented question and an unmapped link kind
+  ---
+  duration_ms: 227.718167
+  type: 'test'
+  ...
+# Subtest: Connected lessons that modules link to list those idea pages back, and no other lesson changes
+ok 28 - Connected lessons that modules link to list those idea pages back, and no other lesson changes
+  ---
+  duration_ms: 2582.826875
+  type: 'test'
+  ...
+# Subtest: Each practice page is its reviewed parent plus one generated science-links block; Gurmat pages are untouched
+ok 29 - Each practice page is its reviewed parent plus one generated science-links block; Gurmat pages are untouched
+  ---
+  duration_ms: 149.606917
+  type: 'test'
+  ...
+# Subtest: The gate rejects an altered, moved, missing or misplaced practice block and any other edit to a practice page
+ok 30 - The gate rejects an altered, moved, missing or misplaced practice block and any other edit to a practice page
+  ---
+  duration_ms: 1428.855959
+  type: 'test'
+  ...
+# Subtest: Practice blocks say "What science tells us" in both languages, link real study summaries, and module four no longer overclaims
+ok 31 - Practice blocks say "What science tells us" in both languages, link real study summaries, and module four no longer overclaims
+  ---
+  duration_ms: 2.117959
+  type: 'test'
+  ...
+# Subtest: Every World Wisdom page is current and registered
+ok 32 - Every World Wisdom page is current and registered
+  ---
+  duration_ms: 113.66275
+  type: 'test'
+  ...
+# Subtest: The unchanged library builds without refusal
+ok 33 - The unchanged library builds without refusal
+  ---
+  duration_ms: 83.811042
+  type: 'test'
+  ...
+# Subtest: Refuses: unverified-quote-in-teaching
+ok 34 - Refuses: unverified-quote-in-teaching
+  ---
+  duration_ms: 35.823083
+  type: 'test'
+  ...
+# Subtest: Refuses: copyrighted-source-quoted
+ok 35 - Refuses: copyrighted-source-quoted
+  ---
+  duration_ms: 35.641416
+  type: 'test'
+  ...
+# Subtest: Refuses: gurbani-pointer-with-text
+ok 36 - Refuses: gurbani-pointer-with-text
+  ---
+  duration_ms: 36.119542
+  type: 'test'
+  ...
+# Subtest: Refuses: supervised-practice-with-steps
+ok 37 - Refuses: supervised-practice-with-steps
+  ---
+  duration_ms: 36.065708
+  type: 'test'
+  ...
+# Subtest: Refuses: gurmukhi-outside-quote
+ok 38 - Refuses: gurmukhi-outside-quote
+  ---
+  duration_ms: 81.162167
+  type: 'test'
+  ...
+# Subtest: Refuses: cure-claim
+ok 39 - Refuses: cure-claim
+  ---
+  duration_ms: 81.449708
+  type: 'test'
+  ...
+# Subtest: Refuses: broken-link
+ok 40 - Refuses: broken-link
+  ---
+  duration_ms: 83.511041
+  type: 'test'
+  ...
+# Subtest: Refuses: broken-anchor
+ok 41 - Refuses: broken-anchor
+  ---
+  duration_ms: 83.581041
+  type: 'test'
+  ...
+# Subtest: Refuses: daily-uses-unverified
+ok 42 - Refuses: daily-uses-unverified
+  ---
+  duration_ms: 34.550792
+  type: 'test'
+  ...
+# Subtest: Refuses: unverified-isbn
+ok 43 - Refuses: unverified-isbn
+  ---
+  duration_ms: 33.911625
+  type: 'test'
+  ...
+# Subtest: Refuses: page-number-unverified
+ok 44 - Refuses: page-number-unverified
+  ---
+  duration_ms: 33.81925
+  type: 'test'
+  ...
+# Subtest: Refuses: missing-section
+ok 45 - Refuses: missing-section
+  ---
+  duration_ms: 33.918209
+  type: 'test'
+  ...
+# Subtest: Refuses: no-reflection-question
+ok 46 - Refuses: no-reflection-question
+  ---
+  duration_ms: 34.62675
+  type: 'test'
+  ...
+# Subtest: Refuses: evidence-card-without-source
+ok 47 - Refuses: evidence-card-without-source
+  ---
+  duration_ms: 34.519708
+  type: 'test'
+  ...
+# Subtest: Refuses: streak-language
+ok 48 - Refuses: streak-language
+  ---
+  duration_ms: 80.307166
+  type: 'test'
+  ...
+# Subtest: Refuses: gurbani-text-as-quotation
+ok 49 - Refuses: gurbani-text-as-quotation
+  ---
+  duration_ms: 34.277917
+  type: 'test'
+  ...
+# Subtest: Refuses: course-source-off-registry
+ok 50 - Refuses: course-source-off-registry
+  ---
+  duration_ms: 33.934959
+  type: 'test'
+  ...
+# Subtest: Refuses: course-source-unknown-record
+ok 51 - Refuses: course-source-unknown-record
+  ---
+  duration_ms: 33.765666
+  type: 'test'
+  ...
+# Subtest: Refuses: course-link-differs
+ok 52 - Refuses: course-link-differs
+  ---
+  duration_ms: 34.568875
+  type: 'test'
+  ...
+# Subtest: Refuses: course-unread-but-verified
+ok 53 - Refuses: course-unread-but-verified
+  ---
+  duration_ms: 34.307375
+  type: 'test'
+  ...
+# Subtest: Refuses: course-read-but-pending
+ok 54 - Refuses: course-read-but-pending
+  ---
+  duration_ms: 31.509041
+  type: 'test'
+  ...
+# Subtest: Refuses: course-gurbani-in-registry
+ok 55 - Refuses: course-gurbani-in-registry
+  ---
+  duration_ms: 33.712375
+  type: 'test'
+  ...
+# Subtest: Text is escaped: markup in content never becomes markup on the page
+ok 56 - Text is escaped: markup in content never becomes markup on the page
+  ---
+  duration_ms: 85.01575
+  type: 'test'
+  ...
+# Subtest: Pages are script-free under the closed learning policy and say they are drafts
+ok 57 - Pages are script-free under the closed learning policy and say they are drafts
+  ---
+  duration_ms: 3.649083
+  type: 'test'
+  ...
+# Subtest: Quotations on pages are exactly the registry text, and only verified ones appear
+ok 58 - Quotations on pages are exactly the registry text, and only verified ones appear
+  ---
+  duration_ms: 2.423625
+  type: 'test'
+  ...
+# Subtest: Daily Wisdom never stands in for the Daily Hukamnama
+ok 59 - Daily Wisdom never stands in for the Daily Hukamnama
+  ---
+  duration_ms: 0.1245
+  type: 'test'
+  ...
+# Subtest: Gurbani perspectives are links to the Gurbani lane, never text written here
+ok 60 - Gurbani perspectives are links to the Gurbani lane, never text written here
+  ---
+  duration_ms: 0.153791
+  type: 'test'
+  ...
+# Subtest: One shared source registry: every Wisdom Traditions course source names its registry record
+ok 61 - One shared source registry: every Wisdom Traditions course source names its registry record
+  ---
+  duration_ms: 0.804959
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13400.4565

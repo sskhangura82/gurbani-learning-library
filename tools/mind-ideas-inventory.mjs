@@ -72,6 +72,10 @@ export const IDEAS_ALLOWED_CHANGES = [
 IDEAS_ALLOWED_ADDITIONS.push(/^psychology\/start-anywhere\//, /^tools\/build-start-anywhere\.py$/);
 // The World Wisdom library (Mind, Body & World Wisdom mandate, 4 December 2026).
 IDEAS_ALLOWED_ADDITIONS.push(/^wisdom\//, /^tools\/build-wisdom\.py$/, /^tests\/wisdom\.mjs$/, /^tests\/wisdom_harness\.py$/, /^docs\/world-wisdom\//);
+// The reviewed World Wisdom home entrance (founder-directed, 5 December 2026):
+// its checkpoint notes and verification evidence only. The two home blocks are
+// enforced byte-for-byte by tools/learning-modules.mjs.
+IDEAS_ALLOWED_ADDITIONS.push(/^docs\/world-wisdom-home\//, /^evidence\/world-wisdom-home\//);
 // Living Wisdom foundation: explicit files, with the complete current union
 // also enforced by tools/learning-modules.mjs and mind-science-scope.mjs.
 IDEAS_ALLOWED_ADDITIONS.push(

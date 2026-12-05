@@ -1,0 +1,41 @@
+{
+  "schema": "glp.world-wisdom-home.verification.v1",
+  "baseCommit": "b562216edbc130891b7500bff9fc70757c4486cc",
+  "status": "PASS_LOCAL_DRAFT",
+  "scope": "Exactly one deterministic World Wisdom entrance on each home; canonical hub; no instructional content change",
+  "homeParentBytesAfterRemovingNewDoor": "EXACT_MATCH",
+  "protectedContentPaths": "UNCHANGED",
+  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-home-door-1",
+  "workerBehavior": "UNCHANGED",
+  "offlineAssets": 1388,
+  "changedAssetHashes": [
+    "./",
+    "./index.html"
+  ],
+  "checks": {
+    "sourceLearningUnitTests": 61,
+    "previewPackagingTests": 7,
+    "appearanceChecks": 15,
+    "packagedBrowserChecks": 8,
+    "salokMahalla9BrowserChecks": 38,
+    "gurmatGuideBrowserChecks": 7,
+    "worldWisdomOfflineNavigation": "PASS"
+  },
+  "runtimeAndTestSha256": {
+    "index.html": "3a45522c3235dc8fbc41f000cb68969c66caa6efccac3e6433efe90ddcd74c9e",
+    "tools/preview/guide.template": "8e245c8c17cfc6cf12393188218436795a436532807e3ce51ab8b3c651a4bd69",
+    "tools/learning-modules.mjs": "524142c7cb16415c1031382a183eb19b95b86819ed8d9817ad54f1c61e7538bc",
+    "tools/learning-modules.json": "097ec9a047b6bf038581ffcd015735b051dc9936839388ad941c0e80e59cc696",
+    "tools/build-gurmat-guide.mjs": "8c603d7f0f71fbabadba74b6d9dfac43cf75d66c7d5fd042c82dfb39c06b7578",
+    "sw.js": "076be8598b601395dc7ad72d79bf3cab3f19cd963492a657c986f47b0ac1727e",
+    "tests/gurmat-guide-browser.mjs": "7e5a23c1b0b30d7a77ff48994786e9a5a6e97d50860e6762395a820389030b97",
+    "tests/psychology-preview-browser.mjs": "98ab59554198121dd77fcfea649325bd7d7c45441572e20fc1dd6c4d66269fda",
+    "tests/helpers/mind-science-scope.mjs": "24991ada0aaaca82d9e6f37c77b77f242c716943b7e73fc340d593bdb85c6c93",
+    "tests/learning-modules.mjs": "d10d3309c0766b131aa5457411d50a4a8dac252bb245b218eff37201e29bd077"
+  },
+  "limits": [
+    "Desktop Chromium with synthetic data, not physical iPhone, Safari or VoiceOver",
+    "Local draft verification, not independent editorial review, hosting or release authorization",
+    "No changes to scripture, signed readings, learning data, or privacy boundaries"
+  ]
+}
