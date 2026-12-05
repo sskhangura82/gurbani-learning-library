@@ -6,22 +6,22 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,828 / 5,549 (32.94%) | 17,203 / 60,555 (28.41%) | 947 | 13,075 |
-| Sri Dasam Granth Sahib Ji | 1,512 / 5,470 (27.64%) | 20,968 / 67,758 (30.95%) | 1,223 | 12,911 |
+| Sri Guru Granth Sahib Ji | 1,841 / 5,549 (33.18%) | 17,352 / 60,555 (28.65%) | 934 | 12,926 |
+| Sri Dasam Granth Sahib Ji | 1,527 / 5,470 (27.92%) | 21,205 / 67,758 (31.30%) | 1,208 | 12,674 |
 
-Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). The next group is 1072. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Group 26 is next. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
+Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
-The latest 37 studies passed structural validation. Each has the complete pinned passage, original Punjabi and English teaching at three levels, a vocabulary note, a discussion question and a commentary locator. Qualified review remains pending.
+The latest 28 studies passed structural validation. Each has the complete pinned passage, original Punjabi and English teaching at three levels, a vocabulary note, a discussion question and a commentary locator. Qualified review remains pending.
 
 ## Next unwritten groups
 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | Complete draft | — | — | — |
-| Raag Aasaa | 26 | VSH | 13 | 26–450 |
-| Chaubees Avtaar | 1072 | 959 | 21 | 1072–1498 |
+| Raag Aasaa | 39 | BH3 | 11 | 39–450 |
+| Chaubees Avtaar | 1087 | HFJ | 3 | 1087–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
