@@ -6,8 +6,8 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,906 / 5,549 (34.35%) | 18,278 / 60,555 (30.18%) | 869 | 12,000 |
-| Sri Dasam Granth Sahib Ji | 1,603 / 5,470 (29.31%) | 21,823 / 67,758 (32.21%) | 1,132 | 12,056 |
+| Sri Guru Granth Sahib Ji | 1,918 / 5,549 (34.56%) | 18,411 / 60,555 (30.40%) | 857 | 11,867 |
+| Sri Dasam Granth Sahib Ji | 1,619 / 5,470 (29.60%) | 21,973 / 67,758 (32.43%) | 1,116 | 11,906 |
 
 Both written measures have crossed 25% for each Granth. The current target is 45% by both measures, followed by 50%. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. Groups 1087–1092 add 41 rows through chhand 1902 and the colophon closing the capture and release of Jarasandh. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. Groups 39–44 add 92 rows on Angs 359–361, including the address to Bharthari Jogi, the cries of the people during the invasion, and the transition to Mahalla 3. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
@@ -25,16 +25,16 @@ The third evening checkpoint adds Aasaa groups 61–66 and Krishna Avtar groups 
 
 | Granth | Additional teaching groups | Additional original rows |
 | --- | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 592 | 8,972 |
-| Sri Dasam Granth Sahib Ji | 859 | 8,669 |
+| Sri Guru Granth Sahib Ji | 580 | 8,839 |
+| Sri Dasam Granth Sahib Ji | 843 | 8,519 |
 
 ## Next unwritten groups
 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | Complete draft | — | — | — |
-| Raag Aasaa | 104 | 67C | 11 | 104–450 |
-| Chaubees Avtaar | 1163 | 58F | 5 | 1163–1498 |
+| Raag Aasaa | 116 | CKN | 11 | 116–450 |
+| Chaubees Avtaar | 1179 | 3SJ | 5 | 1179–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
