@@ -1,0 +1,300 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-inattentional",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Review and experiment",
+   "claim": "When attention is busy with one task, people often fail to see an unexpected object or event, even one in plain view.",
+   "who": "Adults watching dynamic scenes while doing a monitoring task.",
+   "did": "Asked people to follow some objects in a video, then checked whether they noticed an unexpected one.",
+   "found": "Noticing depended on how similar the unexpected object was to the attended ones and on how hard the task was, not on how close it was to where people were looking.",
+   "cannot": "Laboratory videos; how often it happens in daily life varies with the situation.",
+   "sourceIds": [
+    "s-simons-1999"
+   ]
+  },
+  {
+   "id": "ev-attention-networks",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Attention is not one thing: partly separate brain networks keep us alert, turn us towards things and keep us on task.",
+   "who": "Behavioural, brain imaging, developmental and genetic studies.",
+   "did": "Updated a framework first published in 1990.",
+   "found": "Evidence supported networks for alerting, orienting and executive control, with new networks added; these networks change between infancy and childhood, and individual differences reflect genes together with experience.",
+   "cannot": "A framework that keeps being revised; networks overlap and interact.",
+   "sourceIds": [
+    "s-petersen-2012"
+   ]
+  },
+  {
+   "id": "ev-multitasking",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Replication studies and meta-analysis",
+   "claim": "People who juggle many media at once become more easily distracted.",
+   "who": "Students in two replication studies and all published studies.",
+   "did": "Repeated the original tests and pooled every published result.",
+   "found": "Only {{fact:f-wiradhany-tests}} of the replication tests found more distraction; across {{fact:f-wiradhany-meta}} the link was weak and disappeared after correcting for small-study effects.",
+   "cannot": "It does not show that doing two demanding things at once is easy: it tests a habit, not a single moment of divided attention.",
+   "sourceIds": [
+    "s-wiradhany-2017"
+   ]
+  },
+  {
+   "id": "ev-working-memory",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Short-term memory can hold only a few separate pieces at once.",
+   "who": "Adults across many experiments.",
+   "did": "Brought together results from tasks that prevent rehearsal and grouping.",
+   "found": "The limit is about {{fact:f-cowan-chunks}}, smaller than the older estimate of {{fact:f-miller-seven}}.",
+   "cannot": "The number depends on how a 'chunk' is counted, and grouping lets people hold much more.",
+   "sourceIds": [
+    "s-cowan-2001",
+    "s-miller-1956"
+   ]
+  },
+  {
+   "id": "ev-memory-sins",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Everyday memory errors fall into a few kinds, and most are side effects of a memory system that usually works well.",
+   "who": "Evidence from cognitive, social and clinical psychology and from brain studies.",
+   "did": "Grouped memory's failures into {{fact:f-schacter-sins}} kinds.",
+   "found": "Fading, absent-mindedness and blocking are kinds of forgetting; misattribution, suggestibility and bias are distortions; persistence is unwanted remembering.",
+   "cannot": "A useful map rather than a measured law.",
+   "sourceIds": [
+    "s-schacter-1999"
+   ]
+  },
+  {
+   "id": "ev-misinformation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Misleading information after an event can change what people remember about it.",
+   "who": "Many studies over three decades, in people and other animals.",
+   "did": "Reviewed the misinformation effect and when people resist it.",
+   "found": "Misleading details impair memory; warnings help only in some circumstances; some people are more susceptible; and people can come to believe in rich events that never happened.",
+   "cannot": "Most studies are experiments; real cases are harder to check.",
+   "sourceIds": [
+    "s-loftus-2005"
+   ]
+  },
+  {
+   "id": "ev-testing-effect",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Two experiments",
+   "claim": "Recalling what you have learned makes it last longer than reading it again.",
+   "who": "Students learning prose passages.",
+   "did": "Compared repeated free-recall tests with repeated restudying, then tested later.",
+   "found": "Restudying won after {{fact:f-roediger-short}}, but testing gave substantially better recall after {{fact:f-roediger-long}}, even though restudying made students more confident.",
+   "cannot": "Student samples and recall tests; benefits for complex skills are less studied here.",
+   "sourceIds": [
+    "s-roediger-2006"
+   ]
+  },
+  {
+   "id": "ev-spacing",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Spreading study over time beats cramming it into one session.",
+   "who": "{{fact:f-cepeda-scope}}.",
+   "did": "Pooled experiments comparing massed and spaced study.",
+   "found": "Spaced study improved retention, and the best gap between sessions grew longer the longer the material had to be remembered.",
+   "cannot": "Mostly verbal material learned in laboratories.",
+   "sourceIds": [
+    "s-cepeda-2006"
+   ]
+  },
+  {
+   "id": "ev-sleep-memory",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Sleep helps the brain keep and organise what was learned during the day.",
+   "who": "More than a century of research in people and animals.",
+   "did": "Reviewed behavioural, brain-recording, chemical and genetic studies.",
+   "found": "Sleep benefits memory retention; recent work points to an active process in which new memories are replayed during deep, slow-wave sleep and moved into long-term stores, with dream sleep possibly stabilising them.",
+   "cannot": "Much of the mechanism comes from animal studies and laboratory word lists.",
+   "sourceIds": [
+    "s-rasch-2013"
+   ]
+  },
+  {
+   "id": "ev-sleep-before",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Brain imaging experiment",
+   "claim": "A night without sleep makes it harder to form new memories the next day.",
+   "who": "Healthy young adults, some kept awake for one night.",
+   "did": "Scanned people while they learned new material after a normal night or a night without sleep, then tested them later.",
+   "found": "After sleep loss, the hippocampus was less active during learning and people retained less; activity in alertness networks also changed.",
+   "cannot": "One laboratory study of total sleep loss; shorter nights may differ.",
+   "sourceIds": [
+    "s-yoo-2007"
+   ]
+  },
+  {
+   "id": "ev-predictive",
+   "category": "contested",
+   "kind": "theory",
+   "inference": "mechanism",
+   "design": "Theoretical review",
+   "claim": "The brain works mainly by predicting what its senses will report and correcting the errors.",
+   "who": "A target article with published replies from many researchers.",
+   "did": "Set out the 'prediction machine' account and examined its challenges.",
+   "found": "Its author argues it is the best clue yet to a unified science of mind and action; the same article lists open evidential, methodological and conceptual problems.",
+   "cannot": "A broad theory: some predictions are well tested, but whether it explains the whole brain is disputed.",
+   "sourceIds": [
+    "s-clark-2013"
+   ]
+  },
+  {
+   "id": "ev-heuristics",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of experiments",
+   "claim": "People judge uncertain things with mental shortcuts that usually work but err in predictable ways.",
+   "who": "Adults in many judgement experiments.",
+   "did": "Described representativeness, availability, and anchoring with adjustment.",
+   "found": "The shortcuts are economical and usually effective, but they produce systematic, predictable errors.",
+   "cannot": "Laboratory problems; later research debates how often shortcuts mislead in real settings.",
+   "sourceIds": [
+    "s-tversky-1974"
+   ]
+  },
+  {
+   "id": "ev-two-systems",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Critical review",
+   "claim": "The mind has two separate systems: one fast and automatic, one slow and deliberate.",
+   "who": "Research on dual-process theories.",
+   "did": "Examined the evidence for dividing mental processes into two types.",
+   "found": "The critics argue the two-type split lacks empirical support, contradicts established findings and is internally inconsistent; others continue to use it as a working model.",
+   "cannot": "A useful shorthand for teaching, but processes vary along several dimensions at once.",
+   "sourceIds": [
+    "s-melnikoff-2018"
+   ]
+  },
+  {
+   "id": "ev-wandering",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Experience-sampling study",
+   "claim": "People's minds wander almost as often as they stay on what they are doing, and wandering usually goes with lower mood.",
+   "who": "Adults who answered questions on their phones during the day.",
+   "did": "Asked at random moments what they were doing, thinking and feeling.",
+   "found": "People thought about something other than what was happening almost as often as about what was, and doing so typically made them unhappy.",
+   "cannot": "Moments were sampled, not controlled, so cause is hard to prove; pleasant daydreams and planning can be useful.",
+   "sourceIds": [
+    "s-killingsworth-2010"
+   ]
+  },
+  {
+   "id": "ev-default-mode",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "A set of brain regions is more active at rest and quieter during demanding outward-focused tasks.",
+   "who": "Brain imaging in people and other animals.",
+   "did": "Reviewed the discovery and study of the default mode network.",
+   "found": "Regions in the medial and lateral parietal, medial prefrontal and temporal cortex consistently decrease their activity during attention-demanding tasks compared with quiet rest.",
+   "cannot": "What the network does is still being worked out; it is linked to memory and self-related thought, not to one job.",
+   "sourceIds": [
+    "s-raichle-2015"
+   ]
+  },
+  {
+   "id": "ev-taxi",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Brain imaging comparison",
+   "claim": "Years of navigation experience go with a larger back part of the hippocampus.",
+   "who": "Licensed London taxi drivers and men who did not drive taxis.",
+   "did": "Compared brain scans and related them to years of driving.",
+   "found": "Taxi drivers had larger posterior and smaller anterior hippocampi, and the difference grew with time spent driving.",
+   "cannot": "A one-time comparison of men: it cannot by itself show that driving caused the difference.",
+   "sourceIds": [
+    "s-maguire-2000"
+   ]
+  },
+  {
+   "id": "ev-knowledge",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal brain imaging study",
+   "claim": "Learning a large, demanding skill as an adult can change brain structure.",
+   "who": "Trainee taxi drivers and controls, followed for {{fact:f-woollett-years}}.",
+   "did": "Scanned the same people before and after training.",
+   "found": "Trainees who qualified showed a selective increase in posterior hippocampal grey matter and changes in memory; those who failed and the controls did not change.",
+   "cannot": "People chose to train, so qualifiers may differ in other ways; men in one city.",
+   "sourceIds": [
+    "s-woollett-2011",
+    "s-draganski-2004"
+   ]
+  }
+ ]
+}

@@ -20,6 +20,7 @@ export const TL_MODULES = [
   {room: 'psychology/thoughtology-roots', title: 'Where patterns come from: genes, childhood and learning', ideas: 11},
   {room: 'psychology/thoughtology-change', title: 'Who we become: personality and how it changes', ideas: 12},
   {room: 'psychology/thoughtology-maturity', title: 'Growing up inside: emotional maturity in everyday life', ideas: 12},
+  {room: 'psychology/thoughtology-mind', title: 'How the mind works: attention, memory and the predicting brain', ideas: 9},
 ];
 export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
 export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];
