@@ -1,0 +1,641 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the nine ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "story-of-me",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The story of me",
+     "link": "story-of-me",
+     "strong": true
+    },
+    {
+     "id": "chasing-self-esteem",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Chasing self-esteem",
+     "link": "chasing-self-esteem",
+     "strong": true
+    },
+    {
+     "id": "spotlight",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The spotlight effect",
+     "link": "spotlight",
+     "strong": true
+    },
+    {
+     "id": "groups-we-belong-to",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Groups we belong to",
+     "link": "groups-we-belong-to"
+    },
+    {
+     "id": "self-esteem-and-mood",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Self-esteem and mood",
+     "link": "self-esteem-and-mood"
+    },
+    {
+     "id": "above-average",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Above average",
+     "link": "above-average"
+    },
+    {
+     "id": "lowering-defences",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Self-affirmation",
+     "link": "lowering-defences"
+    },
+    {
+     "id": "narcissism-myths",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Narcissism myths",
+     "link": "narcissism-myths"
+    },
+    {
+     "id": "comparing-online",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Comparing online",
+     "link": "comparing-online"
+    }
+   ],
+   "edges": [
+    {
+     "from": "story-of-me",
+     "to": "groups-we-belong-to",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "story-of-me",
+      "learn-first",
+      "groups-we-belong-to"
+     ]
+    },
+    {
+     "from": "chasing-self-esteem",
+     "to": "self-esteem-and-mood",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "chasing-self-esteem",
+      "learn-first",
+      "self-esteem-and-mood"
+     ]
+    },
+    {
+     "from": "self-esteem-and-mood",
+     "to": "narcissism-myths",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "self-esteem-and-mood",
+      "learn-first",
+      "narcissism-myths"
+     ]
+    },
+    {
+     "from": "groups-we-belong-to",
+     "to": "lowering-defences",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "groups-we-belong-to",
+      "learn-first",
+      "lowering-defences"
+     ]
+    },
+    {
+     "from": "spotlight",
+     "to": "above-average",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "spotlight",
+      "learn-first",
+      "above-average"
+     ]
+    },
+    {
+     "from": "above-average",
+     "to": "comparing-online",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "above-average",
+      "learn-first",
+      "comparing-online"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, identity: the story of me comes before the groups we belong to, which come before self-affirmation.",
+    "Middle column, self-esteem: chasing self-esteem comes before self-esteem and mood, which comes before narcissism myths.",
+    "Right column, self-image: the spotlight effect comes before above average, which comes before comparing online."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. These are teaching links, not claims of cause."
+  },
+  {
+   "id": "d-self-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "2000",
+     "sourceId": "s-gilovich-2000",
+     "title": "The spotlight effect",
+     "text": "Thomas Gilovich and colleagues show people overestimate how much others notice them."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-baumeister-2003",
+     "title": "What self-esteem does",
+     "text": "Roy Baumeister and colleagues review whether self-esteem causes good outcomes."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-crocker-2004",
+     "title": "The costly pursuit",
+     "text": "Jennifer Crocker and Lora Park argue that how people chase self-esteem matters most."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-kroger-2010",
+     "title": "Identity over time",
+     "text": "Jane Kroger and colleagues pool studies of identity change."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-adler-2012",
+     "title": "Living into the story",
+     "text": "Jonathan Adler follows life stories and mental health through therapy."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-sowislo-2013",
+     "title": "Self-esteem and depression",
+     "text": "Julia Sowislo and Ulrich Orth pool longitudinal studies."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-epton-2015",
+     "title": "Self-affirmation",
+     "text": "Tracy Epton and colleagues pool self-affirmation experiments."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-steffens-2016",
+     "title": "Groups and retirement",
+     "text": "Niklas Steffens and colleagues follow group memberships through retirement."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-miller-2017",
+     "title": "Two faces of narcissism",
+     "text": "Joshua Miller and colleagues review debates about narcissism."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-wetzel-2017",
+     "title": "The epidemic questioned",
+     "text": "Eunike Wetzel and colleagues compare narcissism across three decades of students."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-zell-2020",
+     "title": "Better than average",
+     "text": "Ethan Zell and colleagues pool studies of self-ratings."
+    },
+    {
+     "year": "2026",
+     "sourceId": "s-lei-2026",
+     "title": "Comparing online",
+     "text": "Yuqing Lei and colleagues pool studies of upward comparison on social media."
+    }
+   ],
+   "twin": [
+    "Studies from the spotlight effect, self-esteem's real effects and its costly pursuit, through identity, life stories and self-esteem with depression, to self-affirmation, groups in retirement, narcissism, the better-than-average effect and comparison online."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-story-themes",
+   "type": "comparison",
+   "title": "Two ways to tell the same chapter",
+   "caption": "Agency is one theme researchers look for in life stories.",
+   "rowHead": "",
+   "columns": [
+    "Little agency",
+    "More agency"
+   ],
+   "rows": [
+    {
+     "label": "Who acts",
+     "cells": [
+      "'Things happen to me'",
+      "'I made some choices too'"
+     ]
+    },
+    {
+     "label": "The hard part",
+     "cells": [
+      "Only what was lost",
+      "What was lost and what was learned"
+     ]
+    },
+    {
+     "label": "What next",
+     "cells": [
+      "'Nothing will change'",
+      "'Here is one thing I can do'"
+     ]
+    }
+   ],
+   "twin": [
+    "With little agency, the story says things happen to me, tells only what was lost, and expects nothing to change. With more agency, it includes my own choices, what was lost and learned, and one thing I can do next."
+   ],
+   "honesty": "A teaching comparison; real stories mix both."
+  },
+  {
+   "id": "d-proving-learning",
+   "type": "comparison",
+   "title": "Proving your worth or learning",
+   "caption": "Two ways of approaching an area where self-worth is at stake.",
+   "rowHead": "",
+   "columns": [
+    "Proving my worth",
+    "Learning and growing"
+   ],
+   "rows": [
+    {
+     "label": "Goal",
+     "cells": [
+      "Show I am good enough",
+      "Get better and contribute"
+     ]
+    },
+    {
+     "label": "A setback means",
+     "cells": [
+      "A verdict on me",
+      "Information about what to practise"
+     ]
+    },
+    {
+     "label": "Typical response",
+     "cells": [
+      "Avoid, defend, blame",
+      "Ask, practise, try again"
+     ]
+    }
+   ],
+   "twin": [
+    "When proving my worth, the goal is to show I am good enough, a setback feels like a verdict, and the response is to avoid, defend or blame. When learning, the goal is to improve and contribute, a setback is information, and the response is to ask, practise and try again."
+   ],
+   "honesty": "A teaching summary of a theoretical review."
+  },
+  {
+   "id": "d-two-directions",
+   "type": "comparison",
+   "title": "Which way does it run?",
+   "caption": "Effects over time in pooled longitudinal studies.",
+   "rowHead": "",
+   "columns": [
+    "Self-esteem shapes later symptoms",
+    "Symptoms shape later self-esteem"
+   ],
+   "rows": [
+    {
+     "label": "Depression",
+     "cells": [
+      "Stronger",
+      "Weaker"
+     ]
+    },
+    {
+     "label": "Anxiety",
+     "cells": [
+      "Similar",
+      "Similar"
+     ]
+    }
+   ],
+   "twin": [
+    "For depression, low self-esteem predicting later symptoms was stronger than symptoms predicting later self-esteem. For anxiety, the two directions were similar."
+   ],
+   "honesty": "A summary of a meta-analysis of observational studies; effects were small."
+  },
+  {
+   "id": "d-spotlight",
+   "type": "process",
+   "title": "How the spotlight effect works",
+   "caption": "The explanation supported by the original experiments.",
+   "steps": [
+    {
+     "label": "Vivid experience",
+     "note": "I feel my mistake strongly"
+    },
+    {
+     "label": "Starting guess",
+     "note": "Everyone must have noticed"
+    },
+    {
+     "label": "Too little adjustment",
+     "note": "I forget others are busy"
+    },
+    {
+     "label": "Reality",
+     "note": "Far fewer noticed"
+    }
+   ],
+   "twin": [
+    "I feel my mistake vividly, so my starting guess is that everyone noticed. I adjust too little for how busy others are. In reality, far fewer noticed."
+   ],
+   "honesty": "Simplified from the anchoring-and-adjustment account in the original studies."
+  },
+  {
+   "id": "d-above-average",
+   "type": "classification",
+   "title": "Where the better-than-average effect is larger",
+   "caption": "Patterns from a large meta-analysis.",
+   "root": {
+    "label": "Better-than-average effect",
+    "children": [
+     {
+      "label": "Traits",
+      "note": "personality more than abilities"
+     },
+     {
+      "label": "Positive qualities",
+      "note": "more than negative ones"
+     },
+     {
+      "label": "Culture",
+      "note": "European-American more than East Asian samples"
+     }
+    ]
+   },
+   "twin": [
+    "A tree showing where the better-than-average effect is larger: for personality traits more than abilities, for positive more than negative qualities, and in European-American more than East Asian samples."
+   ],
+   "honesty": "A summary of moderator findings in one meta-analysis."
+  },
+  {
+   "id": "d-comparison-loop",
+   "type": "loop",
+   "title": "The comparison loop",
+   "caption": "The plus sign means each step can feed the next. The arrows are a possibility, not a proven cause.",
+   "nodes": [
+    {
+     "label": "Feeling low",
+     "note": "Tired, lonely, unsure"
+    },
+    {
+     "label": "Scrolling",
+     "note": "Others' best moments"
+    },
+    {
+     "label": "Comparing upwards",
+     "note": "'They're doing better'"
+    },
+    {
+     "label": "Envy and embarrassment",
+     "note": "Feeling worse"
+    }
+   ],
+   "signals": [
+    "leads to",
+    "invites",
+    "brings"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Feeling worse can lead to more scrolling",
+    "sign": "+"
+   },
+   "twin": [
+    "Feeling low can lead to scrolling through others' best moments, which invites upward comparison, which brings envy and embarrassment, and feeling worse can lead to more scrolling."
+   ],
+   "honesty": "A teaching picture consistent with correlational research; the direction is not proven."
+  },
+  {
+   "id": "d-two-faces",
+   "type": "comparison",
+   "title": "Two faces of narcissism",
+   "caption": "Traits described in research, not labels for people.",
+   "rowHead": "",
+   "columns": [
+    "Grandiose",
+    "Vulnerable"
+   ],
+   "rows": [
+    {
+     "label": "On the surface",
+     "cells": [
+      "Immodest, entitled, domineering",
+      "Anxious, distrustful, withdrawn"
+     ]
+    },
+    {
+     "label": "Shared core",
+     "cells": [
+      "Self-centred",
+      "Self-centred"
+     ]
+    },
+    {
+     "label": "What it is",
+     "cells": [
+      "A set of traits, not a diagnosis",
+      "A set of traits, not a diagnosis"
+     ]
+    }
+   ],
+   "twin": [
+    "Grandiose narcissism looks immodest, entitled and domineering; vulnerable narcissism looks anxious, distrustful and withdrawn. Both share self-centredness. Both are sets of traits, not diagnoses."
+   ],
+   "honesty": "A summary of a review; researchers still debate the core of narcissism."
+  },
+  {
+   "id": "d-group-identity",
+   "type": "classification",
+   "title": "Groups that make up 'we'",
+   "caption": "Common sources of social identity.",
+   "root": {
+    "label": "Social identity",
+    "children": [
+     {
+      "label": "Family",
+      "note": "relatives and household"
+     },
+     {
+      "label": "Faith or culture",
+      "note": "community and heritage"
+     },
+     {
+      "label": "Work",
+      "note": "colleagues and profession"
+     },
+     {
+      "label": "Clubs and causes",
+      "note": "teams, volunteering, interests"
+     }
+    ]
+   },
+   "twin": [
+    "A tree with social identity at the top and four common sources: family, faith or culture, work, and clubs and causes."
+   ],
+   "honesty": "A teaching summary, not a complete list."
+  },
+  {
+   "id": "d-affirm-process",
+   "type": "process",
+   "title": "How self-affirmation may work",
+   "caption": "The proposed sequence tested in experiments.",
+   "steps": [
+    {
+     "label": "Reflect on a value",
+     "note": "Why family or honesty matters"
+    },
+    {
+     "label": "Self feels secure",
+     "note": "Worth rests on more than one thing"
+    },
+    {
+     "label": "Threatening information",
+     "note": "Health or work feedback"
+    },
+    {
+     "label": "Less need to defend",
+     "note": "More open to acting"
+    }
+   ],
+   "twin": [
+    "Reflecting on a value makes the self feel more secure, so threatening information, such as health or work feedback, feels less like an attack, and there is less need to defend."
+   ],
+   "honesty": "A simplified account; effects in experiments were small."
+  },
+  {
+   "id": "d-bta-chart",
+   "type": "chart",
+   "title": "The better-than-average effect",
+   "caption": "The dot is the pooled effect size; the bar is the 95% confidence interval. Zero would mean no difference between self and average peer.",
+   "axis": {
+    "min": -0.2,
+    "max": 1,
+    "zero": 0,
+    "ticks": [
+     -0.2,
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1
+    ],
+    "lowLabel": "← self below average",
+    "zeroLabel": "self above average →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis (Zell and colleagues, 2020)",
+     "rows": [
+      {
+       "label": "Self compared with average peer",
+       "fact": "f-zell-d"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of one pooled effect size.",
+    "Self compared with average peer: {{fact:f-zell-d}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. An average across many studies, not a measure of any one person."
+  },
+  {
+   "id": "d-affirm-chart",
+   "type": "chart",
+   "title": "Self-affirmation and health messages",
+   "caption": "Each dot is a pooled effect size; the bar is the 95% confidence interval. Right of zero means more change.",
+   "axis": {
+    "min": -0.1,
+    "max": 0.5,
+    "zero": 0,
+    "ticks": [
+     -0.1,
+     0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5
+    ],
+    "lowLabel": "← less",
+    "zeroLabel": "more →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis (Epton and colleagues, 2015)",
+     "rows": [
+      {
+       "label": "Accepting the message",
+       "fact": "f-epton-acc"
+      },
+      {
+       "label": "Intending to change",
+       "fact": "f-epton-int"
+      },
+      {
+       "label": "Later behaviour",
+       "fact": "f-epton-beh"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three pooled effect sizes.",
+    "Accepting the message: {{fact:f-epton-acc}}.",
+    "Intending to change: {{fact:f-epton-int}}.",
+    "Later behaviour: {{fact:f-epton-beh}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Small effects from experiments."
+  }
+ ]
+}

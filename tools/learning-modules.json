@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-13",
+  "workerVersion": "0.41-mind-learning-20261204-14",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -367,6 +367,12 @@
       "question": "Why do thoughts go round in circles, and what helps when they will not stop?",
       "ideas": ["thinking-it-over", "rumination", "worry", "pushing-thoughts-away", "intrusive-thoughts", "when-thoughts-take-over", "getting-concrete", "stepping-back"],
       "extraPages": ["lab-sleepless-night"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-13", "series": "thoughtology", "room": "psychology/thoughtology-self",
+      "question": "How do we come to see ourselves the way we do, and when does protecting that picture start to cost us?",
+      "ideas": ["story-of-me", "chasing-self-esteem", "self-esteem-and-mood", "spotlight", "above-average", "comparing-online", "narcissism-myths", "groups-we-belong-to", "lowering-defences"],
+      "extraPages": ["lab-passed-over"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",

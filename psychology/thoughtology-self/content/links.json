@@ -1,0 +1,288 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "story-of-me",
+   "rel": "learn-first",
+   "to": "groups-we-belong-to",
+   "statement": "The personal story comes first; the groups we belong to are part of that story."
+  },
+  {
+   "from": "chasing-self-esteem",
+   "rel": "learn-first",
+   "to": "self-esteem-and-mood",
+   "statement": "Seeing how people pursue self-esteem helps explain its link with low mood."
+  },
+  {
+   "from": "self-esteem-and-mood",
+   "rel": "learn-first",
+   "to": "narcissism-myths",
+   "statement": "Knowing what self-esteem is helps separate it from narcissism."
+  },
+  {
+   "from": "groups-we-belong-to",
+   "rel": "learn-first",
+   "to": "lowering-defences",
+   "statement": "Relationships and belonging are among the things people reflect on when they affirm themselves."
+  },
+  {
+   "from": "spotlight",
+   "rel": "learn-first",
+   "to": "above-average",
+   "statement": "Both show how we see ourselves from the inside."
+  },
+  {
+   "from": "above-average",
+   "rel": "learn-first",
+   "to": "comparing-online",
+   "statement": "How we compare ourselves offline helps explain comparisons online."
+  },
+  {
+   "from": "story-of-me",
+   "rel": "explained-in",
+   "to": "tl5-self",
+   "statement": "Self-esteem and identity, from module five."
+  },
+  {
+   "from": "story-of-me",
+   "rel": "explained-in",
+   "to": "tl11-purpose",
+   "statement": "Purpose and meaning, from module eleven."
+  },
+  {
+   "from": "chasing-self-esteem",
+   "rel": "explained-in",
+   "to": "tl5-self",
+   "statement": "Self-esteem and identity, from module five."
+  },
+  {
+   "from": "chasing-self-esteem",
+   "rel": "explained-in",
+   "to": "theme-perfectionism",
+   "statement": "Perfectionism, as a Mind theme."
+  },
+  {
+   "from": "self-esteem-and-mood",
+   "rel": "explained-in",
+   "to": "tl12-rumination",
+   "statement": "Rumination, from module twelve."
+  },
+  {
+   "from": "self-esteem-and-mood",
+   "rel": "explained-in",
+   "to": "theme-self-compassion",
+   "statement": "Self-compassion, as a Mind theme."
+  },
+  {
+   "from": "self-esteem-and-mood",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "spotlight",
+   "rel": "explained-in",
+   "to": "tl2-criticism",
+   "statement": "The sting of criticism, from module two."
+  },
+  {
+   "from": "spotlight",
+   "rel": "explained-in",
+   "to": "tl7-blind",
+   "statement": "Blind spots, from module seven."
+  },
+  {
+   "from": "above-average",
+   "rel": "explained-in",
+   "to": "tl7-blind",
+   "statement": "Blind spots, from module seven."
+  },
+  {
+   "from": "above-average",
+   "rel": "explained-in",
+   "to": "tl7-right",
+   "statement": "The need to be right, from module seven."
+  },
+  {
+   "from": "comparing-online",
+   "rel": "explained-in",
+   "to": "tl12-rumination",
+   "statement": "Rumination, from module twelve."
+  },
+  {
+   "from": "comparing-online",
+   "rel": "explained-in",
+   "to": "theme-self-compassion",
+   "statement": "Self-compassion, as a Mind theme."
+  },
+  {
+   "from": "narcissism-myths",
+   "rel": "explained-in",
+   "to": "tl6-onebehaviour",
+   "statement": "Why one behaviour never reveals a disorder, from module six."
+  },
+  {
+   "from": "narcissism-myths",
+   "rel": "explained-in",
+   "to": "tl6-pd",
+   "statement": "Personality disorder, from module six."
+  },
+  {
+   "from": "narcissism-myths",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "groups-we-belong-to",
+   "rel": "explained-in",
+   "to": "tl10-loneliness",
+   "statement": "Loneliness and connection, from module ten."
+  },
+  {
+   "from": "groups-we-belong-to",
+   "rel": "explained-in",
+   "to": "theme-loneliness-grief",
+   "statement": "Loneliness and grief, as a Mind theme."
+  },
+  {
+   "from": "lowering-defences",
+   "rel": "explained-in",
+   "to": "tl2-defending",
+   "statement": "Defending the self, from module two."
+  },
+  {
+   "from": "lowering-defences",
+   "rel": "explained-in",
+   "to": "tl11-values",
+   "statement": "Living by values, from module eleven."
+  },
+  {
+   "from": "lowering-defences",
+   "rel": "explained-in",
+   "to": "theme-defensiveness",
+   "statement": "Defensiveness, as a Mind theme."
+  },
+  {
+   "from": "lowering-defences",
+   "rel": "explained-in",
+   "to": "topic-ego-defenses",
+   "statement": "Ego defences."
+  },
+  {
+   "from": "lowering-defences",
+   "rel": "explained-in",
+   "to": "bkx-defenses-function",
+   "statement": "A book companion on what defences do."
+  },
+  {
+   "from": "chasing-self-esteem",
+   "rel": "explained-in",
+   "to": "bkx-neff-compassion",
+   "statement": "A book companion on self-compassion."
+  }
+ ]
+}
