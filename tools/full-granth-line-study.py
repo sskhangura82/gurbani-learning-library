@@ -15,6 +15,7 @@ REPO = Path(__file__).resolve().parents[1]
 ROOT = REPO / 'evidence/full-granth/line-study-20261205'
 DATABASE_HASH = '517890c7e7c2f3dcef7f21b51d074a581b8eded4ebe14c504b84ea075ff16aeb'
 FIELDS = ('meaning', 'language', 'study')
+SOURCE_MANIFEST_HASHES = {'sggs': '04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def', 'dasam': '2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6'}
 LABELS = {'NKFT': 'Faridkot Wala Teeka, Giani Badan Singh', 'PSST': 'Sri Guru Granth Darpan, Professor Sahib Singh', 'RSJD': 'Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi'}
 URLS = {'NKFT': 'https://www.ik13.com/PDFS/Fridkot_Wala_Teeka.pdf', 'PSST': 'https://www.gurugranthdarpan.net/', 'RSJD': 'https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf'}
 
@@ -37,11 +38,17 @@ def write(path, data):
 def corpus(collection):
     assert collection in ('sggs', 'dasam'), 'Unknown collection'
     path = REPO / 'collections/source-data' / collection / 'manifest.json'
-    return read(path), digest(path.read_bytes())
+    value = read(path)
+    sha = digest(path.read_bytes())
+    assert sha == SOURCE_MANIFEST_HASHES[collection] and value['source']['databaseSha256'] == DATABASE_HASH
+    return value, sha
 
 @lru_cache(maxsize=32)
 def chunk(collection, identifier):
-    return read(REPO / 'collections/source-data' / collection / 'chunks' / (identifier + '.json'))
+    metadata = next(c for c in corpus(collection)[0]['chunks'] if c['id'] == identifier)
+    path = REPO / 'collections/source-data' / collection / metadata['path']
+    assert digest(path.read_bytes()) == metadata['sha256'], 'Changed original source chunk'
+    return read(path)
 
 def original(collection, identifier):
     manifest, manifest_hash = corpus(collection)
@@ -66,14 +73,20 @@ def check_payload(payload):
     for item in external.values():
         assert all(item.get(k) for k in ('id','label','url','locator','inspectedAt'))
         assert item['url'].startswith('https://')
-    seen = set()
+    complete_explanations = {}
+    source_text = {r['id']: r['text'] for r in source['lines']}
     for row in payload['lines']:
+        seen = set()
         for field in FIELDS:
             bilingual(row[field])
             for lang in ('en', 'pa'):
                 text = row[field][lang]
                 assert (lang, text) not in seen, 'Repeated explanation requires editorial correction'
                 seen.add((lang, text))
+        triplet = tuple(row[f][lang] for f in FIELDS for lang in ('en','pa'))
+        previous = complete_explanations.get(triplet)
+        assert previous is None or previous == source_text[row['lineId']], 'A complete explanation is repeated for a different original line'
+        complete_explanations[triplet] = source_text[row['lineId']]
         assert set(row.get('externalSourceIds', [])) <= set(external), 'Unknown external source'
         assert len(row['sources']) == len(set(row['sources'])), 'Duplicate source'
         assert set(row['sources']) <= allowed, 'Unrecognized commentary'

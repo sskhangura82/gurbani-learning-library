@@ -4,7 +4,7 @@ This manuscript develops an individual meaning, language explanation and close r
 
 | Granth | Lines drafted | Original rows | Draft coverage | Commentary-linked lines | Primary text only |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 132 | 60,555 | 0.2180% | 127 | 5 |
+| Sri Guru Granth Sahib Ji | 200 | 60,555 | 0.3303% | 191 | 9 |
 | Sri Dasam Granth Sahib Ji | 72 | 67,758 | 0.1063% | 62 | 10 |
 
 Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.
@@ -20,10 +20,16 @@ The validator checks identity, complete ordered coverage, both languages, repeat
 - [SGGS 2X3](manuscripts/sggs/2X3.md) · 13 lines
 - [SGGS 4ZR](manuscripts/sggs/4ZR.md) · 16 lines
 - [SGGS 5ZU](manuscripts/sggs/5ZU.md) · 13 lines
+- [SGGS 6UA](manuscripts/sggs/6UA.md) · 5 lines
+- [SGGS 9RA](manuscripts/sggs/9RA.md) · 13 lines
 - [SGGS 9VE](manuscripts/sggs/9VE.md) · 15 lines
+- [SGGS 9YX](manuscripts/sggs/9YX.md) · 15 lines
 - [SGGS DMP](manuscripts/sggs/DMP.md) · 10 lines
 - [SGGS HXD](manuscripts/sggs/HXD.md) · 14 lines
+- [SGGS LEQ](manuscripts/sggs/LEQ.md) · 13 lines
 - [SGGS LLL](manuscripts/sggs/LLL.md) · 6 lines
+- [SGGS MUY](manuscripts/sggs/MUY.md) · 7 lines
+- [SGGS STK](manuscripts/sggs/STK.md) · 15 lines
 - [SGGS TDH](manuscripts/sggs/TDH.md) · 13 lines
 - [SGGS V2A](manuscripts/sggs/V2A.md) · 7 lines
 - [SGGS ZF2](manuscripts/sggs/ZF2.md) · 11 lines
