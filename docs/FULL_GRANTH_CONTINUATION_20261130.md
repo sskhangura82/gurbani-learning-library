@@ -6,8 +6,8 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 2,622 / 5,549 (47.25%) | 26,532 / 60,555 (43.81%) | 153 | 3,746 |
-| Sri Dasam Granth Sahib Ji | 2,331 / 5,470 (42.61%) | 35,829 / 67,758 (52.88%) | 404 | 0 |
+| Sri Guru Granth Sahib Ji | 2,678 / 5,549 (48.26%) | 26,903 / 60,555 (44.43%) | 97 | 3,375 |
+| Sri Dasam Granth Sahib Ji | 2,402 / 5,470 (43.91%) | 36,484 / 67,758 (53.84%) | 333 | 0 |
 
 Both written measures have crossed 25% for each Granth. The current target is 45% by both measures, followed by 50%. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. Groups 1087–1092 add 41 rows through chhand 1902 and the colophon closing the capture and release of Jarasandh. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. Groups 39–44 add 92 rows on Angs 359–361, including the address to Bharthari Jogi, the cries of the people during the invasion, and the transition to Mahalla 3. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
@@ -40,22 +40,24 @@ The third evening checkpoint adds Aasaa groups 61–66 and Krishna Avtar groups 
 
 
 
+
+
 ## Current session manuscript checkpoint
 
 These are unpublished English and Punjabi teaching drafts. Counts come from distinct pinned original groups and rows in the two writing waves. Each new study has Simple, Detailed and Deep readings, a word in context and a reflection. Independent editorial and qualified Gurbani and Punjabi reviews remain pending.
 
 | Collection | Draft groups | Original rows with drafts | Additional groups for 45% | Additional rows for 45% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 2,622 / 5,549 (47.25%) | 26,532 / 60,555 (43.81%) | 0 | 718 |
-| Sri Dasam Granth Sahib Ji | 2,331 / 5,470 (42.61%) | 35,829 / 67,758 (52.88%) | 131 | 0 |
+| Sri Guru Granth Sahib Ji | 2,678 / 5,549 (48.26%) | 26,903 / 60,555 (44.43%) | 0 | 347 |
+| Sri Dasam Granth Sahib Ji | 2,402 / 5,470 (43.91%) | 36,484 / 67,758 (53.84%) | 60 | 0 |
 
 | Section worked in this session | Groups with manuscripts in section | Source rows with manuscripts in section |
 | --- | ---: | ---: |
 | Raag Aasaa | 450 / 450 | 6,185 / 6,185 |
 | Raag Gujri | 194 / 194 | 1,467 / 1,467 |
-| Raag Dayv Gandhaaree | 15 / 47 | 107 / 344 |
-| Raag Bihaagraa | 41 / 80 | 496 / 710 |
-| Raag Vadhans | 96 / 123 | 1,276 / 1,424 |
+| Raag Dayv Gandhaaree | 47 / 47 | 344 / 344 |
+| Raag Bihaagraa | 55 / 80 | 574 / 710 |
+| Raag Vadhans | 106 / 123 | 1,332 / 1,424 |
 | Raag Sorath | 23 / 259 | 240 / 2,642 |
 | Chaubees Avtaar | 1,498 / 1,498 | 18,690 / 18,690 |
 | Brahma Avtaar | 42 / 42 | 1,448 / 1,448 |
@@ -63,16 +65,16 @@ These are unpublished English and Punjabi teaching drafts. Counts come from dist
 | Shabad Hazare | 10 / 10 | 87 / 87 |
 | 33 Svaiyay | 1 / 1 | 136 / 136 |
 | Khalsa Mahima | 4 / 4 | 19 / 19 |
-| Shastar Naam Mala | 144 / 185 | 3,278 / 4,044 |
-| Charitropakhyan | 48 / 3,134 | 435 / 30,062 |
+| Shastar Naam Mala | 174 / 185 | 3,676 / 4,044 |
+| Charitropakhyan | 89 / 3,134 | 692 / 30,062 |
 | Zafarnama | 2 / 2 | 226 / 226 |
 
 ## Remaining to reach 45%
 
 | Granth | Additional teaching groups | Additional original rows |
 | --- | ---: | ---: |
-| Sri Guru Granth Sahib Ji | -124 | 718 |
-| Sri Dasam Granth Sahib Ji | 131 | -5,337 |
+| Sri Guru Granth Sahib Ji | -180 | 347 |
+| Sri Dasam Granth Sahib Ji | 60 | -5,992 |
 
 ## Next unwritten groups
 
