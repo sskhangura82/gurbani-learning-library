@@ -6,22 +6,22 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 1,841 / 5,549 (33.18%) | 17,352 / 60,555 (28.65%) | 934 | 12,926 |
-| Sri Dasam Granth Sahib Ji | 1,527 / 5,470 (27.92%) | 21,205 / 67,758 (31.30%) | 1,208 | 12,674 |
+| Sri Guru Granth Sahib Ji | 1,847 / 5,549 (33.29%) | 17,444 / 60,555 (28.81%) | 928 | 12,834 |
+| Sri Dasam Granth Sahib Ji | 1,533 / 5,470 (28.03%) | 21,246 / 67,758 (31.36%) | 1,202 | 12,633 |
 
-Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
+Both written measures have crossed 25% for each Granth. The next target is 50% of each corpus by both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. Groups 1087–1092 add 41 rows through chhand 1902 and the colophon closing the capture and release of Jarasandh. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. Groups 39–44 add 92 rows on Angs 359–361, including the address to Bharthari Jogi, the cries of the people during the invasion, and the transition to Mahalla 3. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
 The written waves count distinct pinned source rows. The admissions DMP and LLL and the held candidate KKH have their own records outside these numerators. Nitnem reader occurrences add zero rows to these totals.
 
-The latest 28 studies passed structural validation. Each has the complete pinned passage, original Punjabi and English teaching at three levels, a vocabulary note, a discussion question and a commentary locator. Qualified review remains pending.
+The latest 40 studies passed structural validation. Across these 40 studies, 240 phone-sized language and depth selections passed, along with original-row navigation and saved-place checks. The 142-page family packet preserves all 519 original rows in order. Each has the complete pinned passage, original Punjabi and English teaching at three levels, a vocabulary note, a discussion question and a commentary locator. Qualified review remains pending.
 
 ## Next unwritten groups
 
 | Source section | First unwritten | Pinned ID | Rows | Other unfinished group ranges in this section |
 | --- | ---: | --- | ---: | --- |
 | Raag Gauree | Complete draft | — | — | — |
-| Raag Aasaa | 39 | BH3 | 11 | 39–450 |
-| Chaubees Avtaar | 1087 | HFJ | 3 | 1087–1498 |
+| Raag Aasaa | 45 | FFA | 19 | 45–450 |
+| Chaubees Avtaar | 1093 | QQL | 10 | 1093–1498 |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Salok Kabeer Jee | Complete draft | — | — | — |
 | Salok Fareed Jee | Complete draft | — | — | — |
