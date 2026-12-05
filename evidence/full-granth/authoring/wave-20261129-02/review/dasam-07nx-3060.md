@@ -16,7 +16,7 @@ Unpublished family study draft. Qualified and independent review pending.
 
 The queen had first welcomed her lover and then killed him. The king left without recognizing what had happened.
 
-ਰਾਣੀ ਨੇ ਪਹਿਲਾਂ ਪ੍ਰੇਮੀ ਨੂੰ ਮਿਲਿਆ ਤੇ ਫਿਰ ਉਸ ਦੀ ਜਾਨ ਲਈ। ਰਾਜਾ ਵਾਪਰੀ ਗੱਲ ਪਛਾਣੇ ਬਿਨਾਂ ਚਲਾ ਗਿਆ।
+ਰਾਣੀ ਪਹਿਲਾਂ ਪ੍ਰੇਮੀ ਨੂੰ ਮਿਲੀ ਤੇ ਫਿਰ ਉਸ ਦੀ ਜਾਨ ਲਈ। ਰਾਜਾ ਵਾਪਰੀ ਗੱਲ ਪਛਾਣੇ ਬਿਨਾਂ ਚਲਾ ਗਿਆ।
 
 ## Detailed
 

@@ -18,9 +18,9 @@ Gauhara Rai takes the army out and addresses the warriors. She presents herself 
 
 ## Detailed
 
-The first line describes what the army can see, its new leader advancing. The second gives her account of the authority behind that action. Jaggi takes ਬੀਰਾ as accepting responsibility for the undertaking.
+The first line describes what the army can see, Gauhara Rai advancing as its leader. The second gives her account of the authority behind that action. Jaggi takes ਬੀਰਾ as accepting responsibility for the undertaking.
 
-ਪਹਿਲੀ ਤੁਕ ਉਹ ਦੱਸਦੀ ਹੈ ਜੋ ਸੈਨਾ ਵੇਖ ਸਕਦੀ ਹੈ, ਉਸ ਦਾ ਨਵਾਂ ਆਗੂ ਅੱਗੇ ਵਧ ਰਿਹਾ ਹੈ। ਦੂਜੀ ਵਿਚ ਉਹ ਇਸ ਅਧਿਕਾਰ ਦਾ ਸੋਮਾ ਬੈਰਮ ਨੂੰ ਦੱਸਦੀ ਹੈ। ਜੱਗੀ ‘ਬੀਰਾ’ ਨੂੰ ਕੰਮ ਕਰਨ ਦਾ ਬੀੜਾ ਲੈਣ ਵਜੋਂ ਪੜ੍ਹਦੇ ਹਨ।
+ਪਹਿਲੀ ਤੁਕ ਵਿਚ ਸੈਨਾ ਗੌਹਰਾ ਰਾਇ ਨੂੰ ਅੱਗੇ ਵਧਦੀ ਵੇਖਦੀ ਹੈ। ਦੂਜੀ ਵਿਚ ਉਹ ਇਸ ਅਧਿਕਾਰ ਦਾ ਸੋਮਾ ਬੈਰਮ ਨੂੰ ਦੱਸਦੀ ਹੈ। ਜੱਗੀ ‘ਬੀਰਾ’ ਨੂੰ ਕੰਮ ਕਰਨ ਦਾ ਬੀੜਾ ਲੈਣ ਵਜੋਂ ਪੜ੍ਹਦੇ ਹਨ।
 
 ## Deep
 

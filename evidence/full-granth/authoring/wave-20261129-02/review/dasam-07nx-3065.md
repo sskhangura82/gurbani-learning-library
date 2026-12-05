@@ -78,7 +78,7 @@ Princess Gauhara Rai sees Gaj Rai and asks a friend to bring him. The narrator d
 
 ਰਾਜਕੁਮਾਰੀ ਗੌਹਰਾ ਰਾਇ ਗਾਜ ਰਾਇ ਨੂੰ ਵੇਖ ਕੇ ਸਖੀ ਨੂੰ ਉਸ ਨੂੰ ਲਿਆਉਣ ਲਈ ਆਖਦੀ ਹੈ। ਕਥਾਵਾਚਕ ਅਚਾਨਕ ਡਿਗਣ ਦੇ ਬਿੰਬ ਨਾਲ ਉਸ ਦੇ ਮੋਹ ਦਾ ਜ਼ੋਰ ਦੱਸਦਾ ਹੈ।
 
-The visitors meet privately and the princess wants her companion to stay close. Her father arrives, and her pleasure gives way to fear that the visitor will be discovered.
+The lovers meet privately and the princess wants her companion to stay close. Her father arrives, and her pleasure gives way to fear that the visitor will be discovered.
 
 ਪ੍ਰੇਮੀ ਨਿੱਜੀ ਤੌਰ ਤੇ ਮਿਲਦੇ ਹਨ ਤੇ ਰਾਜਕੁਮਾਰੀ ਸਾਥੀ ਨੂੰ ਨੇੜੇ ਰੱਖਣਾ ਚਾਹੁੰਦੀ ਹੈ। ਪਿਤਾ ਆਉਂਦਾ ਹੈ ਤੇ ਖ਼ੁਸ਼ੀ ਦੀ ਥਾਂ ਭੇਦ ਖੁੱਲ੍ਹਣ ਦਾ ਡਰ ਆ ਜਾਂਦਾ ਹੈ।
 

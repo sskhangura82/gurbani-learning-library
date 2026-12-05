@@ -96,7 +96,7 @@ Unpublished family study draft. Qualified and independent review pending.
 
 ## Simple
 
-Sindhula Dei meets Bhujbal Singh through a friend after seeing him at a temple. A drum accompanies her unnoticed departure.
+After seeing Bhujbal Singh at a temple, Sindhula Dei sends him a message through a friend. A drum accompanies her unnoticed departure.
 
 ਸਿੰਧੁਲਾ ਦੇਈ ਮੰਦਰ ਵਿਚ ਭੁਜਬਲ ਸਿੰਘ ਨੂੰ ਵੇਖ ਕੇ ਸਖੀ ਰਾਹੀਂ ਉਸ ਨਾਲ ਸੰਪਰਕ ਕਰਦੀ ਹੈ। ਢੋਲ ਨਾਲ ਉਸ ਦਾ ਅਣਪਛਾਤਾ ਨਿਕਲਣਾ ਜੁੜਦਾ ਹੈ।
 

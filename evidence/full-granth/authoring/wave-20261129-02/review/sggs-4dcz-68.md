@@ -54,9 +54,9 @@ Court and throne stand above all others. The opening salute links this height to
 
 ਦਰਬਾਰ ਤੇ ਥਾਂ ਸਭ ਤੋਂ ਉੱਚੇ ਹਨ। ਮੁੱਢ ਦੀ ਜੋਹਾਰ ਉਚਾਈ ਨੂੰ ਅਣਗਿਣਤ ਭੁੱਲਾਂ ਮਿਟਾਉਂਦੇ ਨਾਮ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਰਹਾਉ ਦਰਬਾਰ ਨੂੰ ਉਸ ਸ਼ਰਨ ਵਾਂਗ ਵੇਖਦਾ ਹੈ ਜਿੱਥੇ ਮਿਹਰ ਨਾਲ ਟਿਕਵਾਂ ਸੁਖ ਮਿਲਦਾ ਹੈ।
 
-No one can measure the divine acts, yet every heart lives on this trust. Holy company makes it apparent. The inexhaustible storehouse and the power to establish or remove in an instant give weight to the title sovereign above sovereigns.
+No one can measure the divine acts, yet every heart lives on this trust. The Divine becomes manifest in holy company. The inexhaustible storehouse and the power to establish or remove in an instant give weight to the title sovereign above sovereigns.
 
-ਉਸ ਦੇ ਕਰਤਬ ਗਿਣੇ ਨਹੀਂ ਜਾਂਦੇ ਪਰ ਹਰ ਘਟ ਨੂੰ ਉਸ ਦਾ ਭਰੋਸਾ ਹੈ। ਸੰਗਤ ਵਿਚ ਇਹ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਅਖੁੱਟ ਭੰਡਾਰ ਤੇ ਪਲ ਵਿਚ ਥਾਪਣ ਉਥਾਪਣ ਦੀ ਤਾਕਤ ਪਾਤਸ਼ਾਹਾਂ ਸਿਰ ਪਾਤਸ਼ਾਹ ਦੇ ਨਾਂ ਦਾ ਭਾਵ ਦਿੰਦੇ ਹਨ।
+ਉਸ ਦੇ ਕਰਤਬ ਗਿਣੇ ਨਹੀਂ ਜਾਂਦੇ ਪਰ ਹਰ ਘਟ ਨੂੰ ਉਸ ਦਾ ਭਰੋਸਾ ਹੈ। ਸਾਧ ਸੰਗਤ ਵਿਚ ਪਰਮੇਸਰ ਪਰਗਟ ਹੁੰਦਾ ਹੈ। ਅਖੁੱਟ ਭੰਡਾਰ ਤੇ ਪਲ ਵਿਚ ਥਾਪਣ ਉਥਾਪਣ ਦੀ ਤਾਕਤ ਪਾਤਸ਼ਾਹਾਂ ਸਿਰ ਪਾਤਸ਼ਾਹ ਦੇ ਨਾਂ ਦਾ ਭਾਵ ਦਿੰਦੇ ਹਨ।
 
 The speaker places both hope and support with the One. Private pain and happiness are received there and the servant’s honour is kept. Praise answers this care.
 

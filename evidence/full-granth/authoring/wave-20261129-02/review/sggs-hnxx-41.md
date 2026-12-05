@@ -44,9 +44,9 @@ Unpublished family study draft. Qualified and independent review pending.
 
 ## Simple
 
-Guru Arjan asks where one might recognize spring. Listen for kirtan in a house, the refrain says, and notice the Name in the heart of the singer.
+Guru Arjan Ji describes lasting spring where Naam dwells in the heart. In the refrain, listen for the sound of kirtan in a home.
 
-ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਪੁੱਛਦੇ ਹਨ ਕਿ ਬਸੰਤ ਕਿੱਥੇ ਪਛਾਣੀਏ। ਰਹਾਉ ਘਰ ਵਿਚ ਕੀਰਤਨ ਦੀ ਧੁਨ ਸੁਣਾਉਂਦਾ ਤੇ ਗਾਇਕ ਦੇ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਵੱਲ ਧਿਆਨ ਦਿੰਦਾ ਹੈ।
+ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਹਿਰਦੇ ਵਿਚ ਨਾਮ ਵੱਸਣ ਨੂੰ ਸਦਾ ਬਸੰਤ ਦੱਸਦੇ ਹਨ। ਰਹਾਉ ਵਿਚ ਉਸ ਘਰ ਦੀ ਪਛਾਣ ਹਰੀ ਦੇ ਕੀਰਤਨ ਦੀ ਧੁਨ ਨਾਲ ਹੁੰਦੀ ਹੈ।
 
 ## Detailed
 

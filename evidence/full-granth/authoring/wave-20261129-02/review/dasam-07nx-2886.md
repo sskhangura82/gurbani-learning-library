@@ -120,7 +120,7 @@ Respect for a loved person’s wishes leaves the parents dependent on voices spe
 
 The escape and the mourning happen side by side. An outcome the princess chooses becomes a real experience of loss for people who believe her gone.
 
-ਰਾਣੀ ਦਾ ਨਿਕਲਣਾ ਤੇ ਮਾਪਿਆਂ ਦਾ ਸੋਗ ਨਾਲੋ-ਨਾਲ ਵਾਪਰਦੇ ਹਨ। ਰਾਜਕੁਮਾਰੀ ਦੀ ਚੁਣੀ ਮੰਜ਼ਿਲ ਉਹਨੂੰ ਗੁਆ ਬੈਠੇ ਸਮਝਦੇ ਜੀਆਂ ਲਈ ਸੱਚਾ ਦੁੱਖ ਬਣਦੀ ਹੈ।
+ਰਾਜਕੁਮਾਰੀ ਦਾ ਨਿਕਲਣਾ ਤੇ ਮਾਪਿਆਂ ਦਾ ਸੋਗ ਨਾਲੋ-ਨਾਲ ਵਾਪਰਦੇ ਹਨ। ਰਾਜਕੁਮਾਰੀ ਦੀ ਚੁਣੀ ਮੰਜ਼ਿਲ ਉਹਨੂੰ ਗੁਆ ਬੈਠੇ ਸਮਝਦੇ ਜੀਆਂ ਲਈ ਸੱਚਾ ਦੁੱਖ ਬਣਦੀ ਹੈ।
 
 ## Word in context
 

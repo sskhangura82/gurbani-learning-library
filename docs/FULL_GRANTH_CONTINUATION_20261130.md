@@ -6,16 +6,14 @@ Each indexed passage is counted once against the pinned corpus. The family editi
 
 | Granth | Two authoring waves | Studies in family edition | Original rows in family edition | Groups without any located manuscript |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 5,491 | 5,493 / 5,549 | 59,061 / 60,555 | 56 |
-| Sri Dasam Granth Sahib Ji | 5,430 | 5,430 / 5,470 | 66,961 / 67,758 | 39 |
+| Sri Guru Granth Sahib Ji | 5,547 | 5,549 / 5,549 | 60,555 / 60,555 | 0 |
+| Sri Dasam Granth Sahib Ji | 5,469 | 5,469 / 5,470 | 67,748 / 67,758 | 0 |
 
 The Sri Guru Granth Sahib Ji family edition includes two previously admitted Jap drafts (DMP and LLL, 16 original rows). The opening Jaap Sahib study in Sri Dasam Granth Sahib Ji (KKH, 10 original rows) has a separately held manuscript awaiting review and is omitted from the family edition. Counts refer to this source inventory. No new study has qualified editorial approval.
 
-| Section | Next unwritten group | Remaining ranges |
-| --- | ---: | --- |
-| Raag Maaroo | 105 | 105–130 |
-| Raag Saarang | 31 | 31–45, 76–90 |
-| Charitropakhyan | 2906 | 2906–2910, 3013–3040, 3052–3055, 3068, 3070 |
+All 11,019 indexed groups have a located three-level bilingual manuscript. Together they account for 128,313 original rows. The two family editions include 11,018 studies and 128,303 original rows. The one held Jaap Sahib manuscript accounts for the difference.
+
+The [combined manifest](../evidence/full-granth/authoring/wave-20261129-02/manifest.json) records source and manuscript hashes, the two separately admitted drafts, the held candidate, and review states. These figures describe written manuscripts. The public reader and its admission catalogue have their own release process.
 
 ## December 4 family study drafts
 

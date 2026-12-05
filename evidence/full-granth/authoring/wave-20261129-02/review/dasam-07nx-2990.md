@@ -122,7 +122,7 @@ The girl has a personal name and a story of her own before “Princess” become
 
 ‘ਰਾਜਕੁਮਾਰੀ’ ਬੇੜੀ ਦਾ ਨਾਂ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਮੁਟਿਆਰ ਦਾ ਆਪਣਾ ਨਾਂ ਤੇ ਆਪਣੀ ਕਥਾ ਹੈ।
 
-The public use of the name gives the merchant’s words two possible meanings. The king has reason to hear the proposed sale.
+The public use of the name gives Gazi Rai’s words two possible meanings. The king has reason to hear the proposed sale.
 
 ਨਾਂ ਦੀ ਜਨਤਕ ਵਰਤੋਂ ਨਾਲ ਗਾਜ਼ੀ ਰਾਇ ਦੇ ਬੋਲਾਂ ਦੇ ਦੋ ਅਰਥ ਬਣਦੇ ਹਨ। ਰਾਜੇ ਨੂੰ ਉਸ ਵਿਚ ਵਿਕਰੀ ਦੀ ਗੱਲ ਸੁਣਨ ਦਾ ਕਾਰਨ ਵੀ ਹੈ।
 
