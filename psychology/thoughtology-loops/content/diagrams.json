@@ -1,0 +1,567 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "thinking-it-over",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Thinking it over",
+     "link": "thinking-it-over",
+     "strong": true
+    },
+    {
+     "id": "pushing-thoughts-away",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Pushing thoughts away",
+     "link": "pushing-thoughts-away",
+     "strong": true
+    },
+    {
+     "id": "intrusive-thoughts",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Intrusive thoughts",
+     "link": "intrusive-thoughts",
+     "strong": true
+    },
+    {
+     "id": "rumination",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Rumination",
+     "link": "rumination"
+    },
+    {
+     "id": "stepping-back",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Stepping back",
+     "link": "stepping-back"
+    },
+    {
+     "id": "when-thoughts-take-over",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "When thoughts take over",
+     "link": "when-thoughts-take-over"
+    },
+    {
+     "id": "worry",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Worry",
+     "link": "worry"
+    },
+    {
+     "id": "getting-concrete",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Getting concrete",
+     "link": "getting-concrete"
+    }
+   ],
+   "edges": [
+    {
+     "from": "thinking-it-over",
+     "to": "rumination",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "thinking-it-over",
+      "learn-first",
+      "rumination"
+     ]
+    },
+    {
+     "from": "rumination",
+     "to": "worry",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "rumination",
+      "learn-first",
+      "worry"
+     ]
+    },
+    {
+     "from": "rumination",
+     "to": "getting-concrete",
+     "label": "eased by",
+     "link": [
+      "rumination",
+      "eased-by",
+      "getting-concrete"
+     ]
+    },
+    {
+     "from": "pushing-thoughts-away",
+     "to": "stepping-back",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "pushing-thoughts-away",
+      "learn-first",
+      "stepping-back"
+     ]
+    },
+    {
+     "from": "intrusive-thoughts",
+     "to": "when-thoughts-take-over",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "intrusive-thoughts",
+      "learn-first",
+      "when-thoughts-take-over"
+     ]
+    },
+    {
+     "from": "rumination",
+     "to": "stepping-back",
+     "label": "eased by",
+     "link": [
+      "rumination",
+      "eased-by",
+      "stepping-back"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, repetitive thinking: thinking it over comes before rumination, which comes before worry.",
+    "Middle column, what helps: pushing thoughts away comes before stepping back; rumination is eased by stepping back and by getting concrete.",
+    "Right column, unwanted thoughts: intrusive thoughts come before when thoughts take over."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-loops-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "1978",
+     "sourceId": "s-rachman-1978",
+     "title": "Normal obsessions",
+     "text": "Stanley Rachman and Padmal de Silva compare obsessions in people with and without the disorder."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-frattaroli-2006",
+     "title": "Writing it out",
+     "text": "Joanne Frattaroli pools randomised studies of writing or talking about experiences."
+    },
+    {
+     "year": "2008",
+     "sourceId": "s-watkins-2008",
+     "title": "Two kinds of repetitive thought",
+     "text": "Edward Watkins reviews when repetitive thought helps or harms."
+    },
+    {
+     "year": "2008",
+     "sourceId": "s-nolen-2008",
+     "title": "Rumination revisited",
+     "text": "Susan Nolen-Hoeksema and colleagues review rumination research."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-watkins-2011",
+     "title": "Therapy for rumination",
+     "text": "A first trial of rumination-focused therapy for persistent depression."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-watkins-2012",
+     "title": "Concreteness training",
+     "text": "A trial of guided self-help to practise concrete thinking."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-querstret-2013",
+     "title": "Treatments for rumination and worry",
+     "text": "Dawn Querstret and Mark Cropley review treatment studies."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-ost-2015",
+     "title": "Therapy for obsessive-compulsive disorder",
+     "text": "Lars-Göran Öst and colleagues pool randomised trials."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-versluis-2016",
+     "title": "Worry time online",
+     "text": "An online worry-postponement trial finds no effect."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-perestelo-2017",
+     "title": "Mindfulness and rumination",
+     "text": "Lilisbeth Perestelo-Perez and colleagues pool mindfulness studies in depression."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-wang-2020",
+     "title": "Thought suppression",
+     "text": "Deming Wang and colleagues pool suppression experiments."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-fairbrother-2022",
+     "title": "New mothers' thoughts",
+     "text": "Nichole Fairbrother and colleagues study intrusive thoughts and infant safety."
+    },
+    {
+     "year": "2024",
+     "sourceId": "s-krzikalla-2024",
+     "title": "Worry postponement in anxiety",
+     "text": "A small trial finds benefit in generalised anxiety."
+    }
+   ],
+   "twin": [
+    "Studies from normal obsessions and expressive writing, through repetitive thought and rumination, concreteness and rumination-focused therapy, to obsessive-compulsive disorder, worry postponement, mindfulness, thought suppression and new mothers' thoughts."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-two-kinds",
+   "type": "comparison",
+   "title": "Two kinds of repetitive thought",
+   "caption": "Patterns from a review of repetitive thought.",
+   "rowHead": "",
+   "columns": [
+    "Stuck",
+    "Moving"
+   ],
+   "rows": [
+    {
+     "label": "Typical question",
+     "cells": [
+      "'Why does this always happen to me?'",
+      "'What happened, and what can I do next?'"
+     ]
+    },
+    {
+     "label": "Style",
+     "cells": [
+      "Abstract, general",
+      "Concrete, specific"
+     ]
+    },
+    {
+     "label": "Linked with",
+     "cells": [
+      "Low mood, anxiety",
+      "Recovery, planning"
+     ]
+    }
+   ],
+   "twin": [
+    "Stuck repetitive thought asks abstract, general questions such as 'why does this always happen to me?' and goes with low mood and anxiety. Moving repetitive thought asks concrete questions such as 'what happened, and what can I do next?' and goes with recovery and planning."
+   ],
+   "honesty": "A teaching summary of a review; real thinking mixes both."
+  },
+  {
+   "id": "d-rumination-loop",
+   "type": "loop",
+   "title": "How rumination keeps low mood going",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Low mood",
+     "note": "Sad, flat, hopeless"
+    },
+    {
+     "label": "Rumination",
+     "note": "'Why do I feel like this?'"
+    },
+    {
+     "label": "Less action",
+     "note": "Problems unsolved, people avoided"
+    },
+    {
+     "label": "Fewer good moments",
+     "note": "Mood sinks further"
+    }
+   ],
+   "signals": [
+    "triggers",
+    "leads to",
+    "means"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Fewer good moments deepen low mood",
+    "sign": "+"
+   },
+   "twin": [
+    "Low mood triggers rumination, which leads to less action, with problems unsolved and people avoided, which means fewer good moments and lower mood."
+   ],
+   "honesty": "A teaching picture consistent with rumination research."
+  },
+  {
+   "id": "d-worry-vs-rumination",
+   "type": "comparison",
+   "title": "Worry and rumination",
+   "caption": "Two kinds of repetitive negative thinking.",
+   "rowHead": "",
+   "columns": [
+    "Worry",
+    "Rumination"
+   ],
+   "rows": [
+    {
+     "label": "Direction",
+     "cells": [
+      "Forward: 'what if?'",
+      "Backward: 'why?'"
+     ]
+    },
+    {
+     "label": "Common feeling",
+     "cells": [
+      "Anxiety",
+      "Low mood"
+     ]
+    },
+    {
+     "label": "What helps",
+     "cells": [
+      "Concrete planning; possibly worry time",
+      "Absorbing activity; concrete questions"
+     ]
+    }
+   ],
+   "twin": [
+    "Worry looks forward with 'what if?', goes with anxiety and may be helped by concrete planning and possibly worry time. Rumination looks back with 'why?', goes with low mood and is helped by absorbing activity and concrete questions."
+   ],
+   "honesty": "A teaching distinction; the two often overlap."
+  },
+  {
+   "id": "d-rebound",
+   "type": "process",
+   "title": "The rebound effect",
+   "caption": "What pooled suppression experiments found.",
+   "steps": [
+    {
+     "label": "Unwanted thought",
+     "note": "It pops into mind"
+    },
+    {
+     "label": "Push it away",
+     "note": "Effortful suppression"
+    },
+    {
+     "label": "Under load",
+     "note": "Tired or stressed: it slips back in"
+    },
+    {
+     "label": "Afterwards",
+     "note": "The thought rebounds"
+    }
+   ],
+   "twin": [
+    "An unwanted thought pops into mind and is pushed away with effort. Under mental load, such as tiredness or stress, it slips back in, and afterwards it rebounds."
+   ],
+   "honesty": "Simplified from a meta-analysis of laboratory experiments."
+  },
+  {
+   "id": "d-thought-response",
+   "type": "comparison",
+   "title": "Responding to an intrusive thought",
+   "caption": "Two responses to the same kind of thought.",
+   "rowHead": "",
+   "columns": [
+    "Treating it as dangerous",
+    "Treating it as a thought"
+   ],
+   "rows": [
+    {
+     "label": "Meaning",
+     "cells": [
+      "'I must want this'",
+      "'My mind produced a scary thought'"
+     ]
+    },
+    {
+     "label": "Response",
+     "cells": [
+      "Fight, check, avoid, seek reassurance",
+      "Notice, label, let it pass"
+     ]
+    },
+    {
+     "label": "Result",
+     "cells": [
+      "More fear, more thoughts",
+      "Thought fades in time"
+     ]
+    }
+   ],
+   "twin": [
+    "Treating an intrusive thought as dangerous means reading it as a hidden wish, then fighting, checking, avoiding or seeking reassurance, which brings more fear and more thoughts. Treating it as a thought means noticing, labelling and letting it pass, so it fades in time."
+   ],
+   "honesty": "A teaching comparison based on cognitive models of intrusive thoughts."
+  },
+  {
+   "id": "d-ocd-loop",
+   "type": "loop",
+   "title": "The obsessive-compulsive loop",
+   "caption": "The plus sign means the loop feeds itself unless broken.",
+   "nodes": [
+    {
+     "label": "Intrusive thought",
+     "note": "'What if the door is unlocked?'"
+    },
+    {
+     "label": "Fear",
+     "note": "Feels urgent and dangerous"
+    },
+    {
+     "label": "Ritual",
+     "note": "Checking, washing, reassurance"
+    },
+    {
+     "label": "Brief relief",
+     "note": "Teaches that the ritual was needed"
+    }
+   ],
+   "signals": [
+    "brings",
+    "drives",
+    "gives"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Relief makes the next thought feel more dangerous",
+    "sign": "+"
+   },
+   "twin": [
+    "An intrusive thought brings fear, which drives a ritual such as checking, which gives brief relief and teaches that the ritual was needed, so the next thought feels more dangerous. Exposure with response prevention breaks the loop."
+   ],
+   "honesty": "A teaching picture of the standard cognitive behavioural model."
+  },
+  {
+   "id": "d-abstract-concrete",
+   "type": "process",
+   "title": "From 'why me' to 'what next'",
+   "caption": "Steps practised in concreteness training.",
+   "steps": [
+    {
+     "label": "One moment",
+     "note": "Not your whole life"
+    },
+    {
+     "label": "Details",
+     "note": "Where, when, what you noticed"
+    },
+    {
+     "label": "How it unfolded",
+     "note": "Not why it always happens"
+    },
+    {
+     "label": "Next step",
+     "note": "One thing to try"
+    }
+   ],
+   "twin": [
+    "Choose one moment, not your whole life. Recall the details: where, when and what you noticed. Ask how it unfolded rather than why it always happens. Then choose one thing to try next."
+   ],
+   "honesty": "A teaching summary of the approach tested in trials."
+  },
+  {
+   "id": "d-step-back",
+   "type": "classification",
+   "title": "Ways of stepping back from thoughts",
+   "caption": "Approaches described on this page.",
+   "root": {
+    "label": "Stepping back",
+    "children": [
+     {
+      "label": "Noticing",
+      "note": "seeing thoughts as passing events"
+     },
+     {
+      "label": "Labelling",
+      "note": "'planning', 'worrying', 'remembering'"
+     },
+     {
+      "label": "Writing",
+      "note": "putting thoughts on paper, then closing the notebook"
+     }
+    ]
+   },
+   "twin": [
+    "A tree with stepping back at the top and three approaches: noticing, seeing thoughts as passing events; labelling, such as 'planning', 'worrying' or 'remembering'; and writing, putting thoughts on paper and then closing the notebook."
+   ],
+   "honesty": "A teaching summary of approaches tested in the cited studies."
+  },
+  {
+   "id": "d-mindful-chart",
+   "type": "chart",
+   "title": "Mindfulness programmes and rumination",
+   "caption": "The dot is a pooled effect size; the bar is the 95% confidence interval. Left of zero means less rumination.",
+   "axis": {
+    "min": -1,
+    "max": 0.2,
+    "zero": 0,
+    "ticks": [
+     -1,
+     -0.8,
+     -0.6,
+     -0.4,
+     -0.2,
+     0,
+     0.2
+    ],
+    "lowLabel": "← less rumination",
+    "zeroLabel": "more →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis in depression (Perestelo-Perez and colleagues, 2017)",
+     "rows": [
+      {
+       "label": "Compared with usual care",
+       "fact": "f-per-g"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of one pooled effect size.",
+    "Mindfulness-based programmes compared with usual care: {{fact:f-per-g}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Against other active treatments there were no significant differences."
+  }
+ ]
+}

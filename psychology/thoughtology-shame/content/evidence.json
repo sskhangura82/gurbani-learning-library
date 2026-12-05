@@ -1,0 +1,193 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-shame-depression",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Shame is more strongly linked with depression than ordinary guilt is.",
+   "who": "{{fact:f-kim-n}}.",
+   "did": "Pooled studies measuring shame, guilt and depressive symptoms.",
+   "found": "Shame was linked with depressive symptoms at {{fact:f-kim-shame}}, guilt at {{fact:f-kim-guilt}}; exaggerated or free-floating guilt was linked about as strongly as shame, and shame about how others see you most strongly of all, {{fact:f-kim-ext}}.",
+   "cannot": "Correlational: depression may also deepen shame.",
+   "sourceIds": [
+    "s-kim-2011"
+   ]
+  },
+  {
+   "id": "ev-shame-trauma",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Shame is common in people with post-traumatic stress and moves with its symptoms.",
+   "who": "{{fact:f-lopez-n}}.",
+   "did": "Pooled studies of shame and post-traumatic stress symptoms after trauma.",
+   "found": "The link was moderate, {{fact:f-lopez-r}}, consistent across diverse groups, with little sign of publication bias.",
+   "cannot": "Correlational; the review calls shame a target for treatment, not a cause proven.",
+   "sourceIds": [
+    "s-lopez-2019"
+   ]
+  },
+  {
+   "id": "ev-critic-pathway",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of mediation models",
+   "claim": "Self-criticism and low self-compassion may be part of how insecure attachment leads to depression.",
+   "who": "{{fact:f-cortes-n}}.",
+   "did": "Pooled studies testing which factors carry the link between insecure attachment and depression.",
+   "found": "Paths through self-criticism, {{fact:f-cortes-sc}}, low self-compassion, {{fact:f-cortes-lsc}}, and brooding were significant in adults.",
+   "cannot": "Mostly moderate to low quality and largely cross-sectional; longitudinal studies are needed.",
+   "sourceIds": [
+    "s-cortes-2020"
+   ]
+  },
+  {
+   "id": "ev-cft",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Compassion-focused therapy may help people with high shame and self-criticism.",
+   "who": "{{fact:f-leaviss-k}}.",
+   "did": "Reviewed studies of a therapy developed for problems linked to shame and self-criticism.",
+   "found": "Findings were mostly favourable, especially for people high in self-criticism.",
+   "cannot": "An early review: more large, high-quality trials are needed before it can be called evidence-based.",
+   "sourceIds": [
+    "s-leaviss-2015"
+   ]
+  },
+  {
+   "id": "ev-compassion-motivates",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Experiments",
+   "claim": "Treating yourself with compassion after a mistake increases motivation to improve rather than reducing it.",
+   "who": "Four experiments.",
+   "did": "Compared self-compassion with a self-esteem boost and with control conditions after weaknesses, wrongdoing or failure.",
+   "found": "Self-compassion led to more belief that a weakness could change, more motivation to make amends, more time studying after failing, and more motivation to change.",
+   "cannot": "Short laboratory studies, likely with students.",
+   "sourceIds": [
+    "s-breines-2012"
+   ]
+  },
+  {
+   "id": "ev-compassion-wellbeing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "People with more self-compassion tend to report greater wellbeing.",
+   "who": "{{fact:f-zessin-n}}.",
+   "did": "Pooled studies linking self-compassion with forms of wellbeing.",
+   "found": "The overall link was {{fact:f-zessin-r}}, stronger for life satisfaction and psychological wellbeing; a subset of experimental studies suggested a causal effect.",
+   "cannot": "Mostly correlational.",
+   "sourceIds": [
+    "s-zessin-2015"
+   ]
+  },
+  {
+   "id": "ev-compassion-programmes",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Compassion-based programmes increase self-compassion and reduce depression and anxiety.",
+   "who": "{{fact:f-kirby-n}}.",
+   "did": "Pooled trials of programmes training compassion for self and others.",
+   "found": "Self-compassion rose, {{fact:f-kirby-sc}}, and depression fell, {{fact:f-kirby-dep}}, with benefits for anxiety and wellbeing too; results held against active controls.",
+   "cannot": "Mostly small trials; module seven introduces this review.",
+   "sourceIds": [
+    "s-kirby-2017"
+   ]
+  },
+  {
+   "id": "ev-students-mindful",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "General mindfulness programmes reliably raise self-compassion in students.",
+   "who": "{{fact:f-dawson-k}}.",
+   "did": "Pooled trials of mindfulness programmes at universities.",
+   "found": "Programmes improved distress, anxiety, depression and rumination against passive controls, but the evidence for self-compassion was inconclusive.",
+   "cannot": "High risk of bias across trials; programmes aimed specifically at compassion may differ.",
+   "sourceIds": [
+    "s-dawson-2020"
+   ]
+  },
+  {
+   "id": "ev-disclosure-liking",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Opening up appropriately tends to bring people closer.",
+   "who": "Studies of self-disclosure and liking.",
+   "did": "Pooled studies on three links between disclosure and liking.",
+   "found": "People who disclosed more intimately were liked more, people disclosed more to those they liked, and people came to like those they had disclosed to; the links varied with the setting and type of disclosure.",
+   "cannot": "Older research; it does not address disclosure in unsafe relationships.",
+   "sourceIds": [
+    "s-collins-1994"
+   ]
+  },
+  {
+   "id": "ev-stigma-help",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Stigma and shame about mental health stop many people from seeking help.",
+   "who": "{{fact:f-clement-n}}.",
+   "did": "Reviewed quantitative and qualitative studies of stigma and help-seeking.",
+   "found": "Stigma was linked with less help-seeking, {{fact:f-clement-d}}; it was the fourth most common barrier, worry about disclosure was the most common stigma barrier, and men, young people, ethnic minorities and people in military and health professions were especially deterred.",
+   "cannot": "Studies up to the early twenty-tens; services and attitudes vary by place.",
+   "sourceIds": [
+    "s-clement-2015"
+   ]
+  }
+ ]
+}

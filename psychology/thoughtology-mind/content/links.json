@@ -1,0 +1,254 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "attention-spotlight",
+   "rel": "learn-first",
+   "to": "working-memory",
+   "statement": "Attention decides what reaches the small desk of working memory."
+  },
+  {
+   "from": "working-memory",
+   "rel": "learn-first",
+   "to": "predicting-brain",
+   "statement": "Knowing how little we hold at once helps explain why the brain leans on predictions."
+  },
+  {
+   "from": "memory-rebuilds",
+   "rel": "learn-first",
+   "to": "learning-that-lasts",
+   "statement": "Because memory is rebuilt, practising the rebuilding is what makes learning last."
+  },
+  {
+   "from": "learning-that-lasts",
+   "rel": "goes-with",
+   "to": "sleep-and-memory",
+   "statement": "Spaced recall and sleep both strengthen what was learned.",
+   "evidence": [
+    "ev-spacing",
+    "ev-sleep-memory"
+   ]
+  },
+  {
+   "from": "mental-shortcuts",
+   "rel": "learn-first",
+   "to": "wandering-mind",
+   "statement": "Both describe what the mind does when it is not carefully steered."
+  },
+  {
+   "from": "wandering-mind",
+   "rel": "learn-first",
+   "to": "brain-change",
+   "statement": "Where attention goes repeatedly is part of what practice shapes."
+  },
+  {
+   "from": "predicting-brain",
+   "rel": "goes-with",
+   "to": "mental-shortcuts",
+   "statement": "Expectations shape both perception and quick judgement.",
+   "evidence": [
+    "ev-predictive",
+    "ev-heuristics"
+   ]
+  },
+  {
+   "from": "attention-spotlight",
+   "rel": "explained-in",
+   "to": "bb-memory-hippocampus",
+   "statement": "Attention, memory and the hippocampus, in the brain and body course."
+  },
+  {
+   "from": "attention-spotlight",
+   "rel": "explained-in",
+   "to": "bb-brain-networks",
+   "statement": "How large-scale brain networks coordinate."
+  },
+  {
+   "from": "working-memory",
+   "rel": "explained-in",
+   "to": "body-and-memory",
+   "statement": "Reminders and the body as aids to memory."
+  },
+  {
+   "from": "memory-rebuilds",
+   "rel": "explained-in",
+   "to": "topic-trauma-memory",
+   "statement": "How memory and trauma are discussed elsewhere in the library."
+  },
+  {
+   "from": "memory-rebuilds",
+   "rel": "explained-in",
+   "to": "tl7-need-to-be-right",
+   "statement": "How wanting to be right bends what we recall and believe, from module seven."
+  },
+  {
+   "from": "learning-that-lasts",
+   "rel": "explained-in",
+   "to": "thoughts-learning-habits",
+   "statement": "Thoughts, learning and habits."
+  },
+  {
+   "from": "sleep-and-memory",
+   "rel": "explained-in",
+   "to": "bb-sleep-mind",
+   "statement": "Sleep and the mind, in the brain and body course."
+  },
+  {
+   "from": "sleep-and-memory",
+   "rel": "explained-in",
+   "to": "topic-sleep-stress",
+   "statement": "Sleep and stress."
+  },
+  {
+   "from": "predicting-brain",
+   "rel": "explained-in",
+   "to": "bb-brain-myths",
+   "statement": "Brain myths and better explanations."
+  },
+  {
+   "from": "mental-shortcuts",
+   "rel": "explained-in",
+   "to": "tl7-need-to-be-right",
+   "statement": "How wanting a conclusion tilts judgement, from module seven."
+  },
+  {
+   "from": "mental-shortcuts",
+   "rel": "explained-in",
+   "to": "bb-brain-myths",
+   "statement": "Brain myths and better explanations."
+  },
+  {
+   "from": "wandering-mind",
+   "rel": "explained-in",
+   "to": "tl2-replaying",
+   "statement": "Replaying it: rumination, from module two."
+  },
+  {
+   "from": "wandering-mind",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "What meditation does and does not do to the brain, from module four."
+  },
+  {
+   "from": "brain-change",
+   "rel": "explained-in",
+   "to": "bb-plasticity-lifespan",
+   "statement": "Plasticity across the lifespan."
+  },
+  {
+   "from": "brain-change",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "How habits form and change, from module six."
+  },
+  {
+   "from": "brain-change",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}

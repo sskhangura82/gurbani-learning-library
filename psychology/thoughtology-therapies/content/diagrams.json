@@ -1,0 +1,792 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the thirteen ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "cbt",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Cognitive behavioural therapy",
+     "link": "cbt",
+     "strong": true
+    },
+    {
+     "id": "act",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Acceptance and commitment",
+     "link": "act",
+     "strong": true
+    },
+    {
+     "id": "person-centred",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Person-centred",
+     "link": "person-centred",
+     "strong": true
+    },
+    {
+     "id": "exposure-and-erp",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Exposure and response prevention",
+     "link": "exposure-and-erp"
+    },
+    {
+     "id": "dbt",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Dialectical behaviour therapy",
+     "link": "dbt"
+    },
+    {
+     "id": "choosing-therapy",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Choosing a therapy",
+     "link": "choosing-therapy"
+    },
+    {
+     "id": "trauma-focused",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Trauma-focused and EMDR",
+     "link": "trauma-focused"
+    },
+    {
+     "id": "interpersonal-therapy",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Interpersonal therapy",
+     "link": "interpersonal-therapy"
+    },
+    {
+     "id": "family-and-couples",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Family and couples",
+     "link": "family-and-couples"
+    },
+    {
+     "id": "behavioural-activation",
+     "x": 6,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Behavioural activation",
+     "link": "behavioural-activation"
+    },
+    {
+     "id": "psychodynamic",
+     "x": 126,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Psychodynamic",
+     "link": "psychodynamic"
+    },
+    {
+     "id": "motivational-interviewing",
+     "x": 246,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Motivational interviewing",
+     "link": "motivational-interviewing"
+    },
+    {
+     "id": "contingency-management",
+     "x": 246,
+     "y": 570,
+     "w": 108,
+     "h": 66,
+     "label": "Contingency management",
+     "link": "contingency-management"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cbt",
+     "to": "exposure-and-erp",
+     "label": "part of",
+     "plain": true,
+     "link": [
+      "exposure-and-erp",
+      "is-part-of",
+      "cbt"
+     ]
+    },
+    {
+     "from": "exposure-and-erp",
+     "to": "trauma-focused",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "exposure-and-erp",
+      "learn-first",
+      "trauma-focused"
+     ]
+    },
+    {
+     "from": "act",
+     "to": "dbt",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "act",
+      "learn-first",
+      "dbt"
+     ]
+    },
+    {
+     "from": "interpersonal-therapy",
+     "to": "psychodynamic",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "interpersonal-therapy",
+      "distinct-from",
+      "psychodynamic"
+     ]
+    },
+    {
+     "from": "person-centred",
+     "to": "choosing-therapy",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "person-centred",
+      "learn-first",
+      "choosing-therapy"
+     ]
+    },
+    {
+     "from": "motivational-interviewing",
+     "to": "contingency-management",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "motivational-interviewing",
+      "learn-first",
+      "contingency-management"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, behavioural and cognitive: exposure and response prevention is part of cognitive behavioural therapy and comes before trauma-focused therapies and EMDR; behavioural activation sits below.",
+    "Middle column: acceptance and commitment therapy comes before dialectical behaviour therapy; interpersonal therapy is distinct from psychodynamic therapy.",
+    "Right column: person-centred therapy comes before choosing a therapy; family and couple approaches sit in between; motivational interviewing comes before contingency management."
+   ],
+   "honesty": "A teaching map of how the pages relate, not a ranking of therapies."
+  },
+  {
+   "id": "d-therapy-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected reviews, trials and guidance cited on these pages.",
+   "events": [
+    {
+     "year": "2011",
+     "sourceId": "s-smedslund-2011",
+     "title": "Motivational interviewing reviewed",
+     "text": "A Cochrane review pools trials for substance use."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-cuijpers-2012",
+     "title": "Supportive therapy",
+     "text": "Pim Cuijpers and colleagues pool trials of non-directive supportive therapy."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-furlong-2012",
+     "title": "Parenting programmes",
+     "text": "A Cochrane review of group programmes for young children's conduct problems."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-bisson-2013",
+     "title": "PTSD in adults",
+     "text": "Jonathan Bisson and colleagues update the Cochrane review."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-lee-2013",
+     "title": "EMDR's eye movements",
+     "text": "Christopher Lee and Pim Cuijpers test their added effect."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-atjak-2015",
+     "title": "Acceptance and commitment therapy",
+     "text": "A meta-analysis across mental and physical health problems."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-ost-2015",
+     "title": "Obsessive-compulsive disorder",
+     "text": "Lars-Göran Öst and colleagues pool two decades of trials."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-driessen-2015",
+     "title": "Short-term psychodynamic therapy",
+     "text": "Ellen Driessen and colleagues update their review for depression."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-cuijpers-2016",
+     "title": "Interpersonal psychotherapy",
+     "text": "A comprehensive meta-analysis of all mental health problems."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-gillies-2016",
+     "title": "Children after trauma",
+     "text": "A Cochrane review of therapies for children and adolescents."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-richards-2016",
+     "title": "Behavioural activation trial",
+     "text": "David Richards and colleagues compare it with cognitive behavioural therapy."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-carpenter-2018",
+     "title": "Anxiety against placebo",
+     "text": "Joseph Carpenter and colleagues pool placebo-controlled trials."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-fluckiger-2018",
+     "title": "The working alliance",
+     "text": "Christoph Flückiger and colleagues pool alliance studies."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-mccauley-2018",
+     "title": "Adolescents at risk",
+     "text": "Elizabeth McCauley and colleagues test dialectical behaviour therapy."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-barbato-2018",
+     "title": "Couple therapy",
+     "text": "A Cochrane review of couple therapy for depression."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-storebo-2020",
+     "title": "Borderline personality disorder",
+     "text": "Ole Jakob Storebø and colleagues update the Cochrane review."
+    },
+    {
+     "year": "2021",
+     "sourceId": "s-bolivar-2021",
+     "title": "Contingency management",
+     "text": "Hypatia Bolívar and colleagues pool studies alongside opioid treatment."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-nice-depression",
+     "title": "Depression guideline",
+     "text": "England's guideline offers a choice of first-line treatments."
+    },
+    {
+     "year": "2023",
+     "sourceId": "s-cuijpers-2023",
+     "title": "Cognitive behavioural therapy for depression",
+     "text": "The largest meta-analysis of one therapy for one disorder."
+    },
+    {
+     "year": "2025",
+     "sourceId": "s-hoppen-2025",
+     "title": "Children and adolescents with PTSD",
+     "text": "Thole Hoppen and colleagues find lasting benefits of trauma-focused cognitive behavioural therapy."
+    }
+   ],
+   "twin": [
+    "Reviews, trials and guidance from motivational interviewing in 2011, through supportive therapy, parenting programmes, PTSD, EMDR, acceptance and commitment therapy, obsessive-compulsive disorder, psychodynamic and interpersonal therapy, children after trauma, behavioural activation, anxiety, the alliance, adolescents at risk, couple therapy, borderline personality disorder and contingency management, to England's depression guideline, the largest meta-analysis of cognitive behavioural therapy, and a 2025 network meta-analysis for children and adolescents with PTSD."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history of psychotherapy."
+  },
+  {
+   "id": "d-cbt-chart",
+   "type": "chart",
+   "title": "Cognitive behavioural therapy for depression",
+   "caption": "Each dot is a pooled effect size (g); the bar is the 95% confidence interval. The line at zero marks no difference.",
+   "axis": {
+    "min": -0.2,
+    "max": 1.0,
+    "zero": 0,
+    "ticks": [
+     0,
+     0.25,
+     0.5,
+     0.75,
+     1
+    ],
+    "lowLabel": "← favours comparison",
+    "zeroLabel": "favours CBT →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis (Cuijpers and colleagues, 2023)",
+     "rows": [
+      {
+       "label": "Against usual care or waiting list",
+       "fact": "f-cbt-ctrl"
+      },
+      {
+       "label": "Against other psychotherapies",
+       "fact": "f-cbt-other"
+      },
+      {
+       "label": "Against medication, six to twelve months",
+       "fact": "f-cbt-meds"
+      },
+      {
+       "label": "Children and adolescents, against control",
+       "fact": "f-cbt-young"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of four pooled effect sizes.",
+    "Against usual care or waiting list: {{fact:f-cbt-ctrl}}.",
+    "Against other psychotherapies: {{fact:f-cbt-other}}.",
+    "Against medication at six to twelve months: {{fact:f-cbt-meds}}.",
+    "Children and adolescents against control: {{fact:f-cbt-young}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Comparisons with other therapies and medication rest on fewer trials and were not robust in every sensitivity analysis."
+  },
+  {
+   "id": "d-cbt-links",
+   "type": "process",
+   "title": "How a problem keeps itself going",
+   "caption": "A typical working model in cognitive behavioural therapy.",
+   "steps": [
+    {
+     "label": "Situation",
+     "note": "Something happens"
+    },
+    {
+     "label": "Thought",
+     "note": "What it seems to mean"
+    },
+    {
+     "label": "Feeling and body",
+     "note": "Fear, sadness, tension"
+    },
+    {
+     "label": "Action",
+     "note": "Avoiding, checking, withdrawing"
+    },
+    {
+     "label": "Consequence",
+     "note": "Short relief, but the problem stays"
+    }
+   ],
+   "twin": [
+    "A situation leads to a thought about what it means, which shapes feelings and body sensations, which lead to actions such as avoiding or checking, whose consequence is short relief while the problem stays. Therapy works on these links."
+   ],
+   "honesty": "A teaching picture of a common formulation, not a finding."
+  },
+  {
+   "id": "d-ba-cycle",
+   "type": "process",
+   "title": "The cycle behavioural activation targets",
+   "caption": "And where small steps break it.",
+   "steps": [
+    {
+     "label": "Low mood",
+     "note": "Less energy and interest"
+    },
+    {
+     "label": "Withdrawal",
+     "note": "Doing less, avoiding people"
+    },
+    {
+     "label": "Fewer rewards",
+     "note": "Less pleasure and achievement"
+    },
+    {
+     "label": "Lower mood",
+     "note": "The cycle tightens"
+    },
+    {
+     "label": "Small planned steps",
+     "note": "Activity linked to values breaks the cycle"
+    }
+   ],
+   "twin": [
+    "Low mood leads to withdrawal, which means fewer rewards and achievements, which lowers mood further; small planned steps linked to values break the cycle."
+   ],
+   "honesty": "A teaching picture of the model behind behavioural activation."
+  },
+  {
+   "id": "d-erp-ladder",
+   "type": "process",
+   "title": "A fear ladder",
+   "caption": "Built with a therapist, climbed one step at a time.",
+   "steps": [
+    {
+     "label": "Easier step",
+     "note": "Mild discomfort, agreed together"
+    },
+    {
+     "label": "Middle steps",
+     "note": "Stay without the ritual"
+    },
+    {
+     "label": "Harder steps",
+     "note": "Only when earlier ones feel manageable"
+    },
+    {
+     "label": "Life without the ritual",
+     "note": "Fear has been relearned"
+    }
+   ],
+   "twin": [
+    "A fear ladder starts with an easier step that brings mild discomfort, moves through middle steps practised without the ritual, reaches harder steps only when earlier ones feel manageable, and ends with life without the ritual."
+   ],
+   "honesty": "A teaching picture; real plans are made with a trained therapist."
+  },
+  {
+   "id": "d-trauma-options",
+   "type": "classification",
+   "title": "Trauma-focused therapies",
+   "caption": "Examples, delivered by trained therapists.",
+   "root": {
+    "label": "Trauma-focused therapies",
+    "children": [
+     {
+      "label": "Trauma-focused cognitive behavioural therapy",
+      "note": "processing the memory and its meaning"
+     },
+     {
+      "label": "Cognitive processing therapy",
+      "note": "working on beliefs such as blame"
+     },
+     {
+      "label": "Prolonged exposure",
+      "note": "gradually facing memories and reminders"
+     },
+     {
+      "label": "EMDR",
+      "note": "recalling the memory with guided eye movements"
+     },
+     {
+      "label": "For children and teenagers",
+      "note": "versions that involve caregivers"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of trauma-focused therapies: trauma-focused cognitive behavioural therapy, cognitive processing therapy, prolonged exposure, EMDR, and versions for children and teenagers that involve caregivers."
+   ],
+   "honesty": "Examples of therapies named in research and practice; the evidence differs between them and between age groups."
+  },
+  {
+   "id": "d-act-processes",
+   "type": "classification",
+   "title": "What acceptance and commitment therapy works on",
+   "caption": "Parts of psychological flexibility.",
+   "root": {
+    "label": "Psychological flexibility",
+    "children": [
+     {
+      "label": "Acceptance",
+      "note": "making room for feelings"
+     },
+     {
+      "label": "Stepping back from thoughts",
+      "note": "thoughts as passing words"
+     },
+     {
+      "label": "Present moment",
+      "note": "noticing what is here now"
+     },
+     {
+      "label": "Values",
+      "note": "what matters to you"
+     },
+     {
+      "label": "Committed action",
+      "note": "steps in that direction"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of psychological flexibility: acceptance, stepping back from thoughts, contact with the present moment, values, and committed action."
+   ],
+   "honesty": "A summary of how the therapy describes itself, not a finding."
+  },
+  {
+   "id": "d-dbt-parts",
+   "type": "classification",
+   "title": "The parts of dialectical behaviour therapy",
+   "caption": "A programme, not a single technique.",
+   "root": {
+    "label": "Dialectical behaviour therapy",
+    "children": [
+     {
+      "label": "Individual therapy",
+      "note": "the person's own goals and urgent behaviours"
+     },
+     {
+      "label": "Skills group",
+      "note": "distress, emotions and relationships"
+     },
+     {
+      "label": "Therapist consultation",
+      "note": "keeping treatment on track"
+     },
+     {
+      "label": "Family contact for young people",
+      "note": "supporting skills and safety"
+     }
+    ]
+   },
+   "twin": [
+    "Dialectical behaviour therapy has individual therapy, a skills group, therapist consultation, and family contact for young people."
+   ],
+   "honesty": "A summary of the programme as described in the trial cited."
+  },
+  {
+   "id": "d-ipt-areas",
+   "type": "classification",
+   "title": "Where interpersonal psychotherapy often focuses",
+   "caption": "Usually one or two areas per course.",
+   "root": {
+    "label": "Interpersonal focus",
+    "children": [
+     {
+      "label": "Grief",
+      "note": "after a death"
+     },
+     {
+      "label": "Disagreements",
+      "note": "with important people"
+     },
+     {
+      "label": "Life changes",
+      "note": "new roles and transitions"
+     },
+     {
+      "label": "Isolation",
+      "note": "few close relationships"
+     }
+    ]
+   },
+   "twin": [
+    "Interpersonal psychotherapy often focuses on grief, disagreements with important people, life changes and isolation."
+   ],
+   "honesty": "How the therapy is usually described, not a finding."
+  },
+  {
+   "id": "d-psychodynamic",
+   "type": "process",
+   "title": "How a pattern is explored",
+   "caption": "In short-term psychodynamic therapy.",
+   "steps": [
+    {
+     "label": "Notice a pattern",
+     "note": "a recurring way of relating"
+    },
+    {
+     "label": "Explore its roots",
+     "note": "how it made sense before"
+    },
+    {
+     "label": "See it in the room",
+     "note": "how it appears with the therapist"
+    },
+    {
+     "label": "Try new choices",
+     "note": "in relationships outside"
+    }
+   ],
+   "twin": [
+    "Short-term psychodynamic therapy notices a recurring pattern, explores how it once made sense, sees how it appears with the therapist, and tries new choices outside."
+   ],
+   "honesty": "A teaching picture of the approach; interpretations are hypotheses."
+  },
+  {
+   "id": "d-shared-factors",
+   "type": "classification",
+   "title": "What all therapies share",
+   "caption": "Shared ingredients, alongside specific techniques.",
+   "root": {
+    "label": "Shared ingredients",
+    "children": [
+     {
+      "label": "Working alliance",
+      "note": "agreed goals, tasks and bond"
+     },
+     {
+      "label": "Empathy and warmth",
+      "note": "feeling understood"
+     },
+     {
+      "label": "Hope and a rationale",
+      "note": "a believable plan"
+     },
+     {
+      "label": "Specific techniques",
+      "note": "which matter more for some problems"
+     }
+    ]
+   },
+   "twin": [
+    "Shared ingredients of therapy include the working alliance, empathy and warmth, hope and a believable rationale, alongside specific techniques that matter more for some problems."
+   ],
+   "honesty": "A teaching summary; how much each ingredient contributes is debated."
+  },
+  {
+   "id": "d-family-forms",
+   "type": "classification",
+   "title": "Family and couple approaches",
+   "caption": "Different questions for adults and children.",
+   "root": {
+    "label": "Working with the people around a problem",
+    "children": [
+     {
+      "label": "Couple therapy",
+      "note": "adults; not where there is coercion or abuse"
+     },
+     {
+      "label": "Group parenting programmes",
+      "note": "parents of children aged three to twelve"
+     },
+     {
+      "label": "Family therapy",
+      "note": "often for young people's problems"
+     },
+     {
+      "label": "Family training",
+      "note": "for relatives of someone refusing help"
+     }
+    ]
+   },
+   "twin": [
+    "Family and couple approaches include couple therapy for adults, but not where there is coercion or abuse; group parenting programmes for parents of young children; family therapy, often for young people's problems; and family training for relatives of someone refusing help."
+   ],
+   "honesty": "A teaching summary; each has its own evidence."
+  },
+  {
+   "id": "d-mi-flow",
+   "type": "process",
+   "title": "The flow of motivational interviewing",
+   "caption": "Respecting choice throughout.",
+   "steps": [
+    {
+     "label": "Engage",
+     "note": "a respectful relationship"
+    },
+    {
+     "label": "Focus",
+     "note": "agree what to talk about"
+    },
+    {
+     "label": "Evoke",
+     "note": "draw out the person's own reasons"
+    },
+    {
+     "label": "Plan",
+     "note": "only when ready"
+    }
+   ],
+   "twin": [
+    "Motivational interviewing engages respectfully, agrees a focus, evokes the person's own reasons for change, and plans only when the person is ready."
+   ],
+   "honesty": "How the approach is usually described."
+  },
+  {
+   "id": "d-cm-cycle",
+   "type": "process",
+   "title": "How contingency management works",
+   "caption": "Run by a service, alongside treatment.",
+   "steps": [
+    {
+     "label": "Clear target",
+     "note": "such as no stimulant use"
+    },
+    {
+     "label": "Objective check",
+     "note": "a test or record"
+    },
+    {
+     "label": "Prompt reward",
+     "note": "a small material reward"
+    },
+    {
+     "label": "Build or reset",
+     "note": "rewards grow with streaks and reset after a miss"
+    }
+   ],
+   "twin": [
+    "Contingency management sets a clear target, checks it objectively, gives a prompt small reward, and builds rewards with streaks or resets them after a miss."
+   ],
+   "honesty": "A teaching picture of how programmes are usually set up."
+  },
+  {
+   "id": "d-choosing",
+   "type": "process",
+   "title": "Choosing and reviewing therapy",
+   "caption": "A shared decision, revisited over time.",
+   "steps": [
+    {
+     "label": "Assessment",
+     "note": "what is going on, and safety"
+    },
+    {
+     "label": "Options",
+     "note": "therapies with evidence for this problem"
+    },
+    {
+     "label": "Fit",
+     "note": "preferences, culture, language, practicalities"
+    },
+    {
+     "label": "Review",
+     "note": "goals, progress and any harms"
+    },
+    {
+     "label": "Adjust",
+     "note": "change approach or therapist if needed"
+    }
+   ],
+   "twin": [
+    "Choosing therapy moves from assessment and safety, to options with evidence for the problem, to fit with preferences, culture and practicalities, to reviewing goals, progress and harms, and adjusting if needed."
+   ],
+   "honesty": "A teaching picture consistent with shared decision-making in clinical guidance."
+  }
+ ]
+}

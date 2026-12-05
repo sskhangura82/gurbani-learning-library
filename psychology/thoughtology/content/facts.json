@@ -1,0 +1,125 @@
+{
+ "schema": "glp.mind.ideas.facts.v1",
+ "note": "Every number shown on an idea page comes from one record here. The builder refuses a number that is typed straight into teaching text.",
+ "facts": [
+  {
+   "id": "f-eyal-experiments",
+   "display": "25 experiments",
+   "what": "Number of experiments reported",
+   "population": "Adult volunteers, including people predicting a spouse's preferences",
+   "method": "Series of experiments comparing perspective taking with no instruction, plus a final test of asking directly",
+   "sourceId": "s-eyal-2018",
+   "locator": "Abstract",
+   "limits": "Accuracy was tested on particular tasks such as faces, smiles, lies and a partner's preferences.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-mclaren-scope",
+   "display": "36 studies with 4,188 people",
+   "what": "Studies and people pooled",
+   "population": "People with borderline personality disorder, other diagnoses and comparison groups",
+   "method": "Meta-analysis",
+   "sourceId": "s-mclaren-2022",
+   "locator": "Abstract, Methods",
+   "limits": "Hypermentalizing was measured with one film-based test in every study.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-mclaren-all",
+   "display": "r = 0.24 (all disorders)",
+   "what": "Correlation between hypermentalizing and psychopathology overall",
+   "population": "Pooled across the included studies",
+   "method": "Meta-analysis, correlation with 95% confidence interval 0.17 to 0.31",
+   "sourceId": "s-mclaren-2022",
+   "locator": "Abstract, Results",
+   "limits": "A small to moderate association; it does not show cause.",
+   "checked": "2026-12-04",
+   "value": 0.24,
+   "low": 0.17,
+   "high": 0.31
+  },
+  {
+   "id": "f-mclaren-bpd",
+   "display": "r = 0.26 (borderline personality disorder)",
+   "what": "Correlation between hypermentalizing and borderline personality disorder",
+   "population": "Studies of borderline personality disorder",
+   "method": "Meta-analysis, correlation with 95% confidence interval 0.12 to 0.39",
+   "sourceId": "s-mclaren-2022",
+   "locator": "Abstract, Results",
+   "limits": "Not significantly stronger than for other disorders.",
+   "checked": "2026-12-04",
+   "value": 0.26,
+   "low": 0.12,
+   "high": 0.39
+  },
+  {
+   "id": "f-mclaren-other",
+   "display": "r = 0.24 (other disorders)",
+   "what": "Correlation between hypermentalizing and other disorders",
+   "population": "Studies of conditions other than borderline personality disorder",
+   "method": "Meta-analysis, correlation with 95% confidence interval 0.14 to 0.33",
+   "sourceId": "s-mclaren-2022",
+   "locator": "Abstract, Results",
+   "limits": "Groups several different conditions together.",
+   "checked": "2026-12-04",
+   "value": 0.24,
+   "low": 0.14,
+   "high": 0.33
+  },
+  {
+   "id": "f-schrodt-scope",
+   "display": "74 studies with 14,255 participants",
+   "what": "Studies and participants pooled",
+   "population": "Mostly romantic couples, some parents and adolescents",
+   "method": "Meta-analysis",
+   "sourceId": "s-schrodt-2014",
+   "locator": "Abstract",
+   "limits": "Most studies were cross-sectional, so the direction of cause is unclear.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-schrodt-r",
+   "display": "r = 0.36",
+   "what": "Overall association between demand-withdraw and worse individual, relational and communication outcomes",
+   "population": "Pooled across the included studies",
+   "method": "Meta-analysis, average correlation",
+   "sourceId": "s-schrodt-2014",
+   "locator": "Abstract",
+   "limits": "An association across many kinds of outcome; it does not show which comes first.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-elshafy-orders",
+   "display": "387 spoken orders in 89 resuscitations",
+   "what": "Orders reviewed on video",
+   "population": "Pediatric trauma activations at one level I trauma centre over nine months",
+   "method": "Prospective observational study with video review by two reviewers",
+   "sourceId": "s-elshafy-2018",
+   "locator": "Abstract, Results",
+   "limits": "One hospital; teams were not randomly assigned to closed-loop communication.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-elshafy-closed",
+   "display": "26.1% of orders",
+   "what": "Share of orders given with closed-loop communication",
+   "population": "Same orders as above",
+   "method": "Video review",
+   "sourceId": "s-elshafy-2018",
+   "locator": "Abstract, Results",
+   "limits": "Shows how often the loop was closed in practice, before any training change.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-elshafy-hr",
+   "display": "hazard ratio 3.6 (95% confidence interval 2.5 to 5.3)",
+   "what": "How much faster closed-loop orders were completed than open-loop orders",
+   "population": "Same orders as above",
+   "method": "Survival analysis of time to task completion",
+   "sourceId": "s-elshafy-2018",
+   "locator": "Abstract, Results",
+   "limits": "An association in an observational study; busier or simpler orders may differ in other ways.",
+   "checked": "2026-12-04"
+  }
+ ]
+}

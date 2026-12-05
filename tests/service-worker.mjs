@@ -1,4 +1,6 @@
 import {SCIENCE_ASSETS} from '../tools/mind-science-inventory.mjs';
+// Draft learning modules registered once in tools/learning-modules.json.
+import {LEARNING_OFFLINE_ADDITIONS} from '../tools/learning-modules.mjs';
 import {COURSE_ASSETS} from '../tools/mind-course-inventory.mjs';
 import {PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
 import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';import crypto from 'node:crypto';
@@ -108,7 +110,7 @@ const reviewR2Assets=['./js/breathing-practices.js',
 const readAlongShell=['./listen/','./listen/index.html','./listen/read-along.css','./collections/source-reader/read-along.bundle.mjs'];
 const completePsychology=PSYCHOLOGY_ASSETS.map(name=>'./'+name).filter(name=>name!=='./psychology/index.html');
 const breathingCompletionAssets=['./practice-data/breathing/humming.json','./practice-data/breathing/find-your-pace.json','./practice-data/breathing/belly-breathing.json','./practice-data/breathing/alternate-nostril.json'];
-const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell,...completePsychology,...breathingCompletionAssets,...COURSE_ASSETS.map(name=>'./'+name),...SCIENCE_ASSETS.map(name=>'./'+name)];
+const requiredAssets=[...priorAssets,...additions,...dailyShell,...reviewedAdditions,...openCollections,...originalReaderShells,...publicPsychology,...practiceRooms,...reviewR2Assets,...readAlongShell,...completePsychology,...breathingCompletionAssets,...COURSE_ASSETS.map(name=>'./'+name),...SCIENCE_ASSETS.map(name=>'./'+name),...LEARNING_OFFLINE_ADDITIONS];
 const expected=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]),version=source.match(/const VERSION="([^"]+)";/)[1];
 await meditationReviewR2Scope();
 assert.equal(new Set(requiredAssets).size,requiredAssets.length,'Release inventory contains no duplicate URLs');

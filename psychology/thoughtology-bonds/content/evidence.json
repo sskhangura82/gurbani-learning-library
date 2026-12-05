@@ -1,0 +1,208 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-parenting-dimensions",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Warmth with clear, calm limits goes with fewer behaviour problems in children; harsh and psychologically controlling parenting goes with more.",
+   "who": "{{fact:f-pinquart-scope}}.",
+   "did": "Pooled studies linking parenting to children's behaviour problems at one time and over time.",
+   "found": "Warmth, behavioural control and granting autonomy had very small to small links with fewer problems; harsh control and psychological control had the strongest links with more; several links ran both ways, with children's behaviour also shaping parenting.",
+   "cannot": "Associations, mostly from questionnaires; small effects for any one family.",
+   "sourceIds": [
+    "s-pinquart-2017"
+   ]
+  },
+  {
+   "id": "ev-spanking",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analyses",
+   "claim": "Spanking is linked with worse outcomes for children, not better ones.",
+   "who": "{{fact:f-gershoff-scope}}.",
+   "did": "Pooled studies focused specifically on spanking, separately from abuse.",
+   "found": "{{fact:f-gershoff-sig}} average effects were significant, all linking spanking to higher risk of harm; effects were similar to those for physical abuse and held across study designs.",
+   "cannot": "Most studies are observational; some researchers still debate how much is cause.",
+   "sourceIds": [
+    "s-gershoff-2016"
+   ]
+  },
+  {
+   "id": "ev-divorce-conflict",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "After divorce, conflict between parents affects children largely through how each parent then treats them.",
+   "who": "{{fact:f-vandijk-scope}}.",
+   "did": "Tested whether parenting explained the link between parental conflict and children's adjustment.",
+   "found": "Links were mostly small; parental support, hostility, structure, intrusiveness and pulling the child into adult roles carried much of the effect, and negative parenting weighed more than positive.",
+   "cannot": "Correlational studies of divorced families.",
+   "sourceIds": [
+    "s-vandijk-2020"
+   ]
+  },
+  {
+   "id": "ev-intergenerational",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Three-level meta-analysis",
+   "claim": "Parents who were maltreated as children are at higher risk of maltreating their own children, but it is a risk, not a destiny.",
+   "who": "{{fact:f-assink-scope}}.",
+   "did": "Pooled studies linking parents' childhood maltreatment to maltreatment of their children.",
+   "found": "In families where a parent had been maltreated, the odds of child maltreatment were {{fact:f-assink-or}}; the link was smallest for physical abuse.",
+   "cannot": "The authors found signs of bias, and better-quality studies found smaller effects.",
+   "sourceIds": [
+    "s-assink-2018"
+   ]
+  },
+  {
+   "id": "ev-attachment-mh",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Adults who worry about being abandoned, or who keep partners at a distance, tend to report poorer mental health.",
+   "who": "{{fact:f-zhang-scope}}.",
+   "did": "Pooled studies of attachment anxiety, attachment avoidance and mental health.",
+   "found": "Attachment anxiety correlated {{fact:f-zhang-anx}} and avoidance {{fact:f-zhang-avo}} with negative mental health such as depression and loneliness.",
+   "cannot": "Correlations: poor mental health may also raise insecurity.",
+   "sourceIds": [
+    "s-zhang-2022"
+   ]
+  },
+  {
+   "id": "ev-gratitude-buffer",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Five studies",
+   "claim": "Feeling appreciated by a partner can soften the strain that attachment insecurity puts on a relationship.",
+   "who": "Adults in romantic relationships across five studies, including daily diaries.",
+   "did": "Measured perceived gratitude from the partner, attachment insecurity and relationship satisfaction.",
+   "found": "Insecure people who felt their partner expressed gratitude more often were more satisfied and committed; what mattered was perceiving the thanks, and the clearest benefit was for avoidant attachment.",
+   "cannot": "Mostly correlational; one research group.",
+   "sourceIds": [
+    "s-park-2019"
+   ]
+  },
+  {
+   "id": "ev-intimacy-process",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Two diary studies",
+   "claim": "Closeness grows when people share feelings and feel understood in return.",
+   "who": "Adults recording their social interactions for one and two weeks.",
+   "did": "Asked after each interaction about what each person disclosed, how responsive the other seemed and how close it felt.",
+   "found": "Intimacy combined self-disclosure and partner disclosure, partly through feeling the partner was responsive; sharing emotions mattered more than sharing facts.",
+   "cannot": "Self-report diaries of students and adults.",
+   "sourceIds": [
+    "s-laurenceau-1998"
+   ]
+  },
+  {
+   "id": "ev-negativity",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal study of couples",
+   "claim": "Couples whose conflicts carry more negativity than positivity are at higher risk of drifting apart.",
+   "who": "{{fact:f-gottman-n}}.",
+   "did": "Observed conflict conversations, measured physiology and followed couples up.",
+   "found": "Couples with more negative than positive expression showed more severe problems, lower satisfaction, poorer health, more stubbornness, withdrawal and defensiveness, and higher risk of separation.",
+   "cannot": "A small sample from one era; later work has refined these patterns.",
+   "sourceIds": [
+    "s-gottman-1992"
+   ]
+  },
+  {
+   "id": "ev-relationship-education",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Relationship skills can be learned: education programmes improved couples' communication and relationship quality.",
+   "who": "{{fact:f-hawkins-scope}}.",
+   "did": "Pooled studies of marriage and relationship education.",
+   "found": "In experimental studies, relationship quality improved by {{fact:f-hawkins-quality}} and communication skills by {{fact:f-hawkins-comm}}; moderate-length programmes did better than very short ones.",
+   "cannot": "Samples lacked diversity; stability and aggression were rarely measured.",
+   "sourceIds": [
+    "s-hawkins-2008"
+   ]
+  },
+  {
+   "id": "ev-social-mortality",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of cohort studies",
+   "claim": "People with stronger social relationships tend to live longer.",
+   "who": "{{fact:f-holt-scope}}.",
+   "did": "Pooled studies following people's social relationships and survival.",
+   "found": "Stronger relationships went with a higher likelihood of survival, {{fact:f-holt-or}}, across age, sex and health; simply living with others versus alone showed no significant link, {{fact:f-holt-alone}}.",
+   "cannot": "Observational: health can also shape relationships.",
+   "sourceIds": [
+    "s-holtlunstad-2010"
+   ]
+  },
+  {
+   "id": "ev-loneliness-help",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Loneliness eased most, in randomised studies, when help addressed the thoughts that keep people apart.",
+   "who": "Studies of loneliness-reduction programmes.",
+   "did": "Compared programmes that built skills, support, contact opportunities, or tackled unhelpful social thinking.",
+   "found": "Uncontrolled studies looked better than randomised ones; among randomised studies, addressing unhelpful social thinking, such as expecting rejection, worked best.",
+   "cannot": "A mix of programmes and populations.",
+   "sourceIds": [
+    "s-masi-2011"
+   ]
+  }
+ ]
+}

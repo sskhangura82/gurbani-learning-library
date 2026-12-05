@@ -1,0 +1,541 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "rewards-and-interest",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Rewards and interest",
+     "link": "rewards-and-interest",
+     "strong": true
+    },
+    {
+     "id": "dopamine-signal",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Dopamine",
+     "link": "dopamine-signal",
+     "strong": true
+    },
+    {
+     "id": "three-needs",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Three needs",
+     "link": "three-needs"
+    },
+    {
+     "id": "living-by-values",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Living by values",
+     "link": "living-by-values",
+     "strong": true
+    },
+    {
+     "id": "wanting-and-liking",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Wanting and liking",
+     "link": "wanting-and-liking"
+    },
+    {
+     "id": "knowing-is-not-doing",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Knowing is not doing",
+     "link": "knowing-is-not-doing"
+    },
+    {
+     "id": "purpose-and-meaning",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Purpose and meaning",
+     "link": "purpose-and-meaning"
+    },
+    {
+     "id": "waiting-for-later",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Waiting for later",
+     "link": "waiting-for-later"
+    }
+   ],
+   "edges": [
+    {
+     "from": "rewards-and-interest",
+     "to": "three-needs",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "rewards-and-interest",
+      "learn-first",
+      "three-needs"
+     ]
+    },
+    {
+     "from": "three-needs",
+     "to": "knowing-is-not-doing",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "three-needs",
+      "learn-first",
+      "knowing-is-not-doing"
+     ]
+    },
+    {
+     "from": "three-needs",
+     "to": "living-by-values",
+     "label": "goes with",
+     "link": [
+      "three-needs",
+      "goes-with",
+      "living-by-values"
+     ]
+    },
+    {
+     "from": "living-by-values",
+     "to": "purpose-and-meaning",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "living-by-values",
+      "learn-first",
+      "purpose-and-meaning"
+     ]
+    },
+    {
+     "from": "dopamine-signal",
+     "to": "wanting-and-liking",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "dopamine-signal",
+      "learn-first",
+      "wanting-and-liking"
+     ]
+    },
+    {
+     "from": "wanting-and-liking",
+     "to": "waiting-for-later",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "wanting-and-liking",
+      "learn-first",
+      "waiting-for-later"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, motivation: rewards and interest come before the three needs, which come before why knowing is not doing.",
+    "Middle column, direction: living by values goes with the three needs, and comes before purpose and meaning.",
+    "Right column, the brain's pull: dopamine comes before wanting and liking, which comes before waiting for later."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-drive-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "1997",
+     "sourceId": "s-schultz-1997",
+     "title": "A learning signal",
+     "text": "Wolfram Schultz, Peter Dayan and Read Montague link dopamine neurons to errors in predicting reward."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-deci-1999",
+     "title": "Rewards and interest",
+     "text": "Edward Deci, Richard Koestner and Richard Ryan pool experiments on rewards and intrinsic motivation."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-webb-2006",
+     "title": "Intentions and behaviour",
+     "text": "Thomas Webb and Paschal Sheeran pool experiments that changed intentions."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-finlayson-2007",
+     "title": "Wanting and liking",
+     "text": "Graham Finlayson and colleagues test whether wanting and liking separate in people."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-ng-2012",
+     "title": "Motivation and health",
+     "text": "Johan Ng and colleagues pool health studies using self-determination theory."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-kidd-2013",
+     "title": "Rational waiting",
+     "text": "Celeste Kidd and colleagues show reliability changes how long children wait."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-atjak-2015",
+     "title": "Values-based therapy",
+     "text": "Jacqueline A-Tjak and colleagues pool trials of acceptance and commitment therapy."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-cohen-2016",
+     "title": "Purpose and health",
+     "text": "Randy Cohen and colleagues pool studies of purpose, mortality and heart events."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-berridge-2016",
+     "title": "Wanting without liking",
+     "text": "Kent Berridge and Terry Robinson review a quarter-century of the incentive-sensitisation theory."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-watts-2018",
+     "title": "The marshmallow test revisited",
+     "text": "Tyler Watts and colleagues repeat the famous study in a larger, more varied sample."
+    }
+   ],
+   "twin": [
+    "Studies from dopamine and reward learning, through rewards and interest, intentions, wanting and liking, motivation in health care and reliability, to values-based therapy, purpose, the incentive-sensitisation theory and the marshmallow test revisited."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-rewards",
+   "type": "comparison",
+   "title": "Rewards and later interest",
+   "caption": "Patterns from pooled experiments on activities people already enjoyed.",
+   "rowHead": "Kind of reward",
+   "columns": [
+    "Example",
+    "Later interest"
+   ],
+   "rows": [
+    {
+     "label": "Expected, tangible",
+     "cells": [
+      "Money for every book read",
+      "Tended to fall"
+     ]
+    },
+    {
+     "label": "Informative praise",
+     "cells": [
+      "'You've worked out how to shade that'",
+      "Tended to rise"
+     ]
+    },
+    {
+     "label": "For a dull task",
+     "cells": [
+      "A sticker for tidying",
+      "Little interest to lose"
+     ]
+    }
+   ],
+   "twin": [
+    "For activities people already enjoyed, expected tangible rewards such as money per book tended to lower later interest. Informative praise tended to raise it. For dull tasks, rewards had little interest to undermine."
+   ],
+   "honesty": "A teaching summary of a meta-analysis of laboratory experiments."
+  },
+  {
+   "id": "d-three-needs",
+   "type": "classification",
+   "title": "Three needs behind lasting motivation",
+   "caption": "The basic needs named by self-determination theory.",
+   "root": {
+    "label": "Lasting motivation",
+    "children": [
+     {
+      "label": "Autonomy",
+      "note": "acting by choice, for reasons you endorse"
+     },
+     {
+      "label": "Competence",
+      "note": "feeling capable and growing"
+     },
+     {
+      "label": "Relatedness",
+      "note": "feeling connected and cared for"
+     }
+    ]
+   },
+   "twin": [
+    "A tree with lasting motivation at the top and three needs below: autonomy, acting by choice for reasons you endorse; competence, feeling capable and growing; and relatedness, feeling connected and cared for."
+   ],
+   "honesty": "A summary of a widely used theory; supported mainly by correlational studies."
+  },
+  {
+   "id": "d-prediction-error",
+   "type": "process",
+   "title": "What dopamine neurons signal",
+   "caption": "The pattern seen in animal reward-learning experiments.",
+   "steps": [
+    {
+     "label": "Better than predicted",
+     "note": "Activity rises"
+    },
+    {
+     "label": "Just as predicted",
+     "note": "Activity stays at its usual level"
+    },
+    {
+     "label": "Worse than predicted",
+     "note": "Activity dips"
+    },
+    {
+     "label": "Prediction updates",
+     "note": "Next time, expectations shift"
+    }
+   ],
+   "twin": [
+    "When a reward is better than predicted, dopamine neuron activity rises. When it is just as predicted, activity stays at its usual level. When it is worse, activity dips. The difference updates predictions for next time."
+   ],
+   "honesty": "Simplified from reviews of recordings, mostly in animals."
+  },
+  {
+   "id": "d-wanting-liking",
+   "type": "comparison",
+   "title": "Wanting and liking",
+   "caption": "Two parts of reward in one research model.",
+   "rowHead": "",
+   "columns": [
+    "Wanting",
+    "Liking"
+   ],
+   "rows": [
+    {
+     "label": "What it is",
+     "cells": [
+      "The pull or urge",
+      "The pleasure itself"
+     ]
+    },
+    {
+     "label": "Grows with",
+     "cells": [
+      "Cues and learning",
+      "The experience in the moment"
+     ]
+    },
+    {
+     "label": "Feels like",
+     "cells": [
+      "'I need that now'",
+      "'That was nice'"
+     ]
+    }
+   ],
+   "twin": [
+    "Wanting is the pull or urge, which grows with cues and learning and feels like 'I need that now'. Liking is the pleasure itself, felt in the moment, like 'that was nice'. The two can come apart."
+   ],
+   "honesty": "A teaching summary of a model resting largely on animal research."
+  },
+  {
+   "id": "d-waiting",
+   "type": "comparison",
+   "title": "The marshmallow test: legend and later evidence",
+   "caption": "What changed when the study was repeated and extended.",
+   "rowHead": "",
+   "columns": [
+    "The popular legend",
+    "Later studies"
+   ],
+   "rows": [
+    {
+     "label": "Prediction",
+     "cells": [
+      "Waiting predicts life success",
+      "A small link, mostly explained by background"
+     ]
+    },
+    {
+     "label": "What waiting shows",
+     "cells": [
+      "Willpower",
+      "Willpower plus trust that waiting pays off"
+     ]
+    },
+    {
+     "label": "What helps",
+     "cells": [
+      "Trying harder",
+      "Reliable rewards and a changed setting"
+     ]
+    }
+   ],
+   "twin": [
+    "The legend says waiting predicts life success and shows willpower, so the answer is trying harder. Later studies found a small link mostly explained by background, showed waiting also reflects trust that it pays off, and point to reliable rewards and a changed setting."
+   ],
+   "honesty": "A teaching comparison of two studies; self-control still matters."
+  },
+  {
+   "id": "d-values-goals",
+   "type": "comparison",
+   "title": "Values and goals",
+   "caption": "Directions and the steps along them.",
+   "rowHead": "",
+   "columns": [
+    "Value",
+    "Goal"
+   ],
+   "rows": [
+    {
+     "label": "Example",
+     "cells": [
+      "Being a caring daughter",
+      "Calling Mum on Sunday"
+     ]
+    },
+    {
+     "label": "Finished?",
+     "cells": [
+      "Never; always a direction",
+      "Yes, once done"
+     ]
+    },
+    {
+     "label": "When you slip",
+     "cells": [
+      "Turn back towards it",
+      "Set the next step"
+     ]
+    }
+   ],
+   "twin": [
+    "A value, such as being a caring daughter, is a direction that is never finished; you turn back towards it when you slip. A goal, such as calling Mum on Sunday, can be completed; then you set the next step."
+   ],
+   "honesty": "A teaching distinction used in values-based therapy."
+  },
+  {
+   "id": "d-purpose-sources",
+   "type": "classification",
+   "title": "Where purpose often comes from",
+   "caption": "Common sources, not a complete list.",
+   "root": {
+    "label": "A sense of purpose",
+    "children": [
+     {
+      "label": "Values",
+      "note": "living by what matters to you"
+     },
+     {
+      "label": "Care",
+      "note": "family, friends and neighbours"
+     },
+     {
+      "label": "Contribution",
+      "note": "work, service, mentoring"
+     },
+     {
+      "label": "Roles",
+      "note": "rebuilt after retirement, illness or loss"
+     }
+    ]
+   },
+   "twin": [
+    "A tree with a sense of purpose at the top and four common sources: values, living by what matters to you; care, for family, friends and neighbours; contribution, through work, service or mentoring; and roles, rebuilt after retirement, illness or loss."
+   ],
+   "honesty": "A teaching summary; purpose is personal and cultural."
+  },
+  {
+   "id": "d-purpose-chart",
+   "type": "chart",
+   "title": "Purpose in life and health",
+   "caption": "Each dot is a pooled relative risk; the bar is the 95% confidence interval. The line marks no difference; further left means lower risk.",
+   "axis": {
+    "min": 0.6,
+    "max": 1.1,
+    "zero": 1,
+    "ticks": [
+     0.6,
+     0.7,
+     0.8,
+     0.9,
+     1,
+     1.1
+    ],
+    "lowLabel": "Left of the line: lower risk",
+    "zeroLabel": "higher risk →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of prospective studies (Cohen and colleagues, 2016)",
+     "rows": [
+      {
+       "label": "Death from any cause",
+       "fact": "f-cohen-rr"
+      },
+      {
+       "label": "Cardiovascular events",
+       "fact": "f-cohen-cv"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of two pooled relative risks for people with a higher sense of purpose.",
+    "Death from any cause: {{fact:f-cohen-rr}}.",
+    "Cardiovascular events: {{fact:f-cohen-cv}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. Associations from observational studies; not a measure of any one person's risk."
+  },
+  {
+   "id": "d-knowing-doing",
+   "type": "process",
+   "title": "From knowing to doing",
+   "caption": "Where the gap opens, and what helps close it.",
+   "steps": [
+    {
+     "label": "Knowing",
+     "note": "Information and advice"
+    },
+    {
+     "label": "Intending",
+     "note": "Strongest with your own reasons"
+    },
+    {
+     "label": "The hard moment",
+     "note": "Habits, cues, wanting, stress"
+    },
+    {
+     "label": "Doing",
+     "note": "Helped by plans and a changed setting"
+    }
+   ],
+   "twin": [
+    "Knowing leads to intending, which is strongest when the reasons are your own. Then comes the hard moment, where habits, cues, wanting and stress compete. Doing is helped by specific plans and a changed setting."
+   ],
+   "honesty": "A teaching picture consistent with behaviour-change research."
+  }
+ ]
+}

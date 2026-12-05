@@ -1103,7 +1103,7 @@ try{
   assert.match(await page.locator('#pattern-evidence').textContent(),/do not guarantee/);
   await selectPattern(page,'longer-exhale');assert.match(await page.locator('#pattern-evidence').textContent(),/not a requirement|promise/);
   await selectPattern(page,'box');assert.match(await page.locator('#pattern-evidence').textContent(),/small 2026 laboratory trial.*does not establish lasting benefits.*ideal pattern/s);
-  assert.match(await page.locator('.practice-evidence').innerText(),/Even, longer-exhale and box rhythms.*2025.*Cyclic sighing.*2023 and 2026.*adaptations/s);
+  assert.match(await page.locator('section.practice-evidence[aria-labelledby="evidence-title"]').innerText(),/Even, longer-exhale and box rhythms.*2025.*Cyclic sighing.*2023 and 2026.*adaptations/s);
   assert.doesNotMatch(await page.locator('main').textContent(),/scientifically proven|cures? anxiety|reset your nervous system/i);
   const links=await page.locator('a[href]').evaluateAll(elements=>elements.map(element=>element.getAttribute('href')));
   for(const href of links){

@@ -1,0 +1,250 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "warmth-and-limits",
+   "rel": "learn-first",
+   "to": "children-in-the-middle",
+   "statement": "How parenting works comes before how parents' conflict reaches children through it."
+  },
+  {
+   "from": "children-in-the-middle",
+   "rel": "learn-first",
+   "to": "across-generations",
+   "statement": "What children live through shapes the patterns they may carry forward."
+  },
+  {
+   "from": "adult-attachment",
+   "rel": "goes-with",
+   "to": "intimacy-and-trust",
+   "statement": "Feeling appreciated and understood supports both security and closeness.",
+   "evidence": [
+    "ev-gratitude-buffer",
+    "ev-intimacy-process"
+   ]
+  },
+  {
+   "from": "intimacy-and-trust",
+   "rel": "learn-first",
+   "to": "conflict-and-repair",
+   "statement": "Closeness built on ordinary days is what conflict puts under strain and repair restores."
+  },
+  {
+   "from": "warmth-and-limits",
+   "rel": "explained-in",
+   "to": "tl3-children",
+   "statement": "Talking with children about feelings, from module three."
+  },
+  {
+   "from": "warmth-and-limits",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "children-in-the-middle",
+   "rel": "explained-in",
+   "to": "tl5-emotions-home",
+   "statement": "Emotions at home, from module five."
+  },
+  {
+   "from": "children-in-the-middle",
+   "rel": "explained-in",
+   "to": "tl3-not-communication",
+   "statement": "When it is not a communication problem, from module three."
+  },
+  {
+   "from": "across-generations",
+   "rel": "explained-in",
+   "to": "tl5-tracing",
+   "statement": "Tracing a pattern, from module five."
+  },
+  {
+   "from": "across-generations",
+   "rel": "explained-in",
+   "to": "tl5-different",
+   "statement": "Why outcomes differ, from module five."
+  },
+  {
+   "from": "across-generations",
+   "rel": "explained-in",
+   "to": "tl7-patterns",
+   "statement": "Repeating patterns, from module seven."
+  },
+  {
+   "from": "across-generations",
+   "rel": "explained-in",
+   "to": "bkx-gibson-family",
+   "statement": "A book companion on emotionally immature parents."
+  },
+  {
+   "from": "adult-attachment",
+   "rel": "explained-in",
+   "to": "tl5-attachment",
+   "statement": "How attachment begins in childhood, from module five."
+  },
+  {
+   "from": "adult-attachment",
+   "rel": "explained-in",
+   "to": "topic-attachment-relationships",
+   "statement": "Attachment and relationships."
+  },
+  {
+   "from": "adult-attachment",
+   "rel": "explained-in",
+   "to": "theme-attachment",
+   "statement": "Attachment, as a Mind theme."
+  },
+  {
+   "from": "intimacy-and-trust",
+   "rel": "explained-in",
+   "to": "bkx-johnson-connection",
+   "statement": "A book companion on emotional connection in couples."
+  },
+  {
+   "from": "intimacy-and-trust",
+   "rel": "explained-in",
+   "to": "tl3-not-communication",
+   "statement": "When it is not a communication problem, from module three."
+  },
+  {
+   "from": "conflict-and-repair",
+   "rel": "explained-in",
+   "to": "tl3-complaint",
+   "statement": "A complaint, not a criticism, from module three."
+  },
+  {
+   "from": "conflict-and-repair",
+   "rel": "explained-in",
+   "to": "tl3-repair",
+   "statement": "Repair and apology, from module three."
+  },
+  {
+   "from": "conflict-and-repair",
+   "rel": "explained-in",
+   "to": "bkx-gottman-repair",
+   "statement": "A book companion on repair in couples."
+  },
+  {
+   "from": "conflict-and-repair",
+   "rel": "explained-in",
+   "to": "tl7-forgiveness",
+   "statement": "Forgiveness and reconciliation, from module seven."
+  },
+  {
+   "from": "loneliness-and-connection",
+   "rel": "explained-in",
+   "to": "theme-loneliness-grief",
+   "statement": "Loneliness and grief, as a Mind theme."
+  },
+  {
+   "from": "loneliness-and-connection",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}

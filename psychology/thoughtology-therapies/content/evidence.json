@@ -1,0 +1,360 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-cbt-depression",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Cognitive behavioural therapy helps with depression, across ages and formats.",
+   "who": "{{fact:f-cbt-n}}.",
+   "did": "Pooled trials comparing cognitive behavioural therapy with control conditions, other psychotherapies, medication and combined treatment.",
+   "found": "Against control conditions the effect was moderate to large, {{fact:f-cbt-ctrl}}, and lasted to six to twelve months. Against other psychotherapies the difference was small, {{fact:f-cbt-other}}: statistically significant in the main analysis, but no longer significant in most sensitivity analyses. It matched medication in the short term and did somewhat better later, {{fact:f-cbt-meds}}, from few trials; in children and adolescents the effect was {{fact:f-cbt-young}}.",
+   "cannot": "Averages across trials; it does not show that cognitive behavioural therapy is better than other therapies, or what will help any one person.",
+   "sourceIds": [
+    "s-cuijpers-2023"
+   ]
+  },
+  {
+   "id": "ev-cbt-anxiety",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis of placebo-controlled trials",
+   "claim": "Cognitive behavioural therapy helps anxiety and related disorders more than a placebo.",
+   "who": "{{fact:f-carp-n}}.",
+   "did": "Pooled trials comparing cognitive behavioural therapy with a psychological or pill placebo.",
+   "found": "The effect on target symptoms was moderate, {{fact:f-carp-g}}: large for obsessive-compulsive disorder, generalised anxiety and acute stress, smaller for PTSD, social anxiety and panic. In PTSD studies more people dropped out of therapy than of placebo.",
+   "cannot": "The authors call for more effective treatments for PTSD, social anxiety and panic.",
+   "sourceIds": [
+    "s-carpenter-2018"
+   ]
+  },
+  {
+   "id": "ev-nice-depression",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Clinical guideline",
+   "claim": "People with depression should be offered a choice among several effective treatments.",
+   "who": "Adults with depression in England's health service.",
+   "did": "Reviewed evidence and cost-effectiveness to recommend first-line treatments.",
+   "found": "The guideline asks clinicians to discuss options and support the person's choice; for less severe depression, group cognitive behavioural therapy and group behavioural activation were judged most cost-effective, with individual versions and guided self-help as alternatives, and medication should not be the default. For more severe depression it lists several options, including combined therapy and medication, psychotherapies and medication alone.",
+   "cannot": "A national guideline for England; services and recommendations differ elsewhere.",
+   "sourceIds": [
+    "s-nice-depression"
+   ]
+  },
+  {
+   "id": "ev-ba-cobra",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised non-inferiority trial",
+   "claim": "Behavioural activation delivered by junior mental health workers is no worse than cognitive behavioural therapy delivered by therapists.",
+   "who": "{{fact:f-cobra-n}}.",
+   "did": "Randomly assigned adults with depression to behavioural activation or cognitive behavioural therapy and compared depression a year later.",
+   "found": "Depression scores were almost the same, {{fact:f-cobra-diff}}, within the margin set in advance, and behavioural activation cost less.",
+   "cannot": "One trial in one country that excluded people at acute risk, with substance dependence, bipolar disorder or psychosis; non-inferior does not mean identical.",
+   "sourceIds": [
+    "s-richards-2016"
+   ]
+  },
+  {
+   "id": "ev-ocd-erp",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis of randomised trials",
+   "claim": "Cognitive behavioural therapy with exposure and response prevention is an effective psychological treatment for obsessive-compulsive disorder.",
+   "who": "{{fact:f-ost-n}}.",
+   "did": "Pooled trials of cognitive behavioural therapy for obsessive-compulsive disorder measured with a standard clinical interview.",
+   "found": "Effects were very large, {{fact:f-ost-wl}}; individual and group formats, and exposure and response prevention and cognitive therapy, did not differ significantly; therapy outperformed antidepressant medicine, and adding medicine did not add significantly.",
+   "cannot": "The trials had methodological problems; large trial effects may be smaller in everyday services.",
+   "sourceIds": [
+    "s-ost-2015"
+   ]
+  },
+  {
+   "id": "ev-ptsd-adults",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Trauma-focused therapies help adults with chronic PTSD.",
+   "who": "{{fact:f-bisson-n}}.",
+   "did": "Compared trauma-focused cognitive behavioural therapy, EMDR, other cognitive behavioural therapy and other therapies with each other and with waiting lists or usual care.",
+   "found": "Individual trauma-focused cognitive behavioural therapy, {{fact:f-bisson-tf}}, and EMDR did better than waiting list or usual care; immediately after treatment they did not differ significantly from each other or from stress management, with some evidence of an advantage at follow-up. More people dropped out of active treatments.",
+   "cannot": "Very low certainty, small trials and little long-term follow-up; exposure to trauma memories belongs with a trained therapist.",
+   "sourceIds": [
+    "s-bisson-2013"
+   ]
+  },
+  {
+   "id": "ev-ptsd-children-2025",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and network meta-analysis of randomised trials",
+   "claim": "Trauma-focused cognitive behavioural therapy reduces PTSD in children and adolescents, and the benefit lasts.",
+   "who": "{{fact:f-hoppen-n}}.",
+   "did": "Compared psychological interventions for pediatric PTSD with passive and active control conditions in one network.",
+   "found": "Trauma-focused cognitive behavioural therapies were linked with large reductions in PTSD against passive controls, {{fact:f-hoppen-g}}, and the largest short-term reductions against both passive and active controls, across all sensitivity analyses; results up to five months and from six to twenty-four months after treatment were similar. EMDR, multidisciplinary and non-trauma-focused treatments also beat passive controls at the end of treatment, and in trials with parent involvement trauma-focused therapy outperformed non-trauma-focused interventions.",
+   "cannot": "More long-term data are needed for EMDR and other approaches; children's care is delivered by specialist services, usually with caregivers.",
+   "sourceIds": [
+    "s-hoppen-2025"
+   ]
+  },
+  {
+   "id": "ev-ptsd-children",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Psychological therapies reduce PTSD in children and adolescents after trauma (the earlier review).",
+   "who": "{{fact:f-gillies-n}}.",
+   "did": "Pooled trials of psychological therapies for children and adolescents exposed to trauma.",
+   "found": "For up to a month after therapy, fewer young people had PTSD and symptoms were lower than with no treatment or usual care; these effects were not seen in the longer term, and cognitive behavioural therapy had a small short-term edge over EMDR, play and supportive therapies.",
+   "cannot": "Low or very low quality for the main outcomes; it included children exposed to trauma, not only those with PTSD, and is superseded on the long-term question by the 2025 network meta-analysis.",
+   "sourceIds": [
+    "s-gillies-2016"
+   ]
+  },
+  {
+   "id": "ev-emdr-eyes",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of dismantling trials and laboratory studies",
+   "claim": "The eye movements in EMDR are an active ingredient, not just a ritual.",
+   "who": "{{fact:f-lee-d}}; plus eleven laboratory studies.",
+   "did": "Compared EMDR with and without the eye movements, and memory tasks with and without eye movements.",
+   "found": "The eye movements added a moderate effect in treatment studies and a large effect on how vivid memories felt in the laboratory; an earlier meta-analysis had found no added effect, and treatment fidelity changed the result.",
+   "cannot": "Researchers still disagree about how EMDR works, even though EMDR itself helped adults with PTSD in trials.",
+   "sourceIds": [
+    "s-lee-2013"
+   ]
+  },
+  {
+   "id": "ev-act",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Acceptance and commitment therapy helps a range of mental and physical health problems.",
+   "who": "{{fact:f-atjak-n}}.",
+   "did": "Pooled trials comparing acceptance and commitment therapy with waiting lists, placebo, usual care and established treatments.",
+   "found": "It outperformed control conditions overall, {{fact:f-atjak-g}}, including usual care and psychological placebo; against established treatments such as cognitive behavioural therapy there was no significant difference.",
+   "cannot": "Many conditions pooled together; no significant difference is not proof that two therapies are equal.",
+   "sourceIds": [
+    "s-atjak-2015"
+   ]
+  },
+  {
+   "id": "ev-bpd-therapy",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Psychotherapies tailored to borderline personality disorder reduce its symptoms.",
+   "who": "{{fact:f-storebo-n}}.",
+   "did": "Compared tailored psychotherapies, mostly dialectical behaviour therapy and mentalisation-based treatment, with usual care, waiting lists and each other.",
+   "found": "Against usual care, tailored psychotherapy reduced borderline symptom severity by a clinically meaningful amount, {{fact:f-storebo-sev}}; it may also reduce self-harm and suicide-related outcomes and improve functioning, at low certainty. Dialectical behaviour therapy reduced severity and self-harm compared with usual care, at low certainty; no clear differences between therapy types were found.",
+   "cannot": "Adverse effects were unclear because too few trials reported them.",
+   "sourceIds": [
+    "s-storebo-2020"
+   ]
+  },
+  {
+   "id": "ev-dbt-teens",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised trial",
+   "claim": "Dialectical behaviour therapy reduces suicide attempts and self-harm in adolescents at high risk.",
+   "who": "{{fact:f-mcc-n}}.",
+   "did": "Compared six months of dialectical behaviour therapy with individual and group supportive therapy, each with family contact as needed.",
+   "found": "After treatment, dialectical behaviour therapy led to fewer suicide attempts, {{fact:f-mcc-or}}, and less self-harm; more young people completed it. The advantage faded between six and twelve months.",
+   "cannot": "One trial, mostly girls; intensive specialist treatment, not a set of skills used alone.",
+   "sourceIds": [
+    "s-mccauley-2018"
+   ]
+  },
+  {
+   "id": "ev-ipt",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Interpersonal psychotherapy treats depression and may help prevent relapse.",
+   "who": "{{fact:f-ipt-n}}.",
+   "did": "Pooled trials of interpersonal psychotherapy for depression and other mental health problems.",
+   "found": "For acute depression it had a moderate to large effect against control groups, {{fact:f-ipt-g}}, with no significant difference from other therapies or medication; maintenance treatment reduced relapse, and it may help eating and anxiety disorders, probably slightly less than cognitive behavioural therapy for eating disorders.",
+   "cannot": "Most studies had some risk of bias.",
+   "sourceIds": [
+    "s-cuijpers-2016"
+   ]
+  },
+  {
+   "id": "ev-stpp",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Short-term psychodynamic psychotherapy helps adults with depression.",
+   "who": "{{fact:f-dri-n}}.",
+   "did": "Pooled studies of short-term psychodynamic psychotherapy compared with control conditions and other psychotherapies.",
+   "found": "It was more effective than control conditions at the end of treatment, {{fact:f-dri-d}}, and did not differ significantly from other psychotherapies, in analyses large enough to detect a clinically relevant difference.",
+   "cannot": "More high-quality trials are needed, especially comparing it with control conditions over time and with antidepressants.",
+   "sourceIds": [
+    "s-driessen-2015"
+   ]
+  },
+  {
+   "id": "ev-supportive",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Non-directive supportive therapy helps adults with depression.",
+   "who": "{{fact:f-ndst-n}}.",
+   "did": "Pooled trials of supportive therapy without specific techniques, compared with controls, other therapies and medication.",
+   "found": "It helped compared with control groups, {{fact:f-ndst-g}}; it looked somewhat less effective than other therapies, but the gap disappeared when researcher allegiance was taken into account. The authors estimated that much of the improvement in therapy for depression comes from factors shared by all therapies.",
+   "cannot": "The split between shared and specific factors is a model estimate, not a direct measurement.",
+   "sourceIds": [
+    "s-cuijpers-2012"
+   ]
+  },
+  {
+   "id": "ev-alliance",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of correlational studies",
+   "claim": "A stronger working alliance between client and therapist goes with better outcomes.",
+   "who": "{{fact:f-fluck-n}}.",
+   "did": "Pooled studies measuring the alliance and the outcome of therapy.",
+   "found": "The correlation was moderate, {{fact:f-fluck-r}}, and similar across therapy types, countries and internet-based therapy.",
+   "cannot": "Correlational: people who are improving may also rate the alliance more highly, so cause is not shown.",
+   "sourceIds": [
+    "s-fluckiger-2018"
+   ]
+  },
+  {
+   "id": "ev-couples",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Couple therapy helps depression as much as individual therapy.",
+   "who": "{{fact:f-barbato-n}}.",
+   "did": "Compared couple therapy with individual therapy, medication and minimal treatment for depression.",
+   "found": "Against individual psychotherapy there was no clear difference in depression, and couple therapy may improve relationship distress more, especially in distressed couples.",
+   "cannot": "Low or very low quality; mostly white, middle-aged participants with moderate depression; no harm data. Couple therapy is not suitable where there is coercion or abuse.",
+   "sourceIds": [
+    "s-barbato-2018"
+   ]
+  },
+  {
+   "id": "ev-parenting",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Group parenting programmes reduce conduct problems in young children.",
+   "who": "{{fact:f-furlong-n}}.",
+   "did": "Pooled trials of behavioural and cognitive behavioural group parenting programmes against waiting lists or usual care.",
+   "found": "Children's conduct problems fell, {{fact:f-furlong-smd}}, parents' mental health improved and harsh parenting decreased, at modest cost.",
+   "cannot": "Short-term results; long-term effects need more research.",
+   "sourceIds": [
+    "s-furlong-2012"
+   ]
+  },
+  {
+   "id": "ev-mi",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Motivational interviewing reduces substance use.",
+   "who": "{{fact:f-smed-n}}.",
+   "did": "Compared motivational interviewing with no treatment, usual treatment, assessment and feedback, and other active treatments.",
+   "found": "Against no treatment it reduced substance use, most clearly straight after, {{fact:f-smed-post}}, then less over time and not significantly at long follow-up; it did not differ significantly from usual treatment or other active treatments.",
+   "cannot": "Mostly low-quality evidence that further research is likely to change.",
+   "sourceIds": [
+    "s-smedslund-2011"
+   ]
+  },
+  {
+   "id": "ev-cm",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Contingency management improves abstinence and treatment adherence in people receiving medicine for opioid use disorder.",
+   "who": "{{fact:f-bol-n}}.",
+   "did": "Pooled studies in which patients received material incentives for objectively verified behaviour change.",
+   "found": "At the end of treatment it improved all six problems examined, with medium to large effects for stimulant use, {{fact:f-bol-stim}}, smoking, illicit opioid use and medicine adherence.",
+   "cannot": "End-of-treatment outcomes only; durability after incentives stop was not the question here.",
+   "sourceIds": [
+    "s-bolivar-2021"
+   ]
+  },
+  {
+   "id": "ev-format",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Comparison across several reviews",
+   "claim": "Individual therapy always works better than group therapy.",
+   "who": "Trials summarised in three of this module's sources.",
+   "did": "Compared individual and group delivery where reviews reported it.",
+   "found": "In the anxiety review, trials of individual cognitive behavioural therapy showed larger effects than trials of group therapy for social anxiety and PTSD, a comparison across separate studies; the obsessive-compulsive review found no significant difference between individual and group treatment; and England's guideline judged group formats the most cost-effective first steps for less severe depression.",
+   "cannot": "Comparisons across separate trials can be confounded by differences between the trials; randomised head-to-head trials are the stronger test, and the answer depends on the condition and the person.",
+   "sourceIds": [
+    "s-carpenter-2018",
+    "s-ost-2015",
+    "s-nice-depression"
+   ]
+  }
+ ]
+}

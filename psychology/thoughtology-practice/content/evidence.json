@@ -1,0 +1,210 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-er-families",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Strategies that change how a situation is understood help emotions more, on average, than strategies that simply redirect attention.",
+   "who": "{{fact:f-webb12-scope}}.",
+   "did": "Grouped emotion-regulation instructions by type and pooled their effects.",
+   "found": "Changing the meaning had an average effect of {{fact:f-webb12-meaning}}, while redirecting attention averaged {{fact:f-webb12-attention}}, because some attention strategies helped and others harmed.",
+   "cannot": "Mostly short laboratory tasks with films or pictures; everyday life is longer and messier.",
+   "sourceIds": [
+    "s-webb-2012"
+   ]
+  },
+  {
+   "id": "ev-er-strategies",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Distraction helps a little, dwelling on a feeling makes it worse, and trying to push the feeling itself away does not help.",
+   "who": "{{fact:f-webb12-scope}}.",
+   "did": "Compared specific strategies within each family.",
+   "found": "Distraction {{fact:f-webb12-distract}}; concentrating on the feeling {{fact:f-webb12-dwell}}; suppressing the feeling itself {{fact:f-webb12-suppress}}; taking another perspective {{fact:f-webb12-perspective}}.",
+   "cannot": "Effects depended on the emotion, the purpose and the study design.",
+   "sourceIds": [
+    "s-webb-2012"
+   ]
+  },
+  {
+   "id": "ev-ba-controls",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Behavioural activation, scheduling meaningful and rewarding activity, reduces depression more than control conditions.",
+   "who": "{{fact:f-ekers-scope}}.",
+   "did": "Pooled randomised trials comparing behavioural activation with control groups.",
+   "found": "Symptoms after treatment differed by {{fact:f-ekers-control}} in favour of behavioural activation; in the few studies that followed people up for six to nine months the difference was smaller, {{fact:f-ekers-followup}}.",
+   "cannot": "Most trials were of low quality and follow-up was short; delivered by trained therapists.",
+   "sourceIds": [
+    "s-ekers-2014"
+   ]
+  },
+  {
+   "id": "ev-ba-medication",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials with a sensitivity analysis",
+   "claim": "Behavioural activation works better than antidepressant medication.",
+   "who": "Adults with depression in a small subset of trials.",
+   "did": "Pooled the trials that compared behavioural activation directly with medication, then repeated the analysis without the two low-quality trials.",
+   "found": "Across all four trials symptoms differed by {{fact:f-ekers-medication}}; without the two low-quality trials the difference was {{fact:f-ekers-sensitivity}}, no longer statistically significant.",
+   "cannot": "Too few small trials to show either an advantage or equal benefit. It is never a reason to stop, avoid or change medication; that decision belongs with a doctor.",
+   "sourceIds": [
+    "s-ekers-2014"
+   ]
+  },
+  {
+   "id": "ev-intention-gap",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Changing what people intend changes what they do, but by much less than the change in intention.",
+   "who": "{{fact:f-webb06-tests}}.",
+   "did": "Pooled experiments that changed intentions at random and then measured behaviour.",
+   "found": "Intentions changed by {{fact:f-webb06-intent}} but behaviour only by {{fact:f-webb06-behav}}.",
+   "cannot": "A wide mix of behaviours and samples.",
+   "sourceIds": [
+    "s-webb-2006"
+   ]
+  },
+  {
+   "id": "ev-if-then",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Picturing the goal and its main obstacle, then making an if-then plan, helps people reach goals.",
+   "who": "{{fact:f-wang-scope}}.",
+   "did": "Pooled studies of mental contrasting with implementation intentions.",
+   "found": "The average effect on goal attainment was {{fact:f-wang-g}}, larger when a person guided the exercise than when it came from a document.",
+   "cannot": "Some publication bias, so true effects may be smaller; a modest number of studies.",
+   "sourceIds": [
+    "s-wang-2021"
+   ]
+  },
+  {
+   "id": "ev-monitoring",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised experiments",
+   "claim": "Keeping track of progress towards a goal helps people reach it.",
+   "who": "{{fact:f-harkin-scope}}.",
+   "did": "Pooled experiments that randomly helped some people to monitor their progress.",
+   "found": "Monitoring interventions improved goal attainment by {{fact:f-harkin-goal}}; effects were larger when progress was physically recorded or shared with others.",
+   "cannot": "Varied goals and methods; sharing progress is not right for every goal or relationship.",
+   "sourceIds": [
+    "s-harkin-2016"
+   ]
+  },
+  {
+   "id": "ev-problem-solving",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Training in a structured way of solving problems reduces depression compared with no treatment or supportive attention.",
+   "who": "{{fact:f-bell-samples}}.",
+   "did": "Pooled controlled studies of problem-solving therapy.",
+   "found": "It worked better than no treatment and attention controls, did not differ significantly from other therapies and medicines, and worked best when it included a hopeful problem attitude and all four problem-solving steps.",
+   "cannot": "Not differing significantly is not proof of being equally good; older trials.",
+   "sourceIds": [
+    "s-bell-2009"
+   ]
+  },
+  {
+   "id": "ev-tolerance-overdose",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of cohort studies",
+   "claim": "After a period without opioids, tolerance falls, so using a former amount again can be fatal.",
+   "who": "Adults released from prison, across {{fact:f-merrall-scope}}.",
+   "did": "Compared the risk of drug-related death in the first weeks after release with later weeks.",
+   "found": "The risk was {{fact:f-merrall-rr}} in the first two weeks than in weeks three to twelve, and it stayed raised up to at least the fourth week.",
+   "cannot": "Prison release is one setting; the same loss of tolerance follows detoxification, hospital stays and any period of abstinence.",
+   "sourceIds": [
+    "s-merrall-2010",
+    "s-strang-2003"
+   ]
+  },
+  {
+   "id": "ev-alcohol-withdrawal",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Clinical reviews",
+   "claim": "Stopping heavy, regular drinking suddenly can cause alcohol withdrawal, which in severe forms is a medical emergency.",
+   "who": "People with alcohol use disorders seen in hospital and neurology services.",
+   "did": "Reviewed the early signs, severe forms and medical management of alcohol withdrawal.",
+   "found": "Withdrawal follows abrupt stopping of heavy or constant drinking; severe forms include seizures and withdrawal delirium (delirium tremens), and diagnosis and treatment are often delayed until dramatic symptoms appear.",
+   "cannot": "Clinical reviews, not a self-help guide: anyone who drinks heavily every day should get medical advice before stopping.",
+   "sourceIds": [
+    "s-jesse-2017",
+    "s-schuckit-2014"
+   ]
+  },
+  {
+   "id": "ev-relapse",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Setbacks come from several risk factors interacting in a situation, so planning for high-risk moments is part of lasting change.",
+   "who": "Research on relapse after treatment for alcohol and drug problems, and its critics.",
+   "did": "Reviewed the evidence for relapse prevention and proposed a revised, dynamic model.",
+   "found": "Relapse prevention has become a common add-on to treatment for many problems; the authors propose that multiple risk factors and situations interact rather than act one at a time.",
+   "cannot": "Mostly addiction research; a model, with stated limits of its own.",
+   "sourceIds": [
+    "s-witkiewitz-2004"
+   ]
+  }
+ ]
+}

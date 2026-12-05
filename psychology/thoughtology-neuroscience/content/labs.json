@@ -1,0 +1,136 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-brain-claims",
+   "title": "The brain-claims lab",
+   "door": "Follow a family sorting brain headlines into what holds up and what does not.",
+   "lede": "Choose how Harleen responds to each claim. Each choice opens what the evidence says, and why.",
+   "notice": "A learning exercise, not medical advice. Nothing you choose is saved, scored or sent anywhere. Never start, stop or change a medicine without talking to the prescriber.",
+   "scenario": "Fictional example: Harleen's family group chat fills with brain headlines, and her father asks her which ones are true.",
+   "steps": [
+    {
+     "question": "A video says glia outnumber neurons ten to one, so 'most of your brain is idle'. What should Harleen say?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "That's right, we only use a small part of our brains.",
+       "result": "Both parts are myths: the ratio is about one to one, and glia are busy.",
+       "idea": "neurons-and-glia"
+      },
+      {
+       "label": "Careful counts put glia and neurons at similar numbers, and both do necessary work.",
+       "best": true,
+       "result": "Yes. The ten-to-one claim was never supported by careful counts.",
+       "idea": "neurons-and-glia"
+      },
+      {
+       "label": "Nobody knows how many cells there are.",
+       "result": "There are good estimates, with ranges; uncertainty is not total ignorance.",
+       "idea": "neurons-and-glia"
+      }
+     ]
+    },
+    {
+     "question": "A post shows a glowing scan: 'This is the guilt centre of the brain.' What fits the evidence?",
+     "choices": [
+      {
+       "label": "Scans can now read feelings.",
+       "result": "Scans measure blood and oxygen changes in groups; they do not read feelings.",
+       "idea": "brain-networks"
+      },
+      {
+       "label": "It shows where a blood-oxygen signal differed in a group; the same areas do many jobs.",
+       "best": true,
+       "result": "Yes. Imaging shows associations in group averages, not a single centre for a feeling.",
+       "idea": "brain-networks"
+      },
+      {
+       "label": "Scans are useless.",
+       "result": "They are valuable for research when their limits are respected.",
+       "idea": "brain-networks"
+      }
+     ]
+    },
+    {
+     "question": "Her uncle read that the serotonin theory is dead and plans to stop his antidepressant tomorrow. What should she suggest?",
+     "choices": [
+      {
+       "label": "Stop today; the medicine was based on a myth.",
+       "result": "Stopping suddenly can cause withdrawal effects or relapse; benefit in trials is a separate question from the theory.",
+       "idea": "medicines-and-the-brain"
+      },
+      {
+       "label": "Talk to his prescriber before changing anything; benefit and mechanism are separate questions.",
+       "best": true,
+       "result": "Yes. Trials show antidepressants beat placebo on average, whatever the cause of depression turns out to be.",
+       "idea": "medicines-and-the-brain"
+      },
+      {
+       "label": "Double the dose to make up for low serotonin.",
+       "result": "Never change a dose without the prescriber, and low serotonin has not been shown to cause depression.",
+       "idea": "medicines-and-the-brain"
+      }
+     ]
+    },
+    {
+     "question": "A course claims to 'rewire your brain in seven days'. What is the honest view?",
+     "choices": [
+      {
+       "label": "Brains are fixed after childhood, so it's impossible.",
+       "result": "Adult synapses keep changing; the problem is the promise, not the idea of change.",
+       "idea": "synaptic-plasticity"
+      },
+      {
+       "label": "Brains do change with practice, but lasting change takes repetition and time, and claims need trials.",
+       "best": true,
+       "result": "Yes. Plasticity is real throughout life; 'rewiring' in days is a sales claim.",
+       "idea": "synaptic-plasticity"
+      },
+      {
+       "label": "Any course that mentions neurons must be scientific.",
+       "result": "Scientific words are not evidence.",
+       "idea": "synaptic-plasticity"
+      }
+     ]
+    },
+    {
+     "question": "Her father asks whether science has explained where thoughts and consciousness come from. What fits?",
+     "choices": [
+      {
+       "label": "Yes, it's all solved.",
+       "result": "No theory of consciousness is accepted, and how a particular thought arises is unknown.",
+       "idea": "consciousness"
+      },
+      {
+       "label": "Science knows a lot about the brain activity involved, but not how experience arises; that question is open.",
+       "best": true,
+       "result": "Yes. A major preregistered test challenged both leading theories.",
+       "idea": "consciousness"
+      },
+      {
+       "label": "If science can't explain it, any claim is as good as another.",
+       "result": "Unsolved does not mean every claim is equally supported.",
+       "idea": "where-thoughts-come-from"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Glia and neurons are about equal in number, and both do necessary work.",
+    "Brain scans show group patterns, not feelings or verdicts on one person.",
+    "Never change a medicine without the prescriber; mechanism, benefit and cause are separate questions.",
+    "Brains change with practice throughout life, but not in days.",
+    "Consciousness and the origin of thoughts remain open questions."
+   ],
+   "ideas": [
+    "neurons-and-glia",
+    "brain-networks",
+    "medicines-and-the-brain",
+    "synaptic-plasticity",
+    "consciousness"
+   ]
+  }
+ ]
+}

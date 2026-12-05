@@ -1,0 +1,238 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-life-story",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal study",
+   "claim": "When people's stories about themselves grow more agentic, their mental health tends to improve afterwards.",
+   "who": "{{fact:f-adler-n}} in psychotherapy, writing {{fact:f-adler-narr}}.",
+   "did": "Coded each story for agency (being able to act and influence life) and coherence, and tracked mental health.",
+   "found": "Agency increased over therapy, increases in agency went with better mental health, and the changes in agency came before the improvements.",
+   "cannot": "One small study in therapy; timing suggests but does not prove cause.",
+   "sourceIds": [
+    "s-adler-2012"
+   ]
+  },
+  {
+   "id": "ev-identity-ongoing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Identity keeps developing well into adulthood, and it can move backwards as well as forwards.",
+   "who": "{{fact:f-kroger-k}}.",
+   "did": "Pooled longitudinal and cross-sectional studies of identity status.",
+   "found": "In longitudinal studies, the shares moving forward, backward and staying the same were {{fact:f-kroger-change}}; many young adults had not settled their identity.",
+   "cannot": "Identity statuses are researchers' categories; most samples were Western students.",
+   "sourceIds": [
+    "s-kroger-2010"
+   ]
+  },
+  {
+   "id": "ev-costly-pursuit",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Theoretical review",
+   "claim": "Chasing self-esteem, by needing to prove your worth, carries costs that often outweigh its short-term boost.",
+   "who": "Research on self-esteem and self-worth reinterpreted.",
+   "did": "Proposed that how people pursue self-esteem matters more than its level, and reviewed the evidence.",
+   "found": "Where self-worth is invested, people try to validate themselves and respond to threats in ways that undermine learning, relationships, autonomy and self-control, and over time health.",
+   "cannot": "A theoretical review; much supporting evidence is correlational.",
+   "sourceIds": [
+    "s-crocker-2004"
+   ]
+  },
+  {
+   "id": "ev-se-benefits",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "High self-esteem mainly brings initiative and pleasant feelings; it does not reliably cause better performance or relationships.",
+   "who": "Studies of self-esteem and objective outcomes.",
+   "did": "Reviewed whether self-esteem causes better performance, relationships, health or happiness.",
+   "found": "Self-esteem followed good performance more than it caused it; people high in self-esteem believed their relationships were better, but objective measures mostly disagreed; boosting self-esteem was not shown to cause benefits. It did help people persist after failure and was strongly linked with happiness.",
+   "cannot": "A review from the early two-thousands; later work has added nuance.",
+   "sourceIds": [
+    "s-baumeister-2003"
+   ]
+  },
+  {
+   "id": "ev-se-vulnerability",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of longitudinal studies",
+   "claim": "Low self-esteem predicts later depression more than depression predicts later low self-esteem.",
+   "who": "{{fact:f-sow-k}}.",
+   "did": "Pooled studies measuring self-esteem and symptoms repeatedly over time.",
+   "found": "For depression, the effects were {{fact:f-sow-dep}}; for anxiety they were roughly balanced, {{fact:f-sow-anx}}. Age and gender did not change the pattern.",
+   "cannot": "Observational and small effects; whether raising self-esteem prevents depression is untested here.",
+   "sourceIds": [
+    "s-sowislo-2013"
+   ]
+  },
+  {
+   "id": "ev-spotlight",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Experiments",
+   "claim": "People overestimate how much others notice their appearance and actions.",
+   "who": "Students in five studies.",
+   "did": "Asked people wearing an embarrassing or flattering T-shirt, or speaking in a group, to estimate how much others noticed.",
+   "found": "People consistently overestimated how many noticed and how prominent their comments were, apparently because they start from their own vivid experience and adjust too little.",
+   "cannot": "Five studies in one article, mostly with students.",
+   "sourceIds": [
+    "s-gilovich-2000"
+   ]
+  },
+  {
+   "id": "ev-bta",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Most people rate themselves as better than the average person on many qualities.",
+   "who": "{{fact:f-zell-n}}.",
+   "did": "Pooled studies comparing self-ratings with ratings of the average peer.",
+   "found": "The effect was robust, {{fact:f-zell-d}}, larger for personality than abilities, and linked with self-esteem, {{fact:f-zell-se}}.",
+   "cannot": "Larger in individualistic cultures; some subsets may be affected by publication bias.",
+   "sourceIds": [
+    "s-zell-2020"
+   ]
+  },
+  {
+   "id": "ev-comparison-online",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Comparing yourself with people who seem better off online goes with poorer wellbeing.",
+   "who": "{{fact:f-lei-n}}.",
+   "did": "Pooled studies measuring upward comparison on social media and psychological outcomes.",
+   "found": "The average link was {{fact:f-lei-r}}, strongest for feelings such as envy and embarrassment, {{fact:f-lei-emo}}, and also present for anxiety, depression and lower self-esteem.",
+   "cannot": "Correlational; people who already feel low may compare more.",
+   "sourceIds": [
+    "s-lei-2026"
+   ]
+  },
+  {
+   "id": "ev-narc-epidemic",
+   "category": "contested",
+   "kind": "science",
+   "inference": "association",
+   "design": "Cohort comparison",
+   "claim": "Each new generation of young people is more narcissistic than the last.",
+   "who": "{{fact:f-wetzel-n}}.",
+   "did": "Compared narcissism scores across three decades, correcting for questionnaire items whose meaning had changed.",
+   "found": "Narcissism fell slightly, {{fact:f-wetzel-d}}, with drops in leadership, vanity and entitlement, contradicting the claimed epidemic.",
+   "cannot": "Earlier studies reported increases; this study covers American university students only.",
+   "sourceIds": [
+    "s-wetzel-2017"
+   ]
+  },
+  {
+   "id": "ev-narc-two-faces",
+   "category": "supported",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Narcissism can look grandiose or vulnerable, and mixing the two causes confusion.",
+   "who": "Research on narcissism and narcissistic personality disorder.",
+   "did": "Reviewed debates about what narcissism is and how to study it.",
+   "found": "Grandiose presentations are overtly immodest, entitled and domineering; vulnerable presentations are self-centred but distrustful, anxious and withdrawn. Trait-based models help clarify the debate.",
+   "cannot": "Researchers still disagree about the core of narcissism.",
+   "sourceIds": [
+    "s-miller-2017"
+   ]
+  },
+  {
+   "id": "ev-wounded-pride",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Aggression after an insult is linked with narcissism rather than with low or high self-esteem as such.",
+   "who": "Studies of self-esteem, narcissism and aggression.",
+   "did": "Reviewed whether self-esteem causes violence.",
+   "found": "Neither high nor low self-esteem directly caused violence, but narcissism led to more aggression in retaliation for wounded pride.",
+   "cannot": "Part of a broad review; aggression has many causes.",
+   "sourceIds": [
+    "s-baumeister-2003"
+   ]
+  },
+  {
+   "id": "ev-groups-retirement",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal cohort study",
+   "claim": "Keeping group memberships through retirement goes with better quality of life and lower risk of death.",
+   "who": "{{fact:f-steffens-n}}.",
+   "did": "Followed retirees for six years, comparing those who kept or lost group memberships.",
+   "found": "Among retirees with two group memberships, the risk of death was {{fact:f-steffens-risk}} for those who kept both, lost one or lost both; each lost group went with lower quality of life. The pattern was specific to people who retired.",
+   "cannot": "Observational: healthier people may keep more groups.",
+   "sourceIds": [
+    "s-steffens-2016"
+   ]
+  },
+  {
+   "id": "ev-affirmation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Reflecting on your important values before hearing threatening health information makes people a little less defensive and more likely to act.",
+   "who": "{{fact:f-epton-k}}.",
+   "did": "Pooled experiments that had people affirm their values, qualities or relationships before a health message.",
+   "found": "Self-affirmation increased message acceptance, {{fact:f-epton-acc}}, intentions, {{fact:f-epton-int}}, and later behaviour, {{fact:f-epton-beh}}.",
+   "cannot": "Small effects, though similar to other health interventions.",
+   "sourceIds": [
+    "s-epton-2015"
+   ]
+  }
+ ]
+}

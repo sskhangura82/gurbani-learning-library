@@ -1,0 +1,1264 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the twelve ideas connect",
+   "caption": "Tap a box to open its page. Left: cells and signals. Middle: circuits and networks. Right: memory, medicines and mind.",
+   "nodes": [
+    {
+     "id": "neurons-and-glia",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Neurons and glia",
+     "link": "neurons-and-glia",
+     "strong": true
+    },
+    {
+     "id": "brain-map",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "A map of the brain",
+     "link": "brain-map",
+     "strong": true
+    },
+    {
+     "id": "memory-systems",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Memory systems",
+     "link": "memory-systems",
+     "strong": true
+    },
+    {
+     "id": "membrane-and-spikes",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "The spike",
+     "link": "membrane-and-spikes"
+    },
+    {
+     "id": "selection-loops",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Basal ganglia loops",
+     "link": "selection-loops"
+    },
+    {
+     "id": "where-thoughts-come-from",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Where thoughts come from",
+     "link": "where-thoughts-come-from"
+    },
+    {
+     "id": "synapses",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Synapses",
+     "link": "synapses"
+    },
+    {
+     "id": "brain-networks",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Networks and scans",
+     "link": "brain-networks"
+    },
+    {
+     "id": "consciousness",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Consciousness",
+     "link": "consciousness"
+    },
+    {
+     "id": "transmitters-and-receptors",
+     "x": 6,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Transmitters and receptors",
+     "link": "transmitters-and-receptors"
+    },
+    {
+     "id": "synaptic-plasticity",
+     "x": 126,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Plasticity",
+     "link": "synaptic-plasticity"
+    },
+    {
+     "id": "medicines-and-the-brain",
+     "x": 246,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Medicines and the brain",
+     "link": "medicines-and-the-brain"
+    }
+   ],
+   "edges": [
+    {
+     "from": "neurons-and-glia",
+     "to": "membrane-and-spikes",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "neurons-and-glia",
+      "learn-first",
+      "membrane-and-spikes"
+     ]
+    },
+    {
+     "from": "membrane-and-spikes",
+     "to": "synapses",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "membrane-and-spikes",
+      "learn-first",
+      "synapses"
+     ]
+    },
+    {
+     "from": "synapses",
+     "to": "transmitters-and-receptors",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "synapses",
+      "learn-first",
+      "transmitters-and-receptors"
+     ]
+    },
+    {
+     "from": "brain-map",
+     "to": "selection-loops",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "brain-map",
+      "learn-first",
+      "selection-loops"
+     ]
+    },
+    {
+     "from": "selection-loops",
+     "to": "brain-networks",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "selection-loops",
+      "distinct-from",
+      "brain-networks"
+     ]
+    },
+    {
+     "from": "memory-systems",
+     "to": "where-thoughts-come-from",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "memory-systems",
+      "learn-first",
+      "where-thoughts-come-from"
+     ]
+    },
+    {
+     "from": "where-thoughts-come-from",
+     "to": "consciousness",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "where-thoughts-come-from",
+      "learn-first",
+      "consciousness"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, cells and signals: neurons and glia come before the spike, which comes before synapses, which come before transmitters and receptors.",
+    "Middle column, circuits and networks: the map of the brain comes before the basal ganglia loops, which are distinct from large-scale networks; plasticity sits below.",
+    "Right column, memory and mind: memory systems come before where thoughts come from, which comes before consciousness; medicines and the brain sits below."
+   ],
+   "honesty": "A teaching map of how the pages relate. Further links between columns are listed on each page."
+  },
+  {
+   "id": "d-neuro-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies, reviews and textbook chapters cited on these pages.",
+   "events": [
+    {
+     "year": "1997",
+     "sourceId": "s-schultz-1997",
+     "title": "Dopamine and prediction",
+     "text": "Wolfram Schultz and colleagues link dopamine firing to reward prediction errors."
+    },
+    {
+     "year": "2001",
+     "sourceId": "s-raichle-2001",
+     "title": "A default mode",
+     "text": "Marcus Raichle and colleagues propose an organised baseline of brain function."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-malenka-2004",
+     "title": "Plasticity reviewed",
+     "text": "Robert Malenka and Mark Bear review long-term potentiation and depression."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-seeley-2007",
+     "title": "Salience and control",
+     "text": "William Seeley and colleagues separate two networks at rest."
+    },
+    {
+     "year": "2008",
+     "sourceId": "s-logothetis-2008",
+     "title": "Limits of brain scans",
+     "text": "Nikos Logothetis sets out what fMRI can and cannot show."
+    },
+    {
+     "year": "2009",
+     "sourceId": "s-azevedo-2009",
+     "title": "Counting the brain's cells",
+     "text": "Frederico Azevedo and colleagues count neurons and other cells."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-diekelmann-2010",
+     "title": "Sleep and memory",
+     "text": "Susanne Diekelmann and Jan Born review how sleep consolidates memory."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-killingsworth-2010",
+     "title": "A wandering mind",
+     "text": "Matthew Killingsworth and Daniel Gilbert sample thoughts in daily life."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-squire-2011",
+     "title": "Memory since H.M.",
+     "text": "Larry Squire and John Wixted review memory systems."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-petanjek-2011",
+     "title": "Long prefrontal remodelling",
+     "text": "Zdravko Petanjek and colleagues count synaptic spines across life."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-menon-2011",
+     "title": "A triple network model",
+     "text": "Vinod Menon proposes a network account of psychopathology."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-eklund-2016",
+     "title": "Cluster failure",
+     "text": "Anders Eklund and colleagues expose inflated false positives in imaging statistics."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-vonbartheld-2016",
+     "title": "The glia myth",
+     "text": "Christopher von Bartheld and colleagues review a century and a half of cell counts."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-christoff-2016",
+     "title": "Spontaneous thought",
+     "text": "Kalina Christoff and colleagues propose a dynamic framework for mind-wandering."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-cipriani-2018",
+     "title": "Antidepressants compared",
+     "text": "Andrea Cipriani and colleagues pool trials of twenty-one antidepressants."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-seth-2022",
+     "title": "Theories of consciousness",
+     "text": "Anil Seth and Tim Bayne compare the leading theories."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-moncrieff-2022",
+     "title": "The serotonin theory",
+     "text": "Joanna Moncrieff and colleagues review evidence on serotonin and depression."
+    },
+    {
+     "year": "2025",
+     "sourceId": "s-cogitate-2025",
+     "title": "Theories put to the test",
+     "text": "The Cogitate Consortium challenges both leading theories of consciousness."
+    },
+    {
+     "year": "2026",
+     "sourceId": "s-nso-cells",
+     "title": "Textbook revised",
+     "text": "Neuroscience Online's chapter on cell types is revised."
+    }
+   ],
+   "twin": [
+    "Studies, reviews and textbook chapters from dopamine and prediction in 1997, through the default mode, plasticity, salience and control networks, the limits of brain scans, cell counts, sleep and memory, mind-wandering, memory systems, prefrontal remodelling, the triple network model, imaging statistics, the glia myth, spontaneous thought, antidepressant trials, theories of consciousness and the serotonin review, to the 2025 test of two theories of consciousness and a 2026 textbook revision."
+   ],
+   "honesty": "A selection of works cited on these pages, not a history of neuroscience."
+  },
+  {
+   "id": "d-cell-types",
+   "type": "classification",
+   "title": "Cells of the nervous system",
+   "caption": "Two broad families, each with several kinds.",
+   "root": {
+    "label": "Cells of the nervous system",
+    "children": [
+     {
+      "label": "Neurons",
+      "note": "carry signals",
+      "children": [
+       {
+        "label": "Multipolar",
+        "note": "the most common, many dendrites"
+       },
+       {
+        "label": "Bipolar",
+        "note": "one dendrite and one axon"
+       },
+       {
+        "label": "Unipolar",
+        "note": "a single process"
+       },
+       {
+        "label": "Named shapes",
+        "note": "such as pyramidal and Purkinje cells"
+       }
+      ]
+     },
+     {
+      "label": "Glia",
+      "note": "support, insulate and clean up",
+      "children": [
+       {
+        "label": "Astrocytes",
+        "note": "balance ions, clear transmitters, respond to injury"
+       },
+       {
+        "label": "Oligodendrocytes",
+        "note": "myelin in the brain and spinal cord"
+       },
+       {
+        "label": "Schwann cells",
+        "note": "myelin in peripheral nerves"
+       },
+       {
+        "label": "Microglia",
+        "note": "clear debris, immune roles"
+       },
+       {
+        "label": "Ependymal cells",
+        "note": "line the fluid spaces"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree of the cells of the nervous system. Neurons carry signals and include multipolar, bipolar and unipolar types and named shapes such as pyramidal and Purkinje cells. Glia support, insulate and clean up: astrocytes balance ions and clear transmitters, oligodendrocytes make myelin in the brain and spinal cord, Schwann cells make it in peripheral nerves, microglia clear debris, and ependymal cells line the fluid spaces."
+   ],
+   "honesty": "Original summary of a textbook chapter; real cell types are more varied."
+  },
+  {
+   "id": "d-levels",
+   "type": "layers",
+   "title": "Levels of explanation, small to large",
+   "caption": "Each level needs the ones below and adds something new.",
+   "layers": [
+    {
+     "label": "Molecules",
+     "examples": "Ion channels, receptors, transporters, enzymes."
+    },
+    {
+     "label": "Synapses",
+     "examples": "Release, binding, clearance, plasticity."
+    },
+    {
+     "label": "Neurons and glia",
+     "examples": "Adding up inputs, firing, insulating, cleaning."
+    },
+    {
+     "label": "Circuits",
+     "examples": "Loops through the basal ganglia, hippocampal circuits."
+    },
+    {
+     "label": "Networks",
+     "examples": "Default mode, salience and control patterns across the brain."
+    },
+    {
+     "label": "Behaviour and experience",
+     "examples": "Habits, memories, thoughts, feelings."
+    }
+   ],
+   "twin": [
+    "Six levels from small to large: molecules such as channels and receptors; synapses; neurons and glia; circuits such as basal ganglia loops; large-scale networks; and behaviour and experience."
+   ],
+   "honesty": "A teaching ladder. Explanations at one level rarely translate simply to another."
+  },
+  {
+   "id": "d-spike-curve",
+   "type": "curve",
+   "title": "The shape of a spike",
+   "caption": "A teaching picture without a scale; textbook values are on the page.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       18
+      ],
+      [
+       18,
+       18
+      ],
+      [
+       26,
+       22
+      ],
+      [
+       32,
+       32
+      ],
+      [
+       39,
+       66
+      ],
+      [
+       46,
+       92
+      ],
+      [
+       52,
+       68
+      ],
+      [
+       60,
+       26
+      ],
+      [
+       68,
+       8
+      ],
+      [
+       78,
+       10
+      ],
+      [
+       90,
+       16
+      ],
+      [
+       100,
+       18
+      ]
+     ],
+     "yLabel": "Voltage inside the cell",
+     "xLabel": "Time, about a few thousandths of a second",
+     "zones": [
+      {
+       "from": 0,
+       "to": 30,
+       "tone": "plain",
+       "label": "Rest, then threshold",
+       "note": "Inputs push it up"
+      },
+      {
+       "from": 30,
+       "to": 49,
+       "tone": "high",
+       "label": "Rising",
+       "note": "Sodium in"
+      },
+      {
+       "from": 49,
+       "to": 69,
+       "tone": "low",
+       "label": "Falling",
+       "note": "Potassium out"
+      },
+      {
+       "from": 69,
+       "to": 100,
+       "tone": "ok",
+       "label": "Undershoot, recovery",
+       "note": "Back to rest"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve of voltage inside a neuron over a few thousandths of a second. It sits at rest until inputs push it to threshold; it rises steeply as sodium rushes in, to {{fact:f-peak}}; it falls as potassium flows out; it briefly undershoots below rest; then it returns to rest at {{fact:f-rest}}."
+   ],
+   "honesty": "A teaching picture drawn for this library from textbook physiology; shapes and timings differ between neurons."
+  },
+  {
+   "id": "d-ion-table",
+   "type": "comparison",
+   "title": "The two main ions in a spike",
+   "caption": "Textbook example values.",
+   "rowHead": "",
+   "columns": [
+    "Sodium",
+    "Potassium"
+   ],
+   "rows": [
+    {
+     "label": "Where it is concentrated",
+     "cells": [
+      "Outside the cell",
+      "Inside the cell"
+     ]
+    },
+    {
+     "label": "Equilibrium potential",
+     "cells": [
+      "{{fact:f-ena}}",
+      "{{fact:f-ek}}"
+     ]
+    },
+    {
+     "label": "Channels open",
+     "cells": [
+      "Quickly, then inactivate",
+      "More slowly"
+     ]
+    },
+    {
+     "label": "Role in the spike",
+     "cells": [
+      "Rising phase",
+      "Falling phase and undershoot"
+     ]
+    }
+   ],
+   "twin": [
+    "Sodium is concentrated outside the cell, has an equilibrium potential of {{fact:f-ena}}, its channels open quickly and then inactivate, and it drives the rising phase.",
+    "Potassium is concentrated inside, has an equilibrium potential of {{fact:f-ek}}, its channels open more slowly, and it drives the falling phase and undershoot."
+   ],
+   "honesty": "Original table from textbook physiology."
+  },
+  {
+   "id": "d-synapse-steps",
+   "type": "process",
+   "title": "Chemical transmission, step by step",
+   "caption": "At a typical chemical synapse.",
+   "steps": [
+    {
+     "label": "Spike arrives",
+     "note": "At the terminal"
+    },
+    {
+     "label": "Calcium enters",
+     "note": "Through voltage-gated channels"
+    },
+    {
+     "label": "Vesicles release transmitter",
+     "note": "Into the narrow gap"
+    },
+    {
+     "label": "Transmitter binds receptors",
+     "note": "Opening channels or starting signalling inside"
+    },
+    {
+     "label": "The next cell adds it up",
+     "note": "With thousands of other inputs"
+    },
+    {
+     "label": "Transmitter is cleared",
+     "note": "By transporters, enzymes or glia"
+    }
+   ],
+   "twin": [
+    "A spike arrives at the terminal; calcium enters; vesicles release transmitter into the gap; transmitter binds receptors that open channels or start signalling inside the next cell; that cell adds this input to thousands of others; and the transmitter is cleared by transporters, enzymes or glia."
+   ],
+   "honesty": "Original teaching picture based on textbook physiology."
+  },
+  {
+   "id": "d-receptor-compare",
+   "type": "comparison",
+   "title": "Fast and slow receptors",
+   "caption": "Two ways a transmitter can act.",
+   "rowHead": "",
+   "columns": [
+    "Ionotropic",
+    "Metabotropic"
+   ],
+   "rows": [
+    {
+     "label": "What it is",
+     "cells": [
+      "A channel that opens when transmitter binds",
+      "A receptor coupled to G proteins"
+     ]
+    },
+    {
+     "label": "Speed",
+     "cells": [
+      "Milliseconds",
+      "Slower, longer-lasting"
+     ]
+    },
+    {
+     "label": "What it changes",
+     "cells": [
+      "Ions crossing the membrane",
+      "Second messengers, channels and even genes"
+     ]
+    },
+    {
+     "label": "Examples",
+     "cells": [
+      "AMPA, NMDA, GABA-A, 5-HT3",
+      "Most dopamine, serotonin and noradrenaline receptors, GABA-B"
+     ]
+    }
+   ],
+   "twin": [
+    "Ionotropic receptors are channels that open when transmitter binds, act in milliseconds and change which ions cross the membrane; examples are AMPA, NMDA, GABA-A and 5-HT3 receptors.",
+    "Metabotropic receptors are coupled to G proteins, act more slowly and for longer, and change second messengers, channels and even genes; most dopamine, serotonin and noradrenaline receptors and GABA-B are examples."
+   ],
+   "honesty": "Original table based on textbook chapters."
+  },
+  {
+   "id": "d-transmitter-families",
+   "type": "classification",
+   "title": "Families of chemical messengers",
+   "caption": "As grouped in the textbook, with later atlas pages for each.",
+   "root": {
+    "label": "Chemical messengers",
+    "children": [
+     {
+      "label": "Amino acids",
+      "note": "glutamate excites; GABA and glycine inhibit"
+     },
+     {
+      "label": "Monoamines",
+      "note": "dopamine, noradrenaline, serotonin, histamine"
+     },
+     {
+      "label": "Acetylcholine",
+      "note": "muscles, attention, autonomic nerves"
+     },
+     {
+      "label": "Peptides",
+      "note": "such as endorphins, acting more slowly"
+     }
+    ]
+   },
+   "twin": [
+    "Four families of chemical messengers: amino acids, where glutamate excites and GABA and glycine inhibit; monoamines, dopamine, noradrenaline, serotonin and histamine; acetylcholine, for muscles, attention and autonomic nerves; and peptides such as endorphins, acting more slowly."
+   ],
+   "honesty": "Grouping from a textbook chapter; other messengers, such as endocannabinoids and gases, exist."
+  },
+  {
+   "id": "d-brain-parts",
+   "type": "classification",
+   "title": "Parts of the nervous system",
+   "caption": "From the whole system to the main brain parts.",
+   "root": {
+    "label": "Nervous system",
+    "children": [
+     {
+      "label": "Central",
+      "note": "brain and spinal cord",
+      "children": [
+       {
+        "label": "Cerebral hemispheres",
+        "note": "frontal, parietal, temporal, occipital lobes, insula and limbic areas"
+       },
+       {
+        "label": "Deep structures",
+        "note": "basal ganglia, hippocampus, amygdala"
+       },
+       {
+        "label": "Diencephalon",
+        "note": "thalamus and hypothalamus"
+       },
+       {
+        "label": "Brainstem",
+        "note": "midbrain, pons, medulla"
+       },
+       {
+        "label": "Cerebellum",
+        "note": "behind the brainstem"
+       }
+      ]
+     },
+     {
+      "label": "Peripheral",
+      "note": "nerves outside the brain and cord",
+      "children": [
+       {
+        "label": "Cranial and spinal nerves",
+        "note": "sensation and movement"
+       },
+       {
+        "label": "Autonomic",
+        "note": "sympathetic, parasympathetic and gut branches"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree of the nervous system. The central part is the brain and spinal cord: cerebral hemispheres with frontal, parietal, temporal and occipital lobes, insula and limbic areas; deep structures such as the basal ganglia, hippocampus and amygdala; the diencephalon with thalamus and hypothalamus; the brainstem's midbrain, pons and medulla; and the cerebellum. The peripheral part has cranial and spinal nerves, and the autonomic system with sympathetic, parasympathetic and gut branches."
+   ],
+   "honesty": "Original summary of textbook anatomy; a map in words, not a drawing."
+  },
+  {
+   "id": "d-bg-loop",
+   "type": "loop",
+   "title": "The cortex, basal ganglia and thalamus loop",
+   "caption": "The plus sign marks where the loop returns to the cortex.",
+   "nodes": [
+    {
+     "label": "Cortex",
+     "note": "Proposes actions and thoughts"
+    },
+    {
+     "label": "Striatum",
+     "note": "Receives cortical input"
+    },
+    {
+     "label": "Output nuclei",
+     "note": "Internal pallidum and nigra"
+    },
+    {
+     "label": "Thalamus",
+     "note": "Released or braked"
+    },
+    {
+     "label": "Cortex again",
+     "note": "The selected activity is boosted"
+    }
+   ],
+   "signals": [
+    "excites",
+    "inhibits",
+    "inhibits",
+    "excites"
+   ],
+   "feedback": {
+    "fromSignal": 3,
+    "targets": [
+     0
+    ],
+    "label": "The loop closes",
+    "sign": "+"
+   },
+   "twin": [
+    "The cortex excites the striatum, which inhibits the output nuclei of the basal ganglia, which inhibit the thalamus, which excites the cortex and closes the loop. Inhibiting an inhibitor releases the thalamus, which is how the direct pathway boosts a selected action."
+   ],
+   "honesty": "Original simplification of the textbook circuit; the indirect pathway and dopamine's effects are in the table below."
+  },
+  {
+   "id": "d-pathways-compare",
+   "type": "comparison",
+   "title": "Direct and indirect pathways",
+   "caption": "And what dopamine does to each.",
+   "rowHead": "",
+   "columns": [
+    "Direct pathway",
+    "Indirect pathway"
+   ],
+   "rows": [
+    {
+     "label": "Route",
+     "cells": [
+      "Striatum to output nuclei",
+      "Striatum through external pallidum and subthalamic nucleus"
+     ]
+    },
+    {
+     "label": "Effect on thalamus",
+     "cells": [
+      "Releases it",
+      "Brakes it harder"
+     ]
+    },
+    {
+     "label": "Effect on chosen activity",
+     "cells": [
+      "Boosts it",
+      "Suppresses competitors"
+     ]
+    },
+    {
+     "label": "Dopamine",
+     "cells": [
+      "Excites, through D1 receptors",
+      "Inhibits, through D2 receptors"
+     ]
+    },
+    {
+     "label": "When it fails",
+     "cells": [
+      "Huntington's disease tilts towards it",
+      "Parkinson's disease tilts towards it"
+     ]
+    }
+   ],
+   "twin": [
+    "The direct pathway runs from the striatum to the output nuclei, releases the thalamus and boosts the chosen activity; dopamine excites it through D1 receptors; Huntington's disease tilts the balance towards it.",
+    "The indirect pathway runs through the external pallidum and subthalamic nucleus, brakes the thalamus harder and suppresses competitors; dopamine inhibits it through D2 receptors; Parkinson's disease tilts the balance towards it."
+   ],
+   "honesty": "Original table based on a textbook chapter; researchers continue to refine the two-pathway model."
+  },
+  {
+   "id": "d-networks-compare",
+   "type": "comparison",
+   "title": "Three large-scale networks",
+   "caption": "Patterns of activity that move together.",
+   "rowHead": "",
+   "columns": [
+    "Default mode",
+    "Salience",
+    "Executive control"
+   ],
+   "rows": [
+    {
+     "label": "Key areas",
+     "cells": [
+      "Medial frontal and parietal areas",
+      "Anterior cingulate, frontal insula",
+      "Dorsolateral frontal, parietal"
+     ]
+    },
+    {
+     "label": "Often more active",
+     "cells": [
+      "Remembering, imagining, inward thought",
+      "Noticing what matters now",
+      "Focused, effortful tasks"
+     ]
+    },
+    {
+     "label": "Found by",
+     "cells": [
+      "Activity that drops during tasks",
+      "Activity at rest moving together",
+      "Activity at rest moving together"
+     ]
+    },
+    {
+     "label": "Caution",
+     "cells": [
+      "Not 'idle'",
+      "A pattern, not an organ",
+      "Works with the others"
+     ]
+    }
+   ],
+   "twin": [
+    "The default mode network, in medial frontal and parietal areas, is often more active in remembering, imagining and inward thought; it was found by activity that drops during tasks, and it is not idle.",
+    "The salience network, in the anterior cingulate and frontal insula, is linked to noticing what matters now.",
+    "The executive-control network, in dorsolateral frontal and parietal cortex, is linked to focused, effortful tasks. Both were separated by which areas' activity at rest moves together."
+   ],
+   "honesty": "Original summary of imaging studies; network names and borders vary between research groups."
+  },
+  {
+   "id": "d-scan-steps",
+   "type": "process",
+   "title": "From scanner to headline",
+   "caption": "Where a brain-scan finding can go wrong.",
+   "steps": [
+    {
+     "label": "Blood and oxygen change",
+     "note": "Linked to neural activity, indirectly"
+    },
+    {
+     "label": "Statistics find differences",
+     "note": "Settings can inflate false positives"
+    },
+    {
+     "label": "Group averages",
+     "note": "Overlap between people is large"
+    },
+    {
+     "label": "Interpretation",
+     "note": "Association, not cause"
+    },
+    {
+     "label": "Headline",
+     "note": "Often claims more than the study"
+    }
+   ],
+   "twin": [
+    "Blood and oxygen change, linked indirectly to neural activity; statistics find differences, where some settings inflate false positives; results are group averages with large overlap between people; interpretation should be association, not cause; and the headline often claims more than the study."
+   ],
+   "honesty": "Original teaching picture drawing on methodological reviews."
+  },
+  {
+   "id": "d-ltp-steps",
+   "type": "process",
+   "title": "How a synapse is thought to strengthen",
+   "caption": "The classic hippocampal example, mostly from animal experiments.",
+   "steps": [
+    {
+     "label": "Weak input",
+     "note": "Only AMPA receptors respond; magnesium blocks NMDA"
+    },
+    {
+     "label": "Strong, coincident input",
+     "note": "The receiving cell depolarises"
+    },
+    {
+     "label": "Magnesium leaves",
+     "note": "NMDA channels open; calcium enters"
+    },
+    {
+     "label": "Enzymes activate",
+     "note": "Kinases are switched on"
+    },
+    {
+     "label": "More AMPA receptors",
+     "note": "The same input now gives a bigger response"
+    }
+   ],
+   "twin": [
+    "With weak input only AMPA receptors respond, because magnesium blocks NMDA receptors. Strong, coincident input depolarises the receiving cell, magnesium leaves, NMDA channels open and calcium enters, enzymes are activated, and more AMPA receptors are inserted, so the same input now gives a bigger response."
+   ],
+   "honesty": "Original teaching picture of a textbook mechanism; other forms of plasticity work differently."
+  },
+  {
+   "id": "d-spine-curve",
+   "type": "curve",
+   "title": "Synaptic spines in prefrontal cortex across life",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       30
+      ],
+      [
+       8,
+       70
+      ],
+      [
+       16,
+       90
+      ],
+      [
+       26,
+       88
+      ],
+      [
+       36,
+       70
+      ],
+      [
+       48,
+       50
+      ],
+      [
+       60,
+       40
+      ],
+      [
+       80,
+       38
+      ],
+      [
+       100,
+       36
+      ]
+     ],
+     "yLabel": "Spine density",
+     "xLabel": "Age, from birth to old age",
+     "zones": [
+      {
+       "from": 0,
+       "to": 28,
+       "tone": "high",
+       "label": "Childhood",
+       "note": "Two to three times adult levels"
+      },
+      {
+       "from": 28,
+       "to": 58,
+       "tone": "low",
+       "label": "Puberty to late twenties",
+       "note": "Pruning and remodelling"
+      },
+      {
+       "from": 58,
+       "to": 100,
+       "tone": "ok",
+       "label": "Adulthood",
+       "note": "Stable"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve of synaptic spine density in prefrontal cortex across life. It rises in childhood to two to three times adult levels, falls from puberty through the late twenties as spines are pruned and remodelled, and is stable in adulthood."
+   ],
+   "honesty": "A teaching picture of a post-mortem study of people aged {{fact:f-petanjek-age}}; different people at different ages, not one person over time."
+  },
+  {
+   "id": "d-memory-systems",
+   "type": "classification",
+   "title": "Memory systems",
+   "caption": "Different kinds of memory lean on different structures.",
+   "root": {
+    "label": "Long-term memory",
+    "children": [
+     {
+      "label": "Declarative",
+      "note": "facts and events you can bring to mind",
+      "children": [
+       {
+        "label": "Events",
+        "note": "medial temporal lobe, including the hippocampus"
+       },
+       {
+        "label": "Facts",
+        "note": "medial temporal lobe and cortex"
+       }
+      ]
+     },
+     {
+      "label": "Non-declarative",
+      "note": "shown in performance",
+      "children": [
+       {
+        "label": "Skills and habits",
+        "note": "striatum"
+       },
+       {
+        "label": "Priming",
+        "note": "neocortex"
+       },
+       {
+        "label": "Simple conditioning",
+        "note": "cerebellum; emotional learning, amygdala"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree of long-term memory. Declarative memory covers events, relying on the medial temporal lobe including the hippocampus, and facts, relying on the medial temporal lobe and cortex. Non-declarative memory covers skills and habits, relying on the striatum; priming, on the neocortex; and simple conditioning, on the cerebellum, with emotional learning relying on the amygdala."
+   ],
+   "honesty": "Original summary of textbook and review classifications; systems interact in real life."
+  },
+  {
+   "id": "d-sleep-consolidation",
+   "type": "process",
+   "title": "Consolidation during sleep",
+   "caption": "As proposed in a major review.",
+   "steps": [
+    {
+     "label": "Learning while awake",
+     "note": "The hippocampus encodes new events"
+    },
+    {
+     "label": "Slow-wave sleep",
+     "note": "Slow oscillations, spindles and ripples"
+    },
+    {
+     "label": "Replay",
+     "note": "New memories are reactivated"
+    },
+    {
+     "label": "Redistribution",
+     "note": "Support shifts towards the cortex"
+    },
+    {
+     "label": "REM sleep",
+     "note": "May strengthen synapses"
+    }
+   ],
+   "twin": [
+    "New events are encoded by the hippocampus while awake. In slow-wave sleep, slow oscillations, spindles and ripples coordinate replay of new memories and their redistribution towards the cortex; REM sleep may help strengthen synapses."
+   ],
+   "honesty": "Original teaching picture of a review's model; stage roles are partly proposed."
+  },
+  {
+   "id": "d-target-to-trial",
+   "type": "process",
+   "title": "From target to treatment",
+   "caption": "Three separate questions.",
+   "steps": [
+    {
+     "label": "Target",
+     "note": "The molecule the medicine binds"
+    },
+    {
+     "label": "Signalling change",
+     "note": "What happens next in cells and circuits"
+    },
+    {
+     "label": "Adaptation",
+     "note": "The brain adjusts over time"
+    },
+    {
+     "label": "Trial outcome",
+     "note": "Benefit and harm measured in people"
+    },
+    {
+     "label": "Cause of illness",
+     "note": "A separate question none of these settles"
+    }
+   ],
+   "twin": [
+    "A medicine binds a target, changes signalling in cells and circuits, the brain adapts over time, and trials measure benefit and harm in people. What caused the illness is a separate question that none of these settles."
+   ],
+   "honesty": "Original teaching picture; links between early signalling changes and later benefit are not fully understood."
+  },
+  {
+   "id": "d-cipriani-chart",
+   "type": "chart",
+   "title": "Antidepressants compared with placebo",
+   "caption": "Each dot is an odds ratio for response; the bar is its credible interval, the Bayesian counterpart of a confidence interval. The line at one marks no difference.",
+   "axis": {
+    "min": 0.8,
+    "max": 2.6,
+    "zero": 1,
+    "ticks": [
+     1,
+     1.5,
+     2,
+     2.5
+    ],
+    "lowLabel": "← favours placebo",
+    "zeroLabel": "favours medicine →"
+   },
+   "groups": [
+    {
+     "label": "Network meta-analysis (Cipriani and colleagues, 2018)",
+     "rows": [
+      {
+       "label": "Largest odds ratio in the network",
+       "fact": "f-cip-high"
+      },
+      {
+       "label": "Smallest odds ratio in the network",
+       "fact": "f-cip-low"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of the two ends of the range. All twenty-one antidepressants beat placebo on response.",
+    "Largest odds ratio: {{fact:f-cip-high}}.",
+    "Smallest odds ratio: {{fact:f-cip-low}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Short-term trials; certainty moderate to very low. This chart recommends no medicine."
+  },
+  {
+   "id": "d-thought-family",
+   "type": "classification",
+   "title": "Kinds of spontaneous thought",
+   "caption": "Thoughts that arrive without being chosen.",
+   "root": {
+    "label": "Spontaneous thought",
+    "children": [
+     {
+      "label": "Mind-wandering",
+      "note": "drifting from the task at hand"
+     },
+     {
+      "label": "Creative thinking",
+      "note": "loosely guided recombination of ideas"
+     },
+     {
+      "label": "Dreaming",
+      "note": "spontaneous thought in sleep"
+     },
+     {
+      "label": "Stuck thinking",
+      "note": "rumination and worry returning to the same theme"
+     }
+    ]
+   },
+   "twin": [
+    "Spontaneous thought includes mind-wandering, drifting from the task at hand; creative thinking, loosely guided recombination of ideas; dreaming, spontaneous thought in sleep; and stuck thinking such as rumination and worry, which keep returning to the same theme."
+   ],
+   "honesty": "A teaching grouping drawn from a review's framework; categories overlap."
+  },
+  {
+   "id": "d-theories-compare",
+   "type": "comparison",
+   "title": "Two theories of consciousness, tested",
+   "caption": "What each claims, and what the adversarial test found.",
+   "rowHead": "",
+   "columns": [
+    "Global neuronal workspace",
+    "Integrated information theory"
+   ],
+   "rows": [
+    {
+     "label": "Core idea",
+     "cells": [
+      "Conscious content is information broadcast widely across the brain",
+      "Consciousness is integrated information, specified by a system's connectivity"
+     ]
+    },
+    {
+     "label": "Where it looks",
+     "cells": [
+      "Prefrontal and widespread networks",
+      "Posterior cortex"
+     ]
+    },
+    {
+     "label": "What the test challenged",
+     "cells": [
+      "Little 'ignition' when stimuli ended; limited prefrontal representation of some features",
+      "Little sustained synchronisation within posterior cortex"
+     ]
+    },
+    {
+     "label": "Status",
+     "cells": [
+      "Not confirmed",
+      "Not confirmed"
+     ]
+    }
+   ],
+   "twin": [
+    "Global neuronal workspace theory says conscious content is information broadcast widely across the brain, looking to prefrontal and widespread networks; the test found little ignition when stimuli ended and limited prefrontal representation of some features.",
+    "Integrated information theory says consciousness is integrated information specified by connectivity, looking to posterior cortex; the test found little sustained synchronisation there. Neither was confirmed."
+   ],
+   "honesty": "Original summary of a preregistered study and a review; other theories exist."
+  }
+ ]
+}

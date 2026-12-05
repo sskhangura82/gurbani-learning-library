@@ -1,0 +1,336 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "cortex-areas",
+   "rel": "learn-first",
+   "to": "motor-cortex",
+   "statement": "Motor cortex is one of the cortex's areas."
+  },
+  {
+   "from": "motor-cortex",
+   "rel": "distinct-from",
+   "to": "language-network",
+   "statement": "Speaking needs both, but making movements and forming language are different jobs."
+  },
+  {
+   "from": "hippocampal-formation",
+   "rel": "distinct-from",
+   "to": "amygdala",
+   "statement": "Neighbours in the temporal lobe; one forms memories of facts and events, the other links cues with emotional responses."
+  },
+  {
+   "from": "thalamus",
+   "rel": "distinct-from",
+   "to": "hypothalamus",
+   "statement": "Both in the diencephalon, with very different jobs."
+  },
+  {
+   "from": "brainstem-arousal",
+   "rel": "learn-first",
+   "to": "central-autonomic",
+   "statement": "Brainstem centres are the fastest autonomic loop."
+  },
+  {
+   "from": "cerebellum",
+   "rel": "learn-first",
+   "to": "white-matter",
+   "statement": "The cerebellum's peduncles are white matter bundles."
+  },
+  {
+   "from": "cortex-areas",
+   "rel": "learn-first",
+   "to": "language-network",
+   "statement": "Language areas are cortical areas."
+  },
+  {
+   "from": "thalamus",
+   "rel": "learn-first",
+   "to": "brainstem-arousal",
+   "statement": "Arousal systems act on the thalamus."
+  },
+  {
+   "from": "hypothalamus",
+   "rel": "learn-first",
+   "to": "central-autonomic",
+   "statement": "The hypothalamus runs the middle autonomic loop."
+  },
+  {
+   "from": "amygdala",
+   "rel": "learn-first",
+   "to": "central-autonomic",
+   "statement": "The amygdala drives autonomic responses through the hypothalamus and brainstem."
+  },
+  {
+   "from": "hippocampal-formation",
+   "rel": "learn-first",
+   "to": "white-matter",
+   "statement": "The fornix is a white matter tract."
+  },
+  {
+   "from": "cortex-areas",
+   "rel": "explained-in",
+   "to": "bb-tour",
+   "statement": "A tour of the brain."
+  },
+  {
+   "from": "cortex-areas",
+   "rel": "explained-in",
+   "to": "tl17-map",
+   "statement": "A working map of the brain, from module seventeen."
+  },
+  {
+   "from": "cortex-areas",
+   "rel": "explained-in",
+   "to": "bb-prefrontal",
+   "statement": "The prefrontal cortex and executive function."
+  },
+  {
+   "from": "motor-cortex",
+   "rel": "explained-in",
+   "to": "tl17-loops",
+   "statement": "Basal ganglia loops, from module seventeen."
+  },
+  {
+   "from": "motor-cortex",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "language-network",
+   "rel": "explained-in",
+   "to": "bb-tour",
+   "statement": "A tour of the brain."
+  },
+  {
+   "from": "language-network",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "hippocampal-formation",
+   "rel": "explained-in",
+   "to": "bb-memory",
+   "statement": "Attention, memory and the hippocampus."
+  },
+  {
+   "from": "hippocampal-formation",
+   "rel": "explained-in",
+   "to": "tl17-memory",
+   "statement": "Memory systems, from module seventeen."
+  },
+  {
+   "from": "hippocampal-formation",
+   "rel": "explained-in",
+   "to": "tl17-plasticity",
+   "statement": "Plasticity, from module seventeen."
+  },
+  {
+   "from": "amygdala",
+   "rel": "explained-in",
+   "to": "bb-emotion",
+   "statement": "Emotion circuits."
+  },
+  {
+   "from": "amygdala",
+   "rel": "explained-in",
+   "to": "bb-threat",
+   "statement": "Threat responses."
+  },
+  {
+   "from": "amygdala",
+   "rel": "explained-in",
+   "to": "tl16-exposure",
+   "statement": "Exposure and response prevention, from module sixteen."
+  },
+  {
+   "from": "thalamus",
+   "rel": "explained-in",
+   "to": "tl17-loops",
+   "statement": "Basal ganglia loops, from module seventeen."
+  },
+  {
+   "from": "thalamus",
+   "rel": "explained-in",
+   "to": "tl8-attention",
+   "statement": "The attention spotlight, from module eight."
+  },
+  {
+   "from": "hypothalamus",
+   "rel": "explained-in",
+   "to": "bb-hpa",
+   "statement": "The hypothalamus and the stress axis."
+  },
+  {
+   "from": "hypothalamus",
+   "rel": "explained-in",
+   "to": "bb-clock",
+   "statement": "The body clock."
+  },
+  {
+   "from": "brainstem-arousal",
+   "rel": "explained-in",
+   "to": "bb-brainstem",
+   "statement": "The brainstem."
+  },
+  {
+   "from": "brainstem-arousal",
+   "rel": "explained-in",
+   "to": "bb-sleep",
+   "statement": "Sleep architecture."
+  },
+  {
+   "from": "brainstem-arousal",
+   "rel": "explained-in",
+   "to": "tl8-sleep",
+   "statement": "Sleep and memory, from module eight."
+  },
+  {
+   "from": "central-autonomic",
+   "rel": "explained-in",
+   "to": "tl4-two",
+   "statement": "The two branches, from module four."
+  },
+  {
+   "from": "central-autonomic",
+   "rel": "explained-in",
+   "to": "tl4-vagus",
+   "statement": "The vagus nerve, from module four."
+  },
+  {
+   "from": "central-autonomic",
+   "rel": "explained-in",
+   "to": "bb-autonomic",
+   "statement": "Autonomic balance."
+  },
+  {
+   "from": "cerebellum",
+   "rel": "explained-in",
+   "to": "bb-tour",
+   "statement": "A tour of the brain."
+  },
+  {
+   "from": "cerebellum",
+   "rel": "explained-in",
+   "to": "bb-ns-map",
+   "statement": "A map of the nervous system."
+  },
+  {
+   "from": "white-matter",
+   "rel": "explained-in",
+   "to": "bb-how-we-know",
+   "statement": "How we know what we know about the brain."
+  },
+  {
+   "from": "white-matter",
+   "rel": "explained-in",
+   "to": "tl17-networks",
+   "statement": "Brain networks and scans, from module seventeen."
+  }
+ ]
+}

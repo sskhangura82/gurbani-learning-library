@@ -1,0 +1,378 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "neurons-and-glia",
+   "rel": "learn-first",
+   "to": "membrane-and-spikes",
+   "statement": "The parts of a neuron come before how it signals."
+  },
+  {
+   "from": "membrane-and-spikes",
+   "rel": "learn-first",
+   "to": "synapses",
+   "statement": "A spike is what arrives at the synapse."
+  },
+  {
+   "from": "synapses",
+   "rel": "learn-first",
+   "to": "transmitters-and-receptors",
+   "statement": "Synapses carry the chemical messages described next."
+  },
+  {
+   "from": "brain-map",
+   "rel": "learn-first",
+   "to": "selection-loops",
+   "statement": "The loops run through regions named on the map."
+  },
+  {
+   "from": "selection-loops",
+   "rel": "distinct-from",
+   "to": "brain-networks",
+   "statement": "Loops are wired circuits; large-scale networks are patterns of correlated activity."
+  },
+  {
+   "from": "memory-systems",
+   "rel": "learn-first",
+   "to": "where-thoughts-come-from",
+   "statement": "Spontaneous thought draws on memory and imagination."
+  },
+  {
+   "from": "where-thoughts-come-from",
+   "rel": "learn-first",
+   "to": "consciousness",
+   "statement": "Thoughts are among the contents of consciousness."
+  },
+  {
+   "from": "synapses",
+   "rel": "learn-first",
+   "to": "synaptic-plasticity",
+   "statement": "Plasticity changes the strength of synapses."
+  },
+  {
+   "from": "synaptic-plasticity",
+   "rel": "learn-first",
+   "to": "memory-systems",
+   "statement": "Plasticity is thought to support memory."
+  },
+  {
+   "from": "transmitters-and-receptors",
+   "rel": "learn-first",
+   "to": "medicines-and-the-brain",
+   "statement": "Medicines act on the receptors and transporters described there."
+  },
+  {
+   "from": "transmitters-and-receptors",
+   "rel": "learn-first",
+   "to": "selection-loops",
+   "statement": "Dopamine tunes the loops."
+  },
+  {
+   "from": "brain-networks",
+   "rel": "learn-first",
+   "to": "where-thoughts-come-from",
+   "statement": "Inward thought draws on the default mode network."
+  },
+  {
+   "from": "neurons-and-glia",
+   "rel": "explained-in",
+   "to": "bb-neurons",
+   "statement": "Neurons, synapses and chemical messengers."
+  },
+  {
+   "from": "neurons-and-glia",
+   "rel": "explained-in",
+   "to": "bb-myths",
+   "statement": "Brain myths and better explanations."
+  },
+  {
+   "from": "membrane-and-spikes",
+   "rel": "explained-in",
+   "to": "bb-neurons",
+   "statement": "Neurons, synapses and chemical messengers."
+  },
+  {
+   "from": "synapses",
+   "rel": "explained-in",
+   "to": "bb-neurons",
+   "statement": "Neurons, synapses and chemical messengers."
+  },
+  {
+   "from": "transmitters-and-receptors",
+   "rel": "explained-in",
+   "to": "bb-glutamate-gaba",
+   "statement": "Glutamate and GABA."
+  },
+  {
+   "from": "transmitters-and-receptors",
+   "rel": "explained-in",
+   "to": "bb-monoamines",
+   "statement": "The monoamine systems."
+  },
+  {
+   "from": "brain-map",
+   "rel": "explained-in",
+   "to": "bb-tour",
+   "statement": "A tour of the brain."
+  },
+  {
+   "from": "brain-map",
+   "rel": "explained-in",
+   "to": "bb-brainstem",
+   "statement": "The brainstem."
+  },
+  {
+   "from": "brain-map",
+   "rel": "explained-in",
+   "to": "bb-ns-map",
+   "statement": "A map of the nervous system."
+  },
+  {
+   "from": "brain-map",
+   "rel": "explained-in",
+   "to": "bb-prefrontal",
+   "statement": "The prefrontal cortex and executive function."
+  },
+  {
+   "from": "selection-loops",
+   "rel": "explained-in",
+   "to": "bb-reward",
+   "statement": "Reward: wanting, liking and learning."
+  },
+  {
+   "from": "selection-loops",
+   "rel": "explained-in",
+   "to": "bb-addiction-brain",
+   "statement": "Addiction and the brain."
+  },
+  {
+   "from": "selection-loops",
+   "rel": "explained-in",
+   "to": "tl15-cues",
+   "statement": "Cues and cravings, from module fifteen."
+  },
+  {
+   "from": "brain-networks",
+   "rel": "explained-in",
+   "to": "bb-networks",
+   "statement": "Large-scale networks: patterns, coordination and limits."
+  },
+  {
+   "from": "brain-networks",
+   "rel": "explained-in",
+   "to": "bb-how-we-know",
+   "statement": "How we know what we know about the brain."
+  },
+  {
+   "from": "brain-networks",
+   "rel": "explained-in",
+   "to": "tl1-network",
+   "statement": "The mind as a network, from module one."
+  },
+  {
+   "from": "brain-networks",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "Meditation and the brain, from module four."
+  },
+  {
+   "from": "synaptic-plasticity",
+   "rel": "explained-in",
+   "to": "tl8-brain-change",
+   "statement": "How the brain changes, from module eight."
+  },
+  {
+   "from": "synaptic-plasticity",
+   "rel": "explained-in",
+   "to": "bb-plasticity",
+   "statement": "Plasticity across the lifespan."
+  },
+  {
+   "from": "synaptic-plasticity",
+   "rel": "explained-in",
+   "to": "bb-adolescent",
+   "statement": "The adolescent brain."
+  },
+  {
+   "from": "memory-systems",
+   "rel": "explained-in",
+   "to": "bb-memory",
+   "statement": "Attention, memory and the hippocampus."
+  },
+  {
+   "from": "memory-systems",
+   "rel": "explained-in",
+   "to": "tl8-sleep",
+   "statement": "Sleep and memory, from module eight."
+  },
+  {
+   "from": "memory-systems",
+   "rel": "explained-in",
+   "to": "tl8-memory",
+   "statement": "Memory rebuilds, from module eight."
+  },
+  {
+   "from": "memory-systems",
+   "rel": "explained-in",
+   "to": "bb-sleep-mind",
+   "statement": "Sleep and the mind."
+  },
+  {
+   "from": "medicines-and-the-brain",
+   "rel": "explained-in",
+   "to": "bb-medicines",
+   "statement": "How medicines change signalling, and why mechanism is not cause."
+  },
+  {
+   "from": "medicines-and-the-brain",
+   "rel": "explained-in",
+   "to": "mh-medicines",
+   "statement": "Medicines: reading the evidence."
+  },
+  {
+   "from": "medicines-and-the-brain",
+   "rel": "explained-in",
+   "to": "mh-depression",
+   "statement": "Depression."
+  },
+  {
+   "from": "medicines-and-the-brain",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "where-thoughts-come-from",
+   "rel": "explained-in",
+   "to": "tl8-wandering",
+   "statement": "The wandering mind, from module eight."
+  },
+  {
+   "from": "where-thoughts-come-from",
+   "rel": "explained-in",
+   "to": "tl12-intrusive",
+   "statement": "Intrusive thoughts, from module twelve."
+  },
+  {
+   "from": "where-thoughts-come-from",
+   "rel": "explained-in",
+   "to": "tl12-rumination",
+   "statement": "Rumination, from module twelve."
+  },
+  {
+   "from": "consciousness",
+   "rel": "explained-in",
+   "to": "tl8-predicting",
+   "statement": "The predicting brain, from module eight."
+  },
+  {
+   "from": "consciousness",
+   "rel": "explained-in",
+   "to": "tl8-attention",
+   "statement": "The attention spotlight, from module eight."
+  }
+ ]
+}

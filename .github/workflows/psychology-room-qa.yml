@@ -28,9 +28,21 @@ jobs:
           python3 tools/build-psychology-room.py --check
           python3 tools/build-mind-courses.py --check
           python3 tools/build-mind-science.py --check
+          python3 -B tools/learning_nav.py --check
           node --test tests/mind-science.mjs
           node --test tests/mind-courses.mjs
           node --test tests/psychology-room.mjs tests/psychology-room-shared-theme.mjs tests/integration-preservation.mjs
+      - name: Verify draft learning modules and their registry
+        run: |
+          # Rooms come from the one registry, tools/learning-modules.json.
+          rooms=$(node --input-type=module -e "import {LEARNING_MODULES} from './tools/learning-modules.mjs'; console.log(LEARNING_MODULES.map(m=>m.room).join(' '))")
+          test -n "$rooms"
+          for room in $rooms; do
+            python3 -B tools/build-mind-ideas.py --room "$room" --check
+          done
+          # The start page routes every registered question; fail if stale.
+          python3 -B tools/build-start-anywhere.py --check
+          PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs
       - name: Install the browser test tool
         run: |
           npm install --no-save --package-lock=false playwright@1.62.1

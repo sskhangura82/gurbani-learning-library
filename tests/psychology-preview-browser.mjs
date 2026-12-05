@@ -7,12 +7,14 @@ import http from 'node:http';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {chromium} from 'playwright';
+import {LEARNING_PAGES,LEARNING_OFFLINE_ADDITIONS} from '../tools/learning-modules.mjs';
 const source=fileURLToPath(new URL('../',import.meta.url));
 let temporary=null;
 const root=process.env.GLP_PSYCHOLOGY_PREVIEW||path.join(temporary=await fs.mkdtemp(path.join(os.tmpdir(),'psychology-preview-')),'site');
 if(!process.env.GLP_PSYCHOLOGY_PREVIEW)execFileSync('python3',['-B','tools/package-device-preview.py','--source',source,'--output',root,'--guide',path.join(source,'tools/preview/guide.template'),'--local-preview','--allow-uncommitted'],{cwd:source,stdio:'pipe'});
 const receipt=JSON.parse(await fs.readFile(path.join(root,'qa-verification.json'),'utf8'));
-assert.equal(receipt.cacheAssetCount,1005);assert.equal(receipt.validation.htmlPages,830);
+// 1,005 earlier offline assets and 830 earlier pages, plus what tools/learning-modules.json registers.
+assert.equal(receipt.cacheAssetCount,1005+LEARNING_OFFLINE_ADDITIONS.length);assert.equal(receipt.validation.htmlPages,830+LEARNING_PAGES.length);
 const out=path.join(source,'evidence/mind-science/regression/psychology-preview');await fs.mkdir(out,{recursive:true});
 const prefix='/glp001-iphone-test/';
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.webmanifest':'application/manifest+json'};

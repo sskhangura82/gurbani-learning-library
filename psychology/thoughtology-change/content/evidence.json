@@ -1,0 +1,379 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-lexical-five",
+   "category": "established",
+   "kind": "classification",
+   "inference": "experiment",
+   "design": "Factor analyses of trait words",
+   "claim": "When people describe personality, their words cluster into five broad dimensions.",
+   "who": "Self- and peer ratings using large sets of English trait words, building on a historical catalogue of trait names.",
+   "did": "Grouped {{fact:f-goldberg-terms}} into clusters and analysed how ratings hung together in several samples and methods.",
+   "found": "Virtually the same five factors appeared in every analysis, in self-ratings and in ratings by peers, and no further factor generalised across samples.",
+   "cannot": "Five is a convenient summary, not a law of nature; some models add a sixth dimension, and each factor contains narrower facets.",
+   "sourceIds": [
+    "s-goldberg-1990",
+    "s-allport-1936"
+   ]
+  },
+  {
+   "id": "ev-five-cultures",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Cross-cultural observer study",
+   "claim": "The five-trait structure shows up in observer ratings across many cultures.",
+   "who": "{{fact:f-mccrae-scope}}.",
+   "did": "Asked students to rate someone they knew well with a standard questionnaire, then analysed the structure in each culture.",
+   "found": "The usual structure appeared in most cultures and was recognisable in all; age differences followed the pattern of self-reports.",
+   "cannot": "A translated questionnaire from one tradition; recognisable is not identical, and student raters are not everyone.",
+   "sourceIds": [
+    "s-mccrae-2005"
+   ]
+  },
+  {
+   "id": "ev-states-vary",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Experience-sampling studies, with a historical critique",
+   "claim": "People's behaviour varies widely from moment to moment, while their averages are highly stable.",
+   "who": "Adults who reported how they were behaving several times a day for {{fact:f-fleeson-weeks}}, set against an earlier critique that traits predict single actions poorly.",
+   "did": "Mapped the spread of each person's momentary states for each of the five traits.",
+   "found": "A typical person showed nearly every level of every trait at some point, yet each person's average was almost perfectly stable, and how much people varied was itself a stable difference.",
+   "cannot": "Self-reported moments, mostly in students. It shows why one moment says little about a person, not how to judge any one action.",
+   "sourceIds": [
+    "s-fleeson-2001",
+    "s-mischel-1968"
+   ]
+  },
+  {
+   "id": "ev-traits-outcomes",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Review of prospective studies",
+   "claim": "Personality traits predict major life outcomes about as well as family income and cognitive ability do.",
+   "who": "Prospective studies that measured personality first and outcomes later, controlling for background factors where possible.",
+   "did": "Compared the size of links from traits, socioeconomic status and ability to mortality, divorce and occupational attainment.",
+   "found": "The effects of traits were indistinguishable in size from those of socioeconomic status and cognitive ability.",
+   "cannot": "Associations with modest effects for any one person; traits are not the only cause.",
+   "sourceIds": [
+    "s-roberts-2007"
+   ]
+  },
+  {
+   "id": "ev-loopr",
+   "category": "established",
+   "kind": "science",
+   "inference": "association",
+   "design": "Preregistered replications",
+   "claim": "Most published links between personality traits and life outcomes replicate, though usually smaller.",
+   "who": "Large new samples tested for {{fact:f-soto-n}}.",
+   "did": "Repeated each test with a preregistered plan and high power.",
+   "found": "{{fact:f-soto-rep}} replicated in the expected direction, with effects {{fact:f-soto-size}} as the originals.",
+   "cannot": "Self-report measures mostly from one country; replicating a link does not prove cause.",
+   "sourceIds": [
+    "s-soto-2019"
+   ]
+  },
+  {
+   "id": "ev-rank-order",
+   "category": "established",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of longitudinal studies",
+   "claim": "Where people stand relative to others on a trait becomes more consistent with age but never fixed.",
+   "who": "People in {{fact:f-rdv-scope}}.",
+   "did": "Pooled test-retest correlations over a fixed interval at different ages.",
+   "found": "Consistency rose from {{fact:f-rdv-child}} to {{fact:f-rdv-30}}, reaching {{fact:f-rdv-plateau}}. Childhood temperament was less consistent than adult traits.",
+   "cannot": "Longer gaps between tests mean lower consistency; correlations describe groups.",
+   "sourceIds": [
+    "s-roberts-delvecchio-2000"
+   ]
+  },
+  {
+   "id": "ev-mean-change",
+   "category": "established",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of longitudinal studies",
+   "claim": "On average, people become more conscientious, more emotionally stable and more socially confident, especially between twenty and forty.",
+   "who": "People in {{fact:f-rwv-scope}} followed over time.",
+   "did": "Pooled average change in each trait across the life course.",
+   "found": "Social dominance, conscientiousness and emotional stability rose most in young adulthood; openness and social vitality rose in adolescence and fell in old age; agreeableness changed mainly in old age.",
+   "cannot": "Averages; many individuals change in other directions, and studies of younger generations showed more change.",
+   "sourceIds": [
+    "s-roberts-2006"
+   ]
+  },
+  {
+   "id": "ev-intervention-change",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Personality trait measures change during therapy and other interventions, most of all emotional stability, and the change lasts.",
+   "who": "People in {{fact:f-roberts17-scope}}, mostly in clinical treatment.",
+   "did": "Pooled changes in trait measures during interventions, including controlled and uncontrolled designs.",
+   "found": "Traits changed by {{fact:f-roberts17-d}}, mainly towards emotional stability and then extraversion. Changes appeared in controlled and uncontrolled studies, outside therapy too, and held at follow-up. The type of therapy mattered little.",
+   "cannot": "Mostly self-report during treatment; some change may reflect recovery from the presenting problem rather than deep trait change.",
+   "sourceIds": [
+    "s-roberts-2017"
+   ]
+  },
+  {
+   "id": "ev-volitional",
+   "category": "promising",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Two randomised longitudinal experiments",
+   "claim": "People who want to change a trait tend to change it a little, and specific if-then plans help.",
+   "who": "Students who set goals to change a Big Five trait, followed for {{fact:f-hudson-weeks}}.",
+   "did": "Tracked self-reported traits and daily behaviour, and randomly assigned two kinds of coaching.",
+   "found": "Wanting to increase a trait predicted actual increases in self-reports and daily behaviour. Coaching in if-then plans (implementation intentions) helped; the other coaching did not.",
+   "cannot": "Students and self-report; changes were modest and long-term durability was not tested.",
+   "sourceIds": [
+    "s-hudson-2015"
+   ]
+  },
+  {
+   "id": "ev-icd11-model",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Diagnostic framework with case illustrations",
+   "claim": "The ICD-11 describes personality disorder by severity of problems in self and relationships, with optional trait descriptions, instead of ten separate types.",
+   "who": "Clinicians applying the World Health Organization's ICD-11 guidelines, illustrated with five cases.",
+   "did": "Set out the general requirements, three severity levels plus a lower 'personality difficulty', five trait domains and an optional borderline pattern.",
+   "found": "A disturbance must be enduring ({{fact:f-icd-duration}}), show across many situations and relationships, not be explained mainly by culture or circumstance, and cause real distress or impairment. Traits are described as negative affectivity, detachment, dissociality, disinhibition and anankastia. The older system needed {{fact:f-dsm-criteria}}.",
+   "cannot": "A framework; its clinical usefulness is still being tested, and other systems remain in use.",
+   "sourceIds": [
+    "s-bach-first-2018"
+   ]
+  },
+  {
+   "id": "ev-hitop",
+   "category": "supported",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Review and consensus model",
+   "claim": "Mental health problems, including personality problems, may be better described as dimensions that shade into normal variation than as separate boxes.",
+   "who": "Research on how symptoms occur together across large samples.",
+   "did": "Built a hierarchy of symptoms, syndromes and spectra from how symptoms cluster.",
+   "found": "A dimensional map reduced the problems of arbitrary boundaries, overlapping disorders and unstable diagnoses in traditional systems.",
+   "cannot": "A research model; not yet a routine clinical system.",
+   "sourceIds": [
+    "s-kotov-2017"
+   ]
+  },
+  {
+   "id": "ev-narcissism-variants",
+   "category": "contested",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Review",
+   "claim": "'Narcissism' covers at least two quite different presentations, and researchers still disagree about its core.",
+   "who": "Research on narcissistic traits and narcissistic personality disorder.",
+   "did": "Reviewed debates about the definition, normal and pathological forms, self-esteem and assessment.",
+   "found": "A grandiose presentation is overtly immodest, entitled and domineering; a vulnerable one is self-centred but distrustful, anxious and withdrawn. Failing to separate them has muddled research.",
+   "cannot": "Expert review; the debates it describes are unresolved.",
+   "sourceIds": [
+    "s-miller-2017"
+   ]
+  },
+  {
+   "id": "ev-bpd-course",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Prospective follow-up study",
+   "claim": "Most people with borderline personality disorder improve substantially over ten years, though full recovery is harder.",
+   "who": "{{fact:f-zan-n}} first assessed as inpatients.",
+   "did": "Repeated the same interviews every two years for ten years.",
+   "found": "{{fact:f-zan-remit}} had symptom remission lasting at least two years; {{fact:f-zan-recover}} reached recovery with good social and work functioning. Recovery, once reached, was fairly stable.",
+   "cannot": "One hospital's inpatients; no comparison of treatments.",
+   "sourceIds": [
+    "s-zanarini-2010"
+   ]
+  },
+  {
+   "id": "ev-bpd-therapy",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Cochrane review of randomised trials",
+   "claim": "Specialised psychological therapy reduces borderline symptoms more than usual care.",
+   "who": "People in {{fact:f-storebo-scope}}, including trials of dialectical behaviour therapy, which grew from a treatment manual written for this condition.",
+   "did": "Pooled trials of many therapies compared with usual care, waiting lists or other treatments.",
+   "found": "Therapy reduced symptom severity ({{fact:f-storebo-sev}}) and improved functioning ({{fact:f-storebo-func}}) compared with usual care. No type of therapy clearly beat the others.",
+   "cannot": "Much of the evidence is of low quality, and only severity passed the threshold for a clinically meaningful change.",
+   "sourceIds": [
+    "s-storebo-2020",
+    "s-linehan-1993"
+   ]
+  },
+  {
+   "id": "ev-ei-ability",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Theory and test development",
+   "claim": "Emotional intelligence can be defined as abilities to perceive, use, understand and manage emotions, and measured with test items that have better and worse answers.",
+   "who": "{{fact:f-mayer-n}} answering ability items, building on the original theory paper.",
+   "did": "Compared answers between experts and the general sample, and tested the reliability and structure of the test.",
+   "found": "Experts and the general sample agreed on many answers, especially for reading emotions in faces; the test was reasonably reliable and its structure fitted the theory.",
+   "cannot": "One test from the theory's own authors; validity for real-life outcomes needs separate evidence.",
+   "sourceIds": [
+    "s-mayer-2003",
+    "s-salovey-1990"
+   ]
+  },
+  {
+   "id": "ev-ei-meta",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Much of what is sold as emotional intelligence overlaps with personality and ordinary intelligence, and its link to job performance depends on the job.",
+   "who": "Studies of emotional intelligence, personality, cognitive ability and work performance.",
+   "did": "Tested a model in which perceiving emotion leads to understanding, then regulation, then performance.",
+   "found": "The sequence held, with each step reflecting conscientiousness, cognitive ability and neuroticism. Ability-based emotional intelligence predicted better performance in emotionally demanding jobs and worse in others; questionnaire 'mixed' measures added prediction but overlapped with other traits.",
+   "cannot": "Work settings only; the label covers several different things.",
+   "sourceIds": [
+    "s-joseph-2010"
+   ]
+  },
+  {
+   "id": "ev-flexibility",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Psychological flexibility, adapting to what a situation needs while staying true to values, is proposed as a core of mental health.",
+   "who": "Research on emotion regulation, mindfulness and acceptance, personality and neuropsychology.",
+   "did": "Brought together work that had been studied separately.",
+   "found": "Flexibility spans recognising situational demands, shifting mindsets or behaviour when they stop working, balancing life areas, and acting on deeply held values; it is weak in many forms of difficulty.",
+   "cannot": "A broad synthesis; flexibility is hard to measure as a single thing.",
+   "sourceIds": [
+    "s-kashdan-2010"
+   ]
+  },
+  {
+   "id": "ev-act-trials",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Acceptance and commitment therapy, which trains psychological flexibility, works about as well as established cognitive behavioural therapy.",
+   "who": "People in {{fact:f-atjak-scope}}, receiving a therapy first set out in a treatment book.",
+   "did": "Pooled trials comparing it with waiting lists, placebo, usual care and established treatments.",
+   "found": "It outperformed controls overall ({{fact:f-atjak-g}}) and did not differ significantly from cognitive behavioural therapy.",
+   "cannot": "Many small trials; similar effects do not show that flexibility is the active ingredient.",
+   "sourceIds": [
+    "s-atjak-2015",
+    "s-hayes-1999"
+   ]
+  },
+  {
+   "id": "ev-habits",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Habits form when the same action is repeated in the same context, and then run as the efficient default.",
+   "who": "Laboratory, field and brain research on habits.",
+   "did": "Reviewed the thinking, motivation and brain processes behind habits.",
+   "found": "Habits form while pursuing goals by repetition in a stable context; afterwards the context cues the action with little deliberation, and people infer from frequent habits that they must have intended them. Effective change alters the cues and contexts.",
+   "cannot": "A review; how long a habit takes to form varies widely.",
+   "sourceIds": [
+    "s-wood-2016"
+   ]
+  },
+  {
+   "id": "ev-extinction",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of mostly animal experiments",
+   "claim": "Unlearning a fear does not erase it; it adds new learning that depends on context.",
+   "who": "Mostly rats in conditioning experiments.",
+   "did": "Reviewed what happens when a learned signal stops predicting danger.",
+   "found": "The old learning survives and can return with time, a change of context or a reminder; the new learning is especially tied to the context where it happened.",
+   "cannot": "Mostly animal research; human fears are more complex.",
+   "sourceIds": [
+    "s-bouton-2004"
+   ]
+  },
+  {
+   "id": "ev-inhibitory-exposure",
+   "category": "supported",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Clinical review with case illustrations",
+   "claim": "Exposure therapy may work better when it aims to violate expectations and build strong new learning in varied settings, not only to wait for fear to fall.",
+   "who": "Clinicians treating anxiety disorders, drawing on inhibitory learning research.",
+   "did": "Translated laboratory principles into strategies, illustrated with cases.",
+   "found": "Strategies include testing feared predictions, combining feared cues, practising in many contexts, dropping safety behaviours, and putting feelings into words.",
+   "cannot": "Case illustrations, not a trial of each strategy.",
+   "sourceIds": [
+    "s-craske-2014"
+   ]
+  },
+  {
+   "id": "ev-reconsolidation",
+   "category": "contested",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory experiments",
+   "claim": "Disturbing a fear memory just after it is recalled may weaken it, but the effect has proved hard to reproduce.",
+   "who": "Adults in laboratory fear-conditioning experiments.",
+   "did": "Gave propranolol, a heart and blood pressure medicine, before or after a learned fear was reactivated.",
+   "found": "In the first study the fear response was gone {{fact:f-kindt-hours}} and did not return. A later study by the same team, under its usual conditions, found no effect.",
+   "cannot": "Laboratory fears, not clinical ones, and propranolol must only ever be used as prescribed. The conditions for success are not understood.",
+   "sourceIds": [
+    "s-kindt-2009",
+    "s-schroyens-2017"
+   ]
+  }
+ ]
+}

@@ -8,6 +8,7 @@ the rest of each file remains byte-identical. All other files pass through.
 
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 
 
@@ -55,7 +56,15 @@ if len(COURSE_PAGES) != 152 or len(set(COURSE_PAGES)) != 152:
 SCIENCE_PAGES = json.loads((Path(__file__).parent / "science-pages.json").read_text())
 if len(SCIENCE_PAGES) != 264 or len(set(SCIENCE_PAGES)) != 264:
     raise ValueError("Incomplete connected learning appearance inventory")
-STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES)
+# Draft learning modules registered once in tools/learning-modules.json. This
+# list is generated from that registry and tests/learning-modules.mjs checks the
+# two are identical, so the count follows the registry instead of a literal.
+LEARNING_PAGES = json.loads((Path(__file__).parent / "learning-pages.json").read_text())
+if (not LEARNING_PAGES or len(set(LEARNING_PAGES)) != len(LEARNING_PAGES)
+        or not all(isinstance(name, str) and re.fullmatch(r"psychology/[a-z0-9-]+/[a-z0-9-]+\.html", name) for name in LEARNING_PAGES)
+        or set(LEARNING_PAGES) & set(PSYCHOLOGY_PAGES + COURSE_PAGES + SCIENCE_PAGES)):
+    raise ValueError("Incomplete or overlapping learning-module appearance inventory")
+STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES + LEARNING_PAGES)
 PAGE_FAMILIES.update({name: "psychology-room" for name in STATIC_LEARNING_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
                                  if name not in STATIC_LEARNING_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})

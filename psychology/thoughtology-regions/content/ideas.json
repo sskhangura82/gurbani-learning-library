@@ -1,0 +1,1405 @@
+{
+ "schema": "glp.mind.ideas.v1",
+ "language": "en",
+ "editorialStatus": "AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+ "hub": {
+  "id": "neuroscience-regions",
+  "title": "Neuroscience atlas: brain regions",
+  "eyebrow": "Thoughtology · module eighteen",
+  "lede": "The second part of the neuroscience atlas walks region by region: the cortex and its maps, motor cortex, language areas, the hippocampal formation, the amygdala, the thalamus, the hypothalamus, the brainstem's arousal systems, central control of the autonomic system, the cerebellum and the white matter that joins them. Each page has three depths and labels what comes from textbook anatomy, animal experiments, patient studies, imaging or proposed theory.",
+  "promise": "Eleven region pages that build on the foundations module and on the library's brain tour, going a level deeper with every number traced to a textbook chapter or study. Licensed anatomical illustrations will be added to these pages as they are cleared; until then, pictures are original diagrams, not drawings of the brain.",
+  "pathDoor": "Eleven regions in order, from the cortex to the white matter.",
+  "howToRead": [
+   "Glance gives a beginner's picture in a minute.",
+   "Understand adds how the region works, a made-up example and three questions to test yourself.",
+   "Study adds medical-level detail, the evidence with its type marked, disagreements and limits."
+  ],
+  "timeline": "d-regions-timeline",
+  "stylesheet": "../ideas/ideas.css",
+  "extraStylesheets": [
+   "../thoughtology/thoughtology.css"
+  ],
+  "previewStylesheet": "../ideas/preview.css",
+  "namedTerms": [
+   "CA1",
+   "CA3",
+   "E2"
+  ],
+  "notHere": [
+   "If someone suddenly has weakness on one side, a drooping face, trouble speaking or a sudden severe headache, call your local emergency number now. The help page lists numbers by country.",
+   "No diagnosis: linking a symptom to a region is how clinicians reason, and it needs an examination and tests. This page teaches the map, not a verdict on anyone.",
+   "Animal findings, patient studies, imaging and proposals are labelled separately.",
+   "No figure or text is copied from a textbook. Diagrams are original teaching pictures and point to their sources."
+  ]
+ },
+ "ideas": [
+  {
+   "id": "cortex-areas",
+   "order": 1,
+   "title": "The cerebral cortex: lobes, areas and maps",
+   "short": "Cortical areas",
+   "aliases": [
+    "cerebral cortex",
+    "lobes",
+    "cortical areas",
+    "parcellation",
+    "association cortex",
+    "Human Connectome Project"
+   ],
+   "glance": "The cortex is a folded sheet divided into lobes and, more finely, into many distinct areas. A careful MRI map found one hundred and eighty areas in each hemisphere. Information flows from primary areas to association areas that combine it.",
+   "minute": [
+    "Each hemisphere has frontal, parietal, temporal and occipital lobes, plus the insula and limbic areas; the corpus callosum joins the two sides.",
+    "Within the lobes, the cortex is a patchwork of areas that differ in structure, connections and function. Combining several kinds of MRI in {{fact:f-glasser-n}}, researchers mapped {{fact:f-glasser-areas}}, including {{fact:f-glasser-new}}.",
+    "A trained classifier then found {{fact:f-glasser-detect}} in new people's scans, and could locate areas even in people whose layout was unusual.",
+    "Information generally flows from primary areas, which receive raw input, through areas for one sense, to multimodal association areas that combine senses; motor output runs the other way, from planning to execution.",
+    "Textbooks warn that no area works alone, and deficits after injury can reflect how the rest of the brain adapts. Module seventeen's map of the brain gives the overview."
+   ],
+   "anchor": "d-cortex-flow",
+   "extra": [],
+   "stepsTitle": "Three ways to divide the cortex",
+   "steps": [
+    {
+     "title": "By lobe",
+     "text": "Frontal, parietal, temporal, occipital, insula and limbic areas."
+    },
+    {
+     "title": "By area",
+     "text": "Smaller fields that differ in structure, connections and function."
+    },
+    {
+     "title": "By network",
+     "text": "Areas that work together, such as the default mode network."
+    }
+   ],
+   "life": {
+    "title": "The neglected side",
+    "scenario": "Fictional example: After a stroke, Kirpal shaves only the right side of his face and eats only from the right side of his plate.",
+    "reading": [
+     "Damage to posterior parietal association cortex can cause neglect of one side of space, a classic example of association cortex at work.",
+     "He is not choosing to ignore the left; the brain's map of that side of space is disturbed.",
+     "Rehabilitation teams have specific ways to help; this page explains the region, not his care."
+    ]
+   },
+   "showsUp": [
+    "Stroke symptoms that depend on which area was hit.",
+    "Brain maps in research papers.",
+    "Talk of 'grey matter'.",
+    "Claims about 'using only part of your brain'."
+   ],
+   "mixups": [
+    {
+     "claim": "The cortex is divided into four lobes, each with one job.",
+     "correction": "Lobes contain many areas with different roles, and functions rely on several areas together."
+    },
+    {
+     "claim": "Everyone's brain map is identical.",
+     "correction": "Most areas are found in most people, but layouts vary and some are atypical."
+    },
+    {
+     "claim": "More areas means more intelligence.",
+     "correction": "The map describes organisation; it does not rank people."
+    }
+   ],
+   "checks": [
+    {
+     "q": "How many cortical areas per hemisphere did the MRI map find?",
+     "a": "One hundred and eighty."
+    },
+    {
+     "q": "What do association areas do?",
+     "a": "Combine information from one or several senses and support more general functions."
+    },
+    {
+     "q": "Why are textbooks cautious about localising functions?",
+     "a": "No area works alone, and deficits after injury can reflect adaptation elsewhere."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-cortex-map",
+     "ev-cortex-hierarchy",
+     "ev-brain-divisions"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Brain imaging",
+      "kind": "science",
+      "view": "Maps areas in living people.",
+      "limit": "Young healthy adults; method-dependent borders.",
+      "sourceIds": [
+       "s-glasser-2016"
+      ]
+     },
+     {
+      "name": "Clinical neurology",
+      "kind": "science",
+      "view": "Learns from injury.",
+      "limit": "Injuries rarely match area borders.",
+      "sourceIds": [
+       "s-nso-association"
+      ]
+     }
+    ],
+    "limits": [
+     "Licensed anatomical illustrations are still to be added; this page uses original diagrams.",
+     "Area maps differ between research groups and methods.",
+     "A map of areas does not explain how they compute."
+    ]
+   }
+  },
+  {
+   "id": "motor-cortex",
+   "order": 2,
+   "title": "Motor cortex and the body map",
+   "short": "Motor cortex",
+   "aliases": [
+    "primary motor cortex",
+    "precentral gyrus",
+    "homunculus",
+    "premotor cortex",
+    "supplementary motor area",
+    "corticospinal tract",
+    "mirror neurons"
+   ],
+   "glance": "Primary motor cortex, just in front of the central sulcus, holds a map of the body's movements. Premotor and supplementary motor areas plan and sequence them. Signals travel down the corticospinal tract.",
+   "minute": [
+    "Primary motor cortex lies on the precentral gyrus and needs the least electrical stimulation to evoke movement.",
+    "It is laid out as a body map: near the top of the head it moves the leg on the other side of the body, and towards the side the torso, arm, hand and face; hand and face take extra space for fine control.",
+    "The map represents movements more than single muscles, and many neurons prefer a particular direction of movement.",
+    "Premotor cortex helps select and prepare movements, and the supplementary motor area organises sequences, including rehearsing them in the mind. In monkeys, some premotor neurons fire both when acting and when watching another act.",
+    "The corticospinal tract carries commands to the spinal cord; primary motor cortex supplies {{fact:f-m1-cst}}, and premotor, somatosensory and parietal areas supply the rest."
+   ],
+   "anchor": "d-motor-strip",
+   "extra": [],
+   "urgent": {
+    "title": "Sudden symptoms are an emergency",
+    "lines": [
+     "Sudden weakness or numbness on one side, a drooping face, trouble speaking or understanding, sudden loss of balance or vision, or a sudden severe headache: call your local emergency number now.",
+     "Note the time the symptoms started. The help page lists emergency numbers by country."
+    ]
+   },
+   "stepsTitle": "From intention to movement",
+   "steps": [
+    {
+     "title": "Goal",
+     "text": "Association areas set what you want to do."
+    },
+    {
+     "title": "Plan",
+     "text": "Premotor and supplementary motor areas select and sequence."
+    },
+    {
+     "title": "Command",
+     "text": "Primary motor cortex sends commands down the corticospinal tract."
+    },
+    {
+     "title": "Refine",
+     "text": "The cerebellum and basal ganglia tune timing and selection."
+    }
+   ],
+   "life": {
+    "title": "Weakness on the other side",
+    "scenario": "Fictional example: After a stroke in the left hemisphere, Baljit's right hand and face are weak.",
+    "reading": [
+     "Motor cortex controls the opposite side of the body, so left-hemisphere damage weakens the right side.",
+     "Face and hand areas are large, which is one reason fine movements are often affected.",
+     "Sudden weakness is an emergency; this page explains the map, not the cause in any person."
+    ]
+   },
+   "showsUp": [
+    "Stroke and weakness on one side.",
+    "Mental rehearsal in sport and music.",
+    "Claims about mirror neurons and empathy.",
+    "Brain stimulation in research and treatment."
+   ],
+   "mixups": [
+    {
+     "claim": "Each muscle has its own spot in motor cortex.",
+     "correction": "The map represents movements; one muscle's activity relates to wide areas."
+    },
+    {
+     "claim": "Mirror neurons explain human empathy.",
+     "correction": "They were found in monkey premotor cortex; claims about human empathy go beyond the evidence."
+    },
+    {
+     "claim": "Movement is controlled by motor cortex alone.",
+     "correction": "Premotor areas, the basal ganglia, the cerebellum and the spinal cord all take part."
+    }
+   ],
+   "checks": [
+    {
+     "q": "Where is primary motor cortex?",
+     "a": "On the precentral gyrus, just in front of the central sulcus."
+    },
+    {
+     "q": "What does the supplementary motor area do?",
+     "a": "Organises complex sequences of movement, including mental rehearsal."
+    },
+    {
+     "q": "Which side of the body does left motor cortex control?",
+     "a": "The right side."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-motor-map",
+     "ev-premotor"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Maps movement by stimulation and recording.",
+      "limit": "Partly from animals.",
+      "sourceIds": [
+       "s-nso-motor"
+      ]
+     },
+     {
+      "name": "Clinical neurology",
+      "kind": "science",
+      "view": "Links weakness to the map.",
+      "limit": "Real damage spans several areas.",
+      "sourceIds": [
+       "s-nso-motor"
+      ]
+     }
+    ],
+    "limits": [
+     "The body map is a simplification with overlapping areas.",
+     "Mirror-neuron evidence comes mostly from monkeys.",
+     "Recovery after injury depends on many factors not covered here."
+    ]
+   }
+  },
+  {
+   "id": "language-network",
+   "order": 3,
+   "title": "Language areas, and why the classic model is too simple",
+   "short": "Language areas",
+   "aliases": [
+    "Broca's area",
+    "Wernicke's area",
+    "arcuate fasciculus",
+    "aphasia",
+    "lateralisation",
+    "left hemisphere"
+   ],
+   "glance": "In most people language relies mainly on the left hemisphere. Damage to frontal and temporal language areas causes different aphasias. The classic two-area model is useful but too simple.",
+   "minute": [
+    "Language is based mainly in the left hemisphere in {{fact:f-language-left}}, somewhat fewer among left-handed people.",
+    "In the classic model, Broca's area in the left frontal lobe produces speech, Wernicke's area near the junction of temporal, parietal and occipital lobes supports understanding, and the arcuate fasciculus joins them.",
+    "Damage to the inferior left frontal gyrus gives slow, effortful speech with fairly good understanding of everyday talk; damage to left auditory association cortex gives fluent but often meaningless speech with poor understanding; large strokes can remove nearly all language.",
+    "Imaging has shown the classic model is too simple: Wernicke's area has distinct parts, people with Broca's aphasia struggle with complex grammar, and conduction aphasia is not caused by disconnection alone.",
+    "The right hemisphere carries the melody and emphasis of speech, so language is a left-weighted network, not two spots."
+   ],
+   "anchor": "d-aphasia-compare",
+   "extra": [],
+   "urgent": {
+    "title": "Sudden symptoms are an emergency",
+    "lines": [
+     "Sudden weakness or numbness on one side, a drooping face, trouble speaking or understanding, sudden loss of balance or vision, or a sudden severe headache: call your local emergency number now.",
+     "Note the time the symptoms started. The help page lists emergency numbers by country."
+    ]
+   },
+   "stepsTitle": "What clinicians listen for",
+   "steps": [
+    {
+     "title": "Fluency",
+     "text": "Is speech effortful or flowing?"
+    },
+    {
+     "title": "Understanding",
+     "text": "Can the person follow instructions?"
+    },
+    {
+     "title": "Repetition",
+     "text": "Can they repeat a phrase?"
+    },
+    {
+     "title": "Naming",
+     "text": "Can they name everyday objects?"
+    }
+   ],
+   "life": {
+    "title": "Grandfather's words",
+    "scenario": "Fictional example: After a stroke, Darshan's grandfather understands questions but speaks slowly, in short, effortful phrases.",
+    "reading": [
+     "That pattern fits damage near the left inferior frontal gyrus in the classic model.",
+     "He may still struggle with complex sentences, so speaking simply helps.",
+     "Speech and language therapists assess and treat aphasia; this page explains the map, not his case."
+    ]
+   },
+   "showsUp": [
+    "Stroke and aphasia.",
+    "Speech and language therapy.",
+    "Claims about left-brained and right-brained people.",
+    "Learning languages later in life."
+   ],
+   "mixups": [
+    {
+     "claim": "Language lives in two spots.",
+     "correction": "It relies on a network, mainly on the left, with the right hemisphere adding melody and emphasis."
+    },
+    {
+     "claim": "Broca's aphasia leaves understanding perfect.",
+     "correction": "Everyday understanding may look normal, but complex grammar is harder."
+    },
+    {
+     "claim": "Left-handed people have language on the right.",
+     "correction": "Most still have it mainly on the left, though somewhat fewer than right-handers."
+    }
+   ],
+   "checks": [
+    {
+     "q": "In what share of people is language based mainly on the left?",
+     "a": "About ninety-six per cent."
+    },
+    {
+     "q": "What kind of speech follows damage to Wernicke's area?",
+     "a": "Fluent but often meaningless speech with poor understanding."
+    },
+    {
+     "q": "What does the right hemisphere add?",
+     "a": "The melody and emphasis of speech."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-language-classic",
+     "ev-language-model"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Clinical neurology",
+      "kind": "science",
+      "view": "Classifies aphasias.",
+      "limit": "Damage spans areas.",
+      "sourceIds": [
+       "s-nso-language"
+      ]
+     },
+     {
+      "name": "Imaging",
+      "kind": "science",
+      "view": "Refines the classic model.",
+      "limit": "Group averages.",
+      "sourceIds": [
+       "s-nso-language"
+      ]
+     }
+    ],
+    "limits": [
+     "Aphasia types often overlap in real patients.",
+     "Bilingual and signed language add complexity not covered here.",
+     "This page does not assess anyone's speech."
+    ]
+   }
+  },
+  {
+   "id": "hippocampal-formation",
+   "order": 4,
+   "title": "The hippocampal formation: a loop for new memories",
+   "short": "Hippocampal formation",
+   "aliases": [
+    "hippocampus",
+    "dentate gyrus",
+    "entorhinal cortex",
+    "fornix",
+    "trisynaptic circuit",
+    "Papez circuit",
+    "Korsakoff",
+    "temporal lobe epilepsy"
+   ],
+   "glance": "The hippocampal formation in the temporal lobe passes information around a well-mapped loop and is needed to form new memories of facts and events. Damage along the loop causes amnesia; failed inhibition there can cause seizures.",
+   "minute": [
+    "The hippocampal formation includes the dentate gyrus, the hippocampus proper with its CA3 and CA1 fields, and the subiculum; the entorhinal cortex is its main gateway.",
+    "Information enters from entorhinal cortex by the perforant path to the dentate gyrus, passes by mossy fibres to CA3 and by Schaffer collaterals to CA1, and leaves through the subiculum and fornix.",
+    "The fornix carries output to the mammillary bodies, anterior thalamus and septal area, part of a larger loop through the cingulate cortex.",
+    "Removing the hippocampus left H.M. unable to form new memories of facts and events; alcohol-related thiamine deficiency can destroy the mammillary bodies in Korsakoff's syndrome, with similar difficulty.",
+    "Temporal lobe epilepsy involves synchronous firing after loss of inhibitory basket cells; module seventeen explains the plasticity at these synapses."
+   ],
+   "anchor": "d-trisynaptic",
+   "extra": [],
+   "stepsTitle": "Where the loop can fail",
+   "steps": [
+    {
+     "title": "Input",
+     "text": "Entorhinal cortex, often affected early in some dementias."
+    },
+    {
+     "title": "Inner loop",
+     "text": "Dentate gyrus, CA3 and CA1."
+    },
+    {
+     "title": "Output",
+     "text": "Subiculum and fornix."
+    },
+    {
+     "title": "Targets",
+     "text": "Mammillary bodies and thalamus, damaged in Korsakoff's syndrome."
+    },
+    {
+     "title": "Inhibition",
+     "text": "Inhibitory basket cells keep the loop from firing in unison; their loss is part of temporal lobe epilepsy."
+    }
+   ],
+   "life": {
+    "title": "The repeated question",
+    "scenario": "Fictional example: Gurnam, who has drunk heavily for years and eats poorly, asks the same question several times in an hour.",
+    "reading": [
+     "Thiamine deficiency can damage the mammillary bodies on the hippocampal output path, impairing new memories.",
+     "Older memories and skills may be relatively spared.",
+     "This needs urgent medical assessment; thiamine treatment is a medical decision, and alcohol withdrawal itself can be dangerous."
+    ]
+   },
+   "showsUp": [
+    "Memory problems in dementia.",
+    "Korsakoff's syndrome after long heavy drinking.",
+    "Temporal lobe epilepsy.",
+    "Research on memory and plasticity."
+   ],
+   "mixups": [
+    {
+     "claim": "The hippocampus stores all memories.",
+     "correction": "It is needed to form new memories of facts and events; older ones rely more on cortex."
+    },
+    {
+     "claim": "Memory loss always means dementia.",
+     "correction": "Thiamine deficiency, seizures, mood, sleep and medicines can all affect memory."
+    },
+    {
+     "claim": "Seizures come from too much activity anywhere.",
+     "correction": "In temporal lobe epilepsy, loss of specific inhibitory cells is part of the picture."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is the main gateway into the hippocampus?",
+     "a": "The entorhinal cortex."
+    },
+    {
+     "q": "Name the three steps of the loop.",
+     "a": "Perforant path to dentate gyrus, mossy fibres to CA3, Schaffer collaterals to CA1."
+    },
+    {
+     "q": "What does Korsakoff's syndrome damage?",
+     "a": "The mammillary bodies, on the hippocampal output path."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-hippocampal-circuit",
+     "ev-hippocampus-clinical"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Anatomy",
+      "kind": "science",
+      "view": "Traces the loop.",
+      "limit": "Mostly animal tracing.",
+      "sourceIds": [
+       "s-nso-hippocampus"
+      ]
+     },
+     {
+      "name": "Clinical neuroscience",
+      "kind": "science",
+      "view": "Learns from amnesia and epilepsy.",
+      "limit": "Clinical cases vary.",
+      "sourceIds": [
+       "s-squire-2011"
+      ]
+     }
+    ],
+    "limits": [
+     "Place cells and spatial navigation will get their own atlas page.",
+     "Human evidence relies on patients and imaging.",
+     "Memory complaints need a clinical assessment."
+    ]
+   }
+  },
+  {
+   "id": "amygdala",
+   "order": 5,
+   "title": "The amygdala: more than a fear centre",
+   "short": "The amygdala",
+   "aliases": [
+    "amygdala",
+    "fear conditioning",
+    "emotional memory",
+    "central nucleus",
+    "basolateral amygdala",
+    "threat"
+   ],
+   "glance": "The amygdala links what we sense with emotional and bodily responses and with learning about threats and rewards. It works in a network; calling it the fear centre misses most of what it does.",
+   "minute": [
+    "The amygdala sits deep in the temporal lobe, in front of the hippocampus, and includes basolateral and central nuclei.",
+    "It receives sensory input by a fast, crude route from the thalamus and by slower, detailed routes from cortex, plus signals from the body via the hypothalamus and brainstem.",
+    "Its central nucleus drives changes in heart rate, blood pressure and breathing through the hypothalamus and brainstem, and connections with cingulate, orbitofrontal and prefrontal cortex shape conscious emotional experience.",
+    "In fear conditioning, a neutral cue paired with something unpleasant comes to trigger freezing and a racing heart; simple conditioning can occur without the cortex, but telling similar cues apart needs it. The amygdala also takes part in learning about rewards.",
+    "In one human study, people with amygdala damage did not show conditioning but could say which cue went with the noise, while people with hippocampal damage showed the reverse."
+   ],
+   "anchor": "d-amygdala-routes",
+   "extra": [],
+   "stepsTitle": "A conditioned response, step by step",
+   "steps": [
+    {
+     "title": "A neutral cue",
+     "text": "A sound or sight."
+    },
+    {
+     "title": "Paired with something unpleasant",
+     "text": "Learning links them."
+    },
+    {
+     "title": "The cue alone",
+     "text": "Now triggers a bodily response."
+    },
+    {
+     "title": "Extinction",
+     "text": "Repeated safe exposure builds new learning that competes with the old."
+    }
+   ],
+   "life": {
+    "title": "The car horn",
+    "scenario": "Fictional example: Since a near-miss on the motorway, Sukhwinder's heart races whenever she hears a car horn, even at home.",
+    "reading": [
+     "A cue linked with danger can trigger a bodily response quickly, before thinking catches up.",
+     "Knowing the facts of the event and the bodily reaction rely partly on different structures.",
+     "Exposure-based therapy builds new learning; module sixteen describes it."
+    ]
+   },
+   "showsUp": [
+    "Anxiety and phobias.",
+    "Startle after trauma.",
+    "Headlines about a 'fear centre'.",
+    "Reward and craving research."
+   ],
+   "mixups": [
+    {
+     "claim": "The amygdala is the brain's fear centre.",
+     "correction": "It takes part in fear and reward learning within a network; the label oversimplifies."
+    },
+    {
+     "claim": "A big emotional reaction means the amygdala has 'hijacked' the brain.",
+     "correction": "Popular phrasing; responses involve many connected areas."
+    },
+    {
+     "claim": "Removing fear learning is a cure for anxiety.",
+     "correction": "Extinction adds new learning; the old learning can return, which is why therapy plans for it."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What does the amygdala's central nucleus do?",
+     "a": "Drives changes in heart rate, blood pressure and breathing through the hypothalamus and brainstem."
+    },
+    {
+     "q": "What did patients with amygdala damage show in the human study?",
+     "a": "No conditioning, though they could recall which cue went with the noise."
+    },
+    {
+     "q": "Why is 'fear centre' misleading?",
+     "a": "The amygdala also handles reward learning and works within a network."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-amygdala-circuits",
+     "ev-amygdala-dissociation",
+     "ev-fear-centre"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Animal experiments",
+      "kind": "science",
+      "view": "Map fear conditioning circuits.",
+      "limit": "Animal models simplify human emotion.",
+      "sourceIds": [
+       "s-nso-amygdala"
+      ]
+     },
+     {
+      "name": "Human patient studies",
+      "kind": "science",
+      "view": "Separate emotional learning from memory for facts.",
+      "limit": "Small groups.",
+      "sourceIds": [
+       "s-nso-amygdala"
+      ]
+     }
+    ],
+    "limits": [
+     "Most circuit detail comes from animals.",
+     "Imaging activity in the amygdala is not a measure of fear in an individual.",
+     "Anxiety treatment is covered in other modules, not here."
+    ]
+   }
+  },
+  {
+   "id": "thalamus",
+   "order": 6,
+   "title": "The thalamus: relay, gate and partner of the cortex",
+   "short": "The thalamus",
+   "aliases": [
+    "thalamus",
+    "relay nucleus",
+    "pulvinar",
+    "lateral geniculate",
+    "thalamocortical",
+    "drivers and modulators"
+   ],
+   "glance": "The thalamus sits at the brain's centre. Classic accounts call it a relay for the senses to the cortex. It also closes the basal ganglia loops, receives the arousal systems, and may carry messages between cortical areas.",
+   "minute": [
+    "The thalamus is part of the diencephalon, above the brainstem and below the cortex, and has many nuclei with different partners.",
+    "First-order nuclei, such as the visual relay, receive input from outside the cortex and pass it on; higher-order nuclei, such as the pulvinar, receive input from cortex and pass it to other cortical areas.",
+    "One influential framework divides inputs into drivers, which carry the information, and modulators, which change how it is processed, and suggests that cortex-to-thalamus-to-cortex routes run alongside direct cortical connections.",
+    "In the basal ganglia loops, the output nuclei brake the thalamus and the thalamus excites the cortex; releasing that brake boosts a selected action.",
+    "Wake-promoting systems from the brainstem, hypothalamus and basal forebrain converge on the thalamus and cortex, which is why thalamic damage can affect alertness."
+   ],
+   "anchor": "d-thalamus-relays",
+   "extra": [],
+   "stepsTitle": "Three jobs of the thalamus",
+   "steps": [
+    {
+     "title": "Relay",
+     "text": "Passes sensory information to cortex."
+    },
+    {
+     "title": "Loop partner",
+     "text": "Closes the basal ganglia and cortical loops."
+    },
+    {
+     "title": "Arousal target",
+     "text": "Receives systems that keep the brain awake."
+    },
+    {
+     "title": "Messenger between areas",
+     "text": "Higher-order nuclei may pass signals from one cortical area to another, alongside direct links, in one leading framework."
+    }
+   ],
+   "life": {
+    "title": "Hearing your name",
+    "scenario": "Fictional example: In a noisy gurdwara langar hall, Inderpal suddenly hears her name across the room.",
+    "reading": [
+     "Sensory signals pass through thalamic relays to cortex, where attention and meaning shape what reaches awareness.",
+     "The thalamus is part of the circuit, not a gatekeeper that decides alone.",
+     "How attention selects one voice is still being worked out."
+    ]
+   },
+   "showsUp": [
+    "Strokes in the thalamus affecting sensation or alertness.",
+    "Sleep and anaesthesia research.",
+    "Deep brain stimulation targets.",
+    "Talk of the brain's 'relay station'."
+   ],
+   "mixups": [
+    {
+     "claim": "The thalamus is a passive relay.",
+     "correction": "Higher-order nuclei and loop roles suggest an active partner of the cortex."
+    },
+    {
+     "claim": "The thalamus decides what you notice.",
+     "correction": "Attention involves cortex and thalamus working together; no single structure decides."
+    },
+    {
+     "claim": "Thinking happens only in the cortex.",
+     "correction": "Cortical activity depends on loops with the thalamus and other structures."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is the difference between first-order and higher-order thalamic nuclei?",
+     "a": "First-order nuclei receive input from outside the cortex; higher-order nuclei receive it from cortex."
+    },
+    {
+     "q": "What does the thalamus do in the basal ganglia loops?",
+     "a": "It is braked by the output nuclei and excites the cortex."
+    },
+    {
+     "q": "Why can thalamic damage affect alertness?",
+     "a": "Wake-promoting systems converge on the thalamus and cortex."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-thalamus-relays",
+     "ev-bg-thalamus",
+     "ev-wake-systems"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Circuit theory",
+      "kind": "theory",
+      "view": "Proposes transthalamic routes.",
+      "limit": "Mostly animal evidence.",
+      "sourceIds": [
+       "s-sherman-2016"
+      ]
+     },
+     {
+      "name": "Anatomy",
+      "kind": "science",
+      "view": "Places the thalamus in loops.",
+      "limit": "Simplified.",
+      "sourceIds": [
+       "s-nso-bg"
+      ]
+     }
+    ],
+    "limits": [
+     "Thalamic strokes vary widely in their effects.",
+     "How much human thinking runs through higher-order relays is unknown.",
+     "Individual thalamic nuclei will get atlas entries later."
+    ]
+   }
+  },
+  {
+   "id": "hypothalamus",
+   "order": 7,
+   "title": "The hypothalamus: set points, clocks and hormones",
+   "short": "The hypothalamus",
+   "aliases": [
+    "hypothalamus",
+    "suprachiasmatic nucleus",
+    "circadian clock",
+    "pituitary",
+    "set point",
+    "appetite",
+    "melatonin"
+   ],
+   "glance": "The hypothalamus is a small region at the base of the brain that holds the body's set points: temperature, fluid, appetite and daily rhythm. It speaks to the body through nerves and hormones.",
+   "minute": [
+    "The hypothalamus sits at the base of the forebrain, between the optic chiasm and the mammillary bodies, in three zones from the midline outward.",
+    "Its eleven major nuclei include paraventricular and supraoptic nuclei for hormones and fluid balance, the arcuate nucleus for the pituitary and feeding, ventromedial and lateral areas for appetite and body weight, and preoptic areas for temperature and sexual behaviour.",
+    "The suprachiasmatic nucleus is the master clock: without light it runs at {{fact:f-scn-period}}, and light through the retina resets it daily and controls melatonin release.",
+    "It reaches the body through autonomic pathways and through blood, via the pituitary's portal system and areas where the blood-brain barrier is leaky.",
+    "A switch in the hypothalamus also turns the brain's arousal systems off for sleep, and other neurons keep that switch stable; their loss causes narcolepsy."
+   ],
+   "anchor": "d-hypothalamus-nuclei",
+   "extra": [],
+   "stepsTitle": "How a set point works",
+   "steps": [
+    {
+     "title": "Sense",
+     "text": "Detect temperature, salt, hormones or light."
+    },
+    {
+     "title": "Compare",
+     "text": "Check against the set point."
+    },
+    {
+     "title": "Correct",
+     "text": "Change behaviour, hormones or autonomic output."
+    },
+    {
+     "title": "Feed back",
+     "text": "The result is sensed again."
+    },
+    {
+     "title": "Shift when needed",
+     "text": "Injury, infection, pain or emotion can push the system, and feedback works to restore balance."
+    }
+   ],
+   "life": {
+    "title": "Jet lag",
+    "scenario": "Fictional example: After flying from Amritsar to San Francisco, Taranjit wakes at three in the morning for a week.",
+    "reading": [
+     "His suprachiasmatic clock is still set to the old time zone.",
+     "Light resets it, a little each day; the textbook notes that morning light is used for seasonal low mood too.",
+     "Timing of light and sleep is something to discuss with a clinician if problems persist."
+    ]
+   },
+   "showsUp": [
+    "Jet lag and shift work.",
+    "Fever.",
+    "Appetite and weight regulation.",
+    "Narcolepsy."
+   ],
+   "mixups": [
+    {
+     "claim": "The hypothalamus is only about hormones.",
+     "correction": "It also runs autonomic output, temperature, appetite, sleep switching and the daily clock."
+    },
+    {
+     "claim": "Melatonin is a sleeping pill made by the body.",
+     "correction": "It is a timing signal released in darkness under the clock's control."
+    },
+    {
+     "claim": "Set points never change.",
+     "correction": "Fever raises the temperature set point, for example."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is the suprachiasmatic nucleus?",
+     "a": "The master clock that light resets each day."
+    },
+    {
+     "q": "Name two ways the hypothalamus reaches the body.",
+     "a": "Autonomic nerves and hormones via the pituitary and blood."
+    },
+    {
+     "q": "What happens when the stabilising neurons of the sleep switch are lost?",
+     "a": "Inappropriate switching between states, as in narcolepsy."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-hypothalamus-nuclei",
+     "ev-scn-clock",
+     "ev-sleep-switch"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Maps nuclei and set points.",
+      "limit": "Much from animals.",
+      "sourceIds": [
+       "s-nso-hypothalamus"
+      ]
+     },
+     {
+      "name": "Sleep science",
+      "kind": "science",
+      "view": "Explains the sleep switch.",
+      "limit": "Simplified.",
+      "sourceIds": [
+       "s-saper-2005"
+      ]
+     }
+    ],
+    "limits": [
+     "Pituitary hormones are covered in the brain and body lessons and later atlas pages.",
+     "Appetite involves the gut, fat tissue and habits as well.",
+     "Sleep problems need clinical assessment."
+    ]
+   }
+  },
+  {
+   "id": "brainstem-arousal",
+   "order": 8,
+   "title": "The brainstem and the systems that keep us awake",
+   "short": "Brainstem and arousal",
+   "aliases": [
+    "brainstem",
+    "reticular formation",
+    "arousal",
+    "wakefulness",
+    "REM sleep",
+    "medulla",
+    "pons",
+    "midbrain",
+    "locus coeruleus"
+   ],
+   "glance": "The brainstem runs breathing, swallowing and the heart, and holds systems that keep the brain awake. Wakefulness comes from several chemical systems in the brainstem, hypothalamus and basal forebrain acting on the thalamus and cortex.",
+   "minute": [
+    "The brainstem has three parts: the midbrain, the pons and the medulla; the medulla helps control breathing, swallowing and the heart and blood vessels.",
+    "Several wake-promoting systems, using different chemicals, sit in the brainstem, hypothalamus and basal forebrain and converge on the thalamus and cortex, producing the fast, low-voltage activity of waking.",
+    "Sleep follows when these systems are inhibited by sleep factors such as adenosine and by preoptic hypothalamic neurons, giving large, slow brain waves.",
+    "REM sleep arises when brainstem systems act on the reticular formation, producing muscle atonia, rapid eye movements, dreaming and an active cortex.",
+    "Losing sleep disrupts breathing and heart function, emotional reactivity, attention, memory and decision-making."
+   ],
+   "anchor": "d-arousal",
+   "extra": [],
+   "stepsTitle": "A day's states",
+   "steps": [
+    {
+     "title": "Waking",
+     "text": "Arousal systems active; fast cortical activity."
+    },
+    {
+     "title": "Falling asleep",
+     "text": "Sleep pressure and the hypothalamic switch turn arousal down."
+    },
+    {
+     "title": "Deep sleep",
+     "text": "Large, slow waves."
+    },
+    {
+     "title": "REM sleep",
+     "text": "Brainstem control; atonia, rapid eye movements, dreaming."
+    },
+    {
+     "title": "Waking again",
+     "text": "Arousal systems return, and the cycle repeats each day."
+    }
+   ],
+   "life": {
+    "title": "The afternoon coffee",
+    "scenario": "Fictional example: Harmeet drinks coffee at four in the afternoon and cannot fall asleep at night.",
+    "reading": [
+     "Adenosine is one of the sleep factors that builds up and turns arousal systems down; caffeine blocks adenosine receptors (general pharmacology, not from this page's sources).",
+     "So the brake on arousal is weaker when the coffee is still active.",
+     "Sleep habits are discussed in the library's sleep lessons; the main point here is that waking is actively produced by several systems, and sleep comes when they are turned down."
+    ]
+   },
+   "showsUp": [
+    "Caffeine and sleep.",
+    "Sleeping medicines and their effects on arousal.",
+    "Acting out dreams when REM atonia fails.",
+    "Brainstem strokes affecting breathing or alertness.",
+    "Narcolepsy, where switching between sleep and waking becomes unstable."
+   ],
+   "mixups": [
+    {
+     "claim": "There is one 'wake centre'.",
+     "correction": "Several systems with different chemicals keep the brain awake."
+    },
+    {
+     "claim": "The brain switches off in sleep.",
+     "correction": "Sleep is active; REM sleep involves an active cortex."
+    },
+    {
+     "claim": "The brainstem is primitive and simple.",
+     "correction": "It runs vital functions and complex state control."
+    },
+    {
+     "claim": "Missing sleep only makes you tired.",
+     "correction": "Sleep loss also disrupts breathing, heart function, mood, attention, memory and decision-making."
+    }
+   ],
+   "checks": [
+    {
+     "q": "Name the three parts of the brainstem.",
+     "a": "Midbrain, pons and medulla."
+    },
+    {
+     "q": "Where do wake-promoting systems converge?",
+     "a": "On the thalamus and cortex."
+    },
+    {
+     "q": "What produces REM sleep's muscle atonia?",
+     "a": "Brainstem systems acting on the reticular formation."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-wake-systems",
+     "ev-sleep-switch",
+     "ev-brain-divisions"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Sleep physiology",
+      "kind": "science",
+      "view": "Maps wake and sleep systems.",
+      "limit": "Much from animals.",
+      "sourceIds": [
+       "s-brown-2012"
+      ]
+     },
+     {
+      "name": "Anatomy",
+      "kind": "classification",
+      "view": "Names brainstem parts.",
+      "limit": "Borders are conventions.",
+      "sourceIds": [
+       "s-nso-overview"
+      ]
+     }
+    ],
+    "limits": [
+     "The caffeine note is general pharmacology flagged as such.",
+     "Each arousal system will get its own atlas entry.",
+     "Persistent sleepiness needs clinical assessment."
+    ]
+   }
+  },
+  {
+   "id": "central-autonomic",
+   "order": 9,
+   "title": "How the brain steers the autonomic system",
+   "short": "Central autonomic control",
+   "aliases": [
+    "central autonomic network",
+    "paraventricular nucleus",
+    "nucleus of the solitary tract",
+    "thermoregulation",
+    "fever",
+    "autonomic nervous system"
+   ],
+   "glance": "The brain steers heart rate, blood pressure, digestion and temperature through three nested loops: fast brainstem reflexes, slower hypothalamic control, and limbic loops for anticipation and stress.",
+   "minute": [
+    "Fast brainstem-spinal reflexes handle moment-to-moment adjustments; hypothalamic loops regulate over longer periods; limbic loops prepare the body before and during stress.",
+    "The paraventricular nucleus of the hypothalamus is a key node: it is the one site that directly influences both sympathetic and parasympathetic outflow.",
+    "The nucleus of the solitary tract receives signals from the organs and relays them upward; brainstem groups such as the locus coeruleus and ventrolateral medulla shape sympathetic output.",
+    "Body temperature is held near a set point by the preoptic anterior hypothalamus, where {{fact:f-warm}} of neurons are warm-sensitive and {{fact:f-cold}} cold-sensitive.",
+    "In fever, prostaglandin E2 acts near a leaky part of the blood-brain barrier and raises the set point. Module four covers the two autonomic branches and the vagus nerve in depth."
+   ],
+   "anchor": "d-autonomic-loops",
+   "extra": [],
+   "stepsTitle": "How fever happens",
+   "steps": [
+    {
+     "title": "Infection",
+     "text": "The immune system releases signalling molecules."
+    },
+    {
+     "title": "Prostaglandin E2",
+     "text": "Acts near a leaky part of the blood-brain barrier."
+    },
+    {
+     "title": "Higher set point",
+     "text": "The hypothalamus now 'wants' a higher temperature."
+    },
+    {
+     "title": "Shivering and chills",
+     "text": "The body heats itself to the new set point."
+    },
+    {
+     "title": "Breaking the fever",
+     "text": "When the set point falls again, sweating and flushing shed the extra heat."
+    }
+   ],
+   "life": {
+    "title": "Dread before the meeting",
+    "scenario": "Fictional example: Before a difficult meeting, Paramjit's stomach churns and his heart pounds.",
+    "reading": [
+     "Limbic-hypothalamic loops can change autonomic output in anticipation, before anything has happened.",
+     "This is the system working as designed, preparing the body.",
+     "Module four's breathing practices are ways people work with these loops; if symptoms like these are frequent or overwhelming, a clinician can help sort out what is going on."
+    ]
+   },
+   "showsUp": [
+    "Fever and chills.",
+    "Stress and a racing heart.",
+    "Fainting.",
+    "Heat stroke and hypothermia.",
+    "Feeling the stomach churn before an exam or interview."
+   ],
+   "mixups": [
+    {
+     "claim": "The autonomic system is automatic and unrelated to the mind.",
+     "correction": "Limbic loops let thoughts and emotions change autonomic output."
+    },
+    {
+     "claim": "Fever is the body overheating by mistake.",
+     "correction": "It is a raised set point that the body actively reaches."
+    },
+    {
+     "claim": "The vagus nerve controls everything calming.",
+     "correction": "Parasympathetic control involves many brainstem and hypothalamic nodes."
+    },
+    {
+     "claim": "Bringing a fever down always speeds recovery.",
+     "correction": "Fever is a regulated response; whether and how to treat it is a medical question, and very high temperatures need urgent care."
+    }
+   ],
+   "checks": [
+    {
+     "q": "Name the three loops of autonomic control.",
+     "a": "Brainstem reflexes, hypothalamic loops and limbic loops."
+    },
+    {
+     "q": "Which hypothalamic nucleus directly influences both branches?",
+     "a": "The paraventricular nucleus."
+    },
+    {
+     "q": "How does fever start in the brain?",
+     "a": "Prostaglandin E2 raises the hypothalamic temperature set point."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-central-autonomic",
+     "ev-thermoregulation"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Maps autonomic control.",
+      "limit": "Much from animals.",
+      "sourceIds": [
+       "s-nso-autonomic"
+      ]
+     },
+     {
+      "name": "Clinical medicine",
+      "kind": "science",
+      "view": "Explains fever and heat illness.",
+      "limit": "This page gives no treatment advice.",
+      "sourceIds": [
+       "s-nso-autonomic"
+      ]
+     }
+    ],
+    "limits": [
+     "Peripheral autonomic anatomy is in module four.",
+     "Percentages come from animal recordings.",
+     "High fever, heat stroke or hypothermia need urgent medical care."
+    ]
+   }
+  },
+  {
+   "id": "cerebellum",
+   "order": 10,
+   "title": "The cerebellum: timing, balance and learning from errors",
+   "short": "The cerebellum",
+   "aliases": [
+    "cerebellum",
+    "Purkinje cells",
+    "climbing fibres",
+    "ataxia",
+    "motor learning",
+    "balance",
+    "intention tremor"
+   ],
+   "glance": "The cerebellum takes about a tenth of the brain's volume but holds over half its neurons. It does not start movements; it tunes their timing and force and learns from errors.",
+   "minute": [
+    "The cerebellum sits behind the brainstem and takes {{fact:f-cbm-volume}}, yet holds over half the brain's neurons, mostly tiny granule cells.",
+    "Mossy fibres bring input to granule cells, whose parallel fibres cross many Purkinje cells; climbing fibres from the inferior olive each give one Purkinje cell a very strong input.",
+    "Purkinje cells are the cortex's only output and inhibit the deep nuclei, which send signals onward. The cerebellum works on the same side of the body.",
+    "It adjusts balance, posture, timing and force, and drives trial-and-error motor learning, such as adapting to prism glasses; climbing fibres are thought to carry the error signal that changes synapses.",
+    "Damage breaks movements into segments, causes tremor that worsens near a target, makes rapid alternating movements hard and widens the stance. Roles in language and thinking exist but are not well understood."
+   ],
+   "anchor": "d-cerebellum-circuit",
+   "extra": [],
+   "urgent": {
+    "title": "Sudden symptoms are an emergency",
+    "lines": [
+     "Sudden weakness or numbness on one side, a drooping face, trouble speaking or understanding, sudden loss of balance or vision, or a sudden severe headache: call your local emergency number now.",
+     "Note the time the symptoms started. The help page lists emergency numbers by country."
+    ]
+   },
+   "stepsTitle": "Learning to throw with prism glasses",
+   "steps": [
+    {
+     "title": "First throws miss",
+     "text": "The glasses shift what you see."
+    },
+    {
+     "title": "Error signals",
+     "text": "Climbing fibres are thought to report the miss."
+    },
+    {
+     "title": "Adjustment",
+     "text": "Synapses onto Purkinje cells change."
+    },
+    {
+     "title": "Aftereffect",
+     "text": "Remove the glasses and you miss the other way for a while."
+    }
+   ],
+   "life": {
+    "title": "Reaching for the cup",
+    "scenario": "Fictional example: After a cerebellar stroke, Manpreet's hand shakes more the closer it gets to her cup.",
+    "reading": [
+     "Tremor that worsens near a target is a classic sign of cerebellar damage on the same side.",
+     "Her strength may be normal; it is the tuning that is affected.",
+     "Rehabilitation can help; sudden imbalance is an emergency."
+    ]
+   },
+   "showsUp": [
+    "Unsteadiness after alcohol.",
+    "Learning sports and instruments.",
+    "Cerebellar strokes and conditions.",
+    "Balance clinics."
+   ],
+   "mixups": [
+    {
+     "claim": "The cerebellum starts movements.",
+     "correction": "It tunes movements started elsewhere."
+    },
+    {
+     "claim": "The cerebellum is only for movement.",
+     "correction": "It contributes to language and thinking, though these roles are not well understood."
+    },
+    {
+     "claim": "A small structure has few neurons.",
+     "correction": "It holds over half the brain's neurons."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is the only output of cerebellar cortex?",
+     "a": "Purkinje cells, which inhibit the deep nuclei."
+    },
+    {
+     "q": "What do climbing fibres probably signal?",
+     "a": "Errors that change synapses onto Purkinje cells."
+    },
+    {
+     "q": "Which side of the body does each half of the cerebellum serve?",
+     "a": "The same side."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-cerebellum-anatomy",
+     "ev-cerebellum-learning"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Maps the circuit.",
+      "limit": "Partly from animals.",
+      "sourceIds": [
+       "s-nso-cerebellum"
+      ]
+     },
+     {
+      "name": "Clinical neurology",
+      "kind": "science",
+      "view": "Recognises cerebellar signs.",
+      "limit": "Signs overlap with other conditions.",
+      "sourceIds": [
+       "s-nso-cerebellum"
+      ]
+     }
+    ],
+    "limits": [
+     "Cognitive roles are not well understood.",
+     "Signs need clinical examination.",
+     "Licensed illustrations are still to be added."
+    ]
+   }
+  },
+  {
+   "id": "white-matter",
+   "order": 11,
+   "title": "White matter: the brain's connections, and how scans map them",
+   "short": "White matter and tracts",
+   "aliases": [
+    "white matter",
+    "tracts",
+    "corpus callosum",
+    "diffusion MRI",
+    "DTI",
+    "tractography",
+    "connectome",
+    "fornix",
+    "arcuate fasciculus"
+   ],
+   "glance": "White matter is made of myelinated fibres that join brain areas. Diffusion MRI can map major bundles in living people, but tractography is indirect and imprecise, so claims about a person's 'wiring' need care.",
+   "minute": [
+    "Grey matter holds neurons and their supporting cells; white matter holds myelinated fibres running between areas.",
+    "Fibres can be grouped by where they go: across the midline, like the corpus callosum; within a hemisphere, like the arcuate fasciculus in language; and up and down, like the corticospinal tract and the fornix.",
+    "Diffusion tensor imaging, introduced in 1994, tracks how water moves along fibres and has shown white matter in health and in multiple sclerosis, stroke, ageing and other conditions.",
+    "Its weaknesses include blurring of different tissues within each image unit and a model that cannot handle complex patterns such as crossing fibres.",
+    "Tractography, which traces paths through these data, is indirect, inaccurate and hard to quantify, though used carefully it answers some questions well."
+   ],
+   "anchor": "d-fibre-types",
+   "extra": [],
+   "stepsTitle": "Reading a tractography picture",
+   "steps": [
+    {
+     "title": "It is a model",
+     "text": "Built from water movement, not photographed fibres."
+    },
+    {
+     "title": "Crossings confuse it",
+     "text": "Where bundles cross, paths can be wrong."
+    },
+    {
+     "title": "Colours are conventions",
+     "text": "Usually direction, not function."
+    },
+    {
+     "title": "Ask about validation",
+     "text": "Was it checked against anatomy?"
+    },
+    {
+     "title": "Ask what it changes",
+     "text": "Would the result change any decision, or only add a picture?"
+    }
+   ],
+   "life": {
+    "title": "The wiring report",
+    "scenario": "Fictional example: A private clinic offers Jasleen a scan that 'maps her emotional wiring'.",
+    "reading": [
+     "Diffusion imaging maps major bundles in groups and in clinical settings such as surgery planning.",
+     "Inferring personality or emotion from one person's tractography goes beyond what the method can show.",
+     "Questions to ask: what is measured, what is it validated against, and what would change because of it? A careful clinic will be glad to answer them."
+    ]
+   },
+   "showsUp": [
+    "Multiple sclerosis and white matter lesions.",
+    "Surgery planning.",
+    "Connectome research.",
+    "Commercial brain-scan offers.",
+    "Research comparing brain connections between groups."
+   ],
+   "mixups": [
+    {
+     "claim": "Tractography shows exact wiring.",
+     "correction": "It is an indirect model with known errors."
+    },
+    {
+     "claim": "White matter is passive cabling.",
+     "correction": "Myelin speeds signals, and fibre properties affect when signals arrive."
+    },
+    {
+     "claim": "A connectome scan can read your personality.",
+     "correction": "No validated method does this for individuals."
+    },
+    {
+     "claim": "Bright colours in a tract picture show healthy fibres.",
+     "correction": "Colours usually code direction, not health or function."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What does white matter contain?",
+     "a": "Myelinated fibres running between brain areas."
+    },
+    {
+     "q": "What does diffusion imaging actually measure?",
+     "a": "How water moves along fibres."
+    },
+    {
+     "q": "Name one limitation of tractography.",
+     "a": "It is indirect, can go wrong where fibres cross, and is hard to quantify."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-dti",
+     "ev-tractography",
+     "ev-brain-divisions"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Imaging methods",
+      "kind": "science",
+      "view": "Maps bundles in living people.",
+      "limit": "Indirect.",
+      "sourceIds": [
+       "s-assaf-2008",
+       "s-jbabdi-2011"
+      ]
+     },
+     {
+      "name": "Anatomy",
+      "kind": "classification",
+      "view": "Names major tracts.",
+      "limit": "Simplified.",
+      "sourceIds": [
+       "s-nso-overview"
+      ]
+     }
+    ],
+    "limits": [
+     "How white matter changes with development and learning will get its own atlas page.",
+     "Clinical use of tractography is specialised.",
+     "No scan here assesses any person."
+    ]
+   }
+  }
+ ]
+}

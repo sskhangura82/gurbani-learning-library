@@ -1,0 +1,336 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "nature-and-nurture",
+   "rel": "learn-first",
+   "to": "temperament",
+   "statement": "Understand what heritability means before reading about inborn temperament."
+  },
+  {
+   "from": "temperament",
+   "rel": "distinct-from",
+   "to": "attachment",
+   "statement": "Temperament is the child's own style; attachment describes a relationship with a caregiver."
+  },
+  {
+   "from": "emotions-at-home",
+   "rel": "often-confused-with",
+   "to": "nature-and-nurture",
+   "statement": "A family resemblance in handling emotion is easily credited to upbringing when part of it is shared genes."
+  },
+  {
+   "from": "emotions-at-home",
+   "rel": "explained-in",
+   "to": "learned-by-consequence",
+   "statement": "Watching and being responded to are forms of learning, described in more detail here."
+  },
+  {
+   "from": "emotions-at-home",
+   "rel": "learn-first",
+   "to": "self-and-identity",
+   "statement": "How a child is seen and responded to at home comes before a sense of self."
+  },
+  {
+   "from": "adverse-experiences",
+   "rel": "explained-in",
+   "to": "under-the-skin",
+   "statement": "How adversity may get into the body is explained here."
+  },
+  {
+   "from": "neglect-and-timing",
+   "rel": "is-a-kind-of",
+   "to": "adverse-experiences",
+   "statement": "Neglect is a kind of adversity: an absence of needed care."
+  },
+  {
+   "from": "neglect-and-timing",
+   "rel": "explained-in",
+   "to": "different-outcomes",
+   "statement": "Why some children recover more than others is explored here."
+  },
+  {
+   "from": "different-outcomes",
+   "rel": "learn-first",
+   "to": "tracing-a-pattern",
+   "statement": "Knowing why outcomes differ helps you trace your own pattern without fatalism."
+  },
+  {
+   "from": "learned-by-consequence",
+   "rel": "explained-in",
+   "to": "different-outcomes",
+   "statement": "Why the same learning history affects children differently is explored here."
+  },
+  {
+   "from": "self-and-identity",
+   "rel": "learn-first",
+   "to": "tracing-a-pattern",
+   "statement": "Seeing how a sense of self is built helps when you trace your own patterns."
+  },
+  {
+   "from": "temperament",
+   "rel": "contributes-to",
+   "to": "learned-by-consequence",
+   "statement": "An inhibited temperament can make avoiding new people easier to learn and harder to unlearn, one path towards social anxiety.",
+   "evidence": [
+    "ev-inhibition-anxiety",
+    "ev-avoidance"
+   ]
+  },
+  {
+   "from": "attachment",
+   "rel": "goes-with",
+   "to": "emotions-at-home",
+   "statement": "Infants' security goes with parents' sensitivity, and programmes that improve sensitivity improve security.",
+   "evidence": [
+    "ev-sensitivity-interventions"
+   ]
+  },
+  {
+   "from": "adverse-experiences",
+   "rel": "goes-with",
+   "to": "different-outcomes",
+   "statement": "High adversity counts go with higher average risk, yet steady functioning remains the most common course after adversity.",
+   "evidence": [
+    "ev-ace-study",
+    "ev-resilience"
+   ]
+  },
+  {
+   "from": "tracing-a-pattern",
+   "rel": "open-question",
+   "to": "attachment",
+   "statement": "How well adults' own stories of childhood match what happened is an open question; memories and records often disagree.",
+   "evidence": [
+    "ev-memory-records",
+    "ev-earned-security"
+   ]
+  },
+  {
+   "from": "self-and-identity",
+   "rel": "open-question",
+   "to": "emotions-at-home",
+   "statement": "Whether boosting self-esteem improves later life is still debated.",
+   "evidence": [
+    "ev-self-esteem-effects"
+   ]
+  },
+  {
+   "from": "nature-and-nurture",
+   "rel": "explained-in",
+   "to": "ps-genes-brain",
+   "statement": "Genes, brain measures and personality, in the connected lessons."
+  },
+  {
+   "from": "nature-and-nurture",
+   "rel": "explained-in",
+   "to": "bb-heritability",
+   "statement": "The basics of heritability, in the brain and body lessons."
+  },
+  {
+   "from": "temperament",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "Anxiety, in the mental health lessons."
+  },
+  {
+   "from": "learned-by-consequence",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "How avoidance features in anxiety, in the mental health lessons."
+  },
+  {
+   "from": "different-outcomes",
+   "rel": "explained-in",
+   "to": "bb-heritability",
+   "statement": "Why heritability cannot predict one person's outcome."
+  },
+  {
+   "from": "neglect-and-timing",
+   "rel": "explained-in",
+   "to": "bb-trauma-brain",
+   "statement": "What research shows about early adversity and the brain."
+  },
+  {
+   "from": "under-the-skin",
+   "rel": "explained-in",
+   "to": "bb-epigenetics",
+   "statement": "Experience and gene activity, in the brain and body lessons."
+  },
+  {
+   "from": "under-the-skin",
+   "rel": "explained-in",
+   "to": "stress-allostatic",
+   "statement": "Chronic stress and allostatic load, in the stress room."
+  },
+  {
+   "from": "adverse-experiences",
+   "rel": "explained-in",
+   "to": "bb-trauma-brain",
+   "statement": "What research shows about trauma and the brain."
+  },
+  {
+   "from": "adverse-experiences",
+   "rel": "explained-in",
+   "to": "topic-trauma-memory",
+   "statement": "Trauma, body and memory, as a connected topic."
+  },
+  {
+   "from": "adverse-experiences",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "attachment",
+   "rel": "explained-in",
+   "to": "topic-attachment",
+   "statement": "Attachment, relationships and boundaries, as a connected topic."
+  },
+  {
+   "from": "attachment",
+   "rel": "explained-in",
+   "to": "bkx-attached",
+   "statement": "A companion to a popular book on adult attachment, with notes on careful inference."
+  },
+  {
+   "from": "emotions-at-home",
+   "rel": "explained-in",
+   "to": "tl3-children",
+   "statement": "Children, conflict and feelings, from module three."
+  },
+  {
+   "from": "self-and-identity",
+   "rel": "explained-in",
+   "to": "tl2-defending",
+   "statement": "Defending the self, from module two."
+  },
+  {
+   "from": "self-and-identity",
+   "rel": "explained-in",
+   "to": "ego-defenses",
+   "statement": "Ego, defenses and coping, in the Mind lessons."
+  },
+  {
+   "from": "tracing-a-pattern",
+   "rel": "explained-in",
+   "to": "topic-personality-change",
+   "statement": "Personality, patterns and change, as a connected topic."
+  },
+  {
+   "from": "tracing-a-pattern",
+   "rel": "explained-in",
+   "to": "tl3-cooling",
+   "statement": "Taking a break and coming back, from module three."
+  },
+  {
+   "from": "learned-by-consequence",
+   "rel": "explained-in",
+   "to": "tl4-toolkit",
+   "statement": "A calming toolkit for the body side of fear, from module four."
+  }
+ ]
+}

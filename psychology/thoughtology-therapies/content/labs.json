@@ -1,0 +1,113 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-choosing",
+   "title": "The choosing lab",
+   "door": "Follow a family looking for the right kind of help, and see what the evidence suggests at each step.",
+   "lede": "Choose what Parveen does at each step. Each choice opens what the evidence and guidance suggest, and why.",
+   "notice": "A learning exercise, not an assessment or a treatment recommendation. Nothing you choose is saved, scored or sent anywhere. If anyone may act on thoughts of suicide or self-harm, call your local emergency number or a crisis line now.",
+   "scenario": "Fictional example: Parveen has had low mood for months. Her teenage son has started self-harming, and her brother drinks heavily.",
+   "steps": [
+    {
+     "question": "Parveen's doctor offers a group course, individual therapy or medication for her depression. What should guide the choice?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "Whatever is called 'the best therapy' online.",
+       "result": "No single therapy is best for everyone; several have evidence for depression.",
+       "idea": "cbt"
+      },
+      {
+       "label": "A shared decision based on the options, her preferences and practical fit.",
+       "best": true,
+       "result": "Yes. Depression guidance asks clinicians to discuss options and support the person's choice.",
+       "idea": "choosing-therapy"
+      },
+      {
+       "label": "Medication, because therapy is just talking.",
+       "result": "Several therapies helped depression in trials; medication is one option, not the default for less severe depression in England's guideline.",
+       "idea": "choosing-therapy"
+      }
+     ]
+    },
+    {
+     "question": "Her son needs help for self-harm. What fits the evidence?",
+     "choices": [
+      {
+       "label": "Teach him coping skills from a website.",
+       "result": "The evidence is for full programmes delivered by trained clinicians.",
+       "idea": "dbt"
+      },
+      {
+       "label": "Urgent assessment by services for young people, and help now if he is at immediate risk.",
+       "best": true,
+       "result": "Yes. Dialectical behaviour therapy for adolescents reduced suicide attempts during treatment, delivered by specialists with family involvement.",
+       "idea": "dbt"
+      },
+      {
+       "label": "Wait to see if it passes.",
+       "result": "Self-harm deserves prompt assessment.",
+       "idea": "dbt"
+      }
+     ]
+    },
+    {
+     "question": "After three sessions Parveen feels her therapist doesn't understand her. What helps?",
+     "choices": [
+      {
+       "label": "Stop quietly; therapy isn't for her.",
+       "result": "Problems with fit can often be repaired, and a poor match is not failure.",
+       "idea": "person-centred"
+      },
+      {
+       "label": "Raise it with the therapist, and ask to change if it can't be repaired.",
+       "best": true,
+       "result": "Yes. A stronger alliance goes with better outcomes, and raising problems is part of it.",
+       "idea": "person-centred"
+      },
+      {
+       "label": "Keep going and say nothing.",
+       "result": "Unspoken problems can weaken the alliance; it is reasonable to say so.",
+       "idea": "person-centred"
+      }
+     ]
+    },
+    {
+     "question": "Her brother says he enjoys drinking and doesn't want a lecture. What approach suits him?",
+     "choices": [
+      {
+       "label": "Confront him firmly.",
+       "result": "Arguing tends to make people defend their behaviour.",
+       "idea": "motivational-interviewing"
+      },
+      {
+       "label": "A conversation that explores his own mixed feelings without pressure.",
+       "best": true,
+       "result": "Yes. Motivational interviewing helped substance use in the short term; if he drinks heavily every day, a medical plan comes before stopping.",
+       "idea": "motivational-interviewing"
+      },
+      {
+       "label": "Say nothing ever again.",
+       "result": "Families can still help; module fifteen's family page explains how.",
+       "idea": "family-and-couples"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Several therapies have evidence; choice and fit matter.",
+    "Self-harm needs prompt specialist assessment.",
+    "Raise problems with your therapist; fit can be repaired or changed.",
+    "Explore mixed feelings without pressure."
+   ],
+   "ideas": [
+    "choosing-therapy",
+    "dbt",
+    "person-centred",
+    "motivational-interviewing"
+   ]
+  }
+ ]
+}
