@@ -10,7 +10,7 @@ import {execFileSync} from 'node:child_process';
 import {loadCorpus, readerLink} from './build-gurmat-breath.mjs';
 import {SOURCES} from '../collections/source-reader/source-lock.mjs';
 import {verifiedSourceIdentity} from '../collections/source-reader/core.mjs';
-import {GURMAT, GURMAT_STEMS, GURMAT_HOME_PAGES, gurmatHomePage, LEARNING_CSP, LEARNING_PAGES} from './learning-modules.mjs';
+import {GURMAT, GURMAT_STEMS, GURMAT_HOME_PAGES, learningHomePage, LEARNING_CSP, LEARNING_PAGES} from './learning-modules.mjs';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const LESSONS = Object.freeze(GURMAT_STEMS.filter(id => !['index', 'sources', 'words-in-context'].includes(id)));
@@ -251,7 +251,7 @@ export async function buildGuide({root=ROOT,write=false}={}) {
   const pages=renderPages(data,corpus);
   const targets=await verifyLinks(pages,root);
   const outputs=new Map(pages);
-  for(const name of GURMAT_HOME_PAGES)outputs.set(name,gurmatHomePage(name,await readFile(resolve(root,name),'utf8')));
+  for(const name of GURMAT_HOME_PAGES)outputs.set(name,learningHomePage(name,await readFile(resolve(root,name),'utf8')));
   outputs.set('tools/preview/learning-pages.json',JSON.stringify(LEARNING_PAGES,null,2)+'\n');
   const report={schema:'glp.gurmat-guide.source-verification.v1',sourceBinding:data.sources.sourceBinding,
     status:'DIGITAL_BINDINGS_VERIFIED',editorialStatus:data.guide.editorialStatus,qualifiedReview:'PENDING',

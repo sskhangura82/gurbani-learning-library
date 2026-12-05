@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage, WORLD_WISDOM_HOME_BEGIN, WORLD_WISDOM_HOME_END, worldWisdomHomeBlock, worldWisdomHomePage, learningHomePage} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
@@ -221,18 +221,27 @@ test('Gurmat has one exact bilingual runtime and the preview admits exactly its 
   assert.equal(preview.script, false);
 });
 
-test('The source and preview homes add only their generated Gurmat doorway', async () => {
+test('The source and preview homes add only their exact generated Gurmat and World Wisdom doorways', async () => {
   for (const name of GURMAT_HOME_PAGES) {
     const original = execFileSync('git', ['show', '93918b35256e84a9204e68dd138773d99988d25f:' + name], {cwd: root, encoding:'utf8'});
-    const page = (await read(name)).toString(), block = gurmatHomeBlock(name);
-    assert.equal(page, gurmatHomePage(name, original), name + ' exact inherited page plus generated door');
+    const page = (await read(name)).toString(), block = gurmatHomeBlock(name), wisdomBlock = worldWisdomHomeBlock(name);
+    assert.equal(page, learningHomePage(name, original), name + ' exact inherited page plus both generated doors');
+    assert.equal(page.replace(wisdomBlock, ''), gurmatHomePage(name, original), name + ' existing Gurmat doorway and inherited bytes preserved');
+    assert.equal(page.split(WORLD_WISDOM_HOME_BEGIN).length - 1, 1);
+    assert.equal(page.split(WORLD_WISDOM_HOME_END).length - 1, 1);
+    assert.equal(page.split('href="wisdom/index.html"').length - 1, 1, name + ' exactly one canonical World Wisdom door');
+    assert.ok(wisdomBlock.includes('lang="pa"'));
+    assert.match(wisdomBlock,/independent review/i);
+    assert.equal(worldWisdomHomePage(name,page),page,name+' World Wisdom generation is idempotent');
+    assert.equal(learningHomePage(name,page),page,name+' combined generation is idempotent');
     assert.equal(page.split(GURMAT_HOME_BEGIN).length - 1, 1);
     assert.equal(page.split(GURMAT_HOME_END).length - 1, 1);
-    assert.equal(page.replace(block, ''), original, name + ' every older byte retained');
+    assert.equal(page.replace(block, '').replace(wisdomBlock, ''), original, name + ' every older byte retained');
     assert.equal(gurmatHomePage(name, page), page, name + ' generation is idempotent');
     for (const target of ['gurmat/index.html', 'gurmat/index-pa.html']) assert.ok(block.includes('href="' + target + '"'));
   }
   assert.throws(() => gurmatHomeBlock('simran.html'), /undeclared Gurmat doorway/);
+  assert.throws(() => worldWisdomHomeBlock('simran.html'), /undeclared World Wisdom doorway/);
 });
 
 test('The gate rejects edited, moved, duplicated and undeclared Gurmat doorways', async () => {
@@ -249,6 +258,29 @@ test('The gate rejects edited, moved, duplicated and undeclared Gurmat doorways'
   }
   const target = 'simran.html', source = (await read(target)).toString();
   await assert.rejects(() => mindScienceScope({readFile: name => name === target ? Buffer.from(source.replace('</body>', block + '</body>')) : read(name)}), /no undeclared Gurmat doorway/);
+});
+
+test('The gate rejects missing, edited, moved, duplicated or undeclared World Wisdom home cards', async () => {
+  const home='index.html', page=(await read(home)).toString(), block=worldWisdomHomeBlock(home), bare=page.replace(block,'');
+  const variants=[
+    bare,
+    page.replace('href="wisdom/index.html"','href="wisdom/books.html"'),
+    bare.replace('</main>',block+'</main>'),
+    page.replace(block,block+block),
+  ];
+  for(const changed of variants){
+    assert.notEqual(changed,page);
+    await assert.rejects(()=>mindScienceScope({readFile:name=>name===home?Buffer.from(changed):read(name)}),/exact current parent application bytes plus generated Gurmat doorway and World Wisdom doorway/);
+  }
+  const target='simran.html', source=(await read(target)).toString();
+  await assert.rejects(()=>mindScienceScope({readFile:name=>name===target?Buffer.from(source.replace('</body>',block+'</body>')):read(name)}),/no undeclared World Wisdom doorway/);
+  for(const name of GURMAT_HOME_PAGES){
+    const raw=(await read(name)).toString(), card=worldWisdomHomeBlock(name);
+    assert.throws(()=>worldWisdomHomePage(name,raw.replace(card,card+card)),/exact generated block/);
+    assert.throws(()=>worldWisdomHomePage(name,raw.replace('href="wisdom/index.html"','href="wisdom/books.html"')),/exact generated block/);
+  }
+  assert.ok(LEARNING_PAGES.includes('wisdom/index.html'));
+  assert.ok(LEARNING_OFFLINE_ADDITIONS.includes('./wisdom/index.html'));
 });
 
 test('The Gurmat addition preserves every existing Living Wisdom source and page byte', async () => {

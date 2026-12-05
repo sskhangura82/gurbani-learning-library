@@ -254,7 +254,7 @@ try {
     } finally { await noJs.close(); }
   });
 
-  await check('The candidate worker serves both guide languages and their stylesheet offline',async () => {
+  await check('The candidate worker serves both guide languages and World Wisdom navigation offline',async () => {
     const offline=await browser.newContext({viewport:{width:390,height:844},colorScheme:'dark'});
     try {
       const p=await offline.newPage(); await p.goto(base+'psychology/index.html');
@@ -266,12 +266,22 @@ try {
         assert.equal(await p.locator('#main h1').count(),1);
         assert.ok(await p.evaluate(() => [...document.styleSheets].some(sheet => sheet.href?.endsWith('/gurmat/gurmat.css') && sheet.cssRules.length>0)),'Actual guide stylesheet is available offline');
       }
+      const home=await p.goto(base+'index.html?view=today');
+      assert.equal(home.status(),200,'The main home is cached');
+      const card=p.locator('#world-wisdom-card');
+      await card.waitFor({state:'visible'});
+      assert.equal(await card.getAttribute('href'),'wisdom/index.html');
+      await card.click();
+      await p.waitForURL(url=>url.pathname==='/wisdom/index.html');
+      assert.match(await p.locator('h1').innerText(),/World Wisdom/i);
+      assert.ok(await p.evaluate(() => [...document.styleSheets].some(sheet => sheet.href?.endsWith('/wisdom/wisdom.css') && sheet.cssRules.length>0)),'Actual World Wisdom stylesheet is available offline');
       const cacheKeys=await p.evaluate(() => caches.keys());
       const keys=await p.evaluate(async names => {
         const all=[]; for (const name of names) for (const request of await (await caches.open(name)).keys()) all.push(new URL(request.url).pathname); return all;
       },cacheKeys);
       assert.equal(keys.some(name => name.startsWith('/collections/source-data/')),false,'No full-corpus offline promise or corpus cache widening');
       assert.equal(keys.some(name => name.startsWith('/gurmat/content/')),false,'Authoring JSON is outside the offline runtime');
+      assert.equal(keys.some(name => name.startsWith('/wisdom/registry/')||name.startsWith('/wisdom/content/')),false,'World Wisdom authoring inputs are outside the offline runtime');
     } finally { await offline.close(); }
   });
 

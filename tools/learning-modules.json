@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-6",
+  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-home-door-1",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -418,7 +418,7 @@
     }
   ],
   "wisdom": {
-    "purpose": "The World Wisdom library (GLP-001 Mind, Body & World Wisdom mandate of 4 December 2026). Built only by tools/build-wisdom.py from its registries and content. Registered as application additions with page-safety checks; not yet linked from the Mind home or cached offline (integration waits for review and the founder's choice of where its door belongs).",
+    "purpose": "The World Wisdom library (GLP-001 Mind, Body & World Wisdom mandate of 4 December 2026). Built only by tools/build-wisdom.py from its registries and content. Registered as application additions with page-safety checks; linked from the main library, preview, Mind home and Start Anywhere; registered runtime pages are cached offline. Independent review and release approval are pending.",
     "room": "wisdom",
     "pages": ["books", "breathing-classes", "bridge-acceptance", "bridge-anger", "bridge-mortality", "bridge-suffering", "bridge-who-am-i", "daily", "index", "map", "method", "question-accept-uncertainty", "question-adversity", "question-discipline", "question-grief", "question-less-attached", "question-live-well", "question-meaning", "question-mortality", "question-serve-others", "question-what-is-compassion", "question-what-is-ego", "question-what-is-love", "question-who-am-i", "question-why-afraid", "question-why-angry", "question-why-crave", "question-why-suffer", "questions", "quotations", "research", "rights", "sources", "teacher-baba-farid", "teacher-bulleh-shah", "teacher-epictetus", "teacher-marcus-aurelius", "teacher-rumi", "teacher-seneca", "teacher-the-buddha", "teachers", "teaching-buddha-breath", "teaching-buddha-four-truths", "teaching-buddha-not-self", "teaching-bulleh-who-am-i", "teaching-dhammapada-hatred", "teaching-dhammapada-mind", "teaching-epictetus-control", "teaching-epictetus-judgment", "teaching-marcus-morning", "teaching-marcus-mortality", "teaching-marcus-thoughts", "teaching-rumi-reed", "teaching-seneca-anger", "teaching-seneca-time", "tradition-buddhist", "tradition-gurbani", "tradition-mahayana", "tradition-psychology", "tradition-stoic", "tradition-sufi", "tradition-vedic", "traditions"],
     "content": ["registry/sources", "registry/quotations", "registry/rights", "registry/teachers", "registry/traditions", "registry/books", "registry/institutions", "registry/practices", "registry/questions", "registry/backlog", "content/teachings", "content/bridges", "content/daily"],

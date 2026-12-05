@@ -116,8 +116,8 @@ export const LEARNING_LIBRARY = library(manifest.library);
 // refuses unverified quotations, Gurbani text written outside the Gurbani lane,
 // instructions for supervised breathing practices and broken links. Its pages and
 // stylesheet are on the phone-preview list and in the offline cache; its registry
-// and content JSON (build inputs) stay out of the cache. Its door is on the Mind
-// home, under the Wisdom traditions series it shares a source registry with.
+// and content JSON (build inputs) stay out of the cache. Its canonical hub is
+// linked from the main library, phone preview, Mind home and Start Anywhere.
 const WISDOM_CONTENT = /^(?:registry|content)\/[a-z]+$/;
 function wisdom(entry) {
   if (!entry) return Object.freeze({room: 'wisdom', pages: Object.freeze([]), runtime: Object.freeze([]), files: Object.freeze([])});
@@ -211,6 +211,38 @@ export function gurmatHomePage(page, source) {
   }
   if (source.split(anchor).length !== 2) fail('Gurmat doorway needs one exact declared anchor');
   return source.replace(anchor, block + anchor);
+}
+
+// One additional, explicitly declared navigation block; the separate Gurmat
+// doorway is preserved byte-for-byte. Both surfaces lead to the same hub.
+export const WORLD_WISDOM_HOME_BEGIN = '<!-- world-wisdom-door:start -->';
+export const WORLD_WISDOM_HOME_END = '<!-- world-wisdom-door:end -->';
+const WORLD_WISDOM_HOME_ANCHORS = Object.freeze({
+  'index.html': '</section>\n\n<section data-view-panel="read" hidden aria-labelledby="read-title">',
+  'tools/preview/guide.template': '  <a href="listen/index.html"><span class="discover-name">Listen Along',
+});
+export function worldWisdomHomeBlock(page) {
+  if (!GURMAT_HOME_PAGES.includes(page)) fail('undeclared World Wisdom doorway page: ' + page);
+  if (!WISDOM.runtime.includes('wisdom/index.html')) fail('World Wisdom hub is not registered for delivery');
+  const body = page === 'index.html'
+    ? '<section class="availability-note" aria-labelledby="world-wisdom-title"><span class="availability-label">LEARN ACROSS TRADITIONS · STUDY DRAFT</span><h2 id="world-wisdom-title">World Wisdom <span lang="pa">ਵਿਸ਼ਵ ਗਿਆਨ</span></h2><p>Explore scriptures, philosophers, poets and teachers in their own contexts. Current lessons are in English and await independent review.</p><p><a id="world-wisdom-card" class="primary-link" href="wisdom/index.html">Open World Wisdom <span aria-hidden="true">→</span></a></p></section>'
+    : '<a id="world-wisdom-card" href="wisdom/index.html"><span class="discover-name">World Wisdom <span lang="pa">ਵਿਸ਼ਵ ਗਿਆਨ</span></span><span class="discover-copy">Scriptures, philosophers, poets and teachers in their own contexts · English study drafts; independent review pending</span></a>';
+  return WORLD_WISDOM_HOME_BEGIN + body + WORLD_WISDOM_HOME_END + '\n';
+}
+export function worldWisdomHomePage(page, source) {
+  if (typeof source !== 'string' || !GURMAT_HOME_PAGES.includes(page)) fail('World Wisdom doorway needs a declared page and source text');
+  const block = worldWisdomHomeBlock(page), anchor = WORLD_WISDOM_HOME_ANCHORS[page];
+  const count = value => source.split(value).length - 1;
+  const starts = count(WORLD_WISDOM_HOME_BEGIN), ends = count(WORLD_WISDOM_HOME_END);
+  if (starts || ends) {
+    if (starts !== 1 || ends !== 1 || count(block) !== 1) fail('World Wisdom doorway must match its exact generated block');
+    source = source.replace(block, '');
+  }
+  if (source.split(anchor).length !== 2) fail('World Wisdom doorway needs one exact declared anchor');
+  return source.replace(anchor, block + anchor);
+}
+export function learningHomePage(page, source) {
+  return worldWisdomHomePage(page, gurmatHomePage(page, source));
 }
 
 // Application files added by all registered modules, the start page, World
