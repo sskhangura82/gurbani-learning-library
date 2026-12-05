@@ -1,5 +1,9 @@
 # Full Granth authoring continuation
 
+## Full line-by-line study
+
+The December 5 completion figures below count the first passage-level drafts. Many of their Deep Study entries are short reflections. Full line-by-line teaching is now being written and counted separately. The [line-by-line progress record](../evidence/full-granth/line-study-20261205/README.md) reports the number of individual original rows with English and Punjabi meaning, language explanation and close study, together with source references and pending review.
+
 ## December 5 continuation toward full coverage
 
 Each indexed passage is counted once against the pinned corpus. The family edition contains English and Punjabi studies at three levels. Qualified editorial review is pending.
