@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.43-wisdom-integration-20261205-2",
+  "workerVersion": "0.43-wisdom-integration-20261205-3",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -379,6 +379,12 @@
       "question": "How do we come to see ourselves the way we do, and when does protecting that picture start to cost us?",
       "ideas": ["story-of-me", "chasing-self-esteem", "self-esteem-and-mood", "spotlight", "above-average", "comparing-online", "narcissism-myths", "groups-we-belong-to", "lowering-defences"],
       "extraPages": ["lab-passed-over"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-14", "series": "thoughtology", "room": "psychology/thoughtology-shame",
+      "question": "Why does shame weigh so heavily, and what helps people move from hiding to repair and connection?",
+      "ideas": ["shame-and-low-mood", "shame-after-trauma", "inner-critic", "kindness-that-motivates", "self-compassion-wellbeing", "opening-up", "shame-and-help", "repair-not-hide"],
+      "extraPages": ["lab-the-secret"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
