@@ -280,4 +280,7 @@ test('Practice blocks say "What science tells us" in both languages, link real s
   assert.doesNotMatch(calm, /best (calming )?(evidence|support)|calming practice with the best/i, 'No breathing pattern is called the best-supported');
   assert.doesNotMatch(calm, /about as well as other active|similar to other active|are not better than other active/i, 'No advantage is not presented as equivalence');
   assert.ok(calm.includes('"ev-exhale-ratio"') && calm.includes('s-birdee-2023'), 'The exhale-ratio trial is cited');
+  const practice = (await Promise.all(['ideas', 'evidence', 'facts'].map(n => fs.readFile(path.join(root, 'psychology/thoughtology-practice/content', n + '.json'), 'utf8')))).join('\n');
+  assert.ok(practice.includes('{{fact:f-ekers-sensitivity}}') && /no longer statistically significant/.test(practice), 'Behavioural activation states the sensitivity analysis against medication');
+  assert.ok(/tolerance falls/.test(practice) && /withdrawal/.test(practice) && /emergency services/.test(practice), 'Setbacks separate substance-use relapse, with overdose, withdrawal and emergency help');
 });
