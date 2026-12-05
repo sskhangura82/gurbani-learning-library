@@ -6,24 +6,23 @@ These figures count original passages with source-checked bilingual manuscripts 
 
 | Granth | Written groups | Written original rows | Groups remaining in the two-wave count |
 | --- | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 4,445 / 5,549 (80.10%) | 46,004 / 60,555 (75.97%) | 1,104 |
-| Sri Dasam Granth Sahib Ji | 4,201 / 5,470 (76.80%) | 51,107 / 67,758 (75.43%) | 1,269 |
+| Sri Guru Granth Sahib Ji | 4,512 / 5,549 (81.31%) | 47,032 / 60,555 (77.67%) | 1,037 |
+| Sri Dasam Granth Sahib Ji | 4,282 / 5,470 (78.28%) | 51,921 / 67,758 (76.63%) | 1,188 |
 
 Written group totals exclude two separately admitted Jap passages and one held Jaap candidate. Their statuses are recorded in the manifest.
 
 | Section | Next unwritten group | Remaining ranges |
 | --- | ---: | --- |
-| Raag Raamkalee | 82 | 82–168 |
-| Raag Maaroo | 1 | 1–161, 238–322 |
-| Raag Tukhaari | 18 | 18–27 |
+| Raag Raamkalee | 94 | 94–168 |
+| Raag Maaroo | 1 | 1–161, 266–322 |
 | Raag Kaydaaraa | 1 | 1–25 |
-| Raag Basant | 8 | 8–90 |
+| Raag Basant | 25 | 25–90 |
 | Raag Saarang | 1 | 1–286 |
 | Raag Malaar | 1 | 1–161 |
 | Raag Kaanraa | 1 | 1–115 |
 | Raag Kalyaan | 1 | 1–22 |
 | Raag Prabhaatee | 1 | 1–67 |
-| Charitropakhyan | 1839 | 1839–1870, 1884–1950, 1966–3134 |
+| Charitropakhyan | 1858 | 1858–1870, 1914–1950, 1998–3134 |
 
 ## December 4 family study drafts
 
