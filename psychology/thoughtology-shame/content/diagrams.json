@@ -1,0 +1,554 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "shame-and-low-mood",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Shame and low mood",
+     "link": "shame-and-low-mood",
+     "strong": true
+    },
+    {
+     "id": "inner-critic",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The inner critic",
+     "link": "inner-critic",
+     "strong": true
+    },
+    {
+     "id": "opening-up",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Opening up",
+     "link": "opening-up",
+     "strong": true
+    },
+    {
+     "id": "shame-after-trauma",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Shame after trauma",
+     "link": "shame-after-trauma"
+    },
+    {
+     "id": "kindness-that-motivates",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Kindness that motivates",
+     "link": "kindness-that-motivates"
+    },
+    {
+     "id": "shame-and-help",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Asking for help",
+     "link": "shame-and-help"
+    },
+    {
+     "id": "repair-not-hide",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "From hiding to repair",
+     "link": "repair-not-hide"
+    },
+    {
+     "id": "self-compassion-wellbeing",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Self-compassion and wellbeing",
+     "link": "self-compassion-wellbeing"
+    }
+   ],
+   "edges": [
+    {
+     "from": "shame-and-low-mood",
+     "to": "shame-after-trauma",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "shame-and-low-mood",
+      "learn-first",
+      "shame-after-trauma"
+     ]
+    },
+    {
+     "from": "inner-critic",
+     "to": "kindness-that-motivates",
+     "label": "eased by",
+     "link": [
+      "inner-critic",
+      "eased-by",
+      "kindness-that-motivates"
+     ]
+    },
+    {
+     "from": "kindness-that-motivates",
+     "to": "self-compassion-wellbeing",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "kindness-that-motivates",
+      "learn-first",
+      "self-compassion-wellbeing"
+     ]
+    },
+    {
+     "from": "kindness-that-motivates",
+     "to": "repair-not-hide",
+     "label": "leads to",
+     "link": [
+      "kindness-that-motivates",
+      "leads-to",
+      "repair-not-hide"
+     ]
+    },
+    {
+     "from": "opening-up",
+     "to": "shame-and-help",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "opening-up",
+      "learn-first",
+      "shame-and-help"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, shame: shame and low mood comes before shame after trauma; from hiding to repair sits below.",
+    "Middle column, self-compassion: the inner critic is eased by kindness that motivates, which comes before self-compassion and wellbeing and leads to repair.",
+    "Right column, vulnerability: opening up comes before asking for help."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-shame-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "1994",
+     "sourceId": "s-collins-1994",
+     "title": "Disclosure and liking",
+     "text": "Nancy Collins and Lynn Miller pool studies of opening up and closeness."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-kim-2011",
+     "title": "Shame, guilt and depression",
+     "text": "Sangmoon Kim and colleagues pool studies of shame, guilt and low mood."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-breines-2012",
+     "title": "Kindness that motivates",
+     "text": "Juliana Breines and Serena Chen test self-compassion after mistakes."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-clement-2015",
+     "title": "Stigma and help-seeking",
+     "text": "Sarah Clement and colleagues review how stigma deters help."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-leaviss-2015",
+     "title": "Compassion-focused therapy",
+     "text": "Joanna Leaviss and Lesley Uttley review an emerging therapy."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-zessin-2015",
+     "title": "Self-compassion and wellbeing",
+     "text": "Ulli Zessin and colleagues pool studies of self-compassion and wellbeing."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-kirby-2017",
+     "title": "Compassion programmes",
+     "text": "James Kirby and colleagues pool randomised trials."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-lopez-2019",
+     "title": "Shame after trauma",
+     "text": "Teresa López-Castro and colleagues pool studies of shame and post-traumatic stress."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-cortes-2020",
+     "title": "The inner critic",
+     "text": "Laura Cortés-García and colleagues test paths from insecure attachment to depression."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-dawson-2020",
+     "title": "Mindfulness for students",
+     "text": "Anna Dawson and colleagues pool trials of university mindfulness programmes."
+    }
+   ],
+   "twin": [
+    "Studies from disclosure and liking, through shame and depression, self-compassion and motivation, stigma, compassion-focused therapy and wellbeing, to compassion programmes, shame after trauma, the inner critic and mindfulness for students."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-shame-guilt",
+   "type": "comparison",
+   "title": "Shame and guilt",
+   "caption": "Two self-conscious feelings and their links with low mood.",
+   "rowHead": "",
+   "columns": [
+    "Shame",
+    "Guilt"
+   ],
+   "rows": [
+    {
+     "label": "Focus",
+     "cells": [
+      "'I am bad'",
+      "'I did something bad'"
+     ]
+    },
+    {
+     "label": "Pulls towards",
+     "cells": [
+      "Hiding or attacking",
+      "Repair"
+     ]
+    },
+    {
+     "label": "Link with low mood",
+     "cells": [
+      "Stronger",
+      "Weaker, unless exaggerated or free-floating"
+     ]
+    }
+   ],
+   "twin": [
+    "Shame focuses on 'I am bad', pulls towards hiding or attacking, and is more strongly linked with low mood. Guilt focuses on 'I did something bad', pulls towards repair, and is more weakly linked, unless it is exaggerated or free-floating."
+   ],
+   "honesty": "A teaching summary of research reviews; correlations, not causes."
+  },
+  {
+   "id": "d-trauma-shame",
+   "type": "process",
+   "title": "How shame can follow trauma",
+   "caption": "A common pattern, not a rule.",
+   "steps": [
+    {
+     "label": "Traumatic event",
+     "note": "Outside the person's control"
+    },
+    {
+     "label": "Self-blame",
+     "note": "'I should have stopped it'"
+    },
+    {
+     "label": "Shame",
+     "note": "'I am damaged'"
+    },
+    {
+     "label": "Hiding",
+     "note": "Silence keeps help away"
+    }
+   ],
+   "twin": [
+    "A traumatic event outside a person's control can be followed by self-blame, then shame about being damaged, then hiding, which keeps help away."
+   ],
+   "honesty": "A teaching picture consistent with the trauma research cited; not every person follows it."
+  },
+  {
+   "id": "d-trauma-chart",
+   "type": "chart",
+   "title": "Shame and post-traumatic stress",
+   "caption": "The dot is a pooled correlation; the bar is the 95% confidence interval. Zero would mean no link.",
+   "axis": {
+    "min": -0.2,
+    "max": 1,
+    "zero": 0,
+    "ticks": [
+     -0.2,
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1
+    ],
+    "lowLabel": "← negative link",
+    "zeroLabel": "positive link →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis (López-Castro and colleagues, 2019)",
+     "rows": [
+      {
+       "label": "Shame with post-traumatic stress symptoms",
+       "fact": "f-lopez-r"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of one pooled correlation.",
+    "Shame with post-traumatic stress symptoms: {{fact:f-lopez-r}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. A correlation, not proof of cause."
+  },
+  {
+   "id": "d-critic-path",
+   "type": "process",
+   "title": "A path from early insecurity to low mood",
+   "caption": "Statistical paths found in pooled studies of adults.",
+   "steps": [
+    {
+     "label": "Insecure attachment",
+     "note": "Early relationships felt unsafe"
+    },
+    {
+     "label": "Inner critic",
+     "note": "Self-criticism, little self-compassion"
+    },
+    {
+     "label": "Brooding",
+     "note": "Going over failures"
+    },
+    {
+     "label": "Low mood",
+     "note": "Depressive symptoms"
+    }
+   ],
+   "twin": [
+    "Insecure attachment was linked with depressive symptoms partly through self-criticism, low self-compassion and brooding."
+   ],
+   "honesty": "Mostly cross-sectional data of moderate quality; a possible path, not a proven sequence."
+  },
+  {
+   "id": "d-two-responses",
+   "type": "comparison",
+   "title": "Two responses to a mistake",
+   "caption": "What the experiments compared.",
+   "rowHead": "",
+   "columns": [
+    "Harsh judgment",
+    "Self-compassion"
+   ],
+   "rows": [
+    {
+     "label": "Inner words",
+     "cells": [
+      "'I'm hopeless'",
+      "'Everyone fails sometimes; this matters'"
+     ]
+    },
+    {
+     "label": "Looking at the mistake",
+     "cells": [
+      "Too painful, so avoided",
+      "Safe enough to examine"
+     ]
+    },
+    {
+     "label": "Motivation",
+     "cells": [
+      "Lower",
+      "Higher"
+     ]
+    }
+   ],
+   "twin": [
+    "Harsh judgment says 'I'm hopeless', makes the mistake too painful to examine, and goes with lower motivation. Self-compassion says everyone fails sometimes and this matters, makes the mistake safe to examine, and went with higher motivation."
+   ],
+   "honesty": "A teaching summary of four short experiments."
+  },
+  {
+   "id": "d-compassion-parts",
+   "type": "classification",
+   "title": "Parts of self-compassion",
+   "caption": "A widely used description.",
+   "root": {
+    "label": "Self-compassion",
+    "children": [
+     {
+      "label": "Kindness",
+      "note": "warmth instead of attack"
+     },
+     {
+      "label": "Common humanity",
+      "note": "others struggle too"
+     },
+     {
+      "label": "Mindful awareness",
+      "note": "noticing pain without drowning in it"
+     }
+    ]
+   },
+   "twin": [
+    "A tree with self-compassion at the top and three parts: kindness, warmth instead of attack; common humanity, remembering others struggle too; and mindful awareness, noticing pain without drowning in it."
+   ],
+   "honesty": "A common teaching description; researchers debate how best to measure it."
+  },
+  {
+   "id": "d-kirby-chart",
+   "type": "chart",
+   "title": "Compassion-based programmes",
+   "caption": "Each dot is a pooled effect size; the bar is the 95% confidence interval. Right of zero means more improvement.",
+   "axis": {
+    "min": -0.2,
+    "max": 1,
+    "zero": 0,
+    "ticks": [
+     -0.2,
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1
+    ],
+    "lowLabel": "← worse",
+    "zeroLabel": "more improvement →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of randomised trials (Kirby and colleagues, 2017)",
+     "rows": [
+      {
+       "label": "Self-compassion",
+       "fact": "f-kirby-sc"
+      },
+      {
+       "label": "Depression (reduction)",
+       "fact": "f-kirby-dep"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of two pooled effect sizes.",
+    "Self-compassion: {{fact:f-kirby-sc}}.",
+    "Depression reduction: {{fact:f-kirby-dep}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Mostly small trials."
+  },
+  {
+   "id": "d-safe-disclosure",
+   "type": "process",
+   "title": "Opening up step by step",
+   "caption": "Trust grows in stages, and safety comes first.",
+   "steps": [
+    {
+     "label": "Is it safe?",
+     "note": "If not, keep it private"
+    },
+    {
+     "label": "Share something small",
+     "note": "A modest truth"
+    },
+    {
+     "label": "Watch the response",
+     "note": "Respect, care, confidence kept"
+    },
+    {
+     "label": "Share more",
+     "note": "As trust is shown"
+    }
+   ],
+   "twin": [
+    "First ask whether it is safe; if not, keep it private. Share something small, watch whether the response shows respect and care, and share more as trust is shown."
+   ],
+   "honesty": "Teaching guidance consistent with disclosure research; the research did not study unsafe relationships."
+  },
+  {
+   "id": "d-help-barriers",
+   "type": "classification",
+   "title": "Stigma barriers to help",
+   "caption": "Kinds of stigma described in the review.",
+   "root": {
+    "label": "Stigma and help-seeking",
+    "children": [
+     {
+      "label": "Internalised",
+      "note": "feeling ashamed of having a problem"
+     },
+     {
+      "label": "Treatment stigma",
+      "note": "shame about therapy or medication"
+     },
+     {
+      "label": "Disclosure worry",
+      "note": "fear of others finding out"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of stigma barriers to help: internalised stigma, feeling ashamed of having a problem; treatment stigma, shame about therapy or medication; and disclosure worry, fear of others finding out."
+   ],
+   "honesty": "A summary of one systematic review."
+  },
+  {
+   "id": "d-hide-or-repair",
+   "type": "comparison",
+   "title": "Hiding or repair",
+   "caption": "Two paths after doing something wrong.",
+   "rowHead": "",
+   "columns": [
+    "Shame path",
+    "Repair path"
+   ],
+   "rows": [
+    {
+     "label": "Inner message",
+     "cells": [
+      "'I am bad'",
+      "'I did something hurtful'"
+     ]
+    },
+    {
+     "label": "Action",
+     "cells": [
+      "Hide, deny or attack",
+      "Acknowledge, apologise, change"
+     ]
+    },
+    {
+     "label": "Result",
+     "cells": [
+      "Hurt stays unrepaired",
+      "Relationship can heal"
+     ]
+    }
+   ],
+   "twin": [
+    "On the shame path the inner message is 'I am bad', the action is to hide, deny or attack, and the hurt stays unrepaired. On the repair path the message is 'I did something hurtful', the action is to acknowledge, apologise and change, and the relationship can heal."
+   ],
+   "honesty": "A teaching comparison consistent with research on shame, guilt and self-compassion."
+  }
+ ]
+}
