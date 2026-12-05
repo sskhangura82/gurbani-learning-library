@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, HELP_PAGE_CHANGES, withoutChildSafety, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage, WORLD_WISDOM_HOME_BEGIN, WORLD_WISDOM_HOME_END, worldWisdomHomeBlock, worldWisdomHomePage, learningHomePage} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, HELP_PAGE_CHANGES, withoutChildSafety, withoutRegionalHelp, withoutDeclaredHelpSections, REGIONAL_HELP_BEGIN, REGIONAL_HELP_REGIONS, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage, WORLD_WISDOM_HOME_BEGIN, WORLD_WISDOM_HOME_END, worldWisdomHomeBlock, worldWisdomHomePage, learningHomePage} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
@@ -358,7 +358,7 @@ test('Connected lessons that modules link to list those idea pages back, and no 
   assert.deepEqual(changed.filter(n => n.endsWith('.html')).sort(), [...LEARNING_BACKLINK_PAGES, ...HELP_PAGE_CHANGES].sort(), 'no other lesson page changed');
   for (const name of HELP_PAGE_CHANGES) {
     const before = execFileSync('git', ['show', '7c3b64aeb5f9e3519fed5c1d76d1d3347fb9ea59:' + name], {cwd: root, encoding: 'utf8'});
-    assert.equal(withoutChildSafety((await read(name)).toString()), before, name + ' changes only by its child-safety section');
+    assert.equal(withoutDeclaredHelpSections((await read(name)).toString()), before, name + ' changes only by its declared child-safety and regional help sections');
   }
   const result = spawnSync('python3', ['-B', 'tools/build-mind-science.py', '--check'], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
   assert.equal(result.status, 0, result.stdout + result.stderr);
@@ -425,4 +425,30 @@ test('Practice blocks say "What science tells us" in both languages, link real s
   const practice = (await Promise.all(['ideas', 'evidence', 'facts'].map(n => fs.readFile(path.join(root, 'psychology/thoughtology-practice/content', n + '.json'), 'utf8')))).join('\n');
   assert.ok(practice.includes('{{fact:f-ekers-sensitivity}}') && /no longer statistically significant/.test(practice), 'Behavioural activation states the sensitivity analysis against medication');
   assert.ok(/tolerance falls/.test(practice) && /withdrawal/.test(practice) && /emergency services/.test(practice), 'Setbacks separate substance-use relapse, with overdose, withdrawal and emergency help');
+});
+
+test('The shared help page lists help by region, labelled, after urgent help and before child safety', async () => {
+  for (const name of HELP_PAGE_CHANGES) {
+    const page = (await read(name)).toString();
+    const start = page.indexOf(REGIONAL_HELP_BEGIN), end = page.indexOf('</section>', start);
+    assert.ok(page.indexOf('id="urgent-help"') < start && start < page.indexOf('id="child-safety"'), name + ' regional section sits between urgent help and child safety');
+    const block = page.slice(start, end);
+    for (const id of REGIONAL_HELP_REGIONS) {
+      assert.equal(block.split('id="' + id + '"').length - 1, 1, name + ' one heading for ' + id);
+      assert.ok(block.includes('href="#' + id + '"'), name + ' region chooser links to ' + id);
+    }
+    for (const tel of ['tel:911', 'tel:988', 'tel:18006624357', 'tel:18007997233', 'tel:18002221222', 'tel:999', 'tel:111', 'tel:116123', 'tel:112', 'tel:14416']) {
+      assert.ok(block.includes('href="' + tel + '"'), name + ' lists ' + tel);
+    }
+    assert.ok(block.includes('href="#child-safety"'), name + ' points to the child-safety section');
+    assert.ok(block.includes('5 December 2026') || block.includes('5 ਦਸੰਬਰ 2026'), name + ' states when contacts were checked');
+    assert.ok(/class="source-note"/.test(block), name + ' cites the official pages checked');
+    assert.equal(/<(?:script|iframe|form|input|img)\b|\son\w+\s*=|javascript:/i.test(block), false, name + ' no scripts, forms or images in the section');
+    // Negative checks: the declaration refuses a missing, duplicated or nested section.
+    assert.throws(() => withoutRegionalHelp(page.replace(REGIONAL_HELP_BEGIN, '<section id="other">')), /exactly one regional/);
+    assert.throws(() => withoutRegionalHelp(page + REGIONAL_HELP_BEGIN + '</section>'), /exactly one regional/);
+    assert.throws(() => withoutRegionalHelp(page.replace(REGIONAL_HELP_BEGIN, REGIONAL_HELP_BEGIN + '<section>')), /must not nest/);
+    // Removing only the regional section still leaves the child-safety section and nothing else changed.
+    assert.ok(withoutRegionalHelp(page).includes('id="child-safety"'));
+  }
 });
