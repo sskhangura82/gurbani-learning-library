@@ -1,0 +1,21 @@
+/* Wisdom traditions: source badges for scripture, tradition, teacher, scholarship,
+   debate and research. Shapes differ as well as colours, so the badge never relies
+   on colour alone. Shared by the three Wisdom traditions modules. */
+.ev-scripture::before{background:currentColor;border-radius:2px}
+.ev-tradition::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%);border-radius:2px}
+.ev-teacher::before{background:conic-gradient(currentColor 25%,transparent 0);border-radius:2px}
+.ev-scholarship::before{background:currentColor}
+.ev-debated::before{border-radius:0;transform:rotate(45deg);background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.ev-research::before{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+.ev-scripture{color:#f2d48f}
+.ev-tradition{color:#e7b48a}
+.ev-teacher{color:#b8d9a4}
+.ev-scholarship{color:#8fd8b4}
+.ev-debated{color:#cfb2f2}
+.ev-research{color:#9cc8f5}
+.ev-card-scripture{border-inline-start-color:#f2d48f}
+.ev-card-tradition{border-inline-start-color:#e7b48a}
+.ev-card-teacher{border-inline-start-color:#b8d9a4}
+.ev-card-scholarship{border-inline-start-color:#8fd8b4}
+.ev-card-debated{border-inline-start-color:#cfb2f2}
+.ev-card-research{border-inline-start-color:#9cc8f5}
