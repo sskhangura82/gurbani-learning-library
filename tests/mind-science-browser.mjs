@@ -76,7 +76,10 @@ try{
  });
  await check('Help is localized and the verified US contact is labelled by country',async()=>{
   for(const [id,lang] of [['help','en'],['help-pa','pa']]){
-   await go(id);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('a[href="tel:988"]').count(),1);assert.equal(await page.locator('#urgent-help').count(),1);await audit();
+   await go(id);assert.equal(await page.locator('html').getAttribute('lang'),lang);assert.equal(await page.locator('#urgent-help a[href="tel:988"]').count(),1);assert.equal(await page.locator('#urgent-help').count(),1);
+   // The declared regional section (help-by-region) lists 988 once for the United States and 9-8-8 once for Canada, each under its own country heading; nowhere else.
+   assert.equal(await page.locator('#help-by-region a[href="tel:988"]').count(),2);assert.equal(await page.locator('a[href="tel:988"]').count(),3);
+   assert.deepEqual(await page.locator('#help-by-region a[href="tel:988"]').evaluateAll(as=>as.map(a=>{let h=a.closest('ul')?.previousElementSibling;return h&&h.tagName==='H3'?h.id:null;})),['help-us','help-canada']);await audit();
   }
  });
  await check('The complete book index has source and access limits without embeds or reader data fields',async()=>{
