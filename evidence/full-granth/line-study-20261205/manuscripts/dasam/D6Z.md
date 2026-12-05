@@ -26,7 +26,7 @@ The numeral in ੴ keeps oneness before the eye. ਪ੍ਰਸਾਦਿ gives the
 
 This short invocation gives a direction to the reading before the text turns to its attribution and protection formulas. The many names in the verses ahead will be heard after this opening affirmation of the One.
 
-ਲਿਖਤ ਦੀ ਪਛਾਣ ਤੇ ਰੱਖਿਆ ਦੇ ਬੋਲਾਂ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਛੋਟਾ ਮੰਗਲ ਪੜ੍ਹਨ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਅਗਲੀਆਂ ਪਉੜੀਆਂ ਦੇ ਅਨੇਕ ਨਾਂ ਇਸ ਮੁੱਢਲੀ ਏਕਤਾ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਸੁਣੇ ਜਾਂਦੇ ਹਨ।
+ਲਿਖਤ ਦੀ ਪਛਾਣ ਤੇ ਰੱਖਿਆ ਦੇ ਬੋਲਾਂ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਛੋਟਾ ਮੰਗਲ ਪੜ੍ਹਨ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਅਗਲੀਆਂ ਚੌਪਈਆਂ ਦੇ ਅਨੇਕ ਨਾਂ ਇਸ ਮੁੱਢਲੀ ਏਕਤਾ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖ ਕੇ ਸੁਣੇ ਜਾਂਦੇ ਹਨ।
 
 Original passage and immediate context. Commentary verification pending.
 
@@ -98,7 +98,7 @@ The opening appeals to the protection of Akal Purakh, the Timeless Being, for us
 
 Time and mortality will return in the tenth stanza’s image of a noose. Naming the Timeless One at the start makes the later question of how mortals live under death’s shadow a concern shared by the speakers.
 
-ਦਸਵੀਂ ਪਉੜੀ ਵਿਚ ਕਾਲ ਦੀ ਫਾਹੀ ਦਾ ਚਿੱਤਰ ਆਵੇਗਾ। ਮੁੱਢ ਵਿਚ ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਂ ਆਉਣ ਕਰਕੇ ਮੌਤ ਦੀ ਛਾਂ ਹੇਠ ਜੀਵਨ ਦਾ ਅਗਲਾ ਸਵਾਲ ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਵਿਚ ਸ਼ਾਮਲ ਸਾਰਿਆਂ ਨਾਲ ਜੁੜਦਾ ਹੈ।
+ਦਸਵੀਂ ਚੌਪਈ ਵਿਚ ਕਾਲ ਦੀ ਫਾਹੀ ਦਾ ਚਿੱਤਰ ਆਵੇਗਾ। ਮੁੱਢ ਵਿਚ ਅਕਾਲ ਪੁਰਖ ਦਾ ਨਾਂ ਆਉਣ ਕਰਕੇ ਮੌਤ ਦੀ ਛਾਂ ਹੇਠ ਜੀਵਨ ਦਾ ਅਗਲਾ ਸਵਾਲ ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਵਿਚ ਸ਼ਾਮਲ ਸਾਰਿਆਂ ਨਾਲ ਜੁੜਦਾ ਹੈ।
 
 Original passage and immediate context. Commentary verification pending.
 
@@ -266,7 +266,7 @@ The One to whom the speaker bows unfolded the expanse of water, dry land and sky
 
 The three places will recur as the One’s dwelling in stanza four. Holding both lines together changes the picture: these are places brought into being and places where the Maker’s presence is discerned.
 
-ਚੌਥੀ ਪਉੜੀ ਵਿਚ ਇਹ ਤਿੰਨੇ ਥਾਂ ਉਸ ਦੇ ਵਸੇਬੇ ਵਜੋਂ ਮੁੜ ਆਉਣਗੇ। ਦੋਵੇਂ ਤੁਕਾਂ ਇਕੱਠੀਆਂ ਰੱਖਿਆਂ ਇਹੋ ਥਾਂ ਹੋਂਦ ਵਿਚ ਲਿਆਂਦੇ ਹੋਏ ਵੀ ਹਨ ਤੇ ਇੱਥੇ ਹੀ ਕਰਤੇ ਦੀ ਹਾਜ਼ਰੀ ਪਛਾਣੀ ਵੀ ਜਾਂਦੀ ਹੈ।
+ਚੌਥੀ ਚੌਪਈ ਵਿਚ ਇਹ ਤਿੰਨੇ ਥਾਂ ਉਸ ਦੇ ਵਸੇਬੇ ਵਜੋਂ ਮੁੜ ਆਉਣਗੇ। ਦੋਵੇਂ ਤੁਕਾਂ ਇਕੱਠੀਆਂ ਰੱਖਿਆਂ ਇਹੋ ਥਾਂ ਹੋਂਦ ਵਿਚ ਲਿਆਂਦੇ ਹੋਏ ਵੀ ਹਨ ਤੇ ਇੱਥੇ ਹੀ ਕਰਤੇ ਦੀ ਹਾਜ਼ਰੀ ਪਛਾਣੀ ਵੀ ਜਾਂਦੀ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -302,7 +302,7 @@ Source row MCXV
 
 The light of this imperishable One illumines the fourteen worlds. The first numbered stanza ends by placing every region of the traditional cosmic picture within that radiance.
 
-ਅਬਿਨਾਸੀ ਦੀ ਜੋਤ ਚੌਦਾਂ ਲੋਕਾਂ ਨੂੰ ਚਾਨਣ ਕਰਦੀ ਹੈ। ਪਹਿਲੀ ਪਉੜੀ ਪਰੰਪਰਾਗਤ ਸੰਸਾਰ-ਚਿੱਤਰ ਦੇ ਹਰ ਲੋਕ ਨੂੰ ਇਸ ਪ੍ਰਕਾਸ਼ ਵਿਚ ਰੱਖ ਕੇ ਮੁੱਕਦੀ ਹੈ।
+ਅਬਿਨਾਸੀ ਦੀ ਜੋਤ ਚੌਦਾਂ ਲੋਕਾਂ ਨੂੰ ਚਾਨਣ ਕਰਦੀ ਹੈ। ਪਹਿਲੀ ਚੌਪਈ ਪਰੰਪਰਾਗਤ ਸੰਸਾਰ-ਚਿੱਤਰ ਦੇ ਹਰ ਲੋਕ ਨੂੰ ਇਸ ਪ੍ਰਕਾਸ਼ ਵਿਚ ਰੱਖ ਕੇ ਮੁੱਕਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -314,7 +314,7 @@ The light of this imperishable One illumines the fourteen worlds. The first numb
 
 The hymn first spoke of creating space and now speaks of its illumination. Light can fill many places without being divided into a separate maker for each. That prepares the next stanza’s turn to the smallest and largest creatures.
 
-ਸ਼ਬਦ ਪਹਿਲਾਂ ਪਸਾਰ ਰਚਣ ਬਾਰੇ ਸੀ ਤੇ ਹੁਣ ਉਸ ਵਿਚ ਪ੍ਰਕਾਸ਼ ਹੋਣ ਦੀ ਗੱਲ ਹੈ। ਜੋਤ ਅਨੇਕ ਥਾਂ ਭਰ ਸਕਦੀ ਹੈ ਬਿਨਾਂ ਹਰੇਕ ਲਈ ਵੱਖਰਾ ਕਰਤਾ ਮੰਨੇ। ਇਸ ਨਾਲ ਅਗਲੀ ਪਉੜੀ ਵਿਚ ਨਿੱਕੇ ਤੇ ਵੱਡੇ ਜੀਵ ਵੱਲ ਜਾਣ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹਦਾ ਹੈ।
+ਸ਼ਬਦ ਪਹਿਲਾਂ ਪਸਾਰ ਰਚਣ ਬਾਰੇ ਸੀ ਤੇ ਹੁਣ ਉਸ ਵਿਚ ਪ੍ਰਕਾਸ਼ ਹੋਣ ਦੀ ਗੱਲ ਹੈ। ਜੋਤ ਅਨੇਕ ਥਾਂ ਭਰ ਸਕਦੀ ਹੈ ਬਿਨਾਂ ਹਰੇਕ ਲਈ ਵੱਖਰਾ ਕਰਤਾ ਮੰਨੇ। ਇਸ ਨਾਲ ਅਗਲੀ ਚੌਪਈ ਵਿਚ ਨਿੱਕੇ ਤੇ ਵੱਡੇ ਜੀਵ ਵੱਲ ਜਾਣ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹਦਾ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -338,7 +338,7 @@ The One pervades creatures from the elephant to the tiny insect. Neither great s
 
 The fourteen worlds of the previous stanza could seem too distant to encounter. The insect brings divine presence to a scale a person might easily overlook. The next line makes an equally searching comparison within human society.
 
-ਪਿਛਲੀ ਪਉੜੀ ਦੇ ਚੌਦਾਂ ਲੋਕ ਅਨੁਭਵ ਤੋਂ ਬਹੁਤ ਦੂਰ ਜਾਪ ਸਕਦੇ ਹਨ। ਕੀੜਾ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਉਸ ਪੱਧਰ ਉੱਤੇ ਲਿਆਉਂਦਾ ਹੈ ਜੋ ਮਨੁੱਖ ਦੀ ਨਿਗਾਹ ਤੋਂ ਸੌਖਿਆਂ ਰਹਿ ਜਾਂਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਮਨੁੱਖਾਂ ਦੇ ਸਮਾਜ ਵਿਚ ਵੀ ਇੰਨੀ ਹੀ ਤਿੱਖੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ।
+ਪਿਛਲੀ ਚੌਪਈ ਦੇ ਚੌਦਾਂ ਲੋਕ ਅਨੁਭਵ ਤੋਂ ਬਹੁਤ ਦੂਰ ਜਾਪ ਸਕਦੇ ਹਨ। ਕੀੜਾ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਉਸ ਪੱਧਰ ਉੱਤੇ ਲਿਆਉਂਦਾ ਹੈ ਜੋ ਮਨੁੱਖ ਦੀ ਨਿਗਾਹ ਤੋਂ ਸੌਖਿਆਂ ਰਹਿ ਜਾਂਦਾ ਹੈ। ਅਗਲੀ ਤੁਕ ਮਨੁੱਖਾਂ ਦੇ ਸਮਾਜ ਵਿਚ ਵੀ ਇੰਨੀ ਹੀ ਤਿੱਖੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -362,7 +362,7 @@ The One regards ruler and pauper alike. A difference that governs how people are
 
 The previous contrast was size, this one rank. Keeping the two comparisons distinct shows the reach of the stanza: pervading every creature and regarding every social station impartially are closely related claims with different emphases.
 
-ਪਹਿਲਾ ਫ਼ਰਕ ਆਕਾਰ ਦਾ ਸੀ, ਇਹ ਦਰਜੇ ਦਾ ਹੈ। ਤੁਲਨਾਵਾਂ ਵੱਖਰੀਆਂ ਰੱਖਿਆਂ ਪਉੜੀ ਦਾ ਪਸਾਰ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਹਰ ਜੀਵ ਵਿਚ ਸਮਾਉਣਾ ਤੇ ਹਰ ਰੁਤਬੇ ਵਾਲੇ ਨੂੰ ਇਕਸਾਰ ਜਾਣਨਾ ਨੇੜਲੇ ਭਾਵ ਹਨ ਪਰ ਦੋਹਾਂ ਦਾ ਜ਼ੋਰ ਵੱਖਰਾ ਹੈ।
+ਪਹਿਲਾ ਫ਼ਰਕ ਆਕਾਰ ਦਾ ਸੀ, ਇਹ ਦਰਜੇ ਦਾ ਹੈ। ਤੁਲਨਾਵਾਂ ਵੱਖਰੀਆਂ ਰੱਖਿਆਂ ਚੌਪਈ ਦਾ ਪਸਾਰ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਹਰ ਜੀਵ ਵਿਚ ਸਮਾਉਣਾ ਤੇ ਹਰ ਰੁਤਬੇ ਵਾਲੇ ਨੂੰ ਇਕਸਾਰ ਜਾਣਨਾ ਨੇੜਲੇ ਭਾਵ ਹਨ ਪਰ ਦੋਹਾਂ ਦਾ ਜ਼ੋਰ ਵੱਖਰਾ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -410,7 +410,7 @@ This One knows the inside of every heart. The scope is universal, yet the place 
 
 The stanza opened with what outsiders can compare, an elephant’s size and a king’s status. It ends with what lies beyond such comparison, the unspoken interior of each life. The two scales belong together within the same act of praise.
 
-ਪਉੜੀ ਉਸ ਗੱਲ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ ਜੋ ਬਾਹਰੋਂ ਮਿਣੀ ਜਾ ਸਕਦੀ ਹੈ, ਹਾਥੀ ਦਾ ਆਕਾਰ ਤੇ ਰਾਜੇ ਦਾ ਦਰਜਾ। ਅੰਤ ਵਿਚ ਹਰੇਕ ਜੀਵ ਦਾ ਅਣਕਿਹਾ ਅੰਤਰ ਹੈ ਜੋ ਅਜਿਹੀ ਤੁਲਨਾ ਤੋਂ ਪਰੇ ਹੈ। ਦੋਵੇਂ ਪੱਧਰ ਉਸੇ ਉਸਤਤਿ ਵਿਚ ਆਉਂਦੇ ਹਨ।
+ਚੌਪਈ ਉਸ ਗੱਲ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ ਜੋ ਬਾਹਰੋਂ ਮਿਣੀ ਜਾ ਸਕਦੀ ਹੈ, ਹਾਥੀ ਦਾ ਆਕਾਰ ਤੇ ਰਾਜੇ ਦਾ ਦਰਜਾ। ਅੰਤ ਵਿਚ ਹਰੇਕ ਜੀਵ ਦਾ ਅਣਕਿਹਾ ਅੰਤਰ ਹੈ ਜੋ ਅਜਿਹੀ ਤੁਲਨਾ ਤੋਂ ਪਰੇ ਹੈ। ਦੋਵੇਂ ਪੱਧਰ ਉਸੇ ਉਸਤਤਿ ਵਿਚ ਆਉਂਦੇ ਹਨ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -494,19 +494,19 @@ Source row PD5D
 
 The primal Being is without duality and free from distortion or corruption. After several lines about features that cannot identify the One, the stanza returns to its central subject.
 
-ਆਦਿ ਪੁਰਖ ਦਵੈਤ ਤੋਂ ਰਹਿਤ ਤੇ ਵਿਕਾਰ ਤੋਂ ਪਰੇ ਹੈ। ਕਈ ਤੁਕਾਂ ਵਿਚ ਪਛਾਣਵੇਂ ਚਿੰਨ੍ਹਾਂ ਦੀ ਹੱਦ ਦੱਸਣ ਮਗਰੋਂ ਪਉੜੀ ਆਪਣੇ ਮੁੱਖ ਵਿਸ਼ੇ ਵੱਲ ਪਰਤਦੀ ਹੈ।
+ਆਦਿ ਪੁਰਖ ਦਵੈਤ ਤੋਂ ਰਹਿਤ ਤੇ ਵਿਕਾਰ ਤੋਂ ਪਰੇ ਹੈ। ਕਈ ਤੁਕਾਂ ਵਿਚ ਪਛਾਣਵੇਂ ਚਿੰਨ੍ਹਾਂ ਦੀ ਹੱਦ ਦੱਸਣ ਮਗਰੋਂ ਚੌਪਈ ਆਪਣੇ ਮੁੱਖ ਵਿਸ਼ੇ ਵੱਲ ਪਰਤਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
 ਆਦਿ ਪੁਰਖ repeats a name from stanza one. ਅਦ੍ਵੈ has occurred in stanza two. ਅਬਿਕਾਰਾ now adds freedom from change understood as defect, disturbance or corruption.
 
-‘ਆਦਿ ਪੁਰਖ’ ਪਹਿਲੀ ਪਉੜੀ ਦਾ ਨਾਂ ਮੁੜ ਲਿਆਉਂਦਾ ਹੈ। ‘ਅਦ੍ਵੈ’ ਦੂਜੀ ਪਉੜੀ ਵਿਚ ਆ ਚੁੱਕਾ ਹੈ। ‘ਅਬਿਕਾਰਾ’ ਹੁਣ ਦੋਸ਼, ਖ਼ਰਾਬੀ ਜਾਂ ਵਿਕਾਰ ਨਾਲ ਹੁੰਦੇ ਬਦਲਾਵ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਭਾਵ ਜੋੜਦਾ ਹੈ।
+‘ਆਦਿ ਪੁਰਖ’ ਪਹਿਲੀ ਚੌਪਈ ਦਾ ਨਾਂ ਮੁੜ ਲਿਆਉਂਦਾ ਹੈ। ‘ਅਦ੍ਵੈ’ ਦੂਜੀ ਚੌਪਈ ਵਿਚ ਆ ਚੁੱਕਾ ਹੈ। ‘ਅਬਿਕਾਰਾ’ ਹੁਣ ਦੋਸ਼, ਖ਼ਰਾਬੀ ਜਾਂ ਵਿਕਾਰ ਨਾਲ ਹੁੰਦੇ ਬਦਲਾਵ ਤੋਂ ਪਰੇ ਹੋਣ ਦਾ ਭਾਵ ਜੋੜਦਾ ਹੈ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
 The sequence of names accumulates across stanza boundaries. Hearing that recurrence matters because a line devoted to negation could otherwise sound like a mere blank. Here the recurring name keeps the reader addressed to the same living source of praise.
 
-ਨਾਂਵਾਂ ਦੀ ਲੜੀ ਪਉੜੀਆਂ ਦੀਆਂ ਹੱਦਾਂ ਤੋਂ ਪਾਰ ਬਣਦੀ ਹੈ। ਇਹ ਮੁੜ ਆਉਣਾ ਸੁਣਨਾ ਅਹਿਮ ਹੈ ਕਿਉਂਕਿ ਇਕੱਲੀ ਨਕਾਰ ਵਾਲੀ ਤੁਕ ਖ਼ਾਲੀਪਣ ਵਰਗੀ ਲੱਗ ਸਕਦੀ ਹੈ। ਦੁਹਰਾਇਆ ਨਾਂ ਪਾਠਕ ਨੂੰ ਉਸੇ ਜੀਉਂਦੇ ਉਸਤਤਿ-ਯੋਗ ਸੋਮੇ ਵੱਲ ਰੱਖਦਾ ਹੈ।
+ਨਾਂਵਾਂ ਦੀ ਲੜੀ ਚੌਪਈਆਂ ਦੀਆਂ ਹੱਦਾਂ ਤੋਂ ਪਾਰ ਬਣਦੀ ਹੈ। ਇਹ ਮੁੜ ਆਉਣਾ ਸੁਣਨਾ ਅਹਿਮ ਹੈ ਕਿਉਂਕਿ ਇਕੱਲੀ ਨਕਾਰ ਵਾਲੀ ਤੁਕ ਖ਼ਾਲੀਪਣ ਵਰਗੀ ਲੱਗ ਸਕਦੀ ਹੈ। ਦੁਹਰਾਇਆ ਨਾਂ ਪਾਠਕ ਨੂੰ ਉਸੇ ਜੀਉਂਦੇ ਉਸਤਤਿ-ਯੋਗ ਸੋਮੇ ਵੱਲ ਰੱਖਦਾ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -518,13 +518,13 @@ Source row WZ5Y
 
 The One is without identifying colour or mark, caste or lineage-group. The opening of the new stanza takes a previous claim about signs into the social language of belonging.
 
-ਉਸ ਇਕ ਦਾ ਕੋਈ ਪਛਾਣਵਾਂ ਵਰਨ ਜਾਂ ਚਿੰਨ੍ਹ, ਜਾਤ ਜਾਂ ਬਰਾਦਰੀ ਨਹੀਂ। ਨਵੀਂ ਪਉੜੀ ਪਹਿਲਾਂ ਦੱਸੇ ਚਿੰਨ੍ਹਾਂ ਦੀ ਗੱਲ ਸਮਾਜਕ ਪਛਾਣ ਦੀ ਬੋਲੀ ਤਕ ਲੈ ਜਾਂਦੀ ਹੈ।
+ਉਸ ਇਕ ਦਾ ਕੋਈ ਪਛਾਣਵਾਂ ਵਰਨ ਜਾਂ ਚਿੰਨ੍ਹ, ਜਾਤ ਜਾਂ ਬਰਾਦਰੀ ਨਹੀਂ। ਨਵੀਂ ਚੌਪਈ ਪਹਿਲਾਂ ਦੱਸੇ ਚਿੰਨ੍ਹਾਂ ਦੀ ਗੱਲ ਸਮਾਜਕ ਪਛਾਣ ਦੀ ਬੋਲੀ ਤਕ ਲੈ ਜਾਂਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
 ਬਰਨ ਚਿਹਨ recalls the preceding stanza. ਜਾਤ ਨ ਪਾਤਾ adds the familiar pair of inherited social labels. ਜਿਹ ties the whole set to the One being described.
 
-‘ਬਰਨ ਚਿਹਨ’ ਪਿਛਲੀ ਪਉੜੀ ਯਾਦ ਕਰਾਉਂਦਾ ਹੈ। ‘ਜਾਤ ਨ ਪਾਤਾ’ ਵਿਰਸੇ ਨਾਲ ਲੱਗਦੇ ਸਮਾਜਕ ਨਾਂਵਾਂ ਦਾ ਜੋੜ ਅੱਗੇ ਲਿਆਉਂਦਾ ਹੈ। ‘ਜਿਹ’ ਇਹ ਸਾਰੇ ਸ਼ਬਦ ਵਰਣਨ ਕੀਤੇ ਉਸ ਇਕ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+‘ਬਰਨ ਚਿਹਨ’ ਪਿਛਲੀ ਚੌਪਈ ਯਾਦ ਕਰਾਉਂਦਾ ਹੈ। ‘ਜਾਤ ਨ ਪਾਤਾ’ ਵਿਰਸੇ ਨਾਲ ਲੱਗਦੇ ਸਮਾਜਕ ਨਾਂਵਾਂ ਦਾ ਜੋੜ ਅੱਗੇ ਲਿਆਉਂਦਾ ਹੈ। ‘ਜਿਹ’ ਇਹ ਸਾਰੇ ਸ਼ਬਦ ਵਰਣਨ ਕੀਤੇ ਉਸ ਇਕ ਨਾਲ ਜੋੜਦਾ ਹੈ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
@@ -590,13 +590,13 @@ Source row S16K
 
 Water, land and sky are the dwelling of the One just named both far and near. The fourth stanza closes by locating nearness across the entire created expanse.
 
-ਜਲ, ਥਲ ਤੇ ਅਕਾਸ਼ ਉਸ ਇਕ ਦਾ ਵਸੇਬਾ ਹਨ ਜਿਸ ਨੂੰ ਹੁਣੇ ਦੂਰ ਤੇ ਨੇੜੇ ਆਖਿਆ ਹੈ। ਚੌਥੀ ਪਉੜੀ ਸਾਰੇ ਸਿਰਜੇ ਪਸਾਰ ਵਿਚ ਨੇੜਤਾ ਵਿਖਾ ਕੇ ਮੁੱਕਦੀ ਹੈ।
+ਜਲ, ਥਲ ਤੇ ਅਕਾਸ਼ ਉਸ ਇਕ ਦਾ ਵਸੇਬਾ ਹਨ ਜਿਸ ਨੂੰ ਹੁਣੇ ਦੂਰ ਤੇ ਨੇੜੇ ਆਖਿਆ ਹੈ। ਚੌਥੀ ਚੌਪਈ ਸਾਰੇ ਸਿਰਜੇ ਪਸਾਰ ਵਿਚ ਨੇੜਤਾ ਵਿਖਾ ਕੇ ਮੁੱਕਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
 The three-place sequence repeats the first stanza word for word. ਜਾਹਿ ties it to the divine subject. ਬਸੇਰਾ gives the earlier geography a new predicate, a place of abiding.
 
-ਤਿੰਨ ਥਾਵਾਂ ਦੀ ਲੜੀ ਪਹਿਲੀ ਪਉੜੀ ਤੋਂ ਜਿਉਂ ਦੀ ਤਿਉਂ ਮੁੜੀ ਹੈ। ‘ਜਾਹਿ’ ਇਸ ਨੂੰ ਪ੍ਰਭੂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ‘ਬਸੇਰਾ’ ਹੁਣ ਉਨ੍ਹਾਂ ਹੀ ਥਾਵਾਂ ਨੂੰ ਵੱਸਣ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ।
+ਤਿੰਨ ਥਾਵਾਂ ਦੀ ਲੜੀ ਪਹਿਲੀ ਚੌਪਈ ਤੋਂ ਜਿਉਂ ਦੀ ਤਿਉਂ ਮੁੜੀ ਹੈ। ‘ਜਾਹਿ’ ਇਸ ਨੂੰ ਪ੍ਰਭੂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ‘ਬਸੇਰਾ’ ਹੁਣ ਉਨ੍ਹਾਂ ਹੀ ਥਾਵਾਂ ਨੂੰ ਵੱਸਣ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
@@ -674,7 +674,7 @@ Brahma and Vishnu did not find the One’s limit. Naming two great figures makes
 
 The stanza has already called the form boundless. These named seekers now make that claim concrete. Their inability to reach an end becomes part of praise because it shows where even exalted knowledge encounters its limit.
 
-ਪਉੜੀ ਸਰੂਪ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਬੇਹੱਦ ਆਖ ਚੁੱਕੀ ਹੈ। ਹੁਣ ਇਨ੍ਹਾਂ ਨਾਂਵਾਂ ਨਾਲ ਇਹ ਭਾਵ ਮਿਸਾਲ ਵਿਚ ਉਤਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਅੰਤ ਨਾ ਪਾਉਣਾ ਉਸਤਤਿ ਦਾ ਹਿੱਸਾ ਹੈ ਕਿਉਂਕਿ ਇੱਥੇ ਬਹੁਤ ਉੱਚੀ ਮੰਨੀ ਜਾਣ ਵਾਲੀ ਸੂਝ ਦੀ ਹੱਦ ਵੀ ਦਿੱਸਦੀ ਹੈ।
+ਚੌਪਈ ਸਰੂਪ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਬੇਹੱਦ ਆਖ ਚੁੱਕੀ ਹੈ। ਹੁਣ ਇਨ੍ਹਾਂ ਨਾਂਵਾਂ ਨਾਲ ਇਹ ਭਾਵ ਮਿਸਾਲ ਵਿਚ ਉਤਰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਅੰਤ ਨਾ ਪਾਉਣਾ ਉਸਤਤਿ ਦਾ ਹਿੱਸਾ ਹੈ ਕਿਉਂਕਿ ਇੱਥੇ ਬਹੁਤ ਉੱਚੀ ਮੰਨੀ ਜਾਣ ਵਾਲੀ ਸੂਝ ਦੀ ਹੱਦ ਵੀ ਦਿੱਸਦੀ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -722,7 +722,7 @@ The One has fashioned countless Indras and Upindras. Figures otherwise imagined 
 
 The previous stanza showed how far even prominent beings can know. The new stanza asks a different question about where such beings come from. The verb assigns creative agency to the One praised, including the named figures among what has been fashioned.
 
-ਪਿਛਲੀ ਪਉੜੀ ਉੱਚੀਆਂ ਹਸਤੀਆਂ ਦੀ ਜਾਣਨ ਦੀ ਹੱਦ ਵਿਖਾਉਂਦੀ ਸੀ। ਹੁਣ ਸਵਾਲ ਉਨ੍ਹਾਂ ਹਸਤੀਆਂ ਦੇ ਮੂਲ ਦਾ ਹੈ। ਕਿਰਿਆ ਸਿਰਜਣ ਦਾ ਕਰਤੱਵ ਉਸਤਤਿ-ਯੋਗ ਇਕ ਨੂੰ ਦਿੰਦੀ ਤੇ ਇਨ੍ਹਾਂ ਨਾਂਵਾਂ ਨੂੰ ਉਸ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦੀ ਹੈ।
+ਪਿਛਲੀ ਚੌਪਈ ਉੱਚੀਆਂ ਹਸਤੀਆਂ ਦੀ ਜਾਣਨ ਦੀ ਹੱਦ ਵਿਖਾਉਂਦੀ ਸੀ। ਹੁਣ ਸਵਾਲ ਉਨ੍ਹਾਂ ਹਸਤੀਆਂ ਦੇ ਮੂਲ ਦਾ ਹੈ। ਕਿਰਿਆ ਸਿਰਜਣ ਦਾ ਕਰਤੱਵ ਉਸਤਤਿ-ਯੋਗ ਇਕ ਨੂੰ ਦਿੰਦੀ ਤੇ ਇਨ੍ਹਾਂ ਨਾਂਵਾਂ ਨੂੰ ਉਸ ਦੀ ਰਚਨਾ ਵਿਚ ਰੱਖਦੀ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -782,7 +782,7 @@ Source row FWAY
 
 Then the One gathers that expanse again within the divine self. The stanza closes by reversing the outward movement through which the worlds came into being.
 
-ਫਿਰ ਉਹ ਇਕ ਉਸ ਪਸਾਰ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਹੀ ਸਮੇਟ ਲੈਂਦਾ ਹੈ। ਲੋਕਾਂ ਦੇ ਬਾਹਰ ਵੱਲ ਖਿੜਨ ਦੀ ਦਿਸ਼ਾ ਪਲਟ ਕੇ ਪਉੜੀ ਮੁੱਕਦੀ ਹੈ।
+ਫਿਰ ਉਹ ਇਕ ਉਸ ਪਸਾਰ ਨੂੰ ਆਪਣੇ ਅੰਦਰ ਹੀ ਸਮੇਟ ਲੈਂਦਾ ਹੈ। ਲੋਕਾਂ ਦੇ ਬਾਹਰ ਵੱਲ ਖਿੜਨ ਦੀ ਦਿਸ਼ਾ ਪਲਟ ਕੇ ਚੌਪਈ ਮੁੱਕਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -866,7 +866,7 @@ The account extends to past, future and present. Jaggi hears the stories of all 
 
 So far the stanza has ranged across kinds of beings. It now turns from a catalogue of who exists to the time in which their lives unfold. The final line moves more intimately still, to what even a full outward history might leave concealed.
 
-ਹੁਣ ਤਕ ਪਉੜੀ ਹਸਤੀਆਂ ਦੇ ਵਰਗਾਂ ਤਕ ਫੈਲੀ ਸੀ। ਹੁਣ ਕੌਣ ਵੱਸਦਾ ਹੈ ਵਾਲੀ ਸੂਚੀ ਤੋਂ ਉਨ੍ਹਾਂ ਦੇ ਜੀਵਨ ਦੇ ਸਮੇਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਹੋਰ ਨੇੜੇ ਜਾ ਕੇ ਉਸ ਗੱਲ ਵੱਲ ਆਵੇਗੀ ਜੋ ਬਾਹਰਲਾ ਪੂਰਾ ਇਤਿਹਾਸ ਵੀ ਲੁਕੀ ਛੱਡ ਸਕਦਾ ਹੈ।
+ਹੁਣ ਤਕ ਚੌਪਈ ਹਸਤੀਆਂ ਦੇ ਵਰਗਾਂ ਤਕ ਫੈਲੀ ਸੀ। ਹੁਣ ਕੌਣ ਵੱਸਦਾ ਹੈ ਵਾਲੀ ਸੂਚੀ ਤੋਂ ਉਨ੍ਹਾਂ ਦੇ ਜੀਵਨ ਦੇ ਸਮੇਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਅੰਤਲੀ ਤੁਕ ਹੋਰ ਨੇੜੇ ਜਾ ਕੇ ਉਸ ਗੱਲ ਵੱਲ ਆਵੇਗੀ ਜੋ ਬਾਹਰਲਾ ਪੂਰਾ ਇਤਿਹਾਸ ਵੀ ਲੁਕੀ ਛੱਡ ਸਕਦਾ ਹੈ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -878,7 +878,7 @@ Source row E0UD
 
 The One knows every hidden fold within each embodied being. The stanza ends with a knowledge precise enough for what is most concealed in a particular life.
 
-ਉਹ ਇਕ ਹਰ ਜੀਵ ਦੇ ਅੰਦਰ ਦੇ ਹਰੇਕ ਲੁਕਵੇਂ ਪਰਦੇ ਦੀ ਜਾਣਦਾ ਹੈ। ਪਉੜੀ ਅਜਿਹੀ ਸੂਝ ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ ਜੋ ਕਿਸੇ ਇਕ ਜੀਵ ਦੀ ਸਭ ਤੋਂ ਗੁਪਤ ਗੱਲ ਤਕ ਪਹੁੰਚਦੀ ਹੈ।
+ਉਹ ਇਕ ਹਰ ਜੀਵ ਦੇ ਅੰਦਰ ਦੇ ਹਰੇਕ ਲੁਕਵੇਂ ਪਰਦੇ ਦੀ ਜਾਣਦਾ ਹੈ। ਚੌਪਈ ਅਜਿਹੀ ਸੂਝ ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ ਜੋ ਕਿਸੇ ਇਕ ਜੀਵ ਦੀ ਸਭ ਤੋਂ ਗੁਪਤ ਗੱਲ ਤਕ ਪਹੁੰਚਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -902,7 +902,7 @@ Source row JEHG
 
 The One has no father or mother, caste or lineage affiliation. The new stanza opens by returning to two pairs of human identifiers already heard separately.
 
-ਉਸ ਇਕ ਦਾ ਪਿਤਾ ਜਾਂ ਮਾਤਾ, ਜਾਤ ਜਾਂ ਬਰਾਦਰੀ ਨਹੀਂ। ਨਵੀਂ ਪਉੜੀ ਉਨ੍ਹਾਂ ਦੋ ਜੋੜਿਆਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਜੋ ਪਹਿਲਾਂ ਵੱਖਰੀਆਂ ਤੁਕਾਂ ਵਿਚ ਸੁਣੇ ਸਨ।
+ਉਸ ਇਕ ਦਾ ਪਿਤਾ ਜਾਂ ਮਾਤਾ, ਜਾਤ ਜਾਂ ਬਰਾਦਰੀ ਨਹੀਂ। ਨਵੀਂ ਚੌਪਈ ਉਨ੍ਹਾਂ ਦੋ ਜੋੜਿਆਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਜੋ ਪਹਿਲਾਂ ਵੱਖਰੀਆਂ ਤੁਕਾਂ ਵਿਚ ਸੁਣੇ ਸਨ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -914,7 +914,7 @@ The One has no father or mother, caste or lineage affiliation. The new stanza op
 
 Stanza four had paired parentage with friendship and enmity. Here it is paired with descent and social group. The changed arrangement shows how the same words can ask different questions about attempts to claim the divine as one family’s or community’s own.
 
-ਚੌਥੀ ਪਉੜੀ ਵਿਚ ਮਾਪਿਆਂ ਦੇ ਨਾਂ ਮਿੱਤਰਤਾ ਤੇ ਵੈਰ ਨਾਲ ਆਏ ਸਨ। ਇੱਥੇ ਇਹ ਵੰਸ਼ ਤੇ ਬਰਾਦਰੀ ਨਾਲ ਹਨ। ਬਦਲੀ ਬਣਤਰ ਵਿਖਾਉਂਦੀ ਹੈ ਕਿ ਉਹੀ ਬੋਲ ਪ੍ਰਭੂ ਨੂੰ ਇਕ ਪਰਿਵਾਰ ਜਾਂ ਇਕ ਭਾਈਚਾਰੇ ਦੀ ਨਿੱਜੀ ਮਲਕੀਅਤ ਆਖਣ ਉੱਤੇ ਵੱਖਰੇ ਪਾਸਿਆਂ ਤੋਂ ਸਵਾਲ ਕਰਦੇ ਹਨ।
+ਚੌਥੀ ਚੌਪਈ ਵਿਚ ਮਾਪਿਆਂ ਦੇ ਨਾਂ ਮਿੱਤਰਤਾ ਤੇ ਵੈਰ ਨਾਲ ਆਏ ਸਨ। ਇੱਥੇ ਇਹ ਵੰਸ਼ ਤੇ ਬਰਾਦਰੀ ਨਾਲ ਹਨ। ਬਦਲੀ ਬਣਤਰ ਵਿਖਾਉਂਦੀ ਹੈ ਕਿ ਉਹੀ ਬੋਲ ਪ੍ਰਭੂ ਨੂੰ ਇਕ ਪਰਿਵਾਰ ਜਾਂ ਇਕ ਭਾਈਚਾਰੇ ਦੀ ਨਿੱਜੀ ਮਲਕੀਅਤ ਆਖਣ ਉੱਤੇ ਵੱਖਰੇ ਪਾਸਿਆਂ ਤੋਂ ਸਵਾਲ ਕਰਦੇ ਹਨ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -998,7 +998,7 @@ Source row P9C5
 
 The divine reality is free from death and beyond the bounds of time. The ninth stanza returns to the timelessness invoked at the very beginning.
 
-ਪ੍ਰਭੂ ਦੀ ਹਸਤੀ ਮੌਤ ਤੋਂ ਮੁਕਤ ਹੈ ਤੇ ਸਮੇਂ ਦੀਆਂ ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਹੈ। ਨੌਵੀਂ ਪਉੜੀ ਮੁੱਢ ਵਿਚ ਪੁਕਾਰੀ ਅਕਾਲਤਾ ਵੱਲ ਪਰਤਦੀ ਹੈ।
+ਪ੍ਰਭੂ ਦੀ ਹਸਤੀ ਮੌਤ ਤੋਂ ਮੁਕਤ ਹੈ ਤੇ ਸਮੇਂ ਦੀਆਂ ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਹੈ। ਨੌਵੀਂ ਚੌਪਈ ਮੁੱਢ ਵਿਚ ਪੁਕਾਰੀ ਅਕਾਲਤਾ ਵੱਲ ਪਰਤਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -1010,7 +1010,7 @@ The divine reality is free from death and beyond the bounds of time. The ninth s
 
 The previous stanza ended with the Divine recognized everywhere. Time now joins place as something unable to delimit that presence. This matters later when the One is called the end of all: the endings creatures undergo do not circumscribe their source.
 
-ਪਿਛਲੀ ਪਉੜੀ ਸਭ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਉੱਤੇ ਮੁੱਕੀ ਸੀ। ਹੁਣ ਥਾਂ ਦੇ ਨਾਲ ਸਮਾਂ ਵੀ ਉਸ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਹੱਦ ਵਿਚ ਨਹੀਂ ਬੰਨ੍ਹ ਸਕਦਾ। ਅੱਗੇ ਉਸ ਇਕ ਨੂੰ ਸਭ ਦਾ ਕਾਲ ਆਖਣ ਵੇਲੇ ਇਹ ਭੇਦ ਅਹਿਮ ਰਹੇਗਾ ਕਿ ਜੀਵਾਂ ਦੇ ਅੰਤ ਉਨ੍ਹਾਂ ਦੇ ਮੂਲ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਦੇ।
+ਪਿਛਲੀ ਚੌਪਈ ਸਭ ਥਾਂ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਉੱਤੇ ਮੁੱਕੀ ਸੀ। ਹੁਣ ਥਾਂ ਦੇ ਨਾਲ ਸਮਾਂ ਵੀ ਉਸ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਹੱਦ ਵਿਚ ਨਹੀਂ ਬੰਨ੍ਹ ਸਕਦਾ। ਅੱਗੇ ਉਸ ਇਕ ਨੂੰ ਸਭ ਦਾ ਕਾਲ ਆਖਣ ਵੇਲੇ ਇਹ ਭੇਦ ਅਹਿਮ ਰਹੇਗਾ ਕਿ ਜੀਵਾਂ ਦੇ ਅੰਤ ਉਨ੍ਹਾਂ ਦੇ ਮੂਲ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਦੇ।
 
 Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
 
@@ -1046,7 +1046,7 @@ Source row UKPK
 
 No caste, kin grouping, sign or colour can be assigned to the One. The stanza restates earlier terms in a different order, beginning now with the social pair.
 
-ਉਸ ਇਕ ਲਈ ਕੋਈ ਜਾਤ, ਬਰਾਦਰੀ, ਚਿੰਨ੍ਹ ਜਾਂ ਵਰਨ ਨਿਰਧਾਰਿਤ ਨਹੀਂ। ਪਉੜੀ ਪਹਿਲੇ ਪਦ ਬਦਲੇ ਕ੍ਰਮ ਵਿਚ ਲਿਆਉਂਦੀ ਹੈ ਤੇ ਇਸ ਵਾਰ ਸ਼ੁਰੂ ਸਮਾਜਕ ਜੋੜ ਤੋਂ ਹੈ।
+ਉਸ ਇਕ ਲਈ ਕੋਈ ਜਾਤ, ਬਰਾਦਰੀ, ਚਿੰਨ੍ਹ ਜਾਂ ਵਰਨ ਨਿਰਧਾਰਿਤ ਨਹੀਂ। ਚੌਪਈ ਪਹਿਲੇ ਪਦ ਬਦਲੇ ਕ੍ਰਮ ਵਿਚ ਲਿਆਉਂਦੀ ਹੈ ਤੇ ਇਸ ਵਾਰ ਸ਼ੁਰੂ ਸਮਾਜਕ ਜੋੜ ਤੋਂ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -1070,7 +1070,7 @@ Source row M6G2
 
 The divine One is unmanifest, inexhaustible and free of delusion. These words close the ninth stanza’s account of a reality beyond time and social description.
 
-ਉਹ ਦੈਵੀ ਹਸਤੀ ਅਪ੍ਰਗਟ, ਅਮੁੱਕ ਤੇ ਭਰਮ ਤੋਂ ਰਹਿਤ ਹੈ। ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਨਾਲ ਨੌਵੀਂ ਪਉੜੀ ਸਮੇਂ ਤੇ ਸਮਾਜਕ ਪਛਾਣ ਤੋਂ ਪਰੇ ਹਸਤੀ ਦਾ ਵਰਣਨ ਮੁਕਾਉਂਦੀ ਹੈ।
+ਉਹ ਦੈਵੀ ਹਸਤੀ ਅਪ੍ਰਗਟ, ਅਮੁੱਕ ਤੇ ਭਰਮ ਤੋਂ ਰਹਿਤ ਹੈ। ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਨਾਲ ਨੌਵੀਂ ਚੌਪਈ ਸਮੇਂ ਤੇ ਸਮਾਜਕ ਪਛਾਣ ਤੋਂ ਪਰੇ ਹਸਤੀ ਦਾ ਵਰਣਨ ਮੁਕਾਉਂਦੀ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -1172,7 +1172,7 @@ That person does not fall into the noose of death. The relative clause about a m
 
 ਕਾਲ ਫਾਸ makes death’s power imaginable as a noose. ਕੇ ਬੀਚ ਨ ਆਇਓ says the person did not come within it. The closing number identifies the end of the tenth stanza, not of the composition as a whole.
 
-‘ਕਾਲ ਫਾਸ’ ਮੌਤ ਦੇ ਵੱਸ ਨੂੰ ਫਾਹੀ ਵਾਂਗ ਚਿਤਵਾਉਂਦਾ ਹੈ। ‘ਕੇ ਬੀਚ ਨ ਆਇਓ’ ਉਸ ਦੇ ਘੇਰੇ ਵਿਚ ਨਾ ਆਉਣ ਲਈ ਹੈ। ਅੰਤ ਦਾ ਅੰਕ ਦਸਵੀਂ ਪਉੜੀ ਦੇ ਮੁੱਕਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ, ਸਾਰੀ ਰਚਨਾ ਦੀ ਨਹੀਂ।
+‘ਕਾਲ ਫਾਸ’ ਮੌਤ ਦੇ ਵੱਸ ਨੂੰ ਫਾਹੀ ਵਾਂਗ ਚਿਤਵਾਉਂਦਾ ਹੈ। ‘ਕੇ ਬੀਚ ਨ ਆਇਓ’ ਉਸ ਦੇ ਘੇਰੇ ਵਿਚ ਨਾ ਆਉਣ ਲਈ ਹੈ। ਅੰਤ ਦਾ ਅੰਕ ਦਸਵੀਂ ਚੌਪਈ ਦੇ ਮੁੱਕਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ, ਸਾਰੀ ਰਚਨਾ ਦੀ ਨਹੀਂ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
@@ -1194,7 +1194,7 @@ How do the elephant and insect prepare us to hear about the king and pauper?
 
 Which words connect the shared appeal for protection at the opening with the one person remembering in the tenth stanza?
 
-ਕਿਹੜੇ ਪਦ ਮੁੱਢ ਦੀ ਸਾਂਝੀ ਰੱਖਿਆ ਦੀ ਬੇਨਤੀ ਨੂੰ ਦਸਵੀਂ ਪਉੜੀ ਵਿਚ ਧਿਆਉਂਦੇ ਇਕ ਜੀਵ ਨਾਲ ਜੋੜਦੇ ਹਨ?
+ਕਿਹੜੇ ਪਦ ਮੁੱਢ ਦੀ ਸਾਂਝੀ ਰੱਖਿਆ ਦੀ ਬੇਨਤੀ ਨੂੰ ਦਸਵੀਂ ਚੌਪਈ ਵਿਚ ਧਿਆਉਂਦੇ ਇਕ ਜੀਵ ਨਾਲ ਜੋੜਦੇ ਹਨ?
 
 ## Questions for editorial review · ਸਮੀਖਿਆ ਲਈ ਸਵਾਲ
 
@@ -1204,7 +1204,7 @@ What further manuscript evidence would clarify the relationship between the two 
 
 How do other careful readers understand ਅਬਿਗਾਮੀ in stanza two alongside the immediately following ਅੰਤਰਜਾਮੀ?
 
-ਹੋਰ ਸੁਚੇਤ ਪਾਠਕ ਦੂਜੀ ਪਉੜੀ ਦੇ ‘ਅਬਿਗਾਮੀ’ ਨੂੰ ਅਗਲੇ ‘ਅੰਤਰਜਾਮੀ’ ਨਾਲ ਕਿਵੇਂ ਸਮਝਦੇ ਹਨ?
+ਹੋਰ ਸੁਚੇਤ ਪਾਠਕ ਦੂਜੀ ਚੌਪਈ ਦੇ ‘ਅਬਿਗਾਮੀ’ ਨੂੰ ਅਗਲੇ ‘ਅੰਤਰਜਾਮੀ’ ਨਾਲ ਕਿਵੇਂ ਸਮਝਦੇ ਹਨ?
 
 ## References
 
