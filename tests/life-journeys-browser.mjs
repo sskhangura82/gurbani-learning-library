@@ -65,7 +65,7 @@ try {
     await go('psychology/start-anywhere/index.html');
     await page.locator('a[href="../living-wisdom/index.html"]').click();
     assert.ok(page.url().endsWith('/living-wisdom/index.html'));
-    assert.equal(await page.locator('.lw-journey-card').count(),8);
+    assert.equal(await page.locator('.lw-journey-card').count(),9);
     await page.locator('.lw-journey-card').first().getByRole('link',{name:/Begin this journey/}).click();
     assert.ok(page.url().endsWith('/anger-and-repair.html'));
     for(const id of ['situation','practice','check','next-time','continue','sources','scope'])assert.equal(await page.locator('#'+id).count(),1);
