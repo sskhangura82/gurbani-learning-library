@@ -1,0 +1,114 @@
+# Living Wisdom foundation
+
+Built on 5 December 2026 for GLP-001, following the founder's instruction:
+
+> I agree let's build this. Once the foundation is built we will hand it over to Claude.
+
+## What is working
+
+The foundation is a guided route from an everyday question into the existing
+library. It adds eight static pages under `psychology/living-wisdom/`:
+
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Four starting situations and a short explanation of the learning approach |
+| `anger-and-repair.html` | Observation, interpretation, a clear opening and a possible next step |
+| `thinking-in-circles.html` | Known information, uncertainty, useful questions and available action |
+| `values-into-action.html` | Qualities of action, desired outcomes, limits and a realistic commitment |
+| `learn-and-remember.html` | Recall, correction, a new example and later review |
+| `curriculum.html` | Five pillars, twelve development areas and six life-stage contexts |
+| `sources.html` | Five inspected sources, access scope, limits and attribution |
+| `method.html` | How the journeys work, privacy and the separation of source checking from review |
+
+Each journey has an original fictional example, five learning steps, an optional
+practice, a question with a keyboard-accessible explanation, a next-action prompt,
+scope notes and links to deeper existing lessons. New psychological teaching is
+English, consistent with the current Mind workstream. Existing Punjabi assets
+remain available through their original rooms.
+
+The twelve areas are life stages; relationships; consciousness; thinking; Living
+Wisdom; children and families; the art of living; mind and body; learning labs;
+reflection; Gurbani study skills; and learning how to learn. Their records distinguish
+existing teaching, the first guided journeys, and work still planned. The child
+curriculum and consciousness curriculum are not represented as finished courses.
+
+## How it fits the existing app
+
+Base: `bf47bb56cc9272b03c7cb0b02cb640af2bb01e41`, the World Wisdom branch in PR #105,
+which is itself stacked on Thoughtology PR #103. The current branch is
+`feature/living-wisdom-foundation-20261205`.
+
+There is one new generated doorway after the hero on
+`psychology/start-anywhere/index.html`. Its removal recovers the exact inherited
+page bytes. All 125 existing questions and 635 route links remain.
+
+`tools/learning-modules.json` owns the exact new inventory. The eight pages join
+the existing script-free page checks and preview list. Nine runtime assets
+(eight HTML pages and one stylesheet) enter the candidate worker; the three
+source JSON inputs do not. The new candidate worker version is
+`0.42-living-wisdom-foundation-20261205-1`, with 1,202 total assets.
+
+This is a draft branch checkpoint. It has not been merged or deployed. Adding
+files to a candidate worker is not publication of those files to the family site.
+The new pages reuse the existing reflection room and its tab-only writing with
+explicit download controls. They add no account, tracking, input collection,
+browser storage, reminder or scheduling mechanism.
+
+## Authoring ownership
+
+`psychology/living-wisdom/content/foundation.json` holds the map, development
+criteria and responsible workstream. `journeys.json` holds the original teaching.
+`sources.json` records source witnesses for the new explanations. Deeper linked
+lessons retain their own source registries; the foundation does not copy their
+quotation corpus or replace canonical scripture identities.
+
+`tools/build-life-journeys.py` is the only writer of these HTML pages. It validates
+record shapes, references, routes and anchors, source status, rights scope and
+pending independent review. It escapes prose and uses native HTML `details` for
+answers. A source being checked never marks a lesson or release approved.
+
+No scriptural text, attributed quotation, copyrighted worksheet or book chapter
+is copied into this layer. Connections lead to the original room. New authors,
+books, traditions and practices should continue using their owning registries.
+
+## Verification
+
+The focused content, integration, script-integrity, preservation and existing
+content suites passed 97 tests in total. Eight browser scenarios passed in
+Chromium 151 on the founder's Mac, using an isolated checkout and synthetic
+browser state. They cover the working doorway, keyboard disclosure, all eight
+pages at 320/390/768/1280 pixels in both appearances, large text, all 88 internal
+destinations and anchors, JavaScript-disabled reading and candidate offline use.
+
+The final UI wording was rechecked with the new content tests, shared registry
+and script-integrity suites, and the complete new browser suite. The browser
+test's local server path was normalized after an initial test-harness failure;
+no product assertion was removed.
+
+An independent model reviewer inspected all four journeys and the implementation,
+ran the new content tests and shared registry tests, and found no remaining blocker
+for this draft checkpoint. This is not qualified clinical, Sikh-specialist or
+publication approval. Physical iPhone, Safari and screen-reader speech acceptance
+remain outstanding.
+
+Evidence: `evidence/living-wisdom/verification.json`,
+`evidence/living-wisdom/independent-review.md`, and `evidence/living-wisdom/browser/`.
+
+## Reproduce the checks
+
+Run from the repository root with full ancestry available for preservation tests:
+
+```sh
+python3 -B tools/build-life-journeys.py --check
+python3 -B tests/life-journeys.py
+python3 -B tools/build-start-anywhere.py --check
+node --test tests/learning-modules.mjs tests/library-script-integrity.mjs
+node --test tests/mind-integration-preservation.mjs tests/mind-ideas.mjs tests/wisdom.mjs
+node tests/life-journeys-browser.mjs
+```
+
+The script-integrity checks use the pinned dependencies in `tools/script-integrity/`.
+The browser checks use Playwright and Chromium. Their evidence must be described
+as desktop browser simulation, even when the host is a Mac.
+
+For continuation, read `CLAUDE_HANDOFF.md` in this directory.

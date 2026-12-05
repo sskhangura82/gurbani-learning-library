@@ -1,0 +1,108 @@
+{
+  "schema": "glp.life-journeys.verification.v1",
+  "date": "2026-12-05",
+  "branch": "feature/living-wisdom-foundation-20261205",
+  "base": "bf47bb56cc9272b03c7cb0b02cb640af2bb01e41",
+  "status": "PASS_DRAFT_FOUNDATION",
+  "release": {
+    "merged": false,
+    "deployed": false,
+    "independentEditorial": "pending",
+    "qualifiedClinical": "pending",
+    "physicalIPhone": "pending"
+  },
+  "counts": {
+    "journeys": 4,
+    "pages": 8,
+    "curriculumAreas": 12,
+    "pillars": 5,
+    "lifeStages": 6,
+    "sources": 5,
+    "preservedQuestions": 125,
+    "preservedQuestionRouteLinks": 635,
+    "browserCheckedInternalDestinations": 88,
+    "candidateOfflineAssets": 1202
+  },
+  "tests": [
+    {
+      "suite": "New foundation content/build",
+      "passed": 11
+    },
+    {
+      "suite": "Shared learning registry/integration",
+      "passed": 18
+    },
+    {
+      "suite": "Library script integrity",
+      "passed": 8
+    },
+    {
+      "suite": "Mind parent/archive preservation",
+      "passed": 8
+    },
+    {
+      "suite": "Existing Mind Ideas",
+      "passed": 29
+    },
+    {
+      "suite": "Existing World Wisdom",
+      "passed": 23
+    },
+    {
+      "suite": "Browser scenarios",
+      "passed": 8
+    }
+  ],
+  "browser": {
+    "host": "macOS isolated checkout",
+    "engine": "Chromium 151.0.7922.34",
+    "viewports": [
+      320,
+      390,
+      768,
+      1280
+    ],
+    "appearances": [
+      "dark",
+      "light"
+    ],
+    "javascriptDisabledReading": true,
+    "offlineReading": true,
+    "physicalDevice": false
+  },
+  "checks": {
+    "newSourceAndBuildInputsCached": false,
+    "unsolicitedExternalRequests": 0,
+    "newAnswerStorage": false,
+    "originalStartPageRecoveredAfterDoorRemoval": true
+  },
+  "limits": [
+    "Desktop browser simulation is not physical iPhone, Safari or screen-reader speech acceptance.",
+    "Source inspection and technical/model review do not establish qualified editorial or clinical approval.",
+    "The new runtime has not been deployed to the family site."
+  ],
+  "sha256": {
+    "evidence/living-wisdom/browser/anger-and-repair-phone.png": "60e52ecbf7a1204b7199dc2fcd9c13d29f9b65a9f86ca99ee3d8bafe4c73e21c",
+    "evidence/living-wisdom/browser/living-wisdom-desktop.png": "e1bf2fd833d20ab98f558302d914458857c31b357d3d6c3e50b49abec52405c4",
+    "evidence/living-wisdom/browser/living-wisdom-phone.png": "cb8e544a1493cda66e1c41d7d2984f9d42704540229ef57413f7846ad6f1d337",
+    "evidence/living-wisdom/browser/report.json": "f623dd27870bce9248a1c166cd3ecb946bf3e9ba5b3a278c2a93befdbefc9d20",
+    "psychology/living-wisdom/anger-and-repair.html": "78b7d0ec3cd863e2af684f37be2f440b5b4ec0c9f4ddedb1fcf2348fbfc85da5",
+    "psychology/living-wisdom/content/foundation.json": "0c36e6e7f78f46e1fb54dc9de1dcf75ef798d7cfde3f514ac8220e7daccf58ca",
+    "psychology/living-wisdom/content/journeys.json": "e83bbd93a738acfbf13de357dafd7959d5b423c8a6f2849881dbc443aa4a8755",
+    "psychology/living-wisdom/content/sources.json": "3cd4c6ac8df6cc338493dfb20499dab1de68cdb8c65a826868c6a253d6f93568",
+    "psychology/living-wisdom/curriculum.html": "a44682d75f6d7be7396ae4564c6cc5a0c91a7d3fe96fbfd18e2cfce2f119ab17",
+    "psychology/living-wisdom/index.html": "2c183b53af9c10478eb90041a67a6fe9dec19a58414633bd14862395a5febb86",
+    "psychology/living-wisdom/learn-and-remember.html": "2c902b5bcf664132456cfd72fabb097efdd30060f4c5836b81e8829fdde2fef7",
+    "psychology/living-wisdom/living-wisdom.css": "f9b1aafbbfec9ca4b3c9e37f04cf95a8d5e8ae531a36abebea81400dcda78cf6",
+    "psychology/living-wisdom/method.html": "7bada0be158b2b9100e1eec3e1e817384f4efc5d001994349af55025003d6a39",
+    "psychology/living-wisdom/sources.html": "ded3fed34fd8fc692ba26e140e197a387fbc993b0628b11572627c4ecee23007",
+    "psychology/living-wisdom/thinking-in-circles.html": "9c4c5180127adf2012e22c9bf457e8404da48e29f3d8f69be7df79e11c88f3f4",
+    "psychology/living-wisdom/values-into-action.html": "a9cf3b41e509763ebfbdbbeaa0cb994207de29786832774432a6d27e251a39ba",
+    "sw.js": "5ee4eeeea83cc3220559bf8fb785239eceaa33b686f3d0f7ca8ebe1ada124c30",
+    "tests/life-journeys-browser.mjs": "0ba9f65c8501da7926321ca1e65bfb96a7d520d7f641a66367750c0e8b42f59d",
+    "tests/life-journeys.py": "d35351f535e917c26bbb066c0bfe72a1dbec87cfb1170ef2310272f3b9cf4a00",
+    "tools/build-life-journeys.py": "da8cd11ac4d5d91f6c61edf2d15150903a7bee8a74adddb42d4a86b3f763c4cd",
+    "tools/learning-modules.json": "9440e3aa2dccf71f4fcabebb95418ae3fe7b3cc21cddaccf3270831832099de1",
+    "tools/learning-modules.mjs": "c8e1b9c3844d3f2247e25610b68e7549af9afe2ba3d5a984fecbccf54a7823be"
+  }
+}

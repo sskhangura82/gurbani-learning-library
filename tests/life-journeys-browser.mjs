@@ -14,7 +14,7 @@ catch (error) {
   if (!process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES) throw error;
   playwright = require(path.join(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES, 'playwright'));
 }
-const root = fileURLToPath(new URL('../', import.meta.url));
+const root = path.resolve(fileURLToPath(new URL('../', import.meta.url)));
 const out = path.join(root, 'evidence/living-wisdom/browser');
 await fs.mkdir(out, {recursive:true});
 const mime = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
