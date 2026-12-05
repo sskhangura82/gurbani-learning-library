@@ -2,7 +2,7 @@
 
 Claude's lane under the founder's Mind, Body & World Wisdom mandate of 4 December 2026 (four coordinated prompts: master mission; authentic yoga, breathing and Buddhist meditation; Great Books & Teachers; World Wisdom, philosophy and connected learning). Gurbani, both Granths, Nitnem, Hukamnama, santhiya and Sikh history stay with the founder and ChatGPT and are not touched here.
 
-Status of everything below: **AI-assisted draft. Not independently reviewed. Not merged, not deployed, not yet linked from the app or cached offline.**
+Status of everything below: **AI-assisted draft. Not independently reviewed. Not merged, not deployed.** On the combined branch (`claude/wisdom-integration-20261205`, PR #107) the library is linked from the Mind home and cached offline; see the update at the end.
 
 ## Where the work lives
 
@@ -64,3 +64,12 @@ See the module docstring of `tools/build-wisdom.py`. In short: only verified ori
 ## Continuation point
 
 Next batch, in order: the app door and offline integration (after the founder's choice); Punjabi explanations for the 14 teachings; Stoic four-virtues module with Musonius Rufus; Satipaṭṭhāna in full and the five hindrances; Shah Hussain and Sultan Bahu from checked witnesses; the posture library with safe illustrations.
+
+## Combined branch update (5 December 2026)
+
+ChatGPT's review asked for World Wisdom to be the shared architecture for scriptures, traditions, teachers, books, quotations and source provenance, with the Wisdom Traditions courses (PR #104) as the deeper structured study. On `claude/wisdom-integration-20261205`:
+
+- **One source registry.** `wisdom/registry/sources.json` holds the 57 further sources the three courses cite (76 records). Each course source names its record in a `registry` field; Gurbani corpus locations stay with the Gurbani lane. The builder refuses a course source that is off the registry, has a different link, or claims a verification it does not have; `tests/wisdom.mjs` proves six refusals and checks every link.
+- **Traditions, books, questions.** Course links on the Buddhist and Vedic traditions (the Vedic area is no longer "being prepared"); a new Mahāyāna, Zen and Tibetan tradition; five book entries linked to course pages and 18 added; questions and bridge cards point to the course pages that answer them; the home page lists the courses.
+- **App and offline.** Door on the Mind home under Wisdom traditions; start page routes; pages on the phone-preview list and in the offline cache, registry JSON excluded. `tools/package-device-preview.py` and `tools/preview/appearance_overlay.py` each gained one line to admit `wisdom/`.
+- The founder's choice of a front-page card remains open; the recommendation is one World Wisdom card rather than separate cards per tradition.

@@ -124,4 +124,15 @@ The script-integrity checks use the pinned dependencies in `tools/script-integri
 The browser checks use Playwright and Chromium. Their evidence must be described
 as desktop browser simulation, even when the host is a Mac.
 
+## Combined branch update (5 December 2026, Claude)
+
+On the combined wisdom branch (`claude/wisdom-integration-20261205`, draft PR #107):
+
+- Three relationship journeys added, following the handoff's first priority: **Raising a subject you have been avoiding** (raising a hard subject and listening without assuming agreement), **Repairing after you got it wrong** (apology without demanding forgiveness, with a parent–teenager example written for adults), and **When family expectations pull in different directions** (generational expectations and boundaries, with one clearly fictional diaspora family). Seven journeys in all; the relationships area is now marked as having first journeys.
+- Four new checked sources: the Gottman Institute on soft start-up, Ohio State's release on Lewicki, Polin and Lount's apology experiments, the Greater Good Science Center's definition of forgiveness, and Lui's 2015 meta-analysis of intergenerational cultural conflict (PubMed abstract). Each records what it cannot show.
+- World Wisdom is now delivered with the app, so journeys link into it and into the Wisdom Traditions courses. The unshipped-destination test now uses a repository test page.
+- Every journey keeps the ordinary-conflict versus coercion boundary; the new ones also link to the library's help page.
+
+Next, in order: boundaries at work and in friendship, repair after a long silence, and adult-facing repair with young children; then the thinking area (evidence, bias, uncertainty).
+
 For continuation, read `CLAUDE_HANDOFF.md` in this directory.
