@@ -170,6 +170,8 @@ class Library:
         for tid, t in self.teachers.items():
             if t.get('tradition') not in self.traditions:
                 self.err('teacher %s: unknown tradition' % tid)
+            if t.get('kind', 'person') not in ('person', 'text'):
+                self.err('teacher %s: kind is a person or an anonymous text' % tid)
             for sid in t.get('sources', []):
                 if sid not in self.sources:
                     self.err('teacher %s: unknown source %s' % (tid, sid))
@@ -576,8 +578,9 @@ class Renderer:
 
     def teachers_page(self):
         lib = self.lib
-        out = ('<header class="hub-hero"><p class="eyebrow">By teacher</p><h1>Teachers</h1>'
-               '<p class="lede">Each teacher appears in their own historical, religious and linguistic setting. Inclusion is for study; '
+        out = ('<header class="hub-hero"><p class="eyebrow">By teacher</p><h1>Teachers and texts</h1>'
+               '<p class="lede">Each teacher appears in their own historical, religious and linguistic setting. Some traditions speak through '
+               'anonymous scriptures rather than a named teacher; those texts have pages of their own. Inclusion is for study; '
                'it is not an endorsement of every teaching or claim.</p></header>')
         for trid, tr in lib.traditions.items():
             members = [t for t in lib.teachers.values() if t['tradition'] == trid]
@@ -587,7 +590,7 @@ class Renderer:
             for t in members:
                 out += '<li><a href="teacher-%s.html">%s</a> <span class="hint">%s</span></li>' % (esc(t['id']), esc(t['name']), esc(t['dates']))
             out += '</ul></section>'
-        return page('teachers', 'Teachers', out, 'Teachers of the World Wisdom library, by tradition.')
+        return page('teachers', 'Teachers and texts', out, 'Teachers and scriptures of the World Wisdom library, by tradition.')
 
     def teacher(self, tid):
         lib = self.lib
@@ -595,8 +598,11 @@ class Renderer:
         tr = lib.traditions[t['tradition']]
         out = ('<header class="idea-head"><p class="eyebrow"><a href="tradition-%s.html">%s</a></p><h1>%s</h1>'
                '<p class="glance">%s</p></header>' % (esc(tr['id']), esc(tr['name']), esc(t['name']), inline(t['summary'])))
-        out += '<section><h2>Life and setting</h2>' + paras(t['life']) + '<p class="hint">Dates: %s</p></section>' % esc(t['dates'])
-        out += '<section><h2>Principal works</h2><ul>' + ''.join('<li>%s</li>' % inline(w) for w in t['works']) + '</ul></section>'
+        is_text = t.get('kind') == 'text'
+        out += '<section><h2>%s</h2>' % ('Origin and setting' if is_text else 'Life and setting')
+        out += paras(t['life']) + '<p class="hint">%s: %s</p></section>' % ('Dating' if is_text else 'Dates', esc(t['dates']))
+        out += '<section><h2>%s</h2><ul>' % ('Parts and related texts' if is_text else 'Principal works')
+        out += ''.join('<li>%s</li>' % inline(w) for w in t['works']) + '</ul></section>'
         if t.get('pointer'):
             out += '<section><h2>Where to read</h2>%s<p><a href="%s">%s</a></p></section>' % (paras(t['pointer']['note'], 'wpointer'), esc(t['pointer']['href']), esc(t['pointer']['label']))
         mine = [x for x in lib.teaching_order if lib.teachings[x]['teacher'] == tid]
@@ -624,7 +630,12 @@ class Renderer:
             out += '<section><h2>Where to read</h2><p><a href="%s">%s</a></p></section>' % (esc(tr['pointer']['href']), esc(tr['pointer']['label']))
         members = [t for t in lib.teachers.values() if t['tradition'] == trid]
         if members:
-            out += '<section><h2>Teachers</h2><ul class="wlinks">' + ''.join('<li><a href="teacher-%s.html">%s</a></li>' % (esc(t['id']), esc(t['name'])) for t in members) + '</ul></section>'
+            heading = 'Texts' if all(t.get('kind') == 'text' for t in members) else 'Teachers'
+            out += '<section><h2>%s</h2><ul class="wlinks">' % heading + ''.join('<li><a href="teacher-%s.html">%s</a></li>' % (esc(t['id']), esc(t['name'])) for t in members) + '</ul></section>'
+            mine = [x for x in lib.teaching_order if lib.teachers[lib.teachings[x]['teacher']]['tradition'] == trid]
+            if mine:
+                out += '<section><h2>Teachings in this library</h2><ul class="wlinks">' + ''.join(
+                    '<li><a href="teaching-%s.html">%s</a></li>' % (esc(x), esc(lib.teachings[x]['title'])) for x in mine) + '</ul></section>'
         out += '<section><h2>Planned next</h2>' + paras(tr['planned']) + '</section>'
         return page('tradition-' + trid, tr['name'], out, tr['summary'])
 
