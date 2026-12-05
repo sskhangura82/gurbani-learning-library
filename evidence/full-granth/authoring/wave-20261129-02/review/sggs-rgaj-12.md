@@ -74,7 +74,7 @@ A string of low descriptions clears space for the poor person’s wealth, love o
 
 Refusing to let praise establish one’s worth also loosens the critic’s power. The speaker can call the critic dear without taking either accusation or compliment as the final verdict.
 
-ਉਸਤਤਿ ਤੋਂ ਆਪਣਾ ਮੁੱਲ ਮਿੱਥਣਾ ਛੱਡਣ ਨਾਲ ਨਿੰਦਕ ਦਾ ਵੱਸ ਵੀ ਘਟਦਾ ਹੈ। ਗਾਇਕ ਇਲਜ਼ਾਮ ਜਾਂ ਸਲਾਹ ਨੂੰ ਅੰਤਲਾ ਫ਼ੈਸਲਾ ਮੰਨੇ ਬਿਨਾਂ ਨਿੰਦਕ ਨੂੰ ਪਿਆਰਾ ਕਹਿ ਸਕਦਾ ਹੈ।
+ਉਸਤਤਿ ਤੋਂ ਆਪਣਾ ਮੁੱਲ ਮਿੱਥਣਾ ਛੱਡਣ ਨਾਲ ਨਿੰਦਕ ਦਾ ਵੱਸ ਵੀ ਘਟਦਾ ਹੈ। ਗਾਇਕ ਇਲਜ਼ਾਮ ਜਾਂ ਸ਼ਲਾਘਾ ਨੂੰ ਅੰਤਲਾ ਫ਼ੈਸਲਾ ਮੰਨੇ ਬਿਨਾਂ ਨਿੰਦਕ ਨੂੰ ਪਿਆਰਾ ਕਹਿ ਸਕਦਾ ਹੈ।
 
 ## Word in context
 

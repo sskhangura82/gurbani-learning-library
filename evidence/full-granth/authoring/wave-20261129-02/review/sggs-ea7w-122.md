@@ -34,7 +34,7 @@ The refrain calls the Master the devotee’s protector and describes the estrang
 
 The lost seat makes damaged trust visible. A person’s words affect whether neighbours can keep sharing their company without fear.
 
-ਗੁਆਚੀ ਬੈਠਕ ਟੁੱਟੇ ਭਰੋਸੇ ਨੂੰ ਦਿੱਸਦਾ ਕਰਦੀ ਹੈ। ਮਨੁੱਖ ਦੇ ਬੋਲਾਂ ਉੱਤੇ ਅਸਰ ਪੈਂਦਾ ਹੈ ਕਿ ਗੁਆਂਢੀ ਉਸ ਦੇ ਨਾਲ ਨਿਡਰ ਹੋ ਕੇ ਬੈਠ ਸਕਦੇ ਹਨ ਜਾਂ ਨਹੀਂ।
+ਗੁਆਚੀ ਬੈਠਕ ਟੁੱਟੇ ਭਰੋਸੇ ਨੂੰ ਦਿੱਸਦਾ ਕਰਦੀ ਹੈ। ਮਨੁੱਖ ਦੇ ਬੋਲਾਂ ਦਾ ਅਸਰ ਇਸ ਗੱਲ ਉੱਤੇ ਪੈਂਦਾ ਹੈ ਕਿ ਗੁਆਂਢੀ ਉਸ ਦੇ ਨਾਲ ਨਿਡਰ ਹੋ ਕੇ ਬੈਠ ਸਕਦੇ ਹਨ ਜਾਂ ਨਹੀਂ।
 
 ## Word in context
 

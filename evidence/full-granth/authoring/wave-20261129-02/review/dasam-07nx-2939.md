@@ -90,7 +90,7 @@ Royal emblems break and animals stray or fall. The narrator interrupts the scene
 
 ਸ਼ਾਹੀ ਚਿੰਨ੍ਹ ਟੁੱਟਦੇ ਤੇ ਪਸ਼ੂ ਭਟਕਦੇ ਜਾਂ ਡਿੱਗੇ ਦਿੱਸਦੇ ਹਨ। ਕਥਾਵਾਚਕ ਵਿਚ ਰੁਕ ਕੇ ਦੱਸਦਾ ਹੈ ਕਿ ਗਿਣਤੀ ਵਿਚ ਕਿੰਨਾ ਥੋੜ੍ਹਾ ਆ ਸਕਦਾ ਹੈ।
 
-Rival forces fight for four watches of a shorter measure, four gharis. Named instruments mingle with the account of soldiers dying in service.
+Rival forces fight for four gharis. Named instruments mingle with the account of soldiers dying in service.
 
 ਦੋਵੇਂ ਧਿਰਾਂ ਚਾਰ ਘੜੀਆਂ ਤਕ ਜੂਝਦੀਆਂ ਹਨ। ਵਾਜਿਆਂ ਦੇ ਨਾਂਵਾਂ ਨਾਲ ਆਪਣੇ ਸੁਆਮੀ ਲਈ ਮਰਦੇ ਸਿਪਾਹੀਆਂ ਦੀ ਗੱਲ ਰਲੀ ਹੈ।
 

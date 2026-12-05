@@ -6,16 +6,16 @@ Each indexed passage is counted once against the pinned corpus. The family editi
 
 | Granth | Two authoring waves | Studies in family edition | Original rows in family edition | Groups without any located manuscript |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 5,396 | 5,398 / 5,549 | 57,064 / 60,555 | 151 |
-| Sri Dasam Granth Sahib Ji | 5,301 | 5,301 / 5,470 | 63,416 / 67,758 | 168 |
+| Sri Guru Granth Sahib Ji | 5,427 | 5,429 / 5,549 | 58,117 / 60,555 | 120 |
+| Sri Dasam Granth Sahib Ji | 5,363 | 5,363 / 5,470 | 65,449 / 67,758 | 106 |
 
 The Sri Guru Granth Sahib Ji family edition includes two previously admitted Jap drafts (DMP and LLL, 16 original rows). The opening Jaap Sahib study in Sri Dasam Granth Sahib Ji (KKH, 10 original rows) has a separately held manuscript awaiting review and is omitted from the family edition. Counts refer to this source inventory. No new study has qualified editorial approval.
 
 | Section | Next unwritten group | Remaining ranges |
 | --- | ---: | --- |
-| Raag Maaroo | 89 | 89–161 |
-| Raag Saarang | 13 | 13–90 |
-| Charitropakhyan | 2819 | 2819–2830, 2864–2910, 2969–3070, 3120–3126 |
+| Raag Maaroo | 97 | 97–130, 142–161 |
+| Raag Saarang | 25 | 25–90 |
+| Charitropakhyan | 2885 | 2885–2910, 2991–3070 |
 
 ## December 4 family study drafts
 
