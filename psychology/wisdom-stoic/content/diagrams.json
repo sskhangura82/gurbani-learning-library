@@ -1,0 +1,612 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the ten ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "stoic-sources",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Where it comes from",
+     "link": "stoic-sources"
+    },
+    {
+     "id": "up-to-us",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "What is up to us",
+     "link": "up-to-us",
+     "strong": true
+    },
+    {
+     "id": "impressions-and-judgment",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Impressions and judgment",
+     "link": "impressions-and-judgment",
+     "strong": true
+    },
+    {
+     "id": "four-virtues",
+     "x": 6,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Four virtues",
+     "link": "four-virtues",
+     "strong": true
+    },
+    {
+     "id": "good-and-indifferent",
+     "x": 126,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Good and indifferent",
+     "link": "good-and-indifferent"
+    },
+    {
+     "id": "emotions-and-anger",
+     "x": 246,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Emotions and anger",
+     "link": "emotions-and-anger"
+    },
+    {
+     "id": "roles-and-duties",
+     "x": 6,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Roles and duties",
+     "link": "roles-and-duties"
+    },
+    {
+     "id": "citizen-of-the-world",
+     "x": 6,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Citizen of the world",
+     "link": "citizen-of-the-world"
+    },
+    {
+     "id": "daily-exercises",
+     "x": 246,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Daily practice",
+     "link": "daily-exercises"
+    },
+    {
+     "id": "stoicism-today",
+     "x": 246,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Stoicism today",
+     "link": "stoicism-today"
+    }
+   ],
+   "edges": [
+    {
+     "from": "stoic-sources",
+     "to": "up-to-us",
+     "label": "learn first",
+     "link": [
+      "stoic-sources",
+      "learn-first",
+      "up-to-us"
+     ]
+    },
+    {
+     "from": "up-to-us",
+     "to": "impressions-and-judgment",
+     "label": "learn first",
+     "link": [
+      "up-to-us",
+      "learn-first",
+      "impressions-and-judgment"
+     ]
+    },
+    {
+     "from": "impressions-and-judgment",
+     "to": "emotions-and-anger",
+     "label": "learn first",
+     "link": [
+      "impressions-and-judgment",
+      "learn-first",
+      "emotions-and-anger"
+     ]
+    },
+    {
+     "from": "four-virtues",
+     "to": "good-and-indifferent",
+     "label": "learn first",
+     "link": [
+      "four-virtues",
+      "learn-first",
+      "good-and-indifferent"
+     ]
+    },
+    {
+     "from": "good-and-indifferent",
+     "to": "up-to-us",
+     "label": "compare with",
+     "link": [
+      "good-and-indifferent",
+      "compare-with",
+      "up-to-us"
+     ],
+     "plain": true
+    },
+    {
+     "from": "four-virtues",
+     "to": "roles-and-duties",
+     "label": "learn first",
+     "link": [
+      "four-virtues",
+      "learn-first",
+      "roles-and-duties"
+     ]
+    },
+    {
+     "from": "roles-and-duties",
+     "to": "citizen-of-the-world",
+     "label": "learn first",
+     "link": [
+      "roles-and-duties",
+      "learn-first",
+      "citizen-of-the-world"
+     ]
+    },
+    {
+     "from": "emotions-and-anger",
+     "to": "daily-exercises",
+     "label": "practise it in",
+     "link": [
+      "emotions-and-anger",
+      "practise-in",
+      "daily-exercises"
+     ]
+    },
+    {
+     "from": "daily-exercises",
+     "to": "stoicism-today",
+     "label": "learn first",
+     "link": [
+      "daily-exercises",
+      "learn-first",
+      "stoicism-today"
+     ]
+    }
+   ],
+   "twin": [
+    "Start with where the teaching comes from, then the line between what is up to us and what is not, then impressions and judgment, which leads to the Stoic account of emotions and anger, practised in the daily exercises and compared with modern therapy in the last idea.",
+    "The four virtues come first for the idea of good and indifferent, which is compared with what is up to us, and for roles and duties, which widen into being a citizen of the world."
+   ],
+   "honesty": "A map of how these pages relate, drawn for this library."
+  },
+  {
+   "id": "d-stoic-timeline",
+   "type": "timeline",
+   "title": "How Stoic teaching reached us",
+   "caption": "Approximate dates; ancient chronology is uncertain.",
+   "events": [
+    {
+     "year": "Around three hundred BCE",
+     "sourceId": "s-sep-stoicism",
+     "title": "A school at the painted porch",
+     "text": "Zeno of Citium begins teaching in Athens, {{fact:f-stoa-founded}}; the school is named after the porch where it met."
+    },
+    {
+     "year": "First century CE",
+     "sourceId": "s-stewart-seneca",
+     "title": "Seneca writes in Rome",
+     "text": "Seneca, statesman and adviser at Nero's court, writes dialogues on anger, providence, the happy life and the shortness of life."
+    },
+    {
+     "year": "Late first century CE",
+     "sourceId": "s-long-ench",
+     "title": "Epictetus teaches at Nicopolis",
+     "text": "A former slave who studied with Musonius Rufus leaves Rome when Domitian expels the philosophers and teaches in Greece; his pupil Arrian records him."
+    },
+    {
+     "year": "Second century CE",
+     "sourceId": "s-long-marcus",
+     "title": "An emperor's notebook",
+     "text": "Marcus Aurelius, emperor {{fact:f-marcus-reign}}, writes private notes to himself in Greek, now called the Meditations."
+    }
+   ],
+   "twin": [
+    "Zeno founded the Stoic school in Athens around three hundred BCE. Seneca wrote in Rome in the first century CE. Epictetus taught at Nicopolis late in the first century, and Arrian recorded him. Marcus Aurelius wrote his notebook in the second century."
+   ],
+   "honesty": "Ancient dates are reconstructed and differ between sources."
+  },
+  {
+   "id": "d-stoic-voices",
+   "type": "comparison",
+   "title": "The Stoic voices in this course",
+   "caption": "Who they were and what survives.",
+   "rowHead": "Teacher",
+   "columns": [
+    "Who they were",
+    "What we can read"
+   ],
+   "rows": [
+    {
+     "label": "Zeno of Citium",
+     "cells": [
+      "Founder of the school in Athens",
+      "No complete work; later reports only"
+     ]
+    },
+    {
+     "label": "Chrysippus",
+     "cells": [
+      "Third head of the school and its great systematiser",
+      "Fragments only"
+     ]
+    },
+    {
+     "label": "Seneca",
+     "cells": [
+      "Roman statesman, adviser at Nero's court",
+      "Dialogues and letters"
+     ]
+    },
+    {
+     "label": "Musonius Rufus",
+     "cells": [
+      "Stoic teacher in Rome, under whom Epictetus studied",
+      "Not yet studied in this course"
+     ]
+    },
+    {
+     "label": "Epictetus",
+     "cells": [
+      "Former slave who taught at Nicopolis",
+      "Discourses and the Encheiridion, written down by Arrian"
+     ]
+    },
+    {
+     "label": "Marcus Aurelius",
+     "cells": [
+      "Roman emperor",
+      "Private notes, the Meditations"
+     ]
+    }
+   ],
+   "twin": [
+    "Zeno founded the school and Chrysippus systematised it, but only reports and fragments of their work survive. Seneca's dialogues and letters, Arrian's record of Epictetus, and Marcus Aurelius's private notes are what most readers meet today. Musonius Rufus, Epictetus's teacher, is named here but not yet studied in this course."
+   ],
+   "honesty": "A simplified table; each life was more complicated."
+  },
+  {
+   "id": "d-up-to-us",
+   "type": "classification",
+   "title": "The dividing line of the Encheiridion",
+   "caption": "From Ench. 1.",
+   "root": {
+    "label": "Everything that happens",
+    "children": [
+     {
+      "label": "Up to us",
+      "note": "opinion, impulse, desire, aversion: our own acts of mind"
+     },
+     {
+      "label": "Not up to us",
+      "note": "body, property, reputation, office: what others and events can take or give"
+     }
+    ]
+   },
+   "twin": [
+    "Epictetus sorts everything into two groups. Up to us are our opinions, impulses, desires and aversions. Not up to us are the body, property, reputation and office."
+   ],
+   "honesty": "Epictetus's own list; later readers argue about where some things belong."
+  },
+  {
+   "id": "d-impression-assent",
+   "type": "process",
+   "title": "From impression to action",
+   "caption": "A teaching sequence drawn from Epictetus, Seneca and Marcus.",
+   "steps": [
+    {
+     "label": "An impression arrives",
+     "note": "something happens, or is said, and seems a certain way"
+    },
+    {
+     "label": "A first stirring",
+     "note": "a start, a blush, a jolt: involuntary, not yet a passion"
+    },
+    {
+     "label": "Pause and test",
+     "note": "what is this really, and is it up to me?"
+    },
+    {
+     "label": "Assent or withhold",
+     "note": "the judgment is the step that is ours"
+    },
+    {
+     "label": "Act",
+     "note": "respond from the judgment you endorse"
+    }
+   ],
+   "twin": [
+    "An impression arrives and seems a certain way. A first, involuntary stirring may follow. The Stoics then ask the student to pause and test the impression, and to give or withhold assent, because the judgment is the step that is ours. Action follows from the judgment endorsed."
+   ],
+   "honesty": "A simplified teaching sequence, not a model from modern psychology."
+  },
+  {
+   "id": "d-four-virtues",
+   "type": "comparison",
+   "title": "Four virtues and their spheres",
+   "caption": "Long's glosses, with everyday examples written for this library.",
+   "rowHead": "Virtue",
+   "columns": [
+    "Its sphere, in Long's words",
+    "An everyday example"
+   ],
+   "rows": [
+    {
+     "label": "Wisdom",
+     "cells": [
+      "Knowledge of good and evil",
+      "Telling what really matters in a decision from what only looks urgent"
+     ]
+    },
+    {
+     "label": "Justice",
+     "cells": [
+      "Giving each their due",
+      "Keeping a promise to a colleague when breaking it would be easier"
+     ]
+    },
+    {
+     "label": "Courage",
+     "cells": [
+      "Enduring labour and pain",
+      "Saying a true and unwelcome thing, kindly"
+     ]
+    },
+    {
+     "label": "Temperance",
+     "cells": [
+      "Moderation in all things",
+      "Stopping at enough, at the table or on the phone"
+     ]
+    }
+   ],
+   "twin": [
+    "Wisdom is knowledge of good and evil; justice gives each their due; courage endures labour and pain; temperance is moderation. The examples are modern illustrations, not ancient ones."
+   ],
+   "honesty": "Long's summary glosses; the Stoics defined each virtue more technically."
+  },
+  {
+   "id": "d-value-ladder",
+   "type": "classification",
+   "title": "Good, bad and indifferent",
+   "caption": "The Stoic sorting of value.",
+   "root": {
+    "label": "What things are worth",
+    "children": [
+     {
+      "label": "Good",
+      "note": "virtue, and acting from it"
+     },
+     {
+      "label": "Bad",
+      "note": "vice, and acting from it"
+     },
+     {
+      "label": "Indifferent",
+      "note": "neither good nor bad in itself",
+      "children": [
+       {
+        "label": "Preferred",
+        "note": "health, enough money, a good name: normally chosen"
+       },
+       {
+        "label": "Dispreferred",
+        "note": "illness, poverty, a bad name: normally avoided"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "For the Stoics only virtue is good and only vice is bad. Everything else is indifferent: some indifferents, such as health, are preferred and normally chosen; others, such as illness, are dispreferred and normally avoided."
+   ],
+   "honesty": "A summary of the doctrine; its critics are named on the page."
+  },
+  {
+   "id": "d-anger-steps",
+   "type": "process",
+   "title": "What anger needs, according to Seneca",
+   "caption": "From Of Anger, book two.",
+   "steps": [
+    {
+     "label": "Understanding",
+     "note": "something is taken to have happened"
+    },
+    {
+     "label": "Indignation",
+     "note": "it is taken to be a wrong done to me"
+    },
+    {
+     "label": "Condemnation",
+     "note": "the deed is judged as deserving punishment"
+    },
+    {
+     "label": "Revenge",
+     "note": "the urge to repay it is followed"
+    }
+   ],
+   "twin": [
+    "Seneca says that a person first understands something to have happened, becomes indignant, condemns the deed and then avenges it. Because each step needs the mind's agreement, anger can be stopped by reasoning before it runs its course."
+   ],
+   "honesty": "Seneca's ancient analysis, not a finding of emotion science."
+  },
+  {
+   "id": "d-roles",
+   "type": "layers",
+   "title": "Roles that carry duties",
+   "caption": "From the discourse on discovering duties from names.",
+   "layers": [
+    {
+     "label": "Human being",
+     "examples": "A rational being, with nothing above the faculty of choice."
+    },
+    {
+     "label": "Citizen of the world",
+     "examples": "A part of the whole, who considers the good of the whole."
+    },
+    {
+     "label": "Son or daughter, brother or sister",
+     "examples": "Family roles, each with its own claims."
+    },
+    {
+     "label": "Office and stage of life",
+     "examples": "Senator or youth or elder: what each position asks."
+    }
+   ],
+   "twin": [
+    "Epictetus asks the student to read duties from names: first a human being, then a citizen of the world, then family roles, then one's office and stage of life."
+   ],
+   "honesty": "Epictetus's list, simplified; it assumes the family and civic roles of his time."
+  },
+  {
+   "id": "d-two-cities",
+   "type": "comparison",
+   "title": "Two cities in Marcus Aurelius",
+   "caption": "From Med. 6.44 and Med. 4.4.",
+   "rowHead": "",
+   "columns": [
+    "As Antoninus",
+    "As a human being"
+   ],
+   "rows": [
+    {
+     "label": "My city",
+     "cells": [
+      "Rome",
+      "The world"
+     ]
+    },
+    {
+     "label": "What joins us",
+     "cells": [
+      "Law and office in one empire",
+      "Reason shared by all human beings"
+     ]
+    },
+    {
+     "label": "What it asks",
+     "cells": [
+      "Doing the work of his station",
+      "Seeking what is useful to all fellow citizens"
+     ]
+    }
+   ],
+   "twin": [
+    "As Antoninus, Marcus's city is Rome; as a human being, it is the world. The first is joined by law and office, the second by reason shared by everyone, and he says only what is useful to both cities is useful to him."
+   ],
+   "honesty": "An emperor's ideal; his historical record is a separate matter."
+  },
+  {
+   "id": "d-daily-practice",
+   "type": "process",
+   "title": "A Stoic day, from the texts",
+   "caption": "Exercises named in the sources, offered as reflection.",
+   "steps": [
+    {
+     "label": "Morning",
+     "note": "expect difficult people and prepare your response",
+     "chip": "Marcus"
+    },
+    {
+     "label": "Before acting",
+     "note": "picture what the activity really involves",
+     "chip": "Epictetus"
+    },
+    {
+     "label": "In the moment",
+     "note": "pause; gain time before reacting",
+     "chip": "Epictetus"
+    },
+    {
+     "label": "Perspective",
+     "note": "look down from above on human affairs",
+     "chip": "Marcus"
+    },
+    {
+     "label": "Night",
+     "note": "review the day honestly, without hiding anything",
+     "chip": "Seneca"
+    }
+   ],
+   "twin": [
+    "Marcus prepares in the morning for difficult people. Epictetus advises picturing an activity before starting it and gaining time before reacting. Marcus looks at human affairs from above. Seneca reviews his day at night."
+   ],
+   "honesty": "Reflective exercises from ancient texts, not a tested treatment."
+  },
+  {
+   "id": "d-stoic-cbt",
+   "type": "comparison",
+   "title": "Stoicism and cognitive therapy",
+   "caption": "Shared idea, different aims.",
+   "rowHead": "",
+   "columns": [
+    "Stoic philosophy",
+    "Cognitive therapy"
+   ],
+   "rows": [
+    {
+     "label": "Shared idea",
+     "cells": [
+      "Judgments, not events, disturb us",
+      "Thoughts shape feelings and actions"
+     ]
+    },
+    {
+     "label": "Aim",
+     "cells": [
+      "Virtue and a good life",
+      "Relief of a specific problem"
+     ]
+    },
+    {
+     "label": "Grounding",
+     "cells": [
+      "A rational, providential cosmos",
+      "Clinical research"
+     ]
+    },
+    {
+     "label": "Evidence",
+     "cells": [
+      "A philosophy, argued",
+      "Tested in trials, with limits"
+     ]
+    }
+   ],
+   "twin": [
+    "Stoicism and cognitive therapy share the idea that judgments shape distress. Stoicism aims at virtue and rests on a view of the cosmos; cognitive therapy aims to relieve specific problems and rests on clinical research."
+   ],
+   "honesty": "A teaching comparison; each column simplifies a large field."
+  }
+ ]
+}

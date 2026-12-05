@@ -161,7 +161,7 @@ test('One shared source registry: every Wisdom Traditions course source names it
   const reg = new Map(JSON.parse(fs.readFileSync(path.join(root, 'wisdom/registry/sources.json'), 'utf8')).sources.map(x => [x.id, x]));
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'tools/learning-modules.json'), 'utf8'));
   const courses = manifest.modules.filter(m => m.series === 'wisdom');
-  assert.equal(courses.length, 3, 'three Wisdom Traditions courses');
+  assert.equal(courses.length, 4, 'four Wisdom Traditions courses');
   let linked = 0;
   for (const m of courses) {
     for (const s of JSON.parse(fs.readFileSync(path.join(root, m.room, 'content/sources.json'), 'utf8')).sources) {
