@@ -69,6 +69,7 @@ const refusals = {
   'later-reading-uncited': /a later reading cites its source/,
   'later-reading-anonymous': /a later reading names whose reading it is/,
   'readings-without-setting': /readings begin from the text in its own setting/,
+  'collation-witness-quoted': /source kanripo-ddj-hfl is restricted-unverified; it may be cited, not quoted/,
 };
 for (const [defect, why] of Object.entries(refusals)) {
   test('Refuses: ' + defect, () => {
@@ -161,7 +162,7 @@ test('One shared source registry: every Wisdom Traditions course source names it
   const reg = new Map(JSON.parse(fs.readFileSync(path.join(root, 'wisdom/registry/sources.json'), 'utf8')).sources.map(x => [x.id, x]));
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'tools/learning-modules.json'), 'utf8'));
   const courses = manifest.modules.filter(m => m.series === 'wisdom');
-  assert.equal(courses.length, 3, 'three Wisdom Traditions courses');
+  assert.equal(courses.length, 4, 'four Wisdom Traditions courses');
   let linked = 0;
   for (const m of courses) {
     for (const s of JSON.parse(fs.readFileSync(path.join(root, m.room, 'content/sources.json'), 'utf8')).sources) {
