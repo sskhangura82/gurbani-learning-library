@@ -24,6 +24,8 @@ Both languages need substantive original prose. Punjabi must not be treated as c
 
 ## Source and rights handling
 
+For Sri Guru Granth Sahib Ji, apply the founder-approved [SGGS Commentary and Verification Protocol](SGGS_COMMENTARY_AND_VERIFICATION_PROTOCOL_20261205.md), including grammatical and traditional source roles, evidence states, the reference register and separate retrospective audit. For Dasam, apply the separate [Dasam editorial mandate](DASAM_GRANTH_EDITORIAL_MANDATE_20261205.md). These companion policies do not change pinned text or grant publication approval.
+
 Read the exact original passage and the cited explanatory sources. Record the author or institution, edition where relevant, URL, and page, verse, or section locator. Write original explanations, with quotations limited and clearly attributed. Availability in an API, a database, or a scanned book is not blanket permission to reproduce modern commentary. A software license does not by itself license every translation stored alongside the software.
 
 The project source bibliography includes the [Shabad OS sources](https://www.shabados.com/docs/database/sources/), [Sri Guru Granth Darpan](https://www.gurugranthdarpan.net/), and the named source records already retained with each Bani. For Dasam study, consult named editions and commentaries recorded in the Shabad OS bibliography and the project notice. Do not introduce a new database dependency or bulk-copy commentary as a shortcut to completion.
