@@ -161,11 +161,63 @@ function journeys(entry) {
 export const JOURNEYS = journeys(manifest.journeys);
 export const JOURNEY_PAGES = JOURNEYS.pages;
 
+// The Gurbani workstream has its own root room and bilingual teaching. Its
+// exact files share the static-page delivery contract without becoming a Mind
+// module or widening the psychology module path grammar.
+export const GURMAT_STEMS = Object.freeze(['index', 'mind-and-haumai', 'five-thieves', 'naam-and-attention', 'hukam-and-responsibility', 'virtues-in-life', 'seva-and-sangat', 'daily-path', 'words-in-context', 'sources']);
+function gurmat(entry) {
+  if (!entry || Object.keys(entry).sort().join() !== 'content,extraFiles,pages,room' || entry.room !== 'gurmat') fail('Gurmat needs its exact root-room registration');
+  const pages = GURMAT_STEMS.flatMap(name => [name, name + '-pa']);
+  const content = ['guide', 'sources', ...GURMAT_STEMS.filter(name => !['index', 'sources'].includes(name))];
+  if (JSON.stringify(entry.pages) !== JSON.stringify(pages)) fail('Gurmat needs its exact bilingual page list');
+  if (JSON.stringify(entry.content) !== JSON.stringify(content)) fail('Gurmat needs its exact teaching and source inputs');
+  if (JSON.stringify(entry.extraFiles) !== JSON.stringify(['gurmat.css'])) fail('Gurmat has one stylesheet, gurmat.css');
+  const html = pages.map(name => 'gurmat/' + name + '.html');
+  const runtime = [...html, 'gurmat/gurmat.css'].sort();
+  return Object.freeze({
+    room: 'gurmat', pages: Object.freeze([...html].sort()),
+    runtime: Object.freeze(runtime),
+    files: Object.freeze([...runtime, ...content.map(name => 'gurmat/content/' + name + '.json')].sort()),
+  });
+}
+export const GURMAT = gurmat(manifest.gurmat);
+export const GURMAT_PAGES = GURMAT.pages;
+
+// Only these two entrances receive the generated Gurmat doorway. Removing the
+// exact block must recover every inherited byte. The source-home gate compares
+// against its immutable parent; the preview-template test does the same.
+export const GURMAT_HOME_PAGES = Object.freeze(['index.html', 'tools/preview/guide.template']);
+export const GURMAT_HOME_BEGIN = '<!-- gurmat-guide-door:start -->';
+export const GURMAT_HOME_END = '<!-- gurmat-guide-door:end -->';
+const GURMAT_HOME_ANCHORS = Object.freeze({
+  'index.html': '<section class="today-quiet" aria-labelledby="quiet-title">',
+  'tools/preview/guide.template': '<section class="home-rooms" id="rooms" aria-labelledby="rooms-title">',
+});
+export function gurmatHomeBlock(page) {
+  if (!GURMAT_HOME_PAGES.includes(page)) fail('undeclared Gurmat doorway page: ' + page);
+  const body = page === 'index.html'
+    ? '<section class="availability-note" aria-labelledby="gurmat-guide-title"><span class="availability-label">GURMAT · DAILY LIVING</span><h2 id="gurmat-guide-title">Understand the mind. Carry the learning into life.</h2><p>Study haumai, the five thieves, Naam, Hukam, virtues and seva through complete Gurbani passages. Find a daily path through reading, remembrance and reflection.</p><p><a class="primary-link" href="gurmat/index.html">Explore in English →</a> · <a href="gurmat/index-pa.html" lang="pa">ਪੰਜਾਬੀ ਵਿੱਚ ਪੜ੍ਹੋ →</a></p><p>Educational study drafts · Independent review pending.</p></section>'
+    : '<section class="home-discover" aria-labelledby="gurmat-guide-title"><div class="quiet-heading"><p class="smallline">GURMAT · DAILY LIVING</p><h2 id="gurmat-guide-title">Bring Gurbani into daily life.</h2></div><div class="discover-list"><a href="gurmat/index.html"><span class="discover-name">Explore the Gurmat guide</span><span class="discover-copy">The mind, Naam, Hukam, virtues, seva and a daily reading path · Study drafts</span></a><a href="gurmat/index-pa.html" lang="pa"><span class="discover-name">ਗੁਰਮਤਿ ਅਧਿਐਨ ਪੰਜਾਬੀ ਵਿੱਚ</span><span class="discover-copy">ਮਨ, ਨਾਮ, ਹੁਕਮ, ਗੁਣ, ਸੇਵਾ ਅਤੇ ਰੋਜ਼ਾਨਾ ਪਾਠ ਦਾ ਰਾਹ · ਅਧਿਐਨ ਡ੍ਰਾਫਟ</span></a></div></section>';
+  return GURMAT_HOME_BEGIN + body + GURMAT_HOME_END;
+}
+export function gurmatHomePage(page, source) {
+  if (typeof source !== 'string' || !GURMAT_HOME_PAGES.includes(page)) fail('Gurmat doorway needs a declared page and source text');
+  const block = gurmatHomeBlock(page), anchor = GURMAT_HOME_ANCHORS[page];
+  const count = value => source.split(value).length - 1;
+  const starts = count(GURMAT_HOME_BEGIN), ends = count(GURMAT_HOME_END);
+  if (starts || ends) {
+    if (starts !== 1 || ends !== 1 || count(block) !== 1) fail('Gurmat doorway must match its exact generated block');
+    source = source.replace(block, '');
+  }
+  if (source.split(anchor).length !== 2) fail('Gurmat doorway needs one exact declared anchor');
+  return source.replace(anchor, block + anchor);
+}
+
 // Application files added by all registered modules, the start page, World
-// Wisdom and the Living Wisdom foundation.
-export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files, ...JOURNEYS.files].sort());
+// Wisdom, the Living Wisdom foundation and the distinct Gurmat guide.
+export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files, ...JOURNEYS.files, ...GURMAT.files].sort());
 // Every cached module, start and journey page, for page-safety and preview checks.
-export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages, ...WISDOM_PAGES, ...JOURNEY_PAGES].sort());
+export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages, ...WISDOM_PAGES, ...JOURNEY_PAGES, ...GURMAT_PAGES].sort());
 // Parent pages that carry the one generated entry block (and nothing else new).
 export const LEARNING_ENTRY_PAGES = Object.freeze([...manifest.entry.pages].sort());
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
@@ -173,7 +225,7 @@ export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
   'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/learning-modules.json',
   'tools/learning_nav.py', 'tools/preview/learning-pages.json', 'tools/build-start-anywhere.py',
-  'tools/build-wisdom.py', 'tools/build-life-journeys.py',
+  'tools/build-wisdom.py', 'tools/build-life-journeys.py', 'tools/build-gurmat-guide.mjs',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;
@@ -182,7 +234,7 @@ export const LEARNING_CSP = IDEAS_CSP;
 // connected Mind release. It adds the module pages, the start page and the
 // stylesheets they load; build inputs (content JSON, catalogs) stay out of the cache.
 export const LEARNING_VERSION = manifest.workerVersion;
-export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime, ...WISDOM.runtime, ...JOURNEYS.runtime].map(name => './' + name).sort());
+export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime, ...WISDOM.runtime, ...JOURNEYS.runtime, ...GURMAT.runtime].map(name => './' + name).sort());
 // The current release: what sw.js must declare today.
 export const CURRENT_WORKER_VERSION = LEARNING_VERSION;
 export const CURRENT_OFFLINE_ASSETS = Object.freeze([...SCIENCE_OFFLINE_ASSETS, ...LEARNING_OFFLINE_ADDITIONS].sort());

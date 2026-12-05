@@ -15,6 +15,14 @@ The founder wants a free, private educational environment for personal, family
 and close-friend use, with Gurbani at its heart. Its purpose is to connect deep
 understanding with thoughtful conduct, relationships, meaning and service.
 
+## Gurbani foundation added on 5 December
+
+The same draft now also contains the separate bilingual Gurmat guide, daily
+reading path and contextual vocabulary foundation. Continue with
+`docs/gurmat-guide/CLAUDE_HANDOFF.md` alongside this document. Its psychology
+connections belong to Claude; its scripture and Sikh teaching remain with the
+Gurbani workstream. All original Living Wisdom application files are preserved.
+
 ## What you inherit
 
 - Four complete adult learning journeys, each with five teaching steps, original

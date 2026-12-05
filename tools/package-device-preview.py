@@ -61,6 +61,16 @@ RUNTIME_DIRS = {
     "psychology", "salok-farid", "salok-kabir", "salok-mahalla9",
     "practice-data", "wisdom",
 }
+# Gurmat is admitted by exact file names, not another unrestricted runtime
+# directory. Keep this declaration consistent with the shared registry; the
+# Node inventory and packaging tests verify the same bounded union.
+GURMAT_STEMS = ("index", "mind-and-haumai", "five-thieves", "naam-and-attention",
+                "hukam-and-responsibility", "virtues-in-life", "seva-and-sangat",
+                "daily-path", "words-in-context", "sources")
+GURMAT_FILES = frozenset(
+    ["gurmat/" + stem + suffix + ".html" for stem in GURMAT_STEMS for suffix in ("", "-pa")]
+    + ["gurmat/content/" + stem + ".json" for stem in ("guide", "sources") + GURMAT_STEMS[1:-1]]
+    + ["gurmat/gurmat.css"])
 PUBLIC_NOTICES = {
     "vendor/opengranth/LICENSE", "vendor/opengranth/NOTICE",
     "docs/SHABADOS_ORIGINAL_SOURCE_NOTICE_20261127.md",
@@ -112,7 +122,7 @@ def included(name: str) -> bool:
         return False
     if name.startswith("private-library/"):
         return name in PRIVATE_RUNTIME_FILES
-    return (name in ROOT_FILES or name in PUBLIC_NOTICES or
+    return (name in ROOT_FILES or name in PUBLIC_NOTICES or name in GURMAT_FILES or
             PurePosixPath(name).parts[0] in RUNTIME_DIRS)
 
 

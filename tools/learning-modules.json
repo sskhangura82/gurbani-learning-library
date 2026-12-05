@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.43-wisdom-integration-20261205-4",
+  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-1",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -423,6 +423,12 @@
     "pages": ["books", "breathing-classes", "bridge-acceptance", "bridge-anger", "bridge-mortality", "bridge-suffering", "bridge-who-am-i", "daily", "index", "map", "method", "question-accept-uncertainty", "question-adversity", "question-discipline", "question-grief", "question-less-attached", "question-live-well", "question-meaning", "question-mortality", "question-serve-others", "question-what-is-compassion", "question-what-is-ego", "question-what-is-love", "question-who-am-i", "question-why-afraid", "question-why-angry", "question-why-crave", "question-why-suffer", "questions", "quotations", "research", "rights", "sources", "teacher-baba-farid", "teacher-bulleh-shah", "teacher-epictetus", "teacher-marcus-aurelius", "teacher-rumi", "teacher-seneca", "teacher-the-buddha", "teachers", "teaching-buddha-breath", "teaching-buddha-four-truths", "teaching-buddha-not-self", "teaching-bulleh-who-am-i", "teaching-dhammapada-hatred", "teaching-dhammapada-mind", "teaching-epictetus-control", "teaching-epictetus-judgment", "teaching-marcus-morning", "teaching-marcus-mortality", "teaching-marcus-thoughts", "teaching-rumi-reed", "teaching-seneca-anger", "teaching-seneca-time", "tradition-buddhist", "tradition-gurbani", "tradition-mahayana", "tradition-psychology", "tradition-stoic", "tradition-sufi", "tradition-vedic", "traditions"],
     "content": ["registry/sources", "registry/quotations", "registry/rights", "registry/teachers", "registry/traditions", "registry/books", "registry/institutions", "registry/practices", "registry/questions", "registry/backlog", "content/teachings", "content/bridges", "content/daily"],
     "extraFiles": ["wisdom.css"]
+  },
+  "gurmat": {
+    "room": "gurmat",
+    "pages": ["index", "index-pa", "mind-and-haumai", "mind-and-haumai-pa", "five-thieves", "five-thieves-pa", "naam-and-attention", "naam-and-attention-pa", "hukam-and-responsibility", "hukam-and-responsibility-pa", "virtues-in-life", "virtues-in-life-pa", "seva-and-sangat", "seva-and-sangat-pa", "daily-path", "daily-path-pa", "words-in-context", "words-in-context-pa", "sources", "sources-pa"],
+    "content": ["guide", "sources", "mind-and-haumai", "five-thieves", "naam-and-attention", "hukam-and-responsibility", "virtues-in-life", "seva-and-sangat", "daily-path", "words-in-context"],
+    "extraFiles": ["gurmat.css"]
   },
   "journeys": {
     "purpose": "Living Wisdom foundation: original learning journeys connecting available Mind teaching, the Wisdom Traditions courses and World Wisdom. Candidate runtime only; source JSON stays outside the offline cache. Independent content and release review remain pending.",

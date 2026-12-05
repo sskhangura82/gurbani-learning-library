@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {SCIENCE_PARENT,SCIENCE_VERSION,SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_TOPICS,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_INPUTS,SCIENCE_OUTPUTS,SCIENCE_ADDITIONS,SCIENCE_NEW_TOOLS,SCIENCE_EDITABLE_TOOLS,SCIENCE_OFFLINE_ASSETS} from '../../tools/mind-science-inventory.mjs';
 import {COURSE_VERSION,COURSE_PARENT,COURSE_HTML,COURSE_OFFLINE_ASSETS} from '../../tools/mind-course-inventory.mjs';
 // Draft learning modules registered once in tools/learning-modules.mjs.
-import {LEARNING_ADDITIONS,LEARNING_PAGES,WISDOM_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,LEARNING_PRACTICE_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS} from '../../tools/learning-modules.mjs';
+import {LEARNING_ADDITIONS,LEARNING_PAGES,WISDOM_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,LEARNING_PRACTICE_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS,GURMAT_HOME_BEGIN,GURMAT_HOME_END,gurmatHomePage} from '../../tools/learning-modules.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name));
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:256*1024*1024});
@@ -104,6 +104,14 @@ print(json.dumps({'bridges':{p:connection_block(Path.cwd(),p) for p in c},'entri
   assert.equal(Boolean(stat.mode&0o111),tree.get(name).mode==='100755',name+' inherited executable mode');
   if(name==='sw.js')continue;
   let bytes=await current(name);
+  // The Gurbani doorway is the only new home markup. Compare its whole page
+  // to the frozen parent plus the exact generated block before projecting the
+  // unchanged parent into all older preservation checks.
+  if(name==='index.html'){
+   const original=scienceParentBytes(name);
+   assert.equal(bytes.toString(),gurmatHomePage(name,original.toString()),name+' exact current parent application bytes plus generated Gurmat doorway at its declared anchor');
+   bytes=original;
+  }else if(name.endsWith('.html'))assert.equal(bytes.includes(Buffer.from(GURMAT_HOME_BEGIN))||bytes.includes(Buffer.from(GURMAT_HOME_END)),false,name+' no undeclared Gurmat doorway');
   if(Object.hasOwn(practice,name)){
    const s=bytes.toString();assert.equal(count(s,PRACTICE_BEGIN),1,name+' exact practice block start');assert.equal(count(s,PRACTICE_END),1,name+' exact practice block end');
    assert.equal(s,practice[name],name+' exact reviewed practice page plus only its generated science links, in its declared place');

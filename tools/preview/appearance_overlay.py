@@ -61,12 +61,19 @@ if len(SCIENCE_PAGES) != 264 or len(set(SCIENCE_PAGES)) != 264:
 # list is generated from that registry and tests/learning-modules.mjs checks the
 # two are identical, so the count follows the registry instead of a literal.
 LEARNING_PAGES = json.loads((Path(__file__).parent / "learning-pages.json").read_text())
+GURMAT_STEMS = ("index", "mind-and-haumai", "five-thieves", "naam-and-attention",
+                "hukam-and-responsibility", "virtues-in-life", "seva-and-sangat",
+                "daily-path", "words-in-context", "sources")
+GURMAT_PAGES = frozenset("gurmat/" + stem + suffix + ".html"
+                         for stem in GURMAT_STEMS for suffix in ("", "-pa"))
 if (not LEARNING_PAGES or len(set(LEARNING_PAGES)) != len(LEARNING_PAGES)
-        or not all(isinstance(name, str) and re.fullmatch(r"(?:psychology/[a-z0-9-]+|wisdom)/[a-z0-9-]+\.html", name) for name in LEARNING_PAGES)
+        or not all(isinstance(name, str) and (re.fullmatch(r"(?:psychology/[a-z0-9-]+|wisdom)/[a-z0-9-]+\.html", name) or name in GURMAT_PAGES) for name in LEARNING_PAGES)
+        or not GURMAT_PAGES.issubset(LEARNING_PAGES)
         or set(LEARNING_PAGES) & set(PSYCHOLOGY_PAGES + COURSE_PAGES + SCIENCE_PAGES)):
     raise ValueError("Incomplete or overlapping learning-module appearance inventory")
 STATIC_LEARNING_PAGES = frozenset(COURSE_PAGES + SCIENCE_PAGES + LEARNING_PAGES)
 PAGE_FAMILIES.update({name: "psychology-room" for name in STATIC_LEARNING_PAGES})
+PAGE_FAMILIES.update({name: "gurmat" for name in GURMAT_PAGES})
 NATIVE_CONTROL_PAGES = frozenset(name for name, family in PAGE_FAMILIES.items()
                                  if name not in STATIC_LEARNING_PAGES and family in {"home", "nitnem", "continuous", "source", "lesson", "psychology-room"})
 
