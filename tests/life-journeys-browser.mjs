@@ -88,7 +88,7 @@ try {
     assert.ok(page.url().endsWith('/living-wisdom/index.html'));
     await audit();
   });
-  await check('All eight pages reflow at phone, tablet and desktop sizes in light and dark',async()=>{
+  await check('Every Living Wisdom page reflows at phone, tablet and desktop sizes in light and dark',async()=>{
     for(const colorScheme of ['dark','light'])for(const width of [320,390,768,1280]) {
       await page.emulateMedia({colorScheme});
       await page.setViewportSize({width,height:900});

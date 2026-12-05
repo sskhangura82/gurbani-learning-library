@@ -135,4 +135,14 @@ On the combined wisdom branch (`claude/wisdom-integration-20261205`, draft PR #1
 
 Next, in order: boundaries at work and in friendship, repair after a long silence, and adult-facing repair with young children; then the thinking area (evidence, bias, uncertainty).
 
+### Later the same day: the Gurmat guide and four more journeys
+
+- **Gurmat guide reconciled.** ChatGPT's bilingual Gurmat guide from PR #106 (`bbebb01`: twenty English and Punjabi pages, `gurmat.css`, its content, docs and evidence) is merged into the combined branch without changing a Gurbani-lane byte. Its builder still regenerates the guide and its output hashes; its own source, technical and browser checks pass here. Gurbani wording, passage bindings and Punjabi review remain with the Gurbani lane.
+- **Preservation test rewritten, not weakened.** The old byte-for-byte comparison against `93918b3` cannot hold once journeys are added, so `tests/learning-modules.mjs` now proves that every Living Wisdom file #106 changed arrives here exactly as #106 left it, and that `bbebb01` is an ancestor of the combined branch.
+- **Four journeys added, eleven in all:** **Receiving a correction without becoming defensive** (Kluger and DeNisi 1996; Epton and colleagues 2015; Leary and colleagues 2017; links to the Gurmat guide's lesson on the mind and haumai as a related spiritual study, not a source), **Saying no at work and with friends** (WHO ICD-11 burn-out page; Givi and Kirk 2024), **Reaching out after a long silence** (Liu and colleagues 2023; Kardas, Kumar and Epley 2022), and **After you lose your temper with a young child**, written for parents and carers (AAP 2018 policy statement on discipline; Tronick and Cohn 1989). Each source record says what the source cannot show; every source here was read at abstract or web-page level.
+- **Boundaries kept separate.** A no-contact request is respected; retaliation, harassment and control at work are routed to support; hitting, badly frightening a child or fearing you might hurt one is routed to the child's doctor, parenting support or emergency services, not to a better apology.
+- **Known gap.** The library's help page gives general urgent guidance only. A reviewed, region-aware child-safety entry is recorded as next work in the curriculum map rather than improvised here.
+
+Next, in order: talking with an ageing parent about care; friendship changes after marriage, parenthood or a move; sibling conflict and co-parenting conversations for parents; then the thinking area (evidence, bias, uncertainty).
+
 For continuation, read `CLAUDE_HANDOFF.md` in this directory.
