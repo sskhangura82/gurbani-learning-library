@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {PSYCHOLOGY_ASSETS} from './psychology-inventory.mjs';
 import {FULL_GRANTH_ASSETS, FULL_GRANTH_VERSION} from './full-granth-inventory.mjs';
+import {LISTEN_PACE_VERSION} from './listen-pace-inventory.mjs';
 const root=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
 const file=path.join(root,'sw.js'),source=fs.readFileSync(file,'utf8');
 const previous=JSON.parse(source.match(/const EXPECTED=(\{[^\n]+\});/)[1]);
@@ -56,5 +57,5 @@ for(const name of inventory){
  const filename=path.join(root,name.endsWith('/')?name+'index.html':name);
  expected[name]=crypto.createHash('sha256').update(fs.readFileSync(filename)).digest('hex');
 }
-const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="'+FULL_GRANTH_VERSION+'";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
+const next=source.replace(/const VERSION="[^"]+";/,'const VERSION="'+LISTEN_PACE_VERSION+'";').replace(/const EXPECTED=\{[^\n]+\};/,'const EXPECTED='+JSON.stringify(expected)+';');
 fs.writeFileSync(file,next);console.log(JSON.stringify({assets:Object.keys(expected).length,status:'hashes regenerated'}));

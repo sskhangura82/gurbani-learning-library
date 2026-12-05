@@ -3,6 +3,7 @@ import {createBaniReadAlongSource} from './read-along-bani.mjs';
 import {parseYouTubeURL, emptyTiming, validateTiming, putCue, lineAt, timingKey, mediaTimeMs,
   serializeTiming, formatTime, MAX_TIMING_BYTES} from './read-along-core.mjs';
 import {createYouTubePlayer} from './read-along-player.mjs';
+import {readingPace, estimateLineAt, paceNote, PACE_BASIS} from './read-along-pace.mjs';
 
 const $ = id => document.getElementById(id);
 const textPanel = $('read-along-text'), mount = $('youtube-player');
@@ -14,6 +15,8 @@ let sourceSequence = 0, playerSequence = 0, contextSequence = 0, browseSequence 
 let selectedId = null, activeId = null, baseline = null, dirty = false, connecting = false, browsing = false;
 let pendingStart = null, startNotice = null, undo = [], options = [], optionBinding = null, pendingAction = null, dialogReturn = null;
 let teaching = false, teachLineId = null;
+// Estimated pace: weights for this reading's lines, and the basis of the line now shown (null = marked or none).
+let pace = null, activeBasis = null;
 const rows = new Map(), lineIndices = new Map();
 
 function node(tag, className, text) {
@@ -97,9 +100,11 @@ function rowState(id) {
   row.dataset.selected = String(selected); row.dataset.active = String(active);
   row.tabIndex = selected ? 0 : -1;
   row.setAttribute('aria-pressed', String(selected));
+  const estimated = active && activeBasis !== null;
+  row.dataset.estimated = String(estimated);
   if (active) row.setAttribute('aria-current', 'true'); else row.removeAttribute('aria-current');
   row.querySelector('.read-along-line-state').textContent = [row.dataset.kind === 'heading' ? 'Source heading' : '',
-    selected ? 'Selected' : '', active ? 'Timed line' : ''].filter(Boolean).join(' · ');
+    selected ? 'Selected' : '', active ? (estimated ? 'Estimated line' : 'Timed line') : ''].filter(Boolean).join(' · ');
 }
 function revealRow(id, {follow = false} = {}) {
   const row = rows.get(id); if (!row?.isConnected) return;
@@ -119,17 +124,29 @@ function selectLine(id, {focus = false, reveal = false, updateTeach = true, reve
   updateControls();
   if (teaching && updateTeach && revealTeach) revealTeaching();
 }
-function setActive(id) {
+function setActive(id, basis = null) {
   if (id && !rows.has(id)) id = null;
-  if (id === activeId) return;
-  const previous = activeId; activeId = id; rowState(previous); rowState(id);
-  if (id) revealRow(id, {follow: true});
+  if (!id) basis = null;
+  if (id === activeId && basis === activeBasis) return;
+  const previous = activeId, moved = id !== activeId; activeId = id; activeBasis = basis; rowState(previous); rowState(id);
+  if (id && moved) revealRow(id, {follow: true});
+}
+// With "Keep pace" on, lines the listener did not mark are estimated from the
+// marks around them. A marked line keeps its marked label; an estimate is always
+// labelled as one. With it off, only bounded marked intervals are shown.
+function keepingPace() { return Boolean($('estimate-pace')?.checked && pace); }
+function alignedLine() {
+  if (!hasClock() || !timing) return {id: null, basis: null};
+  if (!keepingPace()) return {id: lineAt(timing, media.timeSeconds), basis: null};
+  const estimate = estimateLineAt(timing, pace, media.timeSeconds, media.durationSeconds);
+  return estimate ? {id: estimate.lineId, basis: estimate.basis === PACE_BASIS.MARKED ? null : estimate.basis} : {id: null, basis: null};
 }
 function alignmentMessage() {
   if (!reading) return 'Original text is not yet available.';
   if (!video || !timing) return 'Connect a recording when you want to mark its timing.';
   if (!timing.cues.length) return 'No timing markers yet. Select a line and mark its start.';
   if (!hasClock()) return 'Timings are open. Connect the recording to follow its clock.';
+  if (activeId && activeBasis) return 'Estimated line ' + (lineIndices.get(activeId) + 1) + ' · ' + reading.lines[lineIndices.get(activeId)].label + ' · ' + paceNote(activeBasis) + '.';
   if (activeId) return 'Timed line ' + (lineIndices.get(activeId) + 1) + ' · ' + reading.lines[lineIndices.get(activeId)].label;
   const at = mediaTimeMs(media.timeSeconds);
   let left = 0, right = timing.cues.length;
@@ -137,11 +154,14 @@ function alignmentMessage() {
   const index = left - 1;
   if (index < 0) return 'No marked text for this part of the recording.';
   if (index < timing.cues.length - 1 && timing.cues[index].lineId === null) return 'A text pause is marked for this interval.';
-  if (index === timing.cues.length - 1 && timing.cues[index].lineId !== null) return 'The latest line mark needs a following mark or a text pause/end.';
+  if (index === timing.cues.length - 1 && timing.cues[index].lineId !== null) return keepingPace()
+    ? 'The estimated text has reached its end. Mark a line to continue.'
+    : 'The latest line mark needs a following mark or a text pause/end.';
   return 'After the final text pause/end marker. No line is highlighted.';
 }
 function updateAlignment() {
-  setActive(hasClock() && timing ? lineAt(timing, media.timeSeconds) : null);
+  const {id, basis} = alignedLine();
+  setActive(id, basis);
   text('alignment-status', alignmentMessage());
 }
 function updateClock() {
@@ -224,11 +244,12 @@ function resetTiming() {
 }
 function renderSource() {
   const expected = reading, fragment = document.createDocumentFragment();
-  rows.clear(); lineIndices.clear(); selectedId = null; activeId = null;
+  rows.clear(); lineIndices.clear(); selectedId = null; activeId = null; activeBasis = null;
+  try { pace = readingPace(expected.lines); } catch { pace = null; }
   expected.lines.forEach((line, index) => {
     const row = node('button', 'read-along-line'); row.type = 'button';
     row.dataset.lineId = line.id; row.dataset.kind = line.kind || 'line';
-    row.dataset.selected = 'false'; row.dataset.active = 'false'; row.tabIndex = -1;
+    row.dataset.selected = 'false'; row.dataset.active = 'false'; row.dataset.estimated = 'false'; row.tabIndex = -1;
     const original = node('span', 'read-along-original', line.text); original.lang = 'pa-Guru';
     row.append(original, node('span', 'read-along-locator', line.label + ' · Line ' + (index + 1)),
       node('span', 'read-along-line-state', line.kind === 'heading' ? 'Source heading' : ''));
@@ -402,7 +423,9 @@ function renderTiming() {
     const label = cue.lineId === null ? 'Text pause or end' : (line.kind === 'heading' ? 'Source heading · row ' : 'Line ') + (lineIndex + 1) + ' · ' + line.label;
     const go = node('button', 'quiet', formatTime(cue.at / 1000) + ' · ' + label); go.type = 'button'; go.dataset.cueAt = String(cue.at);
     go.addEventListener('click', () => seek(cue.at / 1000, {showPlayer: true})); item.append(go);
-    if (index === timing.cues.length - 1 && cue.lineId !== null) item.append(node('small', '', 'This final line marker needs a following marker to define its interval.'));
+    if (index === timing.cues.length - 1 && cue.lineId !== null) item.append(node('small', '', keepingPace()
+      ? 'After this marker the text is estimated. Mark a text pause or the end to stop it.'
+      : 'This final line marker needs a following marker to define its interval.'));
     $('timing-cues').append(item);
   }
   updateControls();
@@ -560,6 +583,7 @@ $('timing-undo').addEventListener('click', () => {
   status('timing-status', dirty ? 'dirty' : 'loaded', 'Previous timing map restored.');
 });
 $('follow-timings').addEventListener('change', () => { if (activeId) revealRow(activeId, {follow: true}); });
+$('estimate-pace').addEventListener('change', () => { renderTiming(); updateAlignment(); });
 $('timing-save').addEventListener('click', saveTiming);
 $('timing-load').addEventListener('click', loadSaved);
 $('timing-export').addEventListener('click', exportTiming);

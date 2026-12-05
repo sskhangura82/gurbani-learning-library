@@ -473,6 +473,17 @@
           "imports": []
         },
         {
+          "path": "collections/source-reader/read-along-pace.mjs",
+          "bytes": 9000,
+          "sha256": "4e735c4f375fc92c47b30554d8e86c73ee2e64c7dfb9a9636fe5a13a1592e666",
+          "imports": [
+            {
+              "kind": "import-statement",
+              "path": "collections/source-reader/read-along-core.mjs"
+            }
+          ]
+        },
+        {
           "path": "collections/source-reader/read-along-player.mjs",
           "bytes": 19040,
           "sha256": "1c3aa3a0184ef0471565f60230f1900dea771ae1f237c4ea1199084bb59da797",
@@ -500,8 +511,8 @@
         },
         {
           "path": "collections/source-reader/read-along.mjs",
-          "bytes": 38140,
-          "sha256": "17c97daedd305f7ea2363998c78e5fdc6fa91b01e6a7edd588b3f3a975ffee42",
+          "bytes": 39938,
+          "sha256": "f45f125de32f10a4e160866464da24f0e7876df4a775968bf13746db7ab48133",
           "imports": [
             {
               "kind": "import-statement",
@@ -518,6 +529,10 @@
             {
               "kind": "import-statement",
               "path": "collections/source-reader/read-along-player.mjs"
+            },
+            {
+              "kind": "import-statement",
+              "path": "collections/source-reader/read-along-pace.mjs"
             }
           ]
         },
@@ -530,9 +545,9 @@
       ],
       "output": {
         "path": "collections/source-reader/read-along.bundle.mjs",
-        "bytes": 105122,
-        "sha256": "b6452f134127b08c3608b02a76cb1a5c6cd7a88727c75ab6048b8a9ab87e153b",
-        "integrity": "sha384-Nt6+GnUVMgldmEgzq71O2H/XiDa8Rodg+MPHHikIXXc+0d7chS9uuQ7VdmqxEwn5",
+        "bytes": 111775,
+        "sha256": "7d1174c73b24cb6ac83ae04a5bb2ef1de605c20fca14e4b4472aed8b6c606944",
+        "integrity": "sha384-N0OUVu1R5C+wntMOgmptLoyM/DwUtxCuyoThkYzjMqbfV3oVDhhy8+hm9n1OUPFS",
         "imports": []
       },
       "externalProviderScript": {

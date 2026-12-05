@@ -1240,6 +1240,91 @@ try {
     assert.deepEqual(layoutFailures, [], 'Every teaching viewport and original-row length must remain usable');
   });
 
+  // --- Keep pace: the later switch that fills unmarked lines. Expectations are restated here, not imported. ---
+  const isLetter = code => (code >= 0x0A05 && code <= 0x0A39) || (code >= 0x0A59 && code <= 0x0A5E) || (code >= 0x0A72 && code <= 0x0A74);
+  const weights = japji.lines.map(line => Math.max(1, [...line.text.normalize('NFC')].filter(c => isLetter(c.codePointAt(0))).length) + 2);
+  const weightBetween = (from, to) => weights.slice(from, to).reduce((sum, weight) => sum + weight, 0);
+  const lineAfter = (from, startMs, msPerUnit, atMs) => {           // which line a steady pace has reached
+    let begin = startMs;
+    for (let index = from; index < weights.length; index++) { begin += weights[index] * msPerUnit; if (atMs < begin) return index; }
+    return null;
+  };
+  const estimatedState = (page, id) => page.locator('#read-along-text [data-line-id="' + id + '"]').getAttribute('data-estimated');
+  const statusLine = page => page.locator('#alignment-status').textContent();
+
+  await scenario('Keep pace starts off; switched on, lines between two marks and after the latest mark follow the listener’s own pace, labelled as estimates, and are never stored', async (page, check) => {
+    await openApp(page);
+    assert.equal(await page.locator('#estimate-pace').isChecked(), false, 'the switch starts off: marks-only is the default');
+    await page.locator('#estimate-pace').check();
+    await connect(page); await selectedLine(page, first);
+    await mediaClock(page, 10); await clickTimingEditorControl(page, 'mark-selected');
+    const sixth = japji.lines[5].id;
+    await selectedLine(page, sixth); await mediaClock(page, 70); await clickTimingEditorControl(page, 'mark-selected');
+    const perUnit = 60000 / weightBetween(0, 5);
+    // Between the marks: the unmarked lines share the stretch by weight.
+    const middle = lineAfter(0, 10000, perUnit, 40000);
+    assert.ok(middle > 0 && middle < 5, 'the fixture time falls on an unmarked line');
+    await mediaClock(page, 40); await activeLine(page, japji.lines[middle].id);
+    assert.equal(await estimatedState(page, japji.lines[middle].id), 'true');
+    assert.match(await statusLine(page), new RegExp('^Estimated line ' + (middle + 1) + ' · .*between your marks'));
+    // A mark always wins, and is shown as a timed line.
+    await mediaClock(page, 10); await activeLine(page, first); assert.equal(await estimatedState(page, first), 'false');
+    assert.match(await statusLine(page), /^Timed line 1 /);
+    await mediaClock(page, 70); await activeLine(page, sixth); assert.equal(await estimatedState(page, sixth), 'false');
+    assert.match(await statusLine(page), /^Timed line 6 /);
+    // After the latest mark the measured pace carries on.
+    const later = lineAfter(5, 70000, perUnit, 95000);
+    assert.ok(later > 5, 'the fixture time is past the last marked line');
+    await mediaClock(page, 95); await activeLine(page, japji.lines[later].id);
+    assert.equal(await estimatedState(page, japji.lines[later].id), 'true');
+    assert.match(await statusLine(page), /pace of your marks/);
+    // Paused media does not advance the estimate; seeking back returns to the earlier line.
+    await mediaClock(page, 95, 2); await activeLine(page, japji.lines[later].id);
+    await mediaClock(page, 40, 2); await activeLine(page, japji.lines[middle].id);
+    // Only the two marks exist: nothing estimated is exported or written.
+    const map = await exported(page);
+    assert.deepEqual(map.value.cues.map(cue => cue.lineId), [first, sixth]);
+    assert.deepEqual(map.value.cues.map(cue => cue.at), [10000, 70000]);
+    assert.equal(JSON.stringify(map.value).includes('estimat'), false);
+    check.storage = await preserveLearning(page, {noWrites: true});
+    // Switch off: exactly the reviewed marks-only behaviour. Switch on: the estimate returns.
+    await page.locator('#estimate-pace').uncheck();
+    await mediaClock(page, 40); await activeLine(page, first); assert.equal(await estimatedState(page, first), 'false');
+    await mediaClock(page, 95); await activeLine(page, null);
+    await page.locator('#estimate-pace').check(); await activeLine(page, japji.lines[later].id);
+    assert.deepEqual(check.unexpectedExternal, []);
+  });
+
+  await scenario('Keep pace with one mark spreads the text to the end of the recording and says it is rough; a marked pause only stops the text', async (page, check) => {
+    await openApp(page); await page.locator('#estimate-pace').check(); await connect(page); await selectedLine(page, first);
+    await mediaClock(page, 10); await clickTimingEditorControl(page, 'mark-selected');
+    const total = weightBetween(0, weights.length);
+    const rough = lineAfter(0, 10000, (600000 - 10000) / total, 300000);
+    assert.ok(rough > 0);
+    await mediaClock(page, 300); await activeLine(page, japji.lines[rough].id);
+    assert.equal(await estimatedState(page, japji.lines[rough].id), 'true');
+    assert.match(await statusLine(page), /Rough estimate from one mark/);
+    // A pause marked later only stops the text at its own time. Before it, nothing changes: the same rough pace,
+    // and the text is nowhere near its last line when the pause arrives.
+    await mediaClock(page, 320); await clickTimingEditorControl(page, 'mark-pause');
+    const roughPace = (600000 - 10000) / total, before = lineAfter(0, 10000, roughPace, 165000), atPause = lineAfter(0, 10000, roughPace, 319900);
+    await mediaClock(page, 165); await activeLine(page, japji.lines[before].id);
+    assert.match(await statusLine(page), /Rough estimate from one mark/);
+    assert.ok(atPause < japji.lines.length - 1, 'the pause does not pull the text to its end');
+    await mediaClock(page, 319.9); await activeLine(page, japji.lines[atPause].id);
+    await mediaClock(page, 330); await activeLine(page, null);
+    // A pause ten seconds after a mark, on a short stretch: the text never jumps ahead of the pace.
+    await clickTimingEditorControl(page, 'timing-undo');
+    await mediaClock(page, 20); await clickTimingEditorControl(page, 'mark-pause');
+    const soon = lineAfter(0, 10000, roughPace, 19000);
+    await mediaClock(page, 19); await activeLine(page, japji.lines[soon].id);
+    assert.ok(soon < 20, 'still among the first lines');
+    await mediaClock(page, 20); await activeLine(page, null);
+    const map = await exported(page);
+    assert.deepEqual(map.value.cues.map(cue => [cue.at, cue.lineId]), [[10000, first], [20000, null]]);
+    check.storage = await preserveLearning(page, {noWrites: true});
+  });
+
   const corrupted = fixtures.sggs.chunks.get('c0001').bytes.toString().replace('ੴ', '੨');
   assert.equal(Buffer.byteLength(corrupted), fixtures.sggs.chunks.get('c0001').bytes.length);
   await scenario('Same-length source corruption refuses the complete reading without exposing partial source or touching notes', async (page, check) => {

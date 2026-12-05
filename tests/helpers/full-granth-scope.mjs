@@ -8,6 +8,7 @@ import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import {FULL_GRANTH_ASSETS, FULL_GRANTH_DATA, FULL_GRANTH_NAVIGATION, FULL_GRANTH_VERSION, withFullGranthNavigation} from '../../tools/full-granth-inventory.mjs';
+import {listenPaceScope} from './listen-pace-scope.mjs';
 
 export {FULL_GRANTH_VERSION};
 export const FULL_GRANTH_BASE = 'a3d9309997f456d23f9c07df78fa72987294acbe';
@@ -41,6 +42,10 @@ export function expectedFullGranthPolicy() {
 }
 
 export async function fullGranthScope({readFile = read, listFiles = files} = {}) {
+  // The later keep-pace layer must pass its own current-byte boundary before this view.
+  const pace = await listenPaceScope({readFile, listFiles});
+  readFile = pace.readFile;
+  listFiles = () => pace.files;
   const cache = new Map();
   const current = name => {
     if (!cache.has(name)) cache.set(name, Promise.resolve().then(() => readFile(name)).then(value => Buffer.from(value)));
