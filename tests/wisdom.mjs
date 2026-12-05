@@ -33,8 +33,6 @@ const refusals = {
   'unverified-quote-in-teaching': /may not be shown as a quotation/,
   'copyrighted-source-quoted': /may be cited, not quoted/,
   'gurbani-pointer-with-text': /points to the Gurbani lane/,
-  'teacher-unknown-kind': /kind is a person or an anonymous text/,
-  'vedic-quote-unverified-source': /source griffith-rigveda is not verified/,
   'supervised-practice-with-steps': /carry no instructions/,
   'gurmukhi-outside-quote': /Gurmukhi text outside a registered non-scripture quotation/,
   'cure-claim': /no cure claims/,
