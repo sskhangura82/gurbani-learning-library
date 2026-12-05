@@ -58,10 +58,10 @@ DEFECTS = {
     'course-gurbani-in-registry': lambda lib: next(s for c in lib.courses for s in c['sources'] if s.get('access') == 'corpus').update(registry='sc-mn19'),
     # Work, edition, witness and review are separate questions (checkpoint C review).
     'quoted-source-without-layers': lambda lib: lib.sources['long-marcus'].pop('layers'),
-    'unresolved-witness-as-public-domain': lambda lib: lib.sources['saswara-rigveda'].update(rights='public-domain'),
+    'unresolved-witness-as-public-domain': lambda lib: lib.sources['punjabi-kavita-bulleh'].update(rights='public-domain'),
     'unresolved-rights-without-flag': lambda lib: lib.sources['long-marcus']['layers']['witness'].update(status='cleared') or lib.sources['long-marcus'].update(rights='witness-unresolved'),
     'open-witness-without-credit': lambda lib: lib.sources['schenkl-encheiridion-grc']['layers']['witness'].pop('credit'),
-    'language-review-unrecorded': lambda lib: lib.sources['advaita-sharada-mula']['layers']['review'].pop('language'),
+    'language-review-unrecorded': lambda lib: lib.sources['sawikisource-gita']['layers']['review'].pop('language'),
     'quote-passage-not-listed': lambda lib: lib.sources['arnold-song-celestial']['passages'].pop(),
     # Text, later readings, scholarship and modern use are kept apart and cited.
     'vedic-study-free-paragraph': lambda lib: t(lib, 'gita-action')['study'].update(interpretations=['One paragraph mixing every reading.']),

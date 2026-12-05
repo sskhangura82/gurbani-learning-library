@@ -1,0 +1,960 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "The eighteen chapters as one path",
+   "caption": "Tap a box to open its chapter. The lines follow the poem's order.",
+   "nodes": [
+    {
+     "id": "arjunas-despair",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Arjuna's despair",
+     "link": "arjunas-despair"
+    },
+    {
+     "id": "self-and-action",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The self and action",
+     "link": "self-and-action",
+     "strong": true
+    },
+    {
+     "id": "action-without-binding",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Acting without binding",
+     "link": "action-without-binding",
+     "strong": true
+    },
+    {
+     "id": "knowledge-and-descent",
+     "x": 6,
+     "y": 120,
+     "w": 108,
+     "h": 66,
+     "label": "Knowledge and descent",
+     "link": "knowledge-and-descent"
+    },
+    {
+     "id": "renounce-or-act",
+     "x": 126,
+     "y": 120,
+     "w": 108,
+     "h": 66,
+     "label": "Renounce or act?",
+     "link": "renounce-or-act"
+    },
+    {
+     "id": "meditation-and-the-mind",
+     "x": 246,
+     "y": 120,
+     "w": 108,
+     "h": 66,
+     "label": "Meditation and the mind",
+     "link": "meditation-and-the-mind",
+     "strong": true
+    },
+    {
+     "id": "knowledge-and-realisation",
+     "x": 6,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "Knowing the Lord",
+     "link": "knowledge-and-realisation"
+    },
+    {
+     "id": "the-imperishable",
+     "x": 126,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "The imperishable",
+     "link": "the-imperishable"
+    },
+    {
+     "id": "the-royal-secret",
+     "x": 246,
+     "y": 230,
+     "w": 108,
+     "h": 66,
+     "label": "The royal secret",
+     "link": "the-royal-secret",
+     "strong": true
+    },
+    {
+     "id": "manifestations",
+     "x": 6,
+     "y": 340,
+     "w": 108,
+     "h": 66,
+     "label": "Manifestations",
+     "link": "manifestations"
+    },
+    {
+     "id": "the-cosmic-form",
+     "x": 126,
+     "y": 340,
+     "w": 108,
+     "h": 66,
+     "label": "The cosmic form",
+     "link": "the-cosmic-form"
+    },
+    {
+     "id": "the-path-of-devotion",
+     "x": 246,
+     "y": 340,
+     "w": 108,
+     "h": 66,
+     "label": "The path of devotion",
+     "link": "the-path-of-devotion",
+     "strong": true
+    },
+    {
+     "id": "field-and-knower",
+     "x": 6,
+     "y": 450,
+     "w": 108,
+     "h": 66,
+     "label": "Field and knower",
+     "link": "field-and-knower"
+    },
+    {
+     "id": "three-gunas",
+     "x": 126,
+     "y": 450,
+     "w": 108,
+     "h": 66,
+     "label": "Three guṇas",
+     "link": "three-gunas"
+    },
+    {
+     "id": "the-supreme-person",
+     "x": 246,
+     "y": 450,
+     "w": 108,
+     "h": 66,
+     "label": "The supreme person",
+     "link": "the-supreme-person"
+    },
+    {
+     "id": "two-natures",
+     "x": 6,
+     "y": 560,
+     "w": 108,
+     "h": 66,
+     "label": "Two natures",
+     "link": "two-natures"
+    },
+    {
+     "id": "three-kinds-of-faith",
+     "x": 126,
+     "y": 560,
+     "w": 108,
+     "h": 66,
+     "label": "Three kinds of faith",
+     "link": "three-kinds-of-faith"
+    },
+    {
+     "id": "freedom-and-letting-go",
+     "x": 246,
+     "y": 560,
+     "w": 108,
+     "h": 66,
+     "label": "Letting go and freedom",
+     "link": "freedom-and-letting-go",
+     "strong": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "arjunas-despair",
+     "to": "self-and-action",
+     "label": "read next",
+     "link": [
+      "arjunas-despair",
+      "learn-first",
+      "self-and-action"
+     ]
+    },
+    {
+     "from": "self-and-action",
+     "to": "action-without-binding",
+     "label": "read next",
+     "link": [
+      "self-and-action",
+      "learn-first",
+      "action-without-binding"
+     ]
+    },
+    {
+     "from": "action-without-binding",
+     "to": "knowledge-and-descent",
+     "label": "read next",
+     "link": [
+      "action-without-binding",
+      "learn-first",
+      "knowledge-and-descent"
+     ]
+    },
+    {
+     "from": "knowledge-and-descent",
+     "to": "renounce-or-act",
+     "label": "read next",
+     "link": [
+      "knowledge-and-descent",
+      "learn-first",
+      "renounce-or-act"
+     ]
+    },
+    {
+     "from": "renounce-or-act",
+     "to": "meditation-and-the-mind",
+     "label": "read next",
+     "link": [
+      "renounce-or-act",
+      "learn-first",
+      "meditation-and-the-mind"
+     ]
+    },
+    {
+     "from": "meditation-and-the-mind",
+     "to": "knowledge-and-realisation",
+     "label": "read next",
+     "link": [
+      "meditation-and-the-mind",
+      "learn-first",
+      "knowledge-and-realisation"
+     ]
+    },
+    {
+     "from": "knowledge-and-realisation",
+     "to": "the-imperishable",
+     "label": "read next",
+     "link": [
+      "knowledge-and-realisation",
+      "learn-first",
+      "the-imperishable"
+     ]
+    },
+    {
+     "from": "the-imperishable",
+     "to": "the-royal-secret",
+     "label": "read next",
+     "link": [
+      "the-imperishable",
+      "learn-first",
+      "the-royal-secret"
+     ]
+    },
+    {
+     "from": "the-royal-secret",
+     "to": "manifestations",
+     "label": "read next",
+     "link": [
+      "the-royal-secret",
+      "learn-first",
+      "manifestations"
+     ]
+    },
+    {
+     "from": "manifestations",
+     "to": "the-cosmic-form",
+     "label": "read next",
+     "link": [
+      "manifestations",
+      "learn-first",
+      "the-cosmic-form"
+     ]
+    },
+    {
+     "from": "the-cosmic-form",
+     "to": "the-path-of-devotion",
+     "label": "read next",
+     "link": [
+      "the-cosmic-form",
+      "learn-first",
+      "the-path-of-devotion"
+     ]
+    },
+    {
+     "from": "the-path-of-devotion",
+     "to": "field-and-knower",
+     "label": "read next",
+     "link": [
+      "the-path-of-devotion",
+      "learn-first",
+      "field-and-knower"
+     ]
+    },
+    {
+     "from": "field-and-knower",
+     "to": "three-gunas",
+     "label": "read next",
+     "link": [
+      "field-and-knower",
+      "learn-first",
+      "three-gunas"
+     ]
+    },
+    {
+     "from": "three-gunas",
+     "to": "the-supreme-person",
+     "label": "read next",
+     "link": [
+      "three-gunas",
+      "learn-first",
+      "the-supreme-person"
+     ]
+    },
+    {
+     "from": "the-supreme-person",
+     "to": "two-natures",
+     "label": "read next",
+     "link": [
+      "the-supreme-person",
+      "learn-first",
+      "two-natures"
+     ]
+    },
+    {
+     "from": "two-natures",
+     "to": "three-kinds-of-faith",
+     "label": "read next",
+     "link": [
+      "two-natures",
+      "learn-first",
+      "three-kinds-of-faith"
+     ]
+    },
+    {
+     "from": "three-kinds-of-faith",
+     "to": "freedom-and-letting-go",
+     "label": "read next",
+     "link": [
+      "three-kinds-of-faith",
+      "learn-first",
+      "freedom-and-letting-go"
+     ]
+    }
+   ],
+   "twin": [
+    "The eighteen chapters are read in order: Arjuna's despair; the self and action; acting without binding; knowledge and divine descent; renouncing or acting; meditation; knowing the Lord; the imperishable; the royal secret; the manifestations; the cosmic form; devotion; the field and its knower; the three guṇas; the supreme person; the two natures; the three kinds of faith; letting go and freedom."
+   ],
+   "honesty": "Following the order of the text; traditions also group the chapters in other ways."
+  },
+  {
+   "id": "d-gita-timeline",
+   "type": "timeline",
+   "title": "How the Gītā's readers reached us",
+   "caption": "A few landmarks among many readers.",
+   "events": [
+    {
+     "year": "Ancient, date debated",
+     "sourceId": "s-ws-gita",
+     "title": "A dialogue inside an epic",
+     "text": "The Gītā stands in the sixth book of the Mahābhārata, a dialogue between Krishna and Arjuna before the battle at Kurukshetra."
+    },
+    {
+     "year": "Early eighth century CE",
+     "sourceId": "s-shankara",
+     "title": "Śaṅkara's commentary",
+     "text": "The Advaita teacher writes the oldest commentary that survives in full; he begins his comments in the second chapter."
+    },
+    {
+     "year": "Eleventh to twelfth century CE",
+     "sourceId": "s-iep-ramanuja",
+     "title": "Rāmānuja's commentary",
+     "text": "Traditional dates {{fact:f-ramanuja-traditional}}; recent scholarship {{fact:f-ramanuja-recent}}. He reads the poem as a teaching of devotion and duty."
+    },
+    {
+     "year": "Thirteenth century CE",
+     "sourceId": "s-madhva",
+     "title": "Madhva's commentary",
+     "text": "The Dvaita teacher, {{fact:f-madhva-dates}}, writes short comments that keep God and selves forever distinct."
+    },
+    {
+     "year": "Nineteenth century",
+     "sourceId": "s-telang",
+     "title": "Telang's translation",
+     "text": "The Bombay scholar Kāshināth Trimbak Telang's close English translation appears in the Sacred Books of the East, {{fact:f-telang-year}}."
+    },
+    {
+     "year": "Twentieth century",
+     "sourceId": "s-tilak",
+     "title": "Tilak and Gandhi",
+     "text": "B. G. Tilak (1915) reads the Gītā as a teaching of energetic action; M. K. Gandhi (1929) as action without attachment, the war being a struggle within."
+    }
+   ],
+   "twin": [
+    "The Gītā is part of the Mahābhārata. Śaṅkara wrote his commentary in the early eighth century CE, Rāmānuja in the eleventh to twelfth, Madhva in the thirteenth. Telang's translation appeared in the nineteenth century, and Tilak and Gandhi wrote their readings in the twentieth."
+   ],
+   "honesty": "Dates for the Gītā and the classical teachers are debated; the sources given differ."
+  },
+  {
+   "id": "d-arjunas-despair",
+   "type": "process",
+   "title": "How the crisis unfolds",
+   "caption": "From BG 1.28 to BG 1.47.",
+   "steps": [
+    {
+     "label": "He looks",
+     "note": "teachers, uncles, cousins and friends in both armies"
+    },
+    {
+     "label": "His body gives way",
+     "note": "limbs fail, mouth dries, he trembles, the bow slips"
+    },
+    {
+     "label": "He gives reasons",
+     "note": "killing kin, ruin of families and of the social order"
+    },
+    {
+     "label": "He sits down",
+     "note": "laying aside his bow, overwhelmed by sorrow"
+    }
+   ],
+   "twin": [
+    "Arjuna looks at the armies and sees his own people. His body gives way. He gives his reasons for refusing to fight, and finally sits down, laying aside his bow."
+   ],
+   "honesty": "A summary of the chapter's movement, not a model of distress."
+  },
+  {
+   "id": "d-self-and-action",
+   "type": "layers",
+   "title": "Four steps in the second chapter",
+   "caption": "Krishna's answer builds in layers.",
+   "layers": [
+    {
+     "label": "The self does not die",
+     "examples": "the self is unborn and undying; bodies are put on and off"
+    },
+    {
+     "label": "Your duty",
+     "examples": "a warrior's duty, and the shame of turning away"
+    },
+    {
+     "label": "Disciplined understanding",
+     "examples": "the right to the act, never to its fruit; evenness is yoga"
+    },
+    {
+     "label": "The steady person",
+     "examples": "one whose wisdom is steady, free of craving, unshaken"
+    }
+   ],
+   "twin": [
+    "The second chapter answers Arjuna in four layers: the self does not die; he has a duty; act with disciplined understanding, without clinging to results; and the portrait of the person of steady wisdom."
+   ],
+   "honesty": "A teaching outline; the chapter moves back and forth between these themes."
+  },
+  {
+   "id": "d-action-without-binding",
+   "type": "classification",
+   "title": "Why act at all?",
+   "caption": "Reasons given in the third chapter.",
+   "root": {
+    "label": "Krishna's reasons for acting",
+    "children": [
+     {
+      "label": "No one can stop acting",
+      "note": "nature makes everyone act, even for a moment"
+     },
+     {
+      "label": "Work as sacrifice",
+      "note": "action offered does not bind"
+     },
+     {
+      "label": "For the world's sake",
+      "note": "to hold the world together, as Janaka did"
+     },
+     {
+      "label": "The real enemy",
+      "note": "desire and anger, not action itself"
+     }
+    ]
+   },
+   "twin": [
+    "Krishna gives four reasons for action: no one can stop acting, work done as sacrifice does not bind, the wise act to hold the world together, and the real enemy is desire and anger."
+   ],
+   "honesty": "Grouped by the library; the text weaves them together."
+  },
+  {
+   "id": "d-knowledge-and-descent",
+   "type": "comparison",
+   "title": "Three readings of the divine descent",
+   "caption": "On BG 4.7 and the verse after it.",
+   "rowHead": "Commentator",
+   "columns": [
+    "How he appears",
+    "Whom he protects"
+   ],
+   "rows": [
+    {
+     "label": "Śaṅkara",
+     "cells": [
+      "through his own power, māyā",
+      "the good, who follow the path of virtue"
+     ]
+    },
+    {
+     "label": "Rāmānuja",
+     "cells": [
+      "by his own will, in many forms",
+      "devotees who cannot bear to be without seeing him"
+     ]
+    },
+    {
+     "label": "Madhva",
+     "cells": [
+      "freely, in play, by his own nature",
+      "no birth is needed for protection, yet he chooses it"
+     ]
+    }
+   ],
+   "twin": [
+    "Śaṅkara says the Lord appears through māyā to protect the good. Rāmānuja says he is born by his own will for devotees who long to see him. Madhva says he acts freely, in play, though no birth is needed."
+   ],
+   "honesty": "Short summaries of long comments; Madhva's is read in Sanskrit, review pending."
+  },
+  {
+   "id": "d-renounce-or-act",
+   "type": "comparison",
+   "title": "Renouncing action or acting with discipline",
+   "caption": "The fifth chapter's comparison.",
+   "rowHead": "Path",
+   "columns": [
+    "What it means",
+    "What the chapter says"
+   ],
+   "rows": [
+    {
+     "label": "Renouncing action",
+     "cells": [
+      "giving up works, the monk's way",
+      "leads to the highest good, but is hard without discipline"
+     ]
+    },
+    {
+     "label": "Disciplined action",
+     "cells": [
+      "acting without attachment, offering the work",
+      "also leads there, and is called better"
+     ]
+    }
+   ],
+   "twin": [
+    "The fifth chapter compares renouncing action with acting under discipline. Both lead to the highest good, but disciplined action is called better, and renouncing without discipline is hard."
+   ],
+   "honesty": "The commentators weigh the two paths differently."
+  },
+  {
+   "id": "d-meditation-and-the-mind",
+   "type": "process",
+   "title": "The meditation of the sixth chapter",
+   "caption": "A teaching sequence from the chapter.",
+   "steps": [
+    {
+     "label": "A steady seat",
+     "note": "a clean place, neither too high nor too low"
+    },
+    {
+     "label": "A moderate life",
+     "note": "neither too much nor too little food or sleep"
+    },
+    {
+     "label": "Mind on the self",
+     "note": "senses gathered, attention held"
+    },
+    {
+     "label": "The still lamp",
+     "note": "like a flame in a windless place"
+    },
+    {
+     "label": "Practice and dispassion",
+     "note": "how the restless mind is held"
+    }
+   ],
+   "twin": [
+    "The sixth chapter describes a steady seat, a moderate life, the mind gathered on the self, stillness like a lamp in a windless place, and practice and dispassion for the restless mind."
+   ],
+   "honesty": "A summary of a religious meditation teaching, not a clinical method."
+  },
+  {
+   "id": "d-knowledge-and-realisation",
+   "type": "classification",
+   "title": "Four who turn to him",
+   "caption": "From BG 7.16.",
+   "root": {
+    "label": "Those who worship Krishna",
+    "children": [
+     {
+      "label": "The distressed",
+      "note": "who come in trouble"
+     },
+     {
+      "label": "The seeker of knowledge",
+      "note": "who want to understand"
+     },
+     {
+      "label": "The seeker of wealth",
+      "note": "who want gain"
+     },
+     {
+      "label": "The wise",
+      "note": "ever joined to him, with single-minded devotion; dearest of all"
+     }
+    ]
+   },
+   "twin": [
+    "Four kinds of people worship Krishna: the distressed, the seeker of knowledge, the seeker of wealth and the wise, whom he holds dearest."
+   ],
+   "honesty": "Krishna calls all four noble; the wise are singled out."
+  },
+  {
+   "id": "d-the-imperishable",
+   "type": "layers",
+   "title": "Arjuna's questions, Krishna's answers",
+   "caption": "From the opening of the eighth chapter.",
+   "layers": [
+    {
+     "label": "Brahman",
+     "examples": "the supreme, the imperishable"
+    },
+    {
+     "label": "The self (adhyātma)",
+     "examples": "its own nature"
+    },
+    {
+     "label": "Action",
+     "examples": "the offering that brings beings forth"
+    },
+    {
+     "label": "Beings and gods",
+     "examples": "the perishable, and the cosmic person"
+    },
+    {
+     "label": "The sacrifice",
+     "examples": "I myself, here in the body"
+    }
+   ],
+   "twin": [
+    "Arjuna asks what Brahman, the self, action, beings, the gods and sacrifice are. Krishna answers that Brahman is the imperishable, the self is its own nature, action is the creative offering, beings are perishable, and he himself is the sacrifice in the body."
+   ],
+   "honesty": "Very compressed answers; the commentators expand them differently."
+  },
+  {
+   "id": "d-the-royal-secret",
+   "type": "layers",
+   "title": "From a leaf to a whole life",
+   "caption": "From BG 9.26 and the verse after it.",
+   "layers": [
+    {
+     "label": "A leaf, a flower",
+     "examples": "the smallest offering, given with love"
+    },
+    {
+     "label": "A fruit, water",
+     "examples": "what anyone can find"
+    },
+    {
+     "label": "What you eat and give",
+     "examples": "daily acts made offerings"
+    },
+    {
+     "label": "Whatever you do",
+     "examples": "the whole of life given to him"
+    }
+   ],
+   "twin": [
+    "The offering grows from a leaf or flower, to fruit and water, to what one eats and gives, to everything one does."
+   ],
+   "honesty": "A teaching image; the text is addressed to devotion to Krishna."
+  },
+  {
+   "id": "d-manifestations",
+   "type": "classification",
+   "title": "A few of the manifestations",
+   "caption": "From the tenth chapter.",
+   "root": {
+    "label": "Among each kind, I am the best",
+    "children": [
+     {
+      "label": "Among lights",
+      "note": "the radiant sun"
+     },
+     {
+      "label": "Among words",
+      "note": "the one syllable, Om"
+     },
+     {
+      "label": "Among weapon-bearers",
+      "note": "Rāma"
+     },
+     {
+      "label": "Among rivers",
+      "note": "the Ganges"
+     },
+     {
+      "label": "In every heart",
+      "note": "the self"
+     }
+    ]
+   },
+   "twin": [
+    "Krishna names himself as the best of each kind: the sun among lights, the syllable Om among words, Rāma among those who bear weapons, the Ganges among rivers, and the self in every heart."
+   ],
+   "honesty": "A handful from a long, open-ended list."
+  },
+  {
+   "id": "d-the-cosmic-form",
+   "type": "process",
+   "title": "The vision of the eleventh chapter",
+   "caption": "The movement of the chapter.",
+   "steps": [
+    {
+     "label": "A request",
+     "note": "Arjuna asks to see the universal form"
+    },
+    {
+     "label": "A divine eye",
+     "note": "ordinary eyes cannot see it"
+    },
+    {
+     "label": "Wonder and terror",
+     "note": "light of a thousand suns; warriors rushing into fiery mouths"
+    },
+    {
+     "label": "Praise and apology",
+     "note": "Arjuna bows and asks forgiveness for familiarity"
+    },
+    {
+     "label": "The familiar form",
+     "note": "seen only by single-minded devotion"
+    }
+   ],
+   "twin": [
+    "Arjuna asks to see the universal form and is given a divine eye. Wonder turns to terror; he praises and apologises; then he asks to see the familiar form again, which only devotion can see."
+   ],
+   "honesty": "A summary of a visionary chapter."
+  },
+  {
+   "id": "d-the-path-of-devotion",
+   "type": "process",
+   "title": "A ladder for the hard-pressed",
+   "caption": "From the middle of the twelfth chapter.",
+   "steps": [
+    {
+     "label": "Fix the mind on him",
+     "note": "if you can"
+    },
+    {
+     "label": "Practise",
+     "note": "if you cannot fix it"
+    },
+    {
+     "label": "Work for him",
+     "note": "if practice is too hard"
+    },
+    {
+     "label": "Give up the fruits",
+     "note": "if even that is too hard; peace follows"
+    }
+   ],
+   "twin": [
+    "If you cannot fix your mind on him, practise; if you cannot practise, work for him; if that too is hard, give up the fruits of action, from which peace soon follows."
+   ],
+   "honesty": "The ladder as the text gives it; commentators explain its steps differently."
+  },
+  {
+   "id": "d-field-and-knower",
+   "type": "classification",
+   "title": "Field and knower",
+   "caption": "The thirteenth chapter's division.",
+   "root": {
+    "label": "What there is",
+    "children": [
+     {
+      "label": "The field",
+      "note": "the body, senses, mind and the world: what is known"
+     },
+     {
+      "label": "The knower of the field",
+      "note": "the one who knows it, which Krishna says is he in all fields"
+     }
+    ]
+   },
+   "twin": [
+    "The thirteenth chapter divides what there is into the field, the body and world that are known, and the knower of the field, which Krishna says is he, present in all fields."
+   ],
+   "honesty": "The schools read the knower's relation to the Lord differently."
+  },
+  {
+   "id": "d-three-gunas",
+   "type": "comparison",
+   "title": "The three guṇas",
+   "caption": "From the fourteenth chapter.",
+   "rowHead": "Guṇa",
+   "columns": [
+    "Its mark",
+    "How it binds"
+   ],
+   "rows": [
+    {
+     "label": "Clarity (sattva)",
+     "cells": [
+      "light, health, knowing",
+      "through attachment to happiness and knowledge"
+     ]
+    },
+    {
+     "label": "Passion (rajas)",
+     "cells": [
+      "craving and restless activity",
+      "through attachment to action"
+     ]
+    },
+    {
+     "label": "Dullness (tamas)",
+     "cells": [
+      "inertia, confusion",
+      "through heedlessness, sloth and sleep"
+     ]
+    }
+   ],
+   "twin": [
+    "Clarity binds through attachment to happiness and knowledge; passion through attachment to action; dullness through heedlessness, sloth and sleep."
+   ],
+   "honesty": "A teaching from Indian philosophy, not a scientific model."
+  },
+  {
+   "id": "d-the-supreme-person",
+   "type": "layers",
+   "title": "Three persons",
+   "caption": "From the end of the fifteenth chapter.",
+   "layers": [
+    {
+     "label": "The perishable",
+     "examples": "all beings"
+    },
+    {
+     "label": "The imperishable",
+     "examples": "the unchanging one"
+    },
+    {
+     "label": "The supreme person",
+     "examples": "beyond both, who pervades and sustains the worlds"
+    }
+   ],
+   "twin": [
+    "There are two persons in the world, the perishable, which is all beings, and the imperishable; beyond both is the supreme person, who pervades and sustains the worlds."
+   ],
+   "honesty": "The commentators identify the imperishable differently."
+  },
+  {
+   "id": "d-two-natures",
+   "type": "comparison",
+   "title": "The two natures",
+   "caption": "From the sixteenth chapter.",
+   "rowHead": "Nature",
+   "columns": [
+    "Some qualities",
+    "Where it leads"
+   ],
+   "rows": [
+    {
+     "label": "Divine",
+     "cells": [
+      "fearlessness, purity, generosity, truth, compassion, freedom from anger",
+      "to freedom"
+     ]
+    },
+    {
+     "label": "Demonic",
+     "cells": [
+      "hypocrisy, arrogance, anger, harshness, ignorance",
+      "to bondage"
+     ]
+    }
+   ],
+   "twin": [
+    "The divine nature includes fearlessness, purity, generosity, truth, compassion and freedom from anger, and leads to freedom; the demonic includes hypocrisy, arrogance, anger, harshness and ignorance, and leads to bondage."
+   ],
+   "honesty": "A moral typology; not a way to label people."
+  },
+  {
+   "id": "d-three-kinds-of-faith",
+   "type": "comparison",
+   "title": "Clear, passionate and dull",
+   "caption": "From the seventeenth chapter.",
+   "rowHead": "Practice",
+   "columns": [
+    "Clear (sāttvika)",
+    "Passionate (rājasa)",
+    "Dull (tāmasa)"
+   ],
+   "rows": [
+    {
+     "label": "Sacrifice",
+     "cells": [
+      "by rule, wanting nothing back",
+      "for reward or display",
+      "without rule or faith"
+     ]
+    },
+    {
+     "label": "Austerity",
+     "cells": [
+      "with faith, wanting nothing back",
+      "for honour, unsteady",
+      "to torment self or harm others"
+     ]
+    },
+    {
+     "label": "Giving",
+     "cells": [
+      "to the worthy, at the right time, expecting nothing",
+      "for return, or grudgingly",
+      "at the wrong time, with contempt"
+     ]
+    }
+   ],
+   "twin": [
+    "The seventeenth chapter sorts sacrifice, austerity and giving by the guṇas: clear when done by rule and wanting nothing back; passionate when done for reward, honour or display; dull when done without rule, to harm, or with contempt."
+   ],
+   "honesty": "Simplified; the chapter also sorts food."
+  },
+  {
+   "id": "d-freedom-and-letting-go",
+   "type": "classification",
+   "title": "Two kinds of giving up",
+   "caption": "From the opening of the eighteenth chapter.",
+   "root": {
+    "label": "Giving up, according to the wise",
+    "children": [
+     {
+      "label": "Renunciation (saṁnyāsa)",
+      "note": "giving up actions done from desire"
+     },
+     {
+      "label": "Relinquishment (tyāga)",
+      "note": "giving up the fruits of all actions"
+     }
+    ]
+   },
+   "twin": [
+    "The wise call renunciation the giving up of actions done from desire, and relinquishment the giving up of the fruits of all actions; Krishna says sacrifice, giving and austerity are not to be given up."
+   ],
+   "honesty": "The chapter's own definitions, simplified."
+  }
+ ]
+}

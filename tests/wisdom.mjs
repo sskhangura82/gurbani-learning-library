@@ -135,12 +135,23 @@ test('Gurbani perspectives are links to the Gurbani lane, never text written her
 test('Texts not yet cleared are labelled where they appear and listed as release blockers', () => {
   const rights = read('wisdom/rights.html');
   assert.match(rights, /id="not-yet-cleared"/);
-  for (const id of ['saswara-rigveda', 'advaita-sharada-mula', 'ganjoor-masnavi', 'punjabi-kavita-bulleh']) {
-    assert.ok(rights.includes('sources.html#src-' + id), id + ' is listed as not yet cleared');
+  const notCleared = rights.slice(rights.indexOf('id="not-yet-cleared"'));
+  assert.ok(notCleared.includes('sources.html#src-punjabi-kavita-bulleh'), 'the Bulleh Shah witness is listed as not yet cleared');
+  for (const id of ['saswara-rigveda', 'advaita-sharada-mula', 'ganjoor-masnavi']) {
+    const s = JSON.parse(read('wisdom/registry/sources.json')).sources.find(x => x.id === id);
+    assert.equal(s.rights, 'restricted-unverified', id + ' is now a collation witness only');
+    assert.ok(!s.passages, id + ' supplies no displayed passage');
   }
+  const bulleh = read('wisdom/teaching-bulleh-who-am-i.html');
+  assert.match(bulleh, /terms are not yet resolved, so it is shown in this draft only/);
   const creation = read('wisdom/teaching-rigveda-creation.html');
-  assert.match(creation, /terms are not yet resolved, so it is shown in this draft only/);
+  assert.match(creation, /Sanskrit Wikisource contributors \(sa\.wikisource\.org\), <a href="https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\/"/);
   assert.match(creation, /awaiting review by a qualified reader of the original language/);
+  const duty = read('wisdom/teaching-gita-own-duty.html');
+  assert.match(duty, /Telang/);
+  assert.match(duty, /Sanskrit Wikisource contributors/);
+  const reed = read('wisdom/teaching-rumi-reed.html');
+  assert.match(reed, /Nicholson/);
   const gita = read('wisdom/teaching-gita-action.html');
   assert.match(gita, /drafted line by line with AI assistance/);
   assert.doesNotMatch(gita, /Our working translation/);
@@ -162,7 +173,7 @@ test('One shared source registry: every Wisdom Traditions course source names it
   const reg = new Map(JSON.parse(fs.readFileSync(path.join(root, 'wisdom/registry/sources.json'), 'utf8')).sources.map(x => [x.id, x]));
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'tools/learning-modules.json'), 'utf8'));
   const courses = manifest.modules.filter(m => m.series === 'wisdom');
-  assert.equal(courses.length, 4, 'four Wisdom Traditions courses');
+  assert.equal(courses.length, 5, 'five Wisdom Traditions courses');
   let linked = 0;
   for (const m of courses) {
     for (const s of JSON.parse(fs.readFileSync(path.join(root, m.room, 'content/sources.json'), 'utf8')).sources) {
@@ -178,4 +189,24 @@ test('One shared source registry: every Wisdom Traditions course source names it
   assert.ok(linked >= 60, 'course sources are registered (' + linked + ')');
   const page = fs.readFileSync(path.join(root, 'wisdom/sources.html'), 'utf8');
   assert.ok(page.includes('../psychology/wisdom-buddha/sources.html'), 'the registry page names the courses that use a record');
+});
+
+test('The Gītā course teaches all eighteen chapters, each followed by a verse study with the Sanskrit', () => {
+  const manifest = JSON.parse(read('tools/learning-modules.json'));
+  const m = manifest.modules.find(x => x.id === 'wisdom-5');
+  assert.ok(m, 'the Gītā course is registered');
+  assert.equal(m.ideas.length, 18, 'one lesson for each chapter');
+  const links = JSON.parse(read('psychology/wisdom-gita/content/links.json')).links;
+  const externals = new Map(JSON.parse(read('psychology/wisdom-gita/content/externals.json')).externals.map(e => [e.id, e]));
+  for (const id of m.ideas) {
+    const studies = links.filter(l => l.from === id && l.rel === 'explained-in' && l.to.startsWith('ww-gita-'));
+    assert.ok(studies.length >= 1, id + ' leads to a verse study');
+    for (const l of studies) {
+      const page = read(path.join('psychology/wisdom-gita', externals.get(l.to).href));
+      assert.match(page, /lang="sa"/, l.to + ' shows the Sanskrit');
+      assert.match(page, /Telang|Arnold/, l.to + ' shows a public-domain translation');
+    }
+  }
+  const course = read('psychology/wisdom-gita/freedom-and-letting-go.html');
+  for (const who of ['Śaṅkara', 'Rāmānuja', 'Madhva']) assert.ok(course.includes(who), who + ' is read separately');
 });

@@ -44,7 +44,7 @@ FILES = ('ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'external
 OPTIONAL_FILES = ('labs',)
 STATIC_PAGES = ('index', 'questions', 'map', 'evidence', 'sources')
 REVIEW = 'Read by the author on the date shown. Not yet independently reviewed.'
-NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen')
+NUMBER_WORDS = ('zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty')
 
 
 def section_heading(text, frag):

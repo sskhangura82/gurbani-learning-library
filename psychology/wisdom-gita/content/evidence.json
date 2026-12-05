@@ -1,0 +1,630 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "scripture": {
+   "label": "In the text",
+   "meaning": "Stated in the Bhagavad Gītā itself, read in Sanskrit and in Telang's translation. It shows what the text says, not whether a claim about the world is true."
+  },
+  "tradition": {
+   "label": "A classical reading",
+   "meaning": "How a classical commentator explains the text. Other schools read it differently."
+  },
+  "scholarship": {
+   "label": "Scholarly view",
+   "meaning": "What a reference work or modern scholar says about the text or its readers."
+  },
+  "debated": {
+   "label": "Debated",
+   "meaning": "The commentators or scholars disagree, and the page shows the sides."
+  },
+  "research": {
+   "label": "Research supports, with limits",
+   "meaning": "Trials or reviews of a modern practice point this way, with named gaps."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A popular claim that the text or the research does not support."
+  }
+ },
+ "kinds": {
+  "scripture": "Sanskrit text and translation",
+  "commentary": "Classical commentary",
+  "teacher": "Modern reader",
+  "scholarship": "Scholarship",
+  "science": "Scientific evidence",
+  "comparison": "Comparison across traditions: a study note"
+ },
+ "inferences": {
+  "text": "Reading of the text itself: shows what the text says",
+  "history": "Historical reasoning from texts and later reports",
+  "interpretation": "One commentator's interpretation",
+  "review": "Expert summary of many sources"
+ },
+ "cards": [
+  {
+   "id": "ev-c1-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "First chapter, read whole",
+   "claim": "Between the armies Arjuna sees teachers, relatives and friends, describes his body failing and his reasons for not fighting, and sits down, putting aside his bow.",
+   "who": "The Gītā, narrated by Sañjaya",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter ends in BG 1.47 with Arjuna seated in the chariot, his mind overwhelmed by sorrow.",
+   "cannot": "It describes a crisis; it does not yet teach.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c1-ramanuja",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Rāmānuja on the whole closing passage",
+   "claim": "Rāmānuja describes Arjuna as kind, friendly and righteous, overcome by love and compassion for his relatives and also by fear.",
+   "who": "Rāmānuja, in a modern translation",
+   "did": "Excerpt read.",
+   "found": "Śaṅkara's commentary begins only in the second chapter, so the classical readings of this chapter come mostly from others.",
+   "cannot": "One school's reading of Arjuna's motives.",
+   "sourceIds": [
+    "s-ramanuja",
+    "s-shankara"
+   ]
+  },
+  {
+   "id": "ev-c2-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Second chapter, read whole",
+   "claim": "Arjuna asks to be taught as a disciple (BG 2.7). Krishna teaches that the self is not born and does not die (BG 2.20), turns to Arjuna's duty, and then to disciplined understanding: the right to the act, not its fruit (BG 2.47), and yoga as skill in action (BG 2.50).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter ends with a portrait of the person of steady wisdom, including the ladder from dwelling on objects to ruin (BG 2.62).",
+   "cannot": "The text teaches a warrior in a war; general applications are a step beyond it.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c2-commentators",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Three readers of the poem as a whole",
+   "claim": "Classical and modern readers disagree on the Gītā's final aim: Śaṅkara favours renunciation and knowledge, Rāmānuja duty done as devotion, Tilak energetic action, Gandhi action without attachment, with the war read as a struggle within.",
+   "who": "Śaṅkara, Rāmānuja, Tilak and Gandhi, as summarised in a reference work and in their own prefaces",
+   "did": "Excerpts read.",
+   "found": "Each reads the same verses with a different centre of gravity.",
+   "cannot": "Short summaries of long works.",
+   "sourceIds": [
+    "s-iep-gita",
+    "s-tilak",
+    "s-gandhi"
+   ]
+  },
+  {
+   "id": "ev-c3-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Third chapter, read whole",
+   "claim": "No one can stay even a moment without acting (BG 3.5); action done as sacrifice does not bind; King Janaka and others reached perfection through action, for the holding together of the world (BG 3.20). Desire and anger, born of passion, are the enemy (BG 3.37).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter's key line on one's own duty, BG 3.35, is studied on its own page.",
+   "cannot": "A teaching addressed to Arjuna's question about why he must act.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c3-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on BG 3.35",
+   "claim": "Śaṅkara's translator explains one's own duty as the customary observances of one's station; Rāmānuja reads it as the path of action, easier than the path of knowledge; Madhva introduces it as the answer to the objection that battle is fierce.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "The schools disagree about what ‘one's own duty’ refers to.",
+   "cannot": "Madhva's comment is very short and is read here by the library, with review pending.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c4-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Fourth chapter, read whole",
+   "claim": "Krishna says he taught this yoga long ago, that both he and Arjuna have had many births, and that he comes forth whenever dharma declines (BG 4.7). Knowledge is to be learned by reverence, questioning and service from those who see the truth (BG 4.34).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter also says the four classes were made by him according to qualities and actions (BG 4.13), a line much argued over.",
+   "cannot": "A theology of divine descent, not a historical report.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c4-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on BG 4.7",
+   "claim": "Śaṅkara says the Lord appears through his own power of māyā; Rāmānuja that he is born by his own will to protect devotees who long to see him; Madhva that he acts freely, in play.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "All three agree that the descent is free and purposeful; they differ on its nature.",
+   "cannot": "Short excerpts from long commentaries.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c5-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Fifth chapter, read whole",
+   "claim": "Both renunciation and disciplined action lead to the highest good, but disciplined action is better. The disciplined person acts without being stained, like a lotus leaf on water, and sees with an equal eye the learned priest, the cow, the elephant, the dog and the outcaste (BG 5.18).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "Pleasures born of contact are wombs of sorrow, with a beginning and an end (BG 5.22).",
+   "cannot": "The text uses the social categories of its time.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c5-brahman",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the lotus verse",
+   "claim": "Śaṅkara takes ‘placing actions in Brahman’ as offering them to God; Rāmānuja takes Brahman here to mean matter, citing a later verse where the great Brahman is the Lord's womb.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "One word, two very different readings.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c6-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Sixth chapter, read whole",
+   "claim": "One must lift oneself by oneself; the self is its own friend and enemy. The meditator sits in a clean, steady place, is moderate in food and sleep (BG 6.16), and the steady mind is like a lamp in a windless place (BG 6.19). The restless mind is held by practice and dispassion.",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "No one who does good comes to grief, here or hereafter (BG 6.40).",
+   "cannot": "A meditation teaching inside a theology, not a clinical method.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c6-steps",
+   "category": "scholarship",
+   "kind": "teacher",
+   "inference": "review",
+   "design": "Arnold's verse and Telang's prose compared",
+   "claim": "Arnold's blank verse reshapes the meditation passage freely; Telang follows the Sanskrit closely, adding bracketed words where English needs them.",
+   "who": "Two nineteenth-century translators",
+   "did": "Both read.",
+   "found": "For close study, a close translation is a better guide than a beautiful one.",
+   "cannot": "A comparison of two translations, not of all.",
+   "sourceIds": [
+    "s-arnold",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c7-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seventh chapter, read whole",
+   "claim": "Krishna names his lower nature of elements, mind, intellect and ego and a higher, living nature; all is strung on him like pearls on a thread. Four kinds of people worship him: the distressed, the seeker of knowledge, the seeker of wealth and the wise (BG 7.16).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "After many births the wise person realises that Vāsudeva is all (BG 7.19).",
+   "cannot": "A theological teaching.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c7-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the pearls verse",
+   "claim": "Śaṅkara: nothing is higher than the supreme God, the cause of the world; Rāmānuja: he is the cause and controlling master of both natures and has infinite qualities; Madhva: he alone is highest.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "All agree he is supreme; they differ on how the world relates to him.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c8-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Eighth chapter, read whole",
+   "claim": "Arjuna asks about Brahman, the self, action and the time of death. Whoever dies remembering Krishna comes to him; one goes to what one remembers at the end, so remember him at all times and fight. The chapter speaks of the syllable Om and of the path of light (BG 8.24).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The practical instruction is continuous remembrance, not a last-minute act.",
+   "cannot": "Teachings about death and what follows belong to faith.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c8-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the last thought",
+   "claim": "Rāmānuja illustrates the teaching with King Bharata, who thought of a deer at death; Śaṅkara stresses that the last thought follows lifelong habit; Madhva glosses ‘my being’ as existence in him, full of bliss.",
+   "who": "Rāmānuja, Śaṅkara and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "All three tie the last thought to the life before it.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-ramanuja",
+    "s-shankara",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c9-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Ninth chapter, read whole",
+   "claim": "The royal knowledge: all beings are in him and he is not contained by them. He carries the welfare of those who worship him alone (BG 9.22), is the same to all beings (BG 9.29), accepts a leaf or flower offered with love, and says that even those of low birth, women, vaiśyas and śūdras reach the highest goal by taking refuge in him (BG 9.32).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The verse BG 9.32 opens the path to all while using the hierarchical language of its time.",
+   "cannot": "A theological teaching; it does not settle modern debates about equality.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c9-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the offering verses",
+   "claim": "Rāmānuja describes devotion as love so great that the devotee cannot live without offering; Madhva adds that only proper offerings are meant and that devotion alone pleases him.",
+   "who": "Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "Devotion, not the value of the gift, is what matters.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c10-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Tenth chapter, read whole",
+   "claim": "Krishna names his chief manifestations: the self in the hearts of all beings, the sun among lights, the one syllable among words (BG 10.25), Rāma among those who bear weapons and the Ganges among rivers (BG 10.31). Whatever is glorious springs from a spark of his splendour.",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The list is endless; he names only the chief ones.",
+   "cannot": "A devotional catalogue, not a ranking of the world.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c10-readings",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the self in all hearts",
+   "claim": "Śaṅkara: the indwelling self of all, to be meditated on; Rāmānuja: the self of all beings, who form his body, as a self supports and controls its body.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "The relation of the Lord to each self is exactly where the schools divide.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c11-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Eleventh chapter, read whole",
+   "claim": "Arjuna asks to see the universal form and receives a divine eye. Its light is like a thousand suns at once (BG 11.12). Terrified, he asks who this is; Krishna says he is time, destroyer of worlds, and Arjuna is only the instrument. Arjuna asks to see the familiar form again; only by devotion can he be seen so (BG 11.54).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The vision moves from wonder to terror to praise and apology.",
+   "cannot": "A vision in an epic; readings that make it a licence for violence go beyond the text.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c11-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on ‘I am time’",
+   "claim": "Śaṅkara reads kāla as time grown great; Rāmānuja as the one who reckons the end of lives; Madhva as a name for all the Lord's powers, from roots meaning to bind, cut and know.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "Three readings of one word.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c12-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Twelfth chapter, read whole",
+   "claim": "Those who worship Krishna with faith are best joined in yoga; the unmanifest is harder for the embodied. A ladder follows for those who find each step too hard, ending with giving up the fruits of action, from which peace follows (BG 12.12). The chapter closes with portraits of the devotee who is dear.",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The portraits begin with freedom from hatred, friendliness and compassion.",
+   "cannot": "A devotional teaching.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c12-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Who is the dear devotee?",
+   "claim": "Śaṅkara reads the portrait as the realised monk who sees all beings as himself; Rāmānuja as the karma yogi who worships through his works.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "The same list, read as a monk's marks or a householder's.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c13-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Thirteenth chapter, read whole",
+   "claim": "The body is the field and the one who knows it is the knower of the field. Knowledge includes humility, freedom from pretence and non-violence (BG 13.7). Nature does all actions, and whoever sees the self as not the doer sees truly (BG 13.29).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "Numbering in this chapter differs by one between editions.",
+   "cannot": "A philosophical teaching using categories shared with Sāṅkhya.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c13-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on seeing the Lord alike in all",
+   "claim": "Śaṅkara takes the ‘supreme Lord’ present in all beings to be God, higher than all; Rāmānuja takes it as the self that rules each body, distinct in every being.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "A sharp disagreement over one phrase.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c14-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Fourteenth chapter, read whole",
+   "claim": "Clarity, passion and dullness, the three guṇas born of nature, bind the embodied self. Clarity binds through attachment to happiness and knowledge, passion through action, dullness through heedlessness. One who serves the Lord with unswerving devotion goes beyond them (BG 14.26).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The marks of one beyond the guṇas include evenness in praise and blame.",
+   "cannot": "Not a scientific model of personality.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c14-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the guṇas",
+   "claim": "Śaṅkara says the guṇas bind the immutable self only ‘as it were’; Rāmānuja that they belong to matter and bind the self joined to bodies.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "The schools differ on whether bondage is real.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c15-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Fifteenth chapter, read whole",
+   "claim": "The world is an undying fig with roots above, to be cut with non-attachment. A part of Krishna becomes the living self in the world of life (BG 15.7). Beyond the perishable and the imperishable he is the supreme person (BG 15.18).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter calls itself the most secret teaching.",
+   "cannot": "A theological image.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c15-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the inverted tree",
+   "claim": "Śaṅkara: the root above is Brahman with the power of māyā; Rāmānuja: it is Brahmā the creator, seated above the worlds; Madhva: it is Viṣṇu, the highest.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "Three different roots for the same tree.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c16-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Sixteenth chapter, read whole",
+   "claim": "Fearlessness, purity, generosity, self-control, truth, freedom from anger and compassion belong to the divine nature; hypocrisy, arrogance, anger and harshness to the demonic. Desire, anger and greed are the three gates to ruin. Whoever casts aside the scriptures' guidance and acts from desire gains neither perfection nor happiness (BG 16.23).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter describes the demonic outlook at length.",
+   "cannot": "A moral typology; it is not a way to label people.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c16-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the three gates",
+   "claim": "Śaṅkara: these gates make a person unfit for any human goal; Rāmānuja: they are the path and cause of ruin and must be wholly given up.",
+   "who": "Śaṅkara and Rāmānuja",
+   "did": "Excerpts read.",
+   "found": "Both treat the three as faults to renounce, not as fixed identities.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja"
+   ]
+  },
+  {
+   "id": "ev-c17-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seventeenth chapter, read whole",
+   "claim": "Faith is threefold and matches one's nature. Food, sacrifice, austerity of body, speech and mind, and giving are each described as clear, passionate or dull. The chapter ends with Om tat sat, the threefold name of Brahman (BG 17.23).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "Clear giving is to the worthy, at the right time and place, expecting nothing back.",
+   "cannot": "Food descriptions are not dietary advice.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c17-readings",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on ‘made of faith’",
+   "claim": "Śaṅkara: faith accords with the mind coloured by impressions; Rāmānuja: a person is the product of their faith; Madhva: sāttvika faith makes a sāttvika person.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "Broad agreement here.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  },
+  {
+   "id": "ev-c18-text",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Eighteenth chapter, read whole",
+   "claim": "Sacrifice, giving and austerity are not to be abandoned (BG 18.5); the true relinquisher gives up the fruits of action (BG 18.11). Duties of the four classes are described by the guṇas (BG 18.41), and one's own duty is again called better (BG 18.47). The Lord dwells in all hearts (BG 18.61). Krishna tells Arjuna to reflect and do as he wishes (BG 18.63), then gives his last word (BG 18.66). Arjuna says his delusion is gone (BG 18.73).",
+   "who": "The Gītā",
+   "did": "Read in Sanskrit and in Telang's translation, which agree in substance.",
+   "found": "The chapter gathers the whole teaching.",
+   "cannot": "The class duties belong to the social world of the text.",
+   "sourceIds": [
+    "s-ws-gita",
+    "s-telang"
+   ]
+  },
+  {
+   "id": "ev-c18-debate",
+   "category": "debated",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Commentaries on the last word",
+   "claim": "Śaṅkara reads ‘abandon all dharmas’ as renouncing all action; Rāmānuja as giving up the sense of doership and the fruits while still practising; Madhva as giving up the fruits, since otherwise the command to fight could not stand.",
+   "who": "Śaṅkara, Rāmānuja and Madhva",
+   "did": "Excerpts read; Madhva in Sanskrit.",
+   "found": "The most disputed verse of the poem.",
+   "cannot": "Excerpts only.",
+   "sourceIds": [
+    "s-shankara",
+    "s-ramanuja",
+    "s-madhva"
+   ]
+  }
+ ]
+}
