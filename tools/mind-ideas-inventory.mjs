@@ -65,5 +65,15 @@ export const IDEAS_ALLOWED_CHANGES = [
 IDEAS_ALLOWED_ADDITIONS.push(/^psychology\/start-anywhere\//, /^tools\/build-start-anywhere\.py$/);
 // The World Wisdom library (Mind, Body & World Wisdom mandate, 4 December 2026).
 IDEAS_ALLOWED_ADDITIONS.push(/^wisdom\//, /^tools\/build-wisdom\.py$/, /^tests\/wisdom\.mjs$/, /^tests\/wisdom_harness\.py$/, /^docs\/world-wisdom\//);
+// Living Wisdom foundation: explicit files, with the complete current union
+// also enforced by tools/learning-modules.mjs and mind-science-scope.mjs.
+IDEAS_ALLOWED_ADDITIONS.push(
+  /^psychology\/living-wisdom\/(?:index|anger-and-repair|thinking-in-circles|values-into-action|learn-and-remember|curriculum|sources|method)\.html$/,
+  /^psychology\/living-wisdom\/content\/(?:foundation|journeys|sources)\.json$/,
+  /^psychology\/living-wisdom\/living-wisdom\.css$/,
+  /^tools\/build-life-journeys\.py$/,
+  /^tests\/life-journeys\.py$/, /^tests\/life-journeys-browser\.mjs$/,
+  /^docs\/living-wisdom\//, /^evidence\/living-wisdom\//,
+);
 IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/, /^tools\/learning-modules\.json$/, /^tools\/learning_nav\.py$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";

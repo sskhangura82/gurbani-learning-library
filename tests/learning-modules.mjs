@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
@@ -144,6 +144,13 @@ test('The registry refuses a module without its question, a reused worker versio
       m => { m.modules[1].extraFiles = ['app.js']; },
       m => { m.modules[2].room = m.modules[1].room; },
       m => { m.modules[3].extraPages = ['index']; },
+      m => { m.journeys.room = 'psychology/../private-library'; },
+      m => { m.journeys.pages.push('index'); },
+      m => { m.journeys.pages[1] = '../outside'; },
+      m => { m.journeys.content.push('unregistered'); },
+      m => { m.journeys.extraFiles.push('app.js'); },
+      m => { m.journeys.door.label = 'Independently approved'; },
+      m => { m.journeys.door.title = '<script>alert(1)</script>'; },
     ];
     for (const change of variants) {
       const manifest = structuredClone(original); change(manifest);
@@ -157,6 +164,32 @@ test('The registry refuses a module without its question, a reused worker versio
 // The start page: one library of every module's everyday questions.
 const startTool = path.join(root, 'tools/build-start-anywhere.py');
 const runStart = (...args) => spawnSync('python3', ['-B', startTool, ...args], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+
+test('Living Wisdom has an exact registered runtime and no source JSON in the cache', () => {
+  const inFolder = listed().filter(name => name.startsWith(JOURNEYS.room + '/')).sort();
+  assert.deepEqual(inFolder, [...JOURNEYS.files], 'every journey file is explicitly registered');
+  assert.equal(JOURNEY_PAGES.length, 8, 'the bounded foundation has eight pages');
+  assert.ok(JOURNEY_PAGES.every(name => LEARNING_PAGES.includes(name)), 'every journey page receives safety and preview checks');
+  assert.deepEqual(LEARNING_OFFLINE_ADDITIONS.filter(name => name.startsWith('./' + JOURNEYS.room + '/')),
+    JOURNEYS.runtime.map(name => './' + name), 'exact journey HTML and CSS runtime');
+  assert.equal(LEARNING_OFFLINE_ADDITIONS.some(name => name.startsWith('./' + JOURNEYS.room + '/content/')), false,
+    'source JSON is not a runtime cache asset');
+});
+
+test('The Living Wisdom door is the sole change to the inherited start page', async () => {
+  const name = 'psychology/start-anywhere/index.html';
+  const original = execFileSync('git', ['show', 'bf47bb56cc9272b03c7cb0b02cb640af2bb01e41:' + name], {cwd: root, encoding: 'utf8'});
+  const page = (await read(name)).toString();
+  const begin = '<!-- living-wisdom-door:start -->', end = '<!-- living-wisdom-door:end -->';
+  assert.equal(page.split(begin).length - 1, 1, 'one journey entrance');
+  assert.equal(page.split(end).length - 1, 1, 'one journey entrance end');
+  const start = page.indexOf(begin), finish = page.indexOf(end) + end.length;
+  const block = page.slice(start, finish);
+  assert.match(block, /DRAFT · INDEPENDENT REVIEW PENDING/);
+  assert.equal(block.split('href="../living-wisdom/index.html"').length - 1, 1, 'canonical registered destination');
+  assert.equal(page.slice(0, start) + page.slice(finish), original, 'all existing question routes and teaching are byte-preserved');
+  assert.equal(page.slice(0, start).endsWith('</header>'), true, 'the door directly follows the existing hero');
+});
 
 test('The start page folder holds exactly its registered files and is current', () => {
   const inFolder = listed().filter(name => name.startsWith(LEARNING_LIBRARY.room + '/')).sort();

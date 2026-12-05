@@ -135,10 +135,35 @@ function wisdom(entry) {
 export const WISDOM = wisdom(manifest.wisdom);
 export const WISDOM_PAGES = WISDOM.pages;
 
-// Application files added by all registered modules, the start page and World Wisdom.
-export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files].sort());
-// Every module page and the start page, for the page-safety checks.
-export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages].sort());
+// Living Wisdom sequences existing teaching into practical learning journeys.
+// Its exact application files and runtime assets remain distinct from the
+// source JSON used to build them. No folder glob grants publication scope.
+function journeys(entry) {
+  if (!entry) return Object.freeze({room: 'psychology/living-wisdom', pages: Object.freeze([]), runtime: Object.freeze([]), files: Object.freeze([])});
+  const {room, pages, content, extraFiles, door} = entry;
+  if (room !== 'psychology/living-wisdom') fail('Living Wisdom lives in psychology/living-wisdom/');
+  const expectedPages = ['index', 'anger-and-repair', 'thinking-in-circles', 'values-into-action', 'learn-and-remember', 'curriculum', 'sources', 'method'];
+  if (!Array.isArray(pages) || JSON.stringify(pages) !== JSON.stringify(expectedPages)) fail('Living Wisdom needs its exact declared page list');
+  if (JSON.stringify(content) !== JSON.stringify(['foundation', 'journeys', 'sources'])) fail('Living Wisdom needs foundation, journeys and sources content');
+  if (JSON.stringify(extraFiles) !== JSON.stringify(['living-wisdom.css'])) fail('Living Wisdom has one stylesheet, living-wisdom.css');
+  if (!door || Object.keys(door).sort().join() !== 'intro,label,title' || Object.values(door).some(value => typeof value !== 'string' || !value.trim() || /[<>]/.test(value))) fail('Living Wisdom needs a plain-text draft door');
+  if (door.label !== 'DRAFT · INDEPENDENT REVIEW PENDING') fail('Living Wisdom door must retain its independent-review status');
+  const html = pages.map(name => room + '/' + name + '.html');
+  const styles = extraFiles.map(name => room + '/' + name);
+  return Object.freeze({
+    room, pages: Object.freeze([...html].sort()),
+    runtime: Object.freeze([...html, ...styles].sort()),
+    files: Object.freeze([...html, ...content.map(name => room + '/content/' + name + '.json'), ...styles].sort()),
+  });
+}
+export const JOURNEYS = journeys(manifest.journeys);
+export const JOURNEY_PAGES = JOURNEYS.pages;
+
+// Application files added by all registered modules, the start page, World
+// Wisdom and the Living Wisdom foundation.
+export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files, ...JOURNEYS.files].sort());
+// Every cached module, start and journey page, for page-safety and preview checks.
+export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages, ...JOURNEY_PAGES].sort());
 // Parent pages that carry the one generated entry block (and nothing else new).
 export const LEARNING_ENTRY_PAGES = Object.freeze([...manifest.entry.pages].sort());
 // New tooling that builds and checks the modules. Byte-pinned by the gate.
@@ -146,7 +171,7 @@ export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
   'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/learning-modules.json',
   'tools/learning_nav.py', 'tools/preview/learning-pages.json', 'tools/build-start-anywhere.py',
-  'tools/build-wisdom.py',
+  'tools/build-wisdom.py', 'tools/build-life-journeys.py',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;
@@ -155,7 +180,7 @@ export const LEARNING_CSP = IDEAS_CSP;
 // connected Mind release. It adds the module pages, the start page and the
 // stylesheets they load; build inputs (content JSON, catalogs) stay out of the cache.
 export const LEARNING_VERSION = manifest.workerVersion;
-export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime].map(name => './' + name).sort());
+export const LEARNING_OFFLINE_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.runtime), ...LEARNING_LIBRARY.runtime, ...JOURNEYS.runtime].map(name => './' + name).sort());
 // The current release: what sw.js must declare today.
 export const CURRENT_WORKER_VERSION = LEARNING_VERSION;
 export const CURRENT_OFFLINE_ASSETS = Object.freeze([...SCIENCE_OFFLINE_ASSETS, ...LEARNING_OFFLINE_ADDITIONS].sort());

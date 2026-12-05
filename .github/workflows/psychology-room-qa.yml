@@ -43,6 +43,8 @@ jobs:
           # The start page routes every registered question; fail if stale.
           python3 -B tools/build-start-anywhere.py --check
           python3 -B tools/build-wisdom.py --check
+          python3 -B tools/build-life-journeys.py --check
+          python3 -B tests/life-journeys.py
           PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs tests/wisdom.mjs
       - name: Install the browser test tool
         run: |
@@ -56,6 +58,7 @@ jobs:
           node tests/mind-courses-browser.mjs
           node tests/mind-science-browser.mjs
           node tests/psychology-preview-browser.mjs
+          node tests/life-journeys-browser.mjs
       - name: Keep synthetic browser evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -65,4 +68,5 @@ jobs:
             evidence/psychology-depth/
             evidence/mind-courses/
             evidence/mind-science/
+            evidence/living-wisdom/
           if-no-files-found: error
