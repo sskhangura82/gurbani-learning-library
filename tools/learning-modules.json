@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-10",
+  "workerVersion": "0.41-mind-learning-20261204-13",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -349,6 +349,24 @@
       "question": "I know what I want to change. What actually helps me do it and keep it going?",
       "ideas": ["handling-a-feeling", "changing-the-meaning", "doing-before-feeling", "if-then-plans", "keeping-track", "solving-problems", "planning-for-setbacks"],
       "extraPages": ["lab-fresh-start"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-10", "series": "thoughtology", "room": "psychology/thoughtology-bonds",
+      "question": "How do family, love and friendship shape us, and what helps them go well?",
+      "ideas": ["warmth-and-limits", "children-in-the-middle", "across-generations", "adult-attachment", "intimacy-and-trust", "conflict-and-repair", "loneliness-and-connection"],
+      "extraPages": ["lab-family-week"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-11", "series": "thoughtology", "room": "psychology/thoughtology-drive",
+      "question": "What moves people to act, and why does knowing what to do so often fail to change what they do?",
+      "ideas": ["rewards-and-interest", "three-needs", "dopamine-signal", "wanting-and-liking", "waiting-for-later", "living-by-values", "purpose-and-meaning", "knowing-is-not-doing"],
+      "extraPages": ["lab-health-warning"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-12", "series": "thoughtology", "room": "psychology/thoughtology-loops",
+      "question": "Why do thoughts go round in circles, and what helps when they will not stop?",
+      "ideas": ["thinking-it-over", "rumination", "worry", "pushing-thoughts-away", "intrusive-thoughts", "when-thoughts-take-over", "getting-concrete", "stepping-back"],
+      "extraPages": ["lab-sleepless-night"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",

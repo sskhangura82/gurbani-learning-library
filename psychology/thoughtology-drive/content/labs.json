@@ -1,0 +1,136 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-health-warning",
+   "title": "The doctor's-warning lab",
+   "door": "Follow a man told his blood sugar is too high, and choose what helps him change.",
+   "lede": "Choose what Gurdev does at each step. Each choice opens what the research suggests and why.",
+   "notice": "A learning exercise, not an assessment or medical advice. Nothing you choose is saved, scored or sent anywhere. Follow your own doctor's advice about your health.",
+   "scenario": "Fictional example: Gurdev is in his fifties. His doctor says his blood sugar is too high and he needs to move more and eat differently. He agrees completely, and nothing changes for a month.",
+   "steps": [
+    {
+     "question": "Gurdev knows every fact on the leaflet. Why hasn't he changed?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "He needs more information.",
+       "result": "Changing what people know and intend changes behaviour much less than expected.",
+       "idea": "knowing-is-not-doing"
+      },
+      {
+       "label": "Knowledge is competing with habits, cues and the moment itself.",
+       "best": true,
+       "result": "Yes. Knowing is a start; plans and a changed setting do much of the rest.",
+       "idea": "knowing-is-not-doing"
+      },
+      {
+       "label": "He lacks willpower.",
+       "result": "Calling it willpower misses the habits, cues and circumstances that shape behaviour.",
+       "idea": "knowing-is-not-doing"
+      }
+     ]
+    },
+    {
+     "question": "His daughter says, 'Do it or you'll end up in hospital.' What kind of motivation is likely to last?",
+     "choices": [
+      {
+       "label": "Fear and guilt.",
+       "result": "Pressure can produce short bursts of change, but it tends to fade.",
+       "idea": "three-needs"
+      },
+      {
+       "label": "His own reason, such as walking with his grandson, plus choices and support.",
+       "best": true,
+       "result": "Yes. Motivation from personal values, with autonomy, growing skill and connection, tends to last.",
+       "idea": "three-needs"
+      },
+      {
+       "label": "A strict rule imposed by the family.",
+       "result": "Rules without his own reasons often meet resistance.",
+       "idea": "three-needs"
+      }
+     ]
+    },
+    {
+     "question": "He decides to pay himself a pound for every walk. Is that wise?",
+     "choices": [
+      {
+       "label": "Yes, rewards always help.",
+       "result": "For things people already enjoy, expected rewards can reduce interest.",
+       "idea": "rewards-and-interest"
+      },
+      {
+       "label": "It may help start a dull habit, but noticing his progress matters more.",
+       "best": true,
+       "result": "Yes. Rewards can help with tasks that have no interest to lose; feedback on growing skill builds lasting interest.",
+       "idea": "rewards-and-interest"
+      },
+      {
+       "label": "No, rewards always backfire.",
+       "result": "Rewards are not harmful in themselves; the effect depends on the task and the reward.",
+       "idea": "rewards-and-interest"
+      }
+     ]
+    },
+    {
+     "question": "Every evening he finds himself at the biscuit tin, barely enjoying it. What could help?",
+     "choices": [
+      {
+       "label": "Trying harder to resist.",
+       "result": "Willpower against constant cues is hard work.",
+       "idea": "wanting-and-liking"
+      },
+      {
+       "label": "Naming the urge, recalling how little he enjoys it, and moving the tin out of sight.",
+       "best": true,
+       "result": "Yes. Wanting can outrun liking; noticing that and changing the cue loosens the pull.",
+       "idea": "wanting-and-liking"
+      },
+      {
+       "label": "A 'dopamine detox' weekend.",
+       "result": "Changing everyday cues and routines is better supported than detox claims.",
+       "idea": "dopamine-signal"
+      }
+     ]
+    },
+    {
+     "question": "After a fortnight he feels he is 'just following orders'. What could keep him going?",
+     "choices": [
+      {
+       "label": "Reminding himself of the doctor's warnings.",
+       "result": "Warnings fade; motivation from values lasts longer.",
+       "idea": "living-by-values"
+      },
+      {
+       "label": "Connecting each walk to what he values: being there for his family.",
+       "best": true,
+       "result": "Yes. Acting on personal values gives change direction and meaning.",
+       "idea": "living-by-values"
+      },
+      {
+       "label": "Waiting until he feels motivated.",
+       "result": "Values-based action often comes before the feeling; small steps help.",
+       "idea": "living-by-values"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Knowing is a start, not the finish.",
+    "Your own reasons, choices and support make motivation last.",
+    "Use rewards for dull starts; let growing skill build interest.",
+    "Wanting is not liking; change the cues.",
+    "Connect change to what you value."
+   ],
+   "ideas": [
+    "knowing-is-not-doing",
+    "three-needs",
+    "rewards-and-interest",
+    "wanting-and-liking",
+    "living-by-values"
+   ]
+  }
+ ]
+}
