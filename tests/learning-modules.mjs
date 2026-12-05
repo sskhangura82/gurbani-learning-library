@@ -178,7 +178,18 @@ test('Living Wisdom has an exact registered runtime and no source JSON in the ca
 
 test('The Living Wisdom door is the sole change to the inherited start page', async () => {
   const name = 'psychology/start-anywhere/index.html';
-  const original = execFileSync('git', ['show', 'bf47bb56cc9272b03c7cb0b02cb640af2bb01e41:' + name], {cwd: root, encoding: 'utf8'});
+  // The inherited page is the same routes built with the door switched off. (The base branch keeps adding
+  // modules, so a fixed historical commit is no longer the inherited page once branches are combined.)
+  const withoutDoor = [
+    'import importlib.util, sys',
+    "spec = importlib.util.spec_from_file_location('sa', 'tools/build-start-anywhere.py')",
+    'sa = importlib.util.module_from_spec(spec); spec.loader.exec_module(sa)',
+    "sa.journey_door = lambda: ''",
+    "manifest = sa.load(sa.ROOT / 'tools/learning-modules.json')",
+    "outputs = sa.build(sa.ROOT / manifest['library']['room'] / 'content')[1]",
+    "sys.stdout.buffer.write(outputs['" + name + "'])",
+  ].join('\n');
+  const original = execFileSync('python3', ['-B', '-c', withoutDoor], {cwd: root, encoding: 'utf8'});
   const page = (await read(name)).toString();
   const begin = '<!-- living-wisdom-door:start -->', end = '<!-- living-wisdom-door:end -->';
   assert.equal(page.split(begin).length - 1, 1, 'one journey entrance');
