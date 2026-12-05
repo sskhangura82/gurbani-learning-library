@@ -29,7 +29,7 @@ Status of everything below: **AI-assisted draft. Not independently reviewed. Not
 | 12. Overthinking, rumination and intrusive thoughts | `psychology/thoughtology-loops/` | 8 | Sleepless-night lab | 12 | 14 | 4,090 |
 | 13. Ego, identity and self-image | `psychology/thoughtology-self/` | 9 | Passed-over lab | 13 | 12 | 4,422 |
 | 14. Shame, vulnerability and self-compassion | `psychology/thoughtology-shame/` | 8 | Kept-secret lab | 10 | 10 | 3,812 |
-| 15. Cravings, recovery and the people around addiction | `psychology/thoughtology-recovery/` | 9 | Brother lab | 22 | 29 | 6,060 |
+| 15. Cravings, recovery and the people around addiction | `psychology/thoughtology-recovery/` | 9 | Brother lab | 22 | 28 | 6,060 |
 | 16. The major psychotherapy approaches | `psychology/thoughtology-therapies/` | 13 | Choosing lab | 20 | 19 | 6,526 |
 
 Module one follows a plan made in one head and never said: memory source errors, the curse of knowledge, common ground, perspective taking versus getting, the self-and-other network, the slide from unmet expectation to resentment, closed-loop communication.
