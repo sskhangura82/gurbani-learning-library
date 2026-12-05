@@ -19,6 +19,9 @@ export const IDEAS_ALLOWED_ADDITIONS = [
   // Thoughtology module one is built on this lane with the same builder.
   // Its own scope is declared in tools/thoughtology-inventory.mjs.
   /^psychology\/thoughtology\//, /^psychology\/thoughtology-[a-z]+\//, /^tests\/thoughtology-modules\.mjs$/, /^tools\/thoughtology-inventory\.mjs$/, /^tests\/thoughtology\.mjs$/, /^docs\/thoughtology\//, /^evidence\/thoughtology\//,
+  // Wisdom traditions (Buddhist teachings, Buddhist teachers and books, Vedas and
+  // Upanishads) use the same builder; each room is registered in tools/learning-modules.json.
+  /^psychology\/wisdom-[a-z]+\//, /^docs\/wisdom\//,
 ];
 // Integration edits to existing shared files, made under the founder's standing
 // engineering authorization of 4 December 2026. Nothing else may change.
