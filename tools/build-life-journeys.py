@@ -16,6 +16,7 @@ import argparse
 from datetime import date
 import html
 from html.parser import HTMLParser
+import importlib.util
 import json
 import os
 from pathlib import Path
@@ -35,6 +36,13 @@ PATH = re.compile(r'^[a-z0-9][a-z0-9/_-]*\.html(?:#[a-zA-Z0-9_-]+)?$')
 KINDS = {'psychology', 'practice', 'gurbani', 'wisdom', 'book'}
 STATES = {'foundation': 'First journeys available', 'extend-existing': 'Existing lessons to build on', 'planned': 'Further teaching planned'}
 INPUTS = ('foundation', 'journeys', 'sources')
+
+# A page can exist in the repository while its workstream is deliberately
+# excluded from device delivery. Reuse the packager's inclusion policy rather
+# than maintaining a second, potentially broader runtime allowlist here.
+_preview_spec = importlib.util.spec_from_file_location('journey_preview_policy', ROOT / 'tools/package-device-preview.py')
+_preview_policy = importlib.util.module_from_spec(_preview_spec)
+_preview_spec.loader.exec_module(_preview_policy)
 
 
 def require(ok, message):
@@ -105,6 +113,7 @@ def local_link(href, label, root=ROOT):
     target = (root / name).resolve()
     require(target.is_relative_to(root.resolve()), label + ': route escapes repository')
     require(target.is_file(), label + ': missing destination ' + href)
+    require(_preview_policy.included(name), label + ': destination is not included in device preview ' + href)
     if anchor:
         parser = Markup()
         parser.feed(target.read_text(encoding='utf-8'))
@@ -359,7 +368,7 @@ def render_method():
         ('Use reflections on your terms', 'These pages have no answer fields, accounts or saved responses. You can reflect silently or use a notebook. The existing reflection room offers tab-only writing and explicit download controls; read its privacy note before using it. These pages do not start reminders or scheduled tasks.'),
         ('Read the authors themselves', 'The source page links to original institutions and authors. No workbook, book, modern translation or copyrighted questionnaire is reproduced here. Existing book lessons keep their own edition-specific reading references. This room adds no invented page numbers or quotations.'),
         ('Know what has been reviewed', 'Checking a source is one step. Checking our explanation, its clinical scope where relevant, accessibility and release readiness are separate steps. The foundation is an AI-assisted draft, not yet independently reviewed for publication. Source and technical checks do not imply author endorsement or specialist approval.'),
-        ('Return to deeper study', 'The learning map links to existing Thoughtology, psychology, World Wisdom and Gurbani study. Future family and child lessons will need a dedicated curriculum and review. The original reader and scripture remain under the Gurbani workstream.'),
+        ('Return to deeper study', 'The learning map links to available Thoughtology, psychology and Gurbani study. World Wisdom connections are planned alongside its separate integration. Future family and child lessons will need a dedicated curriculum and review. The original reader and scripture remain under the Gurbani workstream.'),
     ]
     for title, text in sections:
         body += '<section class="lw-section"><h2>' + title + '</h2><p>' + text + '</p></section>'
@@ -401,6 +410,7 @@ def build(content=None, root=ROOT, data=None):
             else:
                 require((root / target).resolve().is_relative_to(root.resolve()), name + ': escaping output link')
                 require((root / target).is_file(), name + ': broken output link ' + href)
+                require(_preview_policy.included(target.as_posix()), name + ': output destination is not included in device preview ' + href)
                 if url.fragment:
                     local_link(target.as_posix() + '#' + url.fragment, name, root)
     return {ROOM + '/' + n: text.encode('utf-8') for n, text in pages.items()}, {'journeys': len(journeys), 'pages': len(pages), 'areas': len(foundation['areas']), 'pillars': len(foundation['pillars']), 'sources': len(sources)}

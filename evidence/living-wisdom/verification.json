@@ -20,13 +20,13 @@
     "sources": 5,
     "preservedQuestions": 125,
     "preservedQuestionRouteLinks": 635,
-    "browserCheckedInternalDestinations": 88,
+    "browserCheckedInternalDestinations": 86,
     "candidateOfflineAssets": 1202
   },
   "tests": [
     {
       "suite": "New foundation content/build",
-      "passed": 11
+      "passed": 12
     },
     {
       "suite": "Shared learning registry/integration",
@@ -47,6 +47,10 @@
     {
       "suite": "Existing World Wisdom",
       "passed": 23
+    },
+    {
+      "suite": "Device preview packaging",
+      "passed": 7
     },
     {
       "suite": "Browser scenarios",
@@ -74,7 +78,8 @@
     "newSourceAndBuildInputsCached": false,
     "unsolicitedExternalRequests": 0,
     "newAnswerStorage": false,
-    "originalStartPageRecoveredAfterDoorRemoval": true
+    "originalStartPageRecoveredAfterDoorRemoval": true,
+    "runtimeDestinationMembershipValidated": true
   },
   "limits": [
     "Desktop browser simulation is not physical iPhone, Safari or screen-reader speech acceptance.",
@@ -85,24 +90,29 @@
     "evidence/living-wisdom/browser/anger-and-repair-phone.png": "60e52ecbf7a1204b7199dc2fcd9c13d29f9b65a9f86ca99ee3d8bafe4c73e21c",
     "evidence/living-wisdom/browser/living-wisdom-desktop.png": "e1bf2fd833d20ab98f558302d914458857c31b357d3d6c3e50b49abec52405c4",
     "evidence/living-wisdom/browser/living-wisdom-phone.png": "cb8e544a1493cda66e1c41d7d2984f9d42704540229ef57413f7846ad6f1d337",
-    "evidence/living-wisdom/browser/report.json": "f623dd27870bce9248a1c166cd3ecb946bf3e9ba5b3a278c2a93befdbefc9d20",
+    "evidence/living-wisdom/browser/report.json": "20e7a38f66e79f4f631cf7d630564a2bca446865289a6274461941a21089e2ba",
     "psychology/living-wisdom/anger-and-repair.html": "78b7d0ec3cd863e2af684f37be2f440b5b4ec0c9f4ddedb1fcf2348fbfc85da5",
-    "psychology/living-wisdom/content/foundation.json": "0c36e6e7f78f46e1fb54dc9de1dcf75ef798d7cfde3f514ac8220e7daccf58ca",
-    "psychology/living-wisdom/content/journeys.json": "e83bbd93a738acfbf13de357dafd7959d5b423c8a6f2849881dbc443aa4a8755",
+    "psychology/living-wisdom/content/foundation.json": "f20136a1dbc83ed03728d893b4f2564ab8646b881ffdf5e387710ab3f25b8afa",
+    "psychology/living-wisdom/content/journeys.json": "f57e046fec6dd68b7715eb26dc25f9e68ec3d25cba481eecbf95ec5b895cf6e6",
     "psychology/living-wisdom/content/sources.json": "3cd4c6ac8df6cc338493dfb20499dab1de68cdb8c65a826868c6a253d6f93568",
-    "psychology/living-wisdom/curriculum.html": "a44682d75f6d7be7396ae4564c6cc5a0c91a7d3fe96fbfd18e2cfce2f119ab17",
+    "psychology/living-wisdom/curriculum.html": "a14ca8349154fdb310e1939aaf5fa04bcfd4b380325c3784d55af3aec4d8bfb7",
     "psychology/living-wisdom/index.html": "2c183b53af9c10478eb90041a67a6fe9dec19a58414633bd14862395a5febb86",
     "psychology/living-wisdom/learn-and-remember.html": "2c902b5bcf664132456cfd72fabb097efdd30060f4c5836b81e8829fdde2fef7",
     "psychology/living-wisdom/living-wisdom.css": "f9b1aafbbfec9ca4b3c9e37f04cf95a8d5e8ae531a36abebea81400dcda78cf6",
-    "psychology/living-wisdom/method.html": "7bada0be158b2b9100e1eec3e1e817384f4efc5d001994349af55025003d6a39",
+    "psychology/living-wisdom/method.html": "653c92ae31782aa1a5e8f8cc037e75bd4aa01f026a5c80dd53794d46411aab7a",
     "psychology/living-wisdom/sources.html": "ded3fed34fd8fc692ba26e140e197a387fbc993b0628b11572627c4ecee23007",
     "psychology/living-wisdom/thinking-in-circles.html": "9c4c5180127adf2012e22c9bf457e8404da48e29f3d8f69be7df79e11c88f3f4",
-    "psychology/living-wisdom/values-into-action.html": "a9cf3b41e509763ebfbdbbeaa0cb994207de29786832774432a6d27e251a39ba",
-    "sw.js": "5ee4eeeea83cc3220559bf8fb785239eceaa33b686f3d0f7ca8ebe1ada124c30",
+    "psychology/living-wisdom/values-into-action.html": "998c406275f0e79fd97508a7174ef9922b975378a1add9bcffbf984679b0549f",
+    "sw.js": "9b22857ea9c3a04c4751ef01c8a289d3ef9acba3258e2796b55d244beec68c8f",
     "tests/life-journeys-browser.mjs": "0ba9f65c8501da7926321ca1e65bfb96a7d520d7f641a66367750c0e8b42f59d",
-    "tests/life-journeys.py": "d35351f535e917c26bbb066c0bfe72a1dbec87cfb1170ef2310272f3b9cf4a00",
-    "tools/build-life-journeys.py": "da8cd11ac4d5d91f6c61edf2d15150903a7bee8a74adddb42d4a86b3f763c4cd",
-    "tools/learning-modules.json": "9440e3aa2dccf71f4fcabebb95418ae3fe7b3cc21cddaccf3270831832099de1",
+    "tests/life-journeys.py": "8b34e67d6b6bf1596c4fbdad83ac40d947625874bc94c870a03a74af9a110039",
+    "tools/build-life-journeys.py": "8396530024f4a4dd41780f8036f1010e6f37d1dfb3889b68fd6448c50d09db10",
+    "tools/learning-modules.json": "4ac2668492d7137386b6493a1a3c66f6abecc3aed2b9505303251369da76a3f9",
     "tools/learning-modules.mjs": "c8e1b9c3844d3f2247e25610b68e7549af9afe2ba3d5a984fecbccf54a7823be"
+  },
+  "integrationCorrection": {
+    "finding": "Three premature links pointed to World Wisdom pages outside the device-preview runtime.",
+    "resolution": "Deferred those links, retained the roadmap, reused the existing packager inclusion policy in the generator and added a negative regression.",
+    "previewValidatorChanged": false
   }
 }

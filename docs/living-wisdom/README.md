@@ -46,7 +46,13 @@ page bytes. All 125 existing questions and 635 route links remain.
 the existing script-free page checks and preview list. Nine runtime assets
 (eight HTML pages and one stylesheet) enter the candidate worker; the three
 source JSON inputs do not. The new candidate worker version is
-`0.42-living-wisdom-foundation-20261205-1`, with 1,202 total assets.
+`0.42-living-wisdom-foundation-20261205-2`, with 1,202 total assets.
+
+World Wisdom remains a separate draft integration. Its pages exist in this branch
+but are deliberately outside the device-preview package. The new journeys link
+only to available destinations; connecting World Wisdom is explicit continuation
+work in the handoff. The builder checks the packager's inclusion policy as well as
+file and anchor existence.
 
 This is a draft branch checkpoint. It has not been merged or deployed. Adding
 files to a candidate worker is not publication of those files to the family site.
@@ -74,16 +80,22 @@ books, traditions and practices should continue using their owning registries.
 ## Verification
 
 The focused content, integration, script-integrity, preservation and existing
-content suites passed 97 tests in total. Eight browser scenarios passed in
+content and device-packaging suites passed 105 tests in total. Eight browser scenarios passed in
 Chromium 151 on the founder's Mac, using an isolated checkout and synthetic
 browser state. They cover the working doorway, keyboard disclosure, all eight
-pages at 320/390/768/1280 pixels in both appearances, large text, all 88 internal
+pages at 320/390/768/1280 pixels in both appearances, large text, all 86 internal
 destinations and anchors, JavaScript-disabled reading and candidate offline use.
 
 The final UI wording was rechecked with the new content tests, shared registry
 and script-integrity suites, and the complete new browser suite. The browser
 test's local server path was normalized after an initial test-harness failure;
 no product assertion was removed.
+
+The first GitHub packaging run caught three premature links into World Wisdom.
+They were deferred without broadening the package, and a regression now rejects
+an existing but unpackaged destination. All seven device-packaging tests, the
+twelve foundation tests, twenty-six shared registry/script checks and eight
+browser scenarios passed after the correction. The preview validator is unchanged.
 
 An independent model reviewer inspected all four journeys and the implementation,
 ran the new content tests and shared registry tests, and found no remaining blocker
@@ -104,6 +116,7 @@ python3 -B tests/life-journeys.py
 python3 -B tools/build-start-anywhere.py --check
 node --test tests/learning-modules.mjs tests/library-script-integrity.mjs
 node --test tests/mind-integration-preservation.mjs tests/mind-ideas.mjs tests/wisdom.mjs
+python3 -B tests/preview-package.py
 node tests/life-journeys-browser.mjs
 ```
 

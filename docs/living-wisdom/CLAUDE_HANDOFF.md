@@ -36,6 +36,12 @@ before stacking further work. PR #104 is a sibling Wisdom Traditions draft;
 reconcile any overlap before incorporating it. Do not blindly merge the stacks
 or use this foundation as approval of their unpublished scholarly claims.
 
+World Wisdom is registered as draft source work, but it is not yet part of the
+device-preview package or offline runtime. Its broader integration must be
+completed before adding live journey links to `wisdom/`. The foundation builder
+now rejects destinations outside the existing packager's inclusion policy. Keep
+future connections in the roadmap until the destination is actually delivered.
+
 ## Continue in this order
 
 ### 1. Relationships and the human journey
@@ -178,7 +184,7 @@ Gurbani depth model stays under its existing editorial architecture.
 
 Deliver another small group of fully teachable journeys, source-checked and
 connected to existing modules, with no empty links or false completion labels.
-Run the foundation, shared-registry, relevant preservation and browser checks.
+Run the foundation, shared-registry, device-packaging, relevant preservation and browser checks.
 Report what actually works, what remains unfinished, material problems and what
 comes next. Preserve evidence and leave a precise continuation point.
 

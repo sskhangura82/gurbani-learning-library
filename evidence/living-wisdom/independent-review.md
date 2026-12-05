@@ -28,6 +28,16 @@ Final reader-facing refinements changed the hub headline, introduction and time
 labels; they added no new scientific or clinical claims. The complete new content,
 registry and script-integrity checks, and all browser scenarios, passed afterward.
 
+The wider GitHub packaging check then found three links into the separately staged
+World Wisdom workstream. A second read-only audit checked all 233 local references
+across the eight pages and confirmed those were the only unpackaged destinations.
+The links were deferred, the generator now reuses the packager's inclusion policy,
+and a new negative regression rejects a destination that exists but is not shipped.
+The unchanged device-packaging suite passed all seven tests after this repair;
+the twelve foundation tests, twenty-six registry/script checks and all eight
+browser scenarios also passed. The final browser report covers 86 destinations
+and anchors. This follow-up was technical integration review, not specialist approval.
+
 This is an independent technical/editorial model review. It is not qualified
 clinical review, Sikh-specialist review, human publication approval, a physical
 iPhone check or a decision to merge and deploy.

@@ -87,6 +87,11 @@ class LifeJourneys(unittest.TestCase):
             next(a for a in d['foundation']['areas'] if a['id'] not in used)['status'] = 'foundation'
         self.refuse(unsupported_foundation, 'needs a real journey')
 
+    def test_existing_but_unshipped_destinations_cannot_be_advertised(self):
+        self.assertTrue((ROOT / 'wisdom/questions.html').is_file())
+        self.assertFalse(builder._preview_policy.included('wisdom/questions.html'))
+        self.refuse(lambda d: d['journeys']['journeys'][0]['connections'][0].__setitem__('href', 'wisdom/questions.html'), 'not included in device preview')
+
     def test_quotes_and_scripture_payloads_cannot_enter_as_links(self):
         self.refuse(lambda d: d['journeys']['journeys'][0]['connections'][0].__setitem__('quote', 'invented quotation'), 'unexpected or missing fields')
         self.refuse(lambda d: d['sources']['sources'][0]['rights'].__setitem__('category', 'copy-the-whole-source'), 'without reproducing')
