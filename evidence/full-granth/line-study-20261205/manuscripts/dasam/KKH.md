@@ -156,9 +156,9 @@ Source row J5L4
 
 ### Meaning · ਭਾਵ
 
-The One is called unchanging in being, the light of knowledge that arises of itself, and possessed of immeasurable power. The middle expression follows Jaggi's reading of ਅਨਭਉ ਪ੍ਰਕਾਸ.
+The One is called unchanging in being, the light of knowledge that arises of itself, and possessed of immeasurable power. The middle expression follows Jaggi's reading of ਅਨਭਉ ਪ੍ਰਕਾਸ. Neki's translation of this phrase emphasizes light that shines of itself.
 
-ਉਸ ਦਾ ਸਰੂਪ ਅਟੱਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਉਹ ਆਪਣੇ ਆਪ ਤੋਂ ਉੱਠਦੇ ਗਿਆਨ ਦਾ ਪ੍ਰਕਾਸ਼ਕ ਹੈ ਅਤੇ ਉਸ ਦੀ ਸਮਰੱਥਾ ਦਾ ਕੋਈ ਮਾਪ ਨਹੀਂ। ਅਨਭਉ ਪ੍ਰਕਾਸ ਦਾ ਇਹ ਭਾਵ ਜੱਗੀ ਦੇ ਅਰਥ ਅਨੁਸਾਰ ਹੈ।
+ਉਸ ਦਾ ਸਰੂਪ ਅਟੱਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਉਹ ਆਪਣੇ ਆਪ ਤੋਂ ਉੱਠਦੇ ਗਿਆਨ ਦਾ ਪ੍ਰਕਾਸ਼ਕ ਹੈ ਅਤੇ ਉਸ ਦੀ ਸਮਰੱਥਾ ਦਾ ਕੋਈ ਮਾਪ ਨਹੀਂ। ਅਨਭਉ ਪ੍ਰਕਾਸ ਦਾ ਇਹ ਭਾਵ ਜੱਗੀ ਦੇ ਅਰਥ ਅਨੁਸਾਰ ਹੈ। ਨੇਕੀ ਦੇ ਅਨੁਵਾਦ ਵਿਚ ਜ਼ੋਰ ਆਪਣੇ ਆਪ ਪ੍ਰਕਾਸ਼ਮਾਨ ਹੋਣ ਉੱਤੇ ਹੈ।
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
@@ -172,7 +172,7 @@ After saying that no one can describe a visible outline, the stanza can still sp
 
 ਕੋਈ ਉਸ ਦੀ ਦਿੱਖ ਦੀ ਰੇਖ ਨਹੀਂ ਦੱਸ ਸਕਦਾ, ਫਿਰ ਵੀ ਅਟੱਲਤਾ, ਗਿਆਨ ਦੇ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਸਮਰੱਥਾ ਦਾ ਜਸ ਗਾਇਆ ਜਾ ਸਕਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਬੋਲਾਂ ਦਾ ਭਾਵ ਤਸਵੀਰ ਨਾਲ ਨਹੀਂ ਦੱਸਿਆ ਜਾ ਸਕਦਾ।
 
-Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
+Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi, Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib · Printed p. 24, PDF page 19 (zero-based index 18), English translation of the latter four lines of Chhapai 1. Visually checked against the downloaded PDF rendered with PDFKit.
 
 ## ਕੋਟਿ ਇੰਦ੍ਰ ਇੰਦ੍ਰਾਣ; ਸਾਹੁ ਸਾਹਾਣਿ ਗਣਿਜੈ ॥
 
@@ -210,9 +210,9 @@ Jaggi hears the rulers of the three worlds, divine beings, humans, demons and ev
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
-The verb ਕਹਤ comes at the end. Jaggi renders the repeated ਨੇਤ ਨੇਤ as “boundless, boundless.” Another reading takes ਤ੍ਰਿਭਵਣ ਮਹੀਪ as a title of the Divine, the Lord of the three worlds. The two readings assign different roles to the same words.
+The verb ਕਹਤ comes at the end. Jaggi renders the repeated ਨੇਤ ਨੇਤ as “boundless, boundless.” In Aaeenaa’s English rendering of Bhai Vir Singh, ਤ੍ਰਿਭਵਣ ਮਹੀਪ names the Divine as ruler of the three worlds. The two readings assign different roles to the same words.
 
-ਕਹਤ ਕਿਰਿਆ ਅੰਤ ਵਿਚ ਆਉਂਦੀ ਹੈ। ਜੱਗੀ ਦੁਹਰਾਏ ਨੇਤ ਨੇਤ ਦਾ ਭਾਵ ‘ਬੇਅੰਤ, ਬੇਅੰਤ’ ਲੈਂਦਾ ਹੈ। ਇਕ ਹੋਰ ਪੜ੍ਹਤ ਵਿਚ ਤ੍ਰਿਭਵਣ ਮਹੀਪ ਪ੍ਰਭੂ ਦਾ ਖ਼ਿਤਾਬ ਹੈ, ਤਿੰਨ ਲੋਕਾਂ ਦਾ ਸੁਆਮੀ। ਇਸ ਤਰ੍ਹਾਂ ਇੱਕੋ ਪਦ ਦਾ ਵਾਕ ਵਿਚ ਕੰਮ ਬਦਲ ਜਾਂਦਾ ਹੈ।
+ਕਹਤ ਕਿਰਿਆ ਅੰਤ ਵਿਚ ਆਉਂਦੀ ਹੈ। ਜੱਗੀ ਦੁਹਰਾਏ ਨੇਤ ਨੇਤ ਦਾ ਭਾਵ ‘ਬੇਅੰਤ, ਬੇਅੰਤ’ ਲੈਂਦਾ ਹੈ। ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਦੀ ਆਈਨਾ ਵੱਲੋਂ ਕੀਤੀ ਅੰਗਰੇਜ਼ੀ ਪੇਸ਼ਕਾਰੀ ਵਿਚ ਤ੍ਰਿਭਵਣ ਮਹੀਪ ਪ੍ਰਭੂ ਦਾ ਖ਼ਿਤਾਬ ਹੈ, ਤਿੰਨ ਲੋਕਾਂ ਦਾ ਸੁਆਮੀ। ਇਸ ਤਰ੍ਹਾਂ ਇੱਕੋ ਪਦ ਦਾ ਵਾਕ ਵਿਚ ਕੰਮ ਬਦਲ ਜਾਂਦਾ ਹੈ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
@@ -220,7 +220,7 @@ On either reading, the movement from exalted beings to grass changes the scale o
 
 ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਵਿਚ ਉੱਚੀਆਂ ਹਸਤੀਆਂ ਤੋਂ ਤੀਲੇ ਤੱਕ ਆਉਣ ਨਾਲ ਉਸਤਤ ਦਾ ਘੇਰਾ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਪੈਰ ਹੇਠਲੇ ਤੀਲੇ ਨੂੰ ਵੀ ਇਹ ਕਹਿਣ ਦੀ ਆਵਾਜ਼ ਮਿਲਦੀ ਹੈ ਕਿ ਪ੍ਰਭੂ ਕਹਿਣ ਵਾਲੇ ਦੀ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਹੈ।
 
-Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
+Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi, Bhai Vir Singh, Jaap Sahib commentary in Aaeenaa’s English rendering, Jaap Sahib: Context & First Chhand · First Chhand, commentary beneath ਤ੍ਰਿਭਵਣ ਮਹੀਪ and ਤਵ ਸਰਬ ਨਾਮ; English rendering and accompanying glosses inspected directly in the downloaded webpage.
 
 ## ਤਵ ਸਰਬ ਨਾਮ ਕਥੈ ਕਵਨ, ਕਰਮ ਨਾਮ ਬਰਨਤ ਸੁਮਤਿ ॥੧॥
 
@@ -234,9 +234,9 @@ Who can recount all Your names? Jaggi understands the second part to say that pe
 
 ### Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ
 
-ਤਵ carries the address directly to “You.” ਸਰਬ sets the scope of the question, while ਕਰਮ qualifies the names described in the answer. Jaggi reads ਸੁਮਤਿ in relation to the people doing that describing.
+ਤਵ carries the address directly to “You.” ਸਰਬ sets the scope of the question, while ਕਰਮ qualifies the names described in the answer. Jaggi reads ਸੁਮਤਿ in relation to discerning speakers. Neki likewise has the wise sing the names of divine action. In Aaeenaa’s rendering of Bhai Vir Singh, the singer speaks in the first person and addresses the Divine as the holder of wisdom.
 
-ਤਵ ਨਾਲ ਗੱਲ ਸਿੱਧੀ ‘ਤੇਰੇ’ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਸਰਬ ਪ੍ਰਸ਼ਨ ਦਾ ਘੇਰਾ ਦੱਸਦਾ ਹੈ। ਕਰਮ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜੇ ਨਾਵਾਂ ਦਾ ਵਰਣਨ ਹੁੰਦਾ ਹੈ। ਜੱਗੀ ਸੁਮਤਿ ਨੂੰ ਵਰਣਨ ਕਰਨ ਵਾਲੇ ਸੁਮੱਤੀ ਲੋਕਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।
+ਤਵ ਨਾਲ ਗੱਲ ਸਿੱਧੀ ‘ਤੇਰੇ’ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਸਰਬ ਪ੍ਰਸ਼ਨ ਦਾ ਘੇਰਾ ਦੱਸਦਾ ਹੈ। ਕਰਮ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜੇ ਨਾਵਾਂ ਦਾ ਵਰਣਨ ਹੁੰਦਾ ਹੈ। ਜੱਗੀ ਸੁਮਤਿ ਨੂੰ ਵਰਣਨ ਕਰਨ ਵਾਲੇ ਸੁਮੱਤੀ ਲੋਕਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਨੇਕੀ ਦੇ ਅਨੁਵਾਦ ਵਿਚ ਵੀ ਸਿਆਣੇ ਲੋਕ ਕਰਮਾਂ ਦੇ ਨਾਂ ਗਾਉਂਦੇ ਹਨ। ਆਈਨਾ ਵੱਲੋਂ ਦਿੱਤੇ ਭਾਈ ਵੀਰ ਸਿੰਘ ਦੇ ਅਰਥਾਂ ਵਿਚ ਗਾਇਕ ‘ਮੈਂ’ ਦੇ ਰੂਪ ਵਿਚ ਬੋਲਦਾ ਹੈ ਅਤੇ ਪ੍ਰਭੂ ਨੂੰ ਬੁੱਧੀ ਦੇ ਧਾਰਨੀ ਵਜੋਂ ਸੰਬੋਧਦਾ ਹੈ।
 
 ### Close study · ਡੂੰਘੀ ਵਿਚਾਰ
 
@@ -244,7 +244,7 @@ The distinction lets the stanza close and the recitation continue. Anyone hearin
 
 ਇਸ ਭੇਦ ਨਾਲ ਛੰਦ ਪੂਰਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਜਾਪ ਚੱਲਦਾ ਰਹਿ ਸਕਦਾ ਹੈ। ਅੱਗੇ ਹਰ ਨਮਸਕਾਰ ਨੂੰ ਉਸਤਤ ਵਜੋਂ ਸੁਣਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਭਾਵੇਂ ਸਾਰੇ ਨਾਂ ਮਿਲ ਕੇ ਵੀ ਉਸ ਦਾ ਅੰਤ ਨਾ ਪਾਉਣ।
 
-Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi
+Sources Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi, Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib · Printed p. 24, PDF page 19 (zero-based index 18), English translation of the latter four lines of Chhapai 1. Visually checked against the downloaded PDF rendered with PDFKit., Bhai Vir Singh, Jaap Sahib commentary in Aaeenaa’s English rendering, Jaap Sahib: Context & First Chhand · First Chhand, commentary beneath ਤ੍ਰਿਭਵਣ ਮਹੀਪ and ਤਵ ਸਰਬ ਨਾਮ; English rendering and accompanying glosses inspected directly in the downloaded webpage.
 
 ## Study questions · ਅਧਿਐਨ ਦੇ ਸਵਾਲ
 
@@ -261,3 +261,7 @@ How do different readings of ਤ੍ਰਿਭਵਣ ਮਹੀਪ change who speak
 ## References
 
 Sri Dasam Granth, Rattan Singh Jaggi and Gursharan Kaur Jaggi — https://www.gobindsadan.org/download/148/siri-dasam-granth/1363/dasam-granth-complete.pdf
+
+Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib — https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf
+
+Bhai Vir Singh, Jaap Sahib commentary in Aaeenaa’s English rendering, Jaap Sahib: Context & First Chhand — https://www.sikhtranslations.com/context-first-chhand/

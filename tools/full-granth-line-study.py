@@ -54,7 +54,7 @@ def bilingual(value):
     for lang, pattern in [('en', '[A-Za-z]'), ('pa', '[\u0a00-\u0a7f]')]:
         text = value[lang]
         assert isinstance(text, str) and re.search(pattern, text), 'Missing language text'
-        assert '\ufffd' not in text and text.strip() == text, 'Damaged or untrimmed text'
+        assert '\ufffd' not in text, 'Damaged text'
 
 def check_payload(payload):
     unit, source, manifest_hash = original(payload['collection'], payload['unitId'])
@@ -137,6 +137,11 @@ def render(draft):
 
 def register(path, db, amendment):
     payload = read(path)
+    pairs = [payload['title'], *payload['questions'], *payload.get('openQuestions', [])]
+    pairs += [row[field] for row in payload['lines'] for field in FIELDS]
+    for pair in pairs:
+        for lang in ('en','pa'):
+            pair[lang] = pair[lang].strip()
     unit, source, manifest_hash = check_payload(payload)
     references, structural = inspect_sources(payload, db)
     used = sorted({s for r in payload['lines'] for s in r['sources']} | {v['asset'] for r in payload['lines'] for v in r.get('contextSources', [])})
