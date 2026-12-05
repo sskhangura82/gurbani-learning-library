@@ -31,7 +31,7 @@ Thirty questions were added to the start-anywhere page as a new theme, "Wisdom t
 - Early Buddhist discourses: Bhikkhu Sujato's translations (SuttaCentral, CC0), read in full from the published bilara-data files: SN 56.11, SN 45.8, MN 44, SN 22.59, SN 12.2, MN 10, MN 118, SN 36.6, Dhp 1–20, MN 19, MN 20, AN 1.41–50, SN 46.55, AN 3.65, Snp 1.8, AN 5.198.
 - Vedas: Griffith's Rigveda (1896) and Muller's Upanishads (Sacred Books of the East), both public domain. Hymns were read as excerpts; some Upanishad passages are cited without being reopened and are marked so.
 - Modern books (Thich Nhat Hanh and others) are copyrighted: described in the library's own words, never quoted, marked citation-only.
-- Gurbani: never quoted on these pages (the builder refuses Gurmukhi). Every line referred to was located by Ang in the library's pinned ShabadOS corpus (`collections/source-data/sggs`), and each comparison card is marked "Comparison with Gurbani: a study note, not a ruling".
+- Gurbani: never quoted on these pages (the builder refuses Gurmukhi). Every line referred to was located in the library's pinned ShabadOS corpus (`collections/source-data/sggs`). Each source note gives the exact place: Ang, composition, salok, pauri or stanza, ShabadOS shabad ID and line. Each comparison card keeps what the passage says (the claim) apart from the library's reading, which begins "Editorial study note:", and is marked "Comparison with Gurbani: a study note, not a ruling".
 - Numbers: only from fact records. Scripture locators such as `MN 118`, `RV 10.129` and `Ang 466` are declared as named terms in each hub.
 
 ## For the reviewers
@@ -40,6 +40,10 @@ Thirty questions were added to the start-anywhere page as a new theme, "Wisdom t
 2. Punjabi wording of the series title and introduction on the Punjabi Mind home.
 3. Scripture summaries against the cited translations, especially the claims marked debated.
 4. Book descriptions: that each fairly represents the book without quoting it.
+
+## Gurbani-lane corrections (5 December 2026)
+
+Seven points from the Gurbani-lane review were applied: haumai is kept distinct from not-self and emptiness; Ang 469 is read as hardship becoming an occasion for remembrance, never as suffering being necessary, deserved or always good; Buddhist meditation is described as more than breath-watching, and simran and mindfulness keep their different purposes; Gurbani on the Vedas is read passage by passage in a per-passage table (Ang 1350 and Ang 727 side by side); "partial witnesses" was removed and cross-passage conclusions are labelled editorial; householder life is described without implying Buddhism lacks a lay tradition; Atman, Jot and emptiness are not equated. A before-and-after document for review is in the Drive project archive.
 
 ## Known limits
 
