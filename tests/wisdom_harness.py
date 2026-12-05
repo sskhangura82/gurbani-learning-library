@@ -1,0 +1,49 @@
+"""Test harness for tools/build-wisdom.py: load the real library, apply one
+named defect in memory, and report whether the builder refuses it."""
+import copy, importlib.util, json, sys
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+spec = importlib.util.spec_from_file_location('build_wisdom', ROOT / 'tools/build-wisdom.py')
+bw = importlib.util.module_from_spec(spec); spec.loader.exec_module(bw)
+
+
+def run(mutate):
+    lib = bw.Library()
+    mutate(lib)
+    try:
+        lib.validate()
+        bw.VARIANTS.clear(); bw.VARIANTS.update(v for q in lib.quotes.values() for v in q.get('variants', []))
+        pages = bw.Renderer(lib).all_pages()
+        errors = bw.check_pages(pages)
+        if errors:
+            raise bw.BuildError('\n'.join(errors))
+    except bw.BuildError as e:
+        return {'refused': True, 'why': str(e)}
+    return {'refused': False, 'pages': {k: v for k, v in pages.items() if k in ('teaching-epictetus-control.html', 'daily.html')}}
+
+
+def t(lib, tid): return lib.teachings[tid]
+
+DEFECTS = {
+    'none': lambda lib: None,
+    'unverified-quote-in-teaching': lambda lib: t(lib, 'rumi-reed')['quotes'].append('u-rumi-seeking'),
+    'copyrighted-source-quoted': lambda lib: lib.quotes['q-ench-5'].update(translationSource='goldberg-2022-mbi'),
+    'gurbani-pointer-with-text': lambda lib: lib.bridges['acceptance']['perspectives'][1].update(text='an explanation written here'),
+    'supervised-practice-with-steps': lambda lib: next(p for p in lib.practices['practices'] if p['id'] == 'kapalabhati').update(steps=['breathe out forcefully']),
+    'gurmukhi-outside-quote': lambda lib: t(lib, 'epictetus-control')['glance']['simple'].append('ਹੁਕਮ'),
+    'cure-claim': lambda lib: t(lib, 'buddha-breath')['glance']['simple'].append('This practice cures anxiety.'),
+    'broken-link': lambda lib: t(lib, 'seneca-time')['understand']['connections'].append({'label': 'Nowhere', 'href': 'no-such-page.html'}),
+    'broken-anchor': lambda lib: t(lib, 'seneca-time')['understand']['connections'].append({'label': 'Missing section', 'href': '../practice-sources.html#no-such-section'}),
+    'daily-uses-unverified': lambda lib: lib.daily['days'].append({'label': 'x', 'quote': 'u-buddha-peace', 'teaching': 'buddha-breath', 'explain': ['x'], 'question': 'x?'}),
+    'unverified-isbn': lambda lib: lib.books['books'][0].update(isbn='0000000000'),
+    'page-number-unverified': lambda lib: lib.books['books'][0].update(pages='p. 12'),
+    'missing-section': lambda lib: t(lib, 'marcus-morning')['study'].update(differences=[]),
+    'no-reflection-question': lambda lib: t(lib, 'marcus-morning')['glance'].update(reflection='Think about it.'),
+    'evidence-card-without-source': lambda lib: t(lib, 'buddha-breath')['study']['evidence'].append({'level': 'supported', 'claim': 'x', 'sources': []}),
+    'streak-language': lambda lib: lib.daily.update(intro='Keep your streak going every day.'),
+    'gurbani-text-as-quotation': lambda lib: (lib.teachers.__setitem__('guru', {'id': 'guru', 'name': 'x', 'tradition': 'gurbani', 'sources': []}), lib.quotes['q-bulleh-kaun'].update(teacher='guru')),
+    'escaped-markup': lambda lib: t(lib, 'epictetus-control')['glance']['simple'].append('<script>alert(1)</script>'),
+}
+
+if __name__ == '__main__':
+    print(json.dumps(run(DEFECTS[sys.argv[1]])))

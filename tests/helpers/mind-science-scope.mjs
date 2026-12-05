@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {SCIENCE_PARENT,SCIENCE_VERSION,SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_TOPICS,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_INPUTS,SCIENCE_OUTPUTS,SCIENCE_ADDITIONS,SCIENCE_NEW_TOOLS,SCIENCE_EDITABLE_TOOLS,SCIENCE_OFFLINE_ASSETS} from '../../tools/mind-science-inventory.mjs';
 import {COURSE_VERSION,COURSE_PARENT,COURSE_HTML,COURSE_OFFLINE_ASSETS} from '../../tools/mind-course-inventory.mjs';
 // Draft learning modules registered once in tools/learning-modules.mjs.
-import {LEARNING_ADDITIONS,LEARNING_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,LEARNING_PRACTICE_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS} from '../../tools/learning-modules.mjs';
+import {LEARNING_ADDITIONS,LEARNING_PAGES,WISDOM_PAGES,LEARNING_TOOLS,LEARNING_CSP,LEARNING_ENTRY_PAGES,LEARNING_PRACTICE_PAGES,CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS} from '../../tools/learning-modules.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=name=>fs.readFile(path.join(root,name));
 const git=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:256*1024*1024});
@@ -64,7 +64,7 @@ export async function mindScienceScope({readFile=read,listFiles=files}={}){
   assert.equal(sha(await current(name)),digest,name+' exact reviewed learning-module tooling');
   assert.equal(sha(await read(name)),digest,name+' exact reviewed on-disk learning-module tooling');
  }
- for(const name of LEARNING_PAGES){
+ for(const name of [...LEARNING_PAGES,...WISDOM_PAGES]){
   const s=(await current(name)).toString();
   assert.equal((s.match(/<script\b/gi)||[]).length,0,name+' learning pages are script-free');
   assert.deepEqual(policies(s),[LEARNING_CSP],name+' exact script-free learning CSP');

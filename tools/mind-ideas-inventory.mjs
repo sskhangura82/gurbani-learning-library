@@ -63,5 +63,7 @@ export const IDEAS_ALLOWED_CHANGES = [
 ];
 // The library start page and its builder (registered in tools/learning-modules.json).
 IDEAS_ALLOWED_ADDITIONS.push(/^psychology\/start-anywhere\//, /^tools\/build-start-anywhere\.py$/);
+// The World Wisdom library (Mind, Body & World Wisdom mandate, 4 December 2026).
+IDEAS_ALLOWED_ADDITIONS.push(/^wisdom\//, /^tools\/build-wisdom\.py$/, /^tests\/wisdom\.mjs$/, /^tests\/wisdom_harness\.py$/, /^docs\/wisdom\//);
 IDEAS_ALLOWED_ADDITIONS.push(/^tools\/learning-modules\.mjs$/, /^tests\/learning-modules\.mjs$/, /^tests\/fixtures\/learning-module-tool-digests\.json$/, /^tools\/preview\/learning-pages\.json$/, /^tools\/learning-modules\.json$/, /^tools\/learning_nav\.py$/);
 export const IDEAS_CSP = "default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'";
