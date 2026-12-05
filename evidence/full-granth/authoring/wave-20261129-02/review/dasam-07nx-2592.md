@@ -24,7 +24,7 @@ Unpublished family study draft. Qualified and independent review pending.
 
 ## Simple
 
-Mast Karan spends his time in worship and seldom comes near the queen. She meets another man and tells the king that Shiva appeared to her in a dream.
+Mast Karan spends his time in worship and never comes near the queen. She meets another man and tells the king that Shiva appeared to her in a dream.
 
 ਮਸਤ ਕਰਨ ਆਪਣਾ ਸਮਾਂ ਪੂਜਾ ਵਿਚ ਬਿਤਾਉਂਦਾ ਤੇ ਰਾਣੀ ਕੋਲ ਨਹੀਂ ਆਉਂਦਾ। ਉਹ ਕਿਸੇ ਹੋਰ ਆਦਮੀ ਨੂੰ ਮਿਲਦੀ ਤੇ ਰਾਜੇ ਨੂੰ ਸ਼ਿਵ ਦੇ ਸੁਪਨੇ ਵਿਚ ਦਰਸ਼ਨ ਦੇਣ ਦੀ ਗੱਲ ਦੱਸਦੀ ਹੈ।
 
