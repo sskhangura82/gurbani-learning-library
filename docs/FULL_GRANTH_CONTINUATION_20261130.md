@@ -6,8 +6,8 @@ Current work is on draft PR [#92](https://github.com/sskhangura82/gurbani-learni
 
 | Granth | Written groups | Written source rows | Additional groups for 50% | Additional rows for 50% |
 | --- | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 2,908 / 5,549 (52.41%) | 29,240 / 60,555 (48.29%) | 0 | 1,038 |
-| Sri Dasam Granth Sahib Ji | 2,630 / 5,470 (48.08%) | 38,283 / 67,758 (56.50%) | 105 | 0 |
+| Sri Guru Granth Sahib Ji | 2,967 / 5,549 (53.47%) | 29,741 / 60,555 (49.11%) | 0 | 537 |
+| Sri Dasam Granth Sahib Ji | 2,684 / 5,470 (49.07%) | 38,878 / 67,758 (57.38%) | 51 | 0 |
 
 Both Granths have crossed 45% in written passage studies and original source rows. The next milestone is 50% on both measures. The complete 130 numbered Saloks in the Sheikh Farid collection are present. All 916 teaching groups in the Raag Gauree source inventory now have bilingual manuscripts covering 9,604 original rows on Angs 151–346. The last gap was groups 766–805, with 182 source rows. This includes original readings of the two interpretations of dawn (SM2), receiving a mouthful with remembrance (AG1), and the grammar of the petitioner’s prayer (2L5). In Krishna Avtar, 13 new studies cover 97 rows from chhand 1704 to chhand 1726. They join the existing studies of chhands 1727–1740. The continuation adds 13 Krishna Avtar studies for chhands 1741–1770, covering 117 source rows. Groups 1054–1071 add 18 manuscripts covering chhands 1771–1834 (266 source rows). Groups 1072–1086 continue through chhands 1835–1892 (237 source rows), including the dispute over sparing Jarasandh and the return to the city. Groups 1087–1092 add 41 rows through chhand 1902 and the colophon closing the capture and release of Jarasandh. In Raag Aasaa, the opening six groups on Angs 347–350 now have three-level bilingual manuscripts covering 123 source rows. The following 19 groups (7–25) add 319 source rows on Angs 350–356. Groups 26–38 cover another 149 source rows on Angs 356–359, including the four rahao pauses, the lamp of Naam, and forgiveness as an ornament. Groups 39–44 add 92 rows on Angs 359–361, including the address to Bharthari Jogi, the cries of the people during the invasion, and the transition to Mahalla 3. These are readings of their Raag Aasaa occurrences. The published collection identifier on these Krishna Avtar groups is Chaubees Avtar.
 
@@ -32,11 +32,12 @@ Counts cover the two writing waves. Each new study includes English and Punjabi 
 | Raag Dayv Gandhaaree | 47 / 47 | 344 / 344 |
 | Raag Bihaagraa | 80 / 80 | 710 / 710 |
 | Raag Vadhans | 123 / 123 | 1,424 / 1,424 |
-| Raag Sorath | 79 / 259 | 964 / 2,642 |
-| Raag Dhanaasree | 64 / 118 | 788 / 1,413 |
-| Raag Jaithsree | 60 / 79 | 474 / 590 |
+| Raag Sorath | 99 / 259 | 1,122 / 2,642 |
+| Raag Dhanaasree | 83 / 118 | 921 / 1,413 |
+| Raag Jaithsree | 79 / 79 | 590 / 590 |
 | Raag Jaijaavantee | 4 / 4 | 33 / 33 |
 | Gaathaa Fifth Mehl | 1 / 1 | 55 / 55 |
+| Phunhay Fifth Mehl | 1 / 1 | 94 / 94 |
 | Chaubolas Fifth Mehl | 1 / 1 | 24 / 24 |
 | Mundhaavanee Fifth Mehl | 2 / 2 | 11 / 11 |
 | Chaubees Avtaar | 1,498 / 1,498 | 18,690 / 18,690 |
@@ -46,8 +47,9 @@ Counts cover the two writing waves. Each new study includes English and Punjabi 
 | 33 Svaiyay | 1 / 1 | 136 / 136 |
 | Khalsa Mahima | 4 / 4 | 19 / 19 |
 | Shastar Naam Mala | 185 / 185 | 4,044 / 4,044 |
-| Charitropakhyan | 306 / 3,134 | 2,123 / 30,062 |
+| Charitropakhyan | 358 / 3,134 | 2,471 / 30,062 |
 | Zafarnama | 2 / 2 | 226 / 226 |
+| Hikayat | 2 / 11 | 247 / 1,526 |
 
 ## Remaining to reach 45%
 
@@ -61,9 +63,9 @@ Counts cover the two writing waves. Each new study includes English and Punjabi 
 | Source section | First unwritten group | Source ID | Rows in group | All unwritten group ranges |
 | --- | ---: | --- | ---: | --- |
 | Raag Aasaa | Complete draft | — | — | — |
-| Raag Sorath | 57 | 4PH | 11 | 57–145, 169–259 |
-| Raag Dhanaasree | 65 | PRH | 7 | 65–118 |
-| Raag Jaithsree | 61 | 575 | 6 | 61–79 |
+| Raag Sorath | 77 | Q8V | 7 | 77–145, 169–259 |
+| Raag Dhanaasree | 84 | D2Q | 8 | 84–118 |
+| Raag Jaithsree | Complete draft | — | — | — |
 | Raag Todee | 1 | KTB | 12 | 1–34 |
 | Raag Bairaaree | 1 | HQ5 | 8 | 1–7 |
 | Raag Tilang | 1 | 8A4 | 12 | 1–20 |
@@ -72,8 +74,8 @@ Counts cover the two writing waves. Each new study includes English and Punjabi 
 | Salok Fareed Jee | Complete draft | — | — | — |
 | Salok Ninth Mehl | Complete draft | — | — | — |
 | Chaubees Avtaar | Complete draft | — | — | — |
-| Charitropakhyan | 113 | 0SA | 5 | 113–155, 274–415, 492–3134 |
-| Hikayat | 1 | 9QY | 132 | 1–11 |
+| Charitropakhyan | 130 | Q1C | 5 | 130–155, 290–415, 511–3134 |
+| Hikayat | 3 | MPU | 283 | 3–11 |
 
 The source inventory can change when another author checkpoints work. Recheck the latest branch and registry before continuing. Unpublished family EPUBs for both written waves can be generated locally with the [private book exporter](../evidence/full-granth/authoring/wave-20261129-02/research/build-private-study-books.py). Read the source and each cited witness before advancing a passage. Qualified Gurbani, Punjabi, editorial and rights decisions remain outstanding. The protected catalog controls production admission.
 
