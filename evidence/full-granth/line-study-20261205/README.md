@@ -4,7 +4,7 @@ This manuscript develops an individual meaning, language explanation and close r
 
 | Granth | Lines drafted | Original rows | Draft coverage | Commentary-linked lines | Primary text only |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 656 | 60,555 | 1.0833% | 626 | 30 |
+| Sri Guru Granth Sahib Ji | 702 | 60,555 | 1.1593% | 670 | 32 |
 | Sri Dasam Granth Sahib Ji | 465 | 67,758 | 0.6863% | 455 | 10 |
 
 Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.
@@ -12,6 +12,8 @@ Coverage counts original rows, including headings and invocations. Every registe
 The validator checks identity, complete ordered coverage, both languages, repeated explanation text, commentary digests and Markdown parity. Editorial adequacy requires reading. Independent editorial, qualified Gurbani and qualified Punjabi review remain pending.
 
 ## Read the manuscripts
+
+The [SGGS source-comparison register](sggs-source-comparisons.json) separates Darpan and Faridkot references from still-pending passage-specific Taksal comparison and claim-by-claim editorial classification. Earlier inspection timestamps have not been reconstructed. Reference counts are not independent verification counts.
 
 Damdami Taksal is the primary traditional framework for Dasam Granth teaching. No passage-specific Taksal witness has yet been admitted for the registered line studies. Supplementary commentary coverage is tracked separately in [the per-row witness ledger](dasam-traditional-witnesses.json). Detailed claim classification remains pending. These states do not change the original text or the already recorded source checks.
 
@@ -30,6 +32,7 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [DASAM X8A](manuscripts/dasam/X8A.md) · 7 lines
 - [SGGS 0HP](manuscripts/sggs/0HP.md) · 12 lines
 - [SGGS 17Z](manuscripts/sggs/17Z.md) · 15 lines
+- [SGGS 1ZF](manuscripts/sggs/1ZF.md) · 18 lines
 - [SGGS 21S](manuscripts/sggs/21S.md) · 15 lines
 - [SGGS 2CT](manuscripts/sggs/2CT.md) · 6 lines
 - [SGGS 2VK](manuscripts/sggs/2VK.md) · 12 lines
@@ -48,6 +51,7 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [SGGS 9VE](manuscripts/sggs/9VE.md) · 15 lines
 - [SGGS 9YX](manuscripts/sggs/9YX.md) · 15 lines
 - [SGGS A5J](manuscripts/sggs/A5J.md) · 15 lines
+- [SGGS AP1](manuscripts/sggs/AP1.md) · 13 lines
 - [SGGS B09](manuscripts/sggs/B09.md) · 6 lines
 - [SGGS CG1](manuscripts/sggs/CG1.md) · 14 lines
 - [SGGS CQX](manuscripts/sggs/CQX.md) · 6 lines
@@ -69,6 +73,7 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [SGGS MRB](manuscripts/sggs/MRB.md) · 17 lines
 - [SGGS MSF](manuscripts/sggs/MSF.md) · 13 lines
 - [SGGS MUY](manuscripts/sggs/MUY.md) · 7 lines
+- [SGGS N2F](manuscripts/sggs/N2F.md) · 15 lines
 - [SGGS NA5](manuscripts/sggs/NA5.md) · 13 lines
 - [SGGS NHE](manuscripts/sggs/NHE.md) · 18 lines
 - [SGGS PM9](manuscripts/sggs/PM9.md) · 13 lines

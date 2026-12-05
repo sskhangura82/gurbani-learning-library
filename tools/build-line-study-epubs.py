@@ -38,6 +38,11 @@ def chapter(draft, section):
             'en': 'Damdami Taksal is the primary traditional framework for this project. Passage-specific Taksal comparison remains pending. The named commentaries are supplementary sources.',
             'pa': 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਦੀ ਰਵਾਇਤੀ ਸਿੱਖਿਆ ਦਾ ਮੁੱਖ ਆਧਾਰ ਦਮਦਮੀ ਟਕਸਾਲ ਹੈ। ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਦਿੱਤੇ ਟੀਕੇ ਸਹਾਇਕ ਸਰੋਤ ਹਨ।'
         })]
+    if draft['collection'] == 'sggs':
+        output += [pair({
+            'en': 'Darpan is the primary grammatical witness and Faridkot a traditional comparator. Passage-specific comparison with authenticated Damdami Taksal teaching is pending.',
+            'pa': 'ਦਰਪਣ ਮੁੱਖ ਵਿਆਕਰਨਕ ਸਰੋਤ ਅਤੇ ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਰਵਾਇਤੀ ਤੁਲਨਾ ਦਾ ਸਰੋਤ ਹੈ। ਪ੍ਰਮਾਣਿਤ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਦਮਦਮੀ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਬਾਕੀ ਹੈ।'
+        })]
     if draft.get('sourceLimitations'):
         output += [pair(draft['sourceLimitations'])]
     for original, row in zip(draft['original']['lines'], draft['lines']):

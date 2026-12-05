@@ -6,6 +6,10 @@ Bilingual line-by-line study draft. Qualified Gurbani and Punjabi review pending
 
 
 
+Sahib Singh’s Darpan is the primary grammatical witness; Faridkot is a traditional comparator. Passage-specific comparison with authenticated Damdami Taksal teaching remains pending. The source notes identify what was actually consulted.
+
+ਸਾਹਿਬ ਸਿੰਘ ਜੀ ਦਾ ਦਰਪਣ ਮੁੱਖ ਵਿਆਕਰਨਕ ਸਰੋਤ ਹੈ ਅਤੇ ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਰਵਾਇਤੀ ਤੁਲਨਾ ਦਾ ਸਰੋਤ ਹੈ। ਪ੍ਰਮਾਣਿਤ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਦਮਦਮੀ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਹਵਾਲੇ ਅਸਲ ਵਿਚ ਪੜ੍ਹੇ ਸਰੋਤਾਂ ਦੀ ਪਛਾਣ ਦਿੰਦੇ ਹਨ।
+
 ## ਮਾਝ ਮਹਲਾ ੪ ॥
 
 Source row ZKLN

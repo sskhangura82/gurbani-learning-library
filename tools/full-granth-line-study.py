@@ -67,7 +67,12 @@ def traditional_witness_status(row):
     supplementary = bool(row['sources'] or row.get('contextSources') or row.get('externalSourceIds'))
     return 'supplementary-only-taksal-pending' if supplementary else 'unlocated'
 
-def traditional_notice():
+def traditional_notice(collection='dasam'):
+    if collection == 'sggs':
+        return {
+            'en': 'Sahib Singh’s Darpan is the primary grammatical witness; Faridkot is a traditional comparator. Passage-specific comparison with authenticated Damdami Taksal teaching remains pending. The source notes identify what was actually consulted.',
+            'pa': 'ਸਾਹਿਬ ਸਿੰਘ ਜੀ ਦਾ ਦਰਪਣ ਮੁੱਖ ਵਿਆਕਰਨਕ ਸਰੋਤ ਹੈ ਅਤੇ ਫ਼ਰੀਦਕੋਟੀ ਟੀਕਾ ਰਵਾਇਤੀ ਤੁਲਨਾ ਦਾ ਸਰੋਤ ਹੈ। ਪ੍ਰਮਾਣਿਤ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਦਮਦਮੀ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਹਵਾਲੇ ਅਸਲ ਵਿਚ ਪੜ੍ਹੇ ਸਰੋਤਾਂ ਦੀ ਪਛਾਣ ਦਿੰਦੇ ਹਨ।'
+        }
     return {
         'en': 'Damdami Taksal is the project’s primary traditional teaching framework. Passage-specific Taksal comparison is pending for these drafts. The named commentaries are supplementary witnesses.',
         'pa': 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਦੀ ਰਵਾਇਤੀ ਸਿੱਖਿਆ ਦਾ ਮੁੱਖ ਆਧਾਰ ਦਮਦਮੀ ਟਕਸਾਲ ਹੈ। ਇਨ੍ਹਾਂ ਖਰੜਿਆਂ ਦੀ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਦਿੱਤੇ ਟੀਕੇ ਸਹਾਇਕ ਸਰੋਤ ਹਨ।'
@@ -140,8 +145,7 @@ def inspect_sources(payload, db):
 
 def render(draft):
     text = ['# ' + draft['title']['en'], draft['title']['pa'], 'Bilingual line-by-line study draft. Qualified Gurbani and Punjabi review pending.', '']
-    if draft['collection'] == 'dasam':
-        text += list(traditional_notice().values())
+    text += list(traditional_notice(draft['collection']).values())
     if draft.get('sourceLimitations'):
         text += ['Source limits · ਸਰੋਤਾਂ ਦੀਆਂ ਹੱਦਾਂ', *draft['sourceLimitations'].values()]
     titles = {'meaning': 'Meaning · ਭਾਵ', 'language': 'Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ', 'study': 'Close study · ਡੂੰਘੀ ਵਿਚਾਰ'}
@@ -218,6 +222,41 @@ def audit(db):
         assert markdown.read_text() == render(draft)
         counts[draft['collection']].update(groups=1, rows=len(draft['lines']), sourceReferencedRows=len(draft['lines'])-len(structural), primaryOnlyRows=len(structural))
         rows.append({'collection': draft['collection'], 'id': unit['id'], 'sectionId': unit['sectionId'], 'sectionOrder': unit['sectionOrder'], 'rows': len(draft['lines']), 'path': str(path.relative_to(ROOT)), 'sha256': digest(path.read_bytes()), 'manuscript': {'path': str(markdown.relative_to(ROOT)), 'sha256': digest(markdown.read_bytes())}})
+    sg_evidence = []
+    for item in rows:
+        if item['collection'] != 'sggs':
+            continue
+        draft = read(ROOT / item['path'])
+        for row in draft['lines']:
+            refs = [r for r in draft['sourceInspection']['rows'] if r.get('appliesTo', r['lineId']) == row['lineId']]
+            source_ids = sorted(set(row['sources']) | {r['asset'] for r in row.get('contextSources', [])})
+            sg_evidence.append({
+                'collection': 'sggs', 'unitId': item['id'], 'lineId': row['lineId'],
+                'unitSha256': draft['identity']['unitSha256'],
+                'sourceReferences': refs,
+                'authorReportedSources': source_ids,
+                'inspectionEvidence': 'Author source declarations and pinned aligned text digests; not independent approval.',
+                'historicalInspectionTimestamp': None,
+                'comparisonClassification': 'PENDING_CLAIM_BY_CLAIM_REVIEW',
+                'taksalRoleState': 'not-yet-inspected',
+                'taksalWitnesses': []
+            })
+    sg_counts = {
+        'scope': 'Current registered SGGS line-study drafts',
+        'registeredRows': len(sg_evidence),
+        'darpanReferencedRows': sum('PSST' in r['authorReportedSources'] for r in sg_evidence),
+        'faridkotReferencedRows': sum('NKFT' in r['authorReportedSources'] for r in sg_evidence),
+        'bothCommentariesReferencedRows': sum({'PSST','NKFT'} <= set(r['authorReportedSources']) for r in sg_evidence),
+        'passageSpecificTaksalAdmittedRows': 0,
+        'completedClaimComparisonRows': None,
+        'independentlyVerifiedInspectionRows': None,
+        'ledger': 'sggs-source-comparisons.json'
+    }
+    write(ROOT / 'sggs-source-comparisons.json', {
+        'schema': 'glp.sggs-source-comparison-register.v1',
+        'basis': 'Source references and author-reported inspection only. Source retrieval and authorship declarations do not establish independent verification. Missing historical inspection times remain null; no timestamps have been invented. Claim classifications and scholarly review remain pending.',
+        'coverage': sg_counts, 'rows': sg_evidence
+    })
     witnesses = []
     for item in rows:
         if item['collection'] != 'dasam':
@@ -248,6 +287,7 @@ def audit(db):
         total = sum(u['lineCount'] for u in manifest['units'])
         summary.append({'collection': c, **{k: count[k] for k in ['groups','rows','sourceReferencedRows','primaryOnlyRows']}, 'totalGroups': len(manifest['units']), 'totalRows': total, 'rowDraftCoveragePercent': count['rows']/total*100, 'qualifiedApprovedRows': 0, 'sourceManifestSha256': h})
     result = {'schema': 'glp.line-by-line-coverage.v1', 'recordedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': 'LINE_BY_LINE_DRAFTS_REVIEW_PENDING', 'basis': 'Individually authored bilingual meaning, language notes and close study for each original source row. Headings and invocations count as original rows; primary-text-only source coverage is reported separately. Mechanical checks verify presence and provenance; editorial depth and correctness require reading.', 'byCollection': summary, 'units': rows}
+    result['sggsSourceComparisonCoverage'] = sg_counts
     result['dasamTraditionalWitnessCoverage'] = {
         'scope': 'Currently registered Dasam line-study drafts',
         'registeredRows': len(witnesses), 'verifiedPassageSpecificRows': 0,
@@ -262,6 +302,7 @@ def audit(db):
         name = 'Sri Guru Granth Sahib Ji' if item['collection']=='sggs' else 'Sri Dasam Granth Sahib Ji'
         overview.append(f"| {name} | {item['rows']:,} | {item['totalRows']:,} | {item['rowDraftCoveragePercent']:.4f}% | {item['sourceReferencedRows']:,} | {item['primaryOnlyRows']:,} |")
     overview += ['', 'Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.', '', 'The validator checks identity, complete ordered coverage, both languages, repeated explanation text, commentary digests and Markdown parity. Editorial adequacy requires reading. Independent editorial, qualified Gurbani and qualified Punjabi review remain pending.', '', '## Read the manuscripts', '']
+    overview += ['The [SGGS source-comparison register](sggs-source-comparisons.json) separates Darpan and Faridkot references from still-pending passage-specific Taksal comparison and claim-by-claim editorial classification. Earlier inspection timestamps have not been reconstructed. Reference counts are not independent verification counts.', '']
     overview += ['Damdami Taksal is the primary traditional framework for Dasam Granth teaching. No passage-specific Taksal witness has yet been admitted for the registered line studies. Supplementary commentary coverage is tracked separately in [the per-row witness ledger](dasam-traditional-witnesses.json). Detailed claim classification remains pending. These states do not change the original text or the already recorded source checks.', '']
     for item in rows:
         overview.append('- [' + item['collection'].upper() + ' ' + item['id'] + '](' + item['manuscript']['path'] + ') · ' + str(item['rows']) + ' lines')
