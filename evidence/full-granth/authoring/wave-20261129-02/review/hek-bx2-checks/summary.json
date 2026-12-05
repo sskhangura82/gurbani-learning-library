@@ -1,0 +1,157 @@
+{
+  "schema": "glp.existing-local-checks.v1",
+  "startedAt": "2026-11-30T03:35:24.159Z",
+  "completedAt": "2026-11-30T03:36:28.654Z",
+  "headBeforeCommit": "8abfd15e025640df17e752a09313bab51db9c0d8",
+  "node": "v22.15.0",
+  "results": [
+    {
+      "command": [
+        "node",
+        "tools/build-full-granth-curriculum.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.384,
+      "logPath": "review/hek-bx2-checks/01.log",
+      "logSha256": "a91d7bd4e053250333d65db2320b1035179d8ebed3f4a2d49c8aaa6546f745bb",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/full-granth-curriculum.mjs",
+        "tests/full-granth-intake.mjs",
+        "tests/full-granth-ui.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 1.631,
+      "logPath": "review/hek-bx2-checks/02.log",
+      "logSha256": "fbb458677e119a6de6618a6fbb879dabdf0872200b02b68957978949da6b2971",
+      "testCount": 24,
+      "passedTests": 24,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/full-granth-lesson-intake.mjs",
+        "validate",
+        "evidence/full-granth/authoring/KKH/candidate.json"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.071,
+      "logPath": "review/hek-bx2-checks/03.log",
+      "logSha256": "cb9c9fcf7dc7795749755b719db149cb8a9a262145f6a78316eb41502fd3d308",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/integration-preservation.mjs",
+        "tests/psychology-room.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 20.501,
+      "logPath": "review/hek-bx2-checks/04.log",
+      "logSha256": "73018c8d6744fdbfb53c4ee39b374fb47d6e2af9e9ecb1c186c121c2698d6a85",
+      "testCount": 17,
+      "passedTests": 17,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "tests/source-integrity.mjs",
+        "tests/library-script-integrity-inputs.mjs",
+        "tests/library-script-integrity.mjs",
+        "tests/library-script-toolchain-lock.mjs",
+        "tests/qa-workflow-coverage.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 64.489,
+      "logPath": "review/hek-bx2-checks/05.log",
+      "logSha256": "4980b2a7f8635496bc4dcaeacfbf8ab6358e40f83e6c8df9944557c0f320fec8",
+      "testCount": 77,
+      "passedTests": 77,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/build-app-bundles.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.457,
+      "logPath": "review/hek-bx2-checks/06.log",
+      "logSha256": "86bd8483846a4589b947f15efaa54c752bbc3cb46662bf71023b4d5b9f6276a8",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-app-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.899,
+      "logPath": "review/hek-bx2-checks/07.log",
+      "logSha256": "d37637ac95e22d7540941fbe630f2132d18219dc3e2d701d2ece8f3b5e8d0c09",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tools/refresh-reader-sri.mjs",
+        "--check"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.06,
+      "logPath": "review/hek-bx2-checks/08.log",
+      "logSha256": "526364e431807d28869c8067ec178e423cd814ff8b43eb6d4a486e4a55cba781",
+      "testCount": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "skippedTests": 0
+    },
+    {
+      "command": [
+        "node",
+        "tests/reader-sri.mjs"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.163,
+      "logPath": "review/hek-bx2-checks/09.log",
+      "logSha256": "f175903173e85f43d10ff9166eebd94733f3b25881f21bc65e50f53648a6b77a",
+      "testCount": 5,
+      "passedTests": 5,
+      "failedTests": 0,
+      "skippedTests": 0
+    }
+  ],
+  "scope": "Existing commands on the HEK/BX2 draft checkout after writing both canonical files. Strict validation of the two new units is recorded in their receipts.",
+  "newTestCodeAdded": false,
+  "testCount": 123,
+  "passedTests": 123,
+  "failedTests": 0,
+  "skippedTests": 0
+}

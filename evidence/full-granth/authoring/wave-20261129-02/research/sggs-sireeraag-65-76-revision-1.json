@@ -1,0 +1,803 @@
+{
+  "schema": "glp.author-response-revision.v1",
+  "cohort": "sggs-sireeraag-65-76",
+  "revision": 1,
+  "recordedAt": "2026-11-29T21:38:18.889Z",
+  "author": "ChatGPT",
+  "role": "AUTHOR_CORRECTION_NOT_INDEPENDENT_APPROVAL",
+  "previousRevision": null,
+  "preservedHistoricalInputs": [
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/research/sggs-sireeraag-65-76-receipt.json",
+      "sha256": "384539eb29e54bbc150842cc703599b5bbfba591991b627eab177e022e9928e7",
+      "bytes": 58699
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/research/sireeraag-65-76-content.mjs",
+      "sha256": "c273be580041ac6ed4abdfcfda07ee93571538fa5e833bd5affef75023ac92f0",
+      "bytes": 218615
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/research/build-sireeraag-65-76.mjs",
+      "sha256": "98344dc9aa945f7505385f6a6f2da80518565c3e3d4ec3838e9725e2724ac018",
+      "bytes": 15139
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/review/claude-sireeraag-65-76-findings.md",
+      "sha256": "b86ffca1bd4f5300919de31b732e872eee4658018f4e1a488cb0a3b320f71a22",
+      "bytes": 13588
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/review/claude-sireeraag-65-76-result.json",
+      "sha256": "ba24fb4c45f00a6ef4c835d6c72a2eebea586a1e77cfa60c7a50c6ff66dc6ff7",
+      "bytes": 16491
+    }
+  ],
+  "implementationInputs": [
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/research/apply-bounded-cohort-revision.mjs",
+      "sha256": "d9fed1332b85ed27e50321b2b8039bd6880892b2227f3c531429fc4376c0b3ba",
+      "bytes": 7744
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129-02/research/revise-sireeraag-65-76-r1.mjs",
+      "sha256": "e63446fec8c06ca6e1778b5cbcd323021ec30261e5bab7b84eceeeca9a577162",
+      "bytes": 8201
+    }
+  ],
+  "sourceRechecks": [
+    {
+      "page": 39,
+      "reference": "turn447250554view0",
+      "scope": "Author-count note immediately preceding N1W on the same webpage 39.",
+      "url": "https://www.gurugranthdarpan.net/0039.html",
+      "inspectedAt": "2026-11-29T21:36:05.000Z",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "method": "Targeted primary-passage rechecks from reopened pages; initial receipt preserves the complete earlier readings."
+    },
+    {
+      "page": 41,
+      "reference": "turn548741983view0",
+      "scope": "0CJ already-near Lord and speaking voice; 73L feminine soul-bride, foot-washing voice and correctly nasalized flowing/dripping form; BD5 distinct door/heart referents.",
+      "url": "https://www.gurugranthdarpan.net/0041.html",
+      "inspectedAt": "2026-11-29T21:36:05.000Z",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "method": "Targeted primary-passage rechecks from reopened pages; initial receipt preserves the complete earlier readings."
+    },
+    {
+      "page": 43,
+      "reference": "turn836221302view0",
+      "scope": "GFF supplied Creator referent and the True Guru rescuing the first-person speaker.",
+      "url": "https://www.gurugranthdarpan.net/0043.html",
+      "inspectedAt": "2026-11-29T21:36:05.000Z",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "method": "Targeted primary-passage rechecks from reopened pages; initial receipt preserves the complete earlier readings."
+    }
+  ],
+  "findings": [
+    {
+      "id": "M1",
+      "disposition": "ACCEPTED",
+      "pages": [
+        39
+      ],
+      "reason": "N1W English now locates the preceding author-count note on the same webpage, matching the source, Punjabi and reading note."
+    },
+    {
+      "id": "M2",
+      "disposition": "ACCEPTED",
+      "pages": [
+        41
+      ],
+      "reason": "Corrected the omitted Punjabi nasal mark in 73L stanza 4 Simple to ਚੋਂਦਾ. The initial spelling is retained only inside immutable historical input and exact before/after evidence. Qualified Punjabi review remains required."
+    },
+    {
+      "id": "P1",
+      "disposition": "ACCEPTED",
+      "pages": [
+        41
+      ],
+      "reason": "0CJ Simple English now says the Guru unites the speaker with the Lord already dwelling near."
+    },
+    {
+      "id": "P2",
+      "disposition": "ACCEPTED",
+      "pages": [
+        41
+      ],
+      "reason": "BD5 Deep now distinguishes Darpan’s inward-heart referent for the music from the Lord’s door/court in the surrounding uses of ਦਰਿ."
+    },
+    {
+      "id": "P3",
+      "disposition": "ACCEPTED",
+      "pages": [
+        41
+      ],
+      "reason": "73L Simple uses the unfortunate soul-bride in the singular; Detailed explicitly attributes that referent to Darpan."
+    },
+    {
+      "id": "P4",
+      "disposition": "BOUNDED_AMENDMENT_NO_GLOBAL_REWRITE",
+      "pages": [
+        43
+      ],
+      "reason": "GFF Simple now uses Lord/ਪ੍ਰਭੂ for the printed ਪ੍ਰਭੁ instead of carrying Creator/ਕਰਤਾਰ from the commentary’s supplied parenthesis. Existing explicit Simple attributions remain where removing them would hide an interpretive choice; placement need not be mechanically uniform."
+    },
+    {
+      "id": "P5",
+      "disposition": "ACCEPTED",
+      "pages": [
+        43
+      ],
+      "reason": "Recast GFF Detailed Punjabi to identify the drowning speaker as recipient of rescue without the mismatched ਮੈਂ…ਹੈ construction."
+    },
+    {
+      "id": "S1",
+      "disposition": "ACCEPTED_MINIMAL_STANDARDIZATION",
+      "pages": [],
+      "reason": "Removed the redundant order prefix from N1W and DPP group titles in both languages, matching the other ten. Provider order remains explicit in every manuscript identity block."
+    },
+    {
+      "id": "S2",
+      "disposition": "ACCEPTED_AS_VOICE_CONTINUITY",
+      "pages": [
+        41
+      ],
+      "reason": "Aligned the two Punjabi Simple speaking forms in 73L stanza 1 and 0CJ stanza 2 with the already foregrounded soul-bride voice. No grammatical gender is added to the immutable original."
+    }
+  ],
+  "edits": [
+    {
+      "groupId": "N1W",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/N1W.json",
+      "jsonPointer": "/sections/0/deep/0/text/en",
+      "findings": [
+        "M1"
+      ],
+      "before": "The voice is personal and questioning, unlike a detached description of someone else’s devotion. Its repeated question about means prepares the later rejection of forceful methods. The preceding webpage’s author-count note closes Guru Amar Das’s sequence; this new heading must not inherit the previous speaker attribution. The interpretation of the heart-home follows Sahib Singh’s full commentary on webpage 39.",
+      "after": "The voice is personal and questioning, unlike a detached description of someone else’s devotion. Its repeated question about means prepares the later rejection of forceful methods. The preceding author-count note on the same webpage closes Guru Amar Das’s sequence; this new heading must not inherit the previous speaker attribution. The interpretation of the heart-home follows Sahib Singh’s full commentary on webpage 39."
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/4/simple/0/text/pa",
+      "findings": [
+        "M2"
+      ],
+      "before": "ਪ੍ਰਭੂ ਆਪ ਹੀ ਹਰੀ ਰਸ ਹੈ। ਉਹ ਦਇਆ ਕਰਕੇ ਇਹ ਦਾਤ ਦਿੰਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅੰਮ੍ਰਿਤ ਚੋਦਾ ਹੈ। ਜਦੋਂ ਉਹ ਹਰੀ ਮਨ ਵਿਚ ਵੱਸਦਾ ਹੈ ਤਾਂ ਸਾਰਾ ਤਨ ਮਨ ਹਰਾ ਭਰਾ ਹੁੰਦਾ ਹੈ।",
+      "after": "ਪ੍ਰਭੂ ਆਪ ਹੀ ਹਰੀ ਰਸ ਹੈ। ਉਹ ਦਇਆ ਕਰਕੇ ਇਹ ਦਾਤ ਦਿੰਦਾ ਹੈ; ਗੁਰੂ ਰਾਹੀਂ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅੰਮ੍ਰਿਤ ਚੋਂਦਾ ਹੈ। ਜਦੋਂ ਉਹ ਹਰੀ ਮਨ ਵਿਚ ਵੱਸਦਾ ਹੈ ਤਾਂ ਸਾਰਾ ਤਨ ਮਨ ਹਰਾ ਭਰਾ ਹੁੰਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "0CJ",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/0CJ.json",
+      "jsonPointer": "/sections/2/simple/0/text/en",
+      "findings": [
+        "P1"
+      ],
+      "before": "I would lay aside pride and fall at the perfect True Guru’s feet. The Guru gives honour and encouragement to those without a claim to greatness. I cannot tire of praising the Guru, who brings me near the Lord.",
+      "after": "I would lay aside pride and fall at the perfect True Guru’s feet. The Guru gives honour and encouragement to those without a claim to greatness. I cannot tire of praising the Guru, who unites me with the Lord already dwelling near."
+    },
+    {
+      "groupId": "BD5",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/BD5.json",
+      "jsonPointer": "/sections/3/deep/0/text/en",
+      "findings": [
+        "P2"
+      ],
+      "before": "The verse does not describe an isolated extraordinary sound as a credential. It places the music within a life already occupied by Naam, and then locates honour at the True court. The repeated ਦਰਿ connects access, welcome and renown, making the sustained relation to the Divine the centre of the imagery.",
+      "after": "The verse does not describe an isolated extraordinary sound as a credential. It places the music within a life already occupied by Naam, and then locates honour at the True court. Darpan distinguishes the uses of ਦਰਿ: the music sounds within the devotees’ hearts, while the surrounding references concern access and honour at the Lord’s door. Inward praise and Divine acceptance belong together without making all three locations identical."
+    },
+    {
+      "groupId": "BD5",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/BD5.json",
+      "jsonPointer": "/sections/3/deep/0/text/pa",
+      "findings": [
+        "P2"
+      ],
+      "before": "ਤੁਕ ਕਿਸੇ ਇਕ ਅਨੋਖੀ ਆਵਾਜ਼ ਨੂੰ ਯੋਗਤਾ ਦਾ ਪ੍ਰਮਾਣ ਬਣਾ ਕੇ ਨਹੀਂ ਦਿੰਦੀ। ਧੁਨ ਉਸ ਜੀਵਨ ਅੰਦਰ ਹੈ ਜੋ ਪਹਿਲਾਂ ਹੀ ਨਾਮ ਨਾਲ ਭਰਿਆ ਹੈ, ਅਤੇ ਸੋਭਾ ਸੱਚੇ ਦਰ ਉੱਤੇ ਹੈ। ਦੁਹਰਾਇਆ ਦਰਿ ਪਹੁੰਚ, ਪ੍ਰਵਾਨਗੀ ਅਤੇ ਵਡਿਆਈ ਨੂੰ ਜੋੜਦਾ ਹੈ; ਚਿੱਤਰਾਂ ਦਾ ਕੇਂਦਰ ਪ੍ਰਭੂ ਨਾਲ ਟਿਕਿਆ ਰਿਸ਼ਤਾ ਹੈ।",
+      "after": "ਤੁਕ ਕਿਸੇ ਇਕ ਅਨੋਖੀ ਆਵਾਜ਼ ਨੂੰ ਯੋਗਤਾ ਦਾ ਪ੍ਰਮਾਣ ਬਣਾ ਕੇ ਨਹੀਂ ਦਿੰਦੀ। ਧੁਨ ਉਸ ਜੀਵਨ ਅੰਦਰ ਹੈ ਜੋ ਪਹਿਲਾਂ ਹੀ ਨਾਮ ਨਾਲ ਭਰਿਆ ਹੈ, ਅਤੇ ਸੋਭਾ ਸੱਚੇ ਦਰ ਉੱਤੇ ਹੈ। ਦਰਪਨ ਦਰਿ ਦੇ ਅਰਥ ਵੱਖ ਰੱਖਦਾ ਹੈ: ਧੁਨ ਭਗਤਾਂ ਦੇ ਹਿਰਦਿਆਂ ਅੰਦਰ ਹੈ, ਜਦਕਿ ਆਲੇ ਦੁਆਲੇ ਦੇ ਹਵਾਲੇ ਪ੍ਰਭੂ ਦੇ ਦਰ ਉੱਤੇ ਪਹੁੰਚ ਅਤੇ ਸੋਭਾ ਦੇ ਹਨ। ਅੰਦਰਲੀ ਸਿਫ਼ਤ ਅਤੇ ਪ੍ਰਭੂ ਦੀ ਪ੍ਰਵਾਨਗੀ ਜੁੜਦੀਆਂ ਹਨ, ਪਰ ਤਿੰਨੇ ਥਾਵਾਂ ਇਕੋ ਨਹੀਂ ਬਣਦੀਆਂ।"
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/3/simple/0/text/en",
+      "findings": [
+        "P3"
+      ],
+      "before": "This Divine taste is present throughout the forests, the grasses and everywhere, yet the unfortunate do not savour it. Without the True Guru it is not received; self-directed people remain in distress. They will not bow before the Guru because the calamity of anger lives within them.",
+      "after": "This Divine taste is present throughout the forests, the grasses and everywhere, yet the unfortunate soul-bride does not savour it. Without the True Guru it is not received; self-directed people remain in distress. They will not bow before the Guru because the calamity of anger lives within them."
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/3/simple/0/text/pa",
+      "findings": [
+        "P3"
+      ],
+      "before": "ਇਹ ਹਰੀ ਰਸ ਜੰਗਲਾਂ, ਘਾਹ ਅਤੇ ਹਰ ਥਾਂ ਹੈ, ਪਰ ਭਾਗਹੀਣ ਇਸ ਨੂੰ ਨਹੀਂ ਚੱਖਦੇ। ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਇਹ ਪੱਲੇ ਨਹੀਂ ਪੈਂਦਾ; ਮਨਮੁਖ ਵਿਲਕਦੇ ਰਹਿੰਦੇ ਹਨ। ਉਹ ਗੁਰੂ ਅੱਗੇ ਨਹੀਂ ਨਿਵਦੇ ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਅੰਦਰ ਕ੍ਰੋਧ ਦੀ ਬਲਾ ਵੱਸਦੀ ਹੈ।",
+      "after": "ਇਹ ਹਰੀ ਰਸ ਜੰਗਲਾਂ, ਘਾਹ ਅਤੇ ਹਰ ਥਾਂ ਹੈ, ਪਰ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤਰੀ ਇਸ ਨੂੰ ਨਹੀਂ ਚੱਖਦੀ। ਸਤਿਗੁਰੂ ਤੋਂ ਬਿਨਾ ਇਹ ਪੱਲੇ ਨਹੀਂ ਪੈਂਦਾ; ਮਨਮੁਖ ਵਿਲਕਦੇ ਰਹਿੰਦੇ ਹਨ। ਉਹ ਗੁਰੂ ਅੱਗੇ ਨਹੀਂ ਨਿਵਦੇ ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਅੰਦਰ ਕ੍ਰੋਧ ਦੀ ਬਲਾ ਵੱਸਦੀ ਹੈ।"
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/3/detailed/0/text/en",
+      "findings": [
+        "P3"
+      ],
+      "before": "ਵਣਿ ਤਿਣਿ ਸਭਤੁ spreads the field of Divine presence beyond any private possession. Darpan illustrates its life-giving effect through vegetation refreshed by water. The stanza then names the obstacle precisely: those ruled by their own mind refuse to bow, and ਕ੍ਰੋਧੁ ਬਲਾਇ dwells within. Availability and reception are therefore distinct.",
+      "after": "ਵਣਿ ਤਿਣਿ ਸਭਤੁ spreads the field of Divine presence beyond any private possession. Darpan illustrates its life-giving effect through vegetation refreshed by water. The stanza then names the obstacle precisely: those ruled by their own mind refuse to bow, and ਕ੍ਰੋਧੁ ਬਲਾਇ dwells within. Availability and reception are therefore distinct. Here Darpan takes ਭਾਗਹੀਣ as the unfortunate soul-bride in the singular."
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/3/detailed/0/text/pa",
+      "findings": [
+        "P3"
+      ],
+      "before": "ਵਣਿ ਤਿਣਿ ਸਭਤੁ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਕਿਸੇ ਨਿੱਜੀ ਮਲਕੀਅਤ ਤੋਂ ਪਾਰ ਹਰ ਥਾਂ ਫੈਲਾਉਂਦਾ ਹੈ। ਦਰਪਨ ਪਾਣੀ ਨਾਲ ਹਰੀ ਹੋਈ ਬਨਸਪਤੀ ਰਾਹੀਂ ਇਸ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅਸਰ ਸਮਝਾਉਂਦਾ ਹੈ। ਫਿਰ ਪਦਾ ਰੁਕਾਵਟ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ: ਆਪਣੀ ਮਤਿ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਨਿਵਣ ਤੋਂ ਇਨਕਾਰ ਕਰਦੇ ਹਨ ਅਤੇ ਅੰਦਰ ਕ੍ਰੋਧੁ ਬਲਾਇ ਹੈ। ਇਸ ਲਈ ਰਸ ਦਾ ਹਾਜ਼ਰ ਹੋਣਾ ਅਤੇ ਉਸ ਨੂੰ ਲੈ ਸਕਣਾ ਵੱਖ ਹਨ।",
+      "after": "ਵਣਿ ਤਿਣਿ ਸਭਤੁ ਪ੍ਰਭੂ ਦੀ ਹਾਜ਼ਰੀ ਨੂੰ ਕਿਸੇ ਨਿੱਜੀ ਮਲਕੀਅਤ ਤੋਂ ਪਾਰ ਹਰ ਥਾਂ ਫੈਲਾਉਂਦਾ ਹੈ। ਦਰਪਨ ਪਾਣੀ ਨਾਲ ਹਰੀ ਹੋਈ ਬਨਸਪਤੀ ਰਾਹੀਂ ਇਸ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਅਸਰ ਸਮਝਾਉਂਦਾ ਹੈ। ਫਿਰ ਪਦਾ ਰੁਕਾਵਟ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ: ਆਪਣੀ ਮਤਿ ਪਿੱਛੇ ਤੁਰਨ ਵਾਲੇ ਨਿਵਣ ਤੋਂ ਇਨਕਾਰ ਕਰਦੇ ਹਨ ਅਤੇ ਅੰਦਰ ਕ੍ਰੋਧੁ ਬਲਾਇ ਹੈ। ਇਸ ਲਈ ਰਸ ਦਾ ਹਾਜ਼ਰ ਹੋਣਾ ਅਤੇ ਉਸ ਨੂੰ ਲੈ ਸਕਣਾ ਵੱਖ ਹਨ। ਇੱਥੇ ਦਰਪਨ ਭਾਗਹੀਣ ਨੂੰ ਇਕਵਚਨ ਵਿਚ ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤਰੀ ਕਰਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "GFF",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/GFF.json",
+      "jsonPointer": "/sections/0/simple/0/text/en",
+      "findings": [
+        "P4"
+      ],
+      "before": "Each morning the body is carefully nourished, yet without understanding life’s purpose the person remains unknowing. The Creator is not remembered, and the body will finally be left in the cremation ground. Join your attention to the True Guru now and enjoy enduring spiritual joy.",
+      "after": "Each morning the body is carefully nourished, yet without understanding life’s purpose the person remains unknowing. The Lord is not remembered, and the body will finally be left in the cremation ground. Join your attention to the True Guru now and enjoy enduring spiritual joy."
+    },
+    {
+      "groupId": "GFF",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/GFF.json",
+      "jsonPointer": "/sections/0/simple/0/text/pa",
+      "findings": [
+        "P4"
+      ],
+      "before": "ਹਰ ਸਵੇਰ ਸਰੀਰ ਨੂੰ ਉੱਦਮ ਨਾਲ ਪਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਜੀਵਨ ਦਾ ਮਨੋਰਥ ਸਮਝੇ ਬਿਨਾ ਮਨੁੱਖ ਬੇਸਮਝ ਰਹਿੰਦਾ ਹੈ। ਕਰਤਾਰ ਚੇਤੇ ਨਹੀਂ ਆਉਂਦਾ ਅਤੇ ਸਰੀਰ ਅਖ਼ੀਰ ਮਸਾਣਾਂ ਵਿਚ ਛੱਡਿਆ ਜਾਵੇਗਾ। ਹੁਣ ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜ ਅਤੇ ਸਦਾ ਕਾਇਮ ਆਤਮਕ ਆਨੰਦ ਮਾਣ।",
+      "after": "ਹਰ ਸਵੇਰ ਸਰੀਰ ਨੂੰ ਉੱਦਮ ਨਾਲ ਪਾਲਿਆ ਜਾਂਦਾ ਹੈ, ਪਰ ਜੀਵਨ ਦਾ ਮਨੋਰਥ ਸਮਝੇ ਬਿਨਾ ਮਨੁੱਖ ਬੇਸਮਝ ਰਹਿੰਦਾ ਹੈ। ਪ੍ਰਭੂ ਚੇਤੇ ਨਹੀਂ ਆਉਂਦਾ ਅਤੇ ਸਰੀਰ ਅਖ਼ੀਰ ਮਸਾਣਾਂ ਵਿਚ ਛੱਡਿਆ ਜਾਵੇਗਾ। ਹੁਣ ਸਤਿਗੁਰੂ ਨਾਲ ਚਿੱਤ ਜੋੜ ਅਤੇ ਸਦਾ ਕਾਇਮ ਆਤਮਕ ਆਨੰਦ ਮਾਣ।"
+    },
+    {
+      "groupId": "GFF",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/GFF.json",
+      "jsonPointer": "/sections/4/detailed/0/text/pa",
+      "findings": [
+        "P5"
+      ],
+      "before": "ਦਰਪਨ ਰਖਿ ਅਤੇ ਭਾਲ ਦਾ ਪ੍ਰਸੰਗ ਮਾਇਆ ਦੇ ਪ੍ਰਬਲ ਮੋਹ ਤੋਂ ਬਚਾਅ ਕਰਦਾ ਹੈ। ਚਾਰੇ ਕੁੰਡਾ ਪੂਰੀ ਦੁਨੀਆ ਨੂੰ ਹੋ ਚੁੱਕੀ ਭਾਲ ਵਿਚ ਲੈਂਦਾ ਹੈ। ਸਚੈ ਪਾਤਿਸਾਹਿ ਦਾ ਉਸ ਦਾ ਸਪਸ਼ਟ ਅਰਥ ਬਚਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ। ਪਾਤਿਸਾਹਿ ਦੱਸਦਾ ਹੈ ਕਿ ਕੰਮ ਕੌਣ ਕਰਦਾ ਹੈ; ਡੁੱਬਦਾ ਮੈਂ ਉਸ ਕੰਮ ਨੂੰ ਪਾਉਣ ਵਾਲਾ ਜੀਵ ਹੈ।",
+      "after": "ਦਰਪਨ ਰਖਿ ਅਤੇ ਭਾਲ ਦਾ ਪ੍ਰਸੰਗ ਮਾਇਆ ਦੇ ਪ੍ਰਬਲ ਮੋਹ ਤੋਂ ਬਚਾਅ ਕਰਦਾ ਹੈ। ਚਾਰੇ ਕੁੰਡਾ ਪੂਰੀ ਦੁਨੀਆ ਨੂੰ ਹੋ ਚੁੱਕੀ ਭਾਲ ਵਿਚ ਲੈਂਦਾ ਹੈ। ਸਚੈ ਪਾਤਿਸਾਹਿ ਦਾ ਉਸ ਦਾ ਸਪਸ਼ਟ ਅਰਥ ਬਚਾਉਣ ਵਾਲਾ ਸਤਿਗੁਰੂ ਹੈ। ਪਾਤਿਸਾਹਿ ਦੱਸਦਾ ਹੈ ਕਿ ਬਚਾਉਣ ਵਾਲਾ ਕੌਣ ਹੈ; ਬੋਲਣ ਵਾਲਾ ਡੁੱਬਦਾ ਜੀਵ ਉਸ ਬਚਾਅ ਨੂੰ ਪਾਉਂਦਾ ਹੈ।"
+    },
+    {
+      "groupId": "N1W",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/N1W.json",
+      "jsonPointer": "/title/en",
+      "findings": [
+        "S1"
+      ],
+      "before": "Siree Raag 65 — Longing that becomes a prayer for all",
+      "after": "Longing that becomes a prayer for all"
+    },
+    {
+      "groupId": "N1W",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/N1W.json",
+      "jsonPointer": "/title/pa",
+      "findings": [
+        "S1"
+      ],
+      "before": "ਸਿਰੀਰਾਗੁ ੬੫ — ਸਭਨਾਂ ਲਈ ਅਰਦਾਸ ਬਣਦੀ ਤਾਂਘ",
+      "after": "ਸਭਨਾਂ ਲਈ ਅਰਦਾਸ ਬਣਦੀ ਤਾਂਘ"
+    },
+    {
+      "groupId": "DPP",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/DPP.json",
+      "jsonPointer": "/title/en",
+      "findings": [
+        "S1"
+      ],
+      "before": "Siree Raag 66 — The priceless jewel and the cleansing pool",
+      "after": "The priceless jewel and the cleansing pool"
+    },
+    {
+      "groupId": "DPP",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/DPP.json",
+      "jsonPointer": "/title/pa",
+      "findings": [
+        "S1"
+      ],
+      "before": "ਸਿਰੀਰਾਗੁ ੬੬ — ਅਮੋਲਕ ਰਤਨ ਅਤੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲਾ ਸਰੋਵਰ",
+      "after": "ਅਮੋਲਕ ਰਤਨ ਅਤੇ ਨਿਰਮਲ ਕਰਨ ਵਾਲਾ ਸਰੋਵਰ"
+    },
+    {
+      "groupId": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "jsonPointer": "/sections/0/simple/0/text/pa",
+      "findings": [
+        "S2"
+      ],
+      "before": "ਨਾਮ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਰਸ ਬਹੁਤ ਚੰਗਾ ਹੈ; ਇਹ ਕਿਵੇਂ ਮਿਲੇ ਅਤੇ ਚੱਖਿਆ ਜਾਵੇ? ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਜੀਵ-ਇਸਤਰੀਆਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਪ੍ਰਭੂ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਆ ਮਿਲਿਆ। ਉਹ ਬੇਪਰਵਾਹ ਹਨ ਅਤੇ ਛੇਤੀ ਬੋਲਦੀਆਂ ਨਹੀਂ; ਉਨ੍ਹਾਂ ਦੀ ਮਦਦ ਲੋਚਦਾ ਮੈਂ ਪ੍ਰੇਮ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਪੈਰ ਧੋਵਾਂ।",
+      "after": "ਨਾਮ ਦਾ ਜੀਵਨ ਦੇਣ ਵਾਲਾ ਰਸ ਬਹੁਤ ਚੰਗਾ ਹੈ; ਇਹ ਕਿਵੇਂ ਮਿਲੇ ਅਤੇ ਚੱਖਿਆ ਜਾਵੇ? ਮਿਲਾਪ ਮਾਣਦੀਆਂ ਜੀਵ-ਇਸਤਰੀਆਂ ਨੂੰ ਪੁੱਛੋ ਕਿ ਪ੍ਰਭੂ ਉਨ੍ਹਾਂ ਨੂੰ ਕਿਵੇਂ ਆ ਮਿਲਿਆ। ਉਹ ਬੇਪਰਵਾਹ ਹਨ ਅਤੇ ਛੇਤੀ ਬੋਲਦੀਆਂ ਨਹੀਂ; ਉਨ੍ਹਾਂ ਦੀ ਮਦਦ ਲੋਚਦੀ ਮੈਂ ਪ੍ਰੇਮ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਪੈਰ ਧੋਵਾਂ।"
+    },
+    {
+      "groupId": "0CJ",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/0CJ.json",
+      "jsonPointer": "/sections/2/simple/0/text/pa",
+      "findings": [
+        "S2"
+      ],
+      "before": "ਮੈਂ ਮਾਣ ਛੱਡ ਕੇ ਪੂਰੇ ਸਤਿਗੁਰੂ ਦੇ ਚਰਨਾਂ ਉੱਤੇ ਢਹਿ ਪਵਾਂ। ਗੁਰੂ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਾਬਾਸ਼ ਦਿੰਦਾ ਹੈ। ਮੈਂ ਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਰਦਾ ਨਹੀਂ ਰੱਜਦਾ, ਜੋ ਮੈਨੂੰ ਨੇੜੇ ਵੱਸਦੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ।",
+      "after": "ਮੈਂ ਮਾਣ ਛੱਡ ਕੇ ਪੂਰੇ ਸਤਿਗੁਰੂ ਦੇ ਚਰਨਾਂ ਉੱਤੇ ਢਹਿ ਪਵਾਂ। ਗੁਰੂ ਨਿਮਾਣਿਆਂ ਦਾ ਮਾਣ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਾਬਾਸ਼ ਦਿੰਦਾ ਹੈ। ਮੈਂ ਗੁਰੂ ਦੀ ਸਿਫ਼ਤ ਕਰਦੀ ਨਹੀਂ ਰੱਜਦੀ, ਜੋ ਮੈਨੂੰ ਨੇੜੇ ਵੱਸਦੇ ਪ੍ਰਭੂ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ।"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "N1W",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/N1W.json",
+      "beforeSha256": "2a3cd693fb21e37387187b57a800353706f7fce206a99c81f1eb87a1a3b1cf47",
+      "afterSha256": "66e2ae3c7305bc6988199310ef8e27881fe1acc1434aec2a0b8f0ae3d72625be",
+      "afterBytes": 28948,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "N1W",
+          "unitSha256": "90fc84157ebf944f10e12c2eac5df7dd924f959e597389b7ebc45a9bb313ee60"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "aed50f1ce2e68bfb2f6addfd1e38186dce345607ff807f53254e93bc5a640fd5",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "DPP",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/DPP.json",
+      "beforeSha256": "b361a0a8dbda1b79a9d054c14e070504b7fa2efb02b5fd5fcd00349461a74ad5",
+      "afterSha256": "f7fba930d288c99ce6bd36419b694e6db8ce8b9bba6c3ed4ecaaed37e9ad80c8",
+      "afterBytes": 29177,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "DPP",
+          "unitSha256": "d539a648f1934500379cc5e74dc2d1d02a3625fae917b62d22ec22658b12d771"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "4e3939a1f48d2095ff28b845604540623d8cbb699bdb575fbabc8d950f6bd500",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "8WE",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/8WE.json",
+      "beforeSha256": "a828698603626e55c4172ff15e62193fb4fc40fffe8b17794d12e7ce0de2ed1b",
+      "afterSha256": "a828698603626e55c4172ff15e62193fb4fc40fffe8b17794d12e7ce0de2ed1b",
+      "afterBytes": 28054,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "8WE",
+          "unitSha256": "0215e54eddc6f614e971721feb2f67562688252ecb2c5adbba22ef73e9c93979"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "11bcddf9a1da1462e5fd1485ed744fa4511fbb6f95bcceb4756f5064a6363345",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "0CJ",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/0CJ.json",
+      "beforeSha256": "c4a9df6f553c060ef0bf4fc7e9ba0a1c161fde1f96835d8a65ef89a808ea0570",
+      "afterSha256": "162a998b21ee3533379dcc73362350d677b2bd09e02654b121998a2f28a28a64",
+      "afterBytes": 27999,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "0CJ",
+          "unitSha256": "80a0e6b0798279a028d2dffdbfd2ea060bc7c396cfdebc96214b914c4effbcf4"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "b1b082c8d6724dcbbd7ac4ec34bfe6b7c1d835565a9d000511644a3ab3fc732f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "73L",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/73L.json",
+      "beforeSha256": "cbc61f7858c8b16eab7accb8323ba207838a794d4c7324f488d8a7bdee9d2578",
+      "afterSha256": "7f5b6a37822d173fdfcead2189088d708d55b06f043cba987623e3c39eb3e052",
+      "afterBytes": 29047,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "73L",
+          "unitSha256": "fc245e802c29b17d15da76db84218bd33a331968c7c45791fa290cb03926cf8d"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "b1a40e35faea8d416a8c9619e5f5e1cf76986adc77534a0592f66ba4cfe01712",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "BD5",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/BD5.json",
+      "beforeSha256": "ce9f522250b42ba8c1fa7aeb00ca7b22df4f1288549499b5a1f78d2ce3f9ec4c",
+      "afterSha256": "6bbc7d54fe17789a220b0dd8572d7f9f291f2a9eae47320ad6a4c74b18e7ca1c",
+      "afterBytes": 28478,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "BD5",
+          "unitSha256": "aef326cdff1e191d8d7a09e68fb7302d69766872c0937498b7bcb00c3870f1be"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "d27e5e8406175149db7c25539a24297c3d0cbacff21577b8efb6e71bcdb05d9f",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "2GS",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/2GS.json",
+      "beforeSha256": "e7cccb4237ab638b7b92c31c69eff3cf972c7f2a494cf1f0d8f6a2c5ccbff4c8",
+      "afterSha256": "e7cccb4237ab638b7b92c31c69eff3cf972c7f2a494cf1f0d8f6a2c5ccbff4c8",
+      "afterBytes": 31721,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "2GS",
+          "unitSha256": "9635d724162711f7bd29766394eae82feb80c5daa21d92a9a3e7b194c34caf04"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "c28549a20ca48d33987ead8ad056d86b3e90c081b170bc8cbdf9fb2363057946",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "Y54",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/Y54.json",
+      "beforeSha256": "5baaecd32423bc458d937a17b223e9061b1efe560228fe961140b338a01dab96",
+      "afterSha256": "5baaecd32423bc458d937a17b223e9061b1efe560228fe961140b338a01dab96",
+      "afterBytes": 26432,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "Y54",
+          "unitSha256": "7b5652f71af954a1800a55bb55bec3c1b9b5a13e26869c42152265cf302f787a"
+        },
+        "sections": 5,
+        "sourceRows": 11,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "f2730f1486531a4dc6f7d1afd4217387f9e712b81b07cea89420622e99c2e7dc",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "GFF",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/GFF.json",
+      "beforeSha256": "a0f596d851fe614549ed5a252fd64c30368eb2ab9eedfece2a9d1fa6d8df4f4a",
+      "afterSha256": "afeafc5211e02f31e4b985e5f39164c46f663728780e11c114c691d0dbe4be40",
+      "afterBytes": 27610,
+      "changed": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "GFF",
+          "unitSha256": "9d571f277fe90cb846833c115391450677196b983ddea090bd208376b509785f"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "771278cfb83f1c6684e4fca591f98a0bf33150354046d1e9719889bbc919a21c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "AMT",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/AMT.json",
+      "beforeSha256": "cf1d5818ac8e44af1b6090152815dcba43c9a3a48c244a961704be2ec2ecac15",
+      "afterSha256": "cf1d5818ac8e44af1b6090152815dcba43c9a3a48c244a961704be2ec2ecac15",
+      "afterBytes": 28820,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "AMT",
+          "unitSha256": "2007b5341a6764c64a211a110cdc7b6bd62038aac3a5320adcfa01b959829f82"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "0b2dd60db88fd583958857a7414ad7f0bf54da22f5570320b719b45f990b256c",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "X5N",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/X5N.json",
+      "beforeSha256": "c3fb689d3658d679a0bd29f7455345d50d789cec5733551a71c2601c9d8c463c",
+      "afterSha256": "c3fb689d3658d679a0bd29f7455345d50d789cec5733551a71c2601c9d8c463c",
+      "afterBytes": 30612,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "X5N",
+          "unitSha256": "048f83ae08bb5099ce5741e05ec1ba4c3bdcc35fe06c8ac6a37ea97cb957f995"
+        },
+        "sections": 5,
+        "sourceRows": 19,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "10d4b7565db9f67463f61910e687ffc08e29ae7a4472a1a1e06c3980842529a7",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "HYC",
+      "path": "evidence/full-granth/authoring/wave-20261129-02/drafts/sggs/HYC.json",
+      "beforeSha256": "c58d24b2d56daf3c8d5439613fa5525a701d52b0524be2279d5cc820a398c96b",
+      "afterSha256": "c58d24b2d56daf3c8d5439613fa5525a701d52b0524be2279d5cc820a398c96b",
+      "afterBytes": 28646,
+      "changed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "sggs",
+          "editionId": "shabados-5.0.0-next.0-SGGS-SSA2",
+          "manifestSha256": "04da157b5e7ba85ce0fe35aae983baba3284bc75990be374e556ab3c52da5def",
+          "unitId": "HYC",
+          "unitSha256": "999fd810a8f3ca875689b0e1212d8e168f36e5e846a34cb7fafd79b70157f806"
+        },
+        "sections": 5,
+        "sourceRows": 15,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "c796b9fc340f952d45f3a1bcb3c72eef31541464ca28532d0266a9bacdb636ce",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "manuscript": {
+    "path": "evidence/full-granth/authoring/wave-20261129-02/review/sggs-sireeraag-65-76.md",
+    "beforeSha256": "28068b03d500a86c95665a74fd7307d92f632b93cc712f4ba612db82b9b70061",
+    "afterSha256": "50fe34fa93c0ee33267102e9800991591c83b73f4e42c94efcf77bb6febae6c8",
+    "afterBytes": 266570,
+    "exactlyOneFinalNewline": true
+  },
+  "checks": {
+    "allTwelveStrictIntakePass": true,
+    "originalIdentitySourcesRightsAndReviewUnchanged": true,
+    "allCanonicalEnglishPunjabiTeachingNotesAndReflectionsPresent": true,
+    "checkedStrings": 474
+  },
+  "status": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING",
+    "rights": "PENDING",
+    "publicationAllowed": false,
+    "newAdmissions": 0
+  },
+  "limitations": [
+    "No qualified Gurbani, Punjabi or rights review is claimed.",
+    "Initial source timestamps and source identity records remain unchanged; the new source rechecks are separately attributed.",
+    "Historical scripts reproduce the initial submission, not this revision; the revision pack supplies the current hashes."
+  ]
+}

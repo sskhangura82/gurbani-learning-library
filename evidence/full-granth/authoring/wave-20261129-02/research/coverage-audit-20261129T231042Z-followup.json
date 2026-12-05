@@ -1,0 +1,14 @@
+{
+  "schema": "glp.structural-audit-followup.v1",
+  "recordedAt": "2026-11-29T23:13:18.589Z",
+  "initialAudit": "research/coverage-audit-20261129T231042Z.json",
+  "initialFindings": 12,
+  "cause": "The audit parser did not yet read nested group.draft.path and group.draft.sha256 fields in the new Akal161–210 receipt. The receipt already contained the exact raw-file hashes; no canonical content or receipt was changed.",
+  "correction": "Support the nested draft evidence object and distinguish an unparsed evidence hash from a genuine mismatch. Every parsed raw hash is still compared with the actual canonical bytes.",
+  "followupAudit": "research/coverage-audit-20261129T231136Z.json",
+  "followupStatus": "STRUCTURAL_COVERAGE_VERIFIED",
+  "remainingFindings": 0,
+  "historicalAuditPreserved": true,
+  "formalReview": "PENDING",
+  "publicationAllowed": false
+}

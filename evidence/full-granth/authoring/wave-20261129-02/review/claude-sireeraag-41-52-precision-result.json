@@ -1,0 +1,110 @@
+{
+  "duration_api_ms": 387667,
+  "stop_reason": "end_turn",
+  "session_id": "73f3be64-4cb3-45a6-a72a-b3b1418a2886",
+  "total_cost_usd": 5.1271325,
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 302516,
+    "cache_read_input_tokens": 2867491,
+    "output_tokens": 26648,
+    "output_tokens_details": {
+      "thinking_tokens": 16881
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 302516,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 9874,
+        "cache_read_input_tokens": 295030,
+        "cache_creation_input_tokens": 11774,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 11774
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-haiku-4-5-20251001": {
+      "inputTokens": 1702,
+      "outputTokens": 21,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.001807,
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "thinkingTokens": 0,
+      "canonicalModel": "claude-haiku-4-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-opus-5": {
+      "inputTokens": 44,
+      "outputTokens": 26648,
+      "cacheReadInputTokens": 2867491,
+      "cacheCreationInputTokens": 302516,
+      "webSearchRequests": 0,
+      "costUSD": 5.1253255,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 16881,
+      "canonicalModel": "claude-opus-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "is_error": false,
+  "num_turns": 23,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "I've completed the recheck. Full read of all inputs, all twelve edits, the complete current manuscript, and the exact Darpan pages.\n\n# MODEL EDITORIAL RECHECK ONLY — Siree Raag 41–52, revision 2\n\nRead-only. Nothing edited, approved, imported, merged or published. Independent editorial, qualified Gurbani, qualified Punjabi and rights review all remain **PENDING**; `publicationAllowed: false`.\n\n## 1. Actual coverage\n\n**Review inputs, read completely:** `claude-sireeraag-41-52-focused-findings.md` (116 lines); `sggs-sireeraag-41-52-recheck-2.md` (12 lines); `sggs-sireeraag-41-52-author-response-2.md` (30 lines); `research/sggs-sireeraag-41-52-revision-2.json` — read end to end in three bounded chunks (1–300, 299–598, 596–771 + final newline): header, preserved/implementation inputs, 3 source rechecks, all 7 finding dispositions, **all 12 edit records with complete before/after text in both languages**, all 12 draft blocks, manifest/checks/limits tail. No truncation, nothing unread.\n\n**Changed strings:** all **12** read before and after and each located in the current manuscript at its stated section/level/language. Per draft: L0F 2 (EN+PA), 7YR 2, RHL 2, GXW 2, 5LB 2 (one Simple EN, one Deep PA), 1E8 1, CQG 1 = 12 across **7** drafts, matching the pack's `changed: true` set (RHL, 1E8, 5LB, GXW, 7YR, CQG, L0F). ZVY, WBF, DDU, 08G, 4NY are recorded unchanged; I read their text and found nothing inconsistent with that, but I cannot independently verify unchangedness without the prior manuscript.\n\n**Current manuscript** `review/sggs-sireeraag-41-52.md` — read **completely**, lines 1–3442 in twelve contiguous bounded chunks to EOF (1–300, 299–598, 598–897, 897–1196, 1196–1495, 1495–1794, 1794–2093, 2093–2392, 2392–2691, 2691–2990, 2990–3239, 3239–3442). No gap, no unread portion. This gave full neighbouring context (Simple/Detailed/Deep, word notes, reading notes) for each edit and allowed a whole-manuscript scan for the ਬੁਲਾਰੇ residue.\n\n**Primary source, complete local extractions, read end to end:** `review-sources/darpan-0029.txt`, `-0030.txt`, `-0031.txt`, `-0033.txt` — every Pad Arth block and every Arth paragraph on each page, not isolated glosses. `-0032.txt` and `-0034.txt` were not needed: no revision-2 edit's locator falls on those pages (7YR's Ang-32 rows are commented on page 31, L0F's Ang-34 row on page 33, both of which I read). No webfetch used.\n\n**Limits.** I have no shell in this session, so I **cannot and do not** recompute SHA-256 or byte counts. The declared manuscript digest `e2b92c5b…8cfae3` / 276176 bytes, the `before/afterSha256` and `draftSha256` values for all twelve drafts, `exactlyOneFinalNewline`, `allTwelveStrictIntakePass` and `checkedStrings: 472` are **author-supplied and unverified by me**. I did not open `drafts/sggs/*.json`, so manuscript↔draft equivalence is the author's claim, not my finding; **no canonical JSON parity is claimed here**. I did not re-verify inspection timestamps. This is a model review, not qualified Gurbani, Punjabi or rights approval.\n\n**Semantic inspection vs engineering verification — kept separate.** Semantically: all 12 edits are source-checkable and I checked them against the exact Darpan passages. As text presence: each \"after\" string appears verbatim at its stated manuscript location, no corresponding \"before\" string survives there, and no pinned original row or stanza marker was altered.\n\n## 2. Immutable rows in the edited sections: unchanged\n\nPinned rows owned by every edited section were compared with Darpan's printed Gurbani: RHL `PKT0` (ਅੰਤਰਿ ਲਾਗਿ ਨ ਤਾਮਸੁ ਮੂਲੇ), `9F7E`, `ANVA`; GXW `373D` (ਗੁਰ ਕੈ ਭਾਣੈ ਜੋ ਚਲੈ ਦੁਖੁ ਨ ਪਾਵੈ ਕੋਇ), `SGQ3`, `1LDU`, `RE7H`; 5LB `WAB8`, `RJKQ` (ਜਤੁ ਸਤੁ ਤਪੁ ਪਵਿਤੁ ਸਰੀਰਾ), `GYAH`, `5AKS`, `KQSV`, `RRAP`; 7YR `F96R`, `VMGG`, `3T8V`; 1E8 `7UC8`, `F2UB`, `J323`; CQG `RQY7`, `VQB5`, `4GQR`; L0F `6QHD`, `F48D`, `6A1G`. All identical in wording, with only the pinned edition's intra-line separators (`;` `.`) differing — edition features, not divergences. No original row was moved toward the commentary; the page-33 prose numbering slips were not imported.\n\n## 3. Disposition of every revision-2 item\n\n| Finding | Author disposition | This recheck | Source grounding |\n|---|---|---|---|\n| **F6.1** L0F st.1 Simple | ACCEPTED | **Resolved** | p.33 Arth: \"(ਜੇਹੜਾ ਮਨੁੱਖ ਗੁਰੂ ਦੀ ਸਰਨ ਨਹੀਂ ਆਉਂਦਾ ਉਹ) ਆਪਣਾ ਮਨੁੱਖਾ ਜਨਮ ਵਿਅਰਥ ਗਵਾ ਜਾਂਦਾ ਹੈ.\" EN now \"a person who does not come to the Guru's refuge wastes human life\" (ms. 3194), PA \"ਜੋ ਮਨੁੱਖ ਗੁਰੂ ਦੀ ਸ਼ਰਨ ਨਹੀਂ ਆਉਂਦਾ ਉਹ ਜੀਵਨ ਵਿਅਰਥ ਗੁਆਉਂਦਾ ਹੈ\" (3197). The stronger \"refusing\" is gone and the EN/PA strength mismatch I raised is gone. Detailed/Deep (3204, 3214) still forbid inventing punishment detail — consistent. |\n| **F6.2** 5LB st.3 Simple EN | ACCEPTED | **Resolved; one wording consequence, §5.1** | p.31 Pad Arth ਜਤੁ = ਵਿਕਾਰਾਂ ਵਲੋਂ ਰੋਕ, ਸਤੁ = ਉੱਚਾ ਆਚਰਨ, **ਤਪੁ = ਸੇਵਾ**. EN now \"That service is itself jat, sat and tap: restraint, upright conduct and service\" (1330). ਤਪੁ is no longer \"devoted practice\"; Darpan's own gloss-set is reproduced, and the p.31 set is still kept apart from CQG's p.33 set (2816: ਕਾਮਵਾਸਨਾ ਵਲੋਂ ਬਚਣ / ਉੱਚਾ ਆਚਰਨ / ਇੰਦ੍ਰਿਆਂ ਨੂੰ ਰੋਕਣ). Detailed still retains the supplied basis wording (1340, 1343). |\n| **F6.3** 7YR st.3 Detailed | ACCEPTED_WITH_GRAMMATICAL_PRECISION | **Resolved — and the author's precision is better than my suggested wording** | Pinned line: ਹਉ ਹਉ ਕਰਤੀ ਜਗੁ ਫਿਰੀ … ਅੰਧੀ ਨਾਮੁ ਨ ਚੇਤਈ ਸਭ ਬਾਧੀ ਜਮਕਾਲਿ. EN now \"the grammatically feminine wording here, including the verb forms ਕਰਤੀ and ਫਿਰੀ\" (1910); ਅੰਧੀ is handled separately as \"the blindness\", so no adjectival form is called a verb. p.31 Arth confirms the humanity-at-large subject (\"(ਲੁਕਾਈ ਆਮ ਤੌਰ ਤੇ) … ਅੰਨ੍ਹੀ ਹੋਈ ਲੁਕਾਈ\") and Pad Arth ਹਉ ਹਉ ਕਰਤੀ = ਮਮਤਾ-ਜਾਲ ਵਿਚ ਫਸੀ ਹੋਈ. The Deep paragraph (1920) still marks the soul-bride continuity as the author's reading and the wider subject as Darpan's. |\n| **F6.4** RHL st.3 + GXW st.3 Simple | ACCEPTED | **Resolved, both languages** | p.29: \"ਉਸ ਦੇ ਅੰਦਰ ਵਿਕਾਰਾਂ ਦੀ ਕਾਲਖ **ਕਦੇ ਭੀ** ਅਸਰ ਨਹੀਂ ਕਰਦੀ\" + pinned ਮੂਲੇ → \"never takes hold\" / \"ਕਦੇ ਵੀ ਪਕੜ ਨਹੀਂ ਪਾਉਂਦੀ\" (190, 193). p.31: \"ਉਹ **ਕਦੇ** ਦੁੱਖ ਨਹੀਂ ਪਾਂਦਾ\" → \"never suffers\" / \"ਕਦੇ ਵੀ ਦੁੱਖ ਨਹੀਂ ਪਾਉਂਦਾ\" (1618, 1621). Subjects and conditions preserved; the labelled interpretive scope-limit survives in GXW Detailed (1628) and its reading note (1450) without contradicting the Simple absolute. |\n| **S4-residue** 1E8, 5LB, CQG Deep PA | CORRECTED_AND_PRIOR_CLAIM_SUPERSEDED | **Resolved; withdrawal is accurate and complete** | All three now read ਬੋਲਣ ਵਾਲੇ (1017, 1401, 2641). Scanning the **entire** manuscript, lines 1–3442, **no ਬੁਲਾਰਾ/ਬੁਲਾਰੇ form remains anywhere**. Each referent is source-grounded first-person: 1E8 st.2 ਲਗਾ/ਚਲਾ (p.30 \"ਮੈਂ ਉਹਨਾਂ ਦੀ ਚਰਨੀਂ ਲੱਗਦਾ ਹਾਂ\"), 5LB st.4 ਹਉ ਬਲਿ ਜਾਉ, CQG st.1 Darpan's supplied \"(ਕਿ ਮੈਂ ਪਰਮਾਤਮਾ ਨੂੰ ਲੱਭ ਲਿਆ ਹੈ)\". My revision-1 verdict \"partially implemented\" is now fully discharged. |\n| **S3-locator** | METADATA_SUPERSEDED | **Resolved; both pages independently verified** | ZVY st.1 = shabad 42, and its added clause is Darpan **p.30**: \"ਜੇਹੜਾ ਕੋਈ ਨਾਮ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ ਗੁਰੂ ਦੀ ਰਾਹੀਂ ਕਰਦਾ ਹੈ\" → ms. 348/351. GXW st.4 = shabad 46, **p.31** (Pad Arth ਸਹਜੇ = ਆਤਮਕ ਅਡੋਲਤਾ ਵਿਚ ਹੀ; Arth \"ਉਹ ਆਤਮਕ ਅਡੋਲਤਾ ਵਿਚ ਟਿਕ ਕੇ ਅੰਮ੍ਰਿਤ ਪੀਂਦਾ ਹੈ\") → ms. 1676. The current response's two-locator record is correct; the historical R1 `page: 30` field is preserved as history, not adopted. My metadata nit is closed. |\n| **M5-qualified** | QUALIFIED_REVIEW_QUESTION_RETAINED | **Correctly retained — not mine to decide** | p.31 prints \"ਗੁਰੂ ਦੀ ਦੱਸੀ ਸੇਵਾ ਹੀ ਜਤ ਸਤ ਤਪ **(ਦਾ ਮੂਲ)** ਹੈ\". Simple reproduces the unbracketed clause; Detailed carries the supplied basis wording. Treating my earlier acceptance as non-authoritative is the right handling. Open for qualified Gurbani review, now sharper — see §5.1. |\n\n**Prior-finding withdrawals, stated explicitly.** My revision-1 §6.3 proposed replacing \"feminine speaking forms\" with \"feminine **verb** forms\". **I withdraw that proposed wording**: ਅੰਧੀ (and arguably ਬਾਧੀ) are not verb forms, so my phrasing would have introduced a grammatical error. The author's narrower formulation is correct. No other prior finding of mine turns out to have been wrong; none required withdrawal on the substance.\n\n## 4. New material errors introduced by these edits\n\n**None.** No source misreading, no inverted agency, no new unattributed claim, no drift from the named local commentary toward a general theological preference, and no change to pinned material. The two Darpan gloss-sets for jat/sat/tap/sanjam remain correctly separated by page.\n\n## 5. Minor precision, kept separate from the above\n\n1. **5LB st.3 Simple EN now reads tautologically.** With ਤਪੁ rendered by Darpan's own gloss, the sentence is \"That service is itself jat, sat and tap: **restraint, upright conduct and service**\" — service identified as service. The edit is faithful to the commentary and discharges my §6.2 point exactly as asked, but my earlier framing did not anticipate this; the circularity is precisely what Darpan's supplied \"(ਦਾ ਮੂਲ)\" removes. This strengthens, rather than settles, the retained M5 question, and I flag it for the qualified reviewer rather than proposing a rewrite. Related: EN Simple now carries the three glosses while PA Simple keeps \"ਇਹ ਸੇਵਾ ਹੀ ਜਤ, ਸਤ ਅਤੇ ਤਪ ਹੈ\" unglossed — defensible, since the terms are native in Punjabi, but it is an EN/PA asymmetry a reviewer may want to level.\n2. **L0F PA spelling.** The new clause uses **ਸ਼ਰਨ** (3197), where Darpan prints ਸਰਨ and the rest of this cohort's own Punjabi prose uses ਸਰਨ (e.g. 1237, 1381, 2953). Single divergent spelling; qualified Punjabi review.\n3. **L0F EN/PA scope of \"life\".** EN \"wastes **human** life\" vs PA \"ਜੀਵਨ ਵਿਅਰਥ ਗੁਆਉਂਦਾ ਹੈ\"; Darpan has ਮਨੁੱਖਾ ਜਨਮ. The F6.1 asymmetry is fixed; this smaller one appeared in its place.\n4. **7YR PA is looser than its EN.** EN \"including the verb forms ਕਰਤੀ and ਫਿਰੀ\" vs PA \"ਕਰਤੀ ਅਤੇ ਫਿਰੀ **ਵਰਗੇ** … ਕਿਰਿਆ-ਰੂਪਾਂ ਵਾਲੀ ਬੋਲੀ\" (1913). PA does not misclassify ਅੰਧੀ, but the open-ended \"ਵਰਗੇ\" is less exact than EN's closed \"including\"; qualified Punjabi review.\n5. **Pre-existing shorthand inside an edited string (not a new error).** 7YR st.3 Detailed's unchanged clause \"the commentary reads the blindness as attachment\" / \"ਟੀਕਾ ਅੰਧੀ ਨੂੰ ਮੋਹ … ਦੱਸਦਾ ਹੈ\" compresses Darpan's \"(ਮਾਇਆ ਦੇ ਮੋਹ ਵਿਚ) ਅੰਨ੍ਹੀ ਹੋਈ ਲੁਕਾਈ\" — blinded *by* attachment. I re-read this string in full this cycle, so I record it; it predates revision 2 and does not require a change.\n\nNo wholesale stylistic rewriting is proposed, and no further edit is demanded by this review.\n\n## 6. Unresolved questions for qualified humans\n\n- **Qualified Gurbani — M5.** Whether Darpan's supplied \"(ਦਾ ਮੂਲ)\" should also appear at Simple (\"is itself the basis of jat, sat and tap\"), given §5.1's tautology. Retained, undecided, correctly not treated as settled by my acceptance.\n- **Qualified Gurbani — GXW st.3.** Darpan's ਕਦੇ is unqualified, now matched at Simple, while the author's scope-limit (\"not as immunity from illness or misfortune\") sits in Detailed and the reading note as the author's framing, not Darpan's statement. Attributed and internally consistent; a qualified reviewer should confirm this is the preferred treatment.\n- **Qualified Punjabi.** ਸ਼ਰਨ/ਸਰਨ (§5.2); the cohort-wide ਬੋਲਣ ਵਾਲਾ/ਵਾਲੇ register now used in all eleven former ਬੁਲਾਰਾ positions; 7YR's \"ਵਰਗੇ\" (§5.4); the 5LB EN/PA gloss asymmetry (§5.1).\n- **Engineering, outside what I verified.** Manuscript SHA-256 and byte count, the twelve draft hashes, final-newline, strict intake, `checkedStrings: 472`, and manuscript↔draft parity — all author-declared; I read only the manuscript.\n\nNo outcome here constitutes qualified scholarship, admission, import, merge, release, human approval or publication permission. All gates remain PENDING; `publicationAllowed: false`.",
+  "ttft_ms": 2048,
+  "type": "result",
+  "duration_ms": 387801,
+  "uuid": "e3085171-f134-49da-9a6c-f6549477a63c",
+  "ttft_stream_ms": 1083,
+  "time_to_request_ms": 148,
+  "first_content_frame_ms": 1083,
+  "queued_turn_count": 0
+}

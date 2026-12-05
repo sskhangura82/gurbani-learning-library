@@ -1,0 +1,492 @@
+{
+  "schema": "gurbani.author-response.v1",
+  "status": "MODEL_AUTHOR_RESPONSE_ONLY",
+  "publicationAllowed": false,
+  "baselineCommit": "6f73c156e5f8cc2b5d5eaa00cb99ac3e77ea9520",
+  "recordedAt": "2026-11-29T19:10:31.000Z",
+  "scope": {
+    "units": 12,
+    "sourceRows": 185,
+    "sections": 50,
+    "changedParagraphs": 17,
+    "semanticChangedParagraphs": 15,
+    "formatOnlyParagraphs": 2,
+    "newWordNotes": 4,
+    "changedExistingWordNotes": 1,
+    "substantiveUnits": 8,
+    "formattingOnlyUnits": 4
+  },
+  "reviewReport": "review/claude-sireeraag-13-24-findings.md",
+  "reviewReportSha256": "a051dc45f08af04702a704259f2484a58d7015896ab29ec7d651bcc27c82fc96",
+  "inspectionScope": "Read the complete Claude report, all affected original rows, all changed teaching paragraphs and notes in both languages, and all twelve source locators for the formatting finding. Targeted source rechecks are itemized below; this is not a new independent full review of every unchanged paragraph.",
+  "sourceChecks": [
+    {
+      "url": "https://www.gurugranthdarpan.net/0019.html",
+      "scope": "Shabad 13 opening verdict/deception, hair-parting gloss and corresponding running meaning; Shabad 16 closing half-line, ਤਾਰਿ and refrain, with the explicit Divine agency in running meaning.",
+      "inspectedAt": "2026-11-29T19:05:59.000Z",
+      "method": "Read the primary commentary text in the existing complete HTML-derived local research transcription; the four official URLs were also reopened in this pass. Web extraction for 21–23 returned an abbreviated shell, so source absence was not inferred from it.",
+      "localResearchFile": "/tmp/sggs-sireeraag-later-research/19.txt",
+      "localTextSha256": "e6c48dcb04ece0e632a653db129426908311beb906b26a924d177ccc25f8cd0f"
+    },
+    {
+      "url": "https://www.gurugranthdarpan.net/0021.html",
+      "scope": "Shabad 18 complete stanza-4 meaning and ਸਿਵ/ਸਕਤੀ/ਰਵਿ ਰਹੇ glosses; Shabad 19 ਸਰਵਰੁ lexical entry; Shabad 20 four-fire gloss and complete closing-stanza meaning.",
+      "inspectedAt": "2026-11-29T19:10:31.000Z",
+      "method": "Read the primary commentary text in the existing complete HTML-derived local research transcription; the four official URLs were also reopened in this pass. Web extraction for 21–23 returned an abbreviated shell, so source absence was not inferred from it.",
+      "localResearchFile": "/tmp/sggs-sireeraag-later-research/21.txt",
+      "localTextSha256": "6272d7ad964d37572f79b682255c23ff74f8a1baac07a1f423c66ffd69487f46"
+    },
+    {
+      "url": "https://www.gurugranthdarpan.net/0022.html",
+      "scope": "Shabad 22 ਧ੍ਰਿਗੁ and ਵੇਸੁ lexical entries plus complete opening-stanza and refrain meaning.",
+      "inspectedAt": "2026-11-29T19:05:59.000Z",
+      "method": "Read the primary commentary text in the existing complete HTML-derived local research transcription; the four official URLs were also reopened in this pass. Web extraction for 21–23 returned an abbreviated shell, so source absence was not inferred from it.",
+      "localResearchFile": "/tmp/sggs-sireeraag-later-research/22.txt",
+      "localTextSha256": "8bac92f4183383cc6e2be8c650632c413692e4c0df47b402c306c4e71bf822f3"
+    },
+    {
+      "url": "https://www.gurugranthdarpan.net/0023.html",
+      "scope": "Shabad 23 complete surrounding false-trade/coin-test/instruction progression, specifically ਅਸਲਾ in the running meaning; Shabad 24 ਪਬਣਿ entry and opening plant image.",
+      "inspectedAt": "2026-11-29T19:05:59.000Z",
+      "method": "Read the primary commentary text in the existing complete HTML-derived local research transcription; the four official URLs were also reopened in this pass. Web extraction for 21–23 returned an abbreviated shell, so source absence was not inferred from it.",
+      "localResearchFile": "/tmp/sggs-sireeraag-later-research/23.txt",
+      "localTextSha256": "7c54f085a8e5df228ae97e557364fdaffe507540bcb14283070af696d8129009"
+    }
+  ],
+  "findings": [
+    {
+      "id": "A1",
+      "severity": "MAJOR",
+      "units": [
+        "NHE"
+      ],
+      "decision": "ACCEPT",
+      "locations": [
+        "passage-1 Simple/Detailed/Deep",
+        "YSFY word notes"
+      ],
+      "response": "Restored both distinct meanings in both languages: ਧ੍ਰਿਗੁ delivers reproach and ਮੁਠੀ means having been deceived or robbed by another attachment. Detailed also makes the following loss of peace, absence of shelter and disgrace of falsehood in the Divine court explicit. Deep retains the existing sentence that this soul-bride image is not a judgment on women’s marital status. Added two source-backed word notes.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0019.html — Shabad 13, opening ਪਦ ਅਰਥ and running ਅਰਥ; YSFY, AF2E, AXGY and KVSA"
+      ]
+    },
+    {
+      "id": "A2",
+      "severity": "MAJOR",
+      "units": [
+        "TBP"
+      ],
+      "decision": "ACCEPT",
+      "locations": [
+        "passage-1 Simple/Detailed/Deep",
+        "JBF5 word note"
+      ],
+      "response": "Made the doubled reproach explicit: first the life, then its garb. Detailed preserves the inner-stain condition, states the need for the True Guru’s teaching for devotion, and connects the refrain’s remedy to the double rebuke. Deep keeps the force of the wording while retaining the contextual distinction from hostility to travel or clothing.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0022.html — Shabad 22, ਧ੍ਰਿਗੁ/ਵੇਸੁ ਪਦ ਅਰਥ and first-stanza/refrain running ਅਰਥ; JBF5, 5YYH, YJJV, D8ZW"
+      ]
+    },
+    {
+      "id": "B1",
+      "severity": "MINOR",
+      "units": [
+        "1Y3"
+      ],
+      "decision": "ACCEPT_WITH_PRECISE_DIVINE_AGENCY",
+      "locations": [
+        "passage-1 Simple/Detailed"
+      ],
+      "response": "Restored the positive half of RQAA in both languages: the True One carries the Guru-oriented across. The running Darpan explanation identifies ਪਰਮਾਤਮਾ as the agent, so the revision avoids turning that agency into an abstract self-powered truth. Detailed also renders the explicit no-crossing/no-peace-without-the-Guru premise of the refrain. The boat is contextualized through remembrance of the True One.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0019.html — Shabad 16 (although pinned rows are on Ang 20), ਤਾਰਿ/ਕਿਉ ਤਰੀਐ glosses and first-stanza/refrain ਅਰਥ; RQAA, N1CJ"
+      ]
+    },
+    {
+      "id": "B2",
+      "severity": "MINOR",
+      "units": [
+        "6JP"
+      ],
+      "decision": "ACCEPT_UNIVERSAL_VIEWPOINT_FRAME",
+      "locations": [
+        "passage-4 Simple/Detailed"
+      ],
+      "response": "Added wherever the speaker looks / ਜਿੱਧਰ ਨਜ਼ਰ ਜਾਂਦੀ ਹੈ in both languages. Kept Sahib Singh’s living-self/maya interpretation. His running explanation describes beings absorbed in the conjunction on every side, and his gloss of ਰਵਿ ਰਹੇ is engrossment; the revision therefore restores the broad frame without silently switching to a different cosmic Shiva/Shakti reading.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0021.html — Shabad 18, ਸਿਵ/ਸਕਤੀ/ਰਵਿ ਰਹੇ glosses and complete stanza-4 running ਅਰਥ; H7P7"
+      ]
+    },
+    {
+      "id": "B3",
+      "severity": "MINOR",
+      "units": [
+        "FVR"
+      ],
+      "decision": "ACCEPT_ATTRIBUTION_PRECISION_QUALIFY_METAL_INFERENCE",
+      "locations": [
+        "passage-3 Detailed/Deep"
+      ],
+      "response": "Named Darpan’s ਅਸਲਾ and retained the severe assessment of the false person’s underlying character. The full source says ਖੋਟੇ ਮਨੁੱਖ ਦਾ ਅਸਲਾ, not an explicit lexical definition of ਅਸਲਾ as coin metal. The revised teaching therefore distinguishes that named source explanation from the lesson’s own metal-versus-surface extension of the surrounding coin image. Deep reads the prior formation-through-false-trade line and the next Shabad-instruction line together, preserving the possibility of correction and the anti-caste guardrail.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0023.html — Shabad 23, complete stanza-2/3/4 running ਅਰਥ; AFKH, SEQX, VM75, KSMS"
+      ]
+    },
+    {
+      "id": "B4",
+      "severity": "MINOR",
+      "units": [
+        "DHQ"
+      ],
+      "decision": "ACCEPT_DISTINGUISH_INFERENCE",
+      "locations": [
+        "wordNotes J5QZ/ਸਰਵਰੁ"
+      ],
+      "response": "Rewrote the word note to distinguish Sahib Singh’s supreme-pool gloss from this lesson’s cleansing-refuge inference. The inference is explicitly tied to the opening mind that does not become wet with Shabad. No change to the original word or the commentary attribution is implied.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0021.html — Shabad 19, ਸਰਵਰੁ ਪਦ ਅਰਥ; FGSV and J5QZ"
+      ]
+    },
+    {
+      "id": "B5",
+      "severity": "MINOR",
+      "units": [
+        "NHE"
+      ],
+      "decision": "ACCEPT",
+      "locations": [
+        "passage-4 Simple/Detailed"
+      ],
+      "response": "Restored the hair-parting in the adornment inventory in both Simple languages. Detailed also includes the concrete materials and the hair-parting before explaining cost, purchase and relational acceptance. ਮਾਂਗ is treated as the placement of vermilion, not an invented separate cosmetic.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0019.html — Shabad 13, ਮਾਂਗ ਪਦ ਅਰਥ and fourth-stanza running ਅਰਥ; 8MTR"
+      ]
+    },
+    {
+      "id": "C1",
+      "severity": "OPTIONAL",
+      "units": [
+        "4U1"
+      ],
+      "decision": "ACCEPT_PARITY",
+      "locations": [
+        "passage-4 Simple EN"
+      ],
+      "response": "Added end craving’s rule to English Simple, matching the existing Punjabi and the source’s contextual explanation of dying to craving. The existing Deep distinction from destruction of life remains.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0021.html — Shabad 20, complete final-stanza ਅਰਥ; 2Z9E"
+      ]
+    },
+    {
+      "id": "C2",
+      "severity": "OPTIONAL",
+      "units": [
+        "2C9"
+      ],
+      "decision": "ACCEPT_PRECISE_PLANT_NOTE",
+      "locations": [
+        "wordNotes WTTY/ਪਬਣਿ"
+      ],
+      "response": "Added a bilingual note naming the water-edge plant chaupatti from Darpan. No modern botanical species identification is invented. The lesson’s visible-leaf image remains connected with passing beauty and vitality.",
+      "sources": [
+        "https://www.gurugranthdarpan.net/0023.html — Shabad 24, ਪਬਣਿ ਪਦ ਅਰਥ and opening running ਅਰਥ; WTTY"
+      ]
+    },
+    {
+      "id": "C3",
+      "severity": "OPTIONAL",
+      "units": [
+        "NHE",
+        "N2F",
+        "JTN",
+        "1Y3",
+        "36H",
+        "6JP",
+        "DHQ",
+        "4U1",
+        "4H1",
+        "TBP",
+        "FVR",
+        "2C9"
+      ],
+      "decision": "CONFIRMED_CANONICAL_FORMATTING_FIXED",
+      "locations": [
+        "2C9 passage-1 Simple EN",
+        "one Darpan source locator in each of 12 groups"
+      ],
+      "response": "Canonical inspection confirmed Ghar2 and Mahala1 were present in the JSON, not merely a review-pack rendering artifact. Corrected Ghar 2 and Mahala 1. Exactly twelve Darpan locator strings contained Mahala1; the twelve original-edition locators did not. The original scripture text and historical inspection timestamps are untouched.",
+      "sources": [
+        "Canonical JSON fields compared to their pre-revision snapshots"
+      ]
+    },
+    {
+      "id": "F1",
+      "severity": "PARENT_REQUESTED_FORMATTING",
+      "units": [
+        "36H"
+      ],
+      "decision": "ACCEPT_FORMATTING_ONLY",
+      "locations": [
+        "/sections/1/detailed/0/text/pa"
+      ],
+      "response": "Removed one trailing U+0020 space at the exact requested path. No wording changed in this paragraph. Recorded separately from semantic teaching revisions.",
+      "sources": [
+        "Before/after literal-string and whitespace comparison"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "unitId": "NHE",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/NHE.json",
+      "baselineFileSha256": "3c1dcf267a286cca65a6991afa4110fde40b7309f60c883f1b8f63b4790ed61d",
+      "beforeFileSha256": "3c1dcf267a286cca65a6991afa4110fde40b7309f60c883f1b8f63b4790ed61d",
+      "afterFileSha256": "976f0b3b1f9130dae6e2482cd29c30510af283f23c716656c4b09216594b3091",
+      "validatorDraftSha256": "409aca098b2828513ba6a88606d69656b65b2fe339dc905f855b7b81d8923f47",
+      "originalUnitSha256": "16ae356d86ba96124ace64abfc7c73eed1abb45733af91596066461bc4dbec2c",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 18,
+      "sections": 4,
+      "changedParagraphs": 5,
+      "semanticChangedParagraphs": 5,
+      "newWordNotes": 2,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "N2F",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/N2F.json",
+      "baselineFileSha256": "a21d68961bba15825fa346e58eefd45865f70d94855a241b6630d63a5bbc3881",
+      "beforeFileSha256": "a21d68961bba15825fa346e58eefd45865f70d94855a241b6630d63a5bbc3881",
+      "afterFileSha256": "68849d21c5819b9a899417c16cf2d834756b2290295aee367ecf809ede51c33c",
+      "validatorDraftSha256": "d1c0946785a519434d8192b86903cc29cf8f8547cf36b7411bdb79abd8833770",
+      "originalUnitSha256": "740277d0be85d193222a49ea535814268c80322d9499a60f5607f7d9bc98d364",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 0,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": false,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "JTN",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/JTN.json",
+      "baselineFileSha256": "31f69b5451fb50591c58c1965b5dc81dede2b8b9b23034f8d1ba5d9560cba671",
+      "beforeFileSha256": "31f69b5451fb50591c58c1965b5dc81dede2b8b9b23034f8d1ba5d9560cba671",
+      "afterFileSha256": "45e7a4aa377cab2ffe8f29ee7a6e0d6205fd9ff3075eb39fab37476d2eb81a87",
+      "validatorDraftSha256": "5abf77c623349d83e594f922de1106ff4b4e9007573670d88b4546ca8862ece0",
+      "originalUnitSha256": "f9a52f07b8be7d4b34234c3e753b9ca15092bd501966b36166582ddc48f4c812",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 0,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": false,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "1Y3",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/1Y3.json",
+      "baselineFileSha256": "c8251e1a37c5a292db68ded768447d32d5c491e027f4436ea34d30d031d3a4fb",
+      "beforeFileSha256": "c8251e1a37c5a292db68ded768447d32d5c491e027f4436ea34d30d031d3a4fb",
+      "afterFileSha256": "78cb6d2c3122ee5a86bb3a3b9b65f2f6656a5f3d4800ed8bacfaed9ebb875f4e",
+      "validatorDraftSha256": "377f670ac418858273cc244f272d226fb369658700a3b57b5e0ead74ef573607",
+      "originalUnitSha256": "52c9946979ed995cb84025052e9844959eaffe0b455f2c595abfd2213f691a81",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 18,
+      "sections": 5,
+      "changedParagraphs": 2,
+      "semanticChangedParagraphs": 2,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "36H",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/36H.json",
+      "baselineFileSha256": "b2409b00665cf314ddb662b28dfb1c664aa3e106ae16cf3da18266332b4f21cf",
+      "beforeFileSha256": "b2409b00665cf314ddb662b28dfb1c664aa3e106ae16cf3da18266332b4f21cf",
+      "afterFileSha256": "19fd923797bb5d11c37995ac8182b54c2d81bb0fdd61f1baeefc0533a9b7afa3",
+      "validatorDraftSha256": "c53b8632adeeb8d578089eb8c00940a0b6f153039b3311d3b29aa2f6038b4345",
+      "originalUnitSha256": "2a5360db7f573660cf4fc77a6f24ce98ddb70ad35ece4a1f97df5d2b96f50fbf",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 1,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": false,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "6JP",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/6JP.json",
+      "baselineFileSha256": "ce9fddb474f34e83a6b58314fbadf399048a94a84d6f72c6c111c7460a5005d5",
+      "beforeFileSha256": "ce9fddb474f34e83a6b58314fbadf399048a94a84d6f72c6c111c7460a5005d5",
+      "afterFileSha256": "493aee77d233a94b83c564535359eef755aee8bc7ae56ae3a03b8702117e8efe",
+      "validatorDraftSha256": "241c505216d86f59feafd94babdaa70e6e09a4e25d83856b359521e7a367bc6c",
+      "originalUnitSha256": "64b6806e9ba583a8bcb1551cd2262e5ec8befc7fc024350e6b7beea29433849b",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 18,
+      "sections": 5,
+      "changedParagraphs": 2,
+      "semanticChangedParagraphs": 2,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "DHQ",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/DHQ.json",
+      "baselineFileSha256": "cf0a2bc8f6b00d54e44b3eb1f6f2b7bf1ff1a7b1de791c9d07305c8ff893a6c4",
+      "beforeFileSha256": "cf0a2bc8f6b00d54e44b3eb1f6f2b7bf1ff1a7b1de791c9d07305c8ff893a6c4",
+      "afterFileSha256": "1736860c4b54a4b34a33cade731951ba00bc68b340402778388836c06a6f3c2a",
+      "validatorDraftSha256": "bf051c0c9735e1d6bdca2a38ea74c723c4ee6a692ac8b953bbe764ca85f6b83f",
+      "originalUnitSha256": "a67fffcf95c4186bdd9419a6d5ebcf868b2cf103e5a80eb6e67ffe93473b2899",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 0,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 1,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "4U1",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/4U1.json",
+      "baselineFileSha256": "f2185321a00fe6eaa11b37cb91cca97af6098dbf41224de3786161c051a61e09",
+      "beforeFileSha256": "f2185321a00fe6eaa11b37cb91cca97af6098dbf41224de3786161c051a61e09",
+      "afterFileSha256": "8593d8b4a226497f656673478079b086da1037dadfad451aceb36dac20e38eb9",
+      "validatorDraftSha256": "9d11846e1a7d8b42a60eacedd17836f0827035d2b57fcd52cd52b7c9575b1206",
+      "originalUnitSha256": "17d1578cb908b58ac52f710cc59549a7461908517edb446241b77261cf7e4923",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 1,
+      "semanticChangedParagraphs": 1,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "4H1",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/4H1.json",
+      "baselineFileSha256": "05e37dc750f114ff4cdba9ca06e49f0835623dec7ef2168f30b2cd7444699ce6",
+      "beforeFileSha256": "05e37dc750f114ff4cdba9ca06e49f0835623dec7ef2168f30b2cd7444699ce6",
+      "afterFileSha256": "485ddcdda8cab2088bb6bed62e124a31c9392bf739b841f2035322a9a07571f1",
+      "validatorDraftSha256": "5b9adcfa89ca920f6ce5ee668830d05cee737e4b05210bdd9a7beda44c6c0a6f",
+      "originalUnitSha256": "bd77a2f01f7278f20e0b9b4949b690e54ba428f6b14320e67ae91367648261a5",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 0,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": false,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "TBP",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/TBP.json",
+      "baselineFileSha256": "2d36f036421342423a9f578b15fd3405ecec079d70f69fad03c5c97e8b2da7a9",
+      "beforeFileSha256": "2d36f036421342423a9f578b15fd3405ecec079d70f69fad03c5c97e8b2da7a9",
+      "afterFileSha256": "70d7d6495f217d98719d980799308074291ece16b942166ed5130bb4c7cc8c59",
+      "validatorDraftSha256": "78798b8d765693b00df8ae95d2e6d10d9096e4f9ff3c69cc53b5b103797057f7",
+      "originalUnitSha256": "5382db169995f439a2cf069522a37ec10cc601422217a1b3b793c7ea8512059e",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 3,
+      "semanticChangedParagraphs": 3,
+      "newWordNotes": 1,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "FVR",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/FVR.json",
+      "baselineFileSha256": "83785828815aa086960b3921bd7b2dc186b98a48ce191017ba9e0ad499fe87cf",
+      "beforeFileSha256": "83785828815aa086960b3921bd7b2dc186b98a48ce191017ba9e0ad499fe87cf",
+      "afterFileSha256": "472d68ff0f737620fb6b7a352f844a7ecaaabc8c10d7a01f6449197bf9daadfc",
+      "validatorDraftSha256": "bfe97bdae68d7d3197debb2199dd349a932414d53618d5d70671b4e531414062",
+      "originalUnitSha256": "7be4263cde30480571652bec2d73a6d7709225234d2cce5ae929245bfc1cef3c",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 15,
+      "sections": 4,
+      "changedParagraphs": 2,
+      "semanticChangedParagraphs": 2,
+      "newWordNotes": 0,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "2C9",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/sggs/2C9.json",
+      "baselineFileSha256": "de87456f43003bd690b9830a5aa853ab74ac1f469a75b6820c0c5b1cd6b0b4a4",
+      "beforeFileSha256": "de87456f43003bd690b9830a5aa853ab74ac1f469a75b6820c0c5b1cd6b0b4a4",
+      "afterFileSha256": "71d5a054d7ffd88d4baa0422d0f8a284cdab207dc098783aa13eead061d6a04b",
+      "validatorDraftSha256": "6e62cabc062d8706b5f681d9c557521eda7e04eeb615c32fdde3e8ae7423fb92",
+      "originalUnitSha256": "c4e66a904feda1028396782f70514b0a4bc98e10982005a1d90fce66c9c1d569",
+      "originalPreserved": true,
+      "controlsPreserved": true,
+      "sourceRows": 11,
+      "sections": 4,
+      "changedParagraphs": 1,
+      "semanticChangedParagraphs": 0,
+      "newWordNotes": 1,
+      "changedExistingWordNotes": 0,
+      "semanticContentChanged": true,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    }
+  ],
+  "protectedArtifacts": {
+    "researchReceipt": "evidence/full-granth/authoring/wave-20261129/research/sggs-sireeraag-13-24.json",
+    "sha256": "accfcf8ac7c85dd673d212360ea47590579291b8a7115e86f0da41ebfb5bd4be",
+    "unchangedFromBaseline": true
+  },
+  "reviewGates": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING",
+    "rights": "unchanged; pending",
+    "runtimeAdmission": false
+  },
+  "limits": [
+    "No original scripture, punctuation, identity, authorship, review or rights fields were changed.",
+    "No qualified scholarly or Punjabi approval is inferred from this author response or structural validation.",
+    "The existing full research receipt and Claude first-pass report were not overwritten. New revision-inspection times are recorded here; historical source-inspection dates remain historical.",
+    "Darpan’s ਅਸਲਾ wording and the lesson’s explanatory metal analogy are explicitly distinguished; no new claim of a dictionary definition is introduced."
+  ],
+  "artifacts": {
+    "manuscript": "review/sggs-sireeraag-13-24.md",
+    "manuscriptSha256": "48231433055d9df6591f4a764ff99abd9733af04f8e97042dab0e6867023e62d",
+    "revisionPack": "review/claude-sireeraag-13-24-revision-pack.txt",
+    "revisionPackSha256": "82b7183ca9a311b0507fd77210d7c19fdac0b5d24317f4bb8f1be26a2ee91d11",
+    "revisionPackBytes": 98976
+  }
+}

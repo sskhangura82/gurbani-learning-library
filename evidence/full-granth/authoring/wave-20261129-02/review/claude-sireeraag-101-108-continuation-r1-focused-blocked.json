@@ -1,0 +1,54 @@
+{
+  "schema": "glp.authoring.focused-review-block.v1",
+  "recordedAt": "2026-11-30T01:32:16.565Z",
+  "cohort": "sggs-sireeraag-101-108",
+  "revision": "CONTINUATION_R1",
+  "status": "BLOCKED_QUOTA",
+  "actualFocusedReviewPerformed": false,
+  "attemptedByThisLane": false,
+  "reason": "Root reported actual Claude CLI weekly-limit HTTP429 from another lane during this session and instructed no retry. No reset date is inferred.",
+  "request": {
+    "path": "review/claude-sireeraag-101-108-continuation-r1-focused-request.txt",
+    "sha256": "880fb06befddfde18d6a5378704cdcc38dd6ff1de60c78f4a86cb6266ff1e768",
+    "bytes": 3753
+  },
+  "inputs": [
+    {
+      "path": "review/sggs-sireeraag-101-108.md",
+      "sha256": "cf48d3264c6707b97e0b5c3b00bc8d8125c60233535d29ed9cb777ae1ee25b5a",
+      "bytes": 309945
+    },
+    {
+      "path": "review/claude-sireeraag-101-108-result.json",
+      "sha256": "16a89d333d88e50a04e78b69126201c626243d7cbd5d61632fd9a7ebabc7656b",
+      "bytes": 25798
+    },
+    {
+      "path": "review/claude-sireeraag-101-108-findings.md",
+      "sha256": "f06ad003948fc06ad7ed6666e97624ed98a0f9f8622dc57524ebaec43317de47",
+      "bytes": 23447
+    },
+    {
+      "path": "review/claude-sireeraag-101-108-continuation-r1-author-response.json",
+      "sha256": "49e55a0e5a684c36a809e12ecdaf7cc8e72b8ec0dceef7c50356092a64d45725",
+      "bytes": 116977
+    },
+    {
+      "path": "review/claude-sireeraag-101-108-continuation-r1-revision-pack.txt",
+      "sha256": "6c82e7bc3929d37a277a32f3db9b42ab8e62c9853b4f659d51c0baf9e7948fc3",
+      "bytes": 91130
+    },
+    {
+      "path": "review/sggs-sireeraag-101-108-continuation-r1-manuscript-parity.json",
+      "sha256": "39e02036d84f01bbb0bf1b739f17c100a0e1b7d75408ba435c93da92e0494269",
+      "bytes": 12709
+    },
+    {
+      "path": "review/sggs-sireeraag-101-108-continuation-r1-validation.json",
+      "sha256": "80a7c0f4388b907fc970cab6bdea30f5a95ecdeaceeea68679202a6d79874da0",
+      "bytes": 12313
+    }
+  ],
+  "formalGates": "PENDING",
+  "publicationAllowed": false
+}

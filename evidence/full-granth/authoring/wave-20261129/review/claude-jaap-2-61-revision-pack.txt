@@ -1,0 +1,1366 @@
+# Jaap Sahib Chhands2–61: complete author-revision recheck pack
+
+Baseline canonical JSON: c04cacbc82a292254ef7b5a68ef874635ab218a6. Current canonical units: QED, GYT, K6W. This pack contains every changed teaching paragraph, word note, source declaration and reflection before and after; identical language text is marked BEFORE = AFTER and printed once. All223 pinned original rows appear once under their unit. Unchanged teaching is omitted. Source identities, original rows and PENDING review flags are unchanged; publicationAllowed=false throughout.
+Author response: review/claude-jaap-2-61-author-response.json | SHA-256 dd59f58d480eacc0db39e59790d18842c28f88994a3e3a6e994748cf15182982
+Original model review: review/claude-jaap-2-61-findings.md | SHA-256 083de198701ac4eb47794b30ebece8a4db35c537aee514ea869e3e9c538370bf; retained unchanged.
+This remains an author amendment awaiting independent recheck and qualified Gurbani/Punjabi review. No approval or runtime admission is granted.
+
+## Read the primary sources directly for the disputed points
+All PDF page numbers below are ONE-BASED file pages; printed page numbers are separately labelled. The Neki English text and key pages were directly readable in this author session, despite the reviewer’s earlier extraction failure. Aaeenaa footnotes must be read alongside its main glosses, especially Allah at38 and creation at61.
+Root-provided Mac review copies: /Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/sahib-singh-jaap.pdf and /Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/neki-jaap.pdf. These correspond to the source URLs and hashes below. Rampur Khera is identified by its exact URL/hash; no unverified local review-copy path is assumed.
+
+## Source inspection register with exact file hashes
+{"source":"sahib-singh","url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","sha256":"1284a06232d35ed25b0a9c2ce4e745fcc81b86dcd256f4099604ccb070a764a3","scope":"Visually inspected PDF pages38–62 inclusive (one-based), printed37–61, covering Chhands2–61; page63 read for next-heading context.","method":"Rendered with PyMuPDF; images inspected directly. This PDF has no text layer.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"neki","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","sha256":"3a6d1f3f3834927ddef9947b449cf8961b6afc76e1357da589afaf055ffe3662","scope":"English text from PDF pages20–38 inclusive (one-based), printed25–43, Chhands2–61; pages30 and38 additionally visually inspected.","method":"Direct downloaded PDF text extraction succeeded for English; visual confirmation of key pages. Legacy-font Gurmukhi not used as scripture.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"sewa-singh","url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","sha256":"961b4fe16a1fa118948449f8544e172c22d4518bf27949e0b4171984798e3ad7","scope":"Visually inspected PDF pages66–77 inclusive (one-based), printed58–69, Chhands16–61 and footnotes.","method":"Rendered with PyMuPDF; original Punjabi page images inspected.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"aaeenaa-2-28","url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","scope":"Complete article text and footnotes; on-page statement names Bhai Veer Singh.","method":"Web retrieval plus directly downloaded HTML text; footnotes retained.","textExtractionSha256":"5f868a7bc1dbf2661e1216289e0c3ffa21f33ab7d72fa896f707cdefd97ce06f","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"aaeenaa-29-43","url":"https://www.sikhtranslations.com/chh-29/","scope":"Complete article text and footnotes, including Allah footnote at38; no explicit Bhai Vir Singh attribution on this article.","method":"Web retrieval plus directly downloaded HTML text; footnotes retained.","textExtractionSha256":"b612ed4a25354338f18acbe4368b8f0e6795b51eeacf62028100e8194c4de932","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"aaeenaa-44-63","url":"https://www.sikhtranslations.com/chh/","scope":"Complete article text and footnotes through61 and following heading; explicit creation footnote at61 and main radiance gloss distinguished.","method":"Web retrieval plus directly downloaded HTML text; footnotes retained.","textExtractionSha256":"cc7857f2c4d2b5b079faf40c17f26db61696fbae124b08fbc6264c6f039aac2f","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-aju","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ","scope":"Mahan Kosh entry: birthless and immovable senses; Jaap citation is attached to immovable.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-adhe","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਧੇ","scope":"Mahan Kosh entry sense2 with Jaap citation: needing no supporting bearer; distinct from the below sense.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-abharan","url":"https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਰਨ","scope":"Mahan Kosh Encyclopedia block, retrieved lines20–21: ornament/adornment, with explicit Jaap citation. Other dictionary blocks are separate.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-amik","url":"https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਮੀਕ","scope":"Mahan Kosh Encyclopedia block, retrieved lines14–15: Arabic-derived depth, with Jaap citation.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-alik","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਲੀਕ","scope":"Mahan Kosh entry, retrieved lines40–42: markless sense carries Jaap citation; falsehood and worthiness are separately listed senses.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-asambh","url":"https://punjabipedia.org/topic.aspx?txt=ਅਸੰਭ","scope":"Named Mahan Kosh section, retrieved lines21–27: sense2, ungenerated/birthless, explicitly cites Jaap; everyday impossibility is a separate sense.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+{"source":"mk-achhut","url":"https://punjabipedia.org/topic.aspx?txt=ਅਛੂਤ","scope":"Named Mahan Kosh section, retrieved lines41–48: the Jaap citation belongs to freedom from touch; birth-based untouchability is expressly rejected. Other entries on this page are separate.","method":"Read attributed Mahan Kosh block; other dictionaries on the page kept separate.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+## Finding decisions and precise evidence locators
+
+### B1 | ACCEPTED | QED, GYT, K6W
+The assembler omitted interpretive cautions and source alternatives from the project-owned closeTextNotes. Replaced dangling note references with named alternatives inline in both languages, and added source-linked bilingual word notes at the most contested terms. Canonical originals and paragraph row coverage remain unchanged.
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhands9,13–19,21,23–27 with footnotes","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhands29,31–34,38–40 with footnotes","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhands44,46–49,53–56,60–61 with footnotes","inspectedAt":"2026-11-29T18:40:38.000Z"}
+projectEvidence: "nitnem/learning/course.complete.json closeTextNotes and meta.references; research/assemble-jaap.mjs omitted interpretiveCaution from the canonical wordNotes array."
+
+### M2 | PARTIALLY_ACCEPTED | GYT, K6W
+Accepted the need to name the actual supporting witness and expose alternatives. Rejected the inference that a reading absent from one mediated source is the author’s invention, and rejected unverified majority/minority rankings. Primary source checks support the selected nourishment, destruction and love readings.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF51/printed50 Chhand34 nourishment; PDF54/printed53 Chhand44 unfathomable; PDF55–57/printed54–56 Chhands46/49 destruction; PDF59/printed58 Chhand55 love","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF71/printed63 Chhand34; PDF73/printed65 Chhands44/46; PDF74/printed66 Chhand49; PDF76/printed68 Chhand55","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF30/printed35 Chhand34 self-supporting; PDF33–34/printed38–39 Chhands44/46/49; PDF36/printed41 Chhand55 bliss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhand34 main ornament gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand44 mystery/secrets/difference gloss; Chhands46/49 churning; Chhand55 bliss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+subfindings: [{"chhand":34,"decision":"Named Sahib Singh/Sewa Singh nourishment; named Mahan Kosh/Aaeenaa adornment. Nourishment is not an invented author-only reading."},{"chhand":44,"decision":"Retained the difference-free/undivided option as a selection within Aaeenaa’s listed glosses; named secrecy, Sahib Singh unfathomability and Neki unconcealed alternatives. No prevalence rank asserted."},{"chhands":[46,49],"decision":"Named primary destruction witnesses and Aaeenaa churning in both languages."},{"chhand":55,"decision":"Named Sahib Singh/Sewa Singh love and Neki/Aaeenaa bliss without ranking them by one source’s ordering."}]
+
+### M3 | ACCEPTED_WITH_SOURCE_ACCESS_CORRECTIONS | QED, GYT, K6W
+Removed unsupported explicit Bhai Vir Singh attribution from the29–43 and44–63 article labels; retained the explicit attribution on2–28. Added directly inspected primary Punjabi commentaries, a GYT Neki declaration, and seven attributed Mahan Kosh entries. Replaced unnamed dictionary/tradition claims with precise named sources. Plural comparisons now have multiple actual witnesses; the reviewer’s inability to access Neki does not negate the author’s direct reading.
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Opening explanation and closing footnote both name Bhai Veer Singh","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Entire article including footer: no explicit underlying Bhai Vir Singh attribution","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Entire article including footer: no explicit underlying Bhai Vir Singh attribution","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF20–38/printed25–43; English extraction plus visual confirmation at PDF30 and38","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਰਨ","locator":"Mahan Kosh block with explicit Jaap citation","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://punjabipedia.org/topic.aspx?txt=ਅਛੂਤ","locator":"Mahan Kosh block, lines41–48","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### M4 | ACCEPTED_WITH_CONTEXTUAL_COMPARISON | K6W
+Reworded the English merged-row explanation to present the ending of affliction and its limited sovereignty, while retaining the second cleansing clause. Both languages now explain the relation to ਕਾਲ ਕਾਲੇ as a contextual comparison, not a universal grammatical rule. Named the source interpretations and avoided the proposed absolute-sounding promise that every disease must disappear.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF59–60/printed58–59, Chhand56 pad-arth and arth, explicit comparison with ਕਾਲ ਕਾਲੇ","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF76/printed68, Chhand56 and bottom disease-power footnote","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF37/printed42, Chhand56","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand56 main gloss and note on loving speech/obstacles","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### M5 | PARTIALLY_ACCEPTED | QED, GYT, K6W
+Accepted bilingual disclosure parity and revised all named focus passages. Added English guards already present in Punjabi, and supplied corresponding named alternatives in both languages. Rejected the reviewer’s assertion that the old Punjabi Chhand27 text reported an attested ਸੁਖੰ variant: it was a conditional warning against misreading. Fresh witnesses retain ਸੋਖੰ; no unverified variant has been introduced.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF41–49/printed40–48, Chhands9–28; PDF50–53/printed49–52,29–40; PDF55–59/printed54–58,46–55","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF66–77/printed58–69, directly inspected Punjabi clauses and footnotes","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF22–38/printed27–43, relevant English comparisons","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhands9,16–19,23,27; distinguish main text and footnotes","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhands46/47/51/54 comparisons","inspectedAt":"2026-11-29T18:40:38.000Z"}
+coverage: [9,10,16,17,18,19,20,21,23,24,27,29,32,33,39,46,47,51,54,56]
+
+### M6 | PARTIALLY_ACCEPTED | K6W
+Accepted the need to expose all distinct readings. Rejected the diagnosis that creation has no disclosed external witness: Rampur Khera explicitly gives creation and Aaeenaa’s footnote explicitly explains giving birth to all. Added Aaeenaa’s main radiance gloss alongside its creation footnote and Sahib Singh/Neki conquest. Preserved the chosen creation interpretation and the indwelling clause.
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF77/printed69, Chhand61 second row; explicit creation of the whole universe","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand61 main radiance gloss AND footnote2 explaining Oupraajanaa as giving birth/creating all","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF62/printed61, Chhand61 pad-arth/arth, conquest of all","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF38/printed43, Chhand61 final two English lines; text and image directly read","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### M7 | PARTIALLY_ACCEPTED | GYT
+Accepted precision about the alternative readings of ਅਜਾਹ and attainment-related alternatives for ਅਲਾਹ. Rejected the reviewer’s claim that Aaeenaa does not identify the name Allah: its Chhand38 footnote explicitly identifies the Muslim Divine name. Main Paramatma wording and the footnote are compatible within that presentation; no communal ranking is inferred.
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhand38 main gloss and footnotes2–3; retrieved lines76–80, Allah name explicit at79","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF31/printed36, Chhand38 name Allah and lack of fixed location","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF52/printed51, Chhand38 attainment/being found and location-related discussion","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF71/printed63, Chhand38 with location footnote","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### M8 | ACCEPTED | QED
+Made the drying/absorbing image explicit in English Detailed and both Deep languages, distinguishing the ਸੋਖੰ/ਪੋਖੰ pair from creation/removal. Named Sahib Singh/Neki drying and Aaeenaa taking away. Preserved exact ਸੋਖੰ and did not add the reviewer’s unverified second spelling.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF49/printed48, Chhand27 ਸੋਖੰ pad-arth and arth","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF28/printed33, Chhand27","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhand27 first-row taking-away gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF69/printed61, Chhand27 exact source word and absorption/nourishment gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### M9 | PARTIALLY_ACCEPTED | QED, GYT
+Adopted a consistent selected elemental reading for ਅਭੂਤੇ/ਅਭੂ/ਅਭੂਤ at9,12,29,34,40, with a note distinguishing Aaeenaa’s varying explanations. Removed uneven provisional wording. For ਅਨੀਲੇ/ਅਨੀਲ, kept the consistent Aaeenaa colour/purity choice while naming Sahib Singh’s breath/air analysis; the presence of a clear source gloss does not prove lexical unanimity.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF40–41/printed39–40, Chhands7/9; PDF43/printed42 Chhand12; PDF51/printed50 Chhands33/34; PDF53/printed52 Chhand40","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF69/printed61 Chhand29; PDF71/printed63 Chhand34; PDF72/printed64 Chhand40","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhands7/9/12","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhands29/33/34/40","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-1 | ACCEPTED | QED
+Removed revision-history language from Chhands11–12 Deep Study and stated the selected meanings directly. Replaced generic anti-flattening remarks with source-specific progression.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF42–43/printed41–42, Chhands11–12","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF23/printed28, Chhand12 steadiness","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-2 | ACCEPTED | K6W
+Marked sustaining care as an interpretive association of the name Narayan in Simple, Detailed and Deep rather than a separately written clause. Preserved fierce action and all original words.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF59/printed58, Chhand54 name explanation","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand54 Narayan explanatory footnote and fierce-deeds gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-3 | ACCEPTED | K6W
+Explained that ਨੇਕਲੰਕੀ is the pinned spelling and ਨਿਸ਼ਕਲੰਕ is an explanatory expansion. No original normalization performed.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF57/printed56, Chhand50 pad-arth","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-4 | ACCEPTED | K6W
+Aligned Chhand46’s ਅਨੰਗੀ Detailed gloss with bodily limbs, consistent with Chhand49. Kept the separate no-higher-master clause.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF55/printed54 Chhand46; PDF56/printed55 Chhand49","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhands46/49 limblessness","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-5 | ACCEPTED | K6W
+Made all four negations explicit in Punjabi Simple at53, including not being available as another’s enjoyment or possession.
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand53 four epithets","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF58/printed57, Chhand53","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-6 | ACCEPTED | QED, K6W
+Corrected ਸੁਰੀਲੀ in47 Detailed and made ਕਿਰਪਾਲੂ consistent in2 Simple. These are explanatory-prose edits only.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF38–39/printed37–38 Chhand2; PDF55–56/printed54–55 Chhand47","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-7 | ACCEPTED | QED, GYT, K6W
+Moved identified applications about gratitude, steadiness, authority and protective courage to the separate reflection blocks. Removed further overt application prompts in17/49/55 while keeping stanza analysis.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"Relevant pinned stanza sequences; this is editorial placement rather than an added doctrinal assertion.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### minor-8 | ACCEPTED_AS_EDITORIAL_IMPROVEMENT | QED, GYT, K6W
+Varied the revised Deep Study analysis using word order, paired sounds, scope of ਸਰਬ/ਸਮਸਤੀ, direct ਹੈਂ address, changes of salutation and named interpretive contrasts. Untargeted adequate paragraphs were retained rather than rewritten mechanically.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"Chhands2–61 sequence visually read; all original rows remain the controlling text.","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### optional-9 | NOT_ADOPTED_UNVERIFIED_ALTERNATIVE | K6W
+The proposed master-of-the-masterless reading was not added at46 because the inspected sources for this occurrence support no higher master. The report itself treats this as optional and supplies no verified witness. The retained main reading is plainly stated.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF55/printed54, Chhand46 ਅਨਾਥੇ","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Chhand46 no-master gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF33/printed38, Chhand46","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### optional-10 | PARTIALLY_ACCEPTED | QED, GYT
+Replaced vague uncertainty with named affirmative readings: Aaeenaa’s three qualities and Sahib Singh’s dharam/arth/kaam gathered within the One. Did not add the proposed beyond-three reading without an inspected supporting witness; no claim about its distribution is made.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF44/printed43 Chhand14; PDF50–51/printed49–50 Chhand32","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhand14 three-guna gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhand32 three-guna gloss","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### optional-11 | ACCEPTED | QED, GYT
+Named times and worlds in both languages at13 and32. Preserved the source distinction that Neki13 emphasises time whereas Neki32 names worlds; Sewa Singh32 includes both.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF43/printed42 Chhand13; PDF50/printed49 Chhand32","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF23/printed28 Chhand13; PDF30/printed35 Chhand32","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"PDF70/printed62 Chhand32","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhand13 three times","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://www.sikhtranslations.com/chh-29/","locator":"Chhand32 three times","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### optional-12 | PARTIALLY_ACCEPTED | K6W
+Added precise section-boundary context. Aaeenaa and Sahib Singh place ਤੇਰਾ ਜੋਰੁ with Chachari after61; this is not a competing replacement for the shared Bhujang Prayat heading before44. All headings stay pinned.
+Evidence: {"url":"https://www.sikhtranslations.com/chh/","locator":"Heading before44 and separate heading after61","inspectedAt":"2026-11-29T18:40:38.000Z"}
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF54/printed53 heading before44; PDF62/printed61 heading after61","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### optional-13 | ACCEPTED | QED
+Noted the first two ਨਮਸਤ੍ਵੰ forms and following ਨਮਸਤੰ forms in Chhand2 Deep Study, preserving all source spellings.
+Evidence: {"url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"PDF38/printed37, Chhand2; canonical pinned rows A72K/RWVW and following rows","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+### source-neki | AUTHOR_SOURCE_ACCESS_CHECK_COMPLETED | QED, GYT, K6W
+The reviewer’s failed extraction remains an accurate report of its own access attempt. In this amendment the same147-page PDF downloaded successfully, its English text was readable, and key pages were visually corroborated. Retained supported Neki attributions, added precise one-based PDF/printed locators and supplied a directly reviewable source hash; this is author verification, not independent approval.
+Evidence: {"url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"PDF20–38/printed25–43 English text directly read; PDF30/printed35 and PDF38/printed43 visually inspected, including self-support34 and conquest61","inspectedAt":"2026-11-29T18:40:38.000Z"}
+
+## Canonical raw-file hashes
+drafts/dasam/QED.json | pinned original unit 8d876a2b8b7a724854b4ad94dfc8d81ba4fb283c3a2e62efe86e16fd70efb6f5
+BASELINE dbcb9dbccf325454f370c46cc235a9215e68f76d8baec5309a8c26a0feda702c | CURRENT 4aa577ed0b7a6b8b1a9ec6ebfca981d28d1800a4ed0a6e10a3a2c571c447f61d
+drafts/dasam/GYT.json | pinned original unit 11c3644ec62decfcd9ee0e2f15b7f06c247b3f9088ac458b5f9fc3e77938881d
+BASELINE ad593b6e9408e2dfecbc87b8ea6069194dcdf5754fe74bf34b51067e3a832ae8 | CURRENT f575c5a7009833b1ed5ad1e63334d5d18879a537b97ebd1dd3802a92ae9665a2
+drafts/dasam/K6W.json | pinned original unit 623d64ab5fdb7ffff9a70b2db499fbb3d3d6cbd693ad3c24d1bef86bfbebafc5
+BASELINE 5df50ed344baf0df43d658d72987ced4ab86aeaca45a3e7dc5f39fdb74ea23dc | CURRENT 9c8ce9f24ee0a383b7a44fd6f59af5fecea737e5d9418583c8c1ead0e0187b45
+
+## Original rows and complete baseline-to-current changes
+
+## QED — Jaap Sahib · Chhands 2–28
+Current raw-file SHA-256: 4aa577ed0b7a6b8b1a9ec6ebfca981d28d1800a4ed0a6e10a3a2c571c447f61d
+Review: {"independentEditorial":"PENDING","qualifiedGurbani":"PENDING","qualifiedPunjabi":"PENDING"} | publicationAllowed=false
+### Exact pinned original rows
+NNJS | provider page 1 | ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥
+A72K | provider page 1 | ਨਮਸਤ੍ਵੰ ਅਕਾਲੇ ॥
+RWVW | provider page 1 | ਨਮਸਤ੍ਵੰ ਕ੍ਰਿਪਾਲੇ ॥
+VBP8 | provider page 1 | ਨਮਸਤੰ ਅਰੂਪੇ ॥
+8QTE | provider page 1 | ਨਮਸਤੰ ਅਨੂਪੇ ॥੨॥
+6MBC | provider page 1 | ਨਮਸਤੰ ਅਭੇਖੇ ॥
+0WZ1 | provider page 1 | ਨਮਸਤੰ ਅਲੇਖੇ ॥
+A4FJ | provider page 1 | ਨਮਸਤੰ ਅਕਾਏ ॥
+DF49 | provider page 1 | ਨਮਸਤੰ ਅਜਾਏ ॥੩॥
+YRR7 | provider page 2 | ਨਮਸਤੰ ਅਗੰਜੇ ॥
+71SB | provider page 2 | ਨਮਸਤੰ ਅਭੰਜੇ ॥
+TZWU | provider page 2 | ਨਮਸਤੰ ਅਨਾਮੇ ॥
+VHN9 | provider page 2 | ਨਮਸਤੰ ਅਠਾਮੇ ॥੪॥
+9ALS | provider page 2 | ਨਮਸਤੰ ਅਕਰਮੰ ॥
+Y7DK | provider page 2 | ਨਮਸਤੰ ਅਧਰਮੰ ॥
+YG08 | provider page 2 | ਨਮਸਤੰ ਅਨਾਮੰ ॥
+2H9R | provider page 2 | ਨਮਸਤੰ ਅਧਾਮੰ ॥੫॥
+1SD4 | provider page 2 | ਨਮਸਤੰ ਅਜੀਤੇ ॥
+EGZZ | provider page 2 | ਨਮਸਤੰ ਅਭੀਤੇ ॥
+3XVG | provider page 2 | ਨਮਸਤੰ ਅਬਾਹੇ ॥
+BVQJ | provider page 2 | ਨਮਸਤੰ ਅਢਾਹੇ ॥੬॥
+73Q2 | provider page 2 | ਨਮਸਤੰ ਅਨੀਲੇ ॥
+E269 | provider page 2 | ਨਮਸਤੰ ਅਨਾਦੇ ॥
+CXRL | provider page 2 | ਨਮਸਤੰ ਅਛੇਦੇ ॥
+681N | provider page 2 | ਨਮਸਤੰ ਅਗਾਧੇ ॥੭॥
+2H80 | provider page 2 | ਨਮਸਤੰ ਅਗੰਜੇ ॥
+LMST | provider page 2 | ਨਮਸਤੰ ਅਭੰਜੇ ॥
+S619 | provider page 2 | ਨਮਸਤੰ ਉਦਾਰੇ ॥
+0ZPV | provider page 2 | ਨਮਸਤੰ ਅਪਾਰੇ ॥੮॥
+PQBL | provider page 2 | ਨਮਸਤੰ ਸੁ ਏਕੈ ॥
+YY1A | provider page 2 | ਨਮਸਤੰ ਅਨੇਕੈ ॥
+6ZSL | provider page 2 | ਨਮਸਤੰ ਅਭੂਤੇ ॥
+FAN7 | provider page 2 | ਨਮਸਤੰ ਅਜੂਪੇ ॥੯॥
+R0E2 | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਕਰਮੇ ॥
+U9EK | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਭਰਮੇ ॥
+P1RV | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਦੇਸੇ ॥
+LDYA | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਭੇਸੇ ॥੧੦॥
+YEKF | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਨਾਮੇ ॥
+HVHW | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਕਾਮੇ ॥
+53SD | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਧਾਤੇ ॥
+4BXC | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਘਾਤੇ ॥੧੧॥
+03CY | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਧੂਤੇ ॥
+81WN | provider page 2 | ਨਮਸਤੰ ਅਭੂਤੇ ॥
+F2GU | provider page 2 | ਨਮਸਤੰ ਅਲੋਕੇ ॥
+PVZU | provider page 2 | ਨਮਸਤੰ ਅਸੋਕੇ ॥੧੨॥
+HP9N | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਤਾਪੇ ॥
+GY3B | provider page 2 | ਨਮਸਤੰ ਅਥਾਪੇ ॥
+BVQ0 | provider page 2 | ਨਮਸਤੰ ਤ੍ਰਿਮਾਨੇ ॥
+9GN7 | provider page 2 | ਨਮਸਤੰ ਨਿਧਾਨੇ ॥੧੩॥
+6PEQ | provider page 2 | ਨਮਸਤੰ ਅਗਾਹੇ ॥
+D7RC | provider page 2 | ਨਮਸਤੰ ਅਬਾਹੇ ॥
+3VRQ | provider page 2 | ਨਮਸਤੰ ਤ੍ਰਿਬਰਗੇ ॥
+911R | provider page 2 | ਨਮਸਤੰ ਅਸਰਗੇ ॥੧੪॥
+0VL2 | provider page 2 | ਨਮਸਤੰ ਪ੍ਰਭੋਗੇ ॥
+EFMZ | provider page 2 | ਨਮਸਤੰ ਸੁਜੋਗੇ ॥
+PS4E | provider page 2 | ਨਮਸਤੰ ਅਰੰਗੇ ॥
+B1ME | provider page 2 | ਨਮਸਤੰ ਅਭੰਗੇ ॥੧੫॥
+18T7 | provider page 2 | ਨਮਸਤੰ ਅਗੰਮੇ ॥
+03XA | provider page 2 | ਨਮਸਤਸਤੁ ਰੰਮੇ ॥
+0SZ4 | provider page 2 | ਨਮਸਤੰ ਜਲਾਸਰੇ ॥
+E7T8 | provider page 2 | ਨਮਸਤੰ ਨਿਰਾਸਰੇ ॥੧੬॥
+8EV7 | provider page 2 | ਨਮਸਤੰ ਅਜਾਤੇ ॥
+S6QH | provider page 2 | ਨਮਸਤੰ ਅਪਾਤੇ ॥
+YBFD | provider page 2 | ਨਮਸਤੰ ਅਮਜਬੇ ॥
+2NBV | provider page 2 | ਨਮਸਤਸਤੁ ਅਜਬੇ ॥੧੭॥
+DAN2 | provider page 2 | ਅਦੇਸੰ ਅਦੇਸੇ ॥
+KSD5 | provider page 2 | ਨਮਸਤੰ ਅਭੇਸੇ ॥
+U51L | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਧਾਮੇ ॥
+F53X | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਬਾਮੇ ॥੧੮॥
+FRHL | provider page 2 | ਨਮੋ ਸਰਬ ਕਾਲੇ ॥
+DHNS | provider page 2 | ਨਮੋ ਸਰਬ ਦਿਆਲੇ ॥
+A5B7 | provider page 2 | ਨਮੋ ਸਰਬ ਰੂਪੇ ॥
+CGES | provider page 2 | ਨਮੋ ਸਰਬ ਭੂਪੇ ॥੧੯॥
+HDEB | provider page 2 | ਨਮੋ ਸਰਬ ਖਾਪੇ ॥
+GLJ7 | provider page 2 | ਨਮੋ ਸਰਬ ਥਾਪੇ ॥
+LC2H | provider page 2 | ਨਮੋ ਸਰਬ ਕਾਲੇ ॥
+YAR3 | provider page 2 | ਨਮੋ ਸਰਬ ਪਾਲੇ ॥੨੦॥
+W8ZA | provider page 2 | ਨਮਸਤਸਤੁ ਦੇਵੈ ॥
+MRW0 | provider page 2 | ਨਮਸਤੰ ਅਭੇਵੈ ॥
+JWLA | provider page 2 | ਨਮਸਤੰ ਅਜਨਮੇ ॥
+KDCL | provider page 2 | ਨਮਸਤੰ ਸੁਬਨਮੇ ॥੨੧॥
+7YQT | provider page 2 | ਨਮੋ ਸਰਬ ਗਉਨੇ ॥
+KGW7 | provider page 2 | ਨਮੋ ਸਰਬ ਭਉਨੇ ॥
+K6XJ | provider page 2 | ਨਮੋ ਸਰਬ ਰੰਗੇ ॥
+K9CT | provider page 2 | ਨਮੋ ਸਰਬ ਭੰਗੇ ॥੨੨॥
+ZS3Y | provider page 2 | ਨਮੋ ਕਾਲ ਕਾਲੇ ॥
+QRH2 | provider page 2 | ਨਮਸਤਸਤੁ ਦਿਆਲੇ ॥
+65S9 | provider page 2 | ਨਮਸਤੰ ਅਬਰਨੇ ॥
+MUK8 | provider page 2 | ਨਮਸਤੰ ਅਮਰਨੇ ॥੨੩॥
+26ED | provider page 2 | ਨਮਸਤੰ ਜਰਾਰੰ ॥
+EELR | provider page 2 | ਨਮਸਤੰ ਕ੍ਰਿਤਾਰੰ ॥
+R4MB | provider page 2 | ਨਮੋ ਸਰਬ ਧੰਧੇ ॥
+UGJB | provider page 2 | ਨਮੋਸਤ ਅਬੰਧੇ ॥੨੪॥
+LKW0 | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਸਾਕੇ ॥
+9M73 | provider page 2 | ਨਮਸਤੰ ਨ੍ਰਿਬਾਕੇ ॥
+47NL | provider page 2 | ਨਮਸਤੰ ਰਹੀਮੇ ॥
+2FPJ | provider page 2 | ਨਮਸਤੰ ਕਰੀਮੇ ॥੨੫॥
+HAMB | provider page 2 | ਨਮਸਤੰ ਅਨੰਤੇ ॥
+LP04 | provider page 2 | ਨਮਸਤੰ ਮਹੰਤੇ ॥
+8LL4 | provider page 2 | ਨਮਸਤਸਤੁ ਰਾਗੇ ॥
+M7Z1 | provider page 2 | ਨਮਸਤੰ ਸੁਹਾਗੇ ॥੨੬॥
+ZKWY | provider page 3 | ਨਮੋ ਸਰਬ ਸੋਖੰ ॥
+BNLG | provider page 3 | ਨਮੋ ਸਰਬ ਪੋਖੰ ॥
+VPYV | provider page 3 | ਨਮੋ ਸਰਬ ਕਰਤਾ ॥
+1UB0 | provider page 3 | ਨਮੋ ਸਰਬ ਹਰਤਾ ॥੨੭॥
+LYHJ | provider page 3 | ਨਮੋ ਜੋਗ ਜੋਗੇ ॥
+FECX | provider page 3 | ਨਮੋ ਭੋਗ ਭੋਗੇ ॥
+X52Y | provider page 3 | ਨਮੋ ਸਰਬ ਦਿਆਲੇ ॥
+RJQB | provider page 3 | ਨਮੋ ਸਰਬ ਪਾਲੇ ॥੨੮॥
+### Source declarations
+UNCHANGED {"id":"original","kind":"ORIGINAL_EDITION","label":"Sri Dasam Granth · Shabad OS 5.0.0-next.0","url":"https://www.shabados.com/docs/database/sources/","locator":"Source group QED; Page 1, 2, 3","inspection":"PINNED_ORIGINAL_VERIFIED","inspectedAt":null}
+UNCHANGED {"id":"project-jaap-teaching","kind":"COMMENTARY","label":"Project-owned Jaap Sahib teaching, original educational paraphrases; AI draft, human review pending","url":"https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/nitnem/learning/course.complete.json","locator":"unitLessons jaap|jaapNNN and corresponding closeTextNotes; exact prior-source comparison recorded in dasam-jaap.json","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:01:35.000Z"}
+### /sources/2
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: {"id":"aaeenaa-2-28","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation of Bhai Vir Singh, Chhands 2–28","url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhands 2–28; inspected complete article. Consulted for individual lexical alternatives. Page has its own spelling/gloss differences, including ਖ੍ਯਾਲੇ at 28; pinned ਦਿਆਲੇ remains unchanged.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T17:39:14.000Z"}
+AFTER: {"id":"aaeenaa-2-28","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation of Bhai Vir Singh, Chhands 2–28","url":"https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/","locator":"Chhands 2–28; inspected complete article. Consulted for individual lexical alternatives. Page has its own spelling/gloss differences, including ਖ੍ਯਾਲੇ at 28; pinned ਦਿਆਲੇ remains unchanged. Re-read with all footnotes during this amendment. Distinguish main glosses from footnote alternatives; individual comparisons are recorded in review/claude-jaap-2-61-author-response.json.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/3
+Finding keys: M3, source-neki. Exact primary-source locators are in the finding register.
+BEFORE: {"id":"neki-2-28","kind":"COMMENTARY","label":"Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"Printed pp. 25–33 (PDF pages 20–28), Chhands 2–28. English poetic presentation inspected for selected alternatives; damaged legacy-font Gurmukhi extraction was not used as scripture.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T17:39:14.000Z"}
+AFTER: {"id":"neki-2-28","kind":"COMMENTARY","label":"Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"Printed pp.25–33, PDF pages20–28 (one-based), Chhands2–28. English text read directly from the downloaded PDF; Gurmukhi from this witness is not substituted for pinned rows.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/4
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sahib-singh-jaap","kind":"COMMENTARY","label":"Professor Sahib Singh, Sri Jaap Sahib Steek; primary Punjabi commentary, visually inspected","url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"Printed pp.37–48, PDF pages38–49 (one-based), complete Chhands2–28; adjoining continuations read.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/5
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sewa-singh-nitnem","kind":"COMMENTARY","label":"Sant Sewa Singh, Nitnem Saral Steek, Gurdwara Rampur Khera; primary Punjabi commentary","url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"Printed pp.58–61, PDF pages66–69 (one-based), Chhands16–28 and start of29. Commentary and visible footnotes inspected in rendered images.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sections/1/simple/0
+Finding keys: minor-6. Exact primary-source locators are in the finding register.
+Section: chhand-002 | Chhand 2
+Pinned rows BEFORE = AFTER: ["A72K","RWVW","VBP8","8QTE"]
+EN BEFORE = AFTER: The repeated salutations remember the timeless, compassionate, formless and incomparable One.
+BEFORE PA: ਇੱਥੇ ਵਾਰ-ਵਾਰ ਨਮਸਕਾਰ ਕਰਦਿਆਂ ਅਕਾਲ, ਕਿਰਪਾਲ, ਅਰੂਪ ਅਤੇ ਅਨੂਪ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।
+AFTER PA: ਇੱਥੇ ਵਾਰ-ਵਾਰ ਨਮਸਕਾਰ ਕਰਦਿਆਂ ਅਕਾਲ, ਕਿਰਪਾਲੂ, ਅਰੂਪ ਅਤੇ ਅਨੂਪ ਪ੍ਰਭੂ ਨੂੰ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+### /sections/1/deep/0
+Finding keys: optional-13. Exact primary-source locators are in the finding register.
+Section: chhand-002 | Chhand 2
+Pinned rows BEFORE = AFTER: ["A72K","RWVW","VBP8","8QTE"]
+BEFORE EN: Each salutation renews the address to the same One. The first pair joins freedom from time and death with compassion; the second joins freedom from a limiting form with the absence of any equal. Compassion therefore belongs within this description of the immeasurable Divine, rather than being a qualification added to a distant power. The four attributes also check one another: calling the Divine formless does not make the address empty of relationship, because the worshipper has already addressed the Compassionate One.
+AFTER EN: Each salutation renews the address to the same One. The first pair joins freedom from time and death with compassion; the second joins freedom from a limiting form with the absence of any equal. Compassion therefore belongs within this description of the immeasurable Divine, rather than being a qualification added to a distant power. The four attributes also check one another: calling the Divine formless does not make the address empty of relationship, because the worshipper has already addressed the Compassionate One. The first two pinned salutations use ਨਮਸਤ੍ਵੰ, while the next two use ਨਮਸਤੰ. Both continue the bowing address; this explanation retains that written change without turning it into a new epithet.
+BEFORE PA: ਹਰ ਨਮਸਕਾਰ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਪਹਿਲੀ ਜੋੜੀ ਸਮੇਂ ਤੇ ਮੌਤ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਦੂਜੀ ਰੂਪ ਦੀ ਸੀਮਾ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਬੇਮਿਸਾਲ ਹੋਣ ਨਾਲ। ਇਸ ਤਰ੍ਹਾਂ ਕਿਰਪਾ ਉਸ ਅਪਾਰ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦਾ ਹਿੱਸਾ ਹੈ। ਅਰੂਪ ਆਖਣ ਨਾਲ ਸੰਬੰਧ ਮੁੱਕਦਾ ਨਹੀਂ, ਕਿਉਂਕਿ ਉਪਾਸਕ ਉਸ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਕਿਰਪਾਲ ਆਖ ਕੇ ਸੰਬੋਧਨ ਕਰ ਰਿਹਾ ਹੈ।
+AFTER PA: ਹਰ ਨਮਸਕਾਰ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਪਹਿਲੀ ਜੋੜੀ ਸਮੇਂ ਤੇ ਮੌਤ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਕਿਰਪਾ ਨਾਲ ਜੋੜਦੀ ਹੈ; ਦੂਜੀ ਰੂਪ ਦੀ ਸੀਮਾ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਬੇਮਿਸਾਲ ਹੋਣ ਨਾਲ। ਇਸ ਤਰ੍ਹਾਂ ਕਿਰਪਾ ਉਸ ਅਪਾਰ ਪ੍ਰਭੂ ਦੀ ਵਡਿਆਈ ਦਾ ਹਿੱਸਾ ਹੈ। ਅਰੂਪ ਆਖਣ ਨਾਲ ਸੰਬੰਧ ਮੁੱਕਦਾ ਨਹੀਂ, ਕਿਉਂਕਿ ਉਪਾਸਕ ਉਸ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਕਿਰਪਾਲ ਆਖ ਕੇ ਸੰਬੋਧਨ ਕਰ ਰਿਹਾ ਹੈ। ਮੂਲ ਦੀਆਂ ਪਹਿਲੀਆਂ ਦੋ ਨਮਸਕਾਰਾਂ ਵਿੱਚ ਨਮਸਤ੍ਵੰ ਅਤੇ ਅਗਲੀਆਂ ਦੋ ਵਿੱਚ ਨਮਸਤੰ ਹੈ। ਦੋਵੇਂ ਰੂਪ ਨਮਸਕਾਰ ਦਾ ਸੰਬੋਧਨ ਜਾਰੀ ਰੱਖਦੇ ਹਨ। ਲਿਖਤ ਦਾ ਇਹ ਫ਼ਰਕ ਕਾਇਮ ਹੈ; ਇਸ ਨੂੰ ਕੋਈ ਨਵਾਂ ਵਿਸ਼ੇਸ਼ਣ ਨਹੀਂ ਬਣਾਇਆ ਗਿਆ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+### /sections/6/detailed/0
+Finding keys: M9. Exact primary-source locators are in the finding register.
+Section: chhand-007 | Chhand 7
+Pinned rows BEFORE = AFTER: ["73Q2"]
+BEFORE EN: I bow to the One described as beyond limiting colour or stain; the exact Anile gloss remains provisional.
+AFTER EN: I bow to the One beyond a defining colour or stain, following the colourless and spotless reading displayed by Aaeenaa.
+BEFORE PA: ਉਸ ਨੂੰ ਨਮਸਕਾਰ ਜੋ ਸੀਮਤ ਰੰਗ ਜਾਂ ਮੈਲ ਤੋਂ ਪਰੇ ਦੱਸਿਆ ਹੈ; “ਅਨੀਲੇ” ਦਾ ਅਰਥ ਹਾਲੇ ਅਸਥਾਈ ਹੈ।
+AFTER PA: ਸੀਮਤ ਰੰਗ ਅਤੇ ਮੈਲ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਇੱਥੇ ਆਇਨਾ ਦੀ ਰੰਗ-ਰਹਿਤ ਅਤੇ ਨਿਰਮਲ ਵਾਲੀ ਪੜ੍ਹਤ ਲਈ ਗਈ ਹੈ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+### /sections/6/deep/0
+Finding keys: M9, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-007 | Chhand 7
+Pinned rows BEFORE = AFTER: ["73Q2","E269","CXRL","681N"]
+BEFORE EN: Colour, beginning, cutting, and depth supply four different measures that fail to delimit the Divine. Anile is read here through the absence of a limiting colour, with stainlessness an associated commentary reading. Anade removes an originating moment; achhede denies division by cutting; agadhe exceeds the depth that a seeker could sound. The movement goes beyond a list of reassuring adjectives: it asks the reader to notice the limits of visual identification, historical origin, physical division, and complete intellectual measurement.
+AFTER EN: Colour, beginning, cutting and depth supply four different measures that fail to contain the Divine. Aaeenaa reads ਅਨੀਲੇ through colourlessness and purity, as it does ਅਨੀਲ at Chhand33. Sahib Singh instead connects ਅਨਿਲ with the life-supporting breath or air. The selected colour reading is therefore identified with its witness rather than treated as the only derivation. The next titles remove an originating moment, division by cutting and a depth that could be fully sounded.
+BEFORE PA: ਰੰਗ, ਆਰੰਭ, ਛੇਦ ਅਤੇ ਡੂੰਘਾਈ ਚਾਰ ਵੱਖਰੇ ਮਾਪ ਹਨ ਜਿਨ੍ਹਾਂ ਨਾਲ ਪ੍ਰਭੂ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਦੀ। ਅਨੀਲੇ ਨੂੰ ਇੱਥੇ ਕਿਸੇ ਸੀਮਤ ਰੰਗ ਤੋਂ ਪਰੇ ਪੜ੍ਹਿਆ ਹੈ; ਨਿਰਮਲ ਹੋਣ ਦਾ ਅਰਥ ਵੀ ਟੀਕਿਆਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਅਨਾਦੇ ਮੁੱਢ ਤੋਂ, ਅਛੇਦੇ ਵੰਡੇ ਜਾਣ ਤੋਂ ਅਤੇ ਅਗਾਧੇ ਅੰਤ ਤੱਕ ਮਾਪੇ ਜਾਣ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦੱਸਦੇ ਹਨ। ਇਸ ਲੜੀ ਵਿੱਚ ਨਜ਼ਰ, ਸਮੇਂ, ਸਰੀਰਕ ਵੰਡ ਅਤੇ ਬੁੱਧੀ ਦੇ ਮਾਪ ਦੀਆਂ ਹੱਦਾਂ ਸਾਹਮਣੇ ਆਉਂਦੀਆਂ ਹਨ।
+AFTER PA: ਰੰਗ, ਆਰੰਭ, ਕੱਟ ਅਤੇ ਡੂੰਘਾਈ ਚਾਰ ਵੱਖਰੇ ਮਾਪ ਹਨ ਜੋ ਪ੍ਰਭੂ ਨੂੰ ਘੇਰ ਨਹੀਂ ਸਕਦੇ। ਆਇਨਾ ਅਨੀਲੇ ਨੂੰ ਰੰਗ-ਰਹਿਤ ਅਤੇ ਨਿਰਮਲ ਪੜ੍ਹਦਾ ਹੈ, ਜਿਵੇਂ ਛੰਦ33 ਦੇ ਅਨੀਲ ਨੂੰ। ਸਾਹਿਬ ਸਿੰਘ ਅਨਿਲ ਦਾ ਸੰਬੰਧ ਜੀਵਨ ਦੇ ਆਸਰੇ ਸੁਆਸ ਜਾਂ ਹਵਾ ਨਾਲ ਕਰਦੇ ਹਨ। ਇਸ ਲਈ ਚੁਣਿਆ ਰੰਗ ਵਾਲਾ ਅਰਥ ਆਪਣੇ ਸਰੋਤ ਨਾਲ ਦਿੱਤਾ ਹੈ, ਇਕੱਲੀ ਵਿਉਤਪੱਤੀ ਵਜੋਂ ਨਹੀਂ। ਅਗਲੇ ਵਿਸ਼ੇਸ਼ਣ ਆਰੰਭ, ਕੱਟ ਕੇ ਵੱਖਰੇ ਹੋਣ ਅਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਨਾਪੀ ਜਾ ਸਕਣ ਵਾਲੀ ਡੂੰਘਾਈ ਦੀ ਹੱਦ ਹਟਾਉਂਦੇ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/8/detailed/2
+Finding keys: M9. Exact primary-source locators are in the finding register.
+Section: chhand-009 | Chhand 9
+Pinned rows BEFORE = AFTER: ["6ZSL"]
+BEFORE EN: I bow to the One described as beyond the limits of the created/material condition; the exact Abhute sense is provisional.
+AFTER EN: I bow to the One beyond composition from the material elements. This is the selected sense of ਅਭੂਤੇ in Sahib Singh’s explanation.
+BEFORE PA: ਮੈਂ ਉਸ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹਾਂ ਜੋ ਸਿਰਜੀਆਂ ਵਸਤਾਂ ਦੀ ਹੱਦ ਤੋਂ ਪਰੇ ਹੈ; “ਅਭੂਤੇ” ਦਾ ਅਰਥ ਅਸਥਾਈ ਹੈ।
+AFTER PA: ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਅਭੂਤੇ ਦਾ ਇਹ ਚੁਣਿਆ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਅਨੁਸਾਰ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/8/deep/0
+Finding keys: B1, M5, M9, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-009 | Chhand 9
+Pinned rows BEFORE = AFTER: ["PQBL","YY1A","6ZSL","FAN7"]
+BEFORE EN: The first pair places One beside Many. The next pair must be read on its own terms rather than treated as two interchangeable words for form. Abhute concerns created or elemental existence in the working draft; Ajupe is rendered here through freedom from constraint, with another documented reading noted beside the line. Comparing these meanings is part of the lesson, not a reason to alter the source.
+AFTER EN: One and Many stand together in the opening pair. The next pair concerns composition and constraint. Sahib Singh explains ਅਭੂਤੇ through freedom from the elements and ਅਜੂਪੇ through not being tied to a sacrificial post. Aaeenaa instead gives birthlessness and freedom from pain. The draft selects the elemental and unbound readings; these same elemental senses recur at Chhands12,29,34 and40. Naming the alternatives prevents either pair from being reduced to a general claim of formlessness.
+BEFORE PA: ਸੁ ਏਕੈ ਅਤੇ ਅਨੇਕੈ ਨੂੰ ਇਕੱਠੇ ਪੜ੍ਹਨਾ ਛੰਦ ਦੀ ਕੁੰਜੀ ਹੈ: ਅਨੇਕਤਾ ਇੱਕ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ। ਅਭੂਤੇ ਉਸ ਨੂੰ ਬਣੇ ਹੋਏ ਭੌਤਿਕ ਤੱਤਾਂ ਵਿੱਚ ਸੀਮਤ ਨਹੀਂ ਹੋਣ ਦਿੰਦਾ। ਅਜੂਪੇ ਲਈ ਇੱਥੇ ਬੰਧਨ ਤੋਂ ਪਰੇ ਅਰਥ ਚੁਣਿਆ ਹੈ; ਆਇਨਾ ਦੀ ਭਾਈ ਵੀਰ ਸਿੰਘ ਵਾਲੀ ਪੇਸ਼ਕਾਰੀ ਦੁੱਖ ਤੋਂ ਰਹਿਤ ਅਰਥ ਦਿੰਦੀ ਹੈ। ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਨੂੰ ਸਿਰਫ਼ ਅਰੂਪ ਦਾ ਦੁਹਰਾਉ ਕਰਨ ਨਾਲ ਅੰਤਲੀ ਜੋੜੀ ਦਾ ਵੱਖਰਾ ਭਾਵ ਗੁਆਚ ਜਾਂਦਾ ਹੈ।
+AFTER PA: ਆਰੰਭ ਦੀ ਜੋੜੀ ਵਿੱਚ ਇੱਕ ਅਤੇ ਅਨੇਕ ਇਕੱਠੇ ਹਨ। ਅਗਲੀ ਜੋੜੀ ਬਣਤਰ ਅਤੇ ਬੰਧਨ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਭੂਤੇ ਨੂੰ ਤੱਤਾਂ ਤੋਂ ਰਹਿਤ ਅਤੇ ਅਜੂਪੇ ਨੂੰ ਬਲੀ ਦੇ ਕਿੱਲੇ ਨਾਲ ਨਾ ਬੱਝਣ ਵਾਲਾ ਖੋਲ੍ਹਦੇ ਹਨ। ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਜਨਮ-ਰਹਿਤ ਅਤੇ ਦੁੱਖ ਤੋਂ ਰਹਿਤ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਖਰੜੇ ਵਿੱਚ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਅਤੇ ਬੰਧਨ ਤੋਂ ਮੁਕਤ ਵਾਲੀਆਂ ਪੜ੍ਹਤਾਂ ਲਈਆਂ ਹਨ; ਤੱਤਾਂ ਵਾਲਾ ਅਰਥ ਛੰਦ12,29,34 ਅਤੇ40 ਵਿੱਚ ਵੀ ਇਕਸਾਰ ਹੈ। ਅਰਥਾਂ ਦੇ ਨਾਮ ਦੱਸਣ ਨਾਲ ਦੋਵੇਂ ਜੋੜੀਆਂ ਕੇਵਲ ਰੂਪ-ਰਹਿਤ ਹੋਣ ਦੀ ਆਮ ਗੱਲ ਨਹੀਂ ਬਣਦੀਆਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/9/deep/0
+Finding keys: M5. Exact primary-source locators are in the finding register.
+Section: chhand-010 | Chhand 10
+Pinned rows BEFORE = AFTER: ["R0E2","U9EK","P1RV","LDYA"]
+BEFORE EN: The four original salutation-lines describe what cannot confine the Divine: action and its binding consequences, bewilderment, a geographical region and a specific mode of dress. This does not make action, learning or respect for places meaningless; rather, the verse separates a human limitation from the Source revered by the speaker.
+AFTER EN: The four original salutation-lines describe what cannot confine the Divine: action and its binding consequences, bewilderment, a geographical region and a specific mode of dress. This does not make action, learning or respect for places meaningless; rather, the verse separates a human limitation from the Source revered by the speaker. All four epithets begin with ਨ੍ਰਿ, yet what is denied changes: binding action, confusion, country and guise.
+BEFORE PA: ਚਾਰ ਵਾਰ ਨ੍ਰਿ ਵਾਲੇ ਰੂਪ ਆਉਂਦੇ ਹਨ, ਪਰ ਉਹ ਵੱਖਰੀਆਂ ਸੀਮਾਵਾਂ ਹਟਾਉਂਦੇ ਹਨ: ਕਰਮ ਦਾ ਬੰਧਨ, ਭਰਮ, ਦੇਸ ਅਤੇ ਭੇਖ। ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਕਰਮ ਅਤੇ ਜਾਣਨ ਨਾਲ ਸੰਬੰਧ ਰੱਖਦੀਆਂ ਹਨ; ਅਗਲੀਆਂ ਦੋ ਬਾਹਰੀ ਪਛਾਣ ਅਤੇ ਥਾਂ ਨਾਲ। ਪ੍ਰਭੂ ਨੂੰ ਕਿਸੇ ਦੇਸ ਜਾਂ ਪਹਿਰਾਵੇ ਦੀ ਮਲਕੀਅਤ ਬਣਾਉਣਾ ਇਸ ਲੜੀ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ। ਇਹੀ ਪਾਠ ਕਰਮ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਮਨੁੱਖੀ ਜ਼ਿੰਮੇਵਾਰੀ ਛੱਡਣ ਦਾ ਹੁਕਮ ਬਣਾਉਣ ਤੋਂ ਵੀ ਰੋਕਦਾ ਹੈ।
+AFTER PA: ਚਾਰ ਵਾਰ ਨ੍ਰਿ ਵਾਲੇ ਰੂਪ ਆਉਂਦੇ ਹਨ, ਪਰ ਉਹ ਵੱਖਰੀਆਂ ਸੀਮਾਵਾਂ ਹਟਾਉਂਦੇ ਹਨ: ਕਰਮ ਦਾ ਬੰਧਨ, ਭਰਮ, ਦੇਸ ਅਤੇ ਭੇਖ। ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਕਰਮ ਅਤੇ ਜਾਣਨ ਨਾਲ ਸੰਬੰਧ ਰੱਖਦੀਆਂ ਹਨ; ਅਗਲੀਆਂ ਦੋ ਬਾਹਰੀ ਪਛਾਣ ਅਤੇ ਥਾਂ ਨਾਲ। ਪ੍ਰਭੂ ਨੂੰ ਕਿਸੇ ਦੇਸ ਜਾਂ ਪਹਿਰਾਵੇ ਦੀ ਮਲਕੀਅਤ ਬਣਾਉਣਾ ਇਸ ਲੜੀ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ। ਇਹੀ ਪਾਠ ਕਰਮ ਤੋਂ ਪਰੇ ਹੋਣ ਨੂੰ ਮਨੁੱਖੀ ਜ਼ਿੰਮੇਵਾਰੀ ਛੱਡਣ ਦਾ ਹੁਕਮ ਬਣਾਉਣ ਤੋਂ ਵੀ ਰੋਕਦਾ ਹੈ। ਚਾਰਾਂ ਵਿਸ਼ੇਸ਼ਣਾਂ ਦੇ ਮੁੱਢ ਨ੍ਰਿ ਹੈ, ਪਰ ਨਕਾਰ ਦਾ ਵਿਸ਼ਾ ਬਦਲਦਾ ਹੈ: ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ, ਭਰਮ, ਦੇਸ ਅਤੇ ਭੇਖ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+### /sections/10/deep/0
+Finding keys: minor-1, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-011 | Chhand 11
+Pinned rows BEFORE = AFTER: ["YEKF","HVHW","53SD","4BXC"]
+BEFORE EN: The first two titles concern naming and desire. The third is now explained through bodily constituents rather than dependence on an external support. The fourth concerns destruction or harm. Reading the four separately helps prevent a plausible general idea about God from being substituted for the particular word on the page. Each salutation still addresses the same One.
+AFTER EN: The sequence moves from name and desire to bodily constituents and harm. Sahib Singh explains ਨ੍ਰਿਧਾਤੇ through the constituents associated with an embodied organism. That gives the third title a distinct place between desirelessness and freedom from damage. Each salutation renews the same address while changing the limitation under consideration.
+BEFORE PA: ਨਾਮ ਅਤੇ ਕਾਮ ਤੋਂ ਬਾਅਦ ਧਾਤ ਅਤੇ ਘਾਤ ਆਉਂਦੇ ਹਨ। ਪਹਿਲੀ ਜੋੜੀ ਨਾਮ ਦੀ ਹੱਦ ਅਤੇ ਇੱਛਾ ਦਾ ਬੰਧਨ ਹਟਾਉਂਦੀ ਹੈ; ਦੂਜੀ ਸਰੀਰਕ ਤੱਤਾਂ ਅਤੇ ਨਾਸ ਦੀ ਸੀਮਾ। ਨ੍ਰਿਧਾਤੇ ਨੂੰ ਇੱਥੇ ਸਰੀਰ ਬਣਾਉਣ ਵਾਲੀਆਂ ਧਾਤਾਂ ਤੋਂ ਪਰੇ ਪੜ੍ਹਨਾ ਚਾਹੀਦਾ ਹੈ; ਸਿਰਫ਼ ਕਿਸੇ ਉੱਤੇ ਨਿਰਭਰ ਨਾ ਹੋਣ ਨਾਲ ਇਸ ਦਾ ਖ਼ਾਸ ਸ਼ਬਦੀ ਸੰਕੇਤ ਗੁੰਮ ਹੋ ਜਾਂਦਾ ਹੈ। ਛੰਦ ਪਛਾਣ ਤੋਂ ਸਰੀਰ ਅਤੇ ਸਰੀਰ ਦੇ ਨਾਸ ਤੱਕ ਧਿਆਨ ਲੈ ਜਾਂਦਾ ਹੈ।
+AFTER PA: ਲੜੀ ਨਾਮ ਅਤੇ ਕਾਮਨਾ ਤੋਂ ਦੇਹ ਦੀ ਬਣਤਰ ਅਤੇ ਹਾਨੀ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਨ੍ਰਿਧਾਤੇ ਨੂੰ ਸਰੀਰਧਾਰੀ ਜੀਵ ਦੀਆਂ ਧਾਤਾਂ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਇਸ ਨਾਲ ਤੀਜੇ ਵਿਸ਼ੇਸ਼ਣ ਦੀ ਕਾਮਨਾ-ਰਹਿਤਤਾ ਅਤੇ ਹਾਨੀ ਤੋਂ ਰਹਿਤ ਹੋਣ ਦੇ ਵਿਚਕਾਰ ਆਪਣੀ ਥਾਂ ਬਣਦੀ ਹੈ। ਹਰ ਨਮਸਕਾਰ ਉਸੇ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਿਤ ਕਰਦੀ ਹੈ, ਪਰ ਵਿਚਾਰੀ ਜਾ ਰਹੀ ਸੀਮਾ ਬਦਲਦੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/11/detailed/1
+Finding keys: M9. Exact primary-source locators are in the finding register.
+Section: chhand-012 | Chhand 12
+Pinned rows BEFORE = AFTER: ["81WN"]
+BEFORE EN: I bow to the One not confined to ordinary formed or created states; “Abhute” remains a working gloss.
+AFTER EN: I bow to the One beyond material or elemental composition, the same selected sense used for ਅਭੂਤੇ at Chhand9.
+BEFORE PA: ਮੈਂ ਉਸ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦਾ ਹਾਂ ਜੋ ਸਿਰਜੀਆਂ ਰੂਪ-ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਹੈ; “ਅਭੂਤੇ” ਦੀ ਜਾਂਚ ਲੋੜੀਂਦੀ ਹੈ।
+AFTER PA: ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਅਭੂਤੇ ਲਈ ਛੰਦ9 ਵਾਲਾ ਹੀ ਚੁਣਿਆ ਅਰਥ ਇੱਥੇ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/11/deep/0
+Finding keys: minor-1, M9, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-012 | Chhand 12
+Pinned rows BEFORE = AFTER: ["03CY","81WN","F2GU","PVZU"]
+BEFORE EN: Four salutations share a repeated opening but differ in their descriptive words. The first is read through steadiness, without adding an unsupported claim about stain. Abhute and Aloke then introduce different interpretive questions about created existence and seeing. Asoke brings sorrow into the sequence. The repetition is a reason to listen carefully for the changing title, rather than to assume all four mean the same thing.
+AFTER EN: The repeated salutation holds four different questions together. In Neki’s reading, the opening title concerns steadiness; Sahib Singh instead explains a being that cannot be assembled from separate parts. The elemental reading of ਅਭੂਤੇ then leads to the contrast between seeing and sorrow in ਅਲੋਕੇ and ਅਸੋਕੇ. The last two words are close in sound without describing the same limitation.
+BEFORE PA: ਨ੍ਰਿਧੂਤੇ ਦਾ ਅਡੋਲ ਹੋਣਾ, ਅਭੂਤੇ ਦਾ ਬਣੇ ਹੋਏ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਹੋਣਾ, ਅਲੋਕੇ ਦਾ ਆਮ ਦ੍ਰਿਸ਼ਟੀ ਤੋਂ ਪਰੇ ਅਤੇ ਅਸੋਕੇ ਦਾ ਸੋਗ ਤੋਂ ਰਹਿਤ ਹੋਣਾ ਵੱਖਰੇ ਭਾਵ ਹਨ। ਨ੍ਰਿਧੂਤੇ ਨੂੰ ਕੇਵਲ ਨਿਰਮਲ ਆਖ ਦੇਣ ਨਾਲ ਅਡੋਲਤਾ ਵਾਲਾ ਸੰਕੇਤ ਮਿਟ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਰੂਪ ਦੀ ਦਿਸਣ ਵਾਲੀ ਹੱਦ ਅਤੇ ਦੁੱਖ ਨਾਲ ਹਿਲਣ ਦੀ ਹੱਦ ਦੋਵੇਂ ਸਾਹਮਣੇ ਆਉਂਦੀਆਂ ਹਨ। ਨਮਸਕਾਰ ਇਨ੍ਹਾਂ ਨੂੰ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਵੱਲ ਜੋੜਦਾ ਹੈ।
+AFTER PA: ਦੁਹਰਾਇਆ ਨਮਸਕਾਰ ਚਾਰ ਵੱਖਰੇ ਸਵਾਲ ਇਕੱਠੇ ਰੱਖਦਾ ਹੈ। ਨੇਕੀ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਹਿਲਾ ਵਿਸ਼ੇਸ਼ਣ ਅਡੋਲਤਾ ਦਾ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਵੱਖਰੇ ਟੁਕੜੇ ਜੋੜ ਕੇ ਨਾ ਬਣਾਈ ਜਾ ਸਕਣ ਵਾਲੀ ਹਸਤੀ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਫਿਰ ਅਭੂਤੇ ਦਾ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਅਰਥ ਅਲੋਕੇ ਅਤੇ ਅਸੋਕੇ ਵਿੱਚ ਵੇਖਣ ਅਤੇ ਸੋਗ ਦੇ ਵੱਖਰੇ ਪੱਖਾਂ ਤੱਕ ਲੈ ਜਾਂਦਾ ਹੈ। ਆਖ਼ਰੀ ਦੋ ਸ਼ਬਦ ਨੇੜੇ ਸੁਣਦੇ ਹਨ, ਪਰ ਇੱਕੋ ਸੀਮਾ ਨਹੀਂ ਦੱਸਦੇ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/12/deep/0
+Finding keys: M3, optional-11, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-013 | Chhand 13
+Pinned rows BEFORE = AFTER: ["HP9N","GY3B","BVQ0","9GN7"]
+BEFORE EN: The first two descriptive titles have negative force, but that pattern must not automatically be extended to the third. Trimane affirms reverence; its precise threefold reference has more than one documented explanation. Nidhane then introduces a treasury image. The sequence therefore changes its rhetorical movement, and that change would be lost by translating every unfamiliar title as beyond something.
+AFTER EN: The first two titles deny affliction and establishment by another. ਤ੍ਰਿਮਾਨੇ changes to an affirmative title of honour: Aaeenaa names past, present and future, while Sahib Singh names the three worlds. Neki’s Chhand13 wording also emphasises honour across time. ਨਿਧਾਨੇ then introduces a treasury. The threefold reference must therefore be stated by witness, while the movement from negation to reverence remains clear.
+BEFORE PA: ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਤਾਪ ਅਤੇ ਕਿਸੇ ਹੋਰ ਵੱਲੋਂ ਸਥਾਪਤ ਹੋਣ ਦੀ ਸੀਮਾ ਹਟਾਉਂਦੀਆਂ ਹਨ। ਤ੍ਰਿਮਾਨੇ ਅਤੇ ਨਿਧਾਨੇ ਫਿਰ ਮਾਣ ਅਤੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਸਕਾਰਾਤਮਕ ਬੋਲੀ ਲਿਆਉਂਦੇ ਹਨ। ਤ੍ਰਿਮਾਨੇ ਲਈ ਤਿੰਨਾਂ ਕਾਲਾਂ ਜਾਂ ਲੋਕਾਂ ਵਿੱਚ ਮਾਣਿਆ ਜਾਣ ਵਾਲੀਆਂ ਵਿਆਖਿਆਵਾਂ ਮਿਲਦੀਆਂ ਹਨ; ਤਿੰਨ ਦਾ ਹਵਾਲਾ ਟੀਕੇ ਅਨੁਸਾਰ ਵੱਖ ਹੋ ਸਕਦਾ ਹੈ। ਹਰ ਅਣਜਾਣ ਸ਼ਬਦ ਦਾ ਅਰਥ ਸਿਰਫ਼ ਕਿਸੇ ਚੀਜ਼ ਤੋਂ ਪਰੇ ਕਰਨਾ ਇਸ ਛੰਦ ਦੀ ਇਸ ਤਬਦੀਲੀ ਨੂੰ ਓਹਲੇ ਕਰ ਦੇਵੇਗਾ।
+AFTER PA: ਪਹਿਲੇ ਦੋ ਵਿਸ਼ੇਸ਼ਣ ਕਲੇਸ਼ ਅਤੇ ਕਿਸੇ ਹੋਰ ਵੱਲੋਂ ਸਥਾਪਨਾ ਦਾ ਨਕਾਰ ਕਰਦੇ ਹਨ। ਤ੍ਰਿਮਾਨੇ ਨਾਲ ਮਾਣ ਦਾ ਹਾਂ-ਪੱਖੀ ਵਿਸ਼ੇਸ਼ਣ ਆਉਂਦਾ ਹੈ: ਆਇਨਾ ਭੂਤ, ਵਰਤਮਾਨ ਅਤੇ ਭਵਿੱਖ ਦੱਸਦਾ ਹੈ, ਜਦਕਿ ਸਾਹਿਬ ਸਿੰਘ ਤਿੰਨ ਲੋਕ ਦੱਸਦੇ ਹਨ। ਨੇਕੀ ਦੀ ਛੰਦ13 ਵਾਲੀ ਵਿਆਖਿਆ ਵੀ ਸਭ ਕਾਲਾਂ ਵਿੱਚ ਮਾਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੀ ਹੈ। ਨਿਧਾਨੇ ਫਿਰ ਖ਼ਜ਼ਾਨੇ ਦਾ ਚਿੱਤਰ ਲਿਆਉਂਦਾ ਹੈ। ਤਿੰਨਾਂ ਦਾ ਭਾਵ ਆਪਣੇ ਸਰੋਤ ਨਾਲ ਦੱਸਣਾ ਲਾਜ਼ਮੀ ਹੈ; ਨਕਾਰ ਤੋਂ ਸਤਿਕਾਰ ਵੱਲ ਮੋੜ ਸਪਸ਼ਟ ਰਹਿੰਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/13/deep/0
+Finding keys: B1, optional-10, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-014 | Chhand 14
+Pinned rows BEFORE = AFTER: ["6PEQ","D7RC","3VRQ","911R"]
+BEFORE EN: Agahe opens the chhand with the difficulty of fathoming the One. Abahe repeats a title from Chhand 6 and is explained consistently through steadiness. Tribarge introduces a different threefold expression; the line note identifies the working interpretation used here instead of disguising it as a settled lexical result. Asarge closes the sequence by addressing the One as uncreated. These four titles need not all be paraphrased with the same negative formula.
+AFTER EN: ਅਗਾਹੇ opens with unfathomable depth; ਅਬਾਹੇ returns to the steadiness reading used at Chhand6. Aaeenaa explains ਤ੍ਰਿਬਰਗੇ through the three qualities sattva, rajas and tamas. Sahib Singh’s discussion lists several threefold groupings and selects dharam, arth and kaam as gathered within the One. These are different accounts of the affirmative middle title. ਅਸਰਗੇ then denies being produced by another. Both accounts read the middle title affirmatively, while identifying its threefold reference differently.
+BEFORE PA: ਅਗਾਹੇ ਅਥਾਹ ਡੂੰਘਾਈ ਅਤੇ ਅਬਾਹੇ ਅਡੋਲਤਾ ਦੱਸਦੇ ਹਨ। ਤ੍ਰਿਬਰਗੇ ਵਿੱਚ ਤਿੰਨ ਦਾ ਸੰਕੇਤ ਹੈ; ਇੱਥੇ ਕੁਦਰਤ ਦੇ ਤਿੰਨ ਗੁਣਾਂ ਨਾਲ ਸੰਬੰਧ ਵਾਲਾ ਅਰਥ ਲਿਆ ਗਿਆ ਹੈ, ਹਾਲਾਂਕਿ ਟੀਕਿਆਂ ਵਿੱਚ ਇਸ ਦੀ ਪੇਸ਼ਕਾਰੀ ਵੱਖਰੀ ਹੈ। ਅਸਰਗੇ ਉਸ ਪ੍ਰਭੂ ਨੂੰ ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਬਣਿਆ ਹਿੱਸਾ ਮੰਨਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਸੰਸਾਰ ਨਾਲ ਸੰਬੰਧ ਦੱਸਣ ਵਾਲਾ ਨਾਮ ਅਤੇ ਬਣਾਏ ਨਾ ਜਾਣ ਵਾਲਾ ਨਾਮ ਨਾਲ-ਨਾਲ ਰਹਿੰਦੇ ਹਨ।
+AFTER PA: ਅਗਾਹੇ ਅਥਾਹ ਡੂੰਘਾਈ ਨਾਲ ਆਰੰਭ ਕਰਦਾ ਹੈ; ਅਬਾਹੇ ਛੰਦ6 ਦੀ ਅਡੋਲਤਾ ਵਾਲੀ ਪੜ੍ਹਤ ਮੁੜ ਲਿਆਉਂਦਾ ਹੈ। ਆਇਨਾ ਤ੍ਰਿਬਰਗੇ ਨੂੰ ਸਤੋ, ਰਜੋ ਅਤੇ ਤਮੋ ਤਿੰਨ ਗੁਣਾਂ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਕਈ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਦਰਜ ਕਰਕੇ ਧਰਮ, ਅਰਥ ਅਤੇ ਕਾਮ ਨੂੰ ਇੱਕ ਵਿੱਚ ਸਮਾਇਆ ਹੋਇਆ ਲੈਂਦੇ ਹਨ। ਇਹ ਵਿਚਕਾਰਲੇ ਹਾਂ-ਪੱਖੀ ਵਿਸ਼ੇਸ਼ਣ ਦੀਆਂ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ। ਅਸਰਗੇ ਫਿਰ ਕਿਸੇ ਹੋਰ ਵੱਲੋਂ ਪੈਦਾ ਹੋਣ ਦਾ ਨਕਾਰ ਕਰਦਾ ਹੈ। ਦੋਵੇਂ ਵਿਆਖਿਆਵਾਂ ਵਿਚਕਾਰਲੇ ਵਿਸ਼ੇਸ਼ਣ ਨੂੰ ਹਾਂ-ਪੱਖੀ ਪੜ੍ਹਦੀਆਂ ਹਨ, ਪਰ ਤਿੰਨਾਂ ਦਾ ਸੰਕੇਤ ਵੱਖਰਾ ਪਛਾਣਦੀਆਂ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/14/deep/0
+Finding keys: B1, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-015 | Chhand 15
+Pinned rows BEFORE = AFTER: ["0VL2","EFMZ","PS4E","B1ME"]
+BEFORE EN: The opening explanation presents the same bliss-related working sense in English and Punjabi. Sujoge then introduces the question of fitting union or relationship, whose precise interpretation remains provisional. The final two titles change direction toward colour and what cannot be broken. The student can notice that movement without assuming that a short translation exhausts any of these words.
+AFTER EN: Aaeenaa explains ਪ੍ਰਭੋਗੇ through supreme bliss and ਸੁਜੋਗੇ through worthy connection or union. Sahib Singh instead develops the relationship between the great enjoyer and the One already present with living beings. The selected bliss-and-union reading is thus a named interpretation. The final pair turns towards colourlessness and unbroken being, bringing the affirmative opening beside two refusals of limitation.
+BEFORE PA: ਪ੍ਰਭੋਗੇ ਅਤੇ ਸੁਜੋਗੇ ਰਾਹੀਂ ਭੋਗ ਜਾਂ ਆਨੰਦ ਅਤੇ ਸੁੰਦਰ ਜੋੜ ਦਾ ਪੱਖ ਆਉਂਦਾ ਹੈ; ਅਰੰਗੇ ਅਤੇ ਅਭੰਗੇ ਰੰਗ ਦੀ ਸੀਮਾ ਅਤੇ ਟੁੱਟਣ ਤੋਂ ਪਰੇ ਹੋਣਾ ਦੱਸਦੇ ਹਨ। ਸੁਜੋਗੇ ਦਾ ਇੱਥੇ ਸੁਚੱਜੇ ਮਿਲਾਪ ਵਾਲਾ ਅਰਥ ਇੱਕ ਕਾਰਜਕਾਰੀ ਪੜ੍ਹਤ ਹੈ। ਛੰਦ ਦੀ ਪਹਿਲੀ ਜੋੜੀ ਨੂੰ ਕੇਵਲ ਨਕਾਰਾਂ ਵਿੱਚ ਬਦਲ ਦੇਣ ਨਾਲ ਆਨੰਦ ਅਤੇ ਸੰਬੰਧ ਦੀ ਬੋਲੀ ਗੁਆਚਦੀ ਹੈ। ਅੰਤਲੀ ਜੋੜੀ ਉਸ ਸੰਬੰਧ ਨੂੰ ਕਿਸੇ ਸੀਮਤ ਰੂਪ ਵਿੱਚ ਬੰਨ੍ਹਣ ਨਹੀਂ ਦਿੰਦੀ।
+AFTER PA: ਆਇਨਾ ਪ੍ਰਭੋਗੇ ਨੂੰ ਪਰਮ ਆਨੰਦ ਅਤੇ ਸੁਜੋਗੇ ਨੂੰ ਜੋੜਨਯੋਗ ਮਿਲਾਪ ਰਾਹੀਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਮਹਾਨ ਭੋਗਣਹਾਰ ਅਤੇ ਜੀਵਾਂ ਨਾਲ ਪਹਿਲਾਂ ਹੀ ਮਿਲੀ ਹੋਈ ਹਸਤੀ ਦਾ ਸੰਬੰਧ ਉਭਾਰਦੇ ਹਨ। ਇਸ ਲਈ ਚੁਣੀ ਆਨੰਦ ਅਤੇ ਮਿਲਾਪ ਵਾਲੀ ਵਿਆਖਿਆ ਨਾਂ ਸਮੇਤ ਦਿੱਤੀ ਪੜ੍ਹਤ ਹੈ। ਅੰਤਲੀ ਜੋੜੀ ਰੰਗ-ਰਹਿਤ ਅਤੇ ਅਟੁੱਟ ਹਸਤੀ ਵੱਲ ਮੁੜ ਕੇ ਸ਼ੁਰੂ ਦੇ ਹਾਂ-ਪੱਖ ਨਾਲ ਦੋ ਸੀਮਾਵਾਂ ਦੇ ਨਕਾਰ ਜੋੜਦੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/15/deep/0
+Finding keys: M5, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-016 | Chhand 16
+Pinned rows BEFORE = AFTER: ["18T7","03XA","0SZ4","E7T8"]
+BEFORE EN: The first two salutations hold reach and presence together: our understanding cannot contain the One, yet the selected reading does not place the One outside existence. The final pair then turns to support. Water is named before the description of independence. Read the four lines as a movement of attention, from the limits of our knowing to what sustains life and finally to the One who needs no support. This sequence offers a way to contemplate dependence without reducing the Divine to another dependent thing.
+AFTER EN: Reach, presence and support organise this stanza. Neki reads ਰੰਮੇ through pervasion, Sahib Singh and Sewa Singh through beauty, and Aaeenaa through bliss. Aaeenaa explains ਜਲਾਸਰੇ as support for water; Sahib Singh and Neki use an ocean image. The chosen main reading therefore has two identified choices, rather than one consensus gloss. ਨਿਰਾਸਰੇ ends with independence from support: it does not mean hopelessness. Unfathomability at the start need not mean absence from the world.
+BEFORE PA: ਅਗੰਮੇ ਤੋਂ ਰੰਮੇ ਵੱਲ ਚਲਦਿਆਂ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਹੋਣਾ ਅਤੇ ਵਿਆਪਕ ਹੋਣਾ ਇਕੱਠੇ ਰਹਿੰਦੇ ਹਨ। ਰੰਮੇ ਲਈ ਆਨੰਦ ਜਾਂ ਸੁੰਦਰਤਾ ਵਾਲੀਆਂ ਵਿਆਖਿਆਵਾਂ ਵੀ ਹਨ; ਇੱਥੇ ਵਿਆਪਕ ਹੋਣ ਨੂੰ ਚੁਣਿਆ ਹੈ। ਜਲਾਸਰੇ ਵਿੱਚ ਜਲ ਦਾ ਆਸਰਾ ਸਪਸ਼ਟ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ। ਨਿਰਾਸਰੇ ਫਿਰ ਦੱਸਦਾ ਹੈ ਕਿ ਸਭ ਨੂੰ ਆਸਰਾ ਦੇਣ ਵਾਲਾ ਆਪ ਕਿਸੇ ਆਸਰੇ ਦਾ ਮੁਥਾਜ ਨਹੀਂ। ਇਸ ਦਾ ਅਰਥ ਨਿਰਾਸ਼ ਜਾਂ ਆਸ ਤੋਂ ਖਾਲੀ ਨਹੀਂ।
+AFTER PA: ਪਹੁੰਚ, ਹਾਜ਼ਰੀ ਅਤੇ ਆਸਰਾ ਇਸ ਛੰਦ ਦੀ ਚਾਲ ਬਣਾਉਂਦੇ ਹਨ। ਨੇਕੀ ਰੰਮੇ ਨੂੰ ਵਿਆਪਕਤਾ, ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਸੁੰਦਰਤਾ, ਅਤੇ ਆਇਨਾ ਆਨੰਦ ਰਾਹੀਂ ਪੜ੍ਹਦੇ ਹਨ। ਆਇਨਾ ਜਲਾਸਰੇ ਨੂੰ ਜਲ ਦਾ ਆਸਰਾ ਖੋਲ੍ਹਦਾ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਸਮੁੰਦਰ ਦਾ ਚਿੱਤਰ ਵਰਤਦੇ ਹਨ। ਮੁੱਖ ਵਿਆਖਿਆ ਵਿੱਚ ਇਸ ਤਰ੍ਹਾਂ ਦੋ ਪਛਾਣੀਆਂ ਚੋਣਾਂ ਹਨ, ਸਭ ਦਾ ਇੱਕੋ ਅਰਥ ਨਹੀਂ। ਨਿਰਾਸਰੇ ਅੰਤ ਨੂੰ ਆਸਰੇ ਤੋਂ ਸੁਤੰਤਰਤਾ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ; ਇਸ ਦਾ ਭਾਵ ਨਿਰਾਸ਼ ਹੋਣਾ ਨਹੀਂ। ਮੁੱਢ ਦੀ ਅਗੰਮਤਾ ਸੰਸਾਰ ਤੋਂ ਗੈਰਹਾਜ਼ਰ ਹੋਣਾ ਨਹੀਂ ਬਣਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/16/deep/0
+Finding keys: M5, minor-7, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-017 | Chhand 17
+Pinned rows BEFORE = AFTER: ["8EV7","S6QH","YBFD","2NBV"]
+BEFORE EN: In the selected reading, the first three titles successively loosen the claim that caste, family descent or a religious label can define the Divine. The speaker continues to bow through all three: removing a limit does not remove devotion. The fourth title changes the movement. Instead of another negation, it names wonder. A student can notice how the passage opens a space for reverence after familiar classifications have proved too small, and can ask how inherited labels affect the way we regard other people.
+AFTER EN: Sahib Singh, Sewa Singh and Neki support the selected caste-and-clan reading of the first pair. Aaeenaa instead gives birthlessness and freedom from falling. These are distinct interpretations of ਅਜਾਤੇ and ਅਪਾਤੇ, not reasons to change either pinned word. ਅਮਜਬੇ then denies that one creed can enclose the Divine; it does not belittle faith or a community. The closing ਅਜਬੇ turns from removed classifications towards wonder, while the salutation continues throughout.
+BEFORE PA: ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਅਜਾਤੇ, ਅਪਾਤੇ ਅਤੇ ਅਮਜਬੇ ਜਾਤ, ਕੁਲ ਅਤੇ ਕਿਸੇ ਸੀਮਤ ਮਜ਼ਹਬ ਦੀ ਪਛਾਣ ਹਟਾਉਂਦੇ ਹਨ। ਅਜਾਤੇ ਲਈ ਜਨਮ ਤੋਂ ਰਹਿਤ ਅਤੇ ਅਪਾਤੇ ਲਈ ਅਟੱਲ ਹੋਣ ਦੇ ਅਰਥ ਵੀ ਮਿਲਦੇ ਹਨ। ਅੰਤ ਦਾ ਅਜਬੇ ਅਚਰਜ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ: ਇਸ ਦੇ ਮੁੱਢਲੇ ਅ ਨੂੰ ਹਰ ਵਾਰ ਨਕਾਰ ਸਮਝਣਾ ਠੀਕ ਨਹੀਂ। ਪਹਿਲੀਆਂ ਪਛਾਣਾਂ ਦੀ ਸੀਮਾ ਹਟਣ ਮਗਰੋਂ ਛੰਦ ਅਚਰਜ ਭਰੇ ਸੰਬੋਧਨ ਉੱਤੇ ਮੁੱਕਦਾ ਹੈ।
+AFTER PA: ਪਹਿਲੀ ਜੋੜੀ ਦੀ ਚੁਣੀ ਜਾਤ ਅਤੇ ਗੋਤ ਵਾਲੀ ਪੜ੍ਹਤ ਨੂੰ ਸਾਹਿਬ ਸਿੰਘ, ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਦਾ ਆਧਾਰ ਹੈ। ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਜਨਮ-ਰਹਿਤ ਅਤੇ ਨਾ ਡਿੱਗਣ ਵਾਲਾ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਇਹ ਅਜਾਤੇ ਅਤੇ ਅਪਾਤੇ ਦੀਆਂ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਮੂਲ ਦੇ ਸ਼ਬਦ ਬਦਲਣ ਦਾ ਕਾਰਨ ਨਹੀਂ। ਅਮਜਬੇ ਫਿਰ ਕਿਸੇ ਇੱਕ ਮਤ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਬੰਨ੍ਹਣ ਦਾ ਨਕਾਰ ਕਰਦਾ ਹੈ; ਇਹ ਆਸਥਾ ਜਾਂ ਭਾਈਚਾਰੇ ਨੂੰ ਘਟਾਉਂਦਾ ਨਹੀਂ। ਅੰਤਲਾ ਅਜਬੇ ਹਟਾਈਆਂ ਵੰਡਾਂ ਤੋਂ ਅਚਰਜ ਵੱਲ ਮੋੜਦਾ ਹੈ ਅਤੇ ਨਮਸਕਾਰ ਸਾਰੇ ਛੰਦ ਵਿੱਚ ਜਾਰੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/17/deep/0
+Finding keys: M5, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-018 | Chhand 18
+Pinned rows BEFORE = AFTER: ["DAN2","KSD5","U51L","F53X"]
+BEFORE EN: The sequence passes through country, guise and dwelling. These are familiar ways of locating and recognising a person, yet each fails to contain the One being addressed. The chosen final reading adds freedom from Maya’s hold. Notice that the poem still speaks directly and intimately to the One while refusing to assign a permanent address or costume. Chhand 22 will widen the picture with presence in all places; the two passages can be read together as freedom from confinement alongside universal presence.
+AFTER EN: Country, guise and dwelling are three ways of locating an ordinary person; each fails to enclose the Divine here. For ਨ੍ਰਿਬਾਮੇ, the main explanation follows Sewa Singh’s freedom-from-Maya reading, also present in Aaeenaa’s footnote. Neki uses absence of a spouse, while Aaeenaa’s main gloss gives freedom from enmity. The alternatives belong to different witnesses and remain distinct. Chhand22’s presence throughout all places can be read beside this refusal of a single containing home.
+BEFORE PA: ਦੇਸ, ਭੇਖ ਅਤੇ ਧਾਮ ਦੀਆਂ ਪਛਾਣਾਂ ਤੋਂ ਪ੍ਰਭੂ ਦੀ ਸੁਤੰਤਰਤਾ ਪਹਿਲੀਆਂ ਤੁਕਾਂ ਦਾ ਧਾਗਾ ਹੈ। ਨ੍ਰਿਬਾਮੇ ਲਈ ਇੱਥੇ ਮਾਇਆ ਦੇ ਬੰਧਨ ਤੋਂ ਰਹਿਤ ਅਰਥ ਚੁਣਿਆ ਹੈ; ਜੀਵਨ-ਸਾਥੀ ਜਾਂ ਵੈਰ ਨਾਲ ਸੰਬੰਧਿਤ ਹੋਰ ਪੜ੍ਹਤਾਂ ਵੀ ਦਰਜ ਹਨ। ਕਿਸੇ ਇੱਕ ਧਾਮ ਵਿੱਚ ਨਾ ਬੱਝਣਾ ਗੈਰਹਾਜ਼ਰੀ ਨਹੀਂ ਬਣਦਾ: ਅੱਗੇ ਛੰਦ ੨੨ ਵਿੱਚ ਸਭ ਥਾਵਾਂ ਦੀ ਹਾਜ਼ਰੀ ਦਾ ਭਾਵ ਆਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਦੋਹਾਂ ਪੱਖਾਂ ਨੂੰ ਇਕੱਠੇ ਰੱਖਣਾ ਲਾਭਦਾਇਕ ਹੈ।
+AFTER PA: ਦੇਸ, ਭੇਖ ਅਤੇ ਧਾਮ ਆਮ ਮਨੁੱਖ ਨੂੰ ਪਛਾਣਨ ਦੇ ਤਿੰਨ ਢੰਗ ਹਨ; ਇੱਥੇ ਕੋਈ ਵੀ ਪ੍ਰਭੂ ਨੂੰ ਘੇਰ ਨਹੀਂ ਸਕਦਾ। ਨ੍ਰਿਬਾਮੇ ਲਈ ਮੁੱਖ ਵਿਆਖਿਆ ਸੇਵਾ ਸਿੰਘ ਦੀ ਮਾਇਆ ਤੋਂ ਨਿਰਲੇਪਤਾ ਵਾਲੀ ਹੈ, ਜੋ ਆਇਨਾ ਦੇ ਫੁੱਟਨੋਟ ਵਿੱਚ ਵੀ ਹੈ। ਨੇਕੀ ਜੀਵਨ-ਸਾਥੀ ਤੋਂ ਰਹਿਤ ਅਤੇ ਆਇਨਾ ਦਾ ਮੁੱਖ ਅਰਥ ਵੈਰ ਤੋਂ ਰਹਿਤ ਹੈ। ਵੱਖਰੇ ਸਰੋਤਾਂ ਦੀਆਂ ਇਹ ਪੜ੍ਹਤਾਂ ਵੱਖਰੀਆਂ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ। ਛੰਦ22 ਦੀ ਸਭ ਥਾਵਾਂ ਵਿੱਚ ਹਾਜ਼ਰੀ ਨੂੰ ਕਿਸੇ ਇੱਕ ਘਰ ਵਿੱਚ ਬੱਝਣ ਦੇ ਇਸ ਨਕਾਰ ਨਾਲ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sewa-singh-nitnem"]
+### /sections/18/deep/0
+Finding keys: M5, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-019 | Chhand 19
+Pinned rows BEFORE = AFTER: ["FRHL","DHNS","A5B7","CGES"]
+BEFORE EN: Listen for ਸਰਬ before each changing title. Ending, mercy, form and sovereignty are all placed within that repeated scope. The second line is especially significant beside the first: the One addressed as the end of created things is also addressed as compassionate toward all. The final pair then takes the gaze across forms and their ruler. Reading the whole chhand keeps any single attribute from becoming the entire portrait and invites a reverence large enough to hold power and mercy together.
+AFTER EN: ਸਰਬ gives every title universal scope. The selected ending-of-created-things reading of ਸਰਬ ਕਾਲੇ follows Sahib Singh, Sewa Singh and Neki. Aaeenaa’s Chhand19 main gloss instead emphasises being true throughout past, present and future. That changes the first line’s emphasis and is stated in both languages. Compassion immediately follows either reading, then presence through forms and sovereignty. The same words ਸਰਬ ਕਾਲੇ return at Chhand20, where Aaeenaa itself gives destruction; this draft keeps its selected main sense consistent in both occurrences.
+BEFORE PA: ਹਰ ਤੁਕ ਵਿੱਚ ਸਰਬ ਆਉਣ ਨਾਲ ਕਾਲ, ਦਇਆ, ਰੂਪ ਅਤੇ ਭੂਪ ਦੀ ਹੱਦ ਸਭ ਤੱਕ ਫੈਲਦੀ ਹੈ। ਸਰਬ ਕਾਲੇ ਨੂੰ ਇੱਥੇ ਸਭ ਦੇ ਅੰਤ ਨਾਲ ਸੰਬੰਧਿਤ ਪੜ੍ਹਿਆ ਹੈ, ਜਿਵੇਂ ਅਗਲੇ ਛੰਦ ਵਿੱਚ; ਆਇਨਾ ਦੀ ਪੇਸ਼ਕਾਰੀ ਇੱਥੇ ਸਾਰੇ ਸਮਿਆਂ ਵਿੱਚ ਸੱਚ ਹੋਣ ਦਾ ਭਾਵ ਦਿੰਦੀ ਹੈ। ਦਇਆ ਉਸੇ ਲੜੀ ਵਿੱਚ ਆਉਂਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਅੰਤ ਅਤੇ ਅਧਿਕਾਰ ਹਨ। ਇਸ ਲਈ ਛੰਦ ਦਾ ਕੇਂਦਰ ਸਿਰਫ਼ ਨਾਸ ਜਾਂ ਸਿਰਫ਼ ਰਾਜ ਨਹੀਂ ਬਣਦਾ।
+AFTER PA: ਸਰਬ ਹਰ ਵਿਸ਼ੇਸ਼ਣ ਨੂੰ ਸਭ ਤੱਕ ਫੈਲਾਉਂਦਾ ਹੈ। ਸਰਬ ਕਾਲੇ ਦੀ ਸਿਰਜੇ ਜੀਵਾਂ ਦੇ ਅੰਤ ਵਾਲੀ ਚੁਣੀ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ, ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਅਨੁਸਾਰ ਹੈ। ਆਇਨਾ ਦਾ ਛੰਦ19 ਵਾਲਾ ਮੁੱਖ ਅਰਥ ਭੂਤ, ਵਰਤਮਾਨ ਅਤੇ ਭਵਿੱਖ ਵਿੱਚ ਸੱਚੇ ਹੋਣ ਉੱਤੇ ਹੈ। ਇਸ ਨਾਲ ਪਹਿਲੀ ਤੁਕ ਦਾ ਜ਼ੋਰ ਬਦਲਦਾ ਹੈ ਅਤੇ ਫ਼ਰਕ ਦੋਵਾਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਦਿੱਤਾ ਹੈ। ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਪਿੱਛੋਂ ਦਇਆ, ਸਾਰੇ ਰੂਪ ਅਤੇ ਸਰਦਾਰੀ ਆਉਂਦੇ ਹਨ। ਇਹੋ ਸਰਬ ਕਾਲੇ ਛੰਦ20 ਵਿੱਚ ਮੁੜ ਹੈ, ਜਿੱਥੇ ਆਇਨਾ ਆਪ ਨਾਸ ਵਾਲਾ ਅਰਥ ਦਿੰਦਾ ਹੈ; ਖਰੜੇ ਦੀ ਮੁੱਖ ਚੋਣ ਦੋਵੇਂ ਥਾਵਾਂ ਇਕਸਾਰ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/19/deep/0
+Finding keys: minor-7, M5. Exact primary-source locators are in the finding register.
+Section: chhand-020 | Chhand 20
+Pinned rows BEFORE = AFTER: ["HDEB","GLJ7","LC2H","YAR3"]
+BEFORE EN: Notice the paired sounds ਖਾਪੇ/ਥਾਪੇ and ਕਾਲੇ/ਪਾਲੇ. The first pair brings dissolution beside establishment; the second places ending beside nurture. Every line addresses the same One, and every line repeats ਸਰਬ. The prayer therefore does not reserve Divine presence for beginnings alone or care for one favoured group. Its last word leaves the learner with sustenance after acknowledging change. A useful reflection is to hold gratitude for what is given together with humility about what we cannot make permanent.
+AFTER EN: The sound pairs ਖਾਪੇ/ਥਾਪੇ and ਕਾਲੇ/ਪਾਲੇ join dissolution with establishment and ending with nurture. Every line repeats ਸਰਬ and addresses the same One; the order is not a timetable of four separate events. The main ਕਾਲੇ reading agrees with the selected reading at Chhand19. Aaeenaa gives destruction here, although its gloss at19 emphasises all times. The closing ਪਾਲੇ leaves sustaining care as the stanza’s last emphasis.
+BEFORE PA: ਖਾਪੇ ਅਤੇ ਥਾਪੇ ਵਿੱਚ ਮਿਟਾਉਣ ਅਤੇ ਸਥਾਪਤ ਕਰਨ ਦੀ ਜੋੜੀ ਹੈ; ਕਾਲੇ ਅਤੇ ਪਾਲੇ ਵਿੱਚ ਅੰਤ ਅਤੇ ਪਾਲਣਾ ਦੀ। ਹਰ ਕਿਰਿਆ ਨਾਲ ਸਰਬ ਜੁੜਿਆ ਹੈ, ਇਸ ਲਈ ਕਿਸੇ ਇੱਕ ਜਥੇ ਤੱਕ ਗੱਲ ਸੀਮਤ ਨਹੀਂ ਰਹਿੰਦੀ। ਕ੍ਰਮ ਨੂੰ ਘਟਨਾਵਾਂ ਦੀ ਸਮਾਂ-ਸੂਚੀ ਸਮਝਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਚਾਰੇ ਸੰਬੋਧਨ ਇੱਕੋ ਪ੍ਰਭੂ ਦੀ ਕਾਰ ਨੂੰ ਵੱਖਰੇ ਪੱਖਾਂ ਤੋਂ ਯਾਦ ਕਰਦੇ ਹਨ, ਅਤੇ ਅੰਤਲਾ ਸ਼ਬਦ ਪਾਲਣਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਛੱਡਦਾ ਹੈ।
+AFTER PA: ਖਾਪੇ/ਥਾਪੇ ਅਤੇ ਕਾਲੇ/ਪਾਲੇ ਦੀਆਂ ਧੁਨੀ-ਜੋੜੀਆਂ ਨਾਸ ਨਾਲ ਸਥਾਪਨਾ ਅਤੇ ਅੰਤ ਨਾਲ ਪਾਲਣਾ ਜੋੜਦੀਆਂ ਹਨ। ਹਰ ਤੁਕ ਸਰਬ ਦੁਹਰਾਉਂਦੀ ਅਤੇ ਇੱਕੋ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਿਤ ਕਰਦੀ ਹੈ; ਕ੍ਰਮ ਚਾਰ ਵੱਖਰੀਆਂ ਘਟਨਾਵਾਂ ਦੀ ਸਮਾਂ-ਸੂਚੀ ਨਹੀਂ। ਕਾਲੇ ਦੀ ਮੁੱਖ ਚੋਣ ਛੰਦ19 ਵਾਲੀ ਹੀ ਹੈ। ਆਇਨਾ ਇੱਥੇ ਨਾਸ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ, ਭਾਵੇਂ19 ਵਿੱਚ ਸਭ ਕਾਲਾਂ ਦਾ ਭਾਵ ਲੈਂਦਾ ਹੈ। ਅੰਤਲਾ ਪਾਲੇ ਛੰਦ ਦੀ ਆਖ਼ਰੀ ਛਾਪ ਸੰਭਾਲ ਅਤੇ ਪਾਲਣਾ ਦੀ ਰੱਖਦਾ ਹੈ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+### /sections/20/deep/0
+Finding keys: B1, M3, M5. Exact primary-source locators are in the finding register.
+Section: chhand-021 | Chhand 21
+Pinned rows BEFORE = AFTER: ["W8ZA","MRW0","JWLA","KDCL"]
+BEFORE EN: The opening holds radiance beside mystery: something can be praised as light without being completely grasped. The third line removes birth as a limit on Divine being. In this draft, the final salutation returns to beauty and reverence. Notice how the speaker keeps addressing the One even while language reaches its limits. ਸੁਬਨਮੇ also has a world-as-offspring reading; that would make the final pair about the birthless source and its creation, so the alternative changes the emphasis and deserves attention.
+AFTER EN: Radiance and mystery open the sequence; birthlessness follows. Sahib Singh explains ਸੁਬਨਮੇ through beauty, the sense selected here. Sewa Singh instead describes creation as offspring, while Aaeenaa’s main gloss stresses worthiness of worship. These differences change the relation between the last two titles. For ਅਭੇਵੈ, Sahib Singh and Aaeenaa here emphasise a mystery that cannot be fathomed; Neki’s unhidden reading differs. The shared salutation does not require all these explanations to be merged.
+BEFORE PA: ਦੇਵੈ ਨੂੰ ਪ੍ਰਕਾਸ਼ਮਾਨ ਵਡਿਆਈ ਅਤੇ ਅਭੇਵੈ ਨੂੰ ਪੂਰਾ ਭੇਤ ਨਾ ਪਾਇਆ ਜਾ ਸਕਣ ਨਾਲ ਪੜ੍ਹਿਆ ਹੈ। ਅਜਨਮੇ ਜਨਮ ਤੋਂ ਰਹਿਤ ਹੋਣ ਨੂੰ ਕਹਿੰਦਾ ਹੈ; ਸੁਬਨਮੇ ਲਈ ਸੁੰਦਰਤਾ ਦੀ ਪੜ੍ਹਤ ਚੁਣੀ ਗਈ ਹੈ। ਜਗਤ ਦੇ ਸੰਬੰਧ ਜਾਂ ਪੂਜਣਯੋਗ ਹੋਣ ਵਾਲੀਆਂ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਵੀ ਮਿਲਦੀਆਂ ਹਨ। ਇਹ ਫ਼ਰਕ ਅੰਤਲੀ ਜੋੜੀ ਦਾ ਭਾਵ ਬਦਲਦਾ ਹੈ, ਇਸ ਲਈ ਸਾਰੀਆਂ ਨੂੰ ਬਿਨਾ ਦੱਸੇ ਇੱਕੋ ਸਿੱਧ ਅਰਥ ਨਹੀਂ ਬਣਾਇਆ ਗਿਆ।
+AFTER PA: ਲੜੀ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਭੇਦ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ; ਫਿਰ ਜਨਮ-ਰਹਿਤਤਾ ਆਉਂਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਸੁਬਨਮੇ ਨੂੰ ਸੁੰਦਰਤਾ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ, ਜੋ ਇੱਥੇ ਚੁਣਿਆ ਅਰਥ ਹੈ। ਸੇਵਾ ਸਿੰਘ ਇਸ ਦੀ ਥਾਂ ਸੰਸਾਰ ਨੂੰ ਸੰਤਾਨ ਵਜੋਂ ਅਤੇ ਆਇਨਾ ਦਾ ਮੁੱਖ ਅਰਥ ਪੂਜਣਯੋਗਤਾ ਵਜੋਂ ਪੜ੍ਹਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਨਾਲ ਅੰਤਲੇ ਦੋ ਵਿਸ਼ੇਸ਼ਣਾਂ ਦਾ ਸੰਬੰਧ ਬਦਲਦਾ ਹੈ। ਅਭੇਵੈ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਇੱਥੇ ਆਇਨਾ ਪੂਰਾ ਭੇਤ ਨਾ ਪਾਏ ਜਾਣ ਦਾ ਭਾਵ ਲੈਂਦੇ ਹਨ; ਨੇਕੀ ਦੀ ਗੁਪਤ ਨਾ ਹੋਣ ਵਾਲੀ ਪੜ੍ਹਤ ਵੱਖਰੀ ਹੈ। ਇੱਕੋ ਨਮਸਕਾਰ ਇਨ੍ਹਾਂ ਸਾਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਨੂੰ ਇੱਕ ਅਰਥ ਵਿੱਚ ਮਿਲਾਉਣ ਦੀ ਮੰਗ ਨਹੀਂ ਕਰਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/22/deep/0
+Finding keys: M5. Exact primary-source locators are in the finding register.
+Section: chhand-023 | Chhand 23
+Pinned rows BEFORE = AFTER: ["ZS3Y","QRH2","65S9","MUK8"]
+BEFORE EN: The first and fourth lines form a frame: death is named at the start, and deathlessness at the close. Inside that frame, ਦਿਆਲੇ prevents the strong opening from becoming a portrait of power alone. ਅਬਰਨੇ also checks the reader’s confidence that a few descriptions could contain the One being praised. A useful reading practice is to pause after each epithet, then join the four again. Each salutation adds a quality; none should erase the others.
+AFTER EN: Death at the opening and deathlessness at the close frame the stanza. Compassion sits inside that frame, preventing sovereignty from being heard only as force. The selected indescribability reading of ਅਬਰਨੇ follows Sewa Singh and Neki; Sahib Singh and Aaeenaa instead emphasise having no defining colour. Both concern limits of description, but they approach those limits differently. The title remains a Divine attribute, not a classification of human bodies or communities.
+BEFORE PA: ਕਾਲ ਕਾਲੇ ਨਾਲ ਸ਼ੁਰੂ ਅਤੇ ਅਮਰਨੇ ਨਾਲ ਅੰਤ ਹੋਣ ਕਰਕੇ ਮੌਤ ਤੋਂ ਉੱਚੀ ਹਸਤੀ ਛੰਦ ਨੂੰ ਘੇਰਦੀ ਹੈ। ਉਨ੍ਹਾਂ ਵਿਚਕਾਰ ਦਿਆਲੇ ਕਿਰਪਾ ਅਤੇ ਅਬਰਨੇ ਅਕਥਤਾ ਦਾ ਪੱਖ ਲਿਆਉਂਦੇ ਹਨ। ਅਬਰਨੇ ਨੂੰ ਰੰਗ ਤੋਂ ਰਹਿਤ ਵੀ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ; ਇੱਥੇ ਵਰਣਨ ਵਿੱਚ ਪੂਰਾ ਨਾ ਆਉਣ ਨੂੰ ਚੁਣਿਆ ਹੈ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਮੌਤ ਉੱਤੇ ਅਧਿਕਾਰ ਦਇਆ ਤੋਂ ਵੱਖਰੀ, ਖ਼ਾਲੀ ਤਾਕਤ ਵਜੋਂ ਨਹੀਂ ਪੇਸ਼ ਹੁੰਦਾ।
+AFTER PA: ਮੁੱਢ ਦੀ ਮੌਤ ਅਤੇ ਅੰਤ ਦੀ ਅਮਰਤਾ ਛੰਦ ਦਾ ਘੇਰਾ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਉਸ ਦੇ ਅੰਦਰ ਦਇਆ ਆਉਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਸਰਦਾਰੀ ਕੇਵਲ ਜ਼ੋਰ ਦੀ ਗੱਲ ਨਹੀਂ ਰਹਿੰਦੀ। ਅਬਰਨੇ ਦਾ ਚੁਣਿਆ ਵਰਣਨ ਤੋਂ ਪਰੇ ਅਰਥ ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਅਨੁਸਾਰ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਆਇਨਾ ਕਿਸੇ ਇੱਕ ਰੰਗ ਤੋਂ ਰਹਿਤ ਹੋਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਦੋਵੇਂ ਵਰਣਨ ਦੀ ਹੱਦ ਨਾਲ ਜੁੜੇ ਹਨ, ਪਰ ਉਨ੍ਹਾਂ ਦੇ ਢੰਗ ਵੱਖਰੇ ਹਨ। ਵਿਸ਼ੇਸ਼ਣ ਪ੍ਰਭੂ ਦਾ ਹੈ, ਮਨੁੱਖਾਂ ਦੇ ਰੰਗ ਜਾਂ ਭਾਈਚਾਰੇ ਦੀ ਵੰਡ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/23/deep/0
+Finding keys: B1, M3, M5. Exact primary-source locators are in the finding register.
+Section: chhand-024 | Chhand 24
+Pinned rows BEFORE = AFTER: ["26ED","EELR","R4MB","UGJB"]
+BEFORE EN: The clearest structural turn comes between ਸਰਬ ਧੰਧੇ and ਅਬੰਧੇ. The stanza first directs attention across the many engagements of the world and then denies that those engagements bind the One addressed. That contrast remains useful whichever documented reading of the first pair is preferred. Our main explanation uses agelessness and creative agency; the alternatives are might and release from karmic bonds. Holding those options honestly keeps a short devotional explanation from pretending to settle a scholarly question.
+AFTER EN: ਸਰਬ ਧੰਧੇ and ਅਬੰਧੇ place all activity beside freedom from its bonds. The first pair also has named alternatives: Sahib Singh and Neki explain ਜਰਾਰੰ through freedom from ageing, while Sewa Singh stresses force or might. Sahib Singh gives creative agency for ਕ੍ਰਿਤਾਰੰ; Sewa Singh gives the cutting of karmic bonds. The main lesson chooses agelessness and creation. Neither choice removes the final contrast between participation in the world’s activity and being bound by it.
+BEFORE PA: ਜਰਾਰੰ ਲਈ ਬੁਢਾਪੇ ਤੋਂ ਰਹਿਤ ਅਤੇ ਕ੍ਰਿਤਾਰੰ ਲਈ ਕਰਤਾ ਵਾਲੀ ਪੜ੍ਹਤ ਚੁਣੀ ਹੈ; ਇਨ੍ਹਾਂ ਬਾਰੇ ਹੋਰ ਟੀਕਾਈ ਵਿਆਖਿਆਵਾਂ ਵੀ ਹਨ। ਸਰਬ ਧੰਧੇ ਸਭ ਕਾਰਾਂ ਵਿੱਚ ਕਰਤਾਰੀ ਹਾਜ਼ਰੀ ਦੱਸਦਾ ਹੈ, ਪਰ ਅਬੰਧੇ ਉਸ ਨੂੰ ਉਨ੍ਹਾਂ ਕਾਰਾਂ ਦੇ ਬੰਧਨ ਵਿੱਚ ਨਹੀਂ ਪੈਣ ਦਿੰਦਾ। ਆਖ਼ਰੀ ਜੋੜੀ ਦਾ ਤਣਾਅ ਮਹੱਤਵਪੂਰਨ ਹੈ: ਕਾਰ ਕਰਨਾ ਅਤੇ ਕਾਰ ਨਾਲ ਬੱਝ ਜਾਣਾ ਇੱਕ ਗੱਲ ਨਹੀਂ। ਇੱਥੇ ਇਸੇ ਵੱਖਰੇਪਣ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+AFTER PA: ਸਰਬ ਧੰਧੇ ਅਤੇ ਅਬੰਧੇ ਸਭ ਕਾਰ-ਵਿਹਾਰ ਦੇ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਬੰਧਨ ਤੋਂ ਸੁਤੰਤਰਤਾ ਰੱਖਦੇ ਹਨ। ਪਹਿਲੀ ਜੋੜੀ ਦੇ ਵੀ ਨਾਂ ਸਮੇਤ ਵੱਖਰੇ ਅਰਥ ਹਨ: ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਜਰਾਰੰ ਨੂੰ ਬੁਢਾਪੇ ਤੋਂ ਰਹਿਤ, ਜਦਕਿ ਸੇਵਾ ਸਿੰਘ ਜ਼ੋਰ ਜਾਂ ਸਮਰੱਥਾ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਕ੍ਰਿਤਾਰੰ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਕਰਤਾਰੀ ਕਾਰ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਕਰਮਾਂ ਦੇ ਬੰਧਨ ਕੱਟਣ ਦਾ ਭਾਵ ਦਿੰਦੇ ਹਨ। ਮੁੱਖ ਪਾਠ ਬੁਢਾਪੇ ਤੋਂ ਰਹਿਤ ਅਤੇ ਕਰਤਾ ਵਾਲੀਆਂ ਪੜ੍ਹਤਾਂ ਲੈਂਦਾ ਹੈ। ਦੋਵੇਂ ਚੋਣਾਂ ਵਿੱਚ ਆਖ਼ਰੀ ਕਾਰ ਅਤੇ ਬੰਧਨ ਦਾ ਵੱਖਰੇਪਣ ਕਾਇਮ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/25/deep/0
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+Section: chhand-026 | Chhand 26
+Pinned rows BEFORE = AFTER: ["HAMB","LP04","8LL4","M7Z1"]
+BEFORE EN: ਅਨੰਤੇ and ਮਹੰਤੇ open the address toward what exceeds a reader’s scale. ਰਾਗੇ then changes the emphasis: greatness is also spoken of through love. ਸੁਹਾਗੇ follows with a word whose field includes blessed fortune and relational happiness. This draft chooses blessedness as its main sense and keeps the other readings visible. The sequence is worth hearing as a whole: wonder at the immeasurable does not prevent an intimate, affectionate address to the same One.
+AFTER EN: ਅਨੰਤੇ and ਮਹੰਤੇ open the address toward what exceeds a reader’s scale. ਰਾਗੇ then changes the emphasis: greatness is also spoken of through love. ਸੁਹਾਗੇ follows with a word whose field includes blessed fortune and relational happiness. This draft chooses blessedness as its main sense and keeps the other readings visible. The sequence is worth hearing as a whole: wonder at the immeasurable does not prevent an intimate, affectionate address to the same One. For ਸੁਹਾਗੇ, Sewa Singh and Neki emphasise blessed fortune, while Sahib Singh uses an affectionate beloved image. Neither gives a basis for ranking people by marital status.
+BEFORE PA: ਅਨੰਤੇ ਅਤੇ ਮਹੰਤੇ ਬੇਅੰਤਤਾ ਤੇ ਵਡਿਆਈ ਦੱਸਦੇ ਹਨ; ਰਾਗੇ ਅਤੇ ਸੁਹਾਗੇ ਪ੍ਰੇਮ ਤੇ ਸੁਭਾਗ ਦਾ ਪੱਖ ਲਿਆਉਂਦੇ ਹਨ। ਰਾਗੇ ਨੂੰ ਇੱਥੇ ਪ੍ਰੇਮ ਦੇ ਅਰਥ ਵਿੱਚ ਪੜ੍ਹਿਆ ਗਿਆ ਹੈ, ਕਿਸੇ ਸੰਗੀਤਕ ਰਾਗ ਦੀ ਹਦਾਇਤ ਵਜੋਂ ਨਹੀਂ। ਸੁਹਾਗੇ ਦੀ ਸੰਬੰਧਮਈ ਬੋਲੀ ਵੀ ਇਸੇ ਉਸਤਤਿ ਵਿੱਚ ਹੈ; ਇਸ ਤੋਂ ਮਨੁੱਖਾਂ ਦੀ ਵਿਆਹੀ ਹਾਲਤ ਅਨੁਸਾਰ ਉੱਚ-ਨੀਚ ਕੱਢਣਾ ਪਾਠ ਦਾ ਭਾਵ ਨਹੀਂ। ਅਪਾਰ ਵਡਿਆਈ ਦੇ ਨਾਲ ਪ੍ਰੇਮ ਰੱਖਿਆ ਗਿਆ ਹੈ।
+AFTER PA: ਅਨੰਤੇ ਅਤੇ ਮਹੰਤੇ ਬੇਅੰਤਤਾ ਤੇ ਵਡਿਆਈ ਦੱਸਦੇ ਹਨ; ਰਾਗੇ ਅਤੇ ਸੁਹਾਗੇ ਪ੍ਰੇਮ ਤੇ ਸੁਭਾਗ ਦਾ ਪੱਖ ਲਿਆਉਂਦੇ ਹਨ। ਰਾਗੇ ਨੂੰ ਇੱਥੇ ਪ੍ਰੇਮ ਦੇ ਅਰਥ ਵਿੱਚ ਪੜ੍ਹਿਆ ਗਿਆ ਹੈ, ਕਿਸੇ ਸੰਗੀਤਕ ਰਾਗ ਦੀ ਹਦਾਇਤ ਵਜੋਂ ਨਹੀਂ। ਸੁਹਾਗੇ ਦੀ ਸੰਬੰਧਮਈ ਬੋਲੀ ਵੀ ਇਸੇ ਉਸਤਤਿ ਵਿੱਚ ਹੈ; ਇਸ ਤੋਂ ਮਨੁੱਖਾਂ ਦੀ ਵਿਆਹੀ ਹਾਲਤ ਅਨੁਸਾਰ ਉੱਚ-ਨੀਚ ਕੱਢਣਾ ਪਾਠ ਦਾ ਭਾਵ ਨਹੀਂ। ਅਪਾਰ ਵਡਿਆਈ ਦੇ ਨਾਲ ਪ੍ਰੇਮ ਰੱਖਿਆ ਗਿਆ ਹੈ। ਸੁਹਾਗੇ ਲਈ ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਸੁਭਾਗ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ, ਜਦਕਿ ਸਾਹਿਬ ਸਿੰਘ ਪਿਆਰੇ ਦਾ ਪ੍ਰੇਮਮਈ ਚਿੱਤਰ ਲੈਂਦੇ ਹਨ। ਕਿਸੇ ਪੜ੍ਹਤ ਤੋਂ ਮਨੁੱਖ ਦੀ ਵਿਆਹੀ ਹਾਲਤ ਅਨੁਸਾਰ ਉੱਚ-ਨੀਚ ਦਾ ਆਧਾਰ ਨਹੀਂ ਬਣਦਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/26/detailed/0
+Finding keys: M8. Exact primary-source locators are in the finding register.
+Section: chhand-027 | Chhand 27
+Pinned rows BEFORE = AFTER: ["ZKWY"]
+BEFORE EN: I bow to You, who bring all created forms to their end.
+AFTER EN: I bow to You, who dry up or draw in all created forms. This selects the drying image explained by Sahib Singh and Neki.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਸਾਰੇ ਸਿਰਜੇ ਹੋਏ ਰੂਪਾਂ ਦਾ ਅੰਤ ਤੇਰੇ ਵੱਸ ਹੈ; ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਸਭ ਸਿਰਜੇ ਰੂਪਾਂ ਨੂੰ ਸੁਕਾਉਣ ਜਾਂ ਸਮੇਟਣ ਵਾਲੇ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਇੱਥੇ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਵਾਲਾ ਸੁਕਾਉਣ ਦਾ ਚਿੱਤਰ ਚੁਣਿਆ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /sections/26/deep/0
+Finding keys: M5, M8, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-027 | Chhand 27
+Pinned rows BEFORE = AFTER: ["ZKWY","BNLG","VPYV","1UB0"]
+BEFORE EN: Every line repeats ਨਮੋ ਸਰਬ, so the scope stays wide even as the action changes. The first pair moves from dissolution to nourishment; the second moves from creation to dissolution. This is not a chronological timetable. It is a compact arrangement of contrasting powers within one act of praise. Looking closely at ਸੋਖੰ and ਪੋਖੰ also shows why sound alone is not enough for interpretation: their closeness on the page and in recitation accompanies a meaningful difference.
+AFTER EN: The repeated ਨਮੋ ਸਰਬ holds two sound-paired contrasts together. Sahib Singh and Neki give ਸੋਖੰ a drying sense against the nourishing ਪੋਖੰ; ਕਰਤਾ/ਹਰਤਾ then names creation and removal. Aaeenaa instead describes taking all away at the first word. The selected drying image keeps the first pair more distinct from the second. The pinned word is ਸੋਖੰ: silently reading it as ਸੁਖੰ would change the explanation.
+BEFORE PA: ਸੋਖੰ ਅਤੇ ਪੋਖੰ ਵਿੱਚ ਸੁਕਾਉਣ ਜਾਂ ਸਮੇਟਣ ਦੇ ਨਾਲ ਪੋਸ਼ਣ ਹੈ; ਕਰਤਾ ਅਤੇ ਹਰਤਾ ਵਿੱਚ ਸਿਰਜਣ ਦੇ ਨਾਲ ਹਰਨ। ਸੋਖੰ ਦੇ ਲਿਖੇ ਰੂਪ ਨੂੰ ਸੁਖੰ ਸਮਝਣ ਨਾਲ ਪਹਿਲੀ ਜੋੜੀ ਬਦਲ ਜਾਂਦੀ ਹੈ। ਹਰ ਤੁਕ ਦਾ ਸਰਬ ਗੱਲ ਨੂੰ ਸਭ ਤੱਕ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਹ ਚਾਰ ਵੱਖਰੇ ਕਰਤਾ ਨਹੀਂ ਅਤੇ ਨਾ ਹੀ ਚਾਰ ਪੜਾਵਾਂ ਦੀ ਪੱਕੀ ਸਮਾਂ-ਸੂਚੀ ਹਨ; ਇੱਕ ਹੀ ਪ੍ਰਭੂ ਦੀ ਕਾਰ ਦੇ ਪੂਰਕ ਪੱਖ ਹਨ।
+AFTER PA: ਦੁਹਰਾਇਆ ਨਮੋ ਸਰਬ ਧੁਨੀ ਨਾਲ ਜੁੜੇ ਦੋ ਵਿਰੋਧ ਇਕੱਠੇ ਰੱਖਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਸੋਖੰ ਵਿੱਚ ਸੁਕਾਉਣ ਅਤੇ ਪੋਖੰ ਵਿੱਚ ਪਾਲਣਾ ਲੈਂਦੇ ਹਨ; ਕਰਤਾ/ਹਰਤਾ ਫਿਰ ਰਚਨਾ ਅਤੇ ਹਰਨ ਦੱਸਦੇ ਹਨ। ਆਇਨਾ ਪਹਿਲੇ ਸ਼ਬਦ ਨੂੰ ਸਭ ਨੂੰ ਲੈ ਜਾਣ ਵਜੋਂ ਖੋਲ੍ਹਦਾ ਹੈ। ਚੁਣਿਆ ਸੁਕਾਉਣ ਵਾਲਾ ਚਿੱਤਰ ਪਹਿਲੀ ਜੋੜੀ ਨੂੰ ਦੂਜੀ ਤੋਂ ਹੋਰ ਸਪਸ਼ਟ ਰੱਖਦਾ ਹੈ। ਮੂਲ ਦਾ ਸ਼ਬਦ ਸੋਖੰ ਹੈ; ਚੁੱਪਚਾਪ ਸੁਖੰ ਪੜ੍ਹਨ ਨਾਲ ਵਿਆਖਿਆ ਬਦਲ ਜਾਵੇਗੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-2-28","neki-2-28","sahib-singh-jaap"]
+### /wordNotes/0
+Finding keys: B1, M9. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਭੂਤੇ"
+BEFORE Pinned row: null
+AFTER Pinned row: "6ZSL"
+BEFORE EN: [ABSENT]
+AFTER EN: The chosen elemental reading is used consistently at9,12,29,34 and40. Aaeenaa varies between birthless, uncreated, unmanifest and elemental explanations across these occurrences; its wording is not assumed identical everywhere.
+BEFORE PA: [ABSENT]
+AFTER PA: ਚੁਣਿਆ ਤੱਤਾਂ ਵਾਲਾ ਅਰਥ ਛੰਦ9,12,29,34 ਅਤੇ40 ਵਿੱਚ ਇਕਸਾਰ ਵਰਤਿਆ ਹੈ। ਆਇਨਾ ਇਨ੍ਹਾਂ ਥਾਵਾਂ ਉੱਤੇ ਜਨਮ-ਰਹਿਤ, ਅਣਰਚਿਆ, ਅਪ੍ਰਗਟ ਅਤੇ ਤੱਤਾਂ ਤੋਂ ਰਹਿਤ ਵਰਗੇ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ; ਹਰ ਥਾਂ ਉਸ ਦੀ ਵਿਆਖਿਆ ਇੱਕੋ ਨਹੀਂ ਮੰਨੀ ਗਈ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","aaeenaa-2-28"]
+### /wordNotes/1
+Finding keys: B1, M5, M8. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਸੋਖੰ"
+BEFORE Pinned row: null
+AFTER Pinned row: "ZKWY"
+BEFORE EN: [ABSENT]
+AFTER EN: Drying is the selected image, distinguished from nourishment in ਪੋਖੰ. Aaeenaa’s taking-away gloss is broader. All inspected originals here retain ਸੋਖੰ; no alternate ਸੁਖੰ is substituted.
+BEFORE PA: [ABSENT]
+AFTER PA: ਸੁਕਾਉਣਾ ਚੁਣਿਆ ਚਿੱਤਰ ਹੈ, ਜੋ ਪੋਖੰ ਦੀ ਪਾਲਣਾ ਤੋਂ ਵੱਖਰਾ ਹੈ। ਆਇਨਾ ਦਾ ਲੈ ਜਾਣ ਵਾਲਾ ਅਰਥ ਵਧੇਰੇ ਵਿਸ਼ਾਲ ਹੈ। ਇੱਥੇ ਵੇਖੇ ਮੂਲ ਪਾਠਾਂ ਵਿੱਚ ਸੋਖੰ ਹੀ ਹੈ; ਸੁਖੰ ਉਸ ਦੀ ਥਾਂ ਨਹੀਂ ਰੱਖਿਆ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","neki-2-28","aaeenaa-2-28"]
+### /reflection
+Finding keys: minor-7. Exact primary-source locators are in the finding register.
+BEFORE EN: Choose one pair where freedom from limits stands beside compassion or care. How does reading both terms together change your understanding of the salutation?
+AFTER EN: Choose a pair where freedom from limits stands beside compassion or care. How does reading both together change your understanding of the salutation? Separately from the scripture’s wording, consider how gratitude for what is given can coexist with humility about what cannot be made permanent.
+BEFORE PA: ਉਹ ਜੋੜੀ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਸੀਮਾ ਤੋਂ ਪਰੇ ਹੋਣ ਦੇ ਨਾਲ ਕਿਰਪਾ ਜਾਂ ਪਾਲਣਾ ਹੈ। ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਨੂੰ ਇਕੱਠੇ ਪੜ੍ਹਨ ਨਾਲ ਨਮਸਕਾਰ ਦਾ ਭਾਵ ਤੁਹਾਡੇ ਲਈ ਕਿਵੇਂ ਖੁੱਲ੍ਹਦਾ ਹੈ?
+AFTER PA: ਉਹ ਜੋੜੀ ਚੁਣੋ ਜਿਸ ਵਿੱਚ ਸੀਮਾ ਤੋਂ ਪਰੇ ਹੋਣ ਦੇ ਨਾਲ ਕਿਰਪਾ ਜਾਂ ਪਾਲਣਾ ਹੈ। ਦੋਹਾਂ ਨੂੰ ਇਕੱਠੇ ਪੜ੍ਹਨ ਨਾਲ ਨਮਸਕਾਰ ਦਾ ਭਾਵ ਕਿਵੇਂ ਖੁੱਲ੍ਹਦਾ ਹੈ? ਬਾਣੀ ਦੀ ਲਿਖਤ ਤੋਂ ਵੱਖਰੀ ਨਿੱਜੀ ਵਿਚਾਰ ਵਜੋਂ ਸੋਚੋ ਕਿ ਮਿਲੀ ਦਾਤ ਲਈ ਸ਼ੁਕਰ ਅਤੇ ਸਦਾ ਕਾਇਮ ਨਾ ਰੱਖ ਸਕਣ ਬਾਰੇ ਨਿਮਰਤਾ ਕਿਵੇਂ ਇਕੱਠੇ ਰਹਿ ਸਕਦੇ ਹਨ।
+
+## GYT — Jaap Sahib · Chhands 29–43
+Current raw-file SHA-256: f575c5a7009833b1ed5ad1e63334d5d18879a537b97ebd1dd3802a92ae9665a2
+Review: {"independentEditorial":"PENDING","qualifiedGurbani":"PENDING","qualifiedPunjabi":"PENDING"} | publicationAllowed=false
+### Exact pinned original rows
+6J4U | provider page 3 | ਚਾਚਰੀ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥
+DCXL | provider page 3 | ਅਰੂਪ ਹੈਂ ॥
+2WJ0 | provider page 3 | ਅਨੂਪ ਹੈਂ ॥
+LLQV | provider page 3 | ਅਜੂ ਹੈਂ ॥
+PJ9F | provider page 3 | ਅਭੂ ਹੈਂ ॥੨੯॥
+A5KR | provider page 3 | ਅਲੇਖ ਹੈਂ ॥
+UTMS | provider page 3 | ਅਭੇਖ ਹੈਂ ॥
+N186 | provider page 3 | ਅਨਾਮ ਹੈਂ ॥
+0PVP | provider page 3 | ਅਕਾਮ ਹੈਂ ॥੩੦॥
+NDKX | provider page 3 | ਅਧੇ ਹੈਂ ॥
+TCGS | provider page 3 | ਅਭੇ ਹੈਂ ॥
+F5YP | provider page 3 | ਅਜੀਤ ਹੈਂ ॥
+XHH2 | provider page 3 | ਅਭੀਤ ਹੈਂ ॥੩੧॥
+F7L2 | provider page 3 | ਤ੍ਰਿਮਾਨ ਹੈਂ ॥
+GA0U | provider page 3 | ਨਿਧਾਨ ਹੈਂ ॥
+980A | provider page 3 | ਤ੍ਰਿਬਰਗ ਹੈਂ ॥
+EH0E | provider page 3 | ਅਸਰਗ ਹੈਂ ॥੩੨॥
+PKAK | provider page 3 | ਅਨੀਲ ਹੈਂ ॥
+7VH8 | provider page 3 | ਅਨਾਦਿ ਹੈਂ ॥
+K6YV | provider page 3 | ਅਜੇ ਹੈਂ ॥
+675N | provider page 3 | ਅਜਾਦਿ ਹੈਂ ॥੩੩॥
+XX5D | provider page 3 | ਅਜਨਮ ਹੈਂ ॥
+UHTV | provider page 3 | ਅਬਰਨ ਹੈਂ ॥
+LVC6 | provider page 3 | ਅਭੂਤ ਹੈਂ ॥
+WWE5 | provider page 3 | ਅਭਰਨ ਹੈਂ ॥੩੪॥
+UZCL | provider page 3 | ਅਗੰਜ ਹੈਂ ॥
+J74X | provider page 3 | ਅਭੰਜ ਹੈਂ ॥
+HFUV | provider page 3 | ਅਝੂਝ ਹੈਂ ॥
+SRW8 | provider page 3 | ਅਝੰਝ ਹੈਂ ॥੩੫॥
+4TDU | provider page 3 | ਅਮੀਕ ਹੈਂ ॥
+8CXJ | provider page 3 | ਰਫ਼ੀਕ ਹੈਂ ॥
+F7WS | provider page 3 | ਅਧੰਧ ਹੈਂ ॥
+X3KM | provider page 3 | ਅਬੰਧ ਹੈਂ ॥੩੬॥
+CCBJ | provider page 3 | ਨ੍ਰਿਬੂਝ ਹੈਂ ॥
+8GQ3 | provider page 3 | ਅਸੂਝ ਹੈਂ ॥
+Y3GR | provider page 3 | ਅਕਾਲ ਹੈਂ ॥
+3310 | provider page 3 | ਅਜਾਲ ਹੈਂ ॥੩੭॥
+DDQ6 | provider page 3 | ਅਲਾਹ ਹੈਂ ॥
+4Q79 | provider page 3 | ਅਜਾਹ ਹੈਂ ॥
+722U | provider page 3 | ਅਨੰਤ ਹੈਂ ॥
+TWC2 | provider page 3 | ਮਹੰਤ ਹੈਂ ॥੩੮॥
+CEJN | provider page 3 | ਅਲੀਕ ਹੈਂ ॥
+HQVL | provider page 3 | ਨ੍ਰਿਸ੍ਰੀਕ ਹੈਂ ॥
+N0LA | provider page 3 | ਨ੍ਰਿਲੰਭ ਹੈਂ ॥
+A5GE | provider page 3 | ਅਸੰਭ ਹੈਂ ॥੩੯॥
+8L0W | provider page 3 | ਅਗੰਮ ਹੈਂ ॥
+CSNK | provider page 3 | ਅਜੰਮ ਹੈਂ ॥
+3FKK | provider page 3 | ਅਭੂਤ ਹੈਂ ॥
+8KE0 | provider page 3 | ਅਛੂਤ ਹੈਂ ॥੪੦॥
+FXC6 | provider page 3 | ਅਲੋਕ ਹੈਂ ॥
+BS6F | provider page 3 | ਅਸੋਕ ਹੈਂ ॥
+QD38 | provider page 3 | ਅਕਰਮ ਹੈਂ ॥
+ZTBJ | provider page 3 | ਅਭਰਮ ਹੈਂ ॥੪੧॥
+THNY | provider page 3 | ਅਜੀਤ ਹੈਂ ॥
+9MKF | provider page 3 | ਅਭੀਤ ਹੈਂ ॥
+KKP7 | provider page 3 | ਅਬਾਹ ਹੈਂ ॥
+DBTJ | provider page 3 | ਅਗਾਹ ਹੈਂ ॥੪੨॥
+T640 | provider page 3 | ਅਮਾਨ ਹੈਂ ॥
+80FH | provider page 3 | ਨਿਧਾਨ ਹੈਂ ॥
+TPPQ | provider page 3 | ਅਨੇਕ ਹੈਂ ॥
+XXBD | provider page 3 | ਫਿਰਿ ਏਕ ਹੈਂ ॥੪੩॥
+### Source declarations
+UNCHANGED {"id":"original","kind":"ORIGINAL_EDITION","label":"Sri Dasam Granth · Shabad OS 5.0.0-next.0","url":"https://www.shabados.com/docs/database/sources/","locator":"Source group GYT; Page 3","inspection":"PINNED_ORIGINAL_VERIFIED","inspectedAt":null}
+UNCHANGED {"id":"project-jaap-teaching","kind":"COMMENTARY","label":"Project-owned Jaap Sahib teaching, original educational paraphrases; AI draft, human review pending","url":"https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/nitnem/learning/course.complete.json","locator":"unitLessons jaap|jaapNNN and corresponding closeTextNotes; exact prior-source comparison recorded in dasam-jaap.json","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:01:35.000Z"}
+### /sources/2
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: {"id":"aaeenaa-29-43","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation of Bhai Vir Singh","url":"https://www.sikhtranslations.com/chh-29/","locator":"Complete Chhands 29–43 article; individual word alternatives and direct-address pattern.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T17:29:22.000Z"}
+AFTER: {"id":"aaeenaa-29-43","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation; this article does not explicitly identify Bhai Vir Singh as its source","url":"https://www.sikhtranslations.com/chh-29/","locator":"Complete Chhands 29–43 article; individual word alternatives and direct-address pattern. Re-read with all footnotes during this amendment. Distinguish main glosses from footnote alternatives; individual comparisons are recorded in review/claude-jaap-2-61-author-response.json.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/3
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sahib-singh-jaap","kind":"COMMENTARY","label":"Professor Sahib Singh, Sri Jaap Sahib Steek; primary Punjabi commentary, visually inspected","url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"Printed pp.48–53, PDF pages49–54 (one-based), complete Chhands29–43; text and pad-arth inspected in rendered page images.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/4
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sewa-singh-nitnem","kind":"COMMENTARY","label":"Sant Sewa Singh, Nitnem Saral Steek, Gurdwara Rampur Khera; primary Punjabi commentary","url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"Printed pp.61–64, PDF pages69–72 (one-based), Chhands29–43. Commentary and visible footnotes inspected in rendered images.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/5
+Finding keys: M3, source-neki. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"neki-29-43","kind":"COMMENTARY","label":"Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"Printed pp.34–37, PDF pages29–32 (one-based), Chhands29–43. English text inspected directly; page30 visually verified for Chhands32–35. No extracted Gurmukhi used as scripture.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/6
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-aju","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਜੂ; attributed digital reproduction","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ","locator":"Mahan Kosh entry: birthless and immovable senses; Jaap citation is attached to immovable.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/7
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-adhe","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਧੇ; attributed digital reproduction","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਧੇ","locator":"Mahan Kosh entry sense2 with Jaap citation: needing no supporting bearer; distinct from the below sense.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/8
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-abharan","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਭਰਨ; attributed digital reproduction","url":"https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਰਨ","locator":"Mahan Kosh Encyclopedia block, retrieved lines20–21: ornament/adornment, with explicit Jaap citation. Other dictionary blocks are separate.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/9
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-amik","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਮੀਕ; attributed digital reproduction","url":"https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਮੀਕ","locator":"Mahan Kosh Encyclopedia block, retrieved lines14–15: Arabic-derived depth, with Jaap citation.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/10
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-alik","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਲੀਕ; attributed digital reproduction","url":"https://punjabi.com/dictionary/wordmeaning?search=ਅਲੀਕ","locator":"Mahan Kosh entry, retrieved lines40–42: markless sense carries Jaap citation; falsehood and worthiness are separately listed senses.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/11
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-asambh","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਸੰਭ; attributed digital reproduction","url":"https://punjabipedia.org/topic.aspx?txt=ਅਸੰਭ","locator":"Named Mahan Kosh section, retrieved lines21–27: sense2, ungenerated/birthless, explicitly cites Jaap; everyday impossibility is a separate sense.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/12
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"mk-achhut","kind":"LEXICON","label":"Bhai Kahn Singh Nabha, Mahan Kosh: ਅਛੂਤ; attributed digital reproduction","url":"https://punjabipedia.org/topic.aspx?txt=ਅਛੂਤ","locator":"Named Mahan Kosh section, retrieved lines41–48: the Jaap citation belongs to freedom from touch; birth-based untouchability is expressly rejected. Other entries on this page are separate.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sections/1/detailed/2
+Finding keys: M3. Exact primary-source locators are in the finding register.
+Section: chhand-029 | Chhand 29
+Pinned rows BEFORE = AFTER: ["LLQV"]
+EN BEFORE = AFTER: You are birthless; Your being does not begin with a birth.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਅਜਨਮਾ ਹੈਂ; ਤੇਰੀ ਹੋਂਦ ਕਿਸੇ ਜਨਮ ਤੋਂ ਸ਼ੁਰੂ ਨਹੀਂ ਹੁੰਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sewa-singh-nitnem","mk-aju"]
+### /sections/1/detailed/3
+Finding keys: M9, M3. Exact primary-source locators are in the finding register.
+Section: chhand-029 | Chhand 29
+Pinned rows BEFORE = AFTER: ["PJ9F"]
+BEFORE EN: You are not made from the material elements that compose created bodies.
+AFTER EN: You are not composed of the material elements. This selected reading follows Sewa Singh and is used consistently for the related ਅਭੂਤ forms in this sequence.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੇਰੀ ਹੋਂਦ ਸਿਰਜੇ ਹੋਏ ਸਰੀਰਾਂ ਵਾਂਗ ਪਦਾਰਥ ਦੇ ਤੱਤਾਂ ਨਾਲ ਬਣੀ ਨਹੀਂ ਹੈ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਨਹੀਂ। ਇਹ ਚੁਣਿਆ ਅਰਥ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ ਅਤੇ ਇਸ ਲੜੀ ਦੇ ਸੰਬੰਧਿਤ ਅਭੂਤ ਰੂਪਾਂ ਲਈ ਇਕਸਾਰ ਵਰਤਿਆ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sewa-singh-nitnem"]
+### /sections/1/deep/0
+Finding keys: B1, M3, M5, M9. Exact primary-source locators are in the finding register.
+Section: chhand-029 | Chhand 29
+Pinned rows BEFORE = AFTER: ["DCXL","2WJ0","LLQV","PJ9F"]
+BEFORE EN: The separate heading names ਚਾਚਰੀ ਛੰਦ and invokes ਤ੍ਵ ਪ੍ਰਸਾਦਿ, by Your grace. The four verse lines then share the compact pattern of an epithet followed by ਹੈਂ. This differs visibly from the preceding repeated ਨਮੋ, yet the devotional address continues. The repeated opening ਅ also invites close attention to each word rather than treating all four as interchangeable. Our working readings of ਅਜੂ and ਅਭੂ are birthlessness and freedom from material composition; documented alternatives remain in the line notes.
+AFTER EN: The Chachari heading introduces the compact epithet-plus-ਹੈਂ pattern: the explicit bowing formula changes into direct “You are” address. For ਅਜੂ, the main explanation follows Sewa Singh’s birthless reading; Aaeenaa selects immovability, and Mahan Kosh records both senses, placing its Jaap example with immovability. For ਅਭੂ, Sewa Singh gives freedom from elemental composition, while Aaeenaa gives being uncreated. Neither interpretation means that the Divine does not exist. The alternatives are attached to their precise words rather than collapsed into one general negation.
+BEFORE PA: ਚਾਚਰੀ ਦੇ ਇਸ ਆਰੰਭ ਵਿੱਚ ਨਮੋ ਦੀ ਥਾਂ ਹਰ ਤੁਕ ਦੇ ਅੰਤ ਹੈਂ ਆਉਂਦਾ ਹੈ। ਸੰਬੋਧਨ ਫਿਰ ਵੀ ਉਸੇ ਪ੍ਰਭੂ ਵੱਲ ਹੈ। ਅਰੂਪ ਅਤੇ ਅਨੂਪ ਰੂਪ ਦੀ ਸੀਮਾ ਤੇ ਤੁਲਨਾ ਹਟਾਉਂਦੇ ਹਨ; ਅਜੂ ਅਤੇ ਅਭੂ ਨੂੰ ਇੱਥੇ ਜਨਮ ਅਤੇ ਭੌਤਿਕ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਪੜ੍ਹਿਆ ਹੈ। ਅਜੂ ਲਈ ਅਡੋਲ ਹੋਣ ਦੀ ਵਿਆਖਿਆ ਵੀ ਮਿਲਦੀ ਹੈ। ਚਾਰਾਂ ਸ਼ਬਦਾਂ ਨੂੰ ਇੱਕੋ ਅਰਥ ਨਾ ਦੇਣ ਨਾਲ ਛੋਟੀਆਂ ਤੁਕਾਂ ਦੀ ਭਿੰਨਤਾ ਖੁੱਲ੍ਹਦੀ ਹੈ।
+AFTER PA: ਚਾਚਰੀ ਦੇ ਸਿਰਲੇਖ ਨਾਲ ਵਿਸ਼ੇਸ਼ਣ ਅਤੇ ਹੈਂ ਵਾਲੀ ਸੰਖੇਪ ਬਣਤਰ ਆਉਂਦੀ ਹੈ: ਖੁੱਲ੍ਹਾ ਨਮਸਕਾਰ ਸਿੱਧੇ “ਤੂੰ ਹੈਂ” ਦੇ ਸੰਬੋਧਨ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਅਜੂ ਲਈ ਮੁੱਖ ਵਿਆਖਿਆ ਸੇਵਾ ਸਿੰਘ ਦੀ ਜਨਮ-ਰਹਿਤ ਪੜ੍ਹਤ ਹੈ; ਆਇਨਾ ਅਡੋਲਤਾ ਲੈਂਦਾ ਹੈ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਦੋਵੇਂ ਅਰਥ ਦੇ ਕੇ ਜਾਪੁ ਦਾ ਉਦਾਹਰਨ ਅਡੋਲਤਾ ਨਾਲ ਰੱਖਦਾ ਹੈ। ਅਭੂ ਲਈ ਸੇਵਾ ਸਿੰਘ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਪਰੇ ਅਤੇ ਆਇਨਾ ਅਣਰਚਿਆ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਕਿਸੇ ਦਾ ਅਰਥ ਪ੍ਰਭੂ ਦੀ ਹੋਂਦ ਨਾ ਹੋਣਾ ਨਹੀਂ। ਵੱਖਰੇ ਅਰਥ ਆਪਣੇ ਠੀਕ ਸ਼ਬਦ ਨਾਲ ਜੋੜੇ ਹਨ, ਇੱਕ ਆਮ ਨਕਾਰ ਵਿੱਚ ਨਹੀਂ ਮਿਲਾਏ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sewa-singh-nitnem","mk-aju"]
+### /sections/3/detailed/1
+Finding keys: M3. Exact primary-source locators are in the finding register.
+Section: chhand-031 | Chhand 31
+Pinned rows BEFORE = AFTER: ["TCGS"]
+EN BEFORE = AFTER: Your full mystery cannot be fathomed.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਤੇਰਾ ਪੂਰਾ ਭੇਦ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap"]
+### /sections/3/deep/0
+Finding keys: B1, M3, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-031 | Chhand 31
+Pinned rows BEFORE = AFTER: ["NDKX","TCGS","F5YP","XHH2"]
+BEFORE EN: Each line ends with ਹੈਂ, keeping the One directly addressed. In the selected opening readings, neither contemplation nor explanation makes the Divine an object we can fully possess in thought. The closing pair then changes the question: no opposing power can conquer or intimidate the One. Notice the difference between knowing a title and mastering what it names. The speaker can address the Divine with confidence while remaining modest about understanding. The first two words have competing lexical readings, so this movement is a working interpretation of the sequence, not a claim that every commentator gives the same account.
+AFTER EN: ਹੈਂ maintains direct address while the opening pair tests the reach of understanding. The selected reading follows Sahib Singh: ਅਧੇ is beyond full contemplation and ਅਭੇ beyond a fully grasped secret. Mahan Kosh instead associates ਅਧੇ with needing no support. Aaeenaa gives absence of mystery or difference for ਅਭੇ, while Neki’s wording emphasises freedom from fear. These differences matter because ਅਜੀਤ and ਅਭੀਤ then explicitly name unconquerability and fearlessness. Knowing a title does not amount to possessing its addressee in thought.
+BEFORE PA: ਚੁਣੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਹਿਲੀ ਜੋੜੀ ਚਿੰਤਨ ਅਤੇ ਸਮਝ ਦੀ ਹੱਦ ਦੱਸਦੀ ਹੈ; ਦੂਜੀ ਜਿੱਤ ਅਤੇ ਡਰ ਦੀ। ਪ੍ਰਭੂ ਦਾ ਨਾਮ ਜਾਣ ਲੈਣਾ ਉਸ ਦੀ ਹਸਤੀ ਉੱਤੇ ਪੂਰਾ ਗਿਆਨਕ ਅਧਿਕਾਰ ਨਹੀਂ ਦਿੰਦਾ। ਫਿਰ ਵੀ ਹੈਂ ਦਾ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਾਇਮ ਹੈ। ਅਧੇ ਅਤੇ ਅਭੇ ਦੇ ਅਰਥਾਂ ਬਾਰੇ ਟੀਕਿਆਂ ਵਿੱਚ ਫ਼ਰਕ ਹੈ, ਇਸ ਲਈ ਪਹਿਲੀ ਜੋੜੀ ਦੀ ਇਹ ਵਿਆਖਿਆ ਕਾਰਜਕਾਰੀ ਹੈ; ਅਜੀਤ ਅਤੇ ਅਭੀਤ ਦਾ ਪੱਖ ਉਸ ਤੋਂ ਵੱਖ ਪਛਾਣਨਾ ਚਾਹੀਦਾ ਹੈ।
+AFTER PA: ਹੈਂ ਸਿੱਧਾ ਸੰਬੋਧਨ ਕਾਇਮ ਰੱਖਦਾ ਹੈ, ਜਦਕਿ ਪਹਿਲੀ ਜੋੜੀ ਸਮਝ ਦੀ ਪਹੁੰਚ ਪਰਖਦੀ ਹੈ। ਚੁਣੀ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ: ਅਧੇ ਪੂਰੇ ਧਿਆਨ ਦੀ ਪਕੜ ਤੋਂ ਅਤੇ ਅਭੇ ਪੂਰਾ ਭੇਤ ਪਾ ਲੈਣ ਤੋਂ ਪਰੇ ਹੈ। ਮਹਾਨ ਕੋਸ਼ ਅਧੇ ਨੂੰ ਕਿਸੇ ਆਸਰੇ ਦੀ ਲੋੜ ਨਾ ਹੋਣ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅਭੇ ਲਈ ਆਇਨਾ ਭੇਤ ਜਾਂ ਫ਼ਰਕ ਤੋਂ ਰਹਿਤ ਅਤੇ ਨੇਕੀ ਡਰ ਤੋਂ ਰਹਿਤ ਹੋਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਇਹ ਫ਼ਰਕ ਮਹੱਤਵਪੂਰਨ ਹਨ, ਕਿਉਂਕਿ ਅੱਗੇ ਅਜੀਤ ਅਤੇ ਅਭੀਤ ਸਾਫ਼ ਅਜਿੱਤਤਾ ਅਤੇ ਨਿਰਭਉਤਾ ਦੱਸਦੇ ਹਨ। ਵਿਸ਼ੇਸ਼ਣ ਜਾਣ ਲੈਣਾ ਸੰਬੋਧਿਤ ਪ੍ਰਭੂ ਨੂੰ ਵਿਚਾਰ ਵਿੱਚ ਪੂਰਾ ਵੱਸ ਕਰ ਲੈਣਾ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","mk-adhe","neki-29-43"]
+### /sections/4/deep/0
+Finding keys: M3, M5, optional-10, optional-11. Exact primary-source locators are in the finding register.
+Section: chhand-032 | Chhand 32
+Pinned rows BEFORE = AFTER: ["F7L2","GA0U","980A","EH0E"]
+BEFORE EN: The first two titles are affirmative: reverence is offered, and treasure is found in the One. The next pair asks us to hold two ideas together. In the selected reading, the three qualities of creation express Divine presence; yet the One is not created by a prior maker. The poem can therefore praise relationship with the world without confining the Divine to one changing condition within it. Notice also that ਤ੍ਰਿਮਾਨ and ਤ੍ਰਿਬਰਗ each contain a threefold element but do not name the same three. Ages or realms belong to the first interpretive question; creation’s qualities belong to the second.
+AFTER EN: The two threefold words refer to different things. For ਤ੍ਰਿਮਾਨ, Aaeenaa names the three times, Neki the three worlds, and Sewa Singh includes both. For ਤ੍ਰਿਬਰਗ, Aaeenaa names sattva, rajas and tamas; Sahib Singh, referring back to Chhand14, selects dharam, arth and kaam gathered within the One. The lesson’s main quality-based reading follows Aaeenaa. The closing ਅਸਰਗ then affirms freedom from a prior maker. Reverence, abundance, relation to creation and uncreated being therefore remain distinct parts of the address.
+BEFORE PA: ਤ੍ਰਿਮਾਨ ਅਤੇ ਨਿਧਾਨ ਨਾਲ ਮਾਣ ਅਤੇ ਖ਼ਜ਼ਾਨੇ ਦੀ ਬੋਲੀ ਆਉਂਦੀ ਹੈ। ਅਗਲੀ ਜੋੜੀ ਸ੍ਰਿਸ਼ਟੀ ਨਾਲ ਸੰਬੰਧ ਅਤੇ ਆਪ ਸਿਰਜਿਆ ਨਾ ਜਾਣਾ ਇਕੱਠੇ ਰੱਖਦੀ ਹੈ। ਤ੍ਰਿਮਾਨ ਦੇ ਤਿੰਨ ਕਾਲ ਜਾਂ ਲੋਕ ਅਤੇ ਤ੍ਰਿਬਰਗ ਦੇ ਤਿੰਨ ਗੁਣ ਇੱਕੋ ਤਿੰਨ ਨਹੀਂ ਹਨ। ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾ ਦੇਣ ਨਾਲ ਦੋ ਵੱਖਰੇ ਸ਼ਬਦ ਇੱਕ ਹੋ ਜਾਣਗੇ। ਚੁਣੀ ਪੜ੍ਹਤ ਵਿੱਚ ਜਗਤ ਨਾਲ ਪ੍ਰਭੂ ਦਾ ਸੰਬੰਧ ਉਸ ਨੂੰ ਜਗਤ ਦੀ ਕਿਸੇ ਇੱਕ ਬਦਲਦੀ ਹਾਲਤ ਵਿੱਚ ਸੀਮਤ ਨਹੀਂ ਕਰਦਾ।
+AFTER PA: ਤਿੰਨਾਂ ਦਾ ਭਾਵ ਰੱਖਣ ਵਾਲੇ ਦੋ ਸ਼ਬਦ ਵੱਖਰੀਆਂ ਗੱਲਾਂ ਦੱਸਦੇ ਹਨ। ਤ੍ਰਿਮਾਨ ਲਈ ਆਇਨਾ ਤਿੰਨ ਕਾਲ, ਨੇਕੀ ਤਿੰਨ ਲੋਕ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਦੋਵੇਂ ਲੈਂਦੇ ਹਨ। ਤ੍ਰਿਬਰਗ ਲਈ ਆਇਨਾ ਸਤੋ, ਰਜੋ ਅਤੇ ਤਮੋ ਗੁਣ ਦਿੰਦਾ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਛੰਦ14 ਵੱਲ ਮੁੜ ਕੇ ਧਰਮ, ਅਰਥ ਅਤੇ ਕਾਮ ਨੂੰ ਇੱਕ ਵਿੱਚ ਸਮਾਇਆ ਲੈਂਦੇ ਹਨ। ਪਾਠ ਦੀ ਮੁੱਖ ਗੁਣਾਂ ਵਾਲੀ ਚੋਣ ਆਇਨਾ ਅਨੁਸਾਰ ਹੈ। ਅੰਤਲਾ ਅਸਰਗ ਕਿਸੇ ਪਹਿਲੇ ਰਚਣਹਾਰ ਤੋਂ ਬਣੇ ਹੋਣ ਦਾ ਨਕਾਰ ਕਰਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਸਤਿਕਾਰ, ਖ਼ਜ਼ਾਨਾ, ਰਚਨਾ ਨਾਲ ਸੰਬੰਧ ਅਤੇ ਅਣਰਚੀ ਹਸਤੀ ਸੰਬੋਧਨ ਦੇ ਵੱਖਰੇ ਪੱਖ ਰਹਿੰਦੇ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem","neki-29-43"]
+### /sections/5/deep/0
+Finding keys: M3, M5, M9. Exact primary-source locators are in the finding register.
+Section: chhand-033 | Chhand 33
+Pinned rows BEFORE = AFTER: ["PKAK","7VH8","K6YV","675N"]
+BEFORE EN: Listen to the succession of appearance, time, power and independence. These are different ways in which ordinary beings can be defined or constrained. Colour gives an outward description; a beginning places something within a sequence; conquest makes it subject to another; dependence requires another’s support. In the selected reading, none contains the One. The brevity of the lines should not flatten all four into the same vague idea of greatness. Their distinctions make the praise more precise. The final word also admits a source-of-Brahma reading, which changes the last emphasis from freedom to primordial source while retaining the unchanged original text.
+AFTER EN: Appearance, beginning, conquest and independence form the selected progression. Aaeenaa reads ਅਨੀਲ through colourlessness and purity, consistent with its ਅਨੀਲੇ at Chhand7; Sahib Singh connects the word with life-supporting breath or air instead. For ਅਜਾਦਿ, Aaeenaa and Neki support freedom or independence, whereas Sewa Singh takes the One as the source even of Brahma. The latter changes the final emphasis from independence to primordial source. The main explanation names its choice while keeping these substantive differences visible in both languages.
+BEFORE PA: ਇਸ ਲੜੀ ਵਿੱਚ ਦਿੱਖ, ਸਮਾਂ, ਜਿੱਤ ਅਤੇ ਸੁਤੰਤਰਤਾ ਆਉਂਦੇ ਹਨ। ਅਨੀਲ ਰੰਗ ਦੀ ਪਛਾਣ, ਅਨਾਦਿ ਆਰੰਭ, ਅਜੇ ਕਿਸੇ ਹੋਰ ਦੀ ਜਿੱਤ ਅਤੇ ਅਜਾਦਿ ਪਰਾਧੀਨਤਾ ਦੀ ਹੱਦ ਹਟਾਉਂਦੇ ਹਨ। ਹਰ ਤੁਕ ਨੂੰ ਸਿਰਫ਼ ਮਹਾਨ ਹੋਣ ਦਾ ਇੱਕੋ ਬਿਆਨ ਕਹਿਣ ਨਾਲ ਇਹ ਕ੍ਰਮ ਗੁੰਮ ਜਾਂਦਾ ਹੈ। ਅਜਾਦਿ ਲਈ ਬ੍ਰਹਮਾ ਦੇ ਮੂਲ ਵਾਲੀ ਵਿਆਖਿਆ ਵੀ ਦਰਜ ਹੈ; ਉਹ ਅੰਤ ਦਾ ਜ਼ੋਰ ਸੁਤੰਤਰਤਾ ਤੋਂ ਮੂਲ-ਕਾਰਨ ਵੱਲ ਮੋੜਦੀ ਹੈ।
+AFTER PA: ਰੂਪ, ਆਰੰਭ, ਜਿੱਤ ਅਤੇ ਸੁਤੰਤਰਤਾ ਚੁਣੀ ਲੜੀ ਬਣਾਉਂਦੇ ਹਨ। ਆਇਨਾ ਅਨੀਲ ਨੂੰ ਰੰਗ-ਰਹਿਤ ਅਤੇ ਨਿਰਮਲ ਪੜ੍ਹਦਾ ਹੈ, ਜੋ ਉਸ ਦੇ ਛੰਦ7 ਵਾਲੇ ਅਨੀਲੇ ਨਾਲ ਇਕਸਾਰ ਹੈ; ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਨੂੰ ਜੀਵਨ ਦੇ ਆਸਰੇ ਸੁਆਸ ਜਾਂ ਹਵਾ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਅਜਾਦਿ ਲਈ ਆਇਨਾ ਅਤੇ ਨੇਕੀ ਆਜ਼ਾਦੀ ਜਾਂ ਸੁਤੰਤਰਤਾ ਲੈਂਦੇ ਹਨ, ਜਦਕਿ ਸੇਵਾ ਸਿੰਘ ਪ੍ਰਭੂ ਨੂੰ ਬ੍ਰਹਮਾ ਦਾ ਵੀ ਮੂਲ ਮੰਨਦੇ ਹਨ। ਦੂਜੀ ਪੜ੍ਹਤ ਅੰਤ ਦਾ ਜ਼ੋਰ ਸੁਤੰਤਰਤਾ ਤੋਂ ਆਦਿ ਸਰੋਤ ਵੱਲ ਮੋੜਦੀ ਹੈ। ਮੁੱਖ ਵਿਆਖਿਆ ਆਪਣੀ ਚੋਣ ਦੱਸਦਿਆਂ ਇਹ ਫ਼ਰਕ ਦੋਵਾਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਸਾਹਮਣੇ ਰੱਖਦੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem","neki-29-43"]
+### /sections/6/simple/0
+Finding keys: B1, M2, M3. Exact primary-source locators are in the finding register.
+Section: chhand-034 | Chhand 34
+Pinned rows BEFORE = AFTER: ["XX5D","UHTV","LVC6","WWE5"]
+BEFORE EN: In the selected reading, the One is beyond birth, a fixed appearance, material composition and the need for nourishment. The closing word also has a classic adornment reading, which remains visible beside this interpretation.
+AFTER EN: The One is beyond birth, a fixed appearance, material composition and dependence on nourishment. The final sense follows Sahib Singh and Sewa Singh; the adornment reading given by Mahan Kosh and Aaeenaa is distinguished in Deep Study.
+BEFORE PA: ਇੱਥੇ ਚੁਣੇ ਅਰਥ ਅਨੁਸਾਰ ਪ੍ਰਭੂ ਜਨਮ, ਨਿਸ਼ਚਿਤ ਦਿੱਖ, ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਅਤੇ ਪਾਲਣਾ ਦੀ ਲੋੜ ਤੋਂ ਪਰੇ ਹੈ। ਆਖ਼ਰੀ ਸ਼ਬਦ ਦਾ ਪੁਰਾਣੇ ਕੋਸ਼ ਵਿੱਚ ਗਹਿਣੇ ਜਾਂ ਸ਼ਿੰਗਾਰ ਵਾਲਾ ਅਰਥ ਵੀ ਮਿਲਦਾ ਹੈ; ਉਹ ਵੱਖਰਾ ਅਰਥ ਨੋਟ ਵਿੱਚ ਸੰਭਾਲਿਆ ਹੈ।
+AFTER PA: ਪ੍ਰਭੂ ਜਨਮ, ਕਿਸੇ ਨਿਸ਼ਚਿਤ ਰੰਗ-ਰੂਪ, ਭੌਤਿਕ ਬਣਤਰ ਅਤੇ ਪਾਲਣਾ ਦੇ ਮੁਥਾਜ ਹੋਣ ਤੋਂ ਪਰੇ ਹੈ। ਆਖ਼ਰੀ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ; ਮਹਾਨ ਕੋਸ਼ ਅਤੇ ਆਇਨਾ ਵਾਲਾ ਗਹਿਣੇ ਦਾ ਅਰਥ ਡੂੰਘੇ ਅਧਿਐਨ ਵਿੱਚ ਵੱਖਰਾ ਦਿੱਤਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem","mk-abharan"]
+### /sections/6/detailed/2
+Finding keys: M9. Exact primary-source locators are in the finding register.
+Section: chhand-034 | Chhand 34
+Pinned rows BEFORE = AFTER: ["LVC6"]
+BEFORE EN: You are not composed of the material elements of the world.
+AFTER EN: You are beyond composition from the material elements, consistently with the selected ਅਭੂਤ reading at Chhands9,12,29 and40.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸੰਸਾਰ ਦੇ ਭੌਤਿਕ ਤੱਤਾਂ ਨਾਲ ਬਣਿਆ ਹੋਇਆ ਨਹੀਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਪਰੇ ਹੈਂ; ਅਭੂਤ ਲਈ ਛੰਦ9,12,29 ਅਤੇ40 ਵਾਲੀ ਹੀ ਚੁਣੀ ਪੜ੍ਹਤ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/6/detailed/3
+Finding keys: M2, M3. Exact primary-source locators are in the finding register.
+Section: chhand-034 | Chhand 34
+Pinned rows BEFORE = AFTER: ["WWE5"]
+BEFORE EN: You need no one to nourish or sustain Your existence.
+AFTER EN: You do not depend on anyone to nourish or sustain You, following Sahib Singh’s and Sewa Singh’s reading of ਅਭਰਨ.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੇਰੀ ਹੋਂਦ ਦੀ ਪਾਲਣਾ ਲਈ ਕਿਸੇ ਹੋਰ ਆਸਰੇ ਦੀ ਲੋੜ ਨਹੀਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਆਪਣੀ ਪਾਲਣਾ ਲਈ ਤੂੰ ਕਿਸੇ ਦਾ ਮੁਥਾਜ ਨਹੀਂ; ਅਭਰਨ ਦਾ ਇਹ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/6/deep/0
+Finding keys: B1, M2, M3, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-034 | Chhand 34
+Pinned rows BEFORE = AFTER: ["XX5D","UHTV","LVC6","WWE5"]
+BEFORE EN: The first three lines name conditions familiar from embodied life: birth, appearance and material composition. The selected final reading adds the need for sustenance. Read together, they refuse to make the One simply another organism among organisms. This is a statement about the Divine, not an invitation to despise the body. The final word deserves special care because the historical dictionary’s adornment sense would change the movement: instead of another negation of dependence, it would introduce a positive image of beauty or ornament. A careful learner can understand the chosen sequence while remembering that its closing interpretation is provisional.
+AFTER EN: Birth, appearance and material composition lead into the final ਅਭਰਨ. Sahib Singh and Sewa Singh explain it through independence from nourishment; Neki’s self-supporting wording is compatible with that choice. Mahan Kosh explicitly cites Jaap for an adornment meaning, and Aaeenaa makes the ornament image its main gloss. These alternatives give the closing title different relationships to the preceding lines. Under the selected reading, the One is not another organism needing upkeep; under the adornment reading, the close introduces a positive image of beauty.
+BEFORE PA: ਜਨਮ, ਦਿੱਖ ਅਤੇ ਭੌਤਿਕ ਬਣਤਰ ਪਹਿਲੀਆਂ ਤਿੰਨ ਤੁਕਾਂ ਦਾ ਪੱਖ ਹਨ। ਅਭਰਨ ਨੂੰ ਇੱਥੇ ਪਾਲਣਾ ਦਾ ਮੁਥਾਜ ਨਾ ਹੋਣ ਵਜੋਂ ਪੜ੍ਹਿਆ ਹੈ, ਜਿਸ ਨਾਲ ਪ੍ਰਭੂ ਨੂੰ ਕਿਸੇ ਹੋਰ ਜੀਵ ਵਾਂਗ ਸਮਝਣ ਦੀ ਹੱਦ ਹਟਦੀ ਹੈ। ਪਰ ਅਭਰਨ ਦਾ ਗਹਿਣੇ ਜਾਂ ਸ਼ਿੰਗਾਰ ਵਾਲਾ ਅਰਥ ਵੀ ਮਿਲਦਾ ਹੈ। ਉਸ ਪੜ੍ਹਤ ਵਿੱਚ ਅੰਤ ਇਕ ਹੋਰ ਨਕਾਰ ਦੀ ਥਾਂ ਸੁੰਦਰਤਾ ਦਾ ਸਕਾਰਾਤਮਕ ਚਿੱਤਰ ਬਣਦਾ ਹੈ। ਇਸ ਅਰਥ-ਫ਼ਰਕ ਨੂੰ ਖੁੱਲ੍ਹਾ ਰੱਖਣਾ ਚਾਹੀਦਾ ਹੈ।
+AFTER PA: ਜਨਮ, ਰੰਗ-ਰੂਪ ਅਤੇ ਭੌਤਿਕ ਬਣਤਰ ਤੋਂ ਲੜੀ ਆਖ਼ਰੀ ਅਭਰਨ ਤੱਕ ਆਉਂਦੀ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਇਸ ਨੂੰ ਪਾਲਣਾ ਦੇ ਮੁਥਾਜ ਨਾ ਹੋਣ ਨਾਲ ਖੋਲ੍ਹਦੇ ਹਨ; ਨੇਕੀ ਦਾ ਆਪਣੇ ਆਸਰੇ ਹੋਣ ਵਾਲਾ ਅਰਥ ਵੀ ਇਸ ਚੋਣ ਨਾਲ ਮਿਲਦਾ ਹੈ। ਮਹਾਨ ਕੋਸ਼ ਗਹਿਣੇ ਵਾਲੇ ਅਰਥ ਲਈ ਜਾਪੁ ਨੂੰ ਸਪਸ਼ਟ ਹਵਾਲਾ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਆਇਨਾ ਇਸੇ ਚਿੱਤਰ ਨੂੰ ਮੁੱਖ ਅਰਥ ਰੱਖਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਪੜ੍ਹਤਾਂ ਨਾਲ ਅੰਤਲੇ ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਪਹਿਲੀਆਂ ਤੁਕਾਂ ਨਾਲ ਸੰਬੰਧ ਵੱਖਰਾ ਬਣਦਾ ਹੈ। ਚੁਣੇ ਅਰਥ ਵਿੱਚ ਪ੍ਰਭੂ ਪਾਲਣਾ ਮੰਗਦਾ ਹੋਰ ਜੀਵ ਨਹੀਂ; ਗਹਿਣੇ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਅੰਤ ਸੁੰਦਰਤਾ ਦਾ ਹਾਂ-ਪੱਖੀ ਚਿੱਤਰ ਬਣਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem","neki-29-43","mk-abharan"]
+### /sections/7/deep/0
+Finding keys: minor-7, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-035 | Chhand 35
+Pinned rows BEFORE = AFTER: ["UZCL","J74X","HFUV","SRW8"]
+BEFORE EN: The first pair concerns destruction and breaking apart. The next line introduces an opponent or contest, but the final line, in the selected reading, removes wrangling itself. This sequence makes a useful distinction: being unconquerable is not the same as needing to argue continuously. The One is not made secure by another being’s defeat. The practical reflection about steadiness is an educational response to the sequence, not a literal command embedded in each word. Notice how four compact negatives can move from survival, to wholeness, to confrontation, and finally to freedom from agitation without changing their direct devotional address.
+AFTER EN: The first pair denies destruction and breaking. ਅਝੂਝ then evokes a contest that cannot prevail against the One; ਅਝੰਝ turns to freedom from wrangling. The sequence therefore moves from survival and wholeness to confrontation and agitation. Its four short ਹੈਂ statements keep the address constant while the domain of limitation changes. Steadfastness is not described as a dependence on continual conflict.
+BEFORE PA: ਅਗੰਜ ਅਤੇ ਅਭੰਜ ਨਾਸ ਅਤੇ ਟੁੱਟਣ ਨੂੰ ਨਕਾਰਦੇ ਹਨ। ਅਝੂਝ ਮੁਕਾਬਲੇ ਵਿੱਚ ਜਿੱਤੇ ਜਾਣ ਨੂੰ, ਅਤੇ ਚੁਣੀ ਪੜ੍ਹਤ ਵਿੱਚ ਅਝੰਝ ਝਗੜੇ ਦੀ ਬੇਚੈਨੀ ਨੂੰ ਹਟਾਉਂਦਾ ਹੈ। ਅਜਿੱਤ ਹੋਣਾ ਹਰ ਵੇਲੇ ਕਿਸੇ ਨੂੰ ਹਰਾਉਂਦੇ ਰਹਿਣ ਦੀ ਲੋੜ ਨਹੀਂ ਬਣਦਾ। ਇਸ ਕ੍ਰਮ ਤੋਂ ਅਡੋਲਤਾ ਬਾਰੇ ਵਿਚਾਰ ਨਿਕਲ ਸਕਦਾ ਹੈ, ਪਰ ਉਹ ਪਾਠਕ ਦੀ ਵਿਚਾਰਕ ਪ੍ਰਤੀਕਿਰਿਆ ਹੈ। ਛੰਦ ਦਾ ਸਿੱਧਾ ਸੰਬੋਧਨ ਪ੍ਰਭੂ ਵੱਲ ਹੀ ਹੈ।
+AFTER PA: ਪਹਿਲੀ ਜੋੜੀ ਨਾਸ ਅਤੇ ਟੁੱਟਣ ਦਾ ਨਕਾਰ ਕਰਦੀ ਹੈ। ਅਝੂਝ ਫਿਰ ਅਜਿਹੀ ਹਸਤੀ ਵੱਲ ਲਿਆਉਂਦਾ ਹੈ ਜਿਸ ਨਾਲ ਮੁਕਾਬਲਾ ਜਿੱਤਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ; ਅਝੰਝ ਝਗੜੇ ਤੋਂ ਸੁਤੰਤਰਤਾ ਵੱਲ ਮੋੜਦਾ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਕ੍ਰਮ ਹੋਂਦ ਅਤੇ ਅਖੰਡਤਾ ਤੋਂ ਟੱਕਰ ਅਤੇ ਖਿੱਚੋਤਾਣ ਤੱਕ ਜਾਂਦਾ ਹੈ। ਚਾਰ ਛੋਟੇ ਹੈਂ ਸੰਬੋਧਨ ਨੂੰ ਇੱਕੋ ਰੱਖਦੇ ਹਨ, ਪਰ ਹੱਦ ਦਾ ਖੇਤਰ ਬਦਲਦਾ ਹੈ। ਅਡੋਲਤਾ ਨੂੰ ਲਗਾਤਾਰ ਝਗੜੇ ਦੀ ਮੁਥਾਜ ਨਹੀਂ ਦੱਸਿਆ ਗਿਆ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap"]
+### /sections/8/deep/0
+Finding keys: M3, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-036 | Chhand 36
+Pinned rows BEFORE = AFTER: ["4TDU","8CXJ","F7WS","X3KM"]
+BEFORE EN: ਅਮੀਕ and ਰਫ਼ੀਕ form an affirmative opening pair: depth is immediately followed by companionship. The first word’s Arabic origin also warns against treating every initial ਅ as a negative prefix. The second pair then names freedom from entangling occupations and bonds. Read the pairs together. Divine friendship is not presented as a limited bargain in which the One becomes indebted to a particular person. Nor does unfathomable depth prevent a direct, trusting address. This combination offers a different emphasis from the preceding chhand’s images of strength: intimacy and freedom can belong together, and a relationship need not be reduced to ownership.
+AFTER EN: ਅਮੀਕ and ਰਫ਼ੀਕ make an affirmative pair: depth is followed by friendship. Mahan Kosh identifies ਅਮੀਕ as Arabic-derived and cites this Jaap phrase for depth; its initial ਅ therefore is not a negative prefix. The next pair removes entangling occupation and bondage. Read together, the lines place intimacy beside independence. Unfathomable depth does not prevent direct address, and friendship does not make the One another person’s possession.
+BEFORE PA: ਅਮੀਕ ਦੀ ਅਥਾਹ ਡੂੰਘਾਈ ਦੇ ਤੁਰੰਤ ਬਾਅਦ ਰਫ਼ੀਕ ਦੀ ਸਾਥੀ ਵਾਲੀ ਨੇੜਤਾ ਹੈ। ਅਮੀਕ ਦਾ ਮੁੱਢਲਾ ਅ ਨਕਾਰ ਨਹੀਂ; ਸ਼ਬਦ ਦੀ ਭਾਸ਼ਾਈ ਬਣਤਰ ਨੂੰ ਵੱਖਰਾ ਜਾਣਨਾ ਪੈਂਦਾ ਹੈ। ਅਧੰਧ ਅਤੇ ਅਬੰਧ ਉਲਝਣ ਅਤੇ ਬੰਧਨ ਤੋਂ ਸੁਤੰਤਰਤਾ ਦੱਸਦੇ ਹਨ। ਇਸ ਤਰ੍ਹਾਂ ਡੂੰਘਾ ਰਹੱਸ ਸਾਥ ਦੀ ਸੰਭਾਵਨਾ ਨਹੀਂ ਮਿਟਾਉਂਦਾ, ਅਤੇ ਸਾਥ ਨੂੰ ਮਲਕੀਅਤ ਜਾਂ ਦੇਣਦਾਰੀ ਨਹੀਂ ਬਣਾਇਆ ਜਾਂਦਾ। ਨੇੜਤਾ ਅਤੇ ਆਜ਼ਾਦੀ ਇੱਥੇ ਇਕੱਠੇ ਹਨ।
+AFTER PA: ਅਮੀਕ ਅਤੇ ਰਫ਼ੀਕ ਹਾਂ-ਪੱਖੀ ਜੋੜੀ ਹਨ: ਡੂੰਘਾਈ ਪਿੱਛੋਂ ਮਿੱਤਰਤਾ ਆਉਂਦੀ ਹੈ। ਮਹਾਨ ਕੋਸ਼ ਅਮੀਕ ਨੂੰ ਅਰਬੀ ਤੋਂ ਆਇਆ ਦੱਸ ਕੇ ਡੂੰਘਾਈ ਲਈ ਜਾਪੁ ਦੀ ਇਹ ਤੁਕ ਦਿੰਦਾ ਹੈ; ਇਸ ਦਾ ਪਹਿਲਾ ਅ ਨਕਾਰ ਦਾ ਅਗੇਤਰ ਨਹੀਂ। ਅਗਲੀ ਜੋੜੀ ਧੰਧੇ ਦੇ ਉਲਝਾਅ ਅਤੇ ਬੰਧਨ ਹਟਾਉਂਦੀ ਹੈ। ਇਕੱਠੀਆਂ ਪੜ੍ਹਿਆਂ ਤੁਕਾਂ ਨੇੜਤਾ ਦੇ ਨਾਲ ਸੁਤੰਤਰਤਾ ਰੱਖਦੀਆਂ ਹਨ। ਅਥਾਹ ਡੂੰਘਾਈ ਸਿੱਧੇ ਸੰਬੋਧਨ ਨੂੰ ਨਹੀਂ ਰੋਕਦੀ ਅਤੇ ਮਿੱਤਰਤਾ ਪ੍ਰਭੂ ਨੂੰ ਕਿਸੇ ਦੀ ਮਿਲਕੀਅਤ ਨਹੀਂ ਬਣਾਉਂਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","mk-amik","sahib-singh-jaap"]
+### /sections/10/detailed/1
+Finding keys: M3, M7. Exact primary-source locators are in the finding register.
+Section: chhand-038 | Chhand 38
+Pinned rows BEFORE = AFTER: ["4Q79"]
+EN BEFORE = AFTER: You are not confined to any particular place or dwelling.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਕੋਈ ਇੱਕ ਥਾਂ ਜਾਂ ਟਿਕਾਣਾ ਤੇਰੀ ਹੋਂਦ ਨੂੰ ਸੀਮਤ ਨਹੀਂ ਕਰਦਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","neki-29-43","sewa-singh-nitnem"]
+### /sections/10/deep/0
+Finding keys: B1, M3, M7, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-038 | Chhand 38
+Pinned rows BEFORE = AFTER: ["DDQ6","4Q79","722U","TWC2"]
+BEFORE EN: All four lines retain the direct ਹੈਂ pattern of this Chachari section. The first line can therefore be heard as an address through a familiar Divine name, while the next three resist making that name a small container. Place, endpoint and ordinary scale fall short. The main reading of ਅਲਾਹ is supported, but it is not the only explanation in the consulted tradition. Keeping that lexical question visible allows the lesson to make its point without treating one dictionary sense as an unquestionable verdict.
+AFTER EN: The Divine-name reading of ਅਲਾਹ is explicit in Neki, and Aaeenaa’s own footnote identifies the name Allah even though its main gloss says Paramatma worthy of worship. The main gloss and the footnote identify the same Divine addressee in that presentation. Sahib Singh and Sewa Singh also offer attainment-related explanations, kept distinct here. For ਅਜਾਹ, the chosen place-free reading follows Neki and Sewa Singh; Aaeenaa uses glory and unveiled imagery. The remaining endlessness and greatness titles keep every name from becoming a small container or one community’s exclusive possession.
+BEFORE PA: ਇੱਥੇ ਅਲਾਹ ਨੂੰ ਦੈਵੀ ਨਾਮ ਵਜੋਂ ਪੜ੍ਹਿਆ ਹੈ ਅਤੇ ਹੈਂ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਵੱਲ ਸਿੱਧਾ ਸੰਬੋਧਨ ਰੱਖਦਾ ਹੈ। ਅਜਾਹ ਲਈ ਥਾਂ ਦੀ ਸੀਮਾ ਤੋਂ ਪਰੇ, ਫਿਰ ਅਨੰਤ ਲਈ ਅੰਤ ਤੋਂ ਪਰੇ ਅਤੇ ਮਹੰਤ ਲਈ ਸਰਬੋਤਮ ਵਡਿਆਈ ਚੁਣੀ ਹੈ। ਨਾਮ ਵਰਤਣ ਤੋਂ ਬਾਅਦ ਉਸ ਨੂੰ ਛੋਟੀ ਹੱਦ ਬਣਾਉਣ ਤੋਂ ਰੋਕਿਆ ਜਾਂਦਾ ਹੈ। ਪਹਿਲੇ ਦੋ ਸ਼ਬਦਾਂ ਦੀਆਂ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਹਨ; ਕਿਸੇ ਇੱਕ ਨਾਮ ਨੂੰ ਕਿਸੇ ਮਨੁੱਖੀ ਸਮੂਹ ਦੀ ਇਕੱਲੀ ਮਲਕੀਅਤ ਬਣਾਉਣਾ ਇਸ ਪੜ੍ਹਤ ਦਾ ਭਾਵ ਨਹੀਂ।
+AFTER PA: ਅਲਾਹ ਦਾ ਅੱਲਾਹ ਨਾਮ ਵਾਲਾ ਅਰਥ ਨੇਕੀ ਵਿੱਚ ਸਪਸ਼ਟ ਹੈ। ਆਇਨਾ ਦਾ ਆਪਣਾ ਫੁੱਟਨੋਟ ਵੀ ਇਹ ਨਾਮ ਦੱਸਦਾ ਹੈ, ਭਾਵੇਂ ਮੁੱਖ ਅਰਥ ਪੂਜਣਯੋਗ ਪਰਮਾਤਮਾ ਲਿਖਦਾ ਹੈ। ਉਸ ਪੇਸ਼ਕਾਰੀ ਵਿੱਚ ਮੁੱਖ ਅਰਥ ਅਤੇ ਫੁੱਟਨੋਟ ਉਸੇ ਪਰਮਾਤਮਾ ਨੂੰ ਸੰਬੋਧਿਤ ਕਰਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਪ੍ਰਾਪਤੀ ਨਾਲ ਸੰਬੰਧਿਤ ਹੋਰ ਅਰਥ ਵੀ ਦਿੰਦੇ ਹਨ, ਜੋ ਇੱਥੇ ਵੱਖਰੇ ਹਨ। ਅਜਾਹ ਦੀ ਚੁਣੀ ਥਾਂ ਤੋਂ ਪਰੇ ਪੜ੍ਹਤ ਨੇਕੀ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ; ਆਇਨਾ ਵਡਿਆਈ ਅਤੇ ਪਰਦੇ ਤੋਂ ਰਹਿਤ ਹੋਣ ਦਾ ਚਿੱਤਰ ਲੈਂਦਾ ਹੈ। ਅੱਗੇ ਬੇਅੰਤਤਾ ਅਤੇ ਮਹਾਨਤਾ ਕਿਸੇ ਨਾਮ ਨੂੰ ਛੋਟਾ ਘੇਰਾ ਜਾਂ ਇੱਕ ਭਾਈਚਾਰੇ ਦੀ ਖ਼ਾਸ ਮਿਲਕੀਅਤ ਨਹੀਂ ਬਣਨ ਦਿੰਦੀਆਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","neki-29-43","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/11/detailed/0
+Finding keys: M3. Exact primary-source locators are in the finding register.
+Section: chhand-039 | Chhand 39
+Pinned rows BEFORE = AFTER: ["CEJN"]
+EN BEFORE = AFTER: You cannot be enclosed by a defining outline or boundary.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਕੋਈ ਲਕੀਰ ਜਾਂ ਨਿਸ਼ਚਿਤ ਹੱਦ ਤੇਰੇ ਸਰੂਪ ਨੂੰ ਘੇਰ ਨਹੀਂ ਸਕਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","mk-alik"]
+### /sections/11/detailed/3
+Finding keys: M3. Exact primary-source locators are in the finding register.
+Section: chhand-039 | Chhand 39
+Pinned rows BEFORE = AFTER: ["A5GE"]
+EN BEFORE = AFTER: You are uncreated; no other being brings You into existence.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਜਨਮ ਰਹਿਤ ਹੈਂ; ਤੈਨੂੰ ਕਿਸੇ ਹੋਰ ਨੇ ਪੈਦਾ ਨਹੀਂ ਕੀਤਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","mk-asambh"]
+### /sections/11/deep/0
+Finding keys: B1, M3, M5. Exact primary-source locators are in the finding register.
+Section: chhand-039 | Chhand 39
+Pinned rows BEFORE = AFTER: ["CEJN","HQVL","N0LA","A5GE"]
+BEFORE EN: The repeated ending makes the stanza sound compact, but its four openings do different work. ਅਲੀਕ concerns a defining line or mark in the selected reading. ਨ੍ਰਿਸ੍ਰੀਕ concerns an equal or rival. ਨ੍ਰਿਲੰਭ turns to dependence on support, and ਅਸੰਭ to coming into existence. Asking what each word removes is a useful way to slow down the apparent repetition. The lesson’s chosen senses form a coherent reading, while the notes preserve alternatives where the consulted commentaries differ.
+AFTER EN: The four epithets remove different limits. Mahan Kosh explicitly associates ਅਲੀਕ in Jaap with absence of a defining mark, and ਅਸੰਭ with being ungenerated; its separate falsehood and everyday-impossibility senses are not used here. ਨ੍ਰਿਸ੍ਰੀਕ removes an equal or rival. For ਨ੍ਰਿਲੰਭ, the main reading follows Sewa Singh’s independence from support, whereas Aaeenaa gives unreachability. Aaeenaa also reads ਅਲੀਕ through loving address and ਅਸੰਭ through nonmanifest or self-radiant being. These named differences explain the chosen sequence without claiming a single commentary consensus.
+BEFORE PA: ਚਾਰਾਂ ਛੋਟੀਆਂ ਤੁਕਾਂ ਦੀ ਹੱਦ ਵੱਖਰੀ ਹੈ: ਅਲੀਕ ਲਈ ਨਿਰਧਾਰਤ ਰੇਖਾ, ਨ੍ਰਿਸ੍ਰੀਕ ਲਈ ਬਰਾਬਰ ਦਾ ਸ਼ਰੀਕ, ਨ੍ਰਿਲੰਭ ਲਈ ਦੂਜੇ ਦਾ ਆਸਰਾ ਅਤੇ ਅਸੰਭ ਲਈ ਬਣ ਕੇ ਹੋਂਦ ਵਿੱਚ ਆਉਣਾ। ਇਹ ਚੁਣੇ ਅਰਥ ਹਨ; ਟੀਕਿਆਂ ਵਿੱਚ ਹੋਰ ਸੰਭਾਵਨਾਵਾਂ ਵੀ ਹਨ। ਹਰ ਸ਼ਬਦ ਕੀ ਹਟਾ ਰਿਹਾ ਹੈ, ਇਹ ਪੁੱਛਣ ਨਾਲ ਦੁਹਰਾਉ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਅਲੀਕ ਦਾ ਅਸੰਬੰਧਤ ਝੂਠ ਵਾਲਾ ਅਰਥ ਜਾਂ ਅਸੰਭ ਦਾ ਰੋਜ਼ਮਰਾ ਅਸੰਭਵ ਵਾਲਾ ਅਰਥ ਇੱਥੇ ਗੁੰਮਰਾਹ ਕਰ ਸਕਦਾ ਹੈ।
+AFTER PA: ਚਾਰੇ ਵਿਸ਼ੇਸ਼ਣ ਵੱਖਰੀਆਂ ਹੱਦਾਂ ਹਟਾਉਂਦੇ ਹਨ। ਮਹਾਨ ਕੋਸ਼ ਜਾਪੁ ਦੇ ਅਲੀਕ ਨੂੰ ਨਿਸ਼ਾਨ ਤੋਂ ਰਹਿਤ ਅਤੇ ਅਸੰਭ ਨੂੰ ਜਨਮ ਨਾ ਲੈਣ ਨਾਲ ਸਪਸ਼ਟ ਜੋੜਦਾ ਹੈ; ਵੱਖਰੇ ਝੂਠ ਅਤੇ ਆਮ ਨਾਮੁਮਕਿਨ ਵਾਲੇ ਅਰਥ ਇੱਥੇ ਨਹੀਂ ਲਏ। ਨ੍ਰਿਸ੍ਰੀਕ ਬਰਾਬਰ ਦੇ ਸ਼ਰੀਕ ਦਾ ਨਕਾਰ ਹੈ। ਨ੍ਰਿਲੰਭ ਲਈ ਮੁੱਖ ਪੜ੍ਹਤ ਸੇਵਾ ਸਿੰਘ ਦੀ ਆਸਰੇ ਤੋਂ ਸੁਤੰਤਰਤਾ ਹੈ, ਜਦਕਿ ਆਇਨਾ ਪਹੁੰਚ ਤੋਂ ਪਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਆਇਨਾ ਅਲੀਕ ਨੂੰ ਪ੍ਰੇਮ ਦੇ ਸੰਬੋਧਨ ਅਤੇ ਅਸੰਭ ਨੂੰ ਅਪ੍ਰਗਟ ਜਾਂ ਆਪਣੇ ਪ੍ਰਕਾਸ਼ ਵਾਲੀ ਹਸਤੀ ਰਾਹੀਂ ਵੀ ਖੋਲ੍ਹਦਾ ਹੈ। ਨਾਂ ਸਮੇਤ ਇਹ ਫ਼ਰਕ ਚੁਣੀ ਲੜੀ ਸਮਝਾਉਂਦੇ ਹਨ, ਸਾਰੇ ਟੀਕਿਆਂ ਦੀ ਸਹਿਮਤੀ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕਰਦੇ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","mk-alik","mk-asambh","sewa-singh-nitnem"]
+### /sections/12/detailed/2
+Finding keys: M9. Exact primary-source locators are in the finding register.
+Section: chhand-040 | Chhand 40
+Pinned rows BEFORE = AFTER: ["3FKK"]
+BEFORE EN: You are not composed of the material elements of the world.
+AFTER EN: You are beyond material or elemental composition, the same selected ਅਭੂਤ reading used at Chhand34 and the earlier related occurrences.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸੰਸਾਰ ਦੇ ਭੌਤਿਕ ਤੱਤਾਂ ਨਾਲ ਬਣਿਆ ਹੋਇਆ ਨਹੀਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਭੌਤਿਕ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਪਰੇ ਹੈਂ; ਅਭੂਤ ਲਈ ਛੰਦ34 ਅਤੇ ਪਹਿਲੀਆਂ ਸੰਬੰਧਿਤ ਥਾਵਾਂ ਵਾਲੀ ਹੀ ਚੁਣੀ ਪੜ੍ਹਤ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/12/deep/0
+Finding keys: M3, M9. Exact primary-source locators are in the finding register.
+Section: chhand-040 | Chhand 40
+Pinned rows BEFORE = AFTER: ["8L0W","CSNK","3FKK","8KE0"]
+BEFORE EN: ਅਗੰਮ begins with the limit of reaching; ਅਛੂਤ ends with the limit of touching. Between them, ਅਜੰਮ and ਅਭੂਤ remove birth and material composition from the One addressed. That arrangement helps distinguish an object in the world from the Divine being praised. It also makes context essential for vocabulary. The final word has another, painful social use, but this verse applies it to the Divine and the classic dictionary links this occurrence specifically to freedom from physical touch.
+AFTER EN: ਅਗੰਮ begins with the limit of reaching; ਅਛੂਤ ends with the limit of touching. Between them, ਅਜੰਮ and the selected ਅਭੂਤ reading remove birth and material composition. Mahan Kosh explicitly attaches its Jaap example of ਅਛੂਤ to freedom from touch and separately rejects birth-based untouchability in Gurmat. That precise entry supports the contextual distinction: this is a Divine epithet and gives no warrant to treat any person as impure or unworthy of contact.
+BEFORE PA: ਅਗੰਮ ਪਹੁੰਚਣ ਅਤੇ ਅਛੂਤ ਛੂਹਣ ਦੀ ਹੱਦ ਦੱਸਦੇ ਹਨ; ਵਿਚਕਾਰ ਅਜੰਮ ਅਤੇ ਅਭੂਤ ਜਨਮ ਅਤੇ ਭੌਤਿਕ ਬਣਤਰ ਦੀਆਂ ਹੱਦਾਂ ਹਟਾਉਂਦੇ ਹਨ। ਇਸ ਬਣਤਰ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਬਣਾਈ, ਪਰਖੀ ਜਾਂ ਹੱਥ ਵਿੱਚ ਫੜੀ ਜਾਣ ਵਾਲੀ ਹੋਰ ਵਸਤੂ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ। ਅਛੂਤ ਦਾ ਇੱਥੇ ਦੈਵੀ ਸੰਬੋਧਨ ਵਿੱਚ ਸਰੀਰਕ ਛੋਹ ਤੋਂ ਪਰੇ ਅਰਥ ਹੈ। ਇਸ ਸ਼ਬਦ ਦੀ ਸਮਾਜਕ ਛੂਆਛੂਤ ਵਾਲੀ ਵਰਤੋਂ ਨੂੰ ਇਸ ਪਾਠ ਤੋਂ ਸਮਰਥਨ ਨਹੀਂ ਮਿਲਦਾ।
+AFTER PA: ਅਗੰਮ ਪਹੁੰਚ ਦੀ ਹੱਦ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਅਛੂਤ ਛੋਹ ਦੀ ਹੱਦ ਨਾਲ ਮੁੱਕਦਾ ਹੈ। ਵਿਚਕਾਰ ਅਜੰਮ ਅਤੇ ਚੁਣਿਆ ਅਭੂਤ ਜਨਮ ਤੇ ਭੌਤਿਕ ਬਣਤਰ ਹਟਾਉਂਦੇ ਹਨ। ਮਹਾਨ ਕੋਸ਼ ਅਛੂਤ ਦਾ ਜਾਪੁ ਵਾਲਾ ਉਦਾਹਰਨ ਸਪਸ਼ਟ ਛੋਹ ਤੋਂ ਰਹਿਤ ਅਰਥ ਨਾਲ ਰੱਖਦਾ ਹੈ ਅਤੇ ਗੁਰਮਤਿ ਵਿੱਚ ਜਨਮ ਦੇ ਆਧਾਰ ਦੀ ਛੂਤ-ਛਾਤ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਰੱਦ ਕਰਦਾ ਹੈ। ਇਹ ਠੀਕ ਦਾਖਲਾ ਪ੍ਰਸੰਗ ਦਾ ਫ਼ਰਕ ਪੱਕਾ ਕਰਦਾ ਹੈ: ਵਿਸ਼ੇਸ਼ਣ ਪ੍ਰਭੂ ਦਾ ਹੈ ਅਤੇ ਕਿਸੇ ਮਨੁੱਖ ਨੂੰ ਅਪਵਿੱਤਰ ਜਾਂ ਛੋਹ ਤੋਂ ਅਯੋਗ ਕਹਿਣ ਦਾ ਆਧਾਰ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-29-43"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-29-43","mk-achhut","sahib-singh-jaap","sewa-singh-nitnem"]
+### /wordNotes/0
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਜੂ"
+BEFORE Pinned row: null
+AFTER Pinned row: "LLQV"
+BEFORE EN: [ABSENT]
+AFTER EN: Mahan Kosh records birthlessness and immovability, with the Jaap citation beside immovability. Sewa Singh selects birthlessness here; Aaeenaa selects immovability. The lesson chooses the first without rewriting the word.
+BEFORE PA: [ABSENT]
+AFTER PA: ਮਹਾਨ ਕੋਸ਼ ਜਨਮ-ਰਹਿਤ ਅਤੇ ਅਡੋਲ ਦੋਵੇਂ ਅਰਥ ਦਿੰਦਾ ਹੈ; ਜਾਪੁ ਦਾ ਹਵਾਲਾ ਅਡੋਲਤਾ ਨਾਲ ਹੈ। ਇੱਥੇ ਸੇਵਾ ਸਿੰਘ ਜਨਮ-ਰਹਿਤ ਅਤੇ ਆਇਨਾ ਅਡੋਲ ਅਰਥ ਲੈਂਦਾ ਹੈ। ਪਾਠ ਪਹਿਲੀ ਚੋਣ ਲੈਂਦਾ ਹੈ, ਸ਼ਬਦ ਨਹੀਂ ਬਦਲਦਾ।
+BEFORE Sources: null
+AFTER Sources: ["original","mk-aju","sewa-singh-nitnem","aaeenaa-29-43"]
+### /wordNotes/1
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਧੇ"
+BEFORE Pinned row: null
+AFTER Pinned row: "NDKX"
+BEFORE EN: [ABSENT]
+AFTER EN: The lesson follows Sahib Singh’s contemplation-related explanation. Mahan Kosh’s Jaap entry instead concerns independence from supporting another bearer. These are separate analyses of the word, not two spellings of the scripture.
+BEFORE PA: [ABSENT]
+AFTER PA: ਪਾਠ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਧਿਆਨ ਨਾਲ ਸੰਬੰਧਿਤ ਵਿਆਖਿਆ ਲੈਂਦਾ ਹੈ। ਮਹਾਨ ਕੋਸ਼ ਦਾ ਜਾਪੁ ਵਾਲਾ ਅਰਥ ਕਿਸੇ ਹੋਰ ਧਾਰਨ ਕਰਨ ਵਾਲੇ ਆਸਰੇ ਤੋਂ ਸੁਤੰਤਰਤਾ ਹੈ। ਇਹ ਸ਼ਬਦ ਦੀਆਂ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ, ਬਾਣੀ ਦੇ ਦੋ ਲਿਖਤ-ਰੂਪ ਨਹੀਂ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","mk-adhe"]
+### /wordNotes/2
+Finding keys: B1, M2, M3. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਭਰਨ"
+BEFORE Pinned row: null
+AFTER Pinned row: "WWE5"
+BEFORE EN: [ABSENT]
+AFTER EN: Sahib Singh and Sewa Singh: independent of nourishment. Mahan Kosh’s explicit Jaap citation and Aaeenaa’s main gloss: adornment. These constructions guide the closing row in different ways.
+BEFORE PA: [ABSENT]
+AFTER PA: ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ: ਪਾਲਣਾ ਦਾ ਮੁਥਾਜ ਨਹੀਂ। ਮਹਾਨ ਕੋਸ਼ ਦਾ ਸਪਸ਼ਟ ਜਾਪੁ ਹਵਾਲਾ ਅਤੇ ਆਇਨਾ ਦਾ ਮੁੱਖ ਅਰਥ: ਗਹਿਣਾ। ਇਹ ਵਿਆਖਿਆਵਾਂ ਆਖ਼ਰੀ ਤੁਕ ਨੂੰ ਵੱਖਰੇ ਢੰਗਾਂ ਨਾਲ ਖੋਲ੍ਹਦੀਆਂ ਹਨ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","sewa-singh-nitnem","mk-abharan","aaeenaa-29-43"]
+### /wordNotes/3
+Finding keys: B1, M3, M5. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਲੀਕ"
+BEFORE Pinned row: null
+AFTER Pinned row: "CEJN"
+BEFORE EN: [ABSENT]
+AFTER EN: Mahan Kosh places the Jaap example under marklessness. Its falsehood sense belongs to a separate entry sense and is not transferred to this Divine epithet. Aaeenaa instead explains a loving form of address.
+BEFORE PA: [ABSENT]
+AFTER PA: ਮਹਾਨ ਕੋਸ਼ ਜਾਪੁ ਦਾ ਉਦਾਹਰਨ ਚਿੰਨ੍ਹ-ਰਹਿਤ ਅਰਥ ਨਾਲ ਰੱਖਦਾ ਹੈ। ਝੂਠ ਵਾਲਾ ਅਰਥ ਉਸੇ ਦਾਖਲੇ ਦਾ ਵੱਖਰਾ ਭਾਵ ਹੈ ਅਤੇ ਇਸ ਦੈਵੀ ਵਿਸ਼ੇਸ਼ਣ ਉੱਤੇ ਨਹੀਂ ਲਾਇਆ ਗਿਆ। ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਪ੍ਰੇਮ ਦਾ ਸੰਬੋਧਨ ਲੈਂਦਾ ਹੈ।
+BEFORE Sources: null
+AFTER Sources: ["original","mk-alik","aaeenaa-29-43"]
+### /wordNotes/4
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਛੂਤ"
+BEFORE Pinned row: null
+AFTER Pinned row: "8KE0"
+BEFORE EN: [ABSENT]
+AFTER EN: The Mahan Kosh Jaap citation concerns being beyond touch. The same entry explicitly rejects untouchability assigned by birth. Other dictionaries displayed on the host page are not treated as this entry’s author.
+BEFORE PA: [ABSENT]
+AFTER PA: ਮਹਾਨ ਕੋਸ਼ ਦਾ ਜਾਪੁ ਹਵਾਲਾ ਛੋਹ ਤੋਂ ਪਰੇ ਹੋਣ ਬਾਰੇ ਹੈ। ਉਹੀ ਦਾਖਲਾ ਜਨਮ ਨਾਲ ਲਾਈ ਛੂਤ-ਛਾਤ ਨੂੰ ਸਪਸ਼ਟ ਰੱਦ ਕਰਦਾ ਹੈ। ਮੇਜ਼ਬਾਨ ਸਫ਼ੇ ਉੱਤੇ ਦਿਖਦੇ ਹੋਰ ਕੋਸ਼ ਇਸ ਦਾਖਲੇ ਦੇ ਲੇਖਕ ਨਹੀਂ ਮੰਨੇ ਗਏ।
+BEFORE Sources: null
+AFTER Sources: ["original","mk-achhut"]
+### /reflection
+Finding keys: minor-7. Exact primary-source locators are in the finding register.
+BEFORE EN: In one chhand, identify four different limits or relationships named by its four words. What becomes clearer when you resist merging them into a single idea?
+AFTER EN: Choose one chhand and identify the different limits named by its words. As a personal reflection, consider how steadiness differs from needing to prove oneself through continual argument. Keep that application separate from the words’ direct devotional meaning.
+BEFORE PA: ਇੱਕ ਛੰਦ ਦੇ ਚਾਰ ਸ਼ਬਦਾਂ ਵਿੱਚ ਆਈਆਂ ਵੱਖਰੀਆਂ ਹੱਦਾਂ ਜਾਂ ਸੰਬੰਧ ਪਛਾਣੋ। ਉਨ੍ਹਾਂ ਨੂੰ ਇੱਕੋ ਅਰਥ ਨਾ ਬਣਾਉਣ ਨਾਲ ਕੀ ਹੋਰ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ?
+AFTER PA: ਇੱਕ ਛੰਦ ਚੁਣ ਕੇ ਉਸ ਦੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਆਈਆਂ ਵੱਖਰੀਆਂ ਹੱਦਾਂ ਪਛਾਣੋ। ਨਿੱਜੀ ਵਿਚਾਰ ਵਜੋਂ ਅਡੋਲਤਾ ਅਤੇ ਲਗਾਤਾਰ ਝਗੜੇ ਰਾਹੀਂ ਆਪਣੇ ਆਪ ਨੂੰ ਸਾਬਤ ਕਰਨ ਦੀ ਲੋੜ ਦਾ ਫ਼ਰਕ ਸੋਚੋ। ਇਸ ਵਰਤੋਂ ਨੂੰ ਸ਼ਬਦਾਂ ਦੇ ਸਿੱਧੇ ਭਗਤੀ-ਭਾਵ ਤੋਂ ਵੱਖਰਾ ਰੱਖੋ।
+
+## K6W — Jaap Sahib · Chhands 44–61
+Current raw-file SHA-256: 9c8ce9f24ee0a383b7a44fd6f59af5fecea737e5d9418583c8c1ead0e0187b45
+Review: {"independentEditorial":"PENDING","qualifiedGurbani":"PENDING","qualifiedPunjabi":"PENDING"} | publicationAllowed=false
+### Exact pinned original rows
+HS47 | provider page 3 | ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥
+WM62 | provider page 3 | ਨਮੋ ਸਰਬ ਮਾਨੇ ॥
+CART | provider page 3 | ਸਮਸਤੀ ਨਿਧਾਨੇ ॥
+LKTH | provider page 3 | ਨਮੋ ਦੇਵ ਦੇਵੇ ॥
+2YDJ | provider page 3 | ਅਭੇਖੀ ਅਭੇਵੇ ॥੪੪॥
+34BL | provider page 3 | ਨਮੋ ਕਾਲ ਕਾਲੇ ॥
+QN3G | provider page 3 | ਨਮੋ ਸਰਬ ਪਾਲੇ ॥
+TM2V | provider page 3 | ਨਮੋ ਸਰਬ ਗਉਣੇ ॥
+94G6 | provider page 3 | ਨਮੋ ਸਰਬ ਭਉਣੇ ॥੪੫॥
+45ZF | provider page 3 | ਅਨੰਗੀ ਅਨਾਥੇ ॥
+F76D | provider page 3 | ਨ੍ਰਿਸੰਗੀ ਪ੍ਰਮਾਥੇ ॥
+6ASB | provider page 3 | ਨਮੋ ਭਾਨ ਭਾਨੇ ॥
+PDT2 | provider page 3 | ਨਮੋ ਮਾਨ ਮਾਨੇ ॥੪੬॥
+JS8C | provider page 3 | ਨਮੋ ਚੰਦ੍ਰ ਚੰਦ੍ਰੇ ॥
+TMRC | provider page 3 | ਨਮੋ ਭਾਨ ਭਾਨੇ ॥
+5RMM | provider page 3 | ਨਮੋ ਗੀਤ ਗੀਤੇ ॥
+PC4P | provider page 3 | ਨਮੋ ਤਾਨ ਤਾਨੇ ॥੪੭॥
+PAQ3 | provider page 3 | ਨਮੋ ਨ੍ਰਿੱਤ ਨ੍ਰਿੱਤੇ ॥
+AQFN | provider page 3 | ਨਮੋ ਨਾਦ ਨਾਦੇ ॥
+SZYC | provider page 3 | ਨਮੋ ਪਾਨ ਪਾਨੇ ॥
+89MZ | provider page 3 | ਨਮੋ ਬਾਦ ਬਾਦੇ ॥੪੮॥
+B0PF | provider page 3 | ਅਨੰਗੀ ਅਨਾਮੇ ॥
+PZ7F | provider page 3 | ਸਮਸਤੀ ਸਰੂਪੇ ॥
+DXXQ | provider page 3 | ਪ੍ਰਭੰਗੀ ਪ੍ਰਮਾਥੇ ॥
+JW1K | provider page 3 | ਸਮਸਤੀ ਬਿਭੂਤੇ ॥੪੯॥
+7UJM | provider page 3 | ਕਲੰਕੰ ਬਿਨਾ ਨੇਕਲੰਕੀ ਸਰੂਪੇ ॥
+58FF | provider page 3 | ਨਮੋ ਰਾਜ ਰਾਜੇਸ੍ਵਰੰ ਪਰਮ ਰੂਪੇ ॥੫੦॥
+70LZ | provider page 3 | ਨਮੋ ਜੋਗ ਜੋਗੇਸ੍ਵਰੰ ਪਰਮ ਸਿੱਧੇ ॥
+B8QD | provider page 3 | ਨਮੋ ਰਾਜ ਰਾਜੇਸ੍ਵਰੰ ਪਰਮ ਬ੍ਰਿਧੇ ॥੫੧॥
+1AEC | provider page 3 | ਨਮੋ ਸਸਤ੍ਰ ਪਾਣੇ ॥
+HWMZ | provider page 3 | ਨਮੋ ਅਸਤ੍ਰ ਮਾਣੇ ॥
+TWNJ | provider page 3 | ਨਮੋ ਪਰਮ ਗਿਆਤਾ ॥
+3XEQ | provider page 3 | ਨਮੋ ਲੋਕ ਮਾਤਾ ॥੫੨॥
+G15M | provider page 3 | ਅਭੇਖੀ ਅਭਰਮੀ ਅਭੋਗੀ ਅਭੁਗਤੇ ॥
+R169 | provider page 3 | ਨਮੋ ਜੋਗ ਜੋਗੇਸ੍ਵਰੰ ਪਰਮ ਜੁਗਤੇ ॥੫੩॥
+QSMH | provider page 4 | ਨਮੋ ਨਿੱਤ ਨਾਰਾਇਣੇ ਕ੍ਰੂਰ ਕਰਮੇ ॥
+8X2M | provider page 4 | ਨਮੋ ਪ੍ਰੇਤ ਅਪ੍ਰੇਤ ਦੇਵੇ ਸੁਧਰਮੇ ॥੫੪॥
+JJ29 | provider page 4 | ਨਮੋ ਰੋਗ ਹਰਤਾ ਨਮੋ ਰਾਗ ਰੂਪੇ ॥
+D4L9 | provider page 4 | ਨਮੋ ਸਾਹ ਸਾਹੰ ਨਮੋ ਭੂਪ ਭੂਪੇ ॥੫੫॥
+ZNES | provider page 4 | ਨਮੋ ਦਾਨ ਦਾਨੇ ਨਮੋ ਮਾਨ ਮਾਨੇ ॥
+5KKA | provider page 4 | ਨਮੋ ਰੋਗ ਰੋਗੇ ਨਮਸਤੰ ਸਨਾਨੇ ॥੫੬॥
+TU4F | provider page 4 | ਨਮੋ ਮੰਤ੍ਰ ਮੰਤ੍ਰੰ ॥
+WQKG | provider page 4 | ਨਮੋ ਜੰਤ੍ਰ ਜੰਤ੍ਰੰ ॥
+11P0 | provider page 4 | ਨਮੋ ਇਸਟ ਇਸਟੇ ॥
+9YWS | provider page 4 | ਨਮੋ ਤੰਤ੍ਰ ਤੰਤ੍ਰੰ ॥੫੭॥
+LR3K | provider page 4 | ਸਦਾ ਸੱਚਦਾਨੰਦ ਸਰਬੰ ਪ੍ਰਣਾਸੀ ॥
+AAB9 | provider page 4 | ਅਨੂਪੇ ਅਰੂਪੇ ਸਮਸਤੁਲ ਨਿਵਾਸੀ ॥੫੮॥
+46HZ | provider page 4 | ਸਦਾ ਸਿਧ ਦਾ ਬੁਧ ਦਾ ਬ੍ਰਿਧ ਕਰਤਾ ॥
+HZVJ | provider page 4 | ਅਧੋ ਉਰਧ ਅਰਧੰ ਅਘੰ ਓਘ ਹਰਤਾ ॥੫੯॥
+PYL3 | provider page 4 | ਪਰੰ ਪਰਮ ਪਰਮੇਸ੍ਵਰੰ ਪ੍ਰੋਛ ਪਾਲੰ ॥
+M39U | provider page 4 | ਸਦਾ ਸਰਬ ਦਾ ਸਿੱਧ ਦਾਤਾ ਦਿਆਲੰ ॥੬੦॥
+S7F9 | provider page 4 | ਅਛੇਦੀ ਅਭੇਦੀ ਅਨਾਮੰ ਅਕਾਮੰ ॥
+9ZM6 | provider page 4 | ਸਮਸਤੋ ਪਰਾਜੀ ਸਮਸਤਸਤੁ ਧਾਮੰ ॥੬੧॥
+### Source declarations
+UNCHANGED {"id":"original","kind":"ORIGINAL_EDITION","label":"Sri Dasam Granth · Shabad OS 5.0.0-next.0","url":"https://www.shabados.com/docs/database/sources/","locator":"Source group K6W; Page 3, 4","inspection":"PINNED_ORIGINAL_VERIFIED","inspectedAt":null}
+UNCHANGED {"id":"project-jaap-teaching","kind":"COMMENTARY","label":"Project-owned Jaap Sahib teaching, original educational paraphrases; AI draft, human review pending","url":"https://github.com/sskhangura82/gurbani-learning-library/blob/a2add687913ad193774b056f0353951738f7e77c/nitnem/learning/course.complete.json","locator":"unitLessons jaap|jaapNNN and corresponding closeTextNotes; exact prior-source comparison recorded in dasam-jaap.json","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:01:35.000Z"}
+### /sources/2
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: {"id":"aaeenaa-44-63","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation of Bhai Vir Singh","url":"https://www.sikhtranslations.com/chh/","locator":"Complete Chhands 44–63 article, including heading ਤੇਰਾ ਜੋਰੁ; lexical disagreements remain explicit.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T17:44:16.000Z"}
+AFTER: {"id":"aaeenaa-44-63","kind":"COMMENTARY","label":"Aaeenaa, Sikh Translations: mediated English presentation; this article does not explicitly identify Bhai Vir Singh as its source","url":"https://www.sikhtranslations.com/chh/","locator":"Complete Chhands 44–63 article, including heading ਤੇਰਾ ਜੋਰੁ; lexical disagreements remain explicit. Re-read with all footnotes during this amendment. Distinguish main glosses from footnote alternatives; individual comparisons are recorded in review/claude-jaap-2-61-author-response.json.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/3
+Finding keys: M3, source-neki. Exact primary-source locators are in the finding register.
+BEFORE: {"id":"neki-44-78","kind":"COMMENTARY","label":"Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"Printed pp. 38–50 (PDF pages 33–45), Chhands 44–78. Selected comparisons of paired titles and disputed vocabulary; legacy-font Gurmukhi not used as scripture.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T17:44:16.000Z"}
+AFTER: {"id":"neki-44-78","kind":"COMMENTARY","label":"Jaswant Singh Neki, Basking in the Divine Presence: A Study of Jaap Sahib","url":"https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf","locator":"Printed pp.38–43, PDF pages33–38 (one-based), Chhands44–61. English text read directly; PDF page38 also visually checked, including conquest at Chhand61. The source’s Gurmukhi is not substituted for pinned rows.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/4
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sahib-singh-jaap","kind":"COMMENTARY","label":"Professor Sahib Singh, Sri Jaap Sahib Steek; primary Punjabi commentary, visually inspected","url":"https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf","locator":"Printed pp.53–61, PDF pages54–62 (one-based), complete Chhands44–61; text and pad-arth inspected in rendered page images.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sources/5
+Finding keys: M3. Exact primary-source locators are in the finding register.
+BEFORE: null
+AFTER: {"id":"sewa-singh-nitnem","kind":"COMMENTARY","label":"Sant Sewa Singh, Nitnem Saral Steek, Gurdwara Rampur Khera; primary Punjabi commentary","url":"https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf","locator":"Printed pp.65–69, PDF pages73–77 (one-based), Chhands44–61. Commentary and footnotes inspected, including the disease-power footnote at56 and explicit creation reading at61.","inspection":"AUTHOR_REPORTS_INSPECTED","inspectedAt":"2026-11-29T18:40:38.000Z"}
+### /sections/0/deep/0
+Finding keys: optional-12. Exact primary-source locators are in the finding register.
+Section: metrical-heading | Return to Bhujang Prayat
+Pinned rows BEFORE = AFTER: ["HS47"]
+BEFORE EN: This return to an earlier named form also broadens the imagery: celestial light, music, weapons, motherhood, generosity and indwelling appear within one address. The heading helps mark that sustained sequence. The following changes between short salutations and fuller clauses require meaning to be followed across each complete chhand, especially where two salutations share one row.
+AFTER EN: This return to an earlier named form also broadens the imagery: celestial light, music, weapons, motherhood, generosity and indwelling appear within one address. The heading helps mark that sustained sequence. The following changes between short salutations and fuller clauses require meaning to be followed across each complete chhand, especially where two salutations share one row. Aaeenaa and Sahib Singh place ਤੇਰਾ ਜੋਰੁ with a new Chachari heading after Chhand61. That marks the following section; it does not replace the pinned Bhujang Prayat heading before Chhand44.
+BEFORE PA: ਪਹਿਲਾਂ ਆਏ ਕਾਵਿ-ਰੂਪ ਦੀ ਇਸ ਵਾਪਸੀ ਨਾਲ ਚਿੱਤਰ ਵੀ ਫੈਲਦੇ ਹਨ: ਚਾਨਣ, ਸੰਗੀਤ, ਸ਼ਸਤ੍ਰ, ਮਾਂ ਵਾਲੀ ਸੰਭਾਲ, ਦਾਤ ਅਤੇ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਇੱਕ ਉਸਤਤਿ ਵਿੱਚ ਆਉਂਦੇ ਹਨ। ਸਿਰਲੇਖ ਇਸ ਲੜੀ ਦੀ ਪਛਾਣ ਕਰਾਉਂਦਾ ਹੈ। ਛੋਟੀਆਂ ਨਮਸਕਾਰਾਂ ਅਤੇ ਲੰਮੇ ਵਾਕਾਂਸ਼ਾਂ ਵਿਚਕਾਰ ਬਦਲਾਅ ਹੋਣ ਕਰਕੇ ਪੂਰਾ ਛੰਦ ਪੜ੍ਹਨਾ ਜ਼ਰੂਰੀ ਹੈ, ਖ਼ਾਸ ਕਰਕੇ ਜਿੱਥੇ ਇੱਕ ਕਤਾਰ ਵਿੱਚ ਦੋ ਨਮਸਕਾਰਾਂ ਹਨ।
+AFTER PA: ਪਹਿਲਾਂ ਆਏ ਕਾਵਿ-ਰੂਪ ਦੀ ਇਸ ਵਾਪਸੀ ਨਾਲ ਚਿੱਤਰ ਵੀ ਫੈਲਦੇ ਹਨ: ਚਾਨਣ, ਸੰਗੀਤ, ਸ਼ਸਤ੍ਰ, ਮਾਂ ਵਾਲੀ ਸੰਭਾਲ, ਦਾਤ ਅਤੇ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਇੱਕ ਉਸਤਤਿ ਵਿੱਚ ਆਉਂਦੇ ਹਨ। ਸਿਰਲੇਖ ਇਸ ਲੜੀ ਦੀ ਪਛਾਣ ਕਰਾਉਂਦਾ ਹੈ। ਛੋਟੀਆਂ ਨਮਸਕਾਰਾਂ ਅਤੇ ਲੰਮੇ ਵਾਕਾਂਸ਼ਾਂ ਵਿਚਕਾਰ ਬਦਲਾਅ ਹੋਣ ਕਰਕੇ ਪੂਰਾ ਛੰਦ ਪੜ੍ਹਨਾ ਜ਼ਰੂਰੀ ਹੈ, ਖ਼ਾਸ ਕਰਕੇ ਜਿੱਥੇ ਇੱਕ ਕਤਾਰ ਵਿੱਚ ਦੋ ਨਮਸਕਾਰਾਂ ਹਨ। ਆਇਨਾ ਅਤੇ ਸਾਹਿਬ ਸਿੰਘ ਛੰਦ61 ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਚਾਚਰੀ ਸਿਰਲੇਖ ਨਾਲ ਤੇਰਾ ਜੋਰੁ ਰੱਖਦੇ ਹਨ। ਉਹ ਅਗਲੇ ਭਾਗ ਦੀ ਹੱਦ ਹੈ; ਛੰਦ44 ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਮੂਲ ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਸਿਰਲੇਖ ਦੀ ਥਾਂ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/1/deep/0
+Finding keys: B1, M2, M3, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-044 | Chhand 44
+Pinned rows BEFORE = AFTER: ["WM62","CART","LKTH","2YDJ"]
+BEFORE EN: The heading before this stanza names ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ, returning to a form used earlier. The direct ਹੈਂ endings give way here to explicit ਨਮੋ salutations and clauses that continue them. The first pair widens honour and abundance; the second intensifies divine supremacy before qualifying how the One is understood. ਅਭੇਖੀ prevents a particular guise from becoming the definition. Our reading of ਅਭੇਵੇ adds undivided being, while the note preserves the genuine interpretive disagreement around that word.
+AFTER EN: The return to Bhujang Prayat changes the direct ਹੈਂ endings into ਨਮੋ salutations and continuing clauses. Honour and abundance lead to supremacy, followed by limits on outward description. For ਅਭੇਵੇ, the selected undivided sense takes Aaeenaa’s difference-free gloss; that page also names freedom from secrets or mystery. Sahib Singh instead explains a secret that cannot be fathomed, while Neki gives an unconcealed reading. These explanations concern different senses of difference and mystery; the main reading chooses unity while preserving the alternatives.
+BEFORE PA: ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਵਾਪਸ ਆਉਣ ਨਾਲ ਹੈਂ ਦੀਆਂ ਛੋਟੀਆਂ ਤੁਕਾਂ ਤੋਂ ਨਮੋ ਦੀ ਸਪਸ਼ਟ ਨਮਸਕਾਰ ਵੱਲ ਬਦਲਾਅ ਹੈ। ਪਹਿਲੀ ਜੋੜੀ ਸਰਬ ਮਾਣ ਅਤੇ ਸਮਸਤੀ ਖ਼ਜ਼ਾਨਾ ਕਹਿੰਦੀ ਹੈ; ਅਗਲੀ ਦੈਵੀ ਸਰਬੋਤਮਤਾ ਤੋਂ ਭੇਖ ਅਤੇ ਭੇਦ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਅਭੇਖੀ ਕਿਸੇ ਇੱਕ ਭੇਖ ਨੂੰ ਪੂਰੀ ਪਛਾਣ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਅਭੇਵੇ ਲਈ ਇੱਥੇ ਅਭਿੰਨਤਾ ਦੀ ਪੜ੍ਹਤ ਹੈ; ਭੇਤ ਖੁੱਲ੍ਹਾ ਜਾਂ ਅਣਪਾਇਆ ਹੋਣ ਦੀਆਂ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਨਾਲ ਇਸ ਨੂੰ ਬਿਨਾ ਦੱਸੇ ਇਕਸਾਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ।
+AFTER PA: ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਦੀ ਵਾਪਸੀ ਹੈਂ ਵਾਲੇ ਸਿੱਧੇ ਅੰਤਾਂ ਨੂੰ ਨਮੋ ਨਮਸਕਾਰਾਂ ਅਤੇ ਅੱਗੇ ਜੁੜੇ ਵਾਕਾਂ ਵਿੱਚ ਬਦਲਦੀ ਹੈ। ਮਾਣ ਅਤੇ ਖ਼ਜ਼ਾਨੇ ਤੋਂ ਲੜੀ ਸਰਬੋਚਤਾ ਅਤੇ ਫਿਰ ਬਾਹਰੀ ਵਰਣਨ ਦੀਆਂ ਹੱਦਾਂ ਤੱਕ ਆਉਂਦੀ ਹੈ। ਅਭੇਵੇ ਲਈ ਚੁਣਿਆ ਅਭਿੰਨ ਅਰਥ ਆਇਨਾ ਦੇ ਫ਼ਰਕ-ਰਹਿਤ ਭਾਵ ਨੂੰ ਲੈਂਦਾ ਹੈ; ਉਹੀ ਸਫ਼ਾ ਭੇਤ ਜਾਂ ਗੁਪਤਤਾ ਤੋਂ ਰਹਿਤ ਵੀ ਦਿੰਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਭੇਤ ਨਾ ਪਾਇਆ ਜਾ ਸਕਣ ਅਤੇ ਨੇਕੀ ਗੁਪਤ ਨਾ ਹੋਣ ਵਾਲੀ ਪੜ੍ਹਤ ਦਿੰਦੇ ਹਨ। ਇਹ ਵਿਆਖਿਆਵਾਂ ਫ਼ਰਕ ਅਤੇ ਭੇਤ ਦੇ ਵੱਖਰੇ ਭਾਵਾਂ ਨਾਲ ਜੁੜੀਆਂ ਹਨ; ਮੁੱਖ ਪੜ੍ਹਤ ਹੋਰ ਅਰਥ ਕਾਇਮ ਰੱਖਦਿਆਂ ਅਭਿੰਨਤਾ ਚੁਣਦੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/3/detailed/0
+Finding keys: minor-4. Exact primary-source locators are in the finding register.
+Section: chhand-046 | Chhand 46
+Pinned rows BEFORE = AFTER: ["45ZF"]
+BEFORE EN: You are without a physical body, and no other master rules over You.
+AFTER EN: You are without bodily limbs, and no other master rules over You.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸਰੀਰ ਤੋਂ ਰਹਿਤ ਹੈਂ ਅਤੇ ਤੇਰੇ ਉੱਪਰ ਕੋਈ ਹੋਰ ਮਾਲਕ ਨਹੀਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸਰੀਰਕ ਅੰਗਾਂ ਤੋਂ ਰਹਿਤ ਹੈਂ ਅਤੇ ਤੇਰੇ ਉੱਤੇ ਕੋਈ ਹੋਰ ਮਾਲਕ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/3/detailed/1
+Finding keys: M2. Exact primary-source locators are in the finding register.
+Section: chhand-046 | Chhand 46
+Pinned rows BEFORE = AFTER: ["F76D"]
+BEFORE EN: You depend on no companion and hold the power that brings creation to its end.
+AFTER EN: You depend on no necessary companion and hold the power that brings creation to its end. The latter selects Sahib Singh’s and Sewa Singh’s destruction reading of ਪ੍ਰਮਾਥੇ.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਕਿਸੇ ਸਾਥੀ ਦੀ ਲੋੜ ਨਹੀਂ ਅਤੇ ਸ੍ਰਿਸ਼ਟੀ ਦਾ ਅੰਤ ਕਰਨ ਦੀ ਸਮਰੱਥਾ ਤੇਰੇ ਕੋਲ ਹੈ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਕਿਸੇ ਲਾਜ਼ਮੀ ਸਾਥੀ ਦਾ ਮੁਥਾਜ ਨਹੀਂ ਅਤੇ ਰਚਨਾ ਦਾ ਅੰਤ ਕਰਨ ਦੀ ਸਮਰੱਥਾ ਰੱਖਦਾ ਹੈਂ। ਆਖ਼ਰੀ ਭਾਵ ਪ੍ਰਮਾਥੇ ਲਈ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਦੀ ਨਾਸ ਵਾਲੀ ਪੜ੍ਹਤ ਲੈਂਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/3/deep/0
+Finding keys: M2, M5, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-046 | Chhand 46
+Pinned rows BEFORE = AFTER: ["45ZF","F76D","6ASB","PDT2"]
+BEFORE EN: The first two lines each carry two epithets, so pause over both halves: body and master, companion and dissolving power. They address different kinds of dependence and action. The next two lines explicitly renew ਨਮੋ and use a repeated noun to deepen praise. A sun illuminates other things, yet here the sun itself points beyond its own brightness. A person may receive honour, yet honour also points beyond the person receiving it. The movement invites gratitude without pretending that familiar greatness contains the One. Read the destruction word beside these affirming images; it is one aspect of the praise, not the entire portrait.
+AFTER EN: The first two rows each carry two epithets: limbs and mastery, companionship and power. The selected ਪ੍ਰਮਾਥੇ reading follows Sahib Singh and Sewa Singh in destruction; Neki also gives destructive power. Aaeenaa instead develops a churning image, and the word returns with the same distinction at Chhand49. The next rows renew ਨਮੋ and intensify sun and honour through repeated nouns. Destruction therefore remains beside radiance and reverence within one address, rather than becoming the whole portrait.
+BEFORE PA: ਪਹਿਲੀਆਂ ਦੋ ਤੁਕਾਂ ਵਿੱਚ ਦੋ-ਦੋ ਨਾਮ ਹਨ: ਅੰਗ ਅਤੇ ਨਾਥ ਦੀ ਸੀਮਾ, ਫਿਰ ਸੰਗ ਅਤੇ ਪ੍ਰਮਾਥ ਦਾ ਪੱਖ। ਪ੍ਰਮਾਥੇ ਲਈ ਨਾਸ ਦੀ ਸਮਰੱਥਾ ਚੁਣੀ ਹੈ, ਪਰ ਮਥਣ ਦਾ ਅਰਥ ਵੀ ਹੈ। ਅਗਲੀਆਂ ਨਮਸਕਾਰਾਂ ਸੂਰਜ ਦੇ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਮਾਣ ਦੇ ਮੂਲ ਵੱਲ ਜਾਂਦੀਆਂ ਹਨ। ਸੁਤੰਤਰਤਾ ਤੋਂ ਸਕਾਰਾਤਮਕ ਚਾਨਣ ਵੱਲ ਇਹ ਮੋੜ ਦੱਸਦਾ ਹੈ ਕਿ ਨਾਸ ਦਾ ਨਾਮ ਇਕੱਲਾ ਪੂਰੀ ਉਸਤਤਿ ਨਹੀਂ; ਉਹ ਹੋਰ ਗੁਣਾਂ ਦੇ ਨਾਲ ਪੜ੍ਹਿਆ ਜਾਂਦਾ ਹੈ।
+AFTER PA: ਪਹਿਲੀਆਂ ਦੋ ਕਤਾਰਾਂ ਵਿੱਚ ਦੋ-ਦੋ ਵਿਸ਼ੇਸ਼ਣ ਹਨ: ਅੰਗ ਅਤੇ ਮਾਲਕੀ, ਸਾਥ ਅਤੇ ਸਮਰੱਥਾ। ਪ੍ਰਮਾਥੇ ਦੀ ਚੁਣੀ ਨਾਸ ਵਾਲੀ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ; ਨੇਕੀ ਵੀ ਨਾਸਕ ਸਮਰੱਥਾ ਦਿੰਦਾ ਹੈ। ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਮਥਣ ਦਾ ਚਿੱਤਰ ਖੋਲ੍ਹਦਾ ਹੈ ਅਤੇ ਇਹੀ ਫ਼ਰਕ ਛੰਦ49 ਵਿੱਚ ਸ਼ਬਦ ਦੇ ਮੁੜ ਆਉਣ ਨਾਲ ਰਹਿੰਦਾ ਹੈ। ਅਗਲੀਆਂ ਕਤਾਰਾਂ ਨਮੋ ਮੁੜ ਲਿਆ ਕੇ ਸੂਰਜ ਅਤੇ ਮਾਣ ਨੂੰ ਦੁਹਰਾਏ ਨਾਮਾਂ ਨਾਲ ਉੱਚਾ ਕਰਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਨਾਸ ਇੱਕੋ ਸੰਬੋਧਨ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਸਤਿਕਾਰ ਦੇ ਨਾਲ ਰਹਿੰਦਾ ਹੈ, ਪੂਰਾ ਚਿੱਤਰ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/4/detailed/3
+Finding keys: minor-6. Exact primary-source locators are in the finding register.
+Section: chhand-047 | Chhand 47
+Pinned rows BEFORE = AFTER: ["PC4P"]
+EN BEFORE = AFTER: I bow to You, the melody within every melody.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਹਰ ਤਾਨ ਦੀ ਸੁਰਿਲੀ ਧੁਨ ਦਾ ਆਧਾਰ ਤੂੰ ਹੀ ਹੈਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਹਰ ਤਾਨ ਦੀ ਸੁਰੀਲੀ ਧੁਨ ਦਾ ਆਧਾਰ ਤੂੰ ਹੀ ਹੈਂ।
+Sources BEFORE = AFTER: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+### /sections/4/deep/0
+Finding keys: M5. Exact primary-source locators are in the finding register.
+Section: chhand-047 | Chhand 47
+Pinned rows BEFORE = AFTER: ["JS8C","TMRC","5RMM","PC4P"]
+BEFORE EN: Every line begins with ਨਮੋ, and every image is doubled: moon, sun, song, melody. This repetition does more than supply a list of attractive things. It asks where their beauty leads the attention. The sun line is unchanged from the preceding chhand, but its neighbours now make a new sequence: two celestial images followed by two musical ones. Within the selected musical reading, a song and a taan are related without being interchangeable; a taan concerns the movement or unfolding of notes. Notice how the poem can carry the same act of bowing through different experiences without requiring one experience to replace all the others.
+AFTER EN: Moon and sun are followed by song and taan, each within the doubled-noun salutation. The sun row is unchanged from Chhand46, but its new neighbours create a celestial pair before a musical pair. The chosen melodic sense of ਤਾਨ follows Sahib Singh, Sewa Singh and Neki. Aaeenaa instead gives power, with instrument as a footnote alternative. Keeping those readings named prevents the musical sequence from being treated as the only possible analysis while preserving its force in the main explanation.
+BEFORE PA: ਹਰ ਤੁਕ ਨਮੋ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਅਤੇ ਚੰਦ੍ਰ, ਭਾਨ, ਗੀਤ ਜਾਂ ਤਾਨ ਨੂੰ ਦੁਹਰਾਉਂਦੀ ਹੈ। ਸੂਰਜ ਵਾਲੀ ਤੁਕ ਪਿਛਲੇ ਛੰਦ ਤੋਂ ਆਈ ਹੈ, ਪਰ ਹੁਣ ਦੋ ਅਸਮਾਨੀ ਚਿੱਤਰਾਂ ਤੋਂ ਦੋ ਸੰਗੀਤਕ ਚਿੱਤਰਾਂ ਵੱਲ ਲੜੀ ਬਣਦੀ ਹੈ। ਤਾਨ ਲਈ ਇੱਥੇ ਸੁਰਾਂ ਦੇ ਵਿਸਥਾਰ ਦਾ ਅਰਥ ਲਿਆ ਹੈ; ਤਾਕਤ ਜਾਂ ਸਾਜ਼ ਵਾਲੀਆਂ ਵਿਆਖਿਆਵਾਂ ਵੀ ਹਨ। ਸੁੰਦਰਤਾ ਦੇ ਵੱਖਰੇ ਅਨੁਭਵ ਉਸੇ ਨਮਸਕਾਰ ਨੂੰ ਅੱਗੇ ਲੈ ਜਾਂਦੇ ਹਨ।
+AFTER PA: ਚੰਦ ਅਤੇ ਸੂਰਜ ਤੋਂ ਬਾਅਦ ਗੀਤ ਅਤੇ ਤਾਨ ਆਉਂਦੇ ਹਨ; ਹਰ ਨਮਸਕਾਰ ਨਾਮ ਦੁਹਰਾਉਂਦੀ ਹੈ। ਸੂਰਜ ਵਾਲੀ ਕਤਾਰ ਛੰਦ46 ਤੋਂ ਨਹੀਂ ਬਦਲੀ, ਪਰ ਨਵੀਆਂ ਗੁਆਂਢੀ ਤੁਕਾਂ ਅਕਾਸ਼ੀ ਜੋੜੀ ਤੋਂ ਬਾਅਦ ਸੰਗੀਤਕ ਜੋੜੀ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਤਾਨ ਦਾ ਚੁਣਿਆ ਸੁਰਾਂ ਵਾਲਾ ਅਰਥ ਸਾਹਿਬ ਸਿੰਘ, ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਅਨੁਸਾਰ ਹੈ। ਆਇਨਾ ਸਮਰੱਥਾ ਅਤੇ ਫੁੱਟਨੋਟ ਵਿੱਚ ਸਾਜ਼ ਦਾ ਵੱਖਰਾ ਭਾਵ ਦਿੰਦਾ ਹੈ। ਅਰਥਾਂ ਦੇ ਨਾਮ ਦੱਸਣ ਨਾਲ ਸੰਗੀਤਕ ਲੜੀ ਇਕੱਲੀ ਸੰਭਵ ਵਿਆਖਿਆ ਨਹੀਂ ਬਣਦੀ, ਪਰ ਮੁੱਖ ਪਾਠ ਵਿੱਚ ਉਸ ਦਾ ਅਸਰ ਕਾਇਮ ਰਹਿੰਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/5/deep/0
+Finding keys: M3, source-neki. Exact primary-source locators are in the finding register.
+Section: chhand-048 | Chhand 48
+Pinned rows BEFORE = AFTER: ["PAQ3","AQFN","SZYC","89MZ"]
+BEFORE EN: The doubled words continue the pattern of the preceding chhand, but the images draw closer to movement and making. Dance and resonance lead into the capacity of hands and the sounding of instruments. Under the selected hand reading, the third line does not have to become another musical noun merely because its neighbours concern performance. It can draw attention to the ability through which something is made or played. Under Neki’s drum reading, the sequence would remain more uniformly musical. Holding that difference openly is part of careful reading. In either account, the repeated salutation prevents the artist’s skill from becoming the sole object of admiration.
+AFTER EN: Dance and resonance lead into the disputed ਪਾਨ ਪਾਨੇ and the sounding of instruments. The main hand-strength reading follows Sewa Singh and Aaeenaa. Sahib Singh and Neki instead develop a drum-playing image, keeping the sequence more uniformly musical. This changes the third image without changing the pinned spelling. In both accounts, the repeated salutation directs attention beyond a performer’s skill towards the One through whom movement, sound and capacity are praised.
+BEFORE PA: ਨ੍ਰਿਤ ਅਤੇ ਨਾਦ ਤੋਂ ਬਾਅਦ ਪਾਨ ਅਤੇ ਬਾਦ ਆਉਂਦੇ ਹਨ। ਪਾਨ ਨੂੰ ਇੱਥੇ ਹੱਥ ਦੀ ਸਮਰੱਥਾ ਪੜ੍ਹਿਆ ਹੈ, ਇਸ ਲਈ ਸੰਗੀਤਕ ਗੁਆਂਢ ਹੋਣ ਕਰਕੇ ਉਸ ਨੂੰ ਲਾਜ਼ਮੀ ਹੋਰ ਸਾਜ਼ ਨਹੀਂ ਬਣਾਇਆ ਗਿਆ। ਨੇਕੀ ਦੀ ਢੋਲ ਵਜਾਉਣ ਵਾਲੀ ਪੜ੍ਹਤ ਨਾਲ ਲੜੀ ਹੋਰ ਇਕਸਾਰ ਸੰਗੀਤਕ ਬਣਦੀ ਹੈ। ਇਹ ਫ਼ਰਕ ਕਾਇਮ ਰੱਖਣਾ ਅਰਥ ਦੀ ਸਾਵਧਾਨੀ ਹੈ। ਦੋਹਾਂ ਹਾਲਤਾਂ ਵਿੱਚ ਕਲਾਕਾਰ ਦੀ ਕਲਾ ਤੋਂ ਧਿਆਨ ਨਮਸਕਾਰ ਦੇ ਦੈਵੀ ਸੰਬੰਧ ਵੱਲ ਜਾਂਦਾ ਹੈ।
+AFTER PA: ਨਾਚ ਅਤੇ ਨਾਦ ਤੋਂ ਲੜੀ ਪਾਨ ਪਾਨੇ ਦੀ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਵਾਲੀ ਜੋੜੀ ਅਤੇ ਸਾਜ਼ਾਂ ਦੀ ਧੁਨ ਤੱਕ ਆਉਂਦੀ ਹੈ। ਹੱਥਾਂ ਦੀ ਸਮਰੱਥਾ ਵਾਲਾ ਮੁੱਖ ਅਰਥ ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਆਇਨਾ ਅਨੁਸਾਰ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਇਸ ਦੀ ਥਾਂ ਨਗਾਰਾ ਵਜਾਉਣ ਦਾ ਚਿੱਤਰ ਲੈਂਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਲੜੀ ਹੋਰ ਇਕਸਾਰ ਸੰਗੀਤਕ ਰਹਿੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਤੀਜਾ ਚਿੱਤਰ ਬਦਲਦਾ ਹੈ, ਮੂਲ ਦੀ ਲਿਖਤ ਨਹੀਂ। ਦੋਹਾਂ ਪੜ੍ਹਤਾਂ ਵਿੱਚ ਨਮਸਕਾਰ ਕਲਾਕਾਰ ਦੀ ਕਲਾ ਤੋਂ ਅੱਗੇ ਉਸ ਇੱਕ ਵੱਲ ਧਿਆਨ ਲੈ ਜਾਂਦੀ ਹੈ ਜਿਸ ਰਾਹੀਂ ਚਾਲ, ਧੁਨ ਅਤੇ ਸਮਰੱਥਾ ਦੀ ਸਿਫ਼ਤ ਹੁੰਦੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/6/detailed/2
+Finding keys: M2. Exact primary-source locators are in the finding register.
+Section: chhand-049 | Chhand 49
+Pinned rows BEFORE = AFTER: ["DXXQ"]
+BEFORE EN: You break apart what has been formed and bring it to an end.
+AFTER EN: You break apart what has been formed and bring it to an end. This keeps the breaking and destruction readings of ਪ੍ਰਭੰਗੀ and ਪ੍ਰਮਾਥੇ in Sahib Singh’s account.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਬਣੇ ਹੋਏ ਰੂਪਾਂ ਨੂੰ ਭੰਗ ਕਰਨ ਵਾਲਾ ਅਤੇ ਉਹਨਾਂ ਦਾ ਅੰਤ ਕਰਨ ਵਾਲਾ ਤੂੰ ਹੀ ਹੈਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਬਣੇ ਰੂਪਾਂ ਨੂੰ ਭੰਗ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਅੰਤ ਕਰਨ ਵਾਲਾ ਤੂੰ ਹੈਂ। ਇਹ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪ੍ਰਭੰਗੀ ਅਤੇ ਪ੍ਰਮਾਥੇ ਦੇ ਭੰਗ ਅਤੇ ਨਾਸ ਵਾਲੇ ਦੋਵੇਂ ਪੱਖ ਰੱਖਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/6/deep/0
+Finding keys: M2, minor-7. Exact primary-source locators are in the finding register.
+Section: chhand-049 | Chhand 49
+Pinned rows BEFORE = AFTER: ["B0PF","PZ7F","DXXQ","JW1K"]
+BEFORE EN: Read the first and second lines beside one another before trying to resolve their tension. The One is not an organism identified by limbs or an object exhausted by a name, yet every form is included in the scope of ਸਮਸਤੀ ਸਰੂਪੇ. The third line then brings the breaking of forms into the same address. Finally, ਸਮਸਤੀ returns with abundance and splendour. The repeated word all widens both presence and treasure. This sequence can loosen possessiveness: a form can matter, and a gift can be appreciated, without either becoming permanent or capturing the whole of the Divine. That reflection arises from the passage’s contrasts, not from an instruction to abandon care for creation.
+AFTER EN: Limblessness and namelessness stand beside ਸਮਸਤੀ ਸਰੂਪੇ, presence through all forms. The next row brings breaking and dissolution into the same address, before ਸਮਸਤੀ returns with abundance. For ਪ੍ਰਮਾਥੇ, the main reading follows Sahib Singh and Sewa Singh in destruction; Aaeenaa distinguishes a churner from the preceding breaking title. The same difference was named at Chhand46. The doubled ਸਮਸਤੀ widens both form and treasure without making any one form an exhaustive description of the Divine.
+BEFORE PA: ਅਨੰਗੀ ਅਨਾਮੇ ਨੂੰ ਸਮਸਤੀ ਸਰੂਪੇ ਦੇ ਨਾਲ ਪੜ੍ਹੋ: ਪ੍ਰਭੂ ਸਰੀਰ ਜਾਂ ਨਾਮ ਵਿੱਚ ਨਹੀਂ ਸਮਾਉਂਦਾ, ਫਿਰ ਵੀ ਸਭ ਰੂਪ ਉਸ ਦੀ ਹਾਜ਼ਰੀ ਦੇ ਖੇਤਰ ਵਿੱਚ ਹਨ। ਅਗਲੀ ਤੁਕ ਰੂਪਾਂ ਦੇ ਭੰਗ ਨੂੰ ਲਿਆਉਂਦੀ ਹੈ ਅਤੇ ਅੰਤ ਸਮਸਤੀ ਬਿਭੂਤੇ ਦੀ ਭਰਪੂਰਤਾ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਸਮਸਤੀ ਦਾ ਦੁਹਰਾਉ ਹਾਜ਼ਰੀ ਅਤੇ ਵਡਿਆਈ ਦੋਹਾਂ ਨੂੰ ਫੈਲਾਉਂਦਾ ਹੈ। ਕੋਈ ਰੂਪ ਜਾਂ ਦਾਤ ਕੀਮਤੀ ਹੋ ਸਕਦੀ ਹੈ, ਬਿਨਾ ਉਸ ਨੂੰ ਸਦੀਵੀ ਜਾਂ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਮਾਪ ਬਣਾਏ।
+AFTER PA: ਅੰਗਾਂ ਅਤੇ ਕਿਸੇ ਨਿਸ਼ਚਿਤ ਨਾਮ ਤੋਂ ਰਹਿਤ ਹੋਣ ਦੇ ਨਾਲ ਸਮਸਤੀ ਸਰੂਪੇ, ਸਾਰੇ ਰੂਪਾਂ ਵਿੱਚ ਹਾਜ਼ਰੀ, ਆਉਂਦੀ ਹੈ। ਅਗਲੀ ਕਤਾਰ ਭੰਗ ਅਤੇ ਨਾਸ ਨੂੰ ਇਸੇ ਸੰਬੋਧਨ ਵਿੱਚ ਲਿਆਉਂਦੀ ਹੈ; ਫਿਰ ਸਮਸਤੀ ਸੰਪਦਾ ਨਾਲ ਮੁੜਦਾ ਹੈ। ਪ੍ਰਮਾਥੇ ਦੀ ਮੁੱਖ ਨਾਸ ਵਾਲੀ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਹੈ; ਆਇਨਾ ਪਹਿਲੇ ਭੰਗ ਕਰਨ ਵਾਲੇ ਵਿਸ਼ੇਸ਼ਣ ਤੋਂ ਮਥਣ ਵਾਲੇ ਨੂੰ ਵੱਖਰਾ ਦੱਸਦਾ ਹੈ। ਇਹੋ ਫ਼ਰਕ ਛੰਦ46 ਵਿੱਚ ਵੀ ਦਿੱਤਾ ਸੀ। ਸਮਸਤੀ ਦਾ ਦੁਹਰਾਉ ਰੂਪ ਅਤੇ ਖ਼ਜ਼ਾਨੇ ਦੋਹਾਂ ਨੂੰ ਸਭ ਤੱਕ ਫੈਲਾਉਂਦਾ ਹੈ, ਕਿਸੇ ਇੱਕ ਰੂਪ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਵਰਣਨ ਨਹੀਂ ਬਣਾਉਂਦਾ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/7/deep/0
+Finding keys: minor-3, minor-7. Exact primary-source locators are in the finding register.
+Section: chhand-050 | Chhand 50
+Pinned rows BEFORE = AFTER: ["7UJM","58FF"]
+BEFORE EN: Although this chhand has only two lines, each is a full phrase with more than one point of attention. The first repeats freedom from blemish, then speaks of ਸਰੂਪ. The second repeats kingship at a higher order and closes with ਪਰਮ ਰੂਪੇ. The movement from unstainedness to supreme sovereignty is therefore also held together by the language of being or form. A reader can hear authority here without stopping at the outward splendour of a throne. The ruler of rulers remains the One praised as beyond blemish. As a reflection on responsibility, this can prompt us to ask whether the authority we exercise serves what is worthy of respect.
+AFTER EN: The two rows are full phrases. The first joins freedom from blemish with ਸਰੂਪ; the second joins supreme kingship with ਪਰਮ ਰੂਪੇ. That repeated language of being holds purity and sovereignty together. The pinned form is ਨੇਕਲੰਕੀ. Explanatory Punjabi may use the familiar ਨਿਸ਼ਕਲੰਕ to unpack it, as Sahib Singh does, but that explanatory form is not substituted in the scripture. The ruler of rulers remains the One described as beyond blemish.
+BEFORE PA: ਦੋ ਲੰਮੀਆਂ ਤੁਕਾਂ ਵਿੱਚ ਪਹਿਲੀ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਹੋਣ ਨੂੰ ਦੋਹਰਾਉਂਦੀ ਅਤੇ ਸਰੂਪ ਕਹਿੰਦੀ ਹੈ। ਦੂਜੀ ਰਾਜਿਆਂ ਤੋਂ ਉੱਚੀ ਰਾਜਾਈ ਦੱਸ ਕੇ ਪਰਮ ਰੂਪੇ ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਨਿਰਮਲਤਾ ਅਤੇ ਸਰਬੋਤਮ ਅਧਿਕਾਰ ਨੂੰ ਰੂਪ ਦੀ ਬੋਲੀ ਵੀ ਜੋੜਦੀ ਹੈ। ਰਾਜਾਈ ਦਾ ਚਿੱਤਰ ਕੇਵਲ ਸਿੰਘਾਸਨ ਦੀ ਚਮਕ ਨਹੀਂ ਰਹਿੰਦਾ; ਉਸ ਨਾਲ ਨਿਸ਼ਕਲੰਕ ਹਸਤੀ ਦਾ ਪੱਖ ਹੈ। ਇਹ ਕਿਸੇ ਧਰਤੀ ਦੇ ਅਹੁਦੇਦਾਰ ਨੂੰ ਉਹੀ ਦਰਜਾ ਨਹੀਂ ਦੇਂਦਾ।
+AFTER PA: ਦੋਵੇਂ ਕਤਾਰਾਂ ਪੂਰੇ ਵਾਕ ਹਨ। ਪਹਿਲੀ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਹੋਣ ਨਾਲ ਸਰੂਪ ਜੋੜਦੀ ਹੈ; ਦੂਜੀ ਸਰਬੋਚ ਰਾਜ ਨਾਲ ਪਰਮ ਰੂਪੇ। ਹਸਤੀ ਦੀ ਇਹ ਦੁਹਰਾਈ ਬੋਲੀ ਨਿਰਮਲਤਾ ਅਤੇ ਸਰਦਾਰੀ ਇਕੱਠੀਆਂ ਰੱਖਦੀ ਹੈ। ਮੂਲ ਦਾ ਰੂਪ ਨੇਕਲੰਕੀ ਹੈ। ਵਿਆਖਿਆ ਦੀ ਪੰਜਾਬੀ ਇਸ ਨੂੰ ਜਾਣੇ-ਪਛਾਣੇ ਨਿਸ਼ਕਲੰਕ ਨਾਲ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ, ਜਿਵੇਂ ਸਾਹਿਬ ਸਿੰਘ ਕਰਦੇ ਹਨ, ਪਰ ਉਹ ਵਿਆਖਿਆਤਮਕ ਰੂਪ ਬਾਣੀ ਵਿੱਚ ਨਹੀਂ ਰੱਖਿਆ ਜਾਂਦਾ। ਰਾਜਿਆਂ ਦਾ ਰਾਜਾ ਕਲੰਕ ਤੋਂ ਪਰੇ ਦੱਸੀ ਉਹੀ ਹਸਤੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/8/deep/0
+Finding keys: M5. Exact primary-source locators are in the finding register.
+Section: chhand-051 | Chhand 51
+Pinned rows BEFORE = AFTER: ["70LZ","B8QD"]
+BEFORE EN: The two lines are built in parallel. Both begin with salutation, name a sphere of mastery, and end with ਪਰਮ followed by a further quality. The first concerns yoga and accomplishment; the second concerns rule and greatness. The word supreme therefore does not attach only to power in the public world or only to achievement in spiritual practice. Both are drawn into one act of reverence. Compare the second line with Chhand 50: its kingship phrase is familiar, but the final epithet changes. Careful attention notices that change instead of treating every repeated royal phrase as an identical whole line. The passage can support humility about both credentials and position.
+AFTER EN: Both rows begin with salutation, name a sphere of mastery, and close with ਪਰਮ and another quality. Yoga and accomplishment are paired with rule and greatness. Compared with Chhand50, the royal phrase repeats but its final epithet changes to ਬ੍ਰਿਧੇ. Sahib Singh explains greatness here, and Aaeenaa also stresses supreme greatness. The chosen sense is not physical old age. Spiritual mastery and public sovereignty therefore receive parallel forms of reverence without being turned into the same activity.
+BEFORE PA: ਦੋਵੇਂ ਤੁਕਾਂ ਨਮੋ ਨਾਲ ਸ਼ੁਰੂ ਹੋ ਕੇ ਇੱਕ ਖੇਤਰ ਦੀ ਸ੍ਰੇਸ਼ਠਤਾ ਅਤੇ ਫਿਰ ਪਰਮ ਵਾਲਾ ਗੁਣ ਦੱਸਦੀਆਂ ਹਨ। ਪਹਿਲੀ ਜੋਗ ਅਤੇ ਸਿੱਧੀ ਦੀ, ਦੂਜੀ ਰਾਜ ਅਤੇ ਵਡਿਆਈ ਦੀ ਹੈ। ਇਸ ਲਈ ਉਸਤਤਿ ਸਿਰਫ਼ ਰੂਹਾਨੀ ਮਾਣ ਜਾਂ ਸਿਰਫ਼ ਸੰਸਾਰਕ ਪਦ ਤੱਕ ਨਹੀਂ ਰੁਕਦੀ। ਪਿਛਲੇ ਛੰਦ ਦੀ ਰਾਜਾਈ ਵਾਲੀ ਬੋਲੀ ਦੁਬਾਰਾ ਆਉਂਦੀ ਹੈ, ਪਰ ਅੰਤਲਾ ਬ੍ਰਿਧੇ ਵੱਖਰਾ ਹੈ। ਇੱਥੇ ਇਸ ਨੂੰ ਸਰਬੋਤਮ ਵਡਿਆਈ ਪੜ੍ਹਨਾ ਸਰੀਰਕ ਬੁਢਾਪਾ ਕਹਿਣ ਨਾਲੋਂ ਸੰਗਤ ਹੈ।
+AFTER PA: ਦੋਵੇਂ ਕਤਾਰਾਂ ਨਮਸਕਾਰ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ, ਮਾਹਰਤਾ ਦਾ ਖੇਤਰ ਦੱਸਦੀਆਂ ਅਤੇ ਪਰਮ ਨਾਲ ਹੋਰ ਗੁਣ ਜੋੜ ਕੇ ਮੁੱਕਦੀਆਂ ਹਨ। ਜੋਗ ਅਤੇ ਸਿੱਧਤਾ ਦੇ ਨਾਲ ਰਾਜ ਅਤੇ ਮਹਾਨਤਾ ਦੀ ਜੋੜੀ ਹੈ। ਛੰਦ50 ਨਾਲੋਂ ਰਾਜ ਵਾਲਾ ਵਾਕ ਮੁੜਦਾ ਹੈ, ਪਰ ਅੰਤਲਾ ਵਿਸ਼ੇਸ਼ਣ ਬ੍ਰਿਧੇ ਬਣ ਜਾਂਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਇੱਥੇ ਵਡਿਆਈ ਖੋਲ੍ਹਦੇ ਹਨ ਅਤੇ ਆਇਨਾ ਵੀ ਸਰਬੋਚ ਮਹਾਨਤਾ ਲੈਂਦਾ ਹੈ। ਚੁਣਿਆ ਅਰਥ ਸਰੀਰਕ ਬੁਢਾਪਾ ਨਹੀਂ। ਇਸ ਤਰ੍ਹਾਂ ਆਤਮਕ ਮਾਹਰਤਾ ਅਤੇ ਰਾਜ ਦੀ ਸਰਦਾਰੀ ਸਮਾਨ ਬਣਤਰ ਦੀ ਨਮਸਕਾਰ ਲੈਂਦੀਆਂ ਹਨ, ਇੱਕੋ ਕਾਰ ਨਹੀਂ ਬਣਦੀਆਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/9/deep/0
+Finding keys: minor-7, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-052 | Chhand 52
+Pinned rows BEFORE = AFTER: ["1AEC","HWMZ","TWNJ","3XEQ"]
+BEFORE EN: The repeated ਨਮੋ holds four images within one address. The first two concern weapons: bearing them and, in the selected second reading, projecting them. The verse then turns to knowing and finally to the Mother of the world. Do not stop after the first pair, or soften the pair until its martial character disappears. Instead, listen to the whole sequence. Power is praised together with complete knowing and a relationship of care that reaches the world. The final maternal title also prevents the royal and martial imagery from fixing devotion into exclusively masculine terms. A useful reflection is how courage can remain attentive to those who need protection rather than becoming a display of dominance.
+AFTER EN: ਨਮੋ holds weapons, knowledge and motherhood within one address. The first pair retains the martial images of bearing and, in the selected second reading, projecting weapons. Complete knowing and the Mother of the world then follow. The order matters: the stanza does not stop with force, and its maternal close prevents the royal and martial vocabulary from fixing every Divine image as masculine. Each image contributes to the same praise without erasing the others.
+BEFORE PA: ਪਹਿਲੀਆਂ ਦੋ ਨਮਸਕਾਰਾਂ ਅਸਤ੍ਰ-ਸ਼ਸਤ੍ਰ ਦੀ ਸ਼ਕਤੀ ਦੱਸਦੀਆਂ ਹਨ; ਅਗਲੀਆਂ ਪਰਮ ਗਿਆਨ ਅਤੇ ਲੋਕ ਮਾਤਾ ਵੱਲ ਜਾਂਦੀਆਂ ਹਨ। ਮਾਰਸ਼ਲ ਚਿੱਤਰ ਨੂੰ ਲੁਕਾਉਣਾ ਜਾਂ ਉਸੇ ਉੱਤੇ ਰੁਕ ਜਾਣਾ ਦੋਵੇਂ ਅਧੂਰੇ ਪਾਠ ਹਨ। ਪੂਰੇ ਛੰਦ ਵਿੱਚ ਸਮਰੱਥਾ ਦੇ ਨਾਲ ਗਿਆਨ ਅਤੇ ਜਗਤ ਲਈ ਮਾਂ ਵਾਲੀ ਸੰਭਾਲ ਹੈ। ਅੰਤਲਾ ਮਾਤਾ ਸੰਬੰਧ ਰਾਜਾਈ ਅਤੇ ਸ਼ਸਤ੍ਰਾਂ ਦੀ ਬੋਲੀ ਨੂੰ ਕੇਵਲ ਪੁਰਖੀ ਪਛਾਣ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਇਹ ਭਗਤੀ ਦਾ ਸੰਬੰਧ ਹੈ, ਸਰੀਰਕ ਵਰਣਨ ਨਹੀਂ।
+AFTER PA: ਨਮੋ ਸ਼ਸਤ੍ਰਾਂ, ਗਿਆਨ ਅਤੇ ਮਾਤ੍ਰਤਾ ਨੂੰ ਇੱਕ ਸੰਬੋਧਨ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਪਹਿਲੀ ਜੋੜੀ ਹਥਿਆਰ ਧਾਰਨ ਅਤੇ ਚੁਣੀ ਦੂਜੀ ਪੜ੍ਹਤ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਚਲਾਉਣ ਦੇ ਜੰਗੀ ਚਿੱਤਰ ਕਾਇਮ ਰੱਖਦੀ ਹੈ। ਫਿਰ ਪੂਰਾ ਗਿਆਨ ਅਤੇ ਲੋਕ ਮਾਤਾ ਆਉਂਦੇ ਹਨ। ਕ੍ਰਮ ਮਹੱਤਵਪੂਰਨ ਹੈ: ਛੰਦ ਜ਼ੋਰ ਉੱਤੇ ਨਹੀਂ ਰੁਕਦਾ ਅਤੇ ਮਾਂ ਵਾਲਾ ਅੰਤ ਰਾਜਸੀ ਤੇ ਜੰਗੀ ਬੋਲੀ ਨੂੰ ਪ੍ਰਭੂ ਦਾ ਹਰ ਚਿੱਤਰ ਮਰਦਾਨਾ ਨਹੀਂ ਬਣਾਉਣ ਦਿੰਦਾ। ਹਰ ਚਿੱਤਰ ਦੂਜਿਆਂ ਨੂੰ ਮਿਟਾਏ ਬਿਨਾ ਉਸੇ ਉਸਤਤਿ ਵਿੱਚ ਆਪਣਾ ਹਿੱਸਾ ਪਾਂਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/10/simple/0
+Finding keys: minor-5. Exact primary-source locators are in the finding register.
+Section: chhand-053 | Chhand 53
+Pinned rows BEFORE = AFTER: ["G15M","R169"]
+BEFORE EN: The first line removes four limits: a defining outfit, delusion, dependence on enjoyment, and being available for someone else to possess or consume. The second honours the Divine above even accomplished yogis. In this working reading, supreme spiritual mastery cannot be reduced to an appearance or an appetite.
+AFTER EN: The first row removes four limits: a defining outfit, delusion, dependence on enjoyment, and being available for another to possess or consume. The second honours the Divine above accomplished yogis. In this reading, mastery is not confined to appearance, appetite or anyone else’s possession.
+BEFORE PA: ਪਹਿਲੀ ਤੁਕ ਪ੍ਰਭੂ ਨੂੰ ਭੇਖ, ਭਰਮ ਅਤੇ ਭੋਗ ਦੀਆਂ ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਕਹਿੰਦੀ ਹੈ। ਉਸ ਨੂੰ ਆਪਣੇ ਸੁਖ ਲਈ ਵਰਤੀ ਜਾਣ ਵਾਲੀ ਵਸਤ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਦਾ। ਦੂਜੀ ਤੁਕ ਜੋਗੀਆਂ ਦੇ ਵੀ ਸੁਆਮੀ ਅਤੇ ਪੂਰਨ ਜੁਗਤ ਵਾਲੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੀ ਹੈ। ਇਸ ਕਾਰਜਕਾਰੀ ਅਰਥ ਵਿੱਚ ਆਤਮਕ ਮਹਾਨਤਾ ਕਿਸੇ ਪਹਿਰਾਵੇ ਜਾਂ ਭੋਗ ਦੀ ਲਾਲਸਾ ਵਿੱਚ ਨਹੀਂ ਸਮਾਉਂਦੀ।
+AFTER PA: ਪਹਿਲੀ ਕਤਾਰ ਚਾਰ ਹੱਦਾਂ ਹਟਾਉਂਦੀ ਹੈ: ਨਿਸ਼ਚਿਤ ਭੇਖ, ਭਰਮ, ਭੋਗ ਦੀ ਮੁਥਾਜੀ ਅਤੇ ਕਿਸੇ ਹੋਰ ਦੇ ਭੋਗ ਦੀ ਵਸਤ ਬਣਨਾ। ਦੂਜੀ ਕਤਾਰ ਮਾਹਰ ਜੋਗੀਆਂ ਤੋਂ ਵੀ ਉੱਚੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੀ ਹੈ। ਇਸ ਪੜ੍ਹਤ ਵਿੱਚ ਮਹਾਨਤਾ ਦਿੱਖ, ਭੋਗ ਦੀ ਲਾਲਸਾ ਜਾਂ ਕਿਸੇ ਹੋਰ ਦੀ ਮਿਲਕੀਅਤ ਵਿੱਚ ਨਹੀਂ ਸਮਾਉਂਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/10/deep/0
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+Section: chhand-053 | Chhand 53
+Pinned rows BEFORE = AFTER: ["G15M","R169"]
+BEFORE EN: The first source line contains four closely sounding words, each removing a different limitation. The pair about enjoyment asks particular care: freedom from wanting pleasure is not quite the same statement as freedom from being used as someone else’s pleasure. The next line changes to an explicit salutation and places even advanced yogis within a greater horizon. The repetition of ਜੋਗ does not make the One a member of one human order. Read the stanza alongside Chhand 28, where enjoyment is praised in a different formulation; neither passage should erase the other. The lesson selects a method-related sense of ਪਰਮ ਜੁਗਤੇ while leaving the union-related interpretation visible.
+AFTER EN: The first source line contains four closely sounding words, each removing a different limitation. The pair about enjoyment asks particular care: freedom from wanting pleasure is not quite the same statement as freedom from being used as someone else’s pleasure. The next line changes to an explicit salutation and places even advanced yogis within a greater horizon. The repetition of ਜੋਗ does not make the One a member of one human order. Read the stanza alongside Chhand 28, where enjoyment is praised in a different formulation; neither passage should erase the other. The lesson selects a method-related sense of ਪਰਮ ਜੁਗਤੇ while leaving the union-related interpretation visible. Sewa Singh supplies the skill-or-method emphasis for ਪਰਮ ਜੁਗਤੇ; Aaeenaa instead develops complete union. Both are supplied as commentary choices.
+BEFORE PA: ਪਹਿਲੀ ਤੁਕ ਦੇ ਚਾਰ ਨੇੜੇ ਸੁਣਦੇ ਸ਼ਬਦ ਵੱਖਰੇ ਬੰਧਨ ਹਟਾਉਂਦੇ ਹਨ। ਅਭੋਗੀ ਭੋਗ ਦੀ ਲੋੜ ਤੋਂ ਪਰੇ ਅਤੇ ਅਭੁਗਤੇ ਕਿਸੇ ਹੋਰ ਦੇ ਭੋਗ ਦਾ ਵਸਤੂ ਨਾ ਬਣਨ ਦਾ ਪੱਖ ਹੈ। ਦੂਜੀ ਤੁਕ ਜੋਗ ਦੇ ਮਾਹਰਾਂ ਤੋਂ ਵੀ ਉੱਚੀ ਹਸਤੀ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੀ ਹੈ। ਛੰਦ ੨੮ ਦੇ ਭੋਗ ਭੋਗੇ ਨੂੰ ਯਾਦ ਰੱਖਿਆਂ ਇੱਕ ਪਾਸੇ ਦੀ ਬੋਲੀ ਦੂਜੇ ਨੂੰ ਮਿਟਾਉਂਦੀ ਨਹੀਂ। ਪਰਮ ਜੁਗਤੇ ਵਿੱਚ ਵਿਧੀ ਅਤੇ ਮਿਲਾਪ ਵਾਲੀਆਂ ਵਿਆਖਿਆਵਾਂ ਦਾ ਫ਼ਰਕ ਵੀ ਰਹਿੰਦਾ ਹੈ।
+AFTER PA: ਪਹਿਲੀ ਤੁਕ ਦੇ ਚਾਰ ਨੇੜੇ ਸੁਣਦੇ ਸ਼ਬਦ ਵੱਖਰੇ ਬੰਧਨ ਹਟਾਉਂਦੇ ਹਨ। ਅਭੋਗੀ ਭੋਗ ਦੀ ਲੋੜ ਤੋਂ ਪਰੇ ਅਤੇ ਅਭੁਗਤੇ ਕਿਸੇ ਹੋਰ ਦੇ ਭੋਗ ਦਾ ਵਸਤੂ ਨਾ ਬਣਨ ਦਾ ਪੱਖ ਹੈ। ਦੂਜੀ ਤੁਕ ਜੋਗ ਦੇ ਮਾਹਰਾਂ ਤੋਂ ਵੀ ਉੱਚੀ ਹਸਤੀ ਨੂੰ ਨਮਸਕਾਰ ਕਰਦੀ ਹੈ। ਛੰਦ ੨੮ ਦੇ ਭੋਗ ਭੋਗੇ ਨੂੰ ਯਾਦ ਰੱਖਿਆਂ ਇੱਕ ਪਾਸੇ ਦੀ ਬੋਲੀ ਦੂਜੇ ਨੂੰ ਮਿਟਾਉਂਦੀ ਨਹੀਂ। ਪਰਮ ਜੁਗਤੇ ਵਿੱਚ ਵਿਧੀ ਅਤੇ ਮਿਲਾਪ ਵਾਲੀਆਂ ਵਿਆਖਿਆਵਾਂ ਦਾ ਫ਼ਰਕ ਵੀ ਰਹਿੰਦਾ ਹੈ। ਪਰਮ ਜੁਗਤੇ ਲਈ ਸੇਵਾ ਸਿੰਘ ਜੁਗਤੀ ਜਾਂ ਢੰਗ ਦਾ ਪੱਖ ਦਿੰਦੇ ਹਨ; ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਪੂਰਾ ਮਿਲਾਪ ਖੋਲ੍ਹਦਾ ਹੈ। ਦੋਵੇਂ ਟੀਕਾਕਾਰੀ ਚੋਣਾਂ ਵਜੋਂ ਦਿੱਤੇ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sewa-singh-nitnem"]
+### /sections/11/simple/0
+Finding keys: minor-2. Exact primary-source locators are in the finding register.
+Section: chhand-054 | Chhand 54
+Pinned rows BEFORE = AFTER: ["QSMH","8X2M"]
+BEFORE EN: The stanza addresses an enduring Divine presence through both sustaining care and fearsome action. Its second line reaches across a difficult pair, read here as the departed and the living, and closes with light and noble dharam. The praise does not make the painful side of existence disappear, and it does not make cruelty a human virtue.
+AFTER EN: The stanza addresses the enduring Narayan and fearsome action. Sustaining care is an explanatory association of the name Narayan here, not another separately written clause. The second row is read through the departed and living, with other readings set out below, and closes with Divine light and noble dharam. This praise does not make cruelty a human virtue.
+BEFORE PA: ਛੰਦ ਸਦਾ ਕਾਇਮ ਪ੍ਰਭੂ ਨੂੰ ਜੀਵਨ ਦਾ ਆਸਰਾ ਅਤੇ ਭਿਆਨਕ ਕਰਮ ਕਰਨ ਵਾਲਾ ਕਹਿੰਦਾ ਹੈ। ਦੂਜੀ ਤੁਕ ਦੇ ਪ੍ਰੇਤ ਅਤੇ ਅਪ੍ਰੇਤ ਨੂੰ ਇੱਥੇ ਮਰ ਚੁੱਕਿਆਂ ਅਤੇ ਜੀਉਂਦਿਆਂ ਦੇ ਕਾਰਜਕਾਰੀ ਅਰਥ ਵਿੱਚ ਲਿਆ ਹੈ; ਇਸ ਜੋੜੇ ਦੇ ਹੋਰ ਅਰਥ ਵੀ ਮਿਲਦੇ ਹਨ। ਤੁਕ ਦਾ ਅੰਤ ਜੋਤਿ ਅਤੇ ਸ੍ਰੇਸ਼ਟ ਧਰਮ ਵੱਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਹ ਉਸਤਤਿ ਮਨੁੱਖ ਨੂੰ ਜ਼ੁਲਮ ਕਰਨ ਦਾ ਹੱਕ ਨਹੀਂ ਦਿੰਦੀ।
+AFTER PA: ਛੰਦ ਸਦਾ ਕਾਇਮ ਨਾਰਾਇਣ ਅਤੇ ਭਿਆਨਕ ਕਾਰ ਨੂੰ ਸੰਬੋਧਿਤ ਕਰਦਾ ਹੈ। ਪਾਲਣਾ ਦਾ ਭਾਵ ਇੱਥੇ ਨਾਰਾਇਣ ਨਾਮ ਦੀ ਵਿਆਖਿਆਤਮਕ ਸਾਂਝ ਹੈ, ਵੱਖਰਾ ਲਿਖਿਆ ਵਾਕ ਨਹੀਂ। ਦੂਜੀ ਕਤਾਰ ਮਰ ਚੁੱਕਿਆਂ ਅਤੇ ਜੀਉਂਦਿਆਂ ਰਾਹੀਂ ਪੜ੍ਹੀ ਹੈ; ਹੋਰ ਅਰਥ ਹੇਠਾਂ ਦਿੱਤੇ ਹਨ। ਅੰਤ ਦੈਵੀ ਜੋਤਿ ਅਤੇ ਸ੍ਰੇਸ਼ਟ ਧਰਮ ਵੱਲ ਹੈ। ਇਹ ਉਸਤਤਿ ਮਨੁੱਖੀ ਜ਼ੁਲਮ ਨੂੰ ਗੁਣ ਨਹੀਂ ਬਣਾਉਂਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/11/detailed/0
+Finding keys: minor-2. Exact primary-source locators are in the finding register.
+Section: chhand-054 | Chhand 54
+Pinned rows BEFORE = AFTER: ["QSMH"]
+BEFORE EN: I bow to You, the enduring Narayan who sustains life and acts with fearsome power.
+AFTER EN: I bow to the enduring Narayan, whose deeds include fearsome action. The sustaining sense offered here explains the Divine name ਨਾਰਾਇਣੇ; ਕ੍ਰੂਰ ਕਰਮੇ retains the separate, forceful description of deeds.
+BEFORE PA: ਹੇ ਸਦਾ ਕਾਇਮ ਨਾਰਾਇਣ, ਜੀਵਨ ਨੂੰ ਆਸਰਾ ਦੇਣ ਵਾਲੇ ਅਤੇ ਭਿਆਨਕ ਕਰਮ ਕਰਨ ਵਾਲੇ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+AFTER PA: ਸਦਾ ਕਾਇਮ ਨਾਰਾਇਣ ਨੂੰ ਨਮਸਕਾਰ ਹੈ, ਜਿਸ ਦੀ ਕਾਰ ਵਿੱਚ ਭਿਆਨਕ ਕਰਮ ਵੀ ਹਨ। ਇੱਥੇ ਪਾਲਣਾ ਦਾ ਭਾਵ ਦੈਵੀ ਨਾਮ ਨਾਰਾਇਣੇ ਨੂੰ ਖੋਲ੍ਹਦਾ ਹੈ; ਕ੍ਰੂਰ ਕਰਮੇ ਕਰਮਾਂ ਦਾ ਵੱਖਰਾ ਅਤੇ ਪ੍ਰਬਲ ਵਿਸ਼ੇਸ਼ਣ ਕਾਇਮ ਰੱਖਦਾ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/11/deep/0
+Finding keys: B1, M3, M5, minor-2. Exact primary-source locators are in the finding register.
+Section: chhand-054 | Chhand 54
+Pinned rows BEFORE = AFTER: ["QSMH","8X2M"]
+BEFORE EN: Both lines begin with ਨਮੋ, so the grammatical direction remains an address of reverence. The first does not restrict the Divine to experiences that feel pleasant. Its fierce word should neither be hidden nor casually imitated by a person. In the second, the pair ਪ੍ਰੇਤ and ਅਪ੍ਰੇਤ resists a single confident gloss across all the consulted witnesses. The selected departed/living contrast gives the reader a clear way through the line, while the note preserves the other readings. ਦੇਵੇ and ਸੁਧਰਮੇ complete the address; omitting them would leave the stanza sounding like a catalogue of frightening beings rather than praise of the One.
+AFTER EN: The first row joins an enduring Divine name with fierce deeds; the sustaining association explains Narayan rather than adding a third phrase. In the second, the main departed/living reading follows the gone/not-gone wording of Aaeenaa’s main gloss. Its footnotes instead distinguish inert and conscious being. Sahib Singh and Sewa Singh interpret the pair through troubled or impure spirits and pure souls. These readings are distinct and remain open to qualified review. ਦੇਵੇ and ਸੁਧਰਮੇ complete the praise with Divine light and worthy dharam; the spirit vocabulary is not a diagnosis of a person, and fierce action is not permission for human cruelty.
+BEFORE PA: ਦੋਵੇਂ ਤੁਕਾਂ ਦੀ ਦਿਸ਼ਾ ਨਮੋ ਹੈ। ਪਹਿਲੀ ਨਿੱਤ ਪਾਲਣਹਾਰ ਦੇ ਨਾਲ ਕ੍ਰੂਰ ਕਰਮੇ ਦੀ ਭਿਆਨਕ ਕਾਰ ਵੀ ਰੱਖਦੀ ਹੈ; ਉਸ ਸ਼ਬਦ ਨੂੰ ਲੁਕਾਉਣਾ ਜਾਂ ਮਨੁੱਖੀ ਕਠੋਰਤਾ ਦਾ ਆਦਰਸ਼ ਬਣਾਉਣਾ ਠੀਕ ਨਹੀਂ। ਪ੍ਰੇਤ ਅਪ੍ਰੇਤ ਨੂੰ ਇੱਥੇ ਚਲੇ ਗਏ ਅਤੇ ਜੀਉਂਦੇ ਦਾ ਜੋੜ ਪੜ੍ਹਿਆ ਹੈ; ਜੜ੍ਹ-ਚੇਤਨ ਅਤੇ ਹੋਰ ਵਿਆਖਿਆਵਾਂ ਵੀ ਮਿਲਦੀਆਂ ਹਨ। ਦੇਵੇ ਸੁਧਰਮੇ ਅੰਤ ਨੂੰ ਦੈਵੀ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਉੱਚੇ ਧਰਮ ਨਾਲ ਪੂਰਾ ਕਰਦਾ ਹੈ।
+AFTER PA: ਪਹਿਲੀ ਕਤਾਰ ਸਦਾ ਕਾਇਮ ਦੈਵੀ ਨਾਮ ਨਾਲ ਭਿਆਨਕ ਕਰਮ ਜੋੜਦੀ ਹੈ; ਪਾਲਣਾ ਦੀ ਸਾਂਝ ਨਾਰਾਇਣ ਨੂੰ ਖੋਲ੍ਹਦੀ ਹੈ, ਤੀਜਾ ਵਾਕ ਨਹੀਂ ਜੋੜਦੀ। ਦੂਜੀ ਵਿੱਚ ਚੁਣਿਆ ਮਰ ਚੁੱਕਿਆਂ/ਜੀਉਂਦਿਆਂ ਵਾਲਾ ਭਾਵ ਆਇਨਾ ਦੇ ਮੁੱਖ ਗਏ/ਨਾ ਗਏ ਅਰਥ ਨਾਲ ਜੁੜਦਾ ਹੈ। ਉਸ ਦੇ ਫੁੱਟਨੋਟ ਜੜ੍ਹ ਅਤੇ ਚੇਤਨ ਦਾ ਫ਼ਰਕ ਲੈਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਇਸ ਜੋੜੇ ਨੂੰ ਅਸ਼ਾਂਤ ਜਾਂ ਮਲੀਨ ਰੂਹਾਂ ਅਤੇ ਪਵਿੱਤਰ ਆਤਮਾਵਾਂ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਇਹ ਵੱਖਰੀਆਂ ਪੜ੍ਹਤਾਂ ਯੋਗ ਵਿਦਵਾਨ ਦੀ ਸਮੀਖਿਆ ਲਈ ਖੁੱਲ੍ਹੀਆਂ ਹਨ। ਦੇਵੇ ਅਤੇ ਸੁਧਰਮੇ ਦੈਵੀ ਜੋਤਿ ਅਤੇ ਉੱਚੇ ਧਰਮ ਨਾਲ ਉਸਤਤਿ ਪੂਰੀ ਕਰਦੇ ਹਨ; ਰੂਹਾਂ ਦੀ ਬੋਲੀ ਕਿਸੇ ਮਨੁੱਖ ਦਾ ਰੋਗ-ਫ਼ੈਸਲਾ ਨਹੀਂ ਅਤੇ ਭਿਆਨਕ ਕਾਰ ਮਨੁੱਖੀ ਜ਼ੁਲਮ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/12/detailed/0
+Finding keys: M2, M3. Exact primary-source locators are in the finding register.
+Section: chhand-055 | Chhand 55
+Pinned rows BEFORE = AFTER: ["JJ29"]
+EN BEFORE = AFTER: I bow to You, praised as the remover of illness and suffering. I bow to You, whose being is love.
+PA BEFORE = AFTER: ਹੇ ਪ੍ਰਭੂ, ਰੋਗ ਅਤੇ ਦੁੱਖ ਦੂਰ ਕਰਨ ਵਾਲੇ ਵਜੋਂ ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਹੇ ਪਿਆਰ ਸਰੂਪ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/12/deep/0
+Finding keys: M2, M3, minor-7, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-055 | Chhand 55
+Pinned rows BEFORE = AFTER: ["JJ29","D4L9"]
+BEFORE EN: Four salutations occupy two pinned rows: healing and love in the first, then two forms of supreme sovereignty in the second. The royal titles reinforce one another while referring to the same addressee. Their placement after the healing phrase brings vulnerability into the setting of power. The reader may therefore ask what power should serve when suffering is already in view; that is a reflection arising from the sequence, not an added command. Raag is read here as love, with bliss a recorded alternative. Neither reading turns devotional praise into a promise of clinical recovery.
+AFTER EN: Four salutations occupy two pinned rows: removal of affliction and ਰਾਗ ਰੂਪੇ in the first, followed by two royal titles in the second. Sahib Singh and Sewa Singh read ਰਾਗ through love, which the main explanation selects; Neki and Aaeenaa instead give bliss. Love and bliss are related devotional images, but they remain distinct choices of meaning. The royal expressions place sovereignty beside vulnerability and care. Neither the love nor bliss reading turns the hymn into a promise of a particular medical outcome.
+BEFORE PA: ਇੱਥੇ ਚਾਰ ਨਮਸਕਾਰਾਂ ਦੋ ਮੂਲ ਕਤਾਰਾਂ ਵਿੱਚ ਹਨ: ਪਹਿਲੀ ਵਿੱਚ ਰੋਗ ਹਰਨ ਅਤੇ ਪ੍ਰੇਮ, ਦੂਜੀ ਵਿੱਚ ਦੋ ਰਾਜਾਈ ਵਾਲੇ ਸੰਬੋਧਨ। ਸ਼ਾਹ ਅਤੇ ਭੂਪ ਦੀਆਂ ਜੋੜੀਆਂ ਉਸੇ ਇੱਕ ਪ੍ਰਭੂ ਦੀ ਸਰਬੋਤਮਤਾ ਦੱਸਦੀਆਂ ਹਨ। ਰੋਗ ਹਰਨ ਤੋਂ ਬਾਅਦ ਉਨ੍ਹਾਂ ਦਾ ਆਉਣਾ ਤਾਕਤ ਨੂੰ ਦੁੱਖ ਅਤੇ ਸੰਭਾਲ ਦੇ ਨਾਲ ਪੜ੍ਹਨ ਦਾ ਮੌਕਾ ਦਿੰਦਾ ਹੈ। ਰਾਗ ਲਈ ਪ੍ਰੇਮ ਚੁਣਿਆ ਹੈ, ਆਨੰਦ ਦੀ ਵਿਆਖਿਆ ਵੀ ਹੈ। ਇਹ ਭਗਤੀ ਦੀ ਉਸਤਤਿ ਹੈ, ਸਿਹਤਯਾਬੀ ਦੀ ਨਿਸ਼ਚਿਤ ਭਵਿੱਖਬਾਣੀ ਨਹੀਂ।
+AFTER PA: ਦੋ ਮੂਲ ਕਤਾਰਾਂ ਵਿੱਚ ਚਾਰ ਨਮਸਕਾਰਾਂ ਹਨ: ਪਹਿਲੀ ਵਿੱਚ ਰੋਗ ਹਟਾਉਣਾ ਅਤੇ ਰਾਗ ਰੂਪੇ, ਦੂਜੀ ਵਿੱਚ ਦੋ ਰਾਜਸੀ ਵਿਸ਼ੇਸ਼ਣ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਰਾਗ ਨੂੰ ਪ੍ਰੇਮ ਪੜ੍ਹਦੇ ਹਨ, ਜੋ ਮੁੱਖ ਵਿਆਖਿਆ ਦੀ ਚੋਣ ਹੈ; ਨੇਕੀ ਅਤੇ ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਆਨੰਦ ਦਿੰਦੇ ਹਨ। ਪ੍ਰੇਮ ਅਤੇ ਆਨੰਦ ਨੇੜਲੇ ਭਗਤੀ-ਚਿੱਤਰ ਹਨ, ਪਰ ਅਰਥ ਦੀਆਂ ਵੱਖਰੀਆਂ ਚੋਣਾਂ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਰਾਜਸੀ ਸੰਬੋਧਨ ਸਰਦਾਰੀ ਨੂੰ ਦੁੱਖ ਅਤੇ ਸੰਭਾਲ ਦੇ ਨਾਲ ਰੱਖਦੇ ਹਨ। ਪ੍ਰੇਮ ਜਾਂ ਆਨੰਦ ਦੀ ਕੋਈ ਪੜ੍ਹਤ ਪਾਠ ਨੂੰ ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਜੀ ਨਤੀਜੇ ਦਾ ਵਾਅਦਾ ਨਹੀਂ ਬਣਾਉਂਦੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/13/detailed/1
+Finding keys: M4. Exact primary-source locators are in the finding register.
+Section: chhand-056 | Chhand 56
+Pinned rows BEFORE = AFTER: ["5KKA"]
+BEFORE EN: I bow to You, praised as the affliction that overcomes afflictions. I bow to You, source of purity, praised through the image of a cleansing bath.
+AFTER EN: I bow to You, praised as the One who ends affliction, before whom even disease is not sovereign. I bow to You as the source of purity, remembered through the image of a cleansing bath.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਰੋਗਾਂ ਲਈ ਵੀ ਰੋਗ ਬਣ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਿਟਾਉਣ ਵਾਲੇ ਵਜੋਂ ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਹੇ ਪਵਿੱਤਰਤਾ ਦੇ ਸੋਮੇ ਪ੍ਰਭੂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ; ਤੇਰੀ ਹਜ਼ੂਰੀ ਨੂੰ ਪਵਿੱਤਰ ਕਰਨ ਵਾਲੇ ਇਸ਼ਨਾਨ ਵਾਂਗ ਯਾਦ ਕੀਤਾ ਹੈ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਰੋਗਾਂ ਨੂੰ ਵੀ ਮਿਟਾਉਣ ਵਾਲੇ, ਜਿਨ੍ਹਾਂ ਅੱਗੇ ਰੋਗ ਆਪ ਸਰਦਾਰ ਨਹੀਂ, ਤੈਨੂੰ ਨਮਸਕਾਰ ਹੈ। ਪਵਿੱਤਰਤਾ ਦੇ ਸੋਮੇ, ਪਵਿੱਤਰ ਕਰਨ ਵਾਲੇ ਇਸ਼ਨਾਨ ਦੇ ਚਿੱਤਰ ਰਾਹੀਂ ਯਾਦ ਕੀਤੇ ਪ੍ਰਭੂ ਨੂੰ ਨਮਸਕਾਰ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/13/deep/0
+Finding keys: M3, M4, M5. Exact primary-source locators are in the finding register.
+Section: chhand-056 | Chhand 56
+Pinned rows BEFORE = AFTER: ["ZNES","5KKA"]
+BEFORE EN: The two pinned rows contain four expressions whose internal relationships differ. Giving points to the source of generosity, honour to what makes honour worthy, and disease turned against disease to the ending of affliction. The fourth expression changes the repeated-noun pattern and brings cleansing imagery. The stanza therefore does more than intensify one adjective four times. The selected reading of rog roge is not unanimous across the consulted tradition. It should remain distinct from any claim that an individual person's illness reveals a lack of purity or explains that person's moral standing.
+AFTER EN: Two pinned rows hold four expressions: giving, honour, affliction and cleansing. The repeated ਰੋਗ ਰੋਗੇ is explained as mastery over affliction, comparable to the death-of-death pattern at Chhands23 and45; it does not identify the Divine with an ordinary illness. Sahib Singh and Neki support the ending-of-affliction emphasis. Aaeenaa retains the pain-directed-against-pain image and relates it to obstacles removed from a seeker. Sewa Singh’s footnote instead stresses that the power of disease also remains within Divine sovereignty. These explanations are distinguished, and none judges a sick person’s faith or guarantees recovery.
+BEFORE PA: ਦੋ ਕਤਾਰਾਂ ਵਿੱਚ ਚਾਰ ਸੰਬੋਧਨ ਹਨ, ਪਰ ਦੁਹਰਾਏ ਸ਼ਬਦਾਂ ਦਾ ਸੰਬੰਧ ਹਰ ਥਾਂ ਇੱਕੋ ਨਹੀਂ। ਦਾਨ ਦਾਤਾਰੀ ਦੇ ਮੂਲ, ਮਾਨ ਸਤਿਕਾਰ ਦੇ ਆਧਾਰ ਅਤੇ ਰੋਗ ਰੋਗੇ ਰੋਗ ਦੇ ਅੰਤ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦਾ ਹੈ। ਅੰਤਲਾ ਸਨਾਨੇ ਇਹ ਦੁਹਰਾਉ ਬਦਲ ਕੇ ਸੁੱਚਤਾ ਦਾ ਚਿੱਤਰ ਲਿਆਉਂਦਾ ਹੈ। ਰੋਗ ਰੋਗੇ ਦੀ ਇਹ ਚੁਣੀ ਪੜ੍ਹਤ ਸਾਰੇ ਟੀਕਿਆਂ ਦਾ ਇਕਸਾਰ ਫ਼ੈਸਲਾ ਨਹੀਂ। ਇਸ ਤੋਂ ਕਿਸੇ ਬਿਮਾਰ ਮਨੁੱਖ ਦੀ ਨੈਤਿਕ ਜਾਂ ਆਤਮਕ ਕੀਮਤ ਨਹੀਂ ਮਾਪੀ ਜਾਂਦੀ।
+AFTER PA: ਦੋ ਮੂਲ ਕਤਾਰਾਂ ਵਿੱਚ ਦਾਨ, ਮਾਣ, ਰੋਗ ਅਤੇ ਸੁੱਚਤਾ ਦੇ ਚਾਰ ਸੰਬੋਧਨ ਹਨ। ਦੁਹਰਾਇਆ ਰੋਗ ਰੋਗੇ ਰੋਗ ਉੱਤੇ ਅਧਿਕਾਰ ਵਜੋਂ ਖੋਲ੍ਹਿਆ ਹੈ, ਛੰਦ23 ਅਤੇ45 ਦੇ ਮੌਤ ਦੀ ਮੌਤ ਵਾਲੇ ਢੰਗ ਨਾਲ ਤੁਲਨਾ ਕਰਕੇ; ਇਹ ਪ੍ਰਭੂ ਨੂੰ ਆਮ ਬਿਮਾਰੀ ਦੇ ਬਰਾਬਰ ਨਹੀਂ ਰੱਖਦਾ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਰੋਗ ਦੇ ਅੰਤ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਆਇਨਾ ਦੁੱਖ ਦੇ ਵਿਰੁੱਧ ਦੁੱਖ ਦਾ ਚਿੱਤਰ ਰੱਖ ਕੇ ਸਾਧਕ ਦੀਆਂ ਰੁਕਾਵਟਾਂ ਹਟਣ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਸੇਵਾ ਸਿੰਘ ਦਾ ਫੁੱਟਨੋਟ ਇਸ ਦੀ ਥਾਂ ਰੋਗ ਦੀ ਸ਼ਕਤੀ ਵੀ ਰੱਬੀ ਸਰਦਾਰੀ ਦੇ ਅੰਦਰ ਹੋਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਇਹ ਵਿਆਖਿਆਵਾਂ ਵੱਖਰੀਆਂ ਹਨ; ਕੋਈ ਵੀ ਬਿਮਾਰ ਦੀ ਸ਼ਰਧਾ ਨਹੀਂ ਪਰਖਦੀ ਅਤੇ ਨਾ ਹੀ ਠੀਕ ਹੋਣ ਦੀ ਗਾਰੰਟੀ ਹੈ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap","sewa-singh-nitnem"]
+### /sections/14/deep/0
+Finding keys: M3, minor-8. Exact primary-source locators are in the finding register.
+Section: chhand-057 | Chhand 57
+Pinned rows BEFORE = AFTER: ["TU4F","WQKG","11P0","9YWS"]
+BEFORE EN: The surface pattern is very regular: ਨਮੋ followed by a repeated noun. Yet a spoken formula, a diagram or device, a revered object and a ritual system are not the same thing. Their juxtaposition supplies context for selecting among dictionary senses. Each phrase carries the same movement beyond the ordinary authority of that noun. There are no directions here for drawing, binding, counting or commanding. The Study reading therefore asks what the practitioner relies on, rather than supplying a new technique. An account of historical vocabulary can help comprehension without certifying the powers that people have attributed to such practices.
+AFTER EN: ਨਮੋ and the doubled nouns create an even pattern, while the nouns concern different forms of practice. Sahib Singh distinguishes recited formulas, ritual devices and related systems of ritual action in explaining this vocabulary. The salutation directs each towards the One addressed as their supreme ground. The stanza supplies no procedure for drawing, binding, counting or controlling. Understanding its historical vocabulary therefore does not certify the powers attributed to a technique.
+BEFORE PA: ਨਮੋ ਮਗਰੋਂ ਸ਼ਬਦ ਦੁਹਰਾਉਣ ਦੀ ਬਣਤਰ ਚਾਰੇ ਥਾਂ ਇੱਕੋ ਹੈ, ਪਰ ਮੰਤ੍ਰ, ਜੰਤ੍ਰ, ਇਸਟ ਅਤੇ ਤੰਤ੍ਰ ਇੱਕੋ ਵਸਤੂ ਨਹੀਂ। ਉਚਾਰਿਆ ਮੰਤ੍ਰ, ਸਾਧਨ ਜਾਂ ਚਿੱਤਰ, ਉਪਾਸਨਾ ਦਾ ਆਦਰਸ਼ ਅਤੇ ਸਾਧਨਾ ਦੀ ਪ੍ਰਣਾਲੀ ਵੱਖਰੇ ਖੇਤਰ ਹਨ। ਹਰ ਇੱਕ ਨੂੰ ਉਸ ਤੋਂ ਉੱਚੇ ਦੈਵੀ ਆਧਾਰ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ। ਇੱਥੇ ਗਿਣਤੀ, ਚਿੱਤਰ ਬਣਾਉਣ ਜਾਂ ਕਿਸੇ ਨੂੰ ਵੱਸ ਕਰਨ ਦੀ ਵਿਧੀ ਨਹੀਂ ਦਿੱਤੀ। ਇਸ ਲਈ ਇਤਿਹਾਸਕ ਸ਼ਬਦਾਵਲੀ ਸਮਝਣਾ ਤਕਨੀਕ ਦੇ ਨਤੀਜੇ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ ਬਣਦਾ।
+AFTER PA: ਨਮੋ ਅਤੇ ਦੁਹਰਾਏ ਨਾਮ ਸਮਾਨ ਬਣਤਰ ਬਣਾਉਂਦੇ ਹਨ, ਪਰ ਨਾਮ ਸਾਧਨਾ ਦੇ ਵੱਖਰੇ ਰੂਪਾਂ ਬਾਰੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਇਸ ਬੋਲੀ ਨੂੰ ਖੋਲ੍ਹਦਿਆਂ ਉਚਾਰੇ ਮੰਤਰਾਂ, ਰਸਮੀ ਯੰਤਰਾਂ ਅਤੇ ਹੋਰ ਕਰਮਕਾਂਡੀ ਢੰਗਾਂ ਦਾ ਫ਼ਰਕ ਦੱਸਦੇ ਹਨ। ਨਮਸਕਾਰ ਹਰ ਇੱਕ ਨੂੰ ਉਸ ਇੱਕ ਵੱਲ ਲੈ ਜਾਂਦੀ ਹੈ ਜੋ ਉਨ੍ਹਾਂ ਦਾ ਉੱਚਾ ਆਧਾਰ ਸੰਬੋਧਿਤ ਹੈ। ਛੰਦ ਚਿੱਤਰ ਬਣਾਉਣ, ਬੰਨ੍ਹਣ, ਗਿਣਨ ਜਾਂ ਕਿਸੇ ਨੂੰ ਵੱਸ ਕਰਨ ਦੀ ਵਿਧੀ ਨਹੀਂ ਦਿੰਦਾ। ਇਸ ਲਈ ਇਤਿਹਾਸਕ ਬੋਲੀ ਸਮਝਣਾ ਕਿਸੇ ਜੁਗਤ ਦੀ ਮੰਨੀ ਸ਼ਕਤੀ ਨੂੰ ਪ੍ਰਮਾਣਿਤ ਕਰਨਾ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/17/deep/0
+Finding keys: B1, M3. Exact primary-source locators are in the finding register.
+Section: chhand-060 | Chhand 60
+Pinned rows BEFORE = AFTER: ["PYL3","M39U"]
+BEFORE EN: ਪਰੰ, ਪਰਮ and ਪਰਮੇਸ੍ਵਰੰ build an address of supreme greatness before the line arrives at sustaining care. In the selected reading, ਪ੍ਰੋਛ means that such care is not ordinarily visible as an object one could point to. The next row repeats the sense of always and joins giving with mercy. Siddh is retained as attainment vocabulary, with fulfilled purposes a commentary alternative. The movement is from grandeur to nurture and from constancy to compassion. It does not supply a method for gaining extraordinary powers.
+AFTER EN: ਪਰੰ, ਪਰਮ and ਪਰਮੇਸ੍ਵਰੰ build supreme address before sustaining care appears. Sahib Singh explains ਪ੍ਰੋਛ through being beyond ordinary sight. The next row joins constancy, giving and compassion. The main ਸਿੱਧ reading keeps attainment language, following Sahib Singh; Aaeenaa instead emphasises fulfilled desires. The contrast concerns what is given, while the direction of praise towards the compassionate giver remains. No method of acquiring extraordinary powers is supplied.
+BEFORE PA: ਪਰੰ, ਪਰਮ ਅਤੇ ਪਰਮੇਸ੍ਵਰੰ ਨਾਲ ਵਡਿਆਈ ਦਾ ਜ਼ੋਰ ਵਧ ਕੇ ਪਾਲੰ ਦੀ ਸੰਭਾਲ ਉੱਤੇ ਆਉਂਦਾ ਹੈ। ਪ੍ਰੋਛ ਨੂੰ ਇੱਥੇ ਆਮ ਨਜ਼ਰ ਤੋਂ ਓਹਲੀ ਪਾਲਣਾ ਦੇ ਭਾਵ ਵਿੱਚ ਪੜ੍ਹਿਆ ਹੈ। ਅਗਲੀ ਕਤਾਰ ਸਦਾ ਸਰਬਦਾ ਨਾਲ ਨਿਰੰਤਰਤਾ ਅਤੇ ਦਾਤਾ ਦਿਆਲੰ ਨਾਲ ਦਾਤ ਤੇ ਦਇਆ ਜੋੜਦੀ ਹੈ। ਸਿੱਧ ਲਈ ਪ੍ਰਾਪਤੀ ਵਾਲਾ ਅਰਥ ਰੱਖਿਆ ਹੈ; ਮਨੋਰਥ ਪੂਰੇ ਹੋਣ ਦੀ ਵਿਆਖਿਆ ਵੀ ਹੈ। ਲੜੀ ਵਡਿਆਈ ਤੋਂ ਪਾਲਣਾ ਅਤੇ ਨਿਰੰਤਰਤਾ ਤੋਂ ਕਿਰਪਾ ਵੱਲ ਚੱਲਦੀ ਹੈ।
+AFTER PA: ਪਰੰ, ਪਰਮ ਅਤੇ ਪਰਮੇਸ੍ਵਰੰ ਪਾਲਣਾ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਸਰਬੋਚ ਸੰਬੋਧਨ ਬਣਾਉਂਦੇ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਪ੍ਰੋਛ ਨੂੰ ਆਮ ਨਜ਼ਰ ਤੋਂ ਪਰੇ ਰਾਹੀਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਅਗਲੀ ਕਤਾਰ ਸਦਾਈਪਣ, ਦਾਤ ਅਤੇ ਦਇਆ ਜੋੜਦੀ ਹੈ। ਸਿੱਧ ਦੀ ਮੁੱਖ ਪੜ੍ਹਤ ਸਾਹਿਬ ਸਿੰਘ ਅਨੁਸਾਰ ਸਿੱਧੀਆਂ ਜਾਂ ਪ੍ਰਾਪਤੀ ਦੀ ਬੋਲੀ ਰੱਖਦੀ ਹੈ; ਆਇਨਾ ਇਸ ਦੀ ਥਾਂ ਕਾਮਨਾਵਾਂ ਪੂਰੀਆਂ ਹੋਣ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਫ਼ਰਕ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਦਾਤ ਦਾ ਹੈ; ਦਿਆਲੂ ਦਾਤਾਰ ਵੱਲ ਉਸਤਤਿ ਦੀ ਦਿਸ਼ਾ ਕਾਇਮ ਹੈ। ਅਸਾਧਾਰਣ ਸ਼ਕਤੀਆਂ ਹਾਸਲ ਕਰਨ ਦੀ ਕੋਈ ਵਿਧੀ ਨਹੀਂ ਦਿੱਤੀ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sahib-singh-jaap"]
+### /sections/18/simple/0
+Finding keys: B1, M6. Exact primary-source locators are in the finding register.
+Section: chhand-061 | Chhand 61
+Pinned rows BEFORE = AFTER: ["S7F9","9ZM6"]
+BEFORE EN: The first line sets out four freedoms: from being cut, pierced, confined by a name or governed by desire. In the selected reading, the second turns toward creation and indwelling. The One beyond those limits is also the source of life and present throughout it; the conquest reading of the second line remains a documented alternative.
+AFTER EN: The first row names four freedoms: from being cut, pierced, confined by a name or governed by desire. The selected second-row reading follows Sewa Singh in creation and indwelling. Sahib Singh and Neki instead read sovereignty through conquest. Both choices and Aaeenaa’s additional radiance wording are set out in Deep Study.
+BEFORE PA: ਪਹਿਲੀ ਤੁਕ ਚਾਰ ਗੱਲਾਂ ਦੱਸਦੀ ਹੈ: ਪ੍ਰਭੂ ਨਾ ਕੱਟਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਨਾ ਵਿੰਨ੍ਹਿਆ, ਨਾ ਕਿਸੇ ਨਾਮ ਵਿੱਚ ਸੀਮਤ ਹੁੰਦਾ ਹੈ ਅਤੇ ਨਾ ਕਾਮਨਾ ਦੇ ਅਧੀਨ ਹੈ। ਚੁਣੇ ਅਰਥ ਅਨੁਸਾਰ ਦੂਜੀ ਤੁਕ ਰਚਨਾ ਅਤੇ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਇਹਨਾਂ ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਹੀ ਸਭ ਦਾ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਹੈ ਅਤੇ ਸਭ ਵਿੱਚ ਵੱਸਦਾ ਹੈ। ਸਭ ਉੱਤੇ ਜਿੱਤ ਵਾਲਾ ਵੱਖਰਾ ਅਰਥ ਵੀ ਨੋਟ ਵਿੱਚ ਸੰਭਾਲਿਆ ਹੈ।
+AFTER PA: ਪਹਿਲੀ ਕਤਾਰ ਕੱਟੇ ਜਾਣ, ਵਿੰਨ੍ਹੇ ਜਾਣ, ਕਿਸੇ ਨਾਮ ਵਿੱਚ ਘਿਰਨ ਅਤੇ ਕਾਮਨਾ ਦੇ ਅਧੀਨ ਹੋਣ ਤੋਂ ਚਾਰ ਸੁਤੰਤਰਤਾਵਾਂ ਦੱਸਦੀ ਹੈ। ਦੂਜੀ ਕਤਾਰ ਦੀ ਚੁਣੀ ਪੜ੍ਹਤ ਸੇਵਾ ਸਿੰਘ ਅਨੁਸਾਰ ਰਚਨਾ ਅਤੇ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਇਸ ਦੀ ਥਾਂ ਜਿੱਤ ਰਾਹੀਂ ਸਰਦਾਰੀ ਲੈਂਦੇ ਹਨ। ਦੋਵੇਂ ਚੋਣਾਂ ਅਤੇ ਆਇਨਾ ਦੀ ਪ੍ਰਕਾਸ਼ ਵਾਲੀ ਬੋਲੀ ਡੂੰਘੇ ਅਧਿਐਨ ਵਿੱਚ ਦਿੱਤੀਆਂ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sewa-singh-nitnem","sahib-singh-jaap"]
+### /sections/18/detailed/1
+Finding keys: M6. Exact primary-source locators are in the finding register.
+Section: chhand-061 | Chhand 61
+Pinned rows BEFORE = AFTER: ["9ZM6"]
+BEFORE EN: You bring all into being and dwell throughout all.
+AFTER EN: You bring all into being and dwell throughout all. This selects Sewa Singh’s creation reading, also explicit in Aaeenaa’s footnote; its main gloss and the conquest reading are distinguished below.
+BEFORE PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸਭ ਨੂੰ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਹੈਂ ਅਤੇ ਸਭ ਵਿੱਚ ਵੱਸਦਾ ਹੈਂ।
+AFTER PA: ਹੇ ਪ੍ਰਭੂ, ਤੂੰ ਸਭ ਨੂੰ ਪੈਦਾ ਕਰਦਾ ਅਤੇ ਸਭ ਵਿੱਚ ਵੱਸਦਾ ਹੈਂ। ਇਹ ਸੇਵਾ ਸਿੰਘ ਦਾ ਰਚਨਾ ਵਾਲਾ ਅਰਥ ਹੈ, ਜੋ ਆਇਨਾ ਦੇ ਫੁੱਟਨੋਟ ਵਿੱਚ ਵੀ ਸਪਸ਼ਟ ਹੈ; ਉਸ ਦਾ ਮੁੱਖ ਅਰਥ ਅਤੇ ਜਿੱਤ ਵਾਲੀ ਪੜ੍ਹਤ ਹੇਠਾਂ ਵੱਖਰੇ ਦਿੱਤੇ ਹਨ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sewa-singh-nitnem"]
+### /sections/18/deep/0
+Finding keys: B1, M3, M6, source-neki. Exact primary-source locators are in the finding register.
+Section: chhand-061 | Chhand 61
+Pinned rows BEFORE = AFTER: ["S7F9","9ZM6"]
+BEFORE EN: The first line is compact but should not be reduced to one general statement of greatness. Cutting and piercing form one pair; naming and desire form another. Each asks us to notice a different limit that does not govern the One. The second line then repeats the scope of all in two connected phrases. Under the selected creation reading, the One gives existence and inhabits it. Under Neki’s conquest reading, sovereignty over every power takes the place of the first emphasis, while indwelling remains. The alternative changes the movement of the passage, so it deserves to stay visible. Neither reading makes the Divine a distant object described only by what it lacks.
+AFTER EN: Cutting and piercing form the first pair; name and desire form the second. The next row repeats the reach of all while shifting into relationship. Sewa Singh explicitly reads ਸਮਸਤੋ ਪਰਾਜੀ through creating all, and Aaeenaa’s footnote also explains giving birth to all. Aaeenaa’s main gloss instead uses radiance over all. Sahib Singh and Neki give conquest over every power. The draft selects creation, without concealing the radiance and conquest readings. ਸਮਸਤਸਤੁ ਧਾਮੰ retains indwelling in these accounts. The lexical choice changes the first relationship in the row, not the fact that both phrases address the same One.
+BEFORE PA: ਪਹਿਲੀ ਕਤਾਰ ਵਿੱਚ ਛੇਦੇ ਅਤੇ ਭੇਦੇ ਜਾਣ ਤੋਂ ਸੁਤੰਤਰਤਾ ਦੀ ਜੋੜੀ ਹੈ, ਫਿਰ ਨਾਮ ਅਤੇ ਕਾਮ ਦੀ ਸੀਮਾ ਤੋਂ। ਦੂਜੀ ਕਤਾਰ ਸਮਸਤ ਨੂੰ ਦੋ ਸੰਬੰਧਾਂ ਵਿੱਚ ਲਿਆਉਂਦੀ ਹੈ। ਚੁਣੀ ਪੜ੍ਹਤ ਵਿੱਚ ਪਰਾਜੀ ਸਭ ਨੂੰ ਪੈਦਾ ਕਰਨ ਅਤੇ ਧਾਮੰ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਦਾ ਭਾਵ ਹੈ। ਨੇਕੀ ਦੀ ਜਿੱਤ ਵਾਲੀ ਪੜ੍ਹਤ ਪਹਿਲੇ ਭਾਵ ਨੂੰ ਸਰਬ ਅਧਿਕਾਰ ਵੱਲ ਮੋੜਦੀ ਹੈ। ਫ਼ਰਕ ਦੱਸਣ ਨਾਲ ਰਚਨਾ ਦੀ ਚਾਲ ਖੁੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ; ਪ੍ਰਭੂ ਸਿਰਫ਼ ਨਕਾਰਾਂ ਨਾਲ ਦੂਰ ਰੱਖੀ ਹਸਤੀ ਨਹੀਂ ਬਣਦਾ।
+AFTER PA: ਕੱਟ ਅਤੇ ਵਿੰਨ੍ਹ ਪਹਿਲੀ ਜੋੜੀ ਹਨ; ਨਾਮ ਅਤੇ ਕਾਮਨਾ ਦੂਜੀ। ਅਗਲੀ ਕਤਾਰ ਸਭ ਦਾ ਘੇਰਾ ਦੁਹਰਾ ਕੇ ਸੰਬੰਧ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਸੇਵਾ ਸਿੰਘ ਸਮਸਤੋ ਪਰਾਜੀ ਨੂੰ ਸਪਸ਼ਟ ਸਭ ਨੂੰ ਪੈਦਾ ਕਰਨ ਨਾਲ ਪੜ੍ਹਦੇ ਹਨ ਅਤੇ ਆਇਨਾ ਦਾ ਫੁੱਟਨੋਟ ਵੀ ਸਭ ਨੂੰ ਜਨਮ ਦੇਣ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ। ਆਇਨਾ ਦਾ ਮੁੱਖ ਅਰਥ ਇਸ ਦੀ ਥਾਂ ਸਭ ਉੱਤੇ ਪ੍ਰਕਾਸ਼ ਦੀ ਬੋਲੀ ਵਰਤਦਾ ਹੈ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਹਰ ਸ਼ਕਤੀ ਉੱਤੇ ਜਿੱਤ ਲੈਂਦੇ ਹਨ। ਖਰੜਾ ਰਚਨਾ ਚੁਣਦਾ ਹੈ, ਪਰ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਜਿੱਤ ਵਾਲੀਆਂ ਪੜ੍ਹਤਾਂ ਲੁਕਾਉਂਦਾ ਨਹੀਂ। ਇਨ੍ਹਾਂ ਵਿੱਚ ਸਮਸਤਸਤੁ ਧਾਮੰ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਦਾ ਭਾਵ ਰੱਖਦਾ ਹੈ। ਸ਼ਬਦ-ਅਰਥ ਦੀ ਚੋਣ ਕਤਾਰ ਦਾ ਪਹਿਲਾ ਸੰਬੰਧ ਬਦਲਦੀ ਹੈ, ਦੋਵੇਂ ਵਾਕਾਂ ਦਾ ਇੱਕੋ ਪ੍ਰਭੂ ਵੱਲ ਹੋਣਾ ਨਹੀਂ।
+BEFORE Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78"]
+AFTER Sources: ["original","project-jaap-teaching","aaeenaa-44-63","neki-44-78","sewa-singh-nitnem","sahib-singh-jaap"]
+### /wordNotes/0
+Finding keys: B1, M2. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਅਭੇਵੇ"
+BEFORE Pinned row: null
+AFTER Pinned row: "2YDJ"
+BEFORE EN: [ABSENT]
+AFTER EN: The main lesson selects absence of division from Aaeenaa’s difference-free gloss. Its secrecy-related gloss, Sahib Singh’s unfathomability, and Neki’s unconcealed reading remain distinct alternatives.
+BEFORE PA: [ABSENT]
+AFTER PA: ਮੁੱਖ ਪਾਠ ਆਇਨਾ ਦੇ ਫ਼ਰਕ-ਰਹਿਤ ਭਾਵ ਵਿੱਚੋਂ ਵੰਡ ਨਾ ਹੋਣ ਦੀ ਪੜ੍ਹਤ ਚੁਣਦਾ ਹੈ। ਉਸ ਦਾ ਗੁਪਤਤਾ ਵਾਲਾ ਭਾਵ, ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਅਥਾਹਤਾ ਅਤੇ ਨੇਕੀ ਦਾ ਗੁਪਤ ਨਾ ਹੋਣਾ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ।
+BEFORE Sources: null
+AFTER Sources: ["original","aaeenaa-44-63","sahib-singh-jaap","neki-44-78"]
+### /wordNotes/1
+Finding keys: B1, M3, source-neki. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਪਾਨ"
+BEFORE Pinned row: null
+AFTER Pinned row: "SZYC"
+BEFORE EN: [ABSENT]
+AFTER EN: Sewa Singh and Aaeenaa support the hand-related main reading. Sahib Singh and Neki use a drum image. The difference is interpretive; ਪਾਨ is retained exactly in the original.
+BEFORE PA: [ABSENT]
+AFTER PA: ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਆਇਨਾ ਹੱਥ ਵਾਲੀ ਮੁੱਖ ਪੜ੍ਹਤ ਦਾ ਆਧਾਰ ਹਨ। ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਨਗਾਰੇ ਦਾ ਚਿੱਤਰ ਲੈਂਦੇ ਹਨ। ਫ਼ਰਕ ਵਿਆਖਿਆ ਦਾ ਹੈ; ਮੂਲ ਵਿੱਚ ਪਾਨ ਜਿਉਂ ਦਾ ਤਿਉਂ ਹੈ।
+BEFORE Sources: null
+AFTER Sources: ["original","sewa-singh-nitnem","aaeenaa-44-63","sahib-singh-jaap","neki-44-78"]
+### /wordNotes/2
+Finding keys: B1, M5. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਪ੍ਰੇਤ"
+BEFORE Pinned row: null
+AFTER Pinned row: "8X2M"
+BEFORE EN: [ABSENT]
+AFTER EN: The paired expression has distinct interpretations: Aaeenaa’s main departed/not-departed wording and its inert/conscious footnotes; Sahib Singh’s and Sewa Singh’s spirit/pure-soul reading. The lesson discloses its selected departed/living interpretation without making these identical.
+BEFORE PA: [ABSENT]
+AFTER PA: ਇਸ ਜੋੜੇ ਦੀਆਂ ਵੱਖਰੀਆਂ ਪੜ੍ਹਤਾਂ ਹਨ: ਆਇਨਾ ਦੇ ਮੁੱਖ ਚਲੇ ਗਏ/ਨਾ ਗਏ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦੇ ਜੜ੍ਹ/ਚੇਤਨ ਫੁੱਟਨੋਟ; ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਦੀ ਰੂਹਾਂ/ਪਵਿੱਤਰ ਆਤਮਾਵਾਂ ਵਾਲੀ ਵਿਆਖਿਆ। ਪਾਠ ਆਪਣੀ ਮਰ ਚੁੱਕਿਆਂ/ਜੀਉਂਦਿਆਂ ਵਾਲੀ ਚੋਣ ਦੱਸਦਾ ਹੈ, ਇਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਅਰਥ ਨਹੀਂ ਬਣਾਉਂਦਾ।
+BEFORE Sources: null
+AFTER Sources: ["original","aaeenaa-44-63","sahib-singh-jaap","sewa-singh-nitnem"]
+### /wordNotes/3
+Finding keys: B1, M2. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਰਾਗ"
+BEFORE Pinned row: null
+AFTER Pinned row: "JJ29"
+BEFORE EN: [ABSENT]
+AFTER EN: Love in Sahib Singh and Sewa Singh is the selected main reading; Neki and Aaeenaa emphasise bliss. These are alternatives of interpretation, not a prescription to perform a particular musical raag.
+BEFORE PA: [ABSENT]
+AFTER PA: ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਸੇਵਾ ਸਿੰਘ ਦਾ ਪ੍ਰੇਮ ਵਾਲਾ ਅਰਥ ਮੁੱਖ ਚੋਣ ਹੈ; ਨੇਕੀ ਅਤੇ ਆਇਨਾ ਆਨੰਦ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੇ ਹਨ। ਇਹ ਵਿਆਖਿਆ ਦੇ ਫ਼ਰਕ ਹਨ, ਕੋਈ ਖ਼ਾਸ ਸੰਗੀਤਕ ਰਾਗ ਕਰਨ ਦੀ ਹਦਾਇਤ ਨਹੀਂ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","sewa-singh-nitnem","neki-44-78","aaeenaa-44-63"]
+### /wordNotes/4
+Finding keys: B1, M3, M4. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਰੋਗ ਰੋਗੇ"
+BEFORE Pinned row: null
+AFTER Pinned row: "5KKA"
+BEFORE EN: [ABSENT]
+AFTER EN: The chosen reading is the ending of affliction, supported by Sahib Singh and Neki. Sewa Singh’s footnote gives a distinct sovereignty-over-disease emphasis. These are theological readings of praise, not explanations of an individual’s illness.
+BEFORE PA: [ABSENT]
+AFTER PA: ਚੁਣਿਆ ਅਰਥ ਰੋਗ ਦਾ ਅੰਤ ਹੈ, ਜਿਸ ਦਾ ਆਧਾਰ ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ ਹਨ। ਸੇਵਾ ਸਿੰਘ ਦਾ ਫੁੱਟਨੋਟ ਰੋਗ ਦੀ ਸ਼ਕਤੀ ਉੱਤੇ ਰੱਬੀ ਸਰਦਾਰੀ ਦਾ ਵੱਖਰਾ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ। ਇਹ ਉਸਤਤਿ ਦੀਆਂ ਧਾਰਮਿਕ ਪੜ੍ਹਤਾਂ ਹਨ, ਕਿਸੇ ਵਿਅਕਤੀ ਦੀ ਬਿਮਾਰੀ ਦੇ ਕਾਰਨ ਨਹੀਂ।
+BEFORE Sources: null
+AFTER Sources: ["original","sahib-singh-jaap","neki-44-78","sewa-singh-nitnem"]
+### /wordNotes/5
+Finding keys: B1, M6, source-neki. Exact primary-source locators are in the finding register.
+BEFORE Term: null
+AFTER Term: "ਪਰਾਜੀ"
+BEFORE Pinned row: null
+AFTER Pinned row: "9ZM6"
+BEFORE EN: [ABSENT]
+AFTER EN: Creation: Sewa Singh, and Aaeenaa’s explicit giving-birth footnote. Radiance: Aaeenaa’s main gloss. Conquest: Sahib Singh and Neki. These are distinct readings; the source word and the indwelling phrase that follows remain unchanged.
+BEFORE PA: [ABSENT]
+AFTER PA: ਰਚਨਾ: ਸੇਵਾ ਸਿੰਘ ਅਤੇ ਆਇਨਾ ਦਾ ਸਪਸ਼ਟ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਫੁੱਟਨੋਟ। ਪ੍ਰਕਾਸ਼: ਆਇਨਾ ਦਾ ਮੁੱਖ ਅਰਥ। ਜਿੱਤ: ਸਾਹਿਬ ਸਿੰਘ ਅਤੇ ਨੇਕੀ। ਇਹ ਵੱਖਰੀਆਂ ਪੜ੍ਹਤਾਂ ਹਨ; ਮੂਲ ਸ਼ਬਦ ਅਤੇ ਉਸ ਪਿੱਛੇ ਸਭ ਵਿੱਚ ਨਿਵਾਸ ਵਾਲਾ ਵਾਕ ਨਹੀਂ ਬਦਲੇ।
+BEFORE Sources: null
+AFTER Sources: ["original","sewa-singh-nitnem","aaeenaa-44-63","sahib-singh-jaap","neki-44-78"]
+### /reflection
+Finding keys: minor-7. Exact primary-source locators are in the finding register.
+BEFORE EN: Read the weapons, wisdom and Mother-of-the-world sequence together. How does its ending change what you hear in its beginning?
+AFTER EN: Read the weapons, wisdom and Mother-of-the-world sequence together. How does its ending change what you hear in its beginning? As personal applications, consider how courage can remain attentive to people needing protection, and how authority can serve what deserves respect. These questions are reflections, separate from the scripture.
+BEFORE PA: ਸ਼ਸਤ੍ਰਾਂ, ਗਿਆਨ ਅਤੇ ਲੋਕ ਮਾਤਾ ਦੀ ਲੜੀ ਇਕੱਠੀ ਪੜ੍ਹੋ। ਉਸ ਦਾ ਅੰਤ ਮੁੱਢ ਨੂੰ ਸੁਣਨ ਅਤੇ ਸਮਝਣ ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਪਾਂਦਾ ਹੈ?
+AFTER PA: ਸ਼ਸਤ੍ਰਾਂ, ਗਿਆਨ ਅਤੇ ਲੋਕ ਮਾਤਾ ਦੀ ਲੜੀ ਇਕੱਠੀ ਪੜ੍ਹੋ। ਉਸ ਦਾ ਅੰਤ ਮੁੱਢ ਨੂੰ ਸਮਝਣ ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਪਾਂਦਾ ਹੈ? ਨਿੱਜੀ ਵਰਤੋਂ ਵਜੋਂ ਸੋਚੋ ਕਿ ਹਿੰਮਤ ਸੁਰੱਖਿਆ ਦੀ ਲੋੜ ਵਾਲਿਆਂ ਵੱਲ ਧਿਆਨ ਕਿਵੇਂ ਰੱਖੇ ਅਤੇ ਅਧਿਕਾਰ ਸਤਿਕਾਰਯੋਗ ਗੱਲ ਦੀ ਸੇਵਾ ਕਿਵੇਂ ਕਰੇ। ਇਹ ਸਵਾਲ ਬਾਣੀ ਤੋਂ ਵੱਖਰੀ ਨਿੱਜੀ ਵਿਚਾਰ ਹਨ।
+
+## Completeness and preservation checks
+Counts: {"original_rows":223,"source_declarations":19,"paragraph_records":71,"paragraph_text_changes":65,"paragraph_reference_only_changes":6,"paragraph_language_text_changes":128,"word_notes":13,"reflections":3,"changed_leaf_values":280}
+All recursively detected JSON changes are covered by explicit before/after records. All223 original rows and the canonical source identities are unchanged. All three strict validators returned STRUCTURALLY_VALID_DRAFT_ONLY. Every independent-editorial, qualified-Gurbani and qualified-Punjabi flag remains PENDING. Original research receipts and the original reviewer report are unchanged. The author’s interpretations and source-inspection declarations still require independent review; publication remains false.

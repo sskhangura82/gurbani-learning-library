@@ -1,0 +1,878 @@
+"""Explicit original bilingual teaching for Akal Ustat 91–160.
+
+Initial assembly only; do not rerun over reviewed revisions. All source and
+identity objects originate in verified intake templates. No approval/admission.
+"""
+import json
+import hashlib
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parents[1]
+DATA = {}
+def ch(n, te, tp, se, sp, a, ap, b, bp, de, dp):
+    assert n not in DATA
+    DATA[n] = {'title':{'en':te,'pa':tp},'simple':{'en':se,'pa':sp},
+               'detailed':[{'en':a,'pa':ap},{'en':b,'pa':bp}],
+               'deep':{'en':de,'pa':dp}}
+
+ch(91, 'Beyond partial attachment', 'ਪੱਖਪਾਤੀ ਲਗਾਵ ਤੋਂ ਪਰੇ',
+   'The One cannot be confined to a shape, an emotional bias, a birth or a family. Praise begins by removing the limits through which people usually identify one another.',
+   'ਇੱਕ ਪ੍ਰਭੂ ਨੂੰ ਸ਼ਕਲ, ਮਨ ਦੇ ਪੱਖਪਾਤ, ਜਨਮ ਜਾਂ ਪਰਿਵਾਰ ਵਿੱਚ ਬੰਨ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ। ਉਸਤਤ ਉਹ ਹੱਦਾਂ ਹਟਾ ਕੇ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਜਿਨ੍ਹਾਂ ਨਾਲ ਮਨੁੱਖ ਇੱਕ ਦੂਜੇ ਦੀ ਪਛਾਣ ਕਰਦੇ ਹਨ।',
+   'No attachment, colour, bodily form or outline encloses the Divine. Nor do possessive affection, anger, hostility or envy govern that One. Harbans Singh reads raag here as attachment; Sardara Singh also offers the musical sense.',
+   'ਮੋਹ ਵਾਲਾ ਰਾਗ, ਰੰਗ, ਸਰੀਰਕ ਰੂਪ ਜਾਂ ਰੇਖਾ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਘੇਰਦੇ। ਮੋਹ, ਕ੍ਰੋਧ, ਦ੍ਰੋਹ ਅਤੇ ਦ੍ਵੈਖ ਵੀ ਉਸ ਨੂੰ ਨਹੀਂ ਚਲਾਉਂਦੇ। ਹਰਬੰਸ ਸਿੰਘ ਇੱਥੇ ਰਾਗ ਨੂੰ ਲਗਾਵ ਲੈਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਸੰਗੀਤ ਵਾਲਾ ਅਰਥ ਵੀ ਦਿੰਦੇ ਹਨ।',
+   'The One is not bound by action and delusion, birth and caste. A private circle of friends, enemies, father or mother does not determine Divine identity or favour.',
+   'ਪ੍ਰਭੂ ਕਰਮ ਅਤੇ ਭਰਮ, ਜਨਮ ਅਤੇ ਜਾਤ ਦੇ ਬੰਧਨ ਵਿੱਚ ਨਹੀਂ। ਮਿੱਤਰ, ਵੈਰੀ, ਪਿਤਾ ਜਾਂ ਮਾਤਾ ਦਾ ਕੋਈ ਨਿੱਜੀ ਘੇਰਾ ਉਸ ਦੀ ਪਛਾਣ ਜਾਂ ਮਿਹਰ ਤੈਅ ਨਹੀਂ ਕਰਦਾ।',
+   'These negations prepare the later affirmation of love for everyone in Chhands 98–99. Freedom from possessive attachment therefore need not mean absence of care. Family and caste do not own the source to whom every family and community owes existence.',
+   'ਇਹ ਨਕਾਰ ਅੱਗੇ ਛੰਦ 98–99 ਵਿੱਚ ਸਭ ਲਈ ਸਨੇਹ ਦੀ ਪੁਸ਼ਟੀ ਤਿਆਰ ਕਰਦੇ ਹਨ। ਇਸ ਲਈ ਮੋਹ ਤੋਂ ਰਹਿਤਤਾ ਨੂੰ ਸੰਭਾਲ ਦੀ ਘਾਟ ਨਹੀਂ ਬਣਾਉਣਾ। ਕੋਈ ਪਰਿਵਾਰ ਜਾਂ ਜਾਤ ਉਸ ਮੂਲ ਦੀ ਮਾਲਕ ਨਹੀਂ ਜਿਸ ਤੋਂ ਸਭ ਦੀ ਹੋਂਦ ਹੈ।')
+
+ch(92, 'Unconfined giver of wisdom', 'ਬੇਬੰਧ ਗਿਆਨ-ਦਾਤਾ',
+   'Without a private home, family or outward disguise, the unborn One continually gives accomplishment and understanding. Divine greatness does not depend on a human household or role.',
+   'ਨਿੱਜੀ ਘਰ, ਪਰਿਵਾਰ ਜਾਂ ਬਾਹਰਲੇ ਭੇਖ ਤੋਂ ਪਰੇ ਅਜਨਮਾ ਪ੍ਰਭੂ ਸਦਾ ਸਿੱਧੀ ਅਤੇ ਸਮਝ ਦਿੰਦਾ ਹੈ। ਉਸ ਦੀ ਮਹਾਨਤਾ ਕਿਸੇ ਮਨੁੱਖੀ ਘਰਾਣੇ ਜਾਂ ਭੂਮਿਕਾ ਉੱਤੇ ਨਿਰਭਰ ਨਹੀਂ।',
+   'The Divine is not caught in affection, a house, work or a fixed dwelling; nor defined by son, friend, enemy or wife. For kaam, Harbans Singh gives work, while Sardara Singh emphasizes desire. Both readings deny a creature’s dependency.',
+   'ਪ੍ਰਭੂ ਨੇਹ, ਘਰ, ਕੰਮ ਜਾਂ ਕਿਸੇ ਨਿਸ਼ਚਿਤ ਧਾਮ ਵਿੱਚ ਨਹੀਂ ਫਸਿਆ; ਪੁੱਤਰ, ਮਿੱਤਰ, ਵੈਰੀ ਜਾਂ ਇਸਤ੍ਰੀ ਨਾਲ ਉਸ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਦੀ। ਕਾਮ ਲਈ ਹਰਬੰਸ ਸਿੰਘ ਕੰਮ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਵਾਸਨਾ ਲੈਂਦੇ ਹਨ। ਦੋਵੇਂ ਜੀਵ ਵਾਲੀ ਅਧੀਨਤਾ ਨਕਾਰਦੇ ਹਨ।',
+   'A description cannot contain this garbless, unborn nature. Yet the One is always the giver of siddhi and buddhi—accomplishment and discernment. Bridh praises greatness here, rather than an ageing body.',
+   'ਇਸ ਅਲੇਖ, ਅਭੇਖ ਅਤੇ ਅਜੂਨੀ ਸਰੂਪ ਨੂੰ ਵਰਣਨ ਵਿੱਚ ਨਹੀਂ ਸਮੇਟ ਸਕਦੇ। ਫਿਰ ਵੀ ਉਹ ਸਦਾ ਸਿੱਧੀ ਅਤੇ ਬੁੱਧੀ ਦਾ ਦਾਤਾ ਹੈ। ਬ੍ਰਿਧ ਇੱਥੇ ਮਹਾਨਤਾ ਦੀ ਉਸਤਤ ਹੈ, ਬੁੱਢੇ ਸਰੀਰ ਦਾ ਬਿਆਨ ਨਹੀਂ।',
+   'The final line changes the direction from what the One lacks to what the One gives. The denials remove dependence; they do not remove generosity. Spiritual accomplishment and intelligent judgment are gifts, not evidence that a practitioner has become the Divine’s owner.',
+   'ਅਖੀਰਲੀ ਪੰਕਤੀ ਪ੍ਰਭੂ ਵਿੱਚ ਕੀ ਨਹੀਂ ਤੋਂ ਉਹ ਕੀ ਦਿੰਦਾ ਹੈ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਨਕਾਰ ਅਧੀਨਤਾ ਹਟਾਉਂਦੇ ਹਨ, ਦਾਤ ਨਹੀਂ। ਆਤਮਕ ਪ੍ਰਾਪਤੀ ਅਤੇ ਸੂਝ ਦਾਤਾਂ ਹਨ; ਇਨ੍ਹਾਂ ਨਾਲ ਸਾਧਕ ਪ੍ਰਭੂ ਦਾ ਮਾਲਕ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।')
+
+ch(93, 'Language cannot enclose the One', 'ਬੋਲੀ ਇੱਕ ਨੂੰ ਘੇਰ ਨਹੀਂ ਸਕਦੀ',
+   'Questions about the Divine’s appearance, address, dress and name reach the limits of description. The speaker confesses that the One exceeds what can be put into words.',
+   'ਪ੍ਰਭੂ ਦੀ ਸ਼ਕਲ, ਪਤੇ, ਭੇਖ ਅਤੇ ਨਾਮ ਦੇ ਸਵਾਲ ਵਰਣਨ ਦੀ ਹੱਦ ਤੱਕ ਪਹੁੰਚਦੇ ਹਨ। ਬੋਲਣ ਵਾਲਾ ਮੰਨਦਾ ਹੈ ਕਿ ਇੱਕ ਉਸ ਦੀ ਕਹਿਣ-ਸ਼ਕਤੀ ਤੋਂ ਵੱਡਾ ਹੈ।',
+   'No definitive form or outline can be established. Asking where the One lives or in which disguise the One moves cannot produce a single enclosing location or costume.',
+   'ਉਸ ਦਾ ਕੋਈ ਪੂਰਾ ਘੇਰਨ ਵਾਲਾ ਰੂਪ ਜਾਂ ਰੇਖਾ ਜਾਣੀ ਨਹੀਂ ਜਾਂਦੀ। ਕਿੱਥੇ ਵੱਸਦਾ ਅਤੇ ਕਿਹੜੇ ਭੇਖ ਵਿੱਚ ਫਿਰਦਾ ਹੈ ਪੁੱਛਣ ਨਾਲ ਕੋਈ ਇੱਕ ਥਾਂ ਜਾਂ ਪਹਿਰਾਵਾ ਉਸ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।',
+   'The questions continue: what name belongs to the One, and by what name does the One call itself? The speaker then asks how to describe this reality and admits that it will not fit into speech.',
+   'ਸਵਾਲ ਅੱਗੇ ਹੈ: ਉਸ ਦਾ ਕੀ ਨਾਮ ਹੈ ਅਤੇ ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ? ਫਿਰ ਬੋਲਣ ਵਾਲਾ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕਿਵੇਂ ਵਖਾਣਾਂ ਅਤੇ ਮੰਨਦਾ ਹੈ ਕਿ ਇਹ ਕਹਿਣ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ।',
+   'The repeated questions discipline certainty; they do not forbid reverent names. The next stanzas still address and salute the One. A name can sustain remembrance without becoming a complete definition, just as praise can be truthful without claiming to exhaust its subject.',
+   'ਮੁੜ ਮੁੜ ਸਵਾਲ ਪੱਕੇ ਘੇਰਨ ਵਾਲੇ ਦਾਅਵੇ ਨੂੰ ਨਿਮਾਣਾ ਕਰਦੇ ਹਨ; ਸ਼ਰਧਾ ਦੇ ਨਾਮ ਨਹੀਂ ਰੋਕਦੇ। ਅਗਲੇ ਛੰਦ ਫਿਰ ਵੀ ਪ੍ਰਭੂ ਨੂੰ ਸੰਬੋਧਦੇ ਅਤੇ ਨਮਸਕਾਰਦੇ ਹਨ। ਨਾਮ ਯਾਦ ਦਾ ਆਸਰਾ ਹੋ ਸਕਦਾ ਹੈ, ਪੂਰੀ ਪਰਿਭਾਸ਼ਾ ਬਣੇ ਬਿਨਾ; ਉਸਤਤ ਸੱਚੀ ਹੋ ਸਕਦੀ ਹੈ, ਅੰਤ ਪਾਉਣ ਦਾ ਦਾਅਵਾ ਕੀਤੇ ਬਿਨਾ।')
+
+ch(94, 'Salutation to the one nature', 'ਇੱਕ ਸਰੂਪ ਨੂੰ ਨਮਸਕਾਰ',
+   'Free from affliction, delusion, birth and hostile division, the One remains without disguise. The repeated salutation turns a list of freedoms into devotion.',
+   'ਰੋਗ, ਭਰਮ, ਜਨਮ ਅਤੇ ਵੈਰ ਦੀ ਵੰਡ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਭੇਖ-ਰਹਿਤ ਹੈ। ਦੁਹਰੀ ਨਮਸਕਾਰ ਇਨ੍ਹਾਂ ਮੁਕਤੀਆਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਭਗਤੀ ਬਣਾਉਂਦੀ ਹੈ।',
+   'Illness, grief and attachment do not seize the One. Harbans Singh reads maatam here as intoxication; Sardara Singh takes it as mother. The next line denies binding action, delusion, birth and caste.',
+   'ਰੋਗ, ਸੋਗ ਅਤੇ ਮੋਹ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਘੇਰਦੇ। ਹਰਬੰਸ ਸਿੰਘ ਇੱਥੇ ਮਾਤੰ ਨੂੰ ਮੱਤ ਜਾਂ ਨਸ਼ਾ ਲੈਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਮਾਤਾ ਕਰਦੇ ਹਨ। ਅਗਲੀ ਪੰਕਤੀ ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ, ਭਰਮ, ਜਨਮ ਅਤੇ ਜਾਤ ਨਕਾਰਦੀ ਹੈ।',
+   'Without enmity, without a costume and beyond entering a womb, the Divine is saluted twice as the one nature. Repetition expresses settled reverence rather than adding a second deity.',
+   'ਦ੍ਵੈਖ ਤੋਂ ਬਿਨਾ, ਭੇਖ ਤੋਂ ਬਿਨਾ ਅਤੇ ਜੂਨ ਵਿੱਚ ਆਉਣ ਤੋਂ ਪਰੇ ਉਸ ਇੱਕ ਸਰੂਪ ਨੂੰ ਦੋ ਵਾਰ ਨਮਸਕਾਰ ਹੈ। ਦੁਹਰਾਉ ਟਿਕੀ ਸ਼ਰਧਾ ਹੈ, ਦੂਜੇ ਦੇਵਤੇ ਦਾ ਵਾਧਾ ਨਹੀਂ।',
+   'The alternatives for maatam should remain visible because the same-looking word can carry different local senses. On either reading, the stanza refuses to make the Divine a dependent, disoriented creature. Its destination is the repeated One, not an endless exercise in negation.',
+   'ਮਾਤੰ ਦੇ ਦੋ ਅਰਥ ਖੁੱਲ੍ਹੇ ਰੱਖਣੇ ਲੋੜੀਂਦੇ ਹਨ, ਕਿਉਂਕਿ ਮਿਲਦੀ ਸ਼ਕਲ ਦਾ ਸ਼ਬਦ ਸਥਾਨ ਅਨੁਸਾਰ ਬਦਲ ਸਕਦਾ ਹੈ। ਦੋਹਾਂ ਪਾਠਾਂ ਵਿੱਚ ਪ੍ਰਭੂ ਨੂੰ ਅਧੀਨ ਜਾਂ ਭਟਕਿਆ ਜੀਵ ਨਹੀਂ ਬਣਾਇਆ। ਛੰਦ ਦੀ ਮੰਜ਼ਿਲ ਦੁਹਰਾ ਇੱਕ ਹੈ, ਬੇਅੰਤ ਨਕਾਰ ਕਰਦੇ ਰਹਿਣਾ ਨਹੀਂ।')
+
+ch(95, 'The light of understanding', 'ਪ੍ਰਗਿਆ ਦਾ ਪ੍ਰਕਾਸ਼',
+   'The supreme One illumines understanding while remaining beyond division and decay. Without caste or a bodily colour, the primal, unbroken source receives repeated praise.',
+   'ਪਰਮ ਪ੍ਰਭੂ ਸਮਝ ਨੂੰ ਪ੍ਰਕਾਸ਼ਦਾ ਹੈ ਅਤੇ ਵੰਡ ਤੇ ਨਾਸ ਤੋਂ ਪਰੇ ਹੈ। ਜਾਤ ਜਾਂ ਸਰੀਰਕ ਰੰਗ ਤੋਂ ਰਹਿਤ ਆਦਿ ਅਖੰਡ ਮੂਲ ਦੀ ਮੁੜ ਉਸਤਤ ਹੁੰਦੀ ਹੈ।',
+   'Beyond what thought can contain, the One is the supreme illumination of prajna, discerning knowledge. Neither cutting nor exhaustion can diminish this primal, nondual, imperishable reality.',
+   'ਵਿਚਾਰ ਦੀ ਪੂਰੀ ਪਕੜ ਤੋਂ ਪਰੇ ਇੱਕ ਪ੍ਰਭੂ ਪ੍ਰਗਿਆ, ਅਰਥਾਤ ਵਿਵੇਕ ਵਾਲੇ ਗਿਆਨ, ਦਾ ਪਰਮ ਪ੍ਰਕਾਸ਼ ਹੈ। ਕੱਟਣ ਜਾਂ ਖ਼ਤਮ ਕਰਨ ਨਾਲ ਇਸ ਆਦਿ, ਅਦ੍ਵੈ ਅਤੇ ਅਬਿਨਾਸੀ ਸਰੂਪ ਨੂੰ ਘਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।',
+   'No caste, clan, bodily shape or colour defines the One. The final line repeats a salutation to the primal and unbroken source, bringing these qualities into direct address.',
+   'ਕੋਈ ਜਾਤ, ਪਾਤ, ਸਰੀਰਕ ਰੂਪ ਜਾਂ ਰੰਗ ਪ੍ਰਭੂ ਦੀ ਪਰਿਭਾਸ਼ਾ ਨਹੀਂ। ਅਖੀਰਲੀ ਪੰਕਤੀ ਆਦਿ ਅਭੰਗ ਮੂਲ ਨੂੰ ਨਮਸਕਾਰ ਦੁਹਰਾ ਕੇ ਗੁਣਾਂ ਨੂੰ ਸਿੱਧੀ ਪੁਕਾਰ ਬਣਾਉਂਦੀ ਹੈ।',
+   'Transcendence and illumination belong together here: what exceeds the intellect can still be its light. The caste and colour denials prevent a community or visible image from monopolizing that light. Repeated praise expresses dependence on it rather than possession of it.',
+   'ਇੱਥੇ ਅਤੀਤਤਾ ਅਤੇ ਪ੍ਰਕਾਸ਼ ਇਕੱਠੇ ਹਨ: ਜੋ ਬੁੱਧੀ ਤੋਂ ਵੱਡਾ ਹੈ ਉਹੀ ਉਸ ਦਾ ਚਾਨਣ ਹੋ ਸਕਦਾ ਹੈ। ਜਾਤ ਅਤੇ ਰੰਗ ਦਾ ਨਕਾਰ ਕਿਸੇ ਸਮੂਹ ਜਾਂ ਦਿੱਸਦੀ ਮੂਰਤ ਨੂੰ ਉਸ ਚਾਨਣ ਦਾ ਇਕੱਲਾ ਮਾਲਕ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਦੁਹਰੀ ਉਸਤਤ ਉਸ ਉੱਤੇ ਨਿਰਭਰਤਾ ਹੈ, ਕਬਜ਼ਾ ਨਹੀਂ।')
+
+ch(96, 'The creator exceeds every figure', 'ਰਚਨਹਾਰ ਹਰ ਰੂਪ ਤੋਂ ਵੱਡਾ',
+   'Countless exalted figures arise, are shaped, dissolve and arise again within creation. The fearless, nondual creator remains deeper and greater than every created form.',
+   'ਅਣਗਿਣਤ ਮਹਾਨ ਮੰਨੇ ਰੂਪ ਰਚਨਾ ਵਿੱਚ ਉਪਜਦੇ, ਘੜੇ ਜਾਂਦੇ, ਮਿਟਦੇ ਅਤੇ ਫਿਰ ਬਣਦੇ ਹਨ। ਨਿਡਰ ਅਦ੍ਵੈ ਰਚਨਹਾਰ ਹਰ ਰਚੇ ਸਰੂਪ ਨਾਲੋਂ ਡੂੰਘਾ ਅਤੇ ਵੱਡਾ ਰਹਿੰਦਾ ਹੈ।',
+   'The line compares innumerable Krishna-like beings with tiny creatures in the scale of the creator’s power. They are raised, fashioned, erased and made again; no created greatness becomes the ultimate source.',
+   'ਰਚਨਹਾਰ ਦੀ ਵਡਿਆਈ ਸਾਹਮਣੇ ਪੰਕਤੀ ਅਣਗਿਣਤ ਕ੍ਰਿਸ਼ਨ-ਵਰਗੇ ਰੂਪਾਂ ਨੂੰ ਨਿੱਕੇ ਜੀਵਾਂ ਨਾਲ ਤੁਲਨਾ ਕਰਦੀ ਹੈ। ਉਹ ਉਸਾਰੇ, ਘੜੇ, ਮਿਟਾਏ ਅਤੇ ਫਿਰ ਬਣਾਏ ਜਾਂਦੇ ਹਨ; ਰਚੀ ਮਹਾਨਤਾ ਅੰਤਮ ਮੂਲ ਨਹੀਂ ਬਣਦੀ।',
+   'The creator is unfathomable and fearless, primal, nondual and imperishable. Beyond every limit, that One is the supreme, complete radiance.',
+   'ਰਚਨਹਾਰ ਅਗਾਧ ਅਤੇ ਅਭੈ, ਆਦਿ, ਅਦ੍ਵੈ ਅਤੇ ਅਬਿਨਾਸੀ ਹੈ। ਹਰ ਹੱਦ ਤੋਂ ਪਰੇ ਉਹ ਪਰਮ ਪੂਰਨ ਪ੍ਰਕਾਸ਼ ਹੈ।',
+   'The small-creature comparison measures dependence, not the human worth of a community’s devotees. The changing verbs belong to created forms; the concluding attributes belong to their unexhausted source. Keeping those subjects distinct preserves the stanza’s argument about ultimate sovereignty.',
+   'ਨਿੱਕੇ ਜੀਵ ਦੀ ਤੁਲਨਾ ਅਧੀਨਤਾ ਮਾਪਦੀ ਹੈ, ਕਿਸੇ ਭਾਈਚਾਰੇ ਦੇ ਭਗਤਾਂ ਦੀ ਮਨੁੱਖੀ ਕਦਰ ਨਹੀਂ। ਬਦਲਣ ਵਾਲੇ ਕਿਰਿਆ-ਸ਼ਬਦ ਰਚੇ ਰੂਪਾਂ ਲਈ ਹਨ; ਅੰਤਲੇ ਗੁਣ ਅਮੁੱਕ ਮੂਲ ਲਈ। ਦੋਵੇਂ ਵਿਸ਼ੇ ਵੱਖ ਰੱਖਣ ਨਾਲ ਪਰਮ ਸੁਆਮੀਪਣ ਦੀ ਦਲੀਲ ਸਹੀ ਰਹਿੰਦੀ ਹੈ।')
+
+ch(97, 'Unafflicted and unbroken', 'ਬੇਰੋਗ ਅਤੇ ਅਖੰਡ',
+   'Mental anguish, bodily illness, birth and death cannot diminish the Divine. The One’s splendour is whole, and no external discipline or punishment makes it complete.',
+   'ਮਨ ਦਾ ਕਲੇਸ਼, ਸਰੀਰਕ ਰੋਗ, ਜਨਮ ਅਤੇ ਮਰਨ ਪ੍ਰਭੂ ਨੂੰ ਘਟਾ ਨਹੀਂ ਸਕਦੇ। ਉਸ ਦਾ ਪ੍ਰਤਾਪ ਪੂਰਾ ਹੈ; ਕੋਈ ਬਾਹਰਲੀ ਸਾਧਨਾ ਜਾਂ ਦੰਡ ਉਸ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਬਣਾਉਂਦਾ।',
+   'Aadh and biaadh distinguish mental distress and bodily affliction. The unfathomable One has undivided majesty and primal, inexhaustible abundance or vibhuti.',
+   'ਆਧ ਅਤੇ ਬਿਆਧ ਮਨ ਦੇ ਕਲੇਸ਼ ਅਤੇ ਸਰੀਰਕ ਰੋਗ ਨੂੰ ਵੱਖ ਦੱਸਦੇ ਹਨ। ਅਗਾਧ ਪ੍ਰਭੂ ਦਾ ਪ੍ਰਤਾਪ ਅਖੰਡ ਅਤੇ ਉਸ ਦੀ ਆਦਿ ਵਿਭੂਤੀ ਅਮੁੱਕ ਹੈ।',
+   'There is no birth, death, caste designation or disease. Unbroken and mighty, the One is beyond the rod. Harbans Singh reads asaadh as needing no sadhana; Sardara Singh stresses that no one can bring the One under control.',
+   'ਉਸ ਲਈ ਜਨਮ, ਮਰਨ, ਵਰਨ ਦੀ ਪਛਾਣ ਜਾਂ ਬਿਮਾਰੀ ਨਹੀਂ। ਅਖੰਡ ਪ੍ਰਚੰਡ ਪ੍ਰਭੂ ਦੰਡ ਤੋਂ ਪਰੇ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਅਸਾਧ ਨੂੰ ਸਾਧਨਾ ਦੀ ਲੋੜ ਤੋਂ ਰਹਿਤ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਕਿਸੇ ਦੇ ਕਾਬੂ ਨਾ ਆਉਣ ਵਾਲਾ ਲੈਂਦੇ ਹਨ।',
+   'The stanza links freedom from suffering with independence from corrective force. It does not tell a suffering person to refuse care; its subject is the Divine’s nature. Both asaadh readings challenge the idea that ritual skill can manufacture or command the complete One.',
+   'ਛੰਦ ਦੁੱਖ ਤੋਂ ਮੁਕਤੀ ਨੂੰ ਸੁਧਾਰਨ ਵਾਲੇ ਦਬਾਅ ਤੋਂ ਸੁਤੰਤਰਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਦੁਖੀ ਜੀਵ ਨੂੰ ਸੰਭਾਲ ਠੁਕਰਾਉਣ ਲਈ ਨਹੀਂ ਕਹਿੰਦਾ; ਵਿਸ਼ਾ ਪ੍ਰਭੂ ਦਾ ਸਰੂਪ ਹੈ। ਅਸਾਧ ਦੇ ਦੋਵੇਂ ਅਰਥ ਪੂਰੇ ਪ੍ਰਭੂ ਨੂੰ ਰੀਤੀ ਦੀ ਨਿਪੁੰਨਤਾ ਨਾਲ ਬਣਾਉਣ ਜਾਂ ਕਾਬੂ ਕਰਨ ਦੀ ਸੋਚ ਪਰਖਦੇ ਹਨ।')
+
+ch(98, 'Love without a private boundary', 'ਨਿੱਜੀ ਹੱਦ ਤੋਂ ਬਿਨਾ ਸਨੇਹ',
+   'The One has no possessive home or exclusive attachment, yet loves and sustains all. Beyond caste and hostility, this unpictured presence extends through past, future and present.',
+   'ਪ੍ਰਭੂ ਦਾ ਕੋਈ ਮੋਹ-ਬੱਝਾ ਘਰ ਜਾਂ ਇਕੱਲਾ ਲਗਾਵ ਨਹੀਂ, ਫਿਰ ਵੀ ਉਹ ਸਭ ਦਾ ਪ੍ਰੇਮੀ ਅਤੇ ਨਾਥ ਹੈ। ਜਾਤ ਤੇ ਵੈਰ ਤੋਂ ਪਰੇ ਅਚਿੱਤਰ ਹਾਜ਼ਰੀ ਭੂਤ, ਭਵਿੱਖ ਅਤੇ ਵਰਤਮਾਨ ਵਿੱਚ ਹੈ।',
+   'The opening denies possessive affection and a private dwelling, then immediately names universal affection and lordship. Fearless sovereignty, splendour, fierce power and the ability to dissolve creation follow. Harbans Singh reads amand here as great beauty or splendour.',
+   'ਸ਼ੁਰੂ ਵਿੱਚ ਮੋਹ ਵਾਲਾ ਨੇਹ ਅਤੇ ਨਿੱਜੀ ਘਰ ਨਕਾਰ ਕੇ ਤੁਰੰਤ ਸਭ ਲਈ ਸਨੇਹ ਅਤੇ ਨਾਥਪਣ ਦੱਸੇ ਹਨ। ਫਿਰ ਨਿਡਰ ਸੁਆਮੀਪਣ, ਸੋਭਾ, ਪ੍ਰਚੰਡ ਸ਼ਕਤੀ ਅਤੇ ਸੰਹਾਰ ਦੀ ਸਮਰੱਥਾ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਇੱਥੇ ਅਮੰਡ ਨੂੰ ਵੱਡੀ ਸੋਭਾ ਲੈਂਦੇ ਹਨ।',
+   'Caste, clan, a personal enemy and a favoured friend do not define the One. The same presence is in past, future and present and cannot be fixed into a picture.',
+   'ਜਾਤ, ਪਾਤ, ਨਿੱਜੀ ਵੈਰੀ ਜਾਂ ਚਹੇਤਾ ਮਿੱਤਰ ਪ੍ਰਭੂ ਦੀ ਹੱਦ ਨਹੀਂ। ਉਹੀ ਹਾਜ਼ਰੀ ਭੂਤ, ਭਵਿੱਖ ਅਤੇ ਵਰਤਮਾਨ ਵਿੱਚ ਹੈ ਅਤੇ ਕਿਸੇ ਚਿੱਤਰ ਵਿੱਚ ਬੰਨ੍ਹੀ ਨਹੀਂ ਜਾਂਦੀ।',
+   'Saneham answers neham: the denial concerns enclosing attachment, while the affirmation widens love to all. Sardara Singh reads amand as unbroken rather than the splendour gloss used here. Neither reading should be replaced automatically by a different use of amand elsewhere in Dasam Bani.',
+   'ਸਨੇਹੰ, ਨੇਹੰ ਦੇ ਨਕਾਰ ਦਾ ਭਾਵ ਖੋਲ੍ਹਦਾ ਹੈ: ਘੇਰਨ ਵਾਲਾ ਮੋਹ ਨਹੀਂ, ਸਭ ਤੱਕ ਫੈਲਦਾ ਪਿਆਰ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਅਮੰਡ ਨੂੰ ਅਟੁੱਟ ਲੈਂਦੇ ਹਨ, ਜਦਕਿ ਇੱਥੇ ਸੋਭਾ ਵਾਲਾ ਅਰਥ ਹੈ। ਦਸਮ ਬਾਣੀ ਵਿੱਚ ਹੋਰ ਕਿਤੇ ਦੇ ਅਮੰਡ ਦੇ ਅਰਥ ਨਾਲ ਇਹ ਦੋਵੇਂ ਸਥਾਨਕ ਅਰਥ ਆਪੇ ਨਹੀਂ ਬਦਲਣੇ।')
+
+ch(99, 'Always loving all', 'ਸਦਾ ਸਭ ਨਾਲ ਸਨੇਹ',
+   'The One is neither a worldly king nor a pauper, and is not divided by greed, appearance or personal alliances. The closing line affirms enduring love everywhere for everyone.',
+   'ਪ੍ਰਭੂ ਨਾ ਸੰਸਾਰੀ ਰਾਜਾ ਹੈ ਨਾ ਕੰਗਾਲ; ਲੋਭ, ਦਿੱਖ ਜਾਂ ਨਿੱਜੀ ਧੜੇ ਉਸ ਨੂੰ ਨਹੀਂ ਵੰਡਦੇ। ਅੰਤਲੀ ਪੰਕਤੀ ਸਦਾ ਹਰ ਥਾਂ ਸਭ ਨਾਲ ਸਨੇਹ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦੀ ਹੈ।',
+   'Royal and impoverished status, shape and outline cannot classify the One. Greed and chobh are denied; Harbans Singh explains the latter as envy. The Divine is bodiless and without an identifying costume.',
+   'ਰਾਜੇ ਜਾਂ ਰੰਕ ਦਾ ਦਰਜਾ, ਰੂਪ ਅਤੇ ਰੇਖਾ ਪ੍ਰਭੂ ਨੂੰ ਵਰਗ ਵਿੱਚ ਨਹੀਂ ਰੱਖਦੇ। ਲੋਭ ਅਤੇ ਚੋਭ ਨਕਾਰੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਚੋਭ ਨੂੰ ਈਰਖਾ ਸਮਝਾਉਂਦੇ ਹਨ। ਪ੍ਰਭੂ ਦੇਹ ਅਤੇ ਪਛਾਣ ਬੰਨ੍ਹਣ ਵਾਲੇ ਭੇਖ ਤੋਂ ਪਰੇ ਹੈ।',
+   'There is no private enemy or friend, attachment or house. This is followed by emphatic repetition: always, continually, for all and everywhere, there is Divine affection.',
+   'ਕੋਈ ਨਿੱਜੀ ਵੈਰੀ ਜਾਂ ਮਿੱਤਰ, ਮੋਹ ਜਾਂ ਘਰ ਨਹੀਂ। ਉਸੇ ਤੋਂ ਬਾਅਦ ਜ਼ੋਰ ਵਾਲਾ ਦੁਹਰਾਉ ਹੈ: ਸਦੈਵ, ਸਦਾ, ਸਭ ਨਾਲ ਅਤੇ ਹਰ ਥਾਂ ਰੱਬੀ ਸਨੇਹ ਹੈ।',
+   'The final fourfold emphasis prevents an indifferent reading of the negations. Love is not distributed according to wealth, familiar appearance or membership in a favoured circle. The earlier denial of social status makes the universal closing claim concrete.',
+   'ਅੰਤਲੇ ਚਾਰ ਜ਼ੋਰ ਨਕਾਰਾਂ ਨੂੰ ਬੇਪਰਵਾਹੀ ਬਣਾਉਣ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਪਿਆਰ ਧਨ, ਜਾਣੀ ਦਿੱਖ ਜਾਂ ਚਹੇਤੇ ਘੇਰੇ ਦੀ ਮੈਂਬਰੀ ਅਨੁਸਾਰ ਨਹੀਂ ਵੰਡਿਆ ਜਾਂਦਾ। ਸਮਾਜਕ ਦਰਜੇ ਦਾ ਪਹਿਲਾ ਨਕਾਰ ਅੰਤਲੇ ਸਭ-ਵਿਆਪੀ ਸਨੇਹ ਨੂੰ ਠੋਸ ਅਰਥ ਦਿੰਦਾ ਹੈ।')
+
+ch(100, 'Beyond desire, decay and quarrel', 'ਵਾਸਨਾ, ਨਾਸ ਅਤੇ ਝਗੜੇ ਤੋਂ ਪਰੇ',
+   'Lust, anger, greed and attachment cannot govern the unborn One. Birth, death, illness, sorrow and fear leave the primal, nondual presence undiminished.',
+   'ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ ਅਤੇ ਮੋਹ ਅਜਨਮੇ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਚਲਾਉਂਦੇ। ਜਨਮ, ਮਰਨ, ਰੋਗ, ਸੋਗ ਅਤੇ ਡਰ ਉਸ ਆਦਿ ਅਦ੍ਵੈ ਹਾਜ਼ਰੀ ਨੂੰ ਘਟਾਉਂਦੇ ਨਹੀਂ।',
+   'The first line excludes four familiar passions: lust, anger, greed and attachment. The second praises a nature beyond birth, inexhaustible, primal and nondual; ajoh is read by Harbans Singh as beyond ordinary seeing.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਚਾਰ ਜਾਣੇ ਵਿਕਾਰ ਨਕਾਰਦੀ ਹੈ: ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ ਅਤੇ ਮੋਹ। ਦੂਜੀ ਅਜੂਨੀ, ਅਖੈ, ਆਦਿ ਅਤੇ ਅਦ੍ਵੈ ਸਰੂਪ ਦੀ ਉਸਤਤ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਅਜੋਹ ਨੂੰ ਆਮ ਨਜ਼ਰ ਵਿੱਚ ਨਾ ਆਉਣ ਵਾਲਾ ਲੈਂਦੇ ਹਨ।',
+   'No birth, death, caste identity or affliction belongs to that One. The closing line adds freedom from illness, grief, fear and conflict; nirbikhaadh concerns strife rather than a new physical substance.',
+   'ਉਸ ਲਈ ਜਨਮ, ਮਰਨ, ਵਰਨ ਦੀ ਪਛਾਣ ਜਾਂ ਬਿਆਧੀ ਨਹੀਂ। ਅੰਤ ਵਿੱਚ ਰੋਗ, ਸੋਗ, ਡਰ ਅਤੇ ਝਗੜੇ ਤੋਂ ਮੁਕਤੀ ਹੈ; ਨਿਰਬਿਖਾਧ ਵਿਵਾਦ ਦੀ ਗੈਰਹਾਜ਼ਰੀ ਹੈ, ਕਿਸੇ ਨਵੇਂ ਪਦਾਰਥ ਦਾ ਨਾਂ ਨਹੀਂ।',
+   'The paired lines distinguish moral disturbance from the creature’s biological vulnerability, then deny both as limits on the Divine. Fearlessness is therefore not a boast of worldly aggression: it stands beside freedom from anger and quarrel.',
+   'ਜੋੜੀਆਂ ਪੰਕਤੀਆਂ ਵਿਕਾਰਾਂ ਦੀ ਬੇਚੈਨੀ ਅਤੇ ਜੀਵ ਦੇ ਜਨਮ-ਸਰੀਰ ਦੀ ਕਮਜ਼ੋਰੀ ਵੱਖ ਕਰਦੀਆਂ ਅਤੇ ਦੋਹਾਂ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਹੱਦ ਹੋਣ ਤੋਂ ਨਕਾਰਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਅਭੈਤਾ ਸੰਸਾਰੀ ਹਮਲੇ ਦੀ ਸ਼ੇਖੀ ਨਹੀਂ; ਉਹ ਕ੍ਰੋਧ ਅਤੇ ਝਗੜੇ ਤੋਂ ਮੁਕਤੀ ਨਾਲ ਹੈ।')
+ch(101, 'No maker or keeper above the One', 'ਇੱਕ ਤੋਂ ਉੱਪਰ ਕੋਈ ਪਾਲਕ ਨਹੀਂ',
+   'Uncut, undivided and beyond time, the One does not depend on a body, family or keeper. Divine power remains free from the bonds of action and from defamation.',
+   'ਅਛੇਦ, ਅਭੇਦ ਅਤੇ ਕਾਲ ਤੋਂ ਪਰੇ ਪ੍ਰਭੂ ਸਰੀਰ, ਪਰਿਵਾਰ ਜਾਂ ਪਾਲਕ ਦਾ ਮੁਥਾਜ ਨਹੀਂ। ਉਸ ਦੀ ਸ਼ਕਤੀ ਕਰਮ ਦੇ ਬੰਧਨ ਅਤੇ ਬਦਨਾਮੀ ਤੋਂ ਪਰੇ ਹੈ।',
+   'The One cannot be cut or penetrated to its final mystery, and is not bound by action or time. Unbroken and mighty, it needs no sustainer; abhand is read by both commentaries as free from defamation, not merely another word for physical wholeness.',
+   'ਪ੍ਰਭੂ ਨੂੰ ਕੱਟਿਆ ਜਾਂ ਉਸ ਦੇ ਭੇਦ ਦਾ ਅੰਤ ਪਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ; ਉਹ ਕਰਮ ਜਾਂ ਕਾਲ ਦਾ ਬੱਝਾ ਨਹੀਂ। ਅਖੰਡ ਪ੍ਰਚੰਡ ਹੋ ਕੇ ਉਸ ਨੂੰ ਪਾਲਕ ਨਹੀਂ ਚਾਹੀਦਾ; ਦੋਵੇਂ ਟੀਕੇ ਅਭੰਡ ਨੂੰ ਨਿੰਦਾ-ਬਦਨਾਮੀ ਤੋਂ ਰਹਿਤ ਲੈਂਦੇ ਹਨ, ਕੇਵਲ ਸਰੀਰਕ ਅਖੰਡਤਾ ਨਹੀਂ।',
+   'In the pinned order, father, mother, caste and bhaaiam are denied before attachment, home, binding action and body. Here bhaaiam is read in the fear sense of the corresponding bhay term in the commentaries, whose printed line order differs; their body and delusion clauses are not silently substituted.',
+   'ਸਾਡੇ ਮੂਲ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਪਹਿਲਾਂ ਪਿਤਾ, ਮਾਤਾ, ਜਾਤ ਅਤੇ ਭਾਇਅੰ, ਫਿਰ ਨੇਹ, ਘਰ, ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ ਅਤੇ ਕਾਇਅੰ ਅਰਥਾਤ ਸਰੀਰ ਨਕਾਰੇ ਹਨ। ਭਾਇਅੰ ਨੂੰ ਟੀਕਿਆਂ ਦੇ ਮਿਲਦੇ ਭਯ-ਪਦ ਅਨੁਸਾਰ ਡਰ ਲਿਆ ਹੈ; ਉਨ੍ਹਾਂ ਦਾ ਛਪਿਆ ਕ੍ਰਮ ਵੱਖ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਸਰੀਰ ਅਤੇ ਭਰਮ ਵਾਲੇ ਉਪਵਾਕ ਚੁੱਪਚਾਪ ਨਹੀਂ ਬਦਲੇ।',
+   'The passage concerns an independent source, not a creature without responsibilities. Its wording requires particular care: both inspected commentaries print body in line three and delusion/fear in line four, while this edition distributes different terms across those lines. The selected fear reading remains an explicit editorial interpretation for qualified review.',
+   'ਵਿਸ਼ਾ ਸੁਤੰਤਰ ਮੂਲ ਹੈ, ਜ਼ਿੰਮੇਵਾਰੀ ਤੋਂ ਖਾਲੀ ਜੀਵ ਨਹੀਂ। ਪਾਠ ਲਈ ਖ਼ਾਸ ਸੰਭਾਲ ਲੋੜੀਂਦੀ ਹੈ: ਦੋਵੇਂ ਵੇਖੇ ਟੀਕੇ ਤੀਜੀ ਪੰਕਤੀ ਵਿੱਚ ਸਰੀਰ ਅਤੇ ਚੌਥੀ ਵਿੱਚ ਭਰਮ-ਭਯ ਛਾਪਦੇ ਹਨ, ਪਰ ਇਸ ਸੰਸਕਰਨ ਦੀ ਵੰਡ ਵੱਖ ਹੈ। ਚੁਣਿਆ ਡਰ ਵਾਲਾ ਅਰਥ ਯੋਗ ਸਮੀਖਿਆ ਲਈ ਸਪਸ਼ਟ ਸੰਪਾਦਕੀ ਵਿਆਖਿਆ ਹੈ।')
+
+ch(102, 'Perfection without worldly status', 'ਸੰਸਾਰੀ ਦਰਜੇ ਤੋਂ ਬਿਨਾ ਪੂਰਨਤਾ',
+   'No royal body, binding action, fear or dispute defines the One. Ever complete and great, that single nature is saluted again and again.',
+   'ਰਾਜਸੀ ਸਰੀਰ, ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ, ਡਰ ਜਾਂ ਵਿਵਾਦ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਨਹੀਂ ਬਣਦੇ। ਸਦਾ ਪੂਰੇ ਅਤੇ ਮਹਾਨ ਇੱਕ ਸਰੂਪ ਨੂੰ ਮੁੜ ਨਮਸਕਾਰ ਹੈ।',
+   'The Divine has no enclosing form, worldly kingship or body, and is not caught in action. Fear, contentious dispute, discoverable inner division and delusion cannot master that One; praas is glossed as debate or conflict here.',
+   'ਪ੍ਰਭੂ ਦਾ ਘੇਰਨ ਵਾਲਾ ਰੂਪ, ਸੰਸਾਰੀ ਰਾਜਪਣ ਜਾਂ ਸਰੀਰ ਨਹੀਂ ਅਤੇ ਉਹ ਕਰਮ ਵਿੱਚ ਨਹੀਂ ਫਸਦਾ। ਡਰ, ਵਾਦ-ਵਿਵਾਦ, ਫੜਿਆ ਜਾਣ ਵਾਲਾ ਭੇਦ ਅਤੇ ਭਰਮ ਉਸ ਨੂੰ ਅਧੀਨ ਨਹੀਂ ਕਰਦੇ; ਪ੍ਰਾਸ ਇੱਥੇ ਤਕਰਾਰ ਦਾ ਅਰਥ ਰੱਖਦਾ ਹੈ।',
+   'Always and continually, the Divine nature is complete and great. The twice-repeated namo returns attention from worldly categories to reverence for the one nature.',
+   'ਸਦੈਵ ਅਤੇ ਸਦਾ ਪ੍ਰਭੂ ਦਾ ਸਰੂਪ ਸਿੱਧ ਅਤੇ ਮਹਾਨ ਹੈ। ਦੋ ਵਾਰ ਨਮੋ ਕਹਿਣਾ ਸੰਸਾਰੀ ਵਰਗਾਂ ਤੋਂ ਧਿਆਨ ਇੱਕ ਸਰੂਪ ਦੀ ਸ਼ਰਧਾ ਵੱਲ ਮੋੜਦਾ ਹੈ।',
+   'Bhup and bridh must not collapse into the same kind of greatness: worldly kingship is denied, while intrinsic greatness is affirmed. Likewise, freedom from dispute does not mean that the text cannot reason; it denies dependence on winning a contest to establish the Divine’s perfection.',
+   'ਭੂਪ ਅਤੇ ਬ੍ਰਿਧ ਨੂੰ ਇੱਕੋ ਕਿਸਮ ਦੀ ਵਡਿਆਈ ਨਾ ਬਣਾਓ: ਸੰਸਾਰੀ ਰਾਜਪਣ ਨਕਾਰਿਆ ਹੈ ਪਰ ਸੁਭਾਵਕ ਮਹਾਨਤਾ ਮੰਨੀ ਹੈ। ਤਕਰਾਰ ਤੋਂ ਪਰੇ ਹੋਣਾ ਵੀ ਵਿਚਾਰ ਦੀ ਮਨਾਹੀ ਨਹੀਂ; ਪ੍ਰਭੂ ਦੀ ਪੂਰਨਤਾ ਬਹਿਸ ਜਿੱਤ ਕੇ ਸਾਬਤ ਕਰਨ ਦੀ ਮੁਥਾਜ ਨਹੀਂ।')
+
+ch(103, 'Praise beyond possession', 'ਪਕੜ ਤੋਂ ਪਰੇ ਉਸਤਤ',
+   'The primal One’s radiance cannot be exhausted in speech or captured as an object. Unfading and established by none, that single nature receives repeated salutation.',
+   'ਆਦਿ ਪ੍ਰਭੂ ਦਾ ਪ੍ਰਕਾਸ਼ ਬੋਲੀ ਵਿੱਚ ਮੁਕਾਇਆ ਜਾਂ ਵਸਤੂ ਵਾਂਗ ਫੜਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਅਖੈ ਅਤੇ ਕਿਸੇ ਦਾ ਥਾਪਿਆ ਨਾ ਹੋਇਆ ਇੱਕ ਸਰੂਪ ਮੁੜ ਨਮਸਕਾਰ ਲੈਂਦਾ ਹੈ।',
+   'The opening praises radiance and primal majesty beyond full expression. Harbans Singh connects nirukt with wondrous action; Sardara Singh reads its splendour as unspeakable. The next line denies dependence on joining another, decay, bodily confinement and another establisher.',
+   'ਸ਼ੁਰੂ ਵਿੱਚ ਪੂਰੇ ਵਖਾਣ ਤੋਂ ਪਰੇ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਆਦਿ ਪ੍ਰਤਾਪ ਦੀ ਉਸਤਤ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਨਿਰੁਕਤ ਨੂੰ ਅਸਚਰਜ ਕਰਨੀ ਨਾਲ ਜੋੜਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅਕਥ ਸੋਭਾ ਲੈਂਦੇ ਹਨ। ਅਗਲੀ ਪੰਕਤੀ ਦੂਜੇ ਨਾਲ ਜੁੜਨ ਦੀ ਮੁਥਾਜੀ, ਘਾਟ, ਦੇਹ ਦੀ ਹੱਦ ਅਤੇ ਦੂਜੇ ਦੇ ਥਾਪਣ ਨੂੰ ਨਕਾਰਦੀ ਹੈ।',
+   'For bibhugt, this explanation follows Sardara Singh’s “not an object one can consume or enjoy,” alongside repeated imperishability. Harbans Singh instead reads it positively as specially or fully enjoying. The stanza closes with two salutations to the One.',
+   'ਬਿਭੁਗਤ ਲਈ ਇੱਥੇ ਸਰਦਾਰਾ ਸਿੰਘ ਦਾ ਕਿਸੇ ਦੇ ਭੋਗ ਵਿੱਚ ਨਾ ਆਉਣ ਵਾਲਾ ਅਰਥ ਲਿਆ ਹੈ, ਨਾਲ ਅਖੈਤਾ ਦੁਹਰਾਈ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਨੂੰ ਵਿਸ਼ੇਸ਼ ਤੌਰ ਉੱਤੇ ਭੋਗਣ ਵਾਲਾ ਲੈਂਦੇ ਹਨ। ਅੰਤ ਇੱਕ ਨੂੰ ਦੋ ਨਮਸਕਾਰਾਂ ਨਾਲ ਹੁੰਦਾ ਹੈ।',
+   'The two readings of bibhugt should not be merged into a single dictionary definition: one concerns Divine enjoyment, the other the creature’s inability to possess the Divine as an experience. The latter coheres here with the limits on speech and establishment, while the named alternative remains visible.',
+   'ਬਿਭੁਗਤ ਦੇ ਦੋ ਅਰਥ ਇੱਕ ਕੋਸ਼ੀ ਪਰਿਭਾਸ਼ਾ ਵਿੱਚ ਨਹੀਂ ਮਿਲਦੇ: ਇੱਕ ਪ੍ਰਭੂ ਦੇ ਭੋਗਣ ਬਾਰੇ ਹੈ, ਦੂਜਾ ਜੀਵ ਦੇ ਉਸ ਨੂੰ ਆਪਣੇ ਅਨੁਭਵ ਦੀ ਵਸਤੂ ਨਾ ਬਣਾ ਸਕਣ ਬਾਰੇ। ਇੱਥੇ ਦੂਜਾ ਅਰਥ ਬੋਲੀ ਅਤੇ ਥਾਪਣਾ ਦੀ ਹੱਦ ਨਾਲ ਲਿਆ ਹੈ; ਨਾਂਵਾਲਾ ਵਿਕਲਪ ਵੀ ਰੱਖਿਆ ਹੈ।')
+
+ch(104, 'Sovereignty without advisers', 'ਸਲਾਹਕਾਰਾਂ ਦੀ ਮੁਥਾਜੀ ਤੋਂ ਪਰੇ',
+   'Beyond attachment, grief and kinship, the pure One is independent. The repeated salutation honours a sovereignty that needs no privileged friend or minister.',
+   'ਨੇਹ, ਸੋਗ ਅਤੇ ਸਾਕ ਤੋਂ ਪਰੇ ਨਿਰਮਲ ਪ੍ਰਭੂ ਸੁਤੰਤਰ ਹੈ। ਦੁਹਰੀ ਨਮਸਕਾਰ ਉਸ ਸੁਆਮੀਪਣ ਲਈ ਹੈ ਜਿਸ ਨੂੰ ਚਹੇਤੇ ਮਿੱਤਰ ਜਾਂ ਮੰਤਰੀ ਦੀ ਮੁਥਾਜੀ ਨਹੀਂ।',
+   'No possessive affection, private house, grief or family relation confines the Divine. The transcendent One is pure and holy; ataak is read as independent or free from bonds.',
+   'ਮੋਹ ਵਾਲਾ ਨੇਹ, ਨਿੱਜੀ ਘਰ, ਸੋਗ ਜਾਂ ਪਰਿਵਾਰਕ ਸਾਕ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਬੰਨ੍ਹਦੇ। ਪਰੇ ਤੋਂ ਪਰੇ ਉਹ ਪਵਿੱਤਰ ਅਤੇ ਪੁਨੀਤ ਹੈ; ਅਤਾਕ ਸੁਤੰਤਰ ਜਾਂ ਬੰਧਨ ਤੋਂ ਰਹਿਤ ਦਾ ਅਰਥ ਰੱਖਦਾ ਹੈ।',
+   'Caste, clan, a favoured friend and a minister do not establish Divine rule. Mantre is the adviser or minister in both local commentaries. Two salutations honour ek tantre, sovereignty grounded in the One alone.',
+   'ਜਾਤ, ਪਾਤ, ਚਹੇਤਾ ਮਿੱਤਰ ਅਤੇ ਮੰਤਰੀ ਪ੍ਰਭੂ ਦਾ ਰਾਜ ਨਹੀਂ ਬਣਾਉਂਦੇ। ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਮੰਤ੍ਰੇ ਸਲਾਹਕਾਰ ਜਾਂ ਮੰਤਰੀ ਹੈ। ਏਕ ਤੰਤ੍ਰੇ ਨੂੰ ਦੋ ਨਮਸਕਾਰਾਂ ਹਨ: ਸੁਆਮੀਪਣ ਦਾ ਆਧਾਰ ਇੱਕ ਆਪ ਹੈ।',
+   'The minister image makes independence political as well as personal. A human ruler relies on alliances and counsel; the source of all is not one more dependent court. The word should not be converted automatically into a mantra, which would change the force of this particular comparison.',
+   'ਮੰਤਰੀ ਦਾ ਬਿੰਬ ਸੁਤੰਤਰਤਾ ਨੂੰ ਨਿੱਜੀ ਨਾਲ ਰਾਜਸੀ ਭਾਵ ਵੀ ਦਿੰਦਾ ਹੈ। ਮਨੁੱਖੀ ਰਾਜਾ ਸਾਥ ਅਤੇ ਸਲਾਹ ਉੱਤੇ ਨਿਰਭਰ ਹੈ; ਸਭ ਦਾ ਮੂਲ ਇੱਕ ਹੋਰ ਮੁਥਾਜ ਦਰਬਾਰ ਨਹੀਂ। ਇਸ ਪਦ ਨੂੰ ਆਪਣੇ ਆਪ ਮੰਤਰ ਨਹੀਂ ਬਣਾਉਣਾ, ਕਿਉਂਕਿ ਇਸ ਖ਼ਾਸ ਤੁਲਨਾ ਦਾ ਭਾਵ ਬਦਲ ਜਾਵੇਗਾ।')
+
+ch(105, 'No armour for the primal One', 'ਆਦਿ ਪ੍ਰਭੂ ਨੂੰ ਕਵਚ ਦੀ ਲੋੜ ਨਹੀਂ',
+   'The primal One is not confined by religious roles, delusion, family, armour or bodily action. Without a private enemy, friend or son, that source receives repeated salutation.',
+   'ਆਦਿ ਪ੍ਰਭੂ ਧਾਰਮਿਕ ਭੂਮਿਕਾ, ਭਰਮ, ਪਰਿਵਾਰ, ਕਵਚ ਜਾਂ ਦੇਹ ਦੇ ਕੰਮ ਵਿੱਚ ਸੀਮਤ ਨਹੀਂ। ਨਿੱਜੀ ਵੈਰੀ, ਮਿੱਤਰ ਜਾਂ ਪੁੱਤਰ ਤੋਂ ਪਰੇ ਉਸ ਮੂਲ ਨੂੰ ਮੁੜ ਨਮਸਕਾਰ ਹੈ।',
+   'Dharam, delusion, saram and kinship do not bind the One. Harbans Singh reads saram as shame; Sardara Singh as exertion. Neither reading grants humans permission for dishonour or neglect: the subject is Divine independence.',
+   'ਧਰਮ ਦੀ ਬੱਝੀ ਭੂਮਿਕਾ, ਭਰਮ, ਸਰਮ ਅਤੇ ਸਾਕ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਬੰਨ੍ਹਦੇ। ਹਰਬੰਸ ਸਿੰਘ ਸਰਮ ਨੂੰ ਲਾਜ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਮਿਹਨਤ ਲੈਂਦੇ ਹਨ। ਕਿਸੇ ਅਰਥ ਨਾਲ ਮਨੁੱਖ ਨੂੰ ਬੇਲਾਜੀ ਜਾਂ ਫ਼ਰਜ਼ ਛੱਡਣ ਦੀ ਛੂਟ ਨਹੀਂ ਮਿਲਦੀ; ਵਿਸ਼ਾ ਪ੍ਰਭੂ ਦੀ ਸੁਤੰਤਰਤਾ ਹੈ।',
+   'Armour, shield, karam and speech are denied. Here karam follows Sardara Singh’s action reading; Harbans Singh glosses feet. The One is not defined by enemy, friend or son, and the closing line twice salutes the primal nature.',
+   'ਕਵਚ, ਢਾਲ, ਕਰਮ ਅਤੇ ਬਾਕ ਅਰਥਾਤ ਬੋਲੀ ਨਕਾਰੇ ਹਨ। ਇੱਥੇ ਕਰਮ ਸਰਦਾਰਾ ਸਿੰਘ ਅਨੁਸਾਰ ਕੰਮ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਪੈਰ ਲੈਂਦੇ ਹਨ। ਵੈਰੀ, ਮਿੱਤਰ ਜਾਂ ਪੁੱਤਰ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਨਹੀਂ; ਅੰਤਲੀ ਪੰਕਤੀ ਆਦਿ ਸਰੂਪ ਨੂੰ ਦੋ ਵਾਰ ਨਮਸਕਾਰਦੀ ਹੈ।',
+   'Armour and shield expose the vulnerability of embodied power: people protect what can be struck. That analogy joins the social limitations in the surrounding lines. The source is prior to these dependencies, rather than a warrior whose equipment or family makes the source divine.',
+   'ਕਵਚ ਅਤੇ ਢਾਲ ਦੇਹਧਾਰੀ ਸ਼ਕਤੀ ਦੀ ਕਮਜ਼ੋਰੀ ਦੱਸਦੇ ਹਨ: ਮਨੁੱਖ ਉਸ ਦੀ ਰੱਖਿਆ ਕਰਦਾ ਹੈ ਜਿਸ ਨੂੰ ਵਾਰ ਲੱਗ ਸਕੇ। ਇਹ ਉਪਮਾ ਆਲੇ ਦੁਆਲੇ ਦੀਆਂ ਸਮਾਜਕ ਹੱਦਾਂ ਨਾਲ ਜੁੜਦੀ ਹੈ। ਮੂਲ ਇਨ੍ਹਾਂ ਮੁਥਾਜੀਆਂ ਤੋਂ ਪਹਿਲਾਂ ਹੈ; ਸਾਜ਼ੋ-ਸਾਮਾਨ ਜਾਂ ਪਰਿਵਾਰ ਨਾਲ ਰੱਬ ਬਣਿਆ ਯੋਧਾ ਨਹੀਂ।')
+
+ch(106, 'Presence through contrasting lives', 'ਵੱਖਰੇ ਜੀਵਨਾਂ ਵਿੱਚ ਹਾਜ਼ਰੀ',
+   'The poem now turns to the One appearing through the world’s variety: fragrance, poverty, kingship, clothing, religion and royal provision. No single social station contains that presence.',
+   'ਕਵਿਤਾ ਹੁਣ ਜਗਤ ਦੀ ਬਹੁਤਾਤ ਵਿੱਚ ਇੱਕ ਦੀ ਹਾਜ਼ਰੀ ਵੱਲ ਮੁੜਦੀ ਹੈ: ਸੁਗੰਧ, ਗਰੀਬੀ, ਰਾਜਪਣ, ਭੇਖ, ਧਰਮ ਅਤੇ ਰਾਜਸੀ ਸਮੱਗਰੀ। ਕੋਈ ਇੱਕ ਸਮਾਜਕ ਹਾਲ ਉਸ ਹਾਜ਼ਰੀ ਨੂੰ ਨਹੀਂ ਘੇਰਦਾ।',
+   'Somewhere the scene is a lotus’s fragrance and a being absorbed or bewildered in it; elsewhere it is poverty or the steady duties of a ruler. The repeated kahun moves among manifested roles rather than supplying one permanent Divine body.',
+   'ਕਿਤੇ ਕਮਲ ਦੀ ਸੁਗੰਧ ਅਤੇ ਉਸ ਵਿੱਚ ਲੀਨ ਜਾਂ ਭੁੱਲਿਆ ਹੋਇਆ ਜੀਵ ਹੈ; ਕਿਤੇ ਰੰਕ ਜਾਂ ਰਾਜੇ ਦਾ ਅਡੋਲ ਧਰਮ-ਕੰਮ। ਦੁਹਰਾ ਕਹੂੰ ਪ੍ਰਗਟ ਭੂਮਿਕਾਵਾਂ ਵਿੱਚ ਚਲਦਾ ਹੈ, ਪ੍ਰਭੂ ਦਾ ਇੱਕ ਸਥਾਈ ਸਰੀਰ ਨਹੀਂ ਦਿੰਦਾ।',
+   'Countries, costumes, religious ways and their dwellings follow, then royal arrangements and baaj taame. Sardara Singh explains the latter as food offered to a hawk; Harbans Singh’s food gloss is less specific. This draft retains the concrete falconry reading as an attributed choice.',
+   'ਫਿਰ ਦੇਸ, ਭੇਖ, ਧਰਮ ਦੇ ਰਾਹ ਅਤੇ ਧਾਮ, ਅਤੇ ਰਾਜ ਦੇ ਸਾਜ ਨਾਲ ਬਾਜ ਤਾਮੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਇਸ ਨੂੰ ਬਾਜ਼ ਲਈ ਮਾਸ ਦੀ ਬੋਟੀ ਲੈਂਦੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਭੋਜਨ ਵਾਲਾ ਅਰਥ ਘੱਟ ਖ਼ਾਸ ਹੈ। ਇੱਥੇ ਬਾਜ਼ ਨੂੰ ਖੁਆਉਣ ਵਾਲੀ ਪੜ੍ਹਤ ਨਾਂ ਦੇ ਕੇ ਲਈ ਹੈ।',
+   'After the denials of fixed identity, these appearances prevent transcendence from becoming absence. Yet a description of bewilderment in a creature does not repeal the earlier freedom of the One from delusion. The poem speaks across the source and the varied lives sustained by it.',
+   'ਨਿਸ਼ਚਿਤ ਪਛਾਣ ਦੇ ਨਕਾਰ ਤੋਂ ਬਾਅਦ ਇਹ ਪ੍ਰਗਟਾਵੇ ਅਤੀਤਤਾ ਨੂੰ ਗੈਰਹਾਜ਼ਰੀ ਬਣਨ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਫਿਰ ਵੀ ਜੀਵ ਦੇ ਭੁੱਲਣ ਦਾ ਵਰਣਨ ਪ੍ਰਭੂ ਦੀ ਭਰਮ-ਰਹਿਤਤਾ ਰੱਦ ਨਹੀਂ ਕਰਦਾ। ਕਵਿਤਾ ਮੂਲ ਅਤੇ ਉਸ ਦੇ ਆਸਰੇ ਦੇ ਅਨੇਕ ਜੀਵਨਾਂ ਦੋਹਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰਦੀ ਹੈ।')
+
+ch(107, 'Letters, affection and battle', 'ਅੱਖਰ, ਪ੍ਰੇਮ ਅਤੇ ਜੰਗ',
+   'The many appearances include learning, accomplishment, wisdom, human affection and the colours of battle. Intellectual, intimate and martial life all lie within the same creation.',
+   'ਅਨੇਕ ਪ੍ਰਗਟਾਵਿਆਂ ਵਿੱਚ ਵਿਦਿਆ, ਸਿੱਧੀ, ਬੁੱਧੀ, ਮਨੁੱਖੀ ਪ੍ਰੇਮ ਅਤੇ ਜੰਗ ਦੇ ਰੰਗ ਹਨ। ਬੌਧਿਕ, ਨਿੱਜੀ ਅਤੇ ਜੁੱਧ ਵਾਲਾ ਜੀਵਨ ਉਸੇ ਰਚਨਾ ਵਿੱਚ ਹੈ।',
+   'Somewhere mastery is pursued through letters and words; elsewhere siddhas, wise people and greatly learned ones appear. Achhar and pachhar here concern letters and verbal units, as both commentaries explain.',
+   'ਕਿਤੇ ਅੱਖਰਾਂ ਅਤੇ ਪਦਾਂ ਰਾਹੀਂ ਨਿਪੁੰਨਤਾ ਸਾਧੀ ਜਾਂਦੀ ਹੈ; ਕਿਤੇ ਸਿੱਧ, ਬੁੱਧੀਮਾਨ ਅਤੇ ਵੱਡੇ ਗਿਆਨੀ ਦਿਸਦੇ ਹਨ। ਦੋਵੇਂ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇੱਥੇ ਅਛ੍ਰ ਅਤੇ ਪਛ੍ਰ ਅੱਖਰਾਂ ਅਤੇ ਸ਼ਬਦ-ਇਕਾਈਆਂ ਬਾਰੇ ਹਨ।',
+   'Elsewhere the appearance is in a woman’s companionship and the colour of affection, then in the many moods and sights of battle. The local gloss takes ang as angana, a woman, not merely an isolated limb.',
+   'ਕਿਤੇ ਇਸਤ੍ਰੀ ਦੇ ਸੰਗ ਅਤੇ ਪ੍ਰੇਮ ਦੇ ਰੰਗ ਵਿੱਚ ਦਿੱਖ ਹੈ, ਫਿਰ ਜੰਗ ਦੇ ਅਨੇਕ ਰੰਗ ਅਤੇ ਦ੍ਰਿਸ਼ ਹਨ। ਸਥਾਨਕ ਅਰਥ ਅੰਗ ਨੂੰ ਅੰਗਨਾ ਅਰਥਾਤ ਇਸਤ੍ਰੀ ਲੈਂਦਾ ਹੈ, ਕੇਵਲ ਸਰੀਰ ਦਾ ਇੱਕ ਅੰਗ ਨਹੀਂ।',
+   'The progression refuses to quarantine Divine presence inside scholarly success. It extends into intimacy and conflict without declaring every desire or act of war righteous. Also distinguish the letter terms here from the similarly sounding women of three realms at Chhand 119.',
+   'ਇਹ ਚਾਲ ਰੱਬੀ ਹਾਜ਼ਰੀ ਨੂੰ ਕੇਵਲ ਪੜ੍ਹਾਈ ਦੀ ਸਫਲਤਾ ਵਿੱਚ ਬੰਦ ਨਹੀਂ ਕਰਦੀ। ਇਹ ਪ੍ਰੇਮ ਅਤੇ ਟਕਰਾਅ ਤੱਕ ਜਾਂਦੀ ਹੈ, ਪਰ ਹਰ ਵਾਸਨਾ ਜਾਂ ਜੰਗੀ ਕੰਮ ਨੂੰ ਧਰਮੀ ਨਹੀਂ ਕਹਿੰਦੀ। ਇੱਥੇ ਦੇ ਅੱਖਰ-ਪਦ ਛੰਦ 119 ਦੀਆਂ ਮਿਲਦੀ ਧੁਨੀ ਵਾਲੀਆਂ ਤਿੰਨ ਲੋਕਾਂ ਦੀਆਂ ਨਾਰੀਆਂ ਤੋਂ ਵੀ ਵੱਖ ਹਨ।')
+
+ch(108, 'Religious action and its questioning', 'ਧਾਰਮਿਕ ਕਰਮ ਅਤੇ ਉਸ ਦੀ ਪਰਖ',
+   'Some appearances uphold religious action, while others question its delusion. Beautiful activity, pictured form, profound understanding and sovereignty all enter the same unfolding.',
+   'ਕਿਤੇ ਧਾਰਮਿਕ ਕਰਮ ਮੰਨੇ ਜਾਂਦੇ ਹਨ, ਕਿਤੇ ਉਨ੍ਹਾਂ ਦਾ ਭਰਮ ਪਰਖਿਆ ਜਾਂਦਾ ਹੈ। ਸੁੰਦਰ ਚੇਸ਼ਟਾ, ਚਿੱਤਰ ਰੂਪ, ਡੂੰਘੀ ਪ੍ਰਗਿਆ ਅਤੇ ਸੁਆਮੀਪਣ ਉਸੇ ਪਸਾਰੇ ਵਿੱਚ ਹਨ।',
+   'One scene recognizes religious deeds and their houses or settings; another treats such deeds as delusion. Harbans Singh’s haram gloss concerns a fine house or place of religious activity, not the modern assumption of forbidden food.',
+   'ਇੱਕ ਦ੍ਰਿਸ਼ ਧਰਮ ਦੇ ਕਰਮ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਘਰ ਜਾਂ ਥਾਂ ਪਛਾਣਦਾ ਹੈ; ਦੂਜਾ ਅਜਿਹੇ ਕਰਮਾਂ ਨੂੰ ਭਰਮ ਮੰਨਦਾ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਹਰਮ ਸੁੰਦਰ ਘਰ ਜਾਂ ਧਾਰਮਿਕ ਕੰਮ ਦੀ ਥਾਂ ਹੈ, ਆਪਣੇ ਆਪ ਮਨਾਹੀ ਵਾਲੇ ਭੋਜਨ ਦਾ ਅਰਥ ਨਹੀਂ।',
+   'There are beautiful activities and visible or pictured forms; elsewhere there is supreme understanding and the lordship of all. Chaar here means beautiful, not a numerical list of four activities.',
+   'ਸੁੰਦਰ ਚੇਸ਼ਟਾਵਾਂ ਅਤੇ ਦਿੱਸਦੇ ਜਾਂ ਚਿੱਤਰ ਰੂਪ ਹਨ; ਕਿਤੇ ਪਰਮ ਪ੍ਰਗਿਆ ਅਤੇ ਸਭ ਦਾ ਸੁਆਮੀਪਣ ਹੈ। ਇੱਥੇ ਚਾਰ ਸੁੰਦਰ ਦਾ ਅਰਥ ਹੈ, ਚਾਰ ਕੰਮਾਂ ਦੀ ਅੰਕੀ ਸੂਚੀ ਨਹੀਂ।',
+   'The juxtaposition records both religious commitment and critical discernment within human life. It does not make every interpretation equally adequate. The move from ritual settings to prajna keeps understanding in view, while the source remains larger than either a ritual identity or its critic.',
+   'ਇਕੱਠਾ ਵਰਣਨ ਮਨੁੱਖੀ ਜੀਵਨ ਵਿੱਚ ਧਾਰਮਿਕ ਨਿਭਾਅ ਅਤੇ ਵਿਵੇਕ ਵਾਲੀ ਪਰਖ ਦੋਵੇਂ ਰੱਖਦਾ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਵਿਆਖਿਆ ਇਕੋ ਜਿਹੀ ਪੂਰੀ ਨਹੀਂ ਬਣਦੀ। ਰੀਤ ਦੇ ਘਰ ਤੋਂ ਪ੍ਰਗਿਆ ਵੱਲ ਚਾਲ ਸਮਝ ਨੂੰ ਸਾਹਮਣੇ ਰੱਖਦੀ ਹੈ; ਮੂਲ ਰੀਤੀ ਪਛਾਣ ਅਤੇ ਉਸ ਦੇ ਆਲੋਚਕ ਦੋਹਾਂ ਤੋਂ ਵੱਡਾ ਹੈ।')
+
+ch(109, 'Affliction, medicine and story', 'ਦੁੱਖ, ਔਖਧ ਅਤੇ ਕਥਾ',
+   'The panorama includes home attachment and bodily pain, medicine that relieves suffering, sacred learning, contrasting speech and stories of celestial beings.',
+   'ਪਸਾਰੇ ਵਿੱਚ ਘਰ ਦਾ ਨੇਹ ਅਤੇ ਦੇਹ ਦਾ ਦੁੱਖ, ਦੁੱਖ ਘਟਾਉਂਦੀ ਔਖਧ, ਧਾਰਮਿਕ ਵਿਦਿਆ, ਵੱਖਰੀ ਬਾਣੀ ਅਤੇ ਦੈਵੀ ਜੀਵਾਂ ਦੀਆਂ ਕਥਾਵਾਂ ਹਨ।',
+   'Somewhere there is affection for the home; elsewhere bodily affliction. The next image is medicine that dries up illness and sorrow. This is a poetic recognition of relief within creation, not a prescription for a particular treatment.',
+   'ਕਿਤੇ ਘਰ ਨਾਲ ਨੇਹ ਹੈ, ਕਿਤੇ ਸਰੀਰ ਦਾ ਦੁੱਖ। ਅਗਲਾ ਬਿੰਬ ਰੋਗ ਅਤੇ ਸੋਗ ਸੁਕਾਉਣ ਵਾਲੀ ਔਖਧ ਦਾ ਹੈ। ਇਹ ਰਚਨਾ ਵਿੱਚ ਰਾਹਤ ਦੀ ਕਾਵਿਕ ਪਛਾਣ ਹੈ, ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਜ ਦਾ ਨੁਸਖ਼ਾ ਨਹੀਂ।',
+   'The catalogue turns to the learning of devas, the speech of daityas, and tales of yakshas, gandharvas and kinnars. These traditional figures mark different forms of knowledge, expression and imagination.',
+   'ਗਿਣਤੀ ਫਿਰ ਦੇਵ ਵਿਦਿਆ, ਦੈਤ ਬਾਣੀ ਅਤੇ ਜਛਾਂ, ਗੰਧਰਬਾਂ ਤੇ ਕਿੰਨਰਾਂ ਦੀਆਂ ਕਥਾਵਾਂ ਵੱਲ ਜਾਂਦੀ ਹੈ। ਇਹ ਪਰੰਪਰਾਗਤ ਪਾਤਰ ਗਿਆਨ, ਬੋਲ ਅਤੇ ਕਲਪਨਾ ਦੇ ਵੱਖ ਰੂਪ ਦੱਸਦੇ ਹਨ।',
+   'Pain and its remedy appear side by side, followed by knowledge and narrative. This breadth stops the reader from treating only pleasant or prestigious experiences as the whole world of Divine presence. Naming a story-world does not require turning its creatures into modern biological classifications.',
+   'ਦੁੱਖ ਅਤੇ ਉਸ ਦੀ ਰਾਹਤ ਇਕੱਠੇ ਆਉਂਦੇ ਹਨ, ਫਿਰ ਗਿਆਨ ਅਤੇ ਕਥਾ। ਇਹ ਵਿਸ਼ਾਲਤਾ ਕੇਵਲ ਸੁਖੀ ਜਾਂ ਮਾਣ ਵਾਲੇ ਅਨੁਭਵਾਂ ਨੂੰ ਰੱਬੀ ਹਾਜ਼ਰੀ ਦਾ ਪੂਰਾ ਜਗਤ ਮੰਨਣ ਤੋਂ ਰੋਕਦੀ ਹੈ। ਕਥਾ-ਲੋਕ ਦੇ ਨਾਂ ਲੈਣ ਨਾਲ ਉਸ ਦੇ ਜੀਵਾਂ ਨੂੰ ਆਧੁਨਿਕ ਜੀਵ-ਵਿਗਿਆਨ ਦੀਆਂ ਜਾਤਾਂ ਨਹੀਂ ਬਣਾਉਣਾ।')
+
+ch(110, 'Qualities, discipline and enjoyment', 'ਗੁਣ, ਸਾਧਨਾ ਅਤੇ ਭੋਗ',
+   'The three qualities of worldly nature, Yoga, austerity, freedom from illness and earthly enjoyment all occur in the panorama. The repeated somewhere distinguishes these changing manifestations from a single fixed Divine identity.',
+   'ਸੰਸਾਰੀ ਪ੍ਰਕਿਰਤੀ ਦੇ ਤਿੰਨ ਗੁਣ, ਜੋਗ, ਤਪ, ਰੋਗ-ਰਹਿਤਤਾ ਅਤੇ ਧਰਤੀ ਦੇ ਭੋਗ ਪਸਾਰੇ ਵਿੱਚ ਹਨ। ਦੁਹਰਾ ਕਹੂੰ ਇਨ੍ਹਾਂ ਬਦਲਦੇ ਪ੍ਰਗਟਾਵਿਆਂ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਇੱਕ ਬੱਝੀ ਪਛਾਣ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ।',
+   'Rajas, sattva and tamas name the traditional three qualities, not three separate creators. Some appearances take the form of yogic knowledge and ascetic life.',
+   'ਰਾਜਸੀ, ਸਾਤਕੀ ਅਤੇ ਤਾਮਸੀ ਪਰੰਪਰਾਗਤ ਤਿੰਨ ਗੁਣਾਂ ਦੇ ਨਾਂ ਹਨ, ਤਿੰਨ ਵੱਖ ਰਚਨਹਾਰ ਨਹੀਂ। ਕਿਤੇ ਪ੍ਰਗਟਾਵਾ ਜੋਗ-ਵਿਦਿਆ ਅਤੇ ਤਪੱਸਵੀ ਜੀਵਨ ਦਾ ਰੂਪ ਲੈਂਦਾ ਹੈ।',
+   'The pinned text next names being free of disease and the methods of Yoga, then enjoyment of earthly things and enjoyment entangled in delusion. Its rog rahita is retained even though the commentaries print a disease-remover form at this point.',
+   'ਫਿਰ ਸਾਡੇ ਮੂਲ ਵਿੱਚ ਰੋਗ ਤੋਂ ਰਹਿਤ ਹੋਣਾ ਅਤੇ ਜੋਗ ਦੀ ਜੁਗਤ, ਅਤੇ ਅੰਤ ਧਰਤੀ ਦੇ ਭੋਗ ਤੇ ਭਰਮ ਵਿੱਚ ਫਸਿਆ ਭੋਗ ਹਨ। ਇੱਥੇ ਮੂਲ ਰੋਗ ਰਹਿਤਾ ਰੱਖਿਆ ਹੈ, ਭਾਵੇਂ ਟੀਕਿਆਂ ਦੀ ਛਪਾਈ ਇਸ ਥਾਂ ਰੋਗ ਹਰਨ ਵਾਲਾ ਪਾਠ ਦਿੰਦੀ ਹੈ।',
+   'Discipline and entanglement coexist in the catalogue, so manifestation is not a certificate of spiritual completion. The stanza invites recognition of the source amid variety while retaining the difference between a practice and the delusion that can accompany enjoyment.',
+   'ਗਿਣਤੀ ਵਿੱਚ ਸਾਧਨਾ ਅਤੇ ਫਸਾਵਾ ਇਕੱਠੇ ਹਨ, ਇਸ ਲਈ ਪ੍ਰਗਟ ਹੋਣਾ ਆਤਮਕ ਪੂਰਨਤਾ ਦਾ ਸਰਟੀਫਿਕੇਟ ਨਹੀਂ। ਛੰਦ ਬਹੁਤਾਤ ਵਿੱਚ ਮੂਲ ਪਛਾਣਨ ਲਈ ਕਹਿੰਦਾ ਹੈ, ਪਰ ਸਾਧਨਾ ਅਤੇ ਭੋਗ ਨਾਲ ਆ ਸਕਦੇ ਭਰਮ ਵਿਚਲਾ ਭੇਦ ਰੱਖਦਾ ਹੈ।')
+ch(111, 'Female forms across the realms', 'ਲੋਕਾਂ ਵਿੱਚ ਇਸਤ੍ਰੀ ਰੂਪ',
+   'Divine presence is pictured through female forms: celestial and human, royal and belonging to the underworld. The variety continues beyond any single gendered or social image.',
+   'ਰੱਬੀ ਹਾਜ਼ਰੀ ਇਸਤ੍ਰੀ ਰੂਪਾਂ ਰਾਹੀਂ ਚਿਤਰੀ ਹੈ: ਦੈਵੀ, ਮਨੁੱਖੀ, ਰਾਜਸੀ ਅਤੇ ਪਾਤਾਲ ਨਾਲ ਜੁੜੇ ਰੂਪ। ਬਹੁਤਾਤ ਕਿਸੇ ਇੱਕ ਲਿੰਗੀ ਜਾਂ ਸਮਾਜਕ ਚਿੱਤਰ ਵਿੱਚ ਨਹੀਂ ਰੁਕਦੀ।',
+   'Somewhere appears a daughter of the devas, elsewhere a daitya woman; somewhere yaksha learning takes human female form. The named roles belong to the traditional narrative world and human life together.',
+   'ਕਿਤੇ ਦੇਵ-ਕੰਨਿਆ, ਕਿਤੇ ਦਾਨਵੀ ਹੈ; ਕਿਤੇ ਜਛ-ਵਿਦਿਆ ਮਨੁੱਖੀ ਇਸਤ੍ਰੀ ਦਾ ਰੂਪ ਧਾਰਦੀ ਹੈ। ਨਾਂਵਾਲੀਆਂ ਭੂਮਿਕਾਵਾਂ ਪਰੰਪਰਾਗਤ ਕਥਾ-ਲੋਕ ਅਤੇ ਮਨੁੱਖੀ ਜੀਵਨ ਦੋਹਾਂ ਦੀਆਂ ਹਨ।',
+   'There are a queen and a king’s daughter, then beautiful naga-maidens associated with the world and its underworld. Harbans Singh explains prisht as the underworld, risht as beautiful and pannia as naga women—not pages of a book.',
+   'ਕਿਤੇ ਰਾਣੀ ਅਤੇ ਰਾਜ-ਕੰਨਿਆ, ਫਿਰ ਸ੍ਰਿਸ਼ਟੀ ਤੇ ਪਾਤਾਲ ਨਾਲ ਜੁੜੀਆਂ ਸੁੰਦਰ ਨਾਗ-ਕੰਨਿਆਵਾਂ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਪ੍ਰਿਸਟ ਨੂੰ ਪਾਤਾਲ, ਰਿਸਟ ਨੂੰ ਸੁੰਦਰ ਅਤੇ ਪੰਨਿਆ ਨੂੰ ਨਾਗ-ਨਾਰੀਆਂ ਲੈਂਦੇ ਹਨ, ਪੁਸਤਕ ਦੇ ਪੰਨੇ ਨਹੀਂ।',
+   'This stanza makes female appearances explicit within a sequence often using masculine Divine titles. It does not replace the unbounded One with a single goddess or rank women’s worth by royal status. The catalogue’s widening range is the point.',
+   'ਅਕਸਰ ਪੁਲਿੰਗ ਰੱਬੀ ਸੰਬੋਧਨਾਂ ਵਾਲੀ ਲੜੀ ਵਿੱਚ ਇਹ ਛੰਦ ਇਸਤ੍ਰੀ ਪ੍ਰਗਟਾਵੇ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ। ਇਹ ਬੇਹੱਦ ਇੱਕ ਦੀ ਥਾਂ ਇੱਕ ਦੇਵੀ ਨਹੀਂ ਬਿਠਾਉਂਦਾ ਅਤੇ ਨਾ ਇਸਤ੍ਰੀਆਂ ਦੀ ਕਦਰ ਰਾਜਸੀ ਦਰਜੇ ਨਾਲ ਮਾਪਦਾ ਹੈ। ਭਾਵ ਗਿਣਤੀ ਦਾ ਲਗਾਤਾਰ ਫੈਲਣਾ ਹੈ।')
+
+ch(112, 'Learning, matter and speech', 'ਵਿਦਿਆ, ਪਦਾਰਥ ਅਤੇ ਬੋਲੀ',
+   'The panorama passes from sacred and poetic knowledge to iron, gold, speech and small forms. Both refined learning and ordinary material existence belong within it.',
+   'ਪਸਾਰਾ ਧਾਰਮਿਕ ਅਤੇ ਕਾਵਿਕ ਵਿਦਿਆ ਤੋਂ ਲੋਹੇ, ਸੋਨੇ, ਬੋਲੀ ਅਤੇ ਨਿੱਕੇ ਰੂਪਾਂ ਤੱਕ ਜਾਂਦਾ ਹੈ। ਉੱਚੀ ਪੜ੍ਹਾਈ ਅਤੇ ਆਮ ਪਦਾਰਥਕ ਹੋਂਦ ਦੋਵੇਂ ਇਸ ਵਿੱਚ ਹਨ।',
+   'There is Vedic learning and a voice of the sky or celestial realm; elsewhere are Koka’s poetry and stories associated with the arts of love. These are different modes of knowledge and expression, not one undifferentiated book.',
+   'ਕਿਤੇ ਵੇਦ-ਵਿਦਿਆ ਅਤੇ ਅਕਾਸ਼ ਜਾਂ ਦੇਵ-ਲੋਕ ਦੀ ਬਾਣੀ ਹੈ; ਕਿਤੇ ਕੋਕ ਦੀ ਕਾਵਿ-ਕਥਾ ਅਤੇ ਪ੍ਰੇਮ-ਕਲਾ ਨਾਲ ਜੁੜਿਆ ਗਿਆਨ। ਇਹ ਗਿਆਨ ਅਤੇ ਬੋਲ ਦੇ ਵੱਖ ਢੰਗ ਹਨ, ਇੱਕੋ ਅਣਵੰਡੀ ਪੁਸਤਕ ਨਹੀਂ।',
+   'Adr saar is iron, while bhadr denotes gold in both commentaries. The last line turns to sweet or auspicious speech and small or lowly forms. Such scale or status does not determine a being’s moral worth.',
+   'ਦੋਵੇਂ ਟੀਕਿਆਂ ਵਿੱਚ ਅਦ੍ਰ ਸਾਰ ਲੋਹਾ ਅਤੇ ਭਦ੍ਰ ਸੋਨਾ ਹੈ। ਅੰਤਲੀ ਪੰਕਤੀ ਮਿੱਠੀ ਜਾਂ ਮੰਗਲਮਈ ਬੋਲੀ ਅਤੇ ਨਿੱਕੇ ਜਾਂ ਸਧਾਰਨ ਰੂਪਾਂ ਵੱਲ ਮੁੜਦੀ ਹੈ। ਆਕਾਰ ਜਾਂ ਦਰਜਾ ਜੀਵ ਦੀ ਨੈਤਿਕ ਕਦਰ ਤੈਅ ਨਹੀਂ ਕਰਦਾ।',
+   'Iron and gold interrupt a purely intellectual reading of the list. The source is recognized in materials as well as words. Harbans Singh’s auspicious-speech emphasis and Sardara Singh’s sweet-speech gloss are compatible approaches to madr; neither licenses contempt for the small forms beside it.',
+   'ਲੋਹਾ ਅਤੇ ਸੋਨਾ ਗਿਣਤੀ ਨੂੰ ਕੇਵਲ ਬੌਧਿਕ ਪੜ੍ਹਨ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਮੂਲ ਸ਼ਬਦਾਂ ਦੇ ਨਾਲ ਪਦਾਰਥਾਂ ਵਿੱਚ ਵੀ ਪਛਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਮਦ੍ਰ ਲਈ ਹਰਬੰਸ ਸਿੰਘ ਦੀ ਮੰਗਲ-ਬੋਲੀ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਦੀ ਮਿੱਠੀ ਬੋਲੀ ਨੇੜਲੇ ਅਰਥ ਹਨ; ਨਾਲ ਦੇ ਨਿੱਕੇ ਰੂਪਾਂ ਦੀ ਹੇਠੀ ਕਰਨ ਦਾ ਅਧਿਕਾਰ ਕਿਸੇ ਤੋਂ ਨਹੀਂ ਮਿਲਦਾ।')
+
+ch(113, 'Learning and recitation across traditions', 'ਪਰੰਪਰਾਵਾਂ ਵਿੱਚ ਵਿਦਿਆ ਅਤੇ ਉਚਾਰਨ',
+   'Vedic learning, poetry, beautiful action, Puranic understanding and Quranic recitation all appear within the same field of Divine presence.',
+   'ਵੇਦ-ਵਿਦਿਆ, ਕਾਵਿ, ਸੁੰਦਰ ਚੇਸ਼ਟਾ, ਪੁਰਾਣਾਂ ਦੀ ਸਮਝ ਅਤੇ ਕੁਰਾਨ ਦਾ ਉਚਾਰਨ ਉਸੇ ਰੱਬੀ ਹਾਜ਼ਰੀ ਦੇ ਖੇਤਰ ਵਿੱਚ ਦਿਸਦੇ ਹਨ।',
+   'Somewhere the form is Vedic knowledge, elsewhere poetry. Beautiful activity and pictured appearance follow; chaar qualifies the activity as beautiful rather than counting four unnamed acts.',
+   'ਕਿਤੇ ਵੇਦ ਦਾ ਗਿਆਨ, ਕਿਤੇ ਕਵਿਤਾ ਦਾ ਰੂਪ ਹੈ। ਫਿਰ ਸੁੰਦਰ ਚੇਸ਼ਟਾ ਅਤੇ ਚਿੱਤਰ ਸਰੂਪ ਹਨ; ਚਾਰ ਚੇਸ਼ਟਾ ਦੀ ਸੁੰਦਰਤਾ ਦੱਸਦਾ ਹੈ, ਚਾਰ ਬੇਨਾਂ ਕੰਮਾਂ ਦੀ ਗਿਣਤੀ ਨਹੀਂ।',
+   'One scene reaches into the profound meaning of the Puranas; another sits reciting the Quran in the poem’s musical language. Paar here concerns grasping a text’s meaning, not finally exhausting the Divine.',
+   'ਇੱਕ ਦ੍ਰਿਸ਼ ਪੁਰਾਣਾਂ ਦੇ ਡੂੰਘੇ ਤੱਤ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ; ਦੂਜਾ ਬੈਠ ਕੇ ਕਵਿਤਾ ਦੀ ਗੀਤਮਈ ਬੋਲੀ ਵਿੱਚ ਕੁਰਾਨ ਉਚਾਰਦਾ ਹੈ। ਇੱਥੇ ਪਾਰ ਪਾਠ ਦਾ ਭਾਵ ਸਮਝਣਾ ਹੈ, ਪ੍ਰਭੂ ਦਾ ਅੰਤਮ ਅੰਤ ਪਾ ਲੈਣਾ ਨਹੀਂ।',
+   'Named traditions remain distinct even as their learners and reciters enter one panorama. The stanza does not claim their texts are identical. It refuses to confine the sustaining presence to one literary or religious vocabulary, while the wider sequence still tests whether learning leads to remembrance.',
+   'ਨਾਂਵਾਲੀਆਂ ਪਰੰਪਰਾਵਾਂ ਵੱਖ ਰਹਿੰਦੀਆਂ ਹਨ, ਭਾਵੇਂ ਉਨ੍ਹਾਂ ਦੇ ਪੜ੍ਹਨ ਤੇ ਉਚਾਰਨ ਵਾਲੇ ਇੱਕ ਪਸਾਰੇ ਵਿੱਚ ਹਨ। ਛੰਦ ਉਨ੍ਹਾਂ ਦੇ ਗ੍ਰੰਥ ਇੱਕੋ ਜਿਹੇ ਨਹੀਂ ਕਹਿੰਦਾ। ਉਹ ਆਸਰਾ ਦੇਣ ਵਾਲੀ ਹਾਜ਼ਰੀ ਨੂੰ ਇੱਕ ਧਾਰਮਿਕ ਜਾਂ ਸਾਹਿਤਕ ਬੋਲੀ ਵਿੱਚ ਬੰਦ ਨਹੀਂ ਕਰਦਾ; ਵੱਡੀ ਲੜੀ ਫਿਰ ਵੀ ਪਰਖਦੀ ਹੈ ਕਿ ਵਿਦਿਆ ਯਾਦ ਤੱਕ ਲੈ ਜਾਂਦੀ ਹੈ ਜਾਂ ਨਹੀਂ।')
+
+ch(114, 'Faith, age and ways of living', 'ਧਰਮ, ਉਮਰ ਅਤੇ ਜੀਵਨ ਦੇ ਰਾਹ',
+   'Religious identities, childhood, old age, youth, bodily affection and renunciation are all named. The One’s presence is not restricted to one age or way of life.',
+   'ਧਾਰਮਿਕ ਪਛਾਣਾਂ, ਬਾਲਪਨ, ਬੁਢਾਪਾ, ਜਵਾਨੀ, ਦੇਹ ਨਾਲ ਨੇਹ ਅਤੇ ਤਿਆਗ ਸਾਰੇ ਨਾਂ ਲੈਂਦੇ ਹਨ। ਇੱਕ ਦੀ ਹਾਜ਼ਰੀ ਕਿਸੇ ਇੱਕ ਉਮਰ ਜਾਂ ਜੀਵਨ-ਰਾਹ ਵਿੱਚ ਬੱਝੀ ਨਹੀਂ।',
+   'Somewhere there is a sincere Muslim sheikh, elsewhere Brahman religious observance; elsewhere old age or the acts of childhood. These descriptions identify contrasting social and religious forms without assigning one an exclusive creator.',
+   'ਕਿਤੇ ਸੱਚਾ ਸ਼ੇਖ ਜਾਂ ਮੁਸਲਮਾਨ ਧਾਰਮਿਕ ਜੀਵਨ ਹੈ, ਕਿਤੇ ਬ੍ਰਾਹਮਣ ਧਰਮ; ਕਿਤੇ ਬ੍ਰਿਧ ਅਵਸਥਾ ਅਤੇ ਕਿਤੇ ਬਾਲਾਂ ਦੇ ਕੰਮ। ਇਹ ਵੱਖ ਸਮਾਜਕ ਅਤੇ ਧਾਰਮਿਕ ਰੂਪ ਦੱਸਦੇ ਹਨ, ਕਿਸੇ ਦਾ ਵੱਖ ਇਕੱਲਾ ਰਚਨਹਾਰ ਨਹੀਂ।',
+   'Youth appears as a body not yet subject to old age. The closing pair contrasts affection for the body with leaving the home behind. Neither chronological age nor residence supplies a complete spiritual identity.',
+   'ਜਵਾਨ ਸਰੂਪ ਵਿੱਚ ਦੇਹ ਅਜੇ ਜਰਾ ਤੋਂ ਰਹਿਤ ਹੈ। ਅੰਤਲਾ ਜੋੜ ਦੇਹ ਦੇ ਨੇਹ ਨਾਲ ਘਰ ਤਿਆਗਣ ਨੂੰ ਰੱਖਦਾ ਹੈ। ਨਾ ਉਮਰ ਅਤੇ ਨਾ ਰਹਿਣ ਦੀ ਥਾਂ ਆਤਮਕ ਪਛਾਣ ਪੂਰੀ ਕਰਦੀ ਹੈ।',
+   'The movement from named religions to stages of life softens rigid social categories into changing conditions. Sudh qualifies sincerity here; it need not become a claim about the ancestry of every sheikh. The larger argument concerns the breadth of manifestation, not a rule that household life or renunciation alone guarantees realization.',
+   'ਨਾਂਵਾਲੇ ਧਰਮਾਂ ਤੋਂ ਉਮਰ ਦੇ ਪੜਾਵਾਂ ਵੱਲ ਚਾਲ ਸਖ਼ਤ ਸਮਾਜਕ ਖਾਨਿਆਂ ਨੂੰ ਬਦਲਦੇ ਹਾਲਾਂ ਵਿੱਚ ਰੱਖਦੀ ਹੈ। ਸੁਧ ਇੱਥੇ ਸੱਚਾਈ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ; ਹਰ ਸ਼ੇਖ ਦੇ ਵੰਸ਼ ਬਾਰੇ ਦਾਅਵਾ ਨਹੀਂ ਬਣਾਉਣਾ। ਵੱਡਾ ਭਾਵ ਪ੍ਰਗਟਾਵੇ ਦੀ ਵਿਸ਼ਾਲਤਾ ਹੈ, ਗ੍ਰਿਹਸਥ ਜਾਂ ਤਿਆਗ ਨਾਲ ਇਕੱਲੇ ਹੀ ਪ੍ਰਾਪਤੀ ਹੋਣ ਦਾ ਨਿਯਮ ਨਹੀਂ।')
+
+ch(115, 'Practice, governance and love', 'ਸਾਧਨਾ, ਰਾਜ-ਰੀਤ ਅਤੇ ਪ੍ਰੀਤ',
+   'Yoga and enjoyment, illness and freedom from illness, renunciation and governance appear together. The stanza ends with complete understanding and supreme love.',
+   'ਜੋਗ ਅਤੇ ਭੋਗ, ਰੋਗ ਅਤੇ ਰੋਗ-ਰਹਿਤਤਾ, ਤਿਆਗ ਅਤੇ ਰਾਜਕਾਜ ਇਕੱਠੇ ਹਨ। ਛੰਦ ਅੰਤ ਵਿੱਚ ਪੂਰਨ ਪ੍ਰਗਿਆ ਅਤੇ ਪਰਮ ਪ੍ਰੀਤ ਵੱਲ ਆਉਂਦਾ ਹੈ।',
+   'Somewhere Yoga is enjoyed or practised; elsewhere there is affliction and attachment. Then come freedom from disease and the abandonment of enjoyment. The pinned disease-free wording is preserved rather than replaced with the commentaries’ disease-remover printing.',
+   'ਕਿਤੇ ਜੋਗ ਦਾ ਅਭਿਆਸ ਜਾਂ ਰਸ ਹੈ, ਕਿਤੇ ਰੋਗ ਅਤੇ ਰਾਗ ਦਾ ਲਗਾਵ। ਫਿਰ ਰੋਗ ਤੋਂ ਰਹਿਤ ਹੋਣਾ ਅਤੇ ਭੋਗ ਛੱਡਣਾ ਹਨ। ਮੂਲ ਰੋਗ-ਰਹਿਤ ਪਾਠ ਰੱਖਿਆ ਹੈ; ਟੀਕਿਆਂ ਦੇ ਰੋਗ ਹਰਨ ਵਾਲੇ ਛਪੇ ਪਾਠ ਨਾਲ ਨਹੀਂ ਬਦਲਿਆ।',
+   'Elsewhere there are the arrangements of a kingdom and the rules of governance; then complete discernment and the highest affection. Raaj reet concerns the ordering of rule, while pragya and preet name understanding and love.',
+   'ਕਿਤੇ ਰਾਜ ਦੇ ਸਾਜ ਅਤੇ ਰਾਜ ਕਰਨ ਦੀ ਰੀਤ ਹੈ; ਫਿਰ ਪੂਰਨ ਸਮਝ ਅਤੇ ਪਰਮ ਪ੍ਰੀਤ ਹਨ। ਰਾਜ ਰੀਤ ਰਾਜਕਾਜ ਦੀ ਵਿਵਸਥਾ ਹੈ, ਜਦਕਿ ਪ੍ਰਗਿਆ ਅਤੇ ਪ੍ਰੀਤ ਗਿਆਨ ਅਤੇ ਪਿਆਰ ਹਨ।',
+   'The closing pair prevents the catalogue from ending at political organization. Its climax is not simply power but understanding joined to love. Yet the stanza describes a range of appearances; it does not pronounce every government wise or every attachment spiritually complete.',
+   'ਅੰਤਲਾ ਜੋੜ ਗਿਣਤੀ ਨੂੰ ਕੇਵਲ ਰਾਜਸੀ ਵਿਵਸਥਾ ਉੱਤੇ ਨਹੀਂ ਰੁਕਣ ਦਿੰਦਾ। ਚਰਮ ਬਿੰਦੂ ਸ਼ਕਤੀ ਮਾਤਰ ਨਹੀਂ, ਪ੍ਰੀਤ ਨਾਲ ਮਿਲੀ ਪ੍ਰਗਿਆ ਹੈ। ਫਿਰ ਵੀ ਛੰਦ ਅਨੇਕ ਦਿੱਖਾਂ ਵਰਣਦਾ ਹੈ; ਹਰ ਰਾਜ ਨੂੰ ਗਿਆਨੀ ਜਾਂ ਹਰ ਲਗਾਵ ਨੂੰ ਆਤਮਕ ਪੂਰਾ ਨਹੀਂ ਕਹਿੰਦਾ।')
+
+ch(116, 'Many languages, one sustaining presence', 'ਅਨੇਕ ਬੋਲੀਆਂ, ਇੱਕ ਆਸਰਾ',
+   'Arabic, Turkish, Persian, Pahlavi, Pashto, Sanskrit and regional speech all enter the praise. Political learning and the capital city are included alongside sacred language.',
+   'ਅਰਬੀ, ਤੁਰਕੀ, ਫ਼ਾਰਸੀ, ਪਹਿਲਵੀ, ਪਸ਼ਤੋ, ਸੰਸਕ੍ਰਿਤ ਅਤੇ ਦੇਸੀ ਬੋਲੀਆਂ ਉਸਤਤ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ। ਧਾਰਮਿਕ ਬਾਣੀ ਦੇ ਨਾਲ ਰਾਜ-ਵਿਦਿਆ ਅਤੇ ਰਾਜਧਾਨੀ ਵੀ ਸ਼ਾਮਲ ਹਨ।',
+   'The first two lines name Arabic, Turkish and Persian, then Pahlavi, Pashto and Sanskrit. The named languages are kept distinct; their appearance does not require treating one tongue as the only possible vehicle of truth.',
+   'ਪਹਿਲੀਆਂ ਦੋ ਪੰਕਤੀਆਂ ਅਰਬੀ, ਤੁਰਕੀ ਅਤੇ ਫ਼ਾਰਸੀ, ਫਿਰ ਪਹਿਲਵੀ, ਪਸ਼ਤੋ ਅਤੇ ਸੰਸਕ੍ਰਿਤ ਦੇ ਨਾਂ ਲੈਂਦੀਆਂ ਹਨ। ਨਾਂਵਾਲੀਆਂ ਬੋਲੀਆਂ ਵੱਖ ਰੱਖੀਆਂ ਹਨ; ਇੱਕੋ ਜ਼ਬਾਨ ਨੂੰ ਸੱਚ ਦਾ ਇਕੱਲਾ ਵਾਹਨ ਬਣਾਉਣਾ ਲੋੜੀਂਦਾ ਨਹੀਂ।',
+   'Regional vernaculars stand beside dev bani, glossed here as Sanskrit. Knowledge of governance and the seat of government complete the stanza, extending from spoken expression to organized public life.',
+   'ਦੇਸ-ਭਾਖਾ ਨਾਲ ਦੇਵ ਬਾਣੀ ਹੈ, ਜਿਸ ਨੂੰ ਸਥਾਨਕ ਟੀਕੇ ਸੰਸਕ੍ਰਿਤ ਲੈਂਦੇ ਹਨ। ਰਾਜ-ਵਿਦਿਆ ਅਤੇ ਰਾਜ ਦੀ ਬੈਠਕ ਅੰਤ ਕਰਦੇ ਹਨ; ਗੱਲ ਬੋਲੀ ਤੋਂ ਸਾਂਝੇ ਜੀਵਨ ਦੀ ਵਿਵਸਥਾ ਤੱਕ ਫੈਲਦੀ ਹੈ।',
+   'The parallel kahun phrases give named languages room without erasing their differences. The move to statecraft also prevents “language” from meaning religious recitation alone. The stanza broadens recognition; later warnings about learning without the Name keep multilingual achievement from becoming spiritual self-sufficiency.',
+   'ਇਕਸਾਰ ਕਹੂੰ ਵਾਕ ਨਾਂਵਾਲੀਆਂ ਬੋਲੀਆਂ ਨੂੰ ਥਾਂ ਦਿੰਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਦੇ ਫ਼ਰਕ ਮਿਟਾਏ ਬਿਨਾ। ਰਾਜ-ਵਿਦਿਆ ਵੱਲ ਚਾਲ ਬੋਲੀ ਨੂੰ ਕੇਵਲ ਧਾਰਮਿਕ ਉਚਾਰਨ ਵੀ ਨਹੀਂ ਰਹਿਣ ਦਿੰਦੀ। ਛੰਦ ਪਛਾਣ ਵਿਸ਼ਾਲ ਕਰਦਾ ਹੈ; ਅੱਗੇ ਨਾਮ ਤੋਂ ਬਿਨਾ ਵਿਦਿਆ ਦੀ ਚੇਤਾਵਨੀ ਕਈ ਬੋਲੀਆਂ ਜਾਣਨ ਨੂੰ ਆਪਣੇ ਆਪ ਆਤਮਕ ਪੂਰਤਾ ਨਹੀਂ ਬਣਨ ਦਿੰਦੀ।')
+
+ch(117, 'Ritual, weapons and poetic learning', 'ਰੀਤ, ਸ਼ਸਤ੍ਰ ਅਤੇ ਕਾਵਿ-ਵਿਦਿਆ',
+   'Mantra, tantra, yantra, weapons, worship and poetry are named as varied activities within creation. The list includes both ritual skill and the making of song.',
+   'ਮੰਤਰ, ਤੰਤਰ, ਜੰਤਰ, ਸ਼ਸਤ੍ਰ, ਪੂਜਾ ਅਤੇ ਕਾਵਿ ਰਚਨਾ ਦੀਆਂ ਵੱਖ ਕਿਰਿਆਵਾਂ ਵਜੋਂ ਹਨ। ਗਿਣਤੀ ਵਿੱਚ ਰੀਤੀ ਨਿਪੁੰਨਤਾ ਅਤੇ ਗੀਤ ਬਣਾਉਣ ਦੀ ਵਿਦਿਆ ਦੋਵੇਂ ਹਨ।',
+   'Somewhere there is the learning of mantras and the essence of tantra; elsewhere the methods of yantras and the bearing of weapons. These are named forms of knowledge and practice, not instructions for performing them.',
+   'ਕਿਤੇ ਮੰਤਰਾਂ ਦੀ ਵਿਦਿਆ ਅਤੇ ਤੰਤਰ ਦਾ ਸਾਰ, ਕਿਤੇ ਜੰਤਰਾਂ ਦੀ ਰੀਤ ਅਤੇ ਸ਼ਸਤ੍ਰ ਧਾਰਨਾ ਹੈ। ਇਹ ਗਿਆਨ ਅਤੇ ਕਿਰਿਆ ਦੇ ਨਾਂਵਾਲੇ ਰੂਪ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਕਰਨ ਦੀ ਵਿਧੀ ਨਹੀਂ।',
+   'Fire offerings, worship and adoration of devas follow. Pingula concerns prosody, the study of metre; charani is read with Sardara Singh as bardic verse, followed by song and discussion. Harbans Singh gives a dohra-related gloss for charani.',
+   'ਫਿਰ ਹੋਮ, ਪੂਜਾ ਅਤੇ ਦੇਵ-ਅਰਚਾ ਹਨ। ਪਿੰਗੁਲਾ ਛੰਦ-ਵਿਦਿਆ ਹੈ; ਚਾਰਣੀ ਨੂੰ ਸਰਦਾਰਾ ਸਿੰਘ ਅਨੁਸਾਰ ਭੱਟਾਂ ਦੀ ਕਾਵਿ-ਵਿਦਿਆ ਲਿਆ ਹੈ, ਨਾਲ ਗੀਤ ਅਤੇ ਚਰਚਾ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਚਾਰਣੀ ਲਈ ਦੋਹਰੇ ਨਾਲ ਜੁੜਿਆ ਅਰਥ ਦਿੰਦੇ ਹਨ।',
+   'Reading pingula as metre keeps a literary art visible beside ritual techniques and arms. The poem itself works through such art. Inclusion in the catalogue recognizes a practice’s existence within creation; it is not a blanket verdict that each technique can compel liberation.',
+   'ਪਿੰਗੁਲਾ ਨੂੰ ਛੰਦ-ਵਿਦਿਆ ਪੜ੍ਹਨ ਨਾਲ ਰੀਤੀ ਜੁਗਤਾਂ ਅਤੇ ਸ਼ਸਤ੍ਰਾਂ ਦੇ ਨਾਲ ਸਾਹਿਤਕ ਕਲਾ ਵੀ ਦਿੱਸਦੀ ਹੈ। ਕਵਿਤਾ ਆਪ ਅਜਿਹੀ ਕਲਾ ਰਾਹੀਂ ਬੋਲਦੀ ਹੈ। ਗਿਣਤੀ ਵਿੱਚ ਆਉਣਾ ਰਚਨਾ ਵਿੱਚ ਕਿਸੇ ਕਿਰਿਆ ਦੀ ਹੋਂਦ ਪਛਾਣਦਾ ਹੈ; ਹਰ ਜੁਗਤ ਨਾਲ ਮੁਕਤੀ ਮਜਬੂਰ ਹੋ ਸਕਣ ਦਾ ਫ਼ੈਸਲਾ ਨਹੀਂ।')
+
+ch(118, 'Music and unfamiliar speech', 'ਸੰਗੀਤ ਅਤੇ ਅਣਜਾਣੀ ਬੋਲੀ',
+   'Instrumental music, song, different languages, Vedic practice, dance and esoteric tales fill the panorama. Familiar religious forms are placed beside forms considered foreign.',
+   'ਵਾਜਿਆਂ ਦੀ ਵਿਦਿਆ, ਗੀਤ, ਵੱਖ ਬੋਲੀਆਂ, ਵੇਦ-ਰੀਤ, ਨਾਚ ਅਤੇ ਗੂੜ੍ਹੀਆਂ ਕਥਾਵਾਂ ਪਸਾਰੇ ਵਿੱਚ ਹਨ। ਜਾਣੇ ਧਾਰਮਿਕ ਰੂਪਾਂ ਦੇ ਨਾਲ ਪਰਾਏ ਮੰਨੇ ਰੂਪ ਵੀ ਰੱਖੇ ਹਨ।',
+   'The veena and sung music appear first. Then come mlechh speech and Vedic ways: mlechh is a historical label for people outside a particular Sanskritic cultural boundary, explained here without adopting it as present-day abuse.',
+   'ਪਹਿਲਾਂ ਬੀਨ ਅਤੇ ਗਾਇਨ ਹਨ। ਫਿਰ ਮਲੇਛ ਭਾਖਾ ਅਤੇ ਵੇਦ ਦੀ ਰੀਤ: ਮਲੇਛ ਕਿਸੇ ਸੰਸਕ੍ਰਿਤਕ ਘੇਰੇ ਤੋਂ ਬਾਹਰਲੇ ਲੋਕਾਂ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਹੈ; ਇੱਥੇ ਭਾਵ ਸਮਝਾਇਆ ਹੈ, ਅੱਜ ਦੀ ਗਾਲ ਵਜੋਂ ਨਹੀਂ ਲਿਆ।',
+   'Dance is joined by naga-bani, locally explained as snake-related or snake-charmer music. Gararu concerns traditional knowledge or incantation for snake venom; obscure stories complete the line. These are descriptive references, not verified medical claims.',
+   'ਨਾਚ ਨਾਲ ਨਾਗ ਬਾਣੀ ਹੈ, ਜਿਸ ਨੂੰ ਸਥਾਨਕ ਅਰਥ ਸੱਪਾਂ ਜਾਂ ਸਪੇਰਿਆਂ ਦੀ ਬੋਲੀ-ਸੰਗੀਤ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਗਾਰੜੂ ਸੱਪ ਦੇ ਵਿਸ਼ ਲਈ ਪਰੰਪਰਾਗਤ ਵਿਦਿਆ ਜਾਂ ਮੰਤਰ ਹੈ; ਅੰਤ ਵਿੱਚ ਗੂੜ੍ਹੀਆਂ ਕਥਾਵਾਂ ਹਨ। ਇਹ ਵਰਣਨ ਹਨ, ਪਰਖੇ ਡਾਕਟਰੀ ਦਾਅਵੇ ਨਹੀਂ।',
+   'The paired foreign and Vedic forms prevent cultural familiarity from defining the reach of the One. At the same time, describing venom lore does not endorse its efficacy. Keeping that distinction respects the historical vocabulary without turning it into contemporary treatment advice or ethnic hierarchy.',
+   'ਪਰਾਈ ਅਤੇ ਵੇਦਕ ਬੋਲੀ ਦਾ ਜੋੜ ਜਾਣ-ਪਛਾਣ ਦੀ ਸੰਸਕ੍ਰਿਤੀ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਪਹੁੰਚ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਨਾਲ ਹੀ ਵਿਸ਼-ਵਿਦਿਆ ਦਾ ਵਰਣਨ ਉਸ ਦੇ ਕਾਰਗਰ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ। ਇਹ ਭੇਦ ਪੁਰਾਣੀ ਬੋਲੀ ਦਾ ਆਦਰ ਰੱਖਦਾ ਹੈ, ਉਸ ਨੂੰ ਅੱਜ ਦਾ ਇਲਾਜ ਜਾਂ ਜਾਤੀ ਉੱਚ-ਨੀਚ ਬਣਾਏ ਬਿਨਾ।')
+
+ch(119, 'Beauty, martial art and kingship', 'ਸੁੰਦਰਤਾ, ਬੀਰ-ਵਿਦਿਆ ਅਤੇ ਰਾਜ',
+   'Beautiful women of different realms, martial learning, radiant presence, attractive youth and sovereign power are all pictured. Their splendour remains within a larger source.',
+   'ਵੱਖ ਲੋਕਾਂ ਦੀਆਂ ਸੁੰਦਰ ਨਾਰੀਆਂ, ਬੀਰ-ਵਿਦਿਆ, ਪ੍ਰਕਾਸ਼, ਸੁੰਦਰ ਜਵਾਨੀ ਅਤੇ ਸੁਆਮੀਪਣ ਚਿਤਰੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਸੋਭਾ ਫਿਰ ਵੀ ਵੱਡੇ ਮੂਲ ਦੇ ਪਸਾਰੇ ਵਿੱਚ ਹੈ।',
+   'Achhra, pachhra and machhra name beautiful women of earth, heaven and the underworld in the inspected commentaries. Elsewhere there is martial knowledge and radiance beyond material elements. These terms differ from the letters and words of Chhand 107.',
+   'ਵੇਖੇ ਟੀਕਿਆਂ ਵਿੱਚ ਅਛਰਾ, ਪਛਰਾ ਅਤੇ ਮਛਰਾ ਧਰਤੀ, ਸਵਰਗ ਅਤੇ ਪਾਤਾਲ ਦੀਆਂ ਸੁੰਦਰ ਨਾਰੀਆਂ ਹਨ। ਕਿਤੇ ਬੀਰ-ਵਿਦਿਆ ਅਤੇ ਭੌਤਿਕ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਪ੍ਰਕਾਸ਼ ਹੈ। ਇਹ ਛੰਦ 107 ਦੇ ਅੱਖਰਾਂ ਅਤੇ ਪਦਾਂ ਤੋਂ ਵੱਖ ਸ਼ਬਦ ਹਨ।',
+   'Harbans Singh reads chhail as handsome youth and chhaala as a deerskin, alongside the parasol-bearing sovereign. Sardara Singh combines the first expression around an attractive youth. Royal arrangements and overlordship then complete the catalogue.',
+   'ਹਰਬੰਸ ਸਿੰਘ ਛੈਲ ਨੂੰ ਸੁੰਦਰ ਜਵਾਨ ਅਤੇ ਛਾਲਾ ਨੂੰ ਹਿਰਨ ਦੀ ਖੱਲ ਲੈਂਦੇ ਹਨ; ਨਾਲ ਛਤਰਧਾਰੀ ਸੁਆਮੀ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਪਹਿਲੇ ਜੋੜ ਨੂੰ ਮਨੋਹਰ ਜਵਾਨ ਦੇ ਅਰਥ ਵਿੱਚ ਲੈਂਦੇ ਹਨ। ਫਿਰ ਰਾਜ ਦੇ ਸਾਜ ਅਤੇ ਰਾਜਿਆਂ ਉੱਤੇ ਅਧਿਕਾਰ ਨਾਲ ਗਿਣਤੀ ਪੂਰੀ ਹੁੰਦੀ ਹੈ।',
+   'The sequence moves from beauty to skill and rule, but does not let attractiveness or command become an ultimate deity. Its local lexical differences are kept visible because a copied meaning from a similar-sounding earlier line would replace the images that actually occur here.',
+   'ਲੜੀ ਸੁੰਦਰਤਾ ਤੋਂ ਨਿਪੁੰਨਤਾ ਅਤੇ ਰਾਜ ਵੱਲ ਜਾਂਦੀ ਹੈ, ਪਰ ਆਕਰਸ਼ਣ ਜਾਂ ਹੁਕਮ ਨੂੰ ਅੰਤਮ ਦੇਵਤਾ ਨਹੀਂ ਬਣਾਉਂਦੀ। ਸਥਾਨਕ ਸ਼ਬਦੀ ਫ਼ਰਕ ਇਸ ਲਈ ਰੱਖੇ ਹਨ ਕਿ ਪਹਿਲੀ ਮਿਲਦੀ ਧੁਨੀ ਵਾਲੀ ਪੰਕਤੀ ਦਾ ਅਰਥ ਚੁੱਕ ਲੈਣ ਨਾਲ ਇੱਥੇ ਦੇ ਅਸਲੀ ਬਿੰਬ ਬਦਲ ਜਾਣਗੇ।')
+
+ch(120, 'From many appearances to direct praise', 'ਅਨੇਕ ਦਿੱਖਾਂ ਤੋਂ ਸਿੱਧੀ ਉਸਤਤ',
+   'The catalogue returns to salutation: the complete Lord gives accomplishment and remains primal, undivided, fearless and ungrasped. The closing address is to You, the wondrous One.',
+   'ਗਿਣਤੀ ਫਿਰ ਨਮਸਕਾਰ ਵੱਲ ਮੁੜਦੀ ਹੈ: ਪੂਰਾ ਨਾਥ ਸਿੱਧੀ ਦਿੰਦਾ ਹੈ ਅਤੇ ਆਦਿ, ਅਦ੍ਵੈ, ਨਿਡਰ ਤੇ ਪਕੜ ਤੋਂ ਪਰੇ ਹੈ। ਅੰਤਲੀ ਪੁਕਾਰ ਅਸਚਰਜ ਤੂੰ ਨੂੰ ਹੈ।',
+   'Salutation is offered to the complete Lord, always the giver of accomplishment. Uncut and inexhaustible, primal and nondual, the One orders what is given; Harbans Singh explains bidhata through the dispensing of the fruits of action.',
+   'ਪੂਰੇ ਨਾਥ ਨੂੰ ਨਮਸਕਾਰ ਹੈ, ਜੋ ਸਦਾ ਸਿੱਧੀ ਦਾ ਦਾਤਾ ਹੈ। ਅਛੇਦ, ਅਖੈ, ਆਦਿ ਅਤੇ ਅਦ੍ਵੈ ਪ੍ਰਭੂ ਦਾਤ ਦੀ ਵਿਵਸਥਾ ਕਰਦਾ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਬਿਧਾਤਾ ਨੂੰ ਕਰਮਾਂ ਦੇ ਫਲ ਦੇਣ ਨਾਲ ਸਮਝਾਉਂਦੇ ਹਨ।',
+   'Fear does not seize the One, nor can anything swallow or capture the whole Divine nature. Two salutations address You directly; abhoote is taken here in Harbans Singh’s wondrous sense.',
+   'ਡਰ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਫੜਦਾ ਅਤੇ ਕੋਈ ਉਸ ਦੇ ਸਮੁੱਚੇ ਸਰੂਪ ਨੂੰ ਗ੍ਰਸ ਨਹੀਂ ਸਕਦਾ। ਦੋ ਨਮਸਕਾਰਾਂ ਸਿੱਧਾ ਤੈਨੂੰ ਸੰਬੋਧਦੀਆਂ ਹਨ; ਇੱਥੇ ਅਭੂਤੇ ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਅਸਚਰਜ ਅਰਥ ਵਿੱਚ ਲਿਆ ਹੈ।',
+   'The repeated You gathers the many somewhere-phrases back into devotion. Creation’s variety has not split the One into rival sources. The stanza closes the thirty Bhujang Prayat chhands of this section, while the wider Akal Ustat continues in a new metre.',
+   'ਦੁਹਰਾ ਤੂੰ ਅਨੇਕ ਕਹੂੰ ਵਾਕਾਂ ਨੂੰ ਮੁੜ ਭਗਤੀ ਵਿੱਚ ਜੋੜਦਾ ਹੈ। ਰਚਨਾ ਦੀ ਬਹੁਤਾਤ ਨੇ ਇੱਕ ਨੂੰ ਵਿਰੋਧੀ ਮੂਲਾਂ ਵਿੱਚ ਨਹੀਂ ਵੰਡਿਆ। ਇੱਥੇ ਇਸ ਭਾਗ ਦੇ ਤੀਹ ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ਮੁੱਕਦੇ ਹਨ; ਅਕਾਲ ਉਸਤਤ ਨਵੇਂ ਛੰਦ ਵਿੱਚ ਅੱਗੇ ਚੱਲਦੀ ਹੈ।')
+ch(121, 'Unexhausted radiance and giving', 'ਅਮੁੱਕ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਦਾਤ',
+   'The unseen One shines without decay or division. Divine power and abundance do not run out, and the limitless giver sustains every kind of need.',
+   'ਅਵਿਅਕਤ ਪ੍ਰਭੂ ਘਾਟ ਜਾਂ ਵੰਡ ਤੋਂ ਬਿਨਾ ਪ੍ਰਕਾਸ਼ਦਾ ਹੈ। ਉਸ ਦਾ ਤੇਜ ਅਤੇ ਭੰਡਾਰ ਨਹੀਂ ਮੁੱਕਦੇ; ਅਪਾਰ ਦਾਤਾ ਹਰ ਤਰ੍ਹਾਂ ਦਾਤ ਕਰਦਾ ਹੈ।',
+   'The radiance is not confined to a manifest body. Harbans Singh reads anbhau as intuitive knowledge and anas as freedom from desire, alongside an imperishable, nondual nature. Sardara Singh instead emphasizes fearlessness and non-destruction in those terms.',
+   'ਪ੍ਰਕਾਸ਼ ਪ੍ਰਗਟ ਸਰੀਰ ਵਿੱਚ ਬੱਝਾ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਅਨਭਉ ਨੂੰ ਸੂਖਮ ਗਿਆਨ ਅਤੇ ਅਨਾਸ ਨੂੰ ਇੱਛਾ-ਰਹਿਤਤਾ ਲੈਂਦੇ ਹਨ, ਨਾਲ ਅਖੈ ਅਦ੍ਵੈ ਸਰੂਪ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਇਨ੍ਹਾਂ ਪਦਾਂ ਵਿੱਚ ਨਿਡਰਤਾ ਅਤੇ ਨਾਸ ਤੋਂ ਰਹਿਤਤਾ ਦਾ ਜ਼ੋਰ ਲੈਂਦੇ ਹਨ।',
+   'The Divine’s splendour is unbroken and its treasury inexhaustible. The giver has no reachable limit and gives in every manner; abundance is not depleted by generosity.',
+   'ਪ੍ਰਭੂ ਦਾ ਤੇਜ ਨਹੀਂ ਟੁੱਟਦਾ ਅਤੇ ਭੰਡਾਰ ਨਹੀਂ ਮੁੱਕਦਾ। ਦਾਤੇ ਦੀ ਕੋਈ ਪਹੁੰਚਣ-ਯੋਗ ਹੱਦ ਨਹੀਂ ਅਤੇ ਉਹ ਹਰ ਪ੍ਰਕਾਰ ਦਿੰਦਾ ਹੈ; ਉਦਾਰਤਾ ਨਾਲ ਉਸ ਦੀ ਪੂੰਜੀ ਘਟਦੀ ਨਹੀਂ।',
+   'The opening Padhari stanza joins independence to giving. The two local readings of anbhau and anas are retained rather than collapsed into a single translation. Their common movement is toward a giver whose knowledge, being and resources are not borrowed from the recipients.',
+   'ਪਾਧੜੀ ਦਾ ਪਹਿਲਾ ਛੰਦ ਸੁਤੰਤਰਤਾ ਨੂੰ ਦਾਤ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅਨਭਉ ਅਤੇ ਅਨਾਸ ਦੀਆਂ ਦੋ ਸਥਾਨਕ ਪੜ੍ਹਤਾਂ ਇੱਕ ਅਨੁਵਾਦ ਵਿੱਚ ਮਿਲਾਉਣ ਦੀ ਥਾਂ ਵੱਖ ਰੱਖੀਆਂ ਹਨ। ਸਾਂਝੀ ਚਾਲ ਉਸ ਦਾਤੇ ਵੱਲ ਹੈ ਜਿਸ ਦਾ ਗਿਆਨ, ਸਰੂਪ ਅਤੇ ਭੰਡਾਰ ਲੈਣ ਵਾਲਿਆਂ ਤੋਂ ਉਧਾਰੇ ਨਹੀਂ।')
+
+ch(122, 'The stable and compassionate giver', 'ਅਡੋਲ ਅਤੇ ਦਇਆਲ ਦਾਤਾ',
+   'The wondrous creator remains undiminished and steady, removes baseness and acts with compassion. Giving and freedom from material limitation belong together.',
+   'ਅਸਚਰਜ ਕਰਤਾ ਘਟਣ ਤੋਂ ਰਹਿਤ ਅਤੇ ਅਡੋਲ ਹੈ, ਨੀਚ ਕਰਮ ਦੂਰ ਕਰਦਾ ਅਤੇ ਦਇਆ ਨਾਲ ਦਿੰਦਾ ਹੈ। ਦਾਤ ਅਤੇ ਭੌਤਿਕ ਹੱਦ ਤੋਂ ਰਹਿਤਤਾ ਇਕੱਠੀਆਂ ਹਨ।',
+   'Wondrous radiance and an undiminishing nature lead to the ever-active creator who removes sanaat. Harbans Singh gives lowliness; Sardara Singh specifies low or wrongful conduct. The latter makes a moral reading explicit rather than assigning inherited social rank.',
+   'ਅਸਚਰਜ ਤੇਜ ਅਤੇ ਨਾ ਘਟਣ ਵਾਲੇ ਸਰੂਪ ਤੋਂ ਸਦਾ ਕਰਤਾ ਅਤੇ ਸਨਾਤ ਹਰਨ ਵਾਲੇ ਦੀ ਗੱਲ ਆਉਂਦੀ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਨੀਚਤਾ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਨੀਚ ਜਾਂ ਕੁਕਰਮ ਸਮਝਾਉਂਦੇ ਹਨ। ਦੂਜੇ ਅਰਥ ਨਾਲ ਨੈਤਿਕ ਭਾਵ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ, ਜਨਮ ਦੀ ਸਮਾਜਕ ਉੱਚ-ਨੀਚ ਨਹੀਂ।',
+   'The seat is unshaken and the deeds wondrous. The giver is compassionate, with a dharam beyond material elements. Harbans Singh explains repeated anbhut by context: wondrous with radiance and deeds, element-free with dharam.',
+   'ਆਸਨ ਅਡੋਲ ਅਤੇ ਕਰਮ ਅਸਚਰਜ ਹਨ। ਦਾਤਾ ਦਇਆਲ ਹੈ ਅਤੇ ਉਸ ਦਾ ਧਰਮ ਭੌਤਿਕ ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਦੁਹਰੇ ਅਨਭੂਤ ਨੂੰ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਤੇਜ ਤੇ ਕਰਮ ਨਾਲ ਅਸਚਰਜ ਅਤੇ ਧਰਮ ਨਾਲ ਤੱਤਾਂ ਤੋਂ ਰਹਿਤ ਲੈਂਦੇ ਹਨ।',
+   'Stability does not mean inactivity: an unshaken source creates, removes wrongdoing and gives. The contextual senses of anbhut prevent a mechanical word substitution from erasing that movement. Sanaat is likewise read from the local glosses, not automatically changed to an unrelated word for eternity.',
+   'ਅਡੋਲਤਾ ਨਿਸ਼ਕਿਰਿਆਤਾ ਨਹੀਂ: ਅਡੋਲ ਮੂਲ ਰਚਦਾ, ਕੁਕਰਮ ਦੂਰ ਕਰਦਾ ਅਤੇ ਦਿੰਦਾ ਹੈ। ਅਨਭੂਤ ਦੇ ਪ੍ਰਸੰਗੀ ਅਰਥ ਮਸ਼ੀਨੀ ਸ਼ਬਦ-ਬਦਲੀ ਨੂੰ ਇਹ ਚਾਲ ਮਿਟਾਉਣ ਤੋਂ ਰੋਕਦੇ ਹਨ। ਸਨਾਤ ਵੀ ਸਥਾਨਕ ਪਦ-ਅਰਥ ਨਾਲ ਪੜ੍ਹਿਆ ਹੈ, ਆਪਣੇ ਆਪ ਸਦੀਵਤਾ ਦਾ ਹੋਰ ਸ਼ਬਦ ਨਹੀਂ ਬਣਾਇਆ।')
+
+ch(123, 'Beyond a private household or plan', 'ਨਿੱਜੀ ਘਰਾਣੇ ਅਤੇ ਵਿਉਂਤ ਤੋਂ ਪਰੇ',
+   'Friendship, opposition, birth and family do not establish the One. Neither ritual identity nor a habit of planning makes the Divine complete.',
+   'ਮਿੱਤਰਤਾ, ਵਿਰੋਧ, ਜਨਮ ਅਤੇ ਪਰਿਵਾਰ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਬਣਾਉਂਦੇ। ਨਾ ਰੀਤੀ ਪਛਾਣ ਅਤੇ ਨਾ ਵਿਉਂਤਾਂ ਦੀ ਆਦਤ ਉਸ ਨੂੰ ਪੂਰਾ ਕਰਦੀ ਹੈ।',
+   'The One has no personal enemy or friend and no birth or caste. The next line separately denies son, brother, friend and mother: the complete household list must remain visible.',
+   'ਪ੍ਰਭੂ ਦਾ ਨਿੱਜੀ ਵੈਰੀ ਜਾਂ ਮਿੱਤਰ ਅਤੇ ਜਨਮ ਜਾਂ ਜਾਤ ਨਹੀਂ। ਅਗਲੀ ਪੰਕਤੀ ਪੁੱਤਰ, ਭਰਾ, ਮਿੱਤਰ ਅਤੇ ਮਾਤਾ ਵੱਖ ਨਕਾਰਦੀ ਹੈ; ਘਰਾਣੇ ਦੀ ਪੂਰੀ ਗਿਣਤੀ ਰੱਖਣੀ ਹੈ।',
+   'Binding action and delusion, religious duty and meditation are not dependencies of the One. Neither possessive affection, a house nor biot baan—a habit of devising plans—defines that nature.',
+   'ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ ਅਤੇ ਭਰਮ, ਧਰਮ ਦਾ ਫ਼ਰਜ਼ ਅਤੇ ਧਿਆਨ ਪ੍ਰਭੂ ਦੀਆਂ ਮੁਥਾਜੀਆਂ ਨਹੀਂ। ਮੋਹ ਵਾਲਾ ਨੇਹ, ਘਰ ਜਾਂ ਬਿਓਤ ਬਾਨ ਅਰਥਾਤ ਵਿਉਂਤਾਂ ਬਣਾਉਣ ਦੀ ਆਦਤ ਵੀ ਉਸ ਦਾ ਸਰੂਪ ਨਹੀਂ ਬੰਨ੍ਹਦੀ।',
+   'The denials concern the source rather than prescribing a human life without care or duty. Calling the One free from meditation means it does not need another object to complete itself. Likewise, freedom from planning is not an assertion that creation lacks wisdom.',
+   'ਨਕਾਰ ਮੂਲ ਬਾਰੇ ਹਨ, ਮਨੁੱਖ ਲਈ ਸੰਭਾਲ ਜਾਂ ਫ਼ਰਜ਼ ਤੋਂ ਖਾਲੀ ਜੀਵਨ ਦੀ ਆਗਿਆ ਨਹੀਂ। ਪ੍ਰਭੂ ਨੂੰ ਧਿਆਨ ਦੀ ਮੁਥਾਜੀ ਤੋਂ ਪਰੇ ਕਹਿਣ ਦਾ ਭਾਵ ਹੈ ਕਿ ਉਸ ਨੂੰ ਪੂਰਾ ਹੋਣ ਲਈ ਹੋਰ ਵਿਸ਼ਾ ਨਹੀਂ ਚਾਹੀਦਾ। ਵਿਉਂਤ ਦੀ ਆਦਤ ਤੋਂ ਪਰੇ ਹੋਣ ਨਾਲ ਰਚਨਾ ਨੂੰ ਬੇਸੂਝ ਨਹੀਂ ਕਿਹਾ।')
+
+ch(124, 'No inherited or pictured boundary', 'ਵੰਸ਼ ਜਾਂ ਚਿੱਤਰ ਦੀ ਹੱਦ ਨਹੀਂ',
+   'The One is beyond caste, personal alliances, possessive homes and identifying pictures. Birth, disguise and emotional partiality cannot confine that presence.',
+   'ਪ੍ਰਭੂ ਜਾਤ, ਨਿੱਜੀ ਸਾਥ, ਮੋਹ ਦੇ ਘਰ ਅਤੇ ਪਛਾਣ ਬੰਨ੍ਹਦੇ ਚਿੱਤਰ ਤੋਂ ਪਰੇ ਹੈ। ਜਨਮ, ਭੇਖ ਅਤੇ ਮਨ ਦਾ ਪੱਖਪਾਤ ਉਸ ਹਾਜ਼ਰੀ ਨੂੰ ਨਹੀਂ ਘੇਰਦੇ।',
+   'Caste and clan, an enemy and a favoured friend do not define the One. Neither attachment and a dwelling nor a mark and a picture can serve as its enclosing identity.',
+   'ਜਾਤ ਅਤੇ ਪਾਤ, ਵੈਰੀ ਅਤੇ ਚਹੇਤਾ ਮਿੱਤਰ ਪ੍ਰਭੂ ਦੀ ਪਰਿਭਾਸ਼ਾ ਨਹੀਂ। ਨੇਹ ਅਤੇ ਘਰ, ਚਿੰਨ੍ਹ ਅਤੇ ਚਿੱਤਰ ਵੀ ਉਸ ਦੀ ਘੇਰਨ ਵਾਲੀ ਪਛਾਣ ਨਹੀਂ ਬਣਦੇ।',
+   'Colour and form are denied, followed by raag and rekh, locally read as attachment and envy. The final line again denies birth and caste, then delusion and religious costume.',
+   'ਰੰਗ ਅਤੇ ਰੂਪ ਨਕਾਰ ਕੇ ਰਾਗ ਅਤੇ ਰੇਖ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਸਥਾਨਕ ਟੀਕੇ ਲਗਾਵ ਅਤੇ ਈਰਖਾ ਲੈਂਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਫਿਰ ਜਨਮ ਅਤੇ ਜਾਤ, ਫਿਰ ਭਰਮ ਅਤੇ ਭੇਖ ਨਕਾਰਦੀ ਹੈ।',
+   'The repeated caste/birth terms show how strongly inherited boundaries are being refused. The local envy gloss for rekh differs from its common outline sense elsewhere; recording that choice prevents the emotional pair from disappearing into a purely visual description.',
+   'ਜਾਤ ਅਤੇ ਜਨਮ ਦਾ ਦੁਹਰਾਉ ਦੱਸਦਾ ਹੈ ਕਿ ਵਿਰਾਸਤੀ ਹੱਦਾਂ ਕਿੰਨੀ ਸਪਸ਼ਟ ਤਰ੍ਹਾਂ ਨਕਾਰੀਆਂ ਹਨ। ਰੇਖ ਦਾ ਸਥਾਨਕ ਈਰਖਾ ਅਰਥ ਹੋਰ ਥਾਵਾਂ ਦੇ ਰੇਖਾ ਵਾਲੇ ਅਰਥ ਤੋਂ ਵੱਖ ਹੈ; ਇਹ ਚੋਣ ਦੱਸਣ ਨਾਲ ਮਨ ਦੇ ਜੋੜ ਨੂੰ ਕੇਵਲ ਦਿੱਖ ਦਾ ਵਰਣਨ ਬਣਨ ਤੋਂ ਰੋਕਿਆ ਹੈ।')
+
+ch(125, 'No exclusive name or class', 'ਨਿੱਜੀ ਨਾਮ ਜਾਂ ਵਰਗ ਦੀ ਬੰਦਸ਼ ਨਹੀਂ',
+   'The One is not bound by action, delusion, lineage, a private home or a fixed social category. Illness and grief cannot define the source of all.',
+   'ਪ੍ਰਭੂ ਕਰਮ, ਭਰਮ, ਵੰਸ਼, ਨਿੱਜੀ ਘਰ ਜਾਂ ਨਿਸ਼ਚਿਤ ਸਮਾਜਕ ਵਰਗ ਵਿੱਚ ਨਹੀਂ ਬੱਝਦਾ। ਰੋਗ ਅਤੇ ਸੋਗ ਸਭ ਦੇ ਮੂਲ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਦੇ।',
+   'The first line denies binding action, delusion, caste and clan. The second removes possessive affection, a home, father and mother as dependencies of Divine being.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਬੰਨ੍ਹਣ ਵਾਲਾ ਕਰਮ, ਭਰਮ, ਜਾਤ ਅਤੇ ਪਾਤ ਨਕਾਰਦੀ ਹੈ। ਦੂਜੀ ਨੇਹ, ਘਰ, ਪਿਤਾ ਅਤੇ ਮਾਤਾ ਨੂੰ ਰੱਬੀ ਹੋਂਦ ਦੀਆਂ ਮੁਥਾਜੀਆਂ ਹੋਣ ਤੋਂ ਹਟਾਉਂਦੀ ਹੈ।',
+   'No exclusive name or fixed abode, class or affliction encloses the One. The final line denies illness and sorrow, enemy and saadh; both local commentaries take saadh here as a friend or good companion.',
+   'ਕੋਈ ਇਕੱਲਾ ਨਾਮ ਜਾਂ ਨਿਸ਼ਚਿਤ ਥਾਂ, ਵਰਗ ਜਾਂ ਬਿਆਧੀ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਘੇਰਦੇ। ਅੰਤ ਰੋਗ ਅਤੇ ਸੋਗ, ਵੈਰੀ ਅਤੇ ਸਾਧ ਨਕਾਰਦਾ ਹੈ; ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਇੱਥੇ ਸਾਧ ਨੂੰ ਸੱਜਣ ਜਾਂ ਮਿੱਤਰ ਲੈਂਦੇ ਹਨ।',
+   'The absence of an enclosing name does not cancel the later teaching about remembrance of the One Name. One phrase refuses ownership by a label; the other concerns a devoted relationship. Similarly, friendlessness here denies favouritism rather than the universal affection affirmed earlier.',
+   'ਘੇਰਨ ਵਾਲਾ ਨਾਮ ਨਾ ਹੋਣਾ ਅੱਗੇ ਇੱਕ ਨਾਮ ਦੀ ਯਾਦ ਦੀ ਸਿੱਖਿਆ ਰੱਦ ਨਹੀਂ ਕਰਦਾ। ਇੱਕ ਵਾਕ ਲੇਬਲ ਦੇ ਕਬਜ਼ੇ ਨੂੰ ਨਕਾਰਦਾ ਹੈ; ਦੂਜਾ ਭਗਤੀ ਦੇ ਸੰਬੰਧ ਬਾਰੇ ਹੈ। ਇੱਥੇ ਨਿੱਜੀ ਮਿੱਤਰ ਨਾ ਹੋਣਾ ਵੀ ਪੱਖਪਾਤ ਨਕਾਰਦਾ ਹੈ, ਪਹਿਲਾਂ ਮੰਨਿਆ ਸਭ ਨਾਲ ਸਨੇਹ ਨਹੀਂ।')
+
+ch(126, 'Beyond fear and bodily technique', 'ਡਰ ਅਤੇ ਦੇਹ ਦੀ ਜੁਗਤ ਤੋਂ ਪਰੇ',
+   'Fear does not dwell in the One, whose nature has no bodily beginning or ending. Neither illness, Yoga technique, expectation nor earthly enjoyment makes the Divine whole.',
+   'ਪ੍ਰਭੂ ਵਿੱਚ ਡਰ ਨਹੀਂ ਵੱਸਦਾ ਅਤੇ ਉਸ ਦੇ ਸਰੂਪ ਦਾ ਸਰੀਰਕ ਆਦਿ ਜਾਂ ਅੰਤ ਨਹੀਂ। ਰੋਗ, ਜੋਗ-ਜੁਗਤ, ਆਸ ਜਾਂ ਧਰਤੀ ਦਾ ਭੋਗ ਉਸ ਨੂੰ ਪੂਰਾ ਨਹੀਂ ਕਰਦੇ।',
+   'There is no dwelling in fear and no destruction of a Divine body. No beginning or ending, or stock of bodily forms, can measure the One; roop raas is explained through a form or image in the local commentary.',
+   'ਡਰ ਦਾ ਵਾਸ ਅਤੇ ਦੇਹ ਦਾ ਨਾਸ ਉਸ ਲਈ ਨਹੀਂ। ਆਦਿ, ਅੰਤ ਜਾਂ ਸਰੀਰਕ ਰੂਪਾਂ ਦੀ ਪੂੰਜੀ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਮਾਪਦੀ; ਸਥਾਨਕ ਟੀਕਾ ਰੂਪ ਰਾਸ ਨੂੰ ਰੂਪ ਜਾਂ ਮੂਰਤੀ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ।',
+   'Illness and sorrow, Yoga and its techniques are not needs of the One. Fear and expectation are likewise absent, as is dependence on the enjoyment of earthly things.',
+   'ਰੋਗ ਅਤੇ ਸੋਗ, ਜੋਗ ਅਤੇ ਉਸ ਦੀਆਂ ਜੁਗਤਾਂ ਪ੍ਰਭੂ ਦੀਆਂ ਲੋੜਾਂ ਨਹੀਂ। ਇਸੇ ਤਰ੍ਹਾਂ ਡਰ ਅਤੇ ਆਸ ਨਹੀਂ ਅਤੇ ਧਰਤੀ ਦੇ ਪਦਾਰਥ ਭੋਗਣ ਦੀ ਮੁਥਾਜੀ ਨਹੀਂ।',
+   'The stanza groups vulnerability with the techniques people use to overcome it. The source is not a being that first becomes afraid or ill and then must acquire a method for completion. This distinction prepares the next inventory of strenuous human seeking.',
+   'ਛੰਦ ਕਮਜ਼ੋਰੀ ਦੇ ਨਾਲ ਉਸ ਨੂੰ ਜਿੱਤਣ ਲਈ ਵਰਤੀਆਂ ਮਨੁੱਖੀ ਜੁਗਤਾਂ ਰੱਖਦਾ ਹੈ। ਮੂਲ ਅਜਿਹਾ ਜੀਵ ਨਹੀਂ ਜੋ ਪਹਿਲਾਂ ਡਰੇ ਜਾਂ ਬਿਮਾਰ ਹੋਵੇ ਅਤੇ ਫਿਰ ਪੂਰਤਾ ਲਈ ਤਰੀਕਾ ਲੱਭੇ। ਇਹ ਭੇਦ ਅਗਲੀ ਕਠਿਨ ਮਨੁੱਖੀ ਖੋਜ ਦੀ ਗਿਣਤੀ ਤਿਆਰ ਕਰਦਾ ਹੈ।')
+
+ch(127, 'Time cannot bite the One', 'ਕਾਲ ਇੱਕ ਨੂੰ ਡੰਗ ਨਹੀਂ ਸਕਦਾ',
+   'The serpent of Time cannot destroy the One. Vedas and Katebs acknowledge that this unbroken, imperishable nature exceeds their final description.',
+   'ਕਾਲ ਦਾ ਸੱਪ ਪ੍ਰਭੂ ਨੂੰ ਨਾਸ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਵੇਦ ਅਤੇ ਕਤੇਬ ਮੰਨਦੇ ਹਨ ਕਿ ਇਹ ਅਖੰਡ ਅਖੈ ਸਰੂਪ ਉਨ੍ਹਾਂ ਦੇ ਅੰਤਮ ਵਰਣਨ ਤੋਂ ਪਰੇ ਹੈ।',
+   'Kaal is pictured as a snake unable to bite the Divine’s limb. The next line emphasizes an imperishable, inexhaustible and unbroken nature. The limb is part of the image, not a new claim that the formless One has vulnerable flesh.',
+   'ਕਾਲ ਸੱਪ ਵਾਂਗ ਚਿਤਰਿਆ ਹੈ ਜੋ ਪ੍ਰਭੂ ਦੇ ਅੰਗ ਨੂੰ ਡੰਗ ਨਹੀਂ ਸਕਦਾ। ਅਗਲੀ ਪੰਕਤੀ ਅਖੈ, ਅਮੁੱਕ ਅਤੇ ਅਭੰਗ ਸਰੂਪ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦੀ ਹੈ। ਅੰਗ ਬਿੰਬ ਦਾ ਹਿੱਸਾ ਹੈ, ਨਿਰਾਕਾਰ ਲਈ ਕਮਜ਼ੋਰ ਮਾਸ ਦਾ ਨਵਾਂ ਦਾਅਵਾ ਨਹੀਂ।',
+   'The Vedas repeatedly say neti, refusing a final limit. The Katebs likewise describe the form as alakh, beyond ordinary apprehension. Distinct scriptural witnesses converge on the limits of exhaustive description.',
+   'ਵੇਦ ਮੁੜ ਨੇਤ ਨੇਤ ਕਹਿ ਕੇ ਅੰਤਮ ਹੱਦ ਨਹੀਂ ਲਾਉਂਦੇ। ਕਤੇਬ ਵੀ ਸਰੂਪ ਨੂੰ ਅਲਖ, ਆਮ ਪਕੜ ਤੋਂ ਪਰੇ ਕਹਿੰਦੇ ਹਨ। ਵੱਖ ਗ੍ਰੰਥਕ ਗਵਾਹੀਆਂ ਪੂਰਾ ਘੇਰਨ ਵਾਲੇ ਵਰਣਨ ਦੀ ਹੱਦ ਉੱਤੇ ਮਿਲਦੀਆਂ ਹਨ।',
+   'Immortality and indescribability are connected: a reality beyond the creature’s ending also exceeds a creature’s complete inventory. Neti is not a denial that praise can speak truly. The stanza itself speaks, while refusing to mistake its words for a boundary around the One.',
+   'ਅਮਰਤਾ ਅਤੇ ਅਕਥਤਾ ਜੁੜੀਆਂ ਹਨ: ਜੀਵ ਦੇ ਅੰਤ ਤੋਂ ਪਰੇ ਹਕੀਕਤ ਉਸ ਦੀ ਪੂਰੀ ਗਿਣਤੀ ਤੋਂ ਵੀ ਵੱਡੀ ਹੈ। ਨੇਤ ਉਸਤਤ ਦੇ ਸੱਚ ਬੋਲ ਸਕਣ ਨੂੰ ਨਹੀਂ ਨਕਾਰਦਾ। ਛੰਦ ਆਪ ਬੋਲਦਾ ਹੈ, ਪਰ ਆਪਣੇ ਸ਼ਬਦਾਂ ਨੂੰ ਪ੍ਰਭੂ ਦੇ ਦੁਆਲੇ ਹੱਦ ਨਹੀਂ ਬਣਾਉਂਦਾ।')
+
+ch(128, 'Long seeking and the unmeasured One', 'ਲੰਮੀ ਖੋਜ ਅਤੇ ਅਮਿਤ ਪ੍ਰਭੂ',
+   'The unseen One remains steady, radiant and beyond measure. Countless sages seek that presence through difficult Yoga across immense spans of time.',
+   'ਅਲਖ ਪ੍ਰਭੂ ਅਡੋਲ, ਤੇਜਵਾਨ ਅਤੇ ਮਾਪ ਤੋਂ ਪਰੇ ਹੈ। ਅਣਗਿਣਤ ਮੁਨੀ ਲੰਮੇ ਸਮਿਆਂ ਤੱਕ ਕਠਿਨ ਜੋਗ ਰਾਹੀਂ ਉਸ ਦੀ ਖੋਜ ਕਰਦੇ ਹਨ।',
+   'The form is unseen and the seat unshaken. Its radiance cannot be measured, exhausted or weighed. These paired qualities describe the seeker’s inability to reduce the source to an attainable quantity.',
+   'ਸਰੂਪ ਅਲਖ ਅਤੇ ਆਸਨ ਅਡੋਲ ਹੈ। ਉਸ ਦਾ ਤੇਜ ਨਾ ਮਾਪਿਆ, ਨਾ ਮੁਕਾਇਆ ਅਤੇ ਨਾ ਤੋਲਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਜੋੜ ਸਾਧਕ ਵੱਲੋਂ ਮੂਲ ਨੂੰ ਮਿਲ ਸਕਣ ਵਾਲੀ ਮਾਤਰਾ ਜਿੰਨਾ ਛੋਟਾ ਨਾ ਕਰ ਸਕਣ ਨੂੰ ਦੱਸਦੇ ਹਨ।',
+   'Innumerable sages apply themselves to contemplation of that One, practising arduous Yoga for many kalps. Kalp names a vast traditional cosmic span; the line magnifies duration rather than supplying a modern calendar calculation.',
+   'ਅਣਗਿਣਤ ਮੁਨੀ ਉਸ ਦੇ ਧਿਆਨ ਲਈ ਜੁਟਦੇ ਅਤੇ ਕਈ ਕਲਪਾਂ ਤੱਕ ਔਖਾ ਜੋਗ ਸਾਧਦੇ ਹਨ। ਕਲਪ ਵੱਡੇ ਪਰੰਪਰਾਗਤ ਬ੍ਰਹਿਮੰਡੀ ਸਮੇਂ ਦਾ ਨਾਂ ਹੈ; ਪੰਕਤੀ ਅਵਧੀ ਵਧਾ ਕੇ ਦੱਸਦੀ ਹੈ, ਆਧੁਨਿਕ ਤਾਰੀਖ਼-ਹਿਸਾਬ ਨਹੀਂ ਦਿੰਦੀ।',
+   'The contrast is between immeasurable radiance and measurable effort, however enlarged. The stanza recognizes persistent seeking without yet declaring its completion. The following chhands ask whether bodily endurance and accumulated learning can by themselves reach what has no final measure.',
+   'ਭੇਦ ਅਮਿਤ ਤੇਜ ਅਤੇ ਮਾਪੀ ਜਾ ਸਕਦੀ ਮਿਹਨਤ ਵਿਚਕਾਰ ਹੈ, ਭਾਵੇਂ ਮਿਹਨਤ ਕਿੰਨੀ ਵੱਡੀ ਹੋਵੇ। ਛੰਦ ਲਗਾਤਾਰ ਖੋਜ ਪਛਾਣਦਾ ਹੈ ਪਰ ਅਜੇ ਪੂਰੀ ਪ੍ਰਾਪਤੀ ਨਹੀਂ ਕਹਿੰਦਾ। ਅਗਲੇ ਛੰਦ ਪੁੱਛਦੇ ਹਨ ਕਿ ਦੇਹ ਦਾ ਸਹਿਣ ਅਤੇ ਇਕੱਠੀ ਵਿਦਿਆ ਇਕੱਲੇ ਅਮਾਪ ਨੂੰ ਪਾ ਸਕਦੇ ਹਨ ਜਾਂ ਨਹੀਂ।')
+
+ch(129, 'Endurance does not supply an endpoint', 'ਸਹਿਣ ਨਾਲ ਅੰਤ ਨਹੀਂ ਮਿਲਦਾ',
+   'Ascetics endure cold, heat and rain, remain in one posture and pursue many forms of learning. Even immense effort does not reach the Divine’s final boundary.',
+   'ਤਪੱਸਵੀ ਠੰਢ, ਧੁੱਪ ਅਤੇ ਵਰਖਾ ਸਹਿੰਦੇ, ਇੱਕ ਆਸਨ ਵਿੱਚ ਰਹਿੰਦੇ ਅਤੇ ਅਨੇਕ ਵਿਦਿਆਵਾਂ ਵਿਚਾਰਦੇ ਹਨ। ਵੱਡੀ ਮਿਹਨਤ ਵੀ ਪ੍ਰਭੂ ਦੀ ਅੰਤਮ ਹੱਦ ਨਹੀਂ ਪਾਉਂਦੀ।',
+   'The body bears cold, scorching heat and rain. Many kalps are pictured as passing in a single seated posture: duration and discomfort are deliberately intensified.',
+   'ਤਨ ਠੰਢ, ਤਿੱਖੀ ਧੁੱਪ ਅਤੇ ਮੀਂਹ ਸਹਿੰਦਾ ਹੈ। ਇੱਕ ਆਸਨ ਵਿੱਚ ਕਈ ਕਲਪ ਬੀਤਣ ਦਾ ਬਿੰਬ ਹੈ: ਸਮਾਂ ਅਤੇ ਕਸ਼ਟ ਜਾਣ-ਬੁੱਝ ਕੇ ਵਧਾਏ ਹਨ।',
+   'There are many attempts, yogic disciplines and reflections on knowledge. Yet after practising them, the seekers still do not reach the farthest boundary of the One; tadapi preserves that contrast despite the effort.',
+   'ਅਨੇਕ ਯਤਨ, ਜੋਗ ਦੀਆਂ ਸਾਧਨਾਵਾਂ ਅਤੇ ਵਿਦਿਆ ਦੇ ਵਿਚਾਰ ਹਨ। ਫਿਰ ਵੀ ਇਹ ਸਾਧ ਕੇ ਖੋਜੀ ਪ੍ਰਭੂ ਦਾ ਪਾਰ ਨਹੀਂ ਪਾਉਂਦੇ; ਤਦਪਿ ਮਿਹਨਤ ਦੇ ਬਾਵਜੂਦ ਵਾਲਾ ਭੇਦ ਰੱਖਦਾ ਹੈ।',
+   'This is a limit on what endurance can establish, not a contest to prescribe still more pain. The concluding failure concerns reaching the Divine’s end. It need not be expanded into the claim that disciplined attention or careful thought can never have value.',
+   'ਇਹ ਸਹਿਣ ਦੀ ਸਾਬਤ ਕਰਨ-ਸ਼ਕਤੀ ਦੀ ਹੱਦ ਹੈ, ਹੋਰ ਵੱਧ ਦੁੱਖ ਲਾਉਣ ਦੀ ਹੋੜ ਨਹੀਂ। ਅੰਤਲੀ ਅਸਫਲਤਾ ਪ੍ਰਭੂ ਦਾ ਅੰਤ ਪਾਉਣ ਬਾਰੇ ਹੈ। ਇਸ ਨੂੰ ਅਜਿਹਾ ਨਹੀਂ ਵਧਾਉਣਾ ਕਿ ਸੰਜਮੀ ਧਿਆਨ ਜਾਂ ਸਾਵਧਾਨ ਵਿਚਾਰ ਦੀ ਕਦੇ ਕਦਰ ਹੀ ਨਹੀਂ।')
+
+ch(130, 'Postures and books in the same inventory', 'ਆਸਣ ਅਤੇ ਗ੍ਰੰਥ ਇੱਕ ਗਿਣਤੀ ਵਿੱਚ',
+   'Raised arms, fiery austerity and the recitation of many kinds of texts are surveyed together. The breadth of effort remains under the preceding question about reaching the One.',
+   'ਉੱਚੀਆਂ ਬਾਹਾਂ, ਅੱਗ ਨਾਲ ਜੁੜਿਆ ਤਪ ਅਤੇ ਅਨੇਕ ਗ੍ਰੰਥਾਂ ਦਾ ਉਚਾਰਨ ਇਕੱਠੇ ਵੇਖੇ ਜਾਂਦੇ ਹਨ। ਮਿਹਨਤ ਦੀ ਵਿਸ਼ਾਲਤਾ ਇੱਕ ਨੂੰ ਪਾਉਣ ਦੇ ਪਿਛਲੇ ਸਵਾਲ ਹੇਠ ਰਹਿੰਦੀ ਹੈ।',
+   'Some wander from country to country with arms raised. Others hang inverted amid fire, following the contextual reading shared by the commentaries. The two uses of uradh are explained with their different surrounding images.',
+   'ਕਈ ਬਾਹਾਂ ਉੱਚੀਆਂ ਕਰਕੇ ਦੇਸਾਂ ਵਿੱਚ ਫਿਰਦੇ ਹਨ। ਕਈ ਅੱਗ ਵਿੱਚ ਮੂੰਧੇ ਲਟਕਦੇ ਹਨ, ਦੋਵੇਂ ਟੀਕਿਆਂ ਦੀ ਪ੍ਰਸੰਗੀ ਪੜ੍ਹਤ ਅਨੁਸਾਰ। ਉਰਧ ਦੇ ਦੋ ਵਰਤਾਰੇ ਉਨ੍ਹਾਂ ਦੇ ਵੱਖ ਆਲੇ ਦੁਆਲੇ ਦੇ ਬਿੰਬਾਂ ਨਾਲ ਸਮਝਾਏ ਹਨ।',
+   'Some recite Smritis, Shastras and Vedas; others expound Koka poetry and the Katebs. The list preserves both normative sacred texts and literary or desire-related learning rather than reducing everything to generic reading.',
+   'ਕਈ ਸਿਮ੍ਰਿਤੀਆਂ, ਸ਼ਾਸਤਰ ਅਤੇ ਵੇਦ ਉਚਾਰਦੇ ਹਨ; ਹੋਰ ਕੋਕ ਕਾਵਿ ਅਤੇ ਕਤੇਬ ਵਖਾਣਦੇ ਹਨ। ਗਿਣਤੀ ਧਾਰਮਿਕ ਨੇਮਾਂ ਦੇ ਗ੍ਰੰਥ ਅਤੇ ਸਾਹਿਤਕ ਜਾਂ ਕਾਮ-ਵਿਸ਼ੇ ਦੀ ਵਿਦਿਆ ਦੋਵੇਂ ਰੱਖਦੀ ਹੈ, ਸਭ ਨੂੰ ਆਮ ਪੜ੍ਹਾਈ ਨਹੀਂ ਬਣਾ ਦਿੰਦੀ।',
+   'Bodily extremes and verbal accomplishment share one catalogue because neither can be treated as ownership of the Divine. The stanza names practices rather than teaching their performance. Its literary range also matters: the critique reaches religious prestige and worldly erudition alike.',
+   'ਸਰੀਰਕ ਅਤੀਆਂ ਅਤੇ ਬੋਲੀ ਦੀ ਨਿਪੁੰਨਤਾ ਇੱਕ ਗਿਣਤੀ ਵਿੱਚ ਹਨ ਕਿਉਂਕਿ ਕਿਸੇ ਨੂੰ ਵੀ ਪ੍ਰਭੂ ਉੱਤੇ ਕਬਜ਼ਾ ਨਹੀਂ ਮੰਨ ਸਕਦੇ। ਛੰਦ ਕਿਰਿਆਵਾਂ ਦੇ ਨਾਂ ਦਿੰਦਾ ਹੈ, ਕਰਨ ਦੀ ਵਿਧੀ ਨਹੀਂ ਸਿਖਾਉਂਦਾ। ਸਾਹਿਤਕ ਵਿਸ਼ਾਲਤਾ ਵੀ ਮਹੱਤਵ ਰੱਖਦੀ ਹੈ: ਪਰਖ ਧਾਰਮਿਕ ਮਾਣ ਅਤੇ ਸੰਸਾਰੀ ਪੰਡਿਤਾਈ ਦੋਹਾਂ ਤੱਕ ਹੈ।')
+ch(131, 'Food restriction cannot compel vision', 'ਆਹਾਰ ਦੀ ਰੋਕ ਦਰਸ਼ਨ ਮਜਬੂਰ ਨਹੀਂ ਕਰਦੀ',
+   'Fire offerings and extreme diets do not by themselves make the Divine appear. The stanza names the practices precisely, then denies their automatic power to produce realization.',
+   'ਅਗਨਿ-ਹੋਮ ਅਤੇ ਕਠਿਨ ਆਹਾਰ-ਨਿਯਮ ਆਪਣੇ ਆਪ ਪ੍ਰਭੂ ਨੂੰ ਪ੍ਰਤੱਖ ਨਹੀਂ ਕਰਦੇ। ਛੰਦ ਕਿਰਿਆਵਾਂ ਦੇ ਖ਼ਾਸ ਨਾਂ ਲੈ ਕੇ ਪ੍ਰਾਪਤੀ ਮਜਬੂਰ ਕਰਨ ਦੀ ਉਨ੍ਹਾਂ ਦੀ ਆਪਣੀ ਸ਼ਕਤੀ ਨਕਾਰਦਾ ਹੈ।',
+   'Some perform fire offerings; others live on air in the traditional ascetic idiom. Countless people are described as eating earth or clay. Mrit here follows mrittika, earth, rather than meaning corpses.',
+   'ਕਈ ਅਗਨਿ-ਹੋਮ ਕਰਦੇ ਹਨ; ਹੋਰ ਤਪ ਦੀ ਪਰੰਪਰਾਗਤ ਬੋਲੀ ਵਿੱਚ ਪਉਣ-ਆਹਾਰੀ ਹਨ। ਅਣਗਿਣਤ ਮਿੱਟੀ ਖਾਣ ਵਾਲੇ ਦੱਸੇ ਹਨ। ਮ੍ਰਿਤ ਇੱਥੇ ਮ੍ਰਿੱਤਿਕਾ ਅਰਥਾਤ ਧਰਤੀ ਹੈ, ਮੁਰਦੇ ਨਹੀਂ।',
+   'Others subsist on greens, milk and leaves; Sardara Singh explicitly identifies pai as milk. Yet the Divine still does not become manifest merely through these diets. Each food term is retained, including milk absent from Harbans Singh’s compressed running explanation.',
+   'ਹੋਰ ਸਾਗ, ਦੁੱਧ ਅਤੇ ਪੱਤਰ ਖਾਂਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਪੈ ਨੂੰ ਸਪਸ਼ਟ ਦੁੱਧ ਲੈਂਦੇ ਹਨ। ਫਿਰ ਵੀ ਇਨ੍ਹਾਂ ਆਹਾਰਾਂ ਨਾਲ ਹੀ ਪ੍ਰਭੂ ਪ੍ਰਤੱਖ ਨਹੀਂ ਹੁੰਦਾ। ਹਰ ਖਾਣ-ਪਦ ਰੱਖਿਆ ਹੈ, ਦੁੱਧ ਵੀ ਜੋ ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਸੰਖੇਪ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਗਿਆ।',
+   'The contrast is between managing intake and receiving Divine disclosure. A restricted menu is observable; inward realization is not proved by that menu. The historical practices are explained to preserve the argument, not recommended as nutrition or methods for forcing a spiritual experience.',
+   'ਭੇਦ ਆਹਾਰ ਨੂੰ ਵੱਸ ਕਰਨ ਅਤੇ ਪ੍ਰਭੂ ਦੇ ਪ੍ਰਗਟ ਹੋਣ ਵਿਚਕਾਰ ਹੈ। ਸੀਮਤ ਖੁਰਾਕ ਦਿੱਸਦੀ ਹੈ; ਅੰਦਰਲੀ ਪ੍ਰਾਪਤੀ ਉਸ ਖੁਰਾਕ ਨਾਲ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦੀ। ਪੁਰਾਣੀਆਂ ਕਿਰਿਆਵਾਂ ਦਲੀਲ ਰੱਖਣ ਲਈ ਸਮਝਾਈਆਂ ਹਨ, ਪੋਸ਼ਣ ਜਾਂ ਆਤਮਕ ਅਨੁਭਵ ਮਜਬੂਰ ਕਰਨ ਦੇ ਤਰੀਕੇ ਵਜੋਂ ਨਹੀਂ ਸੁਝਾਈਆਂ।')
+
+ch(132, 'Music, authority and ritual', 'ਗਾਇਨ, ਪ੍ਰਮਾਣ ਅਤੇ ਰੀਤ',
+   'Celestial-style singing, faith in sacred learning, sacrifices, fire offerings and pilgrimage form another part of the survey. The sequence asks what grounds their spiritual meaning.',
+   'ਗੰਧਰਬਾਂ ਦੀ ਰੀਤ ਦਾ ਗਾਇਨ, ਧਾਰਮਿਕ ਵਿਦਿਆ ਉੱਤੇ ਨਿਸ਼ਚਾ, ਯੱਗ, ਹੋਮ ਅਤੇ ਤੀਰਥ ਗਿਣਤੀ ਦਾ ਹੋਰ ਹਿੱਸਾ ਹਨ। ਲੜੀ ਪੁੱਛਦੀ ਹੈ ਕਿ ਉਨ੍ਹਾਂ ਦਾ ਆਤਮਕ ਅਰਥ ਕਿਸ ਆਧਾਰ ਉੱਤੇ ਹੈ।',
+   'Some sing according to the manner of gandharvas, traditional celestial musicians. Others place their confidence in Vedic and Shastric learning; the line names trust in this knowledge, not reading alone.',
+   'ਕਈ ਪਰੰਪਰਾਗਤ ਦੈਵੀ ਗਾਇਕ ਗੰਧਰਬਾਂ ਦੀ ਰੀਤ ਨਾਲ ਗਾਉਂਦੇ ਹਨ। ਹੋਰ ਵੇਦ ਅਤੇ ਸ਼ਾਸਤਰ ਦੀ ਵਿਦਿਆ ਉੱਤੇ ਪ੍ਰਤੀਤ ਰੱਖਦੇ ਹਨ; ਪੰਕਤੀ ਕੇਵਲ ਪੜ੍ਹਨਾ ਨਹੀਂ, ਉਸ ਗਿਆਨ ਉੱਤੇ ਨਿਸ਼ਚਾ ਵੀ ਦੱਸਦੀ ਹੈ।',
+   'Elsewhere people perform yajna and other actions according to Vedic rules. Fire offerings and observances connected with pilgrimage follow, each treated as a distinct form of religious activity.',
+   'ਕਿਤੇ ਵੇਦ ਦੀ ਰੀਤ ਅਨੁਸਾਰ ਯੱਗ ਅਤੇ ਹੋਰ ਕਰਮ ਹੁੰਦੇ ਹਨ। ਫਿਰ ਅਗਨਿ-ਹੋਮ ਅਤੇ ਤੀਰਥ ਨਾਲ ਜੁੜੇ ਧਰਮ ਹਨ; ਹਰ ਇੱਕ ਧਾਰਮਿਕ ਕੰਮ ਦਾ ਵੱਖ ਰੂਪ ਹੈ।',
+   'The stanza expands the inventory from the previous diets to art, intellectual trust and public worship. It supplies no independent verdict that a particular musical style or journey saves. The later Name-centred conclusion governs the question of what makes such acts fruitful.',
+   'ਛੰਦ ਪਹਿਲੇ ਆਹਾਰਾਂ ਤੋਂ ਗਿਣਤੀ ਕਲਾ, ਬੌਧਿਕ ਨਿਸ਼ਚੇ ਅਤੇ ਸਾਂਝੀ ਪੂਜਾ ਤੱਕ ਵਧਾਉਂਦਾ ਹੈ। ਇਹ ਅਲੱਗ ਫ਼ੈਸਲਾ ਨਹੀਂ ਦਿੰਦਾ ਕਿ ਕੋਈ ਖ਼ਾਸ ਗਾਇਕੀ ਜਾਂ ਯਾਤਰਾ ਤਾਰਦੀ ਹੈ। ਅੱਗੇ ਨਾਮ-ਕੇਂਦਰ ਨਤੀਜਾ ਦੱਸਦਾ ਹੈ ਕਿ ਕੰਮਾਂ ਦੇ ਫਲ ਦਾ ਸਵਾਲ ਕਿਵੇਂ ਪੜ੍ਹਨਾ ਹੈ।')
+
+ch(133, 'Many languages do not exhaust the One', 'ਬਹੁਤ ਬੋਲੀਆਂ ਵੀ ਅੰਤ ਨਹੀਂ ਪਾਉਂਦੀਆਂ',
+   'People master languages, study learning from many countries and think in countless ways. Yet none of that reaches even a small final boundary of the Divine.',
+   'ਲੋਕ ਦੇਸ ਦੇਸ ਦੀਆਂ ਬੋਲੀਆਂ ਰਟਦੇ, ਵਿਦਿਆਵਾਂ ਪੜ੍ਹਦੇ ਅਤੇ ਅਨੇਕ ਢੰਗਾਂ ਨਾਲ ਵਿਚਾਰਦੇ ਹਨ। ਫਿਰ ਵੀ ਇਸ ਨਾਲ ਪ੍ਰਭੂ ਦਾ ਰਤਾ ਵੀ ਅੰਤ ਨਹੀਂ ਪਾਇਆ ਜਾਂਦਾ।',
+   'The first line describes repeated practice in the languages of different lands. The next adds study of their bodies of learning: speaking skill and education are both present.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਵੱਖ ਦੇਸਾਂ ਦੀਆਂ ਭਾਖਾਵਾਂ ਰਟਣ ਦਾ ਵਰਣਨ ਹੈ। ਅਗਲੀ ਉਨ੍ਹਾਂ ਦੀਆਂ ਵਿਦਿਆਵਾਂ ਪੜ੍ਹਨ ਨੂੰ ਜੋੜਦੀ ਹੈ: ਬੋਲਣ ਦੀ ਨਿਪੁੰਨਤਾ ਅਤੇ ਪੜ੍ਹਾਈ ਦੋਵੇਂ ਹਨ।',
+   'Many kinds of reflection follow. Despite this range, the seekers do not reach the One’s end even slightly; naik emphasizes how little exhaustive knowledge their accumulation yields.',
+   'ਫਿਰ ਭਾਂਤ ਭਾਂਤ ਦੇ ਵਿਚਾਰ ਹਨ। ਇੰਨੀ ਵਿਸ਼ਾਲਤਾ ਦੇ ਬਾਵਜੂਦ ਖੋਜੀ ਪ੍ਰਭੂ ਦਾ ਪਾਰ ਰਤਾ ਵੀ ਨਹੀਂ ਪਾਉਂਦੇ; ਨੈਕ ਪੂਰਾ ਅੰਤ ਪਾਉਣ ਦੇ ਦਾਅਵੇ ਦੀ ਘਾਟ ਉੱਤੇ ਜ਼ੋਰ ਹੈ।',
+   'Chhand 116 welcomed many languages into the panorama; this stanza checks the pride that may arise from mastering them. The two teachings can stand together. Language is a valuable means of expression without becoming a container large enough to hold the limitless source.',
+   'ਛੰਦ 116 ਨੇ ਅਨੇਕ ਬੋਲੀਆਂ ਨੂੰ ਪਸਾਰੇ ਵਿੱਚ ਥਾਂ ਦਿੱਤੀ ਸੀ; ਇੱਥੇ ਉਨ੍ਹਾਂ ਉੱਤੇ ਨਿਪੁੰਨਤਾ ਤੋਂ ਉਠ ਸਕਦਾ ਮਾਣ ਪਰਖਿਆ ਹੈ। ਦੋਵੇਂ ਸਿੱਖਿਆਵਾਂ ਇਕੱਠੀਆਂ ਰਹਿ ਸਕਦੀਆਂ ਹਨ। ਬੋਲੀ ਅਰਥ ਕਹਿਣ ਦਾ ਕੀਮਤੀ ਸਾਧਨ ਹੈ, ਪਰ ਬੇਹੱਦ ਮੂਲ ਨੂੰ ਸਮੇਟਣ ਜਿੰਨਾ ਵੱਡਾ ਭਾਂਡਾ ਨਹੀਂ।')
+
+ch(134, 'Wandering and mastery meet a limit', 'ਭਟਕਣਾ ਅਤੇ ਨਿਪੁੰਨਤਾ ਦੀ ਹੱਦ',
+   'Pilgrimage wandering, fire rites, service of deities and martial learning cannot by themselves reach the One’s end. The movement and accomplishment remain distinct from realization.',
+   'ਤੀਰਥਾਂ ਦੀ ਭਟਕਣਾ, ਹੋਮ, ਦੇਵ-ਕਰਮ ਅਤੇ ਬੀਰ-ਵਿਦਿਆ ਇਕੱਲੇ ਪ੍ਰਭੂ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾ ਸਕਦੇ। ਚੱਲਣਾ ਅਤੇ ਨਿਪੁੰਨ ਹੋਣਾ ਪ੍ਰਾਪਤੀ ਤੋਂ ਵੱਖ ਰਹਿੰਦੇ ਹਨ।',
+   'Some wander from pilgrimage place to pilgrimage place while caught in delusion. Others perform fire offerings or acts directed to deities. The qualifying delusion must not be erased from the first image.',
+   'ਕਈ ਭਰਮ ਵਿੱਚ ਤੀਰਥ ਤੋਂ ਤੀਰਥ ਫਿਰਦੇ ਹਨ। ਹੋਰ ਅਗਨਿ-ਹੋਮ ਜਾਂ ਦੇਵਤਿਆਂ ਨਾਲ ਜੁੜੇ ਕਰਮ ਕਰਦੇ ਹਨ। ਪਹਿਲੇ ਬਿੰਬ ਵਿੱਚ ਭਰਮ ਦੀ ਸ਼ਰਤ ਮਿਟਾਉਣੀ ਨਹੀਂ।',
+   'Some reflect on and cultivate bir bidya, martial knowledge in the local commentaries. Even so, they do not find the Divine’s boundary; prowess and specialized knowledge cannot turn the unbounded into a mastered object.',
+   'ਕਈ ਬੀਰ-ਵਿਦਿਆ ਵਿਚਾਰਦੇ ਅਤੇ ਸਿੱਖਦੇ ਹਨ, ਜਿਸ ਨੂੰ ਸਥਾਨਕ ਟੀਕੇ ਜੁੱਧ ਦੀ ਵਿਦਿਆ ਲੈਂਦੇ ਹਨ। ਫਿਰ ਵੀ ਪ੍ਰਭੂ ਦਾ ਪਾਰ ਨਹੀਂ ਮਿਲਦਾ; ਸੂਰਮਗਤੀ ਅਤੇ ਖ਼ਾਸ ਗਿਆਨ ਬੇਹੱਦ ਨੂੰ ਕਾਬੂ ਕੀਤੀ ਵਸਤੂ ਨਹੀਂ ਬਣਾ ਸਕਦੇ।',
+   'The inclusion of martial learning widens the critique beyond religious ritual. Neither travel, ceremony nor skill supplies a complete claim on the source. The line’s force is therefore compatible with valuing disciplined skill while refusing to treat it as spiritual self-sufficiency.',
+   'ਬੀਰ-ਵਿਦਿਆ ਦੀ ਸ਼ਮੂਲੀਅਤ ਪਰਖ ਨੂੰ ਕੇਵਲ ਧਾਰਮਿਕ ਰੀਤ ਤੋਂ ਵੱਡਾ ਕਰਦੀ ਹੈ। ਯਾਤਰਾ, ਸਮਾਰੋਹ ਜਾਂ ਹੁਨਰ ਕਿਸੇ ਨਾਲ ਵੀ ਮੂਲ ਉੱਤੇ ਪੂਰਾ ਦਾਅਵਾ ਨਹੀਂ ਬਣਦਾ। ਇਸ ਲਈ ਹੁਨਰ ਦੀ ਅਨੁਸ਼ਾਸਿਤ ਕਦਰ ਅਤੇ ਉਸ ਨੂੰ ਆਪਣੇ ਆਪ ਆਤਮਕ ਪੂਰਤਾ ਨਾ ਮੰਨਣਾ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ।')
+
+ch(135, 'Royal gifts and yogic acts', 'ਰਾਜਸੀ ਦਾਨ ਅਤੇ ਜੋਗ-ਕਰਮ',
+   'Governance, yogic duty, scriptural rules, cleansing acts and costly royal offerings enter the survey. Neither ritual expense nor bodily technique resolves the deeper question alone.',
+   'ਰਾਜ-ਰੀਤ, ਜੋਗ-ਧਰਮ, ਗ੍ਰੰਥਕ ਨੇਮ, ਸਰੀਰਕ ਕਿਰਿਆ ਅਤੇ ਮਹਿੰਗੀਆਂ ਰਾਜਸੀ ਭੇਟਾਂ ਗਿਣਤੀ ਵਿੱਚ ਹਨ। ਰੀਤ ਦਾ ਖ਼ਰਚਾ ਜਾਂ ਦੇਹ ਦੀ ਜੁਗਤ ਇਕੱਲੇ ਡੂੰਘਾ ਸਵਾਲ ਹੱਲ ਨਹੀਂ ਕਰਦੇ।',
+   'There are the ways of kingship and the duties of Yoga. Some perform actions set out in Smritis and Shastras, following inherited codes and prescriptions.',
+   'ਕਿਤੇ ਰਾਜ ਕਰਨ ਦੀ ਰੀਤ ਅਤੇ ਕਿਤੇ ਜੋਗ ਦਾ ਧਰਮ ਹੈ। ਕਈ ਸਿਮ੍ਰਿਤੀਆਂ ਅਤੇ ਸ਼ਾਸਤਰਾਂ ਦੇ ਕਹੇ ਕਰਮ ਕਰਦੇ ਹਨ ਅਤੇ ਪਰੰਪਰਾਗਤ ਨੇਮ ਨਿਭਾਉਂਦੇ ਹਨ।',
+   'Nauli and related bodily techniques stand beside hast daan, explicitly the gift of an elephant in both commentaries. The final line names discourse about the ashvamedha sacrifice, a royal horse-sacrifice rite.',
+   'ਨਿਉਲੀ ਅਤੇ ਅਜਿਹੀਆਂ ਦੇਹਕ ਕਿਰਿਆਵਾਂ ਦੇ ਨਾਲ ਹਸਤ ਦਾਨ ਹੈ, ਜਿਸ ਨੂੰ ਦੋਵੇਂ ਟੀਕੇ ਖ਼ਾਸ ਹਾਥੀ ਦਾ ਦਾਨ ਲੈਂਦੇ ਹਨ। ਅੰਤ ਅਸ਼ਵਮੇਧ ਯੱਗ ਦੇ ਬਖਾਨ ਦਾ ਹੈ, ਜੋ ਰਾਜਸੀ ਘੋੜੇ ਦੀ ਕੁਰਬਾਨੀ ਵਾਲੀ ਰੀਤ ਸੀ।',
+   'The elephant must remain visible: translating hast simply as hand would erase the scale and social prestige of the gift. The juxtaposition tests both private discipline and public magnificence. Its historical sacrifice reference explains the poem’s inventory, rather than prescribing a present practice.',
+   'ਹਾਥੀ ਦਾ ਜ਼ਿਕਰ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ: ਹਸਤ ਨੂੰ ਕੇਵਲ ਹੱਥ ਕਰ ਦੇਣ ਨਾਲ ਦਾਨ ਦਾ ਵੱਡਾਪਣ ਅਤੇ ਸਮਾਜਕ ਮਾਣ ਮਿਟੇਗਾ। ਜੋੜ ਨਿੱਜੀ ਸਾਧਨਾ ਅਤੇ ਜਨਤਕ ਸ਼ਾਨ ਦੋਵੇਂ ਪਰਖਦਾ ਹੈ। ਪੁਰਾਣੀ ਕੁਰਬਾਨੀ ਦਾ ਜ਼ਿਕਰ ਕਵਿਤਾ ਦੀ ਗਿਣਤੀ ਸਮਝਾਉਂਦਾ ਹੈ, ਅੱਜ ਦੀ ਰੀਤ ਨਹੀਂ ਸੁਝਾਉਂਦਾ।')
+
+ch(136, 'Reflection and offering', 'ਵਿਚਾਰ ਅਤੇ ਭੇਟ',
+   'Brahm-knowledge, Yoga, inherited conduct, celestial-style song and ritual offerings form another set of practices. The catalogue includes thought, sound, scent and light.',
+   'ਬ੍ਰਹਮ-ਵਿਦਿਆ, ਜੋਗ, ਵਿਰਾਸਤੀ ਆਚਾਰ, ਦੈਵੀ ਗਾਇਨ ਦੀ ਰੀਤ ਅਤੇ ਭੇਟਾਂ ਅਭਿਆਸਾਂ ਦਾ ਹੋਰ ਸਮੂਹ ਹਨ। ਗਿਣਤੀ ਵਿੱਚ ਵਿਚਾਰ, ਸੁਰ, ਸੁਗੰਧ ਅਤੇ ਚਾਨਣ ਹਨ।',
+   'Some reflect on brahm bidya, knowledge concerning ultimate reality. Others practise Yoga and bridh chaar: Harbans Singh reads the latter as elders’ conduct, while Sardara Singh stresses great ethical rules.',
+   'ਕਈ ਬ੍ਰਹਮ-ਵਿਦਿਆ ਅਰਥਾਤ ਪਰਮ ਤੱਤ ਦੇ ਗਿਆਨ ਨੂੰ ਵਿਚਾਰਦੇ ਹਨ। ਹੋਰ ਜੋਗ ਦੀ ਰੀਤ ਅਤੇ ਬ੍ਰਿਧ ਚਾਰ ਨਿਭਾਉਂਦੇ ਹਨ: ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਨੂੰ ਵੱਡਿਆਂ ਦਾ ਆਚਾਰ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਮਹਾਨ ਸਦਾਚਾਰਕ ਨੇਮ ਲੈਂਦੇ ਹਨ।',
+   'Some sing in yaksha and gandharva styles. Others offer incense, lamps and argh, a ceremonial offering. The words identify distinct acts of honour rather than a single vague category of worship.',
+   'ਕਈ ਜਛਾਂ ਅਤੇ ਗੰਧਰਬਾਂ ਦੀ ਰੀਤ ਨਾਲ ਗਾਉਂਦੇ ਹਨ। ਹੋਰ ਧੂਪ, ਦੀਪ ਅਤੇ ਅਰਘ ਦੀ ਧਾਰਮਿਕ ਭੇਟ ਦਿੰਦੇ ਹਨ। ਸ਼ਬਦ ਮਾਣ ਦੇ ਵੱਖ ਕੰਮ ਦੱਸਦੇ ਹਨ, ਕੇਵਲ ਪੂਜਾ ਦਾ ਧੁੰਦਲਾ ਨਾਂ ਨਹੀਂ।',
+   'The stanza recognizes that religious life can involve study, ethical precedent and artistic offering together. The larger argument will test their grounding in the One Name. Listing a practice is therefore different from either dismissing its human value or declaring it sufficient for liberation.',
+   'ਛੰਦ ਪਛਾਣਦਾ ਹੈ ਕਿ ਧਾਰਮਿਕ ਜੀਵਨ ਵਿੱਚ ਪੜ੍ਹਾਈ, ਨੈਤਿਕ ਮਿਸਾਲ ਅਤੇ ਕਲਾਤਮਕ ਭੇਟ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ। ਵੱਡੀ ਦਲੀਲ ਇੱਕ ਨਾਮ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਆਧਾਰ ਪਰਖੇਗੀ। ਇਸ ਲਈ ਕਿਸੇ ਕਿਰਿਆ ਦਾ ਨਾਂ ਲੈਣਾ ਨਾ ਉਸ ਦੀ ਮਨੁੱਖੀ ਕਦਰ ਮਿਟਾਉਣਾ ਹੈ ਅਤੇ ਨਾ ਉਸ ਨੂੰ ਮੁਕਤੀ ਲਈ ਕਾਫ਼ੀ ਕਹਿਣਾ।')
+
+ch(137, 'Ancestral rites and a one-foot posture', 'ਪਿਤਰ-ਕਰਮ ਅਤੇ ਇੱਕ ਪੈਰ ਦਾ ਆਸਨ',
+   'Ancestor offerings, Vedic customs, dance, music, scriptural recitation and difficult devotional postures are surveyed. Their outward variety is still awaiting the sequence’s inward criterion.',
+   'ਪਿਤਰਾਂ ਲਈ ਕਰਮ, ਵੇਦ-ਰੀਤ, ਨਾਚ, ਸੰਗੀਤ, ਗ੍ਰੰਥ-ਉਚਾਰਨ ਅਤੇ ਔਖੇ ਭਜਨ-ਆਸਣ ਗਿਣੇ ਹਨ। ਬਾਹਰਲੀ ਬਹੁਤਾਤ ਲਈ ਲੜੀ ਦਾ ਅੰਦਰਲਾ ਮਾਪਦੰਡ ਅਜੇ ਆਉਣਾ ਹੈ।',
+   'Some perform rites for ancestors or follow Vedic ways. Others dance and sing. The two lines keep inherited obligation and performed art together within religious activity.',
+   'ਕਿਤੇ ਪਿਤਰਾਂ ਲਈ ਕਰਮ ਜਾਂ ਵੇਦ ਦੀ ਰੀਤ ਹੈ। ਹੋਰ ਨੱਚਦੇ ਅਤੇ ਗਾਉਂਦੇ ਹਨ। ਦੋਵੇਂ ਪੰਕਤੀਆਂ ਧਾਰਮਿਕ ਕੰਮ ਵਿੱਚ ਵਿਰਾਸਤੀ ਫ਼ਰਜ਼ ਅਤੇ ਕਲਾ ਇਕੱਠੇ ਰੱਖਦੀਆਂ ਹਨ।',
+   'Some recite Shastras and Smritis; others practise devotion on one foot, niradhaar. Harbans Singh takes niradhaar as without food, while Sardara Singh reads without support. The unusual posture and the named alternative are both retained.',
+   'ਕਈ ਸ਼ਾਸਤਰ ਅਤੇ ਸਿਮ੍ਰਿਤੀਆਂ ਉਚਾਰਦੇ ਹਨ; ਹੋਰ ਇੱਕ ਪੈਰ ਉੱਤੇ ਨਿਰਾਧਾਰ ਭਜਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਨਿਰਾਧਾਰ ਨੂੰ ਭੋਜਨ ਤੋਂ ਬਿਨਾ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਸਹਾਰੇ ਤੋਂ ਬਿਨਾ ਲੈਂਦੇ ਹਨ। ਔਖਾ ਆਸਨ ਅਤੇ ਨਾਂਵਾਲਾ ਵਿਕਲਪ ਦੋਵੇਂ ਰੱਖੇ ਹਨ।',
+   'The two niradhaar readings point to different kinds of deprivation; they should not be silently combined into a more extreme invented practice. The argument needs only the described contrast between visible effort and the inward orientation that effort alone cannot certify.',
+   'ਨਿਰਾਧਾਰ ਦੇ ਦੋ ਅਰਥ ਵੱਖ ਕਿਸਮ ਦੀ ਰੋਕ ਵੱਲ ਹਨ; ਉਨ੍ਹਾਂ ਨੂੰ ਚੁੱਪਚਾਪ ਮਿਲਾ ਕੇ ਹੋਰ ਕਠਿਨ ਘੜੀ ਸਾਧਨਾ ਨਹੀਂ ਬਣਾਉਣੀ। ਦਲੀਲ ਲਈ ਦਿੱਸਦੀ ਮਿਹਨਤ ਅਤੇ ਉਸ ਅੰਦਰਲੀ ਦਿਸ਼ਾ ਦਾ ਭੇਦ ਹੀ ਕਾਫ਼ੀ ਹੈ ਜਿਸ ਨੂੰ ਮਿਹਨਤ ਇਕੱਲੀ ਸਾਬਤ ਨਹੀਂ ਕਰਦੀ।')
+
+ch(138, 'Home, wandering, water and fire', 'ਘਰ, ਭਟਕਣਾ, ਜਲ ਅਤੇ ਅਗਨਿ',
+   'Attachment to the body and dwelling at home are set beside wandering renunciation and elemental austerities. Changing one’s surroundings does not itself settle the spiritual question.',
+   'ਦੇਹ ਦਾ ਨੇਹ ਅਤੇ ਘਰ ਵੱਸਣਾ ਉਦਾਸੀ ਭਟਕਣ ਅਤੇ ਤੱਤਾਂ ਨਾਲ ਜੁੜੇ ਤਪ ਦੇ ਨਾਲ ਹਨ। ਆਲੇ ਦੁਆਲੇ ਦੀ ਥਾਂ ਬਦਲਣਾ ਆਪਣੇ ਆਪ ਆਤਮਕ ਸਵਾਲ ਹੱਲ ਨਹੀਂ ਕਰਦਾ।',
+   'Some love the body and live in a house. Others wander as renunciants from country to country. The poem names settled and roaming life without assigning either automatic completion.',
+   'ਕਈ ਦੇਹ ਨਾਲ ਨੇਹ ਕਰਦੇ ਅਤੇ ਘਰ ਵੱਸਦੇ ਹਨ। ਹੋਰ ਉਦਾਸੀ ਹੋ ਕੇ ਦੇਸ ਦੇਸ ਫਿਰਦੇ ਹਨ। ਕਵਿਤਾ ਟਿਕੇ ਅਤੇ ਭਟਕਦੇ ਜੀਵਨ ਦੇ ਨਾਂ ਦਿੰਦੀ ਹੈ, ਕਿਸੇ ਨੂੰ ਆਪੇ ਪੂਰਾ ਨਹੀਂ ਮੰਨਦੀ।',
+   'Some dwell in water or expose themselves to the heat of fire. Others recite while hanging inverted. Both commentaries take the local uradh-latkant image as upside-down hanging; the acts are described, not prescribed.',
+   'ਕਈ ਜਲ ਵਿੱਚ ਰਹਿੰਦੇ ਜਾਂ ਅੱਗ ਦਾ ਤਾਪ ਸਹਿੰਦੇ ਹਨ। ਹੋਰ ਮੂੰਧੇ ਲਟਕ ਕੇ ਜਾਪ ਕਰਦੇ ਹਨ। ਦੋਵੇਂ ਟੀਕੇ ਇੱਥੇ ਉਰਧ ਲਟਕੰਤ ਨੂੰ ਪੁੱਠੇ ਲਟਕਣਾ ਲੈਂਦੇ ਹਨ; ਕੰਮ ਵਰਣੇ ਹਨ, ਕਰਨ ਲਈ ਨਹੀਂ ਦਿੱਤੇ।',
+   'The first line prevents the inventory from becoming an attack only on one ascetic group: ordinary attachment is also present. The physical contrasts intensify, but the unresolved issue remains the heart’s direction. Water, fire and inversion cannot substitute for that discernment.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਗਿਣਤੀ ਨੂੰ ਕਿਸੇ ਇੱਕ ਤਪੱਸਵੀ ਸਮੂਹ ਉੱਤੇ ਹੀ ਹਮਲਾ ਬਣਨ ਤੋਂ ਰੋਕਦੀ ਹੈ: ਆਮ ਲਗਾਵ ਵੀ ਮੌਜੂਦ ਹੈ। ਸਰੀਰਕ ਭੇਦ ਤਿੱਖੇ ਹੁੰਦੇ ਹਨ, ਪਰ ਅਣਸੁਲਝਾ ਸਵਾਲ ਮਨ ਦੀ ਦਿਸ਼ਾ ਹੈ। ਜਲ, ਅੱਗ ਅਤੇ ਪੁੱਠਾ ਆਸਨ ਉਸ ਵਿਵੇਕ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੇ।')
+
+ch(139, 'No accumulation commands vision', 'ਇਕੱਠ ਨਾਲ ਦਰਸ਼ਨ ਦਾ ਹੁਕਮ ਨਹੀਂ',
+   'Yoga pursued for ages and vast stores of learning do not compel a vision of the One. The repetition emphasizes the limit of accumulated achievement.',
+   'ਯੁੱਗਾਂ ਤੱਕ ਕੀਤਾ ਜੋਗ ਅਤੇ ਵਿਦਿਆ ਦਾ ਵੱਡਾ ਭੰਡਾਰ ਪ੍ਰਭੂ ਦੇ ਦਰਸ਼ਨ ਮਜਬੂਰ ਨਹੀਂ ਕਰਦੇ। ਦੁਹਰਾਉ ਇਕੱਠੀ ਪ੍ਰਾਪਤੀ ਦੀ ਹੱਦ ਉੱਤੇ ਜ਼ੋਰ ਦਿੰਦਾ ਹੈ।',
+   'Some practise Yoga through kalps, immense traditional spans of time. Even then they cannot find the end of the One. Length of practice does not turn an infinite source into a finite object.',
+   'ਕਈ ਕਲਪਾਂ ਜਿੰਨੇ ਵੱਡੇ ਪਰੰਪਰਾਗਤ ਸਮਿਆਂ ਤੱਕ ਜੋਗ ਕਰਦੇ ਹਨ। ਫਿਰ ਵੀ ਪ੍ਰਭੂ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾਉਂਦੇ। ਅਭਿਆਸ ਦੀ ਲੰਬਾਈ ਬੇਅੰਤ ਮੂਲ ਨੂੰ ਸੀਮਤ ਵਸਤੂ ਨਹੀਂ ਬਣਾ ਦਿੰਦੀ।',
+   'Others reflect on millions of kinds of knowledge. Yet they do not thereby see Murari with their eyes. Both local commentaries use Murari here for Waheguru, the One being sought throughout the sequence.',
+   'ਹੋਰ ਕੋਟਾਂ ਵਿਦਿਆਵਾਂ ਵਿਚਾਰਦੇ ਹਨ। ਫਿਰ ਵੀ ਇਸ ਨਾਲ ਮੁਰਾਰਿ ਅੱਖਾਂ ਨੂੰ ਨਹੀਂ ਦਿੱਸਦਾ। ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਇੱਥੇ ਮੁਰਾਰਿ ਨੂੰ ਵਾਹਿਗੁਰੂ ਲੈਂਦੇ ਹਨ, ਜਿਸ ਇੱਕ ਦੀ ਖੋਜ ਸਾਰੀ ਲੜੀ ਵਿੱਚ ਹੈ।',
+   'Two measures—duration and quantity—are enlarged and then found insufficient. The stanza does not say that the seeker must stop thinking; it rejects a claim that enough effort purchases a final disclosure. Chhand 140 immediately supplies devotion and one-minded remembrance as the governing orientation.',
+   'ਦੋ ਮਾਪ, ਸਮਾਂ ਅਤੇ ਗਿਣਤੀ, ਵਧਾ ਕੇ ਫਿਰ ਅਧੂਰੇ ਪਾਏ ਹਨ। ਛੰਦ ਖੋਜੀ ਨੂੰ ਸੋਚਣਾ ਛੱਡਣ ਲਈ ਨਹੀਂ ਕਹਿੰਦਾ; ਉਹ ਦਾਅਵਾ ਨਕਾਰਦਾ ਹੈ ਕਿ ਕਾਫ਼ੀ ਮਿਹਨਤ ਅੰਤਮ ਦਰਸ਼ਨ ਖ਼ਰੀਦ ਲੈਂਦੀ ਹੈ। ਛੰਦ 140 ਤੁਰੰਤ ਭਗਤੀ ਅਤੇ ਇੱਕ-ਚਿੱਤ ਨਾਮ ਨੂੰ ਨਿਰਣਾਇਕ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ।')
+
+ch(140, 'The strength of devotion and the One Name', 'ਭਗਤੀ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਇੱਕ ਨਾਮ',
+   'Without the strength of devotion and a mind absorbed in the One Name, even abundant offerings and religious acts remain fruitless. The conclusion identifies the missing foundation.',
+   'ਭਗਤੀ ਦੀ ਸ਼ਕਤੀ ਅਤੇ ਇੱਕ ਨਾਮ ਵਿੱਚ ਲੀਨ ਚਿੱਤ ਤੋਂ ਬਿਨਾ ਬਹੁਤੇ ਹੋਮ, ਦਾਨ ਅਤੇ ਧਾਰਮਿਕ ਕੰਮ ਵੀ ਨਿਸਫਲ ਹਨ। ਨਤੀਜਾ ਘਾਟ ਵਾਲਾ ਆਧਾਰ ਦੱਸਦਾ ਹੈ।',
+   'Without the power of bhagti, the One does not come within the seeker’s grasp, however many fire offerings, sacrifices and gifts are made. Paan is hand or grasp in these local explanations, not a drink or an unrelated protective title.',
+   'ਭਗਤੀ ਦੀ ਸ਼ਕਤੀ ਤੋਂ ਬਿਨਾ ਪ੍ਰਭੂ ਖੋਜੀ ਦੀ ਪਕੜ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ, ਭਾਵੇਂ ਬਹੁਤ ਹੋਮ, ਯੱਗ ਅਤੇ ਦਾਨ ਹੋਣ। ਸਥਾਨਕ ਅਰਥਾਂ ਵਿੱਚ ਪਾਨ ਹੱਥ ਜਾਂ ਪਕੜ ਹੈ, ਪੀਣ ਦੀ ਚੀਜ਼ ਜਾਂ ਹੋਰ ਰੱਖਿਆ-ਸੰਬੰਧੀ ਪਦ ਨਹੀਂ।',
+   'Without becoming one-mindedly immersed in the One Name, all these actions are called empty and without their dharam. The twice-stated without controls the criticism; it identifies the absent orientation rather than simply counting fewer or more rituals.',
+   'ਇੱਕ ਨਾਮ ਵਿੱਚ ਇੱਕ ਚਿੱਤ ਲੀਨ ਹੋਣ ਤੋਂ ਬਿਨਾ ਇਹ ਸਭ ਕੰਮ ਫੋਕਟ ਅਤੇ ਧਰਮ ਦੇ ਆਧਾਰ ਤੋਂ ਖਾਲੀ ਕਹੇ ਹਨ। ਦੁਹਰਾ ਬਿਨ ਸਮੀਖਿਆ ਦੀ ਸ਼ਰਤ ਹੈ; ਇਹ ਘਾਟ ਵਾਲੀ ਦਿਸ਼ਾ ਦੱਸਦਾ ਹੈ, ਕੇਵਲ ਘੱਟ ਜਾਂ ਵੱਧ ਰੀਤਾਂ ਨਹੀਂ ਗਿਣਦਾ।',
+   'This conclusion interprets the preceding catalogue. Devotion is not an extra ceremonial item added to secure control of the Divine; it changes the relation of the whole person to the One. Keeping the conditional structure avoids turning a critique of empty performance into an unconditional dismissal of generosity, learning or responsibility.',
+   'ਇਹ ਨਤੀਜਾ ਪਿਛਲੀ ਗਿਣਤੀ ਦਾ ਭਾਵ ਦੱਸਦਾ ਹੈ। ਭਗਤੀ ਪ੍ਰਭੂ ਨੂੰ ਕਾਬੂ ਕਰਨ ਲਈ ਜੋੜੀ ਹੋਰ ਰਸਮ ਨਹੀਂ; ਇਹ ਪੂਰੇ ਮਨੁੱਖ ਦਾ ਇੱਕ ਨਾਲ ਸੰਬੰਧ ਬਦਲਦੀ ਹੈ। ਸ਼ਰਤੀ ਬਣਤਰ ਰੱਖਣ ਨਾਲ ਖਾਲੀ ਪ੍ਰਦਰਸ਼ਨ ਦੀ ਸਮੀਖਿਆ ਦਾਨ, ਵਿਦਿਆ ਜਾਂ ਜ਼ਿੰਮੇਵਾਰੀ ਦੀ ਬਿਨਾ ਸ਼ਰਤ ਨਕਾਰ ਨਹੀਂ ਬਣਦੀ।')
+
+ch(141, 'Praise across the created realms', 'ਰਚੇ ਲੋਕਾਂ ਵਿੱਚ ਉਸਤਤ',
+   'Gathered beings praise the One before whom the earth and cosmic heights tremble. Ascetics and powerful divine figures alike acknowledge a greatness beyond their own.',
+   'ਇਕੱਠੇ ਜੀਵ ਉਸ ਇੱਕ ਦੀ ਜੈ ਕਰਦੇ ਹਨ ਜਿਸ ਦੇ ਭੈ ਵਿੱਚ ਧਰਤੀ ਅਤੇ ਬ੍ਰਹਿਮੰਡੀ ਉਚਾਈਆਂ ਕੰਬਦੀਆਂ ਹਨ। ਤਪੱਸਵੀ ਅਤੇ ਬਲਵਾਨ ਦੇਵ-ਹਸਤੀਆਂ ਵੀ ਆਪਣੇ ਤੋਂ ਵੱਡੀ ਮਹਾਨਤਾ ਮੰਨਦੀਆਂ ਹਨ।',
+   'The opening gathers hosts in praise. Following Sardara Singh, the lesson reads them as joined and bowed in reverence; Harbans Singh instead identifies juaṁ as a celestial class. Meru, the underworld and earth tremble before the One: even apparently stable regions are dependent.',
+   'ਆਰੰਭ ਸਮੂਹਾਂ ਨੂੰ ਜੈਕਾਰ ਵਿੱਚ ਇਕੱਠਾ ਕਰਦਾ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਅਨੁਸਾਰ ਇੱਥੇ ਉਨ੍ਹਾਂ ਨੂੰ ਜੁੜੇ ਅਤੇ ਸ਼ਰਧਾ ਨਾਲ ਝੁਕੇ ਪੜ੍ਹਿਆ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਜੁਅੰ ਨੂੰ ਦੇਵਤਿਆਂ ਦੀ ਇੱਕ ਜਾਤ ਲੈਂਦੇ ਹਨ। ਮੇਰੁ, ਪਾਤਾਲ ਅਤੇ ਧਰਤੀ ਉਸ ਦੇ ਭੈ ਵਿੱਚ ਕੰਬਦੇ ਹਨ: ਟਿਕੇ ਦਿੱਸਦੇ ਖੇਤਰ ਵੀ ਅਧੀਨ ਹਨ।',
+   'Ascetics throughout water and land practise austerity toward that One. Indra, Kubera and Bal proclaim the Divine blessed. Both commentaries identify Bal as the traditional king of the underworld, so the final word is not reduced to an abstract mention of strength.',
+   'ਜਲ ਅਤੇ ਥਲ ਦੇ ਸਾਰੇ ਤਪੱਸਵੀ ਉਸ ਲਈ ਤਪ ਕਰਦੇ ਹਨ। ਇੰਦ੍ਰ, ਕੁਬੇਰ ਅਤੇ ਬਲ ਉਸ ਨੂੰ ਧੰਨ ਕਹਿੰਦੇ ਹਨ। ਦੋਵੇਂ ਟੀਕੇ ਬਲ ਨੂੰ ਪਰੰਪਰਾਗਤ ਪਾਤਾਲ ਦਾ ਰਾਜਾ ਲੈਂਦੇ ਹਨ; ਇਸ ਲਈ ਅੰਤਲਾ ਪਦ ਕੇਵਲ ਬਲ ਦੀ ਅਮੂਰਤ ਗੱਲ ਨਹੀਂ ਬਣਾਇਆ।',
+   'The new metre opens with a shared act of praise. The trembling landscapes and praising rulers place both cosmic stability and political splendour under the same source. Meru is read as the mountain in Sardara Singh here; Harbans Singh’s local sky reading is a named alternative, not a change to the original.',
+   'ਨਵਾਂ ਛੰਦ-ਰੂਪ ਸਾਂਝੀ ਉਸਤਤ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਕੰਬਦੇ ਖੇਤਰ ਅਤੇ ਧੰਨ ਕਹਿੰਦੇ ਰਾਜੇ ਬ੍ਰਹਿਮੰਡੀ ਟਿਕਾਉ ਅਤੇ ਰਾਜਸੀ ਸ਼ਾਨ ਦੋਵੇਂ ਇੱਕੋ ਮੂਲ ਹੇਠ ਰੱਖਦੇ ਹਨ। ਇੱਥੇ ਮੇਰੁ ਸਰਦਾਰਾ ਸਿੰਘ ਅਨੁਸਾਰ ਪਰਬਤ ਪੜ੍ਹਿਆ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਸਥਾਨਕ ਆਕਾਸ਼ ਵਾਲਾ ਅਰਥ ਨਾਂਵਾਲਾ ਵਿਕਲਪ ਹੈ, ਮੂਲ ਦੀ ਤਬਦੀਲੀ ਨਹੀਂ।')
+
+ch(142, 'Unbroken and compassionate', 'ਅਖੰਡ ਅਤੇ ਦਇਆਲ',
+   'The Creator is free from fear, affliction, decay and dependence, yet compassionate. The same One establishes the mountain, sky and earth.',
+   'ਰਚਨਹਾਰ ਭੈ, ਕਲੇਸ਼, ਨਾਸ ਅਤੇ ਅਧੀਨਤਾ ਤੋਂ ਰਹਿਤ ਹੋ ਕੇ ਵੀ ਦਇਆਲ ਹੈ। ਉਹੀ ਇੱਕ ਪਰਬਤ, ਆਕਾਸ਼ ਅਤੇ ਧਰਤੀ ਬਣਾਉਂਦਾ ਹੈ।',
+   'The Divine nature is without distress, inaccessible to a final probing and without fear. It is undivided, beyond the elements, incapable of being cut and not subject to destruction. These paired negatives deny vulnerabilities of created bodies.',
+   'ਪ੍ਰਭੂ ਦਾ ਸਰੂਪ ਕਲੇਸ਼ ਤੋਂ ਰਹਿਤ, ਪੂਰਾ ਭੇਦ ਪਾਉਣ ਤੋਂ ਪਰੇ ਅਤੇ ਨਿਰਭਉ ਹੈ। ਉਹ ਅਖੰਡ, ਤੱਤਾਂ ਤੋਂ ਰਹਿਤ, ਨਾ ਛੇਦਿਆ ਜਾਣ ਵਾਲਾ ਅਤੇ ਅਨਾਸ ਹੈ। ਇਹ ਜੋੜੇ ਨਕਾਰ ਰਚੀਆਂ ਦੇਹਾਂ ਦੀਆਂ ਕਮਜ਼ੋਰੀਆਂ ਹਟਾਉਂਦੇ ਹਨ।',
+   'The One is beyond Time’s death, does not depend upon another for nurture, and is itself merciful. That independent source establishes Meru, the sky and earth; freedom from material limitation does not remove the creative relation to them.',
+   'ਉਹ ਕਾਲ ਦੇ ਨਾਸ ਤੋਂ ਪਰੇ ਹੈ, ਕਿਸੇ ਹੋਰ ਦੀ ਪਾਲਣਾ ਉੱਤੇ ਨਿਰਭਰ ਨਹੀਂ ਅਤੇ ਆਪ ਦਇਆਲ ਹੈ। ਉਹ ਸੁਤੰਤਰ ਮੂਲ ਮੇਰੁ, ਆਕਾਸ਼ ਅਤੇ ਧਰਤੀ ਸਾਜਦਾ ਹੈ; ਪਦਾਰਥਕ ਹੱਦ ਤੋਂ ਮੁਕਤੀ ਉਨ੍ਹਾਂ ਨਾਲ ਰਚਨਾ ਦਾ ਸੰਬੰਧ ਨਹੀਂ ਹਟਾਉਂਦੀ।',
+   'Dayaal is essential to the movement. The stanza could otherwise be mistaken for a list of remote invulnerabilities, but compassion and creation turn independence toward relationship. Apaal follows Harbans Singh’s explanation that no one else sustains the One; it must not imply that the Creator refuses to sustain creatures.',
+   'ਦਇਆਲ ਛੰਦ ਦੀ ਚਾਲ ਲਈ ਲਾਜ਼ਮੀ ਹੈ। ਨਹੀਂ ਤਾਂ ਗਿਣਤੀ ਕੇਵਲ ਦੂਰਲੀ ਅਜਿੱਤਤਾ ਲੱਗ ਸਕਦੀ ਸੀ; ਦਇਆ ਅਤੇ ਰਚਨਾ ਸੁਤੰਤਰਤਾ ਨੂੰ ਸੰਬੰਧ ਵੱਲ ਮੋੜਦੀਆਂ ਹਨ। ਅਪਾਲ ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਇਸ ਅਰਥ ਅਨੁਸਾਰ ਹੈ ਕਿ ਕੋਈ ਹੋਰ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਪਾਲਦਾ; ਇਸ ਤੋਂ ਰਚਨਹਾਰ ਦਾ ਜੀਵਾਂ ਨੂੰ ਨਾ ਪਾਲਣਾ ਨਹੀਂ ਕੱਢਣਾ।')
+
+ch(143, 'The source of every dwelling', 'ਹਰ ਨਿਵਾਸ ਦਾ ਮੂਲ',
+   'Undivided and radiant, the One creates powerful beings and every inhabited place. All earthly and heavenly life remains within that sovereignty.',
+   'ਅਖੰਡ ਅਤੇ ਸੋਭਾਵਾਨ ਪ੍ਰਭੂ ਬਲਵਾਨ ਜੀਵ ਅਤੇ ਹਰ ਵਸਿਆ ਥਾਂ ਰਚਦਾ ਹੈ। ਧਰਤੀ ਅਤੇ ਉੱਪਰਲੇ ਲੋਕਾਂ ਦਾ ਸਾਰਾ ਜੀਵਨ ਉਸ ਦੀ ਅਧੀਨਤਾ ਵਿੱਚ ਹੈ।',
+   'The One is unbroken, of great splendour and intensely powerful. Devas and adevas, divine and opposing beings of strength, are its creations; their prominence does not make them rival origins.',
+   'ਉਹ ਅਖੰਡ, ਵੱਡੀ ਸੋਭਾ ਵਾਲਾ ਅਤੇ ਪ੍ਰਚੰਡ ਪੁਰਖ ਹੈ। ਬਲਵਾਨ ਦੇਵ ਅਤੇ ਅਦੇਵ ਉਸ ਦੀ ਰਚਨਾ ਹਨ; ਉਨ੍ਹਾਂ ਦਾ ਵੱਡਾ ਪਦ ਉਨ੍ਹਾਂ ਨੂੰ ਵੱਖ ਰਚਨਹਾਰ ਨਹੀਂ ਬਣਾਉਂਦਾ।',
+   'Earth and the wider worlds are brought under that One. Deen here follows the commentaries’ sense of subjection, not the religious noun din. The final pair includes every dwelling and its inhabitants: place and those who live there share one source.',
+   'ਧਰਤੀ ਅਤੇ ਵੱਡੇ ਲੋਕ ਉਸ ਇੱਕ ਦੇ ਅਧੀਨ ਕੀਤੇ ਹਨ। ਦੀਨ ਇੱਥੇ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਅਧੀਨਤਾ ਹੈ, ਮਜ਼ਹਬ ਵਾਲਾ ਦੀਨ ਨਹੀਂ। ਅੰਤਲਾ ਜੋੜ ਹਰ ਮਕਾਨ ਅਤੇ ਉਸ ਦੇ ਵਾਸੀ ਲੈਂਦਾ ਹੈ: ਥਾਂ ਅਤੇ ਵੱਸਣ ਵਾਲਿਆਂ ਦਾ ਮੂਲ ਇੱਕੋ ਹੈ।',
+   'The scale narrows from mighty beings and worlds to homes and residents. That movement prevents sovereignty from becoming an abstract claim concerned only with kings or heavens. Amand is the local praise of great beauty or splendour in both commentaries, rather than an imported gloss from a different hymn.',
+   'ਪੈਮਾਨਾ ਬਲਵਾਨ ਜੀਵਾਂ ਅਤੇ ਲੋਕਾਂ ਤੋਂ ਘਰਾਂ ਅਤੇ ਵਾਸੀਆਂ ਤੱਕ ਆਉਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਪ੍ਰਭੂ ਦੀ ਅਧੀਨਤਾ ਕੇਵਲ ਰਾਜਿਆਂ ਜਾਂ ਅਕਾਸ਼ਾਂ ਦੀ ਅਮੂਰਤ ਗੱਲ ਨਹੀਂ ਰਹਿੰਦੀ। ਅਮੰਡ ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਵੱਡੀ ਸੋਭਾ ਦੀ ਉਸਤਤ ਹੈ, ਕਿਸੇ ਹੋਰ ਬਾਣੀ ਤੋਂ ਲਿਆਂਦਾ ਅਰਥ ਨਹੀਂ।')
+
+ch(144, 'Beyond a vulnerable bodily identity', 'ਦੁੱਖੀ ਹੋ ਸਕਣ ਵਾਲੀ ਦੇਹ ਦੀ ਹੱਦ ਤੋਂ ਪਰੇ',
+   'The Divine is not defined by a face, emotional attachment, illness, pleasure or fear. Neither suffering nor destruction can enclose the One.',
+   'ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਚਿਹਰੇ, ਲਗਾਵ, ਰੋਗ, ਸੁਖ ਜਾਂ ਭੈ ਨਾਲ ਨਹੀਂ ਬੰਨ੍ਹੀ। ਦੁੱਖ ਅਤੇ ਨਾਸ ਵੀ ਉਸ ਇੱਕ ਨੂੰ ਘੇਰ ਨਹੀਂ ਸਕਦੇ।',
+   'No attachment, fixed form, outline or face contains the One; rukh is face here. Heat or affliction, a curse, grief and pleasure do not control that source. The familiar opposites by which bodily life is measured are denied as Divine limits.',
+   'ਰਾਗ, ਨਿਸ਼ਚਿਤ ਰੂਪ, ਰੇਖਾ ਜਾਂ ਮੁਖੜਾ ਪ੍ਰਭੂ ਨੂੰ ਨਹੀਂ ਘੇਰਦੇ; ਰੁਖ ਇੱਥੇ ਚਿਹਰਾ ਹੈ। ਤਾਪ, ਸਰਾਪ, ਸੋਗ ਅਤੇ ਸੁਖ ਉਸ ਮੂਲ ਨੂੰ ਨਹੀਂ ਚਲਾਉਂਦੇ। ਦੇਹ ਦੇ ਜੀਵਨ ਨੂੰ ਮਾਪਣ ਵਾਲੇ ਜਾਣੇ ਜੋੜੇ ਪ੍ਰਭੂ ਦੀਆਂ ਹੱਦਾਂ ਵਜੋਂ ਨਕਾਰੇ ਹਨ।',
+   'Illness, sorrow, enjoyment and fear are absent; the fear reading follows Harbans Singh’s running explanation of the third line. There is no distress, no attainable final secret, no cutting and no decay. The words distinguish suffering, knowing a boundary and physical destruction rather than merging them into one vague freedom.',
+   'ਰੋਗ, ਸੋਗ, ਭੋਗ ਅਤੇ ਭੈ ਨਹੀਂ; ਤੀਜੀ ਪੰਕਤੀ ਦਾ ਭੈ ਵਾਲਾ ਅਰਥ ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਅਨੁਸਾਰ ਹੈ। ਕਲੇਸ਼ ਨਹੀਂ, ਪੂਰਾ ਭੇਦ ਨਹੀਂ ਪਾਇਆ ਜਾ ਸਕਦਾ, ਛੇਦ ਅਤੇ ਨਾਸ ਨਹੀਂ। ਪਦ ਦੁੱਖ, ਅੰਤ ਜਾਣਨ ਅਤੇ ਸਰੀਰਕ ਵਿਨਾਸ਼ ਨੂੰ ਵੱਖ ਰੱਖਦੇ ਹਨ, ਇੱਕ ਧੁੰਦਲੀ ਮੁਕਤੀ ਵਿੱਚ ਨਹੀਂ ਮਿਲਾਉਂਦੇ।',
+   'The stanza removes the body’s changeable conditions without assigning emotional coldness to the Divine. The compassionate creator of Chhand 142 remains the context. Its long sequence is therefore read as freedom from compulsion and decay, while the exact face, curse, fear and cutting images remain audible.',
+   'ਛੰਦ ਦੇਹ ਦੀਆਂ ਬਦਲਦੀਆਂ ਹਾਲਤਾਂ ਹਟਾਉਂਦਾ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਭਾਵਨਾ-ਰਹਿਤ ਨਹੀਂ ਬਣਾਉਂਦਾ। ਛੰਦ 142 ਦਾ ਦਇਆਲ ਰਚਨਹਾਰ ਪ੍ਰਸੰਗ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਲਈ ਲੰਮੀ ਲੜੀ ਮਜਬੂਰੀ ਅਤੇ ਨਾਸ ਤੋਂ ਮੁਕਤੀ ਹੈ, ਪਰ ਚਿਹਰੇ, ਸਰਾਪ, ਭੈ ਅਤੇ ਛੇਦ ਦੇ ਖ਼ਾਸ ਬਿੰਬ ਵੀ ਸੁਣਦੇ ਰਹਿੰਦੇ ਹਨ।')
+
+ch(145, 'Beyond lineage and inherited rank', 'ਵੰਸ਼ ਅਤੇ ਵਿਰਾਸਤੀ ਪਦ ਤੋਂ ਪਰੇ',
+   'The One has no caste, clan or parents, although earthly rulers come from that source. Attachment, envy, illness and fault do not qualify the Creator.',
+   'ਪ੍ਰਭੂ ਦੀ ਜਾਤ, ਪਾਤ ਜਾਂ ਮਾਤਾ ਪਿਤਾ ਨਹੀਂ, ਭਾਵੇਂ ਧਰਤੀ ਦੇ ਰਾਜੇ ਉਸ ਤੋਂ ਹੀ ਬਣੇ ਹਨ। ਰਾਗ, ਈਰਖਾ, ਰੋਗ ਅਤੇ ਦੋਖ ਰਚਨਹਾਰ ਦੀਆਂ ਸ਼ਰਤਾਂ ਨਹੀਂ।',
+   'No caste, clan, mother or father establishes the Divine’s identity. Yet the One makes the earthly Kshatriya rulers who bear royal parasols. The social and royal signs belong to the creation rather than conferring ancestry on its source.',
+   'ਜਾਤ, ਪਾਤ, ਮਾਤਾ ਜਾਂ ਪਿਤਾ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਨਹੀਂ ਬਣਾਉਂਦੇ। ਫਿਰ ਵੀ ਉਹ ਧਰਤੀ ਦੇ ਛਤ੍ਰਧਾਰੀ ਛਤ੍ਰੀ ਰਾਜੇ ਸਾਜਦਾ ਹੈ। ਸਮਾਜਕ ਅਤੇ ਰਾਜਸੀ ਨਿਸ਼ਾਨ ਰਚਨਾ ਦੇ ਹਨ; ਉਹ ਮੂਲ ਨੂੰ ਕੋਈ ਵੰਸ਼ ਨਹੀਂ ਦਿੰਦੇ।',
+   'The Divine is spoken of as free from attachment, envy and illness. Here Harbans Singh reads rekh as envy. No hostility’s stain or blame is attributed to the One; bhan and gan carry the acts of saying and considering in this praise.',
+   'ਪ੍ਰਭੂ ਨੂੰ ਰਾਗ, ਈਰਖਾ ਅਤੇ ਰੋਗ ਤੋਂ ਰਹਿਤ ਆਖਿਆ ਹੈ। ਇੱਥੇ ਹਰਬੰਸ ਸਿੰਘ ਰੇਖ ਨੂੰ ਈਰਖਾ ਲੈਂਦੇ ਹਨ। ਵੈਰ ਦਾ ਦਾਗ ਜਾਂ ਦੋਖ ਉਸ ਉੱਤੇ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ; ਭਣ ਅਤੇ ਗਣ ਇਸ ਉਸਤਤ ਵਿੱਚ ਆਖਣ ਅਤੇ ਵਿਚਾਰਨ ਦੇ ਕੰਮ ਹਨ।',
+   'The royal parasol makes the contrast concrete: the source creates ranked society without inheriting its rank. Acknowledging a historical caste title in the line does not make that title a measure of human worth. The stanza’s direction is away from lineage as a condition of the Divine.',
+   'ਰਾਜਸੀ ਛਤ੍ਰ ਭੇਦ ਨੂੰ ਸਪਸ਼ਟ ਕਰਦਾ ਹੈ: ਮੂਲ ਦਰਜਿਆਂ ਵਾਲਾ ਸਮਾਜ ਰਚਦਾ ਹੈ ਪਰ ਆਪ ਉਹ ਦਰਜਾ ਵਿਰਾਸਤ ਵਿੱਚ ਨਹੀਂ ਲੈਂਦਾ। ਪੰਕਤੀ ਦਾ ਪੁਰਾਣਾ ਜਾਤੀ-ਪਦ ਪਛਾਣਨਾ ਉਸ ਨੂੰ ਮਨੁੱਖੀ ਮਾਣ ਦਾ ਮਾਪਦੰਡ ਬਣਾਉਣਾ ਨਹੀਂ। ਛੰਦ ਦੀ ਦਿਸ਼ਾ ਵੰਸ਼ ਨੂੰ ਪ੍ਰਭੂ ਦੀ ਸ਼ਰਤ ਬਣਾਉਣ ਤੋਂ ਦੂਰ ਹੈ।')
+
+ch(146, 'The world and its contrasting conditions', 'ਜਗਤ ਅਤੇ ਉਸ ਦੀਆਂ ਵੱਖ ਹਾਲਤਾਂ',
+   'The One unfolds the universe and its regions, creates contrasting qualities, and shines through its own power. The original’s four directions are preserved here.',
+   'ਇੱਕ ਪ੍ਰਭੂ ਬ੍ਰਹਿਮੰਡ ਅਤੇ ਉਸ ਦੇ ਖੇਤਰ ਪਸਾਰਦਾ, ਵੱਖ ਗੁਣ ਰਚਦਾ ਅਤੇ ਆਪਣੇ ਪ੍ਰਕਾਸ਼ ਨਾਲ ਪ੍ਰਚੰਡ ਹੈ। ਇੱਥੇ ਮੂਲ ਦੀਆਂ ਚਾਰ ਦਿਸ਼ਾਵਾਂ ਰੱਖੀਆਂ ਹਨ।',
+   'The universe emerges through the traditional cosmic-egg image. The preserved next line gives four directions and nine divisions of the world. Both consulted commentaries print das chaar and explain fourteen worlds instead; their differing number is recorded without replacing dis chaar in this original.',
+   'ਬ੍ਰਹਿਮੰਡ ਪਰੰਪਰਾਗਤ ਅੰਡ ਦੇ ਬਿੰਬ ਰਾਹੀਂ ਪਸਰਦਾ ਹੈ। ਸੰਭਾਲੀ ਅਗਲੀ ਪੰਕਤੀ ਚਾਰ ਦਿਸ਼ਾਵਾਂ ਅਤੇ ਜਗਤ ਦੇ ਨੌਂ ਖੰਡ ਦਿੰਦੀ ਹੈ। ਦੋਵੇਂ ਵੇਖੇ ਟੀਕੇ ਦਸ ਚਾਰ ਛਾਪ ਕੇ ਚੌਦਾਂ ਲੋਕ ਕਰਦੇ ਹਨ; ਉਨ੍ਹਾਂ ਦੀ ਵੱਖ ਗਿਣਤੀ ਦਰਜ ਹੈ, ਇਸ ਮੂਲ ਦੇ ਦਿਸ ਚਾਰ ਦੀ ਥਾਂ ਨਹੀਂ ਰੱਖੀ।',
+   'Rajas and tamas are created qualities. For tej and atej, Harbans Singh’s main explanation gives day and night, with a footnote mentioning conscious and inert; Sardara Singh gives fire and water. The final line praises the One’s own self-illumined, powerful nature rather than dependence on these created opposites.',
+   'ਰਜ ਅਤੇ ਤਮ ਰਚੇ ਗੁਣ ਹਨ। ਤੇਜ ਅਤੇ ਅਤੇਜ ਲਈ ਹਰਬੰਸ ਸਿੰਘ ਮੁੱਖ ਅਰਥ ਦਿਨ ਅਤੇ ਰਾਤ ਕਰਦੇ ਅਤੇ ਪੈਰ-ਟਿੱਪਣੀ ਵਿੱਚ ਚੇਤਨ ਤੇ ਜੜ੍ਹ ਵੀ ਦੱਸਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਅੱਗ ਅਤੇ ਪਾਣੀ ਲੈਂਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਪ੍ਰਭੂ ਦੇ ਆਪਣੇ ਪ੍ਰਕਾਸ਼ਮਾਨ, ਪ੍ਰਚੰਡ ਸਰੂਪ ਦੀ ਉਸਤਤ ਹੈ, ਇਨ੍ਹਾਂ ਰਚੇ ਵਿਰੋਧਾਂ ਉੱਤੇ ਨਿਰਭਰਤਾ ਦੀ ਨਹੀਂ।',
+   'The creation image and the opposing conditions express comprehensive origin. Their literary purpose is not a modern map or physical mechanism. The numerical and lexical differences matter because a clear theological summary alone would conceal that the witnesses do not print or explain every word identically.',
+   'ਰਚਨਾ ਦਾ ਬਿੰਬ ਅਤੇ ਵੱਖ ਹਾਲਤਾਂ ਸਮੁੱਚੇ ਮੂਲ ਨੂੰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਕਾਵਿਕ ਕੰਮ ਆਧੁਨਿਕ ਨਕਸ਼ਾ ਜਾਂ ਭੌਤਿਕ ਵਿਧੀ ਦੇਣਾ ਨਹੀਂ। ਗਿਣਤੀ ਅਤੇ ਪਦ ਦੇ ਭੇਦ ਲਾਜ਼ਮੀ ਹਨ, ਕਿਉਂਕਿ ਕੇਵਲ ਸੁਚੱਜਾ ਤੱਤ-ਸਾਰ ਇਹ ਗੱਲ ਲੁਕਾ ਦੇਵੇਗਾ ਕਿ ਗਵਾਹੀਆਂ ਹਰ ਸ਼ਬਦ ਇੱਕੋ ਨਹੀਂ ਛਾਪਦੀਆਂ ਜਾਂ ਸਮਝਾਉਂਦੀਆਂ।')
+
+ch(147, 'Mountains, celestial beings and rulers', 'ਪਰਬਤ, ਦੈਵੀ ਜੀਵ ਅਤੇ ਰਾਜੇ',
+   'The catalogue of creation joins oceans and mountains with celestial beings, rulers and fearsome creatures. None of their power places them beyond their source.',
+   'ਰਚਨਾ ਦੀ ਗਿਣਤੀ ਸਮੁੰਦਰਾਂ ਅਤੇ ਪਰਬਤਾਂ ਨੂੰ ਦੈਵੀ ਜੀਵਾਂ, ਰਾਜਿਆਂ ਅਤੇ ਭਿਆਨਕ ਜੀਵਾਂ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਕਿਸੇ ਦਾ ਬਲ ਉਸ ਨੂੰ ਆਪਣੇ ਮੂਲ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਕਰਦਾ।',
+   'The opening names oceans, mountains and the mountain-king; this preserved line ends nagam, not Harbans Singh’s printed naram, human beings. Yakshas, gandharvas, Shesh the serpent-king and other snakes follow as further created forms.',
+   'ਆਰੰਭ ਸਮੁੰਦਰ, ਪਰਬਤ ਅਤੇ ਪਰਬਤ-ਰਾਜ ਦੇ ਨਾਂ ਲੈਂਦਾ ਹੈ; ਇਹ ਸੰਭਾਲੀ ਪੰਕਤੀ ਨਗੰ ਨਾਲ ਮੁੱਕਦੀ ਹੈ, ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਛਪੇ ਨਰੰ ਅਰਥਾਤ ਮਨੁੱਖ ਨਾਲ ਨਹੀਂ। ਅੱਗੇ ਜਛ, ਗੰਧਰਬ, ਸ਼ੇਸ਼ਨਾਗ ਅਤੇ ਹੋਰ ਸੱਪ ਰਚੇ ਰੂਪ ਹਨ।',
+   'Devas, adevas and exalted or mysterious persons are created; both commentaries associate the last group with Brahma and Vishnu. For the final line the lesson follows Sardara Singh’s kings, overlords and fearsome creatures. Harbans Singh instead reads the One as nurturing frightening creatures of crooked births while itself needing no nurture.',
+   'ਦੇਵ, ਅਦੇਵ ਅਤੇ ਅਭੇਵ ਪੁਰਖ ਰਚੇ ਹਨ; ਦੋਵੇਂ ਟੀਕੇ ਅੰਤਲੇ ਸਮੂਹ ਨੂੰ ਬ੍ਰਹਮਾ ਅਤੇ ਵਿਸ਼ਨੂ ਨਾਲ ਜੋੜਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਲਈ ਇੱਥੇ ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਰਾਜੇ, ਅਧਿਰਾਜ ਅਤੇ ਡਰਾਉਣੇ ਜੀਵ ਪੜ੍ਹੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਨੂੰ ਟੇਢੀਆਂ ਜੂਨਾਂ ਦੇ ਭਿਆਨਕ ਜੀਵਾਂ ਨੂੰ ਪਾਲਣ ਵਾਲਾ, ਆਪ ਪਾਲਣਾ ਤੋਂ ਰਹਿਤ ਪ੍ਰਭੂ ਕਰਦੇ ਹਨ।',
+   'The two final-line readings differ in grammar: one continues the list of beings, the other turns directly to the nurturer. Both make creaturely strength dependent, but they should remain distinguishable. The preceding mountain/human print difference is likewise preserved rather than silently repaired from a commentary.',
+   'ਅੰਤਲੀ ਪੰਕਤੀ ਦੇ ਦੋ ਅਰਥ ਵਿਆਕਰਨ ਵਿੱਚ ਵੱਖ ਹਨ: ਇੱਕ ਜੀਵਾਂ ਦੀ ਸੂਚੀ ਜਾਰੀ ਰੱਖਦਾ ਹੈ, ਦੂਜਾ ਸਿੱਧਾ ਪਾਲਕ ਵੱਲ ਮੁੜਦਾ ਹੈ। ਦੋਵੇਂ ਜੀਵ ਦਾ ਬਲ ਅਧੀਨ ਕਰਦੇ ਹਨ, ਪਰ ਵੱਖ ਪਛਾਣੇ ਰਹਿਣੇ ਚਾਹੀਦੇ ਹਨ। ਪਹਿਲੀ ਪੰਕਤੀ ਦਾ ਪਰਬਤ/ਮਨੁੱਖ ਪਾਠ-ਭੇਦ ਵੀ ਰੱਖਿਆ ਹੈ, ਟੀਕੇ ਤੋਂ ਚੁੱਪਚਾਪ ਸੋਧਿਆ ਨਹੀਂ।')
+
+ch(148, 'Many births and enduring power', 'ਅਨੇਕ ਉਤਪਤੀਆਂ ਅਤੇ ਅਖੰਡ ਪ੍ਰਤਾਪ',
+   'Insects, flying creatures, snakes and humans belong to one creation, as do celestial beings and ancestral observances. The Creator’s power remains unbroken through this variety.',
+   'ਕੀੜੇ, ਪਤੰਗੇ, ਸੱਪ ਅਤੇ ਮਨੁੱਖ ਇੱਕੋ ਰਚਨਾ ਵਿੱਚ ਹਨ, ਜਿਵੇਂ ਦੈਵੀ ਜੀਵ ਅਤੇ ਪਿਤਰ-ਕਰਮ ਵੀ। ਇਸ ਬਹੁਤਾਤ ਵਿੱਚ ਰਚਨਹਾਰ ਦਾ ਪ੍ਰਤਾਪ ਅਖੰਡ ਰਹਿੰਦਾ ਹੈ।',
+   'The first line lists insects, moths or flying creatures, snakes and people. The second explicitly names egg-born, moisture-born and sprouting life, three categories of inherited birth-language. The broader fourfold scheme in the commentaries must not turn this line’s three named terms into four printed terms.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਕੀੜੇ, ਪਤੰਗੇ, ਸੱਪ ਅਤੇ ਮਨੁੱਖ ਗਿਣਦੀ ਹੈ। ਦੂਜੀ ਅੰਡਜ, ਸੇਤਜ ਅਤੇ ਉਤਭੁਜ ਤਿੰਨ ਪੁਰਾਣੀਆਂ ਉਤਪਤੀ-ਸ਼੍ਰੇਣੀਆਂ ਦੇ ਖ਼ਾਸ ਨਾਂ ਲੈਂਦੀ ਹੈ। ਟੀਕਿਆਂ ਦੀ ਵੱਡੀ ਚਾਰ-ਖਾਣੀ ਵੰਡ ਇਸ ਪੰਕਤੀ ਦੇ ਤਿੰਨ ਛਪੇ ਪਦਾਂ ਨੂੰ ਚਾਰ ਪਦ ਨਹੀਂ ਬਣਾ ਸਕਦੀ।',
+   'Devas and adevas are made, together with ancestors and shradh observances directed toward them. The closing praise moves from these many forms and practices to the One’s undiminished might and powerful course.',
+   'ਦੇਵ ਅਤੇ ਅਦੇਵ ਬਣੇ ਹਨ, ਨਾਲ ਹੀ ਪਿਤਰ ਅਤੇ ਉਨ੍ਹਾਂ ਨਿਮਿੱਤ ਸ਼ਰਾਧ-ਕਰਮ ਹਨ। ਅੰਤਲੀ ਉਸਤਤ ਇਨ੍ਹਾਂ ਅਨੇਕ ਰੂਪਾਂ ਅਤੇ ਰੀਤਾਂ ਤੋਂ ਉਸ ਇੱਕ ਦੇ ਅਖੰਡ ਪ੍ਰਤਾਪ ਅਤੇ ਪ੍ਰਚੰਡ ਗਤਿ ਵੱਲ ਮੁੜਦੀ ਹੈ।',
+   'Creation includes both living forms and the human practices through which ancestry is remembered. Naming an observance within this panorama is not the same as declaring it sufficient for liberation; Chhands 159–160 will return to that distinction. The biological language is taught as the text’s inherited classification.',
+   'ਰਚਨਾ ਵਿੱਚ ਜੀਵਾਂ ਦੇ ਰੂਪ ਅਤੇ ਵੰਸ਼ ਨੂੰ ਯਾਦ ਕਰਨ ਦੀਆਂ ਮਨੁੱਖੀ ਰੀਤਾਂ ਦੋਵੇਂ ਆਉਂਦੇ ਹਨ। ਪਸਾਰੇ ਵਿੱਚ ਕਿਸੇ ਕਰਮ ਦਾ ਨਾਂ ਲੈਣਾ ਉਸ ਨੂੰ ਮੁਕਤੀ ਲਈ ਕਾਫ਼ੀ ਕਹਿਣਾ ਨਹੀਂ; ਛੰਦ 159–160 ਇਸ ਭੇਦ ਵੱਲ ਮੁੜਣਗੇ। ਜੀਵ-ਉਤਪਤੀ ਦੀ ਬੋਲੀ ਪਾਠ ਦੀ ਪਰੰਪਰਾਗਤ ਵੰਡ ਵਜੋਂ ਪੜ੍ਹਾਈ ਹੈ।')
+
+ch(149, 'No family confines the praised One', 'ਉਸਤਤਯੋਗ ਪ੍ਰਭੂ ਨੂੰ ਪਰਿਵਾਰ ਨਹੀਂ ਘੇਰਦਾ',
+   'The One praised by celestial beings has no caste-bound identity or private family. Illness, sorrow and earthly enjoyment do not bind that source.',
+   'ਦੈਵੀ ਜੀਵ ਜਿਸ ਦੀ ਜੈ ਕਰਦੇ ਹਨ ਉਸ ਦੀ ਜਾਤੀ ਹੱਦ ਜਾਂ ਨਿੱਜੀ ਵੰਸ਼ ਨਹੀਂ। ਰੋਗ, ਸੋਗ ਅਤੇ ਧਰਤੀ ਦੇ ਭੋਗ ਉਸ ਮੂਲ ਨੂੰ ਨਹੀਂ ਬੰਨ੍ਹਦੇ।',
+   'The Divine has no caste or clan. Sardara Singh reads jot-jut as being tied by such bonds; Harbans Singh explains it as being joined to a light. The lesson keeps both local readings visible rather than using the phrase to deny every devotional use of Divine light. No father, mother, brother or son defines the One.',
+   'ਪ੍ਰਭੂ ਦੀ ਜਾਤ ਜਾਂ ਪਾਤ ਨਹੀਂ। ਸਰਦਾਰਾ ਸਿੰਘ ਜੋਤਿ ਜੁਤੰ ਨੂੰ ਅਜਿਹੇ ਬੰਧਨਾਂ ਵਿੱਚ ਬੰਨ੍ਹੇ ਜਾਣਾ ਲੈਂਦੇ ਹਨ; ਹਰਬੰਸ ਸਿੰਘ ਕਿਸੇ ਜੋਤਿ ਨਾਲ ਜੁੜਨਾ ਕਰਦੇ ਹਨ। ਦੋਵੇਂ ਸਥਾਨਕ ਅਰਥ ਦਿਖਾਏ ਹਨ, ਪਦ ਤੋਂ ਰੱਬੀ ਜੋਤ ਦੀ ਹਰ ਭਗਤੀਮਈ ਵਰਤੋਂ ਨਕਾਰ ਨਹੀਂ ਕੱਢੀ। ਪਿਤਾ, ਮਾਤਾ, ਭਰਾ ਜਾਂ ਪੁੱਤਰ ਉਸ ਦੀ ਹੱਦ ਨਹੀਂ ਬਣਾਉਂਦੇ।',
+   'The One is not subject to sickness, grief or enjoyment of the earth. Kinnars and yakshas recite its praise. As in Chhand 141, Sardara Singh reads the closing juaṁ as bowing, whereas Harbans Singh names another celestial class akin to yakshas.',
+   'ਪ੍ਰਭੂ ਰੋਗ, ਸੋਗ ਅਤੇ ਧਰਤੀ ਦੇ ਭੋਗਾਂ ਦੇ ਅਧੀਨ ਨਹੀਂ। ਕਿੰਨਰ ਅਤੇ ਜਛ ਉਸ ਦਾ ਜਾਪ ਕਰਦੇ ਹਨ। ਛੰਦ 141 ਵਾਂਗ ਸਰਦਾਰਾ ਸਿੰਘ ਅੰਤਲੇ ਜੁਅੰ ਨੂੰ ਝੁਕਣਾ ਅਤੇ ਹਰਬੰਸ ਸਿੰਘ ਜਛਾਂ ਵਰਗੀ ਹੋਰ ਦੈਵੀ ਜਾਤ ਲੈਂਦੇ ਹਨ।',
+   'The negations remove possessive belonging, while the final praise affirms relation. Creatures can turn toward the One without supplying it with a pedigree. Keeping every family term and the two disputed phrases prevents a general statement about transcendence from replacing the stanza’s actual language.',
+   'ਨਕਾਰ ਮਾਲਕੀ ਵਾਲਾ ਆਪਣਾਪਣ ਹਟਾਉਂਦੇ ਹਨ, ਜਦਕਿ ਅੰਤਲਾ ਜਾਪ ਸੰਬੰਧ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ। ਜੀਵ ਪ੍ਰਭੂ ਵੱਲ ਮੁੜ ਸਕਦੇ ਹਨ ਬਿਨਾ ਉਸ ਨੂੰ ਵੰਸ਼ਾਵਲੀ ਦੇਣ ਦੇ। ਹਰ ਪਰਿਵਾਰਕ ਪਦ ਅਤੇ ਦੋ ਵੱਖ ਪੜ੍ਹਤਾਂ ਰੱਖਣ ਨਾਲ ਅਤੀਤਤਾ ਦਾ ਆਮ ਬਿਆਨ ਛੰਦ ਦੀ ਆਪਣੀ ਬੋਲੀ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ।')
+
+ch(150, 'The creator through every time', 'ਹਰ ਕਾਲ ਵਿੱਚ ਰਚਨਹਾਰ',
+   'Human variety, celestial hosts, animals and vehicles are gathered into the Creator’s work. Past, present and future alike belong to the One addressed as You.',
+   'ਮਨੁੱਖੀ ਬਹੁਤਾਤ, ਦੈਵੀ ਸਮੂਹ, ਪਸ਼ੂ ਅਤੇ ਰਥ ਰਚਨਹਾਰ ਦੇ ਕੰਮ ਵਿੱਚ ਇਕੱਠੇ ਹਨ। ਭੂਤ, ਵਰਤਮਾਨ ਅਤੇ ਭਵਿੱਖ ਤਿੰਨਾਂ ਵਿੱਚ ਉਸ ਇੱਕ ਨੂੰ ਤੂੰ ਆਖਿਆ ਹੈ।',
+   'The One makes men, women and people named by the older third category nipunsak, distinct from the male/female pair in this vocabulary. Sardara Singh glosses it with the historical term hiijre; no single modern identity is assumed. Celestial attendants, kinnars, yakshas and snakes are also brought into being.',
+   'ਪ੍ਰਭੂ ਨਰ, ਨਾਰੀ ਅਤੇ ਇਸ ਬੋਲੀ ਦੇ ਨਰ-ਨਾਰੀ ਜੋੜ ਤੋਂ ਵੱਖ ਨਿਪੁੰਸਕ ਨਾਂ ਦੀ ਪੁਰਾਣੀ ਤੀਜੀ ਸ਼੍ਰੇਣੀ ਦੇ ਮਨੁੱਖ ਬਣਾਉਂਦਾ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਪੁਰਾਣੇ ਹੀਜੜੇ ਪਦ ਨਾਲ ਅਰਥ ਕਰਦੇ ਹਨ; ਕਿਸੇ ਇੱਕ ਅੱਜ ਦੀ ਪਛਾਣ ਨਾਲ ਬਰਾਬਰੀ ਨਹੀਂ ਮੰਨੀ। ਦੈਵੀ ਗਣ, ਕਿੰਨਰ, ਜਛ ਅਤੇ ਸੱਪ ਵੀ ਉਸ ਦੀ ਰਚਨਾ ਹਨ।',
+   'Elephants, horses, chariots and their many classes extend the list. The conclusion directly addresses the One: You are through present, past and future. Its scope reaches beyond categories of beings to the times in which they exist.',
+   'ਹਾਥੀ, ਘੋੜੇ, ਰਥ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਅਨੇਕ ਪਾਂਤਾਂ ਸੂਚੀ ਵਧਾਉਂਦੀਆਂ ਹਨ। ਨਤੀਜਾ ਸਿੱਧਾ ਇੱਕ ਨੂੰ ਸੰਬੋਧਦਾ ਹੈ: ਵਰਤਮਾਨ, ਭੂਤ ਅਤੇ ਭਵਿੱਖ ਵਿੱਚ ਤੂੰ ਹੀ ਹੈਂ। ਘੇਰਾ ਜੀਵਾਂ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਤੋਂ ਉਨ੍ਹਾਂ ਦੇ ਹੋਣ ਦੇ ਕਾਲ ਤੱਕ ਜਾਂਦਾ ਹੈ।',
+   'The final tuaṁ changes an inventory into address. The reader is no longer only hearing what was created but speaking to its abiding source. The historical sex-category vocabulary remains a subject for careful terminology review; the theological movement includes those named within creation rather than excluding them from it.',
+   'ਅੰਤਲਾ ਤੁਅੰ ਗਿਣਤੀ ਨੂੰ ਸੰਬੋਧਨ ਬਣਾਉਂਦਾ ਹੈ। ਪਾਠਕ ਕੇਵਲ ਰਚੀਆਂ ਚੀਜ਼ਾਂ ਨਹੀਂ ਸੁਣਦਾ, ਉਨ੍ਹਾਂ ਦੇ ਟਿਕੇ ਮੂਲ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ। ਪੁਰਾਣੀ ਲਿੰਗ-ਸ਼੍ਰੇਣੀ ਦੀ ਬੋਲੀ ਸੰਭਾਲੀ ਸ਼ਬਦਾਵਲੀ-ਸਮੀਖਿਆ ਦਾ ਵਿਸ਼ਾ ਰਹਿੰਦੀ ਹੈ; ਤੱਤ-ਵਿਚਾਰ ਦੀ ਚਾਲ ਉਨ੍ਹਾਂ ਮਨੁੱਖਾਂ ਨੂੰ ਰਚਨਾ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ, ਬਾਹਰ ਨਹੀਂ ਕੱਢਦੀ।')
+
+ch(151, 'Life, elements and growing things', 'ਜੀਵਨ, ਤੱਤ ਅਤੇ ਉੱਗਣ ਵਾਲੇ ਰੂਪ',
+   'The Creator brings forth living beings, the regions they inhabit, the elements and the forest’s growth. Fruit, flowers and buds belong to the same creation as sky and earth.',
+   'ਰਚਨਹਾਰ ਜੀਵ, ਉਨ੍ਹਾਂ ਦੇ ਵੱਸਣ ਦੇ ਖੇਤਰ, ਤੱਤ ਅਤੇ ਜੰਗਲ ਦੀ ਵਾਧ ਰਚਦਾ ਹੈ। ਫਲ, ਫੁੱਲ ਅਤੇ ਕਲੀਆਂ ਵੀ ਆਕਾਸ਼ ਅਤੇ ਧਰਤੀ ਵਾਲੀ ਉਸੇ ਰਚਨਾ ਵਿੱਚ ਹਨ।',
+   'The first line names egg-born, moisture-born and womb-born life in the traditional classification. The second includes earth, sky, underworld and water: the creator of living beings also provides the whole field of their existence.',
+   'ਪਹਿਲੀ ਪੰਕਤੀ ਪਰੰਪਰਾਗਤ ਵੰਡ ਅਨੁਸਾਰ ਅੰਡਜ, ਸੇਤਜ ਅਤੇ ਜੇਰਜ ਜੀਵਾਂ ਦੇ ਨਾਂ ਲੈਂਦੀ ਹੈ। ਦੂਜੀ ਧਰਤੀ, ਆਕਾਸ਼, ਪਾਤਾਲ ਅਤੇ ਜਲ ਰੱਖਦੀ ਹੈ: ਜੀਵਾਂ ਦਾ ਰਚਨਹਾਰ ਉਨ੍ਹਾਂ ਦੀ ਹੋਂਦ ਦਾ ਪੂਰਾ ਖੇਤਰ ਵੀ ਬਣਾਉਂਦਾ ਹੈ।',
+   'Fire is created with intense heat and air with powerful force. The final line turns to the forest and its fruit, flowers and buds, retaining both mature growth and what is still unfolding.',
+   'ਪ੍ਰਚੰਡ ਤੇਜ ਵਾਲੀ ਅੱਗ ਅਤੇ ਬਲਵਾਨ ਪਉਣ ਰਚੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਜੰਗਲ ਅਤੇ ਉਸ ਦੇ ਫਲਾਂ, ਫੁੱਲਾਂ ਅਤੇ ਕਲੀਆਂ ਵੱਲ ਮੁੜਦੀ ਹੈ; ਪੱਕੀ ਵਾਧ ਅਤੇ ਅਜੇ ਖੁੱਲ੍ਹ ਰਹੇ ਰੂਪ ਦੋਵੇਂ ਹਨ।',
+   'The sequence places habitats, elemental forces and delicate growth beside the birth categories. Creation is not represented only by spectacular powers. The bud matters as much to the stanza’s breadth as fire and wind, while the inherited categories remain poetic religious language rather than a modern biological system.',
+   'ਲੜੀ ਜਨਮ-ਸ਼੍ਰੇਣੀਆਂ ਦੇ ਨਾਲ ਵਾਸ-ਥਾਂ, ਤੱਤਾਂ ਦੇ ਬਲ ਅਤੇ ਕੋਮਲ ਵਾਧ ਰੱਖਦੀ ਹੈ। ਰਚਨਾ ਕੇਵਲ ਅਚੰਭੇ ਵਾਲੀਆਂ ਸ਼ਕਤੀਆਂ ਨਾਲ ਨਹੀਂ ਦਿਖਾਈ। ਛੰਦ ਦੀ ਵਿਸ਼ਾਲਤਾ ਲਈ ਕਲੀ ਵੀ ਅੱਗ ਅਤੇ ਪਉਣ ਜਿੰਨੀ ਲਾਜ਼ਮੀ ਹੈ, ਜਦਕਿ ਪੁਰਾਣੀਆਂ ਖਾਣੀਆਂ ਕਾਵਿਕ ਧਾਰਮਿਕ ਬੋਲੀ ਹਨ, ਆਧੁਨਿਕ ਜੀਵ-ਵਿਗਿਆਨ ਦੀ ਵੰਡ ਨਹੀਂ।')
+
+ch(152, 'Habitations, observances and light', 'ਨਿਵਾਸ, ਵਰਤ ਅਤੇ ਚਾਨਣ',
+   'Earthly habitation, religious calendars, moonlight, sunlight, fire and air are traced to one source. The stanza joins human observance to the wider world in which it occurs.',
+   'ਧਰਤੀ ਦਾ ਨਿਵਾਸ, ਧਾਰਮਿਕ ਦਿਨ-ਨੇਮ, ਚੰਦ ਦੀ ਚਾਨਣੀ, ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ, ਅੱਗ ਅਤੇ ਪਉਣ ਇੱਕੋ ਮੂਲ ਨਾਲ ਜੁੜਦੇ ਹਨ। ਛੰਦ ਮਨੁੱਖੀ ਕਰਮ ਨੂੰ ਉਸ ਵੱਡੇ ਜਗਤ ਨਾਲ ਰੱਖਦਾ ਹੈ ਜਿੱਥੇ ਉਹ ਹੁੰਦਾ ਹੈ।',
+   'The One creates earth, Meru and sky and makes the earth a dwelling place. Roza fasts, the ekadashi observance and the chandrayan lunar fast are also included; the named practices must not disappear into a general reference to religion.',
+   'ਪ੍ਰਭੂ ਧਰਤੀ, ਮੇਰੁ ਅਤੇ ਆਕਾਸ਼ ਬਣਾਉਂਦਾ ਅਤੇ ਧਰਤੀ ਨੂੰ ਨਿਵਾਸ ਦੀ ਥਾਂ ਕਰਦਾ ਹੈ। ਰੋਜ਼ੇ, ਇਕਾਦਸ਼ੀ ਅਤੇ ਚੰਦ੍ਰਾਇਣ ਵਰਤ ਵੀ ਗਿਣੇ ਹਨ; ਇਨ੍ਹਾਂ ਖ਼ਾਸ ਨੇਮਾਂ ਨੂੰ ਧਰਮ ਦੇ ਆਮ ਜ਼ਿਕਰ ਵਿੱਚ ਗੁਆਉਣਾ ਨਹੀਂ।',
+   'The moon is given radiance and the sun its light. Both local commentaries identify the day-ruler expression with the sun. The final line again names the Creator of powerful fire and air.',
+   'ਚੰਦ ਨੂੰ ਪ੍ਰਕਾਸ਼ ਅਤੇ ਸੂਰਜ ਨੂੰ ਰੌਸ਼ਨੀ ਦਿੱਤੀ ਹੈ। ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਦਿਨ ਦੇ ਸੁਆਮੀ ਵਾਲੇ ਪਦ ਨੂੰ ਸੂਰਜ ਲੈਂਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਫਿਰ ਪ੍ਰਚੰਡ ਅੱਗ ਅਤੇ ਪਉਣ ਦੇ ਰਚਨਹਾਰ ਦਾ ਨਾਂ ਲੈਂਦੀ ਹੈ।',
+   'The placement of fasting observances between earth and light situates human religious time within a creation no community owns. Their inclusion here describes the breadth of the panorama; the later claim that vows alone cannot liberate still stands. Creation and spiritual sufficiency are different questions within the same sequence.',
+   'ਧਰਤੀ ਅਤੇ ਚਾਨਣ ਦੇ ਵਿਚਕਾਰ ਵਰਤਾਂ ਦਾ ਜ਼ਿਕਰ ਮਨੁੱਖੀ ਧਾਰਮਿਕ ਸਮੇਂ ਨੂੰ ਉਸ ਰਚਨਾ ਵਿੱਚ ਰੱਖਦਾ ਹੈ ਜਿਸ ਦੀ ਕੋਈ ਜਮਾਤ ਇਕੱਲੀ ਮਾਲਕ ਨਹੀਂ। ਇੱਥੇ ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਮੂਲੀਅਤ ਪਸਾਰੇ ਦੀ ਵਿਸ਼ਾਲਤਾ ਹੈ; ਅੱਗੇ ਵਰਤਾਂ ਦੇ ਇਕੱਲੇ ਨਾ ਤਾਰ ਸਕਣ ਦੀ ਗੱਲ ਕਾਇਮ ਹੈ। ਰਚਨਾ ਅਤੇ ਆਤਮਕ ਪੂਰਤਾ ਇਸੇ ਲੜੀ ਵਿੱਚ ਵੱਖ ਸਵਾਲ ਹਨ।')
+
+ch(153, 'Stars, radiance and fourteen realms', 'ਤਾਰੇ, ਪ੍ਰਕਾਸ਼ ਅਤੇ ਚੌਦਾਂ ਲੋਕ',
+   'The One gives brightness to the regions of creation, brings forth stars and conceals them in greater light. The beautiful fourteen realms and their beings share that source.',
+   'ਪ੍ਰਭੂ ਰਚਨਾ ਦੇ ਖੇਤਰਾਂ ਨੂੰ ਪ੍ਰਕਾਸ਼ ਦਿੰਦਾ, ਤਾਰੇ ਬਣਾਉਂਦਾ ਅਤੇ ਵੱਡੇ ਚਾਨਣ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਲੁਕਾਉਂਦਾ ਹੈ। ਸੁੰਦਰ ਚੌਦਾਂ ਲੋਕ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਜੀਵ ਉਸੇ ਮੂਲ ਤੋਂ ਹਨ।',
+   'The regions are made radiant with their heavenly lights. The Creator brings forth chhatr, read as stars by both commentaries here, and hides them in the sun’s brightness. This is a celestial image, not another reference to royal parasols.',
+   'ਖੰਡ ਆਪਣੇ ਅਕਾਸ਼ੀ ਚਾਨਣਾਂ ਨਾਲ ਪ੍ਰਕਾਸ਼ਮਾਨ ਕੀਤੇ ਹਨ। ਰਚਨਹਾਰ ਛਤ੍ਰ ਪੈਦਾ ਕਰਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਇੱਥੇ ਦੋਵੇਂ ਟੀਕੇ ਤਾਰੇ ਲੈਂਦੇ ਹਨ, ਅਤੇ ਸੂਰਜ ਦੇ ਤੇਜ ਵਿੱਚ ਲੁਕਾ ਦਿੰਦਾ ਹੈ। ਇਹ ਅਕਾਸ਼ੀ ਬਿੰਬ ਹੈ, ਰਾਜਸੀ ਛਤ੍ਰ ਦਾ ਹੋਰ ਜ਼ਿਕਰ ਨਹੀਂ।',
+   'The One makes the beautiful fourteen worlds. Chatur das supplies fourteen and chaar praises their beauty; chaar must not be added as a second number. Hosts of gandharvas, devas and adevas are created within that vast picture.',
+   'ਪ੍ਰਭੂ ਸੁੰਦਰ ਚੌਦਾਂ ਲੋਕ ਰਚਦਾ ਹੈ। ਚਤੁਰ ਦਸ ਚੌਦਾਂ ਦੀ ਗਿਣਤੀ ਅਤੇ ਚਾਰ ਉਨ੍ਹਾਂ ਦੀ ਸੁੰਦਰਤਾ ਦੱਸਦਾ ਹੈ; ਚਾਰ ਨੂੰ ਹੋਰ ਅੰਕ ਵਜੋਂ ਜੋੜਨਾ ਨਹੀਂ। ਗੰਧਰਬਾਂ, ਦੇਵਾਂ ਅਤੇ ਅਦੇਵਾਂ ਦੇ ਸਮੂਹ ਉਸੇ ਵੱਡੇ ਚਿੱਤਰ ਵਿੱਚ ਸਾਜੇ ਹਨ।',
+   'The stars’ appearing and concealment make creation dynamic rather than a static list. A small lexical distinction also changes the picture substantially: stars belong to this light imagery, whereas parasols would move it into royal imagery. The local commentary and the surrounding lines together establish the chosen reading.',
+   'ਤਾਰਿਆਂ ਦਾ ਪ੍ਰਗਟ ਹੋਣਾ ਅਤੇ ਲੁਕਣਾ ਰਚਨਾ ਨੂੰ ਠਹਿਰੀ ਸੂਚੀ ਦੀ ਥਾਂ ਚਲਦਾ ਦ੍ਰਿਸ਼ ਬਣਾਉਂਦਾ ਹੈ। ਛੋਟਾ ਪਦ-ਭੇਦ ਵੀ ਚਿੱਤਰ ਬਹੁਤ ਬਦਲਦਾ ਹੈ: ਤਾਰੇ ਚਾਨਣ ਦੇ ਬਿੰਬ ਵਿੱਚ ਹਨ, ਜਦਕਿ ਛਤ੍ਰ ਇਸ ਨੂੰ ਰਾਜਸੀ ਬਿੰਬ ਵਿੱਚ ਲੈ ਜਾਣਗੇ। ਸਥਾਨਕ ਟੀਕਾ ਅਤੇ ਨਾਲ ਦੀਆਂ ਪੰਕਤੀਆਂ ਮਿਲ ਕੇ ਚੁਣੇ ਅਰਥ ਦਾ ਆਧਾਰ ਹਨ।')
+
+ch(154, 'Pure and beyond every boundary', 'ਸ਼ੁੱਧ ਅਤੇ ਹਰ ਹੱਦ ਤੋਂ ਪਰੇ',
+   'Pure, beyond the elements and untouched, the One remains unfathomable and free of affliction. Its sovereign order reaches the whole traditional cosmos.',
+   'ਸ਼ੁੱਧ, ਤੱਤਾਂ ਤੋਂ ਪਰੇ ਅਤੇ ਅਛੂਤ ਪ੍ਰਭੂ ਅਗਾਧ ਅਤੇ ਕਲੇਸ਼-ਰਹਿਤ ਹੈ। ਉਸ ਦਾ ਹੁਕਮ ਪਰੰਪਰਾਗਤ ਸਾਰੇ ਬ੍ਰਹਿਮੰਡ ਤੱਕ ਹੈ।',
+   'Anadhoot praises purity; abhoot denies elemental composition, and achhoot mat describes an understanding untouched by such contact. The One is deep beyond fathoming, free of affliction, without beginning and the source of gati, understood by Harbans Singh as liberation.',
+   'ਅਨਧੂਤ ਸ਼ੁੱਧਤਾ ਦੀ ਉਸਤਤ ਹੈ; ਅਭੂਤ ਤੱਤਾਂ ਦੀ ਬਣਤਰ ਨਕਾਰਦਾ ਅਤੇ ਅਛੂਤ ਮਤੰ ਅਜਿਹੇ ਸਪਰਸ਼ ਤੋਂ ਰਹਿਤ ਮਤ ਦੱਸਦਾ ਹੈ। ਪ੍ਰਭੂ ਅਗਾਧ, ਦੁੱਖ-ਰਹਿਤ, ਆਦਿ ਤੋਂ ਬਿਨਾ ਅਤੇ ਗਤਿ ਦਾ ਦਾਤਾ ਹੈ, ਜਿਸ ਨੂੰ ਹਰਬੰਸ ਸਿੰਘ ਮੁਕਤੀ ਕਰਦੇ ਹਨ।',
+   'The Divine person is without distress, beyond having its secret exhausted, and incapable of being cut. Both local commentaries read the closing image as the beautiful sovereign wheel moving through fourteen worlds. Sardara Singh explicitly explains that wheel as the reach of the One’s command.',
+   'ਪ੍ਰਭੂ ਪੁਰਖ ਖੇਦ ਤੋਂ ਬਿਨਾ, ਪੂਰਾ ਭੇਦ ਪਾਉਣ ਤੋਂ ਪਰੇ ਅਤੇ ਅਛੇਦ ਹੈ। ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਅੰਤਲੇ ਬਿੰਬ ਨੂੰ ਚੌਦਾਂ ਲੋਕਾਂ ਵਿੱਚ ਫਿਰਦਾ ਸੁੰਦਰ ਚੱਕਰ ਲੈਂਦੇ ਹਨ। ਸਰਦਾਰਾ ਸਿੰਘ ਸਪਸ਼ਟ ਇਸ ਚੱਕਰ ਦਾ ਭਾਵ ਪ੍ਰਭੂ ਦੇ ਹੁਕਮ ਦਾ ਵਰਤਣਾ ਕਰਦੇ ਹਨ।',
+   'The last image prevents purity from becoming spatial absence. The One is not assembled from the world’s elements, yet its order extends throughout the world. The fourteen-world interpretation is attributed to the consulted commentaries; the preserved spelling remains unchanged for comparison and qualified review.',
+   'ਅੰਤਲਾ ਬਿੰਬ ਸ਼ੁੱਧਤਾ ਨੂੰ ਥਾਂ ਤੋਂ ਗੈਰਹਾਜ਼ਰੀ ਨਹੀਂ ਬਣਨ ਦਿੰਦਾ। ਪ੍ਰਭੂ ਜਗਤ ਦੇ ਤੱਤ ਜੋੜ ਕੇ ਨਹੀਂ ਬਣਿਆ, ਫਿਰ ਵੀ ਉਸ ਦਾ ਹੁਕਮ ਸਾਰੇ ਜਗਤ ਵਿੱਚ ਹੈ। ਚੌਦਾਂ ਲੋਕਾਂ ਦੀ ਵਿਆਖਿਆ ਵੇਖੇ ਟੀਕਿਆਂ ਦੇ ਨਾਂ ਨਾਲ ਹੈ; ਮਿਲਾਨ ਅਤੇ ਯੋਗ ਸਮੀਖਿਆ ਲਈ ਸੰਭਾਲਿਆ ਹਿਜਾ ਬਦਲਿਆ ਨਹੀਂ।')
+
+ch(155, 'The origin also brings an ending', 'ਮੂਲ ਹੀ ਅੰਤ ਕਰਨ ਵਾਲਾ',
+   'The One is free from attachment, illness and binding enjoyment, and is not made complete by joining a practice. The creator and destroyer of earth is honoured by many kinds of beings.',
+   'ਪ੍ਰਭੂ ਰਾਗ, ਰੋਗ ਅਤੇ ਬੰਨ੍ਹਣ ਵਾਲੇ ਭੋਗ ਤੋਂ ਪਰੇ ਹੈ ਅਤੇ ਕਿਸੇ ਅਭਿਆਸ ਨਾਲ ਜੁੜ ਕੇ ਪੂਰਾ ਨਹੀਂ ਹੁੰਦਾ। ਧਰਤੀ ਦੇ ਰਚਨਹਾਰ ਅਤੇ ਨਾਸ ਕਰਨ ਵਾਲੇ ਨੂੰ ਅਨੇਕ ਜੀਵ ਨਮਸਕਾਰਦੇ ਹਨ।',
+   'Attachment, colour, outline and disease do not define the One. Neither grief nor enjoyment binds it, nor is it joined to Yoga. The last denial means that a discipline does not establish the Divine’s own completeness.',
+   'ਰਾਗ, ਰੰਗ, ਰੇਖਾ ਅਤੇ ਰੋਗ ਪ੍ਰਭੂ ਦੀ ਪਛਾਣ ਨਹੀਂ ਬੰਨ੍ਹਦੇ। ਨਾ ਸੋਗ ਅਤੇ ਭੋਗ ਉਸ ਨੂੰ ਬੰਨ੍ਹਦੇ ਹਨ, ਨਾ ਉਹ ਜੋਗ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ। ਅੰਤਲਾ ਨਕਾਰ ਦੱਸਦਾ ਹੈ ਕਿ ਕੋਈ ਸਾਧਨਾ ਪ੍ਰਭੂ ਦੀ ਆਪਣੀ ਪੂਰਤਾ ਨਹੀਂ ਬਣਾਉਂਦੀ।',
+   'The One breaks and brings an end to the earth and is its primal creator. Sardara Singh’s padarth explicitly takes the preserved ganjan as causing destruction. Devas, adevas and human beings bow to this source of both coming-to-be and ending.',
+   'ਪ੍ਰਭੂ ਧਰਤੀ ਨੂੰ ਭੰਨਣ ਅਤੇ ਨਾਸ ਕਰਨ ਵਾਲਾ ਅਤੇ ਉਸ ਦਾ ਆਦਿ ਸਿਰਜਣਹਾਰ ਹੈ। ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਪਦਾਰਥ ਸੰਭਾਲੇ ਗੰਜਨ ਨੂੰ ਸਪਸ਼ਟ ਨਾਸ ਕਰਨ ਵਾਲਾ ਲੈਂਦੇ ਹਨ। ਦੇਵ, ਅਦੇਵ ਅਤੇ ਮਨੁੱਖ ਹੋਂਦ ਅਤੇ ਅੰਤ ਦੇ ਇਸ ਮੂਲ ਨੂੰ ਨਮਸਕਾਰਦੇ ਹਨ।',
+   'Creator and destroyer are not divided between two ultimate powers. The stanza holds both within the One addressed by praise. Harbans Singh prints ranjan where this original and Sardara Singh have ganjan, although his running explanation also gives destruction; the teaching follows the preserved word with direct corroboration.',
+   'ਰਚਨਹਾਰ ਅਤੇ ਨਾਸਕ ਦੋ ਅੰਤਮ ਸ਼ਕਤੀਆਂ ਵਿੱਚ ਨਹੀਂ ਵੰਡੇ। ਛੰਦ ਦੋਵੇਂ ਉਸਤਤਯੋਗ ਇੱਕ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਉੱਥੇ ਰੰਜਨ ਛਾਪਦੇ ਹਨ ਜਿੱਥੇ ਇਸ ਮੂਲ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਵਿੱਚ ਗੰਜਨ ਹੈ, ਭਾਵੇਂ ਉਨ੍ਹਾਂ ਦਾ ਚੱਲਦਾ ਅਰਥ ਵੀ ਨਾਸ ਹੀ ਕਰਦਾ ਹੈ; ਸਿੱਖਿਆ ਸਿੱਧੀ ਪੁਸ਼ਟੀ ਨਾਲ ਸੰਭਾਲੇ ਪਦ ਅਨੁਸਾਰ ਹੈ।')
+
+ch(156, 'Created splendour cannot measure its source', 'ਰਚੀ ਸ਼ੋਭਾ ਮੂਲ ਦਾ ਮਾਪ ਨਹੀਂ',
+   'Celestial hosts, snakes and precious gems are created by the One. Its unconquerable splendour remains beyond the reach even of accomplished understanding.',
+   'ਦੈਵੀ ਸਮੂਹ, ਸੱਪ ਅਤੇ ਕੀਮਤੀ ਰਤਨ ਇੱਕ ਪ੍ਰਭੂ ਦੀ ਰਚਨਾ ਹਨ। ਉਸ ਦੀ ਅਜਿੱਤ ਸੋਭਾ ਪੂਰੀ ਸਮਝ ਵਾਲਿਆਂ ਦੇ ਪਾਰ ਪਾਉਣ ਤੋਂ ਵੀ ਵੱਡੀ ਹੈ।',
+   'The One creates celestial attendants, kinnars, yakshas and snakes. Jewels, precious stones, pure pearls and rubies follow. The list moves from living beings to treasured materials without giving either independent power.',
+   'ਪ੍ਰਭੂ ਦੈਵੀ ਗਣ, ਕਿੰਨਰ, ਜਛ ਅਤੇ ਸੱਪ ਬਣਾਉਂਦਾ ਹੈ। ਫਿਰ ਮਣੀਆਂ, ਮਾਣਿਕ, ਸ਼ੁੱਧ ਮੋਤੀ ਅਤੇ ਲਾਲ ਹਨ। ਸੂਚੀ ਜੀਵਾਂ ਤੋਂ ਕੀਮਤੀ ਪਦਾਰਥਾਂ ਵੱਲ ਜਾਂਦੀ ਹੈ, ਕਿਸੇ ਨੂੰ ਸੁਤੰਤਰ ਸ਼ਕਤੀ ਨਹੀਂ ਦਿੰਦੀ।',
+   'The Divine radiance cannot be broken, and its nature or course cannot be conquered. Brit here is disposition or way of being in the commentaries. Even those of complete, discerning intellect cannot discover its final boundary.',
+   'ਪ੍ਰਭੂ ਦੀ ਪ੍ਰਭਾ ਭੰਨੀ ਨਹੀਂ ਜਾ ਸਕਦੀ ਅਤੇ ਉਸ ਦੀ ਬਿਰਤੀ ਜਾਂ ਚਾਲ ਜਿੱਤੀ ਨਹੀਂ ਜਾ ਸਕਦੀ। ਬ੍ਰਿਤ ਇੱਥੇ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਸੁਭਾਉ ਜਾਂ ਵਰਤਣ ਦੀ ਬਿਰਤੀ ਹੈ। ਪੂਰੀ ਸੂਝ ਵਾਲੇ ਦਾਨੇ ਵੀ ਉਸ ਦਾ ਅੰਤਲਾ ਪਾਰ ਨਹੀਂ ਲੱਭ ਸਕਦੇ।',
+   'The gems supply a visible form of brilliance, then the final lines refuse to make their brilliance a measure of the Creator. The limit applies even to mature intelligence, not merely to ignorance. Knowledge can recognize its dependence while continuing to distinguish and value the created world.',
+   'ਰਤਨ ਚਮਕ ਦਾ ਦਿੱਸਦਾ ਰੂਪ ਦਿੰਦੇ ਹਨ, ਫਿਰ ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਉਸ ਚਮਕ ਨੂੰ ਰਚਨਹਾਰ ਦਾ ਮਾਪ ਨਹੀਂ ਬਣਨ ਦਿੰਦੀਆਂ। ਹੱਦ ਪੱਕੀ ਬੁੱਧੀ ਉੱਤੇ ਵੀ ਹੈ, ਕੇਵਲ ਅਗਿਆਨ ਉੱਤੇ ਨਹੀਂ। ਗਿਆਨ ਆਪਣੀ ਅਧੀਨਤਾ ਪਛਾਣਦਾ ਹੋਇਆ ਰਚੇ ਜਗਤ ਦੇ ਭੇਦ ਅਤੇ ਕਦਰ ਜਾਣ ਸਕਦਾ ਹੈ।')
+
+ch(157, 'Scriptures praise the inexhaustible One', 'ਗ੍ਰੰਥ ਬੇਅੰਤ ਦੀ ਉਸਤਤ ਕਰਦੇ ਹਨ',
+   'The One is whole and beyond punishment, praised as infinite in Vedas, Puranas and Katebs. Material and immaterial beings alike fail to exhaust its mystery.',
+   'ਪ੍ਰਭੂ ਅਖੰਡ ਅਤੇ ਦੰਡ ਤੋਂ ਪਰੇ ਹੈ, ਜਿਸ ਨੂੰ ਵੇਦ, ਪੁਰਾਣ ਅਤੇ ਕਤੇਬ ਬੇਅੰਤ ਆਖਦੇ ਹਨ। ਤੱਤਾਂ ਵਾਲੇ ਅਤੇ ਬਿਨਾ ਤੱਤਾਂ ਦੇ ਜੀਵ ਵੀ ਉਸ ਦਾ ਪੂਰਾ ਭੇਦ ਨਹੀਂ ਪਾਉਂਦੇ।',
+   'The Divine nature is unbroken and its glory is not subject to another’s punitive rod. All Vedas and Puranas recite its victory and praise; the texts serve as witnesses to greatness, not containers that make it finite.',
+   'ਪ੍ਰਭੂ ਦਾ ਸਰੂਪ ਅਖੰਡ ਹੈ ਅਤੇ ਉਸ ਦੀ ਪ੍ਰਭਾ ਕਿਸੇ ਹੋਰ ਦੇ ਦੰਡ ਹੇਠ ਨਹੀਂ। ਸਾਰੇ ਵੇਦ ਅਤੇ ਪੁਰਾਣ ਉਸ ਦੀ ਜੈ ਜਪਦੇ ਹਨ; ਗ੍ਰੰਥ ਮਹਾਨਤਾ ਦੀ ਗਵਾਹੀ ਹਨ, ਉਸ ਨੂੰ ਸੀਮਤ ਕਰ ਦੇਣ ਵਾਲੇ ਭਾਂਡੇ ਨਹੀਂ।',
+   'Vedas and Katebs call the One infinite. Bhoot and abhoot in the last line name beings composed of elements and beings conceived as immaterial, such as angels in Sardara Singh’s explanation. Neither group reaches the Divine secret.',
+   'ਵੇਦ ਅਤੇ ਕਤੇਬ ਇੱਕ ਨੂੰ ਅਨੰਤ ਕਹਿੰਦੇ ਹਨ। ਅੰਤਲੀ ਪੰਕਤੀ ਦੇ ਭੂਤ ਅਤੇ ਅਭੂਤ ਤੱਤਾਂ ਦੇ ਬਣੇ ਜੀਵ ਅਤੇ ਬਿਨਾ ਤੱਤਾਂ ਦੇ ਮੰਨੇ ਜੀਵ ਹਨ, ਜਿਵੇਂ ਸਰਦਾਰਾ ਸਿੰਘ ਦੇ ਅਰਥ ਵਿੱਚ ਫ਼ਰਿਸ਼ਤੇ। ਕੋਈ ਵੀ ਸਮੂਹ ਪ੍ਰਭੂ ਦਾ ਪੂਰਾ ਭੇਦ ਨਹੀਂ ਲੱਭਦਾ।',
+   'The same word abhoot that earlier described the Divine now occurs in a pair describing created knowers. Context must decide its subject. The stanza brings different scriptural vocabularies into one confession of limit: a truthful declaration of infinity does not turn into possession of the infinite.',
+   'ਜਿਹੜਾ ਅਭੂਤ ਪਹਿਲਾਂ ਪ੍ਰਭੂ ਲਈ ਆਇਆ ਸੀ ਉਹ ਇੱਥੇ ਜਾਣਨ ਵਾਲੇ ਰਚੇ ਜੀਵਾਂ ਦੇ ਜੋੜ ਵਿੱਚ ਹੈ। ਕਿਸ ਲਈ ਪਦ ਵਰਤਿਆ ਹੈ, ਪ੍ਰਸੰਗ ਤੈਅ ਕਰਦਾ ਹੈ। ਛੰਦ ਵੱਖ ਗ੍ਰੰਥਕ ਬੋਲੀਆਂ ਨੂੰ ਹੱਦ ਮੰਨਣ ਦੀ ਇੱਕ ਗੱਲ ਵਿੱਚ ਜੋੜਦਾ ਹੈ: ਬੇਅੰਤ ਹੋਣ ਦਾ ਸੱਚਾ ਬਿਆਨ ਬੇਅੰਤ ਦੀ ਮਾਲਕੀ ਨਹੀਂ ਬਣ ਜਾਂਦਾ।')
+
+ch(158, 'Even the moon cannot compel realization', 'ਚੰਦ ਵੀ ਪ੍ਰਾਪਤੀ ਮਜਬੂਰ ਨਹੀਂ ਕਰ ਸਕਦਾ',
+   'Scriptures praise the One, and the moon is pictured performing austerity for immense ages. Yet strenuous duration cannot bring the treasure of mercy within one’s grasp.',
+   'ਗ੍ਰੰਥ ਇੱਕ ਨੂੰ ਜਪਦੇ ਹਨ ਅਤੇ ਚੰਦ ਨੂੰ ਵੱਡੇ ਯੁੱਗਾਂ ਤੱਕ ਤਪ ਕਰਦਾ ਚਿਤਰਿਆ ਹੈ। ਫਿਰ ਵੀ ਮਿਹਨਤ ਦਾ ਲੰਮਾ ਸਮਾਂ ਕਿਰਪਾ ਦੇ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਆਪਣੇ ਹੱਥ ਨਹੀਂ ਲਿਆਉਂਦਾ।',
+   'Vedas, Puranas and Katebs recite the One. Sut-sindh, the ocean-born child, is identified by both commentaries as the moon. The moon is pictured facing downward in austerity, drawing on inherited poetic cosmology.',
+   'ਵੇਦ, ਪੁਰਾਣ ਅਤੇ ਕਤੇਬ ਇੱਕ ਦਾ ਜਾਪ ਕਰਦੇ ਹਨ। ਸਮੁੰਦਰ ਤੋਂ ਜੰਮੇ ਸੁਤਸਿੰਧ ਨੂੰ ਦੋਵੇਂ ਟੀਕੇ ਚੰਦਰਮਾ ਪਛਾਣਦੇ ਹਨ। ਚੰਦ ਨੂੰ ਨੀਵੇਂ ਮੁਖ ਤਪ ਕਰਦਾ ਚਿਤਰਿਆ ਹੈ, ਜੋ ਪੁਰਾਣੀ ਕਾਵਿਕ ਸ੍ਰਿਸ਼ਟੀ-ਕਥਾ ਦਾ ਬਿੰਬ ਹੈ।',
+   'This austerity continues through many kalps, vast traditional spans of time. Even then the treasure of mercy does not come into the moon’s grasp in the least. Paan here is hand or grasp, and naik stresses how little the effort can claim.',
+   'ਇਹ ਤਪ ਕਈ ਕਲਪਾਂ, ਅਰਥਾਤ ਪਰੰਪਰਾਗਤ ਵੱਡੇ ਸਮਿਆਂ, ਤੱਕ ਚੱਲਦਾ ਹੈ। ਫਿਰ ਵੀ ਕਿਰਪਾ ਦਾ ਖ਼ਜ਼ਾਨਾ ਰਤਾ ਵੀ ਚੰਦ ਦੇ ਹੱਥ ਨਹੀਂ ਆਉਂਦਾ। ਪਾਨ ਇੱਥੇ ਹੱਥ ਜਾਂ ਪਕੜ ਹੈ ਅਤੇ ਨੈਕ ਮਿਹਨਤ ਦੇ ਦਾਅਵੇ ਦੀ ਘਾਟ ਦੱਸਦਾ ਹੈ।',
+   'The image enlarges the seeker beyond an ordinary lifetime, then denies that time itself can purchase disclosure. Calling the One a treasure of mercy prepares the next stanza’s answer: concentrated remembrance and relation to the merciful, rather than competitive accumulation of austerity.',
+   'ਬਿੰਬ ਖੋਜੀ ਨੂੰ ਆਮ ਜੀਵਨ-ਅਵਧੀ ਤੋਂ ਵੱਡਾ ਕਰਦਾ ਹੈ, ਫਿਰ ਨਕਾਰਦਾ ਹੈ ਕਿ ਸਮਾਂ ਆਪਣੇ ਆਪ ਦਰਸ਼ਨ ਖ਼ਰੀਦ ਸਕਦਾ ਹੈ। ਇੱਕ ਨੂੰ ਕਿਰਪਾ ਦਾ ਖ਼ਜ਼ਾਨਾ ਕਹਿਣਾ ਅਗਲੇ ਛੰਦ ਦਾ ਉੱਤਰ ਤਿਆਰ ਕਰਦਾ ਹੈ: ਤਪ ਦਾ ਮੁਕਾਬਲੇ ਵਾਲਾ ਇਕੱਠ ਨਹੀਂ, ਦਇਆਲ ਨਾਲ ਇੱਕ-ਚਿੱਤ ਯਾਦ ਅਤੇ ਸੰਬੰਧ।')
+
+ch(159, 'One-minded remembrance carries across', 'ਇੱਕ-ਚਿੱਤ ਯਾਦ ਪਾਰ ਲੰਘਾਉਂਦੀ ਹੈ',
+   'Those who leave fruitless religious performance and remember the merciful One with a single mind cross the world-ocean. The promised freedom is release from returning in another body.',
+   'ਜੋ ਫੋਕਟ ਧਾਰਮਿਕ ਕਰਮ ਛੱਡ ਕੇ ਇੱਕ ਚਿੱਤ ਕਿਰਪਾ ਦੇ ਖ਼ਜ਼ਾਨੇ ਨੂੰ ਜਪਦੇ ਹਨ, ਉਹ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤਰਦੇ ਹਨ। ਵਾਅਦੇ ਵਾਲੀ ਮੁਕਤੀ ਮੁੜ ਦੇਹ ਧਾਰਨ ਤੋਂ ਛੁਟਕਾਰਾ ਹੈ।',
+   'The opening asks for abandonment of phokat dharam, empty or fruitless religious performance. Its qualifier is essential: the line does not label every responsibility worthless. The next line turns the mind wholly toward remembrance of the treasure of compassion.',
+   'ਆਰੰਭ ਫੋਕਟ ਧਰਮ, ਅਰਥਾਤ ਖਾਲੀ ਜਾਂ ਨਿਸਫਲ ਧਾਰਮਿਕ ਕਰਮ, ਛੱਡਣ ਲਈ ਹੈ। ਇਸ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਲਾਜ਼ਮੀ ਹੈ: ਪੰਕਤੀ ਹਰ ਜ਼ਿੰਮੇਵਾਰੀ ਨੂੰ ਵਿਅਰਥ ਨਹੀਂ ਆਖਦੀ। ਅਗਲੀ ਪੰਕਤੀ ਮਨ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਕਿਰਪਾ ਦੇ ਖ਼ਜ਼ਾਨੇ ਦੇ ਜਾਪ ਵੱਲ ਮੋੜਦੀ ਹੈ।',
+   'Such people cross this ocean of worldly existence. They do not again take on a body in the world, even through error. The passage presents liberation in the language of release from renewed embodiment, not merely success at an ordinary task.',
+   'ਅਜਿਹੇ ਮਨੁੱਖ ਇਸ ਸੰਸਾਰ-ਸਮੁੰਦਰ ਤੋਂ ਤਰਦੇ ਹਨ। ਉਹ ਭੁੱਲ ਕੇ ਵੀ ਜਗਤ ਵਿੱਚ ਮੁੜ ਦੇਹ ਨਹੀਂ ਧਾਰਦੇ। ਇੱਥੇ ਮੁਕਤੀ ਨਵੇਂ ਸਰੀਰ ਵਿੱਚ ਮੁੜ ਆਉਣ ਤੋਂ ਛੁਟਕਾਰੇ ਦੀ ਬੋਲੀ ਵਿੱਚ ਹੈ, ਕੇਵਲ ਆਮ ਕੰਮ ਦੀ ਸਫਲਤਾ ਨਹੀਂ।',
+   'The answer to the moon’s immense austerity is a changed orientation, not a still longer exercise. The original has jap, remembrance or recitation. Harbans Singh prints bhaj and acknowledges jap in a footnote, preferring bhaj for the rhyme with taj; that editorial preference does not alter the preserved original here.',
+   'ਚੰਦ ਦੇ ਵੱਡੇ ਤਪ ਦਾ ਉੱਤਰ ਹੋਰ ਲੰਮਾ ਅਭਿਆਸ ਨਹੀਂ, ਬਦਲੀ ਦਿਸ਼ਾ ਹੈ। ਮੂਲ ਵਿੱਚ ਜਪਿ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਭਜਿ ਛਾਪ ਕੇ ਪੈਰ-ਟਿੱਪਣੀ ਵਿੱਚ ਜਪਿ ਪਾਠ ਵੀ ਮੰਨਦੇ ਅਤੇ ਤਜਿ ਨਾਲ ਤੁਕ ਕਾਰਨ ਭਜਿ ਪਸੰਦ ਕਰਦੇ ਹਨ; ਉਨ੍ਹਾਂ ਦੀ ਸੰਪਾਦਕੀ ਪਸੰਦ ਇੱਥੇ ਸੰਭਾਲੇ ਮੂਲ ਨੂੰ ਨਹੀਂ ਬਦਲਦੀ।')
+
+ch(160, 'The taste of the One Name', 'ਇੱਕ ਨਾਮ ਦਾ ਰਸ',
+   'Millions of vows do not replace the One Name. Those absorbed in its savour are freed from the snare of Time and death.',
+   'ਕਰੋੜਾਂ ਵਰਤ ਇੱਕ ਨਾਮ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੇ। ਉਸ ਦੇ ਰਸ ਵਿੱਚ ਰਸੇ ਹੋਏ ਕਾਲ ਦੀ ਫਾਹੀ ਤੋਂ ਬਚਦੇ ਹਨ।',
+   'Without the One Name, even countless vows do not secure release. The next line presents this as the declaration of the Vedas and sarsuti, understood as the Shrutis by both local commentaries. It is not treated here as an unsupported reference to the goddess Saraswati.',
+   'ਇੱਕ ਨਾਮ ਤੋਂ ਬਿਨਾ ਕਰੋੜਾਂ ਵਰਤ ਵੀ ਛੁਟਕਾਰਾ ਨਹੀਂ ਦਿਵਾਉਂਦੇ। ਅਗਲੀ ਪੰਕਤੀ ਇਹ ਗੱਲ ਵੇਦ ਅਤੇ ਸਾਰਸੁਤੀ ਦਾ ਉਚਾਰਨ ਕਹਿੰਦੀ ਹੈ; ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕੇ ਸਾਰਸੁਤੀ ਨੂੰ ਸ੍ਰੁਤੀਆਂ ਲੈਂਦੇ ਹਨ। ਇੱਥੇ ਬਿਨਾ ਆਧਾਰ ਇਸ ਨੂੰ ਸਰਸਵਤੀ ਦੇਵੀ ਦਾ ਜ਼ਿਕਰ ਨਹੀਂ ਕੀਤਾ।',
+   'Those who become steeped in the taste and delight of that Name do not fall into Time’s snare, even through forgetfulness. Ras, chaske and rasen intensify the language of inward savour; the Name is more than a counted vow added to other observances.',
+   'ਜੋ ਉਸ ਨਾਮ ਦੇ ਸੁਆਦ ਅਤੇ ਚਸਕੇ ਵਿੱਚ ਰਸ ਜਾਂਦੇ ਹਨ ਉਹ ਭੁੱਲ ਕੇ ਵੀ ਕਾਲ ਦੀ ਫਾਹੀ ਵਿੱਚ ਨਹੀਂ ਫਸਦੇ। ਰਸ, ਚਸਕੇ ਅਤੇ ਰਸੇ ਹੋਣਾ ਅੰਦਰਲੇ ਸੁਆਦ ਦੀ ਬੋਲੀ ਨੂੰ ਗੂੜ੍ਹਾ ਕਰਦੇ ਹਨ; ਨਾਮ ਹੋਰ ਨੇਮਾਂ ਨਾਲ ਜੋੜਿਆ ਗਿਣਤੀ ਦਾ ਵਰਤ ਮਾਤਰ ਨਹੀਂ।',
+   'This ending returns to the contrast of Chhand 140: outward multiplication cannot replace inward unity. The tongue’s tasting image answers the catalogue’s repeated numbers with qualitative delight. Liberation is expressed through freedom from Kaal’s snare, not as a claim that a human body never dies.',
+   'ਇਹ ਅੰਤ ਛੰਦ 140 ਦੇ ਭੇਦ ਵੱਲ ਮੁੜਦਾ ਹੈ: ਬਾਹਰਲੀ ਬਹੁਤਾਤ ਅੰਦਰਲੀ ਇਕਾਗਰਤਾ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦੀ। ਚੱਖਣ ਦਾ ਬਿੰਬ ਗਿਣਤੀ ਦੇ ਮੁੜ ਮੁੜ ਆਏ ਅੰਕਾਂ ਨੂੰ ਅੰਦਰਲੇ ਰਸ ਨਾਲ ਉੱਤਰ ਦਿੰਦਾ ਹੈ। ਮੁਕਤੀ ਕਾਲ ਦੀ ਫਾਹੀ ਤੋਂ ਬਚਣ ਵਿੱਚ ਕਹੀ ਹੈ, ਮਨੁੱਖੀ ਦੇਹ ਕਦੇ ਨਾ ਮਰੇ ਅਜਿਹਾ ਦਾਅਵਾ ਨਹੀਂ।')
+
+HEADINGS = {
+ 'LEZ': {
+  'title': {'en':'By Your grace: Bhujang Prayat', 'pa':'ਤੇਰੀ ਕਿਰਪਾ ਨਾਲ: ਭੁਜੰਗ ਪ੍ਰਯਾਤ'},
+  'simple': {'en':'The heading places the next thirty chhands under Your grace and names their Bhujang Prayat metre. Praise moves from the One beyond limits to the varied forms of the created world.', 'pa':'ਸਿਰਲੇਖ ਅਗਲੇ ਤੀਹ ਛੰਦ ਤੇਰੀ ਕਿਰਪਾ ਹੇਠ ਰੱਖਦਾ ਅਤੇ ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ਦਾ ਨਾਂ ਦਿੰਦਾ ਹੈ। ਉਸਤਤ ਹੱਦਾਂ ਤੋਂ ਪਰੇ ਇੱਕ ਤੋਂ ਰਚੇ ਜਗਤ ਦੇ ਅਨੇਕ ਰੂਪਾਂ ਵੱਲ ਜਾਂਦੀ ਹੈ।'},
+  'detailed': {'en':'Tva prasad means by Your grace. Bhujang Prayat is the metrical designation; it does not supply a separate subject of worship. The local numbers run from 1 to 30 and Akal Ustat’s cumulative numbers from 91 to 120, all preserved in this complete provider group.', 'pa':'ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਦਾ ਭਾਵ ਤੇਰੀ ਕਿਰਪਾ ਨਾਲ ਹੈ। ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ-ਰੂਪ ਦਾ ਨਾਂ ਹੈ; ਇਹ ਵੱਖ ਪੂਜਣਯੋਗ ਹਸਤੀ ਨਹੀਂ ਦਿੰਦਾ। ਸਥਾਨਕ ਅੰਕ 1 ਤੋਂ 30 ਅਤੇ ਅਕਾਲ ਉਸਤਤ ਦੇ ਲਗਾਤਾਰ ਅੰਕ 91 ਤੋਂ 120 ਹਨ, ਜੋ ਇਸ ਪੂਰੇ ਸਰੋਤ-ਸਮੂਹ ਵਿੱਚ ਰੱਖੇ ਹਨ।'},
+  'deep': {'en':'The grace invocation frames both negative descriptions and the later many-sometimes catalogue. Freedom from a single bodily identity and presence across many forms are developed together, rather than treated as unrelated assertions. Harbans Singh’s new heading at PDF 80 marks the transition from the preceding Kabits; no unverified metrical count is added.', 'pa':'ਕਿਰਪਾ ਦਾ ਸੰਬੋਧਨ ਨਕਾਰਾਤਮਕ ਵਰਣਨ ਅਤੇ ਅੱਗੇ ਕਿਤੇ ਕਿਤੇ ਵਾਲੇ ਪਸਾਰੇ ਦੋਵੇਂ ਘੇਰਦਾ ਹੈ। ਇੱਕ ਦੇਹ ਦੀ ਹੱਦ ਤੋਂ ਮੁਕਤੀ ਅਤੇ ਅਨੇਕ ਰੂਪਾਂ ਵਿੱਚ ਵਰਤਣਾ ਇਕੱਠੇ ਖੋਲ੍ਹੇ ਹਨ, ਵੱਖ ਅਸੰਬੰਧ ਦਾਅਵੇ ਨਹੀਂ। ਹਰਬੰਸ ਸਿੰਘ ਦੇ PDF 80 ਦਾ ਨਵਾਂ ਸਿਰਲੇਖ ਪਿਛਲੇ ਕਬਿਤਾਂ ਤੋਂ ਮੋੜ ਦੱਸਦਾ ਹੈ; ਬਿਨਾ ਜਾਂਚ ਮਾਤਰਾ-ਗਿਣਤੀ ਨਹੀਂ ਜੋੜੀ।'}
+ },
+ 'GAU': {
+  'title': {'en':'By Your grace: Padhari', 'pa':'ਤੇਰੀ ਕਿਰਪਾ ਨਾਲ: ਪਾਧਰੀ'},
+  'simple': {'en':'Under Your grace, twenty Padhari chhands praise the One and examine the limits of religious accomplishment. Their conclusion returns to devotion and one-minded remembrance.', 'pa':'ਤੇਰੀ ਕਿਰਪਾ ਹੇਠ ਵੀਹ ਪਾਧਰੀ ਛੰਦ ਇੱਕ ਦੀ ਉਸਤਤ ਅਤੇ ਧਾਰਮਿਕ ਪ੍ਰਾਪਤੀਆਂ ਦੀ ਹੱਦ ਪਰਖਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਨਤੀਜਾ ਭਗਤੀ ਅਤੇ ਇੱਕ-ਚਿੱਤ ਨਾਮ ਵੱਲ ਮੁੜਦਾ ਹੈ।'},
+  'detailed': {'en':'The heading invokes grace and names the Padhari metre. Local numbering starts again at 1 while the continuous count proceeds from 121 through 140. The whole sequence is retained, including the conditional conclusion about acts without the One Name.', 'pa':'ਸਿਰਲੇਖ ਕਿਰਪਾ ਦਾ ਸੰਬੋਧਨ ਅਤੇ ਪਾਧਰੀ ਛੰਦ ਦਾ ਨਾਂ ਹੈ। ਸਥਾਨਕ ਗਿਣਤੀ ਫਿਰ 1 ਤੋਂ ਹੈ, ਜਦਕਿ ਲਗਾਤਾਰ ਗਿਣਤੀ 121 ਤੋਂ 140 ਚੱਲਦੀ ਹੈ। ਪੂਰੀ ਲੜੀ ਰੱਖੀ ਹੈ, ਇੱਕ ਨਾਮ ਤੋਂ ਬਿਨਾ ਕਰਮਾਂ ਬਾਰੇ ਸ਼ਰਤੀ ਨਤੀਜੇ ਸਮੇਤ।'},
+  'deep': {'en':'The short lines first develop Divine independence, then expose the limits of multiplying learning, rites and austerity. Keeping this sequence together matters: Chhand 140 supplies the orientation by which the earlier catalogue should be understood. The metrical boundary is a compositional transition, not the end of Akal Ustat.', 'pa':'ਛੋਟੀਆਂ ਪੰਕਤੀਆਂ ਪਹਿਲਾਂ ਪ੍ਰਭੂ ਦੀ ਸੁਤੰਤਰਤਾ ਖੋਲ੍ਹਦੀਆਂ, ਫਿਰ ਵਿਦਿਆ, ਰੀਤਾਂ ਅਤੇ ਤਪ ਵਧਾਉਂਦੇ ਜਾਣ ਦੀ ਹੱਦ ਦੱਸਦੀਆਂ ਹਨ। ਲੜੀ ਇਕੱਠੀ ਰੱਖਣੀ ਲਾਜ਼ਮੀ ਹੈ: ਛੰਦ 140 ਪਹਿਲੀ ਗਿਣਤੀ ਸਮਝਣ ਦੀ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ। ਛੰਦ ਦੀ ਹੱਦ ਰਚਨਾ ਦਾ ਮੋੜ ਹੈ, ਅਕਾਲ ਉਸਤਤ ਦਾ ਅੰਤ ਨਹੀਂ।'}
+ },
+ 'TKA': {
+  'title': {'en':'By Your grace: Totak', 'pa':'ਤੇਰੀ ਕਿਰਪਾ ਨਾਲ: ਤੋਟਕ'},
+  'simple': {'en':'The Totak sequence begins under Your grace. Its twenty chhands praise the Creator of all realms and conclude with liberation through one-minded remembrance and the savour of the One Name.', 'pa':'ਤੋਟਕ ਲੜੀ ਤੇਰੀ ਕਿਰਪਾ ਹੇਠ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਇਸ ਦੇ ਵੀਹ ਛੰਦ ਸਭ ਲੋਕਾਂ ਦੇ ਰਚਨਹਾਰ ਦੀ ਉਸਤਤ ਕਰਕੇ ਇੱਕ-ਚਿੱਤ ਯਾਦ ਅਤੇ ਇੱਕ ਨਾਮ ਦੇ ਰਸ ਵਾਲੀ ਮੁਕਤੀ ਨਾਲ ਮੁੱਕਦੇ ਹਨ।'},
+  'detailed': {'en':'Tva prasad invokes Divine grace and Totak names the verse form. The local count runs from 1 to 20 and the cumulative count from 141 to 160. Every heading and stanza remains attached to this exact original group, including its distinct spellings and numbers.', 'pa':'ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਰੱਬੀ ਕਿਰਪਾ ਦਾ ਸੰਬੋਧਨ ਅਤੇ ਤੋਟਕ ਕਾਵਿ-ਰੂਪ ਦਾ ਨਾਂ ਹੈ। ਸਥਾਨਕ ਗਿਣਤੀ 1 ਤੋਂ 20 ਅਤੇ ਲਗਾਤਾਰ ਗਿਣਤੀ 141 ਤੋਂ 160 ਹੈ। ਹਰ ਸਿਰਲੇਖ ਅਤੇ ਛੰਦ ਇਸੇ ਠੀਕ ਮੂਲ-ਸਮੂਹ ਨਾਲ ਰਹਿੰਦਾ ਹੈ, ਉਸ ਦੇ ਵੱਖ ਹਿਜਿਆਂ ਅਤੇ ਅੰਕਾਂ ਸਮੇਤ।'},
+  'deep': {'en':'Cosmic praise and the critique of self-sufficient ritual are parts of one movement here. The source of earth, stars and living beings cannot be purchased through an immense number of vows. The opening grace and the closing taste of the Name frame that movement without making this provider boundary the end of the composition.', 'pa':'ਬ੍ਰਹਿਮੰਡੀ ਉਸਤਤ ਅਤੇ ਆਪਣੇ ਆਪ ਪੂਰੀ ਮੰਨੀ ਰੀਤ ਦੀ ਪਰਖ ਇੱਥੇ ਇੱਕੋ ਚਾਲ ਦੇ ਹਿੱਸੇ ਹਨ। ਧਰਤੀ, ਤਾਰਿਆਂ ਅਤੇ ਜੀਵਾਂ ਦਾ ਮੂਲ ਵਰਤਾਂ ਦੀ ਵੱਡੀ ਗਿਣਤੀ ਨਾਲ ਖ਼ਰੀਦਿਆ ਨਹੀਂ ਜਾਂਦਾ। ਸ਼ੁਰੂ ਦੀ ਕਿਰਪਾ ਅਤੇ ਅੰਤ ਦਾ ਨਾਮ-ਰਸ ਇਸ ਚਾਲ ਨੂੰ ਘੇਰਦੇ ਹਨ, ਇਸ ਸਰੋਤ-ਹੱਦ ਨੂੰ ਰਚਨਾ ਦਾ ਅੰਤ ਨਹੀਂ ਬਣਾਉਂਦੇ।'}
+ }
+}
+
+NOTES = []
+def note(n, term, en, pa):
+    NOTES.append((n, term, en, pa))
+
+note(92, 'ਬ੍ਰਿਧ', 'Great or exalted in the local commentary, not a claim that the unborn One has an ageing body.', 'ਸਥਾਨਕ ਟੀਕੇ ਵਿੱਚ ਵੱਡਾ ਜਾਂ ਮਹਾਨ; ਅਜਨਮੇ ਪ੍ਰਭੂ ਦੀ ਬੁੱਢੀ ਦੇਹ ਦਾ ਦਾਅਵਾ ਨਹੀਂ।')
+note(94, 'ਮਾਤੰ', 'Harbans Singh: intoxication. Sardara Singh: mother. The local difference remains explicit in both languages.', 'ਹਰਬੰਸ ਸਿੰਘ: ਨਸ਼ਾ। ਸਰਦਾਰਾ ਸਿੰਘ: ਮਾਤਾ। ਸਥਾਨਕ ਫ਼ਰਕ ਦੋਵੇਂ ਬੋਲੀਆਂ ਵਿੱਚ ਸਪਸ਼ਟ ਰੱਖਿਆ ਹੈ।')
+note(97, 'ਅਸਾਧੇ', 'Harbans Singh emphasizes needing no discipline to become complete; Sardara Singh gives not being brought under control. These are named alternatives.', 'ਹਰਬੰਸ ਸਿੰਘ ਪੂਰਾ ਹੋਣ ਲਈ ਸਾਧਨਾ ਦੀ ਲੋੜ ਨਾ ਹੋਣਾ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਕਾਬੂ ਨਾ ਆਉਣਾ ਲੈਂਦੇ ਹਨ। ਇਹ ਨਾਂਵਾਲੇ ਵਿਕਲਪ ਹਨ।')
+note(98, 'ਅਮੰਡੇ', 'Harbans Singh: of great splendour. Sardara Singh: unbroken. Do not silently import a gloss from another composition.', 'ਹਰਬੰਸ ਸਿੰਘ: ਵੱਡੀ ਸੋਭਾ ਵਾਲਾ। ਸਰਦਾਰਾ ਸਿੰਘ: ਅਖੰਡ। ਹੋਰ ਰਚਨਾ ਦਾ ਅਰਥ ਚੁੱਪਚਾਪ ਇੱਥੇ ਨਹੀਂ ਲਿਆਉਣਾ।')
+note(101, 'ਭਾਇਅੰ', 'The pinned third-line word is retained and provisionally read as fear. Both consulted prints arrange body and fear differently across the last two lines; the selected reading requires qualified review.', 'ਤੀਜੀ ਪੰਕਤੀ ਦਾ ਮੂਲ ਪਦ ਰੱਖ ਕੇ ਆਰਜ਼ੀ ਅਰਥ ਭੈ ਲਿਆ ਹੈ। ਦੋਵੇਂ ਵੇਖੇ ਛਪੇ ਪਾਠ ਅੰਤਲੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਦੇਹ ਅਤੇ ਭੈ ਵੱਖ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖਦੇ ਹਨ; ਚੁਣੇ ਅਰਥ ਦੀ ਯੋਗ ਸਮੀਖਿਆ ਲੋੜੀਂਦੀ ਹੈ।')
+note(103, 'ਬਿਭੁਗਤੰ', 'Harbans Singh gives an affirmative enjoyment reading; Sardara Singh denies being an object of enjoyment. The teaching follows the latter while preserving the named alternative.', 'ਹਰਬੰਸ ਸਿੰਘ ਭੋਗਣ ਦਾ ਹਾਂ ਵਾਲਾ ਅਰਥ ਕਰਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਭੋਗੀ ਵਸਤੂ ਹੋਣਾ ਨਕਾਰਦੇ ਹਨ। ਸਿੱਖਿਆ ਦੂਜੇ ਅਨੁਸਾਰ ਹੈ ਅਤੇ ਨਾਂਵਾਲਾ ਵਿਕਲਪ ਵੀ ਰੱਖਦੀ ਹੈ।')
+note(104, 'ਮੰਤ੍ਰੇ', 'Minister in the two local commentaries, paired with the independent ruler; not a mantra recited by the Divine.', 'ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਮੰਤਰੀ, ਸੁਤੰਤਰ ਸੁਆਮੀ ਦੇ ਨਾਲ; ਪ੍ਰਭੂ ਦਾ ਪੜ੍ਹਿਆ ਮੰਤਰ ਨਹੀਂ।')
+note(105, 'ਸਰਮੰ', 'Harbans Singh reads shame; Sardara Singh reads effort. Both local meanings are attributed in the Detailed explanation.', 'ਹਰਬੰਸ ਸਿੰਘ ਸ਼ਰਮ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਮਿਹਨਤ ਲੈਂਦੇ ਹਨ। ਦੋਵੇਂ ਸਥਾਨਕ ਅਰਥ ਵਿਸਥਾਰ ਵਿੱਚ ਨਾਂ ਨਾਲ ਹਨ।')
+note(106, 'ਤਾਮੇ', 'Sardara Singh identifies a falcon’s portion of meat, while Harbans Singh gives food more generally. The specific bird-food reading is attributed.', 'ਸਰਦਾਰਾ ਸਿੰਘ ਬਾਜ਼ ਨੂੰ ਦਿੱਤੀ ਮਾਸ ਦੀ ਖੁਰਾਕ ਅਤੇ ਹਰਬੰਸ ਸਿੰਘ ਆਮ ਭੋਜਨ ਲੈਂਦੇ ਹਨ। ਖ਼ਾਸ ਪੰਛੀ-ਖੁਰਾਕ ਵਾਲਾ ਅਰਥ ਨਾਂ ਨਾਲ ਹੈ।')
+note(107, 'ਅਛ੍ਰ', 'Letters in the local letter/word pair; distinguish the similarly formed celestial-female terms at Chhand 119.', 'ਸਥਾਨਕ ਅੱਖਰ/ਸ਼ਬਦ ਦੇ ਜੋੜ ਵਿੱਚ ਅੱਖਰ; ਛੰਦ 119 ਦੇ ਮਿਲਦੇ ਦੈਵੀ ਇਸਤ੍ਰੀ-ਪਦਾਂ ਤੋਂ ਵੱਖ ਰੱਖੋ।')
+note(108, 'ਹਰਮ', 'Harbans Singh’s local sense is a fine house or a ritual house. It is not automatically the Arabic adjective for forbidden food.', 'ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਸਥਾਨਕ ਅਰਥ ਸੁੰਦਰ ਘਰ ਜਾਂ ਯੱਗ-ਘਰ ਹੈ। ਇਹ ਆਪਣੇ ਆਪ ਮਨਾਹੀ ਵਾਲੇ ਖਾਣੇ ਦਾ ਅਰਬੀ ਵਿਸ਼ੇਸ਼ਣ ਨਹੀਂ।')
+note(110, 'ਰੋਗ ਰਹਿਤਾ', 'The pinned phrase says free of disease. A disease-remover wording in the consulted prints is recorded as a textual difference, not substituted into the original.', 'ਮੂਲ ਪਦ ਰੋਗ ਤੋਂ ਰਹਿਤ ਕਹਿੰਦਾ ਹੈ। ਵੇਖੇ ਛਪੇ ਪਾਠਾਂ ਦਾ ਰੋਗ ਦੂਰ ਕਰਨ ਵਾਲਾ ਪਾਠ-ਭੇਦ ਦਰਜ ਹੈ, ਮੂਲ ਦੀ ਥਾਂ ਨਹੀਂ ਰੱਖਿਆ।')
+note(112, 'ਅਦ੍ਰ ਸਾਰੰ', 'Iron in the inspected commentary’s local material vocabulary, paired with gold; not a vague reference to something strong.', 'ਵੇਖੇ ਟੀਕੇ ਦੀ ਸਥਾਨਕ ਪਦਾਰਥ-ਬੋਲੀ ਵਿੱਚ ਲੋਹਾ, ਸੋਨੇ ਦੇ ਨਾਲ; ਕੇਵਲ ਕਿਸੇ ਮਜ਼ਬੂਤ ਚੀਜ਼ ਦਾ ਧੁੰਦਲਾ ਜ਼ਿਕਰ ਨਹੀਂ।')
+note(117, 'ਪਿੰਗੁਲ', 'The discipline of poetic metre in these local explanations, part of the inventory of learning and performance.', 'ਸਥਾਨਕ ਅਰਥਾਂ ਵਿੱਚ ਛੰਦ-ਵਿਦਿਆ; ਗਿਆਨ ਅਤੇ ਕਾਵਿ-ਅਭਿਆਸ ਦੀ ਗਿਣਤੀ ਦਾ ਹਿੱਸਾ ਹੈ।')
+note(118, 'ਗਾਰੜੂ', 'Traditional venom-related lore in the commentaries. Its place in a literary catalogue is not evidence that it medically cures poisoning.', 'ਟੀਕਿਆਂ ਵਿੱਚ ਵਿਸ਼ ਨਾਲ ਜੁੜੀ ਪਰੰਪਰਾਗਤ ਵਿਦਿਆ। ਕਾਵਿਕ ਗਿਣਤੀ ਵਿੱਚ ਹੋਣਾ ਜ਼ਹਿਰ ਦਾ ਡਾਕਟਰੀ ਇਲਾਜ ਸਾਬਤ ਨਹੀਂ ਕਰਦਾ।')
+note(119, 'ਅਛਰਾ', 'A celestial female in this stanza’s sequence of women from different realms; not the letter/word sense at Chhand 107.', 'ਇਸ ਛੰਦ ਵਿੱਚ ਵੱਖ ਲੋਕਾਂ ਦੀਆਂ ਇਸਤ੍ਰੀਆਂ ਦੀ ਲੜੀ ਦਾ ਦੈਵੀ ਇਸਤ੍ਰੀ-ਪਦ; ਛੰਦ 107 ਵਾਲਾ ਅੱਖਰ/ਸ਼ਬਦ ਦਾ ਅਰਥ ਨਹੀਂ।')
+note(121, 'ਅਨਭਉ', 'Harbans Singh: intuitive knowledge. Sardara Singh: fearlessness. Both explain this same local word differently.', 'ਹਰਬੰਸ ਸਿੰਘ: ਅਨੁਭਵੀ ਗਿਆਨ। ਸਰਦਾਰਾ ਸਿੰਘ: ਨਿਰਭਉਤਾ। ਦੋਵੇਂ ਇਸੇ ਸਥਾਨਕ ਪਦ ਨੂੰ ਵੱਖ ਸਮਝਾਉਂਦੇ ਹਨ।')
+note(122, 'ਸਨਾਤ', 'Harbans Singh gives low or base; Sardara Singh specifies wrongful conduct. The teaching chooses the moral sense and does not apply an inherited caste rank.', 'ਹਰਬੰਸ ਸਿੰਘ ਨੀਚ ਜਾਂ ਤੁੱਛ ਕਰਦੇ ਹਨ; ਸਰਦਾਰਾ ਸਿੰਘ ਖ਼ਾਸ ਕੁਕਰਮ ਲੈਂਦੇ ਹਨ। ਸਿੱਖਿਆ ਨੈਤਿਕ ਅਰਥ ਚੁਣਦੀ ਹੈ, ਵਿਰਾਸਤੀ ਜਾਤੀ ਦਰਜਾ ਨਹੀਂ ਲਾਉਂਦੀ।')
+note(126, 'ਤ੍ਰਾਸ ਵਾਸ', 'Fear: the local phrase concerns being a seat or dwelling of fear, rather than assigning bodily residence to the One.', 'ਭੈ: ਸਥਾਨਕ ਜੋੜ ਭੈ ਦੀ ਵੱਸਣ-ਥਾਂ ਹੋਣ ਬਾਰੇ ਹੈ, ਪ੍ਰਭੂ ਨੂੰ ਦੇਹ ਵਾਲਾ ਨਿਵਾਸ ਦੇਣ ਬਾਰੇ ਨਹੀਂ।')
+note(127, 'ਕਾਲ', 'Time/death as a snake that cannot bite the One; the limb-language belongs to the poem’s figure.', 'ਕਾਲ ਸੱਪ ਦੇ ਬਿੰਬ ਵਿੱਚ ਜੋ ਪ੍ਰਭੂ ਨੂੰ ਡੰਗ ਨਹੀਂ ਸਕਦਾ; ਅੰਗਾਂ ਦੀ ਬੋਲੀ ਕਾਵਿਕ ਉਪਮਾ ਹੈ।')
+note(130, 'ਉਰਧ ਬਾਹ', 'The first line’s posture and the following inverted fire-austerity are distinguished in the teaching; one general ascetic label would erase their sequence.', 'ਪਹਿਲੀ ਪੰਕਤੀ ਦਾ ਆਸਨ ਅਤੇ ਅੱਗੇ ਮੂੰਧੇ ਹੋ ਕੇ ਅੱਗ ਦਾ ਤਪ ਵੱਖ ਪੜ੍ਹਾਏ ਹਨ; ਇੱਕ ਆਮ ਤਪੱਸਵੀ ਨਾਂ ਉਨ੍ਹਾਂ ਦੀ ਲੜੀ ਮਿਟਾ ਦੇਵੇਗਾ।')
+note(131, 'ਮ੍ਰਿਤ', 'Earth or clay, from mrittika, in both local commentaries; not corpses.', 'ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਮ੍ਰਿੱਤਿਕਾ ਤੋਂ ਮਿੱਟੀ; ਮੁਰਦੇ ਨਹੀਂ।')
+note(131, 'ਪੈ', 'Milk, explicitly identified by Sardara Singh. This term remains in the explanation even though Harbans Singh’s running arth compresses the diet list.', 'ਸਰਦਾਰਾ ਸਿੰਘ ਸਪਸ਼ਟ ਦੁੱਧ ਕਰਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਚੱਲਦੇ ਅਰਥ ਵਿੱਚ ਖੁਰਾਕਾਂ ਦੀ ਸੂਚੀ ਸੰਖੇਪ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਇਹ ਪਦ ਵਿਆਖਿਆ ਵਿੱਚ ਰੱਖਿਆ ਹੈ।')
+note(135, 'ਹਸਤ', 'Elephant in the gift called hast daan, according to both commentaries; not simply hand.', 'ਦੋਵੇਂ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਹਸਤ ਦਾਨ ਵਿੱਚ ਹਾਥੀ; ਕੇਵਲ ਹੱਥ ਨਹੀਂ।')
+note(136, 'ਬ੍ਰਿਧ ਚਾਰ', 'Harbans Singh: elders’ conduct. Sardara Singh: great ethical rules. The shared theme is inherited conduct, with distinct emphases.', 'ਹਰਬੰਸ ਸਿੰਘ: ਵੱਡਿਆਂ ਦਾ ਆਚਾਰ। ਸਰਦਾਰਾ ਸਿੰਘ: ਮਹਾਨ ਸਦਾਚਾਰਕ ਨੇਮ। ਸਾਂਝਾ ਵਿਸ਼ਾ ਵਿਰਾਸਤੀ ਆਚਾਰ ਹੈ, ਜ਼ੋਰ ਵੱਖ ਹਨ।')
+note(137, 'ਨਿਰਾਧਾਰ', 'Harbans Singh: without food. Sardara Singh: without support. These alternatives are not combined into an invented more severe exercise.', 'ਹਰਬੰਸ ਸਿੰਘ: ਨਿਰਾਹਾਰ। ਸਰਦਾਰਾ ਸਿੰਘ: ਬਿਨਾ ਸਹਾਰੇ। ਇਨ੍ਹਾਂ ਵਿਕਲਪਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਹੋਰ ਕਠਿਨ ਘੜਿਆ ਅਭਿਆਸ ਨਹੀਂ ਬਣਾਇਆ।')
+note(139, 'ਮੁਰਾਰ', 'Both consulted commentaries explain Murari here as Waheguru, the One whose end cannot be reached.', 'ਦੋਵੇਂ ਵੇਖੇ ਟੀਕੇ ਇੱਥੇ ਮੁਰਾਰਿ ਨੂੰ ਵਾਹਿਗੁਰੂ ਲੈਂਦੇ ਹਨ, ਜਿਸ ਇੱਕ ਦਾ ਅੰਤ ਨਹੀਂ ਪਾਇਆ ਜਾਂਦਾ।')
+note(140, 'ਪਾਨ', 'Hand or grasp in the local commentaries. The clause denies that offerings without devotion bring the One within the seeker’s control.', 'ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਹੱਥ ਜਾਂ ਪਕੜ। ਉਪਵਾਕ ਨਕਾਰਦਾ ਹੈ ਕਿ ਭਗਤੀ ਤੋਂ ਬਿਨਾ ਭੇਟਾਂ ਪ੍ਰਭੂ ਨੂੰ ਖੋਜੀ ਦੇ ਵੱਸ ਕਰ ਦਿੰਦੀਆਂ ਹਨ।')
+note(141, 'ਜੁਅੰ', 'Harbans Singh identifies a celestial class; Sardara Singh reads bowing. The same difference recurs at 149.', 'ਹਰਬੰਸ ਸਿੰਘ ਦੈਵੀ ਜਾਤ ਅਤੇ ਸਰਦਾਰਾ ਸਿੰਘ ਝੁਕਣਾ ਲੈਂਦੇ ਹਨ। ਇਹੋ ਭੇਦ 149 ਵਿੱਚ ਵੀ ਆਉਂਦਾ ਹੈ।')
+note(141, 'ਬਲੰ', 'Bal, the traditional king of the underworld named by both commentaries, alongside Indra and Kubera; not merely the common noun strength.', 'ਇੰਦ੍ਰ ਅਤੇ ਕੁਬੇਰ ਦੇ ਨਾਲ ਦੋਵੇਂ ਟੀਕਿਆਂ ਦਾ ਪਛਾਣਿਆ ਪਾਤਾਲ ਦਾ ਰਾਜਾ ਬਲ; ਕੇਵਲ ਆਮ ਬਲ-ਸ਼ਕਤੀ ਨਹੀਂ।')
+note(142, 'ਅਪਾਲ', 'Following Harbans Singh: not dependent on another’s nurture. It does not say the One is unable or unwilling to nurture others.', 'ਹਰਬੰਸ ਸਿੰਘ ਅਨੁਸਾਰ: ਹੋਰ ਦੀ ਪਾਲਣਾ ਦਾ ਮੁਹਤਾਜ ਨਹੀਂ। ਪ੍ਰਭੂ ਦੇ ਹੋਰਾਂ ਨੂੰ ਨਾ ਪਾਲ ਸਕਣ ਜਾਂ ਨਾ ਚਾਹੁਣ ਦੀ ਗੱਲ ਨਹੀਂ।')
+note(143, 'ਦੀਨ', 'Made subject or brought under sovereignty in these local commentaries, not the religion noun din.', 'ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਅਧੀਨ ਕੀਤਾ ਹੋਇਆ; ਮਜ਼ਹਬ ਵਾਲਾ ਦੀਨ ਨਹੀਂ।')
+note(144, 'ਰੁਖੰ', 'Face or countenance in both local explanations; not a tree in this phrase.', 'ਦੋਵੇਂ ਸਥਾਨਕ ਅਰਥਾਂ ਵਿੱਚ ਮੁਖੜਾ ਜਾਂ ਚਿਹਰਾ; ਇਸ ਜੋੜ ਵਿੱਚ ਰੁੱਖ ਨਹੀਂ।')
+note(144, 'ਭੁਯੰ', 'The fear reading follows Harbans Singh’s running arth at PDF 104, printed 99. The original spelling remains unchanged.', 'ਭੈ ਵਾਲਾ ਅਰਥ ਹਰਬੰਸ ਸਿੰਘ ਦੇ PDF 104, ਛਪੇ 99 ਦੇ ਚੱਲਦੇ ਅਰਥ ਅਨੁਸਾਰ ਹੈ। ਮੂਲ ਹਿਜਾ ਬਦਲਿਆ ਨਹੀਂ।')
+note(146, 'ਦਿਸ ਚਾਰ', 'Four directions in the pinned original. Both consulted prints give das chaar and fourteen worlds instead; their text does not replace this source row.', 'ਮੂਲ ਵਿੱਚ ਚਾਰ ਦਿਸ਼ਾਵਾਂ। ਦੋਵੇਂ ਵੇਖੇ ਛਪੇ ਪਾਠ ਦਸ ਚਾਰ ਤੋਂ ਚੌਦਾਂ ਲੋਕ ਕਰਦੇ ਹਨ; ਉਨ੍ਹਾਂ ਦਾ ਪਾਠ ਇਸ ਮੂਲ ਪੰਕਤੀ ਦੀ ਥਾਂ ਨਹੀਂ ਲੈਂਦਾ।')
+note(146, 'ਤੇਜ ਅਤੇਜ', 'Harbans Singh: day/night, with conscious/inert in a footnote. Sardara Singh: fire/water. The alternatives are kept attributed.', 'ਹਰਬੰਸ ਸਿੰਘ: ਦਿਨ/ਰਾਤ, ਪੈਰ-ਟਿੱਪਣੀ ਵਿੱਚ ਚੇਤਨ/ਜੜ੍ਹ। ਸਰਦਾਰਾ ਸਿੰਘ: ਅੱਗ/ਪਾਣੀ। ਵਿਕਲਪ ਨਾਂ ਨਾਲ ਰੱਖੇ ਹਨ।')
+note(147, 'ਨਗੰ', 'The pinned mountain-word is retained; Harbans Singh’s printed line ends naram and his explanation includes human beings. That different last term is not imported into this row.', 'ਮੂਲ ਦਾ ਪਰਬਤ-ਪਦ ਰੱਖਿਆ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਦੀ ਛਪੀ ਪੰਕਤੀ ਨਰੰ ਨਾਲ ਮੁੱਕਦੀ ਅਤੇ ਅਰਥ ਮਨੁੱਖ ਲੈਂਦਾ ਹੈ। ਉਹ ਵੱਖ ਅੰਤਲਾ ਪਦ ਇਸ ਪੰਕਤੀ ਵਿੱਚ ਨਹੀਂ ਲਿਆਂਦਾ।')
+note(148, 'ਅੰਡਜ ਸੇਤਜ ਉਤਭੁਜੰ', 'The three categories explicitly named here are egg-born, moisture-born and sprouting. The commentaries’ broader fourfold classification is contextual, not an extra original term.', 'ਇੱਥੇ ਸਪਸ਼ਟ ਤਿੰਨ ਸ਼੍ਰੇਣੀਆਂ ਅੰਡਜ, ਸੇਤਜ ਅਤੇ ਉਤਭੁਜ ਹਨ। ਟੀਕਿਆਂ ਦੀ ਵੱਡੀ ਚਾਰ-ਖਾਣੀ ਵੰਡ ਪ੍ਰਸੰਗ ਹੈ, ਵਾਧੂ ਮੂਲ ਪਦ ਨਹੀਂ।')
+note(149, 'ਜੋਤਿ ਜੁਤੰ', 'Harbans Singh: joined to a light. Sardara Singh: bound by caste or clan. The teaching identifies both rather than declaring that every use of Divine Light is denied.', 'ਹਰਬੰਸ ਸਿੰਘ: ਜੋਤਿ ਨਾਲ ਜੁੜਿਆ। ਸਰਦਾਰਾ ਸਿੰਘ: ਜਾਤ-ਪਾਤ ਦੇ ਬੰਧਨ ਵਿੱਚ। ਸਿੱਖਿਆ ਦੋਵੇਂ ਪਛਾਣਦੀ ਹੈ, ਰੱਬੀ ਜੋਤ ਦੀ ਹਰ ਵਰਤੋਂ ਨਕਾਰ ਨਹੀਂ ਦਿੰਦੀ।')
+note(150, 'ਨਿਪੁੰਸਕ', 'A historical third category beside male and female; Sardara Singh glosses it as ਹੀਜੜੇ. The explanation preserves dignity and does not impose a single modern identity; precise terminology remains for qualified review.', 'ਨਰ-ਨਾਰੀ ਦੇ ਨਾਲ ਪੁਰਾਣੀ ਤੀਜੀ ਸ਼੍ਰੇਣੀ; ਸਰਦਾਰਾ ਸਿੰਘ ਹੀਜੜੇ ਅਰਥ ਕਰਦੇ ਹਨ। ਵਿਆਖਿਆ ਮਾਣ ਕਾਇਮ ਰੱਖਦੀ ਅਤੇ ਇੱਕ ਅੱਜ ਦੀ ਪਛਾਣ ਨਹੀਂ ਥੋਪਦੀ; ਖ਼ਾਸ ਸ਼ਬਦਾਵਲੀ ਯੋਗ ਸਮੀਖਿਆ ਲਈ ਹੈ।')
+note(153, 'ਛਤ੍ਰ', 'Stars in this context, as both commentaries explain; their concealment is in the sun’s radiance, not the withdrawal of royal parasols.', 'ਦੋਵੇਂ ਟੀਕਿਆਂ ਅਨੁਸਾਰ ਇਸ ਪ੍ਰਸੰਗ ਵਿੱਚ ਤਾਰੇ; ਸੂਰਜ ਦੇ ਤੇਜ ਵਿੱਚ ਲੁਕਦੇ ਹਨ, ਰਾਜਸੀ ਛਤ੍ਰ ਹਟਾਉਣ ਦੀ ਗੱਲ ਨਹੀਂ।')
+note(153, 'ਚਤੁਰ ਦਸ ਚਾਰ', 'Fourteen beautiful worlds: chatur das supplies the number and chaar the quality. It is not fourteen plus four.', 'ਸੁੰਦਰ ਚੌਦਾਂ ਲੋਕ: ਚਤੁਰ ਦਸ ਅੰਕ ਅਤੇ ਚਾਰ ਗੁਣ ਦਿੰਦਾ ਹੈ। ਚੌਦਾਂ ਵਿੱਚ ਚਾਰ ਜੋੜਣੇ ਨਹੀਂ।')
+note(154, 'ਚਾਰ ਚਤ੍ਰ ਦਿਸ', 'Both consulted local commentaries read the sovereign wheel through fourteen worlds and chaar as beautiful. This is an attributed interpretation of the retained spelling, not a silent amendment.', 'ਦੋਵੇਂ ਵੇਖੇ ਸਥਾਨਕ ਟੀਕੇ ਚੌਦਾਂ ਲੋਕਾਂ ਵਿੱਚ ਹੁਕਮ ਦਾ ਚੱਕਰ ਅਤੇ ਚਾਰ ਨੂੰ ਸੁੰਦਰ ਲੈਂਦੇ ਹਨ। ਇਹ ਰੱਖੇ ਹਿਜੇ ਦੀ ਨਾਂਵਾਲੀ ਵਿਆਖਿਆ ਹੈ, ਚੁੱਪਚਾਪ ਸੋਧ ਨਹੀਂ।')
+note(155, 'ਗੰਜਨ', 'Sardara Singh explicitly glosses destruction. Harbans Singh prints ranjan but also gives destruction in his arth. The preserved ganjan remains the teaching’s anchor.', 'ਸਰਦਾਰਾ ਸਿੰਘ ਸਪਸ਼ਟ ਨਾਸ ਕਰਨ ਵਾਲਾ ਕਰਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਰੰਜਨ ਛਾਪਦੇ ਪਰ ਅਰਥ ਵਿੱਚ ਵੀ ਨਾਸ ਹੀ ਕਰਦੇ ਹਨ। ਸਿੱਖਿਆ ਦਾ ਆਧਾਰ ਸੰਭਾਲਿਆ ਗੰਜਨ ਹੈ।')
+note(156, 'ਬ੍ਰਿਤੰ', 'Nature, disposition or course in the local explanations, here unconquerable; distinguish this from brati, vows, at 160.', 'ਸਥਾਨਕ ਅਰਥਾਂ ਵਿੱਚ ਬਿਰਤੀ ਜਾਂ ਚਾਲ, ਇੱਥੇ ਅਜਿੱਤ; 160 ਦੇ ਬ੍ਰਤੀ ਅਰਥਾਤ ਵਰਤਾਂ ਤੋਂ ਵੱਖ ਰੱਖੋ।')
+note(157, 'ਭੂਤ ਅਭੂਤ', 'Material and immaterial beings, the created knowers in this line. The second term is not automatically a fresh predicate of the Divine.', 'ਇਸ ਪੰਕਤੀ ਦੇ ਰਚੇ ਜਾਣਨ ਵਾਲੇ, ਤੱਤਾਂ ਦੇ ਅਤੇ ਬਿਨਾ ਤੱਤਾਂ ਦੇ ਜੀਵ। ਦੂਜਾ ਪਦ ਆਪਣੇ ਆਪ ਪ੍ਰਭੂ ਦਾ ਨਵਾਂ ਵਿਸ਼ੇਸ਼ਣ ਨਹੀਂ।')
+note(158, 'ਸੁਤਸਿੰਧ', 'Ocean-born child, identified as the moon by both local commentaries, within the traditional poetic image.', 'ਦੋਵੇਂ ਸਥਾਨਕ ਟੀਕਿਆਂ ਵਿੱਚ ਸਮੁੰਦਰ ਤੋਂ ਜੰਮਿਆ ਚੰਦਰਮਾ; ਪਰੰਪਰਾਗਤ ਕਾਵਿਕ ਬਿੰਬ ਹੈ।')
+note(158, 'ਪਾਨ', 'Hand or grasp; the merciful One cannot be secured by duration of austerity alone.', 'ਹੱਥ ਜਾਂ ਪਕੜ; ਕੇਵਲ ਤਪ ਦੇ ਲੰਮੇ ਸਮੇਂ ਨਾਲ ਦਇਆਲ ਪ੍ਰਭੂ ਆਪਣੇ ਵੱਸ ਨਹੀਂ ਕੀਤਾ ਜਾਂਦਾ।')
+note(159, 'ਜਪਿ', 'Pinned jap is retained. Harbans Singh prints bhaj, acknowledges jap in a footnote and prefers bhaj for its rhyme with taj.', 'ਮੂਲ ਜਪਿ ਰੱਖਿਆ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਭਜਿ ਛਾਪਦੇ, ਪੈਰ-ਟਿੱਪਣੀ ਵਿੱਚ ਜਪਿ ਮੰਨਦੇ ਅਤੇ ਤਜਿ ਨਾਲ ਤੁਕ ਲਈ ਭਜਿ ਪਸੰਦ ਕਰਦੇ ਹਨ।')
+note(160, 'ਸਾਰਸੁਤੀ', 'Shrutis in both consulted local explanations; the teaching follows that attribution rather than automatically naming the goddess.', 'ਦੋਵੇਂ ਵੇਖੇ ਸਥਾਨਕ ਅਰਥਾਂ ਵਿੱਚ ਸ੍ਰੁਤੀਆਂ; ਸਿੱਖਿਆ ਉਸ ਨਾਂਵਾਲੇ ਅਰਥ ਅਨੁਸਾਰ ਹੈ, ਆਪਣੇ ਆਪ ਦੇਵੀ ਦਾ ਨਾਂ ਨਹੀਂ ਬਣਾਉਂਦੀ।')
+
+PAGES = {
+ 91:[80],92:[80,81],93:[81],94:[81,82],95:[82],96:[82,83],97:[83],98:[83,84],99:[84],100:[84,85],
+ 101:[85],102:[85,86],103:[86],104:[86,87],105:[87],106:[87],107:[88],108:[88],109:[88,89],110:[89],
+ 111:[89,90],112:[90],113:[90],114:[90,91],115:[91],116:[91,92],117:[92],118:[92,93],119:[93],120:[93,94],
+ 121:[94],122:[94,95],123:[95],124:[95],125:[95,96],126:[96],127:[96,97],128:[97],129:[97,98],130:[98],
+ 131:[98],132:[98,99],133:[99],134:[99],135:[99,100],136:[100],137:[100,101],138:[101],139:[101],140:[101,102],
+ 141:[102],142:[102,103],143:[103],144:[103,104],145:[104],146:[104,105],147:[105],148:[105],149:[105,106],150:[106],
+ 151:[106,107],152:[107],153:[107,108],154:[108],155:[108],156:[109],157:[109],158:[109,110],159:[110],160:[110,111]
+}
+SARDARA_SPANS = {25:(91,93),26:(93,99),27:(99,105),28:(105,113),29:(114,121),30:(121,129),31:(129,137),32:(137,145),33:(145,154),34:(154,160)}
+HURL = 'https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf'
+SURL = 'https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Steek.by.Sardara.Singh.(GurmatVeechar.com).pdf'
+H_SHA = '8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef'
+S_SHA = '838ba9136d53f47b90f95984e465c015cf791a829097bd8f1f2ee0c556a9edfa'
+INSPECTED_AT = '2026-11-29T21:11:15.000Z'
+GROUPS = [
+ ('LEZ',91,120,'Akal Ustat 91–120 — beyond limits, present through the panorama','ਅਕਾਲ ਉਸਤਤ 91–120 — ਹੱਦਾਂ ਤੋਂ ਪਰੇ, ਪਸਾਰੇ ਵਿੱਚ ਵਰਤਦਾ',
+  'Choose one limit denied of the One and one created form later named in the sequence. How can the two readings together keep remembrance from confining the Divine to a single image or excluding it from ordinary life?',
+  'ਪ੍ਰਭੂ ਤੋਂ ਨਕਾਰੀ ਇੱਕ ਹੱਦ ਅਤੇ ਅੱਗੇ ਲੜੀ ਵਿੱਚ ਆਇਆ ਇੱਕ ਰਚਿਆ ਰੂਪ ਚੁਣੋ। ਦੋਵੇਂ ਇਕੱਠੇ ਪੜ੍ਹ ਕੇ ਯਾਦ ਪ੍ਰਭੂ ਨੂੰ ਇੱਕ ਬਿੰਬ ਵਿੱਚ ਬੰਨ੍ਹਣ ਜਾਂ ਆਮ ਜੀਵਨ ਤੋਂ ਬਾਹਰ ਕਰਨ ਤੋਂ ਕਿਵੇਂ ਬਚ ਸਕਦੀ ਹੈ?'),
+ ('GAU',121,140,'Akal Ustat 121–140 — the limits of accumulation and the strength of devotion','ਅਕਾਲ ਉਸਤਤ 121–140 — ਇਕੱਠ ਦੀ ਹੱਦ ਅਤੇ ਭਗਤੀ ਦੀ ਸ਼ਕਤੀ',
+  'Consider a discipline or area of learning you value. What would it mean to continue it with one-minded remembrance, without treating its difficulty, duration or prestige as proof of spiritual completion?',
+  'ਆਪਣੀ ਕਦਰ ਵਾਲੀ ਕੋਈ ਸਾਧਨਾ ਜਾਂ ਵਿਦਿਆ ਸੋਚੋ। ਉਸ ਦੀ ਔਖ, ਲੰਬਾਈ ਜਾਂ ਮਾਣ ਨੂੰ ਆਤਮਕ ਪੂਰਤਾ ਦਾ ਪ੍ਰਮਾਣ ਮੰਨੇ ਬਿਨਾ ਇੱਕ-ਚਿੱਤ ਯਾਦ ਨਾਲ ਜਾਰੀ ਰੱਖਣ ਦਾ ਕੀ ਭਾਵ ਹੋਵੇਗਾ?'),
+ ('TKA',141,160,'Akal Ustat 141–160 — the Creator and the savour of the Name','ਅਕਾਲ ਉਸਤਤ 141–160 — ਰਚਨਹਾਰ ਅਤੇ ਨਾਮ ਦਾ ਰਸ',
+  'Trace the movement from created worlds and living forms to the moon’s unsuccessful austerity and the taste of the Name. How does that sequence change what you seek from a religious practice?',
+  'ਰਚੇ ਲੋਕਾਂ ਅਤੇ ਜੀਵਾਂ ਤੋਂ ਚੰਦ ਦੇ ਅਸਫਲ ਤਪ ਅਤੇ ਨਾਮ ਦੇ ਰਸ ਤੱਕ ਦੀ ਚਾਲ ਵੇਖੋ। ਇਹ ਲੜੀ ਕਿਸੇ ਧਾਰਮਿਕ ਅਭਿਆਸ ਤੋਂ ਤੁਹਾਡੀ ਮੰਗ ਨੂੰ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ?')
+]
+
+def h_id(n):
+    start = 91 + ((n-91)//5)*5
+    return f'h-{start}-{start+4}'
+
+def refs(n):
+    return ['original',h_id(n)]+[f's-{page}' for page,(first,last) in SARDARA_SPANS.items() if first<=n<=last]
+
+def para(text, line_ids, source_ids):
+    return {'text':text,'lineIds':line_ids,'sourceIds':source_ids}
+
+def assemble():
+    assert sorted(DATA)==list(range(91,161))
+    checkpoint=json.loads((BASE/'research/dasam-akal-ustat-91-160-research-checkpoint.json').read_text())
+    input_hashes={x['id']:x['rawSha256'] for x in checkpoint['templates']}
+    pending=[]
+    for unit_id,first,last,en_title,pa_title,ren,rpa in GROUPS:
+        path=BASE/'drafts/dasam'/f'{unit_id}.json'
+        raw=path.read_bytes()
+        assert hashlib.sha256(raw).hexdigest()==input_hashes[unit_id], 'Initial assembly only; refuse to overwrite any authored or reviewed revision.'
+        d=json.loads(raw)
+        d['title']={'en':en_title,'pa':pa_title}
+        d['author']={'name':'ChatGPT — original source-grounded bilingual draft; independent and qualified reviews pending','method':'ORIGINAL_SOURCE_GROUNDED_EXPLANATION'}
+        d['sources']=d['sources'][:1]
+        for start in range(first,last+1,5):
+            stop=min(start+4,last)
+            pp=sorted({p for n in range(start,stop+1) for p in PAGES[n]})
+            exact='; '.join(f'{n}: PDF '+','.join(map(str,PAGES[n])) for n in range(start,stop+1))
+            d['sources'].append({'id':h_id(start),'kind':'COMMENTARY','label':'Giani Harbans Singh — Akal Ustat Darshan','url':HURL,
+             'locator':f'Cumulative Chhands {start}–{stop}; PDF pages {pp[0]}–{pp[-1]}, printed pages {pp[0]-5}–{pp[-1]-5}. Exact per-chhand mapping: {exact}. Complete stanzas, padarth, arth, continuations and local notes visually read. PDF SHA-256 {H_SHA}.',
+             'inspection':'AUTHOR_REPORTS_INSPECTED','inspectedAt':INSPECTED_AT})
+        for page,(lo,hi) in SARDARA_SPANS.items():
+            if hi<first or lo>last: continue
+            d['sources'].append({'id':f's-{page}','kind':'COMMENTARY','label':'Sardara Singh — Akal Ustat Steek','url':SURL,
+             'locator':f'Complete PDF spread {page}, printed pages {page*2-4}–{page*2-3}, visually read. Cited for Chhands {max(lo,first)}–{min(hi,last)} and their local padarth, arth and continuation; boundary chhands can continue onto the adjacent cited spread. Cohort source coverage and differences are recorded in research/dasam-akal-ustat-91-160-receipt.json. PDF SHA-256 {S_SHA}.',
+             'inspection':'AUTHOR_REPORTS_INSPECTED','inspectedAt':INSPECTED_AT})
+        assert len(d['sources'])<=32
+        rows=d['original']['lines']; assert len(rows)==1+4*(last-first+1)
+        heading=HEADINGS[unit_id]
+        d['sections']=[{'id':'heading','title':heading['title'],'lineIds':[rows[0]['id']],
+          **{level:[para(heading[level],[rows[0]['id']],refs(first))] for level in ['simple','detailed','deep']}}]
+        for n in range(first,last+1):
+            lines=rows[1+(n-first)*4:1+(n-first+1)*4]
+            lids=[line['id'] for line in lines]; data=DATA[n]
+            d['sections'].append({'id':f'chhand-{n}','title':{'en':f'Chhand {n} — '+data['title']['en'],'pa':f'ਛੰਦ {n} — '+data['title']['pa']},'lineIds':lids,
+             'simple':[para(data['simple'],lids,refs(n))],
+             'detailed':[para(data['detailed'][0],lids[:2],refs(n)),para(data['detailed'][1],lids[2:],refs(n))],
+             'deep':[para(data['deep'],lids,refs(n))]})
+        d['wordNotes']=[]
+        for n,term,en,pa in NOTES:
+            if not first<=n<=last:continue
+            lines=rows[1+(n-first)*4:1+(n-first+1)*4]
+            found=[line for line in lines if term in line['text']]
+            assert len(found)==1,(n,term,[line['text'] for line in lines])
+            d['wordNotes'].append({'lineId':found[0]['id'],'term':term,'meaning':{'en':en,'pa':pa},'sourceIds':refs(n)})
+        d['reflection']={'en':ren,'pa':rpa}
+        assert d['publicationAllowed'] is False and set(d['review'].values())=={'PENDING'}
+        pending.append((path,d))
+    for path,d in pending:
+        path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+        print(d['identity']['unitId'],len(d['original']['lines']),len(d['sections']),len(d['sources']),len(d['wordNotes']))
+
+if __name__=='__main__':assemble()

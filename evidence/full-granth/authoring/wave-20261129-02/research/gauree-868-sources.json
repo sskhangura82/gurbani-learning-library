@@ -1,0 +1,85 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "PRP",
+  "sectionId": "F6EB",
+  "sectionOrder": 868,
+  "inspectedAt": "2026-12-04T17:39:13.415Z",
+  "commentary": [
+    {
+      "id": "darpan",
+      "kind": "COMMENTARY",
+      "label": "Professor Sahib Singh, Sri Guru Granth Darpan, Punjabi commentary via BaniDB",
+      "url": "https://api.banidb.com/v2/angs/330/G",
+      "locator": "Ang(s) 330, shabad 1319,1320, verse IDs 15020–15027, translation.pu.ss.unicode. Each Ang endpoint listed in the research record.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T17:39:13.415Z"
+    },
+    {
+      "id": "faridkot",
+      "kind": "COMMENTARY",
+      "label": "Faridkot Teeka, Gurmukhi transcription via BaniDB",
+      "url": "https://api.banidb.com/v2/angs/330/G",
+      "locator": "Ang(s) 330, shabad 1319,1320, verse IDs 15020–15027, translation.pu.ft.unicode. Each Ang endpoint listed in the research record.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T17:39:13.415Z"
+    }
+  ],
+  "witnesses": [
+    {
+      "ang": 330,
+      "url": "https://api.banidb.com/v2/angs/330/G",
+      "responseSha256": "1f2200013c9eb5cd893fa5bef08ffc071700e3b8a2616ac1113ca3fd743e9789"
+    }
+  ],
+  "pinnedRowToBaniDBVerse": [
+    {
+      "id": "YQUW",
+      "verseId": 15020
+    },
+    {
+      "id": "0TBT",
+      "verseId": 15021
+    },
+    {
+      "id": "9E5H",
+      "verseId": 15022
+    },
+    {
+      "id": "AE1G",
+      "verseId": 15023
+    },
+    {
+      "id": "A0JD",
+      "verseId": 15024
+    },
+    {
+      "id": "PDP5",
+      "verseId": 15025
+    },
+    {
+      "id": "W3R2",
+      "verseId": 15026
+    },
+    {
+      "id": "DXUX",
+      "verseId": 15027
+    }
+  ],
+  "comparison": "Correspondence checked ignoring spacing and editorial pause marks for matching only. Consecutive pinned rows which together match one BaniDB verse retain both pinned IDs and point to that same verse. Pinned strings come exclusively from the verified source reader. No external commentary reproduced.",
+  "segmentationNote": "Colophon DXUX closes this pinned group. BaniDB places the same text at verse 15027 with its following shabad 1320. The preceding verses are in shabad 1319.",
+  "pinnedOriginalInspection": {
+    "verifiedAt": "2026-12-04T18:06:36.630Z",
+    "unitSha256": "a98790b528b0330c2b341ffc3df70362717c26ad3649b6e3ba36948115241fc0",
+    "lineIds": [
+      "YQUW",
+      "0TBT",
+      "9E5H",
+      "AE1G",
+      "A0JD",
+      "PDP5",
+      "W3R2",
+      "DXUX"
+    ],
+    "method": "Compared the pinned rows and the mapped commentary witnesses on revision. The intake schema reserves a null timestamp for its hash-verified original reference."
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "schema": "full-granth-model-recheck-author-response/v1",
+  "respondedAt": "2026-11-29T19:35:30.366Z",
+  "author": "ChatGPT",
+  "scope": {
+    "groupIds": [
+      "D6Z",
+      "EXW",
+      "CG2"
+    ],
+    "changedGroupIds": [
+      "EXW"
+    ],
+    "originalRows": 131,
+    "changedBilingualParagraphs": 4,
+    "changedExistingBilingualWordNotes": 2,
+    "newBilingualWordNotes": 1,
+    "totalBilingualWordNotes": 38
+  },
+  "publicationAllowed": false,
+  "status": "AUTHOR_PRECISION_REVISION_REQUIRES_BOUNDED_SOURCE_RECHECK",
+  "reviewReport": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-recheck-findings.md",
+    "sha256": "57a1babc4d9523c86671332ba6e08568b38c74fe00eba2f876d5370982f0eb5b",
+    "readInFull": true
+  },
+  "rawReviewResult": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-recheck-result.json",
+    "sha256": "416b59673200b2e19e3a4ee0984cca7e17234e8377bb92039880bb4911f7fa3a",
+    "markdownMatchesResultPlusFinalLF": true
+  },
+  "priorAuthorResponse": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-author-response.json",
+    "sha256": "69bb22dc566b2d6b9960360af763d4b44dd79b40a69365a2626fd7fa8d34a2f8",
+    "preserved": true
+  },
+  "findingResponses": [
+    {
+      "id": "R1",
+      "reviewLocator": "section4(a), EXW chhand-017 D1 and ZEFS note",
+      "decision": "ACCEPTED_PRECISE_ATTRIBUTION",
+      "action": "Changed D1, Deep and the existing note to attach the blemished-moon gloss specifically to ਮਯੰਕ, leaving ਮਾਰਤ unparsed locally. Added the adjacent air-feeding interpretation of ਮਾਰਤ ਅਹਾਰੀ as context without transplanting it into the moon phrase.",
+      "evidence": "Direct fresh visual reinspection: Harbans Singh PDF36 / printed31 has the ਮਯੰਕ headword and its blemished-moon gloss; the arth contrasts unblemished and blemished. PDF33 / printed28 explains the distinct compound ਮਾਰਤ ਅਹਾਰੀ through taking air as food. Neither supplies a local separate parsing for ਮਾਰਤ in17.",
+      "remainingLimit": "The analysis of ਮਾਰਤ within ਮਾਰਤ ਮਯੰਕ remains open. No sun, outshining or wind-and-moon combination is silently asserted."
+    },
+    {
+      "id": "R2",
+      "reviewLocator": "section4(b), EXW chhand-016 D4, ਦ੍ਰਬ ਕੇ ਅਧੀਨ",
+      "decision": "ACCEPTED_ATTRIBUTION_GAP_CORRECTED_REVIEWER_REMEDY_NOT_MECHANICALLY_ADOPTED",
+      "action": "Retained subjection to wealth as the clearly identified direct reading of the pinned wording. Distinguished Harbans Singh’s causative phrasing and royal parenthesis at Detailed, Deep and a new word note. Narrowed the existing ਮਹਾਦੀਨ note to its directly supported poverty gloss. Did not replace the meaning with the vague bound-up-with-wealth remedy or assert an unsupported reversal in agency.",
+      "evidence": "PDF35 / printed30 clearly gives poverty for ਮਹਾਦੀਨ. Its wealth sentence prints ਮਾਇਆ ਦੇ ਅਧੀਨ ਕਰਨ ਵਾਲੇ (ਅਧਿਰਾਜ): ਦੇ is printed, not ਨੂੰ; the wording introduces causing subjection but does not explicitly name the affected object. PDF47 / printed42 confirms a royal usage of ਅਧਿਰਾਜ. That does not by itself establish that wealth is the object being controlled.",
+      "remainingLimit": "The precise directional relation in the printed commentary’s wealth sentence remains ambiguous. The teaching marks the literal selection and the source difference separately, without emending either witness."
+    },
+    {
+      "id": "O1",
+      "reviewLocator": "section4 optional observation, CG2 chhands25–26 concessive frame",
+      "decision": "ACKNOWLEDGED_NO_FURTHER_EDIT_IN_THIS_BOUNDED_REVISION",
+      "action": "Retained the existing poetic-description wording and its Deep framing. The recheck labelled this optional, and the substantive future/claim distinctions were confirmed. No new historical prediction or source claim is introduced.",
+      "evidence": "Previously inspected PDF44–45; no new source verification is claimed for this optional item in the present four-page check."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "source": {
+        "id": "harbans-au-precision-check",
+        "kind": "COMMENTARY",
+        "label": "Giani Harbans Singh, Akal Ustat Darshan: focused reinspection of two source-attribution limits",
+        "url": "https://gurmatveechar.com/books/Steeks_and_Teekas/Akal.Ustat.Darshan.by.Giani.Harbans.Singh.(GurmatVeechar.com).pdf",
+        "locator": "Freshly reread PDF33,35,36,47 / printed28,30,31,42 as images. PDF36 attaches the blemished-moon gloss specifically to ਮਯੰਕ and has no separate ਮਾਰਤ entry; PDF33 explains the separate compound ਮਾਰਤ ਅਹਾਰੀ through air-feeding. PDF35 gives a clear poverty gloss but shifts to causative wording with a royal parenthesis in the wealth clause, leaving the affected object unstated. PDF47 supplies a separate royal usage of ਅਧਿਰਾਜ. No cross-context lexical resolution or silent textual repair is claimed.",
+        "inspection": "AUTHOR_REPORTS_INSPECTED",
+        "inspectedAt": "2026-11-29T19:35:30.366Z"
+      },
+      "pdfSha256": "8e67085d8a0fde79e5e86fd447e2b4fd94eb244dc1636e747478112a397b1aef",
+      "method": "Direct page-image reading of full relevant padarth and arth; pages33,35,36,47.",
+      "reviewerPdfPath": "/Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/harbans-singh-akal-ustat.pdf",
+      "limits": "Author inspection is not qualified review; neighbouring usage is not a substitute for local lexical analysis."
+    }
+  ],
+  "changes": [
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "EXW",
+      "sectionId": "chhand-016",
+      "level": "detailed",
+      "index": 4,
+      "findingId": "R2",
+      "before": {
+        "text": {
+          "en": "Somewhere is the very poor or destitute state, elsewhere subjection to wealth, skill in learning, the earth or the sun. ਮਹਾਦੀਨ follows Harbans Singh’s explicit poverty gloss here.",
+          "pa": "ਕਿਤੇ ਅਤਿ ਗਰੀਬ ਜਾਂ ਕੰਗਾਲ ਹਾਲਤ ਹੈ, ਕਿਤੇ ਧਨ ਦੀ ਅਧੀਨਤਾ, ਵਿਦਿਆ ਦੀ ਨਿਪੁੰਨਤਾ, ਧਰਤੀ ਜਾਂ ਸੂਰਜ ਹੈ। ਇੱਥੇ ਮਹਾਦੀਨ ਲਈ ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਸਪਸ਼ਟ ਅਤਿ ਗਰੀਬੀ ਵਾਲਾ ਅਰਥ ਲਿਆ ਹੈ।"
+        },
+        "lineIds": [
+          "LQ42"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "Somewhere is extreme poverty; elsewhere, on the direct reading of ਦ੍ਰਬ ਕੇ ਅਧੀਨ selected here, subjection to wealth; elsewhere skill in learning, the earth or the sun. Harbans Singh explicitly supports the poverty gloss. His wealth clause uses causative wording and a royal description, so that citation does not settle the direction of subjection.",
+          "pa": "ਕਿਤੇ ਅਤਿ ਗਰੀਬੀ ਹੈ; ਕਿਤੇ ਇੱਥੇ ਚੁਣੇ ਦ੍ਰਬ ਕੇ ਅਧੀਨ ਦੇ ਸਿੱਧੇ ਅਰਥ ਅਨੁਸਾਰ ਧਨ ਦੀ ਅਧੀਨਤਾ; ਕਿਤੇ ਵਿਦਿਆ ਦੀ ਨਿਪੁੰਨਤਾ, ਧਰਤੀ ਜਾਂ ਸੂਰਜ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਗਰੀਬੀ ਦਾ ਅਰਥ ਸਪਸ਼ਟ ਦਿੰਦੇ ਹਨ। ਧਨ ਵਾਲੇ ਵਾਕ ਵਿੱਚ ਉਹ ਅਧੀਨ ਕਰਨ ਦੀ ਕਿਰਿਆ ਅਤੇ ਰਾਜੇ ਦਾ ਸੰਕੇਤ ਲਿਆਉਂਦੇ ਹਨ, ਇਸ ਲਈ ਉਸ ਹਵਾਲੇ ਨਾਲ ਅਧੀਨਤਾ ਦੀ ਦਿਸ਼ਾ ਪੱਕੀ ਨਹੀਂ ਮੰਨੀ।"
+        },
+        "lineIds": [
+          "LQ42"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "5a2ba9eddf8e68b843a8d4990c12de0a0dc929f114d18b6671e3c9eca07b8233",
+      "afterSha256": "6de5fa93058e20178d5a921c3c9e10746ffedc53a0ed74ca3b755aab0b1982b5"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "EXW",
+      "sectionId": "chhand-016",
+      "level": "deep",
+      "index": 1,
+      "findingId": "R2",
+      "before": {
+        "text": {
+          "en": "The verse moves between human skill and its medium: song and sound, drinking and drink, learning and the world of earth and sun. ਮਯੂਖ means honey in Harbans Singh’s explanation and in the Mahan Kosh sense that quotes this exact drinking sequence; the general ray-of-light sense does not govern this occurrence. The catalogue names intoxicating drink descriptively. In the final row Harbans Singh explicitly reads ਮਹਾਦੀਨ as extreme poverty. That selected meaning is stated at Detailed level and stands beside dependence on wealth. Together the two conditions prevent artistic and divine splendour from narrowing the field to privileged lives.",
+          "pa": "ਛੰਦ ਮਨੁੱਖੀ ਹੁਨਰ ਅਤੇ ਉਸ ਦੇ ਮਾਧਿਅਮ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਗੀਤ ਤੇ ਨਾਦ, ਪੀਣਾ ਤੇ ਪਾਨ, ਵਿਦਿਆ ਅਤੇ ਧਰਤੀ-ਸੂਰਜ ਦਾ ਜਗਤ। ਮਯੂਖ ਦਾ ਸ਼ਹਿਦ ਅਰਥ ਹਰਬੰਸ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਦੀ ਉਸ ਇੰਦਰਾਜ ਵਿੱਚ ਹੈ ਜੋ ਇਹੋ ਪਾਨ ਵਾਲੀ ਤੁਕ ਹਵਾਲੇ ਵਜੋਂ ਦਿੰਦੀ ਹੈ; ਆਮ ਕਿਰਨ ਵਾਲਾ ਅਰਥ ਇਸ ਥਾਂ ਨਹੀਂ ਲਿਆ। ਸੂਚੀ ਮਦਿਰਾ ਦੇ ਪਾਨ ਦਾ ਵਰਣਨ ਕਰਦੀ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਿੱਚ ਹਰਬੰਸ ਸਿੰਘ ਮਹਾਦੀਨ ਨੂੰ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਅਤਿ ਗਰੀਬੀ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਚੋਣ ਵਿਸਥਾਰ ਵਾਲੇ ਅਰਥ ਵਿੱਚ ਦੱਸੀ ਹੈ ਅਤੇ ਧਨ ਦੀ ਅਧੀਨਤਾ ਦੇ ਨਾਲ ਖੜ੍ਹੀ ਹੈ। ਦੋਵੇਂ ਹਾਲਤਾਂ ਕਲਾ ਅਤੇ ਦੈਵੀ ਸ਼ਾਨ ਦੇ ਪਸਾਰੇ ਨੂੰ ਕੇਵਲ ਸੁਖੀ ਜੀਵਨਾਂ ਤੱਕ ਸੀਮਤ ਨਹੀਂ ਰਹਿਣ ਦਿੰਦੀਆਂ।"
+        },
+        "lineIds": [
+          "NC5D",
+          "NR28",
+          "B15M",
+          "LQ42"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "mahan-kosh-mayukh"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "The verse moves between human skill and its medium: song and sound, drinking and drink, learning and the world of earth and sun. ਮਯੂਖ means honey in Harbans Singh’s explanation and in the Mahan Kosh sense that quotes this drinking sequence. In the final row, his ਮਹਾਦੀਨ gloss explicitly means extreme poverty. The neighbouring wealth clause needs a separate decision: this explanation selects subjection to wealth from the written ਦ੍ਰਬ ਕੇ ਅਧੀਨ. Harbans Singh’s sentence instead introduces causing subjection and adds the royal term ਅਧਿਰਾਜ. The affected object is unstated, so that wording is not treated as clear proof either of being subject to wealth or of bringing wealth itself under control. This source distinction remains open. Under the selected direct reading, poverty and dependence on wealth bring materially unlike conditions into the same praise.",
+          "pa": "ਛੰਦ ਮਨੁੱਖੀ ਹੁਨਰ ਅਤੇ ਉਸ ਦੇ ਮਾਧਿਅਮ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ: ਗੀਤ ਤੇ ਨਾਦ, ਪੀਣਾ ਤੇ ਪਾਨ, ਵਿਦਿਆ ਅਤੇ ਧਰਤੀ-ਸੂਰਜ ਦਾ ਜਗਤ। ਮਯੂਖ ਦਾ ਸ਼ਹਿਦ ਅਰਥ ਹਰਬੰਸ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਅਤੇ ਮਹਾਨ ਕੋਸ਼ ਦੀ ਉਸ ਇੰਦਰਾਜ ਵਿੱਚ ਹੈ ਜੋ ਇਹੋ ਪਾਨ ਵਾਲੀ ਤੁਕ ਦਿੰਦੀ ਹੈ। ਆਖ਼ਰੀ ਤੁਕ ਵਿੱਚ ਮਹਾਦੀਨ ਦਾ ਉਨ੍ਹਾਂ ਦਾ ਅਰਥ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਅਤਿ ਗਰੀਬੀ ਹੈ। ਨਾਲ ਦੇ ਧਨ ਵਾਲੇ ਵਾਕ ਲਈ ਵੱਖਰੀ ਚੋਣ ਚਾਹੀਦੀ ਹੈ: ਇੱਥੇ ਲਿਖੇ ਦ੍ਰਬ ਕੇ ਅਧੀਨ ਤੋਂ ਧਨ ਦੀ ਅਧੀਨਤਾ ਦਾ ਸਿੱਧਾ ਭਾਵ ਲਿਆ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਦਾ ਵਾਕ ਇਸ ਦੀ ਥਾਂ ਅਧੀਨ ਕਰਨ ਦੀ ਕਿਰਿਆ ਅਤੇ ਅਧਿਰਾਜ ਦਾ ਰਾਜਸੀ ਸੰਕੇਤ ਲਿਆਉਂਦਾ ਹੈ। ਕਿਸ ਨੂੰ ਅਧੀਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ, ਉਹ ਕਰਮ ਨਹੀਂ ਦੱਸਿਆ; ਇਸ ਲਈ ਉਨ੍ਹਾਂ ਦੇ ਵਾਕ ਨੂੰ ਨਾ ਧਨ ਦੇ ਅਧੀਨ ਹੋਣ ਅਤੇ ਨਾ ਧਨ ਨੂੰ ਆਪਣੇ ਵੱਸ ਕਰਨ ਦਾ ਸਪਸ਼ਟ ਸਬੂਤ ਮੰਨਿਆ ਹੈ। ਇਹ ਸਰੋਤੀ ਫ਼ਰਕ ਖੁੱਲ੍ਹਾ ਹੈ। ਇੱਥੇ ਚੁਣੀ ਸਿੱਧੀ ਪੜ੍ਹਤ ਵਿੱਚ ਗਰੀਬੀ ਅਤੇ ਧਨ ਦੀ ਅਧੀਨਤਾ ਦੋ ਵੱਖਰੀਆਂ ਮਾਇਕ ਹਾਲਤਾਂ ਨੂੰ ਇੱਕੋ ਉਸਤਤਿ ਵਿੱਚ ਲਿਆਉਂਦੀਆਂ ਹਨ।"
+        },
+        "lineIds": [
+          "NC5D",
+          "NR28",
+          "B15M",
+          "LQ42"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "mahan-kosh-mayukh",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "f1be73165e4d3f37259c6ab48d6dfe0d26906faf364662eb7fe86277ada08704",
+      "afterSha256": "41cfe4003195f1872f5cf041c8c4dcf8dc4cd8b43e0080436fa3694bbafc571b"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "EXW",
+      "sectionId": "chhand-017",
+      "level": "detailed",
+      "index": 1,
+      "findingId": "R1",
+      "before": {
+        "text": {
+          "en": "Somewhere without blemish; elsewhere marked like the moon, following Harbans Singh’s interpretation of ਮਾਰਤ ਮਯੰਕ. Somewhere is the furnished couch, elsewhere the essence of purity.",
+          "pa": "ਕਿਤੇ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਅਤੇ ਕਿਤੇ ਚੰਦ ਵਾਂਗ ਦਾਗ ਵਾਲਾ ਰੂਪ ਹੈ; ਮਾਰਤ ਮਯੰਕ ਲਈ ਹਰਬੰਸ ਸਿੰਘ ਦੀ ਵਿਆਖਿਆ ਲਈ ਹੈ। ਕਿਤੇ ਸਜੀ ਸੇਜ ਅਤੇ ਕਿਤੇ ਪਵਿੱਤਰਤਾ ਦਾ ਤੱਤ ਹੈ।"
+        },
+        "lineIds": [
+          "ZEFS"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "Somewhere stainless, elsewhere the blemished moon: Harbans Singh attaches that moon gloss to ਮਯੰਕ. ਮਾਰਤ is not explained on that page. Somewhere is the furnished couch, elsewhere the essence of purity.",
+          "pa": "ਕਿਤੇ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਅਤੇ ਕਿਤੇ ਦਾਗ ਵਾਲਾ ਚੰਦ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਚੰਦ ਵਾਲਾ ਇਹ ਅਰਥ ਮਯੰਕ ਨੂੰ ਦਿੰਦੇ ਹਨ। ਉਸ ਪੰਨੇ ਉੱਤੇ ਮਾਰਤ ਨਹੀਂ ਖੋਲ੍ਹਿਆ ਗਿਆ। ਕਿਤੇ ਸਜੀ ਸੇਜ ਅਤੇ ਕਿਤੇ ਪਵਿੱਤਰਤਾ ਦਾ ਤੱਤ ਹੈ।"
+        },
+        "lineIds": [
+          "ZEFS"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "50cce212a9f9511f136a02af3a648bfc4d5dcbb2f0ea754e76406db5b0f72e33",
+      "afterSha256": "b1e51bb374d4f7c673e04aeb0becc63d1a01445a6685ac84797f1649e96e768d"
+    },
+    {
+      "kind": "TEACHING_PARAGRAPH",
+      "groupId": "EXW",
+      "sectionId": "chhand-017",
+      "level": "deep",
+      "index": 1,
+      "findingId": "R1",
+      "before": {
+        "text": {
+          "en": "ਕੁਤਸਤ and ਕੁਕਰਮ preserve a judgment against wrongdoing within this encompassing address. The difficult words need equally careful distinctions. Harbans Singh interprets the first contrast as stainlessness and the blemished moon; that is the selected sense of ਮਾਰਤ ਮਯੰਕ. His entry identifies the marked moon but does not separately analyse ਮਾਰਤ, so the whole-phrase interpretation should not be mistaken for a settled derivation of that word. ਪ੍ਰਜੰਕ is a couch and ਹਰਮ a house or place of practice. For ਛਕਵਾਰੀ the explanation selects the water-sustained meaning in Mahan Kosh, whose entry cites this line. Harbans Singh instead gives bodily weakness; these are distinct interpretations. Preserving them openly lets the stanza’s contrast of purity, fault, renunciation and royal appearance remain visible without changing the written text.",
+          "pa": "ਕੁਤਸਤ ਅਤੇ ਕੁਕਰਮ ਇਸ ਵਿਆਪਕ ਸੰਬੋਧਨ ਵਿੱਚ ਵੀ ਬੁਰੇ ਕਰਮ ਦੀ ਨਿੰਦਾ ਕਾਇਮ ਰੱਖਦੇ ਹਨ। ਔਖੇ ਸ਼ਬਦਾਂ ਦੇ ਫ਼ਰਕ ਵੀ ਧਿਆਨ ਨਾਲ ਰੱਖਣੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਪਹਿਲਾ ਜੋੜ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਹਾਲਤ ਅਤੇ ਦਾਗ ਵਾਲੇ ਚੰਦ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ; ਮਾਰਤ ਮਯੰਕ ਦਾ ਇੱਥੇ ਉਹ ਭਾਵ ਚੁਣਿਆ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਇੰਦਰਾਜ ਦਾਗ ਵਾਲਾ ਚੰਦ ਦੱਸਦੀ ਹੈ ਪਰ ਮਾਰਤ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਤੇ ਨਹੀਂ ਖੋਲ੍ਹਦੀ; ਇਸ ਲਈ ਪੂਰੇ ਵਾਕਾਂਸ਼ ਦੇ ਅਰਥ ਨੂੰ ਉਸ ਸ਼ਬਦ ਦੀ ਪੱਕੀ ਵਿਉਤਪਤੀ ਨਾ ਮੰਨੋ। ਪ੍ਰਜੰਕ ਸੇਜ ਅਤੇ ਹਰਮ ਘਰ ਜਾਂ ਅਭਿਆਸ ਦਾ ਟਿਕਾਣਾ ਹੈ। ਛਕਵਾਰੀ ਲਈ ਮਹਾਨ ਕੋਸ਼ ਦਾ ਜਲ-ਆਹਾਰੀ ਅਰਥ ਚੁਣਿਆ ਹੈ, ਜਿਸ ਦੀ ਇੰਦਰਾਜ ਇਹੋ ਤੁਕ ਦਿੰਦੀ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਦੀ ਥਾਂ ਸਰੀਰਕ ਨਿਰਬਲਤਾ ਦਾ ਅਰਥ ਕਰਦੇ ਹਨ; ਦੋਵੇਂ ਵੱਖਰੀਆਂ ਵਿਆਖਿਆਵਾਂ ਹਨ। ਇਹ ਫ਼ਰਕ ਖੁੱਲ੍ਹਾ ਰੱਖਣ ਨਾਲ ਲਿਖਿਆ ਪਾਠ ਬਦਲੇ ਬਿਨਾਂ ਪਵਿੱਤਰਤਾ, ਦੋਖ, ਤਿਆਗ ਅਤੇ ਰਾਜਸੀ ਰੂਪਾਂ ਦੀ ਤੁਲਨਾ ਸਪਸ਼ਟ ਰਹਿੰਦੀ ਹੈ।"
+        },
+        "lineIds": [
+          "ZEFS",
+          "FWS4",
+          "8HBJ",
+          "282B"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "sardara-au-selected",
+          "harbans-au-recheck",
+          "mahan-kosh-chhakvari-recheck"
+        ]
+      },
+      "after": {
+        "text": {
+          "en": "ਕੁਤਸਤ and ਕੁਕਰਮ preserve a judgment against wrongdoing within this encompassing address. Harbans Singh glosses ਮਯੰਕ itself as the blemished moon, then explains the opening contrast as stainless and blemished. This supports the selected contrast without providing an analysis of ਮਾਰਤ, which has no gloss on that page. At chhand14 he explains ਮਾਰਤ ਅਹਾਰੀ through feeding on air. That nearby wind-related usage is relevant context, but it does not settle ਮਾਰਤ in this different combination. ਪ੍ਰਜੰਕ is a couch and ਹਰਮ a house or place of practice. For ਛਕਵਾਰੀ this explanation selects the water-sustained meaning in Mahan Kosh, whose entry cites the line; Harbans Singh instead gives bodily weakness. These precisely attributed differences preserve both the stanza’s contrasts and the written words.",
+          "pa": "ਕੁਤਸਤ ਅਤੇ ਕੁਕਰਮ ਇਸ ਵਿਆਪਕ ਸੰਬੋਧਨ ਵਿੱਚ ਵੀ ਬੁਰੇ ਕਰਮ ਦੀ ਨਿੰਦਾ ਕਾਇਮ ਰੱਖਦੇ ਹਨ। ਹਰਬੰਸ ਸਿੰਘ ਮਯੰਕ ਨੂੰ ਹੀ ਦਾਗ ਵਾਲਾ ਚੰਦ ਕਹਿੰਦੇ ਹਨ ਅਤੇ ਆਰੰਭ ਦਾ ਜੋੜ ਕਲੰਕ ਤੋਂ ਰਹਿਤ ਤੇ ਕਲੰਕਵਾਨ ਵਜੋਂ ਖੋਲ੍ਹਦੇ ਹਨ। ਇਸ ਨਾਲ ਚੁਣੀ ਤੁਲਨਾ ਦਾ ਸਹਾਰਾ ਮਿਲਦਾ ਹੈ, ਪਰ ਮਾਰਤ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਨਹੀਂ; ਉਸ ਪੰਨੇ ਉੱਤੇ ਇਸ ਦਾ ਪਦ-ਅਰਥ ਨਹੀਂ ਹੈ। ਛੰਦ 14 ਵਿੱਚ ਉਹ ਮਾਰਤ ਅਹਾਰੀ ਨੂੰ ਪਵਨ ਦਾ ਆਹਾਰ ਕਰਨ ਨਾਲ ਖੋਲ੍ਹਦੇ ਹਨ। ਨੇੜੇ ਦਾ ਇਹ ਪਵਨ-ਸੰਬੰਧੀ ਪ੍ਰਯੋਗ ਲਾਭਕਾਰੀ ਪ੍ਰਸੰਗ ਹੈ, ਪਰ ਇਸ ਵੱਖਰੇ ਜੋੜ ਵਿੱਚ ਮਾਰਤ ਦਾ ਅਰਥ ਪੱਕਾ ਨਹੀਂ ਕਰਦਾ। ਪ੍ਰਜੰਕ ਸੇਜ ਅਤੇ ਹਰਮ ਘਰ ਜਾਂ ਅਭਿਆਸ ਦਾ ਟਿਕਾਣਾ ਹੈ। ਛਕਵਾਰੀ ਲਈ ਮਹਾਨ ਕੋਸ਼ ਦਾ ਜਲ-ਆਹਾਰੀ ਅਰਥ ਚੁਣਿਆ ਹੈ, ਜਿਸ ਦੀ ਇੰਦਰਾਜ ਇਹੋ ਤੁਕ ਦਿੰਦੀ ਹੈ; ਹਰਬੰਸ ਸਿੰਘ ਇਸ ਦੀ ਥਾਂ ਸਰੀਰਕ ਨਿਰਬਲਤਾ ਦਾ ਅਰਥ ਦਿੰਦੇ ਹਨ। ਸਰੋਤ ਸਮੇਤ ਇਹ ਸਪਸ਼ਟ ਫ਼ਰਕ ਛੰਦ ਦੀਆਂ ਤੁਲਨਾਵਾਂ ਅਤੇ ਲਿਖੇ ਸ਼ਬਦ ਦੋਵੇਂ ਕਾਇਮ ਰੱਖਦੇ ਹਨ।"
+        },
+        "lineIds": [
+          "ZEFS",
+          "FWS4",
+          "8HBJ",
+          "282B"
+        ],
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "sardara-au-selected",
+          "harbans-au-recheck",
+          "mahan-kosh-chhakvari-recheck",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "66b593e9dbd879fd6b400a4ba83eaadd9db530afe014af9c470f55cab3eacc33",
+      "afterSha256": "1dbbeff18b2658d580486d818fe20c98f7c9688445df6fa9f620dbec526c9a21"
+    },
+    {
+      "kind": "WORD_NOTE",
+      "groupId": "EXW",
+      "index": 7,
+      "findingId": "R2",
+      "before": {
+        "lineId": "LQ42",
+        "term": "ਮਹਾਦੀਨ",
+        "meaning": {
+          "en": "Very poor or destitute in Harbans Singh’s explicit padarth and complete explanation (PDF35). The draft selects this poverty sense beside subjection to wealth.",
+          "pa": "ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਸਪਸ਼ਟ ਪਦ-ਅਰਥ ਅਤੇ ਪੂਰੀ ਵਿਆਖਿਆ ਵਿੱਚ ਅਤਿ ਗਰੀਬ ਜਾਂ ਕੰਗਾਲ (PDF35)। ਇੱਥੇ ਧਨ ਦੀ ਅਧੀਨਤਾ ਦੇ ਨਾਲ ਗਰੀਬੀ ਵਾਲਾ ਭਾਵ ਚੁਣਿਆ ਹੈ।"
+        },
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck"
+        ]
+      },
+      "after": {
+        "lineId": "LQ42",
+        "term": "ਮਹਾਦੀਨ",
+        "meaning": {
+          "en": "Very poor or destitute in Harbans Singh’s explicit padarth and full explanation (PDF35). This attribution concerns ਮਹਾਦੀਨ; the adjacent wealth clause has its own separately explained source difference.",
+          "pa": "ਹਰਬੰਸ ਸਿੰਘ ਦੇ ਸਪਸ਼ਟ ਪਦ-ਅਰਥ ਅਤੇ ਪੂਰੀ ਵਿਆਖਿਆ ਵਿੱਚ ਅਤਿ ਗਰੀਬ ਜਾਂ ਕੰਗਾਲ (PDF35)। ਇਹ ਹਵਾਲਾ ਮਹਾਦੀਨ ਲਈ ਹੈ; ਨਾਲ ਦੇ ਧਨ ਵਾਲੇ ਵਾਕ ਦਾ ਸਰੋਤੀ ਫ਼ਰਕ ਵੱਖਰਾ ਖੋਲ੍ਹਿਆ ਹੈ।"
+        },
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "4558bb264c9ba5d01787d0d37193e6f39b5cd4c5e23035225c7333b8947607b6",
+      "afterSha256": "b74a4e0d35ffd561f536128d17e3f04202eb2ee61bedf298f286715f22153c13"
+    },
+    {
+      "kind": "WORD_NOTE",
+      "groupId": "EXW",
+      "index": 8,
+      "findingId": "R1",
+      "before": {
+        "lineId": "ZEFS",
+        "term": "ਮਾਰਤ ਮਯੰਕ",
+        "meaning": {
+          "en": "Selected whole-phrase sense: marked or blemished like the moon, following Harbans Singh PDF36. His note identifies the marked moon without separately parsing ਮਾਰਤ. No unverified sun or outshining interpretation is asserted.",
+          "pa": "ਪੂਰੇ ਵਾਕਾਂਸ਼ ਦਾ ਚੁਣਿਆ ਭਾਵ ਹਰਬੰਸ ਸਿੰਘ PDF36 ਅਨੁਸਾਰ ਚੰਦ ਵਾਂਗ ਦਾਗ ਵਾਲਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਨੋਟ ਦਾਗ ਵਾਲਾ ਚੰਦ ਦੱਸਦਾ ਹੈ ਪਰ ਮਾਰਤ ਨੂੰ ਵੱਖਰਾ ਨਹੀਂ ਖੋਲ੍ਹਦਾ। ਬਿਨਾਂ ਜਾਂਚ ਸੂਰਜ ਜਾਂ ਮਾਤ ਪਾਉਣ ਵਾਲੀ ਵਿਆਖਿਆ ਦਾ ਦਾਅਵਾ ਨਹੀਂ ਕੀਤਾ।"
+        },
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck"
+        ]
+      },
+      "after": {
+        "lineId": "ZEFS",
+        "term": "ਮਾਰਤ ਮਯੰਕ",
+        "meaning": {
+          "en": "Harbans Singh PDF36 glosses ਮਯੰਕ itself as the blemished moon; the explanation contrasts stainless and blemished. ਮਾਰਤ has no local gloss. PDF33 explains ਮਾਰਤ ਅਹਾਰੀ through feeding on air, establishing a nearby wind-related use, not the missing analysis of this different phrase.",
+          "pa": "ਹਰਬੰਸ ਸਿੰਘ PDF36 ਮਯੰਕ ਨੂੰ ਹੀ ਦਾਗ ਵਾਲਾ ਚੰਦ ਕਹਿੰਦੇ ਹਨ; ਵਿਆਖਿਆ ਕਲੰਕ-ਰਹਿਤ ਅਤੇ ਕਲੰਕਵਾਨ ਦਾ ਜੋੜ ਰੱਖਦੀ ਹੈ। ਮਾਰਤ ਦਾ ਸਥਾਨਕ ਪਦ-ਅਰਥ ਨਹੀਂ। PDF33 ਮਾਰਤ ਅਹਾਰੀ ਨੂੰ ਪਵਨ ਦਾ ਆਹਾਰ ਕਰਨ ਨਾਲ ਖੋਲ੍ਹਦਾ ਹੈ; ਇਹ ਨੇੜੇ ਦੀ ਪਵਨ-ਸੰਬੰਧੀ ਵਰਤੋਂ ਹੈ, ਇਸ ਵੱਖਰੇ ਵਾਕਾਂਸ਼ ਦਾ ਗੁੰਮ ਵਿਸ਼ਲੇਸ਼ਣ ਨਹੀਂ।"
+        },
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-recheck",
+          "harbans-au-precision-check"
+        ]
+      },
+      "beforeSha256": "d97891899e7cca584198fdac5e3c3bb41c4abc169a8b3fd738ef029a9bcb8346",
+      "afterSha256": "de229c8520c3016d800880f40f552f39694633914625276b53883230611deecf"
+    },
+    {
+      "kind": "WORD_NOTE",
+      "groupId": "EXW",
+      "index": 13,
+      "findingId": "R2",
+      "before": null,
+      "after": {
+        "lineId": "LQ42",
+        "term": "ਦ੍ਰਬ ਕੇ ਅਧੀਨ",
+        "meaning": {
+          "en": "Selected direct reading: subject to wealth. Harbans Singh PDF35 instead uses a causative expression and the royal term ਅਧਿਰਾਜ, leaving the affected object unstated. The lesson distinguishes that source wording from its selected direct reading; it does not silently turn it into a settled claim that wealth is controlled.",
+          "pa": "ਇੱਥੇ ਚੁਣਿਆ ਸਿੱਧਾ ਅਰਥ ਧਨ ਦੀ ਅਧੀਨਤਾ ਹੈ। ਹਰਬੰਸ ਸਿੰਘ PDF35 ਇਸ ਦੀ ਥਾਂ ਅਧੀਨ ਕਰਨ ਦੀ ਕਿਰਿਆ ਅਤੇ ਅਧਿਰਾਜ ਦਾ ਰਾਜਸੀ ਸੰਕੇਤ ਦਿੰਦੇ ਹਨ; ਅਧੀਨ ਕੀਤੇ ਜਾਣ ਵਾਲਾ ਕਰਮ ਅਣਕਿਹਾ ਹੈ। ਇਸ ਸਰੋਤੀ ਵਾਕ ਅਤੇ ਇੱਥੇ ਚੁਣੇ ਸਿੱਧੇ ਅਰਥ ਦਾ ਫ਼ਰਕ ਰੱਖਿਆ ਹੈ; ਚੁੱਪਚਾਪ ਧਨ ਨੂੰ ਵੱਸ ਰੱਖਣ ਦਾ ਪੱਕਾ ਦਾਅਵਾ ਨਹੀਂ ਬਣਾਇਆ।"
+        },
+        "sourceIds": [
+          "original",
+          "harbans-au-11-20",
+          "harbans-au-precision-check"
+        ]
+      },
+      "afterSha256": "ce127892ab4de841536bf130bc47eba9377865c5c467c2bf061a447b8d040f5a"
+    }
+  ],
+  "files": [
+    {
+      "id": "D6Z",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/D6Z.json",
+      "beforeSha256": "5120a8fedc2df5ebe311f609bd5617e32c782a85f49eb63c1ef8f0034ae069e5",
+      "afterSha256": "5120a8fedc2df5ebe311f609bd5617e32c782a85f49eb63c1ef8f0034ae069e5",
+      "beforeCanonicalSha256": "a722f7e87c690d31589ff09aa18e9bc6e71e7b2d7165844dd05e1892066e5fb0",
+      "afterCanonicalSha256": "a722f7e87c690d31589ff09aa18e9bc6e71e7b2d7165844dd05e1892066e5fb0",
+      "changed": false,
+      "originalUnitSha256": "46cbd7bc0900bb8185f5fda16058f96a9720d5842572a01b94a4d50ab2ddb286",
+      "originalAndIdentityUnchanged": true,
+      "reviewAndRightsUnchanged": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "D6Z",
+          "unitSha256": "46cbd7bc0900bb8185f5fda16058f96a9720d5842572a01b94a4d50ab2ddb286"
+        },
+        "sections": 15,
+        "sourceRows": 49,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "a722f7e87c690d31589ff09aa18e9bc6e71e7b2d7165844dd05e1892066e5fb0",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "EXW",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/EXW.json",
+      "beforeSha256": "7181bd6d9f9be816d1d2cee67db236b9c1d3f6b1545d0b0242b23e7dc73d65e0",
+      "afterSha256": "18a2dd8fd69d13c6827b5f7075740e7173585e2be737a1cc4b8819152d02f8e9",
+      "beforeCanonicalSha256": "5355233e81b0b32859944bae5faa1d8f6ceec570ef14ca315ff391a29d96f93f",
+      "afterCanonicalSha256": "8ddaff8ffe78a45c01b1fd101ca65609da8a6c826f70c254586be99768011c1a",
+      "changed": true,
+      "originalUnitSha256": "da1a70304b8b78e313ee3620896f9e8d8726d66910476f828f18214613cb4bf7",
+      "originalAndIdentityUnchanged": true,
+      "reviewAndRightsUnchanged": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "EXW",
+          "unitSha256": "da1a70304b8b78e313ee3620896f9e8d8726d66910476f828f18214613cb4bf7"
+        },
+        "sections": 11,
+        "sourceRows": 41,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "8ddaff8ffe78a45c01b1fd101ca65609da8a6c826f70c254586be99768011c1a",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "id": "CG2",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/CG2.json",
+      "beforeSha256": "aa3fbab351b4cfd9b875118d2aa15637ee9c8f061ad417f7a0414efd18668ba8",
+      "afterSha256": "aa3fbab351b4cfd9b875118d2aa15637ee9c8f061ad417f7a0414efd18668ba8",
+      "beforeCanonicalSha256": "8a1cb86ea4f548185c157739453e4a2af14a7f64b684b05ffe606d2c218d89ad",
+      "afterCanonicalSha256": "8a1cb86ea4f548185c157739453e4a2af14a7f64b684b05ffe606d2c218d89ad",
+      "changed": false,
+      "originalUnitSha256": "fb6116e1d75ff234d1ce2015cc620b339baba16e485de3672d47a30dc0468f1c",
+      "originalAndIdentityUnchanged": true,
+      "reviewAndRightsUnchanged": true,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "CG2",
+          "unitSha256": "fb6116e1d75ff234d1ce2015cc620b339baba16e485de3672d47a30dc0468f1c"
+        },
+        "sections": 11,
+        "sourceRows": 41,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "8a1cb86ea4f548185c157739453e4a2af14a7f64b684b05ffe606d2c218d89ad",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "priorManuscriptArtifact": {
+    "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30-revised.md",
+    "sha256": "5e78cbdd0e0d66e69ba0f4bcc2e05c00af022ba7b6f620739673abea80e648d2",
+    "bytes": 198247,
+    "historicalGitCommit": "3b7cc8d36434531e4e4826d088e8964939a9621a"
+  },
+  "protectedArtifacts": [
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-author-response.json",
+      "sha256": "69bb22dc566b2d6b9960360af763d4b44dd79b40a69365a2626fd7fa8d34a2f8",
+      "bytes": 282836
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-findings.md",
+      "sha256": "a3ae8d3bac5533efa7893f3a97a6e8f97bd5cc8632ea5faf0ad16da0df277828",
+      "bytes": 42765
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-result.json",
+      "sha256": "51bd03e40080400e2ec97241f3158d254739dfeaa3574d7a0c253b58918a4b2c",
+      "bytes": 46041
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-revision-pack.txt",
+      "sha256": "4ba3b64bf9a3f8ecb2b9300d33d1b01db00b86d836837bec7ca2e794bd5b73fa",
+      "bytes": 133987
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-revision-validation.json",
+      "sha256": "9dbe484fb04e584b036584f8f1055f9f03bdce98c1c43055649284b8d896b264",
+      "bytes": 41345
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-recheck-findings.md",
+      "sha256": "57a1babc4d9523c86671332ba6e08568b38c74fe00eba2f876d5370982f0eb5b",
+      "bytes": 18107
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-recheck-result.json",
+      "sha256": "416b59673200b2e19e3a4ee0984cca7e17234e8377bb92039880bb4911f7fa3a",
+      "bytes": 21049
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30-review.txt",
+      "sha256": "c6e823eab0c7bec648fee6a5d3f2d30efcdba53b964939d18d53dd256d4d8280",
+      "bytes": 163382
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30-revised-review.txt",
+      "sha256": "65e45eb6244ccf36ef3fff8bd081d79dff920d00c2e620bbe2f06aab060bfd10",
+      "bytes": 195852
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30.md",
+      "sha256": "80c1c2f7b98abc5afe08a6626097b0d672e413470b69bbafb49ad341852fb493",
+      "bytes": 168004
+    },
+    {
+      "path": "evidence/full-granth/authoring/wave-20261129/research/dasam-akal-ustat-opening.json",
+      "sha256": "09f3be3d1c7b085c2c547368f4926abf13c585a4d1aaa8b29e0739356cf29539",
+      "bytes": 36169
+    }
+  ],
+  "integrity": {
+    "all131OriginalRowsPreserved": true,
+    "allThreeIdentityObjectsPreserved": true,
+    "allThreeReviewObjectsPreservedPending": true,
+    "originalResearchReceiptPreserved": true,
+    "allEarlierReviewPacksPreserved": true,
+    "onlyEXWDraftChanged": true,
+    "runtimeChanged": false,
+    "commitPerformed": false
+  },
+  "limits": [
+    "This records an author revision, not independent approval.",
+    "The reviewer’s confirmations remain bounded to the changed material and sources it actually inspected.",
+    "The two genuine lexical/source-direction limits are explicitly retained for qualified review."
+  ],
+  "nextStep": "A bounded third source check of the four changed bilingual paragraphs and three affected notes, using PDF33,35,36 and47; preserve all formal review gates.",
+  "currentArtifacts": {
+    "finalRevisionPack": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-final-revision-pack.txt",
+      "bytes": 19576,
+      "sha256": "54719b26a80dc647abf1b68df6a5d9ddad46ac8b4530dff8c0865cd4e3251df9"
+    },
+    "validation": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/claude-akal-ustat-1-30-final-validation.json",
+      "bytes": 3630,
+      "sha256": "6c461bc25b83f16358da091bf087eac428467b7e895a2438869b7dfbd4752f67"
+    },
+    "manuscript": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30-revised.md",
+      "bytes": 201979,
+      "sha256": "ff1cdba866a75fc194e16ed80f3a1221cd0d1673c8f67624d8adcda1270ff6c4"
+    },
+    "completeCurrentPack": {
+      "path": "evidence/full-granth/authoring/wave-20261129/review/dasam-akal-ustat-chhands1-30-final-review.txt",
+      "bytes": 199688,
+      "sha256": "7a7a1ea3499be81977d22eaa0c639ee76f4f1b9734956e57e99a2e4e5877cb27"
+    }
+  },
+  "artifactHistory": "Earlier packs and their receipt declarations remain immutable snapshots. The earlier -revised.md metadata describes the first revision and is recoverable at the recorded priorManuscriptArtifact commit; currentArtifacts identifies the refreshed manuscript and new final pack."
+}

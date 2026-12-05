@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: The inventory regenerates from all verified source chunks without drift
+ok 1 - The inventory regenerates from all verified source chunks without drift
+  ---
+  duration_ms: 1311.169167
+  type: 'test'
+  ...
+# Subtest: Only the two admitted full-reader opening drafts have three-depth coverage
+ok 2 - Only the two admitted full-reader opening drafts have three-depth coverage
+  ---
+  duration_ms: 8.447083
+  type: 'test'
+  ...
+# Subtest: Every missing group belongs once to a bounded whole-group batch in source order
+ok 3 - Every missing group belongs once to a bounded whole-group batch in source order
+  ---
+  duration_ms: 116.619958
+  type: 'test'
+  ...
+# Subtest: Candidate matching removes only declared ASCII pause marks and whitespace
+ok 4 - Candidate matching removes only declared ASCII pause marks and whitespace
+  ---
+  duration_ms: 0.250917
+  type: 'test'
+  ...
+# Subtest: Companions retain raw differences and never claim teaching admission
+ok 5 - Companions retain raw differences and never claim teaching admission
+  ---
+  duration_ms: 9.961166
+  type: 'test'
+  ...
+# Subtest: Actual Punjabi fields are counted separately from English and from complete new lessons
+ok 6 - Actual Punjabi fields are counted separately from English and from complete new lessons
+  ---
+  duration_ms: 0.13325
+  type: 'test'
+  ...
+# Subtest: Every Japji companion opens the preserved reader with explicit Contents guidance
+ok 7 - Every Japji companion opens the preserved reader with explicit Contents guidance
+  ---
+  duration_ms: 2.10275
+  type: 'test'
+  ...
+# Subtest: An empty template fails and a complete synthetic shape remains an unapproved draft
+ok 8 - An empty template fails and a complete synthetic shape remains an unapproved draft
+  ---
+  duration_ms: 115.939083
+  type: 'test'
+  ...
+# Subtest: Changing a scripture character or swapping the corpus cannot reuse a draft source receipt
+ok 9 - Changing a scripture character or swapping the corpus cannot reuse a draft source receipt
+  ---
+  duration_ms: 199.8095
+  type: 'test'
+  ...
+# Subtest: Every depth needs both languages, complete owned rows and named research references
+ok 10 - Every depth needs both languages, complete owned rows and named research references
+  ---
+  duration_ms: 291.275625
+  type: 'test'
+  ...
+# Subtest: Own declarations cannot promote review, release or copied-commentary rights
+ok 11 - Own declarations cannot promote review, release or copied-commentary rights
+  ---
+  duration_ms: 429.468875
+  type: 'test'
+  ...
+# Subtest: Damaged Unicode in authored prose is rejected without changing the original text
+ok 12 - Damaged Unicode in authored prose is rejected without changing the original text
+  ---
+  duration_ms: 39.843458
+  type: 'test'
+  ...
+# Subtest: Sections cannot omit, duplicate or borrow source rows and word notes use exact written terms
+ok 13 - Sections cannot omit, duplicate or borrow source rows and word notes use exact written terms
+  ---
+  duration_ms: 146.547042
+  type: 'test'
+  ...
+# Subtest: The actual catalog download is bounded, digest-checked and has no authenticated or cross-site request
+ok 14 - The actual catalog download is bounded, digest-checked and has no authenticated or cross-site request
+  ---
+  duration_ms: 81.486875
+  type: 'test'
+  ...
+# Subtest: The closed URL resolver accepts all real reader paths and rejects unsafe or unsupported destinations
+ok 15 - The closed URL resolver accepts all real reader paths and rejects unsafe or unsupported destinations
+  ---
+  duration_ms: 107.420792
+  type: 'test'
+  ...
+# Subtest: Catalog validation refuses invented approval, inconsistent level counts and broken source ownership
+ok 16 - Catalog validation refuses invented approval, inconsistent level counts and broken source ownership
+  ---
+  duration_ms: 417.368042
+  type: 'test'
+  ...
+# Subtest: Route parsing preserves source identity and rejects duplicate, foreign and out-of-range locations
+ok 17 - Route parsing preserves source identity and rejects duplicate, foreign and out-of-range locations
+  ---
+  duration_ms: 85.355
+  type: 'test'
+  ...
+# Subtest: The existing-study filter includes companions while only DMP and LLL qualify as native three-level drafts
+ok 18 - The existing-study filter includes companions while only DMP and LLL qualify as native three-level drafts
+  ---
+  duration_ms: 103.097625
+  type: 'test'
+  ...
+# Subtest: The rendered study keeps original text intact, six level/language statuses separate and the result list bounded
+ok 19 - The rendered study keeps original text intact, six level/language statuses separate and the result list bounded
+  ---
+  duration_ms: 120.456125
+  type: 'test'
+  ...
+# Subtest: Japji links explicitly open Contents in the existing reader instead of claiming a working passage anchor
+ok 20 - Japji links explicitly open Contents in the existing reader instead of claiming a working passage anchor
+  ---
+  duration_ms: 99.10125
+  type: 'test'
+  ...
+# Subtest: Invalid navigation clears and hides stale text; recovery and direct selection restore focus and a shareable route
+ok 21 - Invalid navigation clears and hides stale text; recovery and direct selection restore focus and a shareable route
+  ---
+  duration_ms: 77.903125
+  type: 'test'
+  ...
+# Subtest: Text payloads cannot create executable elements, personal storage writes or dynamic HTML
+ok 22 - Text payloads cannot create executable elements, personal storage writes or dynamic HTML
+  ---
+  duration_ms: 127.232584
+  type: 'test'
+  ...
+# Subtest: A failed catalog verification removes prior rendered availability and source text
+ok 23 - A failed catalog verification removes prior rendered availability and source text
+  ---
+  duration_ms: 81.029333
+  type: 'test'
+  ...
+# Subtest: The long detail panel uses normal document flow, and HTML pins match the exact catalog and script
+ok 24 - The long detail panel uses normal document flow, and HTML pins match the exact catalog and script
+  ---
+  duration_ms: 3.090291
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1586.259667

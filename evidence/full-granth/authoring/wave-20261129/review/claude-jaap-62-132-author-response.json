@@ -1,0 +1,1346 @@
+{
+  "schema": "gurbani.author-response.v1",
+  "status": "MODEL_AUTHOR_RESPONSE_ONLY",
+  "publicationAllowed": false,
+  "baselineCommit": "c04cacbc82a292254ef7b5a68ef874635ab218a6",
+  "recordedAt": "2026-11-29T18:59:32.000Z",
+  "role": "ChatGPT author revising after an independent Claude model editorial review; no qualified approval",
+  "reviewReport": "review/claude-jaap-62-132-findings.md",
+  "reviewReportSha256": "2ac5dc885beb9fe33d2b0a928e112d56fde90d5ccbee02f87f1beb42466641b8",
+  "scope": {
+    "units": 9,
+    "numberedChhands": 71,
+    "headingSections": 9,
+    "sourceRows": 291,
+    "sections": 80,
+    "changedTeachingParagraphs": 53,
+    "newWordNotes": 34
+  },
+  "inspectionScope": {
+    "drafts": "Read the complete Claude report; all 291 original rows; all finding-linked and changed paragraphs in English/Punjabi; all 120 BN0 Punjabi Detailed clauses. This is a targeted author response, not a new independent full review of every unchanged teaching paragraph.",
+    "primaryPDFs": [
+      {
+        "key": "sahibSingh",
+        "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+        "localPath": "/tmp/jaap-sahib-singh.pdf",
+        "reviewerMacPath": "/Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/sahib-singh-jaap.pdf",
+        "sha256": "1284a06232d35ed25b0a9c2ce4e745fcc81b86dcd256f4099604ccb070a764a3",
+        "pagesAre": "one-based PDF pages; printed page is generally PDF page minus 1",
+        "inspectedPages": [
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          76,
+          77,
+          79,
+          80,
+          81,
+          84,
+          85,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          98
+        ],
+        "method": "Directly viewed rendered Punjabi page images. Page list is bounded, not a claim that the full 143-page book was read.",
+        "inspectionCompletedAt": "2026-11-29T18:47:23.000Z"
+      },
+      {
+        "key": "neki",
+        "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+        "localPath": "/tmp/pdfs/jaap-early/neki.pdf",
+        "reviewerMacPath": "/Users/stevekhangura/Projects/glp001-full-granth-20261129/review-sources/neki-jaap.pdf",
+        "sha256": "3a6d1f3f3834927ddef9947b449cf8961b6afc76e1357da589afaf055ffe3662",
+        "pagesAre": "one-based PDF pages; printed page is PDF page plus 5 in this range",
+        "inspectedPages": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "method": "Read English and transliterated text extracted from those specific PDF pages; legacy-font Gurmukhi was not treated as the pinned scripture.",
+        "inspectionCompletedAt": "2026-11-29T18:49:24.000Z"
+      }
+    ],
+    "webSourceRecords": [
+      {
+        "id": "aaeenaa-series-provenance",
+        "label": "Aaeenaa, Sikh Translations — signed introduction identifying the Bhai Vir Singh translation series",
+        "url": "https://www.sikhtranslations.com/context-first-chhand/",
+        "locator": "Introductory paragraphs on the Bhai Vir Singh steek and closing signed translation acknowledgement; supports mediated attribution only, not inspection of a Punjabi print edition",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-aju",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਅਜੂ",
+        "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ",
+        "locator": "Entry senses 1–2; birthless and immovable, with a Jaap citation under the latter; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-tribhangi",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਤ੍ਰਿਭੰਗੀ",
+        "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਤ੍ਰਿਭੰਗੀ",
+        "locator": "Mahan Kosh section, sense 2 with the exact Jaap phrase and separately sense 4, the metre; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-abhij",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਅਭਿਜ",
+        "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅਭਿਜ",
+        "locator": "Entry sense 3 cross-refers to ਅਭਿਗ sense 3 and cites ਅਖਿੱਜੇ ਅਭਿੱਜੇ from Jaap; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-abhig",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਅਭਿਗ",
+        "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਿਗ",
+        "locator": "Mahan Kosh section, sense 3, fully knowing; distinguished from the other dictionaries on the same page; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-mah",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਮਾਹ",
+        "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਮਾਹ",
+        "locator": "Mahan Kosh section: month and moon are separate senses; the exact Jaap citation belongs to moon, sense 4; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-ambrit",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਅੰਬ੍ਰਿਤ",
+        "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅੰਬ੍ਰਿਤ",
+        "locator": "Entry sense 1 cross-refers to ਅਮ੍ਰਿਤ; senses 2–3 give unobstructed/unbroken, with the exact ਅੰਬ੍ਰਿਤ ਧਰਮੇ Jaap citation; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-bala",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਬਾਲਾ",
+        "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਬਾਲਾ",
+        "locator": "Mahan Kosh section, senses 10–15: child/youth and high/chief are separate lexical senses. The entry does not itself assign the child reading to this Jaap line; digital transcription inspected, print edition not identified by the page",
+        "inspectedAt": "2026-11-29T18:59:02.000Z"
+      },
+      {
+        "id": "aaeenaa-94-102",
+        "label": "Aaeenaa, Sikh Translations — mediated Bhai Vir Singh series, Chhands 94–102",
+        "url": "https://www.sikhtranslations.com/chh-94/",
+        "locator": "Complete Chhands 94–102 article, including footnotes; attribution supported by aaeenaa-series-provenance; no claim of direct Punjabi print-edition inspection",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      },
+      {
+        "id": "mahankosh-salikhat",
+        "label": "Bhai Kahn Singh Nabha, Mahan Kosh — digitized entry ਸਲੀਖਤ",
+        "url": "https://punjabi.com/dictionary/wordmeaning?search=ਸਲੀਖਤ",
+        "locator": "Entry gives offspring/progeny and cites the exact Jaap expression; it does not supply the reviewer-proposed disposition/manner sense; digital transcription inspected, print edition not identified by this page",
+        "inspectedAt": "2026-11-29T18:49:24.000Z"
+      }
+    ],
+    "existingAaeenaaPagesReinspected": [
+      "https://www.sikhtranslations.com/chh/",
+      "https://www.sikhtranslations.com/chh-64/",
+      "https://www.sikhtranslations.com/chh-79-86/",
+      "https://www.sikhtranslations.com/chh-87-93-madhhubaar-chhand/",
+      "https://www.sikhtranslations.com/chh-2/"
+    ],
+    "sourceCheckCompletionTime": "2026-11-29T18:49:24.000Z",
+    "finalBalaMirrorCheck": "2026-11-29T18:59:02.000Z"
+  },
+  "accessLimits": [
+    "The underlying Punjabi Bhai Vir Singh print edition was not inspected; only the explicitly attributed Aaeenaa mediation and its signed series introduction were inspected.",
+    "Mahan Kosh entries are digital transcriptions; a specific print-edition year was not established.",
+    "Punjabi.com ਬਾਲਾ re-fetches timed out; the same Mahan Kosh entry was subsequently inspected directly on SriGranth at 18:59:02 UTC.",
+    "The proposed child-of-children Jaap interpretation, healing interpretation of this exact ਰੋਗੇ line, disposition/manner for ਸਲੀਖਤ and within/inside for ਭਿੱਤ੍ਰੈ were not treated as verified merely because the review proposed them.",
+    "No final runtime/export rendering certification is claimed for U+FE00; original characters are preserved and future publication remains blocked."
+  ],
+  "findings": [
+    {
+      "findingId": "B1",
+      "decision": "ACCEPT_TRACEABILITY_GAP_REJECT_ANONYMOUS_RELABELING",
+      "unitIds": [
+        "HJR",
+        "LDD",
+        "VJA",
+        "8MW",
+        "NE0",
+        "WQ6",
+        "0N5",
+        "2C7",
+        "BN0"
+      ],
+      "locations": [
+        "sources"
+      ],
+      "authorResponse": "Added a separate signed series-introduction source to all nine groups. Existing mediated attribution remains qualified; it is not relabelled anonymous. The introduction explicitly identifies a Bhai Vir Singh translation and closes with Aaeenaa’s signed acknowledgement. No Punjabi print edition, year, or direct inspection is invented. Newly added 94–102 sources use the same explicit provenance.",
+      "evidence": [
+        "https://www.sikhtranslations.com/context-first-chhand/ — paragraphs 15–17 and signed closing 63–64",
+        "https://www.sikhtranslations.com/tag/jaap-sahib-steek-bh-veer-singh/ — series title and linked article list"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "B2",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "HJR",
+        "LDD",
+        "VJA",
+        "8MW",
+        "NE0",
+        "WQ6",
+        "0N5",
+        "2C7",
+        "BN0"
+      ],
+      "locations": [
+        "wordNotes; especially 64, 84 and 113 Deep"
+      ],
+      "authorResponse": "Added 34 substantive bilingual word notes across all nine previously empty arrays. Notes now actually locate the alternatives promised at 64, 84 and 113. Notes are a bounded lexical apparatus, not an assertion that every word requires a separate dictionary entry. The regenerated manuscript renders them.",
+      "evidence": [
+        "https://www.sikhtranslations.com/chh-64/ — 64 and 70–74",
+        "https://www.sikhtranslations.com/chh-79-86/ — 79, 82 and 84 footnotes",
+        "https://www.sikhtranslations.com/chh-2/ — 113, 115, 118, 121, 125 and 128 footnotes"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          63,
+          65,
+          66,
+          67,
+          69,
+          70,
+          79,
+          80,
+          81,
+          85,
+          87,
+          89,
+          90,
+          91,
+          92,
+          98
+        ],
+        "neki": [
+          39,
+          41,
+          42,
+          43,
+          44,
+          45,
+          55,
+          56,
+          57,
+          58,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ]
+      }
+    },
+    {
+      "findingId": "B3",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "8MW"
+      ],
+      "locations": [
+        "chhand-079/detailed/1; deep/0; wordNotes ZBL2"
+      ],
+      "authorResponse": "Restored ਤ੍ਰਿਮਾਨ in both Detailed languages, explicitly selecting Sahib Singh’s honour in the three worlds. Deep and the note identify Aaeenaa’s three-times reading. The previously absent phrase is now taught rather than merely declared difficult.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 79 ਪਦ ਅਰਥ and ਅਰਥ",
+        "https://www.sikhtranslations.com/chh-79-86/ — 79 line 2 and its three-times explanation"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          69,
+          70
+        ]
+      }
+    },
+    {
+      "findingId": "M1",
+      "decision": "PARTLY_ACCEPT_DISCLOSURE_KEEP_SUPPORTED_READING",
+      "unitIds": [
+        "NE0"
+      ],
+      "locations": [
+        "chhand-090/simple/0; detailed/1; deep/0; B48G note; reflection"
+      ],
+      "authorResponse": "Marked the selected exalted reading in Simple and Detailed, named Sahib Singh/Neki/Aaeenaa, and removed the hard-coded exalted-rank premise from Reflection. All three inspected commentaries support high/exalted, so repetition of sovereignty and height is not sufficient reason to reverse them. The new Mahan Kosh note distinguishes lexical child/youth meanings from an established reading of this particular Jaap line; it does not claim the dictionary cites this line under child.",
+      "evidence": [
+        "https://www.sikhtranslations.com/chh-87-93-madhhubaar-chhand/ — 90 and Baalaa footnote",
+        "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਬਾਲਾ — Mahan Kosh senses 10–15",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 90",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 90"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          77
+        ],
+        "neki": [
+          55
+        ]
+      }
+    },
+    {
+      "findingId": "M2",
+      "decision": "ACCEPT_SOURCE_AND_NAME_DISCLOSURE",
+      "unitIds": [
+        "WQ6"
+      ],
+      "locations": [
+        "chhand-095/detailed/0; deep/0; A39H note; sources"
+      ],
+      "authorResponse": "Retained the well-supported taking/making pair, while naming the associated Hari reading in both languages. Added the directly inspected Sahib Singh page and newly located Aaeenaa 94–102 article. Aaeenaa’s own footnote links Hari and taking away, so these are compatible strands rather than necessarily contradictory glosses. Neki’s reordered English is not used as a literal row map.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 95",
+        "https://www.sikhtranslations.com/chh-94/ — 95 and Hari/Hri footnote",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 95 sequence"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          79
+        ],
+        "neki": [
+          56
+        ]
+      }
+    },
+    {
+      "findingId": "M3",
+      "decision": "ACCEPT_NAMED_LEXICON_AND_PARITY",
+      "unitIds": [
+        "VJA"
+      ],
+      "locations": [
+        "chhand-074/simple/0; deep/0; A87K and DX3M notes; sources"
+      ],
+      "authorResponse": "Named Mahan Kosh in both languages and added its exact entry. The entry itself cross-refers to ਅਮ੍ਰਿਤ and separately gives unobstructed/unbroken with the exact Jaap phrase. Preserved the sourced distinction while recording the related-spelling sense. Did not repeat the unverified quantitative claim that many explanations equate the words. Removed the old unspecified manuscript-variant assertion for ਅਖੱਲ/ਅਖਿਲ; named actual interpretive alternatives instead. Added the missing Punjabi pronunciation caution.",
+      "evidence": [
+        "https://punjabi.com/dictionary/wordmeaning?search=ਅੰਬ੍ਰਿਤ — senses 1–3",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 74",
+        "https://www.sikhtranslations.com/chh-64/ — 74",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 74"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          67
+        ],
+        "neki": [
+          44
+        ]
+      }
+    },
+    {
+      "findingId": "M4",
+      "decision": "ACCEPT_MISSING_SOURCE_RETAIN_VERIFIED_ATTRIBUTION",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "chhand-071/simple/0; chhand-072/simple/0; 4Y42 and 97FN notes; sources"
+      ],
+      "authorResponse": "Added Mahan Kosh entry sources and named the authority in English as already done in Punjabi. Verified ਤ੍ਰਿਭੰਗੀ’s three-qualities Jaap citation and the ਅਭਿਜ → ਅਭਿਗ sense-3 cross-reference. The alternative claims were substantiated; they were not removed merely because the original sources list was incomplete.",
+      "evidence": [
+        "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਤ੍ਰਿਭੰਗੀ — Mahan Kosh sense 2 and metre sense 4",
+        "https://punjabi.com/dictionary/wordmeaning?search=ਅਭਿਜ — sense 3 and Jaap citation",
+        "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਿਗ — Mahan Kosh sense 3"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          66
+        ]
+      }
+    },
+    {
+      "findingId": "M5",
+      "decision": "ACCEPT_REMOVE_UNSUPPORTED_VARIANT_CLAIM",
+      "unitIds": [
+        "0N5"
+      ],
+      "locations": [
+        "chhand-096/deep/0; WUK4 note"
+      ],
+      "authorResponse": "Removed the English assertion about an unspecified other witness. No replacement promise of future variant documentation was inserted. The pinned source and its spacing remain exact; the new note teaches the four-directions expression from named commentary.",
+      "evidence": [
+        "https://www.sikhtranslations.com/chh-94/ — 96",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 96; canonical original row WUK4 and neighbouring rows"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          79
+        ]
+      }
+    },
+    {
+      "findingId": "M6",
+      "decision": "ACCEPT_NAME_SPECIFIC_INTERPRETATIONS",
+      "unitIds": [
+        "2C7"
+      ],
+      "locations": [
+        "chhand-102/simple/0; detailed/1; deep/0; YT3U note; sources"
+      ],
+      "authorResponse": "Removed differing digital interpretations and ਡਿਜ਼ੀਟਲ ਅਰਥ. The passage-specific Simple overview and Detailed selection identify Neki’s unseen reading of ਅਦੀਸੈ. Deep and the note name Sahib Singh/Aaeenaa’s primal-Lord reading. The disagreement is attributed to this word rather than vaguely to both central words. Added the relevant Aaeenaa article and directly inspected Sahib Singh page.",
+      "evidence": [
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 102",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 102",
+        "https://www.sikhtranslations.com/chh-94/ — 102"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          80,
+          81
+        ],
+        "neki": [
+          58
+        ]
+      }
+    },
+    {
+      "findingId": "M7",
+      "decision": "ACCEPT_TEMPORAL_CORRECTION",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "chhand-073/detailed/1; deep/0; LYEF note"
+      ],
+      "authorResponse": "Changed always and everywhere / ਸਦਾ ਤੇ ਹਰ ਥਾਂ to the temporal at all times / ਸਦਾ ਹੀ. Removed the unspecific all-pervading-source assertion in Deep. Sahib Singh and Aaeenaa both support emphatic temporal repetition. Preserved the pinned word separation and did not add the reviewer’s speculative alternative parse as if established by an inspected commentary.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 73",
+        "https://www.sikhtranslations.com/chh-64/ — 73"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          67
+        ]
+      }
+    },
+    {
+      "findingId": "M8",
+      "decision": "ACCEPT_CONTEXT_AND_PUNJABI_CORRECTION",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "chhand-130/deep/0; U5GW note"
+      ],
+      "authorResponse": "Removed ਮੈਲਾ and English stain; explained freedom from material limitation. Both languages explicitly distinguish this Divine epithet from human social classification and reject any inference supporting untouchability. Detailed and original rows remain semantically aligned.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 130 ਪਦ ਅਰਥ and ਅਰਥ",
+        "https://www.sikhtranslations.com/chh-2/ — 130; exact original U5GW"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          91,
+          92
+        ]
+      }
+    },
+    {
+      "findingId": "M9",
+      "decision": "ACCEPT_BILINGUAL_PARITY",
+      "unitIds": [
+        "HJR",
+        "LDD",
+        "VJA",
+        "WQ6",
+        "0N5"
+      ],
+      "locations": [
+        "Deep 63, 66, 74, 78, 94, 96 and 98"
+      ],
+      "authorResponse": "Completed Punjabi parity for the specified substantive points: birth/place/guise and repeated address at 63; attention across human differences at 66; pronunciation caution at 74; grief and human violence at 78; metre heading distinction at 94; ethical application versus historical consensus at 98. At 96 removed the unsupported English witness assertion. At 63 retained the immovability alternative with Mahan Kosh/Aaeenaa/Neki support and added it to English.",
+      "evidence": [
+        "https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ — birthless and immovable senses",
+        "https://www.sikhtranslations.com/chh/ — 63; exact before/after paragraphs in revision pack"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          63
+        ],
+        "neki": [
+          39
+        ]
+      }
+    },
+    {
+      "findingId": "M10",
+      "decision": "NO_MATERIAL_DEFECT_AUTOMATIC_PREFIX_NOT_ADOPTED",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "all 120 Punjabi Detailed clauses"
+      ],
+      "authorResponse": "Read all 120 Punjabi Detailed clauses and verified that every one already contains direct second-person address through ਤੂੰ, ਤੇਰ… or ਤੈਨੂੰ. The devotional register is present without mechanically repeating ਹੇ ਪ੍ਰਭੂ at every line. The report’s comparison is also overbroad: LDD 66 Detailed 1 already uses ਅਕਾਲ ਨੂੰ ਨਮਸਕਾਰ without that prefix. No mass stylistic prefix edit is made.",
+      "evidence": [
+        "Canonical baseline BN0: 120/120 Punjabi Detailed clauses retain second-person forms; baseline LDD chhand-066/detailed/0 provides the counterexample"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "M11",
+      "decision": "PARTLY_ACCEPT_ADD_EVIDENCE_REJECT_UNVERIFIED_DISPOSITION_GLOSS",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "chhand-121/deep/0; NVY0 note; sources"
+      ],
+      "authorResponse": "Kept the continuing-creation image, now supported by Mahan Kosh’s explicit ਸਲੀਖਤ Jaap citation. Added an exact source locator for 148: Sahib Singh PDF 98 directly contains the denials of son, father and mother. Recorded Aaeenaa’s actual knowledge-related alternative. The proposed disposition/manner meaning was not established by the inspected entry and is not inserted automatically.",
+      "evidence": [
+        "https://punjabi.com/dictionary/wordmeaning?search=ਸਲੀਖਤ — offspring/progeny and Jaap citation",
+        "https://www.sikhtranslations.com/chh-2/ — 121 footnote",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 121 and 148"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          87,
+          98
+        ],
+        "neki": [
+          65
+        ]
+      }
+    },
+    {
+      "findingId": "M12",
+      "decision": "ACCEPT_ADD_ACTUALLY_CHECKED_NEKI",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "sources; paragraph references for 103–132"
+      ],
+      "authorResponse": "Read Neki’s English/transliteration for 103–132 and added neki-103-132 with exact PDF/printed offsets. Pages 59–64 supply the missing 103–120 comparison; 65–68 also support the late lexical comparisons. Source-reference additions do not themselves imply that every source endorses every wording; named disagreements remain explicit.",
+      "evidence": [
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — PDF 59–68 / printed 64–73"
+      ],
+      "pdfPages": {
+        "neki": [
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ]
+      }
+    },
+    {
+      "findingId": "m1",
+      "decision": "ACCEPT_SOURCE_AND_MIRROR",
+      "unitIds": [
+        "HJR"
+      ],
+      "locations": [
+        "63 Deep; XUY4 note"
+      ],
+      "authorResponse": "Sourced immovability and mirrored it in English; duplicate of M9 rather than a reason to delete an attested interpretation.",
+      "evidence": [
+        "https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ",
+        "https://www.sikhtranslations.com/chh/ — 63"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          63
+        ],
+        "neki": [
+          39
+        ]
+      }
+    },
+    {
+      "findingId": "m2",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "HJR"
+      ],
+      "locations": [
+        "metrical-heading/simple/0"
+      ],
+      "authorResponse": "Replaced return to Chachari with an assertion only about the heading and following chhands. Detailed already did not contain the claimed return wording.",
+      "evidence": [
+        "Pinned KUAA; https://www.sikhtranslations.com/chh/ — heading before 62"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m3",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "8MW"
+      ],
+      "locations": [
+        "82 Detailed 4; G9MG note"
+      ],
+      "authorResponse": "Marked the selected interpretation at Detailed depth and supplied the actual difficult compound in both languages.",
+      "evidence": [
+        "https://www.sikhtranslations.com/chh-79-86/ — 82 and footnote"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m4",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "8MW"
+      ],
+      "locations": [
+        "86 Detailed 2 and 4 EN"
+      ],
+      "authorResponse": "Restored Shastras and the Smritis/Puranas/Shastras list in English, matching the pinned nouns and the existing Punjabi.",
+      "evidence": [
+        "Pinned 86 rows; https://www.sikhtranslations.com/chh-79-86/ — 86"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m5",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "0N5"
+      ],
+      "locations": [
+        "98 Detailed 2; R4MT note"
+      ],
+      "authorResponse": "Changed the explanation to the affirmative You dwell in every direction / ਹਰ ਦਿਸ਼ਾ ਵਿੱਚ ਤੇਰਾ ਵਾਸਾ ਹੈ.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 98",
+        "https://www.sikhtranslations.com/chh-94/ — 98"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          80
+        ]
+      }
+    },
+    {
+      "findingId": "m6",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "119 Detailed 3"
+      ],
+      "authorResponse": "Restored Indra explicitly in both languages while explaining the sovereignty image.",
+      "evidence": [
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 119",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 119; pinned EUZ5"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          87
+        ],
+        "neki": [
+          64
+        ]
+      }
+    },
+    {
+      "findingId": "m7",
+      "decision": "ACCEPT_RECORD_NAMED_ALTERNATIVE",
+      "unitIds": [
+        "VJA"
+      ],
+      "locations": [
+        "6BHJ word note"
+      ],
+      "authorResponse": "Retained the radiance reading supported by Sahib Singh and named Neki’s deity-of-deities emphasis.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 78",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 78"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          69
+        ],
+        "neki": [
+          45
+        ]
+      }
+    },
+    {
+      "findingId": "m8",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "English Deep 121–132"
+      ],
+      "authorResponse": "Replaced bare romanizations with exact Gurmukhi anchors from the corresponding pinned rows. No original text or transliteration field was altered.",
+      "evidence": [
+        "Pinned rows of 121–132; complete before/after paragraphs in pack"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m9",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "WQ6"
+      ],
+      "locations": [
+        "94 Detailed 1–2, Deep and EPA1/CQTX notes"
+      ],
+      "authorResponse": "Preserved ਗੁਬਿੰਦੇ and ਮੁਕੰਦੇ as named addresses alongside their explanatory qualities.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 94",
+        "https://www.sikhtranslations.com/chh-94/ — 94"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          79
+        ]
+      }
+    },
+    {
+      "findingId": "m10",
+      "decision": "PARTLY_ACCEPT_IMAGE_VISIBILITY_RETAIN_SUPPORTED_MOON",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "67 Detailed 4; RBCY note"
+      ],
+      "authorResponse": "Made moon of moons visible. Mahan Kosh places the exact Jaap citation under moon; month is a separate lexical sense, not established here as the commentary reading. Sahib Singh explicitly supplies the radiance expansion, so it was not an unsupported invention.",
+      "evidence": [
+        "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਮਾਹ — Mahan Kosh senses 3–4",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 67"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          64
+        ],
+        "neki": [
+          41
+        ]
+      }
+    },
+    {
+      "findingId": "m11",
+      "decision": "ACCEPT_VERIFICATION_REQUEST_WITH_ACTUAL_ALTERNATIVE",
+      "unitIds": [
+        "2C7"
+      ],
+      "locations": [
+        "BVNW word note"
+      ],
+      "authorResponse": "Recorded Aaeenaa/Neki fearlessness and Sahib Singh’s wall/division → absence of inner duality. The suggested within/inside interpretation was not established by these inspected sources, so it was not added as if verified.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 99",
+        "https://www.sikhtranslations.com/chh-94/ — 99",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 99"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          80
+        ],
+        "neki": [
+          58
+        ]
+      }
+    },
+    {
+      "findingId": "m12",
+      "decision": "PARTLY_ACCEPT_SOFTEN_EXCLUSION_KEEP_SOURCE_DISTINCTION",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "69 Deep; TLQ3 note"
+      ],
+      "authorResponse": "Removed the categorical rhetorical exclusion and named the actual illness versus breaking/taking-away comparison. Sahib Singh/Neki and the inspected Aaeenaa page did not establish the proposed healer gloss for this exact line; no medical promise or conjectured authority was added.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 69",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 69",
+        "https://www.sikhtranslations.com/chh-64/ — 69"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          65
+        ],
+        "neki": [
+          42
+        ]
+      }
+    },
+    {
+      "findingId": "m13",
+      "decision": "ACCEPT",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "4Y42 word note"
+      ],
+      "authorResponse": "Distinguished Mahan Kosh’s separate metre entry from the epithet within this numbered chhand.",
+      "evidence": [
+        "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਤ੍ਰਿਭੰਗੀ — senses 2 and 4; pinned 4Y42"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m14",
+      "decision": "ACCEPT_PRESERVATION_VERIFY_RENDERING_BEFORE_PUBLICATION",
+      "unitIds": [
+        "NE0"
+      ],
+      "locations": [
+        "original rows 592V and YESN"
+      ],
+      "authorResponse": "Confirmed that original U+FE00 variation selectors remain byte-for-byte unchanged and present in the regenerated manuscript. No publication occurred. Final runtime/export font rendering remains a publication gate; this response does not claim to have verified every future output surface.",
+      "evidence": [
+        "Original-byte comparison against c04; manuscript substring check"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m15",
+      "decision": "ACCEPT_RELOCATE_REFLECTION",
+      "unitIds": [
+        "VJA"
+      ],
+      "locations": [
+        "75 Simple both languages; Deep EN"
+      ],
+      "authorResponse": "Removed the person/institution guardrail from both Simple paragraphs, retained Punjabi Deep’s existing equivalent and added its English counterpart at Deep depth.",
+      "evidence": [
+        "Before/after 75 paragraphs"
+      ],
+      "pdfPages": {}
+    },
+    {
+      "findingId": "m16",
+      "decision": "ACCEPT_NAME_SELECTED_TRIAD_AND_ALTERNATIVES",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "125 Simple, Detailed 2, Deep; WLUX note"
+      ],
+      "authorResponse": "Explicitly selected three qualities of Maya with Sahib Singh/Neki support; named Aaeenaa’s three times, worlds and yogic states in the note.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 125",
+        "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf — 125",
+        "https://www.sikhtranslations.com/chh-2/ — 125 footnote"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          89
+        ],
+        "neki": [
+          66
+        ]
+      }
+    },
+    {
+      "findingId": "m17",
+      "decision": "ACCEPT_CLARIFY_PUNJABI",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "110 Deep PA"
+      ],
+      "authorResponse": "Rephrased the potentially confusing ਕਰਮ/ਕ੍ਰਮ sentence to state that nearby words clarify ਕਰਮੰ, and restored the practical-compassion ending already present in English.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 110; before/after 110 Deep"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          84
+        ]
+      }
+    },
+    {
+      "findingId": "E1",
+      "decision": "ADDITIONAL_SOURCE_CHECKED_CORRECTION",
+      "unitIds": [
+        "LDD"
+      ],
+      "locations": [
+        "70 Deep; 23A6 note"
+      ],
+      "authorResponse": "While restoring B2 notes, replaced the unsupported attraction alternative with the actually inspected Sahib Singh expanse interpretation, alongside Aaeenaa’s selected strength reading. Both languages now name the contrast.",
+      "evidence": [
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 70",
+        "https://www.sikhtranslations.com/chh-64/ — 70"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          65
+        ]
+      }
+    },
+    {
+      "findingId": "E2",
+      "decision": "ADDITIONAL_SOURCE_CHECKED_DISCLOSURE",
+      "unitIds": [
+        "BN0"
+      ],
+      "locations": [
+        "128 Simple, Detailed 4, Deep; SASG note"
+      ],
+      "authorResponse": "Kept the modes-and-desires interpretation because Aaeenaa 128 explicitly supports it. Named that source and separately recorded Sahib Singh’s three-worlds dissolution / fulfilment of beings’ longings. The two were not collapsed and neither was mislabelled unsupported. Shared the precise distinction with the separate late-Jaap author handling the repeated 147 phrase.",
+      "evidence": [
+        "https://www.sikhtranslations.com/chh-2/ — 128, especially the three qualities/desires explanation",
+        "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf — 128 and its 147 back-reference"
+      ],
+      "pdfPages": {
+        "sahibSingh": [
+          90,
+          91,
+          98
+        ],
+        "neki": [
+          67
+        ]
+      }
+    }
+  ],
+  "files": [
+    {
+      "unitId": "HJR",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/HJR.json",
+      "baselineFileSha256": "5164e4e51956e18e3e251d08a3e59e8534d29401f7e557362b87eceef6be689c",
+      "beforeFileSha256": "5164e4e51956e18e3e251d08a3e59e8534d29401f7e557362b87eceef6be689c",
+      "afterFileSha256": "da20a0724991ce9eb5e189eab3270da2fe21db0d304ecfd9688c4bcdfeebc8a7",
+      "validatorDraftSha256": "e98703a703b8b875136f1e679866e82fcd6f14e72997857ce2b7f6664b585139",
+      "originalUnitSha256": "d22f40e7ae16146a537d95ed59f3d9b1ed48e1c3a59a8f629b20673612b95b19",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 9,
+      "sections": 3,
+      "changedTeachingParagraphs": 2,
+      "newWordNotes": 1,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "LDD",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/LDD.json",
+      "baselineFileSha256": "ad81c35138db9d260510d1d7147b1045faa19182b8f5141f3695fda029150739",
+      "beforeFileSha256": "ad81c35138db9d260510d1d7147b1045faa19182b8f5141f3695fda029150739",
+      "afterFileSha256": "d7974b9901c1c0d58b63c9ce7c6cedfa562e4a2562264a093e9da9d5ad2b5a06",
+      "validatorDraftSha256": "555f02e489cd943a49165d38028fdd5c32ccf97a52be8a93648c0d9671b46912",
+      "originalUnitSha256": "f0773fe516704fad0244120fc4780b411c3ba08f4c7b9eddf59ce047778f1a0c",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 39,
+      "sections": 11,
+      "changedTeachingParagraphs": 8,
+      "newWordNotes": 7,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "VJA",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/VJA.json",
+      "baselineFileSha256": "3141fd3064a04df01b68af166bfa5e8b56c6e58a09432010861e59b6d9bf8706",
+      "beforeFileSha256": "3141fd3064a04df01b68af166bfa5e8b56c6e58a09432010861e59b6d9bf8706",
+      "afterFileSha256": "a44f6ae5f5090a73a60161fb589af6b4a07e0a9bf17f3fccb688daf70e7ce03a",
+      "validatorDraftSha256": "efcfee544a4e2822d14979058249337cdf4a0aac4ebf7d69465aae586d68f823",
+      "originalUnitSha256": "88f34afca7670ab5f910e3c41b0133f9047b2a0b17f2ede8d4c44478dc2deea8",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 21,
+      "sections": 6,
+      "changedTeachingParagraphs": 5,
+      "newWordNotes": 3,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "8MW",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/8MW.json",
+      "baselineFileSha256": "cebca9aa867f222af310ad5eaa391d4b5e25bfe8481355826404deb5ded610e9",
+      "beforeFileSha256": "cebca9aa867f222af310ad5eaa391d4b5e25bfe8481355826404deb5ded610e9",
+      "afterFileSha256": "4f085b1062792c4c9d2971b7844511d5ab4d5c51117b4ba823f43c3763db479f",
+      "validatorDraftSha256": "ce1d48b7587ae4e0bffd31181b8bf0cab25d22f8e6fa9815424340679ed0a353",
+      "originalUnitSha256": "e56106bcbbc7c10ae6f859f38e0d67a1e43f6af6b65dcddb944c2f8b36abea85",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 33,
+      "sections": 9,
+      "changedTeachingParagraphs": 5,
+      "newWordNotes": 6,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "NE0",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/NE0.json",
+      "baselineFileSha256": "7fc3c94d8263d1963433810c4c045b8b41173a33872db4200cbcf5b12736b235",
+      "beforeFileSha256": "7fc3c94d8263d1963433810c4c045b8b41173a33872db4200cbcf5b12736b235",
+      "afterFileSha256": "3f893b24a46caf118baa190561a54c1cb2c4a1a56306c2a6313d19c1144bbd83",
+      "validatorDraftSha256": "021a570df53c2a45d26856e69844e998894fc55d184f0967e37e04e1ec17f34b",
+      "originalUnitSha256": "a2c75376e1a52e28b323c517249c49ed4c23c3d76e576355012f4acbd236a6a1",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 29,
+      "sections": 8,
+      "changedTeachingParagraphs": 3,
+      "newWordNotes": 1,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "WQ6",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/WQ6.json",
+      "baselineFileSha256": "aa73e89a06bae0274a7861c0ee876069d06ade8eb87a00038be26d06de816be3",
+      "beforeFileSha256": "aa73e89a06bae0274a7861c0ee876069d06ade8eb87a00038be26d06de816be3",
+      "afterFileSha256": "d7b789b2a483384177cc551723c8af8e232de426ce87e078f54761496f10ad12",
+      "validatorDraftSha256": "f34c3d6f6468b42b680ec7285ab7beb47d51c021a445513923b5fc92dbbcae50",
+      "originalUnitSha256": "21a16d612887579237f4f1467c23aa094e6f83ab747578f6efbc50bb0f1789ff",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 9,
+      "sections": 3,
+      "changedTeachingParagraphs": 5,
+      "newWordNotes": 3,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "0N5",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/0N5.json",
+      "baselineFileSha256": "5735fac0d210325d8c19a9ed261b0393f40491afefb166feb5723ca323b26d42",
+      "beforeFileSha256": "5735fac0d210325d8c19a9ed261b0393f40491afefb166feb5723ca323b26d42",
+      "afterFileSha256": "3189ef106df7ee2069410be99da83c43a51d645d3ffb3e8ea6c437b3603f43dc",
+      "validatorDraftSha256": "a4679d0055ddbbff9255abf040bba4f2bebd50e000f6dcf9de91d544cb38bc49",
+      "originalUnitSha256": "f4a42d714e65dc60f469e1c42efb57ab0a0f44552f59e9c1c6c804e6da7bcdfa",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 13,
+      "sections": 4,
+      "changedTeachingParagraphs": 3,
+      "newWordNotes": 2,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "2C7",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/2C7.json",
+      "baselineFileSha256": "0a6d0deaed8370944352af5b4f559edc372e91975f941cba707c4ef78d44d278",
+      "beforeFileSha256": "0a6d0deaed8370944352af5b4f559edc372e91975f941cba707c4ef78d44d278",
+      "afterFileSha256": "ec5257134acf6ca73469ca0e4a0b248e9ab90d6df5ce280faa94d2875438cb15",
+      "validatorDraftSha256": "ca2d22145af2f513ceabf950b1f1b9b83a818cdcbade3435be3f158a7df8dd2f",
+      "originalUnitSha256": "2c01a6d9a30fd0226206371b7ed757783f37f7fe206ec362866341d05715bd2f",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 17,
+      "sections": 5,
+      "changedTeachingParagraphs": 3,
+      "newWordNotes": 3,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    },
+    {
+      "unitId": "BN0",
+      "path": "evidence/full-granth/authoring/wave-20261129/drafts/dasam/BN0.json",
+      "baselineFileSha256": "d92729827ba7a99634689022f04b2fc426f1913f2cd840686b269ce120720ce0",
+      "beforeFileSha256": "d92729827ba7a99634689022f04b2fc426f1913f2cd840686b269ce120720ce0",
+      "afterFileSha256": "3106c00c3b9ec3f0999ad35edb10d8ea00c890b5533f6b91b814072a3995b4a8",
+      "validatorDraftSha256": "6fdf70d2ca91fc272b7007929e53c2ebf592bafcae15e388c59e66081304f0b4",
+      "originalUnitSha256": "e549596099c0cd03a0a64b49afa1b01aafdf465f7353500a2056427e28eca574",
+      "originalPreserved": true,
+      "reviewAndRightsPreserved": true,
+      "sourceRows": 121,
+      "sections": 31,
+      "changedTeachingParagraphs": 19,
+      "newWordNotes": 8,
+      "validation": "STRUCTURALLY_VALID_DRAFT_ONLY"
+    }
+  ],
+  "sourceReferenceOnlyChanges": [
+    {
+      "unitId": "LDD",
+      "paths": [
+        "/sections/8/deep/0",
+        "/sections/9/deep/0"
+      ]
+    },
+    {
+      "unitId": "WQ6",
+      "paths": [
+        "/sections/0/simple/0",
+        "/sections/0/detailed/0",
+        "/sections/0/deep/0",
+        "/sections/1/simple/0",
+        "/sections/1/detailed/2",
+        "/sections/1/detailed/3",
+        "/sections/2/simple/0",
+        "/sections/2/detailed/1",
+        "/sections/2/detailed/2",
+        "/sections/2/detailed/3"
+      ]
+    },
+    {
+      "unitId": "0N5",
+      "paths": [
+        "/sections/0/simple/0",
+        "/sections/0/detailed/0",
+        "/sections/0/deep/0",
+        "/sections/1/simple/0",
+        "/sections/1/detailed/0",
+        "/sections/1/detailed/1",
+        "/sections/1/detailed/2",
+        "/sections/1/detailed/3",
+        "/sections/2/simple/0",
+        "/sections/2/detailed/0",
+        "/sections/2/detailed/1",
+        "/sections/2/detailed/2",
+        "/sections/2/detailed/3",
+        "/sections/2/deep/0",
+        "/sections/3/simple/0",
+        "/sections/3/detailed/0",
+        "/sections/3/detailed/2",
+        "/sections/3/detailed/3"
+      ]
+    },
+    {
+      "unitId": "2C7",
+      "paths": [
+        "/sections/0/simple/0",
+        "/sections/0/detailed/0",
+        "/sections/0/deep/0",
+        "/sections/1/simple/0",
+        "/sections/1/detailed/0",
+        "/sections/1/detailed/1",
+        "/sections/1/detailed/2",
+        "/sections/1/detailed/3",
+        "/sections/1/deep/0",
+        "/sections/2/simple/0",
+        "/sections/2/detailed/0",
+        "/sections/2/detailed/1",
+        "/sections/2/detailed/2",
+        "/sections/2/detailed/3",
+        "/sections/2/deep/0",
+        "/sections/3/simple/0",
+        "/sections/3/detailed/0",
+        "/sections/3/detailed/1",
+        "/sections/3/detailed/2",
+        "/sections/3/detailed/3",
+        "/sections/3/deep/0",
+        "/sections/4/detailed/0",
+        "/sections/4/detailed/2",
+        "/sections/4/detailed/3"
+      ]
+    },
+    {
+      "unitId": "BN0",
+      "paths": [
+        "/sections/1/simple/0",
+        "/sections/1/detailed/0",
+        "/sections/1/detailed/1",
+        "/sections/1/detailed/2",
+        "/sections/1/detailed/3",
+        "/sections/1/deep/0",
+        "/sections/2/simple/0",
+        "/sections/2/detailed/0",
+        "/sections/2/detailed/1",
+        "/sections/2/detailed/2",
+        "/sections/2/detailed/3",
+        "/sections/2/deep/0",
+        "/sections/3/simple/0",
+        "/sections/3/detailed/0",
+        "/sections/3/detailed/1",
+        "/sections/3/detailed/2",
+        "/sections/3/detailed/3",
+        "/sections/3/deep/0",
+        "/sections/4/simple/0",
+        "/sections/4/detailed/0",
+        "/sections/4/detailed/1",
+        "/sections/4/detailed/2",
+        "/sections/4/detailed/3",
+        "/sections/4/deep/0",
+        "/sections/5/simple/0",
+        "/sections/5/detailed/0",
+        "/sections/5/detailed/1",
+        "/sections/5/detailed/2",
+        "/sections/5/detailed/3",
+        "/sections/5/deep/0",
+        "/sections/6/simple/0",
+        "/sections/6/detailed/0",
+        "/sections/6/detailed/1",
+        "/sections/6/detailed/2",
+        "/sections/6/detailed/3",
+        "/sections/6/deep/0",
+        "/sections/7/simple/0",
+        "/sections/7/detailed/0",
+        "/sections/7/detailed/1",
+        "/sections/7/detailed/2",
+        "/sections/7/detailed/3",
+        "/sections/7/deep/0",
+        "/sections/8/simple/0",
+        "/sections/8/detailed/0",
+        "/sections/8/detailed/1",
+        "/sections/8/detailed/2",
+        "/sections/8/detailed/3",
+        "/sections/9/simple/0",
+        "/sections/9/detailed/0",
+        "/sections/9/detailed/1",
+        "/sections/9/detailed/2",
+        "/sections/9/detailed/3",
+        "/sections/9/deep/0",
+        "/sections/10/simple/0",
+        "/sections/10/detailed/0",
+        "/sections/10/detailed/1",
+        "/sections/10/detailed/2",
+        "/sections/10/detailed/3",
+        "/sections/10/deep/0",
+        "/sections/11/simple/0",
+        "/sections/11/detailed/0",
+        "/sections/11/detailed/1",
+        "/sections/11/detailed/2",
+        "/sections/11/detailed/3",
+        "/sections/12/simple/0",
+        "/sections/12/detailed/0",
+        "/sections/12/detailed/1",
+        "/sections/12/detailed/2",
+        "/sections/12/detailed/3",
+        "/sections/12/deep/0",
+        "/sections/13/simple/0",
+        "/sections/13/detailed/0",
+        "/sections/13/detailed/1",
+        "/sections/13/detailed/2",
+        "/sections/13/detailed/3",
+        "/sections/13/deep/0",
+        "/sections/14/simple/0",
+        "/sections/14/detailed/0",
+        "/sections/14/detailed/1",
+        "/sections/14/detailed/2",
+        "/sections/14/detailed/3",
+        "/sections/14/deep/0",
+        "/sections/15/simple/0",
+        "/sections/15/detailed/0",
+        "/sections/15/detailed/1",
+        "/sections/15/detailed/2",
+        "/sections/15/detailed/3",
+        "/sections/15/deep/0",
+        "/sections/16/simple/0",
+        "/sections/16/detailed/0",
+        "/sections/16/detailed/1",
+        "/sections/16/detailed/2",
+        "/sections/16/detailed/3",
+        "/sections/16/deep/0",
+        "/sections/17/simple/0",
+        "/sections/17/detailed/0",
+        "/sections/17/detailed/1",
+        "/sections/17/detailed/3",
+        "/sections/17/deep/0",
+        "/sections/18/simple/0",
+        "/sections/18/detailed/0",
+        "/sections/18/detailed/1",
+        "/sections/18/detailed/2",
+        "/sections/18/detailed/3",
+        "/sections/18/deep/0",
+        "/sections/19/simple/0",
+        "/sections/19/detailed/0",
+        "/sections/19/detailed/1",
+        "/sections/19/detailed/2",
+        "/sections/19/detailed/3",
+        "/sections/20/simple/0",
+        "/sections/20/detailed/0",
+        "/sections/20/detailed/1",
+        "/sections/20/detailed/2",
+        "/sections/20/detailed/3",
+        "/sections/21/simple/0",
+        "/sections/21/detailed/0",
+        "/sections/21/detailed/1",
+        "/sections/21/detailed/2",
+        "/sections/21/detailed/3",
+        "/sections/22/simple/0",
+        "/sections/22/detailed/0",
+        "/sections/22/detailed/1",
+        "/sections/22/detailed/2",
+        "/sections/22/detailed/3",
+        "/sections/23/detailed/0",
+        "/sections/23/detailed/2",
+        "/sections/23/detailed/3",
+        "/sections/24/simple/0",
+        "/sections/24/detailed/0",
+        "/sections/24/detailed/1",
+        "/sections/24/detailed/2",
+        "/sections/24/detailed/3",
+        "/sections/25/simple/0",
+        "/sections/25/detailed/0",
+        "/sections/25/detailed/1",
+        "/sections/25/detailed/2",
+        "/sections/25/detailed/3",
+        "/sections/26/detailed/0",
+        "/sections/26/detailed/1",
+        "/sections/26/detailed/2",
+        "/sections/27/simple/0",
+        "/sections/27/detailed/0",
+        "/sections/27/detailed/1",
+        "/sections/27/detailed/2",
+        "/sections/27/detailed/3",
+        "/sections/28/simple/0",
+        "/sections/28/detailed/0",
+        "/sections/28/detailed/1",
+        "/sections/28/detailed/2",
+        "/sections/28/detailed/3",
+        "/sections/29/simple/0",
+        "/sections/29/detailed/0",
+        "/sections/29/detailed/1",
+        "/sections/29/detailed/2",
+        "/sections/29/detailed/3",
+        "/sections/30/simple/0",
+        "/sections/30/detailed/0",
+        "/sections/30/detailed/1",
+        "/sections/30/detailed/2",
+        "/sections/30/detailed/3"
+      ]
+    }
+  ],
+  "protectedArtifacts": {
+    "historicalResearchReceipt": "evidence/full-granth/authoring/wave-20261129/research/dasam-jaap.json",
+    "unchangedFromBaseline": true,
+    "sha256": "9faa70bd9d7085c6e507f51893474796c41048c75a73428c0f8b827b82cc4d5d"
+  },
+  "reviewGates": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING",
+    "rights": "unchanged; pending",
+    "runtimeAdmission": false
+  },
+  "artifacts": {
+    "manuscript": "review/dasam-jaap-chhands62-132-revised.md",
+    "manuscriptSha256": "432d8e3355c5e8e65e65c40d0450965323131c94dbb7a943aac6c919b08ea2c0",
+    "revisionPack": "review/claude-jaap-62-132-revision-pack.txt",
+    "revisionPackSha256": "6da8e79098dbbd1e0f4948d289512369d2902cbca23cddb80e72c41d3191ef6f",
+    "revisionPackBytes": 257419
+  }
+}

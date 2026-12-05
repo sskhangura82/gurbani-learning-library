@@ -1,0 +1,7 @@
+# Chhand 86 second author clarification
+
+The author incorporated Claude’s focused reading of R1 and revisited the recorded source. The revised English and Punjabi name all three printed salutations and distinguish their structure from the single bow into which the commentator gathers the first two epithets. Each grammatical word note now assigns the observation about the verse to the verse and the paraphrase to the steek. The explanation of the page turn explicitly describes the commentator’s prose.
+
+The temporal correspondence is inferred from the order of the running exposition. Its printed wording predicates one form of the Lord, first naming present and future and then extending to all times. It gives no past expression and supplies no individual lexical derivations there. The invitation to count in Deep Study is a second-person imperative. Explicit attribution in the sentences that follow identifies the commentator’s observations. The earlier author response described the grammatical person incorrectly.
+
+The author additionally inspected the title and imprint, one-based PDF pages 2 and 3 of the same file. They name the commentator and the fifth edition of July 2006. This establishes what the volume represents itself to be. The focused reviewer had viewed only its two passage pages. Independent edition verification, lexical range beyond this commentary, qualified review and rights remain open.
