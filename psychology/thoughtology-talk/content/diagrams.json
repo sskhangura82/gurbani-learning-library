@@ -1,0 +1,713 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "complaint-not-criticism",
+     "x": 6,
+     "y": 10,
+     "w": 160,
+     "h": 60,
+     "label": "Complaint, not criticism",
+     "strong": true,
+     "link": "complaint-not-criticism"
+    },
+    {
+     "id": "direct-or-gentle",
+     "x": 194,
+     "y": 10,
+     "w": 160,
+     "h": 60,
+     "label": "Gentle or direct",
+     "link": "direct-or-gentle"
+    },
+    {
+     "id": "listening-that-shows",
+     "x": 6,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Listening that shows",
+     "link": "listening-that-shows"
+    },
+    {
+     "id": "cooling-down",
+     "x": 126,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Cooling down",
+     "link": "cooling-down"
+    },
+    {
+     "id": "repair-and-apology",
+     "x": 246,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Repair and apology",
+     "link": "repair-and-apology"
+    },
+    {
+     "id": "children-and-feelings",
+     "x": 6,
+     "y": 270,
+     "w": 108,
+     "h": 66,
+     "label": "Children and feelings",
+     "link": "children-and-feelings"
+    },
+    {
+     "id": "feedback-at-work",
+     "x": 246,
+     "y": 270,
+     "w": 108,
+     "h": 66,
+     "label": "Feedback at work",
+     "link": "feedback-at-work"
+    },
+    {
+     "id": "not-a-communication-problem",
+     "x": 66,
+     "y": 400,
+     "w": 228,
+     "h": 50,
+     "label": "When it is not a communication problem",
+     "strong": true,
+     "link": "not-a-communication-problem"
+    }
+   ],
+   "edges": [
+    {
+     "from": "complaint-not-criticism",
+     "to": "direct-or-gentle",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "complaint-not-criticism",
+      "learn-first",
+      "direct-or-gentle"
+     ]
+    },
+    {
+     "from": "complaint-not-criticism",
+     "to": "listening-that-shows",
+     "label": "goes with",
+     "link": [
+      "complaint-not-criticism",
+      "goes-with",
+      "listening-that-shows"
+     ]
+    },
+    {
+     "from": "cooling-down",
+     "to": "repair-and-apology",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "cooling-down",
+      "learn-first",
+      "repair-and-apology"
+     ]
+    },
+    {
+     "from": "listening-that-shows",
+     "to": "children-and-feelings",
+     "label": "shows up in",
+     "wrap": 70,
+     "link": [
+      "listening-that-shows",
+      "shows-up-in",
+      "children-and-feelings"
+     ]
+    },
+    {
+     "from": "repair-and-apology",
+     "to": "feedback-at-work",
+     "label": "distinct from",
+     "plain": true,
+     "wrap": 70,
+     "link": [
+      "repair-and-apology",
+      "distinct-from",
+      "feedback-at-work"
+     ]
+    },
+    {
+     "from": "children-and-feelings",
+     "to": "not-a-communication-problem",
+     "label": "distinct from",
+     "plain": true,
+     "wrap": 70,
+     "link": [
+      "children-and-feelings",
+      "distinct-from",
+      "not-a-communication-problem"
+     ]
+    }
+   ],
+   "twin": [
+    "A complaint, not a criticism, is the first idea to learn before choosing between gentle and direct approaches, and it goes with listening that shows.",
+    "Cooling down comes before repair and apology. Listening that shows also shows up in how parents coach children's feelings.",
+    "Repair in close relationships is distinct from feedback at work, and conflict in families is distinct from the pattern of control described in the last idea."
+   ],
+   "honesty": "Each line on this map is a link recorded in the library, with its own wording on the idea pages."
+  },
+  {
+   "id": "d-complaint-criticism",
+   "type": "comparison",
+   "title": "Complaint, criticism, contempt",
+   "caption": "Same event, three very different messages.",
+   "rowHead": "Feature",
+   "columns": [
+    "Complaint",
+    "Criticism",
+    "Contempt"
+   ],
+   "rows": [
+    {
+     "label": "About",
+     "cells": [
+      "An event and a need",
+      "The person's character",
+      "The person's worth"
+     ]
+    },
+    {
+     "label": "Sounds like",
+     "cells": [
+      "'The form wasn't signed'",
+      "'You never think'",
+      "'Typical' with an eye-roll"
+     ]
+    },
+    {
+     "label": "Invites",
+     "cells": [
+      "A solution",
+      "A defence",
+      "A counter-attack or withdrawal"
+     ]
+    }
+   ],
+   "twin": [
+    "A table comparing three messages. A complaint is about an event and a need, such as 'the form wasn't signed', and invites a solution.",
+    "A criticism is about the person's character, such as 'you never think', and invites a defence.",
+    "Contempt is about the person's worth, such as 'typical' with an eye-roll, and invites a counter-attack or withdrawal."
+   ],
+   "honesty": "Original summary drawn for this page from couples research."
+  },
+  {
+   "id": "d-four-patterns",
+   "type": "classification",
+   "title": "Four corrosive patterns and what to do instead",
+   "caption": "Patterns that predicted relationship decline in observational research, with alternatives.",
+   "root": {
+    "label": "Patterns in conflict",
+    "children": [
+     {
+      "label": "Criticism",
+      "note": "instead: a complaint with a need"
+     },
+     {
+      "label": "Contempt",
+      "note": "instead: respect and appreciation"
+     },
+     {
+      "label": "Defensiveness",
+      "note": "instead: own your part"
+     },
+     {
+      "label": "Stonewalling",
+      "note": "instead: an agreed break and return"
+     }
+    ]
+   },
+   "twin": [
+    "Four patterns in conflict, each with an alternative: criticism, replaced by a complaint with a need; contempt, replaced by respect and appreciation; defensiveness, replaced by owning your part; and stonewalling, replaced by an agreed break and return."
+   ],
+   "honesty": "Original grouping based on widely described couples research; the alternatives are teaching suggestions, not tested one by one."
+  },
+  {
+   "id": "d-direct-gentle",
+   "type": "classification",
+   "title": "Choosing gentle or direct",
+   "caption": "A summary of research showing that context decides which helps.",
+   "root": {
+    "label": "What is the problem like?",
+    "children": [
+     {
+      "label": "Serious and changeable",
+      "note": "clear, direct request",
+      "children": [
+       {
+        "label": "Name it, say the need, ask for a step"
+       }
+      ]
+     },
+     {
+      "label": "Minor or unchangeable",
+      "note": "gentle, validating",
+      "children": [
+       {
+        "label": "Acceptance, humour, affection"
+       }
+      ]
+     },
+     {
+      "label": "Partner very defensive",
+      "note": "reassure first",
+      "children": [
+       {
+        "label": "Then a clear, kind request"
+       }
+      ]
+     },
+     {
+      "label": "Any problem",
+      "note": "avoid",
+      "children": [
+       {
+        "label": "Hints, sulking, guilt-trips, contempt"
+       }
+      ]
+     }
+    ]
+   },
+   "twin": [
+    "A tree. For a serious, changeable problem, make a clear, direct request: name it, say the need, ask for a step.",
+    "For a minor or unchangeable problem, be gentle and validating, with acceptance, humour and affection.",
+    "With a very defensive partner, reassure first, then make a clear, kind request.",
+    "For any problem, avoid hints, sulking, guilt-trips and contempt."
+   ],
+   "honesty": "Original summary of longitudinal couples research and a review. Real situations need judgment."
+  },
+  {
+   "id": "d-response-grid",
+   "type": "comparison",
+   "title": "Four ways to respond to good news",
+   "caption": "Only one builds closeness.",
+   "rowHead": "Style",
+   "columns": [
+    "Constructive",
+    "Destructive"
+   ],
+   "rows": [
+    {
+     "label": "Active",
+     "cells": [
+      "'That's brilliant! Tell me everything.'",
+      "'More work for less money, then.'"
+     ]
+    },
+    {
+     "label": "Passive",
+     "cells": [
+      "'Nice.' Eyes on the screen.",
+      "'Guess what happened to me today.'"
+     ]
+    }
+   ],
+   "twin": [
+    "A two-by-two grid. Active and constructive: enthusiastic interest, which builds closeness. Active and destructive: pointing out the downside.",
+    "Passive and constructive: a quiet 'nice' without attention. Passive and destructive: changing the subject to yourself."
+   ],
+   "honesty": "Original examples for a response grid described in research on sharing good news."
+  },
+  {
+   "id": "d-repair-steps",
+   "type": "process",
+   "title": "A real apology",
+   "caption": "Owning comes before explaining.",
+   "steps": [
+    {
+     "label": "Name it",
+     "note": "What you did"
+    },
+    {
+     "label": "Own it",
+     "chip": "no 'but'",
+     "note": "Your part, without excuses"
+    },
+    {
+     "label": "Show you understand",
+     "note": "The impact on them"
+    },
+    {
+     "label": "Explain briefly",
+     "note": "Only if it helps"
+    },
+    {
+     "label": "Repair",
+     "note": "Make it right where you can"
+    },
+    {
+     "label": "Change",
+     "note": "What you will do differently"
+    }
+   ],
+   "twin": [
+    "Step one: name what you did. Step two, with no 'but': own your part without excuses. Step three: show you understand the impact.",
+    "Step four: explain briefly, only if it helps. Step five: repair where you can. Step six: say what you will do differently."
+   ],
+   "honesty": "A teaching summary drawn for this library from forgiveness and repair research; not a tested script."
+  },
+  {
+   "id": "d-cooling-curve",
+   "type": "curve",
+   "title": "Arousal in an argument, with a break",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       15
+      ],
+      [
+       12,
+       25
+      ],
+      [
+       25,
+       45
+      ],
+      [
+       38,
+       70
+      ],
+      [
+       50,
+       90
+      ],
+      [
+       60,
+       70
+      ],
+      [
+       70,
+       45
+      ],
+      [
+       80,
+       30
+      ],
+      [
+       90,
+       25
+      ],
+      [
+       100,
+       22
+      ]
+     ],
+     "yLabel": "Body arousal",
+     "xLabel": "Time in an argument, with a break near the middle",
+     "zones": [
+      {
+       "from": 0,
+       "to": 35,
+       "tone": "ok",
+       "label": "Can listen",
+       "note": "Problem-solving possible"
+      },
+      {
+       "from": 35,
+       "to": 60,
+       "tone": "high",
+       "label": "Flooded",
+       "note": "Call the agreed break"
+      },
+      {
+       "from": 60,
+       "to": 100,
+       "tone": "low",
+       "label": "Calming",
+       "note": "Return when settled"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve of body arousal over the course of an argument. At first it is low enough to listen and problem-solve.",
+    "It rises into flooding, when the agreed break should be called.",
+    "During the break it falls, and the couple return when settled."
+   ],
+   "honesty": "A teaching picture drawn for this library. It has no scale and does not show any one person's physiology."
+  },
+  {
+   "id": "d-coaching-steps",
+   "type": "process",
+   "title": "Emotion coaching",
+   "caption": "Accept the feeling; guide the behaviour.",
+   "steps": [
+    {
+     "label": "Notice the feeling",
+     "note": "Before it gets big"
+    },
+    {
+     "label": "See a chance to connect",
+     "note": "Not a nuisance"
+    },
+    {
+     "label": "Listen and validate",
+     "note": "'You're really disappointed'"
+    },
+    {
+     "label": "Help name it",
+     "chip": "words",
+     "note": "Words help children manage feelings"
+    },
+    {
+     "label": "Limits and problem-solving",
+     "note": "'Angry is OK; hitting isn't'"
+    }
+   ],
+   "twin": [
+    "Step one: notice the child's feeling before it gets big. Step two: see it as a chance to connect, not a nuisance.",
+    "Step three: listen and validate. Step four, about words: help the child name the feeling.",
+    "Step five: set limits on behaviour and solve the problem together."
+   ],
+   "honesty": "Drawn from the emotion-coaching model tested in a parenting trial."
+  },
+  {
+   "id": "d-conflict-children",
+   "type": "comparison",
+   "title": "Conflict children can learn from, and conflict that harms",
+   "caption": "How parents disagree matters more than whether they do.",
+   "rowHead": "Feature",
+   "columns": [
+    "More constructive",
+    "More destructive"
+   ],
+   "rows": [
+    {
+     "label": "Tone",
+     "cells": [
+      "Calm, respectful",
+      "Hostile, contemptuous"
+     ]
+    },
+    {
+     "label": "Child's role",
+     "cells": [
+      "Kept out of it",
+      "Pulled in or blamed"
+     ]
+    },
+    {
+     "label": "Ending",
+     "cells": [
+      "Resolved or repaired, visibly",
+      "Left hanging"
+     ]
+    },
+    {
+     "label": "Child learns",
+     "cells": [
+      "Disagreement can be mended",
+      "Conflict is dangerous"
+     ]
+    }
+   ],
+   "twin": [
+    "A table. More constructive conflict is calm and respectful, keeps the child out of it, and ends in a visible resolution or repair, teaching that disagreement can be mended.",
+    "More destructive conflict is hostile, pulls the child in or blames them, and is left hanging, teaching that conflict is dangerous."
+   ],
+   "honesty": "Original summary of features described in research on parental conflict and children."
+  },
+  {
+   "id": "d-feedback-steps",
+   "type": "process",
+   "title": "Feedback that stays on the task",
+   "caption": "A common workplace pattern.",
+   "steps": [
+    {
+     "label": "Ask first",
+     "note": "Private, well-timed"
+    },
+    {
+     "label": "Situation",
+     "note": "When and where"
+    },
+    {
+     "label": "Behaviour",
+     "chip": "facts",
+     "note": "What was done, not who they are"
+    },
+    {
+     "label": "Impact",
+     "note": "What it affected"
+    },
+    {
+     "label": "Ask and agree",
+     "note": "Their view, then a next step"
+    }
+   ],
+   "twin": [
+    "Step one: ask first, in private and at a good time. Step two: describe the situation. Step three, about facts: describe the behaviour, not the person.",
+    "Step four: describe the impact. Step five: ask for their view, then agree a next step."
+   ],
+   "honesty": "A common workplace pattern drawn for this library; it applies the finding that task-focused feedback works better than self-focused feedback."
+  },
+  {
+   "id": "d-safety-line",
+   "type": "comparison",
+   "title": "Conflict between equals, or a pattern of control",
+   "caption": "Prompts for reflection, not a test.",
+   "rowHead": "Question",
+   "columns": [
+    "Conflict between equals",
+    "Coercive control"
+   ],
+   "rows": [
+    {
+     "label": "Fear of disagreeing?",
+     "cells": [
+      "Not usually",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Freedom with friends, money, phone?",
+     "cells": [
+      "Yes",
+      "Restricted or monitored"
+     ]
+    },
+    {
+     "label": "Threats?",
+     "cells": [
+      "No",
+      "Yes, open or implied"
+     ]
+    },
+    {
+     "label": "Does better communication help?",
+     "cells": [
+      "Often",
+      "No; safety support is needed"
+     ]
+    }
+   ],
+   "twin": [
+    "A table. In conflict between equals, people do not usually fear disagreeing, keep their freedom with friends, money and phone, face no threats, and better communication often helps.",
+    "In coercive control, people fear disagreeing, their freedom is restricted or monitored, there are open or implied threats, and better communication does not help; safety support is needed."
+   ],
+   "honesty": "Original summary of public health definitions and family violence research. It cannot assess any particular relationship."
+  },
+  {
+   "id": "d-talk-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Three decades of research on communication in families and at work.",
+   "events": [
+    {
+     "year": "1995",
+     "sourceId": "s-johnson-1995",
+     "title": "Two kinds of violence",
+     "text": "Michael Johnson distinguishes conflict that escalates from a pattern of control."
+    },
+    {
+     "year": "1996",
+     "sourceId": "s-kluger-1996",
+     "title": "Feedback's two edges",
+     "text": "Avraham Kluger and Angelo DeNisi show that feedback often helps and sometimes harms."
+    },
+    {
+     "year": "1996",
+     "sourceId": "s-gottman-1996",
+     "title": "Emotion coaching",
+     "text": "John Gottman, Lynn Katz and Carole Hooven describe parents' philosophies of emotion."
+    },
+    {
+     "year": "1998",
+     "sourceId": "s-gottman-1998",
+     "title": "Patterns that predict",
+     "text": "Gottman and colleagues follow newlyweds' conflict behaviour over time."
+    },
+    {
+     "year": "1998",
+     "sourceId": "s-laurenceau-1998",
+     "title": "Responsiveness",
+     "text": "Jean-Philippe Laurenceau and colleagues show that feeling understood creates intimacy."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-edmondson-1999",
+     "title": "Psychological safety",
+     "text": "Amy Edmondson links safety to speak up with team learning."
+    },
+    {
+     "year": "2002",
+     "sourceId": "s-cummings-2002",
+     "title": "Children and conflict",
+     "text": "Mark Cummings and Patrick Davies review how parental conflict affects children."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-gable-2004",
+     "title": "When things go right",
+     "text": "Shelly Gable and colleagues study responses to good news."
+    },
+    {
+     "year": "2005",
+     "sourceId": "s-kiecolt-2005",
+     "title": "Conflict and healing",
+     "text": "Janice Kiecolt-Glaser and colleagues find slower wound healing after hostile conflict."
+    },
+    {
+     "year": "2005",
+     "sourceId": "s-simmons-2005",
+     "title": "You, I and we",
+     "text": "Rachel Simmons and colleagues count pronouns in couples' conflicts."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-fehr-2010",
+     "title": "The road to forgiveness",
+     "text": "Ryan Fehr and colleagues pool research on what goes with forgiving."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-mcnulty-2010",
+     "title": "Context matters",
+     "text": "James McNulty and Michelle Russell show that directness can help with serious problems."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-havighurst-2010",
+     "title": "Tuning in to kids",
+     "text": "Sophie Havighurst and colleagues test an emotion-coaching programme."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-bloch-2014",
+     "title": "Calming down predicts happiness",
+     "text": "Lian Bloch and colleagues follow long-married couples' conflict."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-robles-2014",
+     "title": "Marriage and health",
+     "text": "Theodore Robles and colleagues pool five decades of studies."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-overall-2017",
+     "title": "Which communication helps",
+     "text": "Nickola Overall and James McNulty set out when directness and validation help."
+    }
+   ],
+   "twin": [
+    "A timeline from the mid nineteen-nineties, with work on violence, feedback and emotion coaching, through research on responsiveness, safety, children and conflict, to studies of health, forgiveness and context."
+   ],
+   "honesty": "A selection of landmarks cited on these pages, not a complete history."
+  }
+ ]
+}

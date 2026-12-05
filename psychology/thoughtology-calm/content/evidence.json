@@ -1,0 +1,413 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-intrinsic-rate",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of cardiac physiology",
+   "claim": "The heart has its own pacemaker, and at rest the vagus nerve holds its rate below what the pacemaker would set on its own.",
+   "who": "Adult humans, as summarised in a review of cardiovascular control.",
+   "did": "Described how the sinoatrial node, the autonomic nerves and hormones control heart rate and contraction.",
+   "found": "Without nerve or hormone input, the pacemaker would fire at {{fact:f-sa-rate}}. Nerves and hormones adjust rate and force moment to moment.",
+   "cannot": "An approximate value; it varies with age and fitness.",
+   "sourceIds": [
+    "s-gordan-2015"
+   ]
+  },
+  {
+   "id": "ev-neurovisceral",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Theory papers and an imaging meta-analysis",
+   "claim": "The brain's control systems for attention and emotion are linked to the heart through inhibitory pathways, and heart rate variability may reflect how well that link works.",
+   "who": "Studies of emotion, attention, autonomic function and brain imaging.",
+   "did": "Proposed a network linking prefrontal regulation, emotion circuits and the autonomic system, then pooled imaging studies of heart rate variability.",
+   "found": "Regions including the amygdala and ventromedial prefrontal cortex were associated with heart rate variability across studies. Weak inhibition was proposed to leave sympathetic activity unchecked in anxiety.",
+   "cannot": "A model supported by associations. It does not show that changing heart rate variability changes the brain.",
+   "sourceIds": [
+    "s-thayer-lane-2000",
+    "s-thayer-2012"
+   ]
+  },
+  {
+   "id": "ev-vagal-afferents",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of tracing and recording studies",
+   "claim": "Much of the vagus nerve carries information from the body to the brain, not only commands from the brain to the body.",
+   "who": "Animals and humans, in anatomical tracing and electrical recording studies.",
+   "did": "Mapped which organs vagal sensory fibres reach and what they detect.",
+   "found": "Vagal sensory fibres reach the oesophagus, airways, heart, aorta, gut, liver and pancreas, detect stretch, chemicals, temperature and immune signals, and relay to the solitary nucleus in the brainstem, mainly using glutamate.",
+   "cannot": "Many details come from animals; how each signal shapes human feelings is still being worked out.",
+   "sourceIds": [
+    "s-berthoud-2000"
+   ]
+  },
+  {
+   "id": "ev-ikach",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Animal knockout experiment",
+   "claim": "Acetylcholine from the vagus slows the heart partly by opening a potassium channel in pacemaker cells, and that channel is needed for fast beat-to-beat changes.",
+   "who": "Mice lacking the GIRK4 channel subunit, compared with normal mice.",
+   "did": "Recorded heart rhythm in freely moving mice at rest and after drugs that mimic vagal effects.",
+   "found": "The acetylcholine-gated potassium channel carried {{fact:f-ikach-half}} of the slowing from vagal stimulation and was needed for fast beat-to-beat fluctuations.",
+   "cannot": "Mice. Other channels and signals carry the rest of the effect, and human hearts differ in detail.",
+   "sourceIds": [
+    "s-wickman-1998"
+   ]
+  },
+  {
+   "id": "ev-hrv-caveats",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Critical and methods reviews",
+   "claim": "Heart rate variability and respiratory sinus arrhythmia are useful but indirect signs of vagal influence on the heart, easily distorted by breathing, movement and other factors.",
+   "who": "Human psychophysiology research.",
+   "did": "Set out the conditions under which these measures do and do not track cardiac vagal tone, and recommended methods.",
+   "found": "Breathing rate and depth, physical activity and beta-adrenergic tone all change the measure; within one person it tracks vagal control well, but differences between people are less clear, and the two can come apart.",
+   "cannot": "Consumer devices use simplified versions of these measures.",
+   "sourceIds": [
+    "s-grossman-2007",
+    "s-laborde-2017"
+   ]
+  },
+  {
+   "id": "ev-hrv-is-vagal-tone",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Common belief compared with critical reviews",
+   "claim": "Heart rate variability is a direct measure of your vagal tone, so a higher number means a healthier vagus nerve.",
+   "who": "Human psychophysiology research.",
+   "did": "Compared the belief with reviews of what these measures capture.",
+   "found": "Respiratory sinus arrhythmia often reflects cardiac vagal tone reasonably well when breathing and activity are taken into account, but it is an index, not the thing itself.",
+   "cannot": "This does not mean heart rate variability is useless; it means one reading needs context.",
+   "sourceIds": [
+    "s-grossman-2007",
+    "s-grossman-2023",
+    "s-laborde-2017"
+   ]
+  },
+  {
+   "id": "ev-prebotc",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of mostly animal research",
+   "claim": "The rhythm of breathing is generated by a small network in the brainstem called the preBötzinger complex, which also links breathing with emotion and thought.",
+   "who": "Mostly rodents, with supporting human data.",
+   "did": "Reviewed the cells and circuits that generate the breathing rhythm.",
+   "found": "Excitatory rhythm-generating neurons in the preBötzinger complex drive each inspiration; the circuit coordinates all phases of breathing and both influences and is influenced by emotion and cognition.",
+   "cannot": "The detailed circuitry is from animals.",
+   "sourceIds": [
+    "s-delnegro-2018"
+   ]
+  },
+  {
+   "id": "ev-co2-sensing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of mostly animal research",
+   "claim": "At rest, breathing is driven mainly by carbon dioxide, sensed in the brainstem and in the carotid bodies, and strong chemoreceptor signals also cause arousal and alarm.",
+   "who": "Mostly rodents, with human physiology.",
+   "did": "Reviewed how the brain detects carbon dioxide and acid to set breathing.",
+   "found": "A brainstem cluster, the retrotrapezoid nucleus of {{fact:f-rtn-count}}, senses carbon dioxide through the proton sensors TASK-2 and GPR4 and works with the carotid bodies, which respond to low oxygen. Large rises in carbon dioxide cause breathlessness, an urge to breathe, panic and waking.",
+   "cannot": "Mostly rodent experiments; the authors' view that a few sites dominate is debated.",
+   "sourceIds": [
+    "s-guyenet-2015"
+   ]
+  },
+  {
+   "id": "ev-resonance",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of mechanisms",
+   "claim": "Heart rate variability biofeedback probably works by strengthening the baroreflex through breathing at a personal resonance pace.",
+   "who": "Studies of biofeedback for many conditions, summarised in a review.",
+   "did": "Reviewed proposed mechanisms for the benefits of breathing at a slow pace matched to the cardiovascular system's resonance.",
+   "found": "Strengthening baroreflex control was the best-supported mechanism; effects on vagal sensory signals to the frontal cortex were also proposed.",
+   "cannot": "Mechanisms remain partly speculative.",
+   "sourceIds": [
+    "s-lehrer-2014"
+   ]
+  },
+  {
+   "id": "ev-slow-breathing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Slow breathing, under ten breaths a minute, raises heart rate variability and goes with calmer, more alert states in healthy people.",
+   "who": "Healthy adults across {{fact:f-zac-scope}}.",
+   "did": "Reviewed studies of slow breathing with heart, brain and mood measures.",
+   "found": "Slow breathing increased heart rate variability and respiratory sinus arrhythmia, changed brain rhythms and went with relaxation, alertness and less anxiety and anger.",
+   "cannot": "Few, small and varied studies; only one used brain imaging.",
+   "sourceIds": [
+    "s-zaccaro-2018"
+   ]
+  },
+  {
+   "id": "ev-breathwork-meta",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Breathwork reduces self-reported stress, anxiety and depressive symptoms modestly compared with control conditions.",
+   "who": "Adults in randomised trials, {{fact:f-fin-scope}} for stress.",
+   "did": "Pooled trials comparing breathwork with non-breathwork controls.",
+   "found": "Stress {{fact:f-fin-stress}}, anxiety {{fact:f-fin-anx}}, depressive symptoms {{fact:f-fin-dep}}.",
+   "cannot": "Most trials had moderate risk of bias; the authors warn against hype.",
+   "sourceIds": [
+    "s-fincham-2023"
+   ]
+  },
+  {
+   "id": "ev-cyclic-sigh",
+   "category": "promising",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised controlled trial",
+   "claim": "A daily exhale-focused breathing practice improved mood and slowed resting breathing more than mindfulness meditation in one trial.",
+   "who": "Adults recruited remotely, practising {{fact:f-balban-dose}}.",
+   "did": "Randomised people to cyclic sighing, box breathing, cyclic hyperventilation with retention, or mindfulness meditation.",
+   "found": "Breathwork, especially cyclic sighing with long exhales, improved mood and reduced respiratory rate more than mindfulness meditation.",
+   "cannot": "One remote trial without blinding; effects on anxiety and heart measures were less clear.",
+   "sourceIds": [
+    "s-balban-2023"
+   ]
+  },
+  {
+   "id": "ev-hrv-biofeedback",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Heart rate variability biofeedback training reduces self-reported stress and anxiety.",
+   "who": "Adults across {{fact:f-goessl-scope}}.",
+   "did": "Pooled studies of biofeedback training for stress and anxiety.",
+   "found": "Compared with control conditions, the effect was large, {{fact:f-goessl-g}}, and did not depend on study year or risk of bias.",
+   "cannot": "Small studies with self-report outcomes; the authors call for better-controlled trials.",
+   "sourceIds": [
+    "s-goessl-2017"
+   ]
+  },
+  {
+   "id": "ev-insula",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review and hypothesis",
+   "claim": "The anterior insula builds a moment-by-moment picture of the body's state that may underlie feelings and awareness.",
+   "who": "Human imaging, clinical and animal studies, reviewed by one author.",
+   "did": "Brought together findings on the anterior insula across many feelings and behaviours.",
+   "found": "The anterior insula is active in states from bodily sensations to craving, love and insight; its re-representation of interoception is proposed as a basis for subjective feeling.",
+   "cannot": "An influential hypothesis; the claim about awareness is debated.",
+   "sourceIds": [
+    "s-craig-2009"
+   ]
+  },
+  {
+   "id": "ev-interoception",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Consensus review",
+   "claim": "Interoception, sensing the body from inside, is involved in feelings and is disturbed in many mental health conditions, but it is hard to measure.",
+   "who": "Experts at an international summit, reviewing research.",
+   "did": "Defined interoception and set out problems and priorities for research.",
+   "found": "Interoceptive dysfunction is increasingly recognised in anxiety, mood, eating, addictive and somatic symptom conditions; conceptual and measurement problems limit its use.",
+   "cannot": "A roadmap, not a test of any treatment.",
+   "sourceIds": [
+    "s-khalsa-2018"
+   ]
+  },
+  {
+   "id": "ev-polyvagal",
+   "category": "contested",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Theory compared with critical reviews",
+   "claim": "Polyvagal theory: a newer ventral vagal circuit supports social engagement, while an older dorsal vagal circuit drives shutdown, and respiratory sinus arrhythmia measures the social circuit.",
+   "who": "Autonomic, evolutionary and psychophysiological research.",
+   "did": "Compared the theory's statement with critical reviews of its five basic premises.",
+   "found": "Critics conclude that the premises, including the evolutionary claims and the use of respiratory sinus arrhythmia as a measure of a single vagal system, are untenable or highly implausible.",
+   "cannot": "The theory has helped many clinicians talk about safety and connection; that usefulness is separate from whether its physiology is correct.",
+   "sourceIds": [
+    "s-porges-2007",
+    "s-grossman-2023",
+    "s-grossman-2007"
+   ]
+  },
+  {
+   "id": "ev-vagus-hacks",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Popular claims compared with research",
+   "claim": "Simple tricks such as humming, cold water or a special breath reliably 'reset' or 'tone' the vagus nerve.",
+   "who": "Psychophysiology research on vagal measures.",
+   "did": "Compared the claims with what heart rate variability can and cannot show.",
+   "found": "Slow breathing changes heart rate variability in the moment, but these measures are indirect, and lasting 'toning' of the vagus by tricks has not been shown.",
+   "cannot": "Some practices may still feel calming; the claim being tested is the specific mechanism.",
+   "sourceIds": [
+    "s-grossman-2007",
+    "s-laborde-2017"
+   ]
+  },
+  {
+   "id": "ev-meditation-effects",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Meditation programmes produce small to moderate improvements in anxiety, depression and pain; they have not been shown to be better than other active treatments.",
+   "who": "Adults in clinical populations across {{fact:f-goyal-scope}}.",
+   "did": "Pooled randomised trials with active controls.",
+   "found": "Moderate evidence for anxiety, {{fact:f-goyal-anx}}, depression, {{fact:f-goyal-dep}}, and pain, {{fact:f-goyal-pain}}; low evidence for stress; no evidence of superiority over drugs, exercise or other behavioural therapies.",
+   "cannot": "Mostly mindfulness programmes; weak evidence for many outcomes. Finding no advantage over drugs, exercise or other therapies is not the same as showing that meditation works as well as they do.",
+   "sourceIds": [
+    "s-goyal-2014",
+    "s-vandam-2018"
+   ]
+  },
+  {
+   "id": "ev-meditation-dmn",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Brain imaging study",
+   "claim": "Experienced meditators show quieter default mode network hubs during meditation and stronger links with control regions.",
+   "who": "Experienced meditators and matched beginners.",
+   "did": "Scanned both groups during several kinds of meditation.",
+   "found": "The medial prefrontal and posterior cingulate hubs were relatively deactivated in experienced meditators, with stronger coupling between the posterior cingulate, dorsal anterior cingulate and dorsolateral prefrontal cortex.",
+   "cannot": "A small cross-sectional study; it cannot show that meditation caused the differences.",
+   "sourceIds": [
+    "s-brewer-2011"
+   ]
+  },
+  {
+   "id": "ev-brain-structure",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis compared with a large randomised trial",
+   "claim": "An eight-week meditation course changes the structure of your brain.",
+   "who": "Cross-sectional studies of experienced meditators, and {{fact:f-kral-n}} new to meditation in two trials.",
+   "did": "Compared a meta-analysis of brain structure in experienced meditators with two combined randomised trials of an eight-week course.",
+   "found": "Across {{fact:f-fox-scope}}, experienced meditators differed in eight regions, {{fact:f-fox-d}}, with strong concerns about publication bias. In the trials, the course produced no structural change compared with active or waitlist controls.",
+   "cannot": "Long-term practice was not tested in the trials; brain function may change without structural change.",
+   "sourceIds": [
+    "s-fox-2014",
+    "s-kral-2022"
+   ]
+  },
+  {
+   "id": "ev-meditation-harms",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Meditation can have unwanted effects, such as anxiety and low mood, including in people with no previous mental health problems.",
+   "who": "People practising meditation across {{fact:f-farias-scope}}.",
+   "did": "Reviewed reports of adverse events in experimental, observational and case studies.",
+   "found": "The pooled share reporting an adverse event was {{fact:f-farias-prev}}: {{fact:f-farias-exp}} and {{fact:f-farias-obs}}. Anxiety, depression and unusual thinking were most common.",
+   "cannot": "Inconsistent reporting; observational studies often involved intensive practice.",
+   "sourceIds": [
+    "s-farias-2020",
+    "s-vandam-2018"
+   ]
+  },
+  {
+   "id": "ev-exhale-ratio",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised controlled trial",
+   "claim": "Making the out-breath longer than the in-breath calms people more than slow breathing with equal in- and out-breaths.",
+   "who": "{{fact:f-birdee-scope}}, over twelve weeks.",
+   "did": "After a two-week run-in, randomised people to yoga-based slow breathing with either a longer exhale or equal in- and out-breaths, with weekly private classes and home practice.",
+   "found": "Anxiety scores fell in both groups, by {{fact:f-birdee-within}}. The longer exhale added {{fact:f-birdee-diff}}, which was not statistically significant, and heart rate variability did not change significantly in either group.",
+   "cannot": "It cannot show the two patterns are equally good: the authors note the trial may have been too small to detect a small difference. There was no group without breathing practice, and the participants were healthy, not very anxious, and practised far more than most people do.",
+   "sourceIds": [
+    "s-birdee-2023"
+   ]
+  },
+  {
+   "id": "ev-alternate-nostril",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Alternate-nostril breathing lowered blood pressure compared with no practice or a placebo, in trials that differed a great deal.",
+   "who": "Adults across {{fact:f-nam-scope}}.",
+   "did": "Pooled randomised trials of alternate-nostril breathing, alone or within yoga programmes, against no intervention or placebo.",
+   "found": "Systolic blood pressure fell by {{fact:f-nam-sbp}} more than in the control groups.",
+   "cannot": "The trials varied widely and most were not double-blinded. They compared it with no practice, not with other slow breathing, and measured blood pressure, not calm. It is not a substitute for blood-pressure care.",
+   "sourceIds": [
+    "s-nam-2024"
+   ]
+  },
+  {
+   "id": "ev-humming-no",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory measurement",
+   "claim": "Humming raises nitric oxide in the nose many times over, by moving air in and out of the sinuses.",
+   "who": "Ten healthy adults.",
+   "did": "Measured nasal nitric oxide during humming and during quiet exhalation at a fixed flow.",
+   "found": "Nasal nitric oxide was {{fact:f-weitzberg-no}} during humming than during quiet exhalation.",
+   "cannot": "It measured a gas in the nose, not calm, mood or health, and it did not study the vagus nerve.",
+   "sourceIds": [
+    "s-weitzberg-2002"
+   ]
+  }
+ ]
+}

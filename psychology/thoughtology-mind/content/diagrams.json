@@ -1,0 +1,625 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the nine ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "attention-spotlight",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Attention",
+     "link": "attention-spotlight",
+     "strong": true
+    },
+    {
+     "id": "memory-rebuilds",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Memory rebuilds",
+     "link": "memory-rebuilds"
+    },
+    {
+     "id": "mental-shortcuts",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Mental shortcuts",
+     "link": "mental-shortcuts"
+    },
+    {
+     "id": "working-memory",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Working memory",
+     "link": "working-memory"
+    },
+    {
+     "id": "learning-that-lasts",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Learning that lasts",
+     "link": "learning-that-lasts"
+    },
+    {
+     "id": "wandering-mind",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "The wandering mind",
+     "link": "wandering-mind"
+    },
+    {
+     "id": "predicting-brain",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "The predicting brain",
+     "link": "predicting-brain"
+    },
+    {
+     "id": "sleep-and-memory",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Sleep and memory",
+     "link": "sleep-and-memory"
+    },
+    {
+     "id": "brain-change",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Brain change",
+     "link": "brain-change",
+     "strong": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "attention-spotlight",
+     "to": "working-memory",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "attention-spotlight",
+      "learn-first",
+      "working-memory"
+     ]
+    },
+    {
+     "from": "working-memory",
+     "to": "predicting-brain",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "working-memory",
+      "learn-first",
+      "predicting-brain"
+     ]
+    },
+    {
+     "from": "memory-rebuilds",
+     "to": "learning-that-lasts",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "memory-rebuilds",
+      "learn-first",
+      "learning-that-lasts"
+     ]
+    },
+    {
+     "from": "learning-that-lasts",
+     "to": "sleep-and-memory",
+     "label": "goes with",
+     "link": [
+      "learning-that-lasts",
+      "goes-with",
+      "sleep-and-memory"
+     ]
+    },
+    {
+     "from": "mental-shortcuts",
+     "to": "wandering-mind",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "mental-shortcuts",
+      "learn-first",
+      "wandering-mind"
+     ]
+    },
+    {
+     "from": "wandering-mind",
+     "to": "brain-change",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "wandering-mind",
+      "learn-first",
+      "brain-change"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, taking things in: attention comes before working memory, which comes before the predicting brain.",
+    "Middle column, keeping what we learn: memory rebuilds comes before learning that lasts, which goes with sleep and memory.",
+    "Right column, thinking and changing: mental shortcuts come before the wandering mind, which comes before brain change."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-mind-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "1956",
+     "sourceId": "s-miller-1956",
+     "title": "A rough limit",
+     "text": "George Miller summarises evidence that people hold about seven items, a figure later revised."
+    },
+    {
+     "year": "1974",
+     "sourceId": "s-tversky-1974",
+     "title": "Heuristics and biases",
+     "text": "Amos Tversky and Daniel Kahneman describe three judgement shortcuts and their predictable errors."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-simons-1999",
+     "title": "Unseen in plain view",
+     "text": "Daniel Simons and Christopher Chabris show how attention leaves the unexpected unseen."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-schacter-1999",
+     "title": "Memory's sins",
+     "text": "Daniel Schacter classifies everyday memory errors as side effects of a useful system."
+    },
+    {
+     "year": "2000",
+     "sourceId": "s-maguire-2000",
+     "title": "Taxi drivers' brains",
+     "text": "Eleanor Maguire and colleagues link navigation experience to hippocampal size."
+    },
+    {
+     "year": "2001",
+     "sourceId": "s-cowan-2001",
+     "title": "About four",
+     "text": "Nelson Cowan argues the real short-term limit is about four chunks."
+    },
+    {
+     "year": "2005",
+     "sourceId": "s-loftus-2005",
+     "title": "Misinformation",
+     "text": "Elizabeth Loftus reviews three decades of research on how later information alters memory."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-roediger-2006",
+     "title": "Testing to learn",
+     "text": "Henry Roediger and Jeffrey Karpicke show recall practice beats restudying over days."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-cepeda-2006",
+     "title": "Spacing pooled",
+     "text": "Nicholas Cepeda and colleagues pool hundreds of experiments on spaced study."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-yoo-2007",
+     "title": "Sleep before learning",
+     "text": "Seung-Schik Yoo, Matthew Walker and colleagues show that a night without sleep impairs new learning."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-killingsworth-2010",
+     "title": "The wandering mind",
+     "text": "Matthew Killingsworth and Daniel Gilbert sample thoughts and moods by phone."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-woollett-2011",
+     "title": "Learning the Knowledge",
+     "text": "Katherine Woollett and Eleanor Maguire follow trainee taxi drivers over four years."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-petersen-2012",
+     "title": "Attention networks",
+     "text": "Steven Petersen and Michael Posner update their map of the brain's attention systems."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-clark-2013",
+     "title": "Prediction machines",
+     "text": "Andy Clark sets out and questions the predicting-brain account."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-rasch-2013",
+     "title": "Sleep and memory",
+     "text": "Björn Rasch and Jan Born review how sleep consolidates memory."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-raichle-2015",
+     "title": "The default network",
+     "text": "Marcus Raichle reviews the network active when attention turns inward."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-wiradhany-2017",
+     "title": "Multitasking retested",
+     "text": "Wisnu Wiradhany and Mark Nieuwenstein find the multitasking-distraction link weak."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-melnikoff-2018",
+     "title": "Two systems questioned",
+     "text": "David Melnikoff and John Bargh challenge the split of the mind into two types."
+    }
+   ],
+   "twin": [
+    "Landmarks from a rough memory limit in the nineteen-fifties, through heuristics, attention, memory distortion, learning, sleep and brain change, to recent challenges to popular ideas about multitasking and two mental systems."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-attention-networks",
+   "type": "classification",
+   "title": "Three kinds of attention",
+   "caption": "Partly separate brain networks, described in cognitive neuroscience.",
+   "root": {
+    "label": "Attention",
+    "children": [
+     {
+      "label": "Alerting",
+      "note": "becoming ready when a signal says something is coming"
+     },
+     {
+      "label": "Orienting",
+      "note": "turning towards a place, sound or object"
+     },
+     {
+      "label": "Executive control",
+      "note": "keeping a goal in mind and settling competing urges"
+     }
+    ]
+   },
+   "twin": [
+    "Three kinds of attention: alerting, becoming ready; orienting, turning towards a place, sound or object; and executive control, keeping a goal in mind and settling conflicts."
+   ],
+   "honesty": "A simplified teaching version of a research framework that keeps being revised."
+  },
+  {
+   "id": "d-chunking",
+   "type": "comparison",
+   "title": "Separate pieces or chunks",
+   "caption": "The same information takes less room once it is grouped.",
+   "rowHead": "",
+   "columns": [
+    "Separate pieces",
+    "Grouped into chunks"
+   ],
+   "rows": [
+    {
+     "label": "Example",
+     "cells": [
+      "A string of unrelated letters",
+      "The same letters forming familiar words"
+     ]
+    },
+    {
+     "label": "Room on the desk",
+     "cells": [
+      "Fills quickly",
+      "Leaves space for thinking"
+     ]
+    },
+    {
+     "label": "Effort",
+     "cells": [
+      "Constant rehearsal",
+      "Easier to hold"
+     ]
+    },
+    {
+     "label": "Everyday help",
+     "cells": [
+      "Write it down",
+      "Group it into meaningful sets"
+     ]
+    }
+   ],
+   "twin": [
+    "Separate pieces, such as unrelated letters, fill working memory quickly and need constant rehearsal; grouped into chunks, such as familiar words, the same information leaves room for thinking. Writing things down and grouping them both help."
+   ],
+   "honesty": "An illustration of a research finding, not a measurement."
+  },
+  {
+   "id": "d-memory-sins",
+   "type": "classification",
+   "title": "Three ways memory goes wrong",
+   "caption": "A classification from memory research.",
+   "root": {
+    "label": "Memory errors",
+    "children": [
+     {
+      "label": "Forgetting",
+      "note": "fading, absent-mindedness, blocking"
+     },
+     {
+      "label": "Distortion",
+      "note": "mixed-up sources, suggestion, bias"
+     },
+     {
+      "label": "Persistence",
+      "note": "unwanted memories that keep returning"
+     }
+    ]
+   },
+   "twin": [
+    "Memory goes wrong through forgetting, by fading, inattention and blocking; through distortion, by mixing up sources, absorbing suggestions and reshaping the past; and through persistence, unwanted memories that keep returning."
+   ],
+   "honesty": "A teaching summary of a published classification; categories overlap."
+  },
+  {
+   "id": "d-study-compare",
+   "type": "comparison",
+   "title": "Two ways to study",
+   "caption": "What experiments show about common habits.",
+   "rowHead": "",
+   "columns": [
+    "Rereading and cramming",
+    "Recalling and spacing"
+   ],
+   "rows": [
+    {
+     "label": "How it feels",
+     "cells": [
+      "Easy and familiar",
+      "Effortful"
+     ]
+    },
+    {
+     "label": "Minutes later",
+     "cells": [
+      "Often slightly better",
+      "Slightly worse"
+     ]
+    },
+    {
+     "label": "Days later",
+     "cells": [
+      "Much has faded",
+      "Substantially more remembered"
+     ]
+    },
+    {
+     "label": "Confidence",
+     "cells": [
+      "High",
+      "Lower, but more accurate"
+     ]
+    }
+   ],
+   "twin": [
+    "Rereading and cramming feel easy and can help minutes later, but much fades within days, while confidence stays high. Recalling and spacing feel effortful and may be slightly worse minutes later, but leave substantially more remembered days later."
+   ],
+   "honesty": "A summary of experiments with students; results vary with material and delay."
+  },
+  {
+   "id": "d-sleep-steps",
+   "type": "process",
+   "title": "What sleep may do with a day's learning",
+   "caption": "The active consolidation account.",
+   "steps": [
+    {
+     "label": "Take in",
+     "note": "The waking brain encodes new information"
+    },
+    {
+     "label": "Replay",
+     "note": "Deep, slow-wave sleep reactivates it"
+    },
+    {
+     "label": "Reorganise",
+     "note": "Patterns move into long-term stores"
+    },
+    {
+     "label": "Stabilise",
+     "note": "Dream sleep may help; still debated"
+    }
+   ],
+   "twin": [
+    "The waking brain takes information in; deep, slow-wave sleep replays it; the patterns are reorganised into long-term stores; dream sleep may help stabilise them, though that step is still debated."
+   ],
+   "honesty": "A simplified version of a research account; much detail comes from animal studies."
+  },
+  {
+   "id": "d-prediction-loop",
+   "type": "loop",
+   "title": "The predicting brain, as the theory describes it",
+   "caption": "The plus sign means each pass feeds the next.",
+   "nodes": [
+    {
+     "label": "Expectation",
+     "note": "What the brain predicts"
+    },
+    {
+     "label": "Senses report",
+     "note": "Incoming signals"
+    },
+    {
+     "label": "Prediction error",
+     "note": "The surprise"
+    },
+    {
+     "label": "Updated model",
+     "note": "Learning from it"
+    }
+   ],
+   "signals": [
+    "meets",
+    "leaves",
+    "updates"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "The updated model makes the next prediction",
+    "sign": "+"
+   },
+   "twin": [
+    "An expectation meets what the senses report; the mismatch leaves a prediction error; the error updates the brain's model; and the updated model makes the next prediction."
+   ],
+   "honesty": "A diagram of a contested theory, not of settled brain anatomy."
+  },
+  {
+   "id": "d-shortcuts",
+   "type": "comparison",
+   "title": "Three classic shortcuts",
+   "caption": "Useful most of the time, wrong in predictable ways.",
+   "rowHead": "Shortcut",
+   "columns": [
+    "What it does",
+    "When it misleads"
+   ],
+   "rows": [
+    {
+     "label": "Availability",
+     "cells": [
+      "Judges how common something is by how easily examples come to mind",
+      "When vivid or recent stories are rare in reality"
+     ]
+    },
+    {
+     "label": "Representativeness",
+     "cells": [
+      "Judges by how well something fits a type",
+      "When the type is rare to begin with"
+     ]
+    },
+    {
+     "label": "Anchoring",
+     "cells": [
+      "Starts from a number already in mind",
+      "When the first number is irrelevant or set by someone else"
+     ]
+    }
+   ],
+   "twin": [
+    "Availability judges how common something is by how easily examples come to mind; it misleads when vivid stories are rare in reality.",
+    "Representativeness judges by fit to a type; it misleads when the type is rare to begin with.",
+    "Anchoring starts from a number already in mind; it misleads when that first number is irrelevant or set by someone else."
+   ],
+   "honesty": "Original summary of the classic paper; later research has added many qualifications."
+  },
+  {
+   "id": "d-wandering",
+   "type": "comparison",
+   "title": "On task or wandering",
+   "caption": "What the research on these pages describes.",
+   "rowHead": "",
+   "columns": [
+    "Attention on the task",
+    "Mind wandering"
+   ],
+   "rows": [
+    {
+     "label": "Where attention is",
+     "cells": [
+      "The present activity",
+      "Past, future or elsewhere"
+     ]
+    },
+    {
+     "label": "Brain activity",
+     "cells": [
+      "Default network quieter",
+      "Default network more involved"
+     ]
+    },
+    {
+     "label": "Mood in the phone study",
+     "cells": [
+      "Higher on average",
+      "Lower on average"
+     ]
+    },
+    {
+     "label": "Can be useful for",
+     "cells": [
+      "Getting the job done",
+      "Planning and new ideas"
+     ]
+    }
+   ],
+   "twin": [
+    "With attention on the task, attention stays in the present, the default network is quieter and mood in the phone study was higher on average. With the mind wandering, attention goes elsewhere, the default network is more involved and mood was lower on average, though wandering can help with planning and new ideas."
+   ],
+   "honesty": "Averages from studies of groups; any one moment can differ."
+  },
+  {
+   "id": "d-plasticity-evidence",
+   "type": "comparison",
+   "title": "Two kinds of brain-change evidence",
+   "caption": "Why following people over time matters.",
+   "rowHead": "",
+   "columns": [
+    "One-time comparison",
+    "Following people over time"
+   ],
+   "rows": [
+    {
+     "label": "Example",
+     "cells": [
+      "Experienced taxi drivers compared with other men",
+      "Trainees scanned before and after learning the streets"
+     ]
+    },
+    {
+     "label": "Can show",
+     "cells": [
+      "That a difference exists",
+      "That change followed training"
+     ]
+    },
+    {
+     "label": "Cannot show",
+     "cells": [
+      "Which came first",
+      "That training alone explains it"
+     ]
+    }
+   ],
+   "twin": [
+    "A one-time comparison, such as experienced taxi drivers against other men, can show that a difference exists but not which came first. Following trainees before and after can show that change followed training, though not that training alone explains it."
+   ],
+   "honesty": "A teaching comparison of study designs."
+  }
+ ]
+}

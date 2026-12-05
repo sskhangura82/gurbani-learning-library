@@ -1,0 +1,292 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "rewards-and-interest",
+   "rel": "learn-first",
+   "to": "three-needs",
+   "statement": "How rewards affect interest leads into the needs that make motivation last."
+  },
+  {
+   "from": "three-needs",
+   "rel": "learn-first",
+   "to": "knowing-is-not-doing",
+   "statement": "Understanding where lasting motivation comes from explains why information alone falls short."
+  },
+  {
+   "from": "three-needs",
+   "rel": "goes-with",
+   "to": "living-by-values",
+   "statement": "Motivation that comes from personal values tends to last, and values-based therapy builds on it.",
+   "evidence": [
+    "ev-sdt-health",
+    "ev-act"
+   ]
+  },
+  {
+   "from": "living-by-values",
+   "rel": "learn-first",
+   "to": "purpose-and-meaning",
+   "statement": "Acting on values is one of the main roads to a sense of purpose."
+  },
+  {
+   "from": "dopamine-signal",
+   "rel": "learn-first",
+   "to": "wanting-and-liking",
+   "statement": "The learning signal explains how cues come to drive wanting."
+  },
+  {
+   "from": "wanting-and-liking",
+   "rel": "learn-first",
+   "to": "waiting-for-later",
+   "statement": "Knowing how the pull of reward works helps explain why waiting is hard and what makes it easier."
+  },
+  {
+   "from": "rewards-and-interest",
+   "rel": "explained-in",
+   "to": "tl5-consequence",
+   "statement": "Learning from rewards and consequences, from module five."
+  },
+  {
+   "from": "rewards-and-interest",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "How habits form, from module six."
+  },
+  {
+   "from": "three-needs",
+   "rel": "explained-in",
+   "to": "tl6-changing",
+   "statement": "Changing on purpose, from module six."
+  },
+  {
+   "from": "three-needs",
+   "rel": "explained-in",
+   "to": "tl10-loneliness",
+   "statement": "Loneliness and connection, from module ten."
+  },
+  {
+   "from": "dopamine-signal",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "How habits form, from module six."
+  },
+  {
+   "from": "dopamine-signal",
+   "rel": "explained-in",
+   "to": "tl8-predicting",
+   "statement": "The predicting brain, from module eight."
+  },
+  {
+   "from": "dopamine-signal",
+   "rel": "explained-in",
+   "to": "bkx-lembke-reward",
+   "statement": "A book companion on pleasure, pain and reward."
+  },
+  {
+   "from": "wanting-and-liking",
+   "rel": "explained-in",
+   "to": "theme-craving-control",
+   "statement": "Craving and control, as a Mind theme."
+  },
+  {
+   "from": "wanting-and-liking",
+   "rel": "explained-in",
+   "to": "topic-habits-addiction",
+   "statement": "Habits and addiction."
+  },
+  {
+   "from": "wanting-and-liking",
+   "rel": "explained-in",
+   "to": "tl9-setbacks",
+   "statement": "Planning for setbacks, including drug and alcohol safety, from module nine."
+  },
+  {
+   "from": "wanting-and-liking",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "waiting-for-later",
+   "rel": "explained-in",
+   "to": "tl9-ifthen",
+   "statement": "If-then plans, from module nine."
+  },
+  {
+   "from": "waiting-for-later",
+   "rel": "explained-in",
+   "to": "bkx-clear-habits",
+   "statement": "A book companion on small habits and environment."
+  },
+  {
+   "from": "living-by-values",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Psychological flexibility, from module six."
+  },
+  {
+   "from": "living-by-values",
+   "rel": "explained-in",
+   "to": "tl9-doing",
+   "statement": "Doing before feeling, from module nine."
+  },
+  {
+   "from": "living-by-values",
+   "rel": "explained-in",
+   "to": "bkx-harris-values",
+   "statement": "A book companion on values and acceptance."
+  },
+  {
+   "from": "purpose-and-meaning",
+   "rel": "explained-in",
+   "to": "theme-meaning-service",
+   "statement": "Meaning and service, as a Mind theme."
+  },
+  {
+   "from": "purpose-and-meaning",
+   "rel": "explained-in",
+   "to": "topic-meaning-values",
+   "statement": "Meaning and values."
+  },
+  {
+   "from": "purpose-and-meaning",
+   "rel": "explained-in",
+   "to": "bkx-frankl-meaning",
+   "statement": "A book companion on meaning."
+  },
+  {
+   "from": "purpose-and-meaning",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "knowing-is-not-doing",
+   "rel": "explained-in",
+   "to": "tl7-insight",
+   "statement": "From insight to action, from module seven."
+  },
+  {
+   "from": "knowing-is-not-doing",
+   "rel": "explained-in",
+   "to": "tl9-ifthen",
+   "statement": "If-then plans, from module nine."
+  },
+  {
+   "from": "knowing-is-not-doing",
+   "rel": "explained-in",
+   "to": "tl9-tracking",
+   "statement": "Keeping track, from module nine."
+  },
+  {
+   "from": "knowing-is-not-doing",
+   "rel": "explained-in",
+   "to": "bkx-duhigg-systems",
+   "statement": "A book companion on habit loops."
+  }
+ ]
+}

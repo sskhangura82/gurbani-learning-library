@@ -1,0 +1,137 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-exam-week",
+   "title": "The exam-week lab",
+   "door": "Follow a mother studying for a care qualification while working shifts, and choose how she learns, sleeps and judges.",
+   "lede": "Choose what Harleen does at each step. Each choice opens what the research suggests and why.",
+   "notice": "A learning exercise, not an assessment. Nothing you choose is saved, scored or sent anywhere, and nothing here measures memory or intelligence.",
+   "scenario": "Fictional example: Harleen works evening shifts in a care home and is studying for a care qualification. Her exam is in two weeks. She feels she forgets everything and worries she is 'getting too old to learn'.",
+   "steps": [
+    {
+     "question": "Harleen has two weeks. How should she plan her study?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "Read all her notes several times in the last two days.",
+       "result": "Rereading feels productive, but much of it fades within days.",
+       "idea": "learning-that-lasts"
+      },
+      {
+       "label": "Short sessions most days: recall without looking, check, then come back later.",
+       "best": true,
+       "result": "Yes. Recall practice spread over days makes learning last much longer than cramming.",
+       "idea": "learning-that-lasts"
+      },
+      {
+       "label": "Wait until she feels less tired and then do it all at once.",
+       "result": "One long session late on is a form of cramming; short regular sessions work better.",
+       "idea": "learning-that-lasts"
+      }
+     ]
+    },
+    {
+     "question": "She studies while the television is on and her phone keeps buzzing. What is happening?",
+     "choices": [
+      {
+       "label": "Nothing; background noise does not matter.",
+       "result": "Competing demands take attention and room on working memory's small desk.",
+       "idea": "attention-spotlight"
+      },
+      {
+       "label": "Her limited attention and working memory are being shared, so less goes into learning.",
+       "best": true,
+       "result": "Yes. A quieter twenty minutes with the phone out of sight is worth more than an hour of divided attention.",
+       "idea": "working-memory"
+      },
+      {
+       "label": "Multitasking has damaged her brain.",
+       "result": "That claim is not supported; the issue is the competition in the moment.",
+       "idea": "attention-spotlight"
+      }
+     ]
+    },
+    {
+     "question": "The night before a practice test she considers studying until three in the morning. What helps more?",
+     "choices": [
+      {
+       "label": "Stay up; more hours means more learning.",
+       "result": "Losing sleep tends to weaken the memories she is trying to build.",
+       "idea": "sleep-and-memory"
+      },
+      {
+       "label": "A short recall session, then a full night's sleep.",
+       "best": true,
+       "result": "Yes. Sleep, especially deep sleep, helps consolidate what she practised.",
+       "idea": "sleep-and-memory"
+      },
+      {
+       "label": "Skip sleep and rely on coffee.",
+       "result": "Caffeine can keep her awake but does not do sleep's work on memory.",
+       "idea": "sleep-and-memory"
+      }
+     ]
+    },
+    {
+     "question": "In the exam a question asks about a rare risk she saw in a dramatic news story. Her first answer is 'very common'. What should she do?",
+     "choices": [
+      {
+       "label": "Trust her first answer; it came quickly.",
+       "result": "Quick answers often come from how easily examples come to mind, not how common something is.",
+       "idea": "mental-shortcuts"
+      },
+      {
+       "label": "Pause and ask what the actual figures from her course were.",
+       "best": true,
+       "result": "Yes. Checking real numbers corrects the availability shortcut.",
+       "idea": "mental-shortcuts"
+      },
+      {
+       "label": "Change her answer to 'rare' because her first thought must be wrong.",
+       "result": "Shortcuts usually work; the fix is to check, not to reverse every first thought.",
+       "idea": "mental-shortcuts"
+      }
+     ]
+    },
+    {
+     "question": "She passes, and says 'I suppose my brain isn't too old after all.' What does the research say?",
+     "choices": [
+      {
+       "label": "She was lucky; adult brains cannot change.",
+       "result": "Adult brains do change with demanding learning.",
+       "idea": "brain-change"
+      },
+      {
+       "label": "Adults keep learning; steady, effortful practice is how skills and brains change.",
+       "best": true,
+       "result": "Yes. Change takes sustained practice, not quick tricks, and it is available at any adult age.",
+       "idea": "brain-change"
+      },
+      {
+       "label": "She rewired her brain in two weeks.",
+       "result": "She learned a great deal; 'rewiring' claims usually go far beyond what studies show.",
+       "idea": "brain-change"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Short recall sessions spread over days beat rereading and cramming.",
+    "Attention and working memory are limited, so quiet, focused time is worth more than long divided time.",
+    "A full night's sleep after practice helps the learning stick.",
+    "Quick answers about how common something is deserve a check against real figures.",
+    "Adults keep learning; change comes from sustained practice, not quick tricks."
+   ],
+   "ideas": [
+    "learning-that-lasts",
+    "attention-spotlight",
+    "working-memory",
+    "sleep-and-memory",
+    "mental-shortcuts",
+    "brain-change"
+   ]
+  }
+ ]
+}

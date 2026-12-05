@@ -61,6 +61,14 @@ def connect_page(root,relative,content):
         if hero is None or '<h1' not in hero[0]:raise ValueError('Missing explicit page hero and title: '+relative)
         point=start+hero.end()
         text=text[:point]+block+text[point:]
+    # Registered learning modules: one generated entry, directly after the
+    # bridge, only on the Mind home pages declared in tools/learning-modules.json.
+    from learning_nav import learning_block,BEGIN as LEARNING_BEGIN,END as LEARNING_END
+    learning=learning_block(root,relative)
+    if learning:
+        if not block or text.count(block)!=1 or LEARNING_BEGIN in text or LEARNING_END in text:raise ValueError('Learning entry needs exactly one bridge and no prior entry: '+relative)
+        point=text.index(block)+len(block)
+        text=text[:point]+learning+text[point:]
     return text.encode() if is_bytes else text
 
 def strip_connection(root,relative,content):
@@ -70,4 +78,10 @@ def strip_connection(root,relative,content):
         if text.count(block)!=1:raise ValueError('Exact connection block not found once: '+relative)
         text=text.replace(block,'',1)
     elif BEGIN in text or END in text:raise ValueError('Undeclared connection block: '+relative)
+    from learning_nav import learning_block,BEGIN as LEARNING_BEGIN,END as LEARNING_END
+    learning=learning_block(root,relative)
+    if learning:
+        if text.count(learning)!=1:raise ValueError('Exact learning entry not found once: '+relative)
+        text=text.replace(learning,'',1)
+    elif LEARNING_BEGIN in text or LEARNING_END in text:raise ValueError('Undeclared learning entry: '+relative)
     return text.encode() if is_bytes else text

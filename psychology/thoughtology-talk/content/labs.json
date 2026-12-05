@@ -1,0 +1,115 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-kitchen-table",
+   "title": "The kitchen-table lab",
+   "door": "Follow an argument about chores and screen time from the first sentence to the repair.",
+   "lede": "Choose what Amarjit says or does at each step. Each choice opens what tends to follow, and why.",
+   "notice": "A learning exercise, not an assessment. Nothing you choose is saved, scored or sent anywhere.",
+   "scenario": "Fictional example: Amarjit comes home late to find the kitchen in a mess and their nine-year-old son still on his tablet at bedtime. His wife Preeti is on her laptop finishing work. He feels he does everything.",
+   "steps": [
+    {
+     "question": "What is the best opening line?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "'You never do anything around here.'",
+       "result": "A criticism with 'never'. Preeti is likely to defend herself and list what she does, and the real problem is lost.",
+       "idea": "complaint-not-criticism"
+      },
+      {
+       "label": "'I'm frustrated. The kitchen's a mess and Arjun's still on his tablet. Can we sort tonight, and talk about the routine at the weekend?'",
+       "best": true,
+       "result": "A complaint with a feeling and a request. It invites help with tonight and a conversation later.",
+       "idea": "complaint-not-criticism"
+      },
+      {
+       "label": "Sigh loudly and start banging the plates.",
+       "result": "Indirect negativity. Preeti senses anger but not the reason, and is likely to respond in kind.",
+       "idea": "direct-or-gentle"
+      }
+     ]
+    },
+    {
+     "question": "Preeti snaps, 'I've been working all evening. Do you think I'm sitting here for fun?' What next?",
+     "choices": [
+      {
+       "label": "'Typical. Always an excuse.'",
+       "result": "Contempt. This is the pattern most strongly linked to relationships getting worse.",
+       "idea": "complaint-not-criticism"
+      },
+      {
+       "label": "'You've had a long evening too. I didn't know you had to finish work. Let's split it: I'll do the kitchen if you do bedtime?'",
+       "best": true,
+       "result": "Reflecting her point and offering a split turns two tired people into a team.",
+       "idea": "listening-that-shows"
+      },
+      {
+       "label": "Say nothing and leave the room.",
+       "result": "Without a word it feels like stonewalling. If he is flooded, saying he needs ten minutes and will come back would help.",
+       "idea": "cooling-down"
+      }
+     ]
+    },
+    {
+     "question": "Voices are raised. Arjun is standing in the doorway, listening. What matters most now?",
+     "choices": [
+      {
+       "label": "Keep going; he needs to learn life isn't perfect.",
+       "result": "Hostile conflict with no resolution is the kind most linked to children's distress.",
+       "idea": "children-and-feelings"
+      },
+      {
+       "label": "Stop, and say to Arjun, 'Mum and I are a bit cross and tired. We'll sort it out. Let's get you to bed.'",
+       "best": true,
+       "result": "It keeps him out of the conflict, names what is happening honestly, and promises resolution, which he can later see.",
+       "idea": "children-and-feelings"
+      },
+      {
+       "label": "Ask Arjun whose side he's on.",
+       "result": "Pulling a child into parental conflict is one of its most harmful features.",
+       "idea": "children-and-feelings"
+      }
+     ]
+    },
+    {
+     "question": "Later, both are calmer. How does Amarjit repair?",
+     "choices": [
+      {
+       "label": "'Sorry if you were upset, but I was right about the kitchen.'",
+       "result": "An apology with 'if' and 'but' sounds like a defence and usually restarts the argument.",
+       "idea": "repair-and-apology"
+      },
+      {
+       "label": "'I came in swinging and I'm sorry. I was tired and felt alone with it. Can we work out a plan so neither of us feels like that?'",
+       "best": true,
+       "result": "He owns his part, explains briefly without excusing, and turns the problem into a shared plan.",
+       "idea": "repair-and-apology"
+      },
+      {
+       "label": "Pretend nothing happened.",
+       "result": "Avoiding repair leaves both with a story about the other, ready for next time."
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Open with a complaint and a request, not a verdict about character.",
+    "Reflect the other person's point before making yours.",
+    "If you are flooded, say so and agree when you will come back.",
+    "Keep children out of the conflict and let them see it resolved.",
+    "Repair by owning your part first, then solving the problem together."
+   ],
+   "ideas": [
+    "complaint-not-criticism",
+    "direct-or-gentle",
+    "listening-that-shows",
+    "cooling-down",
+    "children-and-feelings",
+    "repair-and-apology"
+   ]
+  }
+ ]
+}

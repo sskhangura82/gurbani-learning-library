@@ -1,0 +1,851 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the twelve ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "emotional-maturity",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Emotional maturity",
+     "link": "emotional-maturity",
+     "strong": true
+    },
+    {
+     "id": "need-to-be-right",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Needing to be right",
+     "link": "need-to-be-right"
+    },
+    {
+     "id": "insight-to-action",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Insight to action",
+     "link": "insight-to-action"
+    },
+    {
+     "id": "blind-spots",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Blind spots",
+     "link": "blind-spots"
+    },
+    {
+     "id": "emotional-reasoning",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Emotional reasoning",
+     "link": "emotional-reasoning"
+    },
+    {
+     "id": "repeating-patterns",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Repeating patterns",
+     "link": "repeating-patterns"
+    },
+    {
+     "id": "owning-your-part",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Accountability",
+     "link": "owning-your-part"
+    },
+    {
+     "id": "control-and-uncertainty",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Control and uncertainty",
+     "link": "control-and-uncertainty"
+    },
+    {
+     "id": "boundaries-or-withdrawal",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Boundaries or withdrawal",
+     "link": "boundaries-or-withdrawal"
+    },
+    {
+     "id": "shame-and-guilt",
+     "x": 6,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Shame and guilt",
+     "link": "shame-and-guilt"
+    },
+    {
+     "id": "avoiding-hard-conversations",
+     "x": 126,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Avoiding hard talks",
+     "link": "avoiding-hard-conversations"
+    },
+    {
+     "id": "forgiveness-and-reconciliation",
+     "x": 246,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "Forgiveness and reconciliation",
+     "link": "forgiveness-and-reconciliation",
+     "strong": true
+    }
+   ],
+   "edges": [
+    {
+     "from": "emotional-maturity",
+     "to": "blind-spots",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "emotional-maturity",
+      "learn-first",
+      "blind-spots"
+     ]
+    },
+    {
+     "from": "blind-spots",
+     "to": "owning-your-part",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "blind-spots",
+      "learn-first",
+      "owning-your-part"
+     ]
+    },
+    {
+     "from": "owning-your-part",
+     "to": "shame-and-guilt",
+     "label": "eased by",
+     "link": [
+      "owning-your-part",
+      "eased-by",
+      "shame-and-guilt"
+     ]
+    },
+    {
+     "from": "need-to-be-right",
+     "to": "emotional-reasoning",
+     "label": "goes with",
+     "link": [
+      "need-to-be-right",
+      "goes-with",
+      "emotional-reasoning"
+     ]
+    },
+    {
+     "from": "emotional-reasoning",
+     "to": "control-and-uncertainty",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "emotional-reasoning",
+      "learn-first",
+      "control-and-uncertainty"
+     ]
+    },
+    {
+     "from": "control-and-uncertainty",
+     "to": "avoiding-hard-conversations",
+     "label": "goes with",
+     "link": [
+      "control-and-uncertainty",
+      "goes-with",
+      "avoiding-hard-conversations"
+     ]
+    },
+    {
+     "from": "insight-to-action",
+     "to": "repeating-patterns",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "insight-to-action",
+      "learn-first",
+      "repeating-patterns"
+     ]
+    },
+    {
+     "from": "repeating-patterns",
+     "to": "boundaries-or-withdrawal",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "repeating-patterns",
+      "learn-first",
+      "boundaries-or-withdrawal"
+     ]
+    },
+    {
+     "from": "boundaries-or-withdrawal",
+     "to": "forgiveness-and-reconciliation",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "boundaries-or-withdrawal",
+      "learn-first",
+      "forgiveness-and-reconciliation"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column: emotional maturity comes before blind spots, which come before accountability; accountability is eased by meeting shame and guilt with self-compassion.",
+    "Middle column: needing to be right goes with emotional reasoning, which comes before control and uncertainty; control goes with avoiding hard conversations.",
+    "Right column: insight to action comes before repeating patterns, then boundaries or withdrawal, then forgiveness and reconciliation."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-maturity-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "1990",
+     "sourceId": "s-kunda-1990",
+     "title": "Motivated reasoning",
+     "text": "Ziva Kunda sets out how wanting a conclusion biases the search for evidence."
+    },
+    {
+     "year": "1990",
+     "sourceId": "s-christensen-1990",
+     "title": "Demand and withdraw",
+     "text": "Andrew Christensen and Christopher Heavey show that who presses depends on who wants the change."
+    },
+    {
+     "year": "1995",
+     "sourceId": "s-arntz-1995",
+     "title": "Feelings as evidence",
+     "text": "Arnoud Arntz and colleagues find that people with anxiety disorders infer danger from their own anxiety."
+    },
+    {
+     "year": "1999",
+     "sourceId": "s-kruger-1999",
+     "title": "Unskilled and unaware",
+     "text": "Justin Kruger and David Dunning report inflated self-estimates, a finding still debated."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-neff-2003",
+     "title": "Self-compassion defined",
+     "text": "Kristin Neff describes self-compassion as kindness, common humanity and mindful awareness."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-webb-2006",
+     "title": "The intention gap",
+     "text": "Thomas Webb and Paschal Sheeran show that behaviour changes less than intentions."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-tangney-2007",
+     "title": "Shame and guilt",
+     "text": "June Tangney and colleagues review how shame and guilt lead to different actions."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-vazire-2010",
+     "title": "Who knows what",
+     "text": "Simine Vazire shows that self and others each know different parts of a person best."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-fehr-2010",
+     "title": "Roads to forgiveness",
+     "text": "Ryan Fehr and colleagues pool what goes with forgiving."
+    },
+    {
+     "year": "2013",
+     "sourceId": "s-grupe-2013",
+     "title": "Uncertainty and anxiety",
+     "text": "Dan Grupe and Jack Nitschke place uncertainty at the centre of anxiety."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-wade-2014",
+     "title": "Forgiveness programmes",
+     "text": "Nathaniel Wade and colleagues find that structured programmes help people forgive."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-leary-2017",
+     "title": "Intellectual humility",
+     "text": "Mark Leary and colleagues link recognising fallibility with openness and fairness."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-mcevoy-2019",
+     "title": "A shared factor",
+     "text": "Peter McEvoy and colleagues link intolerance of uncertainty with many conditions."
+    }
+   ],
+   "twin": [
+    "In 1990 motivated reasoning was set out and the demand-withdraw pattern was shown to depend on who wants change.",
+    "In 1995 people with anxiety disorders were found to infer danger from their own anxiety, and in 1999 inflated self-estimates were reported, a finding still debated.",
+    "Self-compassion was defined in 2003, the gap between intention and behaviour was pooled in 2006, and shame and guilt were reviewed in 2007.",
+    "In 2010 self and others were shown to know different parts of a person, and the correlates of forgiveness were pooled.",
+    "Uncertainty was placed at the centre of anxiety in 2013, forgiveness programmes were pooled in 2014, intellectual humility was measured in 2017, and intolerance of uncertainty was linked with many conditions in 2019."
+   ]
+  },
+  {
+   "id": "d-react-respond",
+   "type": "comparison",
+   "title": "Reacting or responding",
+   "caption": "Two ways to meet the same strong feeling.",
+   "rowHead": "",
+   "columns": [
+    "Reacting",
+    "Responding"
+   ],
+   "rows": [
+    {
+     "label": "Speed",
+     "cells": [
+      "Immediate, before thinking",
+      "After a short pause"
+     ]
+    },
+    {
+     "label": "Aim",
+     "cells": [
+      "Relieve the feeling now",
+      "Serve yourself and the relationship"
+     ]
+    },
+    {
+     "label": "Typical words",
+     "cells": [
+      "'You always…'",
+      "'I'm upset. Can we talk later?'"
+     ]
+    },
+    {
+     "label": "Afterwards",
+     "cells": [
+      "Often regret and repair needed",
+      "Easier to stand behind"
+     ]
+    }
+   ],
+   "twin": [
+    "Reacting is immediate, aims to relieve the feeling now, sounds like 'You always…' and often leaves regret and repair to do.",
+    "Responding comes after a short pause, aims to serve yourself and the relationship, sounds like 'I'm upset. Can we talk later?' and is easier to stand behind afterwards."
+   ],
+   "honesty": "A teaching contrast; real responses fall somewhere between the two."
+  },
+  {
+   "id": "d-who-sees-what",
+   "type": "comparison",
+   "title": "Who sees what",
+   "caption": "Self and others each know some things best.",
+   "rowHead": "",
+   "columns": [
+    "Seen best by you",
+    "Seen best by people who know you"
+   ],
+   "rows": [
+    {
+     "label": "Examples",
+     "cells": [
+      "Worry, nervousness, inner moods",
+      "How capable or bright you come across"
+     ]
+    },
+    {
+     "label": "Why",
+     "cells": [
+      "They happen mostly inside",
+      "They touch pride, so self-views run flattering"
+     ]
+    },
+    {
+     "label": "Seen equally well",
+     "cells": [
+      "Sociability",
+      "Sociability"
+     ]
+    }
+   ],
+   "twin": [
+    "You see best your own worry, nervousness and inner moods, because they happen mostly inside.",
+    "People who know you see best how capable or bright you come across, because those qualities touch pride and self-views run flattering.",
+    "Sociability was seen about equally well by everyone."
+   ],
+   "honesty": "Summary of one study comparing self, friend and stranger ratings with measured behaviour."
+  },
+  {
+   "id": "d-owning-steps",
+   "type": "process",
+   "title": "Owning a mistake",
+   "caption": "A teaching sequence for accountability.",
+   "steps": [
+    {
+     "label": "Name the act",
+     "note": "Plain words, no softening"
+    },
+    {
+     "label": "Name the effect",
+     "note": "What it did to them"
+    },
+    {
+     "label": "Leave out the 'but'",
+     "note": "Context can come later"
+    },
+    {
+     "label": "Name the change",
+     "note": "Specific enough to check"
+    },
+    {
+     "label": "Follow through",
+     "note": "Behaviour makes it believable"
+    }
+   ],
+   "twin": [
+    "Name the act in plain words, name its effect on the other person, leave out the 'but', name a specific change, and follow through so that behaviour makes the apology believable."
+   ],
+   "honesty": "A teaching sequence; the parts are drawn from research on apology and responsibility but have not been tested as a set."
+  },
+  {
+   "id": "d-shame-guilt",
+   "type": "comparison",
+   "title": "Guilt and shame",
+   "caption": "Two self-conscious emotions with different effects.",
+   "rowHead": "",
+   "columns": [
+    "Guilt",
+    "Shame"
+   ],
+   "rows": [
+    {
+     "label": "Focus",
+     "cells": [
+      "What I did",
+      "Who I am"
+     ]
+    },
+    {
+     "label": "Inner voice",
+     "cells": [
+      "'I did a bad thing'",
+      "'I am a bad person'"
+     ]
+    },
+    {
+     "label": "Tends to lead to",
+     "cells": [
+      "Empathy, apology, repair",
+      "Hiding, defending, anger"
+     ]
+    },
+    {
+     "label": "What helps",
+     "cells": [
+      "Making amends",
+      "Self-compassion, then repair"
+     ]
+    }
+   ],
+   "twin": [
+    "Guilt focuses on what I did, says 'I did a bad thing', tends to lead to empathy, apology and repair, and is helped by making amends.",
+    "Shame focuses on who I am, says 'I am a bad person', tends to lead to hiding, defending and anger, and is helped by self-compassion followed by repair."
+   ],
+   "honesty": "Summary of a review of shame and guilt research; real feelings often mix the two."
+  },
+  {
+   "id": "d-compassion-chart",
+   "type": "chart",
+   "title": "Compassion-based programmes compared with control groups",
+   "caption": "Each dot is a pooled standardised mean difference; the bar is the 95% confidence interval. Further right means more benefit than control.",
+   "axis": {
+    "min": 0,
+    "max": 1,
+    "zero": 0,
+    "ticks": [
+     0,
+     0.2,
+     0.4,
+     0.6,
+     0.8,
+     1
+    ],
+    "lowLabel": "Zero: no difference from control",
+    "zeroLabel": "Further right: more benefit"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of randomised trials (Kirby and colleagues, 2017)",
+     "rows": [
+      {
+       "label": "Self-compassion",
+       "fact": "f-kirby-self"
+      },
+      {
+       "label": "Depression, improvement",
+       "fact": "f-kirby-dep"
+      },
+      {
+       "label": "Anxiety, improvement",
+       "fact": "f-kirby-anx"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three pooled effects of compassion-based programmes compared with control groups.",
+    "Self-compassion: {{fact:f-kirby-self}}.",
+    "Depression, improvement: {{fact:f-kirby-dep}}.",
+    "Anxiety, improvement: {{fact:f-kirby-anx}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. The trials were mostly small and used self-report."
+  },
+  {
+   "id": "d-motivated-loop",
+   "type": "loop",
+   "title": "How the need to be right feeds itself",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Something at stake",
+     "note": "Being wrong would sting"
+    },
+    {
+     "label": "A preferred answer",
+     "note": "Chosen before thinking"
+    },
+    {
+     "label": "A tilted search",
+     "note": "Supporting cases come to mind"
+    },
+    {
+     "label": "Growing certainty",
+     "note": "Feels like proof"
+    }
+   ],
+   "signals": [
+    "shapes",
+    "tilts",
+    "builds"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Certainty raises the cost of being wrong next time",
+    "sign": "+"
+   },
+   "twin": [
+    "Something at stake shapes a preferred answer, chosen before thinking.",
+    "The preferred answer tilts the search so that supporting cases come to mind.",
+    "The tilted search builds certainty that feels like proof.",
+    "A dashed line marked with a plus sign returns to the start: certainty raises the cost of being wrong next time."
+   ],
+   "honesty": "A teaching model based on a review of motivated reasoning. The loop as a whole has not been tested."
+  },
+  {
+   "id": "d-control-loop",
+   "type": "loop",
+   "title": "The control trap",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Uncertainty",
+     "note": "Something important is unknown"
+    },
+    {
+     "label": "Anxiety",
+     "note": "The mind runs through disasters"
+    },
+    {
+     "label": "Control",
+     "note": "Checking, reassurance, managing others"
+    },
+    {
+     "label": "Brief relief",
+     "note": "Anxiety drops for a while"
+    }
+   ],
+   "signals": [
+    "raises",
+    "drives",
+    "brings"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Relief teaches that control was needed, so uncertainty feels worse next time",
+    "sign": "+"
+   },
+   "twin": [
+    "Uncertainty raises anxiety as the mind runs through disasters.",
+    "Anxiety drives control: checking, reassurance and managing others.",
+    "Control brings brief relief.",
+    "A dashed line marked with a plus sign returns to uncertainty: relief teaches that control was needed, so uncertainty feels worse next time."
+   ],
+   "honesty": "A teaching model consistent with research on intolerance of uncertainty. The loop as a whole has not been tested."
+  },
+  {
+   "id": "d-feeling-check",
+   "type": "process",
+   "title": "From feeling to fact-check",
+   "caption": "A practical sequence, not a test.",
+   "steps": [
+    {
+     "label": "A feeling",
+     "note": "Unease at a quiet dinner"
+    },
+    {
+     "label": "The leap",
+     "note": "'…so something is wrong'"
+    },
+    {
+     "label": "Catch the 'so'",
+     "note": "Notice the hidden conclusion"
+    },
+    {
+     "label": "Outside evidence",
+     "note": "What else do you know?"
+    },
+    {
+     "label": "A gentle check",
+     "note": "Ask rather than assume"
+    }
+   ],
+   "twin": [
+    "A feeling, such as unease at a quiet dinner, leads to a leap: 'so something is wrong'. Catch the hidden 'so', look for outside evidence, and make a gentle check by asking rather than assuming."
+   ],
+   "honesty": "A teaching sequence in the spirit of cognitive therapy, not a tested protocol."
+  },
+  {
+   "id": "d-avoidance-loop",
+   "type": "loop",
+   "title": "The avoidance cycle",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Dread",
+     "note": "Fear of the conversation"
+    },
+    {
+     "label": "Avoid",
+     "note": "Put it off, change the subject"
+    },
+    {
+     "label": "Relief",
+     "note": "Tension drops at once"
+    },
+    {
+     "label": "No new learning",
+     "note": "The fear is never tested"
+    }
+   ],
+   "signals": [
+    "prompts",
+    "brings",
+    "blocks"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Untested fear makes the next conversation feel more frightening",
+    "sign": "+"
+   },
+   "twin": [
+    "Dread of a conversation prompts avoidance: putting it off or changing the subject.",
+    "Avoidance brings immediate relief.",
+    "Relief blocks new learning, because the fear is never tested.",
+    "A dashed line marked with a plus sign returns to dread: untested fear makes the next conversation feel more frightening."
+   ],
+   "honesty": "A teaching model based on reviews of avoidance learning, applied to conversations."
+  },
+  {
+   "id": "d-insight-plan",
+   "type": "process",
+   "title": "From insight to a plan",
+   "caption": "A teaching sequence built on if-then planning.",
+   "steps": [
+    {
+     "label": "Name the pattern",
+     "note": "What happens, and when"
+    },
+    {
+     "label": "Find the cue",
+     "note": "Where the old response starts"
+    },
+    {
+     "label": "Choose a response",
+     "note": "Small and specific"
+    },
+    {
+     "label": "Write it as if-then",
+     "note": "Tie the cue to the response"
+    },
+    {
+     "label": "Practise and review",
+     "note": "Adjust after slips"
+    }
+   ],
+   "twin": [
+    "Name the pattern, find the cue where the old response starts, choose a small and specific new response, write it as an if-then plan that ties the cue to the response, then practise and review, adjusting after slips."
+   ],
+   "honesty": "A teaching sequence consistent with research on implementation intentions and habits."
+  },
+  {
+   "id": "d-pattern-forces",
+   "type": "layers",
+   "title": "What keeps a pattern running",
+   "caption": "Four forces, any of which can be loosened.",
+   "layers": [
+    {
+     "label": "Context",
+     "examples": "The same places, people and times trigger the same response."
+    },
+    {
+     "label": "Relief",
+     "examples": "The pattern eases discomfort in the moment, so it is rewarded."
+    },
+    {
+     "label": "Stress",
+     "examples": "Tiredness and pressure pull you back to practised responses."
+    },
+    {
+     "label": "Roles",
+     "examples": "Others expect the old behaviour and may pull you back to it."
+    }
+   ],
+   "twin": [
+    "Four forces keep a pattern running: context, as the same places and people trigger the same response; relief, as the pattern eases discomfort now; stress, as tiredness and pressure pull you back to practised responses; and roles, as others expect the old behaviour."
+   ],
+   "honesty": "A teaching summary drawing on habit and avoidance research; the four are not a tested model."
+  },
+  {
+   "id": "d-boundary-or-withdrawal",
+   "type": "comparison",
+   "title": "Boundary, withdrawal or control?",
+   "caption": "Three moves that are easily confused.",
+   "rowHead": "",
+   "columns": [
+    "Boundary",
+    "Withdrawal",
+    "Control"
+   ],
+   "rows": [
+    {
+     "label": "Describes",
+     "cells": [
+      "What I will do",
+      "Nothing is said",
+      "What you may do"
+     ]
+    },
+    {
+     "label": "Example",
+     "cells": [
+      "'If the shouting starts, I'll step outside and come back later.'",
+      "Days of silence after an argument",
+      "'You are not allowed to see your friends.'"
+     ]
+    },
+    {
+     "label": "Effect",
+     "cells": [
+      "The relationship can continue on workable terms",
+      "The other person is left guessing",
+      "Restricts the other person; a warning sign of abuse"
+     ]
+    }
+   ],
+   "twin": [
+    "A boundary describes what I will do, for example stepping outside when shouting starts and coming back later, and lets the relationship continue on workable terms.",
+    "Withdrawal says nothing, for example days of silence after an argument, and leaves the other person guessing.",
+    "Control describes what you may do, for example forbidding someone to see their friends; it restricts the other person and is a warning sign of abuse."
+   ],
+   "honesty": "A teaching contrast. Where there is fear, control or violence, safety planning with trained support comes first."
+  },
+  {
+   "id": "d-three-decisions",
+   "type": "comparison",
+   "title": "Three separate decisions",
+   "caption": "Acceptance and forgiveness do not require reconciliation.",
+   "rowHead": "",
+   "columns": [
+    "Acceptance",
+    "Forgiveness",
+    "Reconciliation"
+   ],
+   "rows": [
+    {
+     "label": "What it is",
+     "cells": [
+      "Acknowledging what happened",
+      "Letting go of resentment and revenge",
+      "Rebuilding trust and closeness"
+     ]
+    },
+    {
+     "label": "Depends on",
+     "cells": [
+      "You",
+      "You",
+      "Both people"
+     ]
+    },
+    {
+     "label": "Needs from the other person",
+     "cells": [
+      "Nothing",
+      "Nothing",
+      "Acknowledgement and changed behaviour"
+     ]
+    },
+    {
+     "label": "When harm is ongoing",
+     "cells": [
+      "Still possible",
+      "Possible at a distance",
+      "Not safe until the harm stops"
+     ]
+    }
+   ],
+   "twin": [
+    "Acceptance is acknowledging what happened; it depends on you, needs nothing from the other person and is still possible when harm is ongoing.",
+    "Forgiveness is letting go of resentment and revenge; it depends on you, needs nothing from the other person and is possible at a distance.",
+    "Reconciliation is rebuilding trust and closeness; it depends on both people, needs acknowledgement and changed behaviour, and is not safe until the harm stops."
+   ],
+   "honesty": "A teaching summary of distinctions used in forgiveness research."
+  }
+ ]
+}

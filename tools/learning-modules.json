@@ -1,0 +1,396 @@
+{
+  "schema": "glp.learning-modules.v1",
+  "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
+  "workerVersion": "0.41-mind-learning-20261204-16",
+  "workerParentVersion": "0.40-mind-connected-20261129-1",
+  "entry": {
+    "pages": ["psychology/index.html", "psychology/index-pa.html"],
+    "eyebrow": {"en": "NEW · DRAFT · INDEPENDENT REVIEW PENDING", "pa": "ਨਵਾਂ · ਡ੍ਰਾਫਟ · ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ"},
+    "title": {"en": "New learning modules", "pa": "ਨਵੇਂ ਅਧਿਐਨ ਮਾਡਿਊਲ"},
+    "note": {"en": "Written in English. Every page says it is a draft until someone other than its author has checked it.", "pa": "ਇਹ ਪਾਠ ਹਾਲੇ ਸਿਰਫ਼ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ। ਹਰ ਪੰਨਾ ਦੱਸਦਾ ਹੈ ਕਿ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਤੱਕ ਇਹ ਡ੍ਰਾਫਟ ਹੈ।"}
+  },
+  "library": {
+    "room": "psychology/start-anywhere", "pages": ["index"], "content": ["routes"],
+    "title": {"en": "Start anywhere: one library of everyday questions", "pa": "ਕਿਤੋਂ ਵੀ ਸ਼ੁਰੂ ਕਰੋ: ਰੋਜ਼ਾਨਾ ਸਵਾਲਾਂ ਦੀ ਇੱਕ ਲਾਇਬ੍ਰੇਰੀ"},
+    "intro": {"en": "Every question from every module below, grouped by everyday situation, each with a route to the ideas, lessons, books, practices and labs that answer it.", "pa": "ਹੇਠਲੇ ਹਰ ਮਾਡਿਊਲ ਦਾ ਹਰ ਸਵਾਲ, ਰੋਜ਼ਾਨਾ ਹਾਲਾਤ ਮੁਤਾਬਕ, ਜਵਾਬ ਦੇਣ ਵਾਲੇ ਪਾਠਾਂ, ਕਿਤਾਬਾਂ, ਅਭਿਆਸਾਂ ਅਤੇ ਲੈਬਾਂ ਤੱਕ ਰਾਹ ਸਮੇਤ।"}
+  },
+    "practiceLinks": [
+      {
+        "page": "breathing.html",
+        "style": "breathing",
+        "after": "<section class=\"practice-evidence\"",
+        "eyebrow": {
+          "en": "WHAT SCIENCE TELLS US",
+          "pa": "ਵਿਗਿਆਨ ਕੀ ਦੱਸਦਾ ਹੈ"
+        },
+        "title": {
+          "en": "What each practice has, and has not, been shown to do",
+          "pa": "ਹਰ ਅਭਿਆਸ ਬਾਰੇ ਕੀ ਸਾਬਤ ਹੋਇਆ ਹੈ, ਅਤੇ ਕੀ ਨਹੀਂ"
+        },
+        "intro": {
+          "en": "Each practice links first to the study summary it rests on, then to short Mind Library pages on what happens in the body. Most findings are small and short-term, and no single rhythm has been shown to calm best. The Mind Library pages are in English and are AI-assisted drafts awaiting independent review.",
+          "pa": "ਹਰ ਅਭਿਆਸ ਨਾਲ ਪਹਿਲਾਂ ਉਸ ਅਧਿਐਨ ਦਾ ਸਾਰ ਜੁੜਿਆ ਹੈ ਜਿਸ ਉੱਤੇ ਉਹ ਟਿਕਿਆ ਹੈ, ਫਿਰ ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਛੋਟੇ ਪੰਨੇ ਜੋ ਦੱਸਦੇ ਹਨ ਕਿ ਸਰੀਰ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ। ਬਹੁਤੇ ਨਤੀਜੇ ਛੋਟੇ ਅਤੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੇ ਹਨ, ਅਤੇ ਕੋਈ ਇੱਕ ਲੈਅ ਸਭ ਤੋਂ ਵੱਧ ਸ਼ਾਂਤੀ ਦੇਣ ਵਾਲੀ ਸਾਬਤ ਨਹੀਂ ਹੋਈ। ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਪੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ AI ਦੀ ਮਦਦ ਨਾਲ ਤਿਆਰ ਕੀਤੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਹਾਲੇ ਬਾਕੀ ਹੈ।"
+        },
+        "more": {
+          "en": "More questions about breath, heart and calm",
+          "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+        },
+        "items": [
+          {
+            "practice": "even",
+            "studies": [
+              "study-marchant"
+            ],
+            "ideas": [
+              "thoughtology-4:rsa-and-baroreflex"
+            ]
+          },
+          {
+            "practice": "longer-exhale",
+            "studies": [
+              "study-marchant"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-practices",
+              "thoughtology-4:two-branches"
+            ]
+          },
+          {
+            "practice": "humming",
+            "studies": [
+              "study-weitzberg"
+            ],
+            "ideas": [
+              "thoughtology-4:polyvagal-claims",
+              "thoughtology-4:vagus-nerve"
+            ]
+          },
+          {
+            "practice": "find-your-pace",
+            "studies": [
+              "study-shaffer"
+            ],
+            "ideas": [
+              "thoughtology-4:rsa-and-baroreflex",
+              "thoughtology-4:heart-rate-variability"
+            ]
+          },
+          {
+            "practice": "cyclic-sigh",
+            "studies": [
+              "study-balban",
+              "study-wang"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-practices"
+            ]
+          },
+          {
+            "practice": "belly-breathing",
+            "studies": [
+              "study-hopper"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-machinery"
+            ]
+          },
+          {
+            "practice": "box",
+            "studies": [
+              "study-mcallister"
+            ],
+            "ideas": [
+              "thoughtology-4:calm-toolkit",
+              "thoughtology-4:breathing-practices"
+            ]
+          },
+          {
+            "practice": "alternate-nostril",
+            "studies": [
+              "study-nam"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-practices"
+            ]
+          }
+        ]
+      },
+      {
+        "page": "meditation.html",
+        "style": "meditation",
+        "after": "<section id=\"natural-attention\"",
+        "eyebrow": {
+          "en": "What science tells us",
+          "pa": "ਵਿਗਿਆਨ ਕੀ ਦੱਸਦਾ ਹੈ"
+        },
+        "title": {
+          "en": "Attention and breath: what is known, and what is not.",
+          "pa": "ਧਿਆਨ ਅਤੇ ਸਾਹ: ਕੀ ਪਤਾ ਹੈ, ਅਤੇ ਕੀ ਨਹੀਂ।"
+        },
+        "intro": {
+          "en": "These short Mind Library pages explain what attention and slow breathing do in the brain and body, and where the evidence stops. In trials, meditation programmes modestly eased anxiety and low mood but have not been shown to beat other active treatments such as medicines or exercise; that is not proof that they match them. The pages are in English and are AI-assisted drafts awaiting independent review.",
+          "pa": "ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਇਹ ਛੋਟੇ ਪੰਨੇ ਸਮਝਾਉਂਦੇ ਹਨ ਕਿ ਧਿਆਨ ਅਤੇ ਹੌਲੀ ਸਾਹ ਦਿਮਾਗ਼ ਅਤੇ ਸਰੀਰ ਵਿੱਚ ਕੀ ਕਰਦੇ ਹਨ, ਅਤੇ ਸਬੂਤ ਕਿੱਥੇ ਮੁੱਕਦੇ ਹਨ। ਖੋਜ ਵਿੱਚ ਧਿਆਨ ਦੇ ਪ੍ਰੋਗਰਾਮਾਂ ਨੇ ਚਿੰਤਾ ਅਤੇ ਉਦਾਸੀ ਨੂੰ ਥੋੜ੍ਹਾ ਘਟਾਇਆ, ਪਰ ਇਹ ਦਵਾਈਆਂ, ਕਸਰਤ ਜਾਂ ਹੋਰ ਇਲਾਜਾਂ ਨਾਲੋਂ ਬਿਹਤਰ ਸਾਬਤ ਨਹੀਂ ਹੋਏ; ਇਸ ਦਾ ਅਰਥ ਇਹ ਨਹੀਂ ਕਿ ਇਹ ਉਨ੍ਹਾਂ ਦੇ ਬਰਾਬਰ ਹਨ। ਇਹ ਪੰਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ AI ਦੀ ਮਦਦ ਨਾਲ ਤਿਆਰ ਕੀਤੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਹਾਲੇ ਬਾਕੀ ਹੈ।"
+        },
+        "more": {
+          "en": "More questions about breath, heart and calm",
+          "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+        },
+        "items": [
+          {
+            "label": {
+              "en": "One moment of attention",
+              "pa": "ਧਿਆਨ ਦਾ ਇੱਕ ਪਲ"
+            },
+            "ideas": [
+              "thoughtology-4:meditation-brain",
+              "thoughtology-4:interoception-insula"
+            ]
+          },
+          {
+            "label": {
+              "en": "Breathing with a guide",
+              "pa": "ਸੇਧ ਨਾਲ ਸਾਹ"
+            },
+            "ideas": [
+              "thoughtology-4:breathing-practices",
+              "thoughtology-4:rsa-and-baroreflex"
+            ],
+            "studies": [
+              "study-fincham",
+              "study-review"
+            ]
+          },
+          {
+            "label": {
+              "en": "When calm does not come",
+              "pa": "ਜਦੋਂ ਸ਼ਾਂਤੀ ਨਾ ਆਵੇ"
+            },
+            "ideas": [
+              "thoughtology-4:calm-toolkit"
+            ]
+          }
+        ]
+      },
+      {
+        "page": "practice-sources.html",
+        "style": "sources",
+        "after": "<section class=\"evidence-card\" aria-labelledby=\"research-title\">",
+        "eyebrow": {
+          "en": "WHAT SCIENCE TELLS US",
+          "pa": "ਵਿਗਿਆਨ ਕੀ ਦੱਸਦਾ ਹੈ"
+        },
+        "title": {
+          "en": "From these studies to the body",
+          "pa": "ਇਨ੍ਹਾਂ ਅਧਿਐਨਾਂ ਤੋਂ ਸਰੀਰ ਤੱਕ"
+        },
+        "intro": {
+          "en": "The studies above describe what was measured. These Mind Library pages explain the body systems involved and how far the findings reach; for each practice, the study it rests on comes first. They are in English and are AI-assisted drafts awaiting independent review.",
+          "pa": "ਉੱਪਰਲੇ ਅਧਿਐਨ ਦੱਸਦੇ ਹਨ ਕਿ ਕੀ ਮਾਪਿਆ ਗਿਆ। ਮਨ ਲਾਇਬ੍ਰੇਰੀ ਦੇ ਇਹ ਪੰਨੇ ਸਰੀਰ ਦੇ ਸੰਬੰਧਿਤ ਪ੍ਰਬੰਧ ਸਮਝਾਉਂਦੇ ਹਨ ਅਤੇ ਦੱਸਦੇ ਹਨ ਕਿ ਨਤੀਜੇ ਕਿੰਨੀ ਦੂਰ ਤੱਕ ਲਾਗੂ ਹੁੰਦੇ ਹਨ; ਹਰ ਅਭਿਆਸ ਲਈ ਪਹਿਲਾਂ ਉਹ ਅਧਿਐਨ ਦਿੱਤਾ ਗਿਆ ਹੈ ਜਿਸ ਉੱਤੇ ਗੱਲ ਟਿਕੀ ਹੈ। ਇਹ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ AI ਦੀ ਮਦਦ ਨਾਲ ਤਿਆਰ ਕੀਤੇ ਖਰੜੇ ਹਨ; ਇਨ੍ਹਾਂ ਦੀ ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਹਾਲੇ ਬਾਕੀ ਹੈ।"
+        },
+        "more": {
+          "en": "More questions about breath, heart and calm",
+          "pa": "ਸਾਹ, ਦਿਲ ਅਤੇ ਸ਼ਾਂਤੀ ਬਾਰੇ ਹੋਰ ਸਵਾਲ"
+        },
+        "items": [
+          {
+            "label": {
+              "en": "Slow, even breathing and a resonance pace",
+              "pa": "ਹੌਲੀ, ਬਰਾਬਰ ਸਾਹ ਅਤੇ ਆਪਣੀ ਲੈਅ"
+            },
+            "studies": [
+              "study-marchant",
+              "study-fincham",
+              "study-shaffer"
+            ],
+            "ideas": [
+              "thoughtology-4:rsa-and-baroreflex",
+              "thoughtology-4:heart-rate-variability"
+            ]
+          },
+          {
+            "label": {
+              "en": "A longer exhale and cyclic sighing",
+              "pa": "ਲੰਮਾ ਬਾਹਰਲਾ ਸਾਹ ਅਤੇ ਦੋ ਵਾਰ ਅੰਦਰ, ਫਿਰ ਹੌਲੀ ਬਾਹਰ"
+            },
+            "studies": [
+              "study-balban",
+              "study-wang",
+              "study-review"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-practices"
+            ]
+          },
+          {
+            "label": {
+              "en": "Humming: nasal nitric oxide and claims about the vagus nerve",
+              "pa": "ਗੁਣਗੁਣਾਉਣਾ: ਨੱਕ ਵਿੱਚ ਨਾਈਟ੍ਰਿਕ ਆਕਸਾਈਡ ਅਤੇ ਵੇਗਸ ਨਸ ਬਾਰੇ ਦਾਅਵੇ"
+            },
+            "studies": [
+              "study-weitzberg"
+            ],
+            "ideas": [
+              "thoughtology-4:polyvagal-claims",
+              "thoughtology-4:vagus-nerve"
+            ]
+          },
+          {
+            "label": {
+              "en": "Alternate-nostril breathing and blood pressure",
+              "pa": "ਨਾਸਾਂ ਬਦਲ ਕੇ ਸਾਹ ਅਤੇ ਬਲੱਡ ਪ੍ਰੈਸ਼ਰ"
+            },
+            "studies": [
+              "study-nam"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-practices"
+            ]
+          },
+          {
+            "label": {
+              "en": "Box breathing under laboratory stress",
+              "pa": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੇ ਤਣਾਅ ਹੇਠ ਚਾਰ ਪੜਾਅ ਵਾਲਾ ਸਾਹ"
+            },
+            "studies": [
+              "study-mcallister"
+            ],
+            "ideas": [
+              "thoughtology-4:calm-toolkit",
+              "thoughtology-4:breathing-practices"
+            ]
+          },
+          {
+            "label": {
+              "en": "Belly breathing and how breathing is controlled",
+              "pa": "ਪੇਟ ਨਾਲ ਸਾਹ ਅਤੇ ਸਾਹ ਦਾ ਕੰਟਰੋਲ"
+            },
+            "studies": [
+              "study-hopper"
+            ],
+            "ideas": [
+              "thoughtology-4:breathing-machinery"
+            ]
+          },
+          {
+            "label": {
+              "en": "Meditation and attention",
+              "pa": "ਧਿਆਨ ਅਤੇ ਇਕਾਗਰਤਾ"
+            },
+            "ideas": [
+              "thoughtology-4:meditation-brain"
+            ]
+          }
+        ]
+      }
+    ],
+  "series": [
+    {
+      "id": "thoughtology",
+      "title": {"en": "Thoughtology: start from an everyday question", "pa": "Thoughtology: ਰੋਜ਼ਾਨਾ ਦੇ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ"},
+      "intro": {"en": "How minds meet and where patterns come from: why a plan in one head can feel shared, what criticism does to the brain and body, how to say things so they land, how breathing and attention settle the nervous system, how genes, childhood and learning shape the way people react, how personality changes, and what emotional maturity looks like in everyday life. Each module has three reading depths, an evidence page with its sources, and a practice lab that never scores or diagnoses.", "pa": "ਮਨ ਇੱਕ ਦੂਜੇ ਨਾਲ ਕਿਵੇਂ ਮਿਲਦੇ ਹਨ: ਸਾਂਝੀ ਸਮਝ, ਆਲੋਚਨਾ ਦਾ ਅਸਰ, ਗੱਲਬਾਤ, ਸਾਹ ਤੇ ਧਿਆਨ ਨਾਲ ਸਰੀਰ ਦਾ ਸ਼ਾਂਤ ਹੋਣਾ, ਸਾਡੇ ਰੁਝਾਨਾਂ ਦੀਆਂ ਜੜ੍ਹਾਂ, ਸ਼ਖ਼ਸੀਅਤ ਵਿੱਚ ਬਦਲਾਅ, ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਵਿੱਚ ਭਾਵਨਾਤਮਕ ਪਰਿਪੱਕਤਾ।"}
+    },
+    {
+      "id": "mind-ideas",
+      "title": {"en": "Also new: the stress room", "pa": "ਇਹ ਵੀ ਨਵਾਂ: ਤਣਾਅ ਬਾਰੇ ਕਮਰਾ"},
+      "intro": {"en": "How a healthy stress response works, what happens when it never switches off, and what the evidence says about recovery.", "pa": "ਤਣਾਅ ਦਾ ਸਰੀਰ ਉੱਤੇ ਅਸਰ ਅਤੇ ਮੁੜ ਸੰਭਲਣ ਬਾਰੇ ਸਬੂਤ।"}
+    }
+  ],
+  "modules": [
+    {
+      "id": "thoughtology-1", "series": "thoughtology", "room": "psychology/thoughtology",
+      "question": "Why did they act as if I had agreed to something I never said?",
+      "ideas": ["private-plan", "thought-or-said", "feels-obvious", "common-ground", "taking-vs-getting", "mind-network", "expectation-resentment", "closing-loop"],
+      "extraPages": ["lab-shared-reality"], "extraFiles": ["thoughtology.css"], "runtimeFiles": ["thoughtology.css"], "labs": true
+    },
+    {
+      "id": "thoughtology-2", "series": "thoughtology", "room": "psychology/thoughtology-defense",
+      "question": "Why do I get defensive the moment someone criticises me?",
+      "ideas": ["sting-of-criticism", "alarm-and-brake", "stress-chemistry", "thinking-goes-offline", "defending-the-self", "replaying-it", "naming-and-reframing", "lowering-the-shield"],
+      "extraPages": ["lab-criticism"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-3", "series": "thoughtology", "room": "psychology/thoughtology-talk",
+      "question": "How do I raise a problem without it turning into a fight?",
+      "ideas": ["complaint-not-criticism", "direct-or-gentle", "listening-that-shows", "repair-and-apology", "cooling-down", "children-and-feelings", "feedback-at-work", "not-a-communication-problem"],
+      "extraPages": ["lab-kitchen-table"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-4", "series": "thoughtology", "room": "psychology/thoughtology-calm",
+      "question": "Can slowing my breathing really calm my body down?",
+      "ideas": ["two-branches", "vagus-nerve", "heart-rate-variability", "breathing-machinery", "rsa-and-baroreflex", "breathing-practices", "interoception-insula", "polyvagal-claims", "meditation-brain", "calm-toolkit"],
+      "extraPages": ["lab-racing-heart"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-5", "series": "thoughtology", "room": "psychology/thoughtology-roots",
+      "question": "Why do I react the way I do, and where did it come from?",
+      "ideas": ["nature-and-nurture", "temperament", "attachment", "emotions-at-home", "learned-by-consequence", "adverse-experiences", "under-the-skin", "neglect-and-timing", "different-outcomes", "self-and-identity", "tracing-a-pattern"],
+      "extraPages": ["lab-family-pattern"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-6", "series": "thoughtology", "room": "psychology/thoughtology-change",
+      "question": "Can a person really change who they are?",
+      "ideas": ["big-five", "states-and-traits", "traits-and-life", "stability-and-maturity", "changing-on-purpose", "personality-disorder", "one-behaviour-is-not-a-diagnosis", "recovery-and-treatment", "emotional-intelligence", "psychological-flexibility", "habits", "relearning-fear"],
+      "extraPages": ["lab-personality-labels"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-7", "series": "thoughtology", "room": "psychology/thoughtology-maturity",
+      "question": "Why do I keep reacting in ways I know are not helping?",
+      "ideas": ["emotional-maturity", "blind-spots", "owning-your-part", "shame-and-guilt", "need-to-be-right", "control-and-uncertainty", "emotional-reasoning", "avoiding-hard-conversations", "insight-to-action", "repeating-patterns", "boundaries-or-withdrawal", "forgiveness-and-reconciliation"],
+      "extraPages": ["lab-growing-up"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-8", "series": "thoughtology", "room": "psychology/thoughtology-mind",
+      "question": "Why do I miss things, forget things and jump to conclusions, and what actually helps me learn?",
+      "ideas": ["attention-spotlight", "working-memory", "memory-rebuilds", "learning-that-lasts", "sleep-and-memory", "predicting-brain", "mental-shortcuts", "wandering-mind", "brain-change"],
+      "extraPages": ["lab-exam-week"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-9", "series": "thoughtology", "room": "psychology/thoughtology-practice",
+      "question": "I know what I want to change. What actually helps me do it and keep it going?",
+      "ideas": ["handling-a-feeling", "changing-the-meaning", "doing-before-feeling", "if-then-plans", "keeping-track", "solving-problems", "planning-for-setbacks"],
+      "extraPages": ["lab-fresh-start"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-10", "series": "thoughtology", "room": "psychology/thoughtology-bonds",
+      "question": "How do family, love and friendship shape us, and what helps them go well?",
+      "ideas": ["warmth-and-limits", "children-in-the-middle", "across-generations", "adult-attachment", "intimacy-and-trust", "conflict-and-repair", "loneliness-and-connection"],
+      "extraPages": ["lab-family-week"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-11", "series": "thoughtology", "room": "psychology/thoughtology-drive",
+      "question": "What moves people to act, and why does knowing what to do so often fail to change what they do?",
+      "ideas": ["rewards-and-interest", "three-needs", "dopamine-signal", "wanting-and-liking", "waiting-for-later", "living-by-values", "purpose-and-meaning", "knowing-is-not-doing"],
+      "extraPages": ["lab-health-warning"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-12", "series": "thoughtology", "room": "psychology/thoughtology-loops",
+      "question": "Why do thoughts go round in circles, and what helps when they will not stop?",
+      "ideas": ["thinking-it-over", "rumination", "worry", "pushing-thoughts-away", "intrusive-thoughts", "when-thoughts-take-over", "getting-concrete", "stepping-back"],
+      "extraPages": ["lab-sleepless-night"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-13", "series": "thoughtology", "room": "psychology/thoughtology-self",
+      "question": "How do we come to see ourselves the way we do, and when does protecting that picture start to cost us?",
+      "ideas": ["story-of-me", "chasing-self-esteem", "self-esteem-and-mood", "spotlight", "above-average", "comparing-online", "narcissism-myths", "groups-we-belong-to", "lowering-defences"],
+      "extraPages": ["lab-passed-over"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-14", "series": "thoughtology", "room": "psychology/thoughtology-shame",
+      "question": "Why does shame weigh so heavily, and what helps people move from hiding to repair and connection?",
+      "ideas": ["shame-and-low-mood", "shame-after-trauma", "inner-critic", "kindness-that-motivates", "self-compassion-wellbeing", "opening-up", "shame-and-help", "repair-not-hide"],
+      "extraPages": ["lab-the-secret"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-15", "series": "thoughtology", "room": "psychology/thoughtology-recovery",
+      "question": "Why do cravings pull people back, how do people recover, and how can families and words help rather than harm?",
+      "ideas": ["cues-and-craving", "riding-out-cravings", "recovery-is-common", "naloxone-saves-lives", "families-can-help", "words-matter", "medicines-for-alcohol", "gambling-gaming-phones"],
+      "extraPages": ["lab-brother"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
+      "question": "What does stress that never switches off do to the body, and what helps?",
+      "ideas": ["stress-response", "hpa-axis", "autonomic-ns", "stress-pfc", "allostatic-load", "burnout", "creativity-art", "recovery"],
+      "extraPages": ["book-body-keeps-the-score"], "extraFiles": ["ideas.css", "preview.css"], "runtimeFiles": ["ideas.css"], "labs": false
+    }
+  ]
+}

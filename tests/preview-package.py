@@ -47,7 +47,8 @@ class PreviewPackage(unittest.TestCase):
             shutil.copyfile(REPO / name, target)
         (cls.source / "tools").mkdir()
         shutil.copyfile(REPO / "tools/package-device-preview.py", cls.source / "tools/package-device-preview.py")
-        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "mind-course-inventory.mjs", "mind-science-inventory.mjs"):
+        for filename in ("psychology-inventory.mjs", "mind-integration-inventory.mjs", "mind-course-inventory.mjs", "mind-science-inventory.mjs",
+                         "mind-ideas-inventory.mjs", "learning-modules.mjs", "learning-modules.json"):
             shutil.copyfile(REPO / "tools" / filename, cls.source / "tools" / filename)
         shutil.copytree(REPO / "tools/preview", cls.source / "tools/preview",
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
@@ -133,8 +134,17 @@ class PreviewPackage(unittest.TestCase):
         self.assertEqual(normalize(sw), normalize(original))
         expected = json.loads(package.EXPECTED_RE.search(sw)[1])
         self.assertEqual(len(expected), self.receipt["cacheAssetCount"])
-        self.assertEqual(self.receipt["cacheAssetCount"], 1005)
-        self.assertEqual(self.receipt["validation"]["htmlPages"], 830)
+        # 1,005 earlier offline assets and 830 earlier pages, plus what
+        # tools/learning-modules.json registers (read through its JS registry).
+        learning = json.loads(subprocess.check_output(["node", "--input-type=module", "-e",
+            "import {LEARNING_PAGES,LEARNING_OFFLINE_ADDITIONS,LEARNING_MODULES} from './tools/learning-modules.mjs';"
+            "console.log(JSON.stringify({pages:LEARNING_PAGES.length,offline:LEARNING_OFFLINE_ADDITIONS.length,modules:LEARNING_MODULES.length}))"],
+            cwd=self.source, text=True))
+        self.assertEqual(self.receipt["cacheAssetCount"], 1005 + learning["offline"])
+        self.assertEqual(self.receipt["validation"]["htmlPages"], 830 + learning["pages"])
+        build = self.build
+        self.assertEqual((build["mindLearningModules"], build["mindLearningHtmlPages"], build["mindLearningContentReview"]),
+                         (learning["modules"], learning["pages"], "AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING"))
         for name, digest in expected.items():
             relative = name.removeprefix("./")
             target = self.output / (relative + "index.html" if name.endswith("/") else relative)

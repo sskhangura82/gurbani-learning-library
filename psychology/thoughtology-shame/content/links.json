@@ -1,0 +1,282 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "shame-and-low-mood",
+   "rel": "learn-first",
+   "to": "shame-after-trauma",
+   "statement": "Understanding shame in everyday life comes before its role after trauma."
+  },
+  {
+   "from": "inner-critic",
+   "rel": "eased-by",
+   "to": "kindness-that-motivates",
+   "statement": "Responding to mistakes with self-compassion, instead of attack, increased motivation to improve.",
+   "evidence": [
+    "ev-compassion-motivates"
+   ]
+  },
+  {
+   "from": "kindness-that-motivates",
+   "rel": "learn-first",
+   "to": "self-compassion-wellbeing",
+   "statement": "Seeing that kindness does not make people soft opens the way to practising it."
+  },
+  {
+   "from": "kindness-that-motivates",
+   "rel": "leads-to",
+   "to": "repair-not-hide",
+   "statement": "Self-compassion after wrongdoing increased motivation to make amends.",
+   "evidence": [
+    "ev-compassion-motivates"
+   ]
+  },
+  {
+   "from": "opening-up",
+   "rel": "learn-first",
+   "to": "shame-and-help",
+   "statement": "Choosing when to open up safely helps with the hardest disclosure of all: asking for help."
+  },
+  {
+   "from": "shame-and-low-mood",
+   "rel": "explained-in",
+   "to": "tl7-shame",
+   "statement": "Shame, guilt and self-compassion, from module seven."
+  },
+  {
+   "from": "shame-and-low-mood",
+   "rel": "explained-in",
+   "to": "tl13-mood",
+   "statement": "Low self-esteem and low mood, from module thirteen."
+  },
+  {
+   "from": "shame-and-low-mood",
+   "rel": "explained-in",
+   "to": "theme-shame-guilt",
+   "statement": "Shame and guilt, as a Mind theme."
+  },
+  {
+   "from": "shame-and-low-mood",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "shame-after-trauma",
+   "rel": "explained-in",
+   "to": "bkx-herman-socialrecovery",
+   "statement": "A book companion on trauma and recovery."
+  },
+  {
+   "from": "shame-after-trauma",
+   "rel": "explained-in",
+   "to": "topic-clinical-care",
+   "statement": "Clinical care."
+  },
+  {
+   "from": "shame-after-trauma",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "inner-critic",
+   "rel": "explained-in",
+   "to": "tl5-attachment",
+   "statement": "Attachment, from module five."
+  },
+  {
+   "from": "inner-critic",
+   "rel": "explained-in",
+   "to": "tl12-rumination",
+   "statement": "Rumination, from module twelve."
+  },
+  {
+   "from": "inner-critic",
+   "rel": "explained-in",
+   "to": "tl13-chasing",
+   "statement": "The costly chase for self-esteem, from module thirteen."
+  },
+  {
+   "from": "kindness-that-motivates",
+   "rel": "explained-in",
+   "to": "tl7-shame",
+   "statement": "Shame, guilt and self-compassion, from module seven."
+  },
+  {
+   "from": "kindness-that-motivates",
+   "rel": "explained-in",
+   "to": "bkx-neff-compassion",
+   "statement": "A book companion on self-compassion."
+  },
+  {
+   "from": "self-compassion-wellbeing",
+   "rel": "explained-in",
+   "to": "tl12-stepping",
+   "statement": "Stepping back, from module twelve."
+  },
+  {
+   "from": "self-compassion-wellbeing",
+   "rel": "explained-in",
+   "to": "theme-self-compassion",
+   "statement": "Self-compassion, as a Mind theme."
+  },
+  {
+   "from": "opening-up",
+   "rel": "explained-in",
+   "to": "tl10-intimacy",
+   "statement": "Intimacy and trust, from module ten."
+  },
+  {
+   "from": "opening-up",
+   "rel": "explained-in",
+   "to": "bkx-brown-shamecontext",
+   "statement": "A book companion on shame and its context."
+  },
+  {
+   "from": "opening-up",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "shame-and-help",
+   "rel": "explained-in",
+   "to": "theme-acceptance-help",
+   "statement": "Acceptance and help, as a Mind theme."
+  },
+  {
+   "from": "shame-and-help",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "repair-not-hide",
+   "rel": "explained-in",
+   "to": "tl2-defending",
+   "statement": "Defending the self, from module two."
+  },
+  {
+   "from": "repair-not-hide",
+   "rel": "explained-in",
+   "to": "tl2-shield",
+   "statement": "Lowering the shield, from module two."
+  },
+  {
+   "from": "repair-not-hide",
+   "rel": "explained-in",
+   "to": "tl7-owning",
+   "statement": "Owning your part, from module seven."
+  },
+  {
+   "from": "repair-not-hide",
+   "rel": "explained-in",
+   "to": "tl7-forgiveness",
+   "statement": "Forgiveness and reconciliation, from module seven."
+  }
+ ]
+}

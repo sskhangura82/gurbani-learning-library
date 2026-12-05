@@ -6,6 +6,7 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {SCIENCE_MODULES,SCIENCE_COURSES,SCIENCE_HTML,SCIENCE_FIGURES,SCIENCE_VERSION,SCIENCE_OFFLINE_ASSETS} from '../tools/mind-science-inventory.mjs';
+import {CURRENT_WORKER_VERSION,CURRENT_OFFLINE_ASSETS,LEARNING_OFFLINE_ADDITIONS} from '../tools/learning-modules.mjs';
 import {mindScienceScope} from './helpers/mind-science-scope.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=n=>fs.readFile(path.join(root,n));
@@ -108,7 +109,7 @@ print(json.dumps({'status':'PASS','pages':len(pages),'links':links}))
 });
 
 test('Actual release is checked before any historical projection, with exact offline preservation',async()=>{
- const result=await mindScienceScope();assert.equal(result.version,SCIENCE_VERSION);assert.equal(result.moduleCount,108);assert.equal(result.offlineAssets,SCIENCE_OFFLINE_ASSETS.length);assert.equal(result.applicationCount,result.applicationFiles.length);
+ const result=await mindScienceScope();assert.equal(result.version,CURRENT_WORKER_VERSION);assert.equal(result.scienceVersion,SCIENCE_VERSION);assert.equal(result.moduleCount,108);assert.equal(result.offlineAssets,CURRENT_OFFLINE_ASSETS.length);assert.equal(CURRENT_OFFLINE_ASSETS.length,SCIENCE_OFFLINE_ASSETS.length+LEARNING_OFFLINE_ADDITIONS.length);assert.equal(result.applicationCount,result.applicationFiles.length);
 });
 
 test('An altered old teaching paragraph cannot hide inside an allowed navigation bridge',async()=>{

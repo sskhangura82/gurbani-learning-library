@@ -137,6 +137,40 @@ def figure_block(fig,lang):
         out+='<details><summary>'+esc(node['label'][lang])+'</summary><p>'+esc(node['explanation'][lang])+'</p></details>'
     out+='</div><p class="source-note">'+tr(lang,'Original schematic. Position and line length are explanatory, not measurements of a person. Open each label for its meaning.','ਮੌਲਿਕ ਸਮਝਾਉਣ ਵਾਲਾ ਚਿੱਤਰ। ਥਾਂ ਅਤੇ ਲਕੀਰ ਦੀ ਲੰਬਾਈ ਕਿਸੇ ਵਿਅਕਤੀ ਦਾ ਮਾਪ ਨਹੀਂ। ਹਰ ਲੇਬਲ ਖੋਲ੍ਹ ਕੇ ਅਰਥ ਪੜ੍ਹੋ।')+'</p></figure>'
     return out
+# Draft learning modules registered in tools/learning-modules.json link into
+# these lessons. Each lesson they link to lists those idea pages in return, so
+# the library reads both ways. Read from the modules' own content files; the
+# --check run fails if a module changes its links and the lessons are not rebuilt.
+LEARNING_BACKLINKS={}
+def load_learning_backlinks():
+    LEARNING_BACKLINKS.clear()
+    manifest=json.loads((ROOT/'tools/learning-modules.json').read_text())
+    for entry in manifest['modules']:
+        room=entry['room'];c=ROOT/room/'content'
+        ideas=json.loads((c/'ideas.json').read_text());hub=ideas['hub']
+        label=hub.get('eyebrow') or ('Stress room · '+hub['title'])
+        order={i['id']:n for n,i in enumerate(ideas['ideas'])};titles={i['id']:i['title'] for i in ideas['ideas']}
+        exts={e['id']:e for e in json.loads((c/'externals.json').read_text())['externals']}
+        for link in json.loads((c/'links.json').read_text())['links']:
+            ext=exts.get(link.get('to'))
+            if not ext or link['from'] not in titles:continue
+            page=(ROOT/room/ext['href'].partition('#')[0]).resolve()
+            if page.parent!=ROOM.resolve() or not page.name.endswith('.html'):continue
+            key=page.name[:-5]
+            if key=='help':continue
+            href='../'+room.split('/',1)[1]+'/'+link['from']+'.html'
+            require((ROOT/room/(link['from']+'.html')).is_file(),'Backlinked idea page exists: '+href)
+            item=(manifest['modules'].index(entry),order[link['from']],href,titles[link['from']],label)
+            LEARNING_BACKLINKS.setdefault(key,[])
+            if item not in LEARNING_BACKLINKS[key]:LEARNING_BACKLINKS[key].append(item)
+    for key in LEARNING_BACKLINKS:LEARNING_BACKLINKS[key].sort()
+def learning_backlinks(key,lang):
+    items=LEARNING_BACKLINKS.get(key)
+    if not items:return ''
+    out='<section id="thoughtology-links"><h2>'+tr(lang,'Go further: idea pages that build on this lesson','ਅੱਗੇ ਵਧੋ: ਇਸ ਪਾਠ ਉੱਤੇ ਬਣੇ ਵਿਚਾਰ-ਪੰਨੇ')+'</h2><p class="source-note">'+tr(lang,'Short idea pages from the Thoughtology modules and the Stress room. AI-assisted drafts; independent review is pending.','ਥੌਟੋਲੋਜੀ ਮਾਡਿਊਲਾਂ ਅਤੇ ਤਣਾਅ ਵਾਲੇ ਕਮਰੇ ਦੇ ਛੋਟੇ ਵਿਚਾਰ-ਪੰਨੇ, ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ। AI ਦੀ ਮਦਦ ਨਾਲ ਬਣੇ ਖਰੜੇ; ਸੁਤੰਤਰ ਸਮੀਖਿਆ ਬਾਕੀ ਹੈ।')+'</p><ul class="study-route">'
+    for _,_,href,title,label in items:
+        out+='<li><a lang="en" href="'+esc(href)+'">'+esc(title)+'</a><p lang="en">'+esc(label)+'</p></li>'
+    return out+'</ul></section>'
 def module_page(c,m,lang):
     out=hero(c['title'][lang],m['title'][lang],m['summary'][lang],lang)
     out+='<nav class="depth-nav" aria-label="'+tr(lang,'Choose a depth','ਡੂੰਘਾਈ ਚੁਣੋ')+'"><a href="#read">'+tr(lang,'Read','ਪੜ੍ਹੋ')+'</a><a href="#understand">'+tr(lang,'Understand','ਸਮਝੋ')+'</a><a href="#deep-study">'+tr(lang,'Deep study','ਡੂੰਘਾ ਅਧਿਐਨ')+'</a><a href="#conversation">'+tr(lang,'Connect the perspectives','ਨਜ਼ਰੀਏ ਜੋੜੋ')+'</a></nav>'
@@ -178,7 +212,7 @@ def module_page(c,m,lang):
             url,en,pa=ROOM_LINKS[key]
             out+='<li><a href="'+url+'">'+esc(tr(lang,en,pa))+'</a></li>'
         out+='</ul>'
-    return out+'</section>'
+    return out+'</section>'+learning_backlinks(m['id'],lang)
 def topic_page(t,lang):
     out=hero(tr(lang,'One question, several perspectives','ਇੱਕ ਸਵਾਲ, ਕਈ ਨਜ਼ਰੀਏ'),t['title'][lang],t['question'][lang],lang)+paras(t['introduction'][lang],lang)
     out+='<section class="topic-dialogue"><h2>'+tr(lang,'Read the ideas together','ਵਿਚਾਰਾਂ ਨੂੰ ਇਕੱਠੇ ਪੜ੍ਹੋ')+'</h2><div class="lens-grid">'
@@ -188,7 +222,7 @@ def topic_page(t,lang):
     connected=[m['id'] for m in MODULES.values() if t['id'] in m['topicIds'] and m['id'] not in t['route']]
     if connected:out+='<section><h2>'+tr(lang,'Explore the question further','ਸਵਾਲ ਨੂੰ ਹੋਰ ਡੂੰਘਾਈ ਨਾਲ ਵੇਖੋ')+'</h2>'+module_cards(connected,lang)+'</section>'
     if t.get('referenceLessons'):out+='<section><h2>'+tr(lang,'Quick references and earlier connections','ਸੰਖੇਪ ਹਵਾਲੇ ਅਤੇ ਪਹਿਲੇ ਸੰਬੰਧ')+'</h2>'+module_cards(t['referenceLessons'],lang)+'</section>'
-    return out
+    return out+learning_backlinks('topic-'+t['id'],lang)
 def index_page(lang):
     out=hero(tr(lang,'Science · books · care · recovery','ਵਿਗਿਆਨ · ਕਿਤਾਬਾਂ · ਸੰਭਾਲ · ਸਿਹਤਯਾਬੀ'),tr(lang,'Understand the mind in context','ਮਨ ਨੂੰ ਸੰਦਰਭ ਵਿੱਚ ਸਮਝੋ'),tr(lang,'Start with a human question. Follow it through the science, influential books, clinical reasoning and recovery practice.','ਮਨੁੱਖੀ ਸਵਾਲ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ। ਵਿਗਿਆਨ, ਪ੍ਰਭਾਵਸ਼ਾਲੀ ਕਿਤਾਬਾਂ, ਕਲੀਨਿਕਲ ਵਿਚਾਰ ਅਤੇ ਸਿਹਤਯਾਬੀ ਦੇ ਅਭਿਆਸ ਨਾਲ ਅੱਗੇ ਵਧੋ।'),lang)
     out+='<div class="topic-grid">'+''.join('<article><h2><a href="'+fn('topic-'+t['id'],lang)+'">'+esc(t['title'][lang])+'</a></h2><p>'+esc(t['question'][lang])+'</p></article>' for t in TOPICS.values())+'</div>'
@@ -283,6 +317,7 @@ def load():
     reserved_pages=set(INV['courses'])|set(INV['special'])|{'topic-'+t for t in INV['topics']}
     require(not reserved_pages & (set(MODULES)|set(OLD_MODULES)|set(REFERENCE)),'No learning destination shadows another page')
     topics=read_json('topics.json');TOPICS={t['id']:t for t in topics};require(list(TOPICS)==INV['topics'],'Exact12 topic hubs')
+    load_learning_backlinks()
     sources=[s for c in COURSES for s in c['sources']];SOURCES={}
     for s in sources:
         require(all(isinstance(s.get(k),str) and s[k].strip() for k in ('id','title','url','kind','access','supports')),'Complete source provenance')

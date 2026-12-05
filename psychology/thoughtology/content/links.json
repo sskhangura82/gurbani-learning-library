@@ -1,0 +1,312 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "thought-or-said",
+   "rel": "is-part-of",
+   "to": "private-plan",
+   "statement": "Memory's source errors are one link in the private-plan chain."
+  },
+  {
+   "from": "feels-obvious",
+   "rel": "is-part-of",
+   "to": "private-plan",
+   "statement": "Feeling that a plan is obvious is another link in the chain."
+  },
+  {
+   "from": "common-ground",
+   "rel": "is-part-of",
+   "to": "private-plan",
+   "statement": "Unbuilt common ground is where the plan stops."
+  },
+  {
+   "from": "private-plan",
+   "rel": "leads-to",
+   "to": "expectation-resentment",
+   "statement": "When a plan fails, a negative explanation of the other person can follow and feed dissatisfaction.",
+   "evidence": [
+    "ev-attributions"
+   ]
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "learn-first",
+   "to": "private-plan",
+   "statement": "Read how a plan goes missing before what happens when it is missed."
+  },
+  {
+   "from": "feels-obvious",
+   "rel": "contributes-to",
+   "to": "common-ground",
+   "statement": "Speakers overrate how clear they were, so they stop building common ground too soon.",
+   "evidence": [
+    "ev-speaker-overestimate"
+   ]
+  },
+  {
+   "from": "feels-obvious",
+   "rel": "often-confused-with",
+   "to": "taking-vs-getting",
+   "statement": "Both involve other minds: one is about how clear we seem to others, the other about how well we read them."
+  },
+  {
+   "from": "taking-vs-getting",
+   "rel": "interpreted-by",
+   "to": "mind-network",
+   "statement": "Imaging finds that thinking about other minds overlaps with remembering our own past, which fits the idea that we read others through ourselves.",
+   "evidence": [
+    "ev-self-projection"
+   ]
+  },
+  {
+   "from": "taking-vs-getting",
+   "rel": "goes-with",
+   "toText": "Many kinds of mental health difficulty",
+   "statement": "Reading too much into other people's intentions goes with many kinds of mental health difficulty, not one in particular.",
+   "evidence": [
+    "ev-hypermentalizing"
+   ]
+  },
+  {
+   "from": "thought-or-said",
+   "rel": "distinct-from",
+   "toText": "Lying",
+   "statement": "Lying means knowingly saying what is false. A source error is not knowing."
+  },
+  {
+   "from": "common-ground",
+   "rel": "eased-by",
+   "to": "closing-loop",
+   "statement": "Repeating back and confirming builds shared understanding on purpose; in trauma teams, closed-loop orders were completed faster.",
+   "evidence": [
+    "ev-closed-loop"
+   ]
+  },
+  {
+   "from": "closing-loop",
+   "rel": "learn-first",
+   "to": "common-ground",
+   "statement": "Closing the loop is how common ground gets built deliberately."
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "opposite-end-of",
+   "to": "closing-loop",
+   "statement": "Resentment grows where a loop was left open. A closed loop is the other end of the same path."
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "goes-with",
+   "toText": "Lower relationship satisfaction",
+   "statement": "The press-and-withdraw pattern goes with lower satisfaction and other worse outcomes for both partners.",
+   "evidence": [
+    "ev-demand-withdraw"
+   ]
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "distinct-from",
+   "toText": "Coercion and abuse",
+   "statement": "Where one person controls or frightens the other, the problem is not communication. Safety comes first."
+  },
+  {
+   "from": "closing-loop",
+   "rel": "opposite-end-of",
+   "to": "private-plan",
+   "statement": "A closed loop is the shared version of a private plan: said, heard back and agreed."
+  },
+  {
+   "from": "mind-network",
+   "rel": "learn-first",
+   "to": "taking-vs-getting",
+   "statement": "Read about mind reading before the brain regions linked with it."
+  },
+  {
+   "from": "private-plan",
+   "rel": "explained-in",
+   "to": "learn-attachment",
+   "statement": "Attachment, relationships and boundaries in the wider library."
+  },
+  {
+   "from": "private-plan",
+   "rel": "explained-in",
+   "to": "learn-gottman",
+   "statement": "Everyday responsiveness and repair between partners."
+  },
+  {
+   "from": "thought-or-said",
+   "rel": "explained-in",
+   "to": "learn-memory",
+   "statement": "How attention and the hippocampus support memory."
+  },
+  {
+   "from": "feels-obvious",
+   "rel": "explained-in",
+   "to": "learn-kahneman",
+   "statement": "Fast and slow judgment, and how to examine it."
+  },
+  {
+   "from": "common-ground",
+   "rel": "explained-in",
+   "to": "learn-tawwab",
+   "statement": "Needs, limits and workable agreements."
+  },
+  {
+   "from": "taking-vs-getting",
+   "rel": "explained-in",
+   "to": "learn-burns",
+   "statement": "Thinking habits, including mind reading, and how cognitive therapy tests them."
+  },
+  {
+   "from": "mind-network",
+   "rel": "explained-in",
+   "to": "learn-networks",
+   "statement": "Large-scale brain networks and their limits."
+  },
+  {
+   "from": "mind-network",
+   "rel": "explained-in",
+   "to": "learn-emotion",
+   "statement": "Emotion circuits, including the amygdala's place in them."
+  },
+  {
+   "from": "mind-network",
+   "rel": "explained-in",
+   "to": "idea-stress-pfc",
+   "statement": "The stress topic's page on how stress changes prefrontal function."
+  },
+  {
+   "from": "mind-network",
+   "rel": "explained-in",
+   "to": "learn-stress-thinking",
+   "statement": "The full lesson on stress and thinking."
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "explained-in",
+   "to": "learn-johnson",
+   "statement": "Responsiveness and the cycles couples get caught in."
+  },
+  {
+   "from": "expectation-resentment",
+   "rel": "explained-in",
+   "to": "learn-traits",
+   "statement": "Why a trait is a pattern across situations, not a single event."
+  },
+  {
+   "from": "closing-loop",
+   "rel": "explained-in",
+   "to": "learn-gottman",
+   "statement": "Repair attempts and responsiveness."
+  },
+  {
+   "from": "closing-loop",
+   "rel": "explained-in",
+   "to": "learn-tawwab",
+   "statement": "Making requests and agreements clear."
+  }
+ ]
+}

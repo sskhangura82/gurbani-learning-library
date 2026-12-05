@@ -1,0 +1,8 @@
+/* Only for the one-file preview: every page lives in one document and the
+   address fragment chooses which one shows. The app pages do not load this. */
+html{scroll-padding-top:.5rem}
+.pv .pv-page{display:none}
+.pv .pv-page:target,.pv .pv-page:has(:target){display:block}
+.pv:not(:has(.pv-page:target,.pv-page :target)) #p-index{display:block}
+.pv-note{color:var(--muted);font-size:.8rem;padding-top:1rem;padding-bottom:1rem}
+.in-app-title{font-weight:600}

@@ -1,0 +1,519 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-twin-heritability",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of twin studies",
+   "claim": "Almost every measured human trait is partly heritable, and on average about half the variation between people is linked to genetic differences.",
+   "who": "Twin pairs from nearly every published twin study over fifty years.",
+   "did": "Pooled twin correlations for {{fact:f-pold-scope}}.",
+   "found": "Average reported heritability was {{fact:f-pold-h2}}. For {{fact:f-pold-additive}}, twin resemblance fitted a simple model of many genes adding up, with little sign that growing up in the same family made twins alike.",
+   "cannot": "Heritability describes differences within a group at a time and place. It does not say how much of one person's trait comes from genes, and it can change when environments change.",
+   "sourceIds": [
+    "s-polderman-2015"
+   ]
+  },
+  {
+   "id": "ev-personality-heritability",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of twin, family and adoption studies",
+   "claim": "Personality is moderately heritable, and the estimate depends on the study design.",
+   "who": "More than a hundred thousand people of all ages in many countries.",
+   "did": "Pooled heritability estimates for self-reported personality traits.",
+   "found": "On average {{fact:f-vuk-h2}} of differences in personality were linked to genes: {{fact:f-vuk-design}}.",
+   "cannot": "Self-report only. Twin and adoption studies rest on different assumptions, so the true figure is uncertain.",
+   "sourceIds": [
+    "s-vukasovic-2015"
+   ]
+  },
+  {
+   "id": "ev-genes-shape-environments",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Expert review of replicated findings",
+   "claim": "Measures of a person's 'environment', such as parenting or life events, are themselves partly heritable, because people select, change and draw out their surroundings.",
+   "who": "Twin and adoption studies of parenting, social support and life events, summarised in a review.",
+   "did": "Treated environmental measures as outcomes in genetically sensitive designs.",
+   "found": "Even observed parenting showed genetic influence, partly because parents respond to children's own temperament. In one adoption study, the link between the home and toddlers' development was {{fact:f-plomin-home}} in biological compared with adoptive families.",
+   "cannot": "Does not mean environments do not matter. It means a correlation between an environment and a trait cannot be read as a pure environmental cause.",
+   "sourceIds": [
+    "s-plomin-2016"
+   ]
+  },
+  {
+   "id": "ev-nonshared",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Reviews of twin and adoption studies",
+   "claim": "Children in the same family are, beyond their shared genes, often barely more alike than strangers; the experiences that shape them are mostly specific to each child.",
+   "who": "Adoptive siblings, twins and ordinary siblings in many studies.",
+   "did": "Compared resemblance between relatives who share genes, homes or both.",
+   "found": "For most traits, adoptive siblings raised together hardly resembled each other. Behavioural heritability is {{fact:f-plomin-typical}}, and the remaining environmental influence is mostly not shared by siblings.",
+   "cannot": "Measured differences between siblings, such as different treatment by parents, explain only a small part of this, so what actually makes siblings differ is still largely unknown.",
+   "sourceIds": [
+    "s-plomin-daniels-2011",
+    "s-turkheimer-2000",
+    "s-plomin-2016"
+   ]
+  },
+  {
+   "id": "ev-candidate-genes",
+   "category": "established",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Preregistered analyses and a collaborative meta-analysis",
+   "claim": "Single popular 'depression genes', and the idea that one of them makes people collapse only under stress, did not hold up in very large samples.",
+   "who": "Hundreds of thousands of people in population and case-control samples, and a separate consortium of earlier study groups.",
+   "did": "Tested {{fact:f-border-genes}} with {{fact:f-border-n}}, and re-analysed one serotonin transporter variant with {{fact:f-culv-n}} using one shared plan.",
+   "found": "No candidate gene, alone or with childhood adversity, was clearly linked to depression, and as a set they did no better than random genes. Stressful life events, by contrast, were consistently a strong risk factor.",
+   "cannot": "These analyses do not rule out genetic influence; they show it comes from many genes of very small effect rather than a few famous ones.",
+   "sourceIds": [
+    "s-border-2019",
+    "s-culverhouse-2018"
+   ]
+  },
+  {
+   "id": "ev-inhibited-temperament",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal studies and a review",
+   "claim": "Some toddlers react to anything unfamiliar with unusual caution, and many of them stay quiet and wary with strangers years later.",
+   "who": "Children selected at the two extremes of restraint and spontaneity, followed into school age.",
+   "did": "Observed children with unfamiliar people and objects {{fact:f-kagan-ages}} and recorded heart rate and other body measures.",
+   "found": "Most of the restrained toddlers were quiet and avoided unfamiliar children and adults by school age; most spontaneous toddlers were talkative. Their bodies also reacted differently to novelty. A later review linked this pattern to the brain's fear circuits and found that caregiving can change how often it shows.",
+   "cannot": "Children in the middle were not studied in the original work, and physiological differences point to, but do not prove, an inherited threshold.",
+   "sourceIds": [
+    "s-kagan-1988",
+    "s-fox-2005"
+   ]
+  },
+  {
+   "id": "ev-inhibition-anxiety",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "A strongly inhibited temperament in early childhood is one of the largest single risk factors for later social anxiety, but it is not a sentence.",
+   "who": "Children in {{fact:f-clauss-scope}} assessed for temperament and later for social anxiety disorder.",
+   "did": "Pooled the odds of social anxiety disorder for inhibited and other children.",
+   "found": "The pooled {{fact:f-clauss-or}}. The authors estimate {{fact:f-clauss-share}}.",
+   "cannot": "Risk is not destiny: around half of highly inhibited children did not develop the disorder. Few studies were available.",
+   "sourceIds": [
+    "s-clauss-2012"
+   ]
+  },
+  {
+   "id": "ev-attachment-theory",
+   "category": "established",
+   "kind": "theory",
+   "inference": "definition",
+   "design": "Foundational theory and observational studies",
+   "claim": "Infants form attachment bonds that organise how they seek comfort, and the way a caregiver responds shapes the pattern of that bond.",
+   "who": "Theory built from clinical observation and ethology, then tested in observations of mothers and infants at home and in a standard laboratory separation.",
+   "did": "Bowlby described attachment as a biological system for staying close to protection; Ainsworth and colleagues observed infants' reunions after brief separations.",
+   "found": "Infants showed distinct patterns, later called secure, avoidant and resistant, with a fourth, disorganised, added by later researchers. Sensitive, responsive care at home went with secure reunions.",
+   "cannot": "These founding works describe and classify. Later studies were needed to test stability, consequences and cause.",
+   "sourceIds": [
+    "s-bowlby-1969",
+    "s-ainsworth-1978"
+   ]
+  },
+  {
+   "id": "ev-attachment-stability",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Attachment security is moderately stable over short spans and much less stable over long ones.",
+   "who": "Children and young adults in {{fact:f-pinq13-scope}}.",
+   "did": "Pooled correlations between attachment measured at two times.",
+   "found": "Overall stability was {{fact:f-pinq13-r}}, and no significant stability was found over {{fact:f-pinq13-long}}. In high-risk samples, security was less likely to last and insecurity more likely to persist.",
+   "cannot": "Different measures were used at different ages, which itself lowers apparent stability.",
+   "sourceIds": [
+    "s-pinquart-2013"
+   ]
+  },
+  {
+   "id": "ev-attachment-outcomes",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Insecure, and especially disorganised, attachment in childhood goes with somewhat more aggressive and disruptive behaviour later.",
+   "who": "Children in {{fact:f-fearon-scope}}.",
+   "did": "Pooled associations between attachment classifications and later externalising behaviour.",
+   "found": "Any insecure attachment: {{fact:f-fearon-insec}}. Disorganised: {{fact:f-fearon-disorg}}; avoidant {{fact:f-fearon-avoid}}; resistant {{fact:f-fearon-resist}}.",
+   "cannot": "Associations of modest size; many insecure children have no such problems, and other causes were not excluded.",
+   "sourceIds": [
+    "s-fearon-2010"
+   ]
+  },
+  {
+   "id": "ev-sensitivity-interventions",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis of intervention studies",
+   "claim": "Helping parents respond more sensitively makes infants' attachment more secure, which supports a causal role for sensitivity.",
+   "who": "Parents and infants in {{fact:f-bk-scope}} of early prevention programmes.",
+   "did": "Pooled effects of interventions, including randomised trials, on parental sensitivity and on infant attachment.",
+   "found": "Randomised interventions improved sensitivity ({{fact:f-bk-sens}}) and attachment security ({{fact:f-bk-att}}). Short programmes with a clear behavioural focus worked best, and those that changed sensitivity more also changed attachment more.",
+   "cannot": "Effects were modest and attachment was measured in far fewer families. Long-term effects were not the question here.",
+   "sourceIds": [
+    "s-bk-2003"
+   ]
+  },
+  {
+   "id": "ev-earned-security",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal study",
+   "claim": "Adults who describe a hard childhood coherently are not always people whose childhood records show insecurity, but children who start insecure can become secure adults.",
+   "who": "Children from a high-risk sample followed for {{fact:f-roisman-years}}.",
+   "did": "Compared adults' retrospective accounts with observations recorded during their infancy, childhood and adolescence.",
+   "found": "Adults classed as 'earned secure' from their own accounts had not been more insecure as infants, and had among the most supportive mothering on record. Those who really had been insecure infants and became secure adults went on to have successful close relationships.",
+   "cannot": "One sample; retrospective and prospective definitions pick out different people.",
+   "sourceIds": [
+    "s-roisman-2002"
+   ]
+  },
+  {
+   "id": "ev-family-emotion",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Children learn to manage emotions through three family routes: watching others, how parents respond to emotions, and the family's emotional climate.",
+   "who": "Research on children and adolescents and their families, summarised in a review.",
+   "did": "Organised the evidence into a three-part model.",
+   "found": "Children copy how adults handle feelings and check adults' faces in uncertain moments; parents' coaching or dismissing of emotions matters; and parenting style, attachment, how openly feelings are expressed and the parents' own relationship set the climate. A child's own temperament and a parent's mental health change all three.",
+   "cannot": "A framework built mostly on associations; it organises evidence rather than proving each route.",
+   "sourceIds": [
+    "s-morris-2007",
+    "s-gottman-1996"
+   ]
+  },
+  {
+   "id": "ev-parenting-styles",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Harsh control and psychological control are the parenting patterns most linked to children's acting-out behaviour, and the influence runs both ways.",
+   "who": "Children and adolescents in {{fact:f-pinq17-scope}}.",
+   "did": "Pooled associations between parenting dimensions or styles and externalising problems, at one time and over time.",
+   "found": "Warmth, consistent limits, room for independence and an authoritative style went with fewer problems; harsh control, psychological control, and authoritarian, permissive or neglectful styles went with more. Several links were bidirectional: children's behaviour also changed parenting.",
+   "cannot": "Very small to small effects on average. Genes shared by parents and children may explain part of the links.",
+   "sourceIds": [
+    "s-pinquart-2017"
+   ]
+  },
+  {
+   "id": "ev-tuning-in",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised controlled trial",
+   "claim": "Parents can learn to coach emotions, and their children's behaviour improves.",
+   "who": "Parents of preschool children in a community trial.",
+   "did": "Randomly assigned parents to an emotion-coaching programme or a waiting list.",
+   "found": "Parents became less dismissive and more coaching towards children's emotions, and children's behaviour problems fell according to parents and teachers.",
+   "cannot": "Detailed in module three. Parent and teacher reports may be biased by knowing about the programme.",
+   "sourceIds": [
+    "s-havighurst-2010"
+   ]
+  },
+  {
+   "id": "ev-conditioning",
+   "category": "established",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Foundational animal experiments",
+   "claim": "Animals, including people, learn which signals predict what, and which actions bring what consequences.",
+   "who": "Dogs, pigeons, rats and other animals in laboratory experiments.",
+   "did": "Paired neutral signals with food or discomfort, and varied when actions were rewarded.",
+   "found": "A signal that reliably came before food began to produce salivation on its own. Actions that were rewarded became more frequent, and rewards that came unpredictably produced behaviour that was especially persistent.",
+   "cannot": "Animal laboratory findings. They are the foundation of learning theory in people, but human learning also runs through language and thought.",
+   "sourceIds": [
+    "s-pavlov-1927",
+    "s-ferster-1957"
+   ]
+  },
+  {
+   "id": "ev-avoidance",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Reviews of laboratory and clinical research",
+   "claim": "Avoiding a feared situation brings relief, the relief rewards the avoidance, and the fear never gets the chance to be unlearned.",
+   "who": "Animals and people in laboratory avoidance studies, and people with anxiety disorders.",
+   "did": "Reviewed theories of how avoidance is learned and maintained, and how treatment reduces it.",
+   "found": "Avoidance can continue long after any real danger has gone. Early learning history and temperament change how strongly a stressful event leaves its mark, and what happens during and after the event shapes the course.",
+   "cannot": "Reviews; individual mechanisms vary, and avoidance is sometimes the wise choice.",
+   "sourceIds": [
+    "s-krypotos-2015",
+    "s-mineka-2006"
+   ]
+  },
+  {
+   "id": "ev-observational-fear",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Animal experiments",
+   "claim": "Fear can be learned by watching another's fear, without any bad experience of one's own.",
+   "who": "Laboratory-reared rhesus monkeys that had never met snakes.",
+   "did": "Let them watch wild-reared monkeys react fearfully to a snake.",
+   "found": "The observers developed a strong and lasting fear of snakes themselves.",
+   "cannot": "Monkeys, not people. It supports, but cannot prove, that children learn some fears by watching adults.",
+   "sourceIds": [
+    "s-mineka-1984"
+   ]
+  },
+  {
+   "id": "ev-ace-study",
+   "category": "established",
+   "kind": "science",
+   "inference": "association",
+   "design": "Large survey linked to health records",
+   "claim": "The more kinds of childhood adversity people report, the more health problems they have as adults, in a stepwise pattern.",
+   "who": "{{fact:f-felitti-n}} answering a questionnaire about abuse and household problems during childhood.",
+   "did": "Counted how many of seven categories each person reported and compared health risks.",
+   "found": "Risk rose step by step with the count. People reporting four or more categories had {{fact:f-felitti-four}}, and more heart, lung and liver disease.",
+   "cannot": "Recalled experiences, measured at one time, in one insured population. A count treats very different experiences as equal and says nothing about one person's future.",
+   "sourceIds": [
+    "s-felitti-1998"
+   ]
+  },
+  {
+   "id": "ev-ace-meta",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Across many countries, multiple childhood adversities are linked most strongly with later substance problems, mental ill health and violence.",
+   "who": "Adults in {{fact:f-hughes-scope}}.",
+   "did": "Pooled risks of many outcomes for people reporting four or more adversities compared with none.",
+   "found": "Links were weak for physical inactivity and diabetes, moderate for smoking and heart disease, strong for mental ill health and problem drinking, and strongest for problem drug use and violence against self or others.",
+   "cannot": "Large differences between studies; associations, not proof of cause.",
+   "sourceIds": [
+    "s-hughes-2017"
+   ]
+  },
+  {
+   "id": "ev-emotional-abuse",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Emotional abuse and neglect, not only physical or sexual abuse, are linked with later depression and other harm.",
+   "who": "People in {{fact:f-norman-scope}} of non-sexual maltreatment.",
+   "did": "Pooled odds of later mental and physical health problems and judged the evidence against standard criteria for cause.",
+   "found": "For depression: physical abuse {{fact:f-norman-phys}}, emotional abuse {{fact:f-norman-emo}}, neglect {{fact:f-norman-neg}}. The authors judged the evidence consistent with a causal relationship for mental disorders, drug use and suicide attempts.",
+   "cannot": "Mostly observational studies with recalled experiences.",
+   "sourceIds": [
+    "s-norman-2012"
+   ]
+  },
+  {
+   "id": "ev-memory-records",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Childhood records and adults' later memories of maltreatment pick out largely different people.",
+   "who": "People in {{fact:f-baldwin-scope}}.",
+   "did": "Measured agreement between maltreatment recorded in childhood and later self-report.",
+   "found": "Agreement was poor: {{fact:f-baldwin-kappa}}. It was higher when adults were interviewed rather than given a questionnaire.",
+   "cannot": "Neither source is simply true: records miss hidden harm, and memory reshapes the past. Each may relate to later health by different routes.",
+   "sourceIds": [
+    "s-baldwin-2019"
+   ]
+  },
+  {
+   "id": "ev-biological-embedding",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of cross-sectional and longitudinal studies",
+   "claim": "Adversity in childhood is linked with lasting changes in brain structure, stress hormones and inflammation.",
+   "who": "Children and adults with and without a history of maltreatment.",
+   "did": "Reviewed brain imaging, hormone and immune studies.",
+   "found": "Maltreated children and adults showed, on average, smaller prefrontal volume, more active stress hormone responses and higher inflammation; adults also showed smaller hippocampal volume.",
+   "cannot": "Mostly cross-sectional; averages that overlap heavily between groups, and changes that may also be shaped by later life.",
+   "sourceIds": [
+    "s-danese-2012"
+   ]
+  },
+  {
+   "id": "ev-maternal-methylation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Animal experiments",
+   "claim": "In rats, how much a mother licks and grooms her pups changes chemical marks on a stress-hormone receptor gene in their brains, and that changes their stress responses for life.",
+   "who": "Rat pups raised by mothers that licked and groomed a lot or a little, including pups swapped between mothers.",
+   "did": "Measured DNA methylation at the glucocorticoid receptor gene in the hippocampus, then reversed it with a drug.",
+   "found": "Pups of low-licking mothers had more methylation and fewer receptors, so their stress hormone system was slower to switch off. The difference appeared in the first week, followed the rearing mother not the birth mother, lasted into adulthood and was reversed by the drug.",
+   "cannot": "Rats. Whether the same mechanism works the same way in people is much less certain.",
+   "sourceIds": [
+    "s-weaver-2004"
+   ]
+  },
+  {
+   "id": "ev-human-methylation",
+   "category": "promising",
+   "kind": "science",
+   "inference": "association",
+   "design": "Post-mortem tissue study with cell experiments",
+   "claim": "A similar chemical mark on the same receptor gene was found in the brains of men with a history of childhood abuse.",
+   "who": "Brain tissue, {{fact:f-mcgowan-n}}, from men who had died suddenly: men who died by suicide with or without a history of childhood abuse, and men who died of other causes.",
+   "did": "Measured receptor gene activity and methylation in the hippocampus, then tested the methylation pattern in human cells in a dish.",
+   "found": "Only the group with a history of abuse had fewer receptor messages and more methylation at specific sites; in cells, that pattern weakened the gene's switching on.",
+   "cannot": "Small, all-male, after death, with no comparison group of abused people who died of other causes. The authors note it cannot exclude other explanations.",
+   "sourceIds": [
+    "s-mcgowan-2009"
+   ]
+  },
+  {
+   "id": "ev-beip",
+   "category": "established",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised controlled trial",
+   "claim": "Moving young children from institutional care to families improves their development, most of all when it happens early.",
+   "who": "Young children abandoned to institutions in Bucharest, Romania, compared with children who were never institutionalised.",
+   "did": "Randomly assigned children to stay in the institution or move to specially created foster care, then tracked thinking skills.",
+   "found": "Children who stayed scored well below the others; those placed in foster care did better at {{fact:f-nelson-ages}}, and the youngest placed gained most.",
+   "cannot": "One setting of severe deprivation; results for ordinary family hardship cannot be read off directly.",
+   "sourceIds": [
+    "s-nelson-2007"
+   ]
+  },
+  {
+   "id": "ev-differential-susceptibility",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Some children may be more affected by their environment for better and for worse, not only more vulnerable.",
+   "who": "Studies of temperament, physiological reactivity and genes in relation to rearing conditions.",
+   "did": "Reviewed evidence that the same traits predict both worse outcomes in poor environments and better outcomes in supportive ones.",
+   "found": "Several traits, including a negative or reactive temperament, acted more like plasticity factors than vulnerability factors in some studies.",
+   "cannot": "The authors set out strict statistical tests that many studies do not meet, and the gene examples rely on candidate genes that later failed to replicate.",
+   "sourceIds": [
+    "s-belsky-2009"
+   ]
+  },
+  {
+   "id": "ev-resilience",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Reviews and a statistical synthesis",
+   "claim": "Resilience after adversity is common and usually comes from ordinary protective systems: relationships, learning and self-regulation.",
+   "who": "Children growing up with adversity, and people followed after potentially traumatic events in {{fact:f-galatzer-scope}}.",
+   "did": "Compared developmental findings, and pooled how often different courses after a potentially traumatic event were seen.",
+   "found": "Steady functioning was the most common course, about {{fact:f-galatzer-res}}; recovery after distress was next ({{fact:f-galatzer-rec}}), then chronic ({{fact:f-galatzer-chr}}) and delayed problems ({{fact:f-galatzer-del}}).",
+   "cannot": "Most trajectory studies followed single events in adulthood, not long childhood adversity, and averages hide large differences between groups.",
+   "sourceIds": [
+    "s-masten-2001",
+    "s-galatzer-2018"
+   ]
+  },
+  {
+   "id": "ev-self-esteem-course",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of longitudinal studies",
+   "claim": "On average, self-esteem rises through childhood, holds steady in early adolescence, climbs strongly into the thirties and peaks in later middle age.",
+   "who": "{{fact:f-orth-scope}}.",
+   "did": "Pooled how average self-esteem changed per year at each age.",
+   "found": "Self-esteem peaked {{fact:f-orth-peak}}, then declined slightly and later more steeply in very old age. The pattern held across gender, country, ethnicity and generation.",
+   "cannot": "An average course; any one person's path can differ greatly.",
+   "sourceIds": [
+    "s-orth-2018"
+   ]
+  },
+  {
+   "id": "ev-self-esteem-effects",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "High self-esteem is more often a result of doing well than a cause of it, and programmes to boost it have not improved performance.",
+   "who": "Studies of self-esteem and school, work, relationships and health, judged as far as possible by objective outcomes.",
+   "did": "Reviewed correlational, longitudinal and laboratory evidence.",
+   "found": "Links with school performance were modest and partly ran from performance to self-esteem. High self-esteem helped people persist after failure, but people with high self-esteem rated their relationships better than objective measures did.",
+   "cannot": "Contested: a later review of longitudinal studies found small benefits of self-esteem across many areas of life, after allowing for earlier levels, and stressed separating self-esteem from narcissism.",
+   "sourceIds": [
+    "s-baumeister-2003",
+    "s-orth-robins-2022"
+   ]
+  },
+  {
+   "id": "ev-identity-change",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Theory and a meta-analysis",
+   "claim": "Identity is built gradually by exploring and committing, and many young adults are still working it out.",
+   "who": "Adolescents and young adults in longitudinal and cross-sectional studies of identity status.",
+   "did": "Erikson described identity formation as a central task of adolescence; a meta-analysis pooled how status changed over time.",
+   "found": "Of those followed, {{fact:f-kroger-prog}}. Many samples were not yet identity-achieved by young adulthood.",
+   "cannot": "Status categories simplify a continuous process and were built on mostly Western samples.",
+   "sourceIds": [
+    "s-erikson-1968",
+    "s-kroger-2010"
+   ]
+  }
+ ]
+}

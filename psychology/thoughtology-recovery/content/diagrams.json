@@ -1,0 +1,511 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eight ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "cues-and-craving",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Cues and cravings",
+     "link": "cues-and-craving",
+     "strong": true
+    },
+    {
+     "id": "recovery-is-common",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Recovery is common",
+     "link": "recovery-is-common",
+     "strong": true
+    },
+    {
+     "id": "families-can-help",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Families can help",
+     "link": "families-can-help",
+     "strong": true
+    },
+    {
+     "id": "riding-out-cravings",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Riding out cravings",
+     "link": "riding-out-cravings"
+    },
+    {
+     "id": "naloxone-saves-lives",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Naloxone",
+     "link": "naloxone-saves-lives"
+    },
+    {
+     "id": "words-matter",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Words matter",
+     "link": "words-matter"
+    },
+    {
+     "id": "medicines-for-alcohol",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Medicines for alcohol",
+     "link": "medicines-for-alcohol"
+    },
+    {
+     "id": "gambling-gaming-phones",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Gambling, gaming, phones",
+     "link": "gambling-gaming-phones"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cues-and-craving",
+     "to": "riding-out-cravings",
+     "label": "eased by",
+     "link": [
+      "cues-and-craving",
+      "eased-by",
+      "riding-out-cravings"
+     ]
+    },
+    {
+     "from": "riding-out-cravings",
+     "to": "medicines-for-alcohol",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "riding-out-cravings",
+      "learn-first",
+      "medicines-for-alcohol"
+     ]
+    },
+    {
+     "from": "recovery-is-common",
+     "to": "naloxone-saves-lives",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "recovery-is-common",
+      "learn-first",
+      "naloxone-saves-lives"
+     ]
+    },
+    {
+     "from": "families-can-help",
+     "to": "words-matter",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "families-can-help",
+      "learn-first",
+      "words-matter"
+     ]
+    },
+    {
+     "from": "words-matter",
+     "to": "gambling-gaming-phones",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "words-matter",
+      "learn-first",
+      "gambling-gaming-phones"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, cravings: cues and cravings are eased by riding out cravings, which comes before medicines for alcohol.",
+    "Middle column, survival and recovery: recovery is common comes before naloxone.",
+    "Right column, the people around addiction: families can help comes before words matter, which comes before the debate on gambling, gaming and phones."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-recovery-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "2010",
+     "sourceId": "s-kelly-2010",
+     "title": "Words and blame",
+     "text": "John Kelly and Cassandra Westerhoff test how two common terms change clinicians' judgments."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-roozen-2010",
+     "title": "Family training",
+     "text": "Hendrik Roozen and colleagues pool trials of community reinforcement and family training."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-cowlishaw-2012",
+     "title": "Therapy for gambling",
+     "text": "Sean Cowlishaw and colleagues review psychological therapies for gambling problems."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-bowen-2014",
+     "title": "Mindfulness and relapse",
+     "text": "Sarah Bowen and colleagues compare relapse-prevention approaches."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-jonas-2014",
+     "title": "Medicines for alcohol",
+     "text": "Daniel Jonas and colleagues pool trials of medicines for alcohol use disorder."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-mcdonald-2016",
+     "title": "Take-home naloxone",
+     "text": "Rebecca McDonald and John Strang assess naloxone programmes."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-kelly-2017",
+     "title": "Recovery in the population",
+     "text": "John Kelly and colleagues survey how adults resolved alcohol and drug problems."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-aarseth-2017",
+     "title": "Gaming disorder debated",
+     "text": "Espen Aarseth and colleagues question a proposed gaming diagnosis."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-panova-2018",
+     "title": "Phones and addiction",
+     "text": "Tayana Panova and Xavier Carbonell review smartphone 'addiction'."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-archer-2020",
+     "title": "Delivering family training",
+     "text": "Marc Archer and colleagues review how family training is delivered."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-vafaie-2022",
+     "title": "Cues, craving and relapse",
+     "text": "Nilofar Vafaie and Hedy Kober pool prospective studies."
+    }
+   ],
+   "twin": [
+    "Studies from language and family training, through gambling therapy, mindfulness, alcohol medicines and naloxone, to recovery in the population, debates about gaming and phones, family-training delivery, and cues and craving."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-cue-chain",
+   "type": "process",
+   "title": "From cue to choice",
+   "caption": "Where planning can interrupt the chain.",
+   "steps": [
+    {
+     "label": "Cue",
+     "note": "Place, person, object or feeling"
+    },
+    {
+     "label": "Craving",
+     "note": "A strong pull to use"
+    },
+    {
+     "label": "Choice point",
+     "note": "Plan, support, delay"
+    },
+    {
+     "label": "Outcome",
+     "note": "Use, or the craving passes"
+    }
+   ],
+   "twin": [
+    "A cue such as a place, person, object or feeling can set off a craving. At the choice point, a plan, support or delay can change the outcome, so that the craving passes instead of leading to use."
+   ],
+   "honesty": "A teaching picture consistent with research on cues, craving and relapse prevention."
+  },
+  {
+   "id": "d-vafaie-chart",
+   "type": "chart",
+   "title": "Cues, cravings and later use",
+   "caption": "Each dot is a pooled odds ratio; the bar is the 95% confidence interval. The line at one marks no difference.",
+   "axis": {
+    "min": 0.5,
+    "max": 2.5,
+    "zero": 1,
+    "ticks": [
+     0.5,
+     1,
+     1.5,
+     2,
+     2.5
+    ],
+    "lowLabel": "← lower odds",
+    "zeroLabel": "higher odds of use →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis (Vafaie and Kober, 2022)",
+     "rows": [
+      {
+       "label": "As reported",
+       "fact": "f-vafaie-or"
+      },
+      {
+       "label": "Adjusted for possible publication bias",
+       "fact": "f-vafaie-adj"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of two pooled odds ratios.",
+    "As reported: {{fact:f-vafaie-or}}.",
+    "Adjusted for possible publication bias: {{fact:f-vafaie-adj}}."
+   ],
+   "honesty": "Drawn from the numbers in the source record. Prospective associations, not experiments."
+  },
+  {
+   "id": "d-urge-wave",
+   "type": "process",
+   "title": "The shape of a craving",
+   "caption": "Cravings tend to rise and fall.",
+   "steps": [
+    {
+     "label": "Starts",
+     "note": "A cue or feeling sets it off"
+    },
+    {
+     "label": "Builds",
+     "note": "Tension and pull increase"
+    },
+    {
+     "label": "Peaks",
+     "note": "The hardest moment"
+    },
+    {
+     "label": "Fades",
+     "note": "If not acted on, it passes"
+    }
+   ],
+   "twin": [
+    "A craving starts with a cue or feeling, builds in tension and pull, peaks at the hardest moment, and fades if it is not acted on."
+   ],
+   "honesty": "A teaching picture used in mindfulness-based relapse prevention."
+  },
+  {
+   "id": "d-recovery-paths",
+   "type": "classification",
+   "title": "Paths people used to resolve problems",
+   "caption": "From a national survey of adults who had resolved an alcohol or drug problem.",
+   "root": {
+    "label": "Resolving a problem",
+    "children": [
+     {
+      "label": "Mutual-help groups",
+      "note": "the most common kind of help"
+     },
+     {
+      "label": "Treatment",
+      "note": "including medicines and therapy"
+     },
+     {
+      "label": "Recovery services",
+      "note": "such as recovery community centres"
+     },
+     {
+      "label": "Without formal help",
+      "note": "a large share of people"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of paths people used to resolve alcohol or drug problems: mutual-help groups, the most common kind of help; treatment, including medicines and therapy; recovery services such as recovery community centres; and, for a large share, no formal help."
+   ],
+   "honesty": "A summary of one United States survey; many people used more than one path."
+  },
+  {
+   "id": "d-overdose-response",
+   "type": "process",
+   "title": "If you suspect an opioid overdose",
+   "caption": "General steps; proper training comes with a naloxone kit.",
+   "steps": [
+    {
+     "label": "Call emergency services",
+     "note": "Straight away"
+    },
+    {
+     "label": "Give naloxone",
+     "note": "If you have it and know how"
+    },
+    {
+     "label": "Stay and watch",
+     "note": "Breathing can stop again"
+    },
+    {
+     "label": "Hand over",
+     "note": "Tell paramedics what happened"
+    }
+   ],
+   "twin": [
+    "Call emergency services straight away. Give naloxone if you have it and know how. Stay with the person and watch their breathing, which can stop again. Tell paramedics what happened."
+   ],
+   "honesty": "General safety guidance consistent with naloxone programme research; not a substitute for training."
+  },
+  {
+   "id": "d-family-approach",
+   "type": "comparison",
+   "title": "Family training and support-group referral",
+   "caption": "What pooled trials found.",
+   "rowHead": "",
+   "columns": [
+    "Support-group referral",
+    "Family training"
+   ],
+   "rows": [
+    {
+     "label": "Loved one starts treatment",
+     "cells": [
+      "Less often",
+      "Much more often"
+     ]
+    },
+    {
+     "label": "Family member's wellbeing",
+     "cells": [
+      "Improved",
+      "Improved"
+     ]
+    }
+   ],
+   "twin": [
+    "With support-group referral, loved ones started treatment less often; with family training, much more often. Family members' own wellbeing improved with both."
+   ],
+   "honesty": "A summary of a meta-analysis of a small number of trials."
+  },
+  {
+   "id": "d-words",
+   "type": "comparison",
+   "title": "Two terms, different judgments",
+   "caption": "What clinicians judged after reading the same story.",
+   "rowHead": "",
+   "columns": [
+    "'Substance abuser'",
+    "'Has a substance use disorder'"
+   ],
+   "rows": [
+    {
+     "label": "Personal blame",
+     "cells": [
+      "More",
+      "Less"
+     ]
+    },
+    {
+     "label": "Support for punishment",
+     "cells": [
+      "More",
+      "Less"
+     ]
+    },
+    {
+     "label": "Seen as needing treatment",
+     "cells": [
+      "No difference",
+      "No difference"
+     ]
+    }
+   ],
+   "twin": [
+    "After reading 'substance abuser', clinicians blamed the person more and supported punishment more than after reading 'has a substance use disorder'. Views on treatment did not differ."
+   ],
+   "honesty": "A summary of one randomised experiment with clinicians."
+  },
+  {
+   "id": "d-alcohol-help",
+   "type": "classification",
+   "title": "Kinds of help for alcohol problems",
+   "caption": "Often combined.",
+   "root": {
+    "label": "Help for alcohol problems",
+    "children": [
+     {
+      "label": "Medicines",
+      "note": "prescribed and monitored by a clinician"
+     },
+     {
+      "label": "Talking therapies",
+      "note": "counselling and relapse prevention"
+     },
+     {
+      "label": "Mutual-help groups",
+      "note": "peer support"
+     },
+     {
+      "label": "Supervised withdrawal",
+      "note": "when stopping could be dangerous"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of kinds of help for alcohol problems, often combined: medicines prescribed and monitored by a clinician; talking therapies; mutual-help groups; and supervised withdrawal when stopping could be dangerous."
+   ],
+   "honesty": "A teaching summary, not a treatment plan."
+  },
+  {
+   "id": "d-spectrum",
+   "type": "classification",
+   "title": "Settled and debated labels",
+   "caption": "Where the word 'addiction' is used, and how securely.",
+   "root": {
+    "label": "Behaviour and the addiction label",
+    "children": [
+     {
+      "label": "Gambling problems",
+      "note": "therapy helped in trials"
+     },
+     {
+      "label": "Heavy gaming",
+      "note": "diagnosis debated by researchers"
+     },
+     {
+      "label": "Heavy phone use",
+      "note": "'problematic use' fits better, one review found"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of behaviours and the addiction label: gambling problems, where therapy helped in trials; heavy gaming, where a diagnosis is debated; and heavy phone use, where one review found 'problematic use' fits better."
+   ],
+   "honesty": "A summary of the sources cited; the debates continue."
+  }
+ ]
+}

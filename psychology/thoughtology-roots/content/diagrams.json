@@ -1,0 +1,1171 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eleven ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "nature-and-nurture",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Genes and environment",
+     "strong": true,
+     "link": "nature-and-nurture"
+    },
+    {
+     "id": "attachment",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Attachment",
+     "link": "attachment"
+    },
+    {
+     "id": "neglect-and-timing",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Neglect and timing",
+     "link": "neglect-and-timing"
+    },
+    {
+     "id": "temperament",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Temperament",
+     "link": "temperament"
+    },
+    {
+     "id": "emotions-at-home",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Families and feelings",
+     "link": "emotions-at-home"
+    },
+    {
+     "id": "adverse-experiences",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Childhood adversity",
+     "link": "adverse-experiences"
+    },
+    {
+     "id": "learned-by-consequence",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "How patterns are learned",
+     "link": "learned-by-consequence"
+    },
+    {
+     "id": "self-and-identity",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Self-esteem and identity",
+     "link": "self-and-identity"
+    },
+    {
+     "id": "under-the-skin",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Under the skin",
+     "link": "under-the-skin"
+    },
+    {
+     "id": "different-outcomes",
+     "x": 6,
+     "y": 440,
+     "w": 150,
+     "h": 56,
+     "label": "Different outcomes",
+     "link": "different-outcomes"
+    },
+    {
+     "id": "tracing-a-pattern",
+     "x": 204,
+     "y": 440,
+     "w": 150,
+     "h": 56,
+     "label": "Tracing a pattern",
+     "strong": true,
+     "link": "tracing-a-pattern"
+    }
+   ],
+   "edges": [
+    {
+     "from": "nature-and-nurture",
+     "to": "temperament",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "nature-and-nurture",
+      "learn-first",
+      "temperament"
+     ]
+    },
+    {
+     "from": "temperament",
+     "to": "learned-by-consequence",
+     "label": "contributes to",
+     "link": [
+      "temperament",
+      "contributes-to",
+      "learned-by-consequence"
+     ]
+    },
+    {
+     "from": "learned-by-consequence",
+     "to": "different-outcomes",
+     "label": "go deeper",
+     "plain": true,
+     "link": [
+      "learned-by-consequence",
+      "explained-in",
+      "different-outcomes"
+     ]
+    },
+    {
+     "from": "attachment",
+     "to": "emotions-at-home",
+     "label": "goes with",
+     "link": [
+      "attachment",
+      "goes-with",
+      "emotions-at-home"
+     ]
+    },
+    {
+     "from": "emotions-at-home",
+     "to": "self-and-identity",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "emotions-at-home",
+      "learn-first",
+      "self-and-identity"
+     ]
+    },
+    {
+     "from": "self-and-identity",
+     "to": "tracing-a-pattern",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "self-and-identity",
+      "learn-first",
+      "tracing-a-pattern"
+     ]
+    },
+    {
+     "from": "neglect-and-timing",
+     "to": "adverse-experiences",
+     "label": "a kind of",
+     "plain": true,
+     "link": [
+      "neglect-and-timing",
+      "is-a-kind-of",
+      "adverse-experiences"
+     ]
+    },
+    {
+     "from": "adverse-experiences",
+     "to": "under-the-skin",
+     "label": "go deeper",
+     "plain": true,
+     "link": [
+      "adverse-experiences",
+      "explained-in",
+      "under-the-skin"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column: genes and environment comes before temperament, which contributes to how patterns are learned; that leads deeper into why outcomes differ.",
+    "Middle column: attachment goes with how families teach feelings, which comes before self-esteem and identity, and that comes before tracing a pattern.",
+    "Right column: neglect is a kind of childhood adversity, which leads deeper into how stress gets under the skin."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-roots-timeline",
+   "type": "timeline",
+   "title": "How the ideas developed",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "1927",
+     "sourceId": "s-pavlov-1927",
+     "title": "Learning by association",
+     "text": "Ivan Pavlov's conditioning experiments with dogs appear in English."
+    },
+    {
+     "year": "1957",
+     "sourceId": "s-ferster-1957",
+     "title": "Schedules of reward",
+     "text": "Charles Ferster and B. F. Skinner show how the timing of rewards shapes persistence."
+    },
+    {
+     "year": "1968",
+     "sourceId": "s-erikson-1968",
+     "title": "Identity",
+     "text": "Erik Erikson describes identity as a central task of adolescence."
+    },
+    {
+     "year": "1969",
+     "sourceId": "s-bowlby-1969",
+     "title": "Attachment theory",
+     "text": "John Bowlby sets out attachment as a system that keeps children close to protection."
+    },
+    {
+     "year": "1978",
+     "sourceId": "s-ainsworth-1978",
+     "title": "Patterns of attachment",
+     "text": "Mary Ainsworth and colleagues describe infants' reunion patterns."
+    },
+    {
+     "year": "1984",
+     "sourceId": "s-mineka-1984",
+     "title": "Fear by watching",
+     "text": "Susan Mineka and colleagues show monkeys learning fear of snakes by observation."
+    },
+    {
+     "year": "1988",
+     "sourceId": "s-kagan-1988",
+     "title": "Inhibited temperament",
+     "text": "Jerome Kagan and colleagues follow cautious and bold toddlers into school age."
+    },
+    {
+     "year": "1998",
+     "sourceId": "s-felitti-1998",
+     "title": "Adverse childhood experiences",
+     "text": "Vincent Felitti and colleagues link counts of childhood adversity to adult health."
+    },
+    {
+     "year": "2004",
+     "sourceId": "s-weaver-2004",
+     "title": "Mothering and gene marks",
+     "text": "Ian Weaver and colleagues show maternal care changing a stress gene's methylation in rats."
+    },
+    {
+     "year": "2007",
+     "sourceId": "s-nelson-2007",
+     "title": "A trial of family care",
+     "text": "Charles Nelson and colleagues report the Bucharest Early Intervention Project."
+    },
+    {
+     "year": "2009",
+     "sourceId": "s-belsky-2009",
+     "title": "Differential susceptibility",
+     "text": "Jay Belsky and Michael Pluess argue some children are more affected for better and worse."
+    },
+    {
+     "year": "2015",
+     "sourceId": "s-polderman-2015",
+     "title": "Fifty years of twins",
+     "text": "Tinca Polderman and colleagues pool nearly all published twin studies."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-border-2019",
+     "title": "Candidate genes fail",
+     "text": "Richard Border and colleagues find no support for famous depression genes in large samples."
+    }
+   ],
+   "twin": [
+    "Learning research came first: Pavlov's conditioning in 1927 and schedules of reward in 1957.",
+    "Erikson described identity in 1968; Bowlby set out attachment theory in 1969 and Ainsworth described reunion patterns in 1978.",
+    "Observational fear learning in monkeys followed in 1984 and inhibited temperament in 1988.",
+    "The adverse childhood experiences study appeared in 1998, maternal care and gene marks in rats in 2004, and the Bucharest trial in 2007.",
+    "Differential susceptibility was proposed in 2009, twin studies were pooled in 2015, and famous depression genes failed in large samples in 2019."
+   ]
+  },
+  {
+   "id": "d-heritability-layers",
+   "type": "layers",
+   "title": "What a heritability study splits apart",
+   "caption": "Three parts of the variation between people, all tied to one population.",
+   "layers": [
+    {
+     "label": "Genetic differences",
+     "examples": "Variation linked to genes in the group studied."
+    },
+    {
+     "label": "Shared family environment",
+     "examples": "What makes siblings alike beyond their genes; often small for psychological traits."
+    },
+    {
+     "label": "Non-shared environment",
+     "examples": "Experiences specific to each person, plus measurement error."
+    },
+    {
+     "label": "The setting",
+     "examples": "All three depend on the population, place and time studied."
+    }
+   ],
+   "twin": [
+    "Four layers: genetic differences in the group studied; the shared family environment, often small for psychological traits; the non-shared environment of experiences specific to each person, plus measurement error; and the setting, because all three depend on the population, place and time."
+   ],
+   "honesty": "Original teaching picture based on reviews of twin and adoption research."
+  },
+  {
+   "id": "d-gene-environment-loop",
+   "type": "loop",
+   "title": "How genes shape surroundings",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Inherited tendencies",
+     "note": "For example a quick temper or curiosity"
+    },
+    {
+     "label": "Choices and reactions",
+     "note": "Seeking, avoiding, provoking"
+    },
+    {
+     "label": "Surroundings",
+     "note": "Friends, conflicts, opportunities"
+    },
+    {
+     "label": "Traits strengthen",
+     "note": "Through practice and feedback"
+    }
+   ],
+   "signals": [
+    "steer",
+    "shape",
+    "strengthen"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     1
+    ],
+    "label": "Stronger traits steer the next choices",
+    "sign": "+"
+   },
+   "twin": [
+    "Inherited tendencies, such as a quick temper or curiosity, steer choices and reactions: seeking, avoiding or provoking.",
+    "Those choices shape surroundings: friends, conflicts and opportunities.",
+    "Surroundings strengthen the traits through practice and feedback.",
+    "A dashed line marked with a plus sign returns to choices: stronger traits steer the next choices."
+   ],
+   "honesty": "A teaching model of the gene and environment links described in a review. It is not a tested sequence."
+  },
+  {
+   "id": "d-inhibition-process",
+   "type": "process",
+   "title": "An inhibited toddler meets a stranger",
+   "caption": "A teaching sequence built from temperament research.",
+   "steps": [
+    {
+     "label": "Unfamiliar person",
+     "note": "Something new appears"
+    },
+    {
+     "label": "Threat circuits respond",
+     "chip": "brain",
+     "note": "A lower threshold in inhibited children"
+    },
+    {
+     "label": "Body prepares",
+     "chip": "body",
+     "note": "Heart rate rises"
+    },
+    {
+     "label": "Child withdraws",
+     "note": "Stillness, watching, clinging"
+    },
+    {
+     "label": "Caregiver responds",
+     "note": "Comfort, gentle encouragement or removal"
+    },
+    {
+     "label": "Expectation updated",
+     "note": "New people become safe, or best avoided"
+    }
+   ],
+   "twin": [
+    "Step one: an unfamiliar person appears.",
+    "Step two, the brain: threat circuits respond, with a lower threshold in inhibited children.",
+    "Step three, the body: heart rate rises.",
+    "Step four: the child goes still, watches and clings.",
+    "Step five: the caregiver comforts, gently encourages or takes the child away.",
+    "Step six: the child's expectation is updated: new people become safe, or best avoided."
+   ],
+   "honesty": "Original diagram. The first steps come from temperament studies; the last two are a teaching model from learning theory."
+  },
+  {
+   "id": "d-attachment-patterns",
+   "type": "classification",
+   "title": "Patterns seen when infants are reunited",
+   "caption": "Simplified from observational research.",
+   "root": {
+    "label": "Infant behaviour at reunion",
+    "children": [
+     {
+      "label": "Secure",
+      "note": "seeks comfort, is soothed, returns to play"
+     },
+     {
+      "label": "Avoidant",
+      "note": "seems to ignore the caregiver"
+     },
+     {
+      "label": "Resistant",
+      "note": "seeks comfort but stays upset or angry"
+     },
+     {
+      "label": "Disorganised",
+      "note": "contradictory or frozen behaviour; added by later researchers"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of four reunion patterns: secure, seeking comfort, being soothed and returning to play; avoidant, seeming to ignore the caregiver; resistant, seeking comfort but staying upset or angry; and disorganised, with contradictory or frozen behaviour, added by later researchers."
+   ],
+   "honesty": "Simplified from the founding observational studies. Classifications are made by trained observers, not by questionnaires or quizzes."
+  },
+  {
+   "id": "d-fearon-chart",
+   "type": "chart",
+   "title": "Attachment and later acting-out behaviour",
+   "caption": "Each dot is a pooled effect size; the bar is the 95% confidence interval. Further right means more problems later.",
+   "axis": {
+    "min": -0.1,
+    "max": 0.6,
+    "zero": 0,
+    "ticks": [
+     -0.1,
+     0,
+     0.1,
+     0.2,
+     0.3,
+     0.4,
+     0.5,
+     0.6
+    ],
+    "lowLabel": "Left of zero: fewer problems",
+    "zeroLabel": "more problems →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of attachment and externalising behaviour (Fearon and colleagues, 2010)",
+     "rows": [
+      {
+       "label": "Any insecure attachment",
+       "fact": "f-fearon-insec"
+      },
+      {
+       "label": "Disorganised",
+       "fact": "f-fearon-disorg"
+      },
+      {
+       "label": "Avoidant",
+       "fact": "f-fearon-avoid"
+      },
+      {
+       "label": "Resistant",
+       "fact": "f-fearon-resist"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of four pooled effects.",
+    "Any insecure attachment: {{fact:f-fearon-insec}}.",
+    "Disorganised: {{fact:f-fearon-disorg}}.",
+    "Avoidant: {{fact:f-fearon-avoid}}.",
+    "Resistant: {{fact:f-fearon-resist}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. The resistant interval crosses zero, so that link is not reliable."
+  },
+  {
+   "id": "d-three-routes",
+   "type": "comparison",
+   "title": "Three routes from family to feelings",
+   "caption": "A summary of a review of family influences on emotion regulation.",
+   "rowHead": "",
+   "columns": [
+    "Watching",
+    "Being responded to",
+    "Family climate"
+   ],
+   "rows": [
+    {
+     "label": "What happens",
+     "cells": [
+      "Children copy how adults handle feelings",
+      "Adults coach, dismiss or punish a child's emotions",
+      "Warmth, conflict and openness at home"
+     ]
+    },
+    {
+     "label": "Everyday example",
+     "cells": [
+      "Shouting at a broken plate",
+      "'Stop crying' or 'You look sad, what happened?'",
+      "Parents who argue in front of the children, or repair in front of them"
+     ]
+    },
+    {
+     "label": "What can help",
+     "cells": [
+      "Handling your own feelings out loud and calmly",
+      "Naming the feeling before solving the problem",
+      "Showing children that conflict can be repaired"
+     ]
+    }
+   ],
+   "twin": [
+    "Watching: children copy how adults handle feelings, such as shouting at a broken plate; handling your own feelings calmly and out loud can help.",
+    "Being responded to: adults coach, dismiss or punish emotions, such as saying 'stop crying'; naming the feeling before solving the problem can help.",
+    "Family climate: warmth, conflict and openness at home; showing children that conflict can be repaired can help."
+   ],
+   "honesty": "The three routes come from one review. The helpful steps are teaching suggestions consistent with emotion-coaching research."
+  },
+  {
+   "id": "d-avoidance-loop",
+   "type": "loop",
+   "title": "The avoidance loop",
+   "caption": "Each turn makes the next avoidance more likely. The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Feared situation",
+     "note": "A meeting, a phone call, a presentation"
+    },
+    {
+     "label": "Fear rises",
+     "note": "Racing heart, dread"
+    },
+    {
+     "label": "Avoid or escape",
+     "note": "Decline, leave, find an excuse"
+    },
+    {
+     "label": "Relief",
+     "note": "Fear drops at once"
+    }
+   ],
+   "signals": [
+    "triggers",
+    "drives",
+    "brings"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Relief rewards avoiding, and the fear is never tested",
+    "sign": "+"
+   },
+   "twin": [
+    "A feared situation, such as a meeting or a presentation, triggers fear: a racing heart and dread.",
+    "Fear drives avoidance or escape: declining, leaving or finding an excuse.",
+    "Avoidance brings relief, and fear drops at once.",
+    "A dashed line marked with a plus sign returns to the feared situation: relief rewards avoiding, and the fear is never tested."
+   ],
+   "honesty": "A teaching model based on reviews of avoidance learning."
+  },
+  {
+   "id": "d-three-learnings",
+   "type": "comparison",
+   "title": "Three ways patterns are learned",
+   "caption": "Classic research behind each kind of learning.",
+   "rowHead": "",
+   "columns": [
+    "By association",
+    "By consequence",
+    "By watching"
+   ],
+   "rows": [
+    {
+     "label": "What gets linked",
+     "cells": [
+      "A signal and what follows it",
+      "An action and its result",
+      "Someone else's reaction and a situation"
+     ]
+    },
+    {
+     "label": "Classic study",
+     "cells": [
+      "Pavlov's dogs",
+      "Rewarded actions in animals",
+      "Monkeys learning fear of snakes"
+     ]
+    },
+    {
+     "label": "Everyday example",
+     "cells": [
+      "Tension at a particular ringtone",
+      "Checking a phone for messages",
+      "Fear of dogs after seeing a parent's fear"
+     ]
+    }
+   ],
+   "twin": [
+    "By association: a signal is linked with what follows it, as in Pavlov's dogs; tension at a particular ringtone is an everyday example.",
+    "By consequence: an action is linked with its result, as in rewarded actions in animals; checking a phone for messages is an example.",
+    "By watching: someone else's reaction is linked with a situation, as in monkeys learning fear of snakes; fear of dogs after seeing a parent's fear is an example."
+   ],
+   "honesty": "Classic studies were done in animals. The everyday examples are illustrations."
+  },
+  {
+   "id": "d-ace-steps",
+   "type": "curve",
+   "title": "A stepwise risk",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       12
+      ],
+      [
+       20,
+       20
+      ],
+      [
+       40,
+       31
+      ],
+      [
+       60,
+       45
+      ],
+      [
+       80,
+       62
+      ],
+      [
+       100,
+       82
+      ]
+     ],
+     "yLabel": "Average risk in the group",
+     "xLabel": "Number of adversity categories reported",
+     "zones": [
+      {
+       "from": 0,
+       "to": 40,
+       "tone": "plain",
+       "label": "None or few",
+       "note": "Lower average risk"
+      },
+      {
+       "from": 40,
+       "to": 100,
+       "tone": "plain",
+       "label": "Several",
+       "note": "Higher average risk; many still do well"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve rising step by step: as the number of adversity categories reported goes up, average risk in the group rises. With none or few, average risk is lower; with several it is higher, though many people still do well."
+   ],
+   "honesty": "A teaching picture of the graded pattern in adversity studies. It has no scale and says nothing about any one person."
+  },
+  {
+   "id": "d-norman-chart",
+   "type": "chart",
+   "title": "Maltreatment and later depression",
+   "caption": "Each dot is a pooled odds ratio; the bar is the 95% confidence interval. The line marks no difference; further right means higher odds.",
+   "axis": {
+    "min": 0.5,
+    "max": 4,
+    "zero": 1,
+    "ticks": [
+     1,
+     1.5,
+     2,
+     2.5,
+     3,
+     3.5,
+     4
+    ],
+    "lowLabel": "Left of the line: lower odds",
+    "zeroLabel": "higher odds →"
+   },
+   "groups": [
+    {
+     "label": "Meta-analysis of non-sexual child maltreatment (Norman and colleagues, 2012)",
+     "rows": [
+      {
+       "label": "Physical abuse",
+       "fact": "f-norman-phys"
+      },
+      {
+       "label": "Emotional abuse",
+       "fact": "f-norman-emo"
+      },
+      {
+       "label": "Neglect",
+       "fact": "f-norman-neg"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of three pooled odds ratios for later depressive disorder.",
+    "Physical abuse: {{fact:f-norman-phys}}.",
+    "Emotional abuse: {{fact:f-norman-emo}}.",
+    "Neglect: {{fact:f-norman-neg}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. Odds ratios from observational studies; not a measure of any one person's risk."
+  },
+  {
+   "id": "d-embedding-layers",
+   "type": "layers",
+   "title": "How adversity may get under the skin",
+   "caption": "Levels described in research on biological embedding.",
+   "layers": [
+    {
+     "label": "Experience",
+     "examples": "Repeated threat, or missing care, in childhood."
+    },
+    {
+     "label": "Stress messengers",
+     "examples": "Stress hormones and inflammation rise more often or for longer."
+    },
+    {
+     "label": "Gene regulation",
+     "examples": "Chemical marks such as methylation change how strongly some genes are switched on."
+    },
+    {
+     "label": "Brain and body systems",
+     "examples": "Differences in stress-hormone feedback and in brain regions such as the hippocampus and prefrontal cortex."
+    },
+    {
+     "label": "Later health and behaviour",
+     "examples": "Average differences in risk, shaped further by later life."
+    }
+   ],
+   "twin": [
+    "Five levels: experience of repeated threat or missing care; stress messengers such as hormones and inflammation; gene regulation through chemical marks such as methylation; brain and body systems, including stress-hormone feedback, the hippocampus and the prefrontal cortex; and later health and behaviour, shaped further by later life."
+   ],
+   "honesty": "Original teaching picture based on a review and on animal and human studies. The links between levels are best established in animals."
+  },
+  {
+   "id": "d-methylation-process",
+   "type": "process",
+   "title": "Mothering and a stress gene in rats",
+   "caption": "What the rat experiments showed, step by step.",
+   "steps": [
+    {
+     "label": "Little licking and grooming",
+     "note": "First week of life"
+    },
+    {
+     "label": "Methyl marks added",
+     "chip": "DNA",
+     "note": "On the glucocorticoid receptor gene's switch"
+    },
+    {
+     "label": "Activator binds less",
+     "chip": "protein",
+     "note": "A protein that switches the gene on"
+    },
+    {
+     "label": "Fewer receptors",
+     "chip": "receptor",
+     "note": "In the hippocampus"
+    },
+    {
+     "label": "Slower shut-off",
+     "chip": "hormone",
+     "note": "The stress response lasts longer"
+    },
+    {
+     "label": "Reversed by a drug",
+     "note": "In the laboratory"
+    }
+   ],
+   "twin": [
+    "Step one: little licking and grooming in the first week of life.",
+    "Step two, DNA: methyl marks are added to the switch of the glucocorticoid receptor gene.",
+    "Step three, a protein: the activator that switches the gene on binds less.",
+    "Step four, a receptor: fewer receptors are made in the hippocampus.",
+    "Step five, a hormone: the stress response shuts off more slowly.",
+    "Step six: in the laboratory, a drug reversed the difference."
+   ],
+   "honesty": "Original diagram of rat experiments. The human evidence is much more limited."
+  },
+  {
+   "id": "d-beip-comparison",
+   "type": "comparison",
+   "title": "The Bucharest trial in outline",
+   "caption": "Thinking skills followed to age four and a half.",
+   "rowHead": "",
+   "columns": [
+    "Stayed in institution",
+    "Moved to foster care",
+    "Never in an institution"
+   ],
+   "rows": [
+    {
+     "label": "How the group was formed",
+     "cells": [
+      "Random assignment",
+      "Random assignment",
+      "Comparison children from the community"
+     ]
+    },
+    {
+     "label": "Thinking skills at follow-up",
+     "cells": [
+      "Markedly below the other two groups",
+      "Better than those who stayed, most of all for the youngest placed",
+      "The reference level"
+     ]
+    }
+   ],
+   "twin": [
+    "Children who stayed in the institution, chosen at random, had thinking skills markedly below the other two groups.",
+    "Children moved to foster care, also chosen at random, did better than those who stayed, most of all the youngest placed.",
+    "Children never in an institution, from the community, provided the reference level."
+   ],
+   "honesty": "Summarised from the trial's abstract."
+  },
+  {
+   "id": "d-susceptibility-curves",
+   "type": "curve",
+   "layout": "multiples",
+   "title": "Two ways of being sensitive to surroundings",
+   "caption": "Left to right: from harsh to supportive surroundings. Higher means a better outcome.",
+   "panels": [
+    {
+     "title": "Vulnerability view",
+     "points": [
+      [
+       0,
+       15
+      ],
+      [
+       50,
+       55
+      ],
+      [
+       100,
+       60
+      ]
+     ],
+     "events": [
+      50
+     ],
+     "note": "A sensitive child does worse in harsh surroundings and about the same as others in good ones."
+    },
+    {
+     "title": "Differential susceptibility view",
+     "points": [
+      [
+       0,
+       15
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       100,
+       95
+      ]
+     ],
+     "events": [
+      50
+     ],
+     "ok": true,
+     "note": "A sensitive child does worse in harsh surroundings and better than others in supportive ones."
+    },
+    {
+     "title": "A less sensitive child",
+     "points": [
+      [
+       0,
+       45
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       100,
+       58
+      ]
+     ],
+     "events": [
+      50
+     ],
+     "note": "Affected less either way."
+    }
+   ],
+   "legend": "The triangle marks average surroundings; harsh surroundings are to the left and supportive ones to the right.",
+   "twin": [
+    "Three small curves from harsh to supportive surroundings.",
+    "In the vulnerability view, a sensitive child does worse in harsh surroundings and about the same as others in good ones.",
+    "In the differential susceptibility view, a sensitive child does worse in harsh surroundings and better than others in supportive ones.",
+    "A less sensitive child is affected less either way."
+   ],
+   "honesty": "Teaching pictures of two hypotheses described in a review. They are not data."
+  },
+  {
+   "id": "d-trajectories-chart",
+   "type": "chart",
+   "title": "Courses after a potentially traumatic event",
+   "caption": "Each dot is an average share across studies; the bar is the 95% confidence interval.",
+   "axis": {
+    "min": 0,
+    "max": 80,
+    "zero": 0,
+    "ticks": [
+     0,
+     20,
+     40,
+     60,
+     80
+    ],
+    "lowLabel": "Left edge: none",
+    "zeroLabel": "larger share →"
+   },
+   "groups": [
+    {
+     "label": "Review of trajectory studies (Galatzer-Levy and colleagues, 2018)",
+     "rows": [
+      {
+       "label": "Resilience: steady functioning",
+       "fact": "f-galatzer-res"
+      },
+      {
+       "label": "Recovery after distress",
+       "fact": "f-galatzer-rec"
+      },
+      {
+       "label": "Chronic problems",
+       "fact": "f-galatzer-chr"
+      },
+      {
+       "label": "Delayed problems",
+       "fact": "f-galatzer-del"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A chart of four average shares.",
+    "Resilience: {{fact:f-galatzer-res}}.",
+    "Recovery: {{fact:f-galatzer-rec}}.",
+    "Chronic: {{fact:f-galatzer-chr}}.",
+    "Delayed: {{fact:f-galatzer-del}}."
+   ],
+   "honesty": "Drawn from the numbers in the source records. Averages across very different populations and events."
+  },
+  {
+   "id": "d-self-esteem-curve",
+   "type": "curve",
+   "title": "Average self-esteem across life",
+   "caption": "A teaching picture without a scale.",
+   "panels": [
+    {
+     "points": [
+      [
+       0,
+       30
+      ],
+      [
+       10,
+       40
+      ],
+      [
+       15,
+       40
+      ],
+      [
+       30,
+       68
+      ],
+      [
+       55,
+       85
+      ],
+      [
+       68,
+       85
+      ],
+      [
+       88,
+       78
+      ],
+      [
+       100,
+       60
+      ]
+     ],
+     "yLabel": "Average self-esteem",
+     "xLabel": "Age, from early childhood to very old age",
+     "zones": [
+      {
+       "from": 0,
+       "to": 15,
+       "tone": "plain",
+       "label": "Childhood",
+       "note": "Rises"
+      },
+      {
+       "from": 15,
+       "to": 30,
+       "tone": "plain",
+       "label": "Teens to thirties",
+       "note": "Pause, then strong rise"
+      },
+      {
+       "from": 30,
+       "to": 75,
+       "tone": "ok",
+       "label": "Adulthood",
+       "note": "Keeps rising, then highest"
+      },
+      {
+       "from": 75,
+       "to": 100,
+       "tone": "plain",
+       "label": "Old age",
+       "note": "Declines"
+      }
+     ]
+    }
+   ],
+   "twin": [
+    "A curve of average self-esteem across life: it rises in childhood, pauses in early adolescence, rises strongly into the thirties, keeps rising and reaches its highest point in later middle age, and declines in old age."
+   ],
+   "honesty": "A teaching picture of the average pattern in a meta-analysis. Individual paths differ widely."
+  },
+  {
+   "id": "d-identity-statuses",
+   "type": "classification",
+   "title": "Four identity statuses",
+   "caption": "Two questions: has the person explored, and have they committed?",
+   "root": {
+    "label": "Identity status",
+    "children": [
+     {
+      "label": "Diffusion",
+      "note": "not exploring, not committed"
+     },
+     {
+      "label": "Foreclosure",
+      "note": "committed without exploring, often to family expectations"
+     },
+     {
+      "label": "Moratorium",
+      "note": "actively exploring, not yet committed"
+     },
+     {
+      "label": "Achievement",
+      "note": "explored, then committed"
+     }
+    ]
+   },
+   "twin": [
+    "A tree of four identity statuses: diffusion, neither exploring nor committed; foreclosure, committed without exploring, often to family expectations; moratorium, actively exploring but not yet committed; and achievement, having explored and then committed."
+   ],
+   "honesty": "Simplified from identity status research. Real people move between statuses and may differ across areas of life."
+  },
+  {
+   "id": "d-tracing-process",
+   "type": "process",
+   "title": "Tracing a pattern carefully",
+   "caption": "A practical sequence, not a therapy.",
+   "steps": [
+    {
+     "label": "Describe the pattern",
+     "note": "Situation, feeling, action, result"
+    },
+    {
+     "label": "List many influences",
+     "note": "Temperament, example, reward, later life"
+    },
+    {
+     "label": "Hold memories lightly",
+     "note": "Memory reconstructs"
+    },
+    {
+     "label": "Separate explanation from excuse",
+     "note": "Responsibility stays"
+    },
+    {
+     "label": "Choose one practice",
+     "note": "Small, repeatable, safe"
+    }
+   ],
+   "twin": [
+    "Step one: describe the pattern: situation, feeling, action and result.",
+    "Step two: list many influences: temperament, example, reward and later life.",
+    "Step three: hold memories lightly, because memory reconstructs.",
+    "Step four: separate explanation from excuse; responsibility stays.",
+    "Step five: choose one small, repeatable, safe practice."
+   ],
+   "honesty": "A teaching sequence drawn from the research on these pages. It has not been tested as a method."
+  },
+  {
+   "id": "d-two-records",
+   "type": "comparison",
+   "title": "Two ways of knowing about a childhood",
+   "caption": "Why records and memories can disagree.",
+   "rowHead": "",
+   "columns": [
+    "Records made at the time",
+    "Memories reported later"
+   ],
+   "rows": [
+    {
+     "label": "Strength",
+     "cells": [
+      "Not reshaped by later life",
+      "Includes private experiences no one recorded"
+     ]
+    },
+    {
+     "label": "Weakness",
+     "cells": [
+      "Miss what happens behind closed doors",
+      "Reconstructed, and coloured by present mood and beliefs"
+     ]
+    },
+    {
+     "label": "Agreement",
+     "cells": [
+      "Poor",
+      "Poor"
+     ]
+    }
+   ],
+   "twin": [
+    "Records made at the time are not reshaped by later life but miss what happens behind closed doors.",
+    "Memories reported later include private experiences no one recorded, but are reconstructed and coloured by present mood and beliefs.",
+    "Agreement between the two is poor."
+   ],
+   "honesty": "Strengths and weaknesses summarised for teaching; agreement from a meta-analysis."
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-social-evaluative",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of laboratory studies",
+   "claim": "Stress that combines being judged by others with lack of control produces the largest cortisol responses.",
+   "who": "Adults in laboratory stress studies, pooled across {{fact:f-dk-studies}}.",
+   "did": "Compared cortisol responses across many kinds of laboratory stressors, controlling for method.",
+   "found": "Tasks raised cortisol mainly when performance could be judged by others or when the task was uncontrollable. Tasks with both raised cortisol and the pituitary hormone that drives it the most, and took longest to recover from. Not every stressor raised cortisol.",
+   "cannot": "Laboratory tasks with strangers. The pooled result cannot tell how one person's body will respond to one remark from someone they love.",
+   "sourceIds": [
+    "s-dickerson-2004",
+    "s-kirschbaum-1993"
+   ]
+  },
+  {
+   "id": "ev-rejection-acc",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Brain imaging experiment",
+   "claim": "Being left out activates the anterior cingulate cortex, a region also active in physical pain, and its activity tracks distress.",
+   "who": "Young adults playing a computer ball-tossing game in a scanner.",
+   "did": "Scanned people while the other players stopped throwing them the ball.",
+   "found": "Exclusion increased anterior cingulate activity, which rose with reported distress. Activity in the right ventral prefrontal cortex went with less distress.",
+   "cannot": "A small early study. Overlap in a region does not show that the same process is happening.",
+   "sourceIds": [
+    "s-eisenberger-2003"
+   ]
+  },
+  {
+   "id": "ev-pain-rejection-separate",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Brain imaging experiment with pattern classifiers",
+   "claim": "Physical pain and the pain of rejection share broad brain regions but use different patterns of activity within them.",
+   "who": "{{fact:f-woo-people}} after an unwanted break-up, plus a separate resting-state sample.",
+   "did": "Trained one pattern on painful heat versus warmth and another on photos of an ex-partner versus a friend, then tested both in new people.",
+   "found": "The pain pattern reached {{fact:f-woo-pain}} and the rejection pattern {{fact:f-woo-rej}}, but each performed at chance on the other task, including within the anterior cingulate.",
+   "cannot": "One kind of rejection in one sample. It does not mean rejection hurts less; it means it is processed differently.",
+   "sourceIds": [
+    "s-woo-2014"
+   ]
+  },
+  {
+   "id": "ev-same-as-pain",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Popular claim compared with two imaging studies",
+   "claim": "Rejection hurts in exactly the same way as a physical injury, using the same brain circuitry.",
+   "who": "The two imaging studies on this page.",
+   "did": "Compared the early overlap finding with a later study that looked at fine-grained patterns.",
+   "found": "Early studies found overlapping regions. A later study found that the patterns within those regions were distinct. The feeling is real; the claim of identical circuitry is not settled.",
+   "cannot": "Neither study measured how much rejection hurts in daily life.",
+   "sourceIds": [
+    "s-eisenberger-2003",
+    "s-woo-2014"
+   ]
+  },
+  {
+   "id": "ev-triple-network",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review and model",
+   "claim": "Three large brain networks shape how attention moves: a salience network that flags what matters, a default mode network for self-focused thought, and a central executive network for deliberate control.",
+   "who": "Brain network studies across many psychiatric and neurological conditions.",
+   "did": "Brought together studies of how these networks are accessed, engaged and disengaged.",
+   "found": "Problems in switching between networks appear across several conditions, suggesting a shared pattern of faulty salience and control.",
+   "cannot": "A model. It describes broad tendencies in group studies and cannot read one person's thoughts.",
+   "sourceIds": [
+    "s-menon-2011"
+   ]
+  },
+  {
+   "id": "ev-amygdala-fear",
+   "category": "contested",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Common belief compared with a framework from threat research",
+   "claim": "The amygdala is the brain's fear centre: when it fires, you feel afraid.",
+   "who": "Threat research across mammals and humans, summarised in a framework paper.",
+   "did": "Separated the circuits that detect threat and drive body and behaviour responses from the circuits that produce the conscious feeling of fear.",
+   "found": "The amygdala is central to detecting threat and launching defensive responses, but the feeling of fear depends on wider cortical systems. Treating the two as one has slowed progress.",
+   "cannot": "A framework, debated by other researchers. It does not say feelings are unimportant.",
+   "sourceIds": [
+    "s-ledoux-2016"
+   ]
+  },
+  {
+   "id": "ev-extinction",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of animal and human studies",
+   "claim": "Calming a learned fear does not erase it. The brain learns a new safety memory that competes with the old one, with the ventromedial prefrontal cortex helping to hold the fear back.",
+   "who": "Rodents and humans in fear conditioning and extinction studies.",
+   "did": "Reviewed a decade of coordinated animal and human research on extinction circuits.",
+   "found": "Extinction is new learning involving the prefrontal cortex, hippocampus and amygdala. The old fear can return with time, stress or a change of context.",
+   "cannot": "Simple conditioned fears in the laboratory. Fears about relationships are more complex.",
+   "sourceIds": [
+    "s-milad-2012"
+   ]
+  },
+  {
+   "id": "ev-mr-gr",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Reviews of receptor and brain research",
+   "claim": "Cortisol acts in the brain through two receptor types. One is already mostly occupied at rest; the other fills up when cortisol rises in stress.",
+   "who": "Mostly rodent studies, with supporting human work, summarised in two reviews.",
+   "did": "Described where the receptors are found, how strongly they bind cortisol and what they do.",
+   "found": "Mineralocorticoid receptors bind cortisol strongly and are mostly occupied even at low levels. Glucocorticoid receptors have {{fact:f-joels-gr}} affinity and fill as levels rise. Both act on genes, and together they work like a switch for stress adaptation.",
+   "cannot": "The balance between the two is studied mostly in animals. No blood test can read it in one person.",
+   "sourceIds": [
+    "s-dekloet-2005",
+    "s-joels-2009"
+   ]
+  },
+  {
+   "id": "ev-stress-waves",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Stress chemistry comes in waves: fast messengers act within seconds to minutes, and cortisol's gene effects take an hour or more and last hours to days.",
+   "who": "Mostly rodent studies.",
+   "did": "Reviewed the timing of noradrenaline, dopamine, serotonin, corticotropin-releasing hormone and corticosteroids.",
+   "found": "Fast messengers support vigilance and appraisal; the slower gene-driven phase helps store memories of the event and later restore balance. The waves overlap and depend on context.",
+   "cannot": "The authors note that roles in human thinking still need to be tested.",
+   "sourceIds": [
+    "s-joels-2009"
+   ]
+  },
+  {
+   "id": "ev-catechol-pfc",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Expert reviews of animal and human research",
+   "claim": "High levels of noradrenaline and dopamine during uncontrollable stress weaken prefrontal networks, while strengthening the amygdala, habit circuits and the senses.",
+   "who": "Mostly monkeys and rodents, with correlational human imaging and genetic studies.",
+   "did": "Traced the signalling steps from receptors on prefrontal neurons to the channels that control their firing.",
+   "found": "Strong stimulation of α1 receptors starts calcium and protein kinase C signalling; strong stimulation of D1 receptors raises cAMP and protein kinase A. Together these open HCN and KCNQ potassium channels near synapses on dendritic spines, weakening the connections that keep working memory alive.",
+   "cannot": "Most mechanisms come from animals. The author notes that human studies are largely correlational.",
+   "sourceIds": [
+    "s-arnsten-2015",
+    "s-arnsten-2009"
+   ]
+  },
+  {
+   "id": "ev-drug-translation",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Expert review of early treatment studies",
+   "claim": "Medicines that act on the same receptors may protect prefrontal function under stress.",
+   "who": "Veterans, soldiers, civilians with post-traumatic stress, and small studies in children, as summarised in a review.",
+   "did": "Described how blocking α1 receptors with prazosin, or stimulating α2A receptors with guanfacine, follows from the animal work.",
+   "found": "The review reports benefits such as fewer flashbacks and better concentration, but gives no effect sizes, and one key study was open-label.",
+   "cannot": "Not a recommendation. These are prescription medicines for specific conditions, with mixed trial results beyond this review.",
+   "sourceIds": [
+    "s-arnsten-2015"
+   ]
+  },
+  {
+   "id": "ev-habit-shift",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of human and animal studies",
+   "claim": "Stress shifts behaviour from goal-directed choices towards habits.",
+   "who": "Humans and animals in instrumental learning studies.",
+   "did": "Reviewed studies testing whether behaviour followed the current value of an outcome or simply repeated past responses.",
+   "found": "Under stress, behaviour relied more on habit circuits in the dorsolateral striatum and less on prefrontal and dorsomedial striatal goal circuits. Both cortisol and noradrenaline were needed for the shift.",
+   "cannot": "Laboratory tasks with food or money rewards. Arguments are not tested directly.",
+   "sourceIds": [
+    "s-schwabe-2011"
+   ]
+  },
+  {
+   "id": "ev-chronic-spines",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of animal studies",
+   "claim": "Chronic stress prunes dendrites and spines in the prefrontal cortex of rodents, and spine loss goes with poorer working memory.",
+   "who": "Rodents under repeated stress.",
+   "did": "Summarised studies of neuron structure after chronic stress.",
+   "found": "Prefrontal pyramidal neurons lost branches and spines, while some cells projecting to the amygdala did not shrink. In animal studies, these changes often reversed after stress ended.",
+   "cannot": "Rodent findings. They cannot be read off in a human, and the human brain is not shown to shrink from ordinary arguments.",
+   "sourceIds": [
+    "s-arnsten-2015"
+   ]
+  },
+  {
+   "id": "ev-self-serving",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "People tend to explain their successes by themselves and their failures by circumstances.",
+   "who": "People of many ages and cultures, pooled across {{fact:f-mez-scope}}.",
+   "did": "Combined studies of how people explain good and bad events.",
+   "found": "The average bias was large, {{fact:f-mez-d}}, and present in nearly all samples. It was larger in US samples, {{fact:f-mez-us}}, than in Asian samples, {{fact:f-mez-asia}}, and weakest in depression, {{fact:f-mez-dep}}.",
+   "cannot": "Most studies used hypothetical or laboratory events. It describes groups, not whether one person is being fair.",
+   "sourceIds": [
+    "s-mezulis-2004"
+   ]
+  },
+  {
+   "id": "ev-defenses-research",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review of theory and empirical studies",
+   "claim": "Defense mechanisms are mostly automatic ways of protecting the self from painful feelings, and they can be studied scientifically.",
+   "who": "Children, adolescents and adults in studies summarised in a review.",
+   "did": "Traced the idea from Freud to present research and presented studies measuring defenses.",
+   "found": "Different defenses appear at different stages of development, use shifts with psychotherapy, and defenses are not in themselves signs of illness.",
+   "cannot": "Defenses are inferred from stories, interviews or questionnaires, and different methods do not always agree.",
+   "sourceIds": [
+    "s-cramer-2015"
+   ]
+  },
+  {
+   "id": "ev-defense-hierarchy",
+   "category": "supported",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Clinical review",
+   "claim": "Defenses can be ordered from more mature to less mature, and the less mature ones are more common in personality difficulties.",
+   "who": "Adults followed in clinical and longitudinal research, summarised by the author.",
+   "did": "Described how defensive style helps clinicians understand reactions that seem unreasonable.",
+   "found": "Immature defenses such as projection, acting out and passive aggression were especially useful for understanding personality disorders; mature defenses such as humour and anticipation went with better adaptation.",
+   "cannot": "The author notes problems with reliability. A single reaction never establishes a personality disorder.",
+   "sourceIds": [
+    "s-vaillant-1994"
+   ]
+  },
+  {
+   "id": "ev-perseverative",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Rumination and worry keep the body's stress systems active after the event is over.",
+   "who": "Healthy adults, pooled across {{fact:f-ott-scope}}.",
+   "did": "Pooled studies that induced or measured rumination and worry and recorded body measures.",
+   "found": "Perseverative thinking went with higher blood pressure, {{fact:f-ott-sbp}}, higher cortisol, {{fact:f-ott-cort}}, and lower heart rate variability, {{fact:f-ott-hrv}}, in experiments.",
+   "cannot": "Effects are short-term laboratory changes. The link to long-term disease is proposed, not proven.",
+   "sourceIds": [
+    "s-ottaviani-2016",
+    "s-brosschot-2006"
+   ]
+  },
+  {
+   "id": "ev-rumination-dmn",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analytic review and model",
+   "claim": "In depression, stronger coupling between the default mode network and the subgenual prefrontal cortex goes with more rumination.",
+   "who": "People with major depressive disorder and comparison groups in imaging studies.",
+   "did": "Pooled connectivity and blood-flow studies and proposed a model.",
+   "found": "Connectivity between the default mode network and the subgenual prefrontal cortex was reliably higher in depression and often predicted rumination.",
+   "cannot": "Depression samples. Everyday replaying of an argument has not been shown to use the same pattern.",
+   "sourceIds": [
+    "s-hamilton-2015"
+   ]
+  },
+  {
+   "id": "ev-venting",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Popular belief compared with experiments",
+   "claim": "Venting anger, for example by hitting a pillow while thinking about the person, lets the anger out.",
+   "who": "Adults in laboratory anger studies.",
+   "did": "Compared the belief with an experiment in which angered people vented while thinking about the person, were distracted, or did nothing, and with research on rumination.",
+   "found": "In that experiment, venting while thinking about the person left people angrier and more aggressive than doing nothing. Replaying a grievance keeps stress systems active.",
+   "cannot": "The experiment was not re-read for this build. Talking a problem through with someone, to solve it, is different from rehearsing anger.",
+   "sourceIds": [
+    "s-bushman-2002",
+    "s-ottaviani-2016"
+   ]
+  },
+  {
+   "id": "ev-affect-labeling",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Brain imaging experiment",
+   "claim": "Putting a feeling into words reduces the amygdala's response to emotional images.",
+   "who": "Adults viewing emotional faces in a scanner.",
+   "did": "Compared labelling the emotion in a face with other ways of processing the same picture.",
+   "found": "Labelling reduced amygdala response and increased activity in the right ventrolateral prefrontal cortex; the two were inversely related, with the medial prefrontal cortex in between.",
+   "cannot": "Pictures of faces, not one's own conflicts. The effect is modest and the person may not feel it working.",
+   "sourceIds": [
+    "s-lieberman-2007"
+   ]
+  },
+  {
+   "id": "ev-strategies",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "Some ways of handling feelings work better than others: reinterpreting helps, dwelling on the feeling makes it worse, and trying not to feel does not work.",
+   "who": "Mostly healthy adults, pooled across {{fact:f-webb-scope}}.",
+   "did": "Coded each laboratory instruction into a strategy and compared their effects on feelings, behaviour and body measures.",
+   "found": "Taking another perspective had {{fact:f-webb-persp}}, reinterpreting the situation {{fact:f-webb-stim}}, concentrating on the feeling {{fact:f-webb-conc}}, and suppressing the feeling itself {{fact:f-webb-supp}}.",
+   "cannot": "Short laboratory emotions. Long-standing hurt in close relationships was not tested.",
+   "sourceIds": [
+    "s-webb-2012"
+   ]
+  },
+  {
+   "id": "ev-reappraisal-brain",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of brain imaging studies",
+   "claim": "Reinterpreting a situation engages control regions and the lateral temporal cortex, which together damp the amygdala.",
+   "who": "Healthy adults across {{fact:f-buhle-scope}}.",
+   "did": "Pooled studies in which people reinterpreted emotional pictures or films.",
+   "found": "Reappraisal consistently activated frontal and parietal control regions and lateral temporal cortex, but not the ventromedial prefrontal cortex, and modulated the amygdala on both sides.",
+   "cannot": "Group averages from laboratory tasks.",
+   "sourceIds": [
+    "s-buhle-2014"
+   ]
+  },
+  {
+   "id": "ev-suppression-social",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Two randomised laboratory studies",
+   "claim": "Hiding your feelings during a difficult conversation disrupts communication and raises your partner's blood pressure.",
+   "who": "Pairs of women who had not met, discussing an upsetting topic.",
+   "did": "Asked one woman in each pair to suppress, reappraise or respond naturally.",
+   "found": "Suppression disrupted communication, reduced rapport and raised blood pressure in the partner, and in a second study in the suppressor too. Reappraisal did not have these costs.",
+   "cannot": "Strangers in a laboratory, all women. Couples and families may differ.",
+   "sourceIds": [
+    "s-butler-2003",
+    "s-gross-john-2003"
+   ]
+  },
+  {
+   "id": "ev-self-distancing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Series of mostly randomised studies",
+   "claim": "Talking to yourself by name or as 'you', rather than 'I', helps under social stress.",
+   "who": "Adults, including socially anxious people, across {{fact:f-kross-scope}}.",
+   "did": "Asked people to reflect before stressful social tasks using either first-person words or their own name and 'you'.",
+   "found": "The distanced group showed less distress, performed better according to raters, ruminated less afterwards and saw stressors as challenges rather than threats.",
+   "cannot": "Laboratory tasks. Long-term effects in relationships were not tested.",
+   "sourceIds": [
+    "s-kross-2014"
+   ]
+  },
+  {
+   "id": "ev-self-affirmation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis and review",
+   "claim": "Reflecting on your core values before hearing threatening information makes you less defensive.",
+   "who": "Adults given health-risk information, across {{fact:f-epton-scope}}.",
+   "did": "Pooled experiments that compared self-affirmation with control tasks before a health message.",
+   "found": "Effects were small but reliable for accepting the message, {{fact:f-epton-accept}}, intentions, {{fact:f-epton-intent}}, and behaviour, {{fact:f-epton-behav}}. A wider review describes the same effect in education and relationships.",
+   "cannot": "Some large replications in schools found smaller or no effects. Health messages are not the same as criticism from a partner.",
+   "sourceIds": [
+    "s-epton-2015",
+    "s-cohen-2014"
+   ]
+  },
+  {
+   "id": "ev-self-compassion",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of correlational studies",
+   "claim": "People who treat themselves with more kindness report fewer symptoms of depression, anxiety and stress.",
+   "who": "Adults, pooled across {{fact:f-macbeth-scope}}.",
+   "did": "Combined correlations between a self-compassion questionnaire and symptom measures.",
+   "found": "The association was large: {{fact:f-macbeth-r}}.",
+   "cannot": "Correlation only, with one questionnaire. It does not show that self-compassion causes the difference.",
+   "sourceIds": [
+    "s-macbeth-2012"
+   ]
+  }
+ ]
+}
