@@ -1,0 +1,285 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "cues-and-craving",
+   "rel": "eased-by",
+   "to": "riding-out-cravings",
+   "statement": "Relapse-prevention programmes that teach coping with craving reduced use after treatment.",
+   "evidence": [
+    "ev-mbrp"
+   ]
+  },
+  {
+   "from": "riding-out-cravings",
+   "rel": "learn-first",
+   "to": "medicines-for-alcohol",
+   "statement": "Coping skills and medicines are often combined."
+  },
+  {
+   "from": "recovery-is-common",
+   "rel": "learn-first",
+   "to": "naloxone-saves-lives",
+   "statement": "Recovery is common, but only for people who survive."
+  },
+  {
+   "from": "recovery-is-common",
+   "rel": "learn-first",
+   "to": "families-can-help",
+   "statement": "Many people recover with help, and families can open the door to it."
+  },
+  {
+   "from": "families-can-help",
+   "rel": "learn-first",
+   "to": "words-matter",
+   "statement": "The words families and professionals use can encourage or discourage help."
+  },
+  {
+   "from": "words-matter",
+   "rel": "learn-first",
+   "to": "gambling-gaming-phones",
+   "statement": "Labels shape judgments, which is why the debate over addiction labels matters."
+  },
+  {
+   "from": "cues-and-craving",
+   "rel": "explained-in",
+   "to": "tl11-wanting",
+   "statement": "Wanting and liking, from module eleven."
+  },
+  {
+   "from": "cues-and-craving",
+   "rel": "explained-in",
+   "to": "tl11-dopamine",
+   "statement": "Dopamine as a learning signal, from module eleven."
+  },
+  {
+   "from": "cues-and-craving",
+   "rel": "explained-in",
+   "to": "tl9-ifthen",
+   "statement": "If-then plans, from module nine."
+  },
+  {
+   "from": "cues-and-craving",
+   "rel": "explained-in",
+   "to": "bb-addiction-brain",
+   "statement": "Addiction and the brain."
+  },
+  {
+   "from": "cues-and-craving",
+   "rel": "explained-in",
+   "to": "theme-craving-control",
+   "statement": "Craving and control, as a Mind theme."
+  },
+  {
+   "from": "riding-out-cravings",
+   "rel": "explained-in",
+   "to": "tl12-stepping",
+   "statement": "Stepping back from thoughts, from module twelve."
+  },
+  {
+   "from": "riding-out-cravings",
+   "rel": "explained-in",
+   "to": "tl9-setbacks",
+   "statement": "Planning for setbacks, including drug and alcohol safety, from module nine."
+  },
+  {
+   "from": "recovery-is-common",
+   "rel": "explained-in",
+   "to": "bb-addiction-both",
+   "statement": "Addiction: genes, environment and choice."
+  },
+  {
+   "from": "recovery-is-common",
+   "rel": "explained-in",
+   "to": "bkx-szalavitz-learning",
+   "statement": "A book companion on addiction as learning."
+  },
+  {
+   "from": "recovery-is-common",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "naloxone-saves-lives",
+   "rel": "explained-in",
+   "to": "mh-substance-use",
+   "statement": "Substance use: dependence, treatment and recovery."
+  },
+  {
+   "from": "naloxone-saves-lives",
+   "rel": "explained-in",
+   "to": "tl9-setbacks",
+   "statement": "Planning for setbacks, including overdose risk, from module nine."
+  },
+  {
+   "from": "naloxone-saves-lives",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "families-can-help",
+   "rel": "explained-in",
+   "to": "tl10-children",
+   "statement": "Children caught in the middle, from module ten."
+  },
+  {
+   "from": "families-can-help",
+   "rel": "explained-in",
+   "to": "bkx-mate-hungryghosts",
+   "statement": "A book companion on addiction and its roots."
+  },
+  {
+   "from": "families-can-help",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "words-matter",
+   "rel": "explained-in",
+   "to": "tl14-help",
+   "statement": "Shame, stigma and asking for help, from module fourteen."
+  },
+  {
+   "from": "words-matter",
+   "rel": "explained-in",
+   "to": "topic-habits-addiction",
+   "statement": "Habits, craving and recovery."
+  },
+  {
+   "from": "medicines-for-alcohol",
+   "rel": "explained-in",
+   "to": "mh-substance-use",
+   "statement": "Substance use: dependence, treatment and recovery."
+  },
+  {
+   "from": "medicines-for-alcohol",
+   "rel": "explained-in",
+   "to": "tl9-setbacks",
+   "statement": "Alcohol withdrawal safety, from module nine."
+  },
+  {
+   "from": "gambling-gaming-phones",
+   "rel": "explained-in",
+   "to": "bkx-lembke-reward",
+   "statement": "A book companion on pleasure, pain and reward."
+  },
+  {
+   "from": "gambling-gaming-phones",
+   "rel": "explained-in",
+   "to": "topic-habits-addiction",
+   "statement": "Habits, craving and recovery."
+  },
+  {
+   "from": "gambling-gaming-phones",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}

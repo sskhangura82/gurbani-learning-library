@@ -1,0 +1,208 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-cues-craving",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis",
+   "claim": "Exposure to cues and feelings of craving predict later drug use and relapse.",
+   "who": "{{fact:f-vafaie-n}}.",
+   "did": "Pooled prospective studies linking cues and craving at one time with use or relapse later.",
+   "found": "Cue and craving measures were linked with more than double the odds of later use or relapse, {{fact:f-vafaie-or}}; after adjusting for possible publication bias, the link was smaller but still clear, {{fact:f-vafaie-adj}}. Craving triggered by real cues showed some of the strongest links.",
+   "cannot": "Observational; craving is one mechanism among many.",
+   "sourceIds": [
+    "s-vafaie-2022"
+   ]
+  },
+  {
+   "id": "ev-mbrp",
+   "category": "promising",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Randomised trial",
+   "claim": "Mindfulness-based relapse prevention reduces substance use after treatment, with benefits that may last longer than standard relapse prevention.",
+   "who": "{{fact:f-bowen-n}}.",
+   "did": "Compared eight weekly groups of mindfulness-based relapse prevention, standard relapse prevention, and usual aftercare.",
+   "found": "Both relapse-prevention approaches reduced relapse at six months compared with usual aftercare; standard relapse prevention delayed first drug use more; at twelve months, the mindfulness version showed fewer days of use and less heavy drinking than both.",
+   "cannot": "One trial at one centre; more replication is needed.",
+   "sourceIds": [
+    "s-bowen-2014"
+   ]
+  },
+  {
+   "id": "ev-recovery-common",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "National survey",
+   "claim": "Recovery from alcohol and drug problems is common, and many people recover without formal treatment.",
+   "who": "{{fact:f-kelly17-n}}.",
+   "did": "Asked a representative sample whether they used to have a problem with alcohol or drugs but no longer did, and how they resolved it.",
+   "found": "{{fact:f-kelly17-res}} said yes; of these, {{fact:f-kelly17-assist}} had used help such as mutual-help groups, treatment or recovery services, and the rest had resolved it unassisted.",
+   "cannot": "Self-report in one country; people ever diagnosed with a substance use disorder were much more likely to have used help.",
+   "sourceIds": [
+    "s-kelly-2017"
+   ]
+  },
+  {
+   "id": "ev-naloxone",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of observational studies",
+   "claim": "Take-home naloxone programmes reduce deaths from opioid overdose.",
+   "who": "{{fact:f-mcd-n}}.",
+   "did": "Assessed observational studies against established criteria for judging causation.",
+   "found": "Take-home naloxone met all the causation criteria, reduced overdose deaths among participants and in the community, and had few adverse events; even so, {{fact:f-mcd-fatal}} were fatal.",
+   "cannot": "No randomised trials, because withholding a life-saving medicine would be unethical.",
+   "sourceIds": [
+    "s-mcdonald-2016"
+   ]
+  },
+  {
+   "id": "ev-craft",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Training family members helps more people who resist treatment to start it.",
+   "who": "{{fact:f-roozen-n}}.",
+   "did": "Pooled trials comparing community reinforcement and family training with Al-Anon or Nar-Anon referral and with a planned family intervention.",
+   "found": "Family training led to more treatment engagement, {{fact:f-roozen-rr}} compared with Al-Anon or Nar-Anon referral, with about two-thirds of resistant relatives starting treatment; family members' own wellbeing improved in all approaches.",
+   "cannot": "Few trials; results vary with how the programme is delivered.",
+   "sourceIds": [
+    "s-roozen-2010"
+   ]
+  },
+  {
+   "id": "ev-craft-delivery",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Family training works best with fuller support and works less well for gambling problems.",
+   "who": "{{fact:f-archer-n}}.",
+   "did": "Reviewed studies of family training across addictions and delivery methods.",
+   "found": "Overall it was about twice as effective as comparison groups; programmes combining individual and group sessions had the highest treatment entry, self-help workbooks the lowest, and studies of gambling problems had consistently low rates.",
+   "cannot": "Mixed study designs, mostly in North America and Europe.",
+   "sourceIds": [
+    "s-archer-2020"
+   ]
+  },
+  {
+   "id": "ev-language",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Randomised experiment",
+   "claim": "Calling someone 'a substance abuser' rather than 'a person with a substance use disorder' makes people judge them more harshly.",
+   "who": "{{fact:f-kw-n}}.",
+   "did": "Gave clinicians the same story using one term or the other and asked about blame and treatment.",
+   "found": "With 'substance abuser', clinicians agreed more that the person was to blame and should be punished; views on social threat and treatment did not differ.",
+   "cannot": "One study with mental health professionals; effects on the public may differ.",
+   "sourceIds": [
+    "s-kelly-2010"
+   ]
+  },
+  {
+   "id": "ev-alcohol-meds",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Medicines for alcohol use disorder help people avoid returning to drinking, yet they are considerably underused.",
+   "who": "{{fact:f-jonas-n}}.",
+   "did": "Pooled trials of medicines for alcohol use disorder in outpatient care.",
+   "found": "Acamprosate and oral naltrexone were linked with less return to drinking; for acamprosate, {{fact:f-jonas-nnt}} needed treatment for one person to avoid returning to any drinking. The two did not differ significantly when compared directly.",
+   "cannot": "Medicines must be prescribed and monitored by a clinician; this card gives no doses.",
+   "sourceIds": [
+    "s-jonas-2014"
+   ]
+  },
+  {
+   "id": "ev-gambling-cbt",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Cognitive behavioural therapy reduces gambling problems in the short term.",
+   "who": "{{fact:f-cow-n}}.",
+   "did": "Pooled trials of psychological therapies for problem and pathological gambling.",
+   "found": "Cognitive behavioural therapy reduced gambling severity and money lost soon after treatment; only one study looked a year later, with smaller, non-significant effects.",
+   "cannot": "Very low to low quality evidence; how long the benefit lasts is unknown.",
+   "sourceIds": [
+    "s-cowlishaw-2012"
+   ]
+  },
+  {
+   "id": "ev-gaming-debate",
+   "category": "contested",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Position paper",
+   "claim": "Heavy video gaming should be diagnosed as a disorder like substance addiction.",
+   "who": "Researchers in psychology, media studies and psychiatry.",
+   "did": "Argued against the World Health Organization's proposal to add gaming disorder to its classification.",
+   "found": "They cited a low-quality research base, criteria borrowed from substance use and gambling, and no consensus on symptoms, and warned of moral panic, false positives in children and stigma for healthy gamers.",
+   "cannot": "A position paper; other researchers support the diagnosis, and the debate continues.",
+   "sourceIds": [
+    "s-aarseth-2017"
+   ]
+  },
+  {
+   "id": "ev-smartphone",
+   "category": "unestablished",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Review",
+   "claim": "Heavy smartphone use is an addiction in the clinical sense.",
+   "who": "Studies of excessive smartphone use.",
+   "did": "Reviewed whether research supports calling heavy smartphone use an addiction.",
+   "found": "The authors found insufficient support; the behaviour is better described as problematic use, and its harms were not as severe as those of addiction.",
+   "cannot": "One review; problematic use can still cause real harm and deserve help.",
+   "sourceIds": [
+    "s-panova-2018"
+   ]
+  }
+ ]
+}

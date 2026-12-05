@@ -1,0 +1,136 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-brother",
+   "title": "The brother lab",
+   "door": "Follow a family supporting a brother with a drinking and drug problem, and choose what helps.",
+   "lede": "Choose what Amrit does at each step. Each choice opens what the research suggests and why.",
+   "notice": "A learning exercise, not an assessment. Nothing you choose is saved, scored or sent anywhere. In an emergency, call emergency services. Never stop alcohol or drugs suddenly without medical advice.",
+   "scenario": "Fictional example: Amrit's younger brother Jaspal drinks heavily and sometimes uses opioid painkillers bought without a prescription. He refuses to talk about it.",
+   "steps": [
+    {
+     "question": "The family wants to confront Jaspal together and demand he stop. What does the research suggest?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "A big confrontation is the best way through.",
+       "result": "Family training got more people into treatment than a planned family intervention.",
+       "idea": "families-can-help"
+      },
+      {
+       "label": "Look for a family training programme and keep everyone safe.",
+       "best": true,
+       "result": "Yes. Family training got about two-thirds of resistant loved ones into treatment.",
+       "idea": "families-can-help"
+      },
+      {
+       "label": "Do nothing until he hits rock bottom.",
+       "result": "Families can help loved ones start treatment well before a crisis.",
+       "idea": "families-can-help"
+      }
+     ]
+    },
+    {
+     "question": "A relative calls Jaspal 'a junkie' at a family meal. Does it matter?",
+     "choices": [
+      {
+       "label": "No, it's just a word.",
+       "result": "One term made even clinicians blame more and favour punishment.",
+       "idea": "words-matter"
+      },
+      {
+       "label": "Yes; labels like that increase blame and shame, which keep people from help.",
+       "best": true,
+       "result": "Yes. Person-first language keeps the door to help open.",
+       "idea": "words-matter"
+      },
+      {
+       "label": "Only if he hears it.",
+       "result": "Words shape how the whole family thinks and acts.",
+       "idea": "words-matter"
+      }
+     ]
+    },
+    {
+     "question": "Amrit worries Jaspal could overdose on the painkillers. What could the family do?",
+     "choices": [
+      {
+       "label": "Hide his pills and say nothing.",
+       "result": "This may not reduce risk and can damage trust.",
+       "idea": "naloxone-saves-lives"
+      },
+      {
+       "label": "Get a naloxone kit and training, and know to call emergency services.",
+       "best": true,
+       "result": "Yes. Take-home naloxone programmes reduce overdose deaths; emergency services are still essential.",
+       "idea": "naloxone-saves-lives"
+      },
+      {
+       "label": "Nothing can be done unless he stops.",
+       "result": "Naloxone and knowing the emergency steps can save a life.",
+       "idea": "naloxone-saves-lives"
+      }
+     ]
+    },
+    {
+     "question": "Jaspal agrees to see a doctor about his drinking but wants to stop all at once, tonight. What matters most?",
+     "choices": [
+      {
+       "label": "Stop immediately; willpower is all he needs.",
+       "result": "Stopping heavy drinking suddenly can cause dangerous withdrawal.",
+       "idea": "medicines-for-alcohol"
+      },
+      {
+       "label": "Talk to the doctor first about safe withdrawal and whether medicines could help.",
+       "best": true,
+       "result": "Yes. Medical guidance on withdrawal comes first, and medicines can reduce return to drinking.",
+       "idea": "medicines-for-alcohol"
+      },
+      {
+       "label": "Taking medicine would be cheating.",
+       "result": "Medicines are an evidence-based part of treatment.",
+       "idea": "medicines-for-alcohol"
+      }
+     ]
+    },
+    {
+     "question": "Months later, walking past his old pub on payday, Jaspal feels a strong craving. What helps?",
+     "choices": [
+      {
+       "label": "He has failed; cravings mean it isn't working.",
+       "result": "Cravings are common long after stopping and do not mean failure.",
+       "idea": "cues-and-craving"
+      },
+      {
+       "label": "Notice the craving, ride it out, change his route and call a supporter.",
+       "best": true,
+       "result": "Yes. Cues predict relapse, and coping skills help cravings pass.",
+       "idea": "riding-out-cravings"
+      },
+      {
+       "label": "Have one drink to take the edge off.",
+       "result": "Cue-triggered cravings are among the strongest predictors of return to use.",
+       "idea": "cues-and-craving"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Family training helps more than confrontation.",
+    "Words shape blame and shame.",
+    "Naloxone and emergency services save lives.",
+    "Talk to a doctor before stopping; medicines can help.",
+    "Cravings pass; plan for cues."
+   ],
+   "ideas": [
+    "families-can-help",
+    "words-matter",
+    "naloxone-saves-lives",
+    "medicines-for-alcohol",
+    "riding-out-cravings"
+   ]
+  }
+ ]
+}
