@@ -355,7 +355,8 @@ const nonreaders=[
   ...PSYCHOLOGY_HTML.map(page=>({page,scripts:[classic('room.js',true)]})),
   ...COURSE_HTML.map(page=>({page,scripts:[]})),
   ...SCIENCE_HTML.map(page=>({page,scripts:[]})),
-  // Draft learning modules, registered once in tools/learning-modules.mjs: script-free pages.
+  // Draft learning modules, the start page, World Wisdom and Living Wisdom, registered once in
+  // tools/learning-modules.mjs (LEARNING_PAGES includes the World Wisdom pages): script-free pages.
   ...LEARNING_PAGES.map(page=>({page,scripts:[]})),
   {page:'psychology/intellectual-humility.html',scripts:[]},
   {page:'psychology/attention.html',scripts:[]},

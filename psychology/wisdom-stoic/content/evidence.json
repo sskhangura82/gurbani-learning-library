@@ -1,0 +1,520 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "scripture": {
+   "label": "In the ancient text",
+   "meaning": "Stated in a Stoic author's own surviving work, read in a public-domain translation. It shows what the author taught, not whether a claim about the world is true."
+  },
+  "tradition": {
+   "label": "A later reading",
+   "meaning": "How a later writer or translator explains the text. Other readers may see it differently."
+  },
+  "scholarship": {
+   "label": "Scholarly view",
+   "meaning": "What historians of philosophy broadly agree on, reasoned from the surviving texts and reports."
+  },
+  "debated": {
+   "label": "Debated",
+   "meaning": "Scholars or traditions disagree, and the page shows the sides."
+  },
+  "research": {
+   "label": "Research supports, with limits",
+   "meaning": "Trials or reviews of a modern practice point this way, with named gaps."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A popular claim that the texts or the research do not support."
+  }
+ },
+ "kinds": {
+  "scripture": "Ancient text",
+  "commentary": "Translator's note",
+  "teacher": "Modern teacher",
+  "scholarship": "Scholarship",
+  "science": "Scientific evidence",
+  "comparison": "Comparison across traditions: a study note"
+ },
+ "inferences": {
+  "text": "Reading of the text itself: shows what the author taught",
+  "history": "Historical reasoning from texts and later reports",
+  "interpretation": "One author's interpretation",
+  "review": "Expert summary of many sources"
+ },
+ "cards": [
+  {
+   "id": "ev-stoa-history",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Encyclopedia entry",
+   "claim": "The Stoic school was founded in Athens {{fact:f-stoa-founded}} by Zeno of Citium and took its name from the painted porch where its first teachers met.",
+   "who": "Historians of ancient philosophy",
+   "did": "Excerpt read.",
+   "found": "No complete work by the first three heads of the school survives; what we read today comes mostly from Roman-era Stoics and later reports.",
+   "cannot": "A reference summary; dates and the shape of the early school are reconstructed from fragments.",
+   "sourceIds": [
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-arrian",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "history",
+   "design": "Translator's biographical note",
+   "claim": "Epictetus wrote nothing himself; his pupil Arrian took down his discourses, and the Encheiridion is Arrian's selection from them.",
+   "who": "George Long, summarising the ancient reports",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Long notes that Epictetus had been a slave in Rome, attended the lectures of the Stoic Musonius Rufus, and later taught at Nicopolis.",
+   "cannot": "A nineteenth-century summary of ancient testimony, some of it uncertain; Long says so himself.",
+   "sourceIds": [
+    "s-long-ench"
+   ]
+  },
+  {
+   "id": "ev-expulsion-dates",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Two reference dates compared",
+   "claim": "Sources differ on when Domitian expelled the philosophers from Rome: Long gives {{fact:f-expulsion-long}}, a modern encyclopedia {{fact:f-expulsion-sep}}.",
+   "who": "George Long and a modern reference work",
+   "did": "Both read on the checked date.",
+   "found": "Either way, Epictetus left Rome and taught at Nicopolis; Marcus Aurelius, emperor {{fact:f-marcus-reign}}, later read his discourses.",
+   "cannot": "Ancient dates are reconstructed; this card shows a disagreement rather than settling it.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-ench-1",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, first chapter (Ench. 1)",
+   "claim": "Epictetus divides everything into what is in our power, our opinions, impulses, desires and aversions, and what is not, our body, property, reputation and office.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "Treating what belongs to others as your own leads to hindrance and complaint; keeping your effort on what is yours is the path to freedom.",
+   "cannot": "It does not say that outcomes do not matter, or that we should not act on the world.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-disc-power",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Discourses, 'Of the things which are in our power'",
+   "claim": "The rational faculty is the only one that examines itself and judges how to use appearances; Epictetus asks the student to hold ready the distinction between what is mine and what is not.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in a public-domain translation.",
+   "found": "The story of Agrippinus, who heard his sentence of exile and went to dinner, shows the distinction applied under pressure.",
+   "cannot": "An extract from a longer discourse; the full chapter contains more argument than is summarised here.",
+   "sourceIds": [
+    "s-long-ench"
+   ]
+  },
+  {
+   "id": "ev-ench-5",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, fifth chapter (Ench. 5)",
+   "claim": "People are disturbed not by the things that happen but by their opinions about them; death is not terrible, the opinion that it is terrible is the terrible thing.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "Epictetus describes three stages: blaming others, then blaming oneself, and finally blaming neither.",
+   "cannot": "It is a teaching about where distress takes hold, not a claim that pain or loss are unreal.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-med-8-47",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book eight (Med. 8.47)",
+   "claim": "Marcus writes that if an external thing pains him, it is not the thing but his own judgment about it, and that he has the power to wipe the judgment out.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "If the trouble is in his own disposition, he can correct his opinion; if a right action is blocked, he should act rather than complain.",
+   "cannot": "Private notes, not a treatise; the same section goes on to subjects this course does not teach.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-ench-20",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, twentieth chapter (Ench. 20)",
+   "claim": "It is not the person who abuses or strikes you who insults you, but your opinion that these things are insulting; gaining time makes self-command easier.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "The practical advice is to avoid being carried away by the first appearance and to delay.",
+   "cannot": "It concerns one's inner response. It does not say that abuse is acceptable or that one should not seek safety or justice.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-med-3-6",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book three (Med. 3.6)",
+   "claim": "Marcus names justice, truth, temperance and fortitude, and asks whether anything in life is better than a mind acting by right reason.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Praise from the many, power and pleasure are not to compete with what is rationally and socially good.",
+   "cannot": "Marcus lists the virtues in his own words; his list is not a formal definition.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-virtues-sep",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "review",
+   "design": "Encyclopedia entry on Stoic ethics: the virtues",
+   "claim": "The Stoics treated the virtues as forms of knowledge, held that whoever has one has them all, and named prudence, justice, courage and moderation as the primary ones.",
+   "who": "Dirk Baltzly, summarising the Stoic sources",
+   "did": "Excerpt read.",
+   "found": "Virtue is the only good, and the unity of the virtues means that they cannot be held apart from one another.",
+   "cannot": "A summary of the school's doctrine; individual Stoics stressed different virtues.",
+   "sourceIds": [
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-long-virtues",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "interpretation",
+   "design": "Translator's essay on Marcus's philosophy",
+   "claim": "Long summarises the four chief virtues of the Stoics as wisdom, the knowledge of good and evil; justice, giving each their due; fortitude, enduring labour and pain; and temperance, moderation.",
+   "who": "George Long",
+   "did": "Read in full in a public-domain translation.",
+   "found": "In Long's account, living by these virtues is what the Stoics meant by living in agreement with nature.",
+   "cannot": "A nineteenth-century summary written for general readers.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-happy-life",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seneca, Of a Happy Life, chapters one to four",
+   "claim": "Seneca says that a happy life is one in accordance with nature, needing a sound mind that is brave, careful of the body without fussing over it, and not enslaved by fortune.",
+   "who": "Seneca, writing to his brother Gallio",
+   "did": "Read in full in a public-domain translation.",
+   "found": "He warns against following the crowd and says the highest good can be described in different words that come to the same thing.",
+   "cannot": "Seneca writes as a Stoic who reserves the right to his own judgment; it is one author's statement, not the whole school's.",
+   "sourceIds": [
+    "s-stewart-seneca"
+   ]
+  },
+  {
+   "id": "ev-med-2-11",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book two (Med. 2.11)",
+   "claim": "Marcus writes that life and death, honour and dishonour, pain and pleasure happen equally to good and bad people, and so are neither good nor evil.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "What does not make a person worse cannot make their life worse.",
+   "cannot": "This is the Stoic doctrine of indifferents; it does not mean these things should be ignored in practice.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-providence",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seneca, Of Providence, chapters two and four",
+   "claim": "Seneca argues that adversity cannot harm a good person's mind and is a test that shows what a person can do.",
+   "who": "Seneca, writing to Lucilius",
+   "did": "Read in full in a public-domain translation.",
+   "found": "He compares the good person to an athlete who wants strong opponents.",
+   "cannot": "A view about character. It does not say that suffering is good to inflict, or that people should seek harm.",
+   "sourceIds": [
+    "s-stewart-seneca"
+   ]
+  },
+  {
+   "id": "ev-indifferents-debate",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Encyclopedia entry on Stoic ethics: the good and the indifferent",
+   "claim": "The Stoics held that virtue is the only good and that health, wealth and reputation are indifferent, though some are preferred and normally pursued; ancient Academic and Peripatetic philosophers rejected the claim that virtue alone suffices for happiness.",
+   "who": "Dirk Baltzly, summarising the ancient debate",
+   "did": "Excerpt read.",
+   "found": "Critics pressed a dilemma: either preferred things are good after all, or happiness is not the final goal. Modern scholars offer readings that try to answer it.",
+   "cannot": "A summary of a long debate; this card does not decide it.",
+   "sourceIds": [
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-passions-sep",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "review",
+   "design": "Encyclopedia entry on Stoic ethics: the passions",
+   "claim": "In Stoic theory a passion is a judgment that wrongly treats an indifferent as good or bad and wrongly judges a reaction to be fitting; the four main kinds are distress, fear, appetite and delight.",
+   "who": "Dirk Baltzly, summarising the Stoic sources",
+   "did": "Excerpt read.",
+   "found": "The wise person is said to have no passions but to have good feelings (eupatheiai) toward real goods, and everyone has involuntary pre-emotions that occur without assent.",
+   "cannot": "A summary of a technical theory; ancient Stoics refined it differently.",
+   "sourceIds": [
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-anger-assent",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seneca, Of Anger, book two, chapters one to three",
+   "claim": "Seneca holds that anger cannot arise without the mind's agreement: one judges that a wrong was done and that it ought to be avenged.",
+   "who": "Seneca, writing to Novatus",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Involuntary first movements, a shiver, a blush, a start at a trumpet, are not yet passions; a passion is giving way to them and following them up.",
+   "cannot": "Seneca's psychology, written long before modern emotion science; it is not a scientific finding.",
+   "sourceIds": [
+    "s-stewart-seneca"
+   ]
+  },
+  {
+   "id": "ev-med-11-18",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book eleven (Med. 11.18)",
+   "claim": "Marcus lists considerations for when someone has offended him: we are made for one another, people do wrong out of ignorance, and he too does many things wrong.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "The list is a practical tool for cooling anger by changing how the offence is understood.",
+   "cannot": "A personal checklist, not a programme tested in research.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-ench-30",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, thirtieth chapter (Ench. 30)",
+   "claim": "Epictetus says duties are measured by relations: a father, a brother, a neighbour, a citizen each call for a different duty.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "A brother's wrong does not cancel one's own duty; another cannot harm you unless you consent in judgment.",
+   "cannot": "Long's translation includes submitting to a father's blows. Today that must not be read as advice to accept abuse.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-ench-17",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, seventeenth chapter (Ench. 17)",
+   "claim": "Epictetus compares a life to a part in a play: our task is to act well the part we are given; choosing it belongs to another.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "Poor or rich, ruler or private citizen, the duty is to play the part well.",
+   "cannot": "Read in its setting, the image assumes a providential author of the play, which not every reader shares.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-disc-names",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Discourses, 'How we may discover the duties of life from names'",
+   "claim": "Epictetus asks the student to consider what each name, human being, citizen of the world, son, brother, senator, young or old person, requires of the one who bears it.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Each role carries its own obligations, read from what the role is; the student is also called a citizen of the world, a part of the whole.",
+   "cannot": "An extract in Long's selection; not every line of the discourse is summarised here.",
+   "sourceIds": [
+    "s-long-ench"
+   ]
+  },
+  {
+   "id": "ev-cosmopolis-sep",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "review",
+   "design": "Encyclopedia entry on Stoic ethics: cosmopolitanism and oikeiosis",
+   "claim": "The Stoics taught that all human beings, sharing in reason, form one universal city under a common law, so justice extends to everyone.",
+   "who": "Dirk Baltzly, summarising the Stoic sources",
+   "did": "Excerpt read.",
+   "found": "The related idea of oikeiosis describes a natural affiliation that begins with care for oneself and widens as reason develops.",
+   "cannot": "A summary; scholars debate how the Stoics moved from these descriptions to duties.",
+   "sourceIds": [
+    "s-sep-stoicism"
+   ]
+  },
+  {
+   "id": "ev-med-4-4",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book four (Med. 4.4)",
+   "claim": "Marcus reasons that if reason is common to all, there is a common law, and all human beings are fellow citizens of one community, so the world is in a manner a state.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Our capacity for reason and law comes from this common community.",
+   "cannot": "A philosophical argument resting on Stoic premises about reason and nature.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-med-6-44",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book six (Med. 6.44)",
+   "claim": "Marcus writes that his nature is rational and social: as Antoninus his city is Rome, but as a human being it is the world.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "What is useful to these two cities is alone useful to him.",
+   "cannot": "Written by an emperor who also waged wars; the ideal and his record are both part of the history.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-med-4-3",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book four (Med. 4.3)",
+   "claim": "Marcus reminds himself that rational beings exist for one another, that to endure is part of justice, and that people do wrong involuntarily.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "He also describes retreating into his own mind for renewal rather than to the countryside.",
+   "cannot": "Private reflections; the claim that wrongdoing is involuntary is a Stoic doctrine, not an established fact.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-anger-review",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Seneca, Of Anger, book three, chapter thirty-six",
+   "claim": "Seneca recommends examining the spirit every day, following the philosopher Sextius, who asked himself at night what bad habit he had cured, what vice he had checked and in what respect he was better.",
+   "who": "Seneca, writing to Novatus",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Seneca says anger grows gentler when it knows it must appear before this judgment seat every day, and he describes reviewing his own whole day.",
+   "cannot": "A personal practice described by one author; the library offers it as reflection, not therapy.",
+   "sourceIds": [
+    "s-stewart-seneca"
+   ]
+  },
+  {
+   "id": "ev-med-9-30",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Meditations, book nine (Med. 9.30)",
+   "claim": "Marcus asks himself to look down from above on the countless herds of people, their ceremonies and voyages, births and deaths.",
+   "who": "Marcus Aurelius, writing to himself",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Seen from above, fame and reputation shrink: many do not know his name and many will soon forget it.",
+   "cannot": "An exercise of imagination recorded in private notes.",
+   "sourceIds": [
+    "s-long-marcus"
+   ]
+  },
+  {
+   "id": "ev-ench-3-4",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, third and fourth chapters (Ench. 3, Ench. 4)",
+   "claim": "Epictetus advises reminding oneself what a loved thing or a planned action really is: a jug that can break, a bath where people splash and jostle.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "Preparing in advance makes one less likely to be thrown when the expected happens.",
+   "cannot": "The chapter on loved ones reads harshly today; it is about accepting mortality, not about loving less.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  },
+  {
+   "id": "ev-cbt-roots",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "interpretation",
+   "design": "Books on the history of psychotherapy",
+   "claim": "Historians of therapy describe Epictetus as one source for rational and cognitive therapies; Still and Dryden argue for a real link to Albert Ellis among other influences.",
+   "who": "Donald Robertson; Arthur Still and Windy Dryden",
+   "did": "Cited from the publishers' descriptions; the books were not read for this module.",
+   "found": "The founders of cognitive therapies quoted the idea that judgments, not events, disturb us.",
+   "cannot": "Influence is a historical claim with several strands; it does not show that Stoic practice works as therapy.",
+   "sourceIds": [
+    "s-robertson",
+    "s-still-dryden"
+   ]
+  },
+  {
+   "id": "ev-stoic-trials",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "What is and is not known",
+   "claim": "No trial cited in this library shows that studying Stoicism treats a mental illness.",
+   "who": "This library's own review of its sources",
+   "did": "Sources checked on the checked date.",
+   "found": "Cognitive therapies that share the Stoic idea about judgments have their own evidence, summarised in the Mind Library.",
+   "cannot": "Absence of a cited trial is not proof of no effect; it means no claim is made.",
+   "sourceIds": [
+    "s-sep-stoicism",
+    "s-robertson"
+   ]
+  },
+  {
+   "id": "ev-ench-48",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Encheiridion, forty-eighth chapter (Ench. 48)",
+   "claim": "Epictetus lists the signs of someone making progress: they blame, praise and accuse no one, and look to themselves for help or harm.",
+   "who": "Epictetus, as recorded by Arrian",
+   "did": "Read in full in two public-domain translations, Long's and Higginson's, which agree in substance.",
+   "found": "Progress is shown in conduct and in the quiet handling of praise and criticism.",
+   "cannot": "An ideal sketched by a teacher; no one is expected to meet it all at once.",
+   "sourceIds": [
+    "s-long-ench",
+    "s-higginson-ench"
+   ]
+  }
+ ]
+}

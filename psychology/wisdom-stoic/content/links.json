@@ -1,0 +1,298 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  },
+  "compare-with": {
+   "phrase": "compare with",
+   "group": "Compare with",
+   "claim": false
+  },
+  "practise-in": {
+   "phrase": "practise it in",
+   "group": "Practise it",
+   "claim": false
+  }
+ },
+ "links": [
+  {
+   "from": "stoic-sources",
+   "rel": "learn-first",
+   "to": "up-to-us",
+   "statement": "Knowing who wrote what, and in what setting, helps read Epictetus's dividing line well."
+  },
+  {
+   "from": "up-to-us",
+   "rel": "learn-first",
+   "to": "impressions-and-judgment",
+   "statement": "The line between what is ours and what is not is drawn again inside the mind, at the moment of judgment."
+  },
+  {
+   "from": "impressions-and-judgment",
+   "rel": "learn-first",
+   "to": "emotions-and-anger",
+   "statement": "The Stoic account of emotions builds on the idea that we can agree or refuse to agree with an impression."
+  },
+  {
+   "from": "four-virtues",
+   "rel": "learn-first",
+   "to": "good-and-indifferent",
+   "statement": "Only virtue is good; that is why everything else is called indifferent."
+  },
+  {
+   "from": "good-and-indifferent",
+   "rel": "compare-with",
+   "to": "up-to-us",
+   "statement": "What is not up to us is also, for the Stoics, neither good nor bad in itself."
+  },
+  {
+   "from": "four-virtues",
+   "rel": "learn-first",
+   "to": "roles-and-duties",
+   "statement": "Duties in each role are justice and the other virtues put into practice."
+  },
+  {
+   "from": "roles-and-duties",
+   "rel": "learn-first",
+   "to": "citizen-of-the-world",
+   "statement": "The widest role Epictetus names is a human being, a citizen of the world."
+  },
+  {
+   "from": "emotions-and-anger",
+   "rel": "practise-in",
+   "to": "daily-exercises",
+   "statement": "The evening review is Seneca's own exercise against anger."
+  },
+  {
+   "from": "daily-exercises",
+   "rel": "learn-first",
+   "to": "stoicism-today",
+   "statement": "Knowing the ancient exercises helps judge what modern versions keep and change."
+  },
+  {
+   "from": "stoicism-today",
+   "rel": "distinct-from",
+   "to": "good-and-indifferent",
+   "statement": "Modern therapy does not ask anyone to believe that health or wealth are indifferent."
+  },
+  {
+   "from": "stoicism-today",
+   "rel": "compare-with",
+   "to": "impressions-and-judgment",
+   "statement": "Cognitive therapy borrowed the idea that judgments shape distress."
+  },
+  {
+   "from": "stoic-sources",
+   "rel": "explained-in",
+   "to": "ww-stoic",
+   "statement": "The World Wisdom tradition page places the school in its history and lists the source studies."
+  },
+  {
+   "from": "up-to-us",
+   "rel": "explained-in",
+   "to": "ww-epictetus-control",
+   "statement": "The World Wisdom source study gives Ench. 1 in Greek and English."
+  },
+  {
+   "from": "up-to-us",
+   "rel": "compare-with",
+   "to": "ww-bridge-acceptance",
+   "statement": "The comparison card sets Epictetus beside the Gita and acceptance-based therapy, naming differences."
+  },
+  {
+   "from": "up-to-us",
+   "rel": "compare-with",
+   "to": "gurmat-hukam",
+   "statement": "Gurbani teaches Hukam in its own terms in the Gurmat guide; it is not the same idea as Epictetus's line."
+  },
+  {
+   "from": "impressions-and-judgment",
+   "rel": "explained-in",
+   "to": "ww-epictetus-judgment",
+   "statement": "The World Wisdom source study gives Ench. 5 in Greek and English."
+  },
+  {
+   "from": "impressions-and-judgment",
+   "rel": "explained-in",
+   "to": "tl9-reappraisal",
+   "statement": "The Thoughtology lesson on reappraisal describes the modern research on changing the meaning of events."
+  },
+  {
+   "from": "four-virtues",
+   "rel": "explained-in",
+   "to": "ww-marcus-thoughts",
+   "statement": "The World Wisdom source study on Med. 5.16 shows how Marcus trained his thoughts toward virtue."
+  },
+  {
+   "from": "good-and-indifferent",
+   "rel": "explained-in",
+   "to": "ww-marcus-mortality",
+   "statement": "The World Wisdom source study on mortality shows Marcus treating life and death as indifferents."
+  },
+  {
+   "from": "good-and-indifferent",
+   "rel": "compare-with",
+   "to": "wb-two-arrows",
+   "statement": "The Buddhist course's second arrow separates pain from added suffering, within a different path."
+  },
+  {
+   "from": "emotions-and-anger",
+   "rel": "explained-in",
+   "to": "ww-seneca-anger",
+   "statement": "The World Wisdom source study gives Seneca's passages on anger and the evening review."
+  },
+  {
+   "from": "emotions-and-anger",
+   "rel": "compare-with",
+   "to": "ww-bridge-anger",
+   "statement": "The comparison card sets Seneca beside the Dhammapada and emotion science."
+  },
+  {
+   "from": "roles-and-duties",
+   "rel": "explained-in",
+   "to": "ww-marcus-morning",
+   "statement": "The World Wisdom source study shows Marcus preparing to treat difficult people as kin."
+  },
+  {
+   "from": "roles-and-duties",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "If a relationship involves violence, threat or control, the help page comes before any lesson on duty."
+  },
+  {
+   "from": "citizen-of-the-world",
+   "rel": "explained-in",
+   "to": "ww-stoic",
+   "statement": "The World Wisdom tradition page places Stoic cosmopolitanism in the school's history."
+  },
+  {
+   "from": "daily-exercises",
+   "rel": "explained-in",
+   "to": "ww-seneca-time",
+   "statement": "The World Wisdom source study on time shows Seneca's habit of attention to how each day is used."
+  },
+  {
+   "from": "daily-exercises",
+   "rel": "explained-in",
+   "to": "ww-marcus-morning",
+   "statement": "The World Wisdom source study gives Marcus's morning preparation in full."
+  },
+  {
+   "from": "stoicism-today",
+   "rel": "explained-in",
+   "to": "tl16-cbt",
+   "statement": "The Thoughtology lesson on cognitive behavioural therapy describes the treatment and its evidence."
+  },
+  {
+   "from": "stoicism-today",
+   "rel": "explained-in",
+   "to": "tl16-act",
+   "statement": "The Thoughtology lesson on acceptance and commitment therapy describes a different modern approach."
+  },
+  {
+   "from": "stoicism-today",
+   "rel": "compare-with",
+   "to": "wv-chariot",
+   "statement": "The Vedas course's chariot image concerns governing the mind within a different worldview and aim."
+  }
+ ]
+}

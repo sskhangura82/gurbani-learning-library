@@ -41,6 +41,22 @@ try{
   assert.match(await page.locator('.hukam-card').getAttribute('href'),/date=2026-11-27/);
   await page.evaluate(()=>localStorage.setItem('glp.synthetic.preserved','Synthetic learning remains unchanged'));
  });
+ await check('One World Wisdom card on both home entrances reaches the same registered hub',async()=>{
+  for(const route of ['start.html','index.html?view=today']){
+   await page.goto(base+route);
+   const card=page.locator('#world-wisdom-card');
+   await card.waitFor({state:'visible'});
+   assert.equal(await page.locator('a[href="wisdom/index.html"]').count(),1,'one home door');
+   assert.equal(await card.getAttribute('href'),'wisdom/index.html');
+   assert.ok(await page.locator('html').evaluate(el=>el.scrollWidth<=innerWidth+1),'no home overflow');
+   await card.focus();await page.keyboard.press('Enter');
+   await page.waitForURL(url=>url.pathname===prefix+'wisdom/index.html');
+   assert.match(await page.locator('h1').innerText(),/World Wisdom/i);
+   assert.equal(await page.evaluate(()=>localStorage.getItem('glp.synthetic.preserved')),'Synthetic learning remains unchanged');
+   await page.goBack();await page.locator('#world-wisdom-card').waitFor({state:'visible'});
+  }
+  await page.goto(base+'start.html');
+ });
  await check('Saved appearance follows into the room and stale URL appearance is canonicalized',async()=>{
   await page.locator('#home-theme').click();
   await page.locator('.discover-list a[href="psychology/learn/index.html"]').click();
