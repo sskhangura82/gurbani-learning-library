@@ -32,7 +32,7 @@ The treasure is named as poison at the outset. Suspicion within the household sh
 
 The final binding at the gate of death makes visible a captivity that began during accumulation. Regret comes too late to repair the trust that greed has spoiled.
 
-ਜਮ ਦੇ ਦਰ ਉੱਤੇ ਅੰਤ ਦੀ ਬੰਧਨ ਉਸ ਕੈਦ ਨੂੰ ਦਿੱਸਦਾ ਕਰਦੀ ਹੈ ਜੋ ਧਨ ਜੋੜਨ ਵੇਲੇ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੀ ਸੀ। ਪਛਤਾਵੇ ਤੱਕ ਲਾਲਚ ਭਰੋਸਾ ਪਹਿਲਾਂ ਹੀ ਖਰਾਬ ਕਰ ਚੁੱਕਾ ਹੈ।
+ਜਮ ਦੇ ਦਰ ਉੱਤੇ ਅੰਤ ਦਾ ਬੰਧਨ ਉਸ ਕੈਦ ਨੂੰ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ ਜੋ ਧਨ ਜੋੜਨ ਵੇਲੇ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕੀ ਸੀ। ਪਛਤਾਵੇ ਤੱਕ ਲਾਲਚ ਭਰੋਸਾ ਪਹਿਲਾਂ ਹੀ ਖਰਾਬ ਕਰ ਚੁੱਕਾ ਹੈ।
 
 ## Word in context
 

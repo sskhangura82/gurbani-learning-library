@@ -2,22 +2,22 @@
 
 ## December 5 continuation toward full coverage
 
-These figures count original passages with source-checked bilingual manuscripts in the two authoring waves. Each manuscript remains a draft pending qualified review.
+Each indexed passage is counted once against the pinned corpus. The family edition contains English and Punjabi studies at three levels. Qualified editorial review is pending.
 
-| Granth | Written groups | Written original rows | Groups remaining in the two-wave count |
-| --- | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 5,163 / 5,549 (93.04%) | 53,856 / 60,555 (88.94%) | 386 |
-| Sri Dasam Granth Sahib Ji | 4,960 / 5,470 (90.68%) | 57,228 / 67,758 (84.46%) | 510 |
+| Granth | Two authoring waves | Studies in family edition | Original rows in family edition | Groups without any located manuscript |
+| --- | ---: | ---: | ---: | ---: |
+| Sri Guru Granth Sahib Ji | 5,223 | 5,225 / 5,549 | 54,827 / 60,555 | 324 |
+| Sri Dasam Granth Sahib Ji | 5,043 | 5,043 / 5,470 | 58,050 / 67,758 | 426 |
 
-Written group totals exclude two separately admitted Jap passages and one held Jaap candidate. Their statuses are recorded in the manifest.
+The Sri Guru Granth Sahib Ji family edition includes two previously admitted Jap drafts (DMP and LLL, 16 original rows). The opening Jaap Sahib study in Sri Dasam Granth Sahib Ji (KKH, 10 original rows) has a separately held manuscript awaiting review and is omitted from the family edition. Counts refer to this source inventory. No new study has qualified editorial approval.
 
 | Section | Next unwritten group | Remaining ranges |
 | --- | ---: | --- |
-| Raag Maaroo | 34 | 34–161 |
+| Raag Maaroo | 56 | 56–161 |
 | Raag Saarang | 1 | 1–143 |
-| Raag Malaar | 1 | 1–81 |
-| Raag Prabhaatee | 36 | 36–67 |
-| Charitropakhyan | 2569 | 2569–2590, 2599–2670, 2720–3134 |
+| Raag Malaar | 19 | 19–81 |
+| Raag Prabhaatee | 56 | 56–67 |
+| Charitropakhyan | 2634 | 2634–2670, 2734–3070, 3083–3134 |
 
 ## December 4 family study drafts
 

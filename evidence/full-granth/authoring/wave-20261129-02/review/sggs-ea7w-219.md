@@ -26,7 +26,7 @@ People who cultivate slander set out to take what belongs to others. The speaker
 
 The harsh language of damaged faces expresses disgrace. Looking for someone else’s wealth each morning, the wrongdoers lose their own remembrance of Hari.
 
-ਚਿਹਰੇ ਦੇ ਵਿਗਾੜ ਦੀ ਕਰੜੀ ਬੋਲੀ ਬੇਪਤੀ ਦੱਸਦੀ ਹੈ। ਹਰ ਸਵੇਰ ਪਰਾਏ ਧਨ ਦੀ ਭਾਲ ਕਰਦਿਆਂ ਕਰਤਾ ਆਪਣੀ ਹੀ ਹਰੀ ਦੀ ਯਾਦ ਗੁਆ ਬੈਠਦਾ ਹੈ।
+ਚਿਹਰੇ ਦੇ ਵਿਗਾੜ ਦੀ ਕਰੜੀ ਬੋਲੀ ਬੇਪਤੀ ਦੱਸਦੀ ਹੈ। ਹਰ ਸਵੇਰ ਪਰਾਏ ਧਨ ਦੀ ਭਾਲ ਕਰਦਿਆਂ ਉਹ ਆਪ ਹੀ ਹਰੀ ਦੀ ਯਾਦ ਗੁਆ ਬੈਠਦੇ ਹਨ।
 
 ## Deep
 

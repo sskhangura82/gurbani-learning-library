@@ -38,7 +38,7 @@ Tongue, mind and ears share the work of devotion. Taking shelter with the holy c
 
 The similar sounds in the line about speaking, hearing and living carry the reader from voicing a word to inhabiting a practice. The following Sarang heading introduces the next hymn in this source grouping.
 
-ਕਹਿਣ, ਸੁਣਨ ਤੇ ਰਹਿਣ ਦੇ ਮਿਲਦੇ ਬੋਲ ਨਾਮ ਉਚਾਰਨ ਤੋਂ ਉਸ ਅਨੁਸਾਰ ਜੀਊਣ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਇਸ ਪਾਠ-ਸਮੂਹ ਦੇ ਅੰਤ ਦੀ ਸਾਰਗ ਸਿਰਲੇਖ ਅਗਲੇ ਸ਼ਬਦ ਦੀ ਸੂਚਨਾ ਹੈ।
+ਕਹਿਣ, ਸੁਣਨ ਤੇ ਰਹਿਣ ਦੇ ਮਿਲਦੇ ਬੋਲ ਨਾਮ ਉਚਾਰਨ ਤੋਂ ਉਸ ਅਨੁਸਾਰ ਜੀਊਣ ਤੱਕ ਲੈ ਜਾਂਦੇ ਹਨ। ਇਸ ਪਾਠ-ਸਮੂਹ ਦੇ ਅੰਤ ਦਾ ਸਾਰਗ ਸਿਰਲੇਖ ਅਗਲੇ ਸ਼ਬਦ ਦੀ ਸੂਚਨਾ ਹੈ।
 
 ## Word in context
 
