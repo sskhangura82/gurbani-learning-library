@@ -47,9 +47,9 @@
    "design": "Meta-analysis",
    "claim": "Exposure to cues and feelings of craving predict later drug use and relapse.",
    "who": "{{fact:f-vafaie-n}}.",
-   "did": "Pooled prospective studies linking cues and craving at one time with use or relapse later.",
-   "found": "Cue and craving measures were linked with more than double the odds of later use or relapse, {{fact:f-vafaie-or}}; after adjusting for possible publication bias, the link was smaller but still clear, {{fact:f-vafaie-adj}}. Craving triggered by real cues showed some of the strongest links.",
-   "cannot": "Observational; craving is one mechanism among many.",
+   "did": "Pooled prospective studies linking cue and craving measures at one time with use or relapse later.",
+   "found": "Higher cue and craving measures went with higher odds of later use or relapse, {{fact:f-vafaie-or}}; a sensitivity analysis for possible publication bias gave a smaller but still clear estimate, {{fact:f-vafaie-adj}}. Craving triggered by real cues showed some of the strongest links.",
+   "cannot": "Observational; odds ratios describe associations across studies, not any one person's chance of relapse, and results varied with how cues and craving were measured.",
    "sourceIds": [
     "s-vafaie-2022"
    ]
@@ -60,13 +60,28 @@
    "kind": "science",
    "inference": "trial",
    "design": "Randomised trial",
-   "claim": "Mindfulness-based relapse prevention reduces substance use after treatment, with benefits that may last longer than standard relapse prevention.",
+   "claim": "Mindfulness-based relapse prevention, delivered as therapist-led aftercare, reduces substance use, with benefits that may last longer than standard relapse prevention.",
    "who": "{{fact:f-bowen-n}}.",
    "did": "Compared eight weekly groups of mindfulness-based relapse prevention, standard relapse prevention, and usual aftercare.",
    "found": "Both relapse-prevention approaches reduced relapse at six months compared with usual aftercare; standard relapse prevention delayed first drug use more; at twelve months, the mindfulness version showed fewer days of use and less heavy drinking than both.",
-   "cannot": "One trial at one centre; more replication is needed.",
+   "cannot": "One trial at one centre of structured group aftercare; it says nothing about a brief exercise practised alone.",
    "sourceIds": [
     "s-bowen-2014"
+   ]
+  },
+  {
+   "id": "ev-mbi-cochrane",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of randomised trials",
+   "claim": "Mindfulness-based interventions improve outcomes for substance use disorders.",
+   "who": "{{fact:f-gold-n}}.",
+   "did": "Pooled randomised trials comparing mindfulness-based programmes with no treatment or with other treatments.",
+   "found": "Compared with other treatments, mindfulness-based programmes may slightly reduce days of substance use; effects on abstinence, amount used and craving were uncertain, and compared with no treatment the evidence was uncertain for every main outcome.",
+   "cannot": "Low and very low certainty; adverse events were rarely reported, so possible harms are unknown.",
+   "sourceIds": [
+    "s-goldberg-2021"
    ]
   },
   {
@@ -75,13 +90,75 @@
    "kind": "science",
    "inference": "association",
    "design": "National survey",
-   "claim": "Recovery from alcohol and drug problems is common, and many people recover without formal treatment.",
+   "claim": "Resolving an alcohol or drug problem is common, by many paths.",
    "who": "{{fact:f-kelly17-n}}.",
-   "did": "Asked a representative sample whether they used to have a problem with alcohol or drugs but no longer did, and how they resolved it.",
-   "found": "{{fact:f-kelly17-res}} said yes; of these, {{fact:f-kelly17-assist}} had used help such as mutual-help groups, treatment or recovery services, and the rest had resolved it unassisted.",
-   "cannot": "Self-report in one country; people ever diagnosed with a substance use disorder were much more likely to have used help.",
+   "did": "Asked whether people used to have a problem with alcohol or drugs but no longer did, and which kinds of help they had used.",
+   "found": "A weighted {{fact:f-kelly17-res}} of US adults said yes; among them, {{fact:f-kelly17-assist}} had used an assisted pathway such as mutual help, treatment or recovery services. People ever diagnosed with a substance use disorder were much more likely to have used one.",
+   "cannot": "Self-report in one country; not a recovery rate among people in treatment, and not evidence that stopping without help is safe for everyone.",
    "sourceIds": [
     "s-kelly-2017"
+   ]
+  },
+  {
+   "id": "ev-tsf",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "Alcoholics Anonymous and professionally delivered Twelve-Step Facilitation help people with alcohol use disorder stay abstinent.",
+   "who": "{{fact:f-kelly20-n}}.",
+   "did": "Compared peer-led Alcoholics Anonymous and therapies that encourage involvement in it with other established treatments.",
+   "found": "Manualised Twelve-Step Facilitation led to more continuous abstinence at twelve months than other clinical treatments, {{fact:f-kelly20-rr}}, with the advantage still seen at two and three years; for other outcomes it performed about as well as the comparison treatments.",
+   "cannot": "Adults with alcohol use disorder who were not coerced; the strongest evidence is for one outcome, and it does not cover other drugs.",
+   "sourceIds": [
+    "s-kelly-2020"
+   ]
+  },
+  {
+   "id": "ev-smart",
+   "category": "unestablished",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review",
+   "claim": "SMART Recovery groups are as effective as other recovery supports.",
+   "who": "{{fact:f-beck-n}}.",
+   "did": "Gathered published and grey literature on SMART Recovery, a mutual-help programme based on cognitive and behavioural methods.",
+   "found": "Positive effects were reported, but the authors could not draw firm conclusions about efficacy because samples were small and methods varied.",
+   "cannot": "Not tested well enough to judge; clinical guidance still lists it as an option alongside twelve-step groups.",
+   "sourceIds": [
+    "s-beck-2017"
+   ]
+  },
+  {
+   "id": "ev-treatment-options",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Official clinical resource",
+   "claim": "Recovery from alcohol problems has several evidence-based routes, and withdrawal management alone is not treatment.",
+   "who": "Health professionals treating alcohol use disorder.",
+   "did": "Summarised treatment and recovery for clinicians.",
+   "found": "Behavioural treatments, medicines and mutual support such as twelve-step or secular groups are all options; detoxification on its own is not treatment, and ongoing care is measured in months or years.",
+   "cannot": "A summary for clinicians in the United States; individual care is decided with a clinician.",
+   "sourceIds": [
+    "s-niaaa-aud"
+   ]
+  },
+  {
+   "id": "ev-overdose-response",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Official public guidance",
+   "claim": "Anyone can recognise and respond to a suspected opioid overdose, including by giving naloxone.",
+   "who": "The public.",
+   "did": "Set out the signs of overdose and the response steps.",
+   "found": "Signs include not waking, slow, shallow or absent breathing, choking or gurgling sounds, and discoloured lips or nails. Call emergency services, give naloxone if available, try to keep the person breathing, lay them on their side and stay. Nasal naloxone needs no medical training; if breathing does not return within a few minutes, another dose can be given as the pack directs. Naloxone reverses opioids only: sedatives mixed in, such as xylazine, keep acting, which is another reason to call for help.",
+   "cannot": "General US guidance; follow the product's instructions and the emergency call handler.",
+   "sourceIds": [
+    "s-cdc-response",
+    "s-cdc-naloxone",
+    "s-cdc-xylazine"
    ]
   },
   {
@@ -93,10 +170,59 @@
    "claim": "Take-home naloxone programmes reduce deaths from opioid overdose.",
    "who": "{{fact:f-mcd-n}}.",
    "did": "Assessed observational studies against established criteria for judging causation.",
-   "found": "Take-home naloxone met all the causation criteria, reduced overdose deaths among participants and in the community, and had few adverse events; even so, {{fact:f-mcd-fatal}} were fatal.",
-   "cannot": "No randomised trials, because withholding a life-saving medicine would be unethical.",
+   "found": "Take-home naloxone met the causation criteria, reduced overdose deaths among participants and in the community, and had few adverse events. In the reports reviewed, {{fact:f-mcd-fatal}} were still fatal.",
+   "cannot": "Observational studies only; the reports cannot give any one person's risk or promise safety, and they did not set out emergency instructions.",
    "sourceIds": [
     "s-mcdonald-2016"
+   ]
+  },
+  {
+   "id": "ev-mixing-risk",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Official public guidance",
+   "claim": "Mixing opioids with alcohol or other sedatives, and using pills not from a pharmacy, raises the risk of overdose.",
+   "who": "The public.",
+   "did": "Explained the risks of combining substances and of illegally made fentanyl.",
+   "found": "Alcohol with opioids or benzodiazepines can make it hard to breathe and raises the risk of overdose; fentanyl is pressed into fake pills that look like prescription opioids and is nearly impossible to detect without testing.",
+   "cannot": "General guidance; it cannot say how risky any one occasion is.",
+   "sourceIds": [
+    "s-cdc-alcohol-drugs",
+    "s-cdc-fentanyl"
+   ]
+  },
+  {
+   "id": "ev-oud-meds",
+   "category": "supported",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Official clinical guidance",
+   "claim": "Medicines for opioid use disorder lower the risk of overdose and death, and detoxification alone is not recommended.",
+   "who": "Health professionals treating opioid use disorder.",
+   "did": "Summarised the three approved medicines and how to use them.",
+   "found": "Buprenorphine, methadone and naltrexone are approved; medicine treatment is associated with lower risk of overdose and of death, and detoxification without these medicines is not recommended because of the risks of returning to use, overdose and death. Naltrexone is started only after a period free of opioids.",
+   "cannot": "Guidance for US clinicians; choices are made with a clinician.",
+   "sourceIds": [
+    "s-cdc-oud",
+    "s-samhsa-naltrexone"
+   ]
+  },
+  {
+   "id": "ev-withdrawal-safety",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Official clinical resource and safety communication",
+   "claim": "Stopping heavy drinking or benzodiazepines suddenly can be dangerous.",
+   "who": "People who drink heavily and people taking benzodiazepines.",
+   "did": "Described withdrawal risks and safer ways to stop.",
+   "found": "Alcohol withdrawal can be life-threatening when people who drink heavily stop suddenly, and can include seizures and delirium; stopping benzodiazepines suddenly or too fast can cause serious withdrawal, including seizures. Both call for a plan made with a clinician.",
+   "cannot": "General guidance; who is at risk is decided by a clinician.",
+   "sourceIds": [
+    "s-niaaa-aud",
+    "s-fda-benzo",
+    "s-samhsa-help"
    ]
   },
   {
@@ -105,26 +231,26 @@
    "kind": "science",
    "inference": "trial",
    "design": "Meta-analysis of randomised trials",
-   "claim": "Training family members helps more people who resist treatment to start it.",
+   "claim": "Training family members helps more loved ones who resist treatment to start it.",
    "who": "{{fact:f-roozen-n}}.",
-   "did": "Pooled trials comparing community reinforcement and family training with Al-Anon or Nar-Anon referral and with a planned family intervention.",
-   "found": "Family training led to more treatment engagement, {{fact:f-roozen-rr}} compared with Al-Anon or Nar-Anon referral, with about two-thirds of resistant relatives starting treatment; family members' own wellbeing improved in all approaches.",
-   "cannot": "Few trials; results vary with how the programme is delivered.",
+   "did": "Pooled trials comparing community reinforcement and family training with Al-Anon or Nar-Anon facilitation and with the Johnson Institute intervention.",
+   "found": "Family training led to more treatment engagement than Al-Anon or Nar-Anon facilitation, {{fact:f-roozen-rr}}, and than the Johnson Institute intervention, {{fact:f-roozen-rr2}}; about two-thirds of resistant relatives started treatment. Family members' own wellbeing improved whichever approach they had.",
+   "cannot": "Few trials; it shows treatment engagement, not long-term abstinence or reconciliation, and not that family training is better for every family outcome.",
    "sourceIds": [
     "s-roozen-2010"
    ]
   },
   {
    "id": "ev-craft-delivery",
-   "category": "supported",
+   "category": "promising",
    "kind": "science",
    "inference": "review",
    "design": "Systematic review",
-   "claim": "Family training works best with fuller support and works less well for gambling problems.",
+   "claim": "Family training gets the most loved ones into treatment when it includes both individual and group sessions.",
    "who": "{{fact:f-archer-n}}.",
-   "did": "Reviewed studies of family training across addictions and delivery methods.",
-   "found": "Overall it was about twice as effective as comparison groups; programmes combining individual and group sessions had the highest treatment entry, self-help workbooks the lowest, and studies of gambling problems had consistently low rates.",
-   "cannot": "Mixed study designs, mostly in North America and Europe.",
+   "did": "Reviewed controlled and uncontrolled studies of family training across addictions and ways of delivering it.",
+   "found": "Overall it was about twice as effective as comparison groups; the highest treatment entry rates were seen where it combined individual and group sessions, the lowest with self-help workbooks, and gambling studies had consistently low rates.",
+   "cannot": "Rates compared across different studies, not randomised tests of delivery format.",
    "sourceIds": [
     "s-archer-2020"
    ]
@@ -135,11 +261,11 @@
    "kind": "science",
    "inference": "experiment",
    "design": "Randomised experiment",
-   "claim": "Calling someone 'a substance abuser' rather than 'a person with a substance use disorder' makes people judge them more harshly.",
+   "claim": "Calling someone 'a substance abuser' rather than 'a person with a substance use disorder' makes professionals judge them more harshly.",
    "who": "{{fact:f-kw-n}}.",
-   "did": "Gave clinicians the same story using one term or the other and asked about blame and treatment.",
-   "found": "With 'substance abuser', clinicians agreed more that the person was to blame and should be punished; views on social threat and treatment did not differ.",
-   "cannot": "One study with mental health professionals; effects on the public may differ.",
+   "did": "Gave clinicians the same story using one term or the other and asked questions about blame, punishment, social threat and treatment.",
+   "found": "With 'substance abuser', clinicians agreed more that the person was to blame and should be punished; ratings of social threat and of the need for treatment did not differ.",
+   "cannot": "One study of professionals reading a vignette; the public's views and real treatment decisions were not measured.",
    "sourceIds": [
     "s-kelly-2010"
    ]
@@ -149,12 +275,27 @@
    "category": "supported",
    "kind": "science",
    "inference": "review",
+   "design": "Systematic review and meta-analysis of randomised trials",
+   "claim": "Medicines for alcohol use disorder help people avoid returning to drinking, yet very few people receive them.",
+   "who": "{{fact:f-mcp-n}}.",
+   "did": "Pooled trials of medicines for alcohol use disorder lasting at least twelve weeks.",
+   "found": "Acamprosate reduced return to any drinking, number needed to treat {{fact:f-mcp-acam}}, but not return to heavy drinking; oral naltrexone reduced return to any drinking, {{fact:f-mcp-ntx-any}}, and to heavy drinking, {{fact:f-mcp-ntx-heavy}}. Injectable naltrexone was linked with fewer drinking days. Disulfiram showed no effect on return to any drinking in limited trials. Head-to-head, acamprosate and naltrexone did not differ significantly. In the United States in 2021, {{fact:f-mcp-use}} of people with the disorder received such a medicine.",
+   "cannot": "Averages across trials, not predictions for anyone; a non-significant difference is not proof that two medicines are equal. Medicines are prescribed and monitored by a clinician, alongside psychosocial support; this card gives no doses.",
+   "sourceIds": [
+    "s-mcpheeters-2023"
+   ]
+  },
+  {
+   "id": "ev-alcohol-meds-2014",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
    "design": "Meta-analysis of randomised trials",
-   "claim": "Medicines for alcohol use disorder help people avoid returning to drinking, yet they are considerably underused.",
+   "claim": "Medicines for alcohol use disorder reduce return to drinking (the earlier review).",
    "who": "{{fact:f-jonas-n}}.",
    "did": "Pooled trials of medicines for alcohol use disorder in outpatient care.",
-   "found": "Acamprosate and oral naltrexone were linked with less return to drinking; for acamprosate, {{fact:f-jonas-nnt}} needed treatment for one person to avoid returning to any drinking. The two did not differ significantly when compared directly.",
-   "cannot": "Medicines must be prescribed and monitored by a clinician; this card gives no doses.",
+   "found": "Acamprosate and oral naltrexone were linked with less return to drinking, and the two did not differ significantly when compared directly.",
+   "cannot": "Kept for its history; the 2023 update by the same research group gives the current figures.",
    "sourceIds": [
     "s-jonas-2014"
    ]
@@ -165,13 +306,44 @@
    "kind": "science",
    "inference": "review",
    "design": "Systematic review of randomised trials",
-   "claim": "Cognitive behavioural therapy reduces gambling problems in the short term.",
+   "claim": "Cognitive behavioural therapy reduces gambling problems, and the benefit lasts.",
    "who": "{{fact:f-cow-n}}.",
    "did": "Pooled trials of psychological therapies for problem and pathological gambling.",
-   "found": "Cognitive behavioural therapy reduced gambling severity and money lost soon after treatment; only one study looked a year later, with smaller, non-significant effects.",
+   "found": "Cognitive behavioural therapy reduced gambling severity and money lost soon after treatment; only one study looked about a year later, with smaller, non-significant effects.",
    "cannot": "Very low to low quality evidence; how long the benefit lasts is unknown.",
    "sourceIds": [
     "s-cowlishaw-2012"
+   ]
+  },
+  {
+   "id": "ev-gambling-nma",
+   "category": "promising",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and network meta-analysis of randomised trials",
+   "claim": "Group cognitive behavioural therapy is the most effective psychological treatment for harmful gambling.",
+   "who": "{{fact:f-meg-n}}.",
+   "did": "Compared fourteen classes of psychological intervention for harmful gambling in one network.",
+   "found": "For gambling symptom severity, group cognitive behavioural therapy had the largest benefit, followed by individual cognitive behavioural therapy; other interventions' effects were uncertain, and for how often people gambled, active interventions looked similar to usual treatment.",
+   "cannot": "Low or very low quality studies with heterogeneity; it does not show long-term results, and not all therapies work equally.",
+   "sourceIds": [
+    "s-megnin-2026"
+   ]
+  },
+  {
+   "id": "ev-gaming-icd",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Official classification guidance",
+   "claim": "Gaming disorder is a recognised diagnosis in the World Health Organization's classification, and gambling disorder is recognised in both major manuals.",
+   "who": "The international classification and the US diagnostic manual.",
+   "did": "Described how each system treats gaming and gambling.",
+   "found": "ICD-11 includes gaming disorder: impaired control over gaming, increasing priority given to it, and carrying on despite harm, severe enough to impair daily life and normally evident for {{fact:f-who-period}}; it affects only a small proportion of people who game. The US manual, DSM-5-TR, lists Internet Gaming Disorder as a condition for further research, and gambling disorder is its only recognised behavioural addiction.",
+   "cannot": "Classification facts, not a test; time spent gaming alone is never a diagnosis.",
+   "sourceIds": [
+    "s-who-gaming",
+    "s-apa-gaming"
    ]
   },
   {
@@ -180,11 +352,11 @@
    "kind": "classification",
    "inference": "review",
    "design": "Position paper",
-   "claim": "Heavy video gaming should be diagnosed as a disorder like substance addiction.",
-   "who": "Researchers in psychology, media studies and psychiatry.",
-   "did": "Argued against the World Health Organization's proposal to add gaming disorder to its classification.",
+   "claim": "The criteria for gaming disorder reliably separate harmful gaming from heavy but healthy gaming.",
+   "who": "Researchers in psychology, media studies and psychiatry, writing about the draft classification in 2017.",
+   "did": "Argued against adding gaming disorder to the classification, before ICD-11 was released.",
    "found": "They cited a low-quality research base, criteria borrowed from substance use and gambling, and no consensus on symptoms, and warned of moral panic, false positives in children and stigma for healthy gamers.",
-   "cannot": "A position paper; other researchers support the diagnosis, and the debate continues.",
+   "cannot": "A historical position paper; the diagnosis now exists, and debate about thresholds and overdiagnosis continues.",
    "sourceIds": [
     "s-aarseth-2017"
    ]
@@ -196,12 +368,13 @@
    "inference": "review",
    "design": "Review",
    "claim": "Heavy smartphone use is an addiction in the clinical sense.",
-   "who": "Studies of excessive smartphone use.",
-   "did": "Reviewed whether research supports calling heavy smartphone use an addiction.",
-   "found": "The authors found insufficient support; the behaviour is better described as problematic use, and its harms were not as severe as those of addiction.",
-   "cannot": "One review; problematic use can still cause real harm and deserve help.",
+   "who": "Studies of excessive smartphone use up to 2018.",
+   "did": "Reviewed whether research supported calling heavy smartphone use an addiction.",
+   "found": "The authors found insufficient support and suggested 'problematic use' instead; the US manual recognises no smartphone addiction.",
+   "cannot": "One review from 2018; it does not judge every kind of technology use, and problematic use can still cause harm and deserve help.",
    "sourceIds": [
-    "s-panova-2018"
+    "s-panova-2018",
+    "s-apa-gaming"
    ]
   }
  ]

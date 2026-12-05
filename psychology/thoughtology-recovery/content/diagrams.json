@@ -4,7 +4,7 @@
   {
    "id": "d-hub-map",
    "type": "map",
-   "title": "How the eight ideas connect",
+   "title": "How the nine ideas connect",
    "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
    "nodes": [
     {
@@ -18,13 +18,13 @@
      "strong": true
     },
     {
-     "id": "recovery-is-common",
+     "id": "naloxone-saves-lives",
      "x": 126,
      "y": 10,
      "w": 108,
      "h": 66,
-     "label": "Recovery is common",
-     "link": "recovery-is-common",
+     "label": "Naloxone",
+     "link": "naloxone-saves-lives",
      "strong": true
     },
     {
@@ -43,17 +43,17 @@
      "y": 150,
      "w": 108,
      "h": 66,
-     "label": "Riding out cravings",
+     "label": "Getting through cravings",
      "link": "riding-out-cravings"
     },
     {
-     "id": "naloxone-saves-lives",
+     "id": "recovery-is-common",
      "x": 126,
      "y": 150,
      "w": 108,
      "h": 66,
-     "label": "Naloxone",
-     "link": "naloxone-saves-lives"
+     "label": "Recovery is common",
+     "link": "recovery-is-common"
     },
     {
      "id": "words-matter",
@@ -72,6 +72,15 @@
      "h": 66,
      "label": "Medicines for alcohol",
      "link": "medicines-for-alcohol"
+    },
+    {
+     "id": "rebuilding-a-life",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Rebuilding a life",
+     "link": "rebuilding-a-life"
     },
     {
      "id": "gambling-gaming-phones",
@@ -106,14 +115,25 @@
      ]
     },
     {
+     "from": "naloxone-saves-lives",
+     "to": "recovery-is-common",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "naloxone-saves-lives",
+      "learn-first",
+      "recovery-is-common"
+     ]
+    },
+    {
      "from": "recovery-is-common",
-     "to": "naloxone-saves-lives",
+     "to": "rebuilding-a-life",
      "label": "learn first",
      "plain": true,
      "link": [
       "recovery-is-common",
       "learn-first",
-      "naloxone-saves-lives"
+      "rebuilding-a-life"
      ]
     },
     {
@@ -140,9 +160,9 @@
     }
    ],
    "twin": [
-    "Left column, cravings: cues and cravings are eased by riding out cravings, which comes before medicines for alcohol.",
-    "Middle column, survival and recovery: recovery is common comes before naloxone.",
-    "Right column, the people around addiction: families can help comes before words matter, which comes before the debate on gambling, gaming and phones."
+    "Left column, cravings and treatment: cues and cravings are eased by getting through cravings, which comes before medicines for alcohol.",
+    "Middle column, survival and recovery: naloxone comes before recovery is common, which comes before rebuilding a life.",
+    "Right column, the people around addiction: families can help comes before words matter, which comes before what counts as an addiction among gambling, gaming and phones."
    ],
    "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
   },
@@ -150,7 +170,7 @@
    "id": "d-recovery-timeline",
    "type": "timeline",
    "title": "How the evidence developed",
-   "caption": "Selected studies cited on these pages.",
+   "caption": "Selected studies and guidance cited on these pages.",
    "events": [
     {
      "year": "2010",
@@ -174,13 +194,7 @@
      "year": "2014",
      "sourceId": "s-bowen-2014",
      "title": "Mindfulness and relapse",
-     "text": "Sarah Bowen and colleagues compare relapse-prevention approaches."
-    },
-    {
-     "year": "2014",
-     "sourceId": "s-jonas-2014",
-     "title": "Medicines for alcohol",
-     "text": "Daniel Jonas and colleagues pool trials of medicines for alcohol use disorder."
+     "text": "Sarah Bowen and colleagues compare relapse-prevention approaches in aftercare."
     },
     {
      "year": "2016",
@@ -192,13 +206,25 @@
      "year": "2017",
      "sourceId": "s-kelly-2017",
      "title": "Recovery in the population",
-     "text": "John Kelly and colleagues survey how adults resolved alcohol and drug problems."
+     "text": "John Kelly and colleagues survey how US adults resolved alcohol and drug problems."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-beck-2017",
+     "title": "SMART Recovery reviewed",
+     "text": "Alison Beck and colleagues find too few studies to judge a secular mutual-help programme."
     },
     {
      "year": "2017",
      "sourceId": "s-aarseth-2017",
      "title": "Gaming disorder debated",
-     "text": "Espen Aarseth and colleagues question a proposed gaming diagnosis."
+     "text": "Espen Aarseth and colleagues question the draft gaming diagnosis."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-who-gaming",
+     "title": "ICD-11 released",
+     "text": "The World Health Organization's new classification includes gaming disorder."
     },
     {
      "year": "2018",
@@ -208,19 +234,43 @@
     },
     {
      "year": "2020",
+     "sourceId": "s-kelly-2020",
+     "title": "Twelve-step evidence",
+     "text": "A Cochrane review assesses Alcoholics Anonymous and Twelve-Step Facilitation."
+    },
+    {
+     "year": "2020",
      "sourceId": "s-archer-2020",
      "title": "Delivering family training",
      "text": "Marc Archer and colleagues review how family training is delivered."
+    },
+    {
+     "year": "2021",
+     "sourceId": "s-goldberg-2021",
+     "title": "Mindfulness reviewed",
+     "text": "A Cochrane review finds small, uncertain benefits of mindfulness programmes."
     },
     {
      "year": "2022",
      "sourceId": "s-vafaie-2022",
      "title": "Cues, craving and relapse",
      "text": "Nilofar Vafaie and Hedy Kober pool prospective studies."
+    },
+    {
+     "year": "2023",
+     "sourceId": "s-mcpheeters-2023",
+     "title": "Alcohol medicines updated",
+     "text": "Melissa McPheeters and colleagues update the review of medicines for alcohol use disorder."
+    },
+    {
+     "year": "2026",
+     "sourceId": "s-megnin-2026",
+     "title": "Gambling treatments compared",
+     "text": "A network meta-analysis compares psychological treatments for harmful gambling."
     }
    ],
    "twin": [
-    "Studies from language and family training, through gambling therapy, mindfulness, alcohol medicines and naloxone, to recovery in the population, debates about gaming and phones, family-training delivery, and cues and craving."
+    "Studies and guidance from language and family training in 2010, through gambling therapy, mindfulness, naloxone, recovery in the population, SMART Recovery, the gaming debate and ICD-11, twelve-step evidence, family-training delivery, a review of mindfulness, cues and craving, updated alcohol medicines, to a comparison of gambling treatments."
    ],
    "honesty": "A selection of works cited on these pages, not a complete history."
   },
@@ -228,7 +278,7 @@
    "id": "d-cue-chain",
    "type": "process",
    "title": "From cue to choice",
-   "caption": "Where planning can interrupt the chain.",
+   "caption": "Where planning and support can interrupt the chain.",
    "steps": [
     {
      "label": "Cue",
@@ -240,23 +290,23 @@
     },
     {
      "label": "Choice point",
-     "note": "Plan, support, delay"
+     "note": "Plan, support, delay, leave"
     },
     {
      "label": "Outcome",
-     "note": "Use, or the craving passes"
+     "note": "Use, or the craving eases for now"
     }
    ],
    "twin": [
-    "A cue such as a place, person, object or feeling can set off a craving. At the choice point, a plan, support or delay can change the outcome, so that the craving passes instead of leading to use."
+    "A cue such as a place, person, object or feeling can set off a craving. At the choice point, a plan, support, delay or leaving can change the outcome, so that the craving eases for now instead of leading to use."
    ],
-   "honesty": "A teaching picture consistent with research on cues, craving and relapse prevention."
+   "honesty": "A teaching picture consistent with research on cues, craving and relapse prevention; real cravings vary."
   },
   {
    "id": "d-vafaie-chart",
    "type": "chart",
    "title": "Cues, cravings and later use",
-   "caption": "Each dot is a pooled odds ratio; the bar is the 95% confidence interval. The line at one marks no difference.",
+   "caption": "Each dot is a pooled odds ratio; the bar is the 95% confidence interval. The line at one marks no association. These describe how strongly measures went together across studies, not anyone's personal chance.",
    "axis": {
     "min": 0.5,
     "max": 2.5,
@@ -276,11 +326,11 @@
      "label": "Meta-analysis (Vafaie and Kober, 2022)",
      "rows": [
       {
-       "label": "As reported",
+       "label": "Main estimate",
        "fact": "f-vafaie-or"
       },
       {
-       "label": "Adjusted for possible publication bias",
+       "label": "Sensitivity check for publication bias",
        "fact": "f-vafaie-adj"
       }
      ]
@@ -288,16 +338,17 @@
    ],
    "twin": [
     "A chart of two pooled odds ratios.",
-    "As reported: {{fact:f-vafaie-or}}.",
-    "Adjusted for possible publication bias: {{fact:f-vafaie-adj}}."
+    "Main estimate: {{fact:f-vafaie-or}}.",
+    "Sensitivity check for publication bias: {{fact:f-vafaie-adj}}.",
+    "Both describe associations across studies, not a person's chance of relapse."
    ],
-   "honesty": "Drawn from the numbers in the source record. Prospective associations, not experiments."
+   "honesty": "Drawn from the numbers in the source record. Prospective associations, not experiments; the sensitivity check is not the definitive true value."
   },
   {
    "id": "d-urge-wave",
    "type": "process",
-   "title": "The shape of a craving",
-   "caption": "Cravings tend to rise and fall.",
+   "title": "How a craving can go",
+   "caption": "Cravings vary; skills and support help whichever way they go.",
    "steps": [
     {
      "label": "Starts",
@@ -309,23 +360,23 @@
     },
     {
      "label": "Peaks",
-     "note": "The hardest moment"
+     "note": "Often the hardest moment"
     },
     {
-     "label": "Fades",
-     "note": "If not acted on, it passes"
+     "label": "Eases, returns or persists",
+     "note": "Use your plan and your people"
     }
    ],
    "twin": [
-    "A craving starts with a cue or feeling, builds in tension and pull, peaks at the hardest moment, and fades if it is not acted on."
+    "A craving starts with a cue or feeling, builds in tension and pull, and often peaks at the hardest moment. Afterwards it may ease, come back or persist; plans and support help whichever way it goes."
    ],
-   "honesty": "A teaching picture used in mindfulness-based relapse prevention."
+   "honesty": "A teaching picture, not a measured curve; real cravings vary from person to person and day to day."
   },
   {
    "id": "d-recovery-paths",
    "type": "classification",
-   "title": "Paths people used to resolve problems",
-   "caption": "From a national survey of adults who had resolved an alcohol or drug problem.",
+   "title": "Paths people reported",
+   "caption": "From a US national survey of adults who reported resolving an alcohol or drug problem.",
    "root": {
     "label": "Resolving a problem",
     "children": [
@@ -342,52 +393,89 @@
       "note": "such as recovery community centres"
      },
      {
-      "label": "Without formal help",
-      "note": "a large share of people"
+      "label": "None of these",
+      "note": "no assisted pathway reported; other support not asked about"
      }
     ]
    },
    "twin": [
-    "A tree of paths people used to resolve alcohol or drug problems: mutual-help groups, the most common kind of help; treatment, including medicines and therapy; recovery services such as recovery community centres; and, for a large share, no formal help."
+    "A tree of paths people reported: mutual-help groups, the most common kind of help; treatment, including medicines and therapy; recovery services such as recovery community centres; and, for a large share, none of the assisted pathways the survey asked about, which does not rule out other support."
    ],
    "honesty": "A summary of one United States survey; many people used more than one path."
+  },
+  {
+   "id": "d-rebuilding",
+   "type": "process",
+   "title": "Six strands of rebuilding",
+   "caption": "A teaching map for this library, not a tested stage model; people move back and forth.",
+   "steps": [
+    {
+     "label": "Understand",
+     "note": "Craving, cues, reward and learning"
+    },
+    {
+     "label": "Stabilise",
+     "note": "Medical care, safety, treatment"
+    },
+    {
+     "label": "Notice patterns",
+     "note": "Triggers, shame, avoidance"
+    },
+    {
+     "label": "Rebuild",
+     "note": "Routine, sleep, work, trust"
+    },
+    {
+     "label": "Connect",
+     "note": "Groups, family, community"
+    },
+    {
+     "label": "Live by values",
+     "note": "Purpose, service, faith or meaning"
+    }
+   ],
+   "twin": [
+    "Six strands of rebuilding a life: understand craving and reward; stabilise with medical care, safety and treatment; notice triggers, shame and avoidance; rebuild routine, sleep, work and trust; connect with groups, family and community; and live by values such as purpose, service, faith or meaning. A teaching map, not a tested sequence."
+   ],
+   "honesty": "Drawn for this library from clinical guidance and recovery research; it is not a validated stage model."
   },
   {
    "id": "d-overdose-response",
    "type": "process",
    "title": "If you suspect an opioid overdose",
-   "caption": "General steps; proper training comes with a naloxone kit.",
+   "caption": "Follow the pack and the emergency call handler.",
    "steps": [
     {
-     "label": "Call emergency services",
+     "label": "Call for emergency help",
      "note": "Straight away"
     },
     {
      "label": "Give naloxone",
-     "note": "If you have it and know how"
+     "note": "As the pack directs; no training needed for nasal spray"
     },
     {
-     "label": "Stay and watch",
-     "note": "Breathing can stop again"
+     "label": "Support breathing",
+     "note": "Follow the call handler; repeat naloxone if breathing does not return"
     },
     {
-     "label": "Hand over",
-     "note": "Tell paramedics what happened"
+     "label": "Side and stay",
+     "note": "Lay them on their side and stay until help arrives"
     }
    ],
    "twin": [
-    "Call emergency services straight away. Give naloxone if you have it and know how. Stay with the person and watch their breathing, which can stop again. Tell paramedics what happened."
+    "Call for emergency help straight away. Give naloxone as the pack directs; nasal spray needs no training. Support breathing as the call handler says, and give another dose if breathing does not return. Lay the person on their side and stay until help arrives."
    ],
-   "honesty": "General safety guidance consistent with naloxone programme research; not a substitute for training."
+   "honesty": "Consistent with official public guidance on overdose response; it does not replace the product's instructions or the call handler."
   },
   {
    "id": "d-family-approach",
    "type": "comparison",
-   "title": "Family training and support-group referral",
-   "caption": "What pooled trials found.",
+   "title": "Family training and the alternatives",
+   "caption": "What pooled trials found, and did not find.",
    "rowHead": "",
    "columns": [
-    "Support-group referral",
+    "Support-group facilitation",
+    "Planned intervention",
     "Family training"
    ],
    "rows": [
@@ -395,21 +483,31 @@
      "label": "Loved one starts treatment",
      "cells": [
       "Less often",
-      "Much more often"
+      "Less often",
+      "More often"
      ]
     },
     {
      "label": "Family member's wellbeing",
      "cells": [
       "Improved",
+      "Improved",
       "Improved"
+     ]
+    },
+    {
+     "label": "Lasting abstinence or reconciliation",
+     "cells": [
+      "Not shown",
+      "Not shown",
+      "Not shown"
      ]
     }
    ],
    "twin": [
-    "With support-group referral, loved ones started treatment less often; with family training, much more often. Family members' own wellbeing improved with both."
+    "With support-group facilitation or a planned family intervention, loved ones started treatment less often than with family training. Family members' own wellbeing improved with all three. None of the trials showed lasting abstinence or reconciliation."
    ],
-   "honesty": "A summary of a meta-analysis of a small number of trials."
+   "honesty": "A summary of a meta-analysis of four trials."
   },
   {
    "id": "d-words",
@@ -447,65 +545,65 @@
    "twin": [
     "After reading 'substance abuser', clinicians blamed the person more and supported punishment more than after reading 'has a substance use disorder'. Views on treatment did not differ."
    ],
-   "honesty": "A summary of one randomised experiment with clinicians."
+   "honesty": "A summary of one randomised experiment with clinicians; the public and real decisions were not studied."
   },
   {
    "id": "d-alcohol-help",
    "type": "classification",
    "title": "Kinds of help for alcohol problems",
-   "caption": "Often combined.",
+   "caption": "Often combined, and chosen with a clinician.",
    "root": {
     "label": "Help for alcohol problems",
     "children": [
      {
       "label": "Medicines",
-      "note": "prescribed and monitored by a clinician"
+      "note": "acamprosate, naltrexone by mouth or injection, disulfiram; chosen and monitored by a clinician"
      },
      {
       "label": "Talking therapies",
-      "note": "counselling and relapse prevention"
+      "note": "such as cognitive behavioural and motivational approaches"
      },
      {
       "label": "Mutual-help groups",
-      "note": "peer support"
+      "note": "twelve-step or secular peer support"
      },
      {
       "label": "Supervised withdrawal",
-      "note": "when stopping could be dangerous"
+      "note": "when stopping could be dangerous; not treatment on its own"
      }
     ]
    },
    "twin": [
-    "A tree of kinds of help for alcohol problems, often combined: medicines prescribed and monitored by a clinician; talking therapies; mutual-help groups; and supervised withdrawal when stopping could be dangerous."
+    "A tree of kinds of help for alcohol problems, often combined: medicines such as acamprosate, naltrexone by mouth or injection, and disulfiram, chosen and monitored by a clinician; talking therapies; twelve-step or secular mutual-help groups; and supervised withdrawal when stopping could be dangerous, which is not treatment on its own."
    ],
-   "honesty": "A teaching summary, not a treatment plan."
+   "honesty": "A teaching summary, not a treatment plan; the medicines differ in evidence and safety."
   },
   {
    "id": "d-spectrum",
    "type": "classification",
-   "title": "Settled and debated labels",
-   "caption": "Where the word 'addiction' is used, and how securely.",
+   "title": "Gambling, gaming and phones in the manuals",
+   "caption": "What is recognised, and where.",
    "root": {
     "label": "Behaviour and the addiction label",
     "children": [
      {
-      "label": "Gambling problems",
-      "note": "therapy helped in trials"
+      "label": "Gambling disorder",
+      "note": "recognised in both manuals; therapy helps"
      },
      {
-      "label": "Heavy gaming",
-      "note": "diagnosis debated by researchers"
+      "label": "Gaming disorder",
+      "note": "in ICD-11; DSM-5-TR lists it for further study; thresholds debated"
      },
      {
       "label": "Heavy phone use",
-      "note": "'problematic use' fits better, one review found"
+      "note": "not a diagnosis; 'problematic use' fits better"
      }
     ]
    },
    "twin": [
-    "A tree of behaviours and the addiction label: gambling problems, where therapy helped in trials; heavy gaming, where a diagnosis is debated; and heavy phone use, where one review found 'problematic use' fits better."
+    "A tree of behaviours and the addiction label: gambling disorder, recognised in both manuals, where therapy helps; gaming disorder, included in ICD-11, listed for further study in DSM-5-TR, with thresholds still debated; and heavy phone use, which is not a diagnosis, where 'problematic use' fits better."
    ],
-   "honesty": "A summary of the sources cited; the debates continue."
+   "honesty": "A summary of the classification pages and studies cited; the debates continue."
   }
  ]
 }
