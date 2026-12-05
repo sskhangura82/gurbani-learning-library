@@ -19,9 +19,10 @@ const libraryBytes=fs.readFileSync(path.join(root,'music/data/library.json'));
 const library=JSON.parse(libraryBytes);
 const firstLesson=library.lessons[0], firstRaag=library.raags[0];
 const workerSource=fs.readFileSync(path.join(root,'sw.js'),'utf8');
-const expectedCacheEntries=Object.keys(JSON.parse(workerSource.match(/const EXPECTED=(\{.*?\});/s)[1])).length;
+const expectedAssets=JSON.parse(workerSource.match(/const EXPECTED=(\{.*?\});/s)[1]);
+const expectedCacheEntries=Object.keys(expectedAssets).length;
 const checks=[],pageErrors=[],outbound=[];
-let passed=false,failure=null;
+let passed=false,failure=null,browserLaunchBlocked=false;
 let workerMode='current';
 // Disposable pre-music worker: one old page, no music cache or status protocol.
 const legacyWorker=`
@@ -39,7 +40,7 @@ const server=http.createServer((req,res)=>{
     if(u.pathname==='/gurbani/legacy-upgrade.html'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store'});res.end('<!doctype html><title>Legacy reader</title><h1>Legacy reader</h1>');return;}
     let relative=decodeURIComponent(u.pathname).replace(/^\/gurbani\//,'');
     if(relative.startsWith('/')){res.writeHead(404);res.end();return;}
-    if(relative.endsWith('/'))relative+='index.html';
+    if(!relative||relative.endsWith('/'))relative+='index.html';
     const target=path.resolve(root,relative);
     if(!target.startsWith(root+path.sep)||!fs.statSync(target).isFile()){res.writeHead(404);res.end();return;}
     res.writeHead(200,{'Content-Type':mime[path.extname(target)]||'application/octet-stream','Cache-Control':'no-store'});res.end(fs.readFileSync(target));
@@ -64,7 +65,15 @@ async function rejectFixture(name,mutate){const data=structuredClone(library);mu
 async function legacyController(page){return page.evaluate(()=>new Promise(resolve=>{const channel=new MessageChannel();const timer=setTimeout(()=>{channel.port1.close();resolve(false);},1500);channel.port1.onmessage=event=>{clearTimeout(timer);channel.port1.close();resolve(event.data?.legacy===true);};navigator.serviceWorker.controller?.postMessage({type:'GLP_TEST_LEGACY_STATUS'},[channel.port2]);}));}
 
 try {
-  browser=await playwright.chromium.launch({...(executable?{executablePath:executable}:{}),headless:true,args:['--no-sandbox']});
+  await Promise.all(Object.entries(expectedAssets).map(async([asset,expectedHash])=>{
+    const url=new URL(asset,origin+'/gurbani/sw.js');url.searchParams.set('glp_release','fixture-check');
+    const response=await fetch(url,{signal:AbortSignal.timeout(10000)});
+    assert.equal(response.status,200,`Fixture asset ${asset} returned HTTP ${response.status}`);
+    const actualHash=crypto.createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+    assert.equal(actualHash,expectedHash,`Fixture asset ${asset} does not match the root worker's integrity pin`);
+  }));
+  record('Local fixture serves every root-worker asset with its expected SHA-256 digest',{assets:expectedCacheEntries});
+  try{browser=await playwright.chromium.launch({...(executable?{executablePath:executable}:{}),headless:true,args:['--no-sandbox']});}catch(error){browserLaunchBlocked=true;throw error;}
   const c=await context(), page=await c.newPage();
   await go(page);
   assert.equal(await page.locator('.area-card').count(),6);
@@ -108,6 +117,7 @@ try {
   await page.reload();await ready(page);
   assert.equal(await page.locator('#lesson-body p').first().textContent(),firstLesson.levels.deep.pa[0]);
   record('Language and depth are independent, keyboard accessible and URL-persistent');
+  if(process.env.MUSIC_SCREENSHOTS==='1')await page.screenshot({path:path.join(evidence,'music-punjabi-390.png'),fullPage:false});
   await page.evaluate(()=>{document.querySelectorAll('#lesson-body p').forEach(p=>{p.style.fontSize='36px';p.style.lineHeight='2.1';});});
   assert.equal(await page.locator('#lesson-body p').first().evaluate(e=>getComputedStyle(e).fontSize),'36px');
   await noOverflow(page,'Punjabi lesson at 36px');
@@ -216,6 +226,6 @@ try {
   passed=true;
 } catch(error) { failure=error.message; throw error; } finally {
   if(browser)await browser.close();await new Promise(resolve=>server.close(resolve));
-  fs.writeFileSync(path.join(evidence,'browser.json'),JSON.stringify({status:passed?'PASS':browser?'FAIL':'BLOCKED',failure,environment:'Disposable headless Chromium; desktop browser at phone widths, not physical iPhone/Safari/VoiceOver',createdAt:new Date().toISOString(),checks,outboundRequests:outbound,uncaughtErrors:pageErrors},null,2)+'\n');
+  fs.writeFileSync(path.join(evidence,'browser.json'),JSON.stringify({status:passed?'PASS':browserLaunchBlocked?'BLOCKED':'FAIL',failure,environment:'Local HTTP fixture checks plus disposable headless Chromium; desktop browser at phone widths, not physical iPhone/Safari/VoiceOver',createdAt:new Date().toISOString(),checks,outboundRequests:outbound,uncaughtErrors:pageErrors},null,2)+'\n');
 }
 console.log(JSON.stringify({suite:'Music & Sikh Heritage browser',checks:checks.length,status:'PASS',evidence:'evidence/gurmat-sangeet/build/browser.json'}));
