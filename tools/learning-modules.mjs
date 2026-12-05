@@ -57,6 +57,19 @@ if (new Set(LEARNING_MODULES.map(m => m.room)).size !== LEARNING_MODULES.length)
 // tools/build-mind-science.py from the same content files). These pages, and
 // only these, change in place; tests/learning-modules.mjs checks the two agree.
 // Computed on request, so loading the registry alone reads no module content.
+// The shared help page gains one child-safety section (checkpoint D cross-review,
+// 5 December 2026; Living Wisdom owns the wording, with clinical cross-review).
+// These two pages, and only this section, change; removing the section must
+// give back the page exactly as it was before.
+export const HELP_PAGE_CHANGES = Object.freeze(['psychology/learn/help-pa.html', 'psychology/learn/help.html']);
+export const CHILD_SAFETY_BEGIN = '<section id="child-safety" class="urgent-help">';
+export function withoutChildSafety(text) {
+  const start = text.indexOf(CHILD_SAFETY_BEGIN);
+  if (start < 0 || text.indexOf(CHILD_SAFETY_BEGIN, start + 1) >= 0) throw new Error('expected exactly one child-safety section');
+  const end = text.indexOf('</section>', start) + '</section>'.length;
+  return text.slice(0, start) + text.slice(end);
+}
+
 let backlinkCache = null;
 export function learningBacklinkPages() {
   if (backlinkCache) return backlinkCache;

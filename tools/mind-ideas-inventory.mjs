@@ -53,6 +53,10 @@ export const IDEAS_ALLOWED_CHANGES = [
   // them. The lesson pages that change are listed exactly by
   // LEARNING_BACKLINK_PAGES in tools/learning-modules.mjs.
   'tools/build-mind-science.py',
+  // One child-safety section on the shared help page (checkpoint D cross-review,
+  // 5 December 2026); tests/learning-modules.mjs proves nothing else changed.
+  'psychology/learn/help.html',
+  'psychology/learn/help-pa.html',
   // One generated "what science tells us" block on each reviewed practice page
   // (founder authorization, 4 December 2026). The release gate requires
   // each page to equal its reviewed parent plus exactly that block.

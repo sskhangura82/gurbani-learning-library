@@ -36,6 +36,10 @@ PATH = re.compile(r'^[a-z0-9][a-z0-9/_-]*\.html(?:#[a-zA-Z0-9_-]+)?$')
 KINDS = {'psychology', 'practice', 'gurbani', 'wisdom', 'book'}
 STATES = {'foundation': 'First journeys available', 'extend-existing': 'Existing lessons to build on', 'planned': 'Further teaching planned'}
 INPUTS = ('foundation', 'journeys', 'sources')
+JOURNEY_FIELDS = 'id title question summary time audience areas outcomes situation steps practice check nextTime boundaries connections sourceRefs'
+# Journeys in these areas also link to the help page's child-safety section from their scope notes.
+CHILD_SAFETY_AREAS = {'relationships', 'family-children'}
+CHILD_SAFETY_HREF = 'psychology/learn/help.html#child-safety'
 
 # A page can exist in the repository while its workstream is deliberately
 # excluded from device delivery. Reuse the packager's inclusion policy rather
@@ -186,7 +190,8 @@ def validate(data, root=ROOT):
     journeys = records(journey_file['journeys'], 'Journeys')
     used_sources = set()
     for jid, j in journeys.items():
-        fields(j, 'id title question summary time audience areas outcomes situation steps practice check nextTime boundaries connections sourceRefs', 'Journey ' + jid)
+        # A journey may carry one safety panel, shown near the top of its page and never collapsed.
+        fields(j, JOURNEY_FIELDS + (' safety' if 'safety' in j else ''), 'Journey ' + jid)
         for key in ('title', 'question', 'summary', 'time'):
             prose(j[key], jid + ' ' + key)
         require(j['audience'] == 'adult', jid + ': child-facing lessons need a separate reviewed curriculum')
@@ -198,9 +203,19 @@ def validate(data, root=ROOT):
         fields(j['situation'], 'title paragraphs', jid + ' situation')
         prose(j['situation']['title'], jid + ' situation title')
         texts(j['situation']['paragraphs'], jid + ' situation')
+        if 'safety' in j:
+            panel = j['safety']
+            fields(panel, 'title steps note link sourceRefs', jid + ' safety panel')
+            prose(panel['title'], jid + ' safety title')
+            texts(panel['steps'], jid + ' safety steps')
+            prose(panel['note'], jid + ' safety note')
+            fields(panel['link'], 'href label', jid + ' safety link')
+            prose(panel['link']['label'], jid + ' safety link label')
+            local_link(panel['link']['href'], jid, root)
+            require(isinstance(panel['sourceRefs'], list) and all(s in j['sourceRefs'] for s in panel['sourceRefs']), jid + ': safety sources must resolve through the journey')
         steps = records(j['steps'], jid + ' steps')
         require(len(steps) >= 2, jid + ': a journey needs a teaching sequence')
-        reserved = {'main', 'situation', 'practice', 'check', 'next-time', 'continue', 'sources', 'scope', 'reflection'}
+        reserved = {'main', 'situation', 'practice', 'check', 'next-time', 'continue', 'sources', 'scope', 'reflection', 'safety', 'safety-title'}
         require(not (set(steps) & reserved), jid + ': step ID collides with a page section')
         for step in steps.values():
             fields(step, 'id label paragraphs prompts sourceRefs', jid + ' step')
@@ -228,6 +243,8 @@ def validate(data, root=ROOT):
         # No source text or scripture is accepted in this navigation layer.
         # Explicit record fields above reject quote/text payloads on connections.
     require(used_sources == set(sources), 'Every registered source must support at least one journey')
+    if any(CHILD_SAFETY_AREAS & set(j['areas']) for j in journeys.values()):
+        local_link(CHILD_SAFETY_HREF, 'Child-safety help link', root)
     for a in areas.values():
         if a['status'] == 'foundation':
             require(any(a['id'] in j['areas'] for j in journeys.values()), a['id'] + ': foundation status needs a real journey')
@@ -298,6 +315,11 @@ def render_journey(j, sources):
     out = ('<article class="lw-reading"><header class="hero lw-hero"><p class="eyebrow">Living Wisdom · ' + esc(j['time']) + '</p>'
            '<h1>' + esc(j['question']) + '</h1><p>' + esc(j['summary']) + '</p>' + draft_note() + '</header>')
     out += '<nav class="lw-jumps" aria-label="Journey sections"><a href="#situation">Start</a><a href="#practice">Try it</a><a href="#check">Check understanding</a><a href="#continue">Go deeper</a></nav>'
+    if 'safety' in j:
+        panel = j['safety']
+        out += ('<aside class="lw-safety" id="safety" aria-labelledby="safety-title"><h2 id="safety-title">' + esc(panel['title']) + '</h2>'
+                + bullets(panel['steps'], True) + '<p>' + esc(panel['note']) + '</p><p><a href="' + esc(relative(panel['link']['href'])) + '">'
+                + esc(panel['link']['label']) + '</a></p>' + citations(panel['sourceRefs'], sources) + '</aside>')
     out += '<aside class="lw-intention"><h2>What you can take from this</h2>' + bullets(j['outcomes']) + '</aside>'
     out += '<section class="lw-section" id="situation"><p class="eyebrow">An original fictional example</p><h2>' + esc(j['situation']['title']) + '</h2>' + paras(j['situation']['paragraphs']) + '</section>'
     for step in j['steps']:
@@ -320,7 +342,10 @@ def render_journey(j, sources):
     for sid in j['sourceRefs']:
         s = sources[sid]
         out += '<li><a href="' + esc(s['url']) + '" rel="noreferrer">' + esc(s['title']) + '</a><span>' + esc(s['author']) + '</span><a href="sources.html#' + sid + '">What this source supports</a></li>'
-    out += '</ul></section><section class="limits" id="scope"><h2>Keep the scope in view</h2>' + bullets(j['boundaries']) + '<p><a href="../learn/help.html">Finding support</a></p></section>'
+    help_links = '<a href="../learn/help.html">Finding support</a>'
+    if CHILD_SAFETY_AREAS & set(j['areas']):
+        help_links += ' · <a href="' + relative(CHILD_SAFETY_HREF) + '">Keeping a child safe</a>'
+    out += '</ul></section><section class="limits" id="scope"><h2>Keep the scope in view</h2>' + bullets(j['boundaries']) + '<p>' + help_links + '</p></section>'
     next_link = ('<a href="curriculum.html">Explore the learning map →</a>' if j['id'] == 'learn-and-remember'
                  else '<a href="learn-and-remember.html">Make the learning last →</a>')
     out += '<nav class="step-nav" aria-label="Next reading"><a href="index.html">← Choose another journey</a>' + next_link + '</nav></article>'

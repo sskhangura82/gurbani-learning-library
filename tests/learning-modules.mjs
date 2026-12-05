@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage, WORLD_WISDOM_HOME_BEGIN, WORLD_WISDOM_HOME_END, worldWisdomHomeBlock, worldWisdomHomePage, learningHomePage} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, HELP_PAGE_CHANGES, withoutChildSafety, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage, WORLD_WISDOM_HOME_BEGIN, WORLD_WISDOM_HOME_END, worldWisdomHomeBlock, worldWisdomHomePage, learningHomePage} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
@@ -355,7 +355,11 @@ test('Connected lessons that modules link to list those idea pages back, and no 
   const page = (await read('psychology/learn/bb-breath-heart.html')).toString();
   assert.ok(page.includes('href="../thoughtology-calm/heart-rate-variability.html"'), 'breath and heart lesson links back to module four');
   const changed = execFileSync('git', ['diff', '--name-only', '7c3b64aeb5f9e3519fed5c1d76d1d3347fb9ea59', '--', 'psychology/learn/'], {cwd: root, encoding: 'utf8'}).split('\n').filter(Boolean);
-  assert.deepEqual(changed.filter(n => n.endsWith('.html')).sort(), [...LEARNING_BACKLINK_PAGES], 'no other lesson page changed');
+  assert.deepEqual(changed.filter(n => n.endsWith('.html')).sort(), [...LEARNING_BACKLINK_PAGES, ...HELP_PAGE_CHANGES].sort(), 'no other lesson page changed');
+  for (const name of HELP_PAGE_CHANGES) {
+    const before = execFileSync('git', ['show', '7c3b64aeb5f9e3519fed5c1d76d1d3347fb9ea59:' + name], {cwd: root, encoding: 'utf8'});
+    assert.equal(withoutChildSafety((await read(name)).toString()), before, name + ' changes only by its child-safety section');
+  }
   const result = spawnSync('python3', ['-B', 'tools/build-mind-science.py', '--check'], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
   assert.equal(result.status, 0, result.stdout + result.stderr);
 });

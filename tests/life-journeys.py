@@ -132,6 +132,37 @@ class LifeJourneys(unittest.TestCase):
         self.refuse(lambda d: d['journeys']['journeys'][0]['steps'][0].__setitem__('id', 'practice'), 'collides')
         self.refuse(lambda d: d['journeys']['journeys'][0]['check'].__setitem__('answer', ''), 'nonempty text')
 
+    def journey_index(self, jid):
+        return next(i for i, j in enumerate(self.original['journeys']['journeys']) if j['id'] == jid)
+
+    def test_recovery_journeys_share_one_visible_overdose_panel(self):
+        journeys = {j['id']: j for j in self.original['journeys']['journeys']}
+        self.assertEqual(journeys['after-a-slip']['safety'], journeys['when-a-loved-one-uses-again']['safety'],
+                         'both recovery journeys must carry the same emergency wording')
+        outputs, _ = builder.build(data=self.original)
+        for jid in ('after-a-slip', 'when-a-loved-one-uses-again', 'repair-with-a-child'):
+            page = outputs[builder.ROOM + '/' + jid + '.html'].decode('utf-8')
+            start, situation = page.index('id="safety"'), page.index('id="situation"')
+            self.assertLess(start, situation, jid + ': the safety panel comes before the example')
+            self.assertNotIn('<details', page[start:situation], jid + ': the safety panel is never collapsed')
+        page = outputs[builder.ROOM + '/after-a-slip.html'].decode('utf-8')
+        self.assertIn('911', page)
+        self.assertIn('naloxone-saves-lives.html', page)
+
+    def test_relationship_and_family_journeys_link_to_child_safety(self):
+        outputs, _ = builder.build(data=self.original)
+        for j in self.original['journeys']['journeys']:
+            page = outputs[builder.ROOM + '/' + j['id'] + '.html'].decode('utf-8')
+            expected = bool({'relationships', 'family-children'} & set(j['areas']))
+            self.assertEqual('../learn/help.html#child-safety' in page, expected, j['id'])
+
+    def test_safety_panels_are_validated(self):
+        i = self.journey_index('after-a-slip')
+        self.refuse(lambda d: d['journeys']['journeys'][i]['safety']['link'].__setitem__('href', 'psychology/learn/help.html#no-such-anchor'), 'missing anchor')
+        self.refuse(lambda d: d['journeys']['journeys'][i]['safety'].__setitem__('sourceRefs', ['who-burnout-icd11']), 'safety sources')
+        self.refuse(lambda d: d['journeys']['journeys'][i]['safety'].__setitem__('steps', []), 'text list')
+        self.refuse(lambda d: d['journeys']['journeys'][i]['safety'].__setitem__('extra', 'x'), 'unexpected or missing fields')
+
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
