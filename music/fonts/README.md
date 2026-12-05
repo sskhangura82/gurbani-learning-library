@@ -1,0 +1,1 @@
+Noto Sans Gurmukhi regular and bold, unmodified from the installed Debian fonts-noto-core distribution. Google copyright; SIL Open Font License 1.1. Full attribution and license in NOTICE.txt. Used only by the new Music & Heritage module. No remote font fetch.

@@ -45,6 +45,34 @@ jobs:
           node --check nitnem/local-learning.js
           node --check nitnem/learning/learning-ui.js
           node --check nitnem/offline.js
+      - name: Music content, bilingual teaching and scripture preservation
+        run: |
+          node tests/music-content.mjs
+          node --check music/app.js
+          node --check music/offline.js
+  verify-music-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install pinned browser test tools
+        run: npm install --no-save --package-lock=false playwright@1.62.1
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Test bilingual music lessons, routes, safety and offline access
+        run: MUSIC_SCREENSHOTS=1 node tests/music-browser.mjs
+      - name: Retain music browser evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: music-browser-evidence
+          path: |
+            evidence/gurmat-sangeet/build/browser.json
+            evidence/gurmat-sangeet/build/music-*.png
+          if-no-files-found: warn
   verify-sukhmani-browser:
     runs-on: ubuntu-latest
     timeout-minutes: 15

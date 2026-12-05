@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Explore Gurbani, Raag, instruments and Sikh musical heritage through English and Punjabi lessons and attributed listening resources.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#f7f2e7">
+  <title>Music &amp; Sikh Heritage · Gurbani Learning Library</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="apple-touch-icon" href="../icons/icon-180.png">
+  <script src="app.js" defer></script>
+  <script src="offline.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to learning</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="../index.html">GURBANI <span>LEARNING LIBRARY</span></a>
+      <div class="header-tools">
+        <div class="language-switch" role="group" aria-label="Teaching language">
+          <button type="button" id="language-en" lang="en" aria-pressed="true">English</button>
+          <button type="button" id="language-pa" lang="pa" aria-pressed="false">ਪੰਜਾਬੀ</button>
+        </div>
+        <button type="button" class="theme-button" id="theme-toggle" aria-pressed="false">Amrit Vela</button>
+      </div>
+    </header>
+    <nav class="main-nav" id="main-nav" aria-label="Music and heritage"></nav>
+    <main id="content" tabindex="-1" aria-busy="true">
+      <div class="loading-panel" role="status"><p class="eyebrow">MUSIC &amp; SIKH HERITAGE</p><h1>A place to listen and learn.</h1><p>Loading the teaching library…</p></div>
+    </main>
+    <section class="music-offline" aria-labelledby="offline-title">
+      <h2 id="offline-title">Keep the lessons with you</h2>
+      <p id="music-offline-status" role="status" aria-live="polite">Preparing offline reading…</p>
+      <p id="music-offline-note">Lessons can be saved on this device. External recordings still need an internet connection.</p>
+      <div class="offline-actions"><button type="button" id="music-offline-save">Save for offline</button><button type="button" id="music-offline-check">Check for updates</button><button type="button" id="music-offline-apply" hidden>Load update</button></div>
+    </section>
+    <footer class="site-footer" id="site-footer"></footer>
+    <p id="announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
+  </div>
+  <noscript><div class="noscript"><h2>JavaScript is needed for the lesson browser.</h2><p>The source manuscripts can still be read in <a href="../docs/GURMAT_SANGEET_HERITAGE_FOUNDATION_20261205.md">the eight foundation lessons</a>. <a href="../index.html">Return to the Gurbani library.</a></p></div></noscript>
+</body>
+</html>
