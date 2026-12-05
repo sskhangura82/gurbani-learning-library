@@ -58,6 +58,17 @@ const refusals = {
   'course-unread-but-verified': /must record that verification/,
   'course-read-but-pending': /must record that verification/,
   'course-gurbani-in-registry': /belongs to the Gurbani lane, not this registry/,
+  'quoted-source-without-layers': /records its work, edition, witness and review layers/,
+  'unresolved-witness-as-public-domain': /rights category is witness-unresolved/,
+  'unresolved-rights-without-flag': /rights say the witness is unresolved but the witness layer does not/,
+  'open-witness-without-credit': /names its licence and the credit it asks for/,
+  'language-review-unrecorded': /records the language review/,
+  'quote-passage-not-listed': /its passage is not listed in the record/,
+  'vedic-study-free-paragraph': /keeps the text, later readings and modern uses apart/,
+  'vedic-study-without-readings': /needs readings that separate/,
+  'later-reading-uncited': /a later reading cites its source/,
+  'later-reading-anonymous': /a later reading names whose reading it is/,
+  'readings-without-setting': /readings begin from the text in its own setting/,
 };
 for (const [defect, why] of Object.entries(refusals)) {
   test('Refuses: ' + defect, () => {
@@ -113,7 +124,36 @@ test('Gurbani perspectives are links to the Gurbani lane, never text written her
   const bridges = JSON.parse(read('wisdom/content/bridges.json')).bridges;
   for (const b of bridges) for (const p of b.perspectives.filter(p => p.kind === 'gurbani-pointer')) {
     assert.ok(!('text' in p) && !('quote' in p), b.id);
-    assert.ok(/^\.\.\/(?:psychology\/connection-|full-japji|salok-farid\/)/.test(p.href), b.id + ' points to an existing Gurbani-lane page');
+    for (const href of [p.href, ...(p.links || []).map(x => x.href)]) {
+      assert.ok(/^\.\.\/(?:psychology\/connection-|full-japji|pauri-2-lesson|gurmat\/|salok-farid\/)/.test(href), b.id + ' points to an existing Gurbani-lane page: ' + href);
+      assert.ok(fs.existsSync(path.join(root, 'wisdom', href)), href + ' exists');
+    }
+  }
+});
+
+test('Texts not yet cleared are labelled where they appear and listed as release blockers', () => {
+  const rights = read('wisdom/rights.html');
+  assert.match(rights, /id="not-yet-cleared"/);
+  for (const id of ['saswara-rigveda', 'advaita-sharada-mula', 'ganjoor-masnavi', 'punjabi-kavita-bulleh']) {
+    assert.ok(rights.includes('sources.html#src-' + id), id + ' is listed as not yet cleared');
+  }
+  const creation = read('wisdom/teaching-rigveda-creation.html');
+  assert.match(creation, /terms are not yet resolved, so it is shown in this draft only/);
+  assert.match(creation, /awaiting review by a qualified reader of the original language/);
+  const gita = read('wisdom/teaching-gita-action.html');
+  assert.match(gita, /drafted line by line with AI assistance/);
+  assert.doesNotMatch(gita, /Our working translation/);
+  const ench = read('wisdom/teaching-epictetus-control.html');
+  assert.match(ench, /Perseus Digital Library, Tufts University, <a href="https:\/\/creativecommons.org\/licenses\/by-sa\/4.0\/"/);
+});
+
+test('Vedic source studies keep the text, later readings, scholarship and modern uses apart', () => {
+  const page = read('wisdom/teaching-chandogya-tat-tvam-asi.html');
+  for (const h of ['In the text and its own setting', 'Later traditions of reading', 'Modern scholarship', 'Modern uses of the passage']) {
+    assert.ok(page.includes('<h3>' + h + '</h3>'), h);
+  }
+  for (const id of ['iep-ramanuja', 'iep-madhva', 'brereton-1986', 'sep-personhood-india']) {
+    assert.ok(page.includes('sources.html#src-' + id), id + ' is cited');
   }
 });
 

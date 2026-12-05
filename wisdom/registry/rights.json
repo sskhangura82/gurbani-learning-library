@@ -2,11 +2,48 @@
   "schema": "glp.wisdom.rights.v1",
   "intro": "This library exists to send readers back to the original teachers, books and traditions. It explains ideas in its own words, credits every idea to its author, and quotes only what may lawfully be reused.",
   "categories": [
-    {"id": "public-domain", "name": "Public domain", "rule": ["Reused only after checking the particular edition or translation. An ancient poem can be public domain while a modern translation of it is not."]},
-    {"id": "open-licence", "name": "Openly licensed", "rule": ["Reused under the licence's own conditions, with the credit it asks for. SuttaCentral's translations are dedicated to the public domain (CC0); the Perseus Greek texts ask for credit and share-alike."]},
-    {"id": "permission-granted", "name": "Permission granted", "rule": ["Used within the scope of a written permission, recorded in the source registry with its date and limits. None recorded yet."]},
-    {"id": "copyrighted-reference", "name": "Copyrighted works: cited and explained", "rule": ["Explained in original words, with the chapter or section named and a link to the author or publisher. No extended quotation and no chapter-by-chapter reconstruction: a reader should still have every reason to read the book itself."]},
-    {"id": "restricted-unverified", "name": "Restricted or unverified", "rule": ["Not published until its status is reviewed."]}
+    {
+      "id": "public-domain",
+      "name": "Public domain",
+      "rule": [
+        "Reused only after checking the particular edition or translation. An ancient poem can be public domain while a modern translation of it is not."
+      ]
+    },
+    {
+      "id": "open-licence",
+      "name": "Openly licensed",
+      "rule": [
+        "Reused under the licence's own conditions, with the credit it asks for shown beside the quotation. SuttaCentral's translations are dedicated to the public domain (CC0); the Perseus Greek texts and Wikisource transcriptions ask for credit and share-alike (CC BY-SA 4.0)."
+      ]
+    },
+    {
+      "id": "permission-granted",
+      "name": "Permission granted",
+      "rule": [
+        "Used within the scope of a written permission, recorded in the source registry with its date and limits. None recorded yet."
+      ]
+    },
+    {
+      "id": "witness-unresolved",
+      "name": "Free work, unresolved witness",
+      "rule": [
+        "The ancient work is free to reuse, but the digital copy actually read states no terms, or its terms have not been reviewed. A public-domain text does not make someone's typesetting free to copy. Such text may appear in this draft only, labelled beside every quotation, and is listed below as not yet cleared. Before release it is replaced by a witness with stated open terms, collated, or used with written permission."
+      ]
+    },
+    {
+      "id": "copyrighted-reference",
+      "name": "Copyrighted works: cited and explained",
+      "rule": [
+        "Explained in original words, with the chapter or section named and a link to the author or publisher. No extended quotation and no chapter-by-chapter reconstruction: a reader should still have every reason to read the book itself."
+      ]
+    },
+    {
+      "id": "restricted-unverified",
+      "name": "Restricted or unverified",
+      "rule": [
+        "Not published until its status is reviewed."
+      ]
+    }
   ],
   "principles": [
     "Owning a book, printed or on Kindle, does not grant the right to copy it into this library.",
@@ -21,12 +58,43 @@
   "method": {
     "intro": "Every teaching here starts from a source that can be checked. These are the rules the builder enforces before a page is written.",
     "sections": [
-      {"title": "Sources", "body": ["Each source records its author, work, language, translator, edition, year, the exact reference used, the witness actually read, its rights category and the date it was verified. A source read only in a publisher's description is marked pending and is never quoted."]},
-      {"title": "Quotations", "body": ["A quotation appears only when it was copied from a named witness, never retyped from memory. Originals are shown in their own script beside a named translation. Where no reusable translation exists, the page shows our own line-by-line study rendering, labelled as such every time.", "Sayings that circulate under a teacher's name but cannot be traced are listed in the quotation registry as unverified so they are not used by mistake."]},
-      {"title": "Three depths", "body": ["Discover gives the teaching, a plain explanation and one question. Understand adds history, meaning, practical relevance and connections. Deep study gives the full passage in the original language, how readers have understood it, where traditions differ, and what to read next."]},
-      {"title": "Comparing traditions", "body": ["Bridge cards set perspectives side by side and name where they genuinely agree, where they differ and which assumptions they do not share. No two traditions are presented as saying the same thing. Gurbani perspectives are links to the Gurbani lane's own pages; this library does not quote or interpret scripture."]},
-      {"title": "Health and practice", "body": ["Meditation, breathing and movement are taught as education with their limits, contraindications and easier alternatives. Research claims carry an evidence word and a citation. Breathing practices that need a teacher, or that belong to historical study only, are described but never given as instructions."]},
-      {"title": "Daily Wisdom", "body": ["Daily Wisdom is a reflection from this library's verified quotations. It is separate from the Daily Hukamnama and never stands in for it."]}
+      {
+        "title": "Sources",
+        "body": [
+          "Each source records its author, work, language, translator, edition, year, the exact reference used, the witness actually read, its rights category and the date it was verified. A source read only in a publisher's description is marked pending and is never quoted."
+        ]
+      },
+      {
+        "title": "Quotations",
+        "body": [
+          "A quotation appears only when it was copied from a named witness, never retyped from memory. Originals are shown in their own script beside a named translation. Where no reusable translation exists, the page shows our own line-by-line study rendering, labelled as such every time.",
+          "Sayings that circulate under a teacher's name but cannot be traced are listed in the quotation registry as unverified so they are not used by mistake."
+        ]
+      },
+      {
+        "title": "Three depths",
+        "body": [
+          "Discover gives the teaching, a plain explanation and one question. Understand adds history, meaning, practical relevance and connections. Deep study gives the full passage in the original language, how readers have understood it, where traditions differ, and what to read next."
+        ]
+      },
+      {
+        "title": "Comparing traditions",
+        "body": [
+          "Bridge cards set perspectives side by side and name where they genuinely agree, where they differ and which assumptions they do not share. No two traditions are presented as saying the same thing. Gurbani perspectives are links to the Gurbani lane's own pages; this library does not quote or interpret scripture."
+        ]
+      },
+      {
+        "title": "Health and practice",
+        "body": [
+          "Meditation, breathing and movement are taught as education with their limits, contraindications and easier alternatives. Research claims carry an evidence word and a citation. Breathing practices that need a teacher, or that belong to historical study only, are described but never given as instructions."
+        ]
+      },
+      {
+        "title": "Daily Wisdom",
+        "body": [
+          "Daily Wisdom is a reflection from this library's verified quotations. It is separate from the Daily Hukamnama and never stands in for it."
+        ]
+      }
     ],
     "evidenceWords": {
       "established": "Consistent findings from strong studies; unlikely to be overturned.",

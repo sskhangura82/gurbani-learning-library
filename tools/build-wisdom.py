@@ -32,12 +32,23 @@ The builder refuses to write a page when an integrity rule is broken:
     style or event handler;
   * phrases the mandate rules out (cure claims, Yogi Bhajan or 3HO material,
     a quotation offered as the Hukamnama) do not appear outside the one
-    method page that states the rule.
+    method page that states the rule;
+  * every source a shown quotation relies on records four separate layers: the
+    underlying work, the named edition or translation, the digital witness
+    actually read (with its terms), and the review state (collation and
+    language review). A witness with unresolved terms carries the rights
+    category witness-unresolved, is labelled beside every quotation that uses
+    it, and is listed on the rights page as not yet cleared for release; each
+    passage a quotation uses is listed in its source record;
+  * source studies of the Vedic texts keep apart what the text says in its own
+    setting, later traditions of reading, modern scholarship and modern uses;
+    a later or scholarly reading names whose it is and cites its source.
 
 Usage:
   python3 -B tools/build-wisdom.py            write every page
   python3 -B tools/build-wisdom.py --check    fail if any page is stale or missing
   python3 -B tools/build-wisdom.py --pages    print the page list for the manifest
+  python3 -B tools/build-wisdom.py --blockers print what is not yet cleared for release (JSON)
 """
 from __future__ import annotations
 
@@ -55,8 +66,33 @@ CSP = ("default-src 'none'; script-src 'none'; style-src 'self'; img-src 'self';
 STATUS = 'AI-assisted draft · not yet independently reviewed · not for release'
 TODAY = '2026-12-04'
 
-RIGHTS = {'public-domain', 'open-licence', 'permission-granted', 'copyrighted-reference', 'restricted-unverified'}
-QUOTABLE_RIGHTS = {'public-domain', 'open-licence', 'permission-granted'}
+RIGHTS = {'public-domain', 'open-licence', 'permission-granted', 'witness-unresolved', 'copyrighted-reference',
+          'restricted-unverified'}
+# witness-unresolved: the underlying work is free to reuse but the digital witness actually read has unreviewed
+# or unstated terms. It may be shown in this draft, labelled on every page where it appears, and is listed as a
+# release blocker until a cleared witness or written permission replaces it.
+QUOTABLE_RIGHTS = {'public-domain', 'open-licence', 'permission-granted', 'witness-unresolved'}
+# Four separate questions for every source a quotation relies on.
+LAYER_STATUS = {
+    'work': {'public-domain', 'open-licence', 'in-copyright'},
+    'edition': {'public-domain', 'open-licence', 'in-copyright', 'not-applicable'},
+    'witness': {'cleared', 'open-licence', 'unresolved'},
+}
+COLLATION = {'single-witness', 'two-witnesses', 'printed-edition'}
+LANGUAGE_REVIEW = {'pending', 'reviewed', 'not-required'}
+# How readers have understood a passage, kept in separate, labelled layers.
+READING_LAYERS = [('setting', 'In the text and its own setting'),
+                  ('later', 'Later traditions of reading'),
+                  ('scholarship', 'Modern scholarship'),
+                  ('use', 'Modern uses of the passage')]
+READING_NOTES = {
+    'setting': 'What the passage itself says, read with the verses around it.',
+    'later': 'How named schools and commentators read it centuries later. Each view is attributed and cited; other schools disagree.',
+    'scholarship': 'What named modern scholars argue from the language and history. Scholars disagree too.',
+    'use': 'Applications that later readers, including this library, draw from the passage. They are not the text\'s own claim.'}
+CITED_READINGS = {'later', 'scholarship'}
+# Traditions whose source studies must keep these layers apart instead of one free paragraph.
+LAYERED_TRADITIONS = {'vedic'}
 KINDS = {'primary-source', 'traditional-teaching', 'scholarly-interpretation', 'philosophical-proposition',
          'clinical-research', 'preliminary-hypothesis', 'editorial-commentary', 'personal-reflection',
          'reference-work'}
@@ -192,6 +228,7 @@ class Library:
                 self.err('quotation %s: an editorial translation explains how it was made' % qid)
             if q.get('original') and GURMUKHI.search(q['original']) and self.teachers.get(q.get('teacher'), {}).get('tradition') == 'gurbani':
                 self.err('quotation %s: Gurbani text belongs to the Gurbani lane and its scripture governance' % qid)
+        self._source_layers()
         for tid, t in self.teachers.items():
             if t.get('tradition') not in self.traditions:
                 self.err('teacher %s: unknown tradition' % tid)
@@ -232,6 +269,85 @@ class Library:
                 self.err('book %s: page references wait for edition-specific verification' % b['id'])
         if self.errors:
             raise BuildError('\n'.join(self.errors))
+
+    def quoted_sources(self):
+        """Sources that a shown quotation relies on: source id -> quotation ids."""
+        out = {}
+        for qid, q in self.quotes.items():
+            if q.get('class') not in SHOWABLE_QUOTES:
+                continue
+            for key in ('originalSource', 'translationSource'):
+                if q.get(key) and qid not in out.get(q[key], []):
+                    out.setdefault(q[key], []).append(qid)
+        return out
+
+    def _source_layers(self):
+        """Work, edition, digital witness and review status are four separate questions."""
+        quoted = self.quoted_sources()
+        for sid, s in self.sources.items():
+            where = 'source ' + sid
+            layers = s.get('layers')
+            if not layers:
+                if sid in quoted:
+                    self.err(where + ': a quoted source records its work, edition, witness and review layers')
+                if s.get('rights') == 'witness-unresolved':
+                    self.err(where + ': an unresolved witness is recorded in its witness layer')
+                continue
+            for key, allowed in LAYER_STATUS.items():
+                layer = layers.get(key) or {}
+                if layer.get('status') not in allowed:
+                    self.err('%s: %s layer status must be one of %s' % (where, key, ', '.join(sorted(allowed))))
+                if not layer.get('note'):
+                    self.err('%s: %s layer explains itself' % (where, key))
+            witness = layers.get('witness') or {}
+            if witness.get('status') == 'unresolved' and s.get('rights') != 'witness-unresolved':
+                self.err(where + ': its witness terms are unresolved, so its rights category is witness-unresolved, not '
+                         + str(s.get('rights')))
+            if s.get('rights') == 'witness-unresolved' and witness.get('status') != 'unresolved':
+                self.err(where + ': rights say the witness is unresolved but the witness layer does not')
+            if witness.get('status') == 'open-licence' and not (witness.get('licence') and witness.get('credit')):
+                self.err(where + ': an openly licensed witness names its licence and the credit it asks for')
+            if (layers.get('work') or {}).get('status') == 'in-copyright' and s.get('rights') in ('public-domain', 'witness-unresolved'):
+                self.err(where + ': a work still in copyright cannot be recorded as free to reuse')
+            review = layers.get('review') or {}
+            if review.get('collation') not in COLLATION:
+                self.err(where + ': review layer records its collation (%s)' % ', '.join(sorted(COLLATION)))
+            if review.get('language') not in LANGUAGE_REVIEW:
+                self.err(where + ': review layer records the language review (%s)' % ', '.join(sorted(LANGUAGE_REVIEW)))
+            if not review.get('note'):
+                self.err(where + ': review layer explains itself')
+            listed = {qid for p in s.get('passages', []) for qid in p.get('quotes', [])}
+            for p in s.get('passages', []):
+                if not p.get('locus'):
+                    self.err(where + ': each passage names its locus')
+                for qid in p.get('quotes', []):
+                    if qid not in self.quotes:
+                        self.err('%s: passage %s names unknown quotation %s' % (where, p.get('locus'), qid))
+            for qid in quoted.get(sid, []):
+                if qid not in listed:
+                    self.err('%s: quotation %s relies on it but its passage is not listed in the record' % (where, qid))
+
+    def release_blockers(self):
+        """What must change before affected material can be represented as fully cleared."""
+        quoted = self.quoted_sources()
+        originals = {q['originalSource'] for q in self.quotes.values()
+                     if q.get('class') in SHOWABLE_QUOTES and q.get('originalSource')}
+        out = []
+        for sid, s in sorted(self.sources.items()):
+            layers = s.get('layers') or {}
+            reasons = []
+            if (layers.get('witness') or {}).get('status') == 'unresolved':
+                reasons.append('the digital witness\'s terms are unresolved')
+            if (layers.get('review') or {}).get('language') == 'pending':
+                reasons.append('review by a qualified reader of the original language is pending')
+            if (layers.get('review') or {}).get('collation') == 'single-witness' and sid in originals:
+                reasons.append('the original-language text has been read in one witness only')
+            if reasons:
+                out.append({'source': sid, 'reasons': reasons, 'quotes': sorted(quoted.get(sid, []))})
+        for qid, q in sorted(self.quotes.items()):
+            if q.get('editorialTranslation'):
+                out.append({'quote': qid, 'reasons': ['shows an AI-assisted study rendering awaiting human review']})
+        return out
 
     def _quote_ok(self, qid, where):
         q = self.quotes.get(qid)
@@ -302,6 +418,32 @@ class Library:
                 self.err('%s: unknown source %s' % (where, c['source']))
             if 'href' in c:
                 self._link(c, where)
+        tradition = self.teachers.get(t.get('teacher'), {}).get('tradition')
+        readings = s.get('readings')
+        if tradition in LAYERED_TRADITIONS:
+            if s.get('interpretations'):
+                self.err(where + ': keeps the text, later readings and modern uses apart (readings), not in one paragraph')
+            if not readings:
+                self.err(where + ': needs readings that separate the text\'s own setting, later readings and modern uses')
+        if readings:
+            seen = set()
+            for r in readings:
+                layer = r.get('layer')
+                seen.add(layer)
+                if layer not in dict(READING_LAYERS):
+                    self.err('%s: unknown reading layer %r' % (where, layer))
+                if not r.get('text'):
+                    self.err(where + ': each reading says something')
+                if layer in CITED_READINGS:
+                    if not r.get('who'):
+                        self.err('%s: a %s reading names whose reading it is' % (where, layer))
+                    if not r.get('sources'):
+                        self.err('%s: a %s reading cites its source' % (where, layer))
+                for sid in r.get('sources', []):
+                    if sid not in self.sources:
+                        self.err('%s: reading cites unknown source %s' % (where, sid))
+            if 'setting' not in seen:
+                self.err(where + ': readings begin from the text in its own setting')
         for card in s.get('evidence', []):
             if card.get('level') not in EVIDENCE_WORDS:
                 self.err('%s: evidence card needs a level word' % where)
@@ -364,6 +506,8 @@ class Library:
                     self.err(where + ': a Gurbani perspective points to the Gurbani lane; it carries no text written here')
                 if not p.get('href'):
                     self.err(where + ': a Gurbani pointer needs its page')
+                for item in p.get('links', []):
+                    self._link(item, where)
             elif kind == 'teaching':
                 if p.get('teaching') not in self.teachings:
                     self.err(where + ': unknown teaching ' + str(p.get('teaching')))
@@ -443,6 +587,11 @@ class Renderer:
             bits.append(s['edition'])
         return ', '.join(bits)
 
+    def src_short(self, sid):
+        """A short citation that links to the full record on the sources page."""
+        s = self.lib.sources[sid]
+        return '<a href="sources.html#src-%s">%s</a>' % (esc(sid), esc(s.get('short') or s['author']))
+
     def src_link(self, sid):
         s = self.lib.sources[sid]
         label = esc(self.src_label(sid))
@@ -473,7 +622,7 @@ class Renderer:
         trans = q.get('translationFull') if full and q.get('translationFull') else q.get('translation')
         if trans:
             lines = ''.join('<span class="wq-line">%s</span>' % esc(l) for l in trans.split('\n'))
-            tag = 'Our working translation' if q['class'] == 'editorial-translation' else 'Translation'
+            tag = 'Study rendering' if q['class'] == 'editorial-translation' else 'Translation'
             out += '<blockquote class="wq-translation"><p>%s</p></blockquote>' % lines
             who = q.get('translator', '')
             out += '<p class="wq-tag-line"><span class="wq-tag">%s</span> %s</p>' % (esc(tag), esc(who))
@@ -483,11 +632,40 @@ class Renderer:
                 ed = ed[:shown_lines]
             lines = ''.join('<span class="wq-line">%s</span>' % esc(l) for l in ed)
             out += ('<blockquote class="wq-translation wq-editorial"><p>%s</p></blockquote>'
-                    '<p class="wq-tag-line"><span class="wq-tag">Our working translation</span> line-by-line study rendering, not a published translation; review pending</p>' % lines)
+                    '<p class="wq-tag-line"><span class="wq-tag">Study rendering</span> drafted line by line with AI '
+                    'assistance for this library. It is not a published or independently verified translation; review by a '
+                    'qualified reader of the original language is pending.</p>' % lines)
+        status = self.text_status(q)
+        if status:
+            out += '<ul class="wq-status">' + ''.join('<li>%s</li>' % x for x in status) + '</ul>'
         cite = [esc(self.lib.teachers[q['teacher']]['name']), esc(q.get('work', '')), esc(q.get('locus', ''))]
         out += '<figcaption>%s · <a href="quotations.html#%s">%s</a></figcaption>' % (
             ' · '.join(c for c in cite if c), esc(qid), esc(CLASS_WORDS[q['class']]))
         return out + '</figure>'
+
+    def text_status(self, q):
+        """Plain labels for the standing of the text actually shown: witness terms, credit and review."""
+        out = []
+        for key, what in (('originalSource', 'Original text'), ('translationSource', 'Translation')):
+            src = self.lib.sources.get(q.get(key) or '')
+            if not src or not src.get('layers'):
+                continue
+            witness, review = src['layers']['witness'], src['layers']['review']
+            bits = []
+            if witness['status'] == 'unresolved':
+                bits.append('read in a digital witness whose terms are not yet resolved, so it is shown in this draft only and '
+                            'will be replaced by a cleared witness, or used with permission, before release')
+            elif witness['status'] == 'open-licence':
+                lic = witness['licence']
+                bits.append('%s, <a href="%s" rel="noopener">%s</a>' % (esc(witness['credit']), esc(lic['url']), esc(lic['name'])))
+            if key == 'originalSource':
+                if review['collation'] == 'single-witness':
+                    bits.append('not yet collated with a second witness')
+                if review['language'] == 'pending':
+                    bits.append('awaiting review by a qualified reader of the original language')
+            if bits:
+                out.append('<span class="hint">%s:</span> %s.' % (what, '; '.join(bits)))
+        return out
 
     def connections(self, items):
         out = '<ul class="wlinks">'
@@ -537,7 +715,20 @@ class Renderer:
         if s.get('textNotes'):
             out += '<h3>Reading the text</h3>' + paras(s['textNotes'])
         out += '</section>'
-        if s.get('interpretations'):
+        if s.get('readings'):
+            out += '<section class="wreadings"><h2>How readers have understood it</h2>'
+            for key, label in READING_LAYERS:
+                items = [r for r in s['readings'] if r['layer'] == key]
+                if not items:
+                    continue
+                out += '<h3>%s</h3><p class="hint">%s</p>' % (esc(label), esc(READING_NOTES[key]))
+                for r in items:
+                    who = '<strong>%s:</strong> ' % esc(r['who']) if r.get('who') else ''
+                    cite = ('<br><span class="source-note">Source: %s</span>' % '; '.join(self.src_short(x) for x in r['sources'])
+                            if r.get('sources') else '')
+                    out += '<p class="wread wread-%s">%s%s%s</p>' % (esc(key), who, inline(r['text']), cite)
+            out += '</section>'
+        elif s.get('interpretations'):
             out += '<section><h2>How readers have understood it</h2>' + paras(s['interpretations']) + '</section>'
         out += '<section><h2>Important differences</h2>' + paras(s['differences']) + '</section>'
         if s.get('evidence'):
@@ -589,6 +780,9 @@ class Renderer:
                 head = 'Gurbani'
                 body = paras(p['summary'], 'wpointer')
                 body += '<p><a href="%s">%s</a></p>' % (esc(p['href']), esc(p['label']))
+                if p.get('links'):
+                    body += '<ul class="wlinks">' + ''.join('<li><a href="%s">%s</a></li>' % (esc(x['href']), esc(x['label']))
+                                                           for x in p['links']) + '</ul>'
                 body += '<p class="hint">Gurbani text and teaching are written and reviewed in the Gurbani lane. This card links there and does not interpret scripture.</p>'
             else:
                 head = esc(p['label'])
@@ -860,6 +1054,20 @@ class Renderer:
             for k, v in rows:
                 if v:
                     out += '<li><span class="hint">%s:</span> %s</li>' % (esc(k), inline(v))
+            layers = s.get('layers')
+            if layers:
+                for key, label in (('work', 'The work itself'), ('edition', 'This edition or translation'),
+                                   ('witness', 'The digital witness read')):
+                    layer = layers[key]
+                    out += '<li><span class="hint">%s:</span> %s. %s</li>' % (
+                        esc(label), esc(LAYER_WORDS[key][layer['status']]), inline(layer['note']))
+                review = layers['review']
+                out += '<li><span class="hint">Review:</span> %s; %s. %s</li>' % (
+                    esc(COLLATION_WORDS[review['collation']]), esc(LANGUAGE_WORDS[review['language']]), inline(review['note']))
+            if s.get('passages'):
+                out += '<li><span class="hint">Passages used:</span> %s</li>' % '; '.join(
+                    '%s (%s)' % (esc(p['locus']), ', '.join('<a href="quotations.html#%s">%s</a>' % (esc(x), esc(x)) for x in p['quotes']))
+                    if p.get('quotes') else esc(p['locus']) for p in s['passages'])
             if s.get('url'):
                 out += '<li><a href="%s" rel="noopener">%s</a></li>' % (esc(s['url']), esc(s['url']))
             used = lib.used_in(sid)
@@ -906,6 +1114,18 @@ class Renderer:
             out += '<section id="rights-%s"><h2>%s</h2>%s</section>' % (esc(cat['id']), esc(cat['name']), paras(cat['rule']))
         out += '<section><h2>Principles</h2><ul>' + ''.join('<li>%s</li>' % inline(p) for p in r['principles']) + '</ul></section>'
         out += '<section><h2>Future partnerships</h2>' + paras(r['partnerships']) + '</section>'
+        blockers = self.lib.release_blockers()
+        out += ('<section id="not-yet-cleared"><h2>Not yet cleared for release</h2>'
+                '<p>This draft shows some texts that are not yet fully cleared. They are labelled wherever they appear, and '
+                'none of them may be presented as fully cleared until the reason listed here is resolved.</p><ul>')
+        for b in blockers:
+            if 'source' in b:
+                quotes = (' Shown in: %s.' % ', '.join('<a href="quotations.html#%s">%s</a>' % (esc(x), esc(x)) for x in b['quotes'])
+                          if b['quotes'] else '')
+                out += '<li>%s: %s.%s</li>' % (self.src_link(b['source']), esc('; '.join(b['reasons'])), quotes)
+            else:
+                out += '<li><a href="quotations.html#%s">%s</a>: %s.</li>' % (esc(b['quote']), esc(b['quote']), esc('; '.join(b['reasons'])))
+        out += '</ul></section>'
         return page('rights', 'Authors and rights', out, 'How this library respects authors, translators and publishers.')
 
     def research_page(self):
@@ -1008,8 +1228,20 @@ KIND_WORDS = {'primary-source': 'Primary historical source', 'traditional-teachi
               'clinical-research': 'Clinical research', 'preliminary-hypothesis': 'Preliminary scientific hypothesis',
               'editorial-commentary': 'Original educational commentary', 'personal-reflection': 'Personal reflection',
               'reference-work': 'Reference work'}
+LAYER_WORDS = {
+    'work': {'public-domain': 'Public domain', 'open-licence': 'Openly licensed', 'in-copyright': 'In copyright'},
+    'edition': {'public-domain': 'Public domain', 'open-licence': 'Openly licensed', 'in-copyright': 'In copyright',
+                'not-applicable': 'No separate edition (the witness is the edition)'},
+    'witness': {'cleared': 'Terms checked: free to reuse', 'open-licence': 'Openly licensed: credit and conditions followed',
+                'unresolved': 'Terms unresolved: draft use only, a release blocker'}}
+COLLATION_WORDS = {'single-witness': 'read in one witness', 'two-witnesses': 'checked in two independent witnesses',
+                   'printed-edition': 'collated with a printed edition'}
+LANGUAGE_WORDS = {'pending': 'review by a qualified reader of the original language is pending',
+                  'reviewed': 'reviewed by a qualified reader of the original language',
+                  'not-required': 'no separate language review needed for an English text'}
 RIGHTS_WORDS = {'public-domain': 'Public domain (checked for this edition or translation)',
                 'open-licence': 'Openly licensed (conditions followed)', 'permission-granted': 'Permission granted (recorded)',
+                'witness-unresolved': 'Work free to reuse, but the digital witness read has unresolved terms: draft only',
                 'copyrighted-reference': 'Copyrighted: cited and explained, not reproduced',
                 'restricted-unverified': 'Restricted or unverified: not published'}
 VER_WORDS = {'verified': 'Verified', 'verified-single-witness': 'Verified against one digital witness; collation pending',
@@ -1110,7 +1342,17 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--check', action='store_true')
     ap.add_argument('--pages', action='store_true')
+    ap.add_argument('--blockers', action='store_true', help='print what is not yet cleared for release, as JSON')
     args = ap.parse_args(argv)
+    if args.blockers:
+        lib = Library()
+        try:
+            lib.validate()
+        except BuildError as e:
+            print('build-wisdom: refused\n' + str(e), file=sys.stderr)
+            return 1
+        print(json.dumps(lib.release_blockers(), indent=2, ensure_ascii=False))
+        return 0
     try:
         pages = build()
     except BuildError as e:
