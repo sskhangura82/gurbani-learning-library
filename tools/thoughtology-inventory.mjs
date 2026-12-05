@@ -27,7 +27,7 @@ export const TL_MODULES = [
   {room: 'psychology/thoughtology-loops', title: 'Overthinking, rumination and intrusive thoughts', ideas: 8},
   {room: 'psychology/thoughtology-self', title: 'Ego, identity and self-image', ideas: 9},
   {room: 'psychology/thoughtology-shame', title: 'Shame, vulnerability and self-compassion', ideas: 8},
-  {room: 'psychology/thoughtology-recovery', title: 'Cravings, recovery and the people around addiction', ideas: 8},
+  {room: 'psychology/thoughtology-recovery', title: 'Cravings, recovery and the people around addiction', ideas: 9},
 ];
 export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
 export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];
