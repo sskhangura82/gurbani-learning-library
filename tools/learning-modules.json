@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-12",
+  "workerVersion": "0.41-mind-learning-20261204-13",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -361,6 +361,12 @@
       "question": "What moves people to act, and why does knowing what to do so often fail to change what they do?",
       "ideas": ["rewards-and-interest", "three-needs", "dopamine-signal", "wanting-and-liking", "waiting-for-later", "living-by-values", "purpose-and-meaning", "knowing-is-not-doing"],
       "extraPages": ["lab-health-warning"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-12", "series": "thoughtology", "room": "psychology/thoughtology-loops",
+      "question": "Why do thoughts go round in circles, and what helps when they will not stop?",
+      "ideas": ["thinking-it-over", "rumination", "worry", "pushing-thoughts-away", "intrusive-thoughts", "when-thoughts-take-over", "getting-concrete", "stepping-back"],
+      "extraPages": ["lab-sleepless-night"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
