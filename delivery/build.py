@@ -150,6 +150,10 @@ def main():
         raise SystemExit("The output folder must be empty: %s" % out)
     out.mkdir(parents=True, exist_ok=True)
 
+    archive_identity, archived_readings = {"archiveHead": None, "archiveKey": None}, {}
+    if args.archive and entry.get("daily"):
+        archive_identity, archived_readings = daily.verified_archive_snapshot(args.archive)
+
     ensure_commit(entry["sha"])
     with tempfile.TemporaryDirectory(prefix="glp-lane-") as scratch:
         source = Path(scratch) / "src"
@@ -181,6 +185,9 @@ def main():
 
     # What this build serves of the Daily Hukamnama, written down so the next deploy can prove nothing was lost.
     readings = daily.site_index(out) if (out / "hukamnama").is_dir() else {}
+    missing = sorted(date for date, record in archived_readings.items() if readings.get(date) != record)
+    if missing:
+        raise daily.ArchiveProblem("Packaging lost or changed verified archived readings: " + ", ".join(missing))
     (out / daily.INDEX_FILE).write_text(json.dumps(readings, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     today = daily.amritsar_today().isoformat()
     daily_report = {"readings": len(readings), "latest": max(readings) if readings else None,
@@ -193,7 +200,7 @@ def main():
         "lane": entry["alias"], "title": entry["title"], "branch": entry["branch"], "commit": entry["sha"],
         "key": entry["key"], "built": built, "howBuilt": mode, "packager": packager_report,
         "overlays": overlays, "openFirst": "preview-additions.html" if overlays else entry_page,
-        "dailyHukamnama": daily_report, "archiveHead": entry.get("archiveHead"),
+        "dailyHukamnama": daily_report, **archive_identity,
         "youtube": {"youtubeProviderKeyConfigured": False},   # the deploy job switches this on; a build never holds the key
         "files": len(files) + 1, "bytes": total,
         "largestFile": {"path": str(largest.relative_to(out)), "bytes": largest.stat().st_size},

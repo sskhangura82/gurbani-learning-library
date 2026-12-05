@@ -64,7 +64,9 @@ This workflow file must also be on the `main` branch, because GitHub only runs s
 - **Where the days live.** Every signed day is committed to the branch `daily-hukamnama-archive`. That branch is the permanent record. It is append-only: the signing job refuses to change or remove a file that is already there, and it never force-pushes.
 - **What signs them.** The importer, the signer and the public key are taken from `toolsCommit` in `lanes.json`, a commit that has been reviewed. They are never taken from a moving lane branch. Changing `toolsCommit` takes a reviewed pull request to `main`. The key is written to a private temporary file for the signer only; the importer never receives it.
 - **What a build gets.** Every archived day, not a rolling window. Before a build uses the archive, every signature is checked against the pinned public key (`verify_daily.mjs`). If one does not verify, the build stops.
+- **Which archive a receipt names.** The build reads the actual fetched archive's commit, checks its event/source bytes against that commit and verifies its signatures again before running the lane's packager. The final receipt records that commit and its record fingerprint only after every archived reading is present, unchanged, in the packaged site. A branch advance between planning and fetching therefore records what was really built. Status-only archive commits do not make an unchanged preview rebuild.
 - **What a deploy checks.** Each preview publishes a list of the days it serves (`hukamnama-archive-index.json`). A new build is delivered only if every day on the live list is still present, byte for byte. If the live list cannot be read, nothing is delivered. Either way the previous preview stays live.
+- **A missing live list is not proof of a first delivery.** HTTP404 also stops delivery unless the manual run explicitly selects "first delivery". A fetched list with invalid structure is refused, including on a first-delivery run. The first-delivery option never overrides a valid existing list of published readings.
 - **Days already published by the reviewed commit** (27 November) are taken into the archive as they are, so they are never signed a second time.
 - **When it tries.** The 7-day window only decides which missing days to *try to add*. The schedule looks every half hour until the official page is out, and at most every 6 hours after a refusal. Each day's outcome, with the importer's reason for any refusal, is written to `status.json` on the archive branch.
 
@@ -132,6 +134,7 @@ npm install --no-save --package-lock=false playwright@1.62.1 wrangler@4.169.1
 npx playwright install chromium
 node delivery/smoke.mjs --site _site                    # the same test the workflow runs
 python3 -B delivery/test_steps.py                      # checks of the archive, the guards and the key step
+python3 -B delivery/test_archive_guards.py              # local HTTP and signed-git regression checks
 python3 delivery/daily.py fetch --out _archive           # the archive, with every signature verified
 python3 delivery/build.py --lane gurbani --out _site --archive _archive
 ```

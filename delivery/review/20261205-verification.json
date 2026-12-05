@@ -1,0 +1,59 @@
+{
+  "schema": "glp.delivery.archive-repair-verification.v1",
+  "baseCommit": "3f17da90df524ead998c21f9bdbd72686cc4ed16",
+  "scope": "Local review candidate; no push, merge, deployment or credentials used.",
+  "checks": [
+    {
+      "command": "python3 -B delivery/test_steps.py",
+      "status": "PASS",
+      "detail": "Unchanged archive and YouTube key suites."
+    },
+    {
+      "command": "python3 -B delivery/test_archive_guards.py",
+      "status": "PASS",
+      "scenarios": 11
+    },
+    {
+      "command": "Same new regression suite with GLP_DELIVERY_TEST_SOURCE pointing to delivery modules extracted from baseCommit",
+      "status": "EXPECTED_FAILURE",
+      "scenarios": 11,
+      "passingMethods": 2,
+      "failingMethods": 9,
+      "assertionFailuresIncludingSubtests": 17
+    },
+    {
+      "command": "New invalid-JSON regression against pre-amend 7f5e371fb7fe91aece337c5f9a193bb9af9fa90c",
+      "status": "EXPECTED_FAILURE",
+      "detail": "HTTP200 body { was incorrectly accepted only with first delivery; reproduced before repair."
+    },
+    {
+      "command": "verified_archive_snapshot on unchanged 2026-11-27 record from pinned toolsCommit",
+      "status": "PASS",
+      "toolsCommit": "b693ec81b6a9714e424f24bbc8c3e4746e45ffa6",
+      "signaturesVerified": 1
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "node": "v24.22.3",
+    "git": "git version 2.56.1"
+  },
+  "fileSha256": {
+    "delivery/daily.py": "f15464bfadcbf9d60bcf78dc472cf9dfdb579681074e1663510fdf5b7894f4e5",
+    "delivery/build.py": "0b05d72c52bdc490f490325907a5c3343e645776d13b8c229f54b05d72e8d892",
+    "delivery/test_archive_guards.py": "55850fde955c36d740f59c89e2f294b2a5a5973eccbbc54680052f4afffe8af1",
+    "delivery/test_steps.py": "1252bdd9f43c75a65ee9a3cae2039916beeb685563f77c4ef65c12d7065dc917",
+    ".github/workflows/deliver-previews.yml": "9e2584f7d24107529ab60e70310f4852acf341019d6c19ecd28eb2146bd6d66c"
+  },
+  "notVerified": [
+    "GitHub workflow runs for the repair commit",
+    "Cloudflare delivery",
+    "Actual environment branch restrictions or provider credentials",
+    "Physical iPhone or Safari",
+    "A revised integration candidate or lane-selection configuration"
+  ]
+}

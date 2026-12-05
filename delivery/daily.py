@@ -315,23 +315,86 @@ def install(archive, source):
     return installed
 
 
-def site_index(site):
-    """What a built preview serves: {date: {event, source, sourceSha256}}. Written beside the receipt."""
+def archive_index(folder):
+    """The exact event and source bytes in an archive-shaped folder."""
     listed = {}
-    for date, (event, source) in records(Path(site) / "hukamnama").items():
+    for date, (event, source) in records(folder).items():
         listed[date] = {"eventSha256": sha256(event.read_bytes()), "source": "sources/" + source.name,
                         "sourceSha256": sha256(source.read_bytes())}
     return listed
 
 
+def site_index(site):
+    """What a built preview serves: {date: {event, source, sourceSha256}}. Written beside the receipt."""
+    return archive_index(Path(site) / "hukamnama")
+
+
+def verified_archive_snapshot(folder):
+    """Identify and verify the actual fetched archive before any lane packaging code runs.
+
+    The planner's commit may already be old by the time the archive is fetched. Read
+    this worktree's HEAD instead, require its event/source bytes to match that commit,
+    and recheck its signatures with the pinned key. The returned index is kept in
+    memory so the build can prove that packaging retained these exact records.
+    """
+    folder = Path(folder).resolve()
+    if not folder.is_dir():
+        raise ArchiveProblem("The fetched archive folder is missing.")
+    actual_paths = set()
+    for section in ("events", "sources"):
+        if (folder / section).is_symlink():
+            raise ArchiveProblem("The fetched archive contains a symbolic link.")
+        for item in (folder / section).rglob("*"):
+            if item.is_symlink():
+                raise ArchiveProblem("The fetched archive contains a symbolic link.")
+            if item.is_file():
+                actual_paths.add(item.relative_to(folder).as_posix())
+    if not (folder / ".git").exists():
+        # daily.py fetch creates an empty folder before the archive branch exists.
+        if actual_paths:
+            raise ArchiveProblem("Archive records have no fetched git commit.")
+        return {"archiveHead": None, "archiveKey": None}, {}
+    if Path(git("rev-parse", "--show-toplevel", cwd=folder).stdout.strip()).resolve() != folder:
+        raise ArchiveProblem("The fetched archive is not the root of its own worktree.")
+    head = git("rev-parse", "HEAD", cwd=folder).stdout.strip()
+    listing = git("ls-tree", "-r", head, "--", "events", "sources", cwd=folder).stdout.strip()
+    object_format = git("rev-parse", "--show-object-format", cwd=folder).stdout.strip()
+    expected_paths = set()
+    for line in listing.splitlines():
+        metadata, name = line.split("\t", 1)
+        mode, kind, object_id = metadata.split()
+        item = folder / name
+        if mode not in ("100644", "100755") or kind != "blob" or not item.is_file():
+            raise ArchiveProblem("An archived file is missing or is not a regular file: " + name)
+        data = item.read_bytes()
+        # Git object IDs cover the blob header and exact bytes; no newline conversion.
+        digest = hashlib.new(object_format, b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        if digest != object_id:
+            raise ArchiveProblem("An archived file differs from its fetched commit: " + name)
+        expected_paths.add(name)
+    if actual_paths != expected_paths:
+        raise ArchiveProblem("The fetched archive has uncommitted or missing event/source files.")
+    config = json.loads((HERE / "lanes.json").read_text())["daily"]
+    with tempfile.TemporaryDirectory(prefix="glp-build-archive-key-") as scratch:
+        tools = pinned_tools(Path(scratch) / "tools", config["toolsCommit"])
+        try:
+            verify(folder, tools)
+        finally:
+            git("worktree", "remove", "--force", str(tools), check=False)
+    return {"archiveHead": head, "archiveKey": sha256(listing.encode())[:20] if listing else None}, archive_index(folder)
+
+
 # ----------------------------------------------------------------------------- continuity (deploy job)
 
 def fetch_json(url):
-    """(document, None), (None, 'absent') for a 404, or (None, reason) when it could not be read at all."""
+    """Return JSON or a reason: 'absent' for 404, 'invalid-json' for an available malformed body, otherwise a fetch failure."""
     request = urllib.request.Request(url, headers={"User-Agent": "glp-delivery/2", "Cache-Control": "no-cache"})
     try:
         with urllib.request.urlopen(request, timeout=20) as response:
-            return json.load(response), None
+            try:
+                return json.load(response), None
+            except ValueError:
+                return None, "invalid-json"
     except urllib.error.HTTPError as problem:
         return None, "absent" if problem.code == 404 else "HTTP %d" % problem.code
     except (urllib.error.URLError, TimeoutError, OSError, ValueError) as problem:
@@ -342,6 +405,24 @@ def continuity(site, live_index):
     """Days the live preview serves that the new build lacks or changes. Empty means safe to deploy."""
     mine = site_index(site)
     return sorted(date for date, entry in (live_index or {}).items() if mine.get(date) != entry)
+
+
+def validate_live_index(document):
+    """A fetched JSON value must be a complete archive index, never a falsey stand-in."""
+    if not isinstance(document, dict):
+        raise ArchiveProblem("The live preview's list of readings has an invalid shape. Not deploying.")
+    for date, entry in document.items():
+        try:
+            valid_date = isinstance(date, str) and bool(DATE.fullmatch(date)) and dt.date.fromisoformat(date).isoformat() == date
+        except ValueError:
+            valid_date = False
+        valid_entry = isinstance(entry, dict) and set(entry) == {"eventSha256", "source", "sourceSha256"}
+        if valid_entry:
+            valid_entry = all(isinstance(entry[key], str) and re.fullmatch(r"[a-f0-9]{64}", entry[key])
+                              for key in ("eventSha256", "sourceSha256"))
+            valid_entry = valid_entry and isinstance(entry["source"], str) and bool(SOURCE_PATH.fullmatch("./" + entry["source"]))
+        if not valid_date or not valid_entry:
+            raise ArchiveProblem("The live preview's list contains an invalid reading record. Not deploying.")
 
 
 # ----------------------------------------------------------------------------- command line
@@ -366,11 +447,14 @@ def main():
     try:
         if args.command == "continuity":
             live, why = fetch_json(args.live + INDEX_FILE)
-            if live is None and why != "absent":
+            if live is None:
+                if why in (None, "invalid-json"):
+                    raise ArchiveProblem("The live preview's list of readings is not a valid JSON archive index. Not deploying.")
                 if not args.first_delivery:
                     raise ArchiveProblem("The live preview's list of readings could not be read (%s). Not deploying; the previous preview stays live. "
                                          "If this lane has never been delivered, run the workflow by hand with 'first delivery' ticked." % why)
                 live = {}   # confirmed by a person: nothing has been delivered yet, so nothing can be lost
+            validate_live_index(live)
             missing = continuity(args.site, live)
             if missing:
                 raise ArchiveProblem("The new build lacks or changes readings the live preview serves: %s. Not deploying; the previous preview stays live." % ", ".join(missing))
