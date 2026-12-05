@@ -1,0 +1,434 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "scripture": {
+   "label": "In the scripture",
+   "meaning": "Stated in the tradition's own early text. It shows what the text teaches, not whether a historical or scientific claim is true."
+  },
+  "tradition": {
+   "label": "A tradition's reading",
+   "meaning": "How a living school or a classical commentator explains the text. Other schools may read it differently."
+  },
+  "teacher": {
+   "label": "A teacher's reading",
+   "meaning": "A modern teacher's interpretation or practice advice. Valuable, but one voice among many."
+  },
+  "scholarship": {
+   "label": "Scholarly view",
+   "meaning": "What historians and specialists in the languages broadly agree on, reasoned from manuscripts, language and history."
+  },
+  "debated": {
+   "label": "Debated",
+   "meaning": "Schools, scholars or traditions disagree, and the page shows the sides."
+  },
+  "research": {
+   "label": "Research supports, with limits",
+   "meaning": "Trials or reviews of a modern practice drawn from the tradition point this way, with named gaps."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A popular claim that the texts or the research do not support."
+  }
+ },
+ "kinds": {
+  "scripture": "Scripture",
+  "commentary": "Classical commentary",
+  "teacher": "Modern teacher",
+  "scholarship": "Scholarship",
+  "science": "Scientific evidence",
+  "comparison": "Comparison with Gurbani: a study note, not a ruling"
+ },
+ "inferences": {
+  "text": "Reading of the text itself: shows what it teaches",
+  "tradition": "Living tradition: how practitioners understand and practise it",
+  "history": "Historical reasoning from texts, language and archaeology",
+  "interpretation": "One author's interpretation",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "review": "Expert summary or meta-analysis of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-tnh-life",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Obituaries in a Buddhist magazine and national news",
+   "claim": "Thich Nhat Hanh, born in central Vietnam in 1926, became a novice at {{fact:f-tnh-novice}}, founded the Order of Interbeing in 1966, was nominated for the Nobel Peace Prize by Martin Luther King Jr. in 1967, lived in exile in France, and died at his root temple in Hue in 2022, aged {{fact:f-tnh-age}}.",
+   "who": "Journalists drawing on his community's announcements",
+   "did": "Excerpts read.",
+   "found": "He is widely credited with bringing mindfulness to the West and with engaged Buddhism in the East.",
+   "cannot": "Obituaries summarise; they do not assess his teachings.",
+   "sourceIds": [
+    "s-tricycle-tnh",
+    "s-npr-tnh"
+   ]
+  },
+  {
+   "id": "ev-tnh-books",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "tradition",
+   "design": "His community's own account of his books",
+   "claim": "His community groups his books as teachings on deep mindfulness, on contemporary challenges such as anger, fear and communication, on how to suffer well, and on the depths of Buddhism.",
+   "who": "Plum Village",
+   "did": "Official page read.",
+   "found": "Many books were edited from his recorded Dharma talks.",
+   "cannot": "An insider's description; it lists categories, not evaluations.",
+   "sourceIds": [
+    "s-plumvillage-books"
+   ]
+  },
+  {
+   "id": "ev-daily-mindfulness",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His books on mindfulness in daily life",
+   "claim": "Thich Nhat Hanh taught mindfulness through ordinary acts: washing dishes simply to wash them, short verses paired with the breath, walking as if each step arrives home, and pausing to breathe at the sound of a bell or a ringing phone.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from his published books; not re-read for this build.",
+   "found": "The practice is to be fully present in what one is already doing.",
+   "cannot": "One teacher's method, adapted from his Zen and early Buddhist training; it is not the only traditional approach.",
+   "sourceIds": [
+    "s-tnh-1975",
+    "s-tnh-1991"
+   ]
+  },
+  {
+   "id": "ev-interbeing",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His books, building on dependent origination",
+   "claim": "Interbeing is his word for dependent origination: a sheet of paper contains the cloud, the rain, the tree and the logger, because it cannot exist without them.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from published work.",
+   "found": "Seeing interbeing is meant to soften the sense of a separate self and widen care.",
+   "cannot": "A modern teaching image; it summarises an ancient doctrine in his own way.",
+   "sourceIds": [
+    "s-tnh-1987",
+    "s-tnh-1991"
+   ]
+  },
+  {
+   "id": "ev-heart-retelling",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His introduction to the core teachings",
+   "claim": "In his retelling of the core teachings, the noble truths become a path from suffering toward well-being, and the mind is pictured as a store of seeds that grow according to what we water.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from the published book.",
+   "found": "Selective watering means nourishing wholesome seeds such as kindness and not feeding harmful ones.",
+   "cannot": "The seed image draws on a later Indian school of Buddhist psychology, not only the early discourses.",
+   "sourceIds": [
+    "s-tnh-1998"
+   ]
+  },
+  {
+   "id": "ev-anger-baby",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His book on anger",
+   "claim": "He taught holding anger with mindfulness as a mother holds a crying baby, not speaking while it burns, and later telling the other person calmly that you are hurt and asking for help.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from the published book.",
+   "found": "Anger is treated as a part of us to care for, not an enemy to destroy or a fire to pour out.",
+   "cannot": "Practice advice, not a treatment for anger problems or a guide for unsafe relationships.",
+   "sourceIds": [
+    "s-tnh-2001"
+   ]
+  },
+  {
+   "id": "ev-four-elements",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His short book on love",
+   "claim": "He described true love as loving-kindness, compassion, joy and inclusiveness, his reading of the four boundless states.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from the published book.",
+   "found": "Love that does not bring joy or that excludes is, in his view, not yet true love.",
+   "cannot": "His interpretation of a classical list.",
+   "sourceIds": [
+    "s-tnh-2014-love"
+   ]
+  },
+  {
+   "id": "ev-deep-listening",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His book on communication",
+   "claim": "He taught deep listening, listening with the single purpose of helping the other suffer less, and loving speech that is truthful and does not wound.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from the published book.",
+   "found": "Practices include beginning anew, in which family members appreciate each other, express regrets and then share hurts.",
+   "cannot": "Practice guidance; communication research is in Thoughtology module three.",
+   "sourceIds": [
+    "s-tnh-2013"
+   ]
+  },
+  {
+   "id": "ev-farid-speech",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1384",
+   "claim": "Sheikh Farid Ji at Ang 1384 asks that no harsh word be spoken, for the True Master lives in all.",
+   "who": "Sheikh Farid Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani and Thich Nhat Hanh both ask for speech that does not wound.",
+   "cannot": "Gurbani grounds kind speech in the Lord within each person.",
+   "sourceIds": [
+    "g-ang-1384"
+   ]
+  },
+  {
+   "id": "ev-farid-anger",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 1381",
+   "claim": "Sheikh Farid Ji at Ang 1381 teaches to do good to one who does evil and not to let anger fill the mind.",
+   "who": "Sheikh Farid Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Both voices refuse to feed anger.",
+   "cannot": "Neither asks anyone to stay in harm's way.",
+   "sourceIds": [
+    "g-ang-1381"
+   ]
+  },
+  {
+   "id": "ev-mud-lotus",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "His book on suffering",
+   "claim": "He taught that suffering and happiness inter-are, like mud and lotus, and that learning to suffer well, recognising, embracing and looking deeply into pain, lets happiness grow.",
+   "who": "Thich Nhat Hanh",
+   "did": "Described from the published book.",
+   "found": "He also warned against creating more suffering than necessary.",
+   "cannot": "Encouragement, not a claim that all suffering is useful.",
+   "sourceIds": [
+    "s-tnh-2014-mud"
+   ]
+  },
+  {
+   "id": "ev-dukh-daru-teachers",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 469",
+   "claim": "Guru Nanak Dev Ji says at Ang 469 that suffering has become the medicine and comfort the disease.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani also sees value hidden in suffering.",
+   "cannot": "Gurbani's medicine turns us to remembrance of the Lord; the lotus image speaks of transformation through awareness.",
+   "sourceIds": [
+    "g-ang-0469"
+   ]
+  },
+  {
+   "id": "ev-rahula-bodhi",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "Introductions and anthologies by scholar-monks",
+   "claim": "Walpola Rahula's What the Buddha Taught and Bhikkhu Bodhi's In the Buddha's Words are widely used introductions that stay close to the early discourses.",
+   "who": "Walpola Rahula and Bhikkhu Bodhi",
+   "did": "Cited from published books.",
+   "found": "Rahula explains the core teachings clearly; Bodhi arranges translated discourses by theme.",
+   "cannot": "Both reflect the Theravada tradition's reading.",
+   "sourceIds": [
+    "s-rahula-1959",
+    "s-bodhi-2005"
+   ]
+  },
+  {
+   "id": "ev-plain-forest",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "tradition",
+   "design": "Practice manuals and collected talks",
+   "claim": "Bhante Gunaratana's Mindfulness in Plain English gives step-by-step meditation instruction; Ajahn Chah's talks, from the Thai forest tradition, stress simplicity, discipline and letting go.",
+   "who": "Bhante Henepola Gunaratana and Ajahn Chah",
+   "did": "Cited from published books.",
+   "found": "Both trained many Western students.",
+   "cannot": "Teachers in the same tradition still differ in emphasis.",
+   "sourceIds": [
+    "s-gunaratana-1991",
+    "s-chah-2002"
+   ]
+  },
+  {
+   "id": "ev-zen-tibetan",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "tradition",
+   "design": "Books by Zen and Tibetan teachers",
+   "claim": "Shunryu Suzuki taught keeping a beginner's mind in sitting meditation; Pema Chodron taught staying with groundlessness and the practice of tonglen; the Dalai Lama, with a psychiatrist, presented happiness as trainable through compassion.",
+   "who": "Shunryu Suzuki, Pema Chodron, the Dalai Lama and Howard Cutler",
+   "did": "Cited from published books.",
+   "found": "These are Mahayana voices, with their own scriptures and practices.",
+   "cannot": "Popular books; each simplifies a deep tradition for modern readers.",
+   "sourceIds": [
+    "s-suzuki-1970",
+    "s-chodron-1997",
+    "s-dalai-1998"
+   ]
+  },
+  {
+   "id": "ev-nagarjuna",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "tradition",
+   "design": "Classical philosophical text",
+   "claim": "Nagarjuna taught that all things are empty of independent existence, which is the same as their dependent arising, and that this is a middle way, not nothingness.",
+   "who": "Nagarjuna, about the second century CE",
+   "did": "Cited from a scholarly translation.",
+   "found": "His two truths distinguish everyday reality from ultimate reality.",
+   "cannot": "His verses are difficult and interpreted in many ways.",
+   "sourceIds": [
+    "s-nagarjuna"
+   ]
+  },
+  {
+   "id": "ev-buddhaghosa",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "tradition",
+   "design": "Classical commentary",
+   "claim": "Buddhaghosa's Path of Purification organises Theravada practice into virtue, concentration and wisdom, with detailed meditation instructions.",
+   "who": "Buddhaghosa, fifth century CE",
+   "did": "Cited from a translation.",
+   "found": "It became the standard Theravada manual.",
+   "cannot": "A commentary, later than the discourses; some modern teachers question parts of it.",
+   "sourceIds": [
+    "s-buddhaghosa"
+   ]
+  },
+  {
+   "id": "ev-shantideva",
+   "category": "tradition",
+   "kind": "commentary",
+   "inference": "tradition",
+   "design": "Classical text",
+   "claim": "Shantideva's Way of the Bodhisattva teaches exchanging self and other, and patience: if a problem can be fixed, why be upset, and if it cannot, what use is being upset?",
+   "who": "Shantideva, eighth century CE",
+   "did": "Cited from a translation.",
+   "found": "Its chapter on patience is widely taught for anger.",
+   "cannot": "Paraphrased here; a Mahayana text with its own aims.",
+   "sourceIds": [
+    "s-shantideva"
+   ]
+  },
+  {
+   "id": "ev-haumai-emptiness",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 466",
+   "claim": "Guru Angad Dev Ji at Ang 466 calls ego a chronic disease whose cure also lies within.",
+   "who": "Guru Angad Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Both Gurbani and these philosophers treat the self-centred mind as the root problem.",
+   "cannot": "Their remedies differ: the Name and grace in Gurbani; insight into emptiness for Nagarjuna.",
+   "sourceIds": [
+    "g-ang-0466"
+   ]
+  },
+  {
+   "id": "ev-mbsr-origin",
+   "category": "scholarship",
+   "kind": "science",
+   "inference": "history",
+   "design": "Clinical report and treatment manual",
+   "claim": "Mindfulness-based stress reduction began in a hospital clinic for chronic pain, and mindfulness-based cognitive therapy later combined it with cognitive therapy for depression.",
+   "who": "Jon Kabat-Zinn; Zindel Segal, Mark Williams and John Teasdale",
+   "did": "Cited from published work.",
+   "found": "The programmes deliberately present mindfulness in secular language.",
+   "cannot": "Cited, not reopened; their clinical evidence is summarised on other pages.",
+   "sourceIds": [
+    "s-kabatzinn-1982",
+    "s-segal-2002"
+   ]
+  },
+  {
+   "id": "ev-goyal",
+   "category": "research",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Meditation programmes brought modest improvements in anxiety, depression and pain, but were not shown to be better than other active treatments.",
+   "who": "Adults in randomised trials",
+   "did": "Review inherited from Thoughtology module four.",
+   "found": "The evidence was moderate for those outcomes and low or insufficient for many others.",
+   "cannot": "Not proof that meditation equals other treatments, and not a test of traditional practice.",
+   "sourceIds": [
+    "s-goyal-2014"
+   ]
+  },
+  {
+   "id": "ev-harms-teachers",
+   "category": "research",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of adverse events",
+   "claim": "Some people report unwanted or distressing effects from meditation, in practice settings and in therapies.",
+   "who": "Participants in meditation studies",
+   "did": "Review inherited from Thoughtology module four.",
+   "found": "Reports were found across many studies.",
+   "cannot": "How common harms are remains uncertain because reporting was inconsistent.",
+   "sourceIds": [
+    "s-farias-2020"
+   ]
+  },
+  {
+   "id": "ev-mcmindfulness",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "interpretation",
+   "design": "Critical book",
+   "claim": "Critics argue that mindfulness stripped of Buddhist ethics can become a tool for coping with stress while leaving its causes untouched.",
+   "who": "Ronald Purser and others",
+   "did": "Cited from the published book.",
+   "found": "Defenders reply that secular programmes help many people and can lead some to deeper study.",
+   "cannot": "A real debate; this page shows both sides.",
+   "sourceIds": [
+    "s-purser-2019"
+   ]
+  },
+  {
+   "id": "ev-light-all-teachers",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 13",
+   "claim": "Sohila at Ang 13 teaches that the Light in all is the Lord's Light.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Gurbani also sees every being as connected, through the one Light.",
+   "cannot": "Interbeing describes mutual dependence without a Creator; Gurbani names the Lord as the shared Light.",
+   "sourceIds": [
+    "g-ang-0013"
+   ]
+  },
+  {
+   "id": "ev-simran-teachers",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani, Ang 295",
+   "claim": "Sukhmani Sahib at Ang 295 teaches remembrance of the Lord with every breath.",
+   "who": "Guru Arjan Dev Ji",
+   "did": "Located in the pinned copy.",
+   "found": "Daily mindfulness and simran both bring attention into ordinary moments.",
+   "cannot": "The object differs: present experience for mindfulness, the Lord for simran.",
+   "sourceIds": [
+    "g-ang-0295"
+   ]
+  }
+ ]
+}

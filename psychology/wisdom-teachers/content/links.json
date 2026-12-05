@@ -1,0 +1,379 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  },
+  "compare-with": {
+   "phrase": "compare with",
+   "group": "Compare with",
+   "claim": false
+  },
+  "practise-in": {
+   "phrase": "practise it in",
+   "group": "Practise it",
+   "claim": false
+  }
+ },
+ "links": [
+  {
+   "from": "mindfulness-daily-life",
+   "rel": "is-part-of",
+   "to": "thich-nhat-hanh",
+   "statement": "These early books carry his central teaching of daily mindfulness."
+  },
+  {
+   "from": "heart-of-the-teaching",
+   "rel": "is-part-of",
+   "to": "thich-nhat-hanh",
+   "statement": "His introduction to the core teachings."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "is-part-of",
+   "to": "thich-nhat-hanh",
+   "statement": "His books on anger and love."
+  },
+  {
+   "from": "art-of-communicating",
+   "rel": "is-part-of",
+   "to": "thich-nhat-hanh",
+   "statement": "His book on communication."
+  },
+  {
+   "from": "no-mud-no-lotus",
+   "rel": "is-part-of",
+   "to": "thich-nhat-hanh",
+   "statement": "His book on suffering."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "learn-first",
+   "to": "art-of-communicating",
+   "statement": "Caring for anger comes before loving speech."
+  },
+  {
+   "from": "heart-of-the-teaching",
+   "rel": "learn-first",
+   "to": "no-mud-no-lotus",
+   "statement": "The seed image helps explain how suffering can be transformed."
+  },
+  {
+   "from": "guides-to-early-teaching",
+   "rel": "compare-with",
+   "to": "heart-of-the-teaching",
+   "statement": "Compare a Zen teacher's retelling with guides who stay close to the Pali texts."
+  },
+  {
+   "from": "classical-philosophers",
+   "rel": "learn-first",
+   "to": "zen-and-tibetan-voices",
+   "statement": "Nagarjuna and Shantideva shaped the Mahayana traditions these teachers belong to."
+  },
+  {
+   "from": "guides-to-early-teaching",
+   "rel": "learn-first",
+   "to": "classical-philosophers",
+   "statement": "Knowing the early teaching helps read the later philosophers."
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "compare-with",
+   "to": "mindfulness-daily-life",
+   "statement": "Compare clinical mindfulness with a monk's daily practice that keeps its ethics."
+  },
+  {
+   "from": "zen-and-tibetan-voices",
+   "rel": "contributes-to",
+   "toText": "modest benefits for anxiety, depression and pain in meditation programmes, not specific to any one tradition",
+   "statement": "Reviews of meditation programmes find modest benefits.",
+   "evidence": [
+    "ev-goyal"
+   ]
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "often-confused-with",
+   "toText": "the whole Buddhist path",
+   "statement": "Secular mindfulness keeps attention training but usually drops the wider path."
+  },
+  {
+   "from": "thich-nhat-hanh",
+   "rel": "explained-in",
+   "to": "wb-chain",
+   "statement": "Interbeing builds on dependent origination, explained in the Buddhist teachings module."
+  },
+  {
+   "from": "thich-nhat-hanh",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "The practice sources page names traditions clearly."
+  },
+  {
+   "from": "thich-nhat-hanh",
+   "rel": "compare-with",
+   "to": "wb-gurbani",
+   "statement": "The Buddhist teachings module compares the Buddha's teaching with Gurbani."
+  },
+  {
+   "from": "mindfulness-daily-life",
+   "rel": "explained-in",
+   "to": "wb-mindfulness",
+   "statement": "The early sources for mindfulness are in the Buddhist teachings module."
+  },
+  {
+   "from": "mindfulness-daily-life",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "Module four gives the brain science of meditation."
+  },
+  {
+   "from": "mindfulness-daily-life",
+   "rel": "practise-in",
+   "to": "meditation",
+   "statement": "The meditation room offers a gentle natural-breath start."
+  },
+  {
+   "from": "mindfulness-daily-life",
+   "rel": "compare-with",
+   "to": "simran",
+   "statement": "The Simran room is the library's space for remembrance with each breath."
+  },
+  {
+   "from": "heart-of-the-teaching",
+   "rel": "explained-in",
+   "to": "wb-four-truths",
+   "statement": "The early source of the noble truths is in the Buddhist teachings module."
+  },
+  {
+   "from": "heart-of-the-teaching",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Module six explains psychological flexibility, a modern idea about which patterns we feed."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "explained-in",
+   "to": "tl2-alarm",
+   "statement": "Module two explains the brain's alarm and brake during anger."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "explained-in",
+   "to": "connection-anger",
+   "statement": "The Mind room's page on anger brings psychology and Gurbani together."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "explained-in",
+   "to": "wb-kindness",
+   "statement": "Loving-kindness in the early texts is in the Buddhist teachings module."
+  },
+  {
+   "from": "anger-and-love",
+   "rel": "compare-with",
+   "to": "salok-farid",
+   "statement": "Read Salok Sheikh Farid Ji in the reader."
+  },
+  {
+   "from": "art-of-communicating",
+   "rel": "explained-in",
+   "to": "tl3-listening",
+   "statement": "Module three teaches listening that shows."
+  },
+  {
+   "from": "art-of-communicating",
+   "rel": "explained-in",
+   "to": "tl3-repair",
+   "statement": "Module three explains repair and apology."
+  },
+  {
+   "from": "art-of-communicating",
+   "rel": "explained-in",
+   "to": "tl3-cooling",
+   "statement": "Module three explains cooling down before talking."
+  },
+  {
+   "from": "art-of-communicating",
+   "rel": "explained-in",
+   "to": "wb-speech",
+   "statement": "Right speech in the early texts is in the Buddhist teachings module."
+  },
+  {
+   "from": "no-mud-no-lotus",
+   "rel": "explained-in",
+   "to": "wb-two-arrows",
+   "statement": "The early teaching of the second arrow is in the Buddhist teachings module."
+  },
+  {
+   "from": "no-mud-no-lotus",
+   "rel": "explained-in",
+   "to": "connection-suffering",
+   "statement": "The Mind room's page on suffering and trauma brings psychology and Gurbani together."
+  },
+  {
+   "from": "no-mud-no-lotus",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "The help page lists when to seek care."
+  },
+  {
+   "from": "guides-to-early-teaching",
+   "rel": "explained-in",
+   "to": "wb-early-texts",
+   "statement": "The Buddhist teachings module explains how to tell early texts from later voices."
+  },
+  {
+   "from": "guides-to-early-teaching",
+   "rel": "explained-in",
+   "to": "practice-mindfulness",
+   "statement": "The practice sources page links a traditional breath-meditation text."
+  },
+  {
+   "from": "zen-and-tibetan-voices",
+   "rel": "explained-in",
+   "to": "author-neff",
+   "statement": "Kristin Neff's self-compassion research draws on Buddhist ideas."
+  },
+  {
+   "from": "zen-and-tibetan-voices",
+   "rel": "explained-in",
+   "to": "tl7-forgiveness",
+   "statement": "Module seven separates forgiveness, acceptance and reconciliation."
+  },
+  {
+   "from": "classical-philosophers",
+   "rel": "explained-in",
+   "to": "wb-three-marks",
+   "statement": "Not-self in the early texts is the background to emptiness."
+  },
+  {
+   "from": "classical-philosophers",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The connection pages show how this library compares traditions carefully."
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "explained-in",
+   "to": "author-linehan",
+   "statement": "Marsha Linehan built Zen practice into dialectical behaviour therapy."
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "Module four gives the honest brain science, including null and adverse findings."
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "explained-in",
+   "to": "wb-mindfulness",
+   "statement": "The Buddhist teachings module gives the early sources and the relapse-prevention evidence."
+  },
+  {
+   "from": "mindfulness-goes-west",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "The practice sources page names each practice's real origin."
+  }
+ ]
+}
