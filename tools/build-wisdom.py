@@ -118,7 +118,9 @@ def load_courses():
             hub = json.loads((room / 'content/ideas.json').read_text(encoding='utf-8'))['hub']
         except FileNotFoundError as error:
             raise BuildError('course %s is registered but not built: %s' % (m['id'], error))
-        out.append({'id': m['id'], 'room': m['room'], 'title': hub['title'], 'sources': sources})
+        ideas = json.loads((room / 'content/ideas.json').read_text(encoding='utf-8'))['ideas']
+        lessons = [(i['id'], i['title']) for i in sorted(ideas, key=lambda i: i.get('order', 0))]
+        out.append({'id': m['id'], 'room': m['room'], 'title': hub['title'], 'sources': sources, 'lessons': lessons})
     return out
 
 
@@ -144,6 +146,7 @@ class Library:
         self.bridge_order = [b['id'] for b in load('content/bridges.json')['bridges']]
         self.daily = load('content/daily.json')
         self.courses = load_courses()
+        self.sections = reg('sections')['sections']
 
     def err(self, message):
         self.errors.append(message)
@@ -192,11 +195,14 @@ class Library:
         for tid, t in self.teachers.items():
             if t.get('tradition') not in self.traditions:
                 self.err('teacher %s: unknown tradition' % tid)
+            if t.get('kind', 'person') not in ('person', 'text'):
+                self.err('teacher %s: kind is a person or an anonymous text' % tid)
             for sid in t.get('sources', []):
                 if sid not in self.sources:
                     self.err('teacher %s: unknown source %s' % (tid, sid))
         for tid, t in self.teachings.items():
             self._teaching(tid, t)
+        self._sections()
         for bid, b in self.bridges.items():
             self._bridge(bid, b)
         for q in self.questions.values():
@@ -236,8 +242,41 @@ class Library:
             self.err('%s: %s is %s and may not be shown as a quotation' % (where, qid, q['class']))
         return q
 
+    def _sections(self):
+        seen, rooms = set(), {c['room'] for c in self.courses}
+        placed = set()
+        for sec in self.sections:
+            where = 'section ' + sec.get('id', '?')
+            if not sec.get('id') or sec['id'] in seen or not re.fullmatch(r'[a-z]+(?:-[a-z]+)*', sec['id']):
+                self.err(where + ': needs a unique lower-case id')
+            seen.add(sec.get('id'))
+            for key in ('title', 'summary', 'intro', 'planned'):
+                if not sec.get(key):
+                    self.err(where + ': needs ' + key)
+            for room in sec.get('courses', []):
+                if room not in rooms:
+                    self.err(where + ': course %s is not a registered Wisdom Traditions course' % room)
+            for tid in sec.get('teachers', []):
+                if tid not in self.teachers:
+                    self.err(where + ': unknown teacher or text ' + tid)
+                placed.add(tid)
+            for bid in sec.get('bridges', []):
+                if bid not in self.bridges:
+                    self.err(where + ': unknown bridge ' + bid)
+            for item in sec.get('links', []):
+                self._link(item, where)
+        if len(self.sections) != 10:
+            self.err('World Wisdom has the founder\'s ten sections; found %d' % len(self.sections))
+        for tid in self.teachers:
+            if tid not in placed:
+                self.err('teacher or text %s belongs to no section, so its source studies would be unreachable from the hub' % tid)
+
     def _teaching(self, tid, t):
         where = 'teaching ' + tid
+        if 'course' in t:
+            self._link(t['course'], where + ' course lesson')
+            if not str(t['course'].get('href', '')).startswith('../psychology/wisdom-'):
+                self.err(where + ': a course lesson lives in a Wisdom Traditions course')
         if t.get('teacher') not in self.teachers:
             self.err(where + ': unknown teacher')
         for qid in t.get('quotes', []):
@@ -468,6 +507,9 @@ class Renderer:
         out += ('<header class="idea-head"><p class="eyebrow"><a href="teacher-%s.html">%s</a> · '
                 '<a href="tradition-%s.html">%s</a></p><h1>%s</h1><p class="glance">%s</p></header>'
                 % (esc(teacher['id']), esc(teacher['name']), esc(trad['id']), esc(trad['name']), esc(t['title']), inline(t['lede'])))
+        if t.get('course'):
+            out += ('<p class="wcourse">Source study. To learn the whole idea step by step, see the course lesson '
+                    '<a href="%s">%s</a>.</p>' % (esc(t['course']['href']), esc(t['course']['label'])))
         out += ('<nav class="zoom" aria-label="How deep do you want to go?">'
                 '<a class="z1" href="teaching-%s.html#%s--glance"><strong>Discover</strong><small>a few minutes</small></a>'
                 '<a class="z2" href="teaching-%s.html#%s--understand"><strong>Understand</strong><small>context and meaning</small></a>'
@@ -572,17 +614,16 @@ class Renderer:
                '<p class="lede">Teachings from the world’s philosophers, poets and contemplative traditions, read from their own sources, '
                'with the history, meaning and disagreements that make them worth studying. Each tradition keeps its own voice. '
                'Gurbani remains the distinct foundation of this library; its texts live in the Gurbani readers.</p></header>')
+        out += '<section><h2>The ten sections</h2><ul class="wdoors">'
+        for sec in lib.sections:
+            out += '<li><a href="section-%s.html">%s</a> <span class="hint">%s</span></li>' % (esc(sec['id']), esc(sec['title']), inline(sec['summary']))
+        out += '</ul></section>'
         out += '<section><h2>Begin with a question</h2><ul class="wdoors">'
         for qid in lib.question_order:
             q = lib.questions[qid]
             if q.get('bridges') or q.get('teachings'):
                 out += '<li><a href="question-%s.html">%s</a></li>' % (esc(qid), esc(q['question']))
         out += '</ul><p><a href="questions.html">All twenty human questions</a></p></section>'
-        out += '<section><h2>Begin with a teaching</h2><ul class="wdoors">'
-        for tid in lib.teaching_order:
-            t = lib.teachings[tid]
-            out += '<li><a href="teaching-%s.html">%s</a> <span class="hint">%s</span></li>' % (esc(tid), esc(t['title']), esc(lib.teachers[t['teacher']]['name']))
-        out += '</ul></section>'
         courses = [c for c in lib.courses]
         if courses:
             out += ('<section><h2>Study a tradition step by step</h2><p>The Wisdom Traditions courses teach a tradition idea by idea, '
@@ -598,6 +639,42 @@ class Renderer:
                 'relevance and connections. <strong>Deep study</strong> gives the full passage in its original language, how readers '
                 'have understood it, where traditions differ and where to read next.</p></section>')
         return page('index', 'World Wisdom', out, 'Teachings from the world’s philosophers, poets and contemplative traditions, read from their own sources.')
+
+    def section_teachings(self, sec):
+        return [x for x in self.lib.teaching_order if self.lib.teachings[x]['teacher'] in sec.get('teachers', [])]
+
+    def section(self, sec):
+        lib = self.lib
+        out = ('<header class="idea-head"><p class="eyebrow"><a href="index.html">World Wisdom</a></p><h1>%s</h1>'
+               '<p class="glance">%s</p></header>' % (esc(sec['title']), inline(sec['summary'])))
+        out += '<section><h2>About this section</h2>' + paras(sec['intro']) + '</section>'
+        for room in sec.get('courses', []):
+            c = next(c for c in lib.courses if c['room'] == room)
+            out += ('<section><h2>Study step by step</h2><p><a href="../%s/index.html">%s</a>: a course in %d lessons, '
+                    'each at three depths with its sources.</p><ol class="wlinks">' % (esc(room), esc(c['title']), len(c['lessons'])))
+            out += ''.join('<li><a href="../%s/%s.html">%s</a></li>' % (esc(room), esc(slug), esc(title)) for slug, title in c['lessons'])
+            out += '</ol></section>'
+        mine = self.section_teachings(sec)
+        if mine:
+            out += ('<section><h2>Read the sources</h2><p>Source studies: each begins from one passage, checked against a named '
+                    'edition or witness, shown in its original language where the library has it, and then explained at three depths.</p>'
+                    '<ul class="wdoors">')
+            for x in mine:
+                t = lib.teachings[x]
+                q = lib.quotes[t['quotes'][0]]
+                out += '<li><a href="teaching-%s.html">%s</a> <span class="hint">%s</span></li>' % (
+                    esc(x), esc(t['title']), esc(q.get('locus', '')))
+            out += '</ul></section>'
+        if sec.get('teachers'):
+            out += '<section><h2>Teachers and texts</h2><ul class="wlinks">' + ''.join(
+                '<li><a href="teacher-%s.html">%s</a></li>' % (esc(tid), esc(lib.teachers[tid]['name'])) for tid in sec['teachers']) + '</ul></section>'
+        if sec.get('bridges'):
+            out += '<section><h2>Compare with other traditions</h2><ul class="wlinks">' + ''.join(
+                '<li><a href="bridge-%s.html">%s</a></li>' % (esc(b), esc(lib.bridges[b]['title'])) for b in sec['bridges']) + '</ul></section>'
+        if sec.get('links'):
+            out += '<section><h2>More in this section</h2>' + self.connections(sec['links']) + '</section>'
+        out += '<section><h2>Planned next</h2>' + paras(sec['planned']) + '</section>'
+        return page('section-' + sec['id'], sec['title'], out, sec['summary'])
 
     def questions_page(self):
         lib = self.lib
@@ -647,8 +724,9 @@ class Renderer:
 
     def teachers_page(self):
         lib = self.lib
-        out = ('<header class="hub-hero"><p class="eyebrow">By teacher</p><h1>Teachers</h1>'
-               '<p class="lede">Each teacher appears in their own historical, religious and linguistic setting. Inclusion is for study; '
+        out = ('<header class="hub-hero"><p class="eyebrow">By teacher</p><h1>Teachers and texts</h1>'
+               '<p class="lede">Each teacher appears in their own historical, religious and linguistic setting. Some traditions speak through '
+               'anonymous scriptures rather than a named teacher; those texts have pages of their own. Inclusion is for study; '
                'it is not an endorsement of every teaching or claim.</p></header>')
         for trid, tr in lib.traditions.items():
             members = [t for t in lib.teachers.values() if t['tradition'] == trid]
@@ -658,7 +736,7 @@ class Renderer:
             for t in members:
                 out += '<li><a href="teacher-%s.html">%s</a> <span class="hint">%s</span></li>' % (esc(t['id']), esc(t['name']), esc(t['dates']))
             out += '</ul></section>'
-        return page('teachers', 'Teachers', out, 'Teachers of the World Wisdom library, by tradition.')
+        return page('teachers', 'Teachers and texts', out, 'Teachers and scriptures of the World Wisdom library, by tradition.')
 
     def teacher(self, tid):
         lib = self.lib
@@ -666,8 +744,11 @@ class Renderer:
         tr = lib.traditions[t['tradition']]
         out = ('<header class="idea-head"><p class="eyebrow"><a href="tradition-%s.html">%s</a></p><h1>%s</h1>'
                '<p class="glance">%s</p></header>' % (esc(tr['id']), esc(tr['name']), esc(t['name']), inline(t['summary'])))
-        out += '<section><h2>Life and setting</h2>' + paras(t['life']) + '<p class="hint">Dates: %s</p></section>' % esc(t['dates'])
-        out += '<section><h2>Principal works</h2><ul>' + ''.join('<li>%s</li>' % inline(w) for w in t['works']) + '</ul></section>'
+        is_text = t.get('kind') == 'text'
+        out += '<section><h2>%s</h2>' % ('Origin and setting' if is_text else 'Life and setting')
+        out += paras(t['life']) + '<p class="hint">%s: %s</p></section>' % ('Dating' if is_text else 'Dates', esc(t['dates']))
+        out += '<section><h2>%s</h2><ul>' % ('Parts and related texts' if is_text else 'Principal works')
+        out += ''.join('<li>%s</li>' % inline(w) for w in t['works']) + '</ul></section>'
         if t.get('pointer'):
             out += '<section><h2>Where to read</h2>%s<p><a href="%s">%s</a></p></section>' % (paras(t['pointer']['note'], 'wpointer'), esc(t['pointer']['href']), esc(t['pointer']['label']))
         mine = [x for x in lib.teaching_order if lib.teachings[x]['teacher'] == tid]
@@ -697,7 +778,12 @@ class Renderer:
             out += '<section><h2>Structured courses</h2><p>Step-by-step courses in the Mind Library, each idea at three depths with its sources.</p>' + self.connections(tr['courses']) + '</section>'
         members = [t for t in lib.teachers.values() if t['tradition'] == trid]
         if members:
-            out += '<section><h2>Teachers</h2><ul class="wlinks">' + ''.join('<li><a href="teacher-%s.html">%s</a></li>' % (esc(t['id']), esc(t['name'])) for t in members) + '</ul></section>'
+            heading = 'Texts' if all(t.get('kind') == 'text' for t in members) else 'Teachers'
+            out += '<section><h2>%s</h2><ul class="wlinks">' % heading + ''.join('<li><a href="teacher-%s.html">%s</a></li>' % (esc(t['id']), esc(t['name'])) for t in members) + '</ul></section>'
+            mine = [x for x in lib.teaching_order if lib.teachers[lib.teachings[x]['teacher']]['tradition'] == trid]
+            if mine:
+                out += '<section><h2>Teachings in this library</h2><ul class="wlinks">' + ''.join(
+                    '<li><a href="teaching-%s.html">%s</a></li>' % (esc(x), esc(lib.teachings[x]['title'])) for x in mine) + '</ul></section>'
         out += '<section><h2>Planned next</h2>' + paras(tr['planned']) + '</section>'
         return page('tradition-' + trid, tr['name'], out, tr['summary'])
 
@@ -892,6 +978,8 @@ class Renderer:
         }
         for tid in lib.teaching_order:
             pages['teaching-%s.html' % tid] = self.teaching(tid)
+        for sec in lib.sections:
+            pages['section-%s.html' % sec['id']] = self.section(sec)
         for bid in lib.bridge_order:
             pages['bridge-%s.html' % bid] = self.bridge(bid)
         for qid in lib.question_order:
