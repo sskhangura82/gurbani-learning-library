@@ -144,7 +144,7 @@ function journeys(entry) {
   if (!entry) return Object.freeze({room: 'psychology/living-wisdom', pages: Object.freeze([]), runtime: Object.freeze([]), files: Object.freeze([])});
   const {room, pages, content, extraFiles, door} = entry;
   if (room !== 'psychology/living-wisdom') fail('Living Wisdom lives in psychology/living-wisdom/');
-  const expectedPages = ['index', 'anger-and-repair', 'thinking-in-circles', 'values-into-action', 'learn-and-remember', 'raising-a-hard-subject', 'apology-and-repair', 'family-expectations', 'receiving-correction', 'saying-no', 'reaching-out-again', 'repair-with-a-child', 'curriculum', 'sources', 'method'];
+  const expectedPages = ['index', 'anger-and-repair', 'thinking-in-circles', 'values-into-action', 'learn-and-remember', 'raising-a-hard-subject', 'apology-and-repair', 'family-expectations', 'receiving-correction', 'saying-no', 'reaching-out-again', 'repair-with-a-child', 'after-a-slip', 'curriculum', 'sources', 'method'];
   if (!Array.isArray(pages) || JSON.stringify(pages) !== JSON.stringify(expectedPages)) fail('Living Wisdom needs its exact declared page list');
   if (JSON.stringify(content) !== JSON.stringify(['foundation', 'journeys', 'sources'])) fail('Living Wisdom needs foundation, journeys and sources content');
   if (JSON.stringify(extraFiles) !== JSON.stringify(['living-wisdom.css'])) fail('Living Wisdom has one stylesheet, living-wisdom.css');
