@@ -91,7 +91,7 @@ def learning_block(root, relative):
     return out + '</section>' + END
 
 
-# Practice pages: one generated "why it works" block per declared page.
+# Practice pages: one generated "what science tells us" block per declared page.
 # The Breathing room, the Meditation room and the practice sources page are
 # reviewed pages frozen by earlier release gates. The only change allowed on
 # them is this block, built from tools/learning-modules.json (practiceLinks)
@@ -101,6 +101,20 @@ PRACTICE_BEGIN = '<!-- mind-learning-practice:start -->'
 PRACTICE_END = '<!-- mind-learning-practice:end -->'
 PRACTICE_STYLES = ('breathing', 'meditation', 'sources')
 START_ROUTE = 'psychology/start-anywhere/index.html#theme-calm'
+STUDY_PAGE = 'practice-sources.html'
+STUDY_WORD = {'en': 'Research', 'pa': 'ਖੋਜ'}
+LIBRARY_WORD = {'en': 'Mind Library', 'pa': 'ਮਨ ਲਾਇਬ੍ਰੇਰੀ'}
+
+
+def _studies(root):
+    """Study summaries on the reviewed practice sources page, by id: their plain heading."""
+    text = strip_practice((Path(root) / STUDY_PAGE).read_bytes().decode('utf-8'))
+    found = {}
+    for m in re.finditer(r'<li id="(study-[a-z0-9-]+)"><h3>([^<]+)</h3>', text):
+        if m.group(1) in found:
+            raise ValueError('A study summary appears twice: ' + m.group(1))
+        found[m.group(1)] = m.group(2)
+    return found
 
 
 def _ideas(root, manifest):
@@ -117,6 +131,7 @@ def practice_specs(root):
     root = Path(root)
     manifest = json.loads((root / 'tools/learning-modules.json').read_text(encoding='utf-8'))
     ideas = _ideas(root, manifest)
+    studies = _studies(root)
     specs = {}
     for spec in manifest.get('practiceLinks', []):
         page = spec['page']
@@ -139,7 +154,11 @@ def practice_specs(root):
             for r in refs:
                 if not (root / ideas[r][0]).is_file():
                     raise ValueError('Linked idea page is missing: ' + ideas[r][0])
-            items.append((label, [ideas[r] for r in refs]))
+            study_refs = item.get('studies', [])
+            if len(set(study_refs)) != len(study_refs) or any(s not in studies for s in study_refs):
+                raise ValueError(page + ' names an unknown or repeated study summary: ' + ', '.join(study_refs))
+            here = '' if page == STUDY_PAGE else STUDY_PAGE
+            items.append((label, [(here + '#' + s, studies[s]) for s in study_refs], [ideas[r] for r in refs]))
         if not items:
             raise ValueError(page + ' has no practices to link')
         specs[page] = dict(spec, _items=items)
@@ -155,19 +174,36 @@ def _links(targets):
     return ' · '.join('<a href="' + esc(href) + '" lang="en">' + esc(title) + '</a>' for href, title in targets)
 
 
+def _grouped(studies, ideas, study_word, library_word):
+    # Study headings come from the reviewed page and are already HTML text.
+    out = ''
+    if studies:
+        out = study_word + ': ' + ', '.join('<a href="' + esc(href) + '" lang="en">' + heading + '</a>' for href, heading in studies) + ' · '
+    return out + library_word + ': ' + _links(ideas)
+
+
+def _pa(value):
+    return '<span lang="pa">' + esc(value['pa']) + '</span>'
+
+
 def practice_block(root, page):
     spec = practice_specs(root).get(page)
     if not spec:
         return ''
     style, items = spec['style'], spec['_items']
     if style == 'sources':
-        lis = ''.join('<li><strong>' + esc(label['en']) + '</strong> · ' + _links(t) + '</li>' for label, t in items)
-        body = ('<section id="science" class="evidence-card" aria-labelledby="science-title"><h2 id="science-title">'
-                + esc(spec['title']['en']) + '</h2><p>' + esc(spec['intro']['en']) + '</p><p class="punjabi-summary" lang="pa">'
+        words = [esc(w['en']) + ' / ' + _pa(w) for w in (STUDY_WORD, LIBRARY_WORD)]
+        lis = ''.join('<li><strong>' + esc(label['en']) + '</strong> ' + _pa(label) + ' · ' + _grouped(s, t, *words) + '</li>'
+                      for label, s, t in items)
+        body = ('<section id="science" class="evidence-card" aria-labelledby="science-title"><p class="eyebrow">'
+                + esc(spec['eyebrow']['en']) + ' · ' + _pa(spec['eyebrow']) + '</p><h2 id="science-title">'
+                + esc(spec['title']['en']) + '</h2><p class="punjabi-heading" lang="pa">' + esc(spec['title']['pa'])
+                + '</p><p>' + esc(spec['intro']['en']) + '</p><p class="punjabi-summary" lang="pa">'
                 + esc(spec['intro']['pa']) + '</p><ul>' + lis + '</ul><p><a href="' + START_ROUTE + '">'
-                + esc(spec['more']['en']) + '</a></p></section>')
+                + esc(spec['more']['en']) + '</a> · ' + _pa(spec['more']) + '</p></section>')
     else:
-        lis = ''.join('<li><strong>' + _span(label) + '</strong> · ' + _links(t) + '</li>' for label, t in items)
+        lis = ''.join('<li><strong>' + _span(label) + '</strong> · ' + _grouped(s, t, _span(STUDY_WORD), _span(LIBRARY_WORD)) + '</li>'
+                      for label, s, t in items)
         heading = ('<p class="eyebrow">' + _span(spec['eyebrow']) + '</p><h2 id="practice-science-title">' + _span(spec['title']) + '</h2>')
         more = '<a class="source-link" href="' + START_ROUTE + '">' + _span(spec['more']) + '</a>'
         if style == 'breathing':
@@ -215,7 +251,7 @@ def practice_page(root, page, parent_text):
 def main():
     import argparse
     import sys
-    parser = argparse.ArgumentParser(description='Write or check the practice pages\' "why it works" blocks.')
+    parser = argparse.ArgumentParser(description='Write or check the practice pages\' "what science tells us" blocks.')
     parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]

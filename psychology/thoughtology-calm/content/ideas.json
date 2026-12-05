@@ -667,10 +667,11 @@
     "Wim Hof",
     "slow breathing"
    ],
-   "glance": "In randomised trials, breathing practices modestly reduce stress, anxiety and low mood. Slow, exhale-focused breathing has the best calming support; forceful breathing and breath-holding carry other risks.",
+   "glance": "Breathing practices modestly reduce stress, anxiety and low mood in trials. No single pattern has been shown to calm best: a longer exhale did not clearly beat equal breathing. Forceful breathing and breath-holding carry other risks.",
    "minute": [
     "Across {{fact:f-fin-scope}}, breathwork reduced stress, {{fact:f-fin-stress}}, with similar effects for anxiety and depressive symptoms.",
-    "In one trial of {{fact:f-balban-dose}}, cyclic sighing, with long exhales, improved mood more than mindfulness meditation.",
+    "In one trial of {{fact:f-balban-dose}}, cyclic sighing, with long exhales, improved mood more than mindfulness meditation, but it was not shown to beat the other breathing methods.",
+    "In a twelve-week trial of {{fact:f-birdee-scope}}, a longer exhale lowered anxiety scores by only {{fact:f-birdee-diff}} more than equal slow breathing, a difference the trial could not separate from chance.",
     "Heart rate variability biofeedback reduced self-reported stress and anxiety, {{fact:f-goessl-g}}, in small studies.",
     "Most trials were at moderate risk of bias; the honest summary is useful, modest and still being studied."
    ],
@@ -745,6 +746,8 @@
     "evidence": [
      "ev-breathwork-meta",
      "ev-cyclic-sigh",
+     "ev-exhale-ratio",
+     "ev-alternate-nostril",
      "ev-hrv-biofeedback"
     ],
     "diagrams": [],
@@ -756,7 +759,9 @@
       "limit": "Moderate risk of bias in many trials.",
       "sourceIds": [
        "s-fincham-2023",
-       "s-balban-2023"
+       "s-balban-2023",
+       "s-birdee-2023",
+       "s-nam-2024"
       ]
      },
      {
@@ -985,7 +990,8 @@
    "study": {
     "evidence": [
      "ev-polyvagal",
-     "ev-vagus-hacks"
+     "ev-vagus-hacks",
+     "ev-humming-no"
     ],
     "diagrams": [],
     "lenses": [
@@ -1031,9 +1037,9 @@
     "MBSR",
     "mind-wandering"
    ],
-   "glance": "Meditation programmes modestly help anxiety, depression and pain, about as well as other active treatments. An eight-week course did not change brain structure in the largest trial, and side effects occur.",
+   "glance": "Meditation programmes modestly ease anxiety, depression and pain but have not been shown to beat other active treatments, which is not proof they match them. Brain-change claims outrun the trials, and side effects occur.",
    "minute": [
-    "Across {{fact:f-goyal-scope}}, mindfulness programmes improved anxiety, depression and pain modestly but were not better than other active treatments.",
+    "Across {{fact:f-goyal-scope}}, mindfulness programmes eased anxiety, depression and pain modestly compared with control activities. No evidence showed them to be better than drugs, exercise or other behavioural therapies; that is not evidence that they work equally well.",
     "Experienced meditators showed quieter default mode network hubs and stronger links with control regions.",
     "Brain structure differences in meditators, {{fact:f-fox-d}}, came with strong publication bias concerns; a trial of {{fact:f-kral-n}} found no structural change after an eight-week course.",
     "Adverse effects were reported by {{fact:f-farias-prev}} of participants across studies."
@@ -1094,7 +1100,7 @@
    "checks": [
     {
      "q": "How did meditation programmes compare with other active treatments?",
-     "a": "They were not better than drugs, exercise or other behavioural therapies."
+     "a": "No evidence showed them to be better than drugs, exercise or other behavioural therapies. That is not the same as showing they work equally well."
     },
     {
      "q": "What did the largest controlled trial find about brain structure?",
@@ -1169,7 +1175,7 @@
    ],
    "glance": "Different moments need different tools: a few slow exhales before a hard conversation, an agreed break when flooded, writing and slow breathing for night-time replay, and regular practice when calm. Safety comes first with every tool.",
    "minute": [
-    "Before a stressor: a few minutes of slow, exhale-focused breathing fits the trial evidence.",
+    "Before a stressor: a few minutes of slow, comfortable breathing fits the trial evidence.",
     "In the middle of conflict: a break with a promise to return, from module three, matters more than any technique.",
     "At night: turning replay into one written plan, from module two, then slow breathing.",
     "Daily: regular breathing practice, biofeedback or meditation, chosen for fit and enjoyment, with awareness of side effects. A practice you will actually do beats a better one you will not."
@@ -1238,7 +1244,7 @@
    "checks": [
     {
      "q": "What tool fits the minutes before a stressful conversation?",
-     "a": "A few minutes of slow, exhale-focused breathing."
+     "a": "A few minutes of slow, comfortable breathing."
     },
     {
      "q": "What matters most when flooded in an argument?",

@@ -50,7 +50,7 @@ export const IDEAS_ALLOWED_CHANGES = [
   // them. The lesson pages that change are listed exactly by
   // LEARNING_BACKLINK_PAGES in tools/learning-modules.mjs.
   'tools/build-mind-science.py',
-  // One generated "why it works" block on each reviewed practice page
+  // One generated "what science tells us" block on each reviewed practice page
   // (founder authorization, 4 December 2026). The release gate requires
   // each page to equal its reviewed parent plus exactly that block.
   'breathing.html',

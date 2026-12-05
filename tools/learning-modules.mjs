@@ -79,7 +79,7 @@ export function learningBacklinkPages() {
   return backlinkCache;
 }
 
-// Reviewed practice pages that carry one generated "why it works" block
+// Reviewed practice pages that carry one generated "what science tells us" block
 // (tools/learning_nav.py, practiceLinks in the manifest). The release gate
 // requires each to equal its reviewed parent plus exactly that block.
 const PRACTICE_PAGE = /^[a-z0-9-]+\.html$/;

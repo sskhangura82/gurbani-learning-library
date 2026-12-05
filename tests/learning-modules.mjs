@@ -222,7 +222,7 @@ test('Connected lessons that modules link to list those idea pages back, and no 
   assert.equal(result.status, 0, result.stdout + result.stderr);
 });
 
-// Reviewed practice pages: one generated "why it works" block each.
+// Reviewed practice pages: one generated "what science tells us" block each.
 const PRACTICE_BEGIN = '<!-- mind-learning-practice:start -->', PRACTICE_END = '<!-- mind-learning-practice:end -->';
 const withoutBlock = text => text.slice(0, text.indexOf(PRACTICE_BEGIN)) + text.slice(text.indexOf(PRACTICE_END) + PRACTICE_END.length);
 
@@ -256,4 +256,28 @@ test('The gate rejects an altered, moved, missing or misplaced practice block an
   const gurmat = (await read('gurmat-breath.html')).toString().replace('</main>', block + '</main>');
   await assert.rejects(() => mindScienceScope({readFile: p => p === 'gurmat-breath.html' ? Promise.resolve(Buffer.from(gurmat)) : read(p)}),
     /no undeclared practice block/);
+});
+
+test('Practice blocks say "What science tells us" in both languages, link real study summaries, and module four no longer overclaims', async () => {
+  const sources = (await read('practice-sources.html')).toString();
+  for (const name of LEARNING_PRACTICE_PAGES) {
+    const text = (await read(name)).toString();
+    const block = text.slice(text.indexOf(PRACTICE_BEGIN), text.indexOf(PRACTICE_END));
+    assert.match(block, /what science tells us/i, name + ' English heading');
+    assert.ok(block.includes('ਵਿਗਿਆਨ ਕੀ ਦੱਸਦਾ ਹੈ'), name + ' Punjabi heading');
+    assert.doesNotMatch(block, /why it works|ਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ/i, name + ' old heading gone');
+    const items = block.split('<li>').slice(1);
+    assert.ok(items.length >= 3 && items.every(li => /lang="pa"/.test(li)), name + ' every practice is named in Punjabi too');
+    for (const [, id] of block.matchAll(/href="(?:practice-sources\.html)?#(study-[a-z0-9-]+)"/g))
+      assert.ok(sources.includes('<li id="' + id + '"><h3>'), name + ' links a real study summary: ' + id);
+  }
+  const page = (await read('breathing.html')).toString(), breathing = page.slice(page.indexOf(PRACTICE_BEGIN), page.indexOf(PRACTICE_END));
+  for (const [practice, study] of [['Humming breath', 'study-weitzberg'], ['Alternate-nostril breathing', 'study-nam']]) {
+    const li = breathing.split('<li>').find(x => x.includes('>' + practice + '<'));
+    assert.ok(li && li.includes('practice-sources.html#' + study), practice + ' links its specific study');
+  }
+  const calm = (await Promise.all(['ideas', 'questions', 'labs', 'links', 'evidence'].map(n => fs.readFile(path.join(root, 'psychology/thoughtology-calm/content', n + '.json'), 'utf8')))).join('\n');
+  assert.doesNotMatch(calm, /best (calming )?(evidence|support)|calming practice with the best/i, 'No breathing pattern is called the best-supported');
+  assert.doesNotMatch(calm, /about as well as other active|similar to other active|are not better than other active/i, 'No advantage is not presented as equivalence');
+  assert.ok(calm.includes('"ev-exhale-ratio"') && calm.includes('s-birdee-2023'), 'The exhale-ratio trial is cited');
 });
