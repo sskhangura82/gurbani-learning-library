@@ -1,0 +1,194 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-rewards-undermine",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Expected, tangible rewards for an activity people already enjoy can reduce their own interest in it; informative praise can increase it.",
+   "who": "{{fact:f-deci-scope}}.",
+   "did": "Pooled experiments that rewarded people for interesting tasks and then watched whether they chose to keep going.",
+   "found": "Rewards for simply doing the task lowered later free choice, {{fact:f-deci-engage}}; positive feedback raised it, {{fact:f-deci-feedback}}; tangible rewards were more harmful for children.",
+   "cannot": "Tasks were interesting to begin with; rewards can help with tasks no one finds interesting, and earlier reviews disagreed about the size of the effect.",
+   "sourceIds": [
+    "s-deci-1999"
+   ]
+  },
+  {
+   "id": "ev-sdt-health",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis",
+   "claim": "When people feel their choices are respected, competent and connected, they are more likely to be motivated in a way that lasts and to have better health outcomes.",
+   "who": "{{fact:f-ng-scope}}.",
+   "did": "Pooled health studies measuring support for autonomy, the three basic needs, motivation and outcomes.",
+   "found": "Practitioner support for autonomy related to need satisfaction and autonomous motivation, which related to better mental and physical health.",
+   "cannot": "Mostly correlations; the path from support to health is inferred, not proven.",
+   "sourceIds": [
+    "s-ng-2012"
+   ]
+  },
+  {
+   "id": "ev-dopamine-error",
+   "category": "supported",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Review of animal research and theory",
+   "claim": "Dopamine neurons signal when outcomes are better or worse than expected, which helps the brain learn what to pursue.",
+   "who": "Recordings in monkeys and rodents, with some in humans.",
+   "did": "Brought together recordings of dopamine neurons with mathematical theories of learning; a later review summarised two decades of work.",
+   "found": "Most midbrain dopamine neurons rise when a reward is better than predicted, stay at their usual level when it is fully predicted, and dip when it is worse; the signal matches learning theories driven by changing expectations.",
+   "cannot": "Most recordings are from animals; dopamine does many other jobs, and addictive drugs amplify this signal in ways the reviews describe only in outline.",
+   "sourceIds": [
+    "s-schultz-1997",
+    "s-schultz-2016"
+   ]
+  },
+  {
+   "id": "ev-wanting-liking",
+   "category": "promising",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Laboratory experiment",
+   "claim": "Wanting something and liking it can come apart.",
+   "who": "{{fact:f-finlayson-n}}.",
+   "did": "Measured how pleasant people found foods and which they chose, when hungry and after eating.",
+   "found": "Liking and wanting partly separated, and the pattern changed with hunger, supporting a model in which pleasure and pull are different processes.",
+   "cannot": "One small study testing a new method; the model rests largely on animal research.",
+   "sourceIds": [
+    "s-finlayson-2007"
+   ]
+  },
+  {
+   "id": "ev-wanting-systems",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review by the theory's authors",
+   "claim": "The brain systems behind wanting and liking can be separated: wanting relies heavily on dopamine, liking does not.",
+   "who": "Mostly animal studies, with some human research.",
+   "did": "Reviewed a quarter-century of research on the incentive-sensitisation theory of addiction.",
+   "found": "Wanting is produced by large, robust systems that include dopamine; liking by smaller, fragile systems not dependent on dopamine. The theory proposes that addiction amplifies wanting, especially when triggered by cues, without necessarily amplifying liking.",
+   "cannot": "Written by the theory's authors; much of the evidence comes from animals, and how fully it explains human addiction is still debated.",
+   "sourceIds": [
+    "s-berridge-2016"
+   ]
+  },
+  {
+   "id": "ev-marshmallow",
+   "category": "contested",
+   "kind": "science",
+   "inference": "association",
+   "design": "Longitudinal study",
+   "claim": "A child's ability to wait for a treat at four strongly predicts later success.",
+   "who": "Children whose mothers had not completed college, followed to age fifteen.",
+   "did": "Repeated the famous study design in a larger, more varied sample and adjusted for background.",
+   "found": "Waiting predicted a little achievement, but the link was half the original size and was {{fact:f-watts-shrink}}; links with behaviour were much smaller and rarely significant.",
+   "cannot": "Supporters note self-control still matters; critics note family circumstances explain much of the original link.",
+   "sourceIds": [
+    "s-watts-2018"
+   ]
+  },
+  {
+   "id": "ev-reliability",
+   "category": "promising",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Experiment",
+   "claim": "Whether children wait depends partly on whether waiting has paid off before.",
+   "who": "{{fact:f-kidd-n}}.",
+   "did": "Showed children an adult who either kept or broke promises, then ran the marshmallow task.",
+   "found": "Children who had seen promises kept waited significantly longer, suggesting waiting reflects beliefs about whether the world is reliable, not only self-control.",
+   "cannot": "A small study; one session.",
+   "sourceIds": [
+    "s-kidd-2013"
+   ]
+  },
+  {
+   "id": "ev-act",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of randomised trials",
+   "claim": "Acceptance and commitment therapy, which builds action guided by personal values, helps a range of mental and physical health problems.",
+   "who": "{{fact:f-atjak-scope}}.",
+   "did": "Pooled trials comparing it with waiting lists, placebo, usual care and established therapy.",
+   "found": "It outperformed control conditions, {{fact:f-atjak-g}}, and improved life satisfaction; it did not differ significantly from cognitive behavioural therapy.",
+   "cannot": "Not differing significantly is not proof of being equally good; trial quality varied.",
+   "sourceIds": [
+    "s-atjak-2015"
+   ]
+  },
+  {
+   "id": "ev-purpose",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Meta-analysis of prospective studies",
+   "claim": "A stronger sense of purpose in life goes with a lower risk of death and heart events.",
+   "who": "{{fact:f-cohen-scope}}.",
+   "did": "Pooled studies that measured purpose and then followed people's health.",
+   "found": "Higher purpose went with lower all-cause mortality, {{fact:f-cohen-rr}}, and fewer cardiovascular events, {{fact:f-cohen-cv}}, across countries, ages and questionnaires.",
+   "cannot": "Observational: illness can lower purpose, and other factors may explain part of the link.",
+   "sourceIds": [
+    "s-cohen-2016"
+   ]
+  },
+  {
+   "id": "ev-knowing-doing",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of experiments",
+   "claim": "Changing what people know and intend changes what they do, but by much less.",
+   "who": "Forty-seven experiments that changed intentions at random.",
+   "did": "Pooled experiments that measured behaviour after changing intentions.",
+   "found": "Intentions changed by {{fact:f-webb06-intent}}, behaviour only by {{fact:f-webb06-behav}}.",
+   "cannot": "A wide mix of behaviours; module nine shows the tools that help close the gap.",
+   "sourceIds": [
+    "s-webb-2006"
+   ]
+  }
+ ]
+}
