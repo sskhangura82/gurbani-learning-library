@@ -22,6 +22,8 @@ export const TL_MODULES = [
   {room: 'psychology/thoughtology-maturity', title: 'Growing up inside: emotional maturity in everyday life', ideas: 12},
   {room: 'psychology/thoughtology-mind', title: 'How the mind works: attention, memory and the predicting brain', ideas: 9},
   {room: 'psychology/thoughtology-practice', title: 'Putting it into practice: tools that help people change', ideas: 7},
+  {room: 'psychology/thoughtology-bonds', title: 'Relationships throughout life: family, intimacy and connection', ideas: 7},
+  {room: 'psychology/thoughtology-drive', title: 'Motivation, values and meaning', ideas: 8},
 ];
 export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
 export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];

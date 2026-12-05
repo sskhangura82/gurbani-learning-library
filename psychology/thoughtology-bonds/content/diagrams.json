@@ -1,0 +1,466 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the seven ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "warmth-and-limits",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Warmth and limits",
+     "link": "warmth-and-limits",
+     "strong": true
+    },
+    {
+     "id": "adult-attachment",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Adult attachment",
+     "link": "adult-attachment"
+    },
+    {
+     "id": "loneliness-and-connection",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Loneliness and connection",
+     "link": "loneliness-and-connection",
+     "strong": true
+    },
+    {
+     "id": "children-in-the-middle",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Children in the middle",
+     "link": "children-in-the-middle"
+    },
+    {
+     "id": "intimacy-and-trust",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Intimacy and trust",
+     "link": "intimacy-and-trust"
+    },
+    {
+     "id": "across-generations",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Across generations",
+     "link": "across-generations"
+    },
+    {
+     "id": "conflict-and-repair",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Conflict and repair",
+     "link": "conflict-and-repair"
+    }
+   ],
+   "edges": [
+    {
+     "from": "warmth-and-limits",
+     "to": "children-in-the-middle",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "warmth-and-limits",
+      "learn-first",
+      "children-in-the-middle"
+     ]
+    },
+    {
+     "from": "children-in-the-middle",
+     "to": "across-generations",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "children-in-the-middle",
+      "learn-first",
+      "across-generations"
+     ]
+    },
+    {
+     "from": "adult-attachment",
+     "to": "intimacy-and-trust",
+     "label": "goes with",
+     "link": [
+      "adult-attachment",
+      "goes-with",
+      "intimacy-and-trust"
+     ]
+    },
+    {
+     "from": "intimacy-and-trust",
+     "to": "conflict-and-repair",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "intimacy-and-trust",
+      "learn-first",
+      "conflict-and-repair"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, children and families: warmth and limits come before children in the middle, which comes before patterns across generations.",
+    "Middle column, couples: adult attachment goes with intimacy and trust, which comes before conflict and repair.",
+    "Right column: loneliness and connection, which applies to every relationship."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-bonds-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected studies cited on these pages.",
+   "events": [
+    {
+     "year": "1992",
+     "sourceId": "s-gottman-1992",
+     "title": "Couples over time",
+     "text": "John Gottman and Robert Levenson follow couples' conflicts and later separation."
+    },
+    {
+     "year": "1998",
+     "sourceId": "s-laurenceau-1998",
+     "title": "Intimacy as a process",
+     "text": "Jean-Philippe Laurenceau and colleagues track disclosure and responsiveness in daily diaries."
+    },
+    {
+     "year": "2008",
+     "sourceId": "s-hawkins-2008",
+     "title": "Relationship education",
+     "text": "Alan Hawkins and colleagues pool studies of programmes for couples."
+    },
+    {
+     "year": "2010",
+     "sourceId": "s-holtlunstad-2010",
+     "title": "Relationships and survival",
+     "text": "Julianne Holt-Lunstad and colleagues pool studies of social ties and mortality."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-masi-2011",
+     "title": "Reducing loneliness",
+     "text": "Christopher Masi and colleagues compare loneliness programmes."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-gershoff-2016",
+     "title": "Spanking",
+     "text": "Elizabeth Gershoff and Andrew Grogan-Kaylor pool studies focused on spanking."
+    },
+    {
+     "year": "2017",
+     "sourceId": "s-pinquart-2017",
+     "title": "Parenting dimensions",
+     "text": "Martin Pinquart pools studies of parenting and children's behaviour."
+    },
+    {
+     "year": "2018",
+     "sourceId": "s-assink-2018",
+     "title": "Across generations",
+     "text": "Mark Assink and colleagues pool studies of maltreatment across two generations."
+    },
+    {
+     "year": "2019",
+     "sourceId": "s-park-2019",
+     "title": "Saying thank you",
+     "text": "Yoobin Park and colleagues show gratitude can buffer attachment insecurity."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-vandijk-2020",
+     "title": "Children in the middle",
+     "text": "Rianne van Dijk and colleagues trace how parental conflict reaches children after divorce."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-zhang-2022",
+     "title": "Attachment and wellbeing",
+     "text": "Xing Zhang and colleagues pool studies of adult attachment and mental health."
+    }
+   ],
+   "twin": [
+    "Studies from couples' conflict and intimacy research, through relationship education, social ties and loneliness, to parenting, spanking, patterns across generations and adult attachment."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-parenting-grid",
+   "type": "comparison",
+   "title": "Parenting patterns and what they go with",
+   "caption": "Associations from pooled studies; small effects for any one family.",
+   "rowHead": "Pattern",
+   "columns": [
+    "What it looks like",
+    "Linked with"
+   ],
+   "rows": [
+    {
+     "label": "Warmth with calm limits",
+     "cells": [
+      "Affection, clear rules, choices within them",
+      "Fewer behaviour problems"
+     ]
+    },
+    {
+     "label": "Harsh control",
+     "cells": [
+      "Shouting, threats, physical punishment",
+      "More behaviour problems"
+     ]
+    },
+    {
+     "label": "Psychological control",
+     "cells": [
+      "Guilt, shaming, withdrawing love",
+      "More behaviour problems"
+     ]
+    },
+    {
+     "label": "Permissive",
+     "cells": [
+      "Warmth without limits",
+      "More behaviour problems"
+     ]
+    }
+   ],
+   "twin": [
+    "Warmth with calm limits went with fewer behaviour problems. Harsh control, psychological control through guilt or shame, and permissive warmth without limits went with more."
+   ],
+   "honesty": "A teaching summary of a meta-analysis; associations, not proof of cause."
+  },
+  {
+   "id": "d-conflict-path",
+   "type": "process",
+   "title": "How parents' conflict reaches children",
+   "caption": "The pathway the meta-analysis tested.",
+   "steps": [
+    {
+     "label": "Parents' conflict",
+     "note": "Hostility between adults"
+    },
+    {
+     "label": "Parenting changes",
+     "note": "Less support and structure, more hostility"
+    },
+    {
+     "label": "Child pulled in",
+     "note": "Messenger, confidant or referee"
+    },
+    {
+     "label": "Child struggles",
+     "note": "Anxiety, sadness, behaviour"
+    }
+   ],
+   "twin": [
+    "Conflict between parents changes parenting, with less support and structure and more hostility; children may be pulled into adult roles; and children then struggle more."
+   ],
+   "honesty": "A simplified pathway; links were mostly small and correlational."
+  },
+  {
+   "id": "d-generations",
+   "type": "loop",
+   "title": "How a pattern can pass on, and where it can stop",
+   "caption": "The plus sign means the loop feeds itself unless interrupted.",
+   "nodes": [
+    {
+     "label": "Childhood harm",
+     "note": "What was experienced"
+    },
+    {
+     "label": "Learned responses",
+     "note": "What felt normal"
+    },
+    {
+     "label": "Stress and triggers",
+     "note": "Tiredness, money, defiance"
+    },
+    {
+     "label": "Next generation",
+     "note": "Raised risk, not certainty"
+    }
+   ],
+   "signals": [
+    "shapes",
+    "switch on under",
+    "raise risk for"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Support, practice and repair can break the loop",
+    "sign": "+"
+   },
+   "twin": [
+    "Childhood harm shapes learned responses, which switch on under stress and triggers, raising risk for the next generation. Support, practice and repair can break the loop."
+   ],
+   "honesty": "A teaching picture of risk pathways, not a prediction for any family."
+  },
+  {
+   "id": "d-attachment-dimensions",
+   "type": "comparison",
+   "title": "Two attachment dimensions",
+   "caption": "Measured as degrees, not boxes.",
+   "rowHead": "",
+   "columns": [
+    "Attachment anxiety",
+    "Attachment avoidance"
+   ],
+   "rows": [
+    {
+     "label": "Core worry",
+     "cells": [
+      "Being left or not loved enough",
+      "Being smothered or depending on others"
+     ]
+    },
+    {
+     "label": "Under strain",
+     "cells": [
+      "Seeks reassurance",
+      "Pulls away"
+     ]
+    },
+    {
+     "label": "Helped by",
+     "cells": [
+      "Reliable reassurance",
+      "Space with a promise to return; feeling appreciated"
+     ]
+    }
+   ],
+   "twin": [
+    "Attachment anxiety centres on fear of being left and seeks reassurance under strain; attachment avoidance centres on discomfort with closeness and pulls away. Reliable reassurance helps anxiety; space with a promise to return and feeling appreciated help avoidance."
+   ],
+   "honesty": "A teaching summary; people vary along both dimensions."
+  },
+  {
+   "id": "d-intimacy-steps",
+   "type": "process",
+   "title": "How closeness grows",
+   "caption": "The intimacy process tested in diary studies.",
+   "steps": [
+    {
+     "label": "Share",
+     "note": "A feeling, not only facts"
+    },
+    {
+     "label": "Respond",
+     "note": "Understanding and acceptance"
+    },
+    {
+     "label": "Feel understood",
+     "note": "The bridge to closeness"
+    },
+    {
+     "label": "Share back",
+     "note": "Mutual disclosure deepens it"
+    }
+   ],
+   "twin": [
+    "One person shares a feeling, the other responds with understanding, the first feels understood, and sharing back deepens closeness."
+   ],
+   "honesty": "A simplified version of a research model."
+  },
+  {
+   "id": "d-couple-balance",
+   "type": "comparison",
+   "title": "Two ways couples argue",
+   "caption": "Patterns linked with staying close or drifting apart.",
+   "rowHead": "",
+   "columns": [
+    "Drifting apart",
+    "Finding the way back"
+   ],
+   "rows": [
+    {
+     "label": "Balance",
+     "cells": [
+      "More negativity than warmth",
+      "Warmth outweighs negativity"
+     ]
+    },
+    {
+     "label": "When criticised",
+     "cells": [
+      "Defend or withdraw",
+      "Own a part"
+     ]
+    },
+    {
+     "label": "After a fight",
+     "cells": [
+      "Silence",
+      "Repair attempt"
+     ]
+    }
+   ],
+   "twin": [
+    "Couples drifting apart show more negativity than warmth, defend or withdraw when criticised and fall silent afterwards. Couples finding their way back keep warmth ahead, own a part and make repair attempts."
+   ],
+   "honesty": "A teaching comparison based on observational research."
+  },
+  {
+   "id": "d-loneliness-loop",
+   "type": "loop",
+   "title": "How loneliness can keep itself going",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Feeling lonely",
+     "note": "Wanting connection"
+    },
+    {
+     "label": "Expecting rejection",
+     "note": "'They won't want me'"
+    },
+    {
+     "label": "Holding back",
+     "note": "Declining, not reaching out"
+    },
+    {
+     "label": "Fewer contacts",
+     "note": "The loneliness grows"
+    }
+   ],
+   "signals": [
+    "brings",
+    "leads to",
+    "means"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Fewer contacts deepen loneliness",
+    "sign": "+"
+   },
+   "twin": [
+    "Feeling lonely brings expectations of rejection, which lead to holding back, which means fewer contacts and deeper loneliness. Addressing the expectation helped most in randomised studies."
+   ],
+   "honesty": "A teaching picture consistent with loneliness research."
+  }
+ ]
+}
