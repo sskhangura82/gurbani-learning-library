@@ -78,7 +78,7 @@
    "claim": "Behavioural activation, scheduling meaningful and rewarding activity, reduces depression more than control conditions.",
    "who": "{{fact:f-ekers-scope}}.",
    "did": "Pooled randomised trials comparing behavioural activation with control groups.",
-   "found": "Symptoms after treatment differed by {{fact:f-ekers-control}} in favour of behavioural activation.",
+   "found": "Symptoms after treatment differed by {{fact:f-ekers-control}} in favour of behavioural activation; in the few studies that followed people up for six to nine months the difference was smaller, {{fact:f-ekers-followup}}.",
    "cannot": "Most trials were of low quality and follow-up was short; delivered by trained therapists.",
    "sourceIds": [
     "s-ekers-2014"
@@ -86,15 +86,15 @@
   },
   {
    "id": "ev-ba-medication",
-   "category": "promising",
+   "category": "unestablished",
    "kind": "science",
    "inference": "review",
-   "design": "Meta-analysis of randomised trials",
-   "claim": "Behavioural activation compared favourably with antidepressant medication in a few trials.",
+   "design": "Meta-analysis of randomised trials with a sensitivity analysis",
+   "claim": "Behavioural activation works better than antidepressant medication.",
    "who": "Adults with depression in a small subset of trials.",
-   "did": "Pooled the trials that compared behavioural activation directly with medication.",
-   "found": "Symptoms differed by {{fact:f-ekers-medication}}.",
-   "cannot": "Only a handful of low-quality trials, with an interval almost touching zero; it does not mean anyone should stop or avoid medication.",
+   "did": "Pooled the trials that compared behavioural activation directly with medication, then repeated the analysis without the two low-quality trials.",
+   "found": "Across all four trials symptoms differed by {{fact:f-ekers-medication}}; without the two low-quality trials the difference was {{fact:f-ekers-sensitivity}}, no longer statistically significant.",
+   "cannot": "Too few small trials to show either an advantage or equal benefit. It is never a reason to stop, avoid or change medication; that decision belongs with a doctor.",
    "sourceIds": [
     "s-ekers-2014"
    ]
@@ -157,6 +157,38 @@
    "cannot": "Not differing significantly is not proof of being equally good; older trials.",
    "sourceIds": [
     "s-bell-2009"
+   ]
+  },
+  {
+   "id": "ev-tolerance-overdose",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Meta-analysis of cohort studies",
+   "claim": "After a period without opioids, tolerance falls, so using a former amount again can be fatal.",
+   "who": "Adults released from prison, across {{fact:f-merrall-scope}}.",
+   "did": "Compared the risk of drug-related death in the first weeks after release with later weeks.",
+   "found": "The risk was {{fact:f-merrall-rr}} in the first two weeks than in weeks three to twelve, and it stayed raised up to at least the fourth week.",
+   "cannot": "Prison release is one setting; the same loss of tolerance follows detoxification, hospital stays and any period of abstinence.",
+   "sourceIds": [
+    "s-merrall-2010",
+    "s-strang-2003"
+   ]
+  },
+  {
+   "id": "ev-alcohol-withdrawal",
+   "category": "established",
+   "kind": "guidance",
+   "inference": "review",
+   "design": "Clinical reviews",
+   "claim": "Stopping heavy, regular drinking suddenly can cause alcohol withdrawal, which in severe forms is a medical emergency.",
+   "who": "People with alcohol use disorders seen in hospital and neurology services.",
+   "did": "Reviewed the early signs, severe forms and medical management of alcohol withdrawal.",
+   "found": "Withdrawal follows abrupt stopping of heavy or constant drinking; severe forms include seizures and withdrawal delirium (delirium tremens), and diagnosis and treatment are often delayed until dramatic symptoms appear.",
+   "cannot": "Clinical reviews, not a self-help guide: anyone who drinks heavily every day should get medical advice before stopping.",
+   "sourceIds": [
+    "s-jesse-2017",
+    "s-schuckit-2014"
    ]
   },
   {
