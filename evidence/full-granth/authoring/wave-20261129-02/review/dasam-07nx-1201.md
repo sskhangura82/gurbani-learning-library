@@ -132,7 +132,7 @@ The splendid comparisons are followed by a question of identity. Knowing the wom
 
 ਸੁੰਦਰਤਾ ਦੀਆਂ ਉਪਮਾਵਾਂ ਪਿੱਛੋਂ ਪਛਾਣ ਦਾ ਸਵਾਲ ਆਉਂਦਾ ਹੈ। ਇਸਤਰੀ ਦਾ ਕੰਮ ਜਾਣਦਾ ਪਾਠਕ ਉਸ ਦੀ ਦਿੱਖ, ਰਿਸ਼ੀ ਦੇ ਅੰਦਾਜ਼ਿਆਂ ਤੇ ਉਸ ਦੇ ਜਵਾਬ ਵਿਚਲੀ ਦੂਰੀ ਸਮਝ ਸਕਦਾ ਹੈ।
 
-A few lines carry the story across the births of thirteen children. What began as an overnight errand has become the telling of a changed way of life.
+A few lines carry the story across the births of thirteen children. What began as a swift errand has become the telling of a changed way of life.
 
 ਥੋੜ੍ਹੀਆਂ ਪੰਕਤੀਆਂ ਕਥਾ ਨੂੰ ਤੇਰਾਂ ਬੱਚਿਆਂ ਦੇ ਜਨਮਾਂ ਤੱਕ ਲੈ ਜਾਂਦੀਆਂ ਹਨ। ਜੋ ਕੰਮ ਝਟਪਟ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ ਉਹ ਜੀਵਨ ਦੀ ਬਦਲੀ ਹੋਈ ਰਹਿਣੀ ਦਾ ਬਿਰਤਾਂਤ ਬਣ ਜਾਂਦਾ ਹੈ।
 
