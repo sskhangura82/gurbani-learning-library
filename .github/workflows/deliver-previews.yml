@@ -1,0 +1,311 @@
+name: Deliver previews
+
+# Builds each lane's phone preview on GitHub's machines, tests that it installs
+# and reads offline, and delivers it to Cloudflare. No Mac is involved.
+#
+#   On the clock      every half hour; a lane is rebuilt only if its branch moved
+#                     or a new Daily Hukamnama was archived.
+#   By hand           "Run workflow" builds and tests; it delivers if connected.
+#   On a pull request that changes delivery/ : builds and tests, never delivers.
+#
+# FOUR JOBS, AND WHO MAY HOLD WHAT
+#
+#   plan      no secret. Reads public branch tips and the public live receipt.
+#   daily     the ONLY job that can read the signing key. Runs reviewed code only:
+#             delivery/ from this commit, and the importer and signer from the
+#             commit pinned in delivery/lanes.json. Never a moving lane branch.
+#   build     runs each lane's OWN packaging code from its moving branch, so it
+#             gets no secret at all and a read-only token.
+#   deploy    the ONLY job that can read the Cloudflare token and the YouTube key.
+#             Runs no lane code: it takes the tested site from the build job,
+#             refuses if a published reading would be lost, and delivers.
+#
+# The secrets live in two protected environments, "daily-signing" and
+# "preview-delivery", each limited to the main branch. A pull request, even one
+# that edits this file, cannot read them. See delivery/README.md.
+#
+# Scheduled workflows run only from the default branch, so this file has to be
+# on main to run on the clock.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: 'Lane alias from delivery/lanes.json (blank = every lane)'
+        required: false
+        type: string
+      force:
+        description: 'Rebuild even if this exact state is already live'
+        required: false
+        type: boolean
+        default: false
+      first_delivery:
+        description: 'Only for a lane that has NEVER been delivered: deliver even though its live address cannot be read yet'
+        required: false
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - 'delivery/**'
+      - '.github/workflows/deliver-previews.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deliver-previews-${{ github.event_name }}-${{ github.event.pull_request.number || 'main' }}
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  plan:
+    name: Decide what needs building
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      lanes: ${{ steps.plan.outputs.lanes }}
+      candidates: ${{ steps.plan.outputs.candidates }}
+      connected: ${{ steps.plan.outputs.connected }}
+      daily: ${{ steps.plan.outputs.daily }}
+      daily_due: ${{ steps.plan.outputs.daily_due }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: plan
+        name: Compare each lane's branch and the archive with what is live
+        env:
+          INPUT_LANE: ${{ inputs.lane }}
+          INPUT_FORCE: ${{ inputs.force }}
+          # Not a secret: where the previews are delivered, for example "steve-abc".
+          GLP_WORKERS_SUBDOMAIN: ${{ vars.GLP_WORKERS_SUBDOMAIN }}
+        run: python3 delivery/plan.py
+
+  daily:
+    name: Sign and archive the Daily Hukamnama
+    needs: plan
+    # Never on a pull request. The environment's branch rule is the real lock; this line is the first one.
+    # Runs only when there is a day to try for, so the signing environment is touched as rarely as possible.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.daily_due == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: daily-signing
+    permissions:
+      contents: write          # to add new signed days to the archive branch, and for nothing else
+    concurrency:
+      group: daily-hukamnama-archive
+      cancel-in-progress: false
+    outputs:
+      lanes: ${{ steps.select.outputs.lanes }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check the delivery steps themselves
+        run: |
+          python3 -B delivery/test_steps.py
+          python3 -B delivery/test_archive_guards.py
+      - id: sign
+        name: Import and sign any missing day with the pinned, reviewed tools, then archive it
+        env:
+          # Read by delivery/daily.py only. It writes the key to a 0600 temporary file for the pinned signer,
+          # removes it afterwards, and never passes it to the importer.
+          GLP_DAILY_TEST_SIGNING_KEY_PEM: ${{ secrets.GLP_DAILY_TEST_SIGNING_KEY_PEM }}
+        run: |
+          python3 delivery/daily.py sign > daily-result.json || { cat daily-result.json; exit 1; }
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          result = json.load(open("daily-result.json"))
+          print("### Daily Hukamnama\n")
+          print("- Today in Amritsar is %s: %s." % (result["today"], "archived" if result["todayAvailable"] else "not archived"))
+          print("- Added this run: %s" % (", ".join(result["added"]) or "none"))
+          for date, day in result["days"].items():
+              print("  - %s: %s%s" % (date, day["status"], " (" + str(day.get("code") or day.get("comparison") or day.get("detail") or "") + ")" if len(day) > 1 else ""))
+          PY
+          echo "commit=$(python3 -c "import json;print(json.load(open('daily-result.json'))['archiveHead'] or '')")" >> "$GITHUB_OUTPUT"
+      - id: select
+        name: Decide what to build now that the archive is settled
+        env:
+          CANDIDATES: ${{ needs.plan.outputs.candidates }}
+          NEW_ARCHIVE_COMMIT: ${{ steps.sign.outputs.commit }}
+        run: python3 delivery/plan.py --select
+
+  build:
+    name: Build and test ${{ matrix.lane.title }}
+    needs: [plan, daily]
+    # Runs on pull requests too (daily is skipped there) and stops if signing failed.
+    if: >-
+      always() && needs.plan.result == 'success' &&
+      (needs.daily.result == 'success' || needs.daily.result == 'skipped') &&
+      (needs.daily.outputs.lanes || needs.plan.outputs.lanes) != '[]' &&
+      (needs.daily.outputs.lanes || needs.plan.outputs.lanes) != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ${{ fromJson(needs.daily.outputs.lanes || needs.plan.outputs.lanes) }}
+    # This job executes packaging code from a moving branch. It has no secret and cannot write anywhere.
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the delivery steps themselves
+        run: |
+          python3 -B delivery/test_steps.py
+          python3 -B delivery/test_archive_guards.py
+      - name: Fetch the Daily Hukamnama archive and verify every signature
+        if: matrix.lane.daily
+        run: python3 delivery/daily.py fetch --out _archive
+      - name: Build the preview from the lane's exact commit
+        env:
+          PLAN_ENTRY: ${{ toJson(matrix.lane) }}
+          HAS_ARCHIVE: ${{ matrix.lane.daily }}
+        run: |
+          if [ "$HAS_ARCHIVE" = "true" ]; then
+            python3 delivery/build.py --plan-entry "$PLAN_ENTRY" --out _site --archive _archive > build-receipt.json
+          else
+            python3 delivery/build.py --plan-entry "$PLAN_ENTRY" --out _site > build-receipt.json
+          fi
+          python3 - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          receipt = json.load(open("_site/delivery-receipt.json"))
+          daily = receipt["dailyHukamnama"]
+          print("### %s: what this build contains\n" % receipt["title"])
+          print("- Daily Hukamnama: %d readings, newest %s. Today in Amritsar is %s: %s." % (
+              daily["readings"], daily["latest"], daily["today"], "included" if daily["todayAvailable"] else "not included"))
+          PY
+      - name: Install the browser test tool and the Cloudflare tool
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1 wrangler@4.169.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Test that it installs and reads offline, served the way Cloudflare serves it
+        run: node delivery/smoke.mjs --site _site
+      - name: Hand the tested site to the deploy job
+        if: matrix.lane.deploy
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ matrix.lane.alias }}
+          path: _site
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 3
+      - name: Say plainly when nothing will be delivered
+        if: ${{ !matrix.lane.deploy }}
+        env:
+          LANE_TITLE: ${{ matrix.lane.title }}
+        run: |
+          {
+            echo "### $LANE_TITLE: built and tested, not delivered"
+            echo ""
+            echo "Reason: this run is for a pull request, or no workers.dev subdomain is saved yet (see delivery/README.md). The receipt and the test report are attached to this run."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the receipt and the test report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ matrix.lane.alias }}-report
+          path: |
+            _site/delivery-receipt.json
+            _site/hukamnama-archive-index.json
+            delivery-smoke.json
+          if-no-files-found: warn
+          retention-days: 14
+
+  deploy:
+    name: Deliver ${{ matrix.lane.title }}
+    needs: [plan, daily, build]
+    if: >-
+      always() && (needs.build.result == 'success' || needs.build.result == 'failure') &&
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.plan.outputs.connected == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    environment: preview-delivery
+    strategy:
+      fail-fast: false
+      matrix:
+        lane: ${{ fromJson(needs.daily.outputs.lanes || needs.plan.outputs.lanes) }}
+    permissions:
+      contents: read
+    concurrency:
+      group: deliver-${{ matrix.lane.alias }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # If this lane's build or test failed there is no tested site, this step fails, and the previous preview stays live.
+      - uses: actions/download-artifact@v4
+        with:
+          name: site-${{ matrix.lane.alias }}
+          path: _site
+      - name: Refuse to deliver if a published reading would be lost
+        env:
+          LANE_URL: ${{ matrix.lane.url }}
+          FIRST_DELIVERY: ${{ inputs.first_delivery }}
+        run: |
+          if [ "$FIRST_DELIVERY" = "true" ]; then
+            python3 delivery/daily.py continuity --site _site --live "$LANE_URL" --first-delivery
+          else
+            python3 delivery/daily.py continuity --site _site --live "$LANE_URL"
+          fi
+      - name: Switch on the YouTube check for Listen Along, if its key is saved
+        env:
+          GLP_YOUTUBE_DATA_API_KEY: ${{ secrets.GLP_YOUTUBE_DATA_API_KEY }}
+        run: python3 delivery/youtube_key.py --site _site
+      - name: Install the browser test tool and the Cloudflare tool
+        run: |
+          npm install --no-save --package-lock=false playwright@1.62.1 wrangler@4.169.1
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Test the exact files about to be delivered
+        run: node delivery/smoke.mjs --site _site
+      - name: Deliver to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+          LANE_ALIAS: ${{ matrix.lane.alias }}
+          LANE_WORKER: ${{ matrix.lane.worker }}
+          LANE_TITLE: ${{ matrix.lane.title }}
+          LANE_SHA: ${{ matrix.lane.sha }}
+          LANE_URL: ${{ matrix.lane.url }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "### $LANE_TITLE: tested, not delivered" >> "$GITHUB_STEP_SUMMARY"
+            echo "The Cloudflare token or account id is not saved in the preview-delivery environment yet." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          npx --no-install wrangler deploy --config delivery/wrangler.jsonc --name "$LANE_WORKER" --assets _site \
+            --message "$LANE_ALIAS $LANE_SHA"
+          open_first="$(python3 -c "import json;print(json.load(open('_site/delivery-receipt.json'))['openFirst'])")"
+          {
+            echo "### $LANE_TITLE is live"
+            echo ""
+            echo "Open on a phone: ${LANE_URL}${open_first}"
+          } >> "$GITHUB_STEP_SUMMARY"

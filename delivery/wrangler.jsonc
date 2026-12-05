@@ -1,0 +1,18 @@
+{
+  // Cloudflare Workers with static assets. One file of server code (worker.mjs)
+  // plus the built site folder. Each lane deploys under its own name with
+  // --name, so every preview has its own address and its own private storage.
+  "name": "glp-preview",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../_site",
+    "binding": "ASSETS",
+    // Serve every file exactly as stored. Do not change these two settings:
+    // the defaults redirect "page.html" to "page", which breaks offline reading.
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}
