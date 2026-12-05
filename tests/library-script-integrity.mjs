@@ -12,7 +12,7 @@ import {buildAppBundle,buildAppBundles} from '../tools/build-app-bundles.mjs';
 import {APP_SCRIPT_POLICY,pinAppHTML,refreshAppSRI} from '../tools/refresh-app-sri.mjs';
 import {COURSE_HTML,COURSE_ASSETS} from '../tools/mind-course-inventory.mjs';
 import {SCIENCE_HTML,SCIENCE_ASSETS} from '../tools/mind-science-inventory.mjs';
-import {LEARNING_PAGES,LEARNING_ADDITIONS} from '../tools/learning-modules.mjs';
+import {LEARNING_PAGES,WISDOM_PAGES,LEARNING_ADDITIONS} from '../tools/learning-modules.mjs';
 import {PSYCHOLOGY_HTML,PSYCHOLOGY_ASSETS} from '../tools/psychology-inventory.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -41,6 +41,8 @@ const expected={
  ...Object.fromEntries(SCIENCE_HTML.map(page=>[page,[]])),
  // Registered draft learning modules: script-free pages.
  ...Object.fromEntries(LEARNING_PAGES.map(page=>[page,[]])),
+ // The World Wisdom library: script-free pages.
+ ...Object.fromEntries(WISDOM_PAGES.map(page=>[page,[]])),
  'psychology/intellectual-humility.html':[],
  'psychology/attention.html':[],
  'psychology/emotion-regulation.html':[],
@@ -61,12 +63,13 @@ function walk(node,visit){if(!node||typeof node!=='object')return;visit(node);fo
 test('827 application pages retain448 script pins; all416 learning pages are script-free',async()=>{
  assert.deepEqual(APP_SCRIPT_POLICY.map(p=>p.page).sort(),Object.keys(expected).sort());
  assert.ok(LEARNING_PAGES.length>0&&new Set(LEARNING_PAGES).size===LEARNING_PAGES.length,'registered learning-module pages are unique');
- assert.equal(Object.keys(expected).length,827+LEARNING_PAGES.length);
+ assert.ok(WISDOM_PAGES.length>0&&WISDOM_PAGES.every(page=>page.startsWith('wisdom/')),'registered World Wisdom pages');
+ assert.equal(Object.keys(expected).length,827+LEARNING_PAGES.length+WISDOM_PAGES.length);
  let total=0,baselineUnpinned=0;
  for(const [page,ordered] of Object.entries(expected)){
   const html=(await read(page)).toString(),list=tags(html);
   assert.deepEqual(list.map(tag=>attr(tag,'src')),ordered,page);
-  if(!PSYCHOLOGY_HTML.includes(page)&&!COURSE_HTML.includes(page)&&!SCIENCE_HTML.includes(page)&&!LEARNING_PAGES.includes(page)&&!['hukamnama/index.html','salok-farid/index.html','collections/dasam/index.html','collections/dasam/read.html','collections/sggs/index.html','psychology/index.html','psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','private-library/index.html','listen/index.html','meditation.html','practice-sources.html','gurmat-breath.html'].includes(page)){
+  if(!PSYCHOLOGY_HTML.includes(page)&&!COURSE_HTML.includes(page)&&!SCIENCE_HTML.includes(page)&&!LEARNING_PAGES.includes(page)&&!WISDOM_PAGES.includes(page)&&!['hukamnama/index.html','salok-farid/index.html','collections/dasam/index.html','collections/dasam/read.html','collections/sggs/index.html','psychology/index.html','psychology/intellectual-humility.html','psychology/attention.html','psychology/emotion-regulation.html','private-library/index.html','listen/index.html','meditation.html','practice-sources.html','gurmat-breath.html'].includes(page)){
    const previous=execFileSync('git',['show',baseline+':'+page],{cwd:root,encoding:'utf8'});
    baselineUnpinned+=tags(previous).filter(tag=>!attr(tag,'integrity')).length;
   }
