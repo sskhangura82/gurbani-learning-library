@@ -64,7 +64,7 @@ The speaker appears to ask for information. Each repetition shifts the emphasis 
 
 He counts meritorious deeds and captured horses in the same long defence of his greatness. At the close he tells the yogi how he wishes to be regarded in the three worlds.
 
-ਉਹ ਪੁੰਨ ਤੇ ਹਰੇ ਘੋੜੇ ਇੱਕੋ ਲੰਮੇ ਵਡਿਆਈ ਦੇ ਦਾਅਵੇ ਵਿਚ ਗਿਣਦਾ ਹੈ। ਅਖ਼ੀਰ ਜੋਗੀ ਨੂੰ ਦੱਸਦਾ ਹੈ ਕਿ ਤਿੰਨਾਂ ਲੋਕਾਂ ਵਿਚ ਉਸ ਨੂੰ ਕੀ ਸਮਝਿਆ ਜਾਵੇ।
+ਉਹ ਪੁੰਨ ਤੇ ਖੋਹੇ ਹੋਏ ਘੋੜੇ ਇੱਕੋ ਲੰਮੇ ਵਡਿਆਈ ਦੇ ਦਾਅਵੇ ਵਿਚ ਗਿਣਦਾ ਹੈ। ਅਖ਼ੀਰ ਜੋਗੀ ਨੂੰ ਦੱਸਦਾ ਹੈ ਕਿ ਤਿੰਨਾਂ ਲੋਕਾਂ ਵਿਚ ਉਸ ਨੂੰ ਕੀ ਸਮਝਿਆ ਜਾਵੇ।
 
 ## Deep
 
