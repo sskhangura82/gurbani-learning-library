@@ -1,0 +1,348 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "exposure-and-erp",
+   "rel": "is-part-of",
+   "to": "cbt",
+   "statement": "Exposure is a central part of cognitive behavioural therapy for anxiety and obsessive-compulsive disorder."
+  },
+  {
+   "from": "exposure-and-erp",
+   "rel": "learn-first",
+   "to": "trauma-focused",
+   "statement": "Trauma-focused therapies build on the logic of facing rather than avoiding."
+  },
+  {
+   "from": "cbt",
+   "rel": "learn-first",
+   "to": "behavioural-activation",
+   "statement": "Behavioural activation grew from the behavioural side of cognitive behavioural therapy."
+  },
+  {
+   "from": "act",
+   "rel": "learn-first",
+   "to": "dbt",
+   "statement": "Dialectical behaviour therapy also balances acceptance with change."
+  },
+  {
+   "from": "interpersonal-therapy",
+   "rel": "distinct-from",
+   "to": "psychodynamic",
+   "statement": "Both work with relationships, but one focuses on current events and the other on recurring patterns and their roots."
+  },
+  {
+   "from": "person-centred",
+   "rel": "learn-first",
+   "to": "choosing-therapy",
+   "statement": "The working alliance matters whichever therapy is chosen."
+  },
+  {
+   "from": "motivational-interviewing",
+   "rel": "learn-first",
+   "to": "contingency-management",
+   "statement": "Both are used in addiction treatment, one through conversation, the other through verified rewards."
+  },
+  {
+   "from": "family-and-couples",
+   "rel": "distinct-from",
+   "to": "interpersonal-therapy",
+   "statement": "Couple therapy sees partners together; interpersonal therapy is individual therapy about relationships."
+  },
+  {
+   "from": "cbt",
+   "rel": "explained-in",
+   "to": "mh-psychotherapies",
+   "statement": "Psychotherapy: models, skills and accountable care."
+  },
+  {
+   "from": "cbt",
+   "rel": "explained-in",
+   "to": "tl9-meaning",
+   "statement": "Changing the meaning, from module nine."
+  },
+  {
+   "from": "cbt",
+   "rel": "explained-in",
+   "to": "mh-reading-evidence",
+   "statement": "Reading treatment evidence."
+  },
+  {
+   "from": "behavioural-activation",
+   "rel": "explained-in",
+   "to": "tl9-doing",
+   "statement": "Doing before feeling, from module nine."
+  },
+  {
+   "from": "behavioural-activation",
+   "rel": "explained-in",
+   "to": "mh-depression",
+   "statement": "Depression."
+  },
+  {
+   "from": "exposure-and-erp",
+   "rel": "explained-in",
+   "to": "tl6-fear",
+   "statement": "Relearning fear, from module six."
+  },
+  {
+   "from": "exposure-and-erp",
+   "rel": "explained-in",
+   "to": "tl12-intrusive",
+   "statement": "Intrusive thoughts, from module twelve."
+  },
+  {
+   "from": "exposure-and-erp",
+   "rel": "explained-in",
+   "to": "mh-ocd",
+   "statement": "Obsessive-compulsive disorder."
+  },
+  {
+   "from": "exposure-and-erp",
+   "rel": "explained-in",
+   "to": "mh-anxiety",
+   "statement": "Anxiety."
+  },
+  {
+   "from": "trauma-focused",
+   "rel": "explained-in",
+   "to": "mh-ptsd",
+   "statement": "Post-traumatic stress."
+  },
+  {
+   "from": "trauma-focused",
+   "rel": "explained-in",
+   "to": "tl14-trauma",
+   "statement": "Shame after trauma, from module fourteen."
+  },
+  {
+   "from": "act",
+   "rel": "explained-in",
+   "to": "tl6-flex",
+   "statement": "Psychological flexibility, from module six."
+  },
+  {
+   "from": "act",
+   "rel": "explained-in",
+   "to": "tl11-values",
+   "statement": "Living by values, from module eleven."
+  },
+  {
+   "from": "dbt",
+   "rel": "explained-in",
+   "to": "ps-pd-treatment",
+   "statement": "Personality disorder treatment evidence."
+  },
+  {
+   "from": "dbt",
+   "rel": "explained-in",
+   "to": "tl6-pd",
+   "statement": "Personality disorder, from module six."
+  },
+  {
+   "from": "dbt",
+   "rel": "explained-in",
+   "to": "mh-suicide-prevention",
+   "statement": "Suicide prevention."
+  },
+  {
+   "from": "dbt",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "interpersonal-therapy",
+   "rel": "explained-in",
+   "to": "tl10-conflict",
+   "statement": "Conflict and repair, from module ten."
+  },
+  {
+   "from": "interpersonal-therapy",
+   "rel": "explained-in",
+   "to": "mh-depression",
+   "statement": "Depression."
+  },
+  {
+   "from": "psychodynamic",
+   "rel": "explained-in",
+   "to": "tl2-defending",
+   "statement": "Defending the self, from module two."
+  },
+  {
+   "from": "psychodynamic",
+   "rel": "explained-in",
+   "to": "tl5-pattern",
+   "statement": "Tracing a pattern, from module five."
+  },
+  {
+   "from": "psychodynamic",
+   "rel": "explained-in",
+   "to": "mh-psychotherapies",
+   "statement": "Psychotherapy: models, skills and accountable care."
+  },
+  {
+   "from": "person-centred",
+   "rel": "explained-in",
+   "to": "mh-psychotherapies",
+   "statement": "Psychotherapy: models, skills and accountable care."
+  },
+  {
+   "from": "family-and-couples",
+   "rel": "explained-in",
+   "to": "tl15-families",
+   "statement": "Families can help, from module fifteen."
+  },
+  {
+   "from": "family-and-couples",
+   "rel": "explained-in",
+   "to": "tl3-notcomm",
+   "statement": "When it is not a communication problem, from module three."
+  },
+  {
+   "from": "motivational-interviewing",
+   "rel": "explained-in",
+   "to": "tl15-rebuilding",
+   "statement": "Rebuilding a life, from module fifteen."
+  },
+  {
+   "from": "motivational-interviewing",
+   "rel": "explained-in",
+   "to": "mh-substance-use",
+   "statement": "Substance use."
+  },
+  {
+   "from": "contingency-management",
+   "rel": "explained-in",
+   "to": "tl5-consequence",
+   "statement": "Learned by consequence, from module five."
+  },
+  {
+   "from": "contingency-management",
+   "rel": "explained-in",
+   "to": "tl15-cues",
+   "statement": "Cues and cravings, from module fifteen."
+  },
+  {
+   "from": "contingency-management",
+   "rel": "explained-in",
+   "to": "mh-substance-use",
+   "statement": "Substance use."
+  },
+  {
+   "from": "choosing-therapy",
+   "rel": "explained-in",
+   "to": "mh-reading-evidence",
+   "statement": "Reading treatment evidence."
+  },
+  {
+   "from": "choosing-therapy",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  }
+ ]
+}

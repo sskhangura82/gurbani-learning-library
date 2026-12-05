@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-12",
+  "workerVersion": "0.44-wisdom-gurmat-integration-20261205-13",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -391,6 +391,12 @@
       "question": "Why do cravings pull people back, how do people recover, and how can families and words help rather than harm?",
       "ideas": ["cues-and-craving", "riding-out-cravings", "medicines-for-alcohol", "naloxone-saves-lives", "recovery-is-common", "rebuilding-a-life", "families-can-help", "words-matter", "gambling-gaming-phones"],
       "extraPages": ["lab-brother"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-16", "series": "thoughtology", "room": "psychology/thoughtology-therapies",
+      "question": "What are the main talking therapies, what is each good for, and how do you choose?",
+      "ideas": ["cbt", "behavioural-activation", "exposure-and-erp", "trauma-focused", "act", "dbt", "interpersonal-therapy", "psychodynamic", "person-centred", "family-and-couples", "motivational-interviewing", "contingency-management", "choosing-therapy"],
+      "extraPages": ["lab-choosing"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",
