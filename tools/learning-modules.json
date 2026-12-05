@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-20",
+  "workerVersion": "0.41-mind-learning-20261204-21",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -397,6 +397,12 @@
       "question": "How do neurons, synapses, chemicals, circuits and networks work, and what does neuroscience honestly know about memory, medicines, thoughts and consciousness?",
       "ideas": ["neurons-and-glia", "membrane-and-spikes", "synapses", "transmitters-and-receptors", "brain-map", "selection-loops", "brain-networks", "synaptic-plasticity", "memory-systems", "medicines-and-the-brain", "where-thoughts-come-from", "consciousness"],
       "extraPages": ["lab-brain-claims"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-18", "series": "thoughtology", "room": "psychology/thoughtology-regions",
+      "question": "What do the main brain regions do, from the cortex and its maps to the hippocampus, amygdala, thalamus, hypothalamus, brainstem, cerebellum and white matter?",
+      "ideas": ["cortex-areas", "motor-cortex", "language-network", "hippocampal-formation", "amygdala", "thalamus", "hypothalamus", "brainstem-arousal", "central-autonomic", "cerebellum", "white-matter"],
+      "extraPages": ["lab-family-visit"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",

@@ -1,0 +1,404 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-cortex-map",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Human brain imaging",
+   "claim": "The cerebral cortex is a patchwork of many distinct areas that can be mapped in living people.",
+   "who": "Scans from {{fact:f-glasser-n}}.",
+   "did": "Combined several kinds of MRI to find where cortical architecture, function, connectivity or topography changed sharply.",
+   "found": "They mapped {{fact:f-glasser-areas}}, including {{fact:f-glasser-new}}, and a trained classifier found {{fact:f-glasser-detect}} in new people's scans.",
+   "cannot": "Young healthy adults; areas are defined by the method used, and other maps divide the cortex differently.",
+   "sourceIds": [
+    "s-glasser-2016"
+   ]
+  },
+  {
+   "id": "ev-cortex-hierarchy",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Clinical and experimental neuroscience: textbook",
+   "claim": "Cortex is organised from primary areas through association areas that combine information.",
+   "who": "Textbook chapter drawing on brain injury, animal recordings and imaging.",
+   "did": "Described primary, unimodal and multimodal areas and the prefrontal cortex.",
+   "found": "Primary areas receive raw input; unimodal association areas process one sense; multimodal areas combine senses and support general functions; motor output runs the other way, from planning to execution. Damage to posterior parietal cortex can cause neglect of one side of space.",
+   "cannot": "The chapter stresses that no region works alone and that deficits after injury can reflect adaptation elsewhere.",
+   "sourceIds": [
+    "s-nso-association"
+   ]
+  },
+  {
+   "id": "ev-motor-map",
+   "category": "established",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Established physiology: stimulation and recording, textbook",
+   "claim": "Primary motor cortex is laid out as a map of the body, with movements rather than single muscles represented.",
+   "who": "Stimulation and recording studies summarised in a textbook chapter.",
+   "did": "Described where stimulation evokes movement and how motor neurons fire.",
+   "found": "Primary motor cortex lies on the precentral gyrus; moving from the top of the head towards the side evokes leg, torso, arm, hand and face, with hand and face taking extra space. Many neurons prefer a direction of movement. It contributes {{fact:f-m1-cst}} to the corticospinal tract.",
+   "cannot": "The body map is a simplification; neighbouring areas overlap.",
+   "sourceIds": [
+    "s-nso-motor"
+   ]
+  },
+  {
+   "id": "ev-premotor",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Animal and human physiology: textbook",
+   "claim": "Premotor and supplementary motor areas plan and sequence movements, and some premotor neurons respond to others' actions.",
+   "who": "Stimulation, recording and imaging studies, including in monkeys.",
+   "did": "Described higher motor areas.",
+   "found": "Premotor cortex is linked to selecting and preparing movements, and the supplementary motor area to complex sequences, including rehearsing them in the mind. In monkeys, some premotor neurons fire both when the animal acts and when it sees or hears another doing the same action.",
+   "cannot": "Mirror neurons were found in monkeys; popular claims that they explain human empathy go beyond this evidence.",
+   "sourceIds": [
+    "s-nso-motor"
+   ]
+  },
+  {
+   "id": "ev-language-classic",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Clinical neurology: textbook",
+   "claim": "Language relies mainly on left-hemisphere areas, and damage to different areas produces different language problems.",
+   "who": "Patients with strokes and other injuries, plus imaging.",
+   "did": "Described classic language areas and the aphasias.",
+   "found": "Damage to the inferior left frontal gyrus gives slow, effortful speech with better understanding (Broca); damage to left auditory association cortex gives fluent but often meaningless speech with poor understanding (Wernicke); a large middle cerebral artery stroke can remove nearly all language. Language is based mainly in the left hemisphere in {{fact:f-language-left}}.",
+   "cannot": "Stroke damage rarely respects textbook borders.",
+   "sourceIds": [
+    "s-nso-language"
+   ]
+  },
+  {
+   "id": "ev-language-model",
+   "category": "contested",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Clinical neurology and imaging: textbook",
+   "claim": "Two areas joined by one fibre bundle fully explain language.",
+   "who": "Imaging and patient studies summarised in a textbook chapter.",
+   "did": "Set out where the classic model falls short.",
+   "found": "Imaging shows the model is oversimplified: Wernicke's area has distinct parts, people with Broca's aphasia struggle with complex grammar, conduction aphasia is not caused by disconnection alone, and the right hemisphere handles the melody of speech.",
+   "cannot": "The classic model remains a useful clinical starting point.",
+   "sourceIds": [
+    "s-nso-language"
+   ]
+  },
+  {
+   "id": "ev-hippocampal-circuit",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established anatomy: textbook",
+   "claim": "Information flows through the hippocampus in a well-mapped loop.",
+   "who": "Anatomical tracing and physiology, mostly in animals, summarised in a textbook.",
+   "did": "Described the parts and pathways of the hippocampal formation.",
+   "found": "Input from entorhinal cortex reaches the dentate gyrus by the perforant path; mossy fibres carry it to CA3, Schaffer collaterals to CA1, and it leaves through the subiculum and fornix towards the mammillary bodies, thalamus and septal area. Long-term potentiation at these synapses is proposed as a memory mechanism.",
+   "cannot": "The 'trisynaptic' loop is the core; real connections are richer.",
+   "sourceIds": [
+    "s-nso-hippocampus"
+   ]
+  },
+  {
+   "id": "ev-hippocampus-clinical",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Clinical neurology: textbook and review",
+   "claim": "Damage along the hippocampal circuit causes amnesia, and loss of inhibition there can cause seizures.",
+   "who": "Patients such as H.M., people with Korsakoff's syndrome and people with temporal lobe epilepsy.",
+   "did": "Linked clinical problems to the circuit.",
+   "found": "Removing the hippocampus left H.M. unable to form new memories of facts and events; alcohol-related thiamine deficiency can destroy the mammillary bodies in Korsakoff's syndrome with severe trouble forming new memories; temporal lobe epilepsy involves synchronous firing after loss of inhibitory basket cells. Medial temporal lobe and diencephalic structures together support memory.",
+   "cannot": "Clinical cases are rarely tidy; groups of patients and experiments confirm the pattern.",
+   "sourceIds": [
+    "s-nso-hippocampus",
+    "s-squire-2011"
+   ]
+  },
+  {
+   "id": "ev-amygdala-circuits",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Animal experiments and human studies: textbook",
+   "claim": "The amygdala links sensory information with emotional and bodily responses and with learning.",
+   "who": "Mostly animal research, with human imaging and patient studies.",
+   "did": "Described the amygdala's inputs, outputs and roles.",
+   "found": "It receives sensory and visceral input, including a fast but crude route from the thalamus and slower, detailed routes from cortex. Its central nucleus drives changes in heart rate, blood pressure and breathing through the hypothalamus and brainstem. It takes part in fear conditioning and in learning about rewards.",
+   "cannot": "Much of the fear evidence comes from animals.",
+   "sourceIds": [
+    "s-nso-amygdala"
+   ]
+  },
+  {
+   "id": "ev-amygdala-dissociation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Human patient study: textbook",
+   "claim": "Emotional learning and remembering the facts of an event depend on different structures.",
+   "who": "Patients with damage to the amygdala or to the hippocampus.",
+   "did": "Paired a colour with a loud horn and measured bodily conditioning and memory for the pairing.",
+   "found": "Patients with amygdala damage did not show conditioning but could say which colour went with the horn; patients with hippocampal damage showed conditioning but could not recall the pairing.",
+   "cannot": "Small groups of patients; the textbook stresses that memory is a function of the whole network.",
+   "sourceIds": [
+    "s-nso-amygdala"
+   ]
+  },
+  {
+   "id": "ev-fear-centre",
+   "category": "unestablished",
+   "kind": "interpretation",
+   "inference": "review",
+   "design": "Textbook account",
+   "claim": "The amygdala is the brain's fear centre.",
+   "who": "Animal and human research summarised in a textbook chapter.",
+   "did": "Described the amygdala's roles.",
+   "found": "The amygdala takes part in fear and in reward learning, its outputs reach many systems, and simple fear conditioning can occur without the cortex but telling similar signals apart needs it; memory and emotion arise from networks, not one structure.",
+   "cannot": "A short label for a complex structure; the textbook itself avoids it.",
+   "sourceIds": [
+    "s-nso-amygdala"
+   ]
+  },
+  {
+   "id": "ev-thalamus-relays",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review proposing a framework, mostly animal evidence",
+   "claim": "The thalamus is not just a relay station: higher-order thalamic nuclei carry messages between cortical areas.",
+   "who": "Mostly animal anatomy and physiology.",
+   "did": "Reviewed thalamocortical circuits and proposed a framework.",
+   "found": "The author divides inputs into drivers, which carry information, and modulators, which change how it is processed. First-order relays such as the visual relay receive input from outside the cortex; higher-order relays such as the pulvinar receive input from cortex and pass it to other cortical areas, alongside direct cortical connections.",
+   "cannot": "A framework from one leading researcher; how much of human thinking runs through these routes is not known.",
+   "sourceIds": [
+    "s-sherman-2016"
+   ]
+  },
+  {
+   "id": "ev-bg-thalamus",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established anatomy: textbook",
+   "claim": "The thalamus closes the loops through the basal ganglia back to the cortex.",
+   "who": "Textbook account of basal ganglia circuits.",
+   "did": "Described the cortex, striatum, output nuclei and thalamus loop.",
+   "found": "The output nuclei of the basal ganglia inhibit the thalamus, and the thalamus excites the cortex; releasing or braking the thalamus is how these loops boost or suppress activity.",
+   "cannot": "Module seventeen's page on basal ganglia loops covers the pathways.",
+   "sourceIds": [
+    "s-nso-bg"
+   ]
+  },
+  {
+   "id": "ev-wake-systems",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of animal and human studies",
+   "claim": "Wakefulness depends on several chemical systems in the brainstem, hypothalamus and basal forebrain acting on the thalamus and cortex.",
+   "who": "Animal experiments and human studies of sleep and waking.",
+   "did": "Reviewed the brain mechanisms of sleep and wakefulness.",
+   "found": "Wake-promoting systems produce fast, low-voltage brain activity and converge on the thalamus and cortex; sleep follows when they are inhibited by sleep factors such as adenosine and by preoptic hypothalamic neurons. REM sleep arises when brainstem systems control the reticular formation, producing muscle atonia, rapid eye movements and dreaming.",
+   "cannot": "Many details come from animals; sleep loss affects breathing, the heart, mood, attention and memory.",
+   "sourceIds": [
+    "s-brown-2012"
+   ]
+  },
+  {
+   "id": "ev-sleep-switch",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of animal and human studies",
+   "claim": "A switch in the hypothalamus turns the arousal system off for sleep, and losing its stabiliser causes narcolepsy.",
+   "who": "Animal studies and people with narcolepsy.",
+   "did": "Reviewed circuits for sleep and circadian timing.",
+   "found": "A network of cell groups keeps the thalamus and cortex awake; a hypothalamic switch shuts it off during sleep, other hypothalamic neurons stabilise the switch, and their loss leads to sudden, inappropriate switching between states, as in narcolepsy.",
+   "cannot": "Simplified; the review explains how drugs and environment shape sleep through these circuits.",
+   "sourceIds": [
+    "s-saper-2005"
+   ]
+  },
+  {
+   "id": "ev-hypothalamus-nuclei",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Established anatomy and physiology: textbook",
+   "claim": "The hypothalamus is a set of small nuclei that hold the body's set points.",
+   "who": "Textbook account drawing on animal and human research.",
+   "did": "Described its zones, nuclei and connections.",
+   "found": "Its eleven major nuclei include paraventricular and supraoptic nuclei for hormones and fluid balance, the arcuate nucleus for the pituitary and feeding, the suprachiasmatic nucleus as the master clock, preoptic and anterior areas for temperature and sexual behaviour, ventromedial and lateral areas for appetite and body weight, and mammillary bodies for memory. It talks to the body through nerves and through blood.",
+   "cannot": "Each nucleus has more than one job; names summarise main roles.",
+   "sourceIds": [
+    "s-nso-hypothalamus"
+   ]
+  },
+  {
+   "id": "ev-scn-clock",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "The suprachiasmatic nucleus is a clock that light resets each day.",
+   "who": "Animal research and human circadian studies.",
+   "did": "Described the clock and its light input.",
+   "found": "Without light its neurons keep a rhythm of {{fact:f-scn-period}}; light through the retinohypothalamic tract resets clock genes to the day, and a chain to the pineal gland controls melatonin, which light suppresses. Jet lag and delayed or advanced sleep phases are linked to this clock.",
+   "cannot": "Most cellular detail comes from animals.",
+   "sourceIds": [
+    "s-nso-hypothalamus"
+   ]
+  },
+  {
+   "id": "ev-central-autonomic",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Established physiology: textbook",
+   "claim": "The brain controls the autonomic system through three nested loops, with the paraventricular nucleus as a key node.",
+   "who": "Animal and human physiology summarised in a textbook.",
+   "did": "Described the central autonomic network.",
+   "found": "Fast brainstem-spinal reflexes, slower hypothalamic loops for longer-term regulation, and limbic loops for anticipation and stress; the paraventricular nucleus is the one site that directly influences both sympathetic and parasympathetic outflow, and the nucleus of the solitary tract relays signals from the organs.",
+   "cannot": "Module four's pages cover the two branches and the vagus nerve in detail.",
+   "sourceIds": [
+    "s-nso-autonomic"
+   ]
+  },
+  {
+   "id": "ev-thermoregulation",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "Body temperature is held near a set point by the preoptic hypothalamus, and fever raises that set point.",
+   "who": "Mostly animal recordings, with clinical observations.",
+   "did": "Described thermoregulation and fever.",
+   "found": "In the preoptic anterior hypothalamus {{fact:f-warm}} of neurons are warm-sensitive and {{fact:f-cold}} cold-sensitive; in fever, prostaglandin E2 acting near a leaky part of the blood-brain barrier raises the set point.",
+   "cannot": "Percentages are from animal studies.",
+   "sourceIds": [
+    "s-nso-autonomic"
+   ]
+  },
+  {
+   "id": "ev-cerebellum-anatomy",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established anatomy and physiology: textbook",
+   "claim": "The cerebellum is small but packed with neurons, wired in a regular circuit.",
+   "who": "Textbook account of anatomy and physiology.",
+   "did": "Described its parts and circuit.",
+   "found": "It takes {{fact:f-cbm-volume}} but holds over half the brain's neurons. Mossy fibres excite granule cells, whose parallel fibres cross many Purkinje cells; each climbing fibre from the inferior olive gives one Purkinje cell a very strong input; Purkinje cells, the cortex's only output, inhibit the deep nuclei. Input and output are on the same side of the body.",
+   "cannot": "Counts vary between methods.",
+   "sourceIds": [
+    "s-nso-cerebellum"
+   ]
+  },
+  {
+   "id": "ev-cerebellum-learning",
+   "category": "supported",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Animal and human experiments: textbook",
+   "claim": "The cerebellum tunes movements and learns from errors, and climbing fibres may carry the error signal.",
+   "who": "Experiments on eye reflexes, throwing with prism glasses and eyeblink conditioning.",
+   "did": "Described what the cerebellum does and what damage causes.",
+   "found": "It does not start movements but adjusts their timing and force and drives trial-and-error motor learning. Damage breaks movements into segments, causes tremor that worsens near a target and trouble with rapid alternating movements, and impairs learning.",
+   "cannot": "The error-signal account is a well-supported proposal; roles in language and thinking are not yet well understood.",
+   "sourceIds": [
+    "s-nso-cerebellum"
+   ]
+  },
+  {
+   "id": "ev-dti",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Methodological review",
+   "claim": "Diffusion MRI can map white matter bundles in living people, with known limits.",
+   "who": "Diffusion imaging studies in healthy people and patients.",
+   "did": "Reviewed a decade of diffusion tensor imaging.",
+   "found": "Since its introduction in 1994 it has shown white matter architecture in health and in multiple sclerosis, stroke, ageing and other conditions; its main weaknesses are partial-volume effects and a model that cannot handle complex diffusion, such as crossing fibres.",
+   "cannot": "Images are models of water movement, not photographs of nerve fibres.",
+   "sourceIds": [
+    "s-assaf-2008"
+   ]
+  },
+  {
+   "id": "ev-tractography",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Methodological review",
+   "claim": "Tractography shows the brain's wiring exactly.",
+   "who": "Diffusion tractography methods.",
+   "did": "Reviewed what tractography can and cannot measure.",
+   "found": "As a measure of connectivity tractography is indirect, inaccurate and hard to quantify, though used carefully it can answer some questions well.",
+   "cannot": "Methods continue to improve; claims about a person's 'wiring' from a scan deserve caution.",
+   "sourceIds": [
+    "s-jbabdi-2011"
+   ]
+  },
+  {
+   "id": "ev-brain-divisions",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Established anatomy: textbook",
+   "claim": "The brain's parts are joined by grey matter centres and white matter tracts.",
+   "who": "Textbook overview.",
+   "did": "Described grey and white matter and main divisions.",
+   "found": "Grey matter holds neurons and supporting cells; white matter holds myelinated fibres; the corpus callosum joins the hemispheres; the medulla helps control breathing, swallowing and the heart.",
+   "cannot": "A teaching overview.",
+   "sourceIds": [
+    "s-nso-overview"
+   ]
+  }
+ ]
+}

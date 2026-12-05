@@ -1,0 +1,639 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the eleven regions connect",
+   "caption": "Tap a box to open its page. Left: cortex. Middle: deep structures. Right: brainstem, body and connections.",
+   "nodes": [
+    {
+     "id": "cortex-areas",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Cortical areas",
+     "link": "cortex-areas",
+     "strong": true
+    },
+    {
+     "id": "hippocampal-formation",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Hippocampal formation",
+     "link": "hippocampal-formation",
+     "strong": true
+    },
+    {
+     "id": "brainstem-arousal",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Brainstem and arousal",
+     "link": "brainstem-arousal",
+     "strong": true
+    },
+    {
+     "id": "motor-cortex",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Motor cortex",
+     "link": "motor-cortex"
+    },
+    {
+     "id": "amygdala",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "The amygdala",
+     "link": "amygdala"
+    },
+    {
+     "id": "central-autonomic",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Central autonomic control",
+     "link": "central-autonomic"
+    },
+    {
+     "id": "language-network",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Language areas",
+     "link": "language-network"
+    },
+    {
+     "id": "thalamus",
+     "x": 126,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "The thalamus",
+     "link": "thalamus"
+    },
+    {
+     "id": "cerebellum",
+     "x": 246,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "The cerebellum",
+     "link": "cerebellum"
+    },
+    {
+     "id": "hypothalamus",
+     "x": 126,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "The hypothalamus",
+     "link": "hypothalamus"
+    },
+    {
+     "id": "white-matter",
+     "x": 246,
+     "y": 430,
+     "w": 108,
+     "h": 66,
+     "label": "White matter",
+     "link": "white-matter"
+    }
+   ],
+   "edges": [
+    {
+     "from": "cortex-areas",
+     "to": "motor-cortex",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "cortex-areas",
+      "learn-first",
+      "motor-cortex"
+     ]
+    },
+    {
+     "from": "motor-cortex",
+     "to": "language-network",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "motor-cortex",
+      "distinct-from",
+      "language-network"
+     ]
+    },
+    {
+     "from": "hippocampal-formation",
+     "to": "amygdala",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "hippocampal-formation",
+      "distinct-from",
+      "amygdala"
+     ]
+    },
+    {
+     "from": "thalamus",
+     "to": "hypothalamus",
+     "label": "distinct from",
+     "plain": true,
+     "link": [
+      "thalamus",
+      "distinct-from",
+      "hypothalamus"
+     ]
+    },
+    {
+     "from": "brainstem-arousal",
+     "to": "central-autonomic",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "brainstem-arousal",
+      "learn-first",
+      "central-autonomic"
+     ]
+    },
+    {
+     "from": "cerebellum",
+     "to": "white-matter",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "cerebellum",
+      "learn-first",
+      "white-matter"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, the cortex: cortical areas come before motor cortex, which is distinct from the language areas.",
+    "Middle column, deep structures: the hippocampal formation is distinct from the amygdala; the thalamus is distinct from the hypothalamus.",
+    "Right column: the brainstem and arousal come before central autonomic control; the cerebellum comes before white matter."
+   ],
+   "honesty": "A teaching map of how the pages relate, not a drawing of the brain."
+  },
+  {
+   "id": "d-regions-timeline",
+   "type": "timeline",
+   "title": "Sources behind these pages",
+   "caption": "Selected reviews, studies and textbook chapters.",
+   "events": [
+    {
+     "year": "2005",
+     "sourceId": "s-saper-2005",
+     "title": "The sleep switch",
+     "text": "Clifford Saper and colleagues review how the hypothalamus switches sleep and waking."
+    },
+    {
+     "year": "2008",
+     "sourceId": "s-assaf-2008",
+     "title": "Mapping white matter",
+     "text": "Yaniv Assaf and Ofer Pasternak review diffusion imaging."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-squire-2011",
+     "title": "Memory since H.M.",
+     "text": "Larry Squire and John Wixted review memory systems."
+    },
+    {
+     "year": "2011",
+     "sourceId": "s-jbabdi-2011",
+     "title": "Limits of tractography",
+     "text": "Saad Jbabdi and Heidi Johansen-Berg ask what tractography can teach."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-brown-2012",
+     "title": "Sleep and wakefulness",
+     "text": "Ritchie Brown and colleagues review the control of sleep and waking."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-glasser-2016",
+     "title": "A map of the cortex",
+     "text": "Matthew Glasser and colleagues map areas in living brains."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-sherman-2016",
+     "title": "The thalamus reconsidered",
+     "text": "Murray Sherman argues the thalamus is central to cortical function."
+    },
+    {
+     "year": "2020",
+     "sourceId": "s-nso-motor",
+     "title": "Textbook chapters reviewed",
+     "text": "Neuroscience Online's motor, cerebellum and limbic chapters are reviewed."
+    },
+    {
+     "year": "2025",
+     "sourceId": "s-nso-language",
+     "title": "Language chapter reviewed",
+     "text": "The textbook's language chapter is reviewed."
+    }
+   ],
+   "twin": [
+    "From the sleep switch in 2005, through white matter imaging, memory systems, tractography's limits, sleep and wakefulness, a map of the cortex and the thalamus reconsidered, to textbook chapters reviewed in 2020 and 2025."
+   ],
+   "honesty": "A selection of works cited on these pages, not a history of neuroanatomy."
+  },
+  {
+   "id": "d-cortex-flow",
+   "type": "process",
+   "title": "How information moves through the cortex",
+   "caption": "From raw input to combined understanding, and back out as action.",
+   "steps": [
+    {
+     "label": "Primary sensory areas",
+     "note": "Receive raw input"
+    },
+    {
+     "label": "Areas for one sense",
+     "note": "Build detail within a sense"
+    },
+    {
+     "label": "Multimodal association areas",
+     "note": "Combine senses, support general functions"
+    },
+    {
+     "label": "Prefrontal planning",
+     "note": "Set goals and plans"
+    },
+    {
+     "label": "Motor areas",
+     "note": "From planning to execution"
+    }
+   ],
+   "twin": [
+    "Information moves from primary sensory areas, to areas for one sense, to multimodal association areas that combine senses, to prefrontal planning, and out through motor areas from planning to execution."
+   ],
+   "honesty": "Original teaching picture based on a textbook chapter; real flow runs in both directions."
+  },
+  {
+   "id": "d-motor-strip",
+   "type": "layers",
+   "title": "The body map on primary motor cortex",
+   "caption": "From the top of the head down the side.",
+   "layers": [
+    {
+     "label": "Near the midline",
+     "examples": "Leg and foot."
+    },
+    {
+     "label": "Upper side",
+     "examples": "Torso."
+    },
+    {
+     "label": "Middle of the side",
+     "examples": "Arm and, with extra space, the hand."
+    },
+    {
+     "label": "Lower side",
+     "examples": "Face, also with extra space."
+    }
+   ],
+   "twin": [
+    "Primary motor cortex runs from the midline, where it moves the leg and foot, down the side through the torso, the arm and an enlarged hand area, to an enlarged face area."
+   ],
+   "honesty": "Original simplification of a textbook description; the map represents movements and its areas overlap."
+  },
+  {
+   "id": "d-aphasia-compare",
+   "type": "comparison",
+   "title": "Classic aphasias",
+   "caption": "As described in the textbook's classic model.",
+   "rowHead": "",
+   "columns": [
+    "Speech",
+    "Understanding",
+    "Damage"
+   ],
+   "rows": [
+    {
+     "label": "Broca's",
+     "cells": [
+      "Slow, effortful",
+      "Fairly good in everyday talk; complex grammar harder",
+      "Inferior left frontal gyrus"
+     ]
+    },
+    {
+     "label": "Wernicke's",
+     "cells": [
+      "Fluent, often meaningless",
+      "Poor",
+      "Left auditory association cortex"
+     ]
+    },
+    {
+     "label": "Conduction",
+     "cells": [
+      "Relatively spared",
+      "Relatively spared; repetition and naming suffer",
+      "Left inferior parietal areas"
+     ]
+    },
+    {
+     "label": "Global",
+     "cells": [
+      "Nearly lost",
+      "Nearly lost",
+      "Large middle cerebral artery stroke"
+     ]
+    }
+   ],
+   "twin": [
+    "Broca's aphasia: slow, effortful speech; understanding fairly good in everyday talk but complex grammar harder; inferior left frontal gyrus.",
+    "Wernicke's aphasia: fluent, often meaningless speech; poor understanding; left auditory association cortex.",
+    "Conduction aphasia: speech and understanding relatively spared but repetition and naming suffer.",
+    "Global aphasia: nearly all language lost after a large middle cerebral artery stroke."
+   ],
+   "honesty": "Original table from a textbook chapter that itself calls the classic model oversimplified."
+  },
+  {
+   "id": "d-trisynaptic",
+   "type": "process",
+   "title": "The hippocampal loop",
+   "caption": "The core pathway, drawn as steps.",
+   "steps": [
+    {
+     "label": "Entorhinal cortex",
+     "note": "The gateway"
+    },
+    {
+     "label": "Dentate gyrus",
+     "note": "Via the perforant path"
+    },
+    {
+     "label": "CA3",
+     "note": "Via mossy fibres"
+    },
+    {
+     "label": "CA1",
+     "note": "Via Schaffer collaterals"
+    },
+    {
+     "label": "Subiculum and fornix",
+     "note": "Out to mammillary bodies, thalamus and septal area"
+    }
+   ],
+   "twin": [
+    "Input from entorhinal cortex reaches the dentate gyrus by the perforant path, CA3 by mossy fibres and CA1 by Schaffer collaterals, then leaves through the subiculum and fornix to the mammillary bodies, thalamus and septal area."
+   ],
+   "honesty": "Original teaching picture of textbook anatomy; real connections are richer."
+  },
+  {
+   "id": "d-amygdala-routes",
+   "type": "comparison",
+   "title": "Two routes into the amygdala",
+   "caption": "Fast and crude, or slower and detailed.",
+   "rowHead": "",
+   "columns": [
+    "From the thalamus",
+    "From the cortex"
+   ],
+   "rows": [
+    {
+     "label": "Links on the way",
+     "cells": [
+      "One",
+      "Several"
+     ]
+    },
+    {
+     "label": "Speed",
+     "cells": [
+      "Fast",
+      "Slower"
+     ]
+    },
+    {
+     "label": "Detail",
+     "cells": [
+      "Crude",
+      "Detailed"
+     ]
+    },
+    {
+     "label": "Example",
+     "cells": [
+      "Startling at a sudden shape",
+      "Recognising it is only a coat on a hook"
+     ]
+    }
+   ],
+   "twin": [
+    "The route from the thalamus has one link, so it is fast but crude, as when you startle at a sudden shape.",
+    "Routes from the cortex have several links, so they are slower but detailed, as when you recognise it is only a coat on a hook."
+   ],
+   "honesty": "Original table from a textbook description; the everyday example is a teaching illustration."
+  },
+  {
+   "id": "d-thalamus-relays",
+   "type": "comparison",
+   "title": "Two kinds of thalamic relay",
+   "caption": "In one influential framework.",
+   "rowHead": "",
+   "columns": [
+    "First-order relay",
+    "Higher-order relay"
+   ],
+   "rows": [
+    {
+     "label": "Main input",
+     "cells": [
+      "From outside the cortex, such as the retina",
+      "From cortex"
+     ]
+    },
+    {
+     "label": "Example",
+     "cells": [
+      "Visual relay to cortex",
+      "Pulvinar"
+     ]
+    },
+    {
+     "label": "Role",
+     "cells": [
+      "Passes sensory input to cortex",
+      "Carries messages between cortical areas"
+     ]
+    }
+   ],
+   "twin": [
+    "A first-order relay receives its main input from outside the cortex, such as the retina, and passes sensory input to cortex.",
+    "A higher-order relay, such as the pulvinar, receives its main input from cortex and carries messages between cortical areas."
+   ],
+   "honesty": "Original summary of a review's framework, mostly from animal evidence."
+  },
+  {
+   "id": "d-hypothalamus-nuclei",
+   "type": "classification",
+   "title": "Main hypothalamic nuclei and their roles",
+   "caption": "Simplified from a textbook list.",
+   "root": {
+    "label": "Hypothalamus",
+    "children": [
+     {
+      "label": "Paraventricular and supraoptic",
+      "note": "hormones, fluid balance; autonomic control"
+     },
+     {
+      "label": "Arcuate",
+      "note": "pituitary hormones and feeding"
+     },
+     {
+      "label": "Suprachiasmatic",
+      "note": "the master clock"
+     },
+     {
+      "label": "Preoptic and anterior",
+      "note": "temperature and sexual behaviour"
+     },
+     {
+      "label": "Ventromedial and lateral",
+      "note": "appetite and body weight"
+     },
+     {
+      "label": "Mammillary bodies",
+      "note": "memory"
+     }
+    ]
+   },
+   "twin": [
+    "The hypothalamus includes paraventricular and supraoptic nuclei for hormones, fluid balance and autonomic control; the arcuate nucleus for pituitary hormones and feeding; the suprachiasmatic nucleus as the master clock; preoptic and anterior areas for temperature and sexual behaviour; ventromedial and lateral areas for appetite and body weight; and the mammillary bodies for memory."
+   ],
+   "honesty": "Original summary; each nucleus has more than one job."
+  },
+  {
+   "id": "d-arousal",
+   "type": "process",
+   "title": "How the brain stays awake and falls asleep",
+   "caption": "As described in two reviews.",
+   "steps": [
+    {
+     "label": "Arousal systems",
+     "note": "Brainstem, hypothalamus and basal forebrain"
+    },
+    {
+     "label": "Thalamus and cortex",
+     "note": "Fast, low-voltage activity: awake"
+    },
+    {
+     "label": "Sleep pressure builds",
+     "note": "Sleep factors such as adenosine"
+    },
+    {
+     "label": "Hypothalamic switch",
+     "note": "Preoptic neurons turn arousal down"
+    },
+    {
+     "label": "Sleep",
+     "note": "Slow waves, then REM sleep under brainstem control"
+    }
+   ],
+   "twin": [
+    "Arousal systems in the brainstem, hypothalamus and basal forebrain act on the thalamus and cortex to keep the brain awake; sleep pressure builds through factors such as adenosine; a hypothalamic switch turns arousal down; and sleep follows, with slow waves and then REM sleep under brainstem control."
+   ],
+   "honesty": "Original teaching picture of two reviews; much detail comes from animal studies."
+  },
+  {
+   "id": "d-autonomic-loops",
+   "type": "layers",
+   "title": "Three loops of autonomic control",
+   "caption": "From fastest to most anticipatory.",
+   "layers": [
+    {
+     "label": "Brainstem and spinal reflexes",
+     "examples": "Moment-to-moment adjustments."
+    },
+    {
+     "label": "Hypothalamic loops",
+     "examples": "Longer-term regulation; the paraventricular nucleus is a key node."
+    },
+    {
+     "label": "Limbic loops",
+     "examples": "Anticipation and stress, before anything has happened."
+    }
+   ],
+   "twin": [
+    "Three loops: brainstem and spinal reflexes for moment-to-moment adjustments; hypothalamic loops for longer-term regulation, with the paraventricular nucleus as a key node; and limbic loops for anticipation and stress."
+   ],
+   "honesty": "Original summary of a textbook chapter."
+  },
+  {
+   "id": "d-cerebellum-circuit",
+   "type": "process",
+   "title": "The cerebellar circuit",
+   "caption": "The same pattern repeated across the cerebellum.",
+   "steps": [
+    {
+     "label": "Mossy fibres",
+     "note": "Bring input to granule cells"
+    },
+    {
+     "label": "Parallel fibres",
+     "note": "Granule cells cross many Purkinje cells"
+    },
+    {
+     "label": "Climbing fibres",
+     "note": "One strong input per Purkinje cell, thought to signal errors"
+    },
+    {
+     "label": "Purkinje cells",
+     "note": "The only output, inhibitory"
+    },
+    {
+     "label": "Deep nuclei",
+     "note": "Send the result onward"
+    }
+   ],
+   "twin": [
+    "Mossy fibres bring input to granule cells, whose parallel fibres cross many Purkinje cells; climbing fibres give each Purkinje cell one strong input, thought to signal errors; Purkinje cells, the only output, inhibit the deep nuclei, which send the result onward."
+   ],
+   "honesty": "Original teaching picture of textbook physiology."
+  },
+  {
+   "id": "d-fibre-types",
+   "type": "classification",
+   "title": "Kinds of white matter connection",
+   "caption": "Grouped by where fibres go.",
+   "root": {
+    "label": "White matter",
+    "children": [
+     {
+      "label": "Across the midline",
+      "note": "corpus callosum joins the hemispheres"
+     },
+     {
+      "label": "Within a hemisphere",
+      "note": "such as the arcuate fasciculus in language"
+     },
+     {
+      "label": "Up and down",
+      "note": "such as the corticospinal tract and the fornix"
+     }
+    ]
+   },
+   "twin": [
+    "White matter fibres run across the midline, as in the corpus callosum; within a hemisphere, as in the arcuate fasciculus; and up and down, as in the corticospinal tract and the fornix."
+   ],
+   "honesty": "Original grouping drawn from textbook chapters cited on these pages."
+  }
+ ]
+}

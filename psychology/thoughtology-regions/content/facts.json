@@ -1,0 +1,116 @@
+{
+ "schema": "glp.mind.ideas.facts.v1",
+ "note": "Every number shown on an idea page comes from one record here. The builder refuses a number that is typed straight into teaching text.",
+ "facts": [
+  {
+   "id": "f-glasser-areas",
+   "display": "180 areas per hemisphere",
+   "what": "Number of cortical areas mapped in each hemisphere",
+   "population": "Group average of healthy young adults",
+   "method": "Multi-modal MRI parcellation",
+   "sourceId": "s-glasser-2016",
+   "locator": "Abstract",
+   "limits": "Borders drawn from sharp changes in structure, function, connectivity or topography; other maps divide the cortex differently.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-glasser-n",
+   "display": "210 healthy young adults",
+   "what": "People whose scans built the map",
+   "population": "Human Connectome Project participants",
+   "method": "Multi-modal MRI",
+   "sourceId": "s-glasser-2016",
+   "locator": "Abstract",
+   "limits": "Young, healthy adults; children, older people and patients may differ.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-glasser-new",
+   "display": "97 new areas",
+   "what": "Areas not previously described",
+   "population": "Same map",
+   "method": "Same method",
+   "sourceId": "s-glasser-2016",
+   "locator": "Abstract",
+   "limits": "Eighty-three areas had been described before.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-glasser-detect",
+   "display": "96.6% of the cortical areas",
+   "what": "Share of areas a trained classifier found in new people's scans",
+   "population": "New Human Connectome Project participants",
+   "method": "Machine-learning classifier",
+   "sourceId": "s-glasser-2016",
+   "locator": "Abstract",
+   "limits": "Individual brains vary; some people had atypical layouts.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-m1-cst",
+   "display": "about 30% of its fibres",
+   "what": "Share of the corticospinal tract that comes from primary motor cortex",
+   "population": "Human and primate anatomy",
+   "method": "Textbook anatomy",
+   "sourceId": "s-nso-motor",
+   "locator": "Chapter text",
+   "limits": "The rest come from premotor, supplementary motor, somatosensory and parietal areas.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-language-left",
+   "display": "about 96% of people",
+   "what": "Share of people whose language is based mainly in the left hemisphere",
+   "population": "Human studies",
+   "method": "Textbook summary",
+   "sourceId": "s-nso-language",
+   "locator": "Chapter text",
+   "limits": "Somewhat lower in left-handed people.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-cbm-volume",
+   "display": "about 10% of brain volume",
+   "what": "Share of the brain's volume taken by the cerebellum",
+   "population": "Human anatomy",
+   "method": "Textbook anatomy",
+   "sourceId": "s-nso-cerebellum",
+   "locator": "Chapter text",
+   "limits": "Volume, not number of cells.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-scn-period",
+   "display": "about 25 hours",
+   "what": "Length of the clock's cycle when the suprachiasmatic nucleus runs without light cues, in the textbook example",
+   "population": "Circadian physiology",
+   "method": "Textbook physiology",
+   "sourceId": "s-nso-hypothalamus",
+   "locator": "Chapter text",
+   "limits": "Light each day resets it to twenty-four hours.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-warm",
+   "display": "about 30%",
+   "what": "Share of neurons in the preoptic anterior hypothalamus that are warm-sensitive",
+   "population": "Thermoregulation studies",
+   "method": "Textbook physiology",
+   "sourceId": "s-nso-autonomic",
+   "locator": "Chapter text",
+   "limits": "Mostly from animal recordings.",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "f-cold",
+   "display": "about 5%",
+   "what": "Share of the same neurons that are cold-sensitive",
+   "population": "Same",
+   "method": "Textbook physiology",
+   "sourceId": "s-nso-autonomic",
+   "locator": "Chapter text",
+   "limits": "More than sixty per cent are not temperature-sensitive.",
+   "checked": "2026-12-04"
+  }
+ ]
+}

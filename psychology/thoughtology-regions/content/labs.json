@@ -1,0 +1,136 @@
+{
+ "schema": "glp.mind.thoughtology.labs.v1",
+ "note": "Branching scenarios built from nested details: no script, no score, nothing stored.",
+ "labs": [
+  {
+   "id": "lab-family-visit",
+   "title": "The family-visit lab",
+   "door": "Visit relatives with different brain problems and work out which region each one involves.",
+   "lede": "Choose which region best explains what Navdeep notices in each relative. Each choice opens what the map says, and why.",
+   "notice": "A learning exercise, not medical advice. Nothing you choose is saved, scored or sent anywhere. Sudden weakness, a drooping face, trouble speaking or sudden loss of balance is an emergency: call your local emergency number now.",
+   "scenario": "Fictional example: Navdeep visits relatives in hospital and at home over one week and wants to understand what she sees.",
+   "steps": [
+    {
+     "question": "Her grandfather, after a stroke, understands questions but speaks slowly in short, effortful phrases. Which region fits best?",
+     "hint": "Open any choice to see what tends to follow. You can open them all.",
+     "choices": [
+      {
+       "label": "The cerebellum.",
+       "result": "Cerebellar damage affects coordination of movement, not language in this way.",
+       "idea": "cerebellum"
+      },
+      {
+       "label": "Left inferior frontal language areas.",
+       "best": true,
+       "result": "Yes. Slow, effortful speech with fairly good understanding fits the classic description of damage there.",
+       "idea": "language-network"
+      },
+      {
+       "label": "The hypothalamus.",
+       "result": "The hypothalamus handles set points and hormones, not speech.",
+       "idea": "hypothalamus"
+      }
+     ]
+    },
+    {
+     "question": "The same stroke weakened his right hand and face. Which side of the brain is involved?",
+     "choices": [
+      {
+       "label": "The left hemisphere.",
+       "best": true,
+       "result": "Yes. Motor cortex controls the opposite side of the body, and hand and face areas are large.",
+       "idea": "motor-cortex"
+      },
+      {
+       "label": "The right hemisphere.",
+       "result": "Motor cortex controls the opposite side, so right-sided weakness points to the left.",
+       "idea": "motor-cortex"
+      },
+      {
+       "label": "Both equally.",
+       "result": "One-sided weakness points to the opposite hemisphere.",
+       "idea": "motor-cortex"
+      }
+     ]
+    },
+    {
+     "question": "An uncle who has drunk heavily for years keeps asking the same question. Which part of the memory circuit can be damaged by thiamine deficiency?",
+     "choices": [
+      {
+       "label": "The mammillary bodies.",
+       "best": true,
+       "result": "Yes. Korsakoff's syndrome damages them, on the hippocampal output path; this needs urgent medical care.",
+       "idea": "hippocampal-formation"
+      },
+      {
+       "label": "Motor cortex.",
+       "result": "Motor cortex controls movement, not forming new memories.",
+       "idea": "motor-cortex"
+      },
+      {
+       "label": "Nothing; it is just old age.",
+       "result": "Memory problems have many causes and deserve assessment.",
+       "idea": "hippocampal-formation"
+      }
+     ]
+    },
+    {
+     "question": "A cousin's hand shakes more the closer it gets to a glass. Which region is classically involved?",
+     "choices": [
+      {
+       "label": "The cerebellum, on the same side.",
+       "best": true,
+       "result": "Yes. Tremor that worsens near a target is a classic cerebellar sign.",
+       "idea": "cerebellum"
+      },
+      {
+       "label": "The amygdala.",
+       "result": "The amygdala links cues with emotional responses, not movement tuning.",
+       "idea": "amygdala"
+      },
+      {
+       "label": "The thalamus alone.",
+       "result": "This pattern points to the cerebellum.",
+       "idea": "cerebellum"
+      }
+     ]
+    },
+    {
+     "question": "Navdeep herself flew in from India and wakes at three every morning. What is out of step?",
+     "choices": [
+      {
+       "label": "Her suprachiasmatic clock.",
+       "best": true,
+       "result": "Yes. The hypothalamic clock is still on the old time zone; light resets it a little each day.",
+       "idea": "hypothalamus"
+      },
+      {
+       "label": "Her language areas.",
+       "result": "Language areas are not involved in daily timing.",
+       "idea": "language-network"
+      },
+      {
+       "label": "Her white matter.",
+       "result": "White matter connects areas; the clock sits in the hypothalamus.",
+       "idea": "white-matter"
+      }
+     ]
+    }
+   ],
+   "takeaways": [
+    "Different regions explain different symptoms; clinicians use this map with examination and tests.",
+    "Motor control is crossed: the left brain moves the right body.",
+    "Memory circuits can be damaged by thiamine deficiency.",
+    "The cerebellum tunes movement on the same side.",
+    "A hypothalamic clock sets daily rhythm."
+   ],
+   "ideas": [
+    "language-network",
+    "motor-cortex",
+    "hippocampal-formation",
+    "cerebellum",
+    "hypothalamus"
+   ]
+  }
+ ]
+}

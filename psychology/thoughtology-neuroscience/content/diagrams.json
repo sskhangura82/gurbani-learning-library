@@ -443,43 +443,43 @@
        18
       ],
       [
-       20,
+       18,
        18
       ],
       [
-       30,
-       24
+       26,
+       22
       ],
       [
-       36,
+       32,
        32
       ],
       [
-       42,
-       70
+       39,
+       66
       ],
       [
-       47,
+       46,
        92
       ],
       [
        52,
-       70
+       68
       ],
       [
-       58,
-       30
+       60,
+       26
       ],
       [
-       64,
+       68,
        8
       ],
       [
-       74,
+       78,
        10
       ],
       [
-       86,
+       90,
        16
       ],
       [
@@ -492,27 +492,27 @@
      "zones": [
       {
        "from": 0,
-       "to": 36,
+       "to": 30,
        "tone": "plain",
        "label": "Rest, then threshold",
        "note": "Inputs push it up"
       },
       {
-       "from": 36,
-       "to": 50,
+       "from": 30,
+       "to": 49,
        "tone": "high",
        "label": "Rising",
-       "note": "Sodium rushes in"
+       "note": "Sodium in"
       },
       {
-       "from": 50,
-       "to": 66,
+       "from": 49,
+       "to": 69,
        "tone": "low",
        "label": "Falling",
-       "note": "Potassium flows out"
+       "note": "Potassium out"
       },
       {
-       "from": 66,
+       "from": 69,
        "to": 100,
        "tone": "ok",
        "label": "Undershoot, recovery",
@@ -744,7 +744,7 @@
    "id": "d-bg-loop",
    "type": "loop",
    "title": "The cortex, basal ganglia and thalamus loop",
-   "caption": "The plus sign means the thalamus feeds back to excite the cortex.",
+   "caption": "The plus sign marks where the loop returns to the cortex.",
    "nodes": [
     {
      "label": "Cortex",
@@ -760,20 +760,25 @@
     },
     {
      "label": "Thalamus",
-     "note": "Relays back to cortex"
+     "note": "Released or braked"
+    },
+    {
+     "label": "Cortex again",
+     "note": "The selected activity is boosted"
     }
    ],
    "signals": [
     "excites",
     "inhibits",
-    "inhibits"
+    "inhibits",
+    "excites"
    ],
    "feedback": {
-    "fromSignal": 2,
+    "fromSignal": 3,
     "targets": [
      0
     ],
-    "label": "Thalamus excites cortex",
+    "label": "The loop closes",
     "sign": "+"
    },
    "twin": [
