@@ -27,7 +27,7 @@ Sources now: 26 (15 new). Evidence cards: 20 (9 new). Number records: 27.
 - "Never stop alcohol or drugs suddenly" is gone as a blanket rule; the lab notice and hub now say that stopping heavy drinking or sedatives suddenly can be dangerous and to talk to a doctor first.
 - New card: alcohol withdrawal can be dangerous (seizures, withdrawal delirium) and withdrawal management alone is not an effective treatment for alcohol use disorder (Jesse and colleagues 2017, abstract; ASAM guideline page).
 - The cravings page separates urges from withdrawal: confusion, seeing things or a seizure need emergency services now.
-- Help: the hub (visible on the module's entrance) and the naloxone page give the United States 988 Lifeline and SAMHSA National Helpline 1-800-662-HELP, labelled as US-only, with "use local services" elsewhere; 911 is labelled as the US emergency number. Source: SAMHSA helplines page (updated 24 October 2024). FindTreatment.gov is not named: its page could not be read in this session.
+- Help: the module entrance (hub promise), the sources page and the naloxone page give the United States 988 Lifeline and SAMHSA National Helpline 1-800-662-HELP, labelled as US-only, with "use local services" elsewhere; 911 is labelled as the US emergency number. Source: SAMHSA helplines page (updated 24 October 2024). FindTreatment.gov is not named: its page could not be read in this session.
 - No detox plan, risk score, diagnostic assessment or calculator was added.
 
 ## P1 — evidence corrections
@@ -53,4 +53,4 @@ Sources now: 26 (15 new). Evidence cards: 20 (9 new). Number records: 27.
 
 ## Checks run on this branch
 
-Room builder PASS (14 pages, 8 ideas, 20 cards, 27 number records); start page, mind science, navigation, psychology room and offline worker regenerated (worker `0.41-mind-learning-20261205-m15-review-1`); `node --test` learning-modules, thoughtology-modules, thoughtology, mind-ideas, mind-science, psychology-room, mind-integration-preservation, mind-courses, private-offline-boundary: 165 of 165; SRI, bundle, appearance and preview-package checks pass. The naloxone page was checked at 390 pixels in dark mode with no overflow; the emergency panel is the first thing under the title.
+Room builder PASS (14 pages, 8 ideas, 20 cards, 27 number records); start page, mind science, navigation, psychology room and offline worker regenerated (worker `0.41-mind-learning-20261205-m15-review-2`); `node --test` learning-modules, thoughtology-modules, thoughtology, mind-ideas, mind-science, psychology-room, mind-integration-preservation, mind-courses, private-offline-boundary: 165 of 165; SRI, bundle, appearance and preview-package checks pass. The naloxone page was checked at 390 pixels in dark mode with no overflow; the emergency panel is the first thing under the title.
