@@ -16,13 +16,13 @@
   {
    "id": "f-vafaie-or",
    "display": "odds ratio 2.05 (95% confidence interval 1.94 to 2.15)",
-   "what": "Link between cue and craving measures and later use or relapse",
+   "what": "Pooled association between a one-unit increase in cue or craving indicators and later use or relapse",
    "population": "Pooled studies",
    "method": "Meta-analysis",
    "sourceId": "s-vafaie-2022",
-   "locator": "Abstract",
-   "limits": "Before adjustment for possible publication bias.",
-   "checked": "2026-12-04",
+   "locator": "Abstract; Results",
+   "limits": "Before the trim-and-fill sensitivity analysis; an odds ratio per unit across many measures, not one person's chance of relapse.",
+   "checked": "2026-12-05",
    "value": 2.05,
    "low": 1.94,
    "high": 2.15
@@ -30,13 +30,13 @@
   {
    "id": "f-vafaie-adj",
    "display": "odds ratio 1.31 (95% confidence interval 1.25 to 1.38)",
-   "what": "The same link after adjusting for possible publication bias",
+   "what": "The same association after a trim-and-fill sensitivity analysis for possible publication bias",
    "population": "Pooled studies",
    "method": "Meta-analysis",
    "sourceId": "s-vafaie-2022",
    "locator": "Abstract",
-   "limits": "Smaller, but still significant.",
-   "checked": "2026-12-04",
+   "limits": "A sensitivity estimate, not the definitive corrected value.",
+   "checked": "2026-12-05",
    "value": 1.31,
    "low": 1.25,
    "high": 1.38
@@ -53,37 +53,26 @@
    "checked": "2026-12-04"
   },
   {
-   "id": "f-kelly17-n",
-   "display": "39,809 adults surveyed",
-   "what": "Size of the national sample",
-   "population": "United States adults",
-   "method": "Probability-based survey",
-   "sourceId": "s-kelly-2017",
-   "locator": "Abstract",
-   "limits": "Response rate 63.4%.",
-   "checked": "2026-12-04"
-  },
-  {
    "id": "f-kelly17-res",
    "display": "9.1%",
-   "what": "Share of adults who said they used to have a problem with alcohol or drugs but no longer did",
-   "population": "Same survey",
+   "what": "Weighted estimate of US adults who reported having resolved a previous alcohol or drug problem",
+   "population": "US adult population (weighted)",
    "method": "Probability-based survey",
    "sourceId": "s-kelly-2017",
-   "locator": "Abstract",
-   "limits": "Self-reported.",
-   "checked": "2026-12-04"
+   "locator": "Abstract; Results",
+   "limits": "Self-reported; not a recovery rate among people diagnosed with a substance use disorder.",
+   "checked": "2026-12-05"
   },
   {
    "id": "f-kelly17-assist",
    "display": "53.9%",
-   "what": "Share of those who used some form of help, such as mutual help, treatment or recovery services",
+   "what": "Share of those reporting a resolved problem who had ever used an assisted pathway: treatment or medication, mutual help, or other recovery support",
    "population": "People who had resolved a problem",
    "method": "Probability-based survey",
    "sourceId": "s-kelly-2017",
-   "locator": "Abstract",
-   "limits": "The rest resolved their problem without formal help.",
-   "checked": "2026-12-04"
+   "locator": "Abstract; Methods 2.2.1.1",
+   "limits": "Mutual help counted as assisted; the rest reported none of the pathways asked about, which is not the same as no support of any kind.",
+   "checked": "2026-12-05"
   },
   {
    "id": "f-mcd-n",
@@ -104,8 +93,8 @@
    "method": "Systematic review",
    "sourceId": "s-mcdonald-2016",
    "locator": "Abstract",
-   "limits": "Naloxone greatly reduces but does not remove the risk; emergency help is still needed.",
-   "checked": "2026-12-04"
+   "limits": "A pooled proportion from observational reports, not an individual's risk or an assurance of safety; emergency care is still needed.",
+   "checked": "2026-12-05"
   },
   {
    "id": "f-roozen-n",
@@ -170,7 +159,7 @@
    "method": "Meta-analysis",
    "sourceId": "s-jonas-2014",
    "locator": "Abstract",
-   "limits": "95% confidence interval 8 to 26; naltrexone showed a similar figure for heavy drinking.",
+   "limits": "95% confidence interval 8 to 26; an earlier review, kept for history. The 2023 update gives current figures.",
    "checked": "2026-12-04"
   },
   {
@@ -183,6 +172,138 @@
    "locator": "Abstract",
    "limits": "Very low to low quality evidence.",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "f-kelly17-invited",
+   "display": "39,809 adults",
+   "what": "Panel members invited to the screening survey",
+   "population": "US adults in a probability-based online panel",
+   "method": "Probability-based survey",
+   "sourceId": "s-kelly-2017",
+   "locator": "Methods 2.1.2",
+   "limits": "The sampling frame, not the number who answered.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-kelly17-screened",
+   "display": "25,229 of them (63.4%)",
+   "what": "People who answered the screening question",
+   "population": "Same survey",
+   "method": "Probability-based survey",
+   "sourceId": "s-kelly-2017",
+   "locator": "Methods 2.1.3",
+   "limits": "Non-response may bias the estimate.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-us-911",
+   "display": "911",
+   "what": "Emergency telephone number named in CDC guidance",
+   "population": "United States",
+   "method": "Public health guidance",
+   "sourceId": "s-cdc-naloxone",
+   "locator": "Naloxone is one important step",
+   "limits": "United States only; elsewhere, use the local emergency number.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-us-988",
+   "display": "988",
+   "what": "Suicide & Crisis Lifeline, by call or text",
+   "population": "United States",
+   "method": "Public health guidance",
+   "sourceId": "s-samhsa-helplines",
+   "locator": "Helplines list",
+   "limits": "United States only; for crisis support, not an ambulance.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-us-helpline",
+   "display": "1-800-662-4357 (1-800-662-HELP)",
+   "what": "SAMHSA's National Helpline: free, confidential treatment referral and information",
+   "population": "United States",
+   "method": "Public health guidance",
+   "sourceId": "s-samhsa-helplines",
+   "locator": "Helplines list",
+   "limits": "United States only; a referral line, not emergency care.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-mcph-n",
+   "display": "118 trials with 20,976 participants",
+   "what": "Trials included",
+   "population": "Adults with alcohol use disorder",
+   "method": "Meta-analysis",
+   "sourceId": "s-mcpheeters-2023",
+   "locator": "Abstract",
+   "limits": "Efficacy trials lasted at least twelve weeks; most combined medicine with psychosocial support.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-mcph-acamp",
+   "display": "number needed to treat 11 (95% confidence interval 1 to 32)",
+   "what": "Acamprosate: people treated to prevent one person returning to any drinking",
+   "population": "Pooled trials",
+   "method": "Meta-analysis",
+   "sourceId": "s-mcpheeters-2023",
+   "locator": "Abstract",
+   "limits": "An average across trials, not a prediction for one person.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-mcph-nalt-any",
+   "display": "number needed to treat 18 (95% confidence interval 4 to 32)",
+   "what": "Oral naltrexone: people treated to prevent one person returning to any drinking",
+   "population": "Pooled trials",
+   "method": "Meta-analysis",
+   "sourceId": "s-mcpheeters-2023",
+   "locator": "Abstract",
+   "limits": "At the regimen studied; an average, not a prediction.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-mcph-nalt-heavy",
+   "display": "number needed to treat 11 (95% confidence interval 5 to 41)",
+   "what": "Oral naltrexone: people treated to prevent one person returning to heavy drinking",
+   "population": "Pooled trials",
+   "method": "Meta-analysis",
+   "sourceId": "s-mcpheeters-2023",
+   "locator": "Abstract",
+   "limits": "Compared with placebo; acamprosate showed no clear benefit on this outcome.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-goldberg-n",
+   "display": "40 randomised trials",
+   "what": "Trials included",
+   "population": "People with alcohol or drug use disorders",
+   "method": "Cochrane systematic review",
+   "sourceId": "s-goldberg-2021",
+   "locator": "Abstract",
+   "limits": "Thirty-five trials, with 2,825 participants, entered meta-analyses; all at high risk of performance bias.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-megnin-n",
+   "display": "52 randomised trials with 9,013 participants",
+   "what": "Trials included",
+   "population": "People with harmful gambling",
+   "method": "Network meta-analysis",
+   "sourceId": "s-megnin-2026",
+   "locator": "Abstract",
+   "limits": "Low or very low quality studies with moderate-to-high heterogeneity.",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "f-roozen-rr-johnson",
+   "display": "relative risk 2.15 (95% confidence interval 1.28 to 3.62)",
+   "what": "Engagement in treatment with family training compared with a planned family intervention (the Johnson Institute approach)",
+   "population": "Pooled trials",
+   "method": "Meta-analysis",
+   "sourceId": "s-roozen-2010",
+   "locator": "Abstract",
+   "limits": "Few trials; starting treatment, not guaranteed recovery.",
+   "checked": "2026-12-05"
   }
  ]
 }
