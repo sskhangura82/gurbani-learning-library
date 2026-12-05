@@ -1,0 +1,781 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the twelve ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "what-are-the-vedas",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "What the Vedas are",
+     "link": "what-are-the-vedas",
+     "strong": true
+    },
+    {
+     "id": "rig-veda",
+     "x": 6,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Rig Veda",
+     "link": "rig-veda"
+    },
+    {
+     "id": "three-vedas",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "The other three",
+     "link": "three-vedas"
+    },
+    {
+     "id": "creation-hymn",
+     "x": 6,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Creation Hymn",
+     "link": "creation-hymn"
+    },
+    {
+     "id": "upanishads",
+     "x": 126,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Upanishads",
+     "link": "upanishads",
+     "strong": true
+    },
+    {
+     "id": "vedas-in-gurbani",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Vedas in Gurbani",
+     "link": "vedas-in-gurbani"
+    },
+    {
+     "id": "one-truth-many-names",
+     "x": 6,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "One truth, many names",
+     "link": "one-truth-many-names"
+    },
+    {
+     "id": "chariot-of-the-mind",
+     "x": 246,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "The chariot",
+     "link": "chariot-of-the-mind"
+    },
+    {
+     "id": "desire-will-deed",
+     "x": 246,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Desire and deed",
+     "link": "desire-will-deed"
+    },
+    {
+     "id": "order-and-harmony",
+     "x": 126,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Order and harmony",
+     "link": "order-and-harmony"
+    },
+    {
+     "id": "layers-and-states",
+     "x": 126,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Layers and states",
+     "link": "layers-and-states"
+    },
+    {
+     "id": "from-vedas-to-yoga",
+     "x": 246,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Vedas to yoga",
+     "link": "from-vedas-to-yoga"
+    }
+   ],
+   "edges": [
+    {
+     "from": "rig-veda",
+     "to": "what-are-the-vedas",
+     "label": "part of",
+     "link": [
+      "rig-veda",
+      "is-part-of",
+      "what-are-the-vedas"
+     ],
+     "plain": true
+    },
+    {
+     "from": "three-vedas",
+     "to": "what-are-the-vedas",
+     "label": "part of",
+     "link": [
+      "three-vedas",
+      "is-part-of",
+      "what-are-the-vedas"
+     ],
+     "plain": true
+    },
+    {
+     "from": "upanishads",
+     "to": "what-are-the-vedas",
+     "label": "part of",
+     "link": [
+      "upanishads",
+      "is-part-of",
+      "what-are-the-vedas"
+     ],
+     "plain": true
+    },
+    {
+     "from": "vedas-in-gurbani",
+     "to": "what-are-the-vedas",
+     "label": "compare",
+     "link": [
+      "vedas-in-gurbani",
+      "compare-with",
+      "what-are-the-vedas"
+     ],
+     "plain": true
+    },
+    {
+     "from": "creation-hymn",
+     "to": "rig-veda",
+     "label": "part of",
+     "link": [
+      "creation-hymn",
+      "is-part-of",
+      "rig-veda"
+     ],
+     "plain": true
+    },
+    {
+     "from": "chariot-of-the-mind",
+     "to": "upanishads",
+     "label": "part of",
+     "link": [
+      "chariot-of-the-mind",
+      "is-part-of",
+      "upanishads"
+     ],
+     "plain": true
+    },
+    {
+     "from": "layers-and-states",
+     "to": "upanishads",
+     "label": "part of",
+     "link": [
+      "layers-and-states",
+      "is-part-of",
+      "upanishads"
+     ],
+     "plain": true
+    },
+    {
+     "from": "desire-will-deed",
+     "to": "upanishads",
+     "label": "part of",
+     "link": [
+      "desire-will-deed",
+      "is-part-of",
+      "upanishads"
+     ],
+     "plain": true
+    },
+    {
+     "from": "from-vedas-to-yoga",
+     "to": "layers-and-states",
+     "label": "learn first",
+     "link": [
+      "from-vedas-to-yoga",
+      "learn-first",
+      "layers-and-states"
+     ],
+     "plain": true
+    },
+    {
+     "from": "one-truth-many-names",
+     "to": "rig-veda",
+     "label": "part of",
+     "link": [
+      "one-truth-many-names",
+      "is-part-of",
+      "rig-veda"
+     ],
+     "plain": true
+    }
+   ],
+   "twin": [
+    "The Rig Veda, the other three Vedas and the Upanishads are all part of the Vedas. The page on how Gurbani speaks about the Vedas compares with the whole.",
+    "The Creation Hymn and the verses on one truth with many names are part of the Rig Veda. The chariot, the teaching on desire and deed, and the layers and states are part of the Upanishads; the page on the Vedas and yoga builds on the layers."
+   ],
+   "honesty": "A map of how these pages relate, drawn for this library."
+  },
+  {
+   "id": "d-veda-timeline",
+   "type": "timeline",
+   "title": "How the Vedas reached us",
+   "caption": "Approximate and debated dates for ancient events.",
+   "events": [
+    {
+     "year": "Second millennium BCE",
+     "sourceId": "s-britannica-rigveda",
+     "title": "The oldest hymns",
+     "text": "The family books of the Rig Veda are composed in an archaic Sanskrit."
+    },
+    {
+     "year": "Seventh century BCE",
+     "sourceId": "s-rug-upanishads",
+     "title": "The first Upanishads",
+     "text": "The Brihadaranyaka and Chandogya take shape, before the Buddha."
+    },
+    {
+     "year": "1896",
+     "sourceId": "s-griffith-creation",
+     "title": "A complete English Rig Veda",
+     "text": "Ralph Griffith's translation, now in the public domain."
+    },
+    {
+     "year": "2003",
+     "sourceId": "s-unesco-vedic",
+     "title": "World heritage",
+     "text": "UNESCO proclaims the tradition of Vedic chanting a masterpiece of oral heritage, inscribed on its list in 2008."
+    }
+   ],
+   "twin": [
+    "The oldest Rig Veda hymns were composed in the second millennium BCE. The first Upanishads took shape around the seventh century BCE. Griffith's English Rig Veda appeared in the late nineteenth century. UNESCO recognised Vedic chanting in 2003 and inscribed it in 2008."
+   ],
+   "honesty": "Ancient dates are broad estimates."
+  },
+  {
+   "id": "d-veda-layers",
+   "type": "layers",
+   "title": "Four layers in each Veda",
+   "caption": "From hymn to philosophy.",
+   "layers": [
+    {
+     "label": "Samhita",
+     "examples": "Hymns, melodies or formulas."
+    },
+    {
+     "label": "Brahmana",
+     "examples": "Prose explaining the ritual."
+    },
+    {
+     "label": "Aranyaka",
+     "examples": "Forest texts reflecting on ritual's meaning."
+    },
+    {
+     "label": "Upanishad",
+     "examples": "Teachings on the self and ultimate reality."
+    }
+   ],
+   "twin": [
+    "Each Veda has a Samhita of hymns, melodies or formulas; Brahmanas of ritual prose; Aranyakas, forest texts on ritual's meaning; and Upanishads on the self and ultimate reality."
+   ],
+   "honesty": "A standard teaching summary; the layers overlap in practice."
+  },
+  {
+   "id": "d-rv-gods",
+   "type": "comparison",
+   "title": "Some powers praised in the Rig Veda",
+   "caption": "A small selection.",
+   "rowHead": "Deity",
+   "columns": [
+    "What they stand for"
+   ],
+   "rows": [
+    {
+     "label": "Agni",
+     "cells": [
+      "Sacred fire, messenger of offerings"
+     ]
+    },
+    {
+     "label": "Indra",
+     "cells": [
+      "Storm and victory, release of the waters"
+     ]
+    },
+    {
+     "label": "Soma",
+     "cells": [
+      "The sacred pressed drink"
+     ]
+    },
+    {
+     "label": "Varuna",
+     "cells": [
+      "Guardian of rita, order and truth"
+     ]
+    },
+    {
+     "label": "Ushas",
+     "cells": [
+      "The dawn"
+     ]
+    }
+   ],
+   "twin": [
+    "Agni is the sacred fire and messenger of offerings; Indra stands for storm, victory and the release of the waters; Soma is the sacred pressed drink; Varuna guards rita, order and truth; and Ushas is the dawn."
+   ],
+   "honesty": "Simplified; each deity has many aspects."
+  },
+  {
+   "id": "d-four-roles",
+   "type": "comparison",
+   "title": "The four Vedas at a glance",
+   "caption": "What each was for.",
+   "rowHead": "Veda",
+   "columns": [
+    "Main content",
+    "Used by"
+   ],
+   "rows": [
+    {
+     "label": "Rig",
+     "cells": [
+      "Hymns of praise",
+      "The reciting priest"
+     ]
+    },
+    {
+     "label": "Sama",
+     "cells": [
+      "Verses set to melody",
+      "The chanting priest"
+     ]
+    },
+    {
+     "label": "Yajur",
+     "cells": [
+      "Ritual formulas, mostly prose",
+      "The acting priest"
+     ]
+    },
+    {
+     "label": "Atharva",
+     "cells": [
+      "Hymns and charms for daily life",
+      "Household and healing rites"
+     ]
+    }
+   ],
+   "twin": [
+    "The Rig Veda holds hymns of praise for the reciting priest; the Sama sets verses to melody for the chanting priest; the Yajur gives mostly prose formulas for the acting priest; and the Atharva gathers hymns and charms for daily life, household and healing."
+   ],
+   "honesty": "A teaching summary."
+  },
+  {
+   "id": "d-creation-compare",
+   "type": "comparison",
+   "title": "Two voices before creation",
+   "caption": "A study note, not a ruling.",
+   "rowHead": "",
+   "columns": [
+    "Creation Hymn",
+    "Gurbani"
+   ],
+   "rows": [
+    {
+     "label": "Before creation",
+     "cells": [
+      "Neither existence nor non-existence",
+      "Utter darkness for countless ages (Ang 1035)"
+     ]
+    },
+    {
+     "label": "The One",
+     "cells": [
+      "That One breathed without breath",
+      "The Lord and His command alone"
+     ]
+    },
+    {
+     "label": "Who knows?",
+     "cells": [
+      "Perhaps no one, perhaps not even the overseer",
+      "The limits cannot be found (Ang 5); the Creator knows"
+     ]
+    }
+   ],
+   "twin": [
+    "The Creation Hymn begins before existence and non-existence, with That One breathing without breath, and leaves open who knows. Gurbani describes darkness for countless ages with only the Lord and His command, says the limits cannot be found, and affirms the Creator."
+   ],
+   "honesty": "Comparison drawn for this library; awaiting review by the Gurbani lane."
+  },
+  {
+   "id": "d-one-readings",
+   "type": "classification",
+   "title": "Readings of one famous verse",
+   "caption": "RV 1.164.46.",
+   "root": {
+    "label": "What is the One?",
+    "children": [
+     {
+      "label": "The Sun",
+      "note": "medieval commentator Sayana"
+     },
+     {
+      "label": "One supreme reality",
+      "note": "many modern readers"
+     },
+     {
+      "label": "Many ways of speaking",
+      "note": "a grammatical reading"
+     }
+    ]
+   },
+   "twin": [
+    "The One of this verse has been read as the Sun by the commentator Sayana, as one supreme reality by many modern readers, and as a statement that the sages speak of it in many ways."
+   ],
+   "honesty": "A summary of readings, not a ruling."
+  },
+  {
+   "id": "d-unity-hymn",
+   "type": "process",
+   "title": "The closing hymn as steps",
+   "caption": "From RV 10.191.",
+   "steps": [
+    {
+     "label": "Assemble",
+     "note": "come together"
+    },
+    {
+     "label": "Speak together",
+     "note": "every voice"
+    },
+    {
+     "label": "One mind",
+     "note": "shared purpose"
+    },
+    {
+     "label": "Agree",
+     "note": "so all may be at ease"
+    }
+   ],
+   "twin": [
+    "Assemble, speak together, come to one mind and shared purpose, and agree so that all may be at ease."
+   ],
+   "honesty": "A teaching sequence drawn from the hymn."
+  },
+  {
+   "id": "d-upanishad-views",
+   "type": "classification",
+   "title": "Three later readings of the self and Brahman",
+   "caption": "Schools of Vedanta.",
+   "root": {
+    "label": "Self and Brahman",
+    "children": [
+     {
+      "label": "Non-dual",
+      "note": "the self is Brahman"
+     },
+     {
+      "label": "Qualified non-dual",
+      "note": "one reality with real distinctions"
+     },
+     {
+      "label": "Dual",
+      "note": "the self and the Lord are distinct"
+     }
+    ]
+   },
+   "twin": [
+    "Later schools read the Upanishads as non-dual, with the self identical to Brahman; qualified non-dual, one reality with real distinctions; or dual, with the self and the Lord distinct."
+   ],
+   "honesty": "A simplified summary of major schools."
+  },
+  {
+   "id": "d-chariot",
+   "type": "map",
+   "title": "The chariot of the Katha Upanishad",
+   "caption": "A teaching image, not anatomy.",
+   "nodes": [
+    {
+     "id": "rider",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 56,
+     "label": "Self: the rider",
+     "strong": true
+    },
+    {
+     "id": "driver",
+     "x": 126,
+     "y": 120,
+     "w": 108,
+     "h": 56,
+     "label": "Intellect: the driver"
+    },
+    {
+     "id": "reins",
+     "x": 126,
+     "y": 230,
+     "w": 108,
+     "h": 56,
+     "label": "Mind: the reins"
+    },
+    {
+     "id": "horses",
+     "x": 126,
+     "y": 340,
+     "w": 108,
+     "h": 56,
+     "label": "Senses: the horses"
+    },
+    {
+     "id": "roads",
+     "x": 246,
+     "y": 340,
+     "w": 108,
+     "h": 56,
+     "label": "Objects: the roads"
+    },
+    {
+     "id": "body",
+     "x": 6,
+     "y": 340,
+     "w": 108,
+     "h": 56,
+     "label": "Body: the chariot"
+    }
+   ],
+   "edges": [
+    {
+     "from": "driver",
+     "to": "reins",
+     "label": "holds",
+     "plain": true
+    },
+    {
+     "from": "reins",
+     "to": "horses",
+     "label": "guide",
+     "plain": true
+    },
+    {
+     "from": "horses",
+     "to": "roads",
+     "label": "run on",
+     "plain": true
+    },
+    {
+     "from": "horses",
+     "to": "body",
+     "label": "pull",
+     "plain": true
+    },
+    {
+     "from": "rider",
+     "to": "driver",
+     "label": "rides with",
+     "plain": true
+    }
+   ],
+   "twin": [
+    "The self rides in the chariot of the body. The intellect is the driver, who holds the reins of the mind. The reins guide the horses of the senses, which run on the roads of sense objects and pull the chariot."
+   ],
+   "honesty": "Drawn from KaU 1.3.3 and the verses after it."
+  },
+  {
+   "id": "d-desire-chain",
+   "type": "process",
+   "title": "Desire to fruit",
+   "caption": "From BU 4.4.5.",
+   "steps": [
+    {
+     "label": "Desire",
+     "note": "what we want"
+    },
+    {
+     "label": "Will",
+     "note": "what we resolve"
+    },
+    {
+     "label": "Deed",
+     "note": "what we do"
+    },
+    {
+     "label": "Fruit",
+     "note": "what follows"
+    }
+   ],
+   "twin": [
+    "Desire shapes will, will shapes deed, and the deed bears fruit."
+   ],
+   "honesty": "A summary of one passage."
+  },
+  {
+   "id": "d-sheaths",
+   "type": "layers",
+   "title": "Five layers of a person",
+   "caption": "From the Taittiriya Upanishad.",
+   "layers": [
+    {
+     "label": "Food",
+     "examples": "The body."
+    },
+    {
+     "label": "Breath",
+     "examples": "Life-force, prana."
+    },
+    {
+     "label": "Mind",
+     "examples": "Thoughts and senses."
+    },
+    {
+     "label": "Understanding",
+     "examples": "Discernment."
+    },
+    {
+     "label": "Bliss",
+     "examples": "The innermost layer."
+    }
+   ],
+   "twin": [
+    "The Taittiriya describes a person as made of food, breath, mind, understanding and bliss, from outermost to innermost."
+   ],
+   "honesty": "A teaching model, not anatomy."
+  },
+  {
+   "id": "d-gurbani-vedas",
+   "type": "comparison",
+   "title": "Passage by passage: Gurbani on the Vedas and the practices around them",
+   "caption": "Each row is one passage in the library's own words. Read every shabad whole; no single row is Gurbani's whole view.",
+   "rowHead": "Passage",
+   "columns": [
+    "What the passage says",
+    "What it turns the reader toward"
+   ],
+   "rows": [
+    {
+     "label": "Ang 1350, Kabir",
+     "cells": [
+      "Do not call the Vedas and Semitic books false; false is the one who does not reflect",
+      "Reflection, not rejection"
+     ]
+    },
+    {
+     "label": "Ang 727, Kabir",
+     "cells": [
+      "Calls them iftara, usually rendered fabrication or pretence; the heart's anxiety does not go by them",
+      "Searching one's own heart every day"
+     ]
+    },
+    {
+     "label": "Ang 5, Japji",
+     "cells": [
+      "The Vedas say seekers grew weary searching for the limits",
+      "Humility before the limitless"
+     ]
+    },
+    {
+     "label": "Ang 262, Sukhmani",
+     "cells": [
+      "Names the Vedas, Puranas and Simritis with the one word of the Name",
+      "The Name"
+     ]
+    },
+    {
+     "label": "Ang 297, Thitee",
+     "cells": [
+      "Having heard the four Vedas, the essence found is the Name",
+      "Remembering the Name"
+     ]
+    },
+    {
+     "label": "Ang 470, Asa di Var",
+     "cells": [
+      "Names a Veda for each of four ages; their readers find four views",
+      "Loving devotion and humility"
+     ]
+    },
+    {
+     "label": "Ang 747, Ang 1050, Ang 467",
+     "cells": [
+      "Reading scriptures, the Vedas included, does not by itself liberate",
+      "Understanding and living the one Word"
+     ]
+    },
+    {
+     "label": "Ang 603, Ang 482",
+     "cells": [
+      "Rites and Gayatri recitation without understanding bring pain",
+      "The Lord kept in the heart"
+     ]
+    },
+    {
+     "label": "Ang 1127",
+     "cells": [
+      "No one should take pride in caste",
+      "All made of the same clay"
+     ]
+    }
+   ],
+   "twin": [
+    "Read passage by passage. At Ang 1350 Kabir says not to call the Vedas and Semitic books false, for false is the one who does not reflect; at Ang 727 he calls them iftara and turns the listener to search the heart. Japji at Ang 5 says the Vedas tell of seekers wearied by the limits. Sukhmani Sahib at Ang 262 names the Vedas with the one word of the Name, and the Thitee at Ang 297 finds the Name as their essence. A salok at Ang 470 names a Veda for each age and ends with devotion and humility.",
+    "Other passages say reading alone does not liberate (Ang 747, Ang 1050, Ang 467), that rites and Gayatri recitation without understanding bring pain (Ang 603, Ang 482), and that no one should take pride in caste (Ang 1127)."
+   ],
+   "honesty": "The middle column summarises each passage in the library's own words, located exactly in the source notes; the right-hand column is an editorial reading. Awaiting review by the Gurbani lane."
+  },
+  {
+   "id": "d-breath-history",
+   "type": "process",
+   "title": "Breath and yoga through history",
+   "caption": "Broad order, not exact dates.",
+   "steps": [
+    {
+     "label": "Vedic hymns",
+     "note": "ritual and praise"
+    },
+    {
+     "label": "Upanishads",
+     "note": "breath honoured as chief"
+    },
+    {
+     "label": "Yoga Sutras",
+     "note": "a later system"
+    },
+    {
+     "label": "Hatha texts",
+     "note": "postures and breath methods"
+    },
+    {
+     "label": "Modern yoga",
+     "note": "new sequences"
+    }
+   ],
+   "twin": [
+    "First the Vedic hymns, then the Upanishads honouring breath, then the Yoga Sutras as a later system, then hatha texts with postures and breath methods, and finally modern yoga with new sequences."
+   ],
+   "honesty": "Broad sequence based on scholarship; dates are debated."
+  }
+ ]
+}

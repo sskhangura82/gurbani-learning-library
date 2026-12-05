@@ -1,0 +1,538 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  },
+  "compare-with": {
+   "phrase": "compare with",
+   "group": "Compare with",
+   "claim": false
+  },
+  "practise-in": {
+   "phrase": "practise it in",
+   "group": "Practise it",
+   "claim": false
+  }
+ },
+ "links": [
+  {
+   "from": "early-texts",
+   "rel": "learn-first",
+   "to": "four-noble-truths",
+   "statement": "Knowing where the teaching is kept helps read the first sermon well."
+  },
+  {
+   "from": "eightfold-path",
+   "rel": "is-part-of",
+   "to": "four-noble-truths",
+   "statement": "The path is the fourth noble truth, the way to the end of suffering."
+  },
+  {
+   "from": "three-marks",
+   "rel": "learn-first",
+   "to": "dependent-origination",
+   "statement": "Seeing that things change and depend on conditions prepares for the chain of causes."
+  },
+  {
+   "from": "dependent-origination",
+   "rel": "is-part-of",
+   "to": "four-noble-truths",
+   "statement": "The chain spells out the second truth: how suffering arises."
+  },
+  {
+   "from": "dependent-origination",
+   "rel": "learn-first",
+   "to": "two-arrows",
+   "statement": "Seeing how feeling turns into craving explains the second arrow."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "is-part-of",
+   "to": "eightfold-path",
+   "statement": "Right mindfulness is the seventh factor of the path."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "is-part-of",
+   "to": "eightfold-path",
+   "statement": "The five tools are a form of right effort."
+  },
+  {
+   "from": "five-hindrances",
+   "rel": "is-part-of",
+   "to": "mindfulness-and-breath",
+   "statement": "MN 10 places the hindrances among the things mindfulness observes."
+  },
+  {
+   "from": "five-hindrances",
+   "rel": "learn-first",
+   "to": "working-with-thoughts",
+   "statement": "Naming what clouds the mind comes before choosing a tool."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "is-part-of",
+   "to": "eightfold-path",
+   "statement": "Goodwill is part of right purpose."
+  },
+  {
+   "from": "right-speech",
+   "rel": "is-part-of",
+   "to": "eightfold-path",
+   "statement": "Right speech is the third factor of the path."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "learn-first",
+   "to": "right-speech",
+   "statement": "Speech spoken with love grows from a kind heart."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "three-marks",
+   "statement": "The sharpest difference is between not-self and the divine light within."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "four-noble-truths",
+   "statement": "Both start from suffering; their remedies differ."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "contributes-to",
+   "toText": "fewer depressive relapses for people with recurrent depression, in trials of mindfulness-based cognitive therapy",
+   "statement": "Pooled trials of a modern programme drawn from these practices found lower relapse risk.",
+   "evidence": [
+    "ev-mbct"
+   ]
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "contributes-to",
+   "toText": "lower depression scores in trials of kindness meditation, with limits",
+   "statement": "Pooled trials found a moderate effect against mostly passive comparisons.",
+   "evidence": [
+    "ev-kbm"
+   ]
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "often-confused-with",
+   "toText": "tolerating harm",
+   "statement": "Good will does not mean staying in an unsafe situation."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "distinct-from",
+   "toText": "paced breathing exercises",
+   "statement": "Traditional breath meditation knows the breath; paced exercises change it on purpose."
+  },
+  {
+   "from": "early-texts",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "The practice sources page explains how this library names traditions clearly."
+  },
+  {
+   "from": "early-texts",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The Mind room's connection pages show how Gurbani and psychology are compared carefully."
+  },
+  {
+   "from": "four-noble-truths",
+   "rel": "explained-in",
+   "to": "connection-suffering",
+   "statement": "The Mind room's page on suffering and trauma looks at suffering through psychology and Gurbani."
+  },
+  {
+   "from": "four-noble-truths",
+   "rel": "explained-in",
+   "to": "bb-reward",
+   "statement": "The brain lesson on wanting explains why craving pulls so hard."
+  },
+  {
+   "from": "eightfold-path",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "Practising a factor daily is how habits form, as module six explains."
+  },
+  {
+   "from": "three-marks",
+   "rel": "explained-in",
+   "to": "connection-ego",
+   "statement": "The Mind room's page on ego and defences explores what we protect when we cling to self-image."
+  },
+  {
+   "from": "three-marks",
+   "rel": "compare-with",
+   "to": "salok-m9",
+   "statement": "Read Salok Mahalla Nine on impermanence in the Gurbani reader."
+  },
+  {
+   "from": "dependent-origination",
+   "rel": "explained-in",
+   "to": "tl8-predicting",
+   "statement": "Module eight explains the predicting-brain theory, a modern account of how experience is built."
+  },
+  {
+   "from": "dependent-origination",
+   "rel": "explained-in",
+   "to": "bb-insight",
+   "statement": "The brain lesson on insight and agency discusses where choice enters."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "explained-in",
+   "to": "tl4-meditation",
+   "statement": "Module four gives the honest brain science of meditation, including null and adverse findings."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "explained-in",
+   "to": "practice-mindfulness",
+   "statement": "The practice sources page introduces mindfulness of breathing in the library."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "practise-in",
+   "to": "meditation",
+   "statement": "The meditation room offers a gentle natural-breath start."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "compare-with",
+   "to": "gurmat-breath",
+   "statement": "The Gurmat breath lesson shows how Gurbani joins breath and remembrance."
+  },
+  {
+   "from": "two-arrows",
+   "rel": "explained-in",
+   "to": "tl2-replaying",
+   "statement": "Module two explains rumination, the replaying that fires the second arrow."
+  },
+  {
+   "from": "two-arrows",
+   "rel": "explained-in",
+   "to": "tl6-flexibility",
+   "statement": "Module six explains acceptance in psychological flexibility."
+  },
+  {
+   "from": "two-arrows",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "The help page lists when to seek care."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "explained-in",
+   "to": "tl2-reframing",
+   "statement": "Module two shows what works for strong feelings in experiments."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "explained-in",
+   "to": "author-linehan",
+   "statement": "Marsha Linehan built Zen practice into dialectical behaviour therapy."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "compare-with",
+   "to": "japji",
+   "statement": "Read Japji Sahib in the continuous reader."
+  },
+  {
+   "from": "five-hindrances",
+   "rel": "explained-in",
+   "to": "tl8-wandering",
+   "statement": "Module eight explains the wandering mind and the default network."
+  },
+  {
+   "from": "five-hindrances",
+   "rel": "explained-in",
+   "to": "tl8-attention",
+   "statement": "Module eight explains attention as a narrow beam."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "explained-in",
+   "to": "author-neff",
+   "statement": "Kristin Neff's self-compassion work draws on Buddhist teaching."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "explained-in",
+   "to": "tl7-forgiveness",
+   "statement": "Module seven separates forgiveness, acceptance and reconciliation."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "compare-with",
+   "to": "salok-farid",
+   "statement": "Read Salok Sheikh Farid Ji in the reader."
+  },
+  {
+   "from": "right-speech",
+   "rel": "explained-in",
+   "to": "tl3-complaint",
+   "statement": "Module three explains complaint without criticism."
+  },
+  {
+   "from": "right-speech",
+   "rel": "explained-in",
+   "to": "tl3-listening",
+   "statement": "Module three explains listening that shows."
+  },
+  {
+   "from": "right-speech",
+   "rel": "explained-in",
+   "to": "tl3-repair",
+   "statement": "Module three explains repair and apology."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "explained-in",
+   "to": "connections",
+   "statement": "The Mind room's connection pages compare psychology and Gurbani."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "simran",
+   "statement": "The Simran room is the library's space for remembrance."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "sukhmani",
+   "statement": "Read Sukhmani Sahib in the reader."
+  },
+  {
+   "from": "early-texts",
+   "rel": "explained-in",
+   "to": "wt-guides",
+   "statement": "The teachers module recommends guides who stay close to the early texts."
+  },
+  {
+   "from": "dependent-origination",
+   "rel": "explained-in",
+   "to": "wt-tnh",
+   "statement": "Thich Nhat Hanh retold this teaching as interbeing."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "explained-in",
+   "to": "wt-daily",
+   "statement": "Thich Nhat Hanh brought mindfulness into daily tasks."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "compare-with",
+   "to": "wt-west",
+   "statement": "Compare traditional mindfulness with the clinical programmes it inspired."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "compare-with",
+   "to": "wv-yoga",
+   "statement": "The Vedas module traces breath practice from the Upanishads to yoga."
+  },
+  {
+   "from": "two-arrows",
+   "rel": "explained-in",
+   "to": "wt-mud",
+   "statement": "Thich Nhat Hanh wrote a whole book on suffering well."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "explained-in",
+   "to": "wt-anger",
+   "statement": "Thich Nhat Hanh's teaching on anger and true love."
+  },
+  {
+   "from": "right-speech",
+   "rel": "explained-in",
+   "to": "wt-communicating",
+   "statement": "Thich Nhat Hanh's teaching on deep listening and loving speech."
+  },
+  {
+   "from": "three-marks",
+   "rel": "compare-with",
+   "to": "wv-upanishads",
+   "statement": "The Upanishads teach Atman, the self, which the Buddha's not-self questions."
+  },
+  {
+   "from": "three-marks",
+   "rel": "explained-in",
+   "to": "wt-philosophers",
+   "statement": "Nagarjuna developed not-self into the philosophy of emptiness."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "compare-with",
+   "to": "wv-chariot",
+   "statement": "The Katha Upanishad pictures the mind as the reins of a chariot."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "wv-gurbani",
+   "statement": "The Vedas module gathers what Gurbani says about the Vedas."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "explained-in",
+   "to": "practice-traditions",
+   "statement": "The practice sources page keeps each tradition named in its own terms."
+  },
+  {
+   "from": "four-noble-truths",
+   "rel": "explained-in",
+   "to": "ww-four-truths",
+   "statement": "World Wisdom gives the first discourse itself, quoted from the open translation, at three depths."
+  },
+  {
+   "from": "three-marks",
+   "rel": "explained-in",
+   "to": "ww-not-self",
+   "statement": "World Wisdom gives the discourse on not-self itself, with its Pali and the open translation."
+  },
+  {
+   "from": "mindfulness-and-breath",
+   "rel": "explained-in",
+   "to": "ww-breath",
+   "statement": "World Wisdom quotes the breathing discourse itself and classifies breath practices by safety."
+  },
+  {
+   "from": "working-with-thoughts",
+   "rel": "explained-in",
+   "to": "ww-dhp-mind",
+   "statement": "World Wisdom quotes the opening Dhammapada verses with their Pali."
+  },
+  {
+   "from": "loving-kindness",
+   "rel": "explained-in",
+   "to": "ww-dhp-hatred",
+   "statement": "World Wisdom quotes the verse that hatred is ended only by love."
+  },
+  {
+   "from": "two-arrows",
+   "rel": "compare-with",
+   "to": "ww-bridge-suffering",
+   "statement": "A World Wisdom bridge card sets the Buddha, Rumi and psychology side by side on suffering, naming their differences."
+  },
+  {
+   "from": "buddhism-and-gurbani",
+   "rel": "compare-with",
+   "to": "ww-bridge-who",
+   "statement": "A World Wisdom bridge card compares answers to who am I, with Gurbani kept in its own lane."
+  },
+  {
+   "from": "early-texts",
+   "rel": "explained-in",
+   "to": "ww-sources",
+   "statement": "The shared source registry records every source these courses cite, with its edition, rights and verification."
+  }
+ ]
+}

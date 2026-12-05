@@ -1,0 +1,635 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the ten ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "thich-nhat-hanh",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Thich Nhat Hanh",
+     "link": "thich-nhat-hanh",
+     "strong": true
+    },
+    {
+     "id": "mindfulness-daily-life",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Daily mindfulness",
+     "link": "mindfulness-daily-life"
+    },
+    {
+     "id": "heart-of-the-teaching",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Heart of the teaching",
+     "link": "heart-of-the-teaching"
+    },
+    {
+     "id": "anger-and-love",
+     "x": 6,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Anger and love",
+     "link": "anger-and-love"
+    },
+    {
+     "id": "art-of-communicating",
+     "x": 126,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Deep listening",
+     "link": "art-of-communicating"
+    },
+    {
+     "id": "no-mud-no-lotus",
+     "x": 246,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "No mud, no lotus",
+     "link": "no-mud-no-lotus"
+    },
+    {
+     "id": "guides-to-early-teaching",
+     "x": 246,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Early-teaching guides",
+     "link": "guides-to-early-teaching"
+    },
+    {
+     "id": "classical-philosophers",
+     "x": 126,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Classical philosophers",
+     "link": "classical-philosophers"
+    },
+    {
+     "id": "zen-and-tibetan-voices",
+     "x": 6,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Zen and Tibetan voices",
+     "link": "zen-and-tibetan-voices"
+    },
+    {
+     "id": "mindfulness-goes-west",
+     "x": 6,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Mindfulness goes West",
+     "link": "mindfulness-goes-west"
+    }
+   ],
+   "edges": [
+    {
+     "from": "mindfulness-daily-life",
+     "to": "thich-nhat-hanh",
+     "label": "part of",
+     "link": [
+      "mindfulness-daily-life",
+      "is-part-of",
+      "thich-nhat-hanh"
+     ],
+     "plain": true
+    },
+    {
+     "from": "heart-of-the-teaching",
+     "to": "thich-nhat-hanh",
+     "label": "part of",
+     "link": [
+      "heart-of-the-teaching",
+      "is-part-of",
+      "thich-nhat-hanh"
+     ],
+     "plain": true
+    },
+    {
+     "from": "anger-and-love",
+     "to": "thich-nhat-hanh",
+     "label": "part of",
+     "link": [
+      "anger-and-love",
+      "is-part-of",
+      "thich-nhat-hanh"
+     ],
+     "plain": true
+    },
+    {
+     "from": "art-of-communicating",
+     "to": "thich-nhat-hanh",
+     "label": "part of",
+     "link": [
+      "art-of-communicating",
+      "is-part-of",
+      "thich-nhat-hanh"
+     ],
+     "plain": true
+    },
+    {
+     "from": "no-mud-no-lotus",
+     "to": "thich-nhat-hanh",
+     "label": "part of",
+     "link": [
+      "no-mud-no-lotus",
+      "is-part-of",
+      "thich-nhat-hanh"
+     ],
+     "plain": true
+    },
+    {
+     "from": "anger-and-love",
+     "to": "art-of-communicating",
+     "label": "learn first",
+     "link": [
+      "anger-and-love",
+      "learn-first",
+      "art-of-communicating"
+     ],
+     "plain": true
+    },
+    {
+     "from": "heart-of-the-teaching",
+     "to": "no-mud-no-lotus",
+     "label": "learn first",
+     "link": [
+      "heart-of-the-teaching",
+      "learn-first",
+      "no-mud-no-lotus"
+     ],
+     "plain": true
+    },
+    {
+     "from": "guides-to-early-teaching",
+     "to": "classical-philosophers",
+     "label": "learn first",
+     "link": [
+      "guides-to-early-teaching",
+      "learn-first",
+      "classical-philosophers"
+     ],
+     "plain": true
+    },
+    {
+     "from": "classical-philosophers",
+     "to": "zen-and-tibetan-voices",
+     "label": "learn first",
+     "link": [
+      "classical-philosophers",
+      "learn-first",
+      "zen-and-tibetan-voices"
+     ],
+     "plain": true
+    },
+    {
+     "from": "mindfulness-goes-west",
+     "to": "mindfulness-daily-life",
+     "label": "compare",
+     "link": [
+      "mindfulness-goes-west",
+      "compare-with",
+      "mindfulness-daily-life"
+     ],
+     "plain": true
+    }
+   ],
+   "twin": [
+    "Five pages are part of Thich Nhat Hanh's teaching: daily mindfulness, the heart of the teaching, anger and love, deep listening, and no mud, no lotus. Caring for anger comes before deep listening, and the seed teaching comes before transforming suffering.",
+    "Guides to the early teaching come before the classical philosophers, who come before the Zen and Tibetan voices. Mindfulness in the West is compared with his daily practice."
+   ],
+   "honesty": "A map of how these pages relate, drawn for this library."
+  },
+  {
+   "id": "d-teachers-timeline",
+   "type": "timeline",
+   "title": "Teachers and books on these pages",
+   "caption": "Classical dates are approximate.",
+   "events": [
+    {
+     "year": "Second century CE",
+     "sourceId": "s-nagarjuna",
+     "title": "Nagarjuna",
+     "text": "Verses on emptiness and the middle way."
+    },
+    {
+     "year": "Fifth century CE",
+     "sourceId": "s-buddhaghosa",
+     "title": "Buddhaghosa",
+     "text": "The Path of Purification."
+    },
+    {
+     "year": "Eighth century CE",
+     "sourceId": "s-shantideva",
+     "title": "Shantideva",
+     "text": "The Way of the Bodhisattva."
+    },
+    {
+     "year": "1959",
+     "sourceId": "s-rahula-1959",
+     "title": "What the Buddha Taught",
+     "text": "Walpola Rahula's introduction."
+    },
+    {
+     "year": "1970",
+     "sourceId": "s-suzuki-1970",
+     "title": "Zen Mind, Beginner's Mind",
+     "text": "Shunryu Suzuki's talks."
+    },
+    {
+     "year": "1975",
+     "sourceId": "s-tnh-1975",
+     "title": "The Miracle of Mindfulness",
+     "text": "Thich Nhat Hanh's manual for daily practice."
+    },
+    {
+     "year": "1982",
+     "sourceId": "s-kabatzinn-1982",
+     "title": "Mindfulness in the clinic",
+     "text": "The first report on mindfulness-based stress reduction for chronic pain."
+    },
+    {
+     "year": "1998",
+     "sourceId": "s-tnh-1998",
+     "title": "The Heart of the Buddha's Teaching",
+     "text": "His introduction to the core teachings."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-tnh-2014-mud",
+     "title": "No Mud, No Lotus",
+     "text": "His book on transforming suffering."
+    },
+    {
+     "year": "2022",
+     "sourceId": "s-tricycle-tnh",
+     "title": "His death in Hue",
+     "text": "Thich Nhat Hanh dies at his root temple."
+    }
+   ],
+   "twin": [
+    "Nagarjuna wrote in about the second century CE, Buddhaghosa in the fifth and Shantideva in the eighth. Rahula's introduction appeared in 1959, Suzuki's talks in 1970, The Miracle of Mindfulness in 1975, the first clinical mindfulness report in 1982, The Heart of the Buddha's Teaching in 1998 and No Mud, No Lotus in 2014. Thich Nhat Hanh died in 2022."
+   ],
+   "honesty": "Classical dates are approximate."
+  },
+  {
+   "id": "d-tnh-life",
+   "type": "process",
+   "title": "Thich Nhat Hanh's path",
+   "caption": "From novice to world teacher.",
+   "steps": [
+    {
+     "label": "Novice in Hue",
+     "note": "Vietnamese Zen"
+    },
+    {
+     "label": "Wartime service",
+     "note": "social work and peace"
+    },
+    {
+     "label": "Exile",
+     "note": "teaching abroad"
+    },
+    {
+     "label": "Plum Village",
+     "note": "community in France"
+    },
+    {
+     "label": "Return to Hue",
+     "note": "final years"
+    }
+   ],
+   "twin": [
+    "He began as a novice in the Vietnamese Zen tradition in Hue, served in wartime social work and peace activism, went into exile, built the Plum Village community in France, and returned to Hue for his final years."
+   ],
+   "honesty": "A simplified outline of his life from obituaries."
+  },
+  {
+   "id": "d-daily-moments",
+   "type": "layers",
+   "title": "Mindful moments through the day",
+   "caption": "Practices described in his books.",
+   "layers": [
+    {
+     "label": "Waking",
+     "examples": "A few conscious breaths before rising."
+    },
+    {
+     "label": "Washing",
+     "examples": "Washing dishes simply to wash them."
+    },
+    {
+     "label": "Walking",
+     "examples": "Each step an arrival."
+    },
+    {
+     "label": "Bells",
+     "examples": "A phone or bell as a cue to breathe."
+    },
+    {
+     "label": "Eating",
+     "examples": "Tasting food and remembering its origins."
+    }
+   ],
+   "twin": [
+    "Through the day: conscious breaths on waking, washing dishes simply to wash them, walking with each step as an arrival, using bells or phones as cues to breathe, and eating with attention to the food and its origins."
+   ],
+   "honesty": "Summarised in the library's own words."
+  },
+  {
+   "id": "d-seeds",
+   "type": "loop",
+   "title": "Watering seeds",
+   "caption": "The plus sign means each turn strengthens the next.",
+   "nodes": [
+    {
+     "label": "Seed",
+     "note": "kindness, anger, joy, fear"
+    },
+    {
+     "label": "Attention",
+     "note": "what we focus on"
+    },
+    {
+     "label": "Growth",
+     "note": "the seed becomes active"
+    },
+    {
+     "label": "Habit",
+     "note": "it returns more easily"
+    }
+   ],
+   "signals": [
+    "receives",
+    "brings",
+    "builds"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "A strong habit plants more of the same seed",
+    "sign": "+"
+   },
+   "twin": [
+    "A seed such as kindness or anger receives attention, which brings growth, which builds a habit, and the habit plants more of the same seed."
+   ],
+   "honesty": "A teaching image from his books, not a model of memory."
+  },
+  {
+   "id": "d-anger-steps",
+   "type": "process",
+   "title": "Caring for anger",
+   "caption": "As he taught it.",
+   "steps": [
+    {
+     "label": "Recognise",
+     "note": "this is anger"
+    },
+    {
+     "label": "Hold",
+     "note": "like a crying baby"
+    },
+    {
+     "label": "Cool",
+     "note": "breathe, walk"
+    },
+    {
+     "label": "Look deeply",
+     "note": "the hurt underneath"
+    },
+    {
+     "label": "Ask for help",
+     "note": "calmly, later"
+    }
+   ],
+   "twin": [
+    "Recognise the anger, hold it like a crying baby, let it cool with breath and walking, look deeply at the hurt underneath, and later ask the other person calmly for help."
+   ],
+   "honesty": "Summarised from his book on anger."
+  },
+  {
+   "id": "d-beginning-anew",
+   "type": "process",
+   "title": "Beginning anew",
+   "caption": "A family practice he taught.",
+   "steps": [
+    {
+     "label": "Appreciate",
+     "note": "name something good"
+    },
+    {
+     "label": "Regret",
+     "note": "own your part"
+    },
+    {
+     "label": "Share a hurt",
+     "note": "calmly"
+    },
+    {
+     "label": "Listen",
+     "note": "without defending"
+    }
+   ],
+   "twin": [
+    "In beginning anew, each person appreciates another, expresses a regret, calmly shares a hurt, and the others listen without defending."
+   ],
+   "honesty": "Summarised in the library's own words."
+  },
+  {
+   "id": "d-mud-lotus",
+   "type": "process",
+   "title": "From mud to lotus",
+   "caption": "Transforming suffering.",
+   "steps": [
+    {
+     "label": "Recognise",
+     "note": "name the pain"
+    },
+    {
+     "label": "Embrace",
+     "note": "hold it kindly"
+    },
+    {
+     "label": "Look deeply",
+     "note": "see its roots"
+    },
+    {
+     "label": "Grow",
+     "note": "understanding, compassion"
+    }
+   ],
+   "twin": [
+    "Recognise the pain, embrace it kindly, look deeply at its roots, and let understanding and compassion grow from it."
+   ],
+   "honesty": "Summarised from his book."
+  },
+  {
+   "id": "d-reading-path",
+   "type": "process",
+   "title": "A reading path",
+   "caption": "From overview to practice.",
+   "steps": [
+    {
+     "label": "Rahula",
+     "note": "overview"
+    },
+    {
+     "label": "Bodhi",
+     "note": "the texts"
+    },
+    {
+     "label": "Gunaratana",
+     "note": "practice"
+    },
+    {
+     "label": "Ajahn Chah",
+     "note": "spirit"
+    }
+   ],
+   "twin": [
+    "Start with Rahula for an overview, read the texts in Bodhi's anthology, practise with Gunaratana's instructions, and listen to Ajahn Chah for the spirit of letting go."
+   ],
+   "honesty": "One suggested order, not the only one."
+  },
+  {
+   "id": "d-three-voices-mahayana",
+   "type": "comparison",
+   "title": "Three Mahayana voices",
+   "caption": "Popular books by teachers of living traditions.",
+   "rowHead": "Teacher",
+   "columns": [
+    "Tradition",
+    "Key idea"
+   ],
+   "rows": [
+    {
+     "label": "Shunryu Suzuki",
+     "cells": [
+      "Japanese Zen",
+      "Beginner's mind"
+     ]
+    },
+    {
+     "label": "Pema Chodron",
+     "cells": [
+      "Tibetan",
+      "Staying with groundlessness; tonglen"
+     ]
+    },
+    {
+     "label": "The Dalai Lama",
+     "cells": [
+      "Tibetan",
+      "Training the mind for compassion and happiness"
+     ]
+    }
+   ],
+   "twin": [
+    "Shunryu Suzuki, from Japanese Zen, taught beginner's mind. Pema Chodron, in the Tibetan tradition, taught staying with groundlessness and tonglen. The Dalai Lama taught training the mind for compassion and happiness."
+   ],
+   "honesty": "A teaching summary."
+  },
+  {
+   "id": "d-philosophers",
+   "type": "comparison",
+   "title": "Three classical thinkers",
+   "caption": "Approximate dates.",
+   "rowHead": "Thinker",
+   "columns": [
+    "When",
+    "Known for"
+   ],
+   "rows": [
+    {
+     "label": "Nagarjuna",
+     "cells": [
+      "About the second century CE",
+      "Emptiness, the two truths"
+     ]
+    },
+    {
+     "label": "Buddhaghosa",
+     "cells": [
+      "Fifth century CE",
+      "The Path of Purification"
+     ]
+    },
+    {
+     "label": "Shantideva",
+     "cells": [
+      "Eighth century CE",
+      "Compassion, patience, exchanging self and other"
+     ]
+    }
+   ],
+   "twin": [
+    "Nagarjuna, about the second century CE, is known for emptiness and the two truths. Buddhaghosa, in the fifth century, wrote the Path of Purification. Shantideva, in the eighth century, taught compassion, patience and exchanging self and other."
+   ],
+   "honesty": "Dates are approximate."
+  },
+  {
+   "id": "d-west-compare",
+   "type": "comparison",
+   "title": "Traditional and clinical mindfulness",
+   "caption": "A teaching comparison.",
+   "rowHead": "",
+   "columns": [
+    "Traditional practice",
+    "Clinical programme"
+   ],
+   "rows": [
+    {
+     "label": "Aim",
+     "cells": [
+      "Freedom from suffering through insight",
+      "Less stress, pain or relapse"
+     ]
+    },
+    {
+     "label": "Ethics",
+     "cells": [
+      "Built in: precepts, kindness",
+      "Usually implicit or absent"
+     ]
+    },
+    {
+     "label": "Setting",
+     "cells": [
+      "Teacher and community",
+      "Eight-week course or app"
+     ]
+    },
+    {
+     "label": "Evidence",
+     "cells": [
+      "Lived tradition",
+      "Trials with modest effects"
+     ]
+    }
+   ],
+   "twin": [
+    "Traditional practice aims at freedom from suffering through insight, builds in ethics and is learned with a teacher and community. Clinical programmes aim at less stress, pain or relapse, usually leave ethics implicit, are taught as short courses or apps, and are tested in trials with modest effects."
+   ],
+   "honesty": "A simplification; many clinical teachers include kindness and values."
+  }
+ ]
+}

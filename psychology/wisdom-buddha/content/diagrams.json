@@ -1,0 +1,725 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the twelve ideas connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "early-texts",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Authentic sources",
+     "link": "early-texts"
+    },
+    {
+     "id": "four-noble-truths",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Four noble truths",
+     "link": "four-noble-truths",
+     "strong": true
+    },
+    {
+     "id": "buddhism-and-gurbani",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "With Gurbani",
+     "link": "buddhism-and-gurbani"
+    },
+    {
+     "id": "three-marks",
+     "x": 6,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Three marks",
+     "link": "three-marks"
+    },
+    {
+     "id": "eightfold-path",
+     "x": 126,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Eightfold path",
+     "link": "eightfold-path",
+     "strong": true
+    },
+    {
+     "id": "dependent-origination",
+     "x": 246,
+     "y": 130,
+     "w": 108,
+     "h": 66,
+     "label": "Chain of causes",
+     "link": "dependent-origination"
+    },
+    {
+     "id": "mindfulness-and-breath",
+     "x": 6,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Mindfulness and breath",
+     "link": "mindfulness-and-breath"
+    },
+    {
+     "id": "right-speech",
+     "x": 126,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Right speech",
+     "link": "right-speech"
+    },
+    {
+     "id": "two-arrows",
+     "x": 246,
+     "y": 250,
+     "w": 108,
+     "h": 66,
+     "label": "Second arrow",
+     "link": "two-arrows"
+    },
+    {
+     "id": "five-hindrances",
+     "x": 6,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Five hindrances",
+     "link": "five-hindrances"
+    },
+    {
+     "id": "loving-kindness",
+     "x": 126,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Loving-kindness",
+     "link": "loving-kindness"
+    },
+    {
+     "id": "working-with-thoughts",
+     "x": 246,
+     "y": 370,
+     "w": 108,
+     "h": 66,
+     "label": "Working with thoughts",
+     "link": "working-with-thoughts"
+    }
+   ],
+   "edges": [
+    {
+     "from": "early-texts",
+     "to": "four-noble-truths",
+     "label": "learn first",
+     "link": [
+      "early-texts",
+      "learn-first",
+      "four-noble-truths"
+     ],
+     "plain": true
+    },
+    {
+     "from": "buddhism-and-gurbani",
+     "to": "four-noble-truths",
+     "label": "compare",
+     "link": [
+      "buddhism-and-gurbani",
+      "compare-with",
+      "four-noble-truths"
+     ],
+     "plain": true
+    },
+    {
+     "from": "eightfold-path",
+     "to": "four-noble-truths",
+     "label": "part of",
+     "link": [
+      "eightfold-path",
+      "is-part-of",
+      "four-noble-truths"
+     ],
+     "plain": true
+    },
+    {
+     "from": "dependent-origination",
+     "to": "four-noble-truths",
+     "label": "part of",
+     "link": [
+      "dependent-origination",
+      "is-part-of",
+      "four-noble-truths"
+     ],
+     "plain": true
+    },
+    {
+     "from": "three-marks",
+     "to": "dependent-origination",
+     "label": "learn first",
+     "link": [
+      "three-marks",
+      "learn-first",
+      "dependent-origination"
+     ],
+     "plain": true
+    },
+    {
+     "from": "mindfulness-and-breath",
+     "to": "eightfold-path",
+     "label": "part of",
+     "link": [
+      "mindfulness-and-breath",
+      "is-part-of",
+      "eightfold-path"
+     ],
+     "plain": true
+    },
+    {
+     "from": "right-speech",
+     "to": "eightfold-path",
+     "label": "part of",
+     "link": [
+      "right-speech",
+      "is-part-of",
+      "eightfold-path"
+     ],
+     "plain": true
+    },
+    {
+     "from": "dependent-origination",
+     "to": "two-arrows",
+     "label": "learn first",
+     "link": [
+      "dependent-origination",
+      "learn-first",
+      "two-arrows"
+     ],
+     "plain": true
+    },
+    {
+     "from": "five-hindrances",
+     "to": "mindfulness-and-breath",
+     "label": "part of",
+     "link": [
+      "five-hindrances",
+      "is-part-of",
+      "mindfulness-and-breath"
+     ],
+     "plain": true
+    },
+    {
+     "from": "loving-kindness",
+     "to": "right-speech",
+     "label": "learn first",
+     "link": [
+      "loving-kindness",
+      "learn-first",
+      "right-speech"
+     ],
+     "plain": true
+    },
+    {
+     "from": "five-hindrances",
+     "to": "working-with-thoughts",
+     "label": "learn first",
+     "link": [
+      "five-hindrances",
+      "learn-first",
+      "working-with-thoughts"
+     ],
+     "plain": true
+    }
+   ],
+   "twin": [
+    "Knowing the authentic sources comes before the four noble truths. The comparison with Gurbani looks at the truths alongside the Guru's teaching.",
+    "The eightfold path and the chain of causes are both part of the four truths. The three marks prepare for the chain of causes, which in turn explains the second arrow.",
+    "Mindfulness and right speech are factors of the path. The five hindrances are part of what mindfulness observes and come before working with thoughts. Loving-kindness comes before right speech."
+   ],
+   "honesty": "A map of how these pages relate, drawn for this library."
+  },
+  {
+   "id": "d-buddha-timeline",
+   "type": "timeline",
+   "title": "How the teaching reached us",
+   "caption": "Selected landmarks cited on these pages.",
+   "events": [
+    {
+     "year": "Fifth century BCE",
+     "sourceId": "s-cousins-2013",
+     "title": "The Buddha teaches",
+     "text": "Most scholars now place his life in this century; older dates are a century earlier."
+    },
+    {
+     "year": "First century BCE",
+     "sourceId": "s-britannica-tipitaka",
+     "title": "Written down",
+     "text": "The Pali discourses, recited for centuries, are written on palm leaves in Sri Lanka."
+    },
+    {
+     "year": "1959",
+     "sourceId": "s-rahula-1959",
+     "title": "A modern introduction",
+     "text": "Walpola Rahula publishes What the Buddha Taught for English readers."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-galante-2014",
+     "title": "Kindness meditation reviewed",
+     "text": "A meta-analysis finds modest benefits with clear limits."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-kuyken-2016",
+     "title": "Mindfulness and depression",
+     "text": "Pooled trial data show lower relapse risk with mindfulness-based cognitive therapy."
+    }
+   ],
+   "twin": [
+    "The Buddha taught in the fifth century BCE by most scholars' dating. His discourses were written down in Sri Lanka in the first century BCE. Walpola Rahula published a modern introduction in 1959. Reviews in 2014 and 2016 examined kindness meditation and mindfulness-based cognitive therapy."
+   ],
+   "honesty": "Ancient dates are approximate and debated."
+  },
+  {
+   "id": "d-three-voices",
+   "type": "comparison",
+   "title": "Three kinds of Buddhist source",
+   "caption": "Name each for what it is.",
+   "rowHead": "",
+   "columns": [
+    "Early discourse",
+    "Commentary or later scripture",
+    "Modern teacher"
+   ],
+   "rows": [
+    {
+     "label": "Example",
+     "cells": [
+      "The first sermon",
+      "Commentaries and later scriptures of the schools",
+      "A popular book on mindfulness"
+     ]
+    },
+    {
+     "label": "Strength",
+     "cells": [
+      "Closest to the Buddha's time",
+      "Shows how a tradition understands the text",
+      "Clear, practical and current"
+     ]
+    },
+    {
+     "label": "Watch for",
+     "cells": [
+      "Oral transmission and translation",
+      "School disagreements",
+      "Personal views presented as the Buddha's"
+     ]
+    }
+   ],
+   "twin": [
+    "Early discourses such as the first sermon are closest to the Buddha's time but passed through oral transmission and translation. Commentaries and later scriptures show how traditions read the texts, though schools disagree. Modern teachers are clear and practical but can present personal views as the Buddha's."
+   ],
+   "honesty": "A teaching comparison drawn for this library."
+  },
+  {
+   "id": "d-four-truths",
+   "type": "process",
+   "title": "The four noble truths and their tasks",
+   "caption": "Each truth asks something of us.",
+   "steps": [
+    {
+     "label": "Suffering",
+     "note": "to be understood"
+    },
+    {
+     "label": "Its origin, craving",
+     "note": "to be let go of"
+    },
+    {
+     "label": "Its ending",
+     "note": "to be realised"
+    },
+    {
+     "label": "The path",
+     "note": "to be developed"
+    }
+   ],
+   "twin": [
+    "Suffering is to be understood; its origin, craving, is to be let go of; its ending is to be realised; and the path is to be developed."
+   ],
+   "honesty": "Drawn from the first sermon."
+  },
+  {
+   "id": "d-path-trainings",
+   "type": "classification",
+   "title": "The eightfold path in three trainings",
+   "caption": "As grouped by the nun Dhammadinna.",
+   "root": {
+    "label": "Eightfold path",
+    "children": [
+     {
+      "label": "Wisdom",
+      "note": "right view, right purpose"
+     },
+     {
+      "label": "Ethics",
+      "note": "right speech, right action, right livelihood"
+     },
+     {
+      "label": "Meditation",
+      "note": "right effort, right mindfulness, right immersion"
+     }
+    ]
+   },
+   "twin": [
+    "The path groups into wisdom, which is right view and purpose; ethics, which is right speech, action and livelihood; and meditation, which is right effort, mindfulness and immersion."
+   ],
+   "honesty": "Grouping from MN 44."
+  },
+  {
+   "id": "d-three-marks",
+   "type": "layers",
+   "title": "The three marks",
+   "caption": "Seen in any experience.",
+   "layers": [
+    {
+     "label": "Impermanent",
+     "examples": "It changes: moods, bodies, situations."
+    },
+    {
+     "label": "Unsatisfying when clung to",
+     "examples": "Grasping at it cannot give lasting peace."
+    },
+    {
+     "label": "Not-self",
+     "examples": "It cannot be owned or commanded as a permanent I."
+    }
+   ],
+   "twin": [
+    "Any experience is impermanent, unsatisfying when clung to, and not a self that can be owned or commanded."
+   ],
+   "honesty": "Teaching summary of SN 22.59 and related discourses."
+  },
+  {
+   "id": "d-chain-loop",
+   "type": "loop",
+   "title": "Part of the chain, moment by moment",
+   "caption": "The plus sign means each turn feeds the next.",
+   "nodes": [
+    {
+     "label": "Contact",
+     "note": "sense meets object"
+    },
+    {
+     "label": "Feeling",
+     "note": "pleasant, unpleasant, neutral"
+    },
+    {
+     "label": "Craving",
+     "note": "want more, want gone"
+    },
+    {
+     "label": "Grasping",
+     "note": "holding on"
+    }
+   ],
+   "signals": [
+    "brings",
+    "triggers",
+    "hardens into"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Grasping shapes the next contact",
+    "sign": "+"
+   },
+   "twin": [
+    "Contact brings a feeling; feeling triggers craving; craving hardens into grasping; and grasping shapes the next contact, so the cycle repeats."
+   ],
+   "honesty": "A moment-by-moment reading of four of the twelve links; other traditions read the chain across lifetimes."
+  },
+  {
+   "id": "d-breath-tetrads",
+   "type": "layers",
+   "title": "Mindfulness of breathing in four groups",
+   "caption": "Sixteen steps, grouped by the four foundations.",
+   "layers": [
+    {
+     "label": "Body",
+     "examples": "Knowing long and short breaths, the whole body, calming the body."
+    },
+    {
+     "label": "Feelings",
+     "examples": "Joy, ease, the mental process, calming it."
+    },
+    {
+     "label": "Mind",
+     "examples": "Knowing, gladdening, steadying and freeing the mind."
+    },
+    {
+     "label": "Principles",
+     "examples": "Seeing impermanence, fading, cessation and letting go."
+    }
+   ],
+   "twin": [
+    "The sixteen steps of breath mindfulness fall into four groups: the body, feelings, the mind, and insight into impermanence, fading, cessation and letting go."
+   ],
+   "honesty": "Grouping as stated in MN 118."
+  },
+  {
+   "id": "d-two-arrows",
+   "type": "comparison",
+   "title": "One arrow or two",
+   "caption": "From the Sallatha Sutta.",
+   "rowHead": "",
+   "columns": [
+    "Untrained",
+    "Trained"
+   ],
+   "rows": [
+    {
+     "label": "Bodily pain",
+     "cells": [
+      "Felt",
+      "Felt"
+     ]
+    },
+    {
+     "label": "Mental reaction",
+     "cells": [
+      "Sorrow, protest, confusion",
+      "Seen and not added to"
+     ]
+    },
+    {
+     "label": "Escape sought",
+     "cells": [
+      "Only in pleasure",
+      "In understanding"
+     ]
+    }
+   ],
+   "twin": [
+    "Both the untrained and the trained feel bodily pain. The untrained add sorrow, protest and confusion and seek escape only in pleasure; the trained see the reaction without adding to it and find escape in understanding."
+   ],
+   "honesty": "Summary of SN 36.6."
+  },
+  {
+   "id": "d-five-tools",
+   "type": "process",
+   "title": "Five tools for an unwholesome thought",
+   "caption": "From gentlest to firmest.",
+   "steps": [
+    {
+     "label": "Replace",
+     "note": "turn to the wholesome"
+    },
+    {
+     "label": "See the harm",
+     "note": "where it leads"
+    },
+    {
+     "label": "Withdraw attention",
+     "note": "let it be"
+    },
+    {
+     "label": "Calm its source",
+     "note": "slow the thinking"
+    },
+    {
+     "label": "Restrain",
+     "note": "last resort"
+    }
+   ],
+   "twin": [
+    "First replace the thought with a wholesome subject; then see its harm; then withdraw attention; then calm its source; and only as a last resort restrain it firmly."
+   ],
+   "honesty": "Summary of MN 20."
+  },
+  {
+   "id": "d-hindrances",
+   "type": "comparison",
+   "title": "The five hindrances and the water images",
+   "caption": "You cannot see your reflection in troubled water.",
+   "rowHead": "Hindrance",
+   "columns": [
+    "Water image",
+    "A common remedy"
+   ],
+   "rows": [
+    {
+     "label": "Sensual desire",
+     "cells": [
+      "Dyed water",
+      "Reflecting on drawbacks"
+     ]
+    },
+    {
+     "label": "Ill will",
+     "cells": [
+      "Boiling water",
+      "Loving-kindness"
+     ]
+    },
+    {
+     "label": "Dullness",
+     "cells": [
+      "Water covered in moss",
+      "Energy and light"
+     ]
+    },
+    {
+     "label": "Restlessness and worry",
+     "cells": [
+      "Wind-stirred water",
+      "Calm"
+     ]
+    },
+    {
+     "label": "Doubt",
+     "cells": [
+      "Muddy water in the dark",
+      "Clear inquiry"
+     ]
+    }
+   ],
+   "twin": [
+    "Sensual desire is like dyed water, ill will like boiling water, dullness like water covered in moss, restlessness like wind-stirred water, and doubt like muddy water in the dark. Common remedies are reflection on drawbacks, kindness, energy, calm and clear inquiry."
+   ],
+   "honesty": "Images from SN 46.55; remedies are a common traditional summary."
+  },
+  {
+   "id": "d-boundless-heart",
+   "type": "layers",
+   "title": "The four boundless states",
+   "caption": "Named by later teachers from the discourses.",
+   "layers": [
+    {
+     "label": "Loving-kindness",
+     "examples": "May you be well."
+    },
+    {
+     "label": "Compassion",
+     "examples": "May you be free from suffering."
+    },
+    {
+     "label": "Shared joy",
+     "examples": "I am glad for your good fortune."
+    },
+    {
+     "label": "Equanimity",
+     "examples": "Steady care without clinging."
+    }
+   ],
+   "twin": [
+    "Loving-kindness wishes others well; compassion wishes them free of suffering; shared joy is gladness at their good fortune; and equanimity is steady care without clinging."
+   ],
+   "honesty": "A traditional grouping."
+  },
+  {
+   "id": "d-five-checks",
+   "type": "process",
+   "title": "Five checks before speaking",
+   "caption": "From the Vaca Sutta.",
+   "steps": [
+    {
+     "label": "True",
+     "note": "facts first"
+    },
+    {
+     "label": "Timely",
+     "note": "not when flooded"
+    },
+    {
+     "label": "Gentle",
+     "note": "no contempt"
+    },
+    {
+     "label": "Helpful",
+     "note": "for the situation"
+    },
+    {
+     "label": "Kind",
+     "note": "with goodwill"
+    }
+   ],
+   "twin": [
+    "Before speaking, check that it is true, timely, gentle, helpful and spoken with goodwill."
+   ],
+   "honesty": "Summary of AN 5.198."
+  },
+  {
+   "id": "d-meet-part",
+   "type": "comparison",
+   "title": "Where the two teachings meet and part",
+   "caption": "A study note, not a ruling.",
+   "rowHead": "",
+   "columns": [
+    "Early Buddhist teaching",
+    "Gurbani"
+   ],
+   "rows": [
+    {
+     "label": "Starting point",
+     "cells": [
+      "Suffering is real",
+      "The whole world is suffering (Ang 954)"
+     ]
+    },
+    {
+     "label": "Root problem",
+     "cells": [
+      "Craving and ignorance",
+      "Haumai, ego, and craving (Ang 466, Ang 57)"
+     ]
+    },
+    {
+     "label": "God",
+     "cells": [
+      "No creator god taught",
+      "One Creator, Waheguru"
+     ]
+    },
+    {
+     "label": "Self",
+     "cells": [
+      "Not-self, seen through insight",
+      "Divine light within (Ang 441); haumai is not not-self"
+     ]
+    },
+    {
+     "label": "Way",
+     "cells": [
+      "Ethics, stillness and insight",
+      "Naam, the Guru's word and grace"
+     ]
+    },
+    {
+     "label": "Life",
+     "cells": [
+      "Lay followers and a monastic community",
+      "Liberation lived in householder life"
+     ]
+    }
+   ],
+   "twin": [
+    "Both start from suffering and name craving as a root, with Gurbani naming haumai, ego, which is not the same idea as not-self. They differ on God, with Gurbani devoted to the one Creator; on the self, with Gurbani affirming divine light within; on the way, with Gurbani teaching Naam, the Guru's word and grace; and in emphasis on life: both have householders, but the Gurus taught liberation within householder life, while Buddhism also keeps a monastic community at its centre."
+   ],
+   "honesty": "Each cell is the library's editorial summary, located by Ang; awaiting review by the Gurbani lane."
+  }
+ ]
+}

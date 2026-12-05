@@ -1,0 +1,610 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "scripture": {
+   "label": "In the scripture",
+   "meaning": "Stated in the tradition's own early text. It shows what the text teaches, not whether a historical or scientific claim is true."
+  },
+  "tradition": {
+   "label": "A tradition's reading",
+   "meaning": "How a living school or a classical commentator explains the text. Other schools may read it differently."
+  },
+  "teacher": {
+   "label": "A teacher's reading",
+   "meaning": "A modern teacher's interpretation or practice advice. Valuable, but one voice among many."
+  },
+  "scholarship": {
+   "label": "Scholarly view",
+   "meaning": "What historians and specialists in the languages broadly agree on, reasoned from manuscripts, language and history."
+  },
+  "debated": {
+   "label": "Debated",
+   "meaning": "Schools, scholars or traditions disagree, and the page shows the sides."
+  },
+  "research": {
+   "label": "Research supports, with limits",
+   "meaning": "Trials or reviews of a modern practice drawn from the tradition point this way, with named gaps."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A popular claim that the texts or the research do not support."
+  }
+ },
+ "kinds": {
+  "scripture": "Scripture",
+  "commentary": "Classical commentary",
+  "teacher": "Modern teacher",
+  "scholarship": "Scholarship",
+  "science": "Scientific evidence",
+  "comparison": "Comparison with Gurbani: a study note, not a ruling"
+ },
+ "inferences": {
+  "text": "Reading of the text itself: shows what it teaches",
+  "tradition": "Living tradition: how practitioners understand and practise it",
+  "history": "Historical reasoning from texts, language and archaeology",
+  "interpretation": "One author's interpretation",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "review": "Expert summary or meta-analysis of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-kalama",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, AN 3.65",
+   "claim": "The Buddha told the Kalamas not to accept a teaching only because of tradition, scripture, logic or a respected teacher, but to judge it by whether it leads to harm or to welfare.",
+   "who": "The Buddha and the townspeople of Kesamutta, as remembered by the early community",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Greed, hatred and delusion are named as roots of harm; their opposites lead to welfare and happiness.",
+   "cannot": "It does not invite rejecting all tradition. The same discourse asks people to listen to the wise and test teachings in their own lives.",
+   "sourceIds": [
+    "s-an3-65"
+   ]
+  },
+  {
+   "id": "ev-oral-written",
+   "category": "scholarship",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Encyclopedia summary of historical scholarship",
+   "claim": "The early Buddhist discourses were passed on orally for centuries and first written down in Pali in Sri Lanka, probably in the first century BCE.",
+   "who": "Historians of Buddhism",
+   "did": "Excerpt read on an encyclopedia page.",
+   "found": "Memorised communal recitation carried the texts until they were written on palm leaves.",
+   "cannot": "It cannot tell us which words the Buddha himself spoke; parallel versions in other early languages help scholars judge what is early.",
+   "sourceIds": [
+    "s-britannica-tipitaka"
+   ]
+  },
+  {
+   "id": "ev-buddha-dates",
+   "category": "debated",
+   "kind": "scholarship",
+   "inference": "history",
+   "design": "Scholarly review of chronology",
+   "claim": "Most scholars now place the Buddha's lifetime around {{fact:f-buddha-dates}}, later than the older dates still used in some traditions.",
+   "who": "Historians of early India",
+   "did": "Excerpt of the review read.",
+   "found": "A major conference in the late twentieth century moved the consensus later.",
+   "cannot": "No date is certain, and some traditions keep earlier dates for good reasons of their own.",
+   "sourceIds": [
+    "s-cousins-2013"
+   ]
+  },
+  {
+   "id": "ev-first-sermon",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 56.11",
+   "claim": "In his first teaching the Buddha set out a middle way between indulgence and self-punishment, and four noble truths: suffering, its origin in craving, its ending, and the path.",
+   "who": "The Buddha and five former companions at the deer park near Varanasi, as remembered",
+   "did": "Read in full in a public-domain translation.",
+   "found": "Each truth comes with a task: suffering is to be understood, craving given up, its ending realised, and the path developed.",
+   "cannot": "It is a remembered teaching, shaped by oral transmission; it cannot show the exact words spoken.",
+   "sourceIds": [
+    "s-sn56-11"
+   ]
+  },
+  {
+   "id": "ev-three-cravings",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 56.11",
+   "claim": "The origin of suffering is described as craving of three kinds: for sensual pleasure, for continued existence, and for non-existence.",
+   "who": "The same discourse",
+   "did": "Read in full.",
+   "found": "Craving that wants to get rid of something is named alongside craving that wants more.",
+   "cannot": "Craving here is not every wish or plan; later teachers distinguish it from wholesome aspiration.",
+   "sourceIds": [
+    "s-sn56-11"
+   ]
+  },
+  {
+   "id": "ev-dukkha-broad",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "Modern introduction by a Theravada scholar-monk",
+   "claim": "Dukkha means more than pain: it covers ordinary suffering, the unease of change, and the unsatisfactoriness built into conditioned life.",
+   "who": "Walpola Rahula",
+   "did": "Cited from the published book; not re-read for this build.",
+   "found": "Rahula argues that translating dukkha only as suffering misleads readers into thinking Buddhism is pessimistic.",
+   "cannot": "One influential explanation; other teachers stress different shades of the word.",
+   "sourceIds": [
+    "s-rahula-1959"
+   ]
+  },
+  {
+   "id": "ev-path-factors",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 45.8",
+   "claim": "The eightfold path is defined factor by factor: right view, purpose, speech, action, livelihood, effort, mindfulness and immersion.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Right speech, for example, is refraining from false, divisive, harsh and idle speech; right effort is guarding against unwholesome states and growing wholesome ones.",
+   "cannot": "The definitions are brief; living traditions fill in how each factor is practised.",
+   "sourceIds": [
+    "s-sn45-8"
+   ]
+  },
+  {
+   "id": "ev-three-trainings",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 44",
+   "claim": "The nun Dhammadinna groups the path into three trainings: ethics (speech, action, livelihood), immersion (effort, mindfulness, stillness) and wisdom (view and purpose).",
+   "who": "Dhammadinna answering a lay follower, as remembered",
+   "did": "Read in full.",
+   "found": "The three trainings are a summary later used across Buddhist schools.",
+   "cannot": "It is a grouping for understanding; it does not say the factors are practised one after another.",
+   "sourceIds": [
+    "s-mn44"
+   ]
+  },
+  {
+   "id": "ev-not-self",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 22.59",
+   "claim": "The Buddha argues that body, feeling, perception, choices and consciousness are not-self, because we cannot command them and they lead to affliction.",
+   "who": "The Buddha and the same five companions, as remembered",
+   "did": "Read in full.",
+   "found": "Since each part is impermanent and brings unease, it is not fit to be regarded as mine, as I, or as my self.",
+   "cannot": "It does not settle every later debate about whether the teaching denies any self at all.",
+   "sourceIds": [
+    "s-sn22-59"
+   ]
+  },
+  {
+   "id": "ev-anatta-debate",
+   "category": "debated",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "Modern teachers and scholars",
+   "claim": "Teachers disagree whether not-self denies any lasting self or is a practice of letting go of identification with the parts of experience.",
+   "who": "Walpola Rahula and others",
+   "did": "Cited from published work.",
+   "found": "Rahula reads it as a firm denial of a soul; other teachers present it mainly as a method for loosening clinging.",
+   "cannot": "Readers should know a debate exists; this page does not settle it.",
+   "sourceIds": [
+    "s-rahula-1959",
+    "s-sn22-59"
+   ]
+  },
+  {
+   "id": "ev-impermanence-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 1429, Salok Mahalla Nine, salok fifty-two",
+   "claim": "In salok fifty-two of Salok Mahalla Nine at Ang 1429, Guru Tegh Bahadur Ji says that whatever has come into being will perish, today or tomorrow, and turns the listener to singing the Lord's praises and letting go of entanglements.",
+   "who": "Guru Tegh Bahadur Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: both the Buddha and Gurbani treat impermanence as a fact to face, not to deny.",
+   "cannot": "They use it differently. In this salok impermanence turns the listener toward the Lord's praise; in the early discourses it supports insight and letting go. A shared fact is not a shared teaching.",
+   "sourceIds": [
+    "g-ang-1429"
+   ]
+  },
+  {
+   "id": "ev-twelve-links",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 12.2",
+   "claim": "Dependent origination lists twelve links, from ignorance through contact, feeling, craving and grasping to rebirth, ageing and death.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Each link is called a requirement for the next; when one ceases, those that depend on it cease.",
+   "cannot": "Traditions read the chain differently, across lifetimes or moment by moment.",
+   "sourceIds": [
+    "s-sn12-2"
+   ]
+  },
+  {
+   "id": "ev-feeling-craving",
+   "category": "teacher",
+   "kind": "teacher",
+   "inference": "interpretation",
+   "design": "Modern teachers, building on the discourses",
+   "claim": "Many teachers point to the step between feeling and craving as the place where practice can break the chain.",
+   "who": "Modern teachers in several traditions",
+   "did": "A common teaching, cited through Rahula.",
+   "found": "Noticing a pleasant or unpleasant feeling without grabbing or pushing is presented as the practical gap.",
+   "cannot": "This is a practice emphasis, not a separate statement in SN 12.2.",
+   "sourceIds": [
+    "s-rahula-1959",
+    "s-sn12-2"
+   ]
+  },
+  {
+   "id": "ev-satipatthana",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 10",
+   "claim": "The four kinds of mindfulness meditation observe the body, feelings, the mind and principles such as the five hindrances.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Mindfulness is described as keen and aware observation, free of grasping and aversion toward the world.",
+   "cannot": "It describes a training within a whole way of life, not a stand-alone stress technique.",
+   "sourceIds": [
+    "s-mn10"
+   ]
+  },
+  {
+   "id": "ev-anapanasati",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 118",
+   "claim": "Mindfulness of breathing moves through sixteen steps, from knowing a long or short breath to observing impermanence and letting go.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Breath is the anchor, but the aim is insight; the breath is not deliberately controlled.",
+   "cannot": "The library's natural-breath practice is a modern starting point, not the full traditional training.",
+   "sourceIds": [
+    "s-mn118"
+   ]
+  },
+  {
+   "id": "ev-mbct",
+   "category": "research",
+   "kind": "science",
+   "inference": "review",
+   "design": "Individual patient data meta-analysis",
+   "claim": "For people with recurrent depression, mindfulness-based cognitive therapy lowered the risk of relapse.",
+   "who": "Adults in remission from recurrent depression",
+   "did": "Pooled {{fact:f-mbct-scope}}.",
+   "found": "Compared with no such therapy, {{fact:f-mbct-hr}} over {{fact:f-mbct-follow}}; against active treatments, {{fact:f-mbct-active}}.",
+   "cannot": "It tests a modern eight-week programme, not traditional Buddhist practice, and does not show it suits everyone.",
+   "sourceIds": [
+    "s-kuyken-2016"
+   ]
+  },
+  {
+   "id": "ev-meditation-harms",
+   "category": "research",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review of adverse events",
+   "claim": "Unwanted or distressing effects are reported by some people who meditate, in practice settings and in meditation-based therapies.",
+   "who": "Participants in meditation studies and programmes",
+   "did": "Review of published reports, inherited from Thoughtology module four.",
+   "found": "Effects such as anxiety, low mood or unusual perceptions were reported across many studies.",
+   "cannot": "Reporting was inconsistent, so how common harms are remains uncertain; it does not show meditation is dangerous for most people.",
+   "sourceIds": [
+    "s-farias-2020"
+   ]
+  },
+  {
+   "id": "ev-second-arrow",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 36.6",
+   "claim": "The untrained person struck by pain adds mental suffering, like being struck by a second arrow; the trained person feels the bodily pain without the second arrow.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Resisting painful feeling and then reaching for pleasure as the only escape both deepen suffering.",
+   "cannot": "It does not promise that pain disappears, or that anyone in pain is to blame for suffering.",
+   "sourceIds": [
+    "s-sn36-6"
+   ]
+  },
+  {
+   "id": "ev-dukh-daru",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 469, Asa di Var, a salok of Guru Nanak Dev Ji with the twelfth pauri",
+   "claim": "In a salok of Guru Nanak Dev Ji in Asa di Var at Ang 469, suffering is called the medicine and comfort the disease, for in comfort the Lord is forgotten; the same salok goes on to say that the Creator is the doer, not I.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Gurbani here says hardship can become an occasion for remembrance of the Lord.",
+   "cannot": "The Buddha's teaching aims at the ending of suffering; this salok speaks of remembrance. It does not say that suffering is necessary, deserved or always good for us, and it is no reason to refuse care, relief or treatment. Comparisons here are study notes, not rulings.",
+   "sourceIds": [
+    "g-ang-0469"
+   ]
+  },
+  {
+   "id": "ev-mind-leads",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early verse, Dhp 1",
+   "claim": "The opening verses of the Dhammapada teach that the mind, or intention, leads: corrupt intention brings suffering behind it and pure intention brings happiness like a shadow.",
+   "who": "Verses attributed to the Buddha",
+   "did": "Read in a public-domain translation.",
+   "found": "The verse ties outcomes to the intention behind speech and action.",
+   "cannot": "It is a teaching about intention and its fruit, not a claim that thoughts alone control events in the world.",
+   "sourceIds": [
+    "s-dhp"
+   ]
+  },
+  {
+   "id": "ev-inclination",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 19",
+   "claim": "Whatever a person frequently thinks about and considers becomes the inclination of their heart.",
+   "who": "The Buddha, describing his own practice before awakening",
+   "did": "Read in full.",
+   "found": "He sorted thoughts into two kinds, those leading to harm and those leading to renunciation, goodwill and harmlessness.",
+   "cannot": "It describes a direction of the mind over time, not instant change.",
+   "sourceIds": [
+    "s-mn19"
+   ]
+  },
+  {
+   "id": "ev-five-ways",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 20",
+   "claim": "Five ways to handle unwholesome thoughts: switch to a wholesome subject, examine their harm, stop giving them attention, calm the thinking that drives them, and as a last resort firmly restrain the mind.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Each method is given a vivid image, such as a carpenter knocking out a coarse peg with a fine one.",
+   "cannot": "It is guidance for meditators, not a clinical treatment; persistent intrusive thoughts deserve professional help.",
+   "sourceIds": [
+    "s-mn20"
+   ]
+  },
+  {
+   "id": "ev-radiant-mind",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, AN 1.49",
+   "claim": "The mind is described as radiant but stained by passing defilements, which can be removed.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "The defilements are visitors, not the mind's nature.",
+   "cannot": "Schools read this short passage in different ways; it is brief and easily over-read.",
+   "sourceIds": [
+    "s-an1-49"
+   ]
+  },
+  {
+   "id": "ev-mind-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 6, Japji Sahib, pauri twenty-eight",
+   "claim": "In pauri twenty-eight of Japji Sahib at Ang 6, Guru Nanak Dev Ji answers the outward signs of the yogis with inner virtues and says that one who conquers the mind conquers the world.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Gurbani and the Buddha both place the decisive struggle inside the mind.",
+   "cannot": "The pauri speaks of inner virtues and salutation to the Primal One, not of a meditation technique; it is not a teaching about Buddhist practice.",
+   "sourceIds": [
+    "g-ang-0006"
+   ]
+  },
+  {
+   "id": "ev-water-similes",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, SN 46.55",
+   "claim": "The five hindrances are compared to water that is dyed, boiling, overgrown with moss, stirred by wind, or muddy and dark: in each, you cannot see your own reflection.",
+   "who": "The Buddha answering the brahmin Sangarava, as remembered",
+   "did": "Read in full.",
+   "found": "When the mind is free of the hindrances, even long-unrehearsed teachings come to mind.",
+   "cannot": "The images explain; they do not measure how strongly any person is affected.",
+   "sourceIds": [
+    "s-sn46-55"
+   ]
+  },
+  {
+   "id": "ev-hindrances-mn10",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, MN 10",
+   "claim": "Mindfulness includes knowing when a hindrance is present, how it arose, how it is let go of, and how it does not return.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "The hindrances are observed, not fought blindly.",
+   "cannot": "Brief instructions; traditions add detailed remedies.",
+   "sourceIds": [
+    "s-mn10"
+   ]
+  },
+  {
+   "id": "ev-metta",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early verse, Snp 1.8",
+   "claim": "The Discourse on Love asks for a boundless heart toward all beings, as a mother would protect her only child.",
+   "who": "Verses attributed to the Buddha",
+   "did": "Read in full.",
+   "found": "It begins with ordinary virtues: being upright, gentle, humble and easy to speak to.",
+   "cannot": "It is a practice of attitude and conduct, not a demand to trust people who are unsafe.",
+   "sourceIds": [
+    "s-snp1-8"
+   ]
+  },
+  {
+   "id": "ev-hatred-love",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early verse, Dhp 5",
+   "claim": "Hatred is never ended by hatred; it is ended by love, an ancient rule.",
+   "who": "Verses attributed to the Buddha",
+   "did": "Read in full.",
+   "found": "The verses before it show how replaying grievances keeps hatred alive.",
+   "cannot": "It does not ask anyone to stay in harm's way.",
+   "sourceIds": [
+    "s-dhp"
+   ]
+  },
+  {
+   "id": "ev-kbm",
+   "category": "research",
+   "kind": "science",
+   "inference": "review",
+   "design": "Systematic review and meta-analysis",
+   "claim": "Kindness-based meditation reduced self-reported depression in trials, mostly against passive comparison groups.",
+   "who": "Adults in {{fact:f-kbm-scope}}",
+   "did": "Pooled trial results.",
+   "found": "It showed {{fact:f-kbm-dep}}, and increases in mindfulness and compassion.",
+   "cannot": "Results against active comparisons were inconclusive and trial quality was low to moderate; some people find the practice hard at first.",
+   "sourceIds": [
+    "s-galante-2014"
+   ]
+  },
+  {
+   "id": "ev-farid-good",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 1381, Salok Sheikh Farid Ji, salok seventy-eight",
+   "claim": "In salok seventy-eight at Ang 1381, Sheikh Farid Ji asks the listener to return good for evil and not to let anger settle in the mind.",
+   "who": "Sheikh Farid Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Farid and the Dhammapada meet on not answering harm with hatred.",
+   "cannot": "Each teaching sits in its own setting; neither asks a person to accept abuse or stay in harm's way.",
+   "sourceIds": [
+    "g-ang-1381"
+   ]
+  },
+  {
+   "id": "ev-five-factors",
+   "category": "scripture",
+   "kind": "scripture",
+   "inference": "text",
+   "design": "Early discourse, AN 5.198",
+   "claim": "Well-spoken words are timely, true, gentle, beneficial and spoken with love.",
+   "who": "The Buddha, as remembered",
+   "did": "Read in full.",
+   "found": "Speech with these factors is blameless and not criticised by sensible people.",
+   "cannot": "It does not say only pleasant things may be said; true and helpful words can still be hard to hear.",
+   "sourceIds": [
+    "s-an5-198"
+   ]
+  },
+  {
+   "id": "ev-speech-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 473, Asa di Var, a salok of Guru Nanak Dev Ji with the twentieth pauri; Ang 470, Asa di Var, a salok of Guru Nanak Dev Ji with the fourteenth pauri, on sweetness and humility; Ang 1384, Salok Sheikh Farid Ji, salok one hundred and twenty-nine",
+   "claim": "In a salok at Ang 473, Guru Nanak Dev Ji says that speaking insipidly, without love, makes body and mind insipid; in a salok at Ang 470 he calls sweetness and humility the essence of virtue and goodness; and in salok one hundred and twenty-nine at Ang 1384, Sheikh Farid Ji asks that no one be spoken to harshly, for the True Master lives in all.",
+   "who": "Guru Nanak Dev Ji and Sheikh Farid Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Gurbani gives a reason for kind speech that the early discourses do not: the Lord dwells in the one you speak to.",
+   "cannot": "These lines sit inside longer saloks; read each one whole in the Gurbani readers.",
+   "sourceIds": [
+    "g-ang-0473",
+    "g-ang-0470-m",
+    "g-ang-1384"
+   ]
+  },
+  {
+   "id": "ev-world-suffering",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 954, Ramkali ki Var, a salok of Guru Nanak Dev Ji with the fourteenth pauri",
+   "claim": "A salok of Guru Nanak Dev Ji in the Var of Raag Ramkali at Ang 954 says the whole world is suffering, and its next line says that the one who believes in the Name wins through.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Gurbani shares the Buddha's honest starting point about suffering.",
+   "cannot": "The same salok turns to the Name, not to the eightfold path. A shared starting point is not a shared answer.",
+   "sourceIds": [
+    "g-ang-0954"
+   ]
+  },
+  {
+   "id": "ev-craving-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 57, Siree Raag, Guru Nanak Dev Ji, an ashtapadi, stanza seven",
+   "claim": "In stanza seven of an ashtapadi of Guru Nanak Dev Ji in Siree Raag at Ang 57, one who recognises their own self comes to dwell at home, and ego and craving, trisna, depart.",
+   "who": "Guru Nanak Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: trisna, craving, is the Punjabi form of the same word as the Buddha's tanha.",
+   "cannot": "Recognising one's own self in Gurbani is not the Buddha's not-self, and haumai is not not-self either; the comparison shows a shared problem, not a shared answer.",
+   "sourceIds": [
+    "g-ang-0057"
+   ]
+  },
+  {
+   "id": "ev-jot-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 441, Raag Asa, Guru Amar Das Ji, the chhant that begins on the Ang before, stanza five",
+   "claim": "In stanza five of a chhant of Guru Amar Das Ji in Raag Asa at Ang 441, the mind is addressed as the embodiment of divine light, jot saroop, and asked to recognise its origin; the next line says the Lord is with it.",
+   "who": "Guru Amar Das Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: Gurbani here affirms the divine light within. That is a real difference from the Buddha's teaching of not-self.",
+   "cannot": "Jot in Gurbani is not the same as Atman in the Upanishads, and neither is the same as Buddhist emptiness; each belongs to its own teaching. The meaning of this Bani is taught in the library's Gurbani lane.",
+   "sourceIds": [
+    "g-ang-0441"
+   ]
+  },
+  {
+   "id": "ev-haumai-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 466, Asa di Var, a salok of Guru Angad Dev Ji with the seventh pauri",
+   "claim": "In a salok of Guru Angad Dev Ji in Asa di Var at Ang 466, haumai, ego, is called a chronic disease whose medicine also lies within it; the next line says that when the Lord gives grace, a person lives by the Guru's word.",
+   "who": "Guru Angad Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: both traditions see the self-centred mind as a root of suffering.",
+   "cannot": "Haumai is not the Buddha's not-self. Haumai is the ego's self-centred grip, healed through grace and the Guru's word; Gurbani does not teach that there is no self, and it affirms the divine light within. Not-self is the early teaching that no changing part of experience is fit to be called my self, seen through insight. The two answer different questions.",
+   "sourceIds": [
+    "g-ang-0466"
+   ]
+  },
+  {
+   "id": "ev-simran-gurbani",
+   "category": "scripture",
+   "kind": "comparison",
+   "inference": "text",
+   "design": "Gurbani: Ang 295, Sukhmani Sahib, ashtapadi twenty-three, first stanza",
+   "claim": "In ashtapadi twenty-three of Sukhmani Sahib at Ang 295, Guru Arjan Dev Ji asks the listener to see the Lord as near and to remember Him with every breath, so that the anxiety within the mind departs.",
+   "who": "Guru Arjan Dev Ji",
+   "did": "Located in the library's pinned copy of Sri Guru Granth Sahib; the exact salok or stanza and line are in the source note. Summarised in the library's own words, not translated.",
+   "found": "Editorial study note: both traditions join practice to the breath.",
+   "cannot": "They serve different purposes. Simran is loving remembrance of the Lord through the Name. Buddhist meditation is far more than watching the breath: mindfulness of breathing is one practice within a training in ethics, stillness and insight into impermanence. Neither is a version of the other.",
+   "sourceIds": [
+    "g-ang-0295"
+   ]
+  }
+ ]
+}

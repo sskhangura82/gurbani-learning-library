@@ -8,7 +8,7 @@ import path from 'node:path';
 import os from 'node:os';
 import {execFileSync,spawnSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION} from '../tools/learning-modules.mjs';
+import {LEARNING_MODULES, LEARNING_LIBRARY, LEARNING_PRACTICE_PAGES, learningBacklinkPages, LEARNING_ADDITIONS, LEARNING_PAGES, LEARNING_TOOLS, LEARNING_ENTRY_PAGES, LEARNING_OFFLINE_ADDITIONS, CURRENT_WORKER_VERSION, JOURNEYS, JOURNEY_PAGES, GURMAT, GURMAT_PAGES, GURMAT_HOME_PAGES, GURMAT_HOME_BEGIN, GURMAT_HOME_END, gurmatHomeBlock, gurmatHomePage} from '../tools/learning-modules.mjs';
 import {SCIENCE_VERSION} from '../tools/mind-science-inventory.mjs';
 import {mindScienceScope, scienceParentBytes} from './helpers/mind-science-scope.mjs';
 
@@ -144,6 +144,18 @@ test('The registry refuses a module without its question, a reused worker versio
       m => { m.modules[1].extraFiles = ['app.js']; },
       m => { m.modules[2].room = m.modules[1].room; },
       m => { m.modules[3].extraPages = ['index']; },
+      m => { m.journeys.room = 'psychology/../private-library'; },
+      m => { m.journeys.pages.push('index'); },
+      m => { m.journeys.pages[1] = '../outside'; },
+      m => { m.journeys.content.push('unregistered'); },
+      m => { m.journeys.extraFiles.push('app.js'); },
+      m => { m.journeys.door.label = 'Independently approved'; },
+      m => { m.journeys.door.title = '<script>alert(1)</script>'; },
+      m => { m.gurmat.room = 'psychology/gurmat'; },
+      m => { m.gurmat.pages.push('unregistered'); },
+      m => { m.gurmat.pages.splice(1, 1); },
+      m => { m.gurmat.content.push('private-notes'); },
+      m => { m.gurmat.extraFiles.push('app.js'); },
     ];
     for (const change of variants) {
       const manifest = structuredClone(original); change(manifest);
@@ -157,6 +169,100 @@ test('The registry refuses a module without its question, a reused worker versio
 // The start page: one library of every module's everyday questions.
 const startTool = path.join(root, 'tools/build-start-anywhere.py');
 const runStart = (...args) => spawnSync('python3', ['-B', startTool, ...args], {cwd: root, encoding: 'utf8', env: {...process.env, PYTHONDONTWRITEBYTECODE: '1'}});
+
+test('Living Wisdom has an exact registered runtime and no source JSON in the cache', () => {
+  const inFolder = listed().filter(name => name.startsWith(JOURNEYS.room + '/')).sort();
+  assert.deepEqual(inFolder, [...JOURNEYS.files], 'every journey file is explicitly registered');
+  assert.equal(JOURNEY_PAGES.length, 15, 'eleven journeys plus the entrance, curriculum, sources and method pages');
+  assert.ok(JOURNEY_PAGES.every(name => LEARNING_PAGES.includes(name)), 'every journey page receives safety and preview checks');
+  assert.deepEqual(LEARNING_OFFLINE_ADDITIONS.filter(name => name.startsWith('./' + JOURNEYS.room + '/')),
+    JOURNEYS.runtime.map(name => './' + name), 'exact journey HTML and CSS runtime');
+  assert.equal(LEARNING_OFFLINE_ADDITIONS.some(name => name.startsWith('./' + JOURNEYS.room + '/content/')), false,
+    'source JSON is not a runtime cache asset');
+});
+
+test('The Living Wisdom door is the sole change to the inherited start page', async () => {
+  const name = 'psychology/start-anywhere/index.html';
+  // The inherited page is the same routes built with the door switched off. (The base branch keeps adding
+  // modules, so a fixed historical commit is no longer the inherited page once branches are combined.)
+  const withoutDoor = [
+    'import importlib.util, sys',
+    "spec = importlib.util.spec_from_file_location('sa', 'tools/build-start-anywhere.py')",
+    'sa = importlib.util.module_from_spec(spec); spec.loader.exec_module(sa)',
+    "sa.journey_door = lambda: ''",
+    "manifest = sa.load(sa.ROOT / 'tools/learning-modules.json')",
+    "outputs = sa.build(sa.ROOT / manifest['library']['room'] / 'content')[1]",
+    "sys.stdout.buffer.write(outputs['" + name + "'])",
+  ].join('\n');
+  const original = execFileSync('python3', ['-B', '-c', withoutDoor], {cwd: root, encoding: 'utf8'});
+  const page = (await read(name)).toString();
+  const begin = '<!-- living-wisdom-door:start -->', end = '<!-- living-wisdom-door:end -->';
+  assert.equal(page.split(begin).length - 1, 1, 'one journey entrance');
+  assert.equal(page.split(end).length - 1, 1, 'one journey entrance end');
+  const start = page.indexOf(begin), finish = page.indexOf(end) + end.length;
+  const block = page.slice(start, finish);
+  assert.match(block, /DRAFT · INDEPENDENT REVIEW PENDING/);
+  assert.equal(block.split('href="../living-wisdom/index.html"').length - 1, 1, 'canonical registered destination');
+  assert.equal(page.slice(0, start) + page.slice(finish), original, 'all existing question routes and teaching are byte-preserved');
+  assert.equal(page.slice(0, start).endsWith('</header>'), true, 'the door directly follows the existing hero');
+});
+
+test('Gurmat has one exact bilingual runtime and the preview admits exactly its registered files', () => {
+  assert.deepEqual(listed().filter(name => name.startsWith('gurmat/')).sort(), [...GURMAT.files]);
+  assert.equal(GURMAT_PAGES.length, 20);
+  assert.equal(GURMAT_PAGES.filter(name => name.endsWith('-pa.html')).length, 10);
+  assert.ok(GURMAT_PAGES.every(name => LEARNING_PAGES.includes(name)));
+  assert.deepEqual(LEARNING_OFFLINE_ADDITIONS.filter(name => name.startsWith('./gurmat/')), GURMAT.runtime.map(name => './' + name));
+  assert.equal(LEARNING_OFFLINE_ADDITIONS.some(name => name.startsWith('./gurmat/content/')), false, 'teaching inputs are not cache assets');
+  const preview = JSON.parse(execFileSync('python3', ['-B', '-c',
+    'import importlib.util,json; from pathlib import Path; spec=importlib.util.spec_from_file_location("pack",Path("tools/package-device-preview.py")); m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m); print(json.dumps({"files":sorted(m.GURMAT_FILES),"extra":m.included("gurmat/extra.html"),"script":m.included("gurmat/app.js")}))'], {cwd: root, encoding:'utf8'}));
+  assert.deepEqual(preview.files, [...GURMAT.files], 'packager and source registry agree on the exact file set');
+  assert.equal(preview.extra, false);
+  assert.equal(preview.script, false);
+});
+
+test('The source and preview homes add only their generated Gurmat doorway', async () => {
+  for (const name of GURMAT_HOME_PAGES) {
+    const original = execFileSync('git', ['show', '93918b35256e84a9204e68dd138773d99988d25f:' + name], {cwd: root, encoding:'utf8'});
+    const page = (await read(name)).toString(), block = gurmatHomeBlock(name);
+    assert.equal(page, gurmatHomePage(name, original), name + ' exact inherited page plus generated door');
+    assert.equal(page.split(GURMAT_HOME_BEGIN).length - 1, 1);
+    assert.equal(page.split(GURMAT_HOME_END).length - 1, 1);
+    assert.equal(page.replace(block, ''), original, name + ' every older byte retained');
+    assert.equal(gurmatHomePage(name, page), page, name + ' generation is idempotent');
+    for (const target of ['gurmat/index.html', 'gurmat/index-pa.html']) assert.ok(block.includes('href="' + target + '"'));
+  }
+  assert.throws(() => gurmatHomeBlock('simran.html'), /undeclared Gurmat doorway/);
+});
+
+test('The gate rejects edited, moved, duplicated and undeclared Gurmat doorways', async () => {
+  const home = 'index.html', page = (await read(home)).toString(), block = gurmatHomeBlock(home), bare = page.replace(block, '');
+  const variants = [
+    page.replace('href="gurmat/index.html"', 'href="gurmat/five-thieves.html"'),
+    bare.replace('</main>', block + '</main>'),
+    page.replace(block, block + block),
+    page.replace('A moment with <em>Gurbani.</em>', 'Unrelated changed home heading'),
+  ];
+  for (const changed of variants) {
+    assert.notEqual(changed, page);
+    await assert.rejects(() => mindScienceScope({readFile: name => name === home ? Buffer.from(changed) : read(name)}), /exact current parent application bytes plus generated Gurmat doorway/);
+  }
+  const target = 'simran.html', source = (await read(target)).toString();
+  await assert.rejects(() => mindScienceScope({readFile: name => name === target ? Buffer.from(source.replace('</body>', block + '</body>')) : read(name)}), /no undeclared Gurmat doorway/);
+});
+
+test('The Gurmat addition preserves every existing Living Wisdom source and page byte', async () => {
+  // The Gurbani workstream's guide commit left every Living Wisdom file it inherited unchanged. Later
+  // Living Wisdom work (Claude's journeys on the combined branch) is checked by its own builder and tests.
+  const before = '93918b35256e84a9204e68dd138773d99988d25f', guide = 'bbebb01413e1f4bdee3e315ea06fd53a4558b26a';
+  const inherited = execFileSync('git', ['ls-tree', '-r', '--name-only', before, '--', JOURNEYS.room + '/'], {cwd: root, encoding: 'utf8'}).trim().split('\n');
+  assert.ok(inherited.length >= 11, 'the first Living Wisdom checkpoint is available');
+  for (const name of inherited) {
+    const original = execFileSync('git', ['show', before + ':' + name], {cwd: root});
+    assert.deepEqual(execFileSync('git', ['show', guide + ':' + name], {cwd: root}), original, name + ' unchanged by the Gurbani workstream');
+  }
+  assert.ok(execFileSync('git', ['merge-base', '--is-ancestor', guide, 'HEAD'], {cwd: root, stdio: 'pipe'}) !== undefined, 'the guide commit is part of this candidate');
+});
 
 test('The start page folder holds exactly its registered files and is current', () => {
   const inFolder = listed().filter(name => name.startsWith(LEARNING_LIBRARY.room + '/')).sort();
