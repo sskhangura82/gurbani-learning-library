@@ -1,7 +1,7 @@
 {
   "schema": "glp.learning-modules.v1",
   "purpose": "The one place a draft learning module is registered. The release gate, the script-integrity inventory, the phone preview packager, the offline worker and the Mind home entry all read this file. No folder wildcards: a file that is not listed here fails the gate.",
-  "workerVersion": "0.41-mind-learning-20261204-9",
+  "workerVersion": "0.41-mind-learning-20261204-10",
   "workerParentVersion": "0.40-mind-connected-20261129-1",
   "entry": {
     "pages": ["psychology/index.html", "psychology/index-pa.html"],
@@ -343,6 +343,12 @@
       "question": "Why do I miss things, forget things and jump to conclusions, and what actually helps me learn?",
       "ideas": ["attention-spotlight", "working-memory", "memory-rebuilds", "learning-that-lasts", "sleep-and-memory", "predicting-brain", "mental-shortcuts", "wandering-mind", "brain-change"],
       "extraPages": ["lab-exam-week"], "extraFiles": [], "runtimeFiles": [], "labs": true
+    },
+    {
+      "id": "thoughtology-9", "series": "thoughtology", "room": "psychology/thoughtology-practice",
+      "question": "I know what I want to change. What actually helps me do it and keep it going?",
+      "ideas": ["handling-a-feeling", "changing-the-meaning", "doing-before-feeling", "if-then-plans", "keeping-track", "solving-problems", "planning-for-setbacks"],
+      "extraPages": ["lab-fresh-start"], "extraFiles": [], "runtimeFiles": [], "labs": true
     },
     {
       "id": "mind-ideas-stress", "series": "mind-ideas", "room": "psychology/ideas",

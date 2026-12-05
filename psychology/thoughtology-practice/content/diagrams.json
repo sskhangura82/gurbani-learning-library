@@ -1,0 +1,423 @@
+{
+ "schema": "glp.mind.ideas.diagrams.v1",
+ "diagrams": [
+  {
+   "id": "d-hub-map",
+   "type": "map",
+   "title": "How the seven tools connect",
+   "caption": "Tap a box to open its page. The words on each line say how two ideas relate.",
+   "nodes": [
+    {
+     "id": "handling-a-feeling",
+     "x": 6,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Handling a feeling",
+     "link": "handling-a-feeling",
+     "strong": true
+    },
+    {
+     "id": "doing-before-feeling",
+     "x": 126,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "Doing before feeling",
+     "link": "doing-before-feeling"
+    },
+    {
+     "id": "if-then-plans",
+     "x": 246,
+     "y": 10,
+     "w": 108,
+     "h": 66,
+     "label": "If-then plans",
+     "link": "if-then-plans"
+    },
+    {
+     "id": "changing-the-meaning",
+     "x": 6,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Reappraisal",
+     "link": "changing-the-meaning"
+    },
+    {
+     "id": "keeping-track",
+     "x": 126,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Keeping track",
+     "link": "keeping-track"
+    },
+    {
+     "id": "planning-for-setbacks",
+     "x": 246,
+     "y": 150,
+     "w": 108,
+     "h": 66,
+     "label": "Planning for setbacks",
+     "link": "planning-for-setbacks",
+     "strong": true
+    },
+    {
+     "id": "solving-problems",
+     "x": 6,
+     "y": 290,
+     "w": 108,
+     "h": 66,
+     "label": "Problem solving",
+     "link": "solving-problems"
+    }
+   ],
+   "edges": [
+    {
+     "from": "handling-a-feeling",
+     "to": "changing-the-meaning",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "handling-a-feeling",
+      "learn-first",
+      "changing-the-meaning"
+     ]
+    },
+    {
+     "from": "changing-the-meaning",
+     "to": "solving-problems",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "changing-the-meaning",
+      "learn-first",
+      "solving-problems"
+     ]
+    },
+    {
+     "from": "doing-before-feeling",
+     "to": "keeping-track",
+     "label": "goes with",
+     "link": [
+      "doing-before-feeling",
+      "goes-with",
+      "keeping-track"
+     ]
+    },
+    {
+     "from": "if-then-plans",
+     "to": "planning-for-setbacks",
+     "label": "learn first",
+     "plain": true,
+     "link": [
+      "if-then-plans",
+      "learn-first",
+      "planning-for-setbacks"
+     ]
+    }
+   ],
+   "twin": [
+    "Left column, feelings and problems: handling a feeling comes before reappraisal, which comes before problem solving.",
+    "Middle column, action: doing before feeling goes with keeping track.",
+    "Right column, follow-through: if-then plans come before planning for setbacks."
+   ],
+   "honesty": "A map of how the ideas on these pages relate. Lines marked with a claim rest on the evidence cards; the rest are teaching links."
+  },
+  {
+   "id": "d-practice-timeline",
+   "type": "timeline",
+   "title": "How the evidence developed",
+   "caption": "Selected reviews cited on these pages.",
+   "events": [
+    {
+     "year": "2004",
+     "sourceId": "s-witkiewitz-2004",
+     "title": "Relapse revisited",
+     "text": "Katie Witkiewitz and Alan Marlatt propose a dynamic model of relapse."
+    },
+    {
+     "year": "2006",
+     "sourceId": "s-webb-2006",
+     "title": "The intention gap",
+     "text": "Thomas Webb and Paschal Sheeran show behaviour changes less than intentions."
+    },
+    {
+     "year": "2009",
+     "sourceId": "s-bell-2009",
+     "title": "Problem solving pooled",
+     "text": "Alissa Bell and Thomas D'Zurilla pool trials of problem-solving therapy."
+    },
+    {
+     "year": "2012",
+     "sourceId": "s-webb-2012",
+     "title": "Dealing with feeling",
+     "text": "Webb, Eleanor Miles and Sheeran compare emotion-regulation strategies across hundreds of experiments."
+    },
+    {
+     "year": "2014",
+     "sourceId": "s-ekers-2014",
+     "title": "Behavioural activation",
+     "text": "David Ekers and colleagues update the evidence on activity scheduling for depression."
+    },
+    {
+     "year": "2016",
+     "sourceId": "s-harkin-2016",
+     "title": "Keeping track",
+     "text": "Benjamin Harkin and colleagues show monitoring progress helps people reach goals."
+    },
+    {
+     "year": "2021",
+     "sourceId": "s-wang-2021",
+     "title": "If-then plans",
+     "text": "Guoxia Wang and colleagues pool studies of mental contrasting with if-then plans."
+    }
+   ],
+   "twin": [
+    "Reviews from a dynamic model of relapse, through the intention-behaviour gap, problem solving, emotion regulation, behavioural activation and progress monitoring, to if-then planning."
+   ],
+   "honesty": "A selection of works cited on these pages, not a complete history."
+  },
+  {
+   "id": "d-er-families",
+   "type": "classification",
+   "title": "Three families of strategies",
+   "caption": "Grouped by where they act, with what the pooled experiments found.",
+   "root": {
+    "label": "Handling a feeling",
+    "children": [
+     {
+      "label": "Attention",
+      "note": "distraction helps a little; dwelling makes it worse"
+     },
+     {
+      "label": "Meaning",
+      "note": "reappraisal and perspective taking help most"
+     },
+     {
+      "label": "Response",
+      "note": "pushing the feeling itself away does not help"
+     }
+    ]
+   },
+   "twin": [
+    "Strategies for handling a feeling act on attention, where distraction helps a little and dwelling makes things worse; on meaning, where reappraisal and perspective taking help most; or on the response, where pushing the feeling itself away does not help."
+   ],
+   "honesty": "A teaching summary of a meta-analysis; individual studies vary."
+  },
+  {
+   "id": "d-reappraisal-steps",
+   "type": "process",
+   "title": "A fair reappraisal",
+   "caption": "From what happened to a believable meaning.",
+   "steps": [
+    {
+     "label": "Facts",
+     "note": "What a camera would show"
+    },
+    {
+     "label": "First meaning",
+     "note": "What you assumed"
+    },
+    {
+     "label": "Other meanings",
+     "note": "Two more that fit"
+    },
+    {
+     "label": "Their view",
+     "note": "How they might see it"
+    },
+    {
+     "label": "Most believable",
+     "note": "Fits the evidence"
+    }
+   ],
+   "twin": [
+    "Start from the facts, name your first meaning, find other meanings that also fit, take the other person's view, and keep the most believable meaning."
+   ],
+   "honesty": "A teaching sequence based on reappraisal research; not a therapy protocol."
+  },
+  {
+   "id": "d-withdrawal-loop",
+   "type": "loop",
+   "title": "How low mood and withdrawal feed each other",
+   "caption": "The plus sign means the loop feeds itself.",
+   "nodes": [
+    {
+     "label": "Low mood",
+     "note": "Energy and interest drop"
+    },
+    {
+     "label": "Withdrawal",
+     "note": "Activities are dropped"
+    },
+    {
+     "label": "Fewer rewards",
+     "note": "Less pleasure and achievement"
+    },
+    {
+     "label": "Lower mood",
+     "note": "The loop tightens"
+    }
+   ],
+   "signals": [
+    "leads to",
+    "means",
+    "deepens"
+   ],
+   "feedback": {
+    "fromSignal": 2,
+    "targets": [
+     0
+    ],
+    "label": "Lower mood leads to more withdrawal",
+    "sign": "+"
+   },
+   "twin": [
+    "Low mood leads to withdrawal from activities, which means fewer rewards, which deepens low mood, and lower mood leads to more withdrawal. Behavioural activation breaks the loop by planning small activities."
+   ],
+   "honesty": "A teaching picture of the idea behind behavioural activation."
+  },
+  {
+   "id": "d-if-then",
+   "type": "comparison",
+   "title": "An intention or an if-then plan",
+   "caption": "Why tying the plan to a moment helps.",
+   "rowHead": "",
+   "columns": [
+    "Goal intention",
+    "If-then plan"
+   ],
+   "rows": [
+    {
+     "label": "Sounds like",
+     "cells": [
+      "'I will walk more'",
+      "'If I finish dinner, then I put my shoes on'"
+     ]
+    },
+    {
+     "label": "Tied to a moment",
+     "cells": [
+      "No",
+      "Yes, a specific cue"
+     ]
+    },
+    {
+     "label": "Plans for the obstacle",
+     "cells": [
+      "Rarely",
+      "Built in"
+     ]
+    }
+   ],
+   "twin": [
+    "A goal intention, such as 'I will walk more', is not tied to a moment and rarely plans for obstacles. An if-then plan, such as 'If I finish dinner, then I put my shoes on', is tied to a specific cue and builds in the obstacle."
+   ],
+   "honesty": "A teaching comparison."
+  },
+  {
+   "id": "d-tracking-steps",
+   "type": "process",
+   "title": "A simple tracking habit",
+   "caption": "Making progress visible.",
+   "steps": [
+    {
+     "label": "Choose",
+     "note": "One action you control"
+    },
+    {
+     "label": "Record",
+     "note": "The same day, on paper or phone"
+    },
+    {
+     "label": "Review",
+     "note": "Once a week"
+    },
+    {
+     "label": "Share",
+     "note": "If it suits the goal"
+    },
+    {
+     "label": "Adjust",
+     "note": "Change what is not working"
+    }
+   ],
+   "twin": [
+    "Choose one action you control, record it the same day, review it weekly, share it if that suits the goal, and adjust what is not working."
+   ],
+   "honesty": "A teaching sequence based on monitoring research."
+  },
+  {
+   "id": "d-problem-steps",
+   "type": "process",
+   "title": "Problem solving in steps",
+   "caption": "The parts that worked best together in the trials.",
+   "steps": [
+    {
+     "label": "Hopeful stance",
+     "note": "Problems are normal and solvable"
+    },
+    {
+     "label": "Define",
+     "note": "Specific and concrete"
+    },
+    {
+     "label": "Alternatives",
+     "note": "List before judging"
+    },
+    {
+     "label": "Decide",
+     "note": "Weigh costs and benefits"
+    },
+    {
+     "label": "Try and check",
+     "note": "Review and adjust"
+    }
+   ],
+   "twin": [
+    "Start with a hopeful stance that problems are normal and solvable, define the problem specifically, list alternatives before judging, decide by weighing costs and benefits, then try and check."
+   ],
+   "honesty": "A teaching summary of the components of problem-solving therapy."
+  },
+  {
+   "id": "d-slip-or-relapse",
+   "type": "comparison",
+   "title": "Two ways to read a slip",
+   "caption": "How the story you tell can shape what happens next.",
+   "rowHead": "",
+   "columns": [
+    "'I have failed'",
+    "'This is information'"
+   ],
+   "rows": [
+    {
+     "label": "Focus",
+     "cells": [
+      "Blame and shame",
+      "Which pressures met"
+     ]
+    },
+    {
+     "label": "The plan",
+     "cells": [
+      "Abandoned",
+      "Adjusted"
+     ]
+    },
+    {
+     "label": "Next step",
+     "cells": [
+      "Giving up more likely",
+      "Restart sooner"
+     ]
+    }
+   ],
+   "twin": [
+    "Reading a slip as failure focuses on blame, abandons the plan and makes giving up more likely. Reading it as information looks at which pressures met, adjusts the plan and leads to restarting sooner."
+   ],
+   "honesty": "A teaching comparison drawn from relapse-prevention thinking; it is not a measured result."
+  }
+ ]
+}

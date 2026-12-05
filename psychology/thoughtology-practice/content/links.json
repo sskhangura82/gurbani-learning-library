@@ -1,0 +1,226 @@
+{
+ "schema": "glp.mind.ideas.links.v1",
+ "note": "Every link between two ideas carries a word from this closed list. A link that makes a claim must name its evidence card; the builder refuses it otherwise. Ideas with no links are reported. No minimum number of links is required, so none are invented.",
+ "relations": {
+  "is-part-of": {
+   "phrase": "is part of",
+   "group": "Part of",
+   "claim": false
+  },
+  "is-a-kind-of": {
+   "phrase": "is a kind of",
+   "group": "A kind of",
+   "claim": false
+  },
+  "learn-first": {
+   "phrase": "learn first",
+   "group": "Learn first",
+   "claim": false
+  },
+  "explained-in": {
+   "phrase": "explained in",
+   "group": "Go deeper",
+   "claim": false
+  },
+  "measured-by": {
+   "phrase": "measured by",
+   "group": "Measured by",
+   "claim": false
+  },
+  "opposite-end-of": {
+   "phrase": "opposite end of",
+   "group": "Opposite end of",
+   "claim": false
+  },
+  "often-confused-with": {
+   "phrase": "often confused with",
+   "group": "Often confused with",
+   "claim": false
+  },
+  "distinct-from": {
+   "phrase": "distinct from",
+   "group": "Distinct from",
+   "claim": false
+  },
+  "shows-up-as": {
+   "phrase": "shows up as",
+   "group": "Shows up as",
+   "claim": true
+  },
+  "shows-up-in": {
+   "phrase": "shows up in",
+   "group": "Shows up in",
+   "claim": true
+  },
+  "goes-with": {
+   "phrase": "goes with",
+   "group": "Goes with (cause not shown)",
+   "claim": true
+  },
+  "contributes-to": {
+   "phrase": "contributes to",
+   "group": "Contributes to",
+   "claim": true
+  },
+  "leads-to": {
+   "phrase": "leads to",
+   "group": "Leads to",
+   "claim": true
+  },
+  "increases-risk-of": {
+   "phrase": "increases the risk of",
+   "group": "Linked with higher risk of",
+   "claim": true
+  },
+  "reinforces": {
+   "phrase": "reinforces",
+   "group": "Reinforces",
+   "claim": true
+  },
+  "mediates": {
+   "phrase": "mediates",
+   "group": "Mediates",
+   "claim": true
+  },
+  "eased-by": {
+   "phrase": "eased by",
+   "group": "Eased by",
+   "claim": true
+  },
+  "contradicts": {
+   "phrase": "contradicts",
+   "group": "Contradicts",
+   "claim": true
+  },
+  "interpreted-by": {
+   "phrase": "interpreted by",
+   "group": "Interpreted by",
+   "claim": true
+  },
+  "open-question": {
+   "phrase": "open question",
+   "group": "Open questions",
+   "claim": true
+  }
+ },
+ "links": [
+  {
+   "from": "handling-a-feeling",
+   "rel": "learn-first",
+   "to": "changing-the-meaning",
+   "statement": "Knowing which strategies help sets up the most effective one, reappraisal."
+  },
+  {
+   "from": "changing-the-meaning",
+   "rel": "learn-first",
+   "to": "solving-problems",
+   "statement": "Once a situation is seen clearly, solving it becomes possible."
+  },
+  {
+   "from": "doing-before-feeling",
+   "rel": "goes-with",
+   "to": "keeping-track",
+   "statement": "Activity scheduling and progress monitoring both make action visible and planned.",
+   "evidence": [
+    "ev-ba-controls",
+    "ev-monitoring"
+   ]
+  },
+  {
+   "from": "if-then-plans",
+   "rel": "learn-first",
+   "to": "planning-for-setbacks",
+   "statement": "A setback plan is a set of if-then plans for high-risk moments."
+  },
+  {
+   "from": "handling-a-feeling",
+   "rel": "explained-in",
+   "to": "emotion-regulation",
+   "statement": "How emotions are regulated."
+  },
+  {
+   "from": "handling-a-feeling",
+   "rel": "explained-in",
+   "to": "tl2-replaying",
+   "statement": "Replaying it: why rumination keeps feelings alive, from module two."
+  },
+  {
+   "from": "changing-the-meaning",
+   "rel": "explained-in",
+   "to": "tl2-reframing",
+   "statement": "Naming and reframing, from module two."
+  },
+  {
+   "from": "changing-the-meaning",
+   "rel": "explained-in",
+   "to": "tl3-not-communication",
+   "statement": "When it is not a communication problem, from module three."
+  },
+  {
+   "from": "doing-before-feeling",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "doing-before-feeling",
+   "rel": "explained-in",
+   "to": "tl6-changing",
+   "statement": "Changing on purpose, from module six."
+  },
+  {
+   "from": "if-then-plans",
+   "rel": "explained-in",
+   "to": "tl7-insight",
+   "statement": "Why insight alone rarely changes behaviour, from module seven."
+  },
+  {
+   "from": "if-then-plans",
+   "rel": "explained-in",
+   "to": "tl6-habits",
+   "statement": "How habits form and change, from module six."
+  },
+  {
+   "from": "keeping-track",
+   "rel": "explained-in",
+   "to": "bkx-clear-habits",
+   "statement": "A book companion on building habits."
+  },
+  {
+   "from": "keeping-track",
+   "rel": "explained-in",
+   "to": "tl8-learning",
+   "statement": "Learning that lasts, from module eight."
+  },
+  {
+   "from": "solving-problems",
+   "rel": "explained-in",
+   "to": "tl6-fear",
+   "statement": "Relearning fear, from module six."
+  },
+  {
+   "from": "solving-problems",
+   "rel": "explained-in",
+   "to": "learn-help",
+   "statement": "Finding help."
+  },
+  {
+   "from": "planning-for-setbacks",
+   "rel": "explained-in",
+   "to": "tl7-patterns",
+   "statement": "Repeating patterns, from module seven."
+  },
+  {
+   "from": "planning-for-setbacks",
+   "rel": "explained-in",
+   "to": "topic-habits-addiction",
+   "statement": "Habits and addiction."
+  },
+  {
+   "from": "planning-for-setbacks",
+   "rel": "explained-in",
+   "to": "theme-craving-control",
+   "statement": "Craving and control."
+  }
+ ]
+}
