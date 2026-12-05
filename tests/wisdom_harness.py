@@ -68,6 +68,7 @@ DEFECTS = {
     'vedic-study-without-readings': lambda lib: t(lib, 'gita-friend')['study'].pop('readings'),
     'later-reading-uncited': lambda lib: next(r for r in t(lib, 'chandogya-tat-tvam-asi')['study']['readings'] if r['layer'] == 'later').pop('sources'),
     'later-reading-anonymous': lambda lib: next(r for r in t(lib, 'chandogya-tat-tvam-asi')['study']['readings'] if r['layer'] == 'later').pop('who'),
+    'collation-witness-quoted': lambda lib: lib.quotes['q-ddj-8'].update(originalSource='kanripo-ddj-hfl'),
     'readings-without-setting': lambda lib: t(lib, 'gita-friend')['study'].update(readings=[r for r in t(lib, 'gita-friend')['study']['readings'] if r['layer'] != 'setting']),
 }
 

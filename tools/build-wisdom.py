@@ -110,7 +110,8 @@ PRACTICE_CLASSES = {1: 'Suitable for general introductory education',
 SECTIONS = ('simple', 'history', 'deeper', 'practical', 'connections', 'differences', 'continue')
 LANG_DIR = {'fa': 'rtl', 'pnb': 'rtl', 'ur': 'rtl', 'ar': 'rtl'}
 LANG_NAME = {'fa': 'Persian', 'pa': 'Punjabi (Gurmukhi script)', 'pnb': 'Punjabi (Shahmukhi script)',
-             'grc': 'Ancient Greek', 'la': 'Latin', 'pi': 'Pali', 'sa': 'Sanskrit', 'en': 'English'}
+             'grc': 'Ancient Greek', 'la': 'Latin', 'pi': 'Pali', 'sa': 'Sanskrit', 'en': 'English',
+             'lzh': 'Classical Chinese'}
 GURMUKHI = re.compile('[਀-੿]')
 # (pattern, reason, pages that may state the rule in words). Verbatim registered
 # quotations are historical text and are not scanned.
@@ -638,7 +639,11 @@ class Renderer:
         status = self.text_status(q)
         if status:
             out += '<ul class="wq-status">' + ''.join('<li>%s</li>' % x for x in status) + '</ul>'
-        cite = [esc(self.lib.teachers[q['teacher']]['name']), esc(q.get('work', '')), esc(q.get('locus', ''))]
+        name = self.lib.teachers[q['teacher']]['name']
+        work = q.get('work', '')
+        if work and work.lower() in name.lower():
+            work = ''  # a text's page name already says which work it is
+        cite = [esc(name), esc(work), esc(q.get('locus', ''))]
         out += '<figcaption>%s · <a href="quotations.html#%s">%s</a></figcaption>' % (
             ' · '.join(c for c in cite if c), esc(qid), esc(CLASS_WORDS[q['class']]))
         return out + '</figure>'

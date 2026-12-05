@@ -69,6 +69,7 @@ const refusals = {
   'later-reading-uncited': /a later reading cites its source/,
   'later-reading-anonymous': /a later reading names whose reading it is/,
   'readings-without-setting': /readings begin from the text in its own setting/,
+  'collation-witness-quoted': /source kanripo-ddj-hfl is restricted-unverified; it may be cited, not quoted/,
 };
 for (const [defect, why] of Object.entries(refusals)) {
   test('Refuses: ' + defect, () => {
