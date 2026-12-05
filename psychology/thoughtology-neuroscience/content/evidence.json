@@ -1,0 +1,463 @@
+{
+ "schema": "glp.mind.ideas.evidence.v1",
+ "categories": {
+  "established": {
+   "label": "Established",
+   "meaning": "Agreed by the field, or set by an official classification. Unlikely to change."
+  },
+  "supported": {
+   "label": "Supported, with limits",
+   "meaning": "Good evidence points this way, but with named gaps: small studies, animals rather than people, or a link that is not proof of cause."
+  },
+  "promising": {
+   "label": "Promising",
+   "meaning": "Early trials or small studies point this way. It could change with better studies."
+  },
+  "contested": {
+   "label": "Contested",
+   "meaning": "Qualified researchers disagree, and the page shows both sides."
+  },
+  "unestablished": {
+   "label": "Not established",
+   "meaning": "A common claim that the evidence does not support, or contradicts."
+  }
+ },
+ "kinds": {
+  "science": "Scientific evidence",
+  "classification": "Official classification",
+  "guidance": "Clinical guidance",
+  "theory": "Scientific model or theory",
+  "interpretation": "An author's interpretation",
+  "experience": "Lived experience"
+ },
+ "inferences": {
+  "definition": "A definition, not a finding",
+  "experiment": "Experiment: can show cause, within the laboratory",
+  "trial": "Randomised trial: can show cause, for the people and programme tested",
+  "association": "Association: two things found together; cause not shown",
+  "mechanism": "Mechanism: worked out mostly in animals",
+  "review": "Expert summary of many studies"
+ },
+ "cards": [
+  {
+   "id": "ev-cell-counts",
+   "category": "established",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Human tissue measurement",
+   "claim": "The adult human brain has roughly as many other cells as neurons, and most neurons are not in the cortex.",
+   "who": "{{fact:f-neurons}} and {{fact:f-nonneuronal}} on average, in adult men's brains examined after death.",
+   "did": "Dissolved brain tissue into a suspension of cell nuclei and counted neuronal and non-neuronal nuclei.",
+   "found": "Neurons and other cells came out in similar numbers; only {{fact:f-cortex-share}} sat in the cerebral cortex, even though the cortex is most of the brain's mass.",
+   "cannot": "A small sample of men; numbers vary between people and methods.",
+   "sourceIds": [
+    "s-azevedo-2009"
+   ]
+  },
+  {
+   "id": "ev-glia-myth",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Methodological review",
+   "claim": "Glial cells outnumber neurons ten to one in the human brain.",
+   "who": "A century and a half of published counts of human brain cells.",
+   "did": "Traced where the popular ratio came from and compared counting methods.",
+   "found": "Careful counts never supported a ten-to-one ratio; the whole-brain ratio is below one to one, with {{fact:f-glia-total}}. The popular claim is refuted.",
+   "cannot": "The ratio differs between regions; glia matter for brain function whatever their number.",
+   "sourceIds": [
+    "s-vonbartheld-2016"
+   ]
+  },
+  {
+   "id": "ev-cell-types",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Established anatomy: textbook",
+   "claim": "Neurons have specialised parts, and several kinds of glia do distinct jobs.",
+   "who": "Textbook summary of the cell types of the nervous system.",
+   "did": "Described neuron structure and the main glial cells.",
+   "found": "Dendrites receive most inputs, the axon carries signals away from the cell body and usually starts its spike near the hillock; astrocytes balance ions and clear transmitters, oligodendrocytes and Schwann cells make myelin, microglia clear debris after injury, and ependymal cells line the fluid spaces.",
+   "cannot": "A textbook overview; research continues on how glia take part in signalling.",
+   "sourceIds": [
+    "s-nso-cells"
+   ]
+  },
+  {
+   "id": "ev-action-potential",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "The action potential comes from voltage-gated sodium and potassium channels opening in sequence.",
+   "who": "Classic voltage-clamp experiments summarised in a textbook chapter.",
+   "did": "Explained how sodium and potassium conductances change during a spike.",
+   "found": "Depolarisation opens sodium channels, sodium rushes in and the membrane swings towards {{fact:f-ena}}, peaking at {{fact:f-peak}}; sodium channels then inactivate and slower potassium channels let potassium out, returning the membrane towards rest at {{fact:f-rest}}.",
+   "cannot": "The values are a textbook example; the principle has held since the original experiments on squid axons.",
+   "sourceIds": [
+    "s-nso-ap"
+   ]
+  },
+  {
+   "id": "ev-central-synapses",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "A single input to a central neuron is small; the neuron fires when many inputs add up.",
+   "who": "Textbook account of synaptic transmission in the brain and spinal cord.",
+   "did": "Compared excitatory and inhibitory potentials and how they combine.",
+   "found": "One sensory input to a motor neuron produced {{fact:f-epsp-small}}, compared with {{fact:f-epsp-nmj}} at the neuromuscular junction; inputs add over time and across space, and inhibitory inputs move the cell away from threshold. Ionotropic receptors are channels themselves; metabotropic receptors act through second messengers, slowly, and can reach the cell nucleus.",
+   "cannot": "A reflex circuit is a simple example; cortical circuits are more complex.",
+   "sourceIds": [
+    "s-nso-synapses"
+   ]
+  },
+  {
+   "id": "ev-amino-transmitters",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "Glutamate is the brain's main fast excitatory transmitter and GABA its main inhibitory transmitter.",
+   "who": "Textbook account of amino acid transmitters.",
+   "did": "Described receptors, synthesis and clearance.",
+   "found": "Glutamate acts on AMPA-type and NMDA receptors and on G-protein-coupled receptors; NMDA receptors need both depolarisation and a co-agonist and let calcium in. GABA is made from glutamate; GABA-A receptors open chloride channels and are where benzodiazepines and barbiturates act; GABA-B receptors work through G-proteins. Glia recycle glutamate through glutamine.",
+   "cannot": "Excessive glutamate can damage neurons after stroke or injury; this is not a reason to fear glutamate in food.",
+   "sourceIds": [
+    "s-nso-amino"
+   ]
+  },
+  {
+   "id": "ev-amines",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established anatomy and physiology: textbook",
+   "claim": "Dopamine, noradrenaline, serotonin and histamine come from small clusters of cells that reach very wide areas.",
+   "who": "Textbook account of the biogenic amines.",
+   "did": "Described where these cells sit, their receptors, synthesis and clearance.",
+   "found": "Dopamine cells sit mainly in the substantia nigra and ventral tegmental area, noradrenaline cells largely in the locus coeruleus, serotonin cells in the raphe nuclei and histamine cells in the posterior hypothalamus; most of their receptors are G-protein-coupled, except the 5-HT3 receptor, a channel. Transporters take them back up and enzymes such as monoamine oxidase break them down.",
+   "cannot": "Wide reach is why these systems affect mood, attention and sleep at once, and why simple one-chemical stories mislead.",
+   "sourceIds": [
+    "s-nso-amines"
+   ]
+  },
+  {
+   "id": "ev-brain-parts",
+   "category": "established",
+   "kind": "classification",
+   "inference": "definition",
+   "design": "Established anatomy: textbook",
+   "claim": "The nervous system has central and peripheral parts, and the brain has hemispheres, a diencephalon, a brainstem and a cerebellum.",
+   "who": "Textbook overview of the nervous system.",
+   "did": "Described the main divisions and the parts of the brain.",
+   "found": "The brain and spinal cord form the central nervous system; the peripheral system includes {{fact:f-cranial}}, {{fact:f-spinal}} and the autonomic system with sympathetic, parasympathetic and enteric parts. The thalamus and hypothalamus sit in the diencephalon; the midbrain, pons and medulla form the brainstem, and the medulla helps control breathing, swallowing and the heart.",
+   "cannot": "Names and borders are conventions for teaching; function does not stop at these borders.",
+   "sourceIds": [
+    "s-nso-overview"
+   ]
+  },
+  {
+   "id": "ev-association-cortex",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Clinical and experimental neuroscience: textbook",
+   "claim": "Prefrontal and other association areas support planning, attention and combining information, but no region works alone.",
+   "who": "Textbook chapter drawing on brain-injury cases, animal recordings and imaging.",
+   "did": "Described association cortex and the main prefrontal subdivisions.",
+   "found": "Primary areas receive raw input; association areas combine senses and support general functions. The dorsolateral prefrontal cortex supports attention, planning and working memory; orbitofrontal and medial areas add emotional context through links with the amygdala and cingulate.",
+   "cannot": "The chapter warns that deficits after injury may reflect how the rest of the brain adapts, and treats famous single cases as illustrations, not proof.",
+   "sourceIds": [
+    "s-nso-executive"
+   ]
+  },
+  {
+   "id": "ev-basal-ganglia",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established anatomy, clinical and animal evidence: textbook",
+   "claim": "Loops from the cortex through the basal ganglia and thalamus help select some actions and hold back others.",
+   "who": "Textbook chapter drawing on anatomy, animal research and movement disorders in people.",
+   "did": "Described the circuit, its two main pathways and dopamine's role.",
+   "found": "The striatum receives cortical input; the direct pathway releases the thalamus and boosts cortical activity, while the indirect pathway suppresses it. Dopamine excites direct-pathway cells through D1 receptors and inhibits indirect-pathway cells through D2 receptors. Losing nigral dopamine cells in Parkinson's disease tilts the balance towards less movement. Similar loops run through prefrontal and limbic cortex.",
+   "cannot": "The two-pathway model is a simplification that researchers continue to refine.",
+   "sourceIds": [
+    "s-nso-basal-ganglia"
+   ]
+  },
+  {
+   "id": "ev-prediction-error",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Animal experiments (monkeys) with a computational model",
+   "claim": "Dopamine neurons signal the difference between expected and actual reward.",
+   "who": "Recordings from dopamine neurons in monkeys, interpreted with learning theory.",
+   "did": "Reviewed how dopamine cell firing changed as animals learned that cues predicted rewards.",
+   "found": "The cells' output appeared to signal errors in predicting future rewarding events: more firing for better than expected, less for worse than expected, and little change for a fully predicted reward.",
+   "cannot": "Mostly animal recordings; in people this is inferred from imaging and drug studies, and dopamine has other roles too. It is not a pleasure signal.",
+   "sourceIds": [
+    "s-schultz-1997"
+   ]
+  },
+  {
+   "id": "ev-default-mode",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Human brain imaging",
+   "claim": "A set of brain areas is consistently more active at rest and less active during focused tasks.",
+   "who": "Healthy adults scanned at rest.",
+   "did": "Used positron-emission tomography to measure how much oxygen brain areas extracted from blood at rest.",
+   "found": "Oxygen extraction was remarkably uniform at rest; a group of areas consistently decreased activity during many goal-directed tasks, which the authors proposed as an organised default mode of brain function.",
+   "cannot": "Imaging measures blood and oxygen, not thoughts; 'default' does not mean idle.",
+   "sourceIds": [
+    "s-raichle-2001"
+   ]
+  },
+  {
+   "id": "ev-salience-exec",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Human brain imaging",
+   "claim": "Separate networks for salience and for executive control can be found in brain activity at rest.",
+   "who": "Healthy adults scanned without a task.",
+   "did": "Measured which areas' slow activity rose and fell together.",
+   "found": "A salience network centred on the dorsal anterior cingulate and frontoinsular cortex, and an executive-control network linking dorsolateral frontal and parietal cortex; anxiety ratings tracked the first and task performance the second.",
+   "cannot": "Correlation in a small sample; networks are patterns in the data, not separate organs.",
+   "sourceIds": [
+    "s-seeley-2007"
+   ]
+  },
+  {
+   "id": "ev-triple-network",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review proposing a model",
+   "claim": "Problems switching between three large networks are a common thread in many psychiatric and neurological conditions.",
+   "who": "Brain-network studies across conditions.",
+   "did": "Reviewed network methods and findings and proposed a triple network model.",
+   "found": "The author proposed that faulty salience detection and switching between the default mode and executive networks contribute to several disorders, including depression, anxiety, schizophrenia, dementia and autism.",
+   "cannot": "A proposal to be tested, not a diagnostic tool; network differences in groups cannot identify an individual's condition.",
+   "sourceIds": [
+    "s-menon-2011"
+   ]
+  },
+  {
+   "id": "ev-fmri-limits",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Methodological review",
+   "claim": "Brain scans measure changes in blood flow and oxygen, which limits what they can say about thinking.",
+   "who": "Human and animal neuroimaging and physiology.",
+   "did": "Reviewed what the fMRI signal reflects.",
+   "found": "The signal is haemodynamic: it tracks blood and oxygen changes linked to neural activity, and conclusions often ignore the limits this places on interpretation.",
+   "cannot": "A review; methods have improved since, but the basic limit remains.",
+   "sourceIds": [
+    "s-logothetis-2008"
+   ]
+  },
+  {
+   "id": "ev-cluster-failure",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Methods study",
+   "claim": "Common statistical settings in brain imaging can produce far more false positives than intended.",
+   "who": "{{fact:f-eklund-n}}, using real resting-state scans where no task effect should exist.",
+   "did": "Checked how often popular software found 'activations' that could not be real.",
+   "found": "Voxel-by-voxel tests were conservative, but common cluster-based tests were invalid, finding false effects far more often than the nominal rate; a permutation method behaved as expected.",
+   "cannot": "Affects some analysis settings, not every imaging study; the field has adjusted many methods since.",
+   "sourceIds": [
+    "s-eklund-2016"
+   ]
+  },
+  {
+   "id": "ev-ltp",
+   "category": "established",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Animal experiments, reviewed",
+   "claim": "Synapses can be strengthened or weakened for long periods by patterns of activity.",
+   "who": "Mostly brain slices and living animals, especially rodents.",
+   "did": "Reviewed the best-established forms of long-term potentiation and depression.",
+   "found": "Long-term potentiation and depression occur at possibly every excitatory synapse in the mammalian brain; they are not single phenomena, and their mechanisms vary between synapses and circuits.",
+   "cannot": "The link to memory in people is inferred; strengthened synapses in a dish are not the same as a remembered event.",
+   "sourceIds": [
+    "s-malenka-2004"
+   ]
+  },
+  {
+   "id": "ev-nmda-ltp",
+   "category": "established",
+   "kind": "science",
+   "inference": "mechanism",
+   "design": "Established physiology: textbook",
+   "claim": "NMDA receptors act as coincidence detectors that can trigger lasting strengthening of a synapse.",
+   "who": "Textbook account, mainly from hippocampal experiments in animals.",
+   "did": "Explained how a strong burst of input changes a synapse.",
+   "found": "At rest magnesium blocks the NMDA channel; strong depolarisation pushes it out, calcium enters and activates enzymes, and more AMPA receptors are inserted so the same input later gives a bigger response. The CA3 to CA1 synapse in the hippocampus is the classic example.",
+   "cannot": "The chapter calls this necessary for memory storage; that is the field's working view, with the evidence mainly from animals.",
+   "sourceIds": [
+    "s-nso-plasticity"
+   ]
+  },
+  {
+   "id": "ev-pruning",
+   "category": "supported",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Human brain tissue study",
+   "claim": "Synapses in the human prefrontal cortex keep being remodelled into the late twenties.",
+   "who": "Prefrontal cortex from people aged {{fact:f-petanjek-age}}, examined after death.",
+   "did": "Counted dendritic spines, the sites of most excitatory synapses, on pyramidal neurons.",
+   "found": "Childhood spine density was two to three times the adult level and began to fall at puberty; overproduction and elimination continued beyond adolescence through the third decade before stabilising.",
+   "cannot": "Cross-sectional tissue from different people; spine counts are not direct measures of thinking or behaviour.",
+   "sourceIds": [
+    "s-petanjek-2011"
+   ]
+  },
+  {
+   "id": "ev-memory-systems",
+   "category": "established",
+   "kind": "classification",
+   "inference": "review",
+   "design": "Clinical and experimental neuroscience: review",
+   "claim": "Memory is several systems that rely on different brain structures.",
+   "who": "Patients with amnesia, beginning with H.M., and decades of experimental work.",
+   "did": "Reviewed what studies of memory and its disorders have established.",
+   "found": "Medial temporal lobe and diencephalic structures support memory for facts and events; other systems support skills, habits and priming; memories are consolidated over time.",
+   "cannot": "How different medial temporal lobe areas divide the work is still debated.",
+   "sourceIds": [
+    "s-squire-2011"
+   ]
+  },
+  {
+   "id": "ev-hm",
+   "category": "established",
+   "kind": "science",
+   "inference": "review",
+   "design": "Clinical case and textbook",
+   "claim": "The hippocampus is needed to form new memories of facts and events, not to keep old ones.",
+   "who": "Henry Molaison, known as H.M., after surgery that removed the hippocampus on both sides.",
+   "did": "Followed what he could and could not learn.",
+   "found": "He could no longer form new memories of facts or events but kept older memories and could still learn new skills without knowing he had learned them. Habits rely more on the striatum, emotional memory on the amygdala and simple conditioning on the cerebellum.",
+   "cannot": "One famous case, strengthened by many later patients and experiments.",
+   "sourceIds": [
+    "s-nso-memory"
+   ]
+  },
+  {
+   "id": "ev-sleep-consolidation",
+   "category": "supported",
+   "kind": "science",
+   "inference": "review",
+   "design": "Review of human and animal studies",
+   "claim": "Sleep helps consolidate new memories, depending on how and when they were learned.",
+   "who": "Human sleep studies and animal recordings.",
+   "did": "Reviewed evidence on sleep and memory.",
+   "found": "Slow-wave sleep is linked to replay and redistribution of hippocampus-dependent memories to the cortex, coordinated by slow oscillations, spindles and ripples; REM sleep may favour strengthening of synapses.",
+   "cannot": "The roles of each sleep stage are partly proposed; effects depend on the task and timing.",
+   "sourceIds": [
+    "s-diekelmann-2010"
+   ]
+  },
+  {
+   "id": "ev-serotonin-depression",
+   "category": "contested",
+   "kind": "science",
+   "inference": "review",
+   "design": "Umbrella review",
+   "claim": "Depression is caused by low serotonin.",
+   "who": "{{fact:f-moncrieff-n}} on serotonin and depression.",
+   "did": "Brought together reviews of serotonin levels, receptors, transporters, depletion experiments and genetics.",
+   "found": "No consistent evidence linked serotonin with depression, and nothing supported the idea that lowered serotonin causes it; there was some evidence that long-term antidepressant use lowers serotonin concentration.",
+   "cannot": "Critics dispute the review's methods; it does not address whether antidepressants work, which is a separate question answered by trials.",
+   "sourceIds": [
+    "s-moncrieff-2022"
+   ]
+  },
+  {
+   "id": "ev-antidepressant-trials",
+   "category": "supported",
+   "kind": "science",
+   "inference": "trial",
+   "design": "Clinical trials, network meta-analysis",
+   "claim": "Antidepressants help adults with major depression more than placebo in short-term trials.",
+   "who": "{{fact:f-cip-n}}.",
+   "did": "Compared twenty-one antidepressants with placebo and with each other.",
+   "found": "All were more effective than placebo on response, from {{fact:f-cip-low}} to {{fact:f-cip-high}}; they differed in how many people stopped taking them.",
+   "cannot": "Acute treatment over weeks; certainty moderate to very low. The benefit is real on average without explaining what caused the depression.",
+   "sourceIds": [
+    "s-cipriani-2018"
+   ]
+  },
+  {
+   "id": "ev-spontaneous-thought",
+   "category": "promising",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review proposing a framework",
+   "claim": "Mind-wandering belongs to a family of spontaneous thought that includes creative thinking and dreaming.",
+   "who": "Psychology and brain-network research on mind-wandering.",
+   "did": "Reviewed the research and proposed a dynamic framework for how thoughts move over time.",
+   "found": "The authors propose that mind-wandering is best understood alongside creative thought and dreaming, and that how thoughts flow, not just their content, links to large-scale brain networks and to conditions such as depression, anxiety and ADHD.",
+   "cannot": "A framework to guide research; it does not explain how any single thought is produced.",
+   "sourceIds": [
+    "s-christoff-2016"
+   ]
+  },
+  {
+   "id": "ev-wandering-mood",
+   "category": "supported",
+   "kind": "science",
+   "inference": "association",
+   "design": "Human experience sampling",
+   "claim": "Minds wander often, and wandering goes with lower mood in the moment.",
+   "who": "Adults who answered questions on their phones at random moments.",
+   "did": "Asked people what they were doing, thinking about and how they felt.",
+   "found": "People were thinking about something other than what they were doing almost as often as not, and were typically less happy when they did.",
+   "cannot": "Correlational; unhappy moods may also cause wandering. Module eight covers this study in depth.",
+   "sourceIds": [
+    "s-killingsworth-2010"
+   ]
+  },
+  {
+   "id": "ev-consciousness-theories",
+   "category": "contested",
+   "kind": "theory",
+   "inference": "review",
+   "design": "Review of theories",
+   "claim": "Science has one accepted theory of how the brain produces conscious experience.",
+   "who": "Theories of consciousness and the experiments used to support them.",
+   "did": "Compared higher-order, global workspace, re-entry and predictive processing, and integrated information theories.",
+   "found": "Each theory explains different aspects and makes different claims about the brain; it is unclear how they relate or whether they can be told apart by experiment. The authors outline what theories need in order to be tested properly.",
+   "cannot": "A review by two researchers; the field remains open.",
+   "sourceIds": [
+    "s-seth-2022"
+   ]
+  },
+  {
+   "id": "ev-cogitate",
+   "category": "contested",
+   "kind": "science",
+   "inference": "experiment",
+   "design": "Preregistered adversarial collaboration, human experiment",
+   "claim": "A head-to-head test confirmed one leading theory of consciousness over another.",
+   "who": "{{fact:f-cogitate-n}}, recorded with functional MRI, magnetoencephalography and electrodes inside the skull in patients.",
+   "did": "Supporters of global neuronal workspace and integrated information theory agreed predictions in advance; neutral teams ran the experiments.",
+   "found": "Information about what people consciously saw appeared in visual, ventral temporal and inferior frontal cortex. Results fitted some predictions of each theory but substantially challenged key claims of both: there was little sustained synchronisation within posterior cortex, against integrated information theory, and little 'ignition' when stimuli ended, against the workspace theory.",
+   "cannot": "One set of visual tasks; neither theory was confirmed, and the debate continues.",
+   "sourceIds": [
+    "s-cogitate-2025"
+   ]
+  }
+ ]
+}

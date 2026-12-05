@@ -1,0 +1,1550 @@
+{
+ "schema": "glp.mind.ideas.v1",
+ "language": "en",
+ "editorialStatus": "AI_ASSISTED_DRAFT_INDEPENDENT_REVIEW_PENDING",
+ "hub": {
+  "id": "neuroscience-foundations",
+  "title": "Neuroscience atlas: foundations",
+  "eyebrow": "Thoughtology · module seventeen",
+  "lede": "The first part of a neuroscience atlas: the cells, signals, chemicals, circuits and networks that every later page builds on, and the honest edge of what science knows about memory, medicines, the origin of thoughts and consciousness. Each page has three depths, from a plain picture to medical-level detail, and labels what comes from established physiology, animal experiments, human brain studies, clinical trials or contested theory.",
+  "promise": "Twelve ideas that sit beside the library's brain and body lessons and go a level deeper, with every number traced to a textbook chapter or study. Later modules extend this atlas region by region and chemical by chemical.",
+  "pathDoor": "Twelve ideas in order, from neurons and glia to consciousness.",
+  "howToRead": [
+   "Glance gives a beginner's picture in a minute.",
+   "Understand adds how it works, a made-up example and three questions to test yourself.",
+   "Study adds medical-level detail, the evidence with its type marked, the disagreements and the limits."
+  ],
+  "timeline": "d-neuro-timeline",
+  "stylesheet": "../ideas/ideas.css",
+  "extraStylesheets": [
+   "../thoughtology/thoughtology.css"
+  ],
+  "previewStylesheet": "../ideas/preview.css",
+  "namedTerms": [
+   "5-HT3",
+   "D1",
+   "D2",
+   "CA1",
+   "CA3"
+  ],
+  "notHere": [
+   "If you are thinking about suicide or might act on thoughts of harming yourself, call your local emergency number or a crisis line now. The help page lists lines by country.",
+   "No diagnosis and no brain test for any reader. Brain scans and blood tests cannot diagnose a mental health condition in an individual today.",
+   "No medicine advice: nothing here suggests starting, stopping or changing a medicine. Talk to the prescriber first.",
+   "Animal findings, human associations, trials and theories are labelled separately; one is never presented as another.",
+   "No figure, drawing or text is copied from a textbook. Diagrams are original teaching pictures and point to their sources."
+  ]
+ },
+ "ideas": [
+  {
+   "id": "neurons-and-glia",
+   "order": 1,
+   "title": "Neurons and glia: the cells that build a brain",
+   "short": "Neurons and glia",
+   "aliases": [
+    "neuron",
+    "glia",
+    "glial cells",
+    "astrocytes",
+    "oligodendrocytes",
+    "microglia",
+    "myelin",
+    "how many neurons"
+   ],
+   "glance": "A brain is built from neurons, which carry signals, and glia, which support, insulate, clean up and help shape signalling. Adult human brains have about as many glia as neurons, not ten times more.",
+   "minute": [
+    "A neuron has dendrites that gather inputs, a cell body that keeps it alive, an axon that carries its signal away, and terminals that pass the signal on at synapses.",
+    "Glia are not packing material. Astrocytes balance ions and clear transmitters, oligodendrocytes and Schwann cells wrap axons in myelin, microglia clear debris, and ependymal cells line the brain's fluid spaces.",
+    "Counting cells after death, researchers found {{fact:f-neurons}} and {{fact:f-nonneuronal}} on average in adult men's brains, with only {{fact:f-cortex-share}} in the cerebral cortex.",
+    "The popular claim that glia outnumber neurons ten to one was never supported by careful counts; the best estimate is {{fact:f-glia-total}}.",
+    "The library's lesson on neurons and signals tells the story of these counts; this page is the atlas entry you return to for the parts and their jobs."
+   ],
+   "anchor": "d-cell-types",
+   "extra": [],
+   "stepsTitle": "The parts of a typical neuron, in the direction a signal travels",
+   "steps": [
+    {
+     "title": "Dendrites",
+     "text": "Branches, often covered in small spines, that receive most inputs from other cells."
+    },
+    {
+     "title": "Cell body",
+     "text": "The metabolic centre with the nucleus; it also receives some inputs."
+    },
+    {
+     "title": "Axon hillock and initial segment",
+     "text": "Where the spike usually starts, once inputs add up."
+    },
+    {
+     "title": "Axon and myelin",
+     "text": "The cable; myelin from glia speeds the signal along it."
+    },
+    {
+     "title": "Terminals",
+     "text": "Where the signal passes to the next cell across a synapse."
+    }
+   ],
+   "life": {
+    "title": "The headline about glia",
+    "scenario": "Fictional example: Harjit reads that only a tenth of brain cells are neurons, so 'most of your brain is unused support'.",
+    "reading": [
+     "The ratio is a myth: careful counts put glia and neurons at similar numbers.",
+     "And 'support' does not mean unused: glia keep the chemical surroundings right, insulate axons and respond to injury.",
+     "A better summary would be that a brain is a partnership of cell types, each doing necessary work."
+    ]
+   },
+   "showsUp": [
+    "Myths that we use a small part of our brains.",
+    "Multiple sclerosis, which damages myelin.",
+    "Talk of microglia and inflammation in the brain.",
+    "Brain tumours, many of which arise from glia."
+   ],
+   "mixups": [
+    {
+     "claim": "Glia outnumber neurons ten to one.",
+     "correction": "Careful counts never supported this; the ratio is about one to one or lower."
+    },
+    {
+     "claim": "Glia are just glue.",
+     "correction": "They regulate ions and transmitters, make myelin and clear debris."
+    },
+    {
+     "claim": "Most neurons are in the thinking cortex.",
+     "correction": "Only about a fifth of neurons sit in the cerebral cortex, even though it is most of the brain's mass."
+    }
+   ],
+   "checks": [
+    {
+     "q": "Which part of a neuron usually starts the spike?",
+     "a": "The axon hillock and initial segment."
+    },
+    {
+     "q": "Name two jobs of glia.",
+     "a": "Any two of: balancing ions, clearing transmitters, making myelin, clearing debris, lining fluid spaces."
+    },
+    {
+     "q": "Do glia outnumber neurons ten to one?",
+     "a": "No. Careful counts put the ratio at about one to one or lower."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-cell-types",
+     "ev-cell-counts",
+     "ev-glia-myth"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Anatomy",
+      "kind": "classification",
+      "view": "Names the parts and cell types.",
+      "limit": "Categories simplify a great variety of cells.",
+      "sourceIds": [
+       "s-nso-cells"
+      ]
+     },
+     {
+      "name": "Cell counting",
+      "kind": "science",
+      "view": "Counts nuclei in dissolved tissue.",
+      "limit": "Small samples, mostly men.",
+      "sourceIds": [
+       "s-azevedo-2009",
+       "s-vonbartheld-2016"
+      ]
+     }
+    ],
+    "limits": [
+     "Cell numbers vary between people and with age; averages are not targets.",
+     "Research on how astrocytes take part in signalling is active and not settled.",
+     "Knowing the parts does not explain thinking on its own; that needs circuits and networks."
+    ]
+   }
+  },
+  {
+   "id": "membrane-and-spikes",
+   "order": 2,
+   "title": "The spike: how a neuron sends a signal",
+   "short": "Membrane potential and spikes",
+   "aliases": [
+    "action potential",
+    "resting potential",
+    "sodium channels",
+    "potassium channels",
+    "nerve impulse",
+    "depolarisation",
+    "myelin"
+   ],
+   "glance": "A neuron keeps a small voltage across its membrane. When inputs push it past a threshold, channels open in a fixed sequence and a brief spike runs down the axon: all or nothing.",
+   "minute": [
+    "Pumps and channels keep more potassium inside the cell and more sodium outside, leaving the inside negative at rest, {{fact:f-rest}} in the textbook example.",
+    "Each ion has an equilibrium potential where its flow would balance: {{fact:f-ek}} for potassium and {{fact:f-ena}} for sodium; the membrane sits near whichever ions can cross most easily.",
+    "When inputs depolarise the membrane enough, voltage-gated sodium channels open, sodium rushes in and the voltage swings up to {{fact:f-peak}}.",
+    "Sodium channels then inactivate while slower potassium channels open, so potassium leaves, the voltage falls, briefly undershoots, and returns to rest.",
+    "The spike is all or nothing: stronger inputs produce more spikes, not bigger ones. Myelin lets the spike jump along the axon faster."
+   ],
+   "anchor": "d-spike-curve",
+   "extra": [],
+   "stepsTitle": "One spike, in order",
+   "steps": [
+    {
+     "title": "Rest",
+     "text": "The inside is negative; potassium leak channels dominate."
+    },
+    {
+     "title": "Threshold",
+     "text": "Inputs depolarise the hillock enough to open sodium channels."
+    },
+    {
+     "title": "Rising phase",
+     "text": "Sodium enters, pushing the inside positive."
+    },
+    {
+     "title": "Falling phase",
+     "text": "Sodium channels inactivate; potassium channels let potassium out."
+    },
+    {
+     "title": "Undershoot and recovery",
+     "text": "A brief dip below rest, then pumps and leaks restore the balance."
+    }
+   ],
+   "life": {
+    "title": "The numb tooth",
+    "scenario": "Fictional example: Gurpreet's dentist gives a local anaesthetic, and soon he cannot feel his lip.",
+    "reading": [
+     "Local anaesthetics block voltage-gated sodium channels in nearby nerves.",
+     "Without sodium entry, spikes cannot start or travel, so pain signals never reach the brain from that area.",
+     "The same channels make the spike in brain neurons; this is a clear everyday case of the mechanism."
+    ]
+   },
+   "showsUp": [
+    "Local anaesthetics at the dentist.",
+    "Some epilepsy medicines that act on sodium channels.",
+    "Multiple sclerosis slowing signals by damaging myelin.",
+    "Nerve conduction tests in neurology clinics."
+   ],
+   "mixups": [
+    {
+     "claim": "A stronger feeling means a bigger spike.",
+     "correction": "Spikes are all or nothing; intensity is coded by how often neurons fire and how many fire."
+    },
+    {
+     "claim": "Neurons are like wires carrying electricity.",
+     "correction": "The signal is ions crossing the membrane, regenerated along the axon, not electrons flowing as in a wire."
+    },
+    {
+     "claim": "The brain's electricity can be recharged or rebalanced by gadgets.",
+     "correction": "Spikes depend on ion gradients maintained by the cell's own pumps; consumer claims of 'rebalancing' have no basis in this physiology."
+    }
+   ],
+   "checks": [
+    {
+     "q": "Which ions enter during the rising phase of a spike?",
+     "a": "Sodium ions."
+    },
+    {
+     "q": "Why does the voltage fall again?",
+     "a": "Sodium channels inactivate and potassium channels open, so potassium leaves the cell."
+    },
+    {
+     "q": "What does 'all or nothing' mean?",
+     "a": "Once threshold is reached the spike has a fixed size; stronger input changes how often spikes occur."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-action-potential",
+     "ev-cell-types"
+    ],
+    "diagrams": [
+     "d-ion-table"
+    ],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Explains the spike from ion channels and gradients.",
+      "limit": "Values differ between neuron types.",
+      "sourceIds": [
+       "s-nso-ap"
+      ]
+     },
+     {
+      "name": "History of science",
+      "kind": "science",
+      "view": "Voltage-clamp experiments separated the sodium and potassium currents.",
+      "limit": "Done first in squid giant axons.",
+      "sourceIds": [
+       "s-nso-ap"
+      ]
+     }
+    ],
+    "limits": [
+     "Textbook numbers are an example, not a value every neuron shares.",
+     "Many neurons also use calcium and other channels that shape their firing patterns.",
+     "Knowing how a spike works does not explain what a pattern of spikes means."
+    ]
+   }
+  },
+  {
+   "id": "synapses",
+   "order": 3,
+   "title": "Synapses: where one neuron speaks to the next",
+   "short": "Synapses",
+   "aliases": [
+    "synapse",
+    "EPSP",
+    "IPSP",
+    "neurotransmitter release",
+    "summation",
+    "excitation and inhibition",
+    "synaptic cleft"
+   ],
+   "glance": "At a synapse, a spike releases a chemical that nudges the next neuron towards or away from firing. One input is small; a neuron fires only when many excitatory inputs add up and inhibition does not hold it back.",
+   "minute": [
+    "When a spike reaches a terminal, calcium enters and vesicles of transmitter fuse with the membrane, releasing their contents into a narrow gap.",
+    "Transmitter crosses the gap and binds receptors. Excitatory inputs depolarise the next cell; inhibitory inputs, often by letting chloride in, move it away from threshold.",
+    "Central synapses are deliberately weak one by one: a single sensory input to a motor neuron gave {{fact:f-epsp-small}}, compared with {{fact:f-epsp-nmj}} at the reliable nerve-muscle junction.",
+    "Inputs add up over time, when spikes arrive in quick succession, and across space, when many neurons fire together. A spinal motor neuron can receive {{fact:f-contacts}}.",
+    "Transmitter is then cleared by reuptake transporters, enzymes or glia, which ends the message and is where many medicines act."
+   ],
+   "anchor": "d-synapse-steps",
+   "extra": [],
+   "stepsTitle": "Five things a synapse must do",
+   "steps": [
+    {
+     "title": "Release",
+     "text": "Turn an electrical spike into a chemical message."
+    },
+    {
+     "title": "Bind",
+     "text": "Let the message reach receptors on the next cell."
+    },
+    {
+     "title": "Respond",
+     "text": "Open channels or start chemical signalling inside the cell."
+    },
+    {
+     "title": "Add up",
+     "text": "Combine with thousands of other inputs."
+    },
+    {
+     "title": "Clear",
+     "text": "Remove the transmitter so the next message is readable."
+    }
+   ],
+   "life": {
+    "title": "Deciding to answer the phone",
+    "scenario": "Fictional example: Navneet hears her phone ring while cooking and has to decide whether to stop.",
+    "reading": [
+     "No single synapse decides anything; neurons involved in her choice are integrating many excitatory and inhibitory inputs at once.",
+     "Inhibition matters as much as excitation: it keeps circuits from firing at everything.",
+     "This page explains the machinery, not the decision; choices emerge from circuits, the subject of later pages."
+    ]
+   },
+   "showsUp": [
+    "Medicines that block reuptake transporters.",
+    "Seizures, when the balance of excitation and inhibition fails.",
+    "Botulinum toxin, which stops release at nerve-muscle junctions.",
+    "Learning, which changes the strength of synapses."
+   ],
+   "mixups": [
+    {
+     "claim": "One neuron fires the next like a row of dominoes.",
+     "correction": "Most central inputs are small; firing needs many inputs to add up."
+    },
+    {
+     "claim": "Inhibition means switching the brain off.",
+     "correction": "Inhibition shapes and times activity; without it circuits would fire uncontrollably."
+    },
+    {
+     "claim": "A transmitter is either 'good' or 'bad'.",
+     "correction": "Its effect depends on the receptor it meets and where."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What triggers release of transmitter?",
+     "a": "Calcium entering the terminal when a spike arrives."
+    },
+    {
+     "q": "What are temporal and spatial summation?",
+     "a": "Inputs adding up when they arrive close in time, and when many arrive from different neurons at once."
+    },
+    {
+     "q": "Name two ways transmitter is cleared.",
+     "a": "Reuptake by transporters, breakdown by enzymes, or uptake by glia."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-central-synapses",
+     "ev-amino-transmitters",
+     "ev-cell-types"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Physiology",
+      "kind": "science",
+      "view": "Measures synaptic potentials directly.",
+      "limit": "Reflex circuits are simpler than cortex.",
+      "sourceIds": [
+       "s-nso-synapses"
+      ]
+     },
+     {
+      "name": "Pharmacology",
+      "kind": "science",
+      "view": "Many medicines act at release, receptors or clearance.",
+      "limit": "A target is not an explanation of illness.",
+      "sourceIds": [
+       "s-nso-amines"
+      ]
+     }
+    ],
+    "limits": [
+     "Some neurons also connect through electrical synapses, not covered here.",
+     "Synapses differ greatly in strength, reliability and timing.",
+     "No synapse holds a thought; meaning lies in patterns across many cells."
+    ]
+   }
+  },
+  {
+   "id": "transmitters-and-receptors",
+   "order": 4,
+   "title": "Transmitters and receptors: fast messages and slow ones",
+   "short": "Transmitters and receptors",
+   "aliases": [
+    "neurotransmitters",
+    "glutamate",
+    "GABA",
+    "dopamine",
+    "serotonin",
+    "noradrenaline",
+    "acetylcholine",
+    "ionotropic",
+    "metabotropic",
+    "G protein",
+    "second messengers"
+   ],
+   "glance": "Glutamate excites and GABA inhibits in fast messages through channel receptors. Dopamine, serotonin and noradrenaline come from small clusters of cells and mostly act slowly through G-protein receptors that change a cell's state.",
+   "minute": [
+    "Receptors come in two families. Ionotropic receptors are themselves channels and act in milliseconds; metabotropic receptors start chemical cascades through G proteins and second messengers such as cyclic AMP, acting more slowly and for longer, sometimes reaching the cell's genes.",
+    "Glutamate, the main excitatory transmitter, acts on AMPA-type receptors for most fast excitation and on NMDA receptors, which need both depolarisation and a co-agonist and let calcium in.",
+    "GABA, the main inhibitory transmitter in the brain, opens chloride channels through GABA-A receptors, where benzodiazepines act; glycine does a similar job in the spinal cord and brainstem.",
+    "Dopamine cells sit mainly in the midbrain, noradrenaline cells largely in the locus coeruleus and serotonin cells in the raphe nuclei, each reaching wide areas; most of their receptors are G-protein-coupled, except the 5-HT3 receptor.",
+    "Other messengers include acetylcholine, neuropeptides such as endorphins, and endocannabinoids; later atlas modules give each system its own page."
+   ],
+   "anchor": "d-receptor-compare",
+   "extra": [
+    "d-transmitter-families"
+   ],
+   "stepsTitle": "Questions to ask about any transmitter",
+   "steps": [
+    {
+     "title": "Where is it made?",
+     "text": "Which cells, and how widely they project."
+    },
+    {
+     "title": "Which receptors?",
+     "text": "Fast channels, slow G-protein receptors, or both."
+    },
+    {
+     "title": "Excite or inhibit?",
+     "text": "It depends on the receptor and the cell, not the chemical alone."
+    },
+    {
+     "title": "How is it cleared?",
+     "text": "Transporters, enzymes or glia, the usual medicine targets."
+    }
+   ],
+   "life": {
+    "title": "The 'happy chemical' poster",
+    "scenario": "Fictional example: Amanpreet's gym has a poster calling dopamine the pleasure chemical and serotonin the happiness chemical.",
+    "reading": [
+     "Each of these transmitters acts on several receptor types in many brain areas, with effects on movement, learning, sleep, gut and blood vessels.",
+     "Dopamine's best-studied role is in learning from rewards that differ from what was expected, not pleasure itself.",
+     "Labels like 'happy chemical' turn a system into a mood; the atlas keeps the system and its many jobs."
+    ]
+   },
+   "showsUp": [
+    "Benzodiazepines and alcohol acting on GABA systems.",
+    "Antidepressants acting on serotonin and noradrenaline transporters.",
+    "Parkinson's disease and dopamine cells.",
+    "Anti-nausea medicines that block the 5-HT3 receptor.",
+    "'Dopamine detox' trends that misuse the science."
+   ],
+   "mixups": [
+    {
+     "claim": "Each transmitter has one job.",
+     "correction": "Each acts on several receptors in many places, with different effects."
+    },
+    {
+     "claim": "Serotonin is the happiness chemical.",
+     "correction": "Serotonin affects mood, sleep, gut, blood vessels and more; low serotonin has not been shown to cause depression."
+    },
+    {
+     "claim": "Glutamate is dangerous.",
+     "correction": "It is the brain's main excitatory signal; only uncontrolled excess after injury damages neurons."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is the difference between ionotropic and metabotropic receptors?",
+     "a": "Ionotropic receptors are channels that act fast; metabotropic receptors act through G proteins and second messengers, more slowly."
+    },
+    {
+     "q": "Which transmitter is the main fast inhibitor in the brain?",
+     "a": "GABA."
+    },
+    {
+     "q": "Where are most serotonin cells?",
+     "a": "In the raphe nuclei of the brainstem."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-amino-transmitters",
+     "ev-amines",
+     "ev-central-synapses"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Pharmacology",
+      "kind": "science",
+      "view": "Maps where drugs bind.",
+      "limit": "Binding does not explain illness or benefit.",
+      "sourceIds": [
+       "s-nso-amino",
+       "s-nso-amines"
+      ]
+     },
+     {
+      "name": "Popular culture",
+      "kind": "interpretation",
+      "view": "Uses chemicals as names for moods.",
+      "limit": "Usually inaccurate and best avoided.",
+      "sourceIds": [
+       "s-nso-amines"
+      ]
+     }
+    ],
+    "limits": [
+     "Neurons often release more than one messenger.",
+     "Receptor subtypes run to dozens; this page names only the most important.",
+     "Measuring a transmitter in blood or urine says little about signalling at a particular brain synapse."
+    ]
+   }
+  },
+  {
+   "id": "brain-map",
+   "order": 5,
+   "title": "A working map of the brain",
+   "short": "A map of the brain",
+   "aliases": [
+    "brain anatomy",
+    "lobes",
+    "cortex",
+    "thalamus",
+    "hypothalamus",
+    "brainstem",
+    "cerebellum",
+    "nervous system",
+    "frontal lobe",
+    "prefrontal cortex"
+   ],
+   "glance": "The brain has two folded hemispheres, deep relay and control centres, a brainstem that runs vital functions and a cerebellum. Regions have specialities, but no region works alone.",
+   "minute": [
+    "The central nervous system is the brain and spinal cord; the peripheral system includes {{fact:f-cranial}}, {{fact:f-spinal}} and the autonomic system with sympathetic, parasympathetic and gut branches.",
+    "Each hemisphere has frontal, parietal, temporal and occipital lobes, plus the insula and limbic areas; the corpus callosum joins the two sides.",
+    "Primary areas receive raw input or send motor output; association areas combine information. The prefrontal cortex supports planning, attention and working memory, and its orbital and medial parts add emotional context.",
+    "Below the cortex, the thalamus and hypothalamus form the diencephalon; the basal ganglia select actions; the hippocampus and amygdala sit in the temporal lobe; the brainstem's midbrain, pons and medulla help run breathing, swallowing and the heart; the cerebellum helps coordinate movement.",
+    "Textbooks warn that localised functions are clinically useful but no region works alone, and deficits after injury can reflect how the rest of the brain adapts."
+   ],
+   "anchor": "d-brain-parts",
+   "extra": [],
+   "stepsTitle": "Reading a region label",
+   "steps": [
+    {
+     "title": "Where is it?",
+     "text": "Lobe, depth and side."
+    },
+    {
+     "title": "What connects to it?",
+     "text": "Inputs and outputs matter more than the label."
+    },
+    {
+     "title": "What happens when it is damaged?",
+     "text": "Clues, not proof, about its role."
+    },
+    {
+     "title": "What does imaging add?",
+     "text": "Associations in groups, not a readout of one person."
+    }
+   ],
+   "life": {
+    "title": "The brain-training advert",
+    "scenario": "Fictional example: Kuldeep sees an app promising to 'exercise your frontal lobe' to make him a better leader.",
+    "reading": [
+     "The frontal lobe has many areas doing different jobs, all working with other regions.",
+     "Practising one game mostly improves that game; claims of transfer to leadership need trials.",
+     "A useful question is what specific skill was measured, in whom, and against what comparison."
+    ]
+   },
+   "showsUp": [
+    "Stroke symptoms that reveal which area was affected.",
+    "Advertising that names brain regions to sell products.",
+    "Talk of the 'reptilian brain', a discarded idea.",
+    "Concussion, which often affects frontal and temporal areas."
+   ],
+   "mixups": [
+    {
+     "claim": "Each region has one function.",
+     "correction": "Regions take part in many functions, and functions rely on many regions."
+    },
+    {
+     "claim": "We have a rational brain on top of a reptile brain.",
+     "correction": "This layered model has been abandoned; brain parts evolved and work together."
+    },
+    {
+     "claim": "Left-brained and right-brained people.",
+     "correction": "Some functions lean to one side, but people are not left- or right-brained types."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What are the four main lobes?",
+     "a": "Frontal, parietal, temporal and occipital."
+    },
+    {
+     "q": "What does the medulla help control?",
+     "a": "Breathing, swallowing, and heart and blood-vessel activity."
+    },
+    {
+     "q": "Why do textbooks warn against strict localisation?",
+     "a": "No region works alone, and deficits after injury may reflect adaptation elsewhere."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-brain-parts",
+     "ev-association-cortex",
+     "ev-cell-counts"
+    ],
+    "diagrams": [
+     "d-levels"
+    ],
+    "lenses": [
+     {
+      "name": "Anatomy",
+      "kind": "classification",
+      "view": "Names parts by place.",
+      "limit": "Borders are conventions.",
+      "sourceIds": [
+       "s-nso-overview"
+      ]
+     },
+     {
+      "name": "Clinical neurology",
+      "kind": "science",
+      "view": "Learns from injury and disease.",
+      "limit": "Single cases can mislead.",
+      "sourceIds": [
+       "s-nso-executive"
+      ]
+     }
+    ],
+    "limits": [
+     "This page is a map in words and simple pictures; later modules add detailed region pages and licensed anatomical illustrations.",
+     "Sizes and shapes vary between people.",
+     "Knowing where something happens is not knowing how it happens."
+    ]
+   }
+  },
+  {
+   "id": "selection-loops",
+   "order": 6,
+   "title": "Loops through the basal ganglia: choosing what to do",
+   "short": "Basal ganglia loops",
+   "aliases": [
+    "basal ganglia",
+    "striatum",
+    "thalamus",
+    "direct pathway",
+    "indirect pathway",
+    "dopamine",
+    "reward prediction error",
+    "habits",
+    "Parkinson's disease",
+    "nucleus accumbens"
+   ],
+   "glance": "The cortex, basal ganglia and thalamus form loops that help release one action or thought and hold back competitors. Dopamine tunes these loops and, in animal studies, signals when rewards are better or worse than expected.",
+   "minute": [
+    "The cortex excites the striatum; the striatum inhibits the output nuclei, which themselves inhibit the thalamus; the thalamus excites the cortex, closing the loop.",
+    "The direct pathway releases the thalamus and boosts the chosen activity; the indirect pathway, through the subthalamic nucleus, increases the brake on competing activity.",
+    "Dopamine from the substantia nigra excites direct-pathway cells through D1 receptors and inhibits indirect-pathway cells through D2 receptors; losing these cells in Parkinson's disease leaves too much brake and slow movement.",
+    "Parallel loops run through prefrontal and limbic cortex, including the ventral striatum, and are thought to select thoughts, goals and emotional responses in a similar way.",
+    "In monkeys, dopamine cells fire more for rewards better than expected and less for worse ones, a prediction-error signal that helps learning. This is about learning, not pleasure."
+   ],
+   "anchor": "d-bg-loop",
+   "extra": [
+    "d-pathways-compare"
+   ],
+   "stepsTitle": "How a habit forms, in this picture",
+   "steps": [
+    {
+     "title": "Try an action",
+     "text": "Cortex proposes options; loops release one."
+    },
+    {
+     "title": "Get a surprise",
+     "text": "A better-than-expected outcome produces a dopamine burst in animal studies."
+    },
+    {
+     "title": "Strengthen the route",
+     "text": "Synapses supporting that choice are reinforced."
+    },
+    {
+     "title": "Repeat",
+     "text": "With practice the choice runs more automatically, relying more on the striatum."
+    }
+   ],
+   "life": {
+    "title": "The phone check",
+    "scenario": "Fictional example: Jaspreet picks up her phone dozens of times a day, often without deciding to.",
+    "reading": [
+     "Unpredictable rewards, such as an interesting message now and then, are the kind of outcomes prediction-error learning responds to.",
+     "Repeated cue-action-reward cycles fit what is known about habit learning through these loops.",
+     "This explains a mechanism, not a diagnosis; module fifteen discusses when habits become a problem."
+    ]
+   },
+   "showsUp": [
+    "Parkinson's disease and its dopamine medicines.",
+    "Huntington's disease and involuntary movements.",
+    "Habits, good and bad.",
+    "Addiction research on cues and craving."
+   ],
+   "mixups": [
+    {
+     "claim": "Dopamine is the pleasure chemical.",
+     "correction": "Its best-studied signal is a prediction error used for learning; pleasure involves other systems."
+    },
+    {
+     "claim": "The basal ganglia are only for movement.",
+     "correction": "Parallel loops through prefrontal and limbic cortex are linked to thought, motivation and emotion."
+    },
+    {
+     "claim": "Habits are moral failures.",
+     "correction": "Habit learning is a normal brain process; changing habits works best by changing cues and routines."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What does the direct pathway do?",
+     "a": "Releases the thalamus from inhibition, boosting the selected cortical activity."
+    },
+    {
+     "q": "What happens to the loop in Parkinson's disease?",
+     "a": "Losing dopamine tilts the balance towards the indirect pathway, braking movement."
+    },
+    {
+     "q": "What do dopamine cells signal in the monkey studies?",
+     "a": "The difference between expected and actual reward."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-basal-ganglia",
+     "ev-prediction-error"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Anatomy and clinical neurology",
+      "kind": "science",
+      "view": "Explains movement disorders from the circuit.",
+      "limit": "The two-pathway model is simplified.",
+      "sourceIds": [
+       "s-nso-basal-ganglia"
+      ]
+     },
+     {
+      "name": "Computational neuroscience",
+      "kind": "theory",
+      "view": "Links dopamine firing to learning models.",
+      "limit": "Mostly animal recordings.",
+      "sourceIds": [
+       "s-schultz-1997"
+      ]
+     }
+    ],
+    "limits": [
+     "Human evidence for prediction-error signals is indirect, from imaging and drug studies.",
+     "The direct and indirect pathways interact more than the simple picture shows.",
+     "The circuit explains how habits form, not whether any particular habit is a problem."
+    ]
+   }
+  },
+  {
+   "id": "brain-networks",
+   "order": 7,
+   "title": "Large-scale networks, and what brain scans can and cannot show",
+   "short": "Brain networks and scans",
+   "aliases": [
+    "default mode network",
+    "salience network",
+    "executive control network",
+    "fMRI",
+    "brain scans",
+    "functional connectivity",
+    "triple network"
+   ],
+   "glance": "Brain scans reveal networks of areas whose activity rises and falls together: a default mode network, a salience network and an executive-control network. Scans measure blood and oxygen, so they show patterns, not thoughts.",
+   "minute": [
+    "In early work, a group of areas consistently became less active whenever people started a focused task; the authors called this a default mode of brain function.",
+    "At rest, a salience network centred on the anterior cingulate and frontal insula, and an executive-control network linking dorsolateral frontal and parietal cortex, can be separated by which areas' activity moves together.",
+    "One influential model proposes that problems switching between these three networks are a common thread in several conditions; it remains a proposal to test.",
+    "Functional MRI tracks changes in blood flow and oxygen linked to neural activity, which limits what it can say about thinking.",
+    "Statistics matter: using {{fact:f-eklund-n}} on resting scans, researchers showed that some common settings found false 'activations' far more often than intended."
+   ],
+   "anchor": "d-networks-compare",
+   "extra": [
+    "d-scan-steps"
+   ],
+   "stepsTitle": "Questions to ask about a brain-scan headline",
+   "steps": [
+    {
+     "title": "What was measured?",
+     "text": "Blood-oxygen changes, connectivity, structure, or something else."
+    },
+    {
+     "title": "In whom, and how many?",
+     "text": "Small groups give unstable results."
+    },
+    {
+     "title": "Compared with what?",
+     "text": "A control task, another group, or nothing."
+    },
+    {
+     "title": "Group or individual?",
+     "text": "Group averages cannot diagnose one person."
+    }
+   ],
+   "life": {
+    "title": "The lit-up brain",
+    "scenario": "Fictional example: A magazine shows a scan with a glowing spot and the headline 'This is your brain on love'.",
+    "reading": [
+     "A coloured spot is a statistical map of where a blood-oxygen signal differed between conditions in a group, not a picture of a feeling.",
+     "The same areas take part in many other experiences.",
+     "Good questions: what was compared, how many people, and were the statistics corrected?"
+    ]
+   },
+   "showsUp": [
+    "Headlines showing coloured brain scans.",
+    "Research on meditation and mind-wandering.",
+    "Claims about 'rewiring' your brain.",
+    "Research on depression and anxiety networks."
+   ],
+   "mixups": [
+    {
+     "claim": "The default mode network is the brain at rest doing nothing.",
+     "correction": "It is active during inward thought such as remembering and imagining."
+    },
+    {
+     "claim": "A scan can read thoughts or diagnose a person.",
+     "correction": "Scans show group patterns of blood-oxygen change; they cannot diagnose mental health conditions in an individual today."
+    },
+    {
+     "claim": "If it lights up, it caused the behaviour.",
+     "correction": "Imaging shows association, not cause."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What does functional MRI actually measure?",
+     "a": "Changes in blood flow and oxygen linked to neural activity."
+    },
+    {
+     "q": "Name the three networks discussed.",
+     "a": "Default mode, salience and executive control."
+    },
+    {
+     "q": "What did the cluster-failure study show?",
+     "a": "Some common statistical settings produced far more false positives than intended."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-default-mode",
+     "ev-salience-exec",
+     "ev-triple-network",
+     "ev-fmri-limits",
+     "ev-cluster-failure"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Brain imaging",
+      "kind": "science",
+      "view": "Finds networks from patterns of activity.",
+      "limit": "Measures blood, not neurons directly.",
+      "sourceIds": [
+       "s-raichle-2001",
+       "s-seeley-2007"
+      ]
+     },
+     {
+      "name": "Methods critique",
+      "kind": "science",
+      "view": "Tests how reliable imaging statistics are.",
+      "limit": "Many methods have since improved.",
+      "sourceIds": [
+       "s-logothetis-2008",
+       "s-eklund-2016"
+      ]
+     },
+     {
+      "name": "Clinical theory",
+      "kind": "theory",
+      "view": "Links network switching to disorders.",
+      "limit": "A proposal, not a test.",
+      "sourceIds": [
+       "s-menon-2011"
+      ]
+     }
+    ],
+    "limits": [
+     "Network boundaries depend on analysis choices.",
+     "Group differences in networks overlap heavily between people with and without a condition.",
+     "Imaging cannot yet replace a clinical assessment."
+    ]
+   }
+  },
+  {
+   "id": "synaptic-plasticity",
+   "order": 8,
+   "title": "Plasticity: how connections change with experience",
+   "short": "Synaptic plasticity",
+   "aliases": [
+    "neuroplasticity",
+    "long-term potentiation",
+    "LTP",
+    "LTD",
+    "NMDA receptor",
+    "pruning",
+    "myelination",
+    "BDNF",
+    "rewiring"
+   ],
+   "glance": "Experience changes the strength of synapses: patterns of activity can strengthen or weaken them for long periods. Synapses are also overproduced and pruned, and in the human prefrontal cortex this continues into the late twenties.",
+   "minute": [
+    "Long-term potentiation strengthens a synapse after strong, well-timed activity; long-term depression weakens it. Both occur at possibly every excitatory synapse in the mammalian brain, by more than one mechanism.",
+    "In the classic hippocampal example, magnesium blocks the NMDA receptor at rest. Strong depolarisation pushes it out, calcium enters, enzymes are activated and more AMPA receptors are inserted, so the same input later produces a bigger response.",
+    "This makes the NMDA receptor a coincidence detector: it responds when the sending and receiving cells are active together.",
+    "Development adds a second kind of change: synapses are overproduced and then selectively eliminated. In human prefrontal cortex from people aged {{fact:f-petanjek-age}}, childhood spine density was two to three times the adult level and remodelling continued through the third decade.",
+    "Growth factors such as BDNF and continuing myelination also shape plasticity; later atlas pages cover them with their own evidence. Module eight's page on brain change shows plasticity at the level of whole brain structures."
+   ],
+   "anchor": "d-ltp-steps",
+   "extra": [
+    "d-spine-curve"
+   ],
+   "stepsTitle": "Kinds of plasticity",
+   "steps": [
+    {
+     "title": "Short-term",
+     "text": "Changes lasting seconds to minutes after bursts of activity."
+    },
+    {
+     "title": "Long-term potentiation and depression",
+     "text": "Strengthening or weakening lasting hours or longer."
+    },
+    {
+     "title": "Structural",
+     "text": "New spines and synapses grow; unused ones are removed."
+    },
+    {
+     "title": "Developmental",
+     "text": "Overproduction and pruning, continuing into early adulthood in prefrontal cortex."
+    }
+   ],
+   "life": {
+    "title": "Learning the harmonium",
+    "scenario": "Fictional example: Tejinder, forty-two, starts learning the harmonium and worries that his brain is too old to change.",
+    "reading": [
+     "Synaptic plasticity continues throughout life; the developmental pruning window is only one kind of change.",
+     "Repetition with feedback is the kind of patterned activity that drives lasting change in animal studies.",
+     "Progress may be slower than for a child, but adult brains still learn."
+    ]
+   },
+   "showsUp": [
+    "Learning any skill.",
+    "Rehabilitation after stroke.",
+    "Talk of the teenage brain.",
+    "Products promising to 'rewire your brain'."
+   ],
+   "mixups": [
+    {
+     "claim": "Plasticity means anything can be rewired quickly.",
+     "correction": "Change takes repetition and time and has limits; 'rewiring' is a sales word."
+    },
+    {
+     "claim": "The brain is finished at eighteen or twenty-five.",
+     "correction": "Prefrontal remodelling continues into the late twenties, and synaptic plasticity continues for life."
+    },
+    {
+     "claim": "Long-term potentiation is a memory.",
+     "correction": "It is a mechanism thought to support memory; a memory involves patterns across many synapses and cells."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What blocks the NMDA receptor at rest?",
+     "a": "Magnesium ions."
+    },
+    {
+     "q": "How does a synapse get stronger in the classic example?",
+     "a": "Calcium entry activates enzymes and more AMPA receptors are inserted."
+    },
+    {
+     "q": "What did the prefrontal spine study find about timing?",
+     "a": "Pruning began at puberty and remodelling continued through the third decade."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-ltp",
+     "ev-nmda-ltp",
+     "ev-pruning"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Cellular physiology",
+      "kind": "science",
+      "view": "Measures synaptic strength directly.",
+      "limit": "Mostly animal tissue.",
+      "sourceIds": [
+       "s-malenka-2004",
+       "s-nso-plasticity"
+      ]
+     },
+     {
+      "name": "Human development",
+      "kind": "science",
+      "view": "Counts spines in human tissue across ages.",
+      "limit": "Cross-sectional, after death.",
+      "sourceIds": [
+       "s-petanjek-2011"
+      ]
+     }
+    ],
+    "limits": [
+     "Most cellular evidence comes from rodents.",
+     "The link between a strengthened synapse and a remembered event is inferred.",
+     "Plasticity can also strengthen unhelpful patterns, such as habits and fears."
+    ]
+   }
+  },
+  {
+   "id": "memory-systems",
+   "order": 9,
+   "title": "Memory systems and consolidation",
+   "short": "Memory systems",
+   "aliases": [
+    "hippocampus",
+    "declarative memory",
+    "procedural memory",
+    "H.M.",
+    "consolidation",
+    "amnesia",
+    "habits",
+    "sleep and memory",
+    "medial temporal lobe"
+   ],
+   "glance": "Memory is several systems. The hippocampus and nearby structures are needed to form new memories of facts and events; skills and habits rely more on the striatum and cerebellum. New memories are consolidated over time, helped by sleep.",
+   "minute": [
+    "Declarative memory covers facts and events you can bring to mind; non-declarative memory covers skills, habits, priming and simple conditioning.",
+    "After surgery removed his hippocampus on both sides, Henry Molaison could no longer form new memories of facts or events, but he kept older memories and could still learn skills without knowing he had.",
+    "Different systems lean on different structures: the medial temporal lobe for facts and events, the striatum for habits, the amygdala for emotional memory, the cerebellum for simple conditioning and the neocortex for priming.",
+    "Consolidation turns fragile new memories into lasting ones, partly by shifting their support from the hippocampus to the cortex.",
+    "During slow-wave sleep, slow oscillations, spindles and ripples are thought to coordinate replay of new hippocampal memories to the cortex; module eight's page on sleep and memory covers the human studies."
+   ],
+   "anchor": "d-memory-systems",
+   "extra": [
+    "d-sleep-consolidation"
+   ],
+   "stepsTitle": "The life of a memory",
+   "steps": [
+    {
+     "title": "Attention",
+     "text": "What is not attended rarely gets stored."
+    },
+    {
+     "title": "Encoding",
+     "text": "The hippocampus binds the parts of an event together."
+    },
+    {
+     "title": "Consolidation",
+     "text": "Over hours to years, with help from sleep, support shifts towards the cortex."
+    },
+    {
+     "title": "Retrieval",
+     "text": "Recalling rebuilds the memory, which can change it."
+    }
+   ],
+   "life": {
+    "title": "Forgetting names, remembering how to drive",
+    "scenario": "Fictional example: Balbir's grandmother forgets what she did this morning but still makes perfect rotis.",
+    "reading": [
+     "Different memory systems can be affected differently; skills often outlast new memories of events.",
+     "Some conditions affect the medial temporal lobe early, which fits this pattern.",
+     "Changes like these deserve a medical assessment; this page explains systems and diagnoses no one."
+    ]
+   },
+   "showsUp": [
+    "Memory problems after head injury or in dementia.",
+    "Studying with sleep in between sessions.",
+    "Habits that run without conscious memory.",
+    "Emotional memories that feel vivid."
+   ],
+   "mixups": [
+    {
+     "claim": "Memories are stored in the hippocampus like files.",
+     "correction": "It is needed to form new declarative memories; older ones rely more on the cortex."
+    },
+    {
+     "claim": "Memory is one ability.",
+     "correction": "Several systems rely on different structures and can fail separately."
+    },
+    {
+     "claim": "Vivid memories are accurate.",
+     "correction": "Emotional memories can be vivid yet changed by later recall."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What could H.M. still learn after his surgery?",
+     "a": "New skills, without knowing he had learned them."
+    },
+    {
+     "q": "Which structure supports habits?",
+     "a": "The striatum."
+    },
+    {
+     "q": "What is consolidation?",
+     "a": "The process that makes a fragile new memory lasting, partly by shifting support from the hippocampus to the cortex."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-memory-systems",
+     "ev-hm",
+     "ev-sleep-consolidation"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Clinical neuroscience",
+      "kind": "science",
+      "view": "Learns from patients with amnesia.",
+      "limit": "Brain injuries are rarely tidy.",
+      "sourceIds": [
+       "s-squire-2011",
+       "s-nso-memory"
+      ]
+     },
+     {
+      "name": "Sleep research",
+      "kind": "science",
+      "view": "Links sleep rhythms to consolidation.",
+      "limit": "Stage roles are partly proposed.",
+      "sourceIds": [
+       "s-diekelmann-2010"
+      ]
+     }
+    ],
+    "limits": [
+     "How medial temporal lobe areas divide the work is still debated.",
+     "Animal replay findings are extended to people with care.",
+     "Memory complaints have many causes, including mood, sleep and medicines."
+    ]
+   }
+  },
+  {
+   "id": "medicines-and-the-brain",
+   "order": 10,
+   "title": "Medicines and the brain: mechanism is not explanation",
+   "short": "Medicines and the brain",
+   "aliases": [
+    "antidepressants",
+    "serotonin hypothesis",
+    "chemical imbalance",
+    "psychiatric medication",
+    "SSRIs",
+    "mechanism of action",
+    "how medicines work"
+   ],
+   "glance": "Knowing where a medicine binds does not tell you what caused the illness. Low serotonin has not been shown to cause depression, yet antidepressants beat placebo in trials. Both statements can be true.",
+   "minute": [
+    "A medicine's target is the molecule it binds, such as a reuptake transporter or a receptor; its mechanism is the chain of changes that follows; its benefit is what trials measure.",
+    "An umbrella review of {{fact:f-moncrieff-n}} found no consistent evidence that serotonin is linked to depression or that lowered serotonin causes it. Critics dispute its methods, and it did not ask whether antidepressants work.",
+    "That second question is answered by trials: pooling {{fact:f-cip-n}}, all twenty-one antidepressants beat placebo on response in adults with major depression, from {{fact:f-cip-low}} to {{fact:f-cip-high}}, at moderate to very low certainty.",
+    "Aspirin relieves a headache without headaches being caused by a lack of aspirin. In the same way, a medicine can help without its target being the cause.",
+    "Medicines also change the brain over time, so stopping should be planned with a prescriber."
+   ],
+   "anchor": "d-target-to-trial",
+   "extra": [
+    "d-cipriani-chart"
+   ],
+   "urgent": {
+    "title": "Before changing a medicine",
+    "lines": [
+     "Do not stop or change a prescribed medicine on your own; some cause withdrawal effects or relapse if stopped suddenly. Talk to the prescriber or a pharmacist first.",
+     "If you have thoughts of suicide or might harm yourself, call your local emergency number or a crisis line now. The help page lists lines by country."
+    ]
+   },
+   "stepsTitle": "Three separate questions",
+   "steps": [
+    {
+     "title": "What does it bind?",
+     "text": "Answered by pharmacology."
+    },
+    {
+     "title": "Does it help, and how much?",
+     "text": "Answered by randomised trials."
+    },
+    {
+     "title": "What caused the illness?",
+     "text": "A separate question that neither of the others settles."
+    }
+   ],
+   "life": {
+    "title": "The chemical imbalance talk",
+    "scenario": "Fictional example: Sukhdeep was told years ago that his depression was a chemical imbalance, then read that the serotonin theory had been disproved, and wonders whether his medicine was a mistake.",
+    "reading": [
+     "The simple imbalance story is not supported, but trial evidence that antidepressants help on average is separate.",
+     "Whether a medicine is right for him is a question for his prescriber, with his own history and preferences.",
+     "He should not stop suddenly on the strength of a headline; changes are planned together."
+    ]
+   },
+   "showsUp": [
+    "Headlines that 'antidepressants don't work' or 'depression is a chemical imbalance'.",
+    "Conversations with a prescriber.",
+    "Advertising for supplements that claim to boost serotonin.",
+    "Discussions of withdrawal and tapering."
+   ],
+   "mixups": [
+    {
+     "claim": "If low serotonin doesn't cause depression, antidepressants can't work.",
+     "correction": "Mechanism and benefit are separate questions; trials show benefit on average."
+    },
+    {
+     "claim": "Trials prove a medicine will work for me.",
+     "correction": "Trials give averages; individual responses vary widely."
+    },
+    {
+     "claim": "A blood test can show a chemical imbalance.",
+     "correction": "No blood test measures brain transmitter levels for diagnosing depression."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What did the serotonin umbrella review conclude?",
+     "a": "No consistent evidence linked serotonin with depression or showed low serotonin causes it."
+    },
+    {
+     "q": "Did antidepressants beat placebo in the large network meta-analysis?",
+     "a": "Yes, all twenty-one did on response, at moderate to very low certainty."
+    },
+    {
+     "q": "Why is a target not an explanation?",
+     "a": "A medicine can relieve symptoms by acting somewhere that did not cause them, like aspirin for a headache."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-serotonin-depression",
+     "ev-antidepressant-trials",
+     "ev-amines"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Pharmacology",
+      "kind": "science",
+      "view": "Identifies targets.",
+      "limit": "Targets are not causes.",
+      "sourceIds": [
+       "s-nso-amines"
+      ]
+     },
+     {
+      "name": "Clinical trials",
+      "kind": "science",
+      "view": "Measures benefit and harm.",
+      "limit": "Short-term averages.",
+      "sourceIds": [
+       "s-cipriani-2018"
+      ]
+     },
+     {
+      "name": "Causal theories",
+      "kind": "theory",
+      "view": "Asks what causes depression.",
+      "limit": "Still open, likely many causes.",
+      "sourceIds": [
+       "s-moncrieff-2022"
+      ]
+     }
+    ],
+    "limits": [
+     "This page recommends no medicine and no change to treatment.",
+     "Trials of weeks do not settle long-term benefit and harm.",
+     "Depression likely has many causes, biological, psychological and social."
+    ]
+   }
+  },
+  {
+   "id": "where-thoughts-come-from",
+   "order": 11,
+   "title": "Where thoughts come from",
+   "short": "The origin of thoughts",
+   "aliases": [
+    "origin of thoughts",
+    "spontaneous thought",
+    "mind-wandering",
+    "default mode network",
+    "intrusive thoughts",
+    "creative thinking",
+    "dreaming"
+   ],
+   "glance": "Many thoughts arrive unbidden. Research treats mind-wandering, creative thinking and dreaming as a family of spontaneous thought linked to large-scale networks. Nobody can yet explain how one particular thought is produced.",
+   "minute": [
+    "People's minds wander from what they are doing almost as often as not, and wandering moments go with lower mood on average.",
+    "One framework treats mind-wandering as part of a family of spontaneous thought with creative thinking and dreaming, and studies how thoughts move over time, not only what they are about.",
+    "Inward thought such as remembering, imagining and planning draws on default mode areas, which work with salience and control networks to keep thoughts on track or let them roam.",
+    "The same framework links changes in how thoughts flow to conditions such as depression, anxiety and ADHD, for example thoughts that keep returning to the same worry.",
+    "What is honest to say: thoughts arise from activity across networks shaped by memory, goals, emotion and the body. How a particular thought is generated is not known."
+   ],
+   "anchor": "d-thought-family",
+   "extra": [],
+   "stepsTitle": "What shapes the next thought",
+   "steps": [
+    {
+     "title": "Memory and imagination",
+     "text": "Material to recombine."
+    },
+    {
+     "title": "Current goals",
+     "text": "Pull thoughts towards unfinished business."
+    },
+    {
+     "title": "Emotion and salience",
+     "text": "Draw thoughts back to what feels important or threatening."
+    },
+    {
+     "title": "Attention and control",
+     "text": "Can return thought to a task, within limits."
+    }
+   ],
+   "life": {
+    "title": "The thought in the shower",
+    "scenario": "Fictional example: Manjit solves a work problem in the shower after giving up on it at her desk.",
+    "reading": [
+     "Loosely directed thought can recombine memories in new ways; creative thinking belongs to the same family as mind-wandering.",
+     "When thoughts keep circling a worry, the same capacity becomes repetitive.",
+     "Module twelve explains how to step back from thoughts that take over."
+    ]
+   },
+   "showsUp": [
+    "Ideas that arrive when you stop trying.",
+    "Rumination and worry.",
+    "Meditation, which trains noticing where attention has gone.",
+    "Intrusive thoughts that feel alien."
+   ],
+   "mixups": [
+    {
+     "claim": "You are your thoughts.",
+     "correction": "Many thoughts arise unbidden; noticing them is different from endorsing them."
+    },
+    {
+     "claim": "Neuroscience has found where thoughts are made.",
+     "correction": "Networks are involved, but how a specific thought arises is unknown."
+    },
+    {
+     "claim": "Mind-wandering is always bad.",
+     "correction": "It is linked to lower mood on average, but also to planning and creativity."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What family does mind-wandering belong to in the framework discussed?",
+     "a": "Spontaneous thought, with creative thinking and dreaming."
+    },
+    {
+     "q": "Which network is linked with inward thought such as remembering?",
+     "a": "The default mode network."
+    },
+    {
+     "q": "Can neuroscience explain how one particular thought arises?",
+     "a": "No; it can describe networks involved, not generate a specific thought."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-spontaneous-thought",
+     "ev-wandering-mood",
+     "ev-default-mode"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Cognitive neuroscience",
+      "kind": "theory",
+      "view": "Frames thought as dynamic.",
+      "limit": "A framework, not a mechanism.",
+      "sourceIds": [
+       "s-christoff-2016"
+      ]
+     },
+     {
+      "name": "Experience sampling",
+      "kind": "science",
+      "view": "Measures wandering in daily life.",
+      "limit": "Correlational.",
+      "sourceIds": [
+       "s-killingsworth-2010"
+      ]
+     }
+    ],
+    "limits": [
+     "Self-reports of thought are imperfect.",
+     "Network findings come from group averages.",
+     "Unwanted thoughts that cause distress deserve support; this page is not treatment."
+    ]
+   }
+  },
+  {
+   "id": "consciousness",
+   "order": 12,
+   "title": "Consciousness: what science can and cannot yet say",
+   "short": "Consciousness",
+   "aliases": [
+    "consciousness",
+    "awareness",
+    "global workspace",
+    "integrated information theory",
+    "hard problem",
+    "Cogitate",
+    "subjective experience"
+   ],
+   "glance": "Neuroscience can find brain activity that tracks what people consciously see, but no theory of consciousness is accepted. A preregistered test of two leading theories challenged key claims of both.",
+   "minute": [
+    "Researchers study consciousness by comparing brain activity when the same stimulus is and is not consciously seen, or across sleep, anaesthesia and waking.",
+    "Leading theories differ: global workspace theories link consciousness to information broadcast widely across the brain; integrated information theory links it to how integrated a system's information is, specified by its connectivity; higher-order and predictive theories make other claims.",
+    "In an adversarial collaboration, supporters of two theories agreed predictions in advance and neutral teams tested {{fact:f-cogitate-n}} with three kinds of brain recording.",
+    "Information about what people saw appeared in visual, ventral temporal and inferior frontal cortex. The results fitted some predictions of each theory but substantially challenged key claims of both.",
+    "The honest position: brain activity is necessary for human consciousness as we know it, but why and how experience arises remains open. Spiritual and philosophical accounts are a different kind of question."
+   ],
+   "anchor": "d-theories-compare",
+   "extra": [],
+   "stepsTitle": "How a fair test of theories works",
+   "steps": [
+    {
+     "title": "Agree predictions in advance",
+     "text": "Rivals state what would count against them."
+    },
+    {
+     "title": "Preregister",
+     "text": "Methods and analyses fixed before data collection."
+    },
+    {
+     "title": "Neutral teams collect data",
+     "text": "Several labs and recording methods."
+    },
+    {
+     "title": "Report what fits and what does not",
+     "text": "Including results that challenge everyone."
+    }
+   ],
+   "life": {
+    "title": "The anaesthetic",
+    "scenario": "Fictional example: Before surgery, Rajinder asks the anaesthetist where his consciousness will go.",
+    "reading": [
+     "Anaesthesia reliably changes brain activity and abolishes awareness, which shows brain function matters for consciousness.",
+     "It does not tell us how experience arises, which theories still dispute.",
+     "Questions about the self or soul belong to philosophy and spiritual traditions, studied in the library on their own terms."
+    ]
+   },
+   "showsUp": [
+    "Anaesthesia and coma care.",
+    "Debates about whether machines could be conscious.",
+    "Meditation and altered states.",
+    "Popular claims that science has explained consciousness."
+   ],
+   "mixups": [
+    {
+     "claim": "Science has explained consciousness.",
+     "correction": "No theory is accepted; a major test challenged the two leading ones."
+    },
+    {
+     "claim": "Consciousness lives in one brain area.",
+     "correction": "Conscious content involves several areas; theories disagree about which matter most."
+    },
+    {
+     "claim": "If science cannot explain it, anything goes.",
+     "correction": "Unsolved does not mean every claim is equally supported."
+    }
+   ],
+   "checks": [
+    {
+     "q": "What is an adversarial collaboration?",
+     "a": "Rival theorists agree predictions in advance and neutral teams test them."
+    },
+    {
+     "q": "What did the test find for the two theories?",
+     "a": "Results fitted some predictions of each but substantially challenged key claims of both."
+    },
+    {
+     "q": "Where was information about conscious content found?",
+     "a": "In visual, ventral temporal and inferior frontal cortex."
+    }
+   ],
+   "study": {
+    "evidence": [
+     "ev-consciousness-theories",
+     "ev-cogitate"
+    ],
+    "diagrams": [],
+    "lenses": [
+     {
+      "name": "Neuroscience of consciousness",
+      "kind": "science",
+      "view": "Tests theories with brain recordings.",
+      "limit": "One set of visual tasks.",
+      "sourceIds": [
+       "s-cogitate-2025"
+      ]
+     },
+     {
+      "name": "Theory",
+      "kind": "theory",
+      "view": "Compares what theories claim.",
+      "limit": "Still unresolved.",
+      "sourceIds": [
+       "s-seth-2022"
+      ]
+     }
+    ],
+    "limits": [
+     "Theories make claims that are hard to test directly.",
+     "Results from visual tasks may not generalise to all experience.",
+     "This page takes no position on spiritual questions about consciousness."
+    ]
+   }
+  }
+ ]
+}

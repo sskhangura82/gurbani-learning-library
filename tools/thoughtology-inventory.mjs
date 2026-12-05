@@ -29,6 +29,7 @@ export const TL_MODULES = [
   {room: 'psychology/thoughtology-shame', title: 'Shame, vulnerability and self-compassion', ideas: 8},
   {room: 'psychology/thoughtology-recovery', title: 'Cravings, recovery and the people around addiction', ideas: 9},
   {room: 'psychology/thoughtology-therapies', title: 'The major psychotherapy approaches', ideas: 13},
+  {room: 'psychology/thoughtology-neuroscience', title: 'Neuroscience atlas: foundations', ideas: 12},
 ];
 export const TL_MODULE_STYLESHEETS = ['../room.css', '../ideas/ideas.css', '../thoughtology/thoughtology.css'];
 export const TL_MODULE_CONTENT = ['ideas', 'diagrams', 'evidence', 'facts', 'sources', 'links', 'externals', 'questions', 'book-maps', 'labs'];
