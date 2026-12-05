@@ -42,7 +42,8 @@ jobs:
           done
           # The start page routes every registered question; fail if stale.
           python3 -B tools/build-start-anywhere.py --check
-          PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs
+          python3 -B tools/build-wisdom.py --check
+          PYTHONDONTWRITEBYTECODE=1 node --test tests/mind-ideas.mjs tests/thoughtology.mjs tests/thoughtology-modules.mjs tests/learning-modules.mjs tests/wisdom.mjs
       - name: Install the browser test tool
         run: |
           npm install --no-save --package-lock=false playwright@1.62.1

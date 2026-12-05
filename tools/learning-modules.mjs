@@ -111,8 +111,32 @@ function library(entry) {
 }
 export const LEARNING_LIBRARY = library(manifest.library);
 
-// Application files added by all registered modules and the start page.
-export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files].sort());
+// The World Wisdom library: its own room, every page by name, its registries and
+// content files, and one stylesheet. Built only by tools/build-wisdom.py, which
+// refuses unverified quotations, Gurbani text written outside the Gurbani lane,
+// instructions for supervised breathing practices and broken links. Not yet on
+// the phone-preview appearance list or in the offline cache: those wait for
+// review and for the founder's choice of where the library's door belongs.
+const WISDOM_CONTENT = /^(?:registry|content)\/[a-z]+$/;
+function wisdom(entry) {
+  if (!entry) return Object.freeze({room: 'wisdom', pages: Object.freeze([]), files: Object.freeze([])});
+  const {room, pages, content, extraFiles} = entry;
+  if (room !== 'wisdom') fail('the World Wisdom library lives in wisdom/');
+  if (!Array.isArray(pages) || !pages.length || new Set(pages).size !== pages.length || !pages.every(n => NAME.test(n))) fail('bad World Wisdom page list');
+  if (!pages.includes('index')) fail('the World Wisdom library needs an index page');
+  if (!Array.isArray(content) || !content.length || !content.every(n => WISDOM_CONTENT.test(n))) fail('bad World Wisdom content list');
+  if (JSON.stringify(extraFiles) !== JSON.stringify(['wisdom.css'])) fail('the World Wisdom library has one stylesheet, wisdom.css');
+  const html = pages.map(n => room + '/' + n + '.html');
+  return Object.freeze({
+    room, pages: Object.freeze([...html].sort()),
+    files: Object.freeze([...html, ...content.map(n => room + '/' + n + '.json'), room + '/wisdom.css'].sort()),
+  });
+}
+export const WISDOM = wisdom(manifest.wisdom);
+export const WISDOM_PAGES = WISDOM.pages;
+
+// Application files added by all registered modules, the start page and World Wisdom.
+export const LEARNING_ADDITIONS = Object.freeze([...LEARNING_MODULES.flatMap(m => m.files), ...LEARNING_LIBRARY.files, ...WISDOM.files].sort());
 // Every module page and the start page, for the page-safety checks.
 export const LEARNING_PAGES = Object.freeze([...LEARNING_MODULES.flatMap(m => m.pages), ...LEARNING_LIBRARY.pages].sort());
 // Parent pages that carry the one generated entry block (and nothing else new).
@@ -122,6 +146,7 @@ export const LEARNING_TOOLS = Object.freeze([
   'tools/build-mind-ideas.py', 'tools/mind_diagrams.py', 'tools/mind-ideas-inventory.mjs',
   'tools/thoughtology-inventory.mjs', 'tools/learning-modules.mjs', 'tools/learning-modules.json',
   'tools/learning_nav.py', 'tools/preview/learning-pages.json', 'tools/build-start-anywhere.py',
+  'tools/build-wisdom.py',
 ].sort());
 // Module pages use the same closed, script-free policy as the Mind pages.
 export const LEARNING_CSP = IDEAS_CSP;

@@ -1,0 +1,106 @@
+// World Wisdom library (GLP-001): integrity and safety regressions for
+// tools/build-wisdom.py. Each defect is applied in memory to the real library;
+// the builder must refuse it. Nothing on disk is changed.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {spawnSync} from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {WISDOM_PAGES, LEARNING_CSP} from '../tools/learning-modules.mjs';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const env = {...process.env, PYTHONDONTWRITEBYTECODE: '1'};
+const harness = name => {
+  const r = spawnSync('python3', ['-B', path.join(root, 'tests/wisdom_harness.py'), name], {cwd: root, encoding: 'utf8', env});
+  assert.equal(r.status, 0, r.stderr);
+  return JSON.parse(r.stdout);
+};
+const read = name => fs.readFileSync(path.join(root, name), 'utf8');
+
+test('Every World Wisdom page is current and registered', () => {
+  const r = spawnSync('python3', ['-B', 'tools/build-wisdom.py', '--check'], {cwd: root, encoding: 'utf8', env});
+  assert.equal(r.status, 0, r.stderr);
+  const onDisk = fs.readdirSync(path.join(root, 'wisdom')).filter(n => n.endsWith('.html')).map(n => 'wisdom/' + n).sort();
+  assert.deepEqual(onDisk, [...WISDOM_PAGES]);
+});
+
+test('The unchanged library builds without refusal', () => {
+  assert.equal(harness('none').refused, false);
+});
+
+const refusals = {
+  'unverified-quote-in-teaching': /may not be shown as a quotation/,
+  'copyrighted-source-quoted': /may be cited, not quoted/,
+  'gurbani-pointer-with-text': /points to the Gurbani lane/,
+  'supervised-practice-with-steps': /carry no instructions/,
+  'gurmukhi-outside-quote': /Gurmukhi text outside a registered non-scripture quotation/,
+  'cure-claim': /no cure claims/,
+  'broken-link': /broken link/,
+  'broken-anchor': /missing anchor/,
+  'daily-uses-unverified': /only a verified quotation may appear/,
+  'unverified-isbn': /ISBN is shown only once verified/,
+  'page-number-unverified': /page references wait/,
+  'missing-section': /missing section differences/,
+  'no-reflection-question': /reflection question/,
+  'evidence-card-without-source': /every evidence card cites a source/,
+  'streak-language': /no streaks/,
+  'gurbani-text-as-quotation': /Gurbani text belongs to the Gurbani lane/,
+};
+for (const [defect, why] of Object.entries(refusals)) {
+  test('Refuses: ' + defect, () => {
+    const r = harness(defect);
+    assert.equal(r.refused, true, defect + ' was not refused');
+    assert.match(r.why, why);
+  });
+}
+
+test('Text is escaped: markup in content never becomes markup on the page', () => {
+  const r = harness('escaped-markup');
+  assert.equal(r.refused, false);
+  const page = r.pages['teaching-epictetus-control.html'];
+  assert.ok(page.includes('&lt;script&gt;alert(1)&lt;/script&gt;'));
+  assert.ok(!/<script\b/i.test(page));
+});
+
+test('Pages are script-free under the closed learning policy and say they are drafts', () => {
+  for (const name of WISDOM_PAGES) {
+    const s = read(name);
+    assert.ok(s.includes('<meta http-equiv="Content-Security-Policy" content="' + LEARNING_CSP + '">'), name);
+    assert.equal(/<script\b|\son[a-z]+\s*=|\sstyle\s*=|<(?:iframe|form|input|object|embed)\b/i.test(s), false, name);
+    assert.ok(s.includes('not yet independently reviewed'), name + ' carries the draft status');
+  }
+});
+
+test('Quotations on pages are exactly the registry text, and only verified ones appear', () => {
+  const reg = JSON.parse(read('wisdom/registry/quotations.json')).quotations;
+  const byId = new Map(reg.map(q => [q.id, q]));
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#x27;');
+  let seen = 0;
+  for (const name of WISDOM_PAGES) {
+    const s = read(name);
+    for (const m of s.matchAll(/<figure class="wq"[^>]*data-quote="([^"]+)"/g)) {
+      const q = byId.get(m[1]);
+      assert.ok(q, name + ' shows an unregistered quotation ' + m[1]);
+      assert.ok(['verified-original', 'verified-translation'].includes(q.class), name + ' shows ' + q.id + ' (' + q.class + ')');
+      const first = (q.translation || q.original).split('\n')[0];
+      assert.ok(s.includes(esc(first)), name + ' changed the text of ' + q.id);
+      seen++;
+    }
+  }
+  assert.ok(seen > 20);
+});
+
+test('Daily Wisdom never stands in for the Daily Hukamnama', () => {
+  const s = read('wisdom/daily.html');
+  assert.match(s, /separate from the Daily Hukamnama/);
+  assert.equal(/\bstreak|leaderboard|\bscore\b/i.test(s.replace(/<[^>]+>/g, ' ')), false);
+});
+
+test('Gurbani perspectives are links to the Gurbani lane, never text written here', () => {
+  const bridges = JSON.parse(read('wisdom/content/bridges.json')).bridges;
+  for (const b of bridges) for (const p of b.perspectives.filter(p => p.kind === 'gurbani-pointer')) {
+    assert.ok(!('text' in p) && !('quote' in p), b.id);
+    assert.ok(/^\.\.\/(?:psychology\/connection-|full-japji|salok-farid\/)/.test(p.href), b.id + ' points to an existing Gurbani-lane page');
+  }
+});
