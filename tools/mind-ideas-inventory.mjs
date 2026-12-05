@@ -57,6 +57,12 @@ export const IDEAS_ALLOWED_CHANGES = [
   // 5 December 2026); tests/learning-modules.mjs proves nothing else changed.
   'psychology/learn/help.html',
   'psychology/learn/help-pa.html',
+  // Help by region (founder authorization, 5 December 2026, PR #110): the
+  // regional section lists 988 for the United States and 9-8-8 for Canada, so
+  // the help-page browser check now counts the 988 link per declared section
+  // (one in #urgent-help, two in #help-by-region, three in all); stricter,
+  // not looser. tests/learning-modules.mjs proves nothing else on the page changed.
+  'tests/mind-science-browser.mjs',
   // One generated "what science tells us" block on each reviewed practice page
   // (founder authorization, 4 December 2026). The release gate requires
   // each page to equal its reviewed parent plus exactly that block.

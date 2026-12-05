@@ -69,6 +69,23 @@ export function withoutChildSafety(text) {
   const end = text.indexOf('</section>', start) + '</section>'.length;
   return text.slice(0, start) + text.slice(end);
 }
+// A second declared section: help by region (founder-authorised update of
+// 5 December 2026, Thoughtology lane; contacts checked against official pages
+// that day). It sits between the urgent-help and child-safety sections. The
+// page may change only by these two sections: removing exactly one of each
+// must give back the page exactly as it was before.
+export const REGIONAL_HELP_BEGIN = '<section id="help-by-region" class="urgent-help">';
+export const REGIONAL_HELP_REGIONS = Object.freeze(['help-us', 'help-canada', 'help-uk', 'help-india', 'help-elsewhere']);
+export function withoutRegionalHelp(text) {
+  const start = text.indexOf(REGIONAL_HELP_BEGIN);
+  if (start < 0 || text.indexOf(REGIONAL_HELP_BEGIN, start + 1) >= 0) throw new Error('expected exactly one regional help section');
+  const end = text.indexOf('</section>', start) + '</section>'.length;
+  if (text.slice(start + REGIONAL_HELP_BEGIN.length, end).includes('<section')) throw new Error('regional help section must not nest sections');
+  return text.slice(0, start) + text.slice(end);
+}
+export function withoutDeclaredHelpSections(text) {
+  return withoutChildSafety(withoutRegionalHelp(text));
+}
 
 let backlinkCache = null;
 export function learningBacklinkPages() {
