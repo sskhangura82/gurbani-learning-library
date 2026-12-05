@@ -88,3 +88,10 @@ The founder chose this branch as the single home for the combined library and on
 - **Lane allow-list** now admits `docs/world-wisdom-home/` and `evidence/world-wisdom-home/` from the home-entrance commit (b8f2f0b).
 
 Checks (local): every builder `--check` passes; 249 Node tests across learning-modules, wisdom, mind-ideas, mind-science, gurmat-guide, library-script-integrity, thoughtology, psychology-room, preservation and offline suites pass; life-journeys and preview-package pass; app bundles, app SRI (1,234 pages) and reader SRI pass. Pages checked at 390 px in headless Chromium: no overflow. The Node browser suites need a Playwright browser this workspace cannot download; CI runs them. No physical iPhone check.
+
+### Bhagavad Gita section: four more source studies (5 December)
+
+- 2.14 (cold and heat, pleasure and pain come and go), 2.62-63 (from dwelling on a thing to losing yourself), 6.5-6 (be your own friend, not your own enemy), 6.35 (the restless mind is held by practice and letting go). Each: Sanskrit from the Advaita Sharada root text, Arnold's lines located in the Gutenberg text by code, and a labelled close study rendering (review by a Sanskrit reader pending). Cross-references checked in the Sanskrit witness (2.13, 2.15, 2.54-72, 2.61, 2.64-65, 6.19, 6.34, 6.47; Yoga Sūtra 1.12 named, not quoted).
+- Linked to the Mind Library pages on craving, self-compassion, attention and habits, to Living Wisdom's thinking-in-circles journey, and to the Kaṭha, Buddhist and Stoic source studies, each with the difference named. No breathing instruction is given.
+- Questions on craving, anger, discipline and adversity now include them; two Daily Wisdom reflections added.
+- 88 World Wisdom pages; worker 0.44-wisdom-gurmat-integration-20261205-12.
