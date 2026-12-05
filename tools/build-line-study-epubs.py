@@ -33,6 +33,13 @@ def page(title, body):
 def chapter(draft, section):
     sources = {r['id']:r for r in draft['sources']}
     output = ['<p><small>Line-by-line study draft · ਸਮੀਖਿਆ ਅਧੀਨ</small></p>', '<h1>'+esc(draft['title']['en'])+'</h1><p lang="pa">'+esc(draft['title']['pa'])+'</p>', '<p>'+esc(section)+'</p>']
+    if draft['collection'] == 'dasam':
+        output += [pair({
+            'en': 'Damdami Taksal is the primary traditional framework for this project. Passage-specific Taksal comparison remains pending. The named commentaries are supplementary sources.',
+            'pa': 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਦੀ ਰਵਾਇਤੀ ਸਿੱਖਿਆ ਦਾ ਮੁੱਖ ਆਧਾਰ ਦਮਦਮੀ ਟਕਸਾਲ ਹੈ। ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਦਿੱਤੇ ਟੀਕੇ ਸਹਾਇਕ ਸਰੋਤ ਹਨ।'
+        })]
+    if draft.get('sourceLimitations'):
+        output += [pair(draft['sourceLimitations'])]
     for original, row in zip(draft['original']['lines'], draft['lines']):
         output += ['<section id="line-'+esc(row['lineId'])+'">', '<h2 lang="pa">'+esc(original['text'])+'</h2>']
         for field, label in [('meaning','Meaning · ਭਾਵ'),('language','Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ'),('study','Close study · ਡੂੰਘੀ ਵਿਚਾਰ')]:

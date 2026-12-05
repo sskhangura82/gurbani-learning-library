@@ -4,8 +4,8 @@ This manuscript develops an individual meaning, language explanation and close r
 
 | Granth | Lines drafted | Original rows | Draft coverage | Commentary-linked lines | Primary text only |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 408 | 60,555 | 0.6738% | 389 | 19 |
-| Sri Dasam Granth Sahib Ji | 349 | 67,758 | 0.5151% | 339 | 10 |
+| Sri Guru Granth Sahib Ji | 488 | 60,555 | 0.8059% | 465 | 23 |
+| Sri Dasam Granth Sahib Ji | 378 | 67,758 | 0.5579% | 368 | 10 |
 
 Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.
 
@@ -13,15 +13,19 @@ The validator checks identity, complete ordered coverage, both languages, repeat
 
 ## Read the manuscripts
 
+Damdami Taksal is the primary traditional framework for Dasam Granth teaching. No passage-specific Taksal witness has yet been admitted for the registered line studies. Supplementary commentary coverage is tracked separately in [the per-row witness ledger](dasam-traditional-witnesses.json). Detailed claim classification remains pending. These states do not change the original text or the already recorded source checks.
+
 - [DASAM BX2](manuscripts/dasam/BX2.md) · 17 lines
 - [DASAM CG2](manuscripts/dasam/CG2.md) · 41 lines
 - [DASAM D6Z](manuscripts/dasam/D6Z.md) · 49 lines
 - [DASAM E8N](manuscripts/dasam/E8N.md) · 69 lines
 - [DASAM EXW](manuscripts/dasam/EXW.md) · 41 lines
 - [DASAM F3W](manuscripts/dasam/F3W.md) · 6 lines
+- [DASAM HHE](manuscripts/dasam/HHE.md) · 29 lines
 - [DASAM KKH](manuscripts/dasam/KKH.md) · 10 lines
 - [DASAM QED](manuscripts/dasam/QED.md) · 109 lines
 - [DASAM X8A](manuscripts/dasam/X8A.md) · 7 lines
+- [SGGS 21S](manuscripts/sggs/21S.md) · 15 lines
 - [SGGS 2CT](manuscripts/sggs/2CT.md) · 6 lines
 - [SGGS 2X3](manuscripts/sggs/2X3.md) · 13 lines
 - [SGGS 412](manuscripts/sggs/412.md) · 15 lines
@@ -31,13 +35,16 @@ The validator checks identity, complete ordered coverage, both languages, repeat
 - [SGGS 5ZU](manuscripts/sggs/5ZU.md) · 13 lines
 - [SGGS 6UA](manuscripts/sggs/6UA.md) · 5 lines
 - [SGGS 7XM](manuscripts/sggs/7XM.md) · 6 lines
+- [SGGS 8T6](manuscripts/sggs/8T6.md) · 13 lines
 - [SGGS 9MM](manuscripts/sggs/9MM.md) · 13 lines
 - [SGGS 9RA](manuscripts/sggs/9RA.md) · 13 lines
 - [SGGS 9VE](manuscripts/sggs/9VE.md) · 15 lines
 - [SGGS 9YX](manuscripts/sggs/9YX.md) · 15 lines
+- [SGGS A5J](manuscripts/sggs/A5J.md) · 15 lines
 - [SGGS B09](manuscripts/sggs/B09.md) · 6 lines
 - [SGGS CG1](manuscripts/sggs/CG1.md) · 14 lines
 - [SGGS CQX](manuscripts/sggs/CQX.md) · 6 lines
+- [SGGS CXN](manuscripts/sggs/CXN.md) · 24 lines
 - [SGGS DMP](manuscripts/sggs/DMP.md) · 10 lines
 - [SGGS EWS](manuscripts/sggs/EWS.md) · 6 lines
 - [SGGS HN6](manuscripts/sggs/HN6.md) · 6 lines
@@ -56,4 +63,5 @@ The validator checks identity, complete ordered coverage, both languages, repeat
 - [SGGS UN2](manuscripts/sggs/UN2.md) · 15 lines
 - [SGGS V2A](manuscripts/sggs/V2A.md) · 7 lines
 - [SGGS ZF2](manuscripts/sggs/ZF2.md) · 11 lines
+- [SGGS ZK5](manuscripts/sggs/ZK5.md) · 13 lines
 - [SGGS ZKH](manuscripts/sggs/ZKH.md) · 14 lines

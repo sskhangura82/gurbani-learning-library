@@ -6,6 +6,10 @@ Bilingual line-by-line study draft. Qualified Gurbani and Punjabi review pending
 
 
 
+Damdami Taksal is the project’s primary traditional teaching framework. Passage-specific Taksal comparison is pending for these drafts. The named commentaries are supplementary witnesses.
+
+ਇਸ ਪ੍ਰੋਜੈਕਟ ਦੀ ਰਵਾਇਤੀ ਸਿੱਖਿਆ ਦਾ ਮੁੱਖ ਆਧਾਰ ਦਮਦਮੀ ਟਕਸਾਲ ਹੈ। ਇਨ੍ਹਾਂ ਖਰੜਿਆਂ ਦੀ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਦਿੱਤੇ ਟੀਕੇ ਸਹਾਇਕ ਸਰੋਤ ਹਨ।
+
 ## ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥ ਸਵੱਯੇ ॥
 
 Source row B1FB

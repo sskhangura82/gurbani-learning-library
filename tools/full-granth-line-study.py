@@ -63,9 +63,23 @@ def bilingual(value):
         assert isinstance(text, str) and re.search(pattern, text), 'Missing language text'
         assert '\ufffd' not in text, 'Damaged text'
 
+def traditional_witness_status(row):
+    supplementary = bool(row['sources'] or row.get('contextSources') or row.get('externalSourceIds'))
+    return 'supplementary-only-taksal-pending' if supplementary else 'unlocated'
+
+def traditional_notice():
+    return {
+        'en': 'Damdami Taksal is the project’s primary traditional teaching framework. Passage-specific Taksal comparison is pending for these drafts. The named commentaries are supplementary witnesses.',
+        'pa': 'ਇਸ ਪ੍ਰੋਜੈਕਟ ਦੀ ਰਵਾਇਤੀ ਸਿੱਖਿਆ ਦਾ ਮੁੱਖ ਆਧਾਰ ਦਮਦਮੀ ਟਕਸਾਲ ਹੈ। ਇਨ੍ਹਾਂ ਖਰੜਿਆਂ ਦੀ ਪੰਕਤੀ-ਵਿਸ਼ੇਸ਼ ਟਕਸਾਲੀ ਵਿਆਖਿਆ ਨਾਲ ਤੁਲਨਾ ਅਜੇ ਬਾਕੀ ਹੈ। ਦਿੱਤੇ ਟੀਕੇ ਸਹਾਇਕ ਸਰੋਤ ਹਨ।'
+    }
+
 def check_payload(payload):
     unit, source, manifest_hash = original(payload['collection'], payload['unitId'])
     bilingual(payload['title'])
+    if 'sourceLimitations' in payload:
+        bilingual(payload['sourceLimitations'])
+    assert not payload.get('taksalVerified'), 'Passage-specific Taksal verification requires an admitted witness record'
+    assert not payload.get('taksalWitnesses'), 'Taksal witness admission and claim locators require separate review'
     expected = [r['id'] for r in source['lines']]
     assert [r['lineId'] for r in payload['lines']] == expected, 'Every original row required exactly once in order'
     allowed = {'NKFT', 'PSST'} if payload['collection'] == 'sggs' else {'RSJD'}
@@ -76,6 +90,7 @@ def check_payload(payload):
     complete_explanations = {}
     source_text = {r['id']: r['text'] for r in source['lines']}
     for row in payload['lines']:
+        assert not row.get('taksalVerified') and not row.get('taksalWitnesses'), 'Unadmitted Taksal verification'
         seen = set()
         for field in FIELDS:
             bilingual(row[field])
@@ -125,6 +140,10 @@ def inspect_sources(payload, db):
 
 def render(draft):
     text = ['# ' + draft['title']['en'], draft['title']['pa'], 'Bilingual line-by-line study draft. Qualified Gurbani and Punjabi review pending.', '']
+    if draft['collection'] == 'dasam':
+        text += list(traditional_notice().values())
+    if draft.get('sourceLimitations'):
+        text += ['Source limits · ਸਰੋਤਾਂ ਦੀਆਂ ਹੱਦਾਂ', *draft['sourceLimitations'].values()]
     titles = {'meaning': 'Meaning · ਭਾਵ', 'language': 'Language and interpretation · ਸ਼ਬਦ ਤੇ ਵਿਆਖਿਆ', 'study': 'Close study · ਡੂੰਘੀ ਵਿਚਾਰ'}
     for source, row in zip(draft['original']['lines'], draft['lines']):
         text += ['## ' + source['text'], 'Source row ' + row['lineId']]
@@ -151,6 +170,8 @@ def render(draft):
 def register(path, db, amendment):
     payload = read(path)
     pairs = [payload['title'], *payload['questions'], *payload.get('openQuestions', [])]
+    if 'sourceLimitations' in payload:
+        pairs.append(payload['sourceLimitations'])
     pairs += [row[field] for row in payload['lines'] for field in FIELDS]
     for pair in pairs:
         for lang in ('en','pa'):
@@ -197,18 +218,51 @@ def audit(db):
         assert markdown.read_text() == render(draft)
         counts[draft['collection']].update(groups=1, rows=len(draft['lines']), sourceReferencedRows=len(draft['lines'])-len(structural), primaryOnlyRows=len(structural))
         rows.append({'collection': draft['collection'], 'id': unit['id'], 'sectionId': unit['sectionId'], 'sectionOrder': unit['sectionOrder'], 'rows': len(draft['lines']), 'path': str(path.relative_to(ROOT)), 'sha256': digest(path.read_bytes()), 'manuscript': {'path': str(markdown.relative_to(ROOT)), 'sha256': digest(markdown.read_bytes())}})
+    witnesses = []
+    for item in rows:
+        if item['collection'] != 'dasam':
+            continue
+        draft = read(ROOT / item['path'])
+        for row in draft['lines']:
+            witnesses.append({
+                'collection': 'dasam', 'unitId': item['id'], 'lineId': row['lineId'],
+                'traditionalWitnessStatus': traditional_witness_status(row),
+                'supplementarySourceIds': row['sources'],
+                'contextSources': row.get('contextSources', []),
+                'externalSourceIds': row.get('externalSourceIds', []),
+                'passageSpecificTaksalWitnesses': [],
+                'claimClassificationStatus': 'PENDING_CLAIM_BY_CLAIM_REVIEW'
+            })
+    witness_counts = Counter(w['traditionalWitnessStatus'] for w in witnesses)
+    write(ROOT / 'dasam-traditional-witnesses.json', {
+        'schema': 'glp.dasam-traditional-witnesses.v1',
+        'basis': 'Current registered line-study drafts only. Existing source references are preserved. No passage-specific Taksal witness has yet been admitted into this layer.',
+        'verifiedPassageSpecificRows': 0,
+        'supplementaryOnlyTaksalPendingRows': witness_counts['supplementary-only-taksal-pending'],
+        'unlocatedRows': witness_counts['unlocated'],
+        'rows': witnesses
+    })
     summary = []
     for c, count in counts.items():
         manifest, h = corpus(c)
         total = sum(u['lineCount'] for u in manifest['units'])
         summary.append({'collection': c, **{k: count[k] for k in ['groups','rows','sourceReferencedRows','primaryOnlyRows']}, 'totalGroups': len(manifest['units']), 'totalRows': total, 'rowDraftCoveragePercent': count['rows']/total*100, 'qualifiedApprovedRows': 0, 'sourceManifestSha256': h})
-    result = {'schema': 'glp.line-by-line-coverage.v1', 'recordedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': 'LINE_BY_LINE_DRAFTS_REVIEW_PENDING', 'basis': 'Individually authored bilingual meaning, language notes and close study for each original source row. Headings count as original rows and are reported separately. Mechanical checks verify presence and provenance; editorial depth and correctness require reading.', 'byCollection': summary, 'units': rows}
+    result = {'schema': 'glp.line-by-line-coverage.v1', 'recordedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'status': 'LINE_BY_LINE_DRAFTS_REVIEW_PENDING', 'basis': 'Individually authored bilingual meaning, language notes and close study for each original source row. Headings and invocations count as original rows; primary-text-only source coverage is reported separately. Mechanical checks verify presence and provenance; editorial depth and correctness require reading.', 'byCollection': summary, 'units': rows}
+    result['dasamTraditionalWitnessCoverage'] = {
+        'scope': 'Currently registered Dasam line-study drafts',
+        'registeredRows': len(witnesses), 'verifiedPassageSpecificRows': 0,
+        'supplementaryOnlyTaksalPendingRows': witness_counts['supplementary-only-taksal-pending'],
+        'unlocatedRows': witness_counts['unlocated'],
+        'ledger': 'dasam-traditional-witnesses.json',
+        'claimClassificationStatus': 'PENDING_CLAIM_BY_CLAIM_REVIEW'
+    }
     write(ROOT / 'manifest.json', result)
     overview = ['# Line-by-line deep study', '', 'This manuscript develops an individual meaning, language explanation and close reading for every source line in English and Punjabi. Earlier passage-level drafts provide the starting library. Their completion percentage is tracked separately.', '', '| Granth | Lines drafted | Original rows | Draft coverage | Commentary-linked lines | Primary text only |', '| --- | ---: | ---: | ---: | ---: | ---: |']
     for item in summary:
         name = 'Sri Guru Granth Sahib Ji' if item['collection']=='sggs' else 'Sri Dasam Granth Sahib Ji'
         overview.append(f"| {name} | {item['rows']:,} | {item['totalRows']:,} | {item['rowDraftCoveragePercent']:.4f}% | {item['sourceReferencedRows']:,} | {item['primaryOnlyRows']:,} |")
     overview += ['', 'Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.', '', 'The validator checks identity, complete ordered coverage, both languages, repeated explanation text, commentary digests and Markdown parity. Editorial adequacy requires reading. Independent editorial, qualified Gurbani and qualified Punjabi review remain pending.', '', '## Read the manuscripts', '']
+    overview += ['Damdami Taksal is the primary traditional framework for Dasam Granth teaching. No passage-specific Taksal witness has yet been admitted for the registered line studies. Supplementary commentary coverage is tracked separately in [the per-row witness ledger](dasam-traditional-witnesses.json). Detailed claim classification remains pending. These states do not change the original text or the already recorded source checks.', '']
     for item in rows:
         overview.append('- [' + item['collection'].upper() + ' ' + item['id'] + '](' + item['manuscript']['path'] + ') · ' + str(item['rows']) + ' lines')
     (ROOT/'README.md').write_text('\n'.join(overview)+'\n')
@@ -223,13 +277,15 @@ def regression_checks(sample):
     untranslated = copy.deepcopy(sample); untranslated['lines'][0]['study']['pa'] = ''; cases.append(untranslated)
     fake_source = copy.deepcopy(sample); fake_source['lines'][0]['sources'] = ['UNVERIFIED']; cases.append(fake_source)
     repeated = copy.deepcopy(sample); repeated['lines'][0]['study'] = repeated['lines'][0]['meaning']; cases.append(repeated)
+    false_verification = copy.deepcopy(sample); false_verification['taksalVerified'] = True; cases.append(false_verification)
+    false_row_verification = copy.deepcopy(sample); false_row_verification['lines'][0]['taksalVerified'] = True; cases.append(false_row_verification)
     for bad in cases:
         try:
             check_payload(bad)
         except AssertionError:
             continue
         raise AssertionError('Invalid line study was accepted')
-    print('Five malformed-manuscript regression checks passed')
+    print('Seven malformed-manuscript and false-verification checks passed')
 
 def main():
     parser = argparse.ArgumentParser()
