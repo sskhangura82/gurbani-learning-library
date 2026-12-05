@@ -1,4 +1,4 @@
-# Three names in a song of remembrance · ਸਿਮਰਨ ਦੇ ਗੀਤ ਵਿਚ ਤਿੰਨ ਨਾਂ
+# Three lives and the dancing figure · ਤਿੰਨ ਜੀਵਨ ਤੇ ਨੱਚਦਾ ਪੁਤਲਾ
 
 Unpublished family study draft. Qualified and independent review pending.
 
@@ -44,17 +44,29 @@ Ravidas lets the repeated sound of Hari carry the refrain. He sings of servants 
 
 ਰਵਿਦਾਸ ਜੀ ਰਹਾਉ ਵਿਚ ਹਰੀ ਨਾਮ ਨੂੰ ਵਾਰ ਵਾਰ ਗੂੰਜਣ ਦਿੰਦੇ ਹਨ। ਸਿਮਰਨ ਨਾਲ ਪਾਰ ਲੰਘੇ ਜਨਾਂ ਨੂੰ ਗਾ ਕੇ ਕਬੀਰ, ਨਾਮਦੇਵ ਤੇ ਆਪਣਾ ਜੀਵਨ ਸੁਣਨ ਵਾਲੇ ਅੱਗੇ ਲਿਆਉਂਦੇ ਹਨ।
 
+A second refrain watches a figure of clay run, listen and speak. Its pride at gain turns to tears at loss.
+
+ਦੂਜਾ ਰਹਾਉ ਮਿੱਟੀ ਦੇ ਪੁਤਲੇ ਨੂੰ ਦੌੜਦਾ, ਸੁਣਦਾ ਤੇ ਬੋਲਦਾ ਵੇਖਦਾ ਹੈ। ਕੁਝ ਮਿਲਣ ਦਾ ਮਾਣ ਉਸ ਦੇ ਖੁੱਸਣ ਤੇ ਹੰਝੂ ਬਣ ਜਾਂਦਾ ਹੈ।
+
 ## Detailed
 
 Kabir’s old account papers are cut apart. Namdev is remembered through the offering of milk. Ravidas describes himself as dyed in Ram’s love, receiving through the Guru’s grace a way beyond fear of hell.
 
 ਕਬੀਰ ਜੀ ਦੇ ਜਨਮਾਂ ਦੇ ਲੇਖੇ ਵਾਲੇ ਕਾਗ਼ਜ਼ ਕੱਟੇ ਗਏ। ਨਾਮਦੇਵ ਜੀ ਦੁੱਧ ਦੀ ਭੇਟ ਰਾਹੀਂ ਯਾਦ ਆਉਂਦੇ ਹਨ। ਰਵਿਦਾਸ ਜੀ ਆਪਣੇ ਆਪ ਨੂੰ ਰਾਮ ਦੇ ਰੰਗ ਵਿਚ ਰੰਗਿਆ ਦੱਸਦੇ ਹਨ ਜਿਸ ਨੂੰ ਗੁਰੂ ਦੀ ਕਿਰਪਾ ਨਾਲ ਨਰਕ ਦੇ ਡਰ ਤੋਂ ਪਾਰ ਦਾ ਰਾਹ ਮਿਲਿਆ ਹੈ।
 
+Mind, speech and deed pursue passing flavours. Once the figure dissolves, Ravidas names the whole spectacle a play and tells his brother of his love for the One who stages it.
+
+ਮਨ, ਬਚਨ ਤੇ ਕਰਮ ਰਸਾਂ ਪਿੱਛੇ ਲੱਗੇ ਹਨ। ਪੁਤਲਾ ਮਿਟ ਜਾਣ ਤੇ ਰਵਿਦਾਸ ਜੀ ਭਾਈ ਨੂੰ ਇਹ ਸਾਰੀ ਖੇਡ ਤੇ ਖੇਡ ਵਿਖਾਉਣ ਵਾਲੇ ਨਾਲ ਆਪਣੀ ਪ੍ਰੀਤ ਦੱਸਦੇ ਹਨ।
+
 ## Deep
 
 The repetition lets a listener join the prayer before hearing the names of its witnesses. Each example gives a different shape to the refrain’s single verb of crossing.
 
 ਦੁਹਰਾਉ ਸੁਣਨ ਵਾਲੇ ਨੂੰ ਮਿਸਾਲਾਂ ਦੇ ਨਾਂ ਸੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਸਿਮਰਨ ਵਿਚ ਸ਼ਾਮਲ ਕਰ ਲੈਂਦਾ ਹੈ। ਹਰ ਮਿਸਾਲ ਰਹਾਉ ਦੇ ਇੱਕੋ ਪਾਰ ਲੰਘਣ ਨੂੰ ਵੱਖਰੀ ਤਸਵੀਰ ਦਿੰਦੀ ਹੈ।
+
+The second ending changes how we watch the dancer. Recognising a passing show can open the way to enduring love.
+
+ਦੂਜੇ ਅੰਤ ਨਾਲ ਨੱਚਦੇ ਪੁਤਲੇ ਨੂੰ ਵੇਖਣ ਦੀ ਨਜ਼ਰ ਬਦਲਦੀ ਹੈ। ਲੰਘਦੀ ਖੇਡ ਨੂੰ ਪਛਾਣਨਾ ਟਿਕਣ ਵਾਲੀ ਪ੍ਰੀਤ ਲਈ ਰਾਹ ਖੋਲ੍ਹਦਾ ਹੈ।
 
 ## Word in context
 
@@ -66,9 +78,9 @@ Papers, pictured as records accumulated over births.
 
 ## Reflection
 
-Which image of crossing is easiest for you to hear within the repeated Name?
+Whom does Ravidas love at the end of each hymn, and which picture lets us see it?
 
-ਦੁਹਰਾਏ ਜਾ ਰਹੇ ਨਾਮ ਵਿਚ ਪਾਰ ਲੰਘਣ ਦੀ ਕਿਹੜੀ ਤਸਵੀਰ ਤੁਹਾਨੂੰ ਸਭ ਤੋਂ ਸਾਫ਼ ਸੁਣਦੀ ਹੈ?
+ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦੇ ਅੰਤ ਵਿਚ ਰਵਿਦਾਸ ਜੀ ਕਿਸ ਨੂੰ ਪਿਆਰ ਕਰਦੇ ਹਨ ਤੇ ਕਿਹੜੀ ਤਸਵੀਰ ਉਸ ਨੂੰ ਦਿੱਸਣ ਦਿੰਦੀ ਹੈ?
 
 ## Sources
 
