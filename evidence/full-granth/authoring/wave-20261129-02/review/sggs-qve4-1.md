@@ -34,7 +34,7 @@ Guru Arjan Ji begins these savaiyye by addressing the Creator whose presence fil
 
 The passage moves from creation and its causes to a father's care and the support of every breath. Faridkot hears Guru Arjan's devotion to Guru Nanak in the closing declaration at the door. Keeping the speaker and the one honoured clear helps the ending come into focus.
 
-ਸਲੋਕ ਸ੍ਰਿਸ਼ਟੀ ਤੇ ਉਸ ਦੇ ਕਾਰਨਾਂ ਤੋਂ ਪਿਤਾ ਦੀ ਸੰਭਾਲ ਤੇ ਹਰ ਸਾਹ ਦੇ ਆਸਰੇ ਤਕ ਆਉਂਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਦਰ ਦੇ ਜਨ ਦਾ ਇਕਰਾਰ ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਗੁਰੂ ਅਰਜਨ ਜੀ ਦੀ ਗੁਰੂ ਨਾਨਕ ਜੀ ਪ੍ਰਤੀ ਭਗਤੀ ਵਜੋਂ ਸੁਣਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਤੇ ਜਿਸ ਦੀ ਵਡਿਆਈ ਹੈ, ਦੋਹਾਂ ਦੀ ਪਛਾਣ ਨਾਲ ਅੰਤ ਖੁੱਲ੍ਹਦਾ ਹੈ।
+ਸਵੱਈਆ ਸ੍ਰਿਸ਼ਟੀ ਤੇ ਉਸ ਦੇ ਕਾਰਨਾਂ ਤੋਂ ਪਿਤਾ ਦੀ ਸੰਭਾਲ ਤੇ ਹਰ ਸਾਹ ਦੇ ਆਸਰੇ ਤਕ ਆਉਂਦਾ ਹੈ। ਅੰਤ ਵਿਚ ਦਰ ਦੇ ਜਨ ਦਾ ਇਕਰਾਰ ਫਰੀਦਕੋਟੀ ਟੀਕਾ ਗੁਰੂ ਅਰਜਨ ਜੀ ਦੀ ਗੁਰੂ ਨਾਨਕ ਜੀ ਪ੍ਰਤੀ ਭਗਤੀ ਵਜੋਂ ਸੁਣਦਾ ਹੈ। ਬੋਲਣ ਵਾਲੇ ਤੇ ਜਿਸ ਦੀ ਵਡਿਆਈ ਹੈ, ਦੋਹਾਂ ਦੀ ਪਛਾਣ ਨਾਲ ਅੰਤ ਖੁੱਲ੍ਹਦਾ ਹੈ।
 
 ## Deep
 
