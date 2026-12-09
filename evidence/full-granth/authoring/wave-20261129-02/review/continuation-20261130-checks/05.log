@@ -1,0 +1,472 @@
+TAP version 13
+# Subtest: Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+ok 1 - Complete Knowledge unit has exact provenance; no partial chain or overwritten reader input
+  ---
+  duration_ms: 2420.334583
+  type: 'test'
+  ...
+# Subtest: The current public Knowledge amendment has exactly its declared before/after bytes
+ok 2 - The current public Knowledge amendment has exactly its declared before/after bytes
+  ---
+  duration_ms: 45.903875
+  type: 'test'
+  ...
+# Subtest: Continuation navigation has exact before/after bytes independently of loader pins
+ok 3 - Continuation navigation has exact before/after bytes independently of loader pins
+  ---
+  duration_ms: 4358.368083
+  type: 'test'
+  ...
+# Subtest: Named-edition reader navigation has exact bytes and preserves earlier review scopes
+ok 4 - Named-edition reader navigation has exact bytes and preserves earlier review scopes
+  ---
+  duration_ms: 1793.451125
+  type: 'test'
+  ...
+# Subtest: Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+ok 5 - Farid teaching has exact current bytes, immutable sources, SRI-only sibling changes and one offline addition
+  ---
+  duration_ms: 1910.456458
+  type: 'test'
+  ...
+# Subtest: Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+ok 6 - Existing application bytes stay frozen through the exact teaching and prior Knowledge, Daily, Farid, Haumai and Explore scopes
+  ---
+  duration_ms: 26164.048708
+  type: 'test'
+  ...
+# Subtest: Reader loader contract and reviewed original module closures remain exact
+ok 7 - Reader loader contract and reviewed original module closures remain exact
+  ---
+  duration_ms: 18511.299458
+  type: 'test'
+  ...
+# Subtest: The 28 prior application pages, 351 room pages and one full-granth study page carry exactly 417 script pins
+ok 8 - The 28 prior application pages, 351 room pages and one full-granth study page carry exactly 417 script pins
+  ---
+  duration_ms: 304.192709
+  type: 'test'
+  ...
+# Subtest: Generated modules reproduce exactly and contain no executable import or export-from edges
+ok 9 - Generated modules reproduce exactly and contain no executable import or export-from edges
+  ---
+  duration_ms: 737.94225
+  type: 'test'
+  ...
+# Subtest: Ordinary check mode writes neither bundles nor HTML
+ok 10 - Ordinary check mode writes neither bundles nor HTML
+  ---
+  duration_ms: 402.962792
+  type: 'test'
+  ...
+# Subtest: Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+ok 11 - Loader policy refuses missing, extra, inline, duplicate, reordered, async and foreign scripts
+  ---
+  duration_ms: 18.351416
+  type: 'test'
+  ...
+# Subtest: The practice sources and Gurmat study pages remain script-free under attempted loader injection
+ok 12 - The practice sources and Gurmat study pages remain script-free under attempted loader injection
+  ---
+  duration_ms: 2.145125
+  type: 'test'
+  ...
+# Subtest: Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+ok 13 - Bundling rejects unexpected dependencies and unresolved dynamic executable loading
+  ---
+  duration_ms: 7.620833
+  type: 'test'
+  ...
+# Subtest: Extra HTML and stale source cannot silently pass default checks
+ok 14 - Extra HTML and stale source cannot silently pass default checks
+  ---
+  duration_ms: 789.609083
+  type: 'test'
+  ...
+# Subtest: A pinned bundle cannot retain secondary imports or recover an inline execution path
+ok 15 - A pinned bundle cannot retain secondary imports or recover an inline execution path
+  ---
+  duration_ms: 27.23875
+  type: 'test'
+  ...
+# Subtest: Private toolchain lock is portable, complete, and preserves every registry pin
+ok 16 - Private toolchain lock is portable, complete, and preserves every registry pin
+  ---
+  duration_ms: 1.330375
+  type: 'test'
+  ...
+# Subtest: The observed logical-/tmp prefix lock corruption is refused before install
+ok 17 - The observed logical-/tmp prefix lock corruption is refused before install
+  ---
+  duration_ms: 0.60025
+  type: 'test'
+  ...
+# Subtest: Missing platform packages and changed package integrity cannot pass the lock gate
+ok 18 - Missing platform packages and changed package integrity cannot pass the lock gate
+  ---
+  duration_ms: 1.122208
+  type: 'test'
+  ...
+# Subtest: all current quality workflows cover any candidate base
+ok 19 - all current quality workflows cover any candidate base
+  ---
+  duration_ms: 8.660291
+  type: 'test'
+  ...
+# Subtest: path-only trigger remains allowed without pretending every path is covered
+ok 20 - path-only trigger remains allowed without pretending every path is covered
+  ---
+  duration_ms: 0.405583
+  type: 'test'
+  ...
+# Subtest: refuses base filtering via branches
+ok 21 - refuses base filtering via branches
+  ---
+  duration_ms: 0.17125
+  type: 'test'
+  ...
+# Subtest: refuses base filtering via branches-ignore
+ok 22 - refuses base filtering via branches-ignore
+  ---
+  duration_ms: 0.047125
+  type: 'test'
+  ...
+# Subtest: refuses base filtering via "branches"
+ok 23 - refuses base filtering via "branches"
+  ---
+  duration_ms: 0.043958
+  type: 'test'
+  ...
+# Subtest: refuses base filtering via 'branches-ignore'
+ok 24 - refuses base filtering via 'branches-ignore'
+  ---
+  duration_ms: 0.039292
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "    branches:\\n      - main\\n"
+ok 25 - refuses unsupported or restricted trigger: "    branches:\\n      - main\\n"
+  ---
+  duration_ms: 0.046166
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "   branches: [main]\\n"
+ok 26 - refuses unsupported or restricted trigger: "   branches: [main]\\n"
+  ---
+  duration_ms: 0.032792
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "    <<: *trigger\\n"
+ok 27 - refuses unsupported or restricted trigger: "    <<: *trigger\\n"
+  ---
+  duration_ms: 0.204333
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "    types: [opened]\\n"
+ok 28 - refuses unsupported or restricted trigger: "    types: [opened]\\n"
+  ---
+  duration_ms: 0.256833
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "    paths:\\n"
+ok 29 - refuses unsupported or restricted trigger: "    paths:\\n"
+  ---
+  duration_ms: 0.317458
+  type: 'test'
+  ...
+# Subtest: refuses unsupported or restricted trigger: "    paths:\\n      - x\\n    paths:\\n      - y\\n"
+ok 30 - refuses unsupported or restricted trigger: "    paths:\\n      - x\\n    paths:\\n      - y\\n"
+  ---
+  duration_ms: 0.058125
+  type: 'test'
+  ...
+# Subtest: inline, missing, quoted and duplicate pull_request triggers fail closed
+ok 31 - inline, missing, quoted and duplicate pull_request triggers fail closed
+  ---
+  duration_ms: 0.126083
+  type: 'test'
+  ...
+# Subtest: japji: unchanged published fixture passes every line and full-object check
+ok 32 - japji: unchanged published fixture passes every line and full-object check
+  ---
+  duration_ms: 13.025541
+  type: 'test'
+  ...
+# Subtest: japji: text and matching forged stored hash still fail the frozen object digest
+ok 33 - japji: text and matching forged stored hash still fail the frozen object digest
+  ---
+  duration_ms: 6.170417
+  type: 'test'
+  ...
+# Subtest: japji: altered text with the old stored hash fails the per-line digest
+ok 34 - japji: altered text with the old stored hash fails the per-line digest
+  ---
+  duration_ms: 5.8995
+  type: 'test'
+  ...
+# Subtest: japji: a stored hash cannot be changed independently
+ok 35 - japji: a stored hash cannot be changed independently
+  ---
+  duration_ms: 5.725
+  type: 'test'
+  ...
+# Subtest: japji: deleting a line fails, even if declared counts are reduced
+ok 36 - japji: deleting a line fails, even if declared counts are reduced
+  ---
+  duration_ms: 1.901833
+  type: 'test'
+  ...
+# Subtest: japji: duplicate replacement preserves count but fails identity
+ok 37 - japji: duplicate replacement preserves count but fails identity
+  ---
+  duration_ms: 1.612333
+  type: 'test'
+  ...
+# Subtest: japji: reordered lines fail before rendering
+ok 38 - japji: reordered lines fail before rendering
+  ---
+  duration_ms: 1.397709
+  type: 'test'
+  ...
+# Subtest: japji: missing complete unit fails
+ok 39 - japji: missing complete unit fails
+  ---
+  duration_ms: 1.483959
+  type: 'test'
+  ...
+# Subtest: japji: reordered complete units fail
+ok 40 - japji: reordered complete units fail
+  ---
+  duration_ms: 1.596333
+  type: 'test'
+  ...
+# Subtest: japji: modified unit identifier fails
+ok 41 - japji: modified unit identifier fails
+  ---
+  duration_ms: 1.691375
+  type: 'test'
+  ...
+# Subtest: japji: exact per-line Ang is required
+ok 42 - japji: exact per-line Ang is required
+  ---
+  duration_ms: 1.263042
+  type: 'test'
+  ...
+# Subtest: japji: exact source-line location is required
+ok 43 - japji: exact source-line location is required
+  ---
+  duration_ms: 1.484625
+  type: 'test'
+  ...
+# Subtest: japji: exact unit Ang list is required
+ok 44 - japji: exact unit Ang list is required
+  ---
+  duration_ms: 1.193958
+  type: 'test'
+  ...
+# Subtest: japji: non-text metadata is included in the frozen object digest
+ok 45 - japji: non-text metadata is included in the frozen object digest
+  ---
+  duration_ms: 7.622875
+  type: 'test'
+  ...
+# Subtest: japji: adding metadata also fails the whole-object contract
+ok 46 - japji: adding metadata also fails the whole-object contract
+  ---
+  duration_ms: 6.61625
+  type: 'test'
+  ...
+# Subtest: japji: object key insertion order does not change the documented canonical digest
+ok 47 - japji: object key insertion order does not change the documented canonical digest
+  ---
+  duration_ms: 9.38925
+  type: 'test'
+  ...
+# Subtest: japji: data is frozen synchronously before WebCrypto yields
+ok 48 - japji: data is frozen synchronously before WebCrypto yields
+  ---
+  duration_ms: 5.130208
+  type: 'test'
+  ...
+# Subtest: japji: whole-file SRI pins both source and verifier before the reader script
+ok 49 - japji: whole-file SRI pins both source and verifier before the reader script
+  ---
+  duration_ms: 0.653666
+  type: 'test'
+  ...
+# Subtest: japji: actual reader blocks a forged source before model, DOM scripture or storage access
+ok 50 - japji: actual reader blocks a forged source before model, DOM scripture or storage access
+  ---
+  duration_ms: 6.893458
+  type: 'test'
+  ...
+# Subtest: sukhmani: unchanged published fixture passes every line and full-object check
+ok 51 - sukhmani: unchanged published fixture passes every line and full-object check
+  ---
+  duration_ms: 32.605333
+  type: 'test'
+  ...
+# Subtest: sukhmani: text and matching forged stored hash still fail the frozen object digest
+ok 52 - sukhmani: text and matching forged stored hash still fail the frozen object digest
+  ---
+  duration_ms: 34.59175
+  type: 'test'
+  ...
+# Subtest: sukhmani: altered text with the old stored hash fails the per-line digest
+ok 53 - sukhmani: altered text with the old stored hash fails the per-line digest
+  ---
+  duration_ms: 38.78475
+  type: 'test'
+  ...
+# Subtest: sukhmani: a stored hash cannot be changed independently
+ok 54 - sukhmani: a stored hash cannot be changed independently
+  ---
+  duration_ms: 46.419875
+  type: 'test'
+  ...
+# Subtest: sukhmani: deleting a line fails, even if declared counts are reduced
+ok 55 - sukhmani: deleting a line fails, even if declared counts are reduced
+  ---
+  duration_ms: 11.685167
+  type: 'test'
+  ...
+# Subtest: sukhmani: duplicate replacement preserves count but fails identity
+ok 56 - sukhmani: duplicate replacement preserves count but fails identity
+  ---
+  duration_ms: 11.552166
+  type: 'test'
+  ...
+# Subtest: sukhmani: reordered lines fail before rendering
+ok 57 - sukhmani: reordered lines fail before rendering
+  ---
+  duration_ms: 11.392083
+  type: 'test'
+  ...
+# Subtest: sukhmani: missing complete unit fails
+ok 58 - sukhmani: missing complete unit fails
+  ---
+  duration_ms: 11.760292
+  type: 'test'
+  ...
+# Subtest: sukhmani: reordered complete units fail
+ok 59 - sukhmani: reordered complete units fail
+  ---
+  duration_ms: 12.41775
+  type: 'test'
+  ...
+# Subtest: sukhmani: modified unit identifier fails
+ok 60 - sukhmani: modified unit identifier fails
+  ---
+  duration_ms: 11.296542
+  type: 'test'
+  ...
+# Subtest: sukhmani: exact per-line Ang is required
+ok 61 - sukhmani: exact per-line Ang is required
+  ---
+  duration_ms: 16.882666
+  type: 'test'
+  ...
+# Subtest: sukhmani: exact source-line location is required
+ok 62 - sukhmani: exact source-line location is required
+  ---
+  duration_ms: 11.979666
+  type: 'test'
+  ...
+# Subtest: sukhmani: exact unit Ang list is required
+ok 63 - sukhmani: exact unit Ang list is required
+  ---
+  duration_ms: 12.147959
+  type: 'test'
+  ...
+# Subtest: sukhmani: non-text metadata is included in the frozen object digest
+ok 64 - sukhmani: non-text metadata is included in the frozen object digest
+  ---
+  duration_ms: 31.903708
+  type: 'test'
+  ...
+# Subtest: sukhmani: adding metadata also fails the whole-object contract
+ok 65 - sukhmani: adding metadata also fails the whole-object contract
+  ---
+  duration_ms: 35.769625
+  type: 'test'
+  ...
+# Subtest: sukhmani: object key insertion order does not change the documented canonical digest
+ok 66 - sukhmani: object key insertion order does not change the documented canonical digest
+  ---
+  duration_ms: 32.859542
+  type: 'test'
+  ...
+# Subtest: sukhmani: data is frozen synchronously before WebCrypto yields
+ok 67 - sukhmani: data is frozen synchronously before WebCrypto yields
+  ---
+  duration_ms: 36.498666
+  type: 'test'
+  ...
+# Subtest: sukhmani: whole-file SRI pins both source and verifier before the reader script
+ok 68 - sukhmani: whole-file SRI pins both source and verifier before the reader script
+  ---
+  duration_ms: 2.8235
+  type: 'test'
+  ...
+# Subtest: sukhmani: actual reader blocks a forged source before model, DOM scripture or storage access
+ok 69 - sukhmani: actual reader blocks a forged source before model, DOM scripture or storage access
+  ---
+  duration_ms: 33.588417
+  type: 'test'
+  ...
+# Subtest: Sukhmani contiguous source sequence is required independently of line IDs
+ok 70 - Sukhmani contiguous source sequence is required independently of line IDs
+  ---
+  duration_ms: 14.883292
+  type: 'test'
+  ...
+# Subtest: Sukhmani source identifier alteration is included in the object digest
+ok 71 - Sukhmani source identifier alteration is included in the object digest
+  ---
+  duration_ms: 35.082083
+  type: 'test'
+  ...
+# Subtest: Sukhmani source approval metadata cannot change unnoticed
+ok 72 - Sukhmani source approval metadata cannot change unnoticed
+  ---
+  duration_ms: 45.757
+  type: 'test'
+  ...
+# Subtest: Accessor source values are rejected without invoking their getters
+ok 73 - Accessor source values are rejected without invoking their getters
+  ---
+  duration_ms: 0.53525
+  type: 'test'
+  ...
+# Subtest: Sparse arrays, cycles and non-JSON values fail closed
+ok 74 - Sparse arrays, cycles and non-JSON values fail closed
+  ---
+  duration_ms: 1.03525
+  type: 'test'
+  ...
+# Subtest: Frozen expected manifest cannot be overwritten to bless altered data
+ok 75 - Frozen expected manifest cannot be overwritten to bless altered data
+  ---
+  duration_ms: 0.05025
+  type: 'test'
+  ...
+# Subtest: Unavailable WebCrypto fails closed
+ok 76 - Unavailable WebCrypto fails closed
+  ---
+  duration_ms: 1.317416
+  type: 'test'
+  ...
+# Subtest: Unsupported composition has no automatic trust fallback
+ok 77 - Unsupported composition has no automatic trust fallback
+  ---
+  duration_ms: 0.044583
+  type: 'test'
+  ...
+1..77
+# tests 77
+# suites 0
+# pass 77
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 55331.765125

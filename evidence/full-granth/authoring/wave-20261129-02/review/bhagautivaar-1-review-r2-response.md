@@ -1,0 +1,17 @@
+# Author response to the first independent reading of Vaar Sri Bhagauti Ji Ki, pauri 1
+
+The higher-resolution image of Narain Singh’s printed page 415 confirms the reviewer’s substantive correction. The clause following the nine treasures explains them through worldly comfort and material wealth. Both languages now give that reading. The verse and all ten pinned line identities are preserved. The revision remains a draft with independent editorial, qualified Gurbani and qualified Punjabi decisions pending.
+
+| Finding | Author’s response and evidence |
+|---|---|
+| F1 | Corrected the attribution in the teaching bound to BT4L. Re-read the whole commentary paragraph and a magnified rendering from PDF page 409. |
+| F2 | All three word notes bind to the original alone as educational grammatical observations. The note on ਧਾਇ now relates the treasures’ swift arrival to remembrance of Guru Tegh Bahadar. The note on ਜਿਸ ਡਿਠੇ specifies seeing the Guru. |
+| F3 | Queried all ten line IDs in both named translation assets. The reviewer’s extract agrees exactly with all matching rows. RSJD lacks S2AC in the database. DSKO renders Waheguru as “True Guru,” repeats Arjan on KL7X and KGYS, omits Angad throughout the pauri and has an unmatched parenthesis at PSRF. These observations concern the digital transcription. Narain Singh’s printed verse and Jaggi corroborate Angad. The English SGPC comparison corroborates the sequence separately. The source record identifies the additional ਸ੍ਰੀ, the printed ਭਗਉਤੀ at the first verse and the printed ਪਉੜੀ heading. |
+| F4 | Deep Study now teaches note 3’s protected opening and closing and its allowance for adaptation to the occasion. Note 4 describes the Ardas as a litany that remembers Sikh history. The Tenth Guru and Guru Granth Sahib form its immediate continuation, followed by further remembrance and supplication. The source locator identifies printed pages 21–22. |
+| F5 | The interpretation through divine might and prowess is attributed specifically to the SGPC English translator in the liturgical comparison. Narain Singh’s appositional ਸ਼ਕਤੀ is attached to the pauri opening. The two passages in the Kohli asset keep their separate glosses. |
+| F6 | The final plea now distinguishes Jaggi’s bracketed supply of all the Gurus, the plural wording in DSKO and Narain Singh’s explicit petition to Akal Purakh and all the Satgurus. |
+| F7 | Retained Narain Singh’s identification of completing this Vaar without hindrance as the purpose of the petition. |
+| F8 | The author computed and recorded source and input file hashes under authorRecheck in the source record. The reviewed manuscript matched 4aef60f9b6ed5524b10745d17dbd1a80b59294d72d48c5e9915d93833264fb81, the reviewed draft matched 6a61c184027ed8602f9b2a68fa3d5e327855e251eaa9f01ebc5da4790cd0cdfb and the reviewed research matched d1a1ec77c5165d9c03ce8b8d986bcd654690be16170f5a5258b1580fbc28a56e. The 127,179,704-byte Narain PDF and its 120,049-byte page image matched the recorded digests. This check was performed by the author after the independent review. |
+| F9 | The English lesson uses Narain Singh throughout. |
+
+Strict intake validation passed on the replacement JSON. The independent reviewer examined a derived translation extract and individual page images. The later database reconciliation and hashes belong to this author response. The origin of the two DSKO transcription issues in the printed Kohli edition remains unverified. A qualified review of the Bhagauti terminology and Punjabi teaching remains outstanding.

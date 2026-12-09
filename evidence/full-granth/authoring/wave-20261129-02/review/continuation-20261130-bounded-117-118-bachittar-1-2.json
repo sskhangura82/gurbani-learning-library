@@ -1,0 +1,222 @@
+{
+  "schema": "glp.authoring-continuation-handoff.v1",
+  "recordedAt": "2026-11-30T02:42:07.609Z",
+  "branch": "feature/full-granth-authoring-20261129",
+  "pullRequest": "https://github.com/sskhangura82/gurbani-learning-library/pull/92",
+  "status": "DRAFT_AUTHORING_INCREMENT_MODEL_REVIEWS_UNPERFORMED",
+  "counts": {
+    "groups": 218,
+    "sourceRows": 4526,
+    "sections": 1275,
+    "bilingualParagraphs": 4939,
+    "wordNotes": 851
+  },
+  "currentWaveCounts": {
+    "groups": 115,
+    "sourceRows": 2620,
+    "sections": 798,
+    "bilingualParagraphs": 2756,
+    "wordNotes": 441
+  },
+  "aggregate": {
+    "totalSourceGroups": 11019,
+    "totalSourceRows": 128313,
+    "newDraftGroups": 218,
+    "allLocatedDraftGroups": 221,
+    "allLocatedDraftSourceRows": 4552,
+    "groupsWithoutLocatedFullThreeLevelDraft": 10798,
+    "sourceRowsWithoutLocatedDraft": 123761,
+    "groupCoveragePercent": 2.0056266448861058,
+    "rowCoveragePercent": 3.547575070335819,
+    "newAdmittedGroups": 0,
+    "totalAdmittedGroups": 2,
+    "qualifiedApprovedGroups": 0,
+    "newPublishedGroups": 0
+  },
+  "sectionMilestones": {
+    "akalUstat": {
+      "groups": 26,
+      "originalRows": 1101,
+      "completeDraftCoverage": true
+    },
+    "sireeRaag": {
+      "groups": 118,
+      "totalSourceGroups": 215,
+      "originalRows": 2050,
+      "completeDraftCoverage": false
+    },
+    "bachittarNatak": {
+      "groups": 2,
+      "totalSourceGroups": 123,
+      "originalRows": 13,
+      "completeDraftCoverage": false
+    }
+  },
+  "coverageAudit": {
+    "path": "research/coverage-audit-20261130T024010Z.json",
+    "sha256": "53bed73aeec884bf03485eed97524da353379a0b41efa76f6b741939e749ca6d",
+    "bytes": 947893
+  },
+  "currentManifest": {
+    "path": "manifest.json",
+    "sha256": "131e3f620a1896fda4ddd4cd4b413661445bd71b72923ecea6f0e23feb834f61",
+    "bytes": 350489
+  },
+  "reviewStatus": {
+    "path": "review/review-status.json",
+    "sha256": "c5ee07cf9c67e6386fb578a95029c0254c87b45692e5c9417af6318f5cae6bcf",
+    "bytes": 53878
+  },
+  "localChecks": {
+    "path": "review/bounded-117-118-bachittar-1-2-checks/summary.json",
+    "sha256": "b78607832250a4b9229f65bb41e2247cbb159ecb5889ecaf273c7a883e8a7586",
+    "bytes": 4147
+  },
+  "quotaEvidence": {
+    "path": "review/claude-continuation-20261130-quota-block.json",
+    "sha256": "c735169dcebe916e1cc3c3cc9110c8e23b595b553190f81a37bdfaef90e2426c",
+    "bytes": 2551
+  },
+  "pendingReviewRequests": [
+    {
+      "path": "review/claude-akal-ustat-161-210-continuation-r1-focused-request.txt",
+      "sha256": "a10e9c85120b5cb65b6313d48a1915edd17fa9028212bdf71131e03f28e0ce9e",
+      "bytes": 3737
+    },
+    {
+      "path": "review/claude-sireeraag-101-108-continuation-r1-focused-request.txt",
+      "sha256": "880fb06befddfde18d6a5378704cdcc38dd6ff1de60c78f4a86cb6266ff1e768",
+      "bytes": 3753
+    },
+    {
+      "path": "review/claude-akal-211-271-continuation-r1-post-correction-request.txt",
+      "sha256": "d922c6b7fb8a48d5324162d26fb8587c967c6418cc2d0f90f141b02f16284e42",
+      "bytes": 1340
+    },
+    {
+      "path": "review/claude-sireeraag-109-116-continuation-r1-request.txt",
+      "sha256": "7f11937e4bfca464a966eee7c607ff754b1aa267a18452b040d9e7dac43b9b38",
+      "bytes": 3013
+    }
+  ],
+  "nextWriting": {
+    "sggs": {
+      "sectionId": "Y3BC",
+      "providerGroup": 119,
+      "id": "KF2",
+      "sourceRows": 19,
+      "pages": [
+        65
+      ],
+      "unitSha256": "ab936d8e441ffd0eb8e1045324ecac012cf2c48534c9e127a7e6a7eb959dbd39"
+    },
+    "dasam": {
+      "sectionId": "9HTU",
+      "providerGroup": 3,
+      "id": "E8N",
+      "sourceRows": 69,
+      "pages": [
+        39,
+        40,
+        41
+      ],
+      "unitSha256": "9a573094dc8b19e399c93eaeb549bdb3b43f6393ae39969e1f399ef0606eba98"
+    }
+  },
+  "automaticRetryScheduled": false,
+  "newAdmissions": 0,
+  "newPublications": 0,
+  "review": {
+    "independentEditorial": "PENDING",
+    "qualifiedGurbani": "PENDING",
+    "qualifiedPunjabi": "PENDING"
+  },
+  "publicationAllowed": false,
+  "limits": "Bounded new writing only. Source inspection, author self-check, structural coverage and EN/PA presence do not establish independent model reading, semantic completeness, rights approval or qualified approval. Steve retains merge/release authority. Legacy Jaap165 correction held. Live reader and private reflections unchanged.",
+  "baselineCommit": "41a0ce08aa38882b207b5cca34abd15609cbbb6a",
+  "priorCheckpoint": {
+    "path": "review/continuation-20261130-checkpoint.json",
+    "sha256": "9cf5bf992777ce4b771a3a75e0d81bbdb7a079cbbd611fb133e0fbd496f892a2",
+    "bytes": 3757
+  },
+  "priorReviewPreservation": {
+    "path": "review/bounded-117-118-bachittar-1-2-prior-review-preservation.json",
+    "sha256": "bff8007b792c755b7e627e00b1b1fb644c310373fcda483a136a95d657804a8a",
+    "bytes": 50713
+  },
+  "addedThisPass": {
+    "groups": 4,
+    "sourceRows": 61,
+    "sections": 23,
+    "bilingualParagraphs": 69,
+    "wordNotes": 17,
+    "separateBilingualReflections": 4,
+    "teachingNoteReflectionStrings": 180,
+    "units": [
+      {
+        "collection": "sggs",
+        "id": "P6Q",
+        "providerGroup": 117,
+        "sourceRows": 20
+      },
+      {
+        "collection": "sggs",
+        "id": "70Q",
+        "providerGroup": 118,
+        "sourceRows": 28
+      },
+      {
+        "collection": "dasam",
+        "id": "X8A",
+        "providerGroup": 1,
+        "sourceRows": 7
+      },
+      {
+        "collection": "dasam",
+        "id": "F3W",
+        "providerGroup": 2,
+        "sourceRows": 6
+      }
+    ],
+    "strictValidation": "STRUCTURALLY_VALID_DRAFT_ONLY",
+    "manuscripts": [
+      {
+        "path": "review/sggs-sireeraag-117-118.md",
+        "sha256": "db7295b0c1d081b788584c34e48d64553fe5bb93a39576d2b02e58dcf3fcc4b9",
+        "bytes": 85674
+      },
+      {
+        "path": "review/dasam-bachittar-1-2.md",
+        "sha256": "6151591bf71336d3a8d87699dcaa6fa1dbfefcb7311e595b4c1b27d162429247",
+        "bytes": 31422
+      }
+    ],
+    "sourceInspections": {
+      "path": "research/bounded-117-118-bachittar-1-2-sources.json",
+      "sha256": "d8657d56c8af60814b89fb8ff8bf1d9e69010a446e3241be62583e83c4df38bd",
+      "bytes": 4291
+    },
+    "sourceCacheCommitted": false
+  },
+  "newUnperformedReviewRequests": [
+    {
+      "path": "review/claude-sireeraag-117-118-request.txt",
+      "sha256": "1b23ad2e5293a31a51f7d577e1a67c18ee3dfb370a12581e4269ff42b838a973",
+      "bytes": 1585
+    },
+    {
+      "path": "review/claude-bachittar-1-2-request.txt",
+      "sha256": "aae85696d9b5dc0e2d32b5f951ae97537cc00fbf68eef3648b8f8dad75863645",
+      "bytes": 1581
+    }
+  ],
+  "newClaudeCalls": 0,
+  "newClaudeReports": 0,
+  "unresolvedQuestions": [
+    "Prior four quota-blocked focused/completion requests remain pending with unchanged exact input evidence; Akal211–271 still has unread authored ranges including SN9.",
+    "Two new first-model-review requests are prepared and unperformed; no service availability or reset date has been inferred.",
+    "P6Q local sabdah mahi and Darpan ਬਗੋਇ/pinned ਬੁਗੋਇ relation;70Q grammatical agents, stanza3 relational clause and stanza7 recipient require qualified assessment.",
+    "Bachittar Sri Kaal heading, sword image and Narain Singh Bhagauti/creative-power interpretation need qualified theological and Punjabi assessment.",
+    "All qualified, independent editorial and rights reviews remain pending."
+  ]
+}

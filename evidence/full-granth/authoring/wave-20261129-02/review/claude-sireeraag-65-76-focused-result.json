@@ -1,0 +1,110 @@
+{
+  "duration_api_ms": 329990,
+  "stop_reason": "end_turn",
+  "session_id": "574bff84-b188-4216-8bbe-997e572f38fa",
+  "total_cost_usd": 2.5302805,
+  "usage": {
+    "input_tokens": 24,
+    "cache_creation_input_tokens": 135549,
+    "cache_read_input_tokens": 1118403,
+    "output_tokens": 24549,
+    "output_tokens_details": {
+      "thinking_tokens": 14680
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 135549,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 10749,
+        "cache_read_input_tokens": 136326,
+        "cache_creation_input_tokens": 3511,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3511
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard"
+  },
+  "modelUsage": {
+    "claude-haiku-4-5-20251001": {
+      "inputTokens": 1624,
+      "outputTokens": 24,
+      "cacheReadInputTokens": 0,
+      "cacheCreationInputTokens": 0,
+      "webSearchRequests": 0,
+      "costUSD": 0.001744,
+      "contextWindow": 200000,
+      "maxOutputTokens": 32000,
+      "thinkingTokens": 0,
+      "canonicalModel": "claude-haiku-4-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-opus-5": {
+      "inputTokens": 24,
+      "outputTokens": 24549,
+      "cacheReadInputTokens": 1118403,
+      "cacheCreationInputTokens": 135549,
+      "webSearchRequests": 0,
+      "costUSD": 2.5285365,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "thinkingTokens": 14680,
+      "canonicalModel": "claude-opus-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+    "spawned": 0,
+    "requested": {
+      "background": 0,
+      "foreground": 0,
+      "unset": 0
+    },
+    "started_in_background": 0,
+    "max_depth": 0,
+    "spawned_by_subagents": 0,
+    "completed": 0,
+    "failed": 0,
+    "killed": {
+      "parent": 0,
+      "user": 0,
+      "system": 0
+    },
+    "refused": {
+      "depth_limit": 0,
+      "concurrency_limit": 0,
+      "budget": 0
+    },
+    "by_type": {}
+  },
+  "is_error": false,
+  "num_turns": 26,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "## Focused recheck — sggs-sireeraag-65-76 revision 1\n\n**Model editorial recheck only.** Nothing approved, admitted, merged or published; no file written or edited. All three gates remain **PENDING**; `publicationAllowed` remains **false**.\n\n### Actual coverage\n\n**Review pack — read complete:** `claude-sireeraag-65-76-findings.md` (77 lines), `sggs-sireeraag-65-76-recheck-1.md` (12 lines), `sggs-sireeraag-65-76-author-response-1.md` (30 lines), `research/sggs-sireeraag-65-76-revision-1.json` (804 lines, to EOF). All 18 before/after edit records read in full, both EN and PA, and all 9 dispositions.\n\nI independently recounted the edit records: **18 strings across 6 drafts** — N1W 3 (deep/en, title/en, title/pa), DPP 2 (titles), 0CJ 2 (s2 simple en, pa), 73L 5 (s0 simple pa, s3 simple en+pa, s3 detailed en+pa, s4 simple pa), BD5 2 (s3 deep en+pa), GFF 4 (s0 simple en+pa, s4 detailed pa). Matches the brief and the six `changed: true` drafts; the other six (8WE, 2GS, Y54, AMT, X5N, HYC) are declared unchanged.\n\n**Primary sources — read complete to EOF this pass:** `darpan-0039.txt` (35 lines), `darpan-0041.txt` (50), `darpan-0043.txt` (45), each including pad arth, arth, author-count notes and the `TOP OF PAGE` footer. These are the three pages the revision's `sourceRechecks` cite and the three carrying every changed passage. **Not re-read this pass:** pages 40, 42, 44 — no edit touches their commentary (the DPP edit is a title, and BD5's stanza 3, though its rows print on Ang 42, has its entire commentary including the `ਦਰਿ` gloss on webpage 41, marker `{ਪੰਨਾ 41-42}`). They were read complete in the first pass.\n\n**Manuscript — bounded reads, not a full re-read:** lines 1–90, 286–305, 581–584, 863–892, 960–1060, 1151–1220, 1300–1436, 1575–1649, 1721–1724, 2025–2028, 2291–2360, 2490–2579, 2867–2870, 3177–3180, 3440–3465 (EOF at 3465). This covers all 18 AFTER locations with neighbouring Gurbani rows, row locators, the other two depth levels and the group reading notes, plus all twelve group-title blocks and the file end. **Unread this pass:** the balance of the 3,465 lines. Consequently I cannot certify that nothing outside the 18 locations changed, and I did not recount the 184 rows / 60 sections / 180 paired paragraphs / 45 notes / 12 reflections — those were recounted in the first pass and no edit alters structure.\n\n**Non-claims.** I computed no hashes. `50fe34fa93c0…`, the twelve draft/unit hashes, `beforeSha256` values, `266570` bytes and `exactlyOneFinalNewline` are author-supplied and uncertified. I did not open the twelve `drafts/sggs/*.json`, `sireeraag-65-76-content.mjs`, `build-sireeraag-65-76.mjs`, `apply-bounded-cohort-revision.mjs`, `revise-sireeraag-65-76-r1.mjs`, the manifest or the pinned chunks — **I assert no canonical JSON parity**; I read the manuscript only. `allTwelveStrictIntakePass`, `checkedStrings: 474` and \"all strings present\" are the author's engineering verification, distinct from this semantic inspection. The `turn…view0` references, `inspectedAt` timestamps and `AUTHOR_REPORTS_INSPECTED` markers are author declarations I certify none of. Only Darpan is claimed; I read no other commentary and assert no cross-commentary agreement.\n\n### Disposition recheck\n\n| Item | Source check | Manuscript | Status |\n|---|---|---|---|\n| **M1** | `darpan-0039` L20–21 — the 33/31/64 note and `ਇਥੇ ਗੁਰੂ ਅਮਰਦਾਸ ਜੀ ਦੇ ਸ਼ਬਦ ਮੁੱਕ ਗਏ ਹਨ।` sit on page 39, immediately above the Shabad 65 heading (L22) | 70 EN / 73 PA | **Resolved.** EN now reads \"the preceding author-count note on the same webpage\"; matches PA, matches the group's own reading note (22), parity break closed |\n| **M2** | `darpan-0041` L30 twice: `ਸ਼ਹਦ ਚੋਂਦਾ ਹੈ` … `ਰਸ … ਚੋਂਦਾ ਹੈ`; pad arth L21 `ਚੋਇ = ਚੋ ਕੇ` | 1381 | **Resolved as to the string.** Reads `ਅੰਮ੍ਰਿਤ ਚੋਂਦਾ ਹੈ`. Refer to the Punjabi gate, which should also sweep for other dropped nasal marks — my read covered the changed passages, not all 474 strings |\n| **P1** | `darpan-0041` L8 `ਪਾਸਿ = ਨੇੜੇ ਹੀ`; arth L13 `ਗੁਰੂ ਮੈਨੂੰ ਮੇਰੇ-ਪਾਸ-ਹੀ-ਵੱਸਦਾ ਪਰਮਾਤਮਾ ਮਿਲਾਣ ਦੇ ਸਮਰੱਥ ਹੈ` | 994 | **Resolved.** \"unites me with the Lord already dwelling near\"; now consistent with Detailed (1004) and Deep (1014) |\n| **P2** | `darpan-0041` L35 glosses only two senses — `ਦਰਿ = ਦਰ ਤੇ` and `ਦਰਿ = (ਉਹਨਾਂ ਦੇ) ਦਰ ਤੇ, ਉਹਨਾਂ ਦੇ ਹਿਰਦੇ ਵਿਚ`; arth L40 assigns access → Lord's door, music → within them, ਸੋਭਾ → True Lord's door | 1632 EN / 1635 PA | **Resolved, and accurate to the page.** The three-way distinction and the \"not all three identical\" limit both track Darpan exactly; all three `ਦਰਿ` are visible in the pinned rows at 1597 and 1605 |\n| **P3** | `darpan-0041` L20 `ਭਾਗਹੀਣ = ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤ੍ਰੀ`; arth L27 `…ਜੀਵ-ਇਸਤ੍ਰੀ ਇਸ ਨਾਮ-ਰਸ ਨੂੰ ਨਹੀਂ ਚੱਖਦੀ` | 1330/1333, 1340/1343 | **Resolved.** Singular feminine referent restored and explicitly attributed to Darpan at Detailed in both languages. The singular→plural shift mid-paragraph (soul-bride singular, then ਮਨਮੁਖ plural) mirrors Darpan L27–28 correctly. See new minor item N1 |\n| **P4** | `darpan-0043` L12 `ਉਹ ਪਰਮਾਤਮਾ (ਜਿਸ ਨੇ ਇਸ ਨੂੰ ਪੈਦਾ ਕੀਤਾ ਹੈ) ਚੇਤੇ ਨਹੀਂ ਆਉਂਦਾ`; pinned row 2319 prints `ਸੋ ਪ੍ਰਭੁ` | 2330/2333 | **Instance resolved; pattern open by author's stated decision.** Simple now says Lord/ਪ੍ਰਭੂ for the printed ਪ੍ਰਭੁ and no longer imports the supplied parenthesis. Declining mechanical uniformity is within the author's call and consistent with the no-wholesale-rewrite constraint. Residual at minor item N2 |\n| **P5** | `darpan-0043` L10 `ਸਚੈ ਪਾਤਿਸਾਹਿ = ਸੱਚੇ ਪਾਤਿਸ਼ਾਹ ਨੇ, ਸਤਿਗੁਰੂ ਨੇ`; arth L16 `ਗੁਰੂ ਨੇ ਮੈਨੂੰ … ਡੁੱਬਦੇ ਨੂੰ ਕੱਢ ਲਿਆ ਹੈ` | 2531 | **Resolved.** `ਬੋਲਣ ਵਾਲਾ ਡੁੱਬਦਾ ਜੀਵ … ਪਾਉਂਦਾ ਹੈ` agrees; the `ਮੈਂ … ਹੈ` mismatch is gone and the speaker is correctly the one rescued |\n| **S1** | n/a | 11/13, 293/295, and all ten others at 581, 863, 1151, 1433, 1721, 2025, 2291, 2579, 2867, 3177 | **Resolved, verified across all twelve.** One convention now holds in both languages; \"Provider Siree Raag order: *n*\" is still present in every identity block (e.g. 16, 298) |\n| **S2** | `darpan-0041` L24 `ਮੈਂ ਉਹਨਾਂ ਦੇ ਪੈਰ ਮਲ ਮਲ ਕੇ ਧੋਂਦੀ ਹਾਂ` (73L); L12 `ਪੁੱਛਦੀ ਹਾਂ / ਖਲੋਤੀ / ਲੋਚਦੀ` (0CJ) | 1193, 997 | **Resolved; better grounded than I credited.** 0CJ's own pinned row 979 prints `ਹੋਇ ਨਿਮਾਣੀ ਢਹਿ ਪਵਾ`, so the feminine voice there rests on the original, not only on the reading note. Note Darpan's own 0CJ voice is mixed — `ਮੇਰਾ ਮਨ ਰੱਜਦਾ ਨਹੀਂ` (L13, masculine, with ਮਨ as subject) against the feminine stanza 1; the author's choice is legitimate against unmarked originals but is a Punjabi/Gurbani judgment, not mine to settle |\n\n**No earlier finding requires withdrawal.** Each of M1, M2, P1–P5 is confirmed against the exact page I cited. On P3 I'll be precise about my own citation rather than overstate it: the \"0CJ preserves the feminine referent\" comparison I drew pointed at line 1052, which is 0CJ's **Detailed** level, not its Simple — that is what produced new item N1 below.\n\n### New material errors\n\n**None.** No introduced factual, source-attribution or referent error found at any of the 18 locations or in their neighbouring context. The locally named commentary readings are intact and not displaced by general theological preference — `ਸਚੈ ਪਾਤਿਸਾਹਿ` = the True Guru is still carried at Simple (2521), Detailed (2528/2531), the word note (2567/2569) and the reading note (2303); `ਗਿਰੰਬਾਰੀ`, `ਲਾਜੁ`, `ਦਾਤ`, `ਖਾਕੁ` and the rest were unaffected by this pass. Pinned rows, row locators, Ang attributions and the Gurbani/explanation/reflection separation are untouched at every location I read.\n\n### Minor precision (model findings, not qualified approval)\n\n- **N1 — the two page-41 `ਭਾਗਹੀਣ` passages now diverge at Simple level.** 73L s3 Simple (1330/1333) renders Darpan's gloss directly — \"the unfortunate soul-bride\" / `ਮੰਦੇ ਭਾਗਾਂ ਵਾਲੀ ਜੀਵ-ਇਸਤਰੀ` — while 0CJ s3 Simple (1042/1045) keeps the pinned word with a generic noun, `ਭਾਗਹੀਣ ਜੀਵ ਬੈਠਾ ਰੋਂਦਾ ਹੈ`, and attributes the feminine referent only at Detailed (1052/1055). Darpan glosses both feminine (L9/L14 and L20/L27). This is defensible rather than wrong: 73L's stanza 3 contrasts `ਭਾਗਹੀਣ` with the `ਸੋਹਾਗਣੀ` of its own stanza 1, whereas 0CJ's follows `ਸਭ ਕੋ ਲੋਚਦਾ / ਜੇਤਾ ਜਗਤੁ` and reads universally. Flagged because the levels, not the groups, now carry the difference, and because 73L Simple now reproduces commentary wording in place of plain-sense paraphrase — the opposite direction from the P4 amendment. Editorial + Gurbani call.\n- **N2 — P4's underlying unevenness persists inside the same GFF section.** Simple no longer carries the supplied creator sense, but Deep still does, unattributed: \"the giver and purpose of life are absent from thought\" (2350) / `ਜੀਵਨ ਦੇ ਦਾਤੇ ਅਤੇ ਮਨੋਰਥ ਦਾ ਚੇਤਾ ਨਹੀਂ` (2353). \"Giver\" is nowhere in GFF's pinned rows; it comes from Darpan's parenthesis `(ਜਿਸ ਨੇ ਇਸ ਨੂੰ ਪੈਦਾ ਕੀਤਾ ਹੈ)`. Consistent with the author's stated bounded scope, so noted, not pressed.\n- **N3 — P1 and P5 do not carry the source's modality.** Darpan has `ਮਿਲਾਣ ਦੇ ਸਮਰੱਥ ਹੈ` (is able to unite) against the pinned optative `ਮੈ ਮੇਲੇ`; the manuscript asserts \"who unites me\" (994) and \"the Guru joins\" (1004). Likewise 2531's `ਪਾਉਂਦਾ ਹੈ` (present habitual) against Darpan's perfect `ਕੱਢ ਲਿਆ ਹੈ`. Both predate the edits and neither reverses an agent, so this is precision, not error.\n- **N4 — orthography, `ਜੀਵ-ਇਸਤਰੀ` vs Darpan's `ਜੀਵ-ਇਸਤ੍ਰੀ`.** The manuscript is internally consistent (1055, 1193, 1333); Darpan uses the subscript form throughout. A Punjabi-gate judgment, recorded as a model observation only.\n- **N5 — pre-existing double genitive at 2531**, `ਸਚੈ ਪਾਤਿਸਾਹਿ ਦਾ ਉਸ ਦਾ ਸਪਸ਼ਟ ਅਰਥ …`, present in both before and after. Not introduced by this pass; worth a pass at the Punjabi gate while that sentence is open.\n\n### Unresolved questions for qualified human review\n\n1. **Qualified Punjabi:** confirm `ਚੋਂਦਾ` (M2) and sweep the remaining strings for other dropped nasal marks — my read this pass covered the changed passages only.\n2. **Qualified Punjabi + Gurbani:** the S2 feminine Simple forms `ਲੋਚਦੀ ਮੈਂ … ਧੋਵਾਂ` (1193) and `ਕਰਦੀ ਨਹੀਂ ਰੱਜਦੀ` (997), given that Darpan's own voice in both shabads is mixed and the originals are gender-unmarked except for `ਨਿਮਾਣੀ`.\n3. **Editorial + Gurbani:** N1 — may Darpan's interpretive soul-bride referent stand unattributed at the Simple level, and should 0CJ s3 and 73L s3 be aligned or deliberately left distinct?\n4. **Qualified Punjabi:** N4 orthography; N5 phrasing.\n5. **Pinned-source owner (carried over, out of this pass's scope):** HYC row YDNT's caesura after `ਜੇ` (3294), and the `darpan-0039` internal inconsistency `॥੪॥੩੧॥੬੪॥` against its arth `4। 33। 31। 64।`. Neither bears on any authored claim.\n6. **Rights:** PENDING, untouched by this pass.\n\n### Bottom line\n\nAll nine items are addressed in the manuscript as the dispositions state, each verified against the exact Darpan page it rests on. M1, M2, P1, P2, P3, P5, S1 and S2 are resolved; P4's cited instance is resolved with the general pattern left open by the author's explicit, reasonable decision. No new material error. The five minor items are precision and Punjabi-judgment matters that belong to the human gates, and I recommend no further authoring cycle to close them — in particular no stylistic rewriting. Independent editorial, qualified Gurbani and qualified Punjabi remain PENDING; `publicationAllowed=false`; new admissions: 0.",
+  "ttft_ms": 1963,
+  "type": "result",
+  "duration_ms": 329251,
+  "uuid": "da41a3d9-8620-455d-8935-d8375695d925",
+  "ttft_stream_ms": 979,
+  "time_to_request_ms": 152,
+  "first_content_frame_ms": 979,
+  "queued_turn_count": 0
+}

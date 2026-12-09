@@ -1,0 +1,12 @@
+# Author response to the second reading of Vaar Sri Bhagauti Ji Ki, pauri 1
+
+| Finding | Change or evidence boundary |
+|---|---|
+| N1 | The S2AC Detailed paragraph now names the extra ਸ੍ਰੀ in Narain Singh’s printed opening and links the Jaggi record specifically for the checked gap at S2AC. The locator continues to list only the nine extant translation rows. The research record marks the reference to the absent row separately. |
+| N2 | The Punjabi verb now agrees with the feminine subject ਟਿੱਪਣੀ in Deep Study. |
+| N3 | Detailed links now identify the original and the witnesses discussed in each block. At B36J and BT4L the lesson links the original and Narain Singh’s teaching on the treasures. Concordant observations from the Jaggi and Kohli assets are recorded separately. The first Deep Study block points to the original and the SGPC comparison that it actually teaches. |
+| N4 | The canonical file still carries its AI-assisted draft status, named author and pending review flags. The integrator is handling the manuscript heading. |
+| N5 | Both languages now distinguish the SGPC wording about the All-powerful from the wording about the Almighty’s prowess and place the liturgical interpretation alongside the preceding verse explanations. Punjabi consistently identifies the digital English translation with ਅਨੁਵਾਦ and describes the absent entry as an ਇੰਦਰਾਜ. The last Detailed block specifies the brackets used by the Jaggi asset and the plural wording in the Kohli asset. |
+| N6 and F8 | The complete-volume and database checks remain author checks. The second reader saw selected images and an extract. The independent report and R2 author inputs are identified in the research record. Integration owns the binding of the final rendered manuscript and gate evidence. Printed Jaggi and Kohli editions still require separate inspection to establish the origin of digital transcription issues. |
+
+The strict intake command validated all ten original rows and the bilingual lesson at all three levels. The R3 canonical file SHA-256 is 914eebdeababf003452edb6f051e2f50d72ebf7da5ca5f1c7150c4f7f0870300. The validator’s compact-draft SHA-256 is 73441fa6ce68b3f3bd04f2bdde5426a823a90c094937de6aac7ac6a718b63de5. The R3 research file SHA-256 is a9f9851794c4000872945c8d27487954127502eef8df4d560ab484a2840ce41e. These are the author’s byte and structural checks. All three reviews remain pending.

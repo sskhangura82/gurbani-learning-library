@@ -1,0 +1,91 @@
+{
+  "schema": "glp.bounded-source-inspection.v1",
+  "unitId": "GTA",
+  "sectionOrder": 29,
+  "sectionId": "SO3P",
+  "inspectedAt": "2026-12-04T14:24:41.777Z",
+  "commentary": [
+    {
+      "id": "project",
+      "kind": "COMMENTARY",
+      "label": "GLP-001 project-owned Salok Mahalla 9 learning companion",
+      "url": "https://github.com/sskhangura82/gurbani-learning-library/blob/9aadbfebb3c6d09c20a2ed6882862d9bbf9a43e6/salok-mahalla9/learning/course.complete.json",
+      "locator": "Unit salok-mahalla9|sggs.salok-mahalla9.salok029, own Simple, word notes, line explanations, close reading and teach-back. Alignment salok-mahalla9:sggs.salok-mahalla9.salok029.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    },
+    {
+      "id": "darpan",
+      "kind": "COMMENTARY",
+      "label": "Prof. Sahib Singh, Sri Guru Granth Darpan",
+      "url": "https://www.gurugranthdarpan.net/1427.html",
+      "locator": "Ang 1427, Salok Mahalla 9, salok 29, pad arth and arth; BaniDB provider rows 60272–60273 also checked.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    },
+    {
+      "id": "faridkot",
+      "kind": "COMMENTARY",
+      "label": "Faridkot Teeka, Punjabi transcription in BaniDB",
+      "url": "https://api.banidb.com/v2/angs/1427/G",
+      "locator": "Ang 1427, Salok Mahalla 9, salok 29, provider IDs [60272, 60273], translation.pu.ft.unicode. Narrative associations remain attributed to their witness.",
+      "inspection": "AUTHOR_REPORTS_INSPECTED",
+      "inspectedAt": "2026-12-04T14:24:41.777Z"
+    }
+  ],
+  "companionAlignmentIds": [
+    "salok-mahalla9:sggs.salok-mahalla9.salok029"
+  ],
+  "alignment": {
+    "id": "salok-mahalla9:sggs.salok-mahalla9.salok029",
+    "courseId": "salok-mahalla9",
+    "sourceUnitId": "sggs.salok-mahalla9.salok029",
+    "sourcePath": "salok-mahalla9/data/salok-mahalla9.json",
+    "sourceFileSha256": "f72690bb730b24e6631fbbabf574798e5451837987d227a807a3bcf49a366e75",
+    "teachingPath": "salok-mahalla9/learning/course.complete.json",
+    "teachingFileSha256": "e8fdcba77ac0cbf0ab396218a86225e45901ff9cb5b1c8524c7f6261a443bc79",
+    "sourceEditionId": "salok-mahalla9-opengranth-34d2a7c-20261126",
+    "collectionId": "sggs",
+    "groupId": "GTA",
+    "unitSha256": "eacf3e1d0192d467b467b9d33f520a7164386c4d1668c53f64118cb5752828df",
+    "start": 0,
+    "relation": "PAUSE_MARK_PROJECTION",
+    "scope": "WHOLE_GROUP",
+    "sourceLineIds": [
+      "sggs.salok-mahalla9.salok029.line01",
+      "sggs.salok-mahalla9.salok029.line02"
+    ],
+    "fullReaderLineIds": [
+      "320R",
+      "A1T0"
+    ],
+    "status": "COMPANION_ONLY",
+    "differences": [
+      {
+        "sourceLineId": "sggs.salok-mahalla9.salok029.line01",
+        "fullReaderLineId": "320R",
+        "sourceText": "ਜੋ ਪ੍ਰਾਨੀ ਨਿਸਿ ਦਿਨੁ ਭਜੈ ਰੂਪ ਰਾਮ ਤਿਹ ਜਾਨੁ ॥",
+        "fullReaderText": "ਜੋ ਪ੍ਰਾਨੀ. ਨਿਸਿ ਦਿਨੁ ਭਜੈ; ਰੂਪ ਰਾਮ ਤਿਹ ਜਾਨੁ ॥",
+        "sourceSha256": "902be3f629d13ed3e9ba9cac1074a5bd12517e3f0050f5c7f918f6dce1ab0e6c",
+        "fullReaderSha256": "05430d96960754a23370eff5c94693fe2388be0f69a3a00a938ba897bb1fa31a"
+      },
+      {
+        "sourceLineId": "sggs.salok-mahalla9.salok029.line02",
+        "fullReaderLineId": "A1T0",
+        "sourceText": "ਹਰਿ ਜਨ ਹਰਿ ਅੰਤਰੁ ਨਹੀ ਨਾਨਕ ਸਾਚੀ ਮਾਨੁ ॥੨੯॥",
+        "fullReaderText": "ਹਰਿ ਜਨ ਹਰਿ ਅੰਤਰੁ ਨਹੀ; ਨਾਨਕ. ਸਾਚੀ ਮਾਨੁ ॥੨੯॥",
+        "sourceSha256": "5d0c3251fcc2ef7d2d35f6af203439fbc1a4d16125ff0d67d0482e0c9bd763e2",
+        "fullReaderSha256": "8afdc2897b05e4253f7b88d93b05142003de9070237550d67d3a53f180e6824d"
+      }
+    ]
+  },
+  "newWriting": "New bilingual witnessed Deep Study for the source group. Section headings outside prior companion alignment have newly written three-level treatment; other wording from the named project-owned companion.",
+  "witnessRowIds": [
+    60272,
+    60273
+  ],
+  "openQuestions": [
+    "Explain why both lines are needed, and why their placement on different Angs does not create two Saloks.",
+    "Check the two named commentaries against this salok and review Punjabi idiom and any differences in wording or attributed interpretation."
+  ]
+}

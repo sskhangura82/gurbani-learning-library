@@ -1,0 +1,56 @@
+{
+  "schema": "glp.bounded-author-source-spot-check.v1",
+  "author": "ChatGPT root",
+  "completedAt": "2026-11-29T22:49:06.000Z",
+  "scope": "Only Harbans PDF102 and108, full displayed images, plus a larger155 stanza/padarth crop. Not a reread of all42images; not Claude or qualified approval.",
+  "findings": [
+    {
+      "id": "M2",
+      "locus": "Harbans PDF102, printed97, chhand141",
+      "observation": "The local padarth identifies ਜੁਅੰ with youths/warriors and the running explanation describes warriors joining in praise. A celestial-class gloss must not be transported here from149."
+    },
+    {
+      "id": "M1",
+      "locus": "Harbans PDF108, printed103, chhand155",
+      "observation": "The larger stanza crop supports the current correction withdrawing the claimed ਰੰਜਨ variant. The running arth explicitly explains destruction. The pinned original is unchanged."
+    }
+  ],
+  "images": [
+    {
+      "path": "/tmp/pdfs/akal-continuation/harbans-102.png",
+      "bytes": 410513,
+      "sha256": "573d011ff9a08f92f372cedf4e6724c3b435cacdd41066ebc8c66101f5127274"
+    },
+    {
+      "path": "/tmp/pdfs/akal-continuation/harbans-108.png",
+      "bytes": 388367,
+      "sha256": "13bd58ece60ae300a6dee2cce4146a895b296700384cc5222cf861b29526cc85"
+    },
+    {
+      "path": "/tmp/harbans-155-primary-crop.png",
+      "bytes": 138801,
+      "sha256": "27acef731a9f2480722429c1e4cf18aec5cfb0c4b556dc344deb385942ace071"
+    }
+  ],
+  "cropRecipe": {
+    "source": "/tmp/akal-ustat-harbans.pdf",
+    "pdfPage": 108,
+    "pageRect": [
+      0,
+      0,
+      396,
+      612
+    ],
+    "relativeClip": [
+      0.02,
+      0.53,
+      0.97,
+      0.82
+    ],
+    "fitzMatrix": [
+      3,
+      3
+    ]
+  },
+  "limits": "Bounded visual source QA by the authoring side. All formal editorial, qualified Gurbani and qualified Punjabi gates remain PENDING."
+}

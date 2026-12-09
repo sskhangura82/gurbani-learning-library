@@ -1,0 +1,33 @@
+{
+  "schema": "glp.model-review-blocked.v1",
+  "recordedAt": "2026-11-30T01:50:58.832Z",
+  "status": "BLOCKED_QUOTA",
+  "invoked": false,
+  "request": {
+    "path": "review/claude-akal-ustat-161-210-continuation-r1-focused-request.txt",
+    "sha256": "a10e9c85120b5cb65b6313d48a1915edd17fa9028212bdf71131e03f28e0ce9e",
+    "bytes": 3737
+  },
+  "manuscript": {
+    "path": "review/dasam-akal-ustat-161-210.md",
+    "sha256": "420a482a6749aceb55f887d2596c246d17d86f1c8ce3a7ac43a38d976a0d2d2d",
+    "bytes": 334817,
+    "beforeSha256": "15eabbc696e1ccfa0918015cfc9eb71124da86a2251cc47c9106168573b3b370",
+    "currentBytesNotReviewedByClaude": true
+  },
+  "authorResponse": {
+    "path": "review/claude-akal-ustat-161-210-continuation-r1-author-response.json",
+    "sha256": "293b47b636c7cd4feff72ccbe78532b157799ee1096debba8b46428a08c36c53",
+    "bytes": 218547
+  },
+  "revisionPack": {
+    "path": "review/claude-akal-ustat-161-210-continuation-r1-revision-pack.md",
+    "sha256": "d239a15c5a1f4169608683fb9d7afecfe04fddcee8e1951372885b26cd197756",
+    "bytes": 191515
+  },
+  "reason": "Actual concurrent211–271completion attempts returned weekly-limit429. No additional root review invocation, scheduled retry or reset date is claimed.",
+  "resetDate": null,
+  "automaticRetryScheduled": false,
+  "qualifiedApproval": false,
+  "publicationAllowed": false
+}

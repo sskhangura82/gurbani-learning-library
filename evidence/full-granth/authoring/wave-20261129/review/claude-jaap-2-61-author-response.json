@@ -1,0 +1,2397 @@
+{
+  "schema": "glp.author-response.v1",
+  "cohort": "dasam-jaap-chhands-2-to-61",
+  "author": "ChatGPT",
+  "responseType": "AUTHOR_AMENDMENT_AFTER_INDEPENDENT_MODEL_REVIEW",
+  "baselineCommit": "c04cacbc82a292254ef7b5a68ef874635ab218a6",
+  "reviewReport": "review/claude-jaap-2-61-findings.md",
+  "reviewReportSha256": "083de198701ac4eb47794b30ebece8a4db35c537aee514ea869e3e9c538370bf",
+  "sourceInspectionCompletedAt": "2026-11-29T18:40:38.000Z",
+  "approval": "NOT_GRANTED",
+  "reviewStatus": "PENDING_RECHECK_AND_QUALIFIED_REVIEW",
+  "publicationAllowed": false,
+  "summary": {
+    "groups": 3,
+    "sourceRows": 223,
+    "sections": 63,
+    "wordNotes": 13,
+    "allOriginalsUnchanged": true,
+    "strictValidation": "3/3 STRUCTURALLY_VALID_DRAFT_ONLY",
+    "criticalReviewerCorrections": [
+      "Aaeenaa38 explicitly identifies Allah in its footnote; the asserted absence is incorrect.",
+      "Aaeenaa61 explicitly gives creation in its footnote, alongside the main radiance gloss; creation is also explicit in Rampur Khera.",
+      "Neki English is directly readable and visually corroborated; the reviewer access limit is preserved as a fact about its own session, not promoted to general unavailability.",
+      "No primary/secondary prevalence ranking or minority-reading label inferred merely from a witness ordering.",
+      "No unverified beyond-three interpretation or supposed variant ਸੁਖੰ inserted."
+    ]
+  },
+  "findings": [
+    {
+      "findingId": "B1",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "The assembler omitted interpretive cautions and source alternatives from the project-owned closeTextNotes. Replaced dangling note references with named alternatives inline in both languages, and added source-linked bilingual word notes at the most contested terms. Canonical originals and paragraph row coverage remain unchanged.",
+      "evidence": [
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhands9,13–19,21,23–27 with footnotes",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhands29,31–34,38–40 with footnotes",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhands44,46–49,53–56,60–61 with footnotes",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ],
+      "projectEvidence": "nitnem/learning/course.complete.json closeTextNotes and meta.references; research/assemble-jaap.mjs omitted interpretiveCaution from the canonical wordNotes array."
+    },
+    {
+      "findingId": "M2",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "GYT",
+        "K6W"
+      ],
+      "reason": "Accepted the need to name the actual supporting witness and expose alternatives. Rejected the inference that a reading absent from one mediated source is the author’s invention, and rejected unverified majority/minority rankings. Primary source checks support the selected nourishment, destruction and love readings.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF51/printed50 Chhand34 nourishment; PDF54/printed53 Chhand44 unfathomable; PDF55–57/printed54–56 Chhands46/49 destruction; PDF59/printed58 Chhand55 love",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF71/printed63 Chhand34; PDF73/printed65 Chhands44/46; PDF74/printed66 Chhand49; PDF76/printed68 Chhand55",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF30/printed35 Chhand34 self-supporting; PDF33–34/printed38–39 Chhands44/46/49; PDF36/printed41 Chhand55 bliss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhand34 main ornament gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand44 mystery/secrets/difference gloss; Chhands46/49 churning; Chhand55 bliss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ],
+      "subfindings": [
+        {
+          "chhand": 34,
+          "decision": "Named Sahib Singh/Sewa Singh nourishment; named Mahan Kosh/Aaeenaa adornment. Nourishment is not an invented author-only reading."
+        },
+        {
+          "chhand": 44,
+          "decision": "Retained the difference-free/undivided option as a selection within Aaeenaa’s listed glosses; named secrecy, Sahib Singh unfathomability and Neki unconcealed alternatives. No prevalence rank asserted."
+        },
+        {
+          "chhands": [
+            46,
+            49
+          ],
+          "decision": "Named primary destruction witnesses and Aaeenaa churning in both languages."
+        },
+        {
+          "chhand": 55,
+          "decision": "Named Sahib Singh/Sewa Singh love and Neki/Aaeenaa bliss without ranking them by one source’s ordering."
+        }
+      ]
+    },
+    {
+      "findingId": "M3",
+      "decision": "ACCEPTED_WITH_SOURCE_ACCESS_CORRECTIONS",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "Removed unsupported explicit Bhai Vir Singh attribution from the29–43 and44–63 article labels; retained the explicit attribution on2–28. Added directly inspected primary Punjabi commentaries, a GYT Neki declaration, and seven attributed Mahan Kosh entries. Replaced unnamed dictionary/tradition claims with precise named sources. Plural comparisons now have multiple actual witnesses; the reviewer’s inability to access Neki does not negate the author’s direct reading.",
+      "evidence": [
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Opening explanation and closing footnote both name Bhai Veer Singh",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Entire article including footer: no explicit underlying Bhai Vir Singh attribution",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Entire article including footer: no explicit underlying Bhai Vir Singh attribution",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF20–38/printed25–43; English extraction plus visual confirmation at PDF30 and38",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਰਨ",
+          "locator": "Mahan Kosh block with explicit Jaap citation",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://punjabipedia.org/topic.aspx?txt=ਅਛੂਤ",
+          "locator": "Mahan Kosh block, lines41–48",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "M4",
+      "decision": "ACCEPTED_WITH_CONTEXTUAL_COMPARISON",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Reworded the English merged-row explanation to present the ending of affliction and its limited sovereignty, while retaining the second cleansing clause. Both languages now explain the relation to ਕਾਲ ਕਾਲੇ as a contextual comparison, not a universal grammatical rule. Named the source interpretations and avoided the proposed absolute-sounding promise that every disease must disappear.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF59–60/printed58–59, Chhand56 pad-arth and arth, explicit comparison with ਕਾਲ ਕਾਲੇ",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF76/printed68, Chhand56 and bottom disease-power footnote",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF37/printed42, Chhand56",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand56 main gloss and note on loving speech/obstacles",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "M5",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "Accepted bilingual disclosure parity and revised all named focus passages. Added English guards already present in Punjabi, and supplied corresponding named alternatives in both languages. Rejected the reviewer’s assertion that the old Punjabi Chhand27 text reported an attested ਸੁਖੰ variant: it was a conditional warning against misreading. Fresh witnesses retain ਸੋਖੰ; no unverified variant has been introduced.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF41–49/printed40–48, Chhands9–28; PDF50–53/printed49–52,29–40; PDF55–59/printed54–58,46–55",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF66–77/printed58–69, directly inspected Punjabi clauses and footnotes",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF22–38/printed27–43, relevant English comparisons",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhands9,16–19,23,27; distinguish main text and footnotes",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhands46/47/51/54 comparisons",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ],
+      "coverage": [
+        9,
+        10,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        27,
+        29,
+        32,
+        33,
+        39,
+        46,
+        47,
+        51,
+        54,
+        56
+      ]
+    },
+    {
+      "findingId": "M6",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Accepted the need to expose all distinct readings. Rejected the diagnosis that creation has no disclosed external witness: Rampur Khera explicitly gives creation and Aaeenaa’s footnote explicitly explains giving birth to all. Added Aaeenaa’s main radiance gloss alongside its creation footnote and Sahib Singh/Neki conquest. Preserved the chosen creation interpretation and the indwelling clause.",
+      "evidence": [
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF77/printed69, Chhand61 second row; explicit creation of the whole universe",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand61 main radiance gloss AND footnote2 explaining Oupraajanaa as giving birth/creating all",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF62/printed61, Chhand61 pad-arth/arth, conquest of all",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF38/printed43, Chhand61 final two English lines; text and image directly read",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "M7",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "GYT"
+      ],
+      "reason": "Accepted precision about the alternative readings of ਅਜਾਹ and attainment-related alternatives for ਅਲਾਹ. Rejected the reviewer’s claim that Aaeenaa does not identify the name Allah: its Chhand38 footnote explicitly identifies the Muslim Divine name. Main Paramatma wording and the footnote are compatible within that presentation; no communal ranking is inferred.",
+      "evidence": [
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhand38 main gloss and footnotes2–3; retrieved lines76–80, Allah name explicit at79",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF31/printed36, Chhand38 name Allah and lack of fixed location",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF52/printed51, Chhand38 attainment/being found and location-related discussion",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF71/printed63, Chhand38 with location footnote",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "M8",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED"
+      ],
+      "reason": "Made the drying/absorbing image explicit in English Detailed and both Deep languages, distinguishing the ਸੋਖੰ/ਪੋਖੰ pair from creation/removal. Named Sahib Singh/Neki drying and Aaeenaa taking away. Preserved exact ਸੋਖੰ and did not add the reviewer’s unverified second spelling.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF49/printed48, Chhand27 ਸੋਖੰ pad-arth and arth",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF28/printed33, Chhand27",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhand27 first-row taking-away gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF69/printed61, Chhand27 exact source word and absorption/nourishment gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "M9",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "QED",
+        "GYT"
+      ],
+      "reason": "Adopted a consistent selected elemental reading for ਅਭੂਤੇ/ਅਭੂ/ਅਭੂਤ at9,12,29,34,40, with a note distinguishing Aaeenaa’s varying explanations. Removed uneven provisional wording. For ਅਨੀਲੇ/ਅਨੀਲ, kept the consistent Aaeenaa colour/purity choice while naming Sahib Singh’s breath/air analysis; the presence of a clear source gloss does not prove lexical unanimity.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF40–41/printed39–40, Chhands7/9; PDF43/printed42 Chhand12; PDF51/printed50 Chhands33/34; PDF53/printed52 Chhand40",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF69/printed61 Chhand29; PDF71/printed63 Chhand34; PDF72/printed64 Chhand40",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhands7/9/12",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhands29/33/34/40",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-1",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED"
+      ],
+      "reason": "Removed revision-history language from Chhands11–12 Deep Study and stated the selected meanings directly. Replaced generic anti-flattening remarks with source-specific progression.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF42–43/printed41–42, Chhands11–12",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF23/printed28, Chhand12 steadiness",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-2",
+      "decision": "ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Marked sustaining care as an interpretive association of the name Narayan in Simple, Detailed and Deep rather than a separately written clause. Preserved fierce action and all original words.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF59/printed58, Chhand54 name explanation",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand54 Narayan explanatory footnote and fierce-deeds gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-3",
+      "decision": "ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Explained that ਨੇਕਲੰਕੀ is the pinned spelling and ਨਿਸ਼ਕਲੰਕ is an explanatory expansion. No original normalization performed.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF57/printed56, Chhand50 pad-arth",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-4",
+      "decision": "ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Aligned Chhand46’s ਅਨੰਗੀ Detailed gloss with bodily limbs, consistent with Chhand49. Kept the separate no-higher-master clause.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF55/printed54 Chhand46; PDF56/printed55 Chhand49",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhands46/49 limblessness",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-5",
+      "decision": "ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Made all four negations explicit in Punjabi Simple at53, including not being available as another’s enjoyment or possession.",
+      "evidence": [
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand53 four epithets",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF58/printed57, Chhand53",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-6",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED",
+        "K6W"
+      ],
+      "reason": "Corrected ਸੁਰੀਲੀ in47 Detailed and made ਕਿਰਪਾਲੂ consistent in2 Simple. These are explanatory-prose edits only.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF38–39/printed37–38 Chhand2; PDF55–56/printed54–55 Chhand47",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-7",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "Moved identified applications about gratitude, steadiness, authority and protective courage to the separate reflection blocks. Removed further overt application prompts in17/49/55 while keeping stanza analysis.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "Relevant pinned stanza sequences; this is editorial placement rather than an added doctrinal assertion.",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "minor-8",
+      "decision": "ACCEPTED_AS_EDITORIAL_IMPROVEMENT",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "Varied the revised Deep Study analysis using word order, paired sounds, scope of ਸਰਬ/ਸਮਸਤੀ, direct ਹੈਂ address, changes of salutation and named interpretive contrasts. Untargeted adequate paragraphs were retained rather than rewritten mechanically.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "Chhands2–61 sequence visually read; all original rows remain the controlling text.",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "optional-9",
+      "decision": "NOT_ADOPTED_UNVERIFIED_ALTERNATIVE",
+      "units": [
+        "K6W"
+      ],
+      "reason": "The proposed master-of-the-masterless reading was not added at46 because the inspected sources for this occurrence support no higher master. The report itself treats this as optional and supplies no verified witness. The retained main reading is plainly stated.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF55/printed54, Chhand46 ਅਨਾਥੇ",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Chhand46 no-master gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF33/printed38, Chhand46",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "optional-10",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "QED",
+        "GYT"
+      ],
+      "reason": "Replaced vague uncertainty with named affirmative readings: Aaeenaa’s three qualities and Sahib Singh’s dharam/arth/kaam gathered within the One. Did not add the proposed beyond-three reading without an inspected supporting witness; no claim about its distribution is made.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF44/printed43 Chhand14; PDF50–51/printed49–50 Chhand32",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhand14 three-guna gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhand32 three-guna gloss",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "optional-11",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED",
+        "GYT"
+      ],
+      "reason": "Named times and worlds in both languages at13 and32. Preserved the source distinction that Neki13 emphasises time whereas Neki32 names worlds; Sewa Singh32 includes both.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF43/printed42 Chhand13; PDF50/printed49 Chhand32",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF23/printed28 Chhand13; PDF30/printed35 Chhand32",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+          "locator": "PDF70/printed62 Chhand32",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+          "locator": "Chhand13 three times",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://www.sikhtranslations.com/chh-29/",
+          "locator": "Chhand32 three times",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "optional-12",
+      "decision": "PARTIALLY_ACCEPTED",
+      "units": [
+        "K6W"
+      ],
+      "reason": "Added precise section-boundary context. Aaeenaa and Sahib Singh place ਤੇਰਾ ਜੋਰੁ with Chachari after61; this is not a competing replacement for the shared Bhujang Prayat heading before44. All headings stay pinned.",
+      "evidence": [
+        {
+          "url": "https://www.sikhtranslations.com/chh/",
+          "locator": "Heading before44 and separate heading after61",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        },
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF54/printed53 heading before44; PDF62/printed61 heading after61",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "optional-13",
+      "decision": "ACCEPTED",
+      "units": [
+        "QED"
+      ],
+      "reason": "Noted the first two ਨਮਸਤ੍ਵੰ forms and following ਨਮਸਤੰ forms in Chhand2 Deep Study, preserving all source spellings.",
+      "evidence": [
+        {
+          "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+          "locator": "PDF38/printed37, Chhand2; canonical pinned rows A72K/RWVW and following rows",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    },
+    {
+      "findingId": "source-neki",
+      "decision": "AUTHOR_SOURCE_ACCESS_CHECK_COMPLETED",
+      "units": [
+        "QED",
+        "GYT",
+        "K6W"
+      ],
+      "reason": "The reviewer’s failed extraction remains an accurate report of its own access attempt. In this amendment the same147-page PDF downloaded successfully, its English text was readable, and key pages were visually corroborated. Retained supported Neki attributions, added precise one-based PDF/printed locators and supplied a directly reviewable source hash; this is author verification, not independent approval.",
+      "evidence": [
+        {
+          "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+          "locator": "PDF20–38/printed25–43 English text directly read; PDF30/printed35 and PDF38/printed43 visually inspected, including self-support34 and conquest61",
+          "inspectedAt": "2026-11-29T18:40:38.000Z"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "unitId": "QED",
+      "file": "drafts/dasam/QED.json",
+      "beforeSha256": "dbcb9dbccf325454f370c46cc235a9215e68f76d8baec5309a8c26a0feda702c",
+      "afterSha256": "4aa577ed0b7a6b8b1a9ec6ebfca981d28d1800a4ed0a6e10a3a2c571c447f61d",
+      "originalSha256": "8d876a2b8b7a724854b4ad94dfc8d81ba4fb283c3a2e62efe86e16fd70efb6f5",
+      "originalUnchanged": true,
+      "reviewUnchanged": true,
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "QED",
+          "unitSha256": "8d876a2b8b7a724854b4ad94dfc8d81ba4fb283c3a2e62efe86e16fd70efb6f5"
+        },
+        "sections": 28,
+        "sourceRows": 109,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "de03a58db1c8a5919f69b810e86ca1d27a0dce0d5999875ca9f5755483f0f6e6",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "GYT",
+      "file": "drafts/dasam/GYT.json",
+      "beforeSha256": "ad593b6e9408e2dfecbc87b8ea6069194dcdf5754fe74bf34b51067e3a832ae8",
+      "afterSha256": "f575c5a7009833b1ed5ad1e63334d5d18879a537b97ebd1dd3802a92ae9665a2",
+      "originalSha256": "11c3644ec62decfcd9ee0e2f15b7f06c247b3f9088ac458b5f9fc3e77938881d",
+      "originalUnchanged": true,
+      "reviewUnchanged": true,
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "GYT",
+          "unitSha256": "11c3644ec62decfcd9ee0e2f15b7f06c247b3f9088ac458b5f9fc3e77938881d"
+        },
+        "sections": 16,
+        "sourceRows": 61,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "7e4b9bebe6d795bd4e676d3ee931ba9e771b35abf04c8c27dc7f712624f3b70b",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    },
+    {
+      "unitId": "K6W",
+      "file": "drafts/dasam/K6W.json",
+      "beforeSha256": "5df50ed344baf0df43d658d72987ced4ab86aeaca45a3e7dc5f39fdb74ea23dc",
+      "afterSha256": "9c8ce9f24ee0a383b7a44fd6f59af5fecea737e5d9418583c8c1ead0e0187b45",
+      "originalSha256": "623d64ab5fdb7ffff9a70b2db499fbb3d3d6cbd693ad3c24d1bef86bfbebafc5",
+      "originalUnchanged": true,
+      "reviewUnchanged": true,
+      "publicationAllowed": false,
+      "validation": {
+        "status": "STRUCTURALLY_VALID_DRAFT_ONLY",
+        "publicationAllowed": false,
+        "identity": {
+          "collectionId": "dasam",
+          "editionId": "shabados-5.0.0-next.0-SDGR-DGDG",
+          "manifestSha256": "2ba6005655429eeb07b4477d4bf9a18b4f62e86224107d72793ec5f2bd441ad6",
+          "unitId": "K6W",
+          "unitSha256": "623d64ab5fdb7ffff9a70b2db499fbb3d3d6cbd693ad3c24d1bef86bfbebafc5"
+        },
+        "sections": 19,
+        "sourceRows": 53,
+        "levels": [
+          "simple",
+          "detailed",
+          "deep"
+        ],
+        "languages": [
+          "en",
+          "pa"
+        ],
+        "draftSha256": "bfc3f0e5b68e5623e29ed3086dcd0b30b6967d2736f01b76ddc6e712f27ae506",
+        "review": {
+          "independentEditorial": "PENDING",
+          "qualifiedGurbani": "PENDING",
+          "qualifiedPunjabi": "PENDING"
+        },
+        "limits": "Source identity and structure verified. Author source-inspection and original-authorship declarations are not independently verified. Semantic, doctrinal, rights and Punjabi review remain pending; this does not admit a runtime lesson."
+      }
+    }
+  ],
+  "amendmentEdits": [
+    {
+      "unitId": "QED",
+      "path": "/sources/2",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "6581ed7ca7c480d9ba135b02347cfaa654c779f19ef343f3440c707223669ba1",
+      "afterValueSha256": "edaa5bc465a3439e6dabc8893d3c2cb972b6b906bc1f847018c9b1d24ca1727d"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sources/3",
+      "findingIds": [
+        "M3",
+        "source-neki"
+      ],
+      "beforeValueSha256": "1a9618ec0d7dfa72f13f2e3b44ca9483442a41fc9f2561acfb052edf4bfe4132",
+      "afterValueSha256": "267da7f93f468caff1069ee57ee04df4a566125af665d3404961f2b365a85a2c"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sources/4",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "5fe793d3e9d0b54ae04717a037fc73ae14aad4561b6b0c3148e5d4ac20d65385"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sources/5",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "3d671254647584e337f43b954ec942adecab1f0b7ab191eae08680573b24caf0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/2",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "e6895c7f612b2652b326084ad5fe6a721c5840e19a8daf7c984c6f395e67c209",
+      "afterValueSha256": "bdb9efafe1b8a496f42e74440ab04fe5d665731e73f2e306bd9288c9e5460ccb"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/3",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "961a4845e94b575ec9ad8c84a7cc7b84c9a08b14cd3b1319fc145898f4045aa0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/4",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "b5cc21e9363a594477104834fb6be3a33373ad25a54e237309bc2667e6838fe4"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sources/2",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "bd44ecb984119a855bc8d48e516072cf54106a208a1b0629e2c97308e735e611",
+      "afterValueSha256": "16b5338676f634a39421878fd13905684aee3324601803b07cb0dc7163ed21ad"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sources/3",
+      "findingIds": [
+        "M3",
+        "source-neki"
+      ],
+      "beforeValueSha256": "44170edac9b1694dda2efeff566b96eaa2e39a471b9f1d8f11e736e0fa9f8f6d",
+      "afterValueSha256": "5cfbbf1aedadf3e6edb40ad62e176b522c17350b4760b4d2bbdeeede01c19fd4"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sources/4",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "8bdb0c693ff706bae3ce571f4261991c99927317d6453d0b68c4c61628f0a9e4"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sources/5",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "4a1eca85cec3ea57902ce6bfcc5fa40a81a7dc847ea008dca0ef1dac3ad4e008"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/5",
+      "findingIds": [
+        "M3",
+        "source-neki"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "cb9494dd36998f3f9623ce696174d469ec38dbc59e69bbfba195711d1b4daea0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/6",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "d5288f71436b16a8bd9b0e3b8706a9a4d4cd654c8c955dd00b43a8586766a9b0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/7",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "7aeb3e4349529e8b84436384efbdbeca903a8d062df26fd8c24b3a630831c90f"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/8",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "1881fd55536557cffe2b7dfeb14823693f2f37419db3226411c7202a817004a0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/9",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "15d5a8ea79e34b2aa8f8437290fc6d49126ae80d46beb340dc6f4cd667139057"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/10",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "33f81cc3ccd0cddd2b3cb225d94c3d713f08ecbbab93e24bf58e6e9cba6f37a5"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/11",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "a60574067b32cbc31f399da681196fb035f1ab76d654d5cb3e68a2d7b9503d28"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sources/12",
+      "findingIds": [
+        "M3"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "bfa5a9f4b23508f91dd6974b820eae151c43fe11a795edfa1202c5a7f2e24053"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/1/deep/0",
+      "findingIds": [
+        "optional-13"
+      ],
+      "chhand": 2,
+      "lineIds": [
+        "A72K",
+        "RWVW",
+        "VBP8",
+        "8QTE"
+      ],
+      "beforeValueSha256": "3b533c7ecf945a824b574c8f4a25a97a21469482805e81ebe3aae2333afc5a89",
+      "afterValueSha256": "e6d36e993dfdfe93e9aa80a82f442b665d818934f25d799632b1c5783153da2f"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/1/simple/0",
+      "findingIds": [
+        "minor-6"
+      ],
+      "chhand": 2,
+      "lineIds": [
+        "A72K",
+        "RWVW",
+        "VBP8",
+        "8QTE"
+      ],
+      "beforeValueSha256": "1f4d6c6ad56b29ce5e20fa1e2bb186ae33d6c4c030e91e34dd04821f5fbd7854",
+      "afterValueSha256": "ee17467282bd3921650cbdfa0f7b9ba1f95c9ee3403c8413204afd9c4b0a205b"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/6/detailed/0",
+      "findingIds": [
+        "M9"
+      ],
+      "chhand": 7,
+      "lineIds": [
+        "73Q2"
+      ],
+      "beforeValueSha256": "1387e39ee203abac3cef862282806aee02d1963e4c8c31e0b4e9c2705e8e67a1",
+      "afterValueSha256": "5c561cdf866a03900838ae7d158332c9c3f4e3f875005693573f175bbab58c1c"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/6/deep/0",
+      "findingIds": [
+        "M9",
+        "minor-8"
+      ],
+      "chhand": 7,
+      "lineIds": [
+        "73Q2",
+        "E269",
+        "CXRL",
+        "681N"
+      ],
+      "beforeValueSha256": "271c6e40af9892a8ad18f599ef0d48e971904025e836c4eea693bbe5b3685929",
+      "afterValueSha256": "fee3265001038aa6d92f254d1862531c6f04adf2e4b2c3c20936c2a7fcbfa4b7"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/8/detailed/2",
+      "findingIds": [
+        "M9"
+      ],
+      "chhand": 9,
+      "lineIds": [
+        "6ZSL"
+      ],
+      "beforeValueSha256": "16f128e5da54b45429fcd7686550e1d749610ca5281e154e48b7133af9318e8d",
+      "afterValueSha256": "2b0f6c925d901b93e25866debc4456a5c25811442869628adde714578d1ca4d9"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/8/deep/0",
+      "findingIds": [
+        "B1",
+        "M5",
+        "M9",
+        "minor-8"
+      ],
+      "chhand": 9,
+      "lineIds": [
+        "PQBL",
+        "YY1A",
+        "6ZSL",
+        "FAN7"
+      ],
+      "beforeValueSha256": "8e09dabf997da7187e8b6dd35e2dc8f4f0fee57afb837d60e157f27a530b611f",
+      "afterValueSha256": "c4dd837213687e05e3de7b07588c2d26f43a9093625280cb1ded180e6d143891"
+    },
+    {
+      "unitId": "QED",
+      "path": "/wordNotes/0",
+      "findingIds": [
+        "B1",
+        "M9"
+      ],
+      "chhand": 9,
+      "lineIds": [
+        "6ZSL"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "aab58d96761d8d7218bcb95d792e40f31312bb8766707e112b2b199b403cec38"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/9/deep/0",
+      "findingIds": [
+        "M5"
+      ],
+      "chhand": 10,
+      "lineIds": [
+        "R0E2",
+        "U9EK",
+        "P1RV",
+        "LDYA"
+      ],
+      "beforeValueSha256": "4167314fc71078054ac12dc1b89c2787ef1c5930004ccacea8336fef3c7b4329",
+      "afterValueSha256": "2c5b8d3f8b9bd137081409881f65a82cb4d36b108599da7099f00406eb82edf1"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/10/deep/0",
+      "findingIds": [
+        "minor-1",
+        "minor-8"
+      ],
+      "chhand": 11,
+      "lineIds": [
+        "YEKF",
+        "HVHW",
+        "53SD",
+        "4BXC"
+      ],
+      "beforeValueSha256": "e189a333c8c7970cd1f95e831c97db06f76650f242ad3667359c9faa518245d7",
+      "afterValueSha256": "e59ef0c5fbe4920a6c0f2248567786f17a4f82c77111034e881cce304952681a"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/11/detailed/1",
+      "findingIds": [
+        "M9"
+      ],
+      "chhand": 12,
+      "lineIds": [
+        "81WN"
+      ],
+      "beforeValueSha256": "97a750c1d41deda20881d97f43faa72bd5279a56e335ecb874442b5fea7d56f5",
+      "afterValueSha256": "5c6e6000f5a544f9fce63007be22fb7d9324b05607a7018b9d2a21def92866ce"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/11/deep/0",
+      "findingIds": [
+        "minor-1",
+        "M9",
+        "minor-8"
+      ],
+      "chhand": 12,
+      "lineIds": [
+        "03CY",
+        "81WN",
+        "F2GU",
+        "PVZU"
+      ],
+      "beforeValueSha256": "334d12cf97731c56aec8cbd195a1bdb9ab444dbf9ac446b1c783b5fedd744396",
+      "afterValueSha256": "f121333cabf59b11185eb64d2771d685597f5d233e78acc853022ed18e324c9a"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/12/deep/0",
+      "findingIds": [
+        "M3",
+        "optional-11",
+        "minor-8"
+      ],
+      "chhand": 13,
+      "lineIds": [
+        "HP9N",
+        "GY3B",
+        "BVQ0",
+        "9GN7"
+      ],
+      "beforeValueSha256": "62b1bd2c6205331c690bb371a7fe5fe256b9df13c1f49c51b6e0692d3756ed1c",
+      "afterValueSha256": "9254698758f3c804ba51501ed9a8fd8fd02fb57d415e8d31ec1c6a08e5c9b300"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/13/deep/0",
+      "findingIds": [
+        "B1",
+        "optional-10",
+        "minor-8"
+      ],
+      "chhand": 14,
+      "lineIds": [
+        "6PEQ",
+        "D7RC",
+        "3VRQ",
+        "911R"
+      ],
+      "beforeValueSha256": "d380cdb759e03c3cd234fbaaa18dfcc5114eb2574b76aca7c31bac14970d72e8",
+      "afterValueSha256": "58689b86e67aeeff1ecf88165bb2c8dc506f47aca46d6306ed8e3f40c4d7fde7"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/14/deep/0",
+      "findingIds": [
+        "B1",
+        "minor-8"
+      ],
+      "chhand": 15,
+      "lineIds": [
+        "0VL2",
+        "EFMZ",
+        "PS4E",
+        "B1ME"
+      ],
+      "beforeValueSha256": "a8912ac30e1e1c95d68dbb00fa125dd0c57c240cf39be167ad72c9f3970986c8",
+      "afterValueSha256": "56a3c346111b7398d0bfa619c6f019a5ca5893380cf07ae7d99417e6b691bb01"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/15/deep/0",
+      "findingIds": [
+        "M5",
+        "minor-8"
+      ],
+      "chhand": 16,
+      "lineIds": [
+        "18T7",
+        "03XA",
+        "0SZ4",
+        "E7T8"
+      ],
+      "beforeValueSha256": "0d52b1bbd755c43f7d9785c0d264db6bd51f2878e05b3b216ba14dbf1599b242",
+      "afterValueSha256": "2724f24f7afeb2aef92255dd1666bc3de0a1f4d1613a43e3a9f5d48bb061ccbc"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/16/deep/0",
+      "findingIds": [
+        "M5",
+        "minor-7",
+        "minor-8"
+      ],
+      "chhand": 17,
+      "lineIds": [
+        "8EV7",
+        "S6QH",
+        "YBFD",
+        "2NBV"
+      ],
+      "beforeValueSha256": "2de6a50aaf5eebfc27c2f9c00ebca7799a8e24c0b78e099fee60892d3d060b2a",
+      "afterValueSha256": "80d58b102a0999bd65a81064a0f41fd65b99d0695c50528818be97467ae16a76"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/17/deep/0",
+      "findingIds": [
+        "M5",
+        "minor-8"
+      ],
+      "chhand": 18,
+      "lineIds": [
+        "DAN2",
+        "KSD5",
+        "U51L",
+        "F53X"
+      ],
+      "beforeValueSha256": "110d988ca719ac90029b28c02d108b5a684fc831a1599edefab75dd95a2b874a",
+      "afterValueSha256": "885a01652832a3c6bf150091aca40e4a5989c2e8e700fa94c8bcf675efd20f4f"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/18/deep/0",
+      "findingIds": [
+        "M5",
+        "minor-8"
+      ],
+      "chhand": 19,
+      "lineIds": [
+        "FRHL",
+        "DHNS",
+        "A5B7",
+        "CGES"
+      ],
+      "beforeValueSha256": "86d0bfff46f18a291e74629ceff4e8d658e50610641141b81619e4b8e79e04f5",
+      "afterValueSha256": "9ec309edec0ec591ee0b84c74e7a5f7d03a42fb8d1998e28bb1732897af7752a"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/19/deep/0",
+      "findingIds": [
+        "minor-7",
+        "M5"
+      ],
+      "chhand": 20,
+      "lineIds": [
+        "HDEB",
+        "GLJ7",
+        "LC2H",
+        "YAR3"
+      ],
+      "beforeValueSha256": "1442a49c1831eae4be04ecc7575e82420044cf14d7583e80784eab7b6868be7f",
+      "afterValueSha256": "cce91bad6323292fae42c5a69f5bdd3823c67cfbc8e6313925aab6171a1fdb2b"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/20/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5"
+      ],
+      "chhand": 21,
+      "lineIds": [
+        "W8ZA",
+        "MRW0",
+        "JWLA",
+        "KDCL"
+      ],
+      "beforeValueSha256": "9d17fe9dc899a4777eb16616cb3ab11a5681a07dd87a4411cb73ea28cfb7bb3d",
+      "afterValueSha256": "7fe65b6aeb077bbdd3deca49feb917864794315267098f34b4e6288cf0acc273"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/22/deep/0",
+      "findingIds": [
+        "M5"
+      ],
+      "chhand": 23,
+      "lineIds": [
+        "ZS3Y",
+        "QRH2",
+        "65S9",
+        "MUK8"
+      ],
+      "beforeValueSha256": "ccf2e23ba2cba6f52e11fff571ad9d84b81adb5a3f00b735c8d80bf955b7db31",
+      "afterValueSha256": "3d618b424579ef1a177444aa5fcec8b1e5e173921b8ce17194969ef93fc3ecb7"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/23/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5"
+      ],
+      "chhand": 24,
+      "lineIds": [
+        "26ED",
+        "EELR",
+        "R4MB",
+        "UGJB"
+      ],
+      "beforeValueSha256": "dce6245c0c3e88ae58df6612afb4debf100ab2213ce367ea415d8d7f2556888d",
+      "afterValueSha256": "9a2aefada4e4306f716f1a750e6ca9f143747dcfc1b6295b1d3f85274e3e7d72"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/25/deep/0",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 26,
+      "lineIds": [
+        "HAMB",
+        "LP04",
+        "8LL4",
+        "M7Z1"
+      ],
+      "beforeValueSha256": "c1f470e4506028d6795dad7575467d210372189190b3b9daf7df86d52a4c8eed",
+      "afterValueSha256": "b5c871190da91ebe1d673cdc95e61a7e26ca8d23d2d294fc3f0beea9fd873d7a"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/26/detailed/0",
+      "findingIds": [
+        "M8"
+      ],
+      "chhand": 27,
+      "lineIds": [
+        "ZKWY"
+      ],
+      "beforeValueSha256": "01fa20f23ec080589733f6808ad3be9cdfbf4578347e56340ab5b71e09448b1e",
+      "afterValueSha256": "c4babb4d06721ba7c460e722fc10c2bdb5125264ba1d6d5e63fcf84a4dc2c309"
+    },
+    {
+      "unitId": "QED",
+      "path": "/sections/26/deep/0",
+      "findingIds": [
+        "M5",
+        "M8",
+        "minor-8"
+      ],
+      "chhand": 27,
+      "lineIds": [
+        "ZKWY",
+        "BNLG",
+        "VPYV",
+        "1UB0"
+      ],
+      "beforeValueSha256": "8d41a4ace3377144c8adc90ff206d40010d68bd2ccd8f63483d2dc692c10834e",
+      "afterValueSha256": "7b16c0862cb8a5c1342e548c448829d4e8d7a06fc5f614c16dcb4425f1fe572b"
+    },
+    {
+      "unitId": "QED",
+      "path": "/wordNotes/1",
+      "findingIds": [
+        "B1",
+        "M5",
+        "M8"
+      ],
+      "chhand": 27,
+      "lineIds": [
+        "ZKWY"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "c6eefa1ad9604964373c4a14a77fac41baeabcfe08c3d27fdf5dcf2fb353d72a"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/1/detailed/3",
+      "findingIds": [
+        "M9",
+        "M3"
+      ],
+      "chhand": 29,
+      "lineIds": [
+        "PJ9F"
+      ],
+      "beforeValueSha256": "1d3df1c12d3f8b3351fae3b1152cb92bc5a9613be21aae9e1de31371dce0cbb2",
+      "afterValueSha256": "6365d1b2dc633bc937effd5ab698116f239538a7e331876dee528d0796deca34"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/1/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5",
+        "M9"
+      ],
+      "chhand": 29,
+      "lineIds": [
+        "DCXL",
+        "2WJ0",
+        "LLQV",
+        "PJ9F"
+      ],
+      "beforeValueSha256": "0dc04283b6b99b2dfef7c41261afa3a4f164741272aca650206c5b11c0bdb4b0",
+      "afterValueSha256": "5483b6df22cfa2b920465b186e4c83fc25bed813b144ec9e7d86a556b5de50e1"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/wordNotes/0",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 29,
+      "lineIds": [
+        "LLQV"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "31fae1d3beee2bc80dc9d04dc2035bf730d88dc3085c7223336a5ec898580000"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/3/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "minor-8"
+      ],
+      "chhand": 31,
+      "lineIds": [
+        "NDKX",
+        "TCGS",
+        "F5YP",
+        "XHH2"
+      ],
+      "beforeValueSha256": "ac492990a90d6aaaa4721f411fd7c5d996fe15e00abfa10c51cd190e0c449af5",
+      "afterValueSha256": "2ba0279ccc74218cf31af85633243a8e589e910f458e25dbf94341e7c764317a"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/wordNotes/1",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 31,
+      "lineIds": [
+        "NDKX"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "b5dc0fed6a026289a5c0fcbc6b653511855cd201fef27aba3d1054b41256c823"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/4/deep/0",
+      "findingIds": [
+        "M3",
+        "M5",
+        "optional-10",
+        "optional-11"
+      ],
+      "chhand": 32,
+      "lineIds": [
+        "F7L2",
+        "GA0U",
+        "980A",
+        "EH0E"
+      ],
+      "beforeValueSha256": "f00e5aa046d07272b6b1c35eee6d1ab5e95ce05994348850659d6a6e02cb9fd8",
+      "afterValueSha256": "d2caf29edca7e57dc9256259d6a694daa4f3c8d2331bf495fe54f3ee82e52651"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/5/deep/0",
+      "findingIds": [
+        "M3",
+        "M5",
+        "M9"
+      ],
+      "chhand": 33,
+      "lineIds": [
+        "PKAK",
+        "7VH8",
+        "K6YV",
+        "675N"
+      ],
+      "beforeValueSha256": "2d3ccaabcda74d3542fd54a0ba450a0b2c622a9c29fed2253fbdd4a2203daa82",
+      "afterValueSha256": "3394833efec0c75dccb8e72df2e5b841dca6911ec4d3b516b19d2cef1d9f3e22"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/6/simple/0",
+      "findingIds": [
+        "B1",
+        "M2",
+        "M3"
+      ],
+      "chhand": 34,
+      "lineIds": [
+        "XX5D",
+        "UHTV",
+        "LVC6",
+        "WWE5"
+      ],
+      "beforeValueSha256": "d2513e3dee2784529e45956cbfdaa3aad81f2e337274e0df0b204ffe18e5ce72",
+      "afterValueSha256": "7431933e3c0a808d77f51fb79ac497692db36798158ba4d3e2473b5101da3e12"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/6/detailed/2",
+      "findingIds": [
+        "M9"
+      ],
+      "chhand": 34,
+      "lineIds": [
+        "LVC6"
+      ],
+      "beforeValueSha256": "00f0070a46a44494581475ab90805e245b5fe4d2697628d47c88d2f0257fc3aa",
+      "afterValueSha256": "8cc06fb1d4d36ed5672efd492f53fc5b5cdf1d7ebc7a54812d1e4f149975d399"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/6/detailed/3",
+      "findingIds": [
+        "M2",
+        "M3"
+      ],
+      "chhand": 34,
+      "lineIds": [
+        "WWE5"
+      ],
+      "beforeValueSha256": "b6a1f1b8c0e27fd1ab298ab254b5863027b646aa33f98a6570b02a056e386077",
+      "afterValueSha256": "447957cbbd20219b764ef54d462a0e4a0d1435551a0f4d087ad8430822cca9bc"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/6/deep/0",
+      "findingIds": [
+        "B1",
+        "M2",
+        "M3",
+        "minor-8"
+      ],
+      "chhand": 34,
+      "lineIds": [
+        "XX5D",
+        "UHTV",
+        "LVC6",
+        "WWE5"
+      ],
+      "beforeValueSha256": "1ba29f482584427d620a600ed36c4cc124457259b415a69fd3bd416f039a59b4",
+      "afterValueSha256": "98a4db89576c1b5752e15d7a16b33d9af881d371e1a7a193b205bbc55635cf23"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/wordNotes/2",
+      "findingIds": [
+        "B1",
+        "M2",
+        "M3"
+      ],
+      "chhand": 34,
+      "lineIds": [
+        "WWE5"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "f8c6853929130bb0d1a6168726916ed017e334fc11a7a3bba15e1ef8f3969b84"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/7/deep/0",
+      "findingIds": [
+        "minor-7",
+        "minor-8"
+      ],
+      "chhand": 35,
+      "lineIds": [
+        "UZCL",
+        "J74X",
+        "HFUV",
+        "SRW8"
+      ],
+      "beforeValueSha256": "f4b538fad063ac60368f299c1873743ad962e1265e9daf7e4f764546e67c6142",
+      "afterValueSha256": "8e803d7fd6460c27d842b8439708a02494258be92899beaa751af48fbdf4e605"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/8/deep/0",
+      "findingIds": [
+        "M3",
+        "minor-8"
+      ],
+      "chhand": 36,
+      "lineIds": [
+        "4TDU",
+        "8CXJ",
+        "F7WS",
+        "X3KM"
+      ],
+      "beforeValueSha256": "1e5d3a7d71b0bcf737781d8d13a98933d268649bd0202e356934e6177d1043c3",
+      "afterValueSha256": "3c760d2e7f0e1aa36526608be6c0ca5b48fed159471d49674f1eb04235f223a0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/10/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M7",
+        "minor-8"
+      ],
+      "chhand": 38,
+      "lineIds": [
+        "DDQ6",
+        "4Q79",
+        "722U",
+        "TWC2"
+      ],
+      "beforeValueSha256": "2e2a7cce5befe36ea4f988d17a4e7f0611d30c316f08d2f80e361a12c2e2acc2",
+      "afterValueSha256": "c3bea69d8e732118210d15cec947283dc612f79120128b6eab89e262fba4e16e"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/11/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5"
+      ],
+      "chhand": 39,
+      "lineIds": [
+        "CEJN",
+        "HQVL",
+        "N0LA",
+        "A5GE"
+      ],
+      "beforeValueSha256": "1b5b192cae6d8e20a44f4569b2f7ef84fb77247aaa25901c4cbf73463b62cbb8",
+      "afterValueSha256": "e4fe391c6d84d8b4cf5e38d353f332cc5184a23bece0bec5e8af3406b126c2ee"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/wordNotes/3",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5"
+      ],
+      "chhand": 39,
+      "lineIds": [
+        "CEJN"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "93d49c1184ac8d9a97745d71fd1028878460cc70ffc539522374226903214c65"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/12/detailed/2",
+      "findingIds": [
+        "M9"
+      ],
+      "chhand": 40,
+      "lineIds": [
+        "3FKK"
+      ],
+      "beforeValueSha256": "7018a92ba7335492d9d958faa0698746ea9eccb6ea94dae0ad39256f48bf0415",
+      "afterValueSha256": "c9aaa5742ce317551ac36abf9a618741dfc5bc3354e8845d82038106cd7b0505"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/12/deep/0",
+      "findingIds": [
+        "M3",
+        "M9"
+      ],
+      "chhand": 40,
+      "lineIds": [
+        "8L0W",
+        "CSNK",
+        "3FKK",
+        "8KE0"
+      ],
+      "beforeValueSha256": "f10ac0fa129de334943aa77508a5dab1c2e858229b1c999638412b4198c6e035",
+      "afterValueSha256": "b5872fe13d88bfe10d40d2085bf279b8b56e268cff761694ab084c65ac63043c"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/wordNotes/4",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 40,
+      "lineIds": [
+        "8KE0"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "5f9a6e3d132a28069f3b8cade8230c5900e200f6caf04a45be1d988e7ba959cd"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/0/deep/0",
+      "findingIds": [
+        "optional-12"
+      ],
+      "lineIds": [
+        "HS47"
+      ],
+      "beforeValueSha256": "c0841f338e5d6f014a8b167d39df6fcdef9980e4840c51fbd54180904b1bf025",
+      "afterValueSha256": "36477518392a2f4862d71ec0a6b3d4b4b48355587341e5ea1cfdccb7e9a926ba"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/1/deep/0",
+      "findingIds": [
+        "B1",
+        "M2",
+        "M3",
+        "minor-8"
+      ],
+      "chhand": 44,
+      "lineIds": [
+        "WM62",
+        "CART",
+        "LKTH",
+        "2YDJ"
+      ],
+      "beforeValueSha256": "cf3806c9d9070f4e43f5e58984687090d6d005ff2eb451117789df45a9e9b6cd",
+      "afterValueSha256": "a9797dc4fc6a083d41e2df6179069a5e21f37c7f3193955aba5474b590ac1108"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/0",
+      "findingIds": [
+        "B1",
+        "M2"
+      ],
+      "chhand": 44,
+      "lineIds": [
+        "2YDJ"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "22f657a25d49b1ba1e7d4a1da6303a1bf8d111a41cded8f6149bc3e91b1b9f9f"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/3/detailed/0",
+      "findingIds": [
+        "minor-4"
+      ],
+      "chhand": 46,
+      "lineIds": [
+        "45ZF"
+      ],
+      "beforeValueSha256": "3d8cc5a3647d2f3a575e734cbb51749a7cca0489fa5b7a2ab5f90a68f029d18f",
+      "afterValueSha256": "35e0082becb0c12eb74b10fb6684e4967e863dd0bf2871fc741f67a486d262e2"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/3/detailed/1",
+      "findingIds": [
+        "M2"
+      ],
+      "chhand": 46,
+      "lineIds": [
+        "F76D"
+      ],
+      "beforeValueSha256": "5faa134880a00cd8373e30c582de605d5a24979a7c774099c480c7977acd5c6f",
+      "afterValueSha256": "24018b1552d6ce3b239fad7874ad17d8fba333a10a3fa4c2ff1178a64adf9c90"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/3/deep/0",
+      "findingIds": [
+        "M2",
+        "M5",
+        "minor-8"
+      ],
+      "chhand": 46,
+      "lineIds": [
+        "45ZF",
+        "F76D",
+        "6ASB",
+        "PDT2"
+      ],
+      "beforeValueSha256": "e4ee9b4776a711c88f36bd137ec08938e75eea58ebd490577918b3383ccc5e23",
+      "afterValueSha256": "fedb8fd911c0dfc7c33bf427529e7c0446bd8dddb03f70b08b2a40bea3c83035"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/4/deep/0",
+      "findingIds": [
+        "M5"
+      ],
+      "chhand": 47,
+      "lineIds": [
+        "JS8C",
+        "TMRC",
+        "5RMM",
+        "PC4P"
+      ],
+      "beforeValueSha256": "b98bc429a871741f54bbb243a3c98243178793f0fb71a3e93c9a27a6823780d8",
+      "afterValueSha256": "240328e28d4126c0da5df7bfb2a5bdbac7b04c6daddef4e64ca81154898d7ea4"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/4/detailed/3",
+      "findingIds": [
+        "minor-6"
+      ],
+      "chhand": 47,
+      "lineIds": [
+        "PC4P"
+      ],
+      "beforeValueSha256": "aa49fccddb9d87d78541d4434897984d90b4e036ecd3be2c59087ab737585124",
+      "afterValueSha256": "20d85a1eb4dcc0da5adb676f720a3f53015618f4c6c021cd73e1d03c4d569545"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/5/deep/0",
+      "findingIds": [
+        "M3",
+        "source-neki"
+      ],
+      "chhand": 48,
+      "lineIds": [
+        "PAQ3",
+        "AQFN",
+        "SZYC",
+        "89MZ"
+      ],
+      "beforeValueSha256": "5a5af8f6e40862615b4da87ca2afebff83024729ac41e1b6c81639fa71e78e09",
+      "afterValueSha256": "e3d7b121ee7691c113671164a4f8227d05012e6ba9b15a505cc3b936f080cfeb"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/1",
+      "findingIds": [
+        "B1",
+        "M3",
+        "source-neki"
+      ],
+      "chhand": 48,
+      "lineIds": [
+        "SZYC"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "04bbc8990d844c1870776d12b119f9b061d997919b0bce7cec22c95085748db2"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/6/detailed/2",
+      "findingIds": [
+        "M2"
+      ],
+      "chhand": 49,
+      "lineIds": [
+        "DXXQ"
+      ],
+      "beforeValueSha256": "a09b720963d93f0f541ee2297a35f1956d95b0322029788c2c96d624be01e137",
+      "afterValueSha256": "4cf79193f44e97afb656ad6bbadab13577d403a70889cfaf8eedb9aa0fee1b57"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/6/deep/0",
+      "findingIds": [
+        "M2",
+        "minor-7"
+      ],
+      "chhand": 49,
+      "lineIds": [
+        "B0PF",
+        "PZ7F",
+        "DXXQ",
+        "JW1K"
+      ],
+      "beforeValueSha256": "229aad87597444a85a8850f0a4620a0b30bfc3e5c33efb631a5f844488a49bc5",
+      "afterValueSha256": "8873c48e306437288f91d6c7169a802dc8ce3aefacb1b8942697de550fff3400"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/7/deep/0",
+      "findingIds": [
+        "minor-3",
+        "minor-7"
+      ],
+      "chhand": 50,
+      "lineIds": [
+        "7UJM",
+        "58FF"
+      ],
+      "beforeValueSha256": "e6c7a7d722d6f7a1fa76bee16e1c299c727824e443d3564a344713baddadb1e9",
+      "afterValueSha256": "1dcd4146b32852f78169aecd3e16da23334aa7874597e5c0cdf02bd8417e0e05"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/8/deep/0",
+      "findingIds": [
+        "M5"
+      ],
+      "chhand": 51,
+      "lineIds": [
+        "70LZ",
+        "B8QD"
+      ],
+      "beforeValueSha256": "5db90109ea0a538b2fcc5d4d5af663edf08301dd7c41723fe96135fc66abecfa",
+      "afterValueSha256": "79abdd7233dee5cffbd9d91b99fd495533002e3ab0cb3f1e75355e62a6bd8dcf"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/9/deep/0",
+      "findingIds": [
+        "minor-7",
+        "minor-8"
+      ],
+      "chhand": 52,
+      "lineIds": [
+        "1AEC",
+        "HWMZ",
+        "TWNJ",
+        "3XEQ"
+      ],
+      "beforeValueSha256": "ec12bae787e6134bb377056700efe0a1b2030530baa9004f2e3e98edd8b8d7b7",
+      "afterValueSha256": "757fc98a20eb30ab87b8c029d743298bf63768a40911ed15f416baec3397a8da"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/10/simple/0",
+      "findingIds": [
+        "minor-5"
+      ],
+      "chhand": 53,
+      "lineIds": [
+        "G15M",
+        "R169"
+      ],
+      "beforeValueSha256": "a8510e990752575239116a943b0e5b8f8e57bffc5e37917fa4358cb59f1ac3e9",
+      "afterValueSha256": "198d07efb0e060a64be62e00f629cce2cf19b99426bb5da18ccb7367a0743309"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/10/deep/0",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 53,
+      "lineIds": [
+        "G15M",
+        "R169"
+      ],
+      "beforeValueSha256": "fddfb53d76a26aa9203afbbf93b496fbba78b42b4210c4cd480293189f46b633",
+      "afterValueSha256": "937933e8d356da2fd790f8a5c7b25a3fd229c6493e23fb6f73522b22566f051e"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/11/simple/0",
+      "findingIds": [
+        "minor-2"
+      ],
+      "chhand": 54,
+      "lineIds": [
+        "QSMH",
+        "8X2M"
+      ],
+      "beforeValueSha256": "12f552cc1670f7533ce8fab05425db58294d9e603e235729a8e346a28e52e34e",
+      "afterValueSha256": "4912e5aff3a1d3e607e08d560416d5de6517c65d67e87fb61bcef4e2114faabe"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/11/detailed/0",
+      "findingIds": [
+        "minor-2"
+      ],
+      "chhand": 54,
+      "lineIds": [
+        "QSMH"
+      ],
+      "beforeValueSha256": "92e1de2f8b35d13311f9a0f422c51d412fa7b5f03bb1210c7392171dc7a91ebc",
+      "afterValueSha256": "62d4b660a0a8d8b43538ce9972c361f38a92435b2b7a5bf0264bdc5d48945ab6"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/11/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M5",
+        "minor-2"
+      ],
+      "chhand": 54,
+      "lineIds": [
+        "QSMH",
+        "8X2M"
+      ],
+      "beforeValueSha256": "e35e5ac6beaba1560eb107809b0cbe33cf8aa9f19396f66bd1003712237db429",
+      "afterValueSha256": "cde98fb4332ad2f5788d7aa148190922dab8430cc022de97b85a2d1fd9957646"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/2",
+      "findingIds": [
+        "B1",
+        "M5"
+      ],
+      "chhand": 54,
+      "lineIds": [
+        "8X2M"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "769dc9101014fd71df14525dd66329cb8bf5da037352940f2e41f1906ec5b49f"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/12/deep/0",
+      "findingIds": [
+        "M2",
+        "M3",
+        "minor-7",
+        "minor-8"
+      ],
+      "chhand": 55,
+      "lineIds": [
+        "JJ29",
+        "D4L9"
+      ],
+      "beforeValueSha256": "2fce4b84dcc1564b0ffafa315ea60dd4ba435b0dcd40df0e7c720d64522f87ff",
+      "afterValueSha256": "e98c2e3306a17ce8ac52a6bc860226780596b7cac0c50c708c3eed7fc0f7408b"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/3",
+      "findingIds": [
+        "B1",
+        "M2"
+      ],
+      "chhand": 55,
+      "lineIds": [
+        "JJ29"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "32732f416d6e9a1fd911a4363a40a23c2d2d531798ce3f6cc8c75b996a29a45e"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/13/detailed/1",
+      "findingIds": [
+        "M4"
+      ],
+      "chhand": 56,
+      "lineIds": [
+        "5KKA"
+      ],
+      "beforeValueSha256": "9075ddacf1081379fa50072b6a7caa65954604a7f8b53c62b98b8c983ce6a58b",
+      "afterValueSha256": "3e190af664f0d1d77c064536e6ebd3c13b4aa4d47acf17d567ab8b1b9bd2a4a4"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/13/deep/0",
+      "findingIds": [
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "chhand": 56,
+      "lineIds": [
+        "ZNES",
+        "5KKA"
+      ],
+      "beforeValueSha256": "4336e571529584d88ccd99c8f450b006e2e09030ca05462a095d70a9d89220de",
+      "afterValueSha256": "72decab392851c846dac5df6358bfdcd27746f8dc1dc34936a413e5345ec3e98"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/4",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M4"
+      ],
+      "chhand": 56,
+      "lineIds": [
+        "5KKA"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "abff96deffa72af9c7a1ad64cf6fe3704c5b749f6ab44208cd3b6da34fb5c17c"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/14/deep/0",
+      "findingIds": [
+        "M3",
+        "minor-8"
+      ],
+      "chhand": 57,
+      "lineIds": [
+        "TU4F",
+        "WQKG",
+        "11P0",
+        "9YWS"
+      ],
+      "beforeValueSha256": "36acfcbf798e299fee800670830cd2a201a79956a559a4c3d6c37e8a0df3bef5",
+      "afterValueSha256": "706851f607d6e08b9de0cc994b47d6772e5faf5282f6272660b835a07f3795f5"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/17/deep/0",
+      "findingIds": [
+        "B1",
+        "M3"
+      ],
+      "chhand": 60,
+      "lineIds": [
+        "PYL3",
+        "M39U"
+      ],
+      "beforeValueSha256": "e361c0cfd8dc86feaaed64bd974b6b4e7663c74550ae9f62c7e478baf2f1d4da",
+      "afterValueSha256": "71619b7a65ea055f8c5285b7ec447aaa4e4635441d891fe0518b0e39150d261a"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/18/simple/0",
+      "findingIds": [
+        "B1",
+        "M6"
+      ],
+      "chhand": 61,
+      "lineIds": [
+        "S7F9",
+        "9ZM6"
+      ],
+      "beforeValueSha256": "9a713df330adf58fc6cb375c4c8cc67c6cfc6d24dc1bcd794dcf6305395372c4",
+      "afterValueSha256": "82bac6d28ccfebc0710b0c93bed5edcc24dbc7d2db75e8615230caa293066e2c"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/18/detailed/1",
+      "findingIds": [
+        "M6"
+      ],
+      "chhand": 61,
+      "lineIds": [
+        "9ZM6"
+      ],
+      "beforeValueSha256": "875f79fa6c4c8b7f443ab60b71568d063e1a3b3b83e864e312a44b33bb60091a",
+      "afterValueSha256": "d0eecf82519708128efe86ae4ab2c2907bd8e45fc1ac40aaba2069ef7767eef9"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/18/deep/0",
+      "findingIds": [
+        "B1",
+        "M3",
+        "M6",
+        "source-neki"
+      ],
+      "chhand": 61,
+      "lineIds": [
+        "S7F9",
+        "9ZM6"
+      ],
+      "beforeValueSha256": "1f3e295648c774923e030950d637f9da95f6e5b791aac508eb545137bf7c6a30",
+      "afterValueSha256": "01efd77134f1aded439d86f7c7bc3b67690f15666a81cd49ad0e6e3589e5342f"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/wordNotes/5",
+      "findingIds": [
+        "B1",
+        "M6",
+        "source-neki"
+      ],
+      "chhand": 61,
+      "lineIds": [
+        "9ZM6"
+      ],
+      "beforeValueSha256": "eb045d78d273107348b0300c01d29b7552d622abbc6faf81b3ec55359aa9950c",
+      "afterValueSha256": "b7c432fa7a24b0ed13ee3d72161957504cb4a7eb0043224e7ab9c1ea5c25c356"
+    },
+    {
+      "unitId": "QED",
+      "path": "/reflection",
+      "findingIds": [
+        "minor-7"
+      ],
+      "beforeValueSha256": "e0cc7bdeb88e5e019a2ad1ed2ab27b7e762ebd6e8a44fdd32f1ba8dd166f0668",
+      "afterValueSha256": "1e49bad82e9b339616e864ad9d534c1a4715b4fb7b6d153541db46819e50f2c0"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/reflection",
+      "findingIds": [
+        "minor-7"
+      ],
+      "beforeValueSha256": "29e6341229541f57973c438e4f3119c9cbb2ce8fa5c6a31d63d1b790e8dda930",
+      "afterValueSha256": "55937d8a4b5f9700034d4d5d886857afc161a07af0c8928f83fbe4ce89bc0b2b"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/reflection",
+      "findingIds": [
+        "minor-7"
+      ],
+      "beforeValueSha256": "e1485028165ee37f7f955c9ab4f1db411c52fcb28e713879a43e9138479d176c",
+      "afterValueSha256": "02af896353cba64c344f440e3fbb9d31a83405e38f0acd23627739b3699c7c82"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/1/detailed/2",
+      "findingIds": [
+        "M3"
+      ],
+      "chhand": 29,
+      "lineIds": [
+        "LLQV"
+      ],
+      "beforeValueSha256": "35af49b9eebf247f1857b940a150a6efdae982c1e769b8730ec91ed3f021badc",
+      "afterValueSha256": "993deb214db53225727da8f05c4c901b258f76d9ae2a425506cdf560a7a5b70c"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/3/detailed/1",
+      "findingIds": [
+        "M3"
+      ],
+      "chhand": 31,
+      "lineIds": [
+        "TCGS"
+      ],
+      "beforeValueSha256": "291aae23baa1c93fb6e10b39414aaf48135d65805fd8c771ace81e986c170523",
+      "afterValueSha256": "f6182517c88309439a23c5982c27e8bb27ee756579bef34741cf97eebdd1051d"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/10/detailed/1",
+      "findingIds": [
+        "M3",
+        "M7"
+      ],
+      "chhand": 38,
+      "lineIds": [
+        "4Q79"
+      ],
+      "beforeValueSha256": "111adb90388d868021e80ba99a83395b0ff120bebaeeb952cb3418507011386f",
+      "afterValueSha256": "c6f4c085fb69c6191f2b4e3d47d164b552373e26d623ee43860c872f64a17669"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/11/detailed/0",
+      "findingIds": [
+        "M3"
+      ],
+      "chhand": 39,
+      "lineIds": [
+        "CEJN"
+      ],
+      "beforeValueSha256": "d8fdc3d144aeec196e8c932eed6927ef53185785c7defb69ecc6528be1d8b7e9",
+      "afterValueSha256": "773b6ecf2024c92d3f37421748e677e656be5c1b32bcff501405ab00845a4d10"
+    },
+    {
+      "unitId": "GYT",
+      "path": "/sections/11/detailed/3",
+      "findingIds": [
+        "M3"
+      ],
+      "chhand": 39,
+      "lineIds": [
+        "A5GE"
+      ],
+      "beforeValueSha256": "38a7fb91d7b60e5b31abbb8aff4ff73333ba4d4755972436fa3697e520fb1e56",
+      "afterValueSha256": "3a2b12fc995576501aeee364d3ee0374a00eedcb248b9aaa4108c30d82d0bff2"
+    },
+    {
+      "unitId": "K6W",
+      "path": "/sections/12/detailed/0",
+      "findingIds": [
+        "M2",
+        "M3"
+      ],
+      "chhand": 55,
+      "lineIds": [
+        "JJ29"
+      ],
+      "beforeValueSha256": "199d07d8d19eebce56a21e3107484178afe7ae0d4036d7a701a0cad669b80aee",
+      "afterValueSha256": "f1b6ef85b45cc37275a9e3869225f766bc0cc3b83c883cf166f9a397a8dd73ea"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "source": "sahib-singh",
+      "url": "https://gurbani-audios-c4abhzghhnccd5gj.z01.azurefd.net/database/vidhia.com/Professor%20Sahib%20Singh/Prof-Sahib-Singh-Sri-Jaap-Sahib-Steek.pdf",
+      "sha256": "1284a06232d35ed25b0a9c2ce4e745fcc81b86dcd256f4099604ccb070a764a3",
+      "scope": "Visually inspected PDF pages38–62 inclusive (one-based), printed37–61, covering Chhands2–61; page63 read for next-heading context.",
+      "method": "Rendered with PyMuPDF; images inspected directly. This PDF has no text layer.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "neki",
+      "url": "https://gurmatveechar.com/books/English_Books/Basking.in.the.Divine.Presence.-.A.Study.of.Jaap.Sahib.by.Jaswant.Singh.Neki.(GurmatVeechar.com).pdf",
+      "sha256": "3a6d1f3f3834927ddef9947b449cf8961b6afc76e1357da589afaf055ffe3662",
+      "scope": "English text from PDF pages20–38 inclusive (one-based), printed25–43, Chhands2–61; pages30 and38 additionally visually inspected.",
+      "method": "Direct downloaded PDF text extraction succeeded for English; visual confirmation of key pages. Legacy-font Gurmukhi not used as scripture.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "sewa-singh",
+      "url": "https://www.rampurkhera.com/upload_images/10721569355a397ae221961.pdf",
+      "sha256": "961b4fe16a1fa118948449f8544e172c22d4518bf27949e0b4171984798e3ad7",
+      "scope": "Visually inspected PDF pages66–77 inclusive (one-based), printed58–69, Chhands16–61 and footnotes.",
+      "method": "Rendered with PyMuPDF; original Punjabi page images inspected.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "aaeenaa-2-28",
+      "url": "https://www.sikhtranslations.com/bhujang-prayaath-chhand-2-28/",
+      "scope": "Complete article text and footnotes; on-page statement names Bhai Veer Singh.",
+      "method": "Web retrieval plus directly downloaded HTML text; footnotes retained.",
+      "textExtractionSha256": "5f868a7bc1dbf2661e1216289e0c3ffa21f33ab7d72fa896f707cdefd97ce06f",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "aaeenaa-29-43",
+      "url": "https://www.sikhtranslations.com/chh-29/",
+      "scope": "Complete article text and footnotes, including Allah footnote at38; no explicit Bhai Vir Singh attribution on this article.",
+      "method": "Web retrieval plus directly downloaded HTML text; footnotes retained.",
+      "textExtractionSha256": "b612ed4a25354338f18acbe4368b8f0e6795b51eeacf62028100e8194c4de932",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "aaeenaa-44-63",
+      "url": "https://www.sikhtranslations.com/chh/",
+      "scope": "Complete article text and footnotes through61 and following heading; explicit creation footnote at61 and main radiance gloss distinguished.",
+      "method": "Web retrieval plus directly downloaded HTML text; footnotes retained.",
+      "textExtractionSha256": "cc7857f2c4d2b5b079faf40c17f26db61696fbae124b08fbc6264c6f039aac2f",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-aju",
+      "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅਜੂ",
+      "scope": "Mahan Kosh entry: birthless and immovable senses; Jaap citation is attached to immovable.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-adhe",
+      "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅਧੇ",
+      "scope": "Mahan Kosh entry sense2 with Jaap citation: needing no supporting bearer; distinct from the below sense.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-abharan",
+      "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਭਰਨ",
+      "scope": "Mahan Kosh Encyclopedia block, retrieved lines20–21: ornament/adornment, with explicit Jaap citation. Other dictionary blocks are separate.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-amik",
+      "url": "https://www.srigranth.org/servlet/gurbani.dictionary?Param=ਅਮੀਕ",
+      "scope": "Mahan Kosh Encyclopedia block, retrieved lines14–15: Arabic-derived depth, with Jaap citation.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-alik",
+      "url": "https://punjabi.com/dictionary/wordmeaning?search=ਅਲੀਕ",
+      "scope": "Mahan Kosh entry, retrieved lines40–42: markless sense carries Jaap citation; falsehood and worthiness are separately listed senses.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-asambh",
+      "url": "https://punjabipedia.org/topic.aspx?txt=ਅਸੰਭ",
+      "scope": "Named Mahan Kosh section, retrieved lines21–27: sense2, ungenerated/birthless, explicitly cites Jaap; everyday impossibility is a separate sense.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    },
+    {
+      "source": "mk-achhut",
+      "url": "https://punjabipedia.org/topic.aspx?txt=ਅਛੂਤ",
+      "scope": "Named Mahan Kosh section, retrieved lines41–48: the Jaap citation belongs to freedom from touch; birth-based untouchability is expressly rejected. Other entries on this page are separate.",
+      "method": "Read attributed Mahan Kosh block; other dictionaries on the page kept separate.",
+      "inspectedAt": "2026-11-29T18:40:38.000Z"
+    }
+  ],
+  "protectedEvidenceHashes": {
+    "research/dasam-jaap.json": "9faa70bd9d7085c6e507f51893474796c41048c75a73428c0f8b827b82cc4d5d",
+    "research/dasam-jaap-integrity.json": "04fdde146dfec18ac4537d880f0c94b94bd5e67f6066d06a7c19ef1d603ce262",
+    "research/jaap-group-plan.json": "8b0cd38d2a527fadd5e429bbb72151ea5f4aa2eabbd648a6bd0f9260a837235e",
+    "research/jaap-new-close-readings.json": "d408b93a3b14319dc35397def047295c96952b4797e64d446a858e436f02c5fb",
+    "research/assemble-jaap.mjs": "b9f092e4d3691a8531639a9ae257a3b43e7e9bf7fa0433f901ac9d1c98392bff",
+    "review/claude-jaap-2-61-findings.md": "083de198701ac4eb47794b30ebece8a4db35c537aee514ea869e3e9c538370bf"
+  },
+  "limits": [
+    "Author source checks do not constitute independent approval.",
+    "Original review and original research receipts remain unchanged historical records.",
+    "All three formal review flags remain PENDING; no runtime admission or publication change.",
+    "No 3HO or Yogi Bhajan sources used; no modern commentary passage copied as lesson prose."
+  ]
+}
