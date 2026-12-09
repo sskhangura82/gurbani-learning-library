@@ -4,7 +4,7 @@ This manuscript develops an individual meaning, language explanation and close r
 
 | Granth | Lines drafted | Original rows | Draft coverage | Commentary-linked lines | Primary text only |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Sri Guru Granth Sahib Ji | 721 | 60,555 | 1.1907% | 689 | 32 |
+| Sri Guru Granth Sahib Ji | 771 | 60,555 | 1.2732% | 739 | 32 |
 | Sri Dasam Granth Sahib Ji | 465 | 67,758 | 0.6863% | 455 | 10 |
 
 Coverage counts original rows, including headings and invocations. Every registered row has original English and Punjabi writing in all three fields. Commentary references identify the inspected edition, source row and text digest. Source comparisons, unresolved questions and amendments remain attached to the passage.
@@ -44,6 +44,7 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [SGGS 5ZU](manuscripts/sggs/5ZU.md) · 13 lines
 - [SGGS 6UA](manuscripts/sggs/6UA.md) · 5 lines
 - [SGGS 7XM](manuscripts/sggs/7XM.md) · 6 lines
+- [SGGS 8MC](manuscripts/sggs/8MC.md) · 10 lines
 - [SGGS 8T6](manuscripts/sggs/8T6.md) · 13 lines
 - [SGGS 9MM](manuscripts/sggs/9MM.md) · 13 lines
 - [SGGS 9RA](manuscripts/sggs/9RA.md) · 13 lines
@@ -54,6 +55,7 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [SGGS A8N](manuscripts/sggs/A8N.md) · 8 lines
 - [SGGS AP1](manuscripts/sggs/AP1.md) · 13 lines
 - [SGGS B09](manuscripts/sggs/B09.md) · 6 lines
+- [SGGS BB8](manuscripts/sggs/BB8.md) · 7 lines
 - [SGGS CG1](manuscripts/sggs/CG1.md) · 14 lines
 - [SGGS CQX](manuscripts/sggs/CQX.md) · 6 lines
 - [SGGS CWQ](manuscripts/sggs/CWQ.md) · 15 lines
@@ -62,12 +64,15 @@ Damdami Taksal is the primary traditional framework for Dasam Granth teaching. N
 - [SGGS EWS](manuscripts/sggs/EWS.md) · 6 lines
 - [SGGS F03](manuscripts/sggs/F03.md) · 13 lines
 - [SGGS F40](manuscripts/sggs/F40.md) · 11 lines
+- [SGGS GCL](manuscripts/sggs/GCL.md) · 18 lines
 - [SGGS H0N](manuscripts/sggs/H0N.md) · 13 lines
 - [SGGS HN6](manuscripts/sggs/HN6.md) · 6 lines
 - [SGGS HRV](manuscripts/sggs/HRV.md) · 13 lines
 - [SGGS HXD](manuscripts/sggs/HXD.md) · 14 lines
 - [SGGS KPT](manuscripts/sggs/KPT.md) · 15 lines
+- [SGGS KR0](manuscripts/sggs/KR0.md) · 7 lines
 - [SGGS KWS](manuscripts/sggs/KWS.md) · 15 lines
+- [SGGS L9B](manuscripts/sggs/L9B.md) · 8 lines
 - [SGGS LEQ](manuscripts/sggs/LEQ.md) · 13 lines
 - [SGGS LLL](manuscripts/sggs/LLL.md) · 6 lines
 - [SGGS MDE](manuscripts/sggs/MDE.md) · 21 lines
