@@ -1,4 +1,6 @@
 """Build unpublished, self-contained study previews from the branch's bound manuscripts."""
+from line_reading import LineReading
+
 import argparse
 import hashlib
 import html
@@ -92,7 +94,7 @@ def render(bani,unit,l,pack,source,first):
     out.append('</header>')
     if bani=="chaupai" and list(u["id"] for u in source["units"]).index(unit["id"])>=25:
         out.append('<p>Additional passage in this 29-pauri edition · ੨੫ ਪਉੜੀਆਂ ਤੋਂ ਅੱਗੇ ਇਸ ਪਾਠ ਵਿਚ ਸ਼ਾਮਲ ਪਉੜੀ</p>')
-    out.append('<section><h2>Gurbani · ਗੁਰਬਾਣੀ</h2>')
+    out.append('<section class="source-reading"><h2>Gurbani · ਗੁਰਬਾਣੀ</h2>')
     if first:out.extend(map(scripture,source.get("preface",[])))
     headings=unit.get("metricalHeadings",[])
     if unit.get("sourceDisplayOrder"):
@@ -138,6 +140,7 @@ def render(bani,unit,l,pack,source,first):
 def assemble():
     books=[]; audit=[]
     course=read(ROOT/"nitnem/learning/course.complete.json")
+    line_reader=LineReading(ROOT/"research/nitnem/20261209",course)
     japji_old=js_object(ROOT/"js/japji-lessons.js")["lessons"]
     for bani,filename in FILES.items():
         path=MANUSCRIPTS/filename;pack=read(path)
@@ -147,6 +150,7 @@ def assemble():
         if len(indexed)!=len(pack["lessons"]) or set(indexed)!={u["id"] for u in source["units"]}:raise ValueError("Incomplete or repeated passages: "+bani)
         for i,u in enumerate(source["units"]):
             l=indexed[u["id"]];name,body=render(bani,u,l,pack,source,i==0)
+            body+=line_reader.render(bani,u,l,source,i==0)
             books.append(dict(bani=bani,name=NAMES[bani],id=u["id"],title=name,html=body))
             if bani=="japji":
                 old=japji_old[u['id']]
@@ -155,6 +159,7 @@ def assemble():
                 old=course['unitLessons'][bani+'|'+u['id']]
                 prior={"bilingualSummary":bilingual(old["simple"]),"bilingualCloseReading":bool(old["study"].get("closeReading") and old["study"].get("closeReadingPa")),"bilingualInterpretationNotes":bool(old["study"].get("interpretationCare") and old["study"].get("interpretationCarePa"))}
             audit.append(dict(bani=bani,unitId=u["id"],originalRecords=len(u["lines"]),prior=prior,written={k:list(LANGS) for k in DEPTH},originalBinding="matched ordered IDs and SHA-256",teachingSourceStatus="see passage-specific citations and author inspection records",manuscript=filename))
+    line_reader.check_coverage()
     return books,audit
 def xhtml(title,body):
     return '<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en"><head><title>'+E(title)+'</title><link href="style.css" rel="stylesheet" type="text/css"/></head><body>'+body+'</body></html>'
@@ -166,20 +171,20 @@ def ebook(path,book,css):
             if u['bani']!=b:continue
             file=f'p{idx+1}.xhtml';key=f'p{idx+1}'
             items.append(f'<item id="{key}" href="{file}" media-type="application/xhtml+xml"/>');spine.append(f'<itemref idref="{key}"/>')
-            chapters.append((file,xhtml(u['title'],'<p class="status">GLP-001 · Educational draft · ਸਮੀਖਿਆ ਅਧੀਨ</p>'+u['html'])))
+            chapters.append((file,xhtml(u['title'],'<p class="status">GLP-001 · Educational draft · ਸਮੀਖਿਆ ਅਧੀਨ</p><p><a href="#line-reading">Line by line · ਪੰਕਤੀਵਾਰ ਅਧਿਐਨ</a></p>'+u['html'])))
             children.append('<li><a href="'+file+'">'+E(u['title'])+'</a></li>')
         toc.append('<li><span>'+E(NAMES[b])+'</span><ol>'+''.join(children)+'</ol></li>')
-    nav=xhtml('Nitnem · contents','<h1>Nitnem · ਨਿਤਨੇਮ</h1><p>Family study manuscript · ਪਰਿਵਾਰਕ ਅਧਿਐਨ</p><p>Unpublished teaching drafts. Qualified Gurbani, Punjabi, editorial and rights reviews are pending. Gurbani comes from the pinned reading editions. Each passage includes both languages and all three depths. Use your book reader’s contents and bookmarks.</p><nav epub:type="toc"><h2>Contents · ਤਤਕਰਾ</h2><ol>'+''.join(toc)+'</ol></nav>')
+    nav=xhtml('Nitnem · contents','<h1>Nitnem · ਨਿਤਨੇਮ</h1><p>Family study manuscript · ਪਰਿਵਾਰਕ ਅਧਿਐਨ</p><p>Unpublished teaching drafts. Qualified Gurbani, Punjabi, editorial and rights reviews are pending. Gurbani comes from the pinned reading editions. Each passage includes both languages and all three depths. Choose a Bani and passage from Contents. In each chapter, “Line by line” pairs the Gurmukhi with its English and Punjabi meaning.</p><p lang="pa">ਤਤਕਰੇ ਵਿੱਚੋਂ ਬਾਣੀ ਤੇ ਭਾਗ ਚੁਣੋ। ਹਰ ਅਧਿਆਇ ਦੇ ਪੰਕਤੀਵਾਰ ਅਧਿਐਨ ਵਿਚ ਗੁਰਮੁਖੀ ਪਾਠ ਦੇ ਨਾਲ ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ ਭਾਵ ਹੈ।</p><nav epub:type="toc"><h2>Contents · ਤਤਕਰਾ</h2><ol>'+''.join(toc)+'</ol></nav>')
     uid=digest(''.join(u['html'] for u in book).encode())[:32]
     with zipfile.ZipFile(path,'w',compression=zipfile.ZIP_DEFLATED) as z:
         z.writestr('mimetype','application/epub+zip',compress_type=zipfile.ZIP_STORED)
         z.writestr('META-INF/container.xml','<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/book.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
-        z.writestr('OEBPS/book.opf','<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">urn:glp:nitnem:'+uid+'</dc:identifier><dc:title>Nitnem · Seven Banis for Family Study</dc:title><dc:language>en</dc:language><dc:language>pa</dc:language><dc:creator>Gurbani Learning Library · GLP-001</dc:creator><meta property="dcterms:modified">2026-12-04T00:00:00Z</meta></metadata><manifest><item id="toc" href="contents.xhtml" properties="nav" media-type="application/xhtml+xml"/><item id="css" href="style.css" media-type="text/css"/>'+''.join(items)+'</manifest><spine><itemref idref="toc"/>'+''.join(spine)+'</spine></package>')
+        z.writestr('OEBPS/book.opf','<?xml version="1.0"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="bookid">urn:glp:nitnem:'+uid+'</dc:identifier><dc:title>Nitnem · Seven Banis for Family Study</dc:title><dc:language>en</dc:language><dc:language>pa</dc:language><dc:creator>Gurbani Learning Library · GLP-001</dc:creator><meta property="dcterms:modified">2026-12-09T00:00:00Z</meta></metadata><manifest><item id="toc" href="contents.xhtml" properties="nav" media-type="application/xhtml+xml"/><item id="css" href="style.css" media-type="text/css"/>'+''.join(items)+'</manifest><spine><itemref idref="toc"/>'+''.join(spine)+'</spine></package>')
         z.writestr('OEBPS/contents.xhtml',nav);z.writestr('OEBPS/style.css',css)
         for file,body in chapters:z.writestr('OEBPS/'+file,body)
 def make_html(book,css):
     data=json.dumps(book,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-    return '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nitnem · family study manuscript</title><style>'''+css+'''</style></head><body><p class="status">GLP-001 · Unpublished study manuscript · ਸਮੀਖਿਆ ਅਧੀਨ</p><nav class="controls" aria-label="Study controls"><label>Bani · ਬਾਣੀ <select id="bani"></select></label><label>Passage · ਭਾਗ <select id="unit"></select></label><label>Language · ਬੋਲੀ <select id="language"><option value="en">English</option><option value="pa">ਪੰਜਾਬੀ</option><option value="both">Both · ਦੋਵੇਂ</option></select></label><label>Study · ਅਧਿਐਨ <select id="depth"><option value="simple">Simple · ਸੌਖੀ ਸਮਝ</option><option value="detailed">Detailed · ਵਿਸਥਾਰ</option><option value="deep">Deep Study · ਡੂੰਘਾ ਅਧਿਐਨ</option></select></label><div class="step"><button id="previous">← Previous</button><button id="next">Next →</button></div></nav><main id="chapter"></main><noscript>Open the EPUB edition to read all passages in a book reader.</noscript><footer><small>Original educational explanations · Qualified Gurbani, Punjabi, editorial and rights reviews pending.</small></footer><script type="application/json" id="book-data">'''+data+'</script><script>'+(HERE/'book.js').read_text()+'</script></body></html>'
+    return '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nitnem · family study manuscript</title><style>'''+css+'''</style></head><body><p class="status">GLP-001 · Unpublished study manuscript · ਸਮੀਖਿਆ ਅਧੀਨ</p><nav class="controls" aria-label="Study controls"><label>Bani · ਬਾਣੀ <select id="bani"></select></label><label>Passage · ਭਾਗ <select id="unit"></select></label><label>Language · ਬੋਲੀ <select id="language"><option value="en">English</option><option value="pa">ਪੰਜਾਬੀ</option><option value="both">Both · ਦੋਵੇਂ</option></select></label><label>Study · ਅਧਿਐਨ <select id="depth"><option value="simple">Simple · ਸੌਖੀ ਸਮਝ</option><option value="detailed">Detailed · ਵਿਸਥਾਰ</option><option value="deep">Deep Study · ਡੂੰਘਾ ਅਧਿਐਨ</option><option value="lines">Line by line · ਪੰਕਤੀਵਾਰ</option></select></label><div class="step"><button id="previous">← Previous</button><button id="next">Next →</button></div></nav><main id="chapter"></main><noscript>Open the EPUB edition to read all passages in a book reader.</noscript><footer><small>Original educational explanations · Qualified Gurbani, Punjabi, editorial and rights reviews pending.</small></footer><script type="application/json" id="book-data">'''+data+'</script><script>'+(HERE/'book.js').read_text()+'</script></body></html>'
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('output',type=Path);parser.add_argument('--write-audit',action='store_true');args=parser.parse_args()
     out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)

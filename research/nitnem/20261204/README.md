@@ -26,3 +26,17 @@ python3 tools/nitnem-review/stage.py ../family-reader-review
 ```
 
 The [first Savaiye reading](savaiye-independent-first-read.json) raised questions about the teaching and its sources. The [second reading](savaiye-independent-second-read.json) compared all 40 verse rows in the two digital editions and confirmed the ten word-form notes. The [author response](savaiye-author-response.json) records the subsequent teaching corrections, printed-page checks and four separately verified preface correspondences. Qualified Gurbani, Punjabi, editorial and rights reviews remain open.
+
+## Combined Nitnem study edition
+
+The offline book and HTML reader now pair each of the 1,746 indexed Nitnem occurrences with its Gurmukhi and a bilingual meaning. The edition retains the original seven Bani sequences and all 369 passage studies. Its 13 prefatory occurrences and 23 additional metrical headings each have a bilingual note. In Rehras, 27 grouped source records expand into 167 individually explained lines and headings, in their evening wording and order.
+
+Choose **Line by line · ਪੰਕਤੀਵਾਰ** in the HTML study selector or use the corresponding link at the start of an EPUB chapter. Japji Sahib (385 rows), Tav-Prasad Savaiye (40), and Kirtan Sohila (56) each have a word or language note and close reading for every indexed row. Additional close readings accompany 292 rows in 77 completely matched Jaap Sahib chhands and 84 constituent rows in the first five Rehras shabads. Every Bani retains Simple, Detailed, and Deep Study for every passage.
+
+The [line notes and their source references](../20261209/) supplement the original teaching and the bound Nitnem course. The ten documented Savaiye wording differences and the additional passages in the 29-pauri Chaupai edition remain visible. Qualified Gurbani, language, editorial, and rights reviews remain open. The current study editions are private review copies.
+
+Check both generated formats together after building them:
+
+```sh
+python3 tests/nitnem-family-line-reading.py ../family-study
+```

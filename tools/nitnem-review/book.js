@@ -8,7 +8,7 @@
   const bani = get('bani'), unit = get('unit'), lang = get('language'), depth = get('depth');
   for (const [id,name] of new Map(book.map(item => [item.bani,item.name]))) bani.add(new Option(name,id));
   if (['en','pa','both'].includes(route.get('lang'))) lang.value = route.get('lang');
-  if (['simple','detailed','deep'].includes(route.get('depth'))) depth.value = route.get('depth');
+  if (['simple','detailed','deep','lines'].includes(route.get('depth'))) depth.value = route.get('depth');
   function show() {
     const item = book[index];
     if (bani.value !== item.bani || unit.dataset.bani !== item.bani) {
